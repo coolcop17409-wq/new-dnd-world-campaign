@@ -5,7 +5,7 @@
   "state": "Oathmark",
   "region": "Arden",
   "parent_world_name": "Southwatch",
-  "summary": "Southwatch is Oathmark’s seaport on the Serean Sea, with a sheltered inlet and a direct sea crossing to Lastlight. Wagons from the headwaters arrive through the Caravan Ward, where teams rest and cargo is divided for storage or shipment. Overseas vessels use the deep Serean Quays; fishing boats beach in the shallower Fishhook Cove beside smokehouses and family homes.\n\nHarbor merchants and inland households compete over spending on piers, roads and protection. Representatives of recognized households debate those needs in the Hill Meeting Hall above the market. Away from the quays, gardens climb the slopes and water carts descend from the High Well. Travelers can seek inland company at Harness Court, ask pilots about actual departures for Lastlight, or find a hot meal among the night workers at Returning Banks Kitchen.",
+  "summary": "Southwatch is Oathmark’s seaport on the Serean Sea, where a sheltered inlet gives the inland federation its own route to Lastlight and other overseas partners. Wagons from the headwaters arrive through cart courts and stables. Overseas ships use the Serean Quays, while fishing families beach their boats in shallow Fishhook Cove beside homes and smokehouses. Two creeks carry skiffs almost to the market.\n\nAbove this waterfront, merchant orchards and household gardens climb the slopes. Water carriers fill carts at the High Well beyond the tidal reach; sea-borne letters travel uphill to the Letter House before continuing along the headwater roads. Shipwrights work large hull frames under the broad rafters on the eastern shore.\n\nThe Hill Meeting Hall receives representatives of recognized households. Harbor merchants favor spending on piers and shipping, while inland communities press for roads and frontier protection. Yet the shared water and roads bring both into the same town. At Returning Banks Kitchen, waterfront workers eat after night shifts, and neighbors from lower lanes find shelter when high water drives them out.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "caravan-ward",
       "name": "Caravan Ward",
-      "description": "The inland road widens here into cart courts, stables and long storage sheds. Teamsters rest their animals and divide cargo between ships or warehouses. Harness Court is a useful place to find handlers and traveling company for the road to Hearthmeet.",
+      "description": "The inland road widens into cart courts, stables and long storage sheds. Teamsters rest their animals and divide cargo between ships or warehouses. Harness Court brings together handlers and drivers familiar with the road to Hearthmeet, where inland company and recent road news pass between journeys.",
       "polygon": [
         [
           123,
@@ -297,7 +297,7 @@
     {
       "id": "haulers-market",
       "name": "Haulers’ Market",
-      "description": "Roads from the inland gate converge around covered market buildings before narrowing toward the wharves. Carriers arrange loads here, from single chests to whole wagon consignments. A traveler seeking space for baggage can ask firms already making the inland journey.",
+      "description": "Inland gate roads converge around covered market buildings before narrowing toward the wharves. Carriers arrange loads ranging from individual chests to whole wagon consignments. Their firms link the headwater roads with the overseas berths below.",
       "polygon": [
         [
           266,
@@ -352,7 +352,7 @@
     {
       "id": "west-basin-stores",
       "name": "West Basin Stores",
-      "description": "Warehouses above small piers hold freight between a wagon’s arrival and a ship’s departure. Steep lanes connect the stores to the shore. Split Beam Warehouse separates damp sailcloth from dry goods, an important consideration when choosing where to unload.",
+      "description": "Warehouses above small piers hold goods between an inland wagon’s arrival and an overseas ship’s departure. Steep lanes descend to the shore. Split Beam Warehouse separates damp sailcloth from dry freight, keeping the port’s different storage needs within this compact basin quarter.",
       "polygon": [
         [
           517,
@@ -407,7 +407,7 @@
     {
       "id": "fishhook-cove",
       "name": "Fishhook Cove",
-      "description": "Fishing families beach their boats in this shallow pocket harbor, close to their homes. Fresh catches go to the Basket Auction above the beach; smokehouses line the lanes behind it. Come here for local fish and fishing crews rather than deep-water passage.",
+      "description": "Fishing families beach their boats in this shallow pocket harbor close to their homes. Fresh catches go to the Basket Auction above the beach, while smokehouses line the lanes behind it. The working beach and household streets form a smaller, shallower waterfront than the overseas quays.",
       "polygon": [
         [
           136,
@@ -478,7 +478,7 @@
     {
       "id": "serean-quays",
       "name": "Serean Quays",
-      "description": "Southwatch’s deeper berths receive overseas ships. Pilots and crew bosses gather at the pier heads as vessels approach from Lastlight. Lastlight Landing handles passengers and lighter loads; ask the people working here which ships are actually making the crossing.",
+      "description": "Southwatch’s deeper berths receive overseas ships. Pilots and crew bosses gather at the pier heads as vessels approach from Lastlight. Passengers and lighter loads use Lastlight Landing within this working waterfront; departures depend on the ships actually preparing to sail.",
       "polygon": [
         [
           837,
@@ -727,7 +727,7 @@
         151
       ],
       "category": "Government",
-      "description": "Representatives of recognized households meet here to debate Oathmark’s affairs. Harbor spending and inland road needs bring coastal merchants and carriers into the same room.",
+      "description": "Recognized households send representatives to this hall above the market. Debates about piers, shipping and inland roads bring coastal merchants and headwater carriers into the same room, each pressing needs carried here by the routes they use.",
       "status": "design",
       "zone": "household-close",
       "origin": "design",
@@ -763,7 +763,7 @@
         207
       ],
       "category": "Commerce",
-      "description": "Couriers exchange sea-borne packets and letters for households along the headwater roads. It is the place to ask about inland correspondence after arriving by ship.",
+      "description": "Sea-borne packets come uphill from the overseas quays to this house in Garden Steps. Couriers exchange them with letters for households along the headwater roads, linking Southwatch’s shipping to Oathmark’s inland communities.",
       "status": "design",
       "zone": "garden-steps",
       "origin": "design",
@@ -799,7 +799,7 @@
         640
       ],
       "category": "Warehouse",
-      "description": "Separate entrances lead to storage for dry freight and damp sailcloth on opposite sides of the yard. Drivers must use the receiving side suited to their cargo.",
+      "description": "Dry freight and damp sailcloth occupy opposite sides of this warehouse yard, each with its own entrance. Goods arriving from the wagon road can be placed with the appropriate stores before they continue down the steep lanes to the small piers.",
       "status": "design",
       "zone": "west-basin-stores",
       "origin": "design",

@@ -1,1029 +1,1446 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#summary; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2e194631fbf3a7810485c50c161c3de2af92eeba0cfdee46b42a42deb16c15dd",
-    "sha256": "5bad356f492d806a62cb7e633a229bf5419eb4b908572224c0a06824189ccf9d",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5bad356f492d806a62cb7e633a229bf5419eb4b908572224c0a06824189ccf9d",
+    "sha256": "4301873bf3abdeb729573fc5fd024042fdef1b1f88fc5a550ce9a358283d6fb2",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Veyrhold is the inland capital of the Veyran Commonwealth, built on both banks of the Veyr River.",
-      "useful_detail": "Travelers can find passenger boats at Upper Landing and commercial trades in the old west-bank streets, apart from the restricted institutions above.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Neighbors bring covered pots to the bread ovens",
+      "review_note": "The river city joins old household plots and planned military avenues to distinct institutions, ordinary family work and political pressure. Domestic use stays visible alongside the capital’s coercive authority."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "initial_review_status": "needs-correction"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:command-heights": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:command-heights; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6a507e517a6d41e35433fbd781dab547fb14d68491318b2233d4980d09e8064c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0e3a88a7b19ff68d724ad710aeeba2c53bd03f685a70a24b975e98b34a942add",
     "sha256": "0e3a88a7b19ff68d724ad710aeeba2c53bd03f685a70a24b975e98b34a942add",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Veyr’s military government occupies this hilltop compound above the central avenue.",
-      "useful_detail": "Couriers present dispatches at buildings along the stone ramp; delivering a message does not grant access to the upper command court.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Officers, supply clerks and petitioners use separate courts",
+      "review_note": "The hilltop ramp and separated courts give government a concrete approach with a material admission boundary."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:command-heights",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:directorate-enclosure": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:directorate-enclosure; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "86c5ef4ed456fb93c4e21956a78a21b34168f27f1fd940b67071e2e25135abf5",
-    "sha256": "5b4f7c8d1f9ffb36087d053247255f824aadbcc49ea196be52928ae17468a923",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5b4f7c8d1f9ffb36087d053247255f824aadbcc49ea196be52928ae17468a923",
+    "sha256": "8def93aaeea1a951bc6d483fcdd41e5e13c6f315ab92d4a646885d3382bcd7b8",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
-      "identity": "The Service Directorate occupies its own enclosure apart from Central Command.",
-      "useful_detail": "Ordinary visitors reach a public-facing entrance below the inner courts, where inquiries can affect careers and households.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "identity": "The Service Directorate occupies an enclosure separate from Central Command.",
+      "useful_detail": "civilian appointments, military careers and household security",
+      "review_note": "The enclosure’s lower entrance and closed courts belong to an institution whose reach into ordinary life is clearly stated and source supported."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:directorate-enclosure",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:upper-temple-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:upper-temple-ward; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e752ba5b67c58ffaf4d60a867954de0bd1b8b5091dccf003b29c2e64839b02f3",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "67f7fdd647c01ff736d6f76e539095150dcc49f98bba12ee73da6f3f8a2e22b9",
     "sha256": "67f7fdd647c01ff736d6f76e539095150dcc49f98bba12ee73da6f3f8a2e22b9",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "A fortified sacred precinct stands above the administrative street.",
-      "useful_detail": "Ceremonial and working approaches are separate; the gates mark the boundary of the protected grounds.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "preserves his stationary hand within the enclosure",
+      "review_note": "A fortified precinct has a specific sacred and political purpose, distinct approaches and a clear protected boundary."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:upper-temple-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:ministries-row": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:ministries-row; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ca700ebb1d534be96022374a60ffce5f3d331c4bf56180273129d2a4bddec07c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "354aa4fb67568b9c4267b428d17461e55e4b891b4869c72a18c2a82e66406f03",
     "sha256": "354aa4fb67568b9c4267b428d17461e55e4b891b4869c72a18c2a82e66406f03",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Civil offices face the parade boulevard in long chambers with room for waiting carts outside.",
-      "useful_detail": "Provision Accounts compares deliveries against granary tallies, serving the everyday administration of the capital.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "compares deliveries against granary tallies",
+      "review_note": "Long chambers and waiting carts contain identifiable public work rather than abstract civic grandeur."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:ministries-row",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:parade-avenue": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:parade-avenue; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "67067344549ea21aff8f4673a73b424dfb7b27aebedceb30f7ed0c2c865b76c6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f871466ef812616f10771bd55b852493cdafb0e357520a06f9dc63f0ba6a4391",
     "sha256": "f871466ef812616f10771bd55b852493cdafb0e357520a06f9dc63f0ba6a4391",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "The capital’s broad planned avenue crosses an older eastbound road near the bridges.",
-      "useful_detail": "Spectators and sellers gather for public movements, while ordinary carts and pedestrians use the same route between them.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "ordinary carts and pedestrians use the same route",
+      "review_note": "The planned avenue crosses older roads, and its troop geometry also accommodates everyday traffic between public movements."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:parade-avenue",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:academy-courts": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:academy-courts; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b1da29ff808aa6d45e10a8d256a1116eff4e6a43ecd05f21ef5643c3aa113b75",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "98e78b5335334305f64ae0965ea3bbbd8513c73da99a24b3f2322ec60fff932c",
     "sha256": "98e78b5335334305f64ae0965ea3bbbd8513c73da99a24b3f2322ec60fff932c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "The Commonwealth trains officers and engineers in classrooms opening onto barrack and drill yards.",
-      "useful_detail": "Roof repairers, bedding suppliers and harness workers also enter the courts to keep the academy functioning.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Roof repairers, bedding suppliers and harness workers",
+      "review_note": "Training buildings depend on ordinary trades, making the service institution part of the working city."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:academy-courts",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:officers-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:officers-gardens; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "390ee6399836306d3fb1cace8009794b163b2e87486c0426d0ff239b459c52f5",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e9172d12e8ac2211b3000fe4afb1a8209a0dda43bad301445ce16fe36e8d859b",
     "sha256": "e9172d12e8ac2211b3000fe4afb1a8209a0dda43bad301445ce16fe36e8d859b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Military households occupy hedged plots above the east bank.",
-      "useful_detail": "Eastbank Garden Room can be hired for family meals, music lessons or association dinners among the larger homes.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Domestic workers use back lanes to reach the market",
+      "review_note": "Hedged military households, market access and a hired music/supper room reveal social distinctions without flattening every resident into politics."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:officers-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:bricklayers-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:bricklayers-steps; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "945b159d93795bbbc14ca32f50c21dd7ea20cf35d667dd7d48cf730ac447c601",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5eb2cd0bf0c571ae3383e8d98b37ac386029f31833747f3286c4b5362ae0714c",
     "sha256": "5eb2cd0bf0c571ae3383e8d98b37ac386029f31833747f3286c4b5362ae0714c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Working families live in uneven rows below the academy, within walking distance of the arsenal, river sheds and ministry kitchens.",
-      "useful_detail": "At Steps Bread Hall, neighbors bring covered pots to use the ovens’ heat after the morning loaves come out.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "use the ovens’ heat after the morning loaves",
+      "review_note": "Uneven worker housing and shared residual oven heat create a memorable everyday neighborhood practice."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:bricklayers-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:furnace-bank": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:furnace-bank; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d42dc2ed640c031708d536638e699b7fc52617abca83f795a45a6d71467ae3e7",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c439477bb841846d49610f5d3fd87a13b87684a1595b8669ce3393bc6f968446",
     "sha256": "c439477bb841846d49610f5d3fd87a13b87684a1595b8669ce3393bc6f968446",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Barges deliver fuel and heavy blanks to manufacturing yards on the inside river bend.",
-      "useful_detail": "Foundry workers eat between shifts at the covered tables of Furnace Workers’ Kitchen.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Barges deliver fuel and heavy blanks",
+      "review_note": "The inside bend, sheltered collection and shift kitchen link materials, work and ordinary relief without gratuitous mechanization."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:furnace-bank",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:lower-freight-quays": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:lower-freight-quays; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "46d0185e7b0d32da8c9d20e21a9a1cf2ddaf546037938b58bd2d8997e335b9ae",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b4420349aa458c114d68622349b217680098f7a79a3b8488e66022bc428003f4",
     "sha256": "b4420349aa458c114d68622349b217680098f7a79a3b8488e66022bc428003f4",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Bulk cargo moves between river stairs, long warehouses and the road through the lower gate.",
-      "useful_detail": "Public scales at the Freight Weighhouse determine the weight used for handling charges.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "receive boats at one end and wagons at the other",
+      "review_note": "The warehouse arrangement explains movement between two transport modes and the scales’ limited charging role."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:lower-freight-quays",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:upper-wharf-street": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:upper-wharf-street; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d305aefb24c1f606a27b5736e8c96e02672c46b3e1fdb18396fbb204f8e2e875",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "753d089945db52a4e7cb86ab80e1a74b4203aafdd083e8515566c08d3408b8b7",
     "sha256": "753d089945db52a4e7cb86ab80e1a74b4203aafdd083e8515566c08d3408b8b7",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Older west-bank quays receive mixed cargo and passengers from shallow-draft boats.",
-      "useful_detail": "Small valuable consignments often move through these narrower routes by hand.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Small valuable consignments often move through these narrower routes by hand",
+      "review_note": "Shallow boats and stairs differentiate this old mixed landing from the larger bulk quays."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:upper-wharf-street",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:old-market-wards": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:old-market-wards; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "8b5c134731b2444ad894fde79f3cacde744bf6fad39c445e000036bb1fc55344",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a5768872ea4a5290e6d5b79e221665d683ca14d8a1c21ee4b196aa6abd51a470",
     "sha256": "a5768872ea4a5290e6d5b79e221665d683ca14d8a1c21ee4b196aa6abd51a470",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Established shops and guild frontages line streets bending around older house plots near the bridge.",
-      "useful_detail": "Cloth factors rent covered tables at Old Cloth Hall, where they can display full lengths without blocking the lanes.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "streets bending around older house plots",
+      "review_note": "Inherited plots shape cloth trading space; covered tables solve a specific everyday congestion problem."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:old-market-wards",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:coldwell-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:coldwell-ward; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d241702713d273087cf6ad38621069a49242f72c7f75a9ef628c0a964fbeb609",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8d7dc64351994edb14d9d4cd3e2aad4c5ae08eaccf72f5ff3be94eef757d5eb8",
     "sha256": "8d7dc64351994edb14d9d4cd3e2aad4c5ae08eaccf72f5ff3be94eef757d5eb8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Tenants occupy small courts on the crowded western terraces.",
-      "useful_detail": "Stone paving around the well keeps mud out of buckets filled for the uphill homes.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Stone paving around the well keeps mud out of buckets",
+      "review_note": "Crowded courts, uphill homes and water sellers connect the water point to a real domestic need."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:coldwell-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:lantern-playhouses": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:lantern-playhouses; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "1ba6fd11829216910965b1cc6fb70f4c331a12affe4ae399c4d8aa994c8cbf08",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f9c34e264b7b047ddff31e0d9685eead05a2a59acbb8f8b4621dfaeb2e9cb6d2",
     "sha256": "f9c34e264b7b047ddff31e0d9685eead05a2a59acbb8f8b4621dfaeb2e9cb6d2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Performance companies rent rooms and courtyards among schools and copyists on the west bank.",
-      "useful_detail": "At Lantern Players’ Yard, neighbors rent upper windows to spectators when a popular company appears.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "neighbors rent upper windows to spectators",
+      "review_note": "Portable performance and household viewing arrangements give the district lively independent culture and social texture."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:lantern-playhouses",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 96.5,
+    "failed_tests": []
   },
   "district:old-baths-quarter": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:old-baths-quarter; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b02bb2607a3e0653b34a6c8467f039c0b462d6cb0aa8d962364efa9a1d59562c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "081e8b9f30d54fca39a81808417e1288d43c3f1bcda0dc99e7788212ea23fd40",
     "sha256": "081e8b9f30d54fca39a81808417e1288d43c3f1bcda0dc99e7788212ea23fd40",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Baths, schools and shaded working courts serve this densely housed west-bank neighborhood.",
-      "useful_detail": "Nearby, Westbank School teaches letters and the commercial writing used by local merchants.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "use its separate hand basin",
+      "review_note": "Bath tokens, a simple basin and commercial schooling make a dense residential service quarter useful at different scales."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:old-baths-quarter",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:bridge-end": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#district:bridge-end; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "18a495610d937bcfe0b84384d12ab4490b6937f64201407277e2a3e386d7d1a3",
-    "sha256": "a57ca32993f4bdfa7d1652a4369678c5c515c9d37cd8c85cc757891d30dbb44c",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a57ca32993f4bdfa7d1652a4369678c5c515c9d37cd8c85cc757891d30dbb44c",
+    "sha256": "171a4f36d7bb21dc2435ea012cb06ca6581525da153557843490c56feb815cc8",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Bridge carpenters and warehouse hands live above the lower crossing.",
-      "useful_detail": "Crews working on the bridge can be found at the carpenters’ shed.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "keep long timbers, spare railings and lifting tackle above river level",
+      "review_note": "Stored repair materials, berths and nearby homes make the bridge workforce tangible and tied to freight needs."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "district:bridge-end",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:central-command": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:central-command; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "313b9f98a486e808cc26ae6563affccf673ca63c0829338a6a2d22220e27c397",
-    "sha256": "83b1a399f0f44254cdcf088b49dd90aa94d8d53c9b83eb5404ca1ee110a10179",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "83b1a399f0f44254cdcf088b49dd90aa94d8d53c9b83eb5404ca1ee110a10179",
+    "sha256": "4f486384a78a691d5e8c10e948aea85d5390b1bebe42fd7114b310ba4feb9103",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
-      "identity": "The Commonwealth’s military government occupies this hilltop compound.",
-      "useful_detail": "Separate courts receive officers, supply officials and petitioners arriving up the ramp.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "identity": "The Commonwealth’s military government occupies a hilltop compound above Parade Avenue.",
+      "useful_detail": "The Council of Commanders approves major commitments",
+      "review_note": "Physical courts, current leadership and contingent command power give this major institution clear purpose. The civic and political directorate authorities remain distinct."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:central-command",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "location:command-ramp": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:command-ramp; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "af22de5604a273edc16ac6b855c3906ed782798fdb273b5eee8bf7da2c7355e1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "80a4b1c71d23857ac62b6337ab45745f3b27bd407a41865465b8c6bde96c0a17",
     "sha256": "80a4b1c71d23857ac62b6337ab45745f3b27bd407a41865465b8c6bde96c0a17",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Couriers climb this working approach from Parade Avenue to present dispatches at designated buildings.",
-      "useful_detail": "The upper command court requires separate admission.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "The upper command court requires separate admission",
+      "review_note": "The short approach entry identifies a real delivery use and preserves the exact admission distinction without invented security procedure."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:command-ramp",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:service-directorate-headquarters": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:service-directorate-headquarters; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6a34cd1c3d477b522fd672e8ab465d08d089f19e1eba3e0b5ef6949cd3ea4c83",
-    "sha256": "bdd3ca0290645c7e296862c5e352e590874ca629c8c5325a2df320b91dd61200",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "bdd3ca0290645c7e296862c5e352e590874ca629c8c5325a2df320b91dd61200",
+    "sha256": "48bd1e83d60b2f657c9c0e8e5c5dd6e86d370e8c4db69b581688296067385f37",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
-      "identity": "The Service Directorate oversees political reliability in civilian and military life from this enclosed headquarters.",
-      "useful_detail": "Public business begins at the lower entrance; its inquiries can affect employment, service and households.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "identity": "The Commonwealth Service Directorate governs political appointments, approved associations, ideological instruction and loyalty assessments from this enclosed headquarters.",
+      "useful_detail": "personal and political accusations into punishment",
+      "review_note": "The lower entrance grounds the oppressive institution physically; its defined work and imperfect investigations provide political significance without omniscience."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:service-directorate-headquarters",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 96.5,
+    "failed_tests": []
   },
   "location:fortified-sacred-precinct": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:fortified-sacred-precinct; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e226760629e0362675fbaa40979ca89400e00a7070ba8faff9b4dddb0e0eb0a0",
-    "sha256": "3e0d780281bd2173ddcb96a8abff4d2874390335806aaa551b3f6266e9964931",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3e0d780281bd2173ddcb96a8abff4d2874390335806aaa551b3f6266e9964931",
+    "sha256": "eecf3cc0625692abf2292db31a162f942aa3669535e62b2203059a8f29b9b5a6",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
-      "identity": "Bane’s stationary hand is preserved within this fortified precinct.",
-      "useful_detail": "Veyr commemorates this as the First Mortal Godslaying, and its military government claims responsibility for guarding that legacy.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "identity": "Bane’s stationary hand is preserved in a ritual chamber within this fortified precinct above the administrative street.",
+      "useful_detail": "they supply neither exact coordinates nor a means of binding a discovery",
+      "review_note": "The sacred landmark joins a tangible ritual chamber, mortal revolt and current custodianship. Its exceptional portents retain uncertainty, no capture power and no clerical spells from the dead god."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:fortified-sacred-precinct",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 5.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 98.0,
+    "failed_tests": []
   },
   "location:river-works-office": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:river-works-office; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d85767d34d8cf127358889e6cc43f19fa1e33cbe1a7811d97ed01a2e6af9b478",
-    "sha256": "197e9ee65b6806c50e884d0a72940868b4abf60f87c01be41d5b4fd9f72f07a6",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "197e9ee65b6806c50e884d0a72940868b4abf60f87c01be41d5b4fd9f72f07a6",
+    "sha256": "619e9748b668d80958ecd288fdf237720068d6e50b4eb601b822a35ef4d69fc9",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
-      "identity": "A public petition window receives water-level observations and bridge-repair requests from both banks.",
-      "useful_detail": "Reports should identify the affected bridge or stretch of river.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "identity": "A public window receives water-level observations and bridge-repair requests from both banks.",
+      "useful_detail": "water-level observations and bridge-repair requests from both banks",
+      "review_note": "The public window connects river observation to a specified ministry setting and useful maintenance business."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:river-works-office",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:provision-accounts-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:provision-accounts-hall; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dd17cd315581627c8967b9a8f67ca42bd7cf21592cf05f1a8fc5a7eb7719edec",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a0e8ec85734c6e84e7e9467b386f77a31b91edbe8fe6beeb79be3dbc0acda722",
     "sha256": "a0e8ec85734c6e84e7e9467b386f77a31b91edbe8fe6beeb79be3dbc0acda722",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Clerks compare incoming wagon loads with signed granary tallies here.",
-      "useful_detail": "Drivers and warehouse staff can bring discrepancies in a delivery to the same office.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "incoming wagon loads with signed granary tallies",
+      "review_note": "An ordinary accounts office has concrete evidence to compare and real drivers and warehouse users, sufficient to its small scope."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:provision-accounts-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:parade-cross": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:parade-cross; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b10fcf82a7b54f7a8699c2bb6589498eb16774df1b6f0f0702d0b0a059e59ff3",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0cb87eac6a0f73df9051cf8cfff461b6046b987fd8974d8bbeccdafa89d9e9bc",
     "sha256": "0cb87eac6a0f73df9051cf8cfff461b6046b987fd8974d8bbeccdafa89d9e9bc",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "This wide junction gives troops room to turn between Parade Avenue and the bridge road.",
-      "useful_detail": "Carts and pedestrians use the crossing when formations are absent.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "room to turn between Parade Avenue and the bridge road",
+      "review_note": "A broad junction’s military geometry and ordinary crossing function are both explicit."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:parade-cross",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:service-academy": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:service-academy; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6745632ffeb9529f0f211e62cc60c6cfdf046ce5c52e17906f161c89608c15c6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "998b9f54ae3e464a6fd9d42808e334776c4bd6f5ff0a1dd2d5ca0c74f8b478ce",
     "sha256": "998b9f54ae3e464a6fd9d42808e334776c4bd6f5ff0a1dd2d5ca0c74f8b478ce",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Officers and engineers train in classrooms opening onto a drill yard.",
-      "useful_detail": "Instructors observe practical exercises as well as lessons, and performance can shape a student’s service career.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "performance can shape a student’s service career",
+      "review_note": "Classrooms around a drill yard support evaluated practical learning and an actual route of advancement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:service-academy",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:remount-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:remount-court; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "38e72a506b395523aef6b9637eccf95d5e1d89366299f1b03a542dcd24da3aad",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c82251289a58361e9558283b57f89e71a194d43f7e3fd13713bdc0329a19689c",
     "sha256": "c82251289a58361e9558283b57f89e71a194d43f7e3fd13713bdc0329a19689c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Grooms walk horses around the packed court while quartermasters inspect riders’ equipment.",
-      "useful_detail": "Animals and tack are examined together before duty.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Animals and tack are examined together before duty",
+      "review_note": "The packed court, walking grooms and quartermasters show a concrete paired inspection without unnecessary procedural detail."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:remount-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:eastbank-garden-room": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:eastbank-garden-room; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5e233b205a3bef9d744fcf10bc121aff59863bb4472b6e1b444c8a7b6fc9fe93",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ead7e7cede5757584b611294bdcd351f27391d516634f291fb1b7062123bf8f6",
     "sha256": "ead7e7cede5757584b611294bdcd351f27391d516634f291fb1b7062123bf8f6",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "This room among the officers’ houses is available for hire.",
-      "useful_detail": "Families, associations and teachers use it for suppers, dinners and music lessons.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Families, associations and teachers use it",
+      "review_note": "A hired room offers several credible social uses in the officers’ neighborhood, with no invented event or service guarantee."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:eastbank-garden-room",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:steps-bread-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:steps-bread-hall; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a85112e32fccb6356b7cbc3acbb835d0fdbee9f2cf4bb24dd485906c07ab3594",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "46de45e7bbd57636364f83c51429a71a9802cfbea96b52b5b1a49053edda92fb",
     "sha256": "46de45e7bbd57636364f83c51429a71a9802cfbea96b52b5b1a49053edda92fb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Morning bread is baked for the households below the academy.",
-      "useful_detail": "Once the loaves are out, neighbors bring covered pots through the loading door to use the ovens’ remaining heat.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "neighbors bring covered pots through the loading door",
+      "review_note": "Shared use of residual oven heat gives this small working institution unusually strong ordinary life, local identity and warmth."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:steps-bread-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 5.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "location:state-arsenal-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:state-arsenal-yard; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0b3c7c452202be10ebf5e7d27fbd74e81beecbe4714693a60b424e71a006314e",
-    "sha256": "51ebeae5b761081406e421ac959642d5e0f280a182694370220d721dbf005970",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "51ebeae5b761081406e421ac959642d5e0f280a182694370220d721dbf005970",
+    "sha256": "477f010b60a3987f9bfaa31591419ce113d8240e7a0333ba20f87370a89e94a4",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
-      "identity": "Finished fittings from Furnace Bank’s workshops are stored under cover here until carts collect them.",
-      "useful_detail": "Carriers come to these stores for completed orders.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "identity": "Finished fittings from Furnace Bank’s workshops wait under cover in this collection yard on the inside river bend.",
+      "useful_detail": "Finished fittings from Furnace Bank’s workshops wait under cover",
+      "review_note": "The yard’s real storage and collection task is tied to the manufacturing district and its material supply chain."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:state-arsenal-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:furnace-workers-kitchen": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:furnace-workers-kitchen; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c62713ddba052f31928244a216f64c7ffdb4c00fd7ac133cf698034b580f3082",
-    "sha256": "a396dff5c8bdc85debdb52ea4615a66b4ea7bff588853710b1d956fe30ca4f3c",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a396dff5c8bdc85debdb52ea4615a66b4ea7bff588853710b1d956fe30ca4f3c",
+    "sha256": "d38ecf436d97546ba07911c7b7abe521f2cb67dde30d37e53acb5edbfc5d1545",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Foundry workers eat between shifts at deep covered tables away from Furnace Bank’s dusty yards.",
-      "useful_detail": "The kitchen provides a place to meet someone during a break.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "deep covered tables away from Furnace Bank’s dusty yards",
+      "review_note": "A practical meal space has physical shelter, workers and a shift rhythm. The second sentence mildly reiterates the break function but adds neighborhood context."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:furnace-workers-kitchen",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:freight-weighhouse": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:freight-weighhouse; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e4306e6ca52c1eb20a069fe82ee146782c1933ae2d5f836d5762cdf89903dd8f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "25453e6a2152558adfdd549784e6ff553e41cfa7006c57e800062e5175069a70",
     "sha256": "25453e6a2152558adfdd549784e6ff553e41cfa7006c57e800062e5175069a70",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Public scales weigh bales moved between the river stairs and lower-gate road.",
-      "useful_detail": "The recorded weight determines freight-handling charges.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "The recorded weight determines freight-handling charges",
+      "review_note": "A concise scale facility names goods, movement and the specific commercial consequence of measurement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:freight-weighhouse",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:upper-landing": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:upper-landing; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b0b98c5f350d0e0293fa046976f5cd0ad5e908528e5836eab64de1be8d830b69",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6526b834adc256c865806649f44cc57681788396342902da1289d22c159ff8f4",
     "sha256": "6526b834adc256c865806649f44cc57681788396342902da1289d22c159ff8f4",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Shallow-draft boats land near the upper bridge, carrying passengers and small market bundles.",
-      "useful_detail": "Stairs lead between the storehouses to the workshops above.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Stairs lead between the storehouses to the workshops above",
+      "review_note": "Boat capacity and the uphill working connection distinguish this small landing from the bulk freight quays."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:upper-landing",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:old-cloth-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:old-cloth-hall; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e3873821002628a95c61215c3718792b509780b14a7e1931144a64cc2ad3e647",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2db89a6a09dab782322e37d9705b8364e81c03fecd74e7bbfe144236723a5a6c",
     "sha256": "2db89a6a09dab782322e37d9705b8364e81c03fecd74e7bbfe144236723a5a6c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Cloth factors rent covered tables to unroll lengths and compare colors.",
-      "useful_detail": "Buyers can inspect full bolts away from the crowded old-market streets.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "unroll lengths and compare colors",
+      "review_note": "Full cloth lengths, covered tables and crowded streets make a practical browsing place sensorial and usable."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:old-cloth-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:upper-coldwell": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:upper-coldwell; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "045f7fa99f943d926605a50e1ab27fec1cf6483e9d7064c5e633b38ebed13ec8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "726cd8679376d6f3d0558d33869a49ea56f85971c0b02fb3e59d02962e516dfe",
     "sha256": "726cd8679376d6f3d0558d33869a49ea56f85971c0b02fb3e59d02962e516dfe",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Residents draw water at this well on the western terraces.",
-      "useful_detail": "Paving keeps mud away from the buckets, and travelers can refill after the climb.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "travelers can refill after the climb",
+      "review_note": "An uphill water source is grounded in paved cleanliness and actual resident/traveler use, appropriate to its modest scale."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:upper-coldwell",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:lantern-players-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:lantern-players-yard; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "14224220c83f505730bd3c2a036b3c56f928410b68ccd637e95b19eafe75cb18",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0d6e71bfa564cff342c6dde03eebf79348de873f4b63e8d900ddaafd26477689",
     "sha256": "0d6e71bfa564cff342c6dde03eebf79348de873f4b63e8d900ddaafd26477689",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "A portable stage fills this deep residential courtyard during performances.",
-      "useful_detail": "Neighbors rent upper windows as viewing places when popular companies appear.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "Neighbors rent upper windows as viewing places",
+      "review_note": "A portable courtyard stage and household viewing trade give this ordinary entertainment site distinctive form and communal life."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:lantern-players-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 5.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "location:cistern-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:cistern-court; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "14511458f4080621007e1c92d7f7065ab6f9b1072d8f0a77f406f6a7ed08f55f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "26230dfe2695282dd41961ca099e0fdb713d2c4e620ecd5e76e80aa6f2c5e343",
     "sha256": "26230dfe2695282dd41961ca099e0fdb713d2c4e620ecd5e76e80aa6f2c5e343",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Bath entrance tokens are sold in this open court.",
-      "useful_detail": "A separate basin lets visitors wash their hands without entering the baths.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "wash their hands without entering the baths",
+      "review_note": "Two different levels of ordinary bathing access make a brief public court useful and humane."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:cistern-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 92.0,
+    "failed_tests": []
   },
   "location:westbank-school": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:westbank-school; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "390a26223556ee03708cb7eeb72cf5efda520593283a55eee349ee45373e81bd",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "65df3897a454a014ffbbcd8cfb5142c3031cb0dd46b815f3d3b22324d9b4b453",
     "sha256": "65df3897a454a014ffbbcd8cfb5142c3031cb0dd46b815f3d3b22324d9b4b453",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Children learn letters and practical commercial writing here.",
-      "useful_detail": "Older pupils practice copying accounts used in the city’s shops and countinghouses.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "copying accounts used in the city’s shops and countinghouses",
+      "review_note": "Children’s learning is tied to the city’s ordinary working future, without converting schooling into a plot requirement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:westbank-school",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:bridge-carpenters-shed": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": "content/city-maps/veyrhold.json#location:bridge-carpenters-shed; world/politics/veyr-regional-security.md",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a72eba8cf4c1ff4c01d53dcec0e60ea857bbca589d06619acae1588ed297264c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "dda4e8e2d1987595ea28af5fcce410355dcafb96f99b458bcbfe902de236444f",
     "sha256": "dda4e8e2d1987595ea28af5fcce410355dcafb96f99b458bcbfe902de236444f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/veyrhold.json at edition 76",
+      "world/politics/veyr-regional-security.md — government, Directorate, culture and Bane’s hand",
+      "world/politics/geography-seats.md — Veyrhold river capital"
+    ],
+    "source_verification": "Read all 38 final descriptions and complete edition-76 baselines. Checked the added command and political structure, Ilyra Vask, service advancement, mortal revolt and sacred relic against the Veyran owner. The hand’s clues retain limited interpretation, no exact coordinates or extraction/binding power, and no clerical spells from dead Bane. Checked added summary/domestic and district detail against the adopted child records. No private belief is inferred from public conformity, and no new expedition, access grant or ongoing plot is asserted.",
+    "collection_review": "Read sixteen districts and twenty-one locations together. Planned military avenues cross older household streets; both riverbanks contain distinct freight, workshop, market, school, water, bath and performance uses. Shared ovens and rented windows give ordinary social life alongside institutional coercion. The command, Directorate and sacred precinct have separate functions and limits, avoiding a uniformly bureaucratic or uniformly cheerful capital.",
     "evidence": {
       "identity": "Long timbers, spare railings and lifting tackle for the lower crossing are stored above the waterline beside the crews’ berths.",
-      "useful_detail": "Bridge damage can be reported to the workers here and to River Works.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+      "useful_detail": "stored above the waterline beside the crews’ berths",
+      "review_note": "Specific repair stock and placement make the shed recognizable; reporting damage has a clear human destination."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/veyrhold.json",
-      "entry": "location:bridge-carpenters-shed",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   }
 }

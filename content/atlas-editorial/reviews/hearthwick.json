@@ -1,534 +1,724 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9b8a88a1be20fff550a66d69370bdb5e2fb6fdb8edee644b2bf53c8329d11576",
+    "sha256": "d6fd5a424aad431c201ae277661f40894c1705fc85fe6ac5c84e57e98b7dedcc",
+    "decision": "revised",
     "source": [
-      "content/city-maps/hearthwick.json#summary",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7737e1f4cd63168d783e55a01e01f308e8746e020d6ed7af925e8ac9d94bc0cc",
-    "sha256": "9b8a88a1be20fff550a66d69370bdb5e2fb6fdb8edee644b2bf53c8329d11576",
-    "failed_tests": [],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Hearthwick is the market and assembly town of the Honeymeads, a halfling commonwealth.",
-      "useful_detail": "A visitor can shop around Market Ring, find the beekeeper responsible for a particular row of hives, or attend the commonwealth’s public assembly.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "The Honeymeads custom of telling household news to the bees carries family life even into the bee yards.",
+      "review_note": "Orchard traffic, pomace, neighbors’ pies and kitchen plots give the market town a distinctive domestic life. Winter pledges and household news to bees connect practical care with belonging and its limits, without treating Honeymeads as the Accord’s permanent capital."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.0,
+    "failed_tests": []
   },
   "district:assembly-close": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#district:assembly-close",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2668df50a61b2720bfc135786c01b7093630185f0ccae70518ae308a105931af",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5e1f3b7b5c8add4780f3f294e00e3bac77ee3002a2ee7247abcc1c820a892112",
     "sha256": "5e1f3b7b5c8add4780f3f294e00e3bac77ee3002a2ee7247abcc1c820a892112",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Orchard lanes converge on a timber assembly hall and its flanking houses.",
       "useful_detail": "The covered porch gives visitors a place to find the relevant delegate before the hall fills.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Orchard lanes converge on a timber hall and houses, keeping village representation visible. The covered porch adds a useful before-hearing setting rather than an invented official procedure."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "district:assembly-close",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:apple-press-end": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#district:apple-press-end",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "faf02ee0c88ef07ff08c76bca34b44cf39024d205ca8742a574ff6d450a48c1a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f7815eccb013e3dd54aee2b47131ad8544ca99280595c8d743953af011c302d5",
     "sha256": "f7815eccb013e3dd54aee2b47131ad8544ca99280595c8d743953af011c302d5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Orchards and sloping gardens supply the press yards below.",
       "useful_detail": "Growers bring fruit to the vats for pressing and barreling, or sell it whole in Market Ring.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Slopes, queued carts and wet pomace give the district a seasonal working identity. The choice between pressing fruit and selling it whole follows directly from the orchards and market."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "district:apple-press-end",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:grainhalls": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#district:grainhalls",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5360a68bed9808043ffcdbdd9596331f9b889154f346df86543174901f8f9897",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "258951d64733c528df0edf38c96cdfe266d76d742393672c5d6a95351b714f63",
     "sha256": "258951d64733c528df0edf38c96cdfe266d76d742393672c5d6a95351b714f63",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Long storehouses face a cart court where buyers compare grain measures, purchase seed and arrange larger loads.",
       "useful_detail": "These reserves are not all available for ordinary sale.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Storehouses and a cart court explain bulk trade, while the lower pantry establishes a different purpose within the same food system. Pledged reserves remain unavailable for ordinary purchase."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "district:grainhalls",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.0,
+    "failed_tests": []
   },
   "district:market-ring": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#district:market-ring",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c5327f34e742d927a5c21aded1bd05333fb543e5edb180532fac3f59db60f627",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8fe8c64ee1d035ac1336dada208833cd2419ed5d18e0dbd508e6c29dc6bb6e86",
     "sha256": "8fe8c64ee1d035ac1336dada208833cd2419ed5d18e0dbd508e6c29dc6bb6e86",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "A circuit of produce stalls serves households arriving from the orchard lanes.",
       "useful_detail": "Performers gather an audience in the spaces between stalls.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "A circuit navigable with handcarts joins produce buying, nearby bread and audiences for performers. It is a household market with leisure as well as transactions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "district:market-ring",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.0,
+    "failed_tests": []
   },
   "district:west-oven-lanes": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#district:west-oven-lanes",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e8e2a860a82ab0f830cf797b147927cab145db224c0456194f3be68ce0c265a2",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c040a254ae897e09a138dfb3fff3da64e2420dec04156a6b0afb71381ef27577",
     "sha256": "c040a254ae897e09a138dfb3fff3da64e2420dec04156a6b0afb71381ef27577",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Bakers and other small trades share warm yards above the stream.",
       "useful_detail": "After the loaves come out, neighbors bring covered dishes to use the remaining oven heat at Cross-Ovens Court.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Warm yards above the stream and bread timed for market traffic establish daily rhythm. Shared residual heat makes relations between bakers and neighbors concrete; the court pin gives the closer example of pies."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "district:west-oven-lanes",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:brookside": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "88fd1676b9757c3d2923088f54d68de6c967bc09349bd4aee12062c442cc224f",
+    "sha256": "9b05fafb08ff623066a4cb5f8167f70ba1e8908770133476c74d2f3814526974",
+    "decision": "revised",
     "source": [
-      "content/city-maps/hearthwick.json#district:brookside",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "76bf3e433dc40021fd7fce622ea7e15de92efe186f2b7408a880c120cefaf7b5",
-    "sha256": "88fd1676b9757c3d2923088f54d68de6c967bc09349bd4aee12062c442cc224f",
-    "failed_tests": [],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Homes and kitchen gardens stand around the stream crossings.",
-      "useful_detail": "Clear banks and approaches keep both household errands and market deliveries moving.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "The two crossings separate household foot traffic from deliveries without dividing the neighborhood’s gardens from its homes.",
+      "review_note": "The low footbridge and larger upstream cart crossing give a useful two-route neighborhood. Washing, food and kitchen gardens establish ordinary residents’ use rather than abstract circulation."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "district:brookside",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:south-crofts": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#district:south-crofts",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "cefe4c1ea29d4349acea57c7fef0d78927b41f8732329cb1c4c1df6297399621",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "01a9c359c82c5dfaf9c5d5fc8fd4b527a0e85402cd9ccc4c0431e25070e5aba3",
     "sha256": "01a9c359c82c5dfaf9c5d5fc8fd4b527a0e85402cd9ccc4c0431e25070e5aba3",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Narrow street fronts open onto long strips of kitchen ground.",
       "useful_detail": "Visitors and boundary-walking parties meet beneath the flowering trees at Blossom Common.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Long plots behind narrow fronts explain why a hedge dispute affects shared access. The flowering common connects neighbor relations to the actual ground they walk."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "district:south-crofts",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:beehedge": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "18dd85e99f23af65fc90ae162fe5ffd028ea92e5005fb30430dab6df3688bf46",
+    "sha256": "e8063adf2de299bd2fb86e0e5bba501524ba774ccb455886206005e790a26a3e",
+    "decision": "revised",
     "source": [
-      "content/city-maps/hearthwick.json#district:beehedge",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0c76f6b8db61a3e8b1f28a345d757a29cafa2dac2a875ab3f6524852f9f56ad8",
-    "sha256": "18dd85e99f23af65fc90ae162fe5ffd028ea92e5005fb30430dab6df3688bf46",
-    "failed_tests": [],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Household hives and kitchen gardens line the town’s outer hedges.",
-      "useful_detail": "Ask who tends a row before treating its hives as communal property.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "The Honeymeads custom of telling household news to bees belongs to this culture of domestic tending; a row still has its own responsible household, even where access is shared.",
+      "review_note": "Rows of household skeps and shared paths are distinct kinds of responsibility. Telling news to the bees brings culture into domestic tending without claiming that shared access makes hives communal property."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "district:beehedge",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:commonwealth-assembly": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:commonwealth-assembly",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "13dda5a024231d023ed3e39dca602dcf1002497b75c98a0f724c1d4032d0a431",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "604daa7da313d8d0b20406b7d716f28c0f699aaeefa4a12dc61e75afb1f8f100",
     "sha256": "604daa7da313d8d0b20406b7d716f28c0f699aaeefa4a12dc61e75afb1f8f100",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Representatives from Honeymeads villages meet in this timber hall above the market.",
       "useful_detail": "Growers and carters wait in the forecourt to raise village concerns or hear the proceedings.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The timber hall above the market and its waiting forecourt locate village representation. Growers and carters provide ordinary users rather than anonymous officials alone."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:commonwealth-assembly",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:petition-porch": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:petition-porch",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a175992a97f8df1ad8bb6955dcb5b938481e9285fa96855f6c9f88b136762792",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "762caa0b35250a74aeb6dcf9443bbf299dd232c7e33f9cf15082727873ee5372",
     "sha256": "762caa0b35250a74aeb6dcf9443bbf299dd232c7e33f9cf15082727873ee5372",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "A long roof shelters petitioners and village representatives outside the assembly.",
       "useful_detail": "Neighbors use the waiting space to compare accounts of roads, hedges and shared access before a hearing.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The long roof is an intelligible waiting space where neighbors compare specific road and hedge accounts. It adds social preparation to the nearby hall’s formal proceedings."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:petition-porch",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:upper-press-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:upper-press-yard",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a81306587ef55774a8a9138e2d52cc6db43642454562ac1c02912d079cc0bafd",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "73cfec93458cae580aa332b5e53d5dda03bab26889c78e591579322a88cfb9a4",
     "sha256": "73cfec93458cae580aa332b5e53d5dda03bab26889c78e591579322a88cfb9a4",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Two round vats and a long shed provide space to press fruit, let the juice settle and fill barrels.",
       "useful_detail": "Growers bring their orchard harvest down the slope to the yard.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Two round vats and a long shed supply a precise but adopted production layout. Fruit moves down the orchard slope through settling and barreling, making the work coherent and memorable."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:upper-press-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.0,
+    "failed_tests": []
   },
   "location:public-grain-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:public-grain-court",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b65f0b74d707a8190b58a88284e0c4dfa67dcc2e14856afff791cc1b25ccfcc8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "53ad2a7090e545e43ec307c93d7cc9a03d557f8e4623f3491e6ea9b82314e752",
     "sha256": "53ad2a7090e545e43ec307c93d7cc9a03d557f8e4623f3491e6ea9b82314e752",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Wagons turn beneath a long shed while clerks and household buyers compare grain measures.",
       "useful_detail": "This is the place to have a sack weighed or arrange a larger crop purchase.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Turning wagons, a long shed and household buyers make the measuring court concrete. It distinguishes weighed sacks and larger purchases from the produce market’s basket trade."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:public-grain-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:winter-pantry": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:winter-pantry",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4405b65f8c0c0cd54ee7763a835f001f4980574f314c98d05e78d82d3c281518",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "cb167d7f25725711b6eee0379cfecbc33921eef00dd4f6f92a657ddff4beae08",
     "sha256": "cb167d7f25725711b6eee0379cfecbc33921eef00dd4f6f92a657ddff4beae08",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Storage bays at the foot of the grain court hold dried produce pledged to households lacking winter stores.",
       "useful_detail": "The stock supports those families until fresh food is available.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Storage bays hold food already pledged to particular needs, not merely stock for sale. The period until fresh food returns explains its communal purpose with economy."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:winter-pantry",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:hearthwick-produce-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:hearthwick-produce-market",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9d576a6287718a2bfbd4a8c3e4fb29d29223199a53642ff274dfb207ae34db1e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e30de305541c03edffefdec5fb43941a8addd0873e671949c8e43ca611dcad7e",
     "sha256": "e30de305541c03edffefdec5fb43941a8addd0873e671949c8e43ca611dcad7e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Canvas-covered stalls form a circuit wide enough for baskets and handcarts.",
       "useful_detail": "Growers sell orchard produce beside other household food, with bread arriving from the nearby oven lanes.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Canvas stalls and basket/handcart width create a legible produce circuit. The bread supply from oven lanes joins distinct work without repeating the pantry’s winter-reserve role."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:hearthwick-produce-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:cross-ovens-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:cross-ovens-court",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "358c074963e5cdbbfaea78d6b0cc27e54496580136b4d44be424179753ec28bb",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "cc02a85afe2cabbd640a3c3a65d91f15ec6ba31df0262a6a7a4d923f4536cf6f",
     "sha256": "cc02a85afe2cabbd640a3c3a65d91f15ec6ba31df0262a6a7a4d923f4536cf6f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Bakers share ovens around this small court.",
       "useful_detail": "Neighbors bring pies in their own dishes after the bread is drawn, making use of the remaining heat.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Neighbors’ pies in their own dishes after the bread is drawn are an exceptional concise detail: material heat use, visible food, household relations and timing reinforce one another without filler."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:cross-ovens-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 100.0,
+    "failed_tests": []
   },
   "location:lower-footbridge": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:lower-footbridge",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ce712e70035692d5c1c057c206cfd8cb349586af13f7bb32847ae6adacd01c6a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "604d8980235a6222cff71c2b9c87cc6eac6125634e4c921e55e478112c19f416",
     "sha256": "604d8980235a6222cff71c2b9c87cc6eac6125634e4c921e55e478112c19f416",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "This low bridge carries foot traffic, washing and produce baskets between the houses and kitchen plots.",
       "useful_detail": "The larger upstream crossing serves market carts.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Washing and produce baskets distinguish this low household crossing. The upstream cart bridge supplies a practical alternative without inventing a hazard or carrying limit."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:lower-footbridge",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:blossom-common": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:blossom-common",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dff19c386d050ad375bbf97a8100f07a2fb3bf09a95611abceb1966d44197b42",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "faaddb31506b604fd51929bc940d41f3e5a8045c17c5675601f66cb0314a779e",
     "sha256": "faaddb31506b604fd51929bc940d41f3e5a8045c17c5675601f66cb0314a779e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "A circular path surrounds flowering trees on the common.",
       "useful_detail": "Parties meet here before walking garden and field boundaries with the households concerned.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Flowering trees enclosed by a circular path make boundary walkers’ meeting place tangible. Its peaceful appearance and practical neighbor use carry local cultural meaning."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:blossom-common",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.5,
+    "failed_tests": []
   },
   "location:common-bee-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/hearthwick.json#location:common-bee-yard",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "82670c0028e5f33ff51d92291a330f333323e0802661781444b508107e23aac7",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "86685d96738a6709ee7d92a3d7f964e4976c3e8306e26aff5f09342820b60e38",
     "sha256": "86685d96738a6709ee7d92a3d7f964e4976c3e8306e26aff5f09342820b60e38",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/hearthwick.json at edition 76",
+      "world/politics/dwarves-accord.md — Honeymeads and shared Accord culture",
+      "world/politics/geography-seats.md — Accord cluster and Honeymeads"
+    ],
+    "source_verification": "Read all 19 current descriptions and the changed edition-76 originals. Checked Honeymeads commonwealth identity, orchards/hedges, walking bounds, winter pantries, domestic bee-news custom and newcomer tension in dwarves-accord. Geography-seats places the commonwealth in central fertile Accord valleys and rejects a permanent federal center. Physical vats, sheds, crossing order, pies and skeps remain adopted local facts; no new magical property or communal ownership of private hives is implied.",
+    "collection_review": "Read the entire compact town as a collection. The city integrates food, assembly, private plots and bees; districts add the production and access patterns; sites show specific physical arrangements and practices. Ovens and bee yards retain ordinary warmth while pantry obligations and hedge disputes supply relevant tension. Repeated household context supports standalone entries without turning every pin into a petition or delivery task.",
     "evidence": {
       "identity": "Rows of skeps stand in the sun below a sheltered hedge.",
       "useful_detail": "Each row has a responsible household; the beekeepers can direct visitors to it and explain the shared access paths.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Sunlit rows below a sheltered hedge make the bee yard recognizable. Responsibility by household and shared access are both legible, with a useful source of local guidance and no magical property claim."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/hearthwick.json",
-      "entry": "location:common-bee-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   }
 }

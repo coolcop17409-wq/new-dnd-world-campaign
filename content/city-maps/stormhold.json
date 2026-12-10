@@ -5,7 +5,7 @@
   "state": "Stormhold",
   "region": "Orath",
   "parent_world_name": "Stormhold",
-  "summary": "Stormhold is an independent dragonborn city-state on an island off southeastern Orath. Cargo lands beneath a cliff town and is divided into loads for the climb to Mastmarket. Narrow residential stairs connect the waterfront to slate-roofed halls, sheltered gardens and the lodgings of visiting envoys.\n\nAcross a bridge on Outer Rock stands the prison of Azrakan, the Thunder King. The captive blue Great Wyrm remains capable of bargaining with his custodians. House Varesh conducts negotiations, House Tazhir preserves agreements and testimony, and House Orvek contributes estates, supplies and guards. Promises involving shared resources require wider recognition. Envoys’ Terrace receives delegations; Witness Hill is where people deposit testimony or compare accounts. Below these political quarters, sailors and shipwrights work around the tides, carriers negotiate the steep streets, and households shelter their gardens behind walls against the salt wind.",
+  "summary": "Stormhold is an independent dragonborn city-state on an island off southeastern Orath. Cargo lands beneath a cliff town and is divided into loads for the climb to Mastmarket. Narrow residential stairs connect the waterfront to slate-roofed halls, envoys’ lodgings and household gardens sheltered behind walls. Shipwrights work at the water’s edge as the falling tide exposes hulls beside the stone steps.\n\nAcross a single bridge on Outer Rock stands the prison of Azrakan, the Thunder King. The blue Great Wyrm was captured during his retreat after Tiamat’s fall, before the Convergence. He remains an intelligent adversary, capable of bargains and dangerous to the society keeping him confined. His continued imprisonment rests on maintained defenses and negotiated limits, not obedience to Stormhold’s rulers.\n\nHouse Varesh conducts negotiations, House Tazhir preserves agreements and testimony, and House Orvek contributes estates, supplies and guards. Promises involving shared resources require wider recognition. Delegations lodge on Envoys’ Terrace; public testimony is received on Witness Hill. Below their halls, fish sellers share the stepped market with canvas dealers and imported wares, while households watch for arriving sails from the bend in Blue Stair.",
   "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
@@ -31,7 +31,7 @@
     {
       "id": "outer-rock",
       "name": "Outer Rock",
-      "description": "Azrakan’s prison occupies this separate western crag. A single bridge connects the roofed stronghold to Rockhead Gate, the limit of the public approach. Its visible walls and roofs can be viewed from town; negotiating business is conducted in the inhabited city.",
+      "description": "Azrakan’s roofed prison stronghold occupies a separate western crag, joined to the inhabited city by a single bridge. Rockhead Gate marks the public limit of that approach. The walls and roofs remain visible from town, while the custodians’ negotiating and supply households conduct their ordinary business across the water.",
       "polygon": [
         [
           108,
@@ -418,7 +418,7 @@
     {
       "id": "leeward-ward",
       "name": "Leeward Ward",
-      "description": "Closely packed homes stand behind the sea wall, with narrow back gardens in its shelter. Several households share the planted courtyard at Cliffside Close. These residential lanes are less exposed than the cliff approaches.",
+      "description": "Closely packed homes stand behind the sea wall, with narrow gardens along their sheltered backs. Several households share the planted court at Cliffside Close. The wall that faces the exposed coast also creates space for domestic gardens within the residential lanes.",
       "polygon": [
         [
           217,
@@ -485,7 +485,7 @@
     {
       "id": "inner-quays",
       "name": "Inner Quays",
-      "description": "Short piers and stone landing stairs handle cargo beneath Mastmarket. Carriers weigh landed freight at Harbor Scales and divide it into manageable loads for the climb. Passengers and buyers should expect a steep walk into town.",
+      "description": "Short piers and stone landing stairs receive cargo beneath Mastmarket. Harbor Scales stands at the foot of the climb, where carriers divide freight into smaller loads. The waterfront’s compact working spaces lead directly into the steep inhabited town above.",
       "polygon": [
         [
           386,
@@ -568,7 +568,7 @@
     {
       "id": "wrights-basin",
       "name": "Wrights’ Basin",
-      "description": "Shipwrights repair boats in this sheltered tidal basin beneath the southern walls. Stone steps let crews reach hulls as the water falls. Anyone bringing a vessel for repair needs to arrange the work around the tide.",
+      "description": "Shipwrights repair boats in a sheltered tidal basin beneath the southern walls. Stone steps give crews access to hulls as the water falls. The tide sets the working position of a boat and the timing of repairs at these low yards.",
       "polygon": [
         [
           318,
@@ -823,7 +823,7 @@
         565
       ],
       "category": "Commerce",
-      "description": "Cargo is weighed here before carriers divide it into loads for the climb to Mastmarket. Arrange porterage here when a purchase is too bulky for the steep streets.",
+      "description": "Landed cargo is weighed here before carriers divide it for the climb to Mastmarket. The scales stand between the short piers and the steep streets, where a bulky purchase becomes several porter loads.",
       "status": "design",
       "zone": "inner-quays",
       "origin": "design",
@@ -950,7 +950,7 @@
         221
       ],
       "category": "Great Wyrm prison",
-      "description": "Azrakan, the blue Great Wyrm known as the Thunder King, is confined in the fortified stronghold on Outer Rock. Dragonborn captured him during his retreat after Tiamat’s fall. Rockhead Gate marks the public limit of the bridge approach.\n\nAzrakan remains an intelligent adversary who negotiates for concessions; his captors cannot command his obedience. House Varesh handles negotiations, while Tazhir preserves testimony and Orvek supplies guards and stores. Agreements affecting those shared resources require broader recognition.",
+      "description": "Azrakan, the blue Great Wyrm known as the Thunder King, is confined in the roofed stronghold on Outer Rock, across a single bridge from Stormhold. Rockhead Gate marks the public limit; the stronghold’s walls and roofs can be seen from town.\n\nDragonborn captured him during his retreat after Tiamat’s fall, when allies had abandoned him. That capture predates the Convergence. Maintained defenses, guards and finite magical protection sustain his imprisonment; the wounds that enabled capture do not explain its continuance.\n\nAzrakan bargains for concessions but remains an intelligent adversary. House Varesh negotiates, Tazhir preserves agreements and testimony, and Orvek contributes guards and supplies. Promises affecting shared resources need broader recognition. A bargain honored once provides no command over the Great Wyrm, and attempted release could endanger the people holding him as readily as an enemy.",
       "aliases": [
         "Elder Wyrm prison",
         "Great Wyrm prison",

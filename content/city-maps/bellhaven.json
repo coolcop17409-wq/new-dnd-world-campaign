@@ -5,7 +5,7 @@
   "state": "Bellwether Coast",
   "region": "Namarra",
   "parent_world_name": "Bellhaven",
-  "summary": "Bellhaven is the harbor seat of the Bellwether Coast, a halfling state on the Avel Sea. An old headland bell guides vessels toward the harbor in fog. Pilot boats wait below it, where crews must judge shallow slips and changing tides before bringing ships in.\n\nThe town rises steeply from the working shore. Cargo moves from short piers to warehouse sheds; boats needing repairs go to Slipway Ward. Fish dealers carry baskets uphill to household markets, while the south gate supplies sailors with inland produce, boots and rope. The Guild Stair leads from the quays to the coastal government. Above it, merchants, pilots and masters meet prospective backers in the Terrace Gardens to arrange shares in coming voyages.",
+  "summary": "Bellhaven rises steeply from the Avel Sea beneath the headland bell that gave the Bellwether Coast its name. In fog, vessels can hear the signal before they see the cliffs. Pilot companies keep boats below the bell hill; their crews learn the channels, shallow slips and changing tides through long apprenticeships. The harbor seat of this halfling state depends on that practiced local knowledge.\n\nShort piers lead into shore sheds, while Slipway Ward raises boats above the tide for repair. Fish dealers carry smaller catches uphill in baskets to household markets. Sailors’ lodgings fill the switchbacks, with inexpensive apprentice bunks at the inn within hearing of the bell. The south gate brings inland fruit, boots, rope and provisions into this life facing the sea.\n\nReturn meals, fog watches and shared boat ownership are part of Bellwether culture. Above the freight shore, captains and prospective partners discuss voyage shares beside the Fountain Terraces. Farther down the civic climb, pilots and shipowners bring their differences before the Harbor Council. The coast’s owners need trained crews and pilots, whose bargaining power they also resist; a shared venture does not give everyone an equal voice.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "bell-head",
       "name": "Bell Head",
-      "description": "An exposed shoulder of rock holds Bellhaven’s historic harbor bell and watch. Its sound gives vessels a bearing when fog hides the cliffs. Relief crews climb Bell Walk from the waterfront to keep the signal operating. The path climbs from the sheltered slips onto the exposed headland.",
+      "description": "An exposed shoulder of rock holds Bellhaven’s historic harbor bell and watch. Its sound gives vessels a bearing when fog hides the cliffs. Relief crews climb from the sheltered waterfront along Bell Walk, using a winding path with recesses at its turns. Keeping the signal going draws regular foot traffic up onto the headland.",
       "polygon": [
         [
           108,
@@ -89,7 +89,7 @@
     {
       "id": "pilots-steps",
       "name": "Pilots’ Steps",
-      "description": "Pilot companies keep boats and watches at the foot of the bell hill. Crews leave from these low landings to meet incoming vessels; long apprenticeships teach the harbor’s channels and the effect of a falling tide. Ask here for a pilot before taking a laden vessel through an unfamiliar approach.",
+      "description": "Pilot companies keep boats and watches at the foot of the bell hill. Crews leave from these low landings to meet incoming vessels; long apprenticeships teach the harbor’s channels and the effect of a falling tide. This is where a skipper finds the people whose knowledge makes an unfamiliar entrance navigable.",
       "polygon": [
         [
           399,
@@ -223,7 +223,7 @@
     {
       "id": "quayside",
       "name": "Quayside",
-      "description": "Short piers feed shore sheds and the narrow warehouse road. Porters carry cargo directly inland from the Main Wharf, while carts wait for room among the shed doors. Several crews may need the same landing at once, so an obstructed road can delay ships throughout the working harbor.",
+      "description": "Short piers feed shore sheds and the narrow warehouse road. Porters carry cargo from the Main Wharf into the sheds; inland carters collect it from the road behind them. Ship crews and carts converge on this compact strip of working shore, where little space separates a landing from its next load.",
       "polygon": [
         [
           538,
@@ -656,7 +656,7 @@
         83
       ],
       "category": "Navigation",
-      "description": "The fog bell above the harbor mouth gave the Bellwether Coast its name. Keepers sound it when vessels need a bearing through poor visibility; pilot boats operate from the landings below.",
+      "description": "The Headland Bell stands above Bellhaven’s harbor mouth on an exposed shoulder of rock. Its fog signal gave the Bellwether Coast its name: vessels can hear it when the cliffs themselves disappear from view. Keepers maintain the watch with relief crews coming up the winding Bell Walk from the waterfront.\n\nBelow the hill, pilot companies send out boats to meet incoming ships. The bell provides a bearing; the pilots’ long-learned knowledge of channels and changing tides brings a vessel through the entrance. Together they make the headland a working landmark as well as the coast’s namesake.",
       "status": "established",
       "zone": "bell-head",
       "origin": "existing",

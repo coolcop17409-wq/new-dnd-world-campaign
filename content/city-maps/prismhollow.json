@@ -5,7 +5,7 @@
   "state": "Glass Warrens",
   "region": "Namarra",
   "parent_world_name": "Prismhollow",
-  "summary": "Prismhollow is the seat of the Glass Warrens, a rock gnomish federation in the Lethren Hills. Glass-roofed halls, workshops and homes occupy shelves in the hillside. Lamps beneath the court roofs remain visible during late council sittings, while furnaces work in vented galleries away from delicate instrument benches.\n\nA craftworker gains standing by demonstrating work that others can test. At the West Demonstration Hall, peers examine a maker’s claims; beside the fountain, sellers show tools to prospective buyers. Expertise is prized, but access to inherited instruments, manuscripts and specialist benches gives established households an advantage.\n\nThe city offers several places to investigate or repair an unfamiliar device. Measure Row brings together case makers, glass cutters and setters. The Pattern Library preserves drawings with earlier makers’ notes, and the ridge observatory tests lenses against a clear horizon. Heavy stone and fittings travel by the outer roads and delivery yards, keeping bulky loads and cutting dust out of the finer workshops.",
+  "summary": "Prismhollow is the seat of the Glass Warrens, a rock gnomish federation in the Lethren Hills. Glass-roofed halls, workshops and homes occupy shelves in the hillside. Lamps beneath the court roofs reveal late council sittings, while furnaces work in vented galleries away from delicate instrument benches. Homes and public ovens spread down the warmer slope; higher gardens adjoin houses with inherited tools and manuscripts.\n\nA craftworker gains standing by demonstrating work that others can test. At the West Demonstration Hall, peers examine a maker’s claims; beside the fountain, sellers show tools to prospective buyers. Expertise is prized, but established households hold instruments, collections and specialist benches that an apprentice may need. Practical contribution and inherited advantage meet in the same workshops.\n\nMeasure Row brings together case makers, glass cutters and setters. The Pattern Library preserves drawings with earlier makers’ annotations, and the ridge observatory tests lenses against a clear horizon. Repair exchanges put spare fittings and specialist bench time back into circulation. Heavy stone and broad deliveries take the outer roads and shared yards before smaller loads are carried into the hillside lanes.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "glass-courts",
       "name": "Glass Courts",
-      "description": "Translucent roofs cover the federation’s meeting halls. Delegates gather here, and lamps show when a sitting continues after dark. Nearby, craftspeople bring disputed tools and repairs to the West Demonstration Hall for others to examine and test.",
+      "description": "Translucent roofs cover the federation’s meeting halls. Delegates from the hillside communities gather beneath them, with lamps visible when sittings continue after dark. The nearby West Demonstration Hall puts craft claims before peers, bringing public debate and practical examination into the same part of town.",
       "polygon": [
         [
           630,
@@ -160,7 +160,7 @@
     {
       "id": "skyward-rise",
       "name": "Skyward Rise",
-      "description": "An upper gallery leads to the observatory on the open ridge. Instrument makers carry lenses uphill to test them against distant sightings and a clear horizon. The climb connects the workshops below with the conditions their instruments are meant to measure.",
+      "description": "An upper gallery climbs toward the small observatory dome on the open ridge. Lens makers carry instruments from the workshops to this clear horizon for testing. The exposed crest gives Skyward Rise a different purpose from the enclosed workrooms below.",
       "polygon": [
         [
           799,
@@ -416,7 +416,7 @@
     {
       "id": "fountain-market",
       "name": "Fountain Market",
-      "description": "Stalls surround the fountain below the glass halls. Sellers argue the merits of their tools and demonstrate them on the open paving. Buyers can compare prices and watch an instrument work before commissioning or purchasing it.",
+      "description": "Stalls ring the fountain below the glass halls, with open paving between them for demonstrations. Tool sellers dispute one another’s claims in front of buyers. The market gives Prismhollow’s habit of testing workmanship a public, commercial setting.",
       "polygon": [
         [
           645,
@@ -522,7 +522,7 @@
     {
       "id": "south-steps",
       "name": "South Steps",
-      "description": "Homes, public ovens and planted yards occupy the warmer slope below the courts. A crooked stair climbs from the gate to the market. Broad landings give carriers a place to rest or transfer parcels without blocking the narrow steps.",
+      "description": "Homes, public ovens and planted yards occupy the warmer slope below the courts. A crooked stair climbs from the gate to the market, with broad landings interrupting the narrow steps. Household life and uphill market traffic share the same slope.",
       "polygon": [
         [
           415,

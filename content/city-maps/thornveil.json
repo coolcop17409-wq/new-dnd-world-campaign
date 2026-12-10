@@ -5,7 +5,7 @@
   "state": "Thornveil",
   "region": "Namarra",
   "parent_world_name": "Thornveil",
-  "summary": "Thornveil is an independent dragonborn city-state in the watered foothills of southwestern Namarra. Terraced catchments bring hill water down to its steep neighborhoods. Sea imports arrive through Tidegate’s slips and covered stores, then travel uphill to Landed Market for sale to local shops.\n\nThe city is also a center for audiences, scholarship and correspondence. House Sareth receives formal visitors, while House Namaris maintains contacts with scholars, envoys and merchants who can check accounts against experience elsewhere. Above the northeastern treeline, House Velkhar supervises access to the prison of Sythrava, the green Great Wyrm called the Whispering Queen. Public access ends at Ridge Gate. Visitors with formal business go to Petition Court; the library and Readers’ Garden offer places to consult written accounts and meet scholars. Between these institutions lie orchard lanes, crowded stairways and family gardens supplied by the same limited water and harbor.",
+  "summary": "Thornveil is an independent dragonborn city-state in the watered foothills of southwestern Namarra. Terraced catchments bring hill runoff through falls and settling basins to steep neighborhoods below. Houses bend around surviving orchard trees; basket carriers pause on broad stair landings before continuing the climb. The small harbor at Tidegate receives sea imports, carried uphill and divided for sale at Landed Market.\n\nAbove the northeastern treeline stands the prison of Sythrava, the green Great Wyrm called the Whispering Queen. She sought shelter after Tiamat’s fall and was confined during negotiations she expected to manipulate. Her knowledge of old powers, people and places remains valuable, but even an accurate disclosure may serve her interests. House Velkhar supervises confinement and access; the public approach ends at Ridge Gate.\n\nIn the inhabited city, House Sareth receives formal visitors and correspondence at Petition Court. House Namaris maintains scholarly and overseas contacts for checking accounts against independent testimony. Copyists work in the domed library and scholars meet in Readers’ Garden. Around these institutions, families cultivate garden courts, water sellers climb from the sunken public basin, and inns receive drivers from the southern terraces.",
   "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
@@ -253,7 +253,7 @@
     {
       "id": "upper-rooks",
       "name": "Upper Rooks",
-      "description": "Old hillside homes curve around surviving trees and small planted courts. Old Orchard Lane bends around fruit trees still growing among the roofs. Its turns connect the upper houses without cutting through the orchard.",
+      "description": "Old hillside homes curve around surviving trees and small planted courts. Old Orchard Lane follows fruit trees still growing among the roofs, linking upper households along the orchard’s bends. Cultivation remains part of this densely built slope.",
       "polygon": [
         [
           235,
@@ -418,7 +418,7 @@
     {
       "id": "landed-market",
       "name": "Landed Market",
-      "description": "Sea imports are divided into smaller lots at this market above Tidegate. Stalls and permanent shops surround the Market Well. Local buyers come here for quantities they can store, after carriers have brought whole shipments uphill from the harbor.",
+      "description": "Stalls and permanent shops surround the Market Well above Tidegate. Sea imports arrive by carrier from the small harbor and are divided into lots for local households and shops. The market links the waterfront stores to the neighborhoods climbing beyond it.",
       "polygon": [
         [
           316,
@@ -591,7 +591,7 @@
     {
       "id": "ridge-enclosure",
       "name": "Ridge Enclosure",
-      "description": "House Velkhar oversees Sythrava’s prison in this wooded northeastern precinct. A masonry compound stands above the town and controls the ridge approach. The closed outer gate marks the limit of public access; formal visitors to the city are received at Petition Court.",
+      "description": "House Velkhar oversees Sythrava’s prison in a wooded precinct above Thornveil’s northeastern treeline. The masonry compound controls the ridge approach; a closed outer gate marks the limit for the public. The enclosure belongs to confinement and supervised access, while the city’s formal reception takes place below at Petition Court.",
       "polygon": [
         [
           1342,
@@ -701,7 +701,7 @@
         555
       ],
       "category": "Garden",
-      "description": "A small fountain marks the turn from the garden alleys into this tiled household courtyard beneath the eastern ramparts.",
+      "description": "A small fountain marks the turn from garden alleys into this tiled household courtyard beneath the eastern ramparts. It belongs to the enclosed family compounds reached from the shared outer road; the fountain identifies a household approach within that residential network.",
       "status": "design",
       "zone": "the-enclosed-gardens",
       "origin": "design",
@@ -755,7 +755,7 @@
         528
       ],
       "category": "Waterworks",
-      "description": "Water carriers descend broad steps to this public basin below the streets of the Bowl. The same steps serve people returning with filled vessels.",
+      "description": "Broad steps descend from the Bowl’s streets to this sunken public water basin. Carriers return up the same steps with filled vessels for sale above, while residents collecting their own water make the climb themselves.",
       "status": "design",
       "zone": "the-bowl",
       "origin": "design",
@@ -918,7 +918,7 @@
         91
       ],
       "category": "Great Wyrm prison",
-      "description": "The green Great Wyrm Sythrava, called the Whispering Queen, is confined in the walled compound above Thornveil’s northeastern treeline. She sought shelter after Tiamat’s fall and was imprisoned during negotiations. Public access ends at Ridge Gate.\n\nHouse Velkhar supervises access and confinement. Sythrava’s disclosures are treated cautiously: accurate information can still serve her interests. In town, House Namaris maintains outside contacts for checking claims, while House Sareth controls formal audiences and correspondence.",
+      "description": "Sythrava, the green Great Wyrm called the Whispering Queen, is confined in the masonry compound above Thornveil’s northeastern treeline. The wooded ridge approach turns before the enclosure; public access ends at the closed Ridge Gate. House Velkhar supervises both confinement and authorized visits.\n\nAfter Tiamat’s fall, Sythrava sought shelter and was imprisoned during negotiations she expected to manipulate. Her capture predates the Convergence. Layered containment and restricted information now help sustain custody of a dragon whose memory of encountered people, old powers and artifacts remains valuable. That knowledge is selective, not omniscient.\n\nHer disclosures require caution even when true: accurate information can serve her interests. House Namaris checks accounts through outside contacts, while House Sareth controls formal audiences and correspondence in town. The prisoner’s usefulness provides no assurance of obedience, friendship or safe release.",
       "aliases": [
         "Elder Wyrm prison",
         "Great Wyrm prison",

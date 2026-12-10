@@ -5,7 +5,7 @@
   "state": "Frostbound",
   "region": "Arden",
   "parent_world_name": "Frostbound",
-  "summary": "Frostbound is a dragonborn city-state in a steep valley of northwestern Arden. The lower road brings grain, timber and fodder past barley terraces and long storehouses. Smiths repair sledge runners in Ironfold; homes higher up turn toward shared courts and bends sheltered from drifting snow. Winter conditions vary sharply between this lower approach and the high tracks.\n\nHunt Hall overlooks the town and preserves the memory of the hunt that captured Iskora, the white Great Wyrm. House Skarven claims descent from its organizers, House Ivrak supplies experienced keepers, and House Theskar handles lower-valley stores and transport. Their responsibilities keep them dependent on one another. Iskora’s prison is in remote mountain country outside the city. The town’s ceremonial and muster halls offer contact with its custodians, but they are not entrances to the prison.",
+  "summary": "Frostbound occupies a steep valley in northwestern Arden, with barley terraces below its walls and Hunt Hall high on a spur above the streets. Grain, timber and fodder come through the lower Road Gate into long stores. Smiths fit steel sledge runners in Ironfold; uphill, households share courts and clear the lanes of snow together. Old walls and bends in the steps shelter doorways from drifting snow.\n\nMarket life gathers in Trade Hollow, where grain can be compared by the measure or traded under the Winter Exchange’s timber-fronted roof. A short stone bridge links homes and merchant kitchens across the meltwater channel. Winter conditions differ sharply between these lower approaches and the high tracks; an open valley road gives no assurance about the mountains beyond.\n\nThe city-state’s custodial houses depend on one another. Skarven claims descent from the organizers of the hunt that captured Iskora, the white Great Wyrm; Ivrak supplies experienced keepers; Theskar handles valley stores and transport. Hunt Hall preserves the hunt’s public memory, though several houses took part. Iskora is confined in remote mountain country outside town. Relief parties assemble on Watch Terrace, but neither this hall nor the ceremonial precinct is an entrance to the prison, whose route and distance remain unconfirmed.",
   "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
@@ -454,7 +454,7 @@
     {
       "id": "stream-ward",
       "name": "Stream Ward",
-      "description": "Homes and merchant kitchens line both banks of the meltwater channel. Coldwater Bridge carries the neighborhood street across it. Deliveries must reach the correct bank before climbing to a kitchen or household, making the short span a useful local landmark.",
+      "description": "Homes and merchant kitchens line both banks of the meltwater channel. Coldwater Bridge carries the neighborhood street across it, a short stone span joining the two sides of everyday household traffic. The channel divides addresses as well as the slope: deliveries reach kitchens and homes on either bank.",
       "polygon": [
         [
           974,
@@ -902,7 +902,7 @@
         880
       ],
       "category": "Farmland",
-      "description": "Stone boundaries remain visible when snow covers the paths through these narrow farm strips below the city.",
+      "description": "Narrow farm strips below Frostbound’s walls provide some of the town’s food. Stone boundaries divide the terraces and remain visible after snow covers the paths; the marked edges of a field can still be recognized when the walking route is difficult to follow.",
       "status": "design",
       "zone": "barley-terraces",
       "origin": "design",
@@ -956,7 +956,7 @@
         665
       ],
       "category": "Warehouse",
-      "description": "Teamsters separate mixed incoming loads in this higher freight yard before assigning them to the Lower Stores. Ask here where a consignment went after unloading.",
+      "description": "Teamsters separate mixed incoming loads in this higher freight yard before assigning them to the Lower Stores. A consignment’s first destination within Frostbound is decided here, before its grain or other provisions pass into the sheltered storehouses.",
       "status": "design",
       "zone": "lower-stores",
       "origin": "design",
@@ -974,7 +974,7 @@
         862
       ],
       "category": "Farmland",
-      "description": "Barley workers store tools and scarce timber in this dry shed among the terraces. Keeping equipment beside the fields saves carrying it through Road Gate after every use.",
+      "description": "Barley workers keep tools and scarce timber in this dry shed among the narrow terraces below Frostbound. Equipment remains beside the fields, on the outer side of Road Gate, ready for work on the city’s limited cultivated shelves.",
       "status": "design",
       "zone": "barley-terraces",
       "origin": "design",
@@ -993,7 +993,7 @@
         92
       ],
       "category": "Great Wyrm prison",
-      "description": "Iskora, the Winter Fang, is confined in remote mountain terrain outside Frostbound. Hunters from several houses captured the white Great Wyrm after Tiamat’s fall, while it was still wounded. Continued custody depends on experienced keepers and supplies carried from the valley.\n\nHunt Hall commemorates the capture and Watch Terrace houses the town-side muster hall; neither is a prison entrance. Access to the actual prison is restricted, and its bearing and distance from the city remain unknown.",
+      "description": "Iskora, the Winter Fang, is confined in remote mountain terrain outside Frostbound. Several houses tracked and captured the white Great Wyrm after Tiamat’s fall, before it recovered from its wounds. The mountains remain part of the confinement, supported by experienced keepers and valley provisions carried over hazardous winter routes.\n\nThat landscape makes supply and security inseparable. House Theskar seeks a shorter supply route; Ivrak objects that it would expose an approach deliberately left inaccessible. No new route or resolution is established. Some of Iskora’s attacks can freeze water in separated works, but harvested ice has limited local uses and the dangerous process is often uneconomical. Custody has never made the Great Wyrm obedient.\n\nHunt Hall commemorates the capture, and Keepers’ Muster Hall on Watch Terrace provides a town-side contact with the custodians. Neither is a prison entrance. Access to the actual site is restricted; its bearing, route and distance from Frostbound remain unconfirmed.",
       "aliases": [
         "Elder Wyrm prison",
         "Great Wyrm prison",

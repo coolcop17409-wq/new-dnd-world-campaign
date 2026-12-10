@@ -5,7 +5,7 @@
   "state": "Talveren",
   "region": "Arden",
   "parent_world_name": "Kithring",
-  "summary": "Kithring is Talveren’s capital, where seven founding holds share a meeting cavern near Lake Orun. Gold and shield dwarf settlers established caravan refuges along the long corridor between Aundar and Kheldorn; their descendants now govern an independent state. The founding holds retain council seats and elect a high ruler, while each maintains its own halls, gates and neighborhoods.\n\nFreight arrives from the lake and upland roads. Green Garth serves northern travelers, Ochre Gate repairs caravan gear, and Pannier Hold sorts lakeward loads for smaller carriers. Stonewright’s crews build works used by all seven holds. Public service contributes to standing, and craft qualifications are recognized across hold boundaries.\n\nLocal concerns receive hearings within a hold; shared roads and bridges bring delegates to the Meeting Cavern. Compact Square hosts public readings of the founding agreement. Later arrivals can earn a reputation through skilled work and service, but inherited seats leave old households with influence newcomers must work to obtain.",
+  "summary": "Kithring, Talveren’s capital near Lake Orun, joins seven founding holds around a common meeting cavern. Each keeps its own halls, gates and neighborhoods: northern Green Garth has gardens and a market beneath old court trees; yellow-stone Ochre Gate grew around a caravan refuge; Blue Slate’s southern chamber holds kitchens, schools and household streets beneath its blue roofs.\n\nGold and shield dwarf settlers founded refuges along the long corridor between Aundar and Kheldorn, then joined their holds into an independent state. Their descendants retain council seats and elect a high ruler. Roads and bridges bring delegates to the Meeting Cavern, while local concerns receive hearings within individual holds. Public readings at Compact Square keep their founding obligations in use.\n\nWork also connects the neighborhoods. Stonewright’s masons lay out full-sized patterns for shared construction, Pannier’s porters divide lakeward loads, and apprentices present cooled castings at Kilnroof. Qualifications are recognized across hold boundaries, and public service contributes to standing, though inherited seats favor old households. Along Orchard Stair, meals and gatherings spread onto the Planted Hall’s tree-lined avenue; quieter gardens connect homes and workshops farther uphill. Kithring’s shared life extends beyond the council that names it.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "green-garth-hold",
       "name": "Green Garth Hold",
-      "description": "Gardens and storehouses break up the old lanes of this northern hold. An open market beneath court trees serves wagons arriving from the uplands. Travelers can buy provisions locally or continue toward the common exchange without unloading here.",
+      "description": "Gardens and storehouses break up the old lanes of this northern hold. Beneath the court trees, an open market receives wagons from the uplands with room to turn and buy provisions. The road continues toward the common cavern, leaving travelers a choice between this local stop and the wider exchange.",
       "polygon": [
         [
           236,
@@ -192,7 +192,7 @@
     {
       "id": "ochre-gate-hold",
       "name": "Ochre Gate Hold",
-      "description": "This yellow-stone western hold grew around a caravan refuge. Wagon courts still leave a route open toward the Meeting Cavern, and leatherworkers repair harness and packs along Tanners’ Walk. Travelers can stop for repairs without blocking the road through the hold.",
+      "description": "This yellow-stone western hold grew around a caravan refuge. Wagon courts still leave a route open toward the Meeting Cavern. Along Tanners’ Walk, leatherworkers repair packs and harness for teams stopped at Caravan Hearth, where the through lane remains clear beside the resting wagons.",
       "polygon": [
         [
           51,
@@ -820,7 +820,7 @@
         432
       ],
       "category": "Assembly",
-      "description": "Delegates of the seven founding holds and Talveren’s elected high ruler meet in this common space. Public hearings concern shared obligations, including the roads and bridges joining the holds.",
+      "description": "Courts between Kithring’s bridges form the common meeting place of Talveren’s seven founding holds. Their delegates sit with the elected high ruler to hear matters shared across the holds, including the roads, bridges and other works that connect otherwise distinct neighborhoods. Local affairs still receive hearings in the individual holds.\n\nNearby markets bring their traders together, and public readings beside the main stair recall the founding compact. Settler refuges on the dwarven corridor became a state through these shared obligations. Public service can earn standing within it, but the founding seats remain inherited advantages that later arrivals do not automatically share.",
       "status": "established",
       "zone": "meeting-cavern",
       "origin": "existing",
@@ -856,7 +856,7 @@
         129
       ],
       "category": "Craft",
-      "description": "Independent masters inspect small castings in a court off the furnace lanes. Talveren recognizes craft qualifications across its holds, so buyers can ask who examined a piece.",
+      "description": "Independent masters inspect small castings in this court off Kilnroof’s furnace lanes. Talveren recognizes craft qualifications across the holds, so the identity of the maker or examiner can carry standing beyond the workshop where a piece was cast.",
       "status": "design",
       "zone": "kilnroof-hold",
       "origin": "design",
@@ -928,7 +928,7 @@
         657
       ],
       "category": "Warehouse",
-      "description": "Goods from Lake Orun routes wait under cover while porters sort them into onward loads. Buyers collecting freight can inquire here after arranging the purchase at Pannier Market.",
+      "description": "Goods from Lake Orun routes wait under cover while porters sort them into onward loads. The warehouses hold freight traded at nearby Pannier Market between its purchase and collection by smaller carriers.",
       "status": "design",
       "zone": "pannier-hold",
       "origin": "design",

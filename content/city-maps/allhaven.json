@@ -5,7 +5,7 @@
   "state": "Allhaven",
   "region": "Orath",
   "parent_world_name": "Allhaven",
-  "summary": "Allhaven is a charter city on the Dornal, where caravans descending from the Grey Steps transfer their cargo to riverboats. Pack animals crowd the northern yards; covered wharves, weighhouses and hiring halls serve the river trade. Travelers can find interpreters, repairs, public baths and news of the Drusk passes without belonging to a local household.\n\nThe founding communities negotiated Allhaven’s charter about five hundred years ago. Citizenship rests on residence and civic obligations, but the founding wards still hold protected assembly seats. Newer neighborhoods supply taxes and labor without an equal share of influence. Those disagreements enter everyday business: which market gets space, which road receives repairs, and whose neighborhood has a councillor willing to speak for it.",
+  "summary": "Allhaven is a charter city on the Dornal, where caravans descending from the Grey Steps meet navigable river traffic. Pack animals crowd the northern terraces; long covered wharves line the water below merchant houses and walled orchards. The steep lanes offer harness repairs and pack frames, while bread carts move toward the bridge and porters carry fruit and living cuttings down the Orchard Stair.\n\nA traveler need not belong to a local household to find a bed, an interpreter or a bath. At the Round Court Baths, merchants sometimes pay for the drivers who brought their goods. Shrines share narrow streets with shops, and procession organizers negotiate their annual routes. Interpreters read agreements aloud in courtyards and on public greens, making the city's many languages part of its daily business.\n\nThe founding communities negotiated Allhaven’s charter about five hundred years ago. Citizenship rests on residence and civic obligations, but founding wards retain protected assembly seats. Newer neighborhoods supply taxes and labor without an equal share of influence. These rights protect small communities as well as old privileges: arguments over market space, road repairs and representation give the assembly’s riverside steps a life beyond the trading day.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "charter-market",
       "name": "Charter Market",
-      "description": "Charter Market is the meeting point for caravan carriers, river agents and local stallholders. Buyers compare grain samples at the scales while drovers wait near the fountain with their animals. Keep the lanes between the awnings clear for handcarts. Assembly notices hang beside the scales, bringing civic business into the busiest trading square.",
+      "description": "Caravan carriers, river agents and local stallholders meet beneath the awnings of Charter Market. Buyers compare grain samples at the scales while drovers and their animals wait by the fountain, clear of the handcart lanes. Assembly notices hang beside the scales: the city’s shared measures and its disputed civic business occupy the same square.",
       "polygon": [
         [
           538,
@@ -77,7 +77,7 @@
     {
       "id": "assembly-steps",
       "name": "Assembly Steps",
-      "description": "The charter assembly and courts occupy this riverside quarter. Interpreters, witnesses and petitioners gather outside the hall before public business begins. Founding wards defend their charter rights here, including claims to markets and crossings shared with other neighborhoods. The Witness Stairs are a useful place to find someone able to interpret a local agreement.",
+      "description": "The charter assembly and courts occupy this riverside quarter. Interpreters, witnesses and petitioners gather outside the hall before public business begins. Founding wards defend their charter rights here, including claims to markets and crossings shared with other neighborhoods. On the Witness Stairs, merchants seeking translators mingle with residents waiting to testify about agreements they heard made.",
       "polygon": [
         [
           730,
@@ -116,7 +116,7 @@
     {
       "id": "northern-caravan-ward",
       "name": "Northern Caravan Ward",
-      "description": "Terraced courtyards receive pack trains coming down from the Grey Steps. Handlers unload animals, sort mixed cargoes and arrange carriage into the market. Grey Steps Carters’ Court offers harness repairs and recent reports from the Drusk passes. Ask about the particular pass you intend to use; its conditions and authorities may differ from those on the next road.",
+      "description": "Terraced courtyards receive pack trains coming down from the Grey Steps. Handlers unload animals and sort mixed cargoes for the market; at Grey Steps Carters’ Court, harness repairs bring together drivers returning from different Drusk valleys. Their road news belongs to particular passes, each with its own conditions and authorities.",
       "polygon": [
         [
           154,
@@ -159,7 +159,7 @@
     {
       "id": "crossbow-lane",
       "name": "Crossbow Lane",
-      "description": "Steep Crossbow Lane is lined with workshops serving pack trains. Repair booths sell frames, panniers and rope, while larger workshops sit above the shopfronts, reached by stairs. Drivers waiting for a repair must leave room at the bend for teams climbing behind them. This is a practical stop before taking a load into the high passes.",
+      "description": "Steep Crossbow Lane is lined with workshops serving pack trains. Repair booths display frames, panniers and rope beneath larger workshops reached by stairs. Handlers fit replacements at Drovers’ Corner before returning to the Grey Steps; teams climbing behind them need room at the bend.",
       "polygon": [
         [
           103,
@@ -249,7 +249,7 @@
     {
       "id": "highbank-gardens",
       "name": "Highbank Gardens",
-      "description": "Merchant houses and walled orchards climb the bank above the Dornal. Porters carry fruit and living cuttings down from the terraces along the Orchard Stair. The houses face the river trade, but their gardens supply goods of their own. The stair provides the working approach to the lower terraces; the surrounding gardens belong to the households.",
+      "description": "Merchant houses and walled orchards climb the bank above the Dornal. Porters carry fruit and living cuttings down the paved Orchard Stair toward the markets, linking the household gardens to the trade below. The stair is the working approach to the lower terraces; the surrounding gardens remain household ground.",
       "polygon": [
         [
           829,
@@ -300,7 +300,7 @@
     {
       "id": "upper-stonewrights",
       "name": "Upper Stonewrights",
-      "description": "Stoneworkers occupy workshops among the older gardens, supplying measured masonry and repairs for the Dornal bridge. Chalk marks, sample blocks and models fill the yards. Limehouse Walk lets clients examine full-size sections before commissioning work. The bridge’s constant freight traffic keeps the neighborhood’s builders closely involved in the city’s trade.",
+      "description": "Stoneworkers occupy workshops among the older gardens, supplying measured masonry and repairs for the Dornal bridge. Chalk marks, sample blocks and models fill the yards. At Limehouse Walk, full-size sections let clients examine the cuts and dimensions that will become part of a building or the busy crossing.",
       "polygon": [
         [
           863,
@@ -355,7 +355,7 @@
     {
       "id": "bridge-bread-market",
       "name": "Bridge Bread Market",
-      "description": "Bakehouses near the crossing turn flour brought upstream into bread for porters, drivers and nearby households. Handcarts leave the ovens for the bridge approaches. Bakers’ Court sells the early loaves, and waiting porters exchange news about which boats are unloading. Travelers can buy a meal here before joining the crossing traffic.",
+      "description": "Bakehouses near the crossing turn flour brought upstream into bread for porters, drivers and nearby households. Handcarts leave the ovens for the bridge approaches. At Bakers’ Court, journeymen sell the early loaves to porters waiting for boats to unload; breakfast comes with news from the river.",
       "polygon": [
         [
           848,
@@ -402,7 +402,7 @@
     {
       "id": "pilgrims-mosaic",
       "name": "Pilgrims' Mosaic",
-      "description": "Shrines, meeting rooms and the Round Court Baths share the narrow trading streets of Pilgrims’ Mosaic. Procession organizers agree their route with shopkeepers each year so worshippers and market traffic can pass. On ordinary days the communal baths serve road-worn travelers and their drivers. The district offers places to wash, worship and meet outside a private household.",
+      "description": "Shrines, meeting rooms and the Round Court Baths share the narrow trading streets of Pilgrims’ Mosaic. Procession organizers agree their route with shopkeepers each year so worshippers and market traffic can pass. On ordinary days the tiled communal baths serve road-worn travelers and drivers, some with admission bought by the merchants whose goods they carried.",
       "polygon": [
         [
           1044,
@@ -453,7 +453,7 @@
     {
       "id": "eastbank-wharves",
       "name": "Eastbank Wharves",
-      "description": "Long river sheds connect the Dornal landings to cart entrances uphill. The Longroof Bonded Sheds keep valuable cargo under cover while buyers and tally clerks arrange its transfer. Shallow boats use the graded Lower Slip when the high quay is unsuitable. Expect porters moving between the water and the shed doors throughout the working day.",
+      "description": "Long river sheds connect the Dornal landings to cart entrances uphill. Porters move between the water and the shed doors, where valuable cargo waits under cover for buyers and tally clerks. Between the sheds, the graded Lower Slip receives shallow boats unable to unload at the high quay.",
       "polygon": [
         [
           942,
@@ -704,7 +704,7 @@
     {
       "id": "southbank-freight-ward",
       "name": "Southbank Freight Ward",
-      "description": "Grain, timber and tools pass between the Dornal quay and the southern road through this working neighborhood. Freight families live above the yards and share storage in Dornal Freight Hall. Workers gather at the hall’s doors for loading jobs. Come here to arrange space for bulky goods or hire hands to move them.",
+      "description": "Grain, timber and tools pass between the Dornal quay and the southern road through this working neighborhood. Freight families live above the yards and share storage in Dornal Freight Hall. Its doors serve as a hiring place for loaders as well as the entrance to the storehouse, bringing households, traders and day workers together.",
       "polygon": [
         [
           743,
@@ -771,7 +771,7 @@
         465
       ],
       "category": "Market",
-      "description": "River agents and caravan carriers arrange shipments at the Charter Exchange. Clerks weigh samples while buyers discuss the rest of the load with the people who will carry it. Bring a sample here to ask about handling an unfamiliar cargo.",
+      "description": "River agents and caravan carriers arrange shipments at the Charter Exchange. Clerks weigh cargo samples while buyers and prospective carriers discuss how the rest of the load will travel.",
       "status": "design",
       "zone": "charter-market",
       "origin": "design",
@@ -843,7 +843,7 @@
         195
       ],
       "category": "Transport",
-      "description": "Drivers from the Drusk passes gather here for harness repairs and news of the roads. Ask returning carters about your intended pass while their teams are being readied for another journey.",
+      "description": "Drivers from the Drusk passes gather in this court for harness repairs. As teams are readied for another journey, returning carters exchange news of the particular roads they have just traveled; conditions in one Grey Steps pass need not match the next.",
       "status": "design",
       "zone": "northern-caravan-ward",
       "origin": "design",
@@ -969,7 +969,7 @@
         618
       ],
       "category": "Warehouses",
-      "description": "Broad covered sheds hold valuable freight between unloading and sale. Crews bring cargo in from the wharves to await the buyer and tally clerk. An arriving shipment may still be waiting for its transfer to be completed.",
+      "description": "Broad covered sheds hold valuable freight between the Eastbank wharves and the uphill cart entrances. Crews bring cargo under their roofs to await buyers and tally clerks; goods landed from a boat can remain here while their onward transfer is arranged.",
       "status": "design",
       "zone": "eastbank-wharves",
       "origin": "design",
@@ -1023,7 +1023,7 @@
         555
       ],
       "category": "Common hall",
-      "description": "Drovers meet under the hall’s eaves before heading uphill. They arrange the order of departure and settle small claims among people traveling together. Ask here about joining an outgoing group.",
+      "description": "Drovers meet under the hall’s eaves before heading uphill. They arrange the order of departure and settle small claims among people traveling together. Outgoing groups take shape here under Allhaven’s road-peace tradition of protected market travel.",
       "status": "design",
       "zone": "caravan-commons",
       "origin": "design",

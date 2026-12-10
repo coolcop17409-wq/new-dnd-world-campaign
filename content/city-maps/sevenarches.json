@@ -5,7 +5,7 @@
   "state": "Crooked Bridges",
   "region": "Namarra",
   "parent_world_name": "Sevenarches",
-  "summary": "Sevenarches is the seat of the Crooked Bridges, a league of halfling market towns along the Tarrow. Inns, trading halls and boatyards crowd the river crossings. Barges unload at Long Quay on the inside bend, while passenger boats use separate steps and smaller western landings. The League Halls overlook the traffic their delegates help regulate.\n\nThe town lives by introductions as well as trade. Innkeepers, carriers and bridge sponsors can help a newcomer find work or passage, but established firms are easier to approach with someone to vouch for you. Performers gather in the Bridgegarden while travelers wait for boats. Floods periodically empty the lowest Eastbank houses; families carry bedding and livestock to the gardens and courts on Terrace Rise. Boat repairs, road transport and a safe place above the water are everyday concerns here.",
+  "summary": "Sevenarches is the seat of the Crooked Bridges, a league of halfling market towns along the Tarrow. Inns, trading halls and boatyards crowd the crossings. Barges unload at Long Quay on the inside bend, while passengers use separate steps and the smaller western landings. Above them, the League Halls overlook the river traffic that brings the towns together.\n\nIntroductions matter here as much as a place at the quay. Innkeepers, carriers and bridge sponsors help newcomers find work and passage, but established firms are easier to approach with someone to vouch for you. Apprentices face the same reliance on trusted connections. Performers gather an audience in the sheltered Bridgegarden while travelers wait for boats; orchard plots supply kitchens on both banks.\n\nRiver life also depends on the high ground. Eastbank residents warn one another door to door when the water rises, then carry bedding and belongings toward Terrace Rise. Its gardens and courts receive families and livestock from the lowest streets. Downstream of the south crossing, boatwrights lift damaged hulls onto timber cradles for replanking and caulking.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "bridgehead-market",
       "name": "Bridgehead Market",
-      "description": "Bridgehead Market gathers stalls, inns and trading houses around the old crossing. Carts bring produce from inland while porters carry goods up from the quay. Travelers can buy provisions here or find an inn among the traders and bridge sponsors who depend on the crossing staying open.",
+      "description": "Stalls, inns and trading houses gather around the old crossing. Inland carts meet porters climbing from the quay, while bridge sponsors and traders work among the inns. The crossing ties the road market to the river rather than separating the two kinds of trade.",
       "polygon": [
         [
           384,
@@ -254,7 +254,7 @@
     {
       "id": "terrace-rise",
       "name": "Terrace Rise",
-      "description": "Gardens, stone houses and open courts occupy the high ground above the river. In flood season, the courts shelter families and livestock from the lower streets. The High Refuge Terraces are the place to seek dry ground or help neighbors arriving with their belongings.",
+      "description": "Gardens, stone houses and open courts occupy the high ground above the river. In flood season, families and livestock from the lower streets shelter here. Bedding and belongings brought up from Eastbank fill courts that ordinarily belong to the hill neighborhood.",
       "polygon": [
         [
           891,
@@ -459,7 +459,7 @@
     {
       "id": "south-slips",
       "name": "South Slips",
-      "description": "Boatwrights work in low riverside sheds below the south crossing. Inclined cradles lift damaged boats out of the water for replanking and caulking, with timber delivered along the bank. Crews come here for hull repairs rather than a trading berth.",
+      "description": "Low boatwrights’ sheds line the bank below the south crossing. Timber arrives along the riverside for replanking and caulking, while damaged hulls are lifted clear of the water on inclined cradles. South Slips is the repair quarter below the town’s busy crossings.",
       "polygon": [
         [
           753,
@@ -647,7 +647,7 @@
         502
       ],
       "category": "Trade",
-      "description": "Boat owners and trading houses meet in this riverside hall to arrange shipments and onward transport. It stands between the road and the working quay.",
+      "description": "Boat owners and trading houses arrange shipments in this hall between the road and Long Quay’s working wharves. Storage and onward carriage can be discussed together, close to the barges unloading on the inside bend.",
       "status": "design",
       "zone": "long-quay",
       "origin": "design",
@@ -755,7 +755,7 @@
         553
       ],
       "category": "Garden",
-      "description": "Performers gather an audience in this sheltered public garden near the western landings. It is a comfortable place to meet companions or wait for a boat away from the cart lanes.",
+      "description": "Performers gather an audience in this sheltered public garden near the western landings. Companions meet here while waiting for small boats, away from the bridge’s cart lanes.",
       "status": "design",
       "zone": "westbridge",
       "origin": "design",

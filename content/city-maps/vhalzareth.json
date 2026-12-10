@@ -5,7 +5,7 @@
   "state": "Vhalzareth",
   "region": "Underdark",
   "parent_world_name": "Vhalzareth",
-  "summary": "Vhalzareth is the underground capital of a drow state beneath southeastern Namarra. Seven inhabited ledges are linked by bridges, stairs and water channels, with a public time signal coordinating work. Most residents have darkvision; bends in the rock and overlapping balconies obstruct sight more than ordinary darkness does.\n\nCompeting noble houses rule estates and clients, while Lolth’s priestesses exercise authority across house lines. Enslaved people perform much of the farming, craft and maintenance work without representation in the Council of Matrons. Free commoners also depend on patrons for housing, training and protection. Foreign traders begin at Lantern Exchange, where house-issued safe-conducts specify their purpose and permitted routes. Above it stand guarded noble compounds and temple courts; below lie cisterns and food estates. In Many Steps, households share kitchens and crowded landings, while residents of the neglected Unclaimed galleries receive little dependable official protection.",
+  "summary": "Vhalzareth is the underground capital of a drow state beneath southeastern Namarra. Seven inhabited ledges are joined by bridges, stairs and water channels, and a public time signal coordinates work. Most residents have darkvision. Lamps reveal the colors of house textiles and signal flags, while rock bends and overlapping balconies can obstruct even a dark-seeing witness’s view.\n\nGuarded noble compounds rise above the trading ledge; public temple courts house Lolth’s priestesses and schools. Competing houses govern estates and clients, with religious authority crossing their boundaries. Enslaved people sustain cultivation, crafts, households and maintenance without representation in the Council of Matrons. Free commoners also depend on patrons for housing, training and protection. Foreign traders register house-issued safe-conducts at Lantern Exchange, limited to named purposes, routes and periods.\n\nThe city has beauty and domestic life amid this coercion: maintained illumination, metalwork and textiles, household humor and covered food kept for absent family members. Shared kitchens occupy crowded landings in Many Steps; water crews work the cistern outlets; growers carry mushroom baskets uphill. In the neglected Unclaimed galleries, residents build lives around shared work platforms despite unreliable official protection. Neither a commoner’s free status nor a foreign merchant’s protected reception extends those rights to everyone doing the work around them.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -109,7 +109,7 @@
     {
       "id": "veiled-sanctum",
       "name": "Veiled Sanctum",
-      "description": "Public temples, religious schools and priestly residences occupy the eastern heights. Crowds gather at Violet Forecourt for observances and petitions; School Terrace is used for instruction and recitation. Priestesses exercise religious authority across noble-house boundaries.",
+      "description": "Public temples, religious schools and priestly residences occupy the eastern heights. Crowds gather at Violet Forecourt for observances and petitions; School Terrace holds instruction and recitation. Priestesses exercise religious authority across noble-house boundaries. These public institutions are distinct from Lolth’s concealed sanctuary.",
       "polygon": [
         [
           940,
@@ -485,7 +485,7 @@
     {
       "id": "low-gardens",
       "name": "Low Gardens",
-      "description": "Cultivation beds, livestock pens and processing sheds occupy the ledge below the Exchange. Workers sort mushrooms beside the rows and keep bulk stores close to the growing terraces. Narrow uphill crossings carry the finished produce to markets and households.",
+      "description": "Cultivation beds, livestock pens and processing sheds occupy the ledge below the Exchange. Workers sort mushrooms beside the rows and keep feed and bulk stores near the terraces. Food production depends on real supplies and the work of enslaved people as well as free crews; narrow uphill crossings carry produce to the markets and households above.",
       "polygon": [
         [
           348,
@@ -795,7 +795,7 @@
         324,
         406
       ],
-      "description": "Several ovens share a sheltered landing where cooks receive delivery baskets. Households use the same fires to conserve fuel, and the crowded steps must remain clear enough to bring food in and out.",
+      "description": "Several ovens share a sheltered landing where cooks receive baskets delivered along Many Steps. Households use the same fires to conserve fuel; deliveries and prepared food move through the crowded stair neighborhood around this common working space.",
       "status": "design",
       "zone": "many-steps",
       "origin": "design",
@@ -831,7 +831,7 @@
         1026,
         506
       ],
-      "description": "House-issued safe-conducts are recorded here with each visitor’s identity, purpose and permitted routes. Foreign traders can establish the limits of their protection before hiring an escort beyond the trading ledge.",
+      "description": "House-issued safe-conducts are recorded here with a visitor’s identity, purpose, permitted routes and limited period. Registration defines a foreign trader’s protection within Lantern Exchange and any authorized onward journey. It grants no general right to enter other houses or ledges.",
       "status": "design",
       "zone": "lantern-exchange",
       "origin": "design",
@@ -849,7 +849,7 @@
         998,
         392
       ],
-      "description": "Striped awnings divide the main trading walk into narrow passages. Porters, bidders and escorts converge here, so parties should agree where to regroup before entering the crush.",
+      "description": "Striped awnings divide Lantern Exchange’s main trading walk into narrow passages. Porters, bidders and escorts converge among them, with the awning divisions providing meeting points within the crowded ledge.",
       "status": "design",
       "zone": "lantern-exchange",
       "origin": "design",
@@ -921,7 +921,7 @@
         1010,
         860
       ],
-      "description": "Livestock enclosures stand beside the Low Gardens’ feed stores and processing sheds. Keeping the facilities together reduces the movement of live animals through the crowded trading routes.",
+      "description": "Livestock enclosures adjoin the Low Gardens’ feed stores and processing sheds. Workers keep animals and their supplies together on the growing ledge below the Exchange, limiting the need to move live stock through crowded trading passages.",
       "status": "design",
       "zone": "low-gardens",
       "origin": "design",
@@ -939,7 +939,7 @@
         1318,
         714
       ],
-      "description": "Neighbors from several occupied galleries meet and work on this open landing. It is a gathering place in a district with little reliable official protection.",
+      "description": "Neighbors from several occupied galleries meet and work on this open landing among the Unclaimed’s worn stairs. It serves households whose shared daily tasks continue despite little reliable official protection.",
       "status": "design",
       "zone": "unclaimed",
       "origin": "design",
@@ -988,7 +988,7 @@
       "category": "District",
       "zone": "veiled-sanctum",
       "xy": null,
-      "description": "Public temples and religious schools occupy the eastern heights. Violet Forecourt receives worshippers and petitioners, while separate teaching courts host instruction.",
+      "description": "Public temples and religious schools stand on the eastern heights. Violet Forecourt receives worshippers and petitioners, while separate courts hold instruction. This public religious quarter does not identify Lolth’s concealed sanctuary.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Veiled Sanctum",

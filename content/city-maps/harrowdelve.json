@@ -85,7 +85,7 @@
     {
       "id": "the-upper-watch",
       "name": "The Upper Watch",
-      "description": "Fortified houses and watch posts guard the upper approach to the chasm. The road descends past High Watch Gate toward a crossing. Travelers can ask about the approaches before bringing laden animals down into the city.",
+      "description": "Fortified houses and watch posts guard the upper approach to Harrowdelve’s chasm. High Watch Gate is cut into the rock above the descending road; its guards overlook the two upper approaches and advise travelers bringing laden animals toward the crossing below.",
       "polygon": [
         [
           526,
@@ -191,7 +191,7 @@
     {
       "id": "bridge-market",
       "name": "Bridge Market",
-      "description": "A sunken market surrounds the western end of the main bridge. Traders gather at Centerbridge Exchange while porters keep the crossing clear for rescue crews. It is a convenient meeting place for buyers and carriers; bulky ore and timber belong at the freight yards instead.",
+      "description": "A sunken market surrounds the western end of the main bridge. Traders meet around Centerbridge Exchange’s open center, while porters leave the passages to the crossing clear for rescue crews. Buyers and carriers share this compact ground; bulky ore and timber are handled in the separate freight yards.",
       "polygon": [
         [
           430,
@@ -360,7 +360,7 @@
     {
       "id": "southroad-houses",
       "name": "Southroad Houses",
-      "description": "Inns and family homes share the streets inside the southern wall. Traders take rooms here, and displaced frontier households seek relatives or sworn neighbors at Roadkin Hall. The quarter is a useful first stop for shelter and news from the southern road.",
+      "description": "Inns and family homes share the streets inside the southern wall. Traders take rooms here; displaced frontier households come to Roadkin Hall seeking relatives and sworn neighbors. Tables in the long hall bring travelers into the same quarter as families deciding where they can find temporary shelter.",
       "polygon": [
         [
           252,
@@ -521,7 +521,7 @@
     {
       "id": "bridgeward",
       "name": "Bridgeward",
-      "description": "Compact lanes converge on the eastern landing of the main bridge. Local households inspect the approaches and keep rescue lines at East Rescue House. Carts must leave enough room for rope crews to reach the crossing.",
+      "description": "Compact lanes converge on the eastern landing of the main bridge. Local households inspect the approaches, and rope crews keep their gear at East Rescue House beside the crossing. The short route from its doors to the bridge must stay clear of carts when a rescue is needed.",
       "polygon": [
         [
           860,
@@ -670,7 +670,7 @@
     {
       "id": "gateward-reserve",
       "name": "Gateward Reserve",
-      "description": "Stores just inside the southern wall supply nearby valleys and the road. Couriers, workers and relief wagons can load at South Bins without climbing through the eastern streets. Travelers preparing to leave for the frontier can seek provisions here.",
+      "description": "Stores just inside the southern wall supply nearby valleys and the road. Couriers, workers and relief wagons load at the guarded South Bins without climbing through the eastern streets. Outbound provisions leave directly from this lower reserve for the country beyond Harrowdelve’s sheltered shelves.",
       "polygon": [
         [
           940,
@@ -725,7 +725,7 @@
         180
       ],
       "category": "Government",
-      "description": "Kheldorn’s crown receives household delegations in the great hall above a broad stair. Frontier petitions concern exposed holdings, their defense and shelter for displaced kin.",
+      "description": "Kheldorn’s crown receives household delegations in this great hall above a broad stair on the Royal Shelf. Its position over the older western settlement sets it apart from the fortified clan halls across the chasm, whose households retain their own watches and work crews.\n\nFrontier petitions concern exposed farms, mines and holdings, their defense, and shelter for displaced kin. Delegates may arrive together yet disagree about returning home: protecting an ancestral holding and protecting its inhabitants can pull in different directions. The current fighting remains localized incursions and defensive skirmishes, not a siege of Harrowdelve.",
       "status": "design",
       "zone": "royal-shelf",
       "origin": "design",
@@ -779,7 +779,7 @@
         459
       ],
       "category": "Market",
-      "description": "Traders meet in a circular market at the western end of the central crossing. Its open center is a useful landmark; the surrounding passages must stay clear for rescue traffic.",
+      "description": "Traders meet around the open center of this circular market at the main crossing’s western end. The sunken square gives buyers and carriers a common landmark, while passages around it remain clear for rescue crews moving onto the bridge.",
       "status": "design",
       "zone": "bridge-market",
       "origin": "design",
@@ -815,7 +815,7 @@
         762
       ],
       "category": "Waterworks",
-      "description": "A stone basin at a broad stair landing collects clean water for Lower Beck households. Use the basin itself; the channels farther down carry the neighborhood’s drainage.",
+      "description": "A stone basin at a broad stair landing collects clean water for Lower Beck households. Residents can stop and meet clear of the descent; the channels farther down carry drainage separately from the basin’s drinking water.",
       "status": "design",
       "zone": "the-lower-beck",
       "origin": "design",
@@ -869,7 +869,7 @@
         340
       ],
       "category": "Temple",
-      "description": "This public temple honors Moradin and remembers those lost in the passes. Families also gather here for news of frontier relatives and to give thanks for safe returns.",
+      "description": "The green-roofed Temple of the Bridgewardens serves Harrowdelve’s eastern shelves. It honors Moradin, who is alive and actively defending Kheldorn against the Iron Dominion, and remembers those lost in the frontier passes. Families give thanks here for safe returns and ask after relatives on exposed holdings.\n\nThe temple is a public gathering place for people waiting for news as well as worshippers. Firsthand accounts from the frontier matter to households uncertain whether kin can return; the god’s participation does not remove the dangers to farms, mines and outlying communities. No siege of the great holds is established.",
       "status": "design",
       "zone": "moradin-s-terrace",
       "origin": "design",

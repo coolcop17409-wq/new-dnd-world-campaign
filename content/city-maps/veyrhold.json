@@ -5,7 +5,7 @@
   "state": "Veyran Commonwealth",
   "region": "Orath",
   "parent_world_name": "Veyrhold",
-  "summary": "Veyrhold is the inland capital of the Veyran Commonwealth, built on both banks of the Veyr River. Barges bring grain, timber and heavy materials to its quays. Older streets wind around household plots and meet broad parade avenues near the bridges. Troops use the wide junction at Parade Cross to change formation.\n\nCentral Command, the Service Directorate and a fortified sacred precinct dominate the government quarter. The Commonwealth commemorates the mortal overthrow of Bane, while its military rulers claim the authority to protect that inheritance. Service offers advancement, but political scrutiny reaches into civilian and military households. Across the river, everyday life continues in cloth markets, public baths, schools and crowded tenant courts. Families bring covered pots to the bread ovens after baking and rent upper windows to audiences at the Players’ Yard. Travelers can find passenger boats at Upper Landing and commercial trades in the old west-bank streets, apart from the restricted institutions above.",
+  "summary": "Veyrhold is the inland capital of the Veyran Commonwealth, built on both banks of the Veyr River. Barges bring grain, timber and heavy materials to the quays. Older streets bend around household plots; broad parade avenues cross them near the bridges. Troops change formation at Parade Cross, on a route used between public movements by carts, sellers and pedestrians.\n\nCentral Command, the Service Directorate and a fortified sacred precinct dominate the government quarter. Within the precinct, mortal custodians preserve Bane’s stationary hand. The Commonwealth celebrates his overthrow by civilians, soldiers and defectors, while military rulers claim exclusive authority to guard that inheritance. Service and education offer real routes to advancement, but political assessments reach into employment, schooling and household security. Public conformity does not reveal every resident’s convictions.\n\nAcross the river lie cloth markets, public baths, schools and crowded tenant courts. Neighbors bring covered pots to the bread ovens after morning baking; households rent upper windows to audiences watching a courtyard stage. Shallow boats use Upper Landing’s narrow stairways, while bulk cargo, fuel and heavy workshop blanks move through the larger quays and Furnace Bank.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -81,7 +81,7 @@
     {
       "id": "directorate-enclosure",
       "name": "Directorate Enclosure",
-      "description": "The Service Directorate occupies its own enclosure apart from Central Command. It oversees political reliability across civilian and military life. Ordinary visitors reach a public-facing entrance below the inner courts, where inquiries can affect careers and households.",
+      "description": "The Service Directorate occupies an enclosure separate from Central Command. Its public-facing entrance lies below the inner courts, where inquiries reach into civilian appointments, military careers and household security. The Directorate’s political authority overlaps the city’s ordinary workplaces and institutions, even where its own walls remain closed.",
       "polygon": [
         [
           1026,
@@ -787,7 +787,7 @@
     {
       "id": "bridge-end",
       "name": "Bridge End",
-      "description": "Bridge carpenters and warehouse hands live above the lower crossing. Water-facing sheds hold long timbers, spare railings and lifting tackle above the river level. Crews working on the bridge can be found at the carpenters’ shed.",
+      "description": "Bridge carpenters and warehouse hands live above the lower crossing. Water-facing sheds keep long timbers, spare railings and lifting tackle above river level, close to crews’ berths. Homes and repair stores occupy the approach to a crossing on which the neighboring freight traffic depends.",
       "polygon": [
         [
           442,
@@ -846,7 +846,7 @@
         162
       ],
       "category": "Military headquarters",
-      "description": "The Commonwealth’s military government occupies this hilltop compound. The First Marshal directs policy, campaigns and senior appointments, subject to the Council of Commanders’ support and oversight. Separate courts receive officers, supply officials and petitioners arriving up the ramp.",
+      "description": "The Commonwealth’s military government occupies a hilltop compound above Parade Avenue. Officers, supply officials and petitioners arrive up a stone ramp and enter separate courts. The upper command court has its own admission, distinct from the buildings receiving dispatches.\n\nFirst Marshal Ilyra Vask directs national policy, campaigns and senior appointments. The Council of Commanders approves major commitments and can remove a leader who loses its support. Their authority depends on field commands, provincial officers and the capital’s supplies as well as on the Commonwealth’s claim to safeguard mortal freedom after Bane’s overthrow. Civil offices work beneath this military government; the separate Service Directorate adds political scrutiny to both civilian and military life.",
       "status": "established",
       "zone": "command-heights",
       "origin": "existing",
@@ -882,7 +882,7 @@
         173
       ],
       "category": "Government",
-      "description": "The Service Directorate oversees political reliability in civilian and military life from this enclosed headquarters. Public business begins at the lower entrance; its inquiries can affect employment, service and households.",
+      "description": "The Commonwealth Service Directorate governs political appointments, approved associations, ideological instruction and loyalty assessments from this enclosed headquarters. Public business begins at the lower entrance, below its inner courts.\n\nIts branches reach into military units, schools and major workplaces. Assessments can change a person’s employment, education or household security; political police enforce investigations through surveillance, denunciations, interrogation and disappearances. This authority remains distinct from ordinary military command, though the two overlap. The institution is powerful without being infallible: its inquiries can uncover wrongdoing or turn personal and political accusations into punishment.",
       "status": "established",
       "zone": "directorate-enclosure",
       "origin": "existing",
@@ -900,7 +900,7 @@
         222
       ],
       "category": "Religious precinct",
-      "description": "Bane’s stationary hand is preserved within this fortified precinct. After another god wounded him, Bane retreated to his own people and was killed by civilians, soldiers and defectors. Veyr commemorates this as the First Mortal Godslaying, and its military government claims responsibility for guarding that legacy.",
+      "description": "Bane’s stationary hand is preserved in a ritual chamber within this fortified precinct above the administrative street. Separate ceremonial and working approaches reach the protected grounds; preservation of the hand does not establish Bane’s burial site.\n\nRoughly 950 years ago, another god catastrophically wounded Bane. When he retreated expecting his people’s aid, civilians, soldiers and defectors killed him. The Commonwealth commemorates their revolt as the First Mortal Godslaying, while military leaders claim authority to guard its legacy.\n\nSworn mortal ritualists preserve the hand and interpret the clues sought through authorized rites. Its supernatural portents can lead toward divine power, but require investigation and may be misread; they supply neither exact coordinates nor a means of binding a discovery. Bane remains dead, and the ritualists receive no ordinary clerical spells from him.",
       "status": "established",
       "zone": "upper-temple-ward",
       "origin": "existing",
@@ -918,7 +918,7 @@
         342
       ],
       "category": "Public works",
-      "description": "A public petition window receives water-level observations and bridge-repair requests from both banks. Reports should identify the affected bridge or stretch of river.",
+      "description": "A public window receives water-level observations and bridge-repair requests from both banks. The office sits among Ministries Row’s civil chambers beside the parade boulevard, linking reports from the working river to the capital’s maintenance administration.",
       "status": "design",
       "zone": "ministries-row",
       "origin": "design",
@@ -1044,7 +1044,7 @@
         755
       ],
       "category": "Arsenal",
-      "description": "Finished fittings from Furnace Bank’s workshops are stored under cover here until carts collect them. Carriers come to these stores for completed orders.",
+      "description": "Finished fittings from Furnace Bank’s workshops wait under cover in this collection yard on the inside river bend. Carts take completed orders away from the manufacturing yards where barges deliver fuel and heavy blanks.",
       "status": "design",
       "zone": "furnace-bank",
       "origin": "design",
@@ -1062,7 +1062,7 @@
         804
       ],
       "category": "Eating house",
-      "description": "Foundry workers eat between shifts at deep covered tables away from Furnace Bank’s dusty yards. The kitchen provides a place to meet someone during a break.",
+      "description": "Foundry workers eat between shifts at deep covered tables away from Furnace Bank’s dusty yards. The meal space sits within the working neighborhood of fuel landings, workshops and covered stores, giving crews a place apart from the manufacturing floor during a break.",
       "status": "design",
       "zone": "furnace-bank",
       "origin": "design",

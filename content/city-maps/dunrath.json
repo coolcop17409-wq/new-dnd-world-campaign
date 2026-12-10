@@ -5,7 +5,7 @@
   "state": "Drusk Confederacy",
   "region": "Orath",
   "parent_world_name": "Dunrath",
-  "summary": "Dunrath is Drusk’s highland assembly town, where roads from member valleys, chartered towns and lordships meet. Delegates gather above a green shared with shepherds, carters and families waiting for news. Fortified households occupy the rocky spurs, each receiving its own guests. In a society that values household responsibility, a host willing to answer for a visitor can make introductions easier.\n\nDelegations elect the First Speaker for seven years. The office arbitrates disputes and coordinates agreed defenses, but new levies, extraordinary taxes and permanent foreign garrisons require member consent. Dunrath’s markets reflect that divided authority: traders have bargains witnessed before returning through passes with different tolls and rulers. Wool workers, livestock pens and wagon yards serve travelers and the valley households that supply the town.",
+  "summary": "Dunrath is Drusk’s highland assembly town at a junction of inhabited valleys in the Cairnfold Highlands. Roads from lordships, chartered towns and valley communities meet below the common hall. Delegates share the green with shepherds, carters and families waiting to hear what their representatives have promised. Fortified households occupy the rocky spurs above, each with its own guests, steward and reception court.\n\nHousehold responsibility shapes a stay here. At Guest Table House, visiting families share a meal with residents who may agree to answer for them. Garden Gate’s sheltered plots help provision those guests, while Spinners’ Slope supplies cloth, warm blankets and pack pads for the journey home. Livestock pens and a level wagon yard prepare animals and divided loads for the narrow valley roads.\n\nDrusk’s delegations elect the First Speaker for seven years to arbitrate and coordinate agreed defenses. New levies, offensive war, extraordinary taxes and permanent foreign garrisons require member consent. The same divided authority reaches into Road Peace Market: witnesses and tokens carry the terms of a bargain across passes with different tolls and rulers.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -97,7 +97,7 @@
     {
       "id": "three-high-courts",
       "name": "Three High Courts",
-      "description": "Three separate household residences stand on rocky spurs north of Assembly Green. Each has its own steward, guest lodgings and rules for receiving visitors. Confirm the host and courtyard before climbing from the green; an invitation to one house does not include the others.",
+      "description": "Three separate household residences occupy rocky spurs north of Assembly Green. Each maintains its own steward, guest lodgings and rules of reception. At Middle Spur Court the steward asks who is expecting a caller after the steep climb; an invitation to that household gives no admission to its neighbors.",
       "polygon": [
         [
           707,
@@ -560,7 +560,7 @@
         347
       ],
       "category": "Assembly hall",
-      "description": "Delegations from Drusk’s valleys, lordships and chartered towns meet here and elect the First Speaker for seven years. The Speaker arbitrates and coordinates agreed defenses; new levies, extraordinary taxes or permanent foreign garrisons require the members’ consent. Contributions may take the form of guides, troops, money or supplies.",
+      "description": "Drusk’s valley, lordship and chartered-town delegations meet in the common hall above Assembly Green. Families wait below to hear agreements repeated by witnesses, including promises of guides, troops, money or supplies.\n\nThe assembly elects the First Speaker for seven years. The office arbitrates and coordinates agreed defenses; new levies, offensive war, extraordinary taxes and permanent foreign garrisons need the members’ consent. That division of authority preserves Drusk’s local rulers and their separately controlled approaches even when representatives reach agreement here.",
       "status": "established",
       "zone": "assembly-green",
       "origin": "existing",

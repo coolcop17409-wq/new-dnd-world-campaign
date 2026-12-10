@@ -1,960 +1,1322 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#summary; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e62659a11b11e9d5efe62727458fa28d01f8d13b531d8a82f67207ac34991a3d",
-    "sha256": "71e791128bb0cb7b50222b43a968035477fbe13a4c8f7f6a16ace2897e1ed286",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "71e791128bb0cb7b50222b43a968035477fbe13a4c8f7f6a16ace2897e1ed286",
+    "sha256": "87ca7e5b1c759ca6430bf98374dde6d8a444f2472f7b3ca180bb2c20f49dbfc4",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Dunwall is a fortified bridge town and river port on the lower Dornal.",
-      "useful_detail": "Civilian goods and occupation supplies use the same port, leaving local workers dependent on trade controlled by the force governing their city.",
-      "review_note": "Keeps Dornal trade, the broken charter promise and Veyr's military control of the town."
+      "useful_detail": "The port sustains local livelihoods and the occupation together; control of a crucial crossing has not made Veyr master of the whole river.",
+      "review_note": "The lower-Dornal bridge town is tangible through warehouse roofs, canvas yards, gardens and shared oven heat. The occupation’s broken charter promise remains central without erasing ordinary residents. Navigation is confined to Allhaven/coast trade rather than implying uninterrupted freight boats into Drusk’s highlands."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 99.0,
+    "failed_tests": []
   },
   "district:north-wall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:north-wall; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9a9d177a2b97bc6dc856e6d0ef6d6d53893e70de95bd219f21f3aefc0391625e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6259f66f4720c56e920552df6f1315731ba25b540273b74a449bd2bdbf81fa16",
     "sha256": "6259f66f4720c56e920552df6f1315731ba25b540273b74a449bd2bdbf81fa16",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Tall houses press against Dunwall’s landward defenses, with back yards too narrow for wagons.",
       "useful_detail": "At Three Ovens Yard, bakers sell the remaining heat after the day’s bread is finished, giving households another place to cook supper.",
-      "review_note": "Explains narrow residential yards and the existing trade in residual oven heat."
+      "review_note": "Tall houses and yards too narrow for wagons explain household use of the ovens. Covered supper dishes give the crowded defensive edge domestic warmth without adding a current event."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:north-wall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:charter-close": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:charter-close; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b2f7a272a57b1a9c40e2beb1c8c25d4a5f8b66e5df74eafe9870699ba319a734",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7ec261e776feac221ff84cd5b301d0d1160adf0005efd16ccd005e843c9afe69",
     "sha256": "7ec261e776feac221ff84cd5b301d0d1160adf0005efd16ccd005e843c9afe69",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Old Charter Hall and its garden stand above the market.",
       "useful_detail": "Officials now handle military dispatches and cargo manifests at Bridge Gate Court.",
-      "review_note": "Replaces abstract 'civic expectations' with the surviving petition route and current office for manifests and dispatches."
+      "review_note": "Hall, garden and west-step approach preserve a civic pattern under suspended authority. Distinguishing petitioners’ familiar route from current military dispatch handling prevents a misleading restoration of the council."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:charter-close",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ],
-    "initial_review_status": "needs-correction"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:wall-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:wall-market; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dae43a3d1875f61d3e547aa15aeb737aab088c8caa9dd3ec8badd9488c71dfa7",
-    "sha256": "2c995cd9addd996c4f55da801d96e389943ce4ddb7cecfb184ae7f05ba2df994",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2c995cd9addd996c4f55da801d96e389943ce4ddb7cecfb184ae7f05ba2df994",
+    "sha256": "1e1102f77f43cf462b2995fc6b141d0c98e8ff1c120527faf79e9a69b1496642",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
-      "identity": "Repair shops and covered scales line the narrow route from the western gate to the market.",
-      "useful_detail": "A stopped cart can obstruct the approach, so teams leave space for following traffic while their goods are handled.",
-      "review_note": "Identifies repairs and scales on the narrow western market approach."
+      "identity": "Repair shops and covered scales line the narrow route from the western gate to the Oval Market.",
+      "useful_detail": "Teams waiting beside the shops share the confined approach with carriers still heading into the square.",
+      "review_note": "A tiled balance and repair shops line a specific gate-to-market route. Waiting teams share the confined lane with moving carriers, which conveys congestion without generic warnings or a newly imposed restriction."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:wall-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:oval-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:oval-market; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7b3044a061c6c557b4bd5a3e0d4b1cfcac30eeac2393eab66fbbc4b5117bfe40",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "941bf70828318027022318bdd4c064b47d89e5fcff01d81ef3ad760742868529",
     "sha256": "941bf70828318027022318bdd4c064b47d89e5fcff01d81ef3ad760742868529",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Food stalls turn inward around the tall Market Stone in Dunwall’s central oval.",
       "useful_detail": "The stone is a familiar meeting point, and Awning Row provides covered shopping in wet weather.",
-      "review_note": "Keeps the market's pedestrian center, wagon circuit and tall meeting stone."
+      "review_note": "Inward food stalls, a pedestrian center and outer wagon circuit form a clear oval plan. The stone and covered curve provide distinct meeting and wet-weather uses."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:oval-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:bridge-rise": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:bridge-rise; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3aecb63c8bde16f37df56f44181cc3fe234f2fc6e0276f2202e94f342c7ea9dd",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d25f8f9d95158104d7a967d0d7c25c4b3930e63990cc6b3d93b8e2f2f1195a3f",
     "sha256": "d25f8f9d95158104d7a967d0d7c25c4b3930e63990cc6b3d93b8e2f2f1195a3f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Stepped streets descend from the charter quarter toward the bridge.",
       "useful_detail": "Turners’ Bend supplies wheel hubs and handles close to the road used by carriers approaching the crossing.",
-      "review_note": "Explains stepped housing and workshop entrances serving carriers at the wider bend."
+      "review_note": "Stepped streets and yards at different heights make the descent to the bridge recognizable. Workshop doors on broader bends connect turning work to the practical needs of carriers."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:bridge-rise",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "district:western-bridgehead": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:western-bridgehead; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f0d79938ce8afefce4d93b92f57afcd2658d9603e178834524d8d38bc2625a30",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "269a232432e135d8f4f0fc6fee6079c4da72d38aebfff23c8e6768b296307e39",
     "sha256": "269a232432e135d8f4f0fc6fee6079c4da72d38aebfff23c8e6768b296307e39",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "The fortified city-side approach holds Bridge Gate Court, where Veyran officials receive manifests and dispatches.",
       "useful_detail": "Porters can turn down Water Stair to the boats below, while wheeled traffic stays on the crossing approach.",
-      "review_note": "Names the occupation's gate court and the separate foot descent to boats."
+      "review_note": "Soldiers and carts sharing narrow paving make occupation physically present. The branching stair for porters and continuing road for wheels establish a concrete route choice."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:western-bridgehead",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:east-bridgehead": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:east-bridgehead; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a72eb652361265ec75e5d8ec55c1fa6ec95f770dd8846b7b1f9eeb039e872c79",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5868f53c2b9e6be4236048dfc29a7dc8e973a543da54a61d80826489325d057c",
     "sha256": "5868f53c2b9e6be4236048dfc29a7dc8e973a543da54a61d80826489325d057c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "A fortified gate controls the higher bank at the far end of the Dornal bridge.",
       "useful_detail": "Drovers stop at Bridgehead Yard to water their animals before joining the confined crossing traffic.",
-      "review_note": "Connects the opposite-bank gate, country road and drovers' watering yard."
+      "review_note": "The higher far bank, fortified gate and road through field walls show the outward side of the bridge. Watering animals before the confined crossing explains the separate waiting yard."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:east-bridgehead",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:garden-wall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:garden-wall; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d8b3d7e319a1bd4d92c7297b5c78bf193ae874d07b4c5d590366da9ca786ea31",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3e1b88a525cfccbd4f60393bc6a769816749cd866f036bbe73dc117417186a10",
     "sha256": "3e1b88a525cfccbd4f60393bc6a769816749cd866f036bbe73dc117417186a10",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Kitchen gardens lie between the southern defenses and the streets above them.",
       "useful_detail": "A stream runs through larger grain strips beyond the wall, while these inner plots supply food close to the households tending them.",
-      "review_note": "Distinguishes inner kitchen plots and shared well from grain strips beyond the wall."
+      "review_note": "Inner kitchen plots and a shared well differ from larger grain strips beyond the wall. Their relation to households and the outside stream gives the town a credible food landscape."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:garden-wall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:south-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:south-gate; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9b876388d33f9ce22b022125ea983a255c23e7121ed79d1bdd388b07f13b1e13",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ad56a50019b78b5b0214d3af770bb18a2d0669730207fe3242398c336339428e",
     "sha256": "ad56a50019b78b5b0214d3af770bb18a2d0669730207fe3242398c336339428e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Farm produce reaches the market through a single busy lane from the southern gate.",
       "useful_detail": "Hinge Yard opens onto two lanes, allowing damaged wheels and fittings to be worked on clear of the main approach.",
-      "review_note": "Explains the single farm-produce lane and two-sided repair yard off it."
+      "review_note": "Flour and reed loads pass inns and homes through a single lane. A two-entry repair yard explains how damaged equipment can be worked clear of this busy farm approach."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:south-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:ropewalk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:ropewalk; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0fb5c5932851cdb5963bde261f87e0f6b2b0ace3de685a159749b8221be0e54a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "cd5d882a1b890b69a459ecdc98447f90fcc709b83f5b27f51b86dd167700b6db",
     "sha256": "cd5d882a1b890b69a459ecdc98447f90fcc709b83f5b27f51b86dd167700b6db",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Ropemakers and coopers occupy crooked courts above the moorings.",
       "useful_detail": "Long timber is brought up before the lanes fill, and Hoop Court provides a sheltered working yard for fitting barrels.",
-      "review_note": "Connects ropemaking and coopering to the moorings and confined delivery routes."
+      "review_note": "Crooked courts above the moorings house rope and barrel trades. Timber delivered before the lanes fill is a specific working rhythm, while the shed gives hoop work a close physical setting."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:ropewalk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "district:lower-quays": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:lower-quays; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "df0bae89637f0464bf120f6113ea63abb00bc10e22360b1890a3f4064955f8c3",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "64c34278625fb33530ac8aa2538dff8b17ce04446ba302d568d450ff48805b0a",
     "sha256": "64c34278625fb33530ac8aa2538dff8b17ce04446ba302d568d450ff48805b0a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Short landing stages connect boat decks with long downstream warehouses.",
       "useful_detail": "Grain moves from the sheds into the slate-roofed Quay Granary, while other loads continue inland by cart.",
-      "review_note": "Keeps civilian and occupation freight on the same downstream waterfront."
+      "review_note": "Short stages and long downstream warehouses establish port form. Occupation supplies share the same labor and waterfront as ordinary grain, making the political pressure materially intelligible."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:lower-quays",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "district:river-wall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#district:river-wall; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3ec92989777f22130bc75cd971015d2220ac9fab96269dffb66cf1cb0ad7a950",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b278a8aa740ab06b9f79bd375c3a74bc3f9939ed3307b9412513b89fb899515e",
     "sha256": "b278a8aa740ab06b9f79bd375c3a74bc3f9939ed3307b9412513b89fb899515e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Dockers and sail-menders live in houses behind the high warehouse roofs.",
       "useful_detail": "Shuttle Yard serves the sail-menders, and Lamp Steps gives residents a short pedestrian route down to the quays.",
-      "review_note": "Defines dockers' homes, open canvas workspace and the short route down to quays."
+      "review_note": "Dockers’ homes behind high warehouses contain open plots for oversized canvas work. The sail yard and pedestrian steps give workers both workplace and daily route."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "district:river-wall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "location:oven-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:oven-yard; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4b2bb4ba8adcdd7d36b945e4af4a9fcc712f25b3f9a37f6cda0f5e9887aedee0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "abfba70489c4a1632c67dcac165a601aced29f976f1786acc66b51e6373483f8",
     "sha256": "abfba70489c4a1632c67dcac165a601aced29f976f1786acc66b51e6373483f8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Bakers sell the remaining heat of their ovens here after finishing the day’s bread.",
       "useful_detail": "Northwall neighbors bring covered pots through the narrow yards to cook supper.",
-      "review_note": "Describes the practical purchase of oven heat for neighbors' suppers."
+      "review_note": "Selling residual oven heat after bread connects working bakers with neighbors carrying covered supper pots through narrow yards. It is exceptionally specific ordinary life without embellishment or a forced hook."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:oven-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 100.0,
+    "failed_tests": []
   },
   "location:wall-walk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:wall-walk; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0078bf6a2be9a64cdb57021fff0736c946675075f38469aee5f85936449a301c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d4aee9b30bcba7948c358d74b043c6f84201bd6ef2d7c55193ceb92f83a5de77",
     "sha256": "d4aee9b30bcba7948c358d74b043c6f84201bd6ef2d7c55193ceb92f83a5de77",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "This narrow stair climbs from the Northwall house lanes to the river-facing parapet.",
       "useful_detail": "It provides a pedestrian connection between the neighborhood and the wall above it.",
-      "review_note": "Identifies the narrow pedestrian stair from house lanes to the parapet."
+      "review_note": "The narrow stair gives a precise link from house lanes to a river-facing parapet. A modest circulation feature needs no invented guard procedure; its limited social and historical depth is proportionate to the site."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:wall-walk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.0,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.0,
+    "failed_tests": []
   },
   "location:charter-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:charter-hall; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d71effcee4efb64d0af1c5bfb48dcbe62af60baaecf57e69c0f8590f19a18439",
-    "sha256": "a27b7a157af41a09a686063aa82447cab44bd7bdf1c0b96cc2d45c2483b5ac8f",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a27b7a157af41a09a686063aa82447cab44bd7bdf1c0b96cc2d45c2483b5ac8f",
+    "sha256": "d3eca7aeb5ad5da2f3839335b5386ce38ff924318ce9b2136f63d6266854587b",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
-      "identity": "Dunwall’s former council met in this hall above the market.",
-      "useful_detail": "Petitioners still come to the west steps, but current manifests and official dispatches go to Bridge Gate Court.",
-      "review_note": "Preserves promised charter protection, suspended council authority and the current official dispatch destination."
+      "identity": "Old Charter Hall stands above the market beside a garden, approached by a worn path across Petition Green to its west steps.",
+      "useful_detail": "Current manifests and military dispatches go to fortified Bridge Gate Court at the western bridgehead.",
+      "review_note": "Garden, worn path and west steps preserve the recognizable civic building. The charter promise and suspended council give it historical weight, while current dispatch functions are correctly placed at the military court."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:charter-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 99.0,
+    "failed_tests": []
   },
   "location:petition-green": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:petition-green; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bd86dfcc638b825bc59ad2b4984e87c408be31e02c08575af4e779b1be19a778",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b052e6876277957888e079bee8d211a3690c31d72185d464e53c5a10766e17dc",
     "sha256": "b052e6876277957888e079bee8d211a3690c31d72185d464e53c5a10766e17dc",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "A worn path crosses this lawn between the market street and Old Charter Hall’s west steps.",
       "useful_detail": "Petitioners, messengers and clerks still use the familiar approach despite the suspension of the council.",
-      "review_note": "Keeps the familiar petition path despite the loss of council authority."
+      "review_note": "A worn path connects market street and west steps, visibly carrying an older civic habit through occupation. It acknowledges continued use without granting the suspended council new authority."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:petition-green",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 99.5,
+    "failed_tests": []
   },
   "location:gate-scale": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:gate-scale; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "da5b91d62ed5172c9d76e06adb5528c0ebe6c9983112c3b5fc2226155d0422ac",
-    "sha256": "c30ff7d3958cf7fbe8b385495b23820164aaa80610133f8e02aa7387dfb0824f",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c30ff7d3958cf7fbe8b385495b23820164aaa80610133f8e02aa7387dfb0824f",
+    "sha256": "07fe3954a4de5ea059010727a8f9e4e33602b457702d31db2912e55ddb090daf",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "A beam balance beneath a tiled awning weighs valley cartloads on the western market approach.",
-      "useful_detail": "Drivers stop here before entering the trading oval and must leave room in the narrow lane.",
-      "review_note": "Explains the covered freight scale and limited stopping space."
+      "useful_detail": "Drivers stop before entering the trading oval; the narrow lane leaves little standing space beside the scales for teams waiting their turn.",
+      "review_note": "The beam balance under a tiled awning makes the site immediately recognizable. Limited standing space explains the cart approach; the revised wording states a condition instead of lecturing drivers."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:gate-scale",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:market-stone": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:market-stone; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "55ccb52fca498134dd953679dff7357a90379b3ef4c8d5e7bdc0b2da8d7553f8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0af2d1c732b01d695e10d546d3de7ee0fa24e1fb9519b556f2a624ca2dc1951b",
     "sha256": "0af2d1c732b01d695e10d546d3de7ee0fa24e1fb9519b556f2a624ca2dc1951b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "The tall stone in the center of the Oval Market is Dunwall’s usual market-day meeting point.",
       "useful_detail": "It is reached on foot; wagons remain around the outer edge.",
-      "review_note": "Names the visible market-day rendezvous inside the pedestrian area."
+      "review_note": "The central tall marker is reached on foot while wagons stay outside the trading oval. That simple spatial rule makes a small meeting point both distinct and usable."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:market-stone",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:awning-row": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:awning-row; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "60682b558e1fb5b60b62137a3bf3ac811bd60db624191602827f10bad32d6456",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "541caad4cd970b697f8ff5a0d147cadf6dced93f305f7f176940a59cf8afcc95",
     "sha256": "541caad4cd970b697f8ff5a0d147cadf6dced93f305f7f176940a59cf8afcc95",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Butter, eggs, flour and other food are sold beneath the covered inner curve of the Oval Market.",
       "useful_detail": "Buyers can inspect provisions here out of the rain.",
-      "review_note": "Describes covered food purchases, including butter, eggs and flour."
+      "review_note": "Butter, eggs and flour under the market’s inner curve make covered food buying specific. Rain shelter gives a relevant use without predicting current weather."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:awning-row",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:turners-bend": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:turners-bend; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d00c0baca2d86e70f9c6862bb08f8e307d92a4b07a297521c5dca26018a557f8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "69643c3b01a257808d57105b7bd8180fddc7926309fe467f48b51fb509e1c0dc",
     "sha256": "69643c3b01a257808d57105b7bd8180fddc7926309fe467f48b51fb509e1c0dc",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Woodworkers make wheel hubs and tool handles behind broad double doors on this bend in Bridge Rise.",
       "useful_detail": "Carriers can bring damaged pieces here near the bridge approach.",
-      "review_note": "Identifies wheel-hub and tool-handle work behind the broad doors."
+      "review_note": "Broad double doors, wheel hubs and handles give a precise workshop image. The bridge approach supplies a believable clientele and a clear destination for damaged parts."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:turners-bend",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 98.0,
+    "failed_tests": []
   },
   "location:gate-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:gate-court; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d581d23e5d85ead214a319e9a3516bf9aa5cdeaf47d1e7939726f4a2c6f08b61",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0bf8d861bec374b95c8f38c795630e3d327b6e1e6ac291c50efe3ddb97c65df2",
     "sha256": "0bf8d861bec374b95c8f38c795630e3d327b6e1e6ac291c50efe3ddb97c65df2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Veyr’s military administration receives manifests and dispatches in this fortified court at the western bridgehead.",
       "useful_detail": "Civilian carriers and soldiers use the same narrow approach.",
-      "review_note": "Names the current military office at the western bridgehead."
+      "review_note": "The fortified western court is the actual place for occupation manifests and dispatches. Shared narrow access puts civilian carriers and soldiers in the same physical space without inventing a confrontation."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:gate-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "location:bridge-stair": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:bridge-stair; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "1ad5c72640684bce84fddbae8977e06756f726b42f58e3c77e79e5ba6de9429b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b5b027c9544c18d9a5aeaf176959ff99d66a7f4b0ffcb4d96a87c359bf7ae6ff",
     "sha256": "b5b027c9544c18d9a5aeaf176959ff99d66a7f4b0ffcb4d96a87c359bf7ae6ff",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Porters descend beside the fortified wall from the western bridgehead to boats below.",
       "useful_detail": "Water Stair suits people and hand-carried loads; wagons remain on the road above.",
-      "review_note": "Defines the foot-and-hand-load route from bridgehead to boats."
+      "review_note": "The stair descends beside the fortification to boats and hand-carried loads. Keeping wagons on the road is a real route distinction, not an unsupported access rule."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:bridge-stair",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:dunwall-crossing": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:dunwall-crossing; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5ff3a2e7607b1b85ed0e62c07c28d45adac621cb8f29c032956cec10f1c3ca35",
-    "sha256": "c84fa184aed70f4f004cd2693c18359959795c196b5fb76990fd45518e492e2d",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c84fa184aed70f4f004cd2693c18359959795c196b5fb76990fd45518e492e2d",
+    "sha256": "5eab2d7a981b004037931c63afc7a517c4f937269f852ca9bf52991b0c1bf7bb",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
-      "identity": "This fortified bridge carries the road across the lower Dornal while boats pass beneath its arches.",
-      "useful_detail": "Together with the downstream port, the crossing lets Veyr move occupation supplies along routes also used by civilian trade.",
-      "review_note": "Retains fortified road crossing, navigable arches and Veyr's supply use of both road and port."
+      "identity": "Dunwall’s fortified bridge carries the road across the lower Dornal while boats pass beneath its arches.",
+      "useful_detail": "No particular alternative route is established here.",
+      "review_note": "Arches, gates, queuing teams, eastern watering space and the city-side stair give the crossing a coherent approach. Its occupation role is bounded by costly alternatives and explicitly does not establish an unmapped bypass or command of the watershed."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:dunwall-crossing",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:ferry-meadow": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:ferry-meadow; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ff8fbf98d508c6b849608993634c3699ecef11097ee4f74c27510326fc03dda2",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b1afad5276c99b78a0dc96187a6bfefa6b0e0dc3b72d65b3077b6992cd068e00",
     "sha256": "b1afad5276c99b78a0dc96187a6bfefa6b0e0dc3b72d65b3077b6992cd068e00",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Drovers water and rest their teams in this yard beside the eastern road before crossing into Dunwall.",
       "useful_detail": "It keeps waiting animals clear of the bridge’s narrow approaches.",
-      "review_note": "Explains animal watering and waiting space clear of the bridge."
+      "review_note": "The displayed yard name and described eastern watering/rest function agree, despite the preserved legacy ID. Animals wait clear of the bridge, with no invented ferry service drawn from that ID."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:ferry-meadow",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:garden-well": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:garden-well; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7579a4d1cd24087198755eafbf3a4032b25bb05612933737499f8a74ec19635d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "21f33415c2413cce0bb204587324f981192bac019ba51af8f5c1f4a2d5fa2e26",
     "sha256": "21f33415c2413cce0bb204587324f981192bac019ba51af8f5c1f4a2d5fa2e26",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Allotment holders share this well inside the southern curtain wall.",
       "useful_detail": "A north–south lane connects it with the kitchen plots on either side.",
-      "review_note": "Identifies the shared allotment well and connecting garden lane."
+      "review_note": "A shared well inside the southern curtain is joined to plots by a north–south lane. The precise neighborhood relationship is enough to make a modest water source useful."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:garden-well",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:south-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:south-gate; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "56d7e32bf382e95c88ef8ff41e98d973a869aae585b6a315d006a295c2c10d44",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "88a9ef8ea0250bebc0c39323c1a15098f193a0c74d1e38b876635581b81674ac",
     "sha256": "88a9ef8ea0250bebc0c39323c1a15098f193a0c74d1e38b876635581b81674ac",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Flour wagons and bundles of cut reeds enter Dunwall from the surrounding farms along this approach.",
       "useful_detail": "The road narrows to a single lane through Southgate Streets toward the market.",
-      "review_note": "Keeps the farm road's flour and reed traffic into the single market approach."
+      "review_note": "Flour wagons and cut reeds identify the farm approach. Narrowing to one lane through the named streets supplies concrete orientation beyond simply saying this is an entrance."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:south-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:hinge-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:hinge-yard; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bae463a0c805a3b7003820dc5f2cfee83723b7bd984afa67cdc7fdeaebd61ec1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "367e0ed067cee4025bf1a30fa0d209ffcc564b90e4a8f11fc0570034a4beeddb",
     "sha256": "367e0ed067cee4025bf1a30fa0d209ffcc564b90e4a8f11fc0570034a4beeddb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Smiths fit iron hinges and bands in this Southgate yard.",
       "useful_detail": "Wheels can be rolled in from either of two lanes for work clear of the crowded farm-road approach.",
-      "review_note": "Names iron fitting work and two-lane access for bringing in wheels."
+      "review_note": "Iron hinges, bands and roll-in wheels give the smiths a material task. Two lane entrances explain how repair work avoids the crowded approach without inventing dimensions or capacities."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:hinge-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 98.0,
+    "failed_tests": []
   },
   "location:hoop-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:hoop-court; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7c43ad5825f3ca162c3865ed2e1c570b2062dcbd84014aeb7794679b1e4d524c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "fc3ca040ba5195ac6de0c985a31c29cd2dd086d749a48d744dc24c33a060e221",
     "sha256": "fc3ca040ba5195ac6de0c985a31c29cd2dd086d749a48d744dc24c33a060e221",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Coopers fit barrel hoops in this yard beside a sheltered shed.",
       "useful_detail": "The moorings lie downhill, making it a nearby repair stop for river crews needing sound casks.",
-      "review_note": "Describes barrel-hoop repairs near the river crews who use the casks."
+      "review_note": "A sheltered shed and hoop fitting establish the coopers’ working site. Downhill moorings connect sound casks with river crews as specific nearby customers."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:hoop-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:lower-dornal-port": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:lower-dornal-port; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "21d4c8e3c7feeb58bade7783aab06ecb959e6a9d4bd3dfdbb8ee5e2b00ec602f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7e050c7215eefc1b3c652c17cdd1f983bb96cfb0e7d5543c0bea6ed5afe0510f",
     "sha256": "7e050c7215eefc1b3c652c17cdd1f983bb96cfb0e7d5543c0bea6ed5afe0510f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Long warehouses and short landing stages serve boats between the Dornal towns and the southern coast.",
       "useful_detail": "It gives the occupation a water route as well as the road controlled at the bridge.",
-      "review_note": "Preserves civilian river trade and occupation supplies without claiming control of the whole watershed."
+      "review_note": "Long stores and short stages give the port physical identity. Civilian and military cargo share a navigable Dornal/coast route; the entry does not claim navigation through the highland rapids or control over every crossing."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:lower-dornal-port",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "location:quay-granary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:quay-granary; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3292db8fb4816318d543b76f8b081c01151d1652273dd95aa14c1b2fd1e979fa",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c081940f6a0ed1caaa71977ec4f0194bdc5ba3119d164d147fe393cc74b4f8d9",
     "sha256": "c081940f6a0ed1caaa71977ec4f0194bdc5ba3119d164d147fe393cc74b4f8d9",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Sacks of grain from the riverside sheds are stored in this deep, slate-roofed warehouse.",
       "useful_detail": "It is a storage stop after unloading, separate from the landing stages.",
-      "review_note": "Identifies the slate-roofed grain store after waterfront unloading."
+      "review_note": "Depth, slate roof and stored sacks identify the granary after unloading. It is correctly a storage site rather than another quay, with restrained social detail appropriate to a small warehouse."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:quay-granary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:shuttle-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:shuttle-yard; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0e5c56ddbf666bbc05760b534a81b4faa29c181018f2a958fe53c5d047413ec1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "88546ffea3bf3e509946fa54dc3d27f0bdda5cf4fd7b51d2a54676427e5d4b93",
     "sha256": "88546ffea3bf3e509946fa54dc3d27f0bdda5cf4fd7b51d2a54676427e5d4b93",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Sail-menders stretch canvas across this open yard and fasten its corners to hooks in the walls.",
       "useful_detail": "The space lets crews inspect and repair sails too large for the neighboring houses.",
-      "review_note": "Explains canvas stretching and the space required to mend sails."
+      "review_note": "Canvas stretched to wall hooks gives a memorable view of sail repair. Its scale relative to neighboring houses explains the open yard’s necessity without decorative filler."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:shuttle-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:lamp-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": "content/city-maps/dunwall.json#location:lamp-steps; world/politics/veyr-regional-security.md#dunwall-and-the-immediate-present",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5955fb84915bc2d37eea5a37d7622b567e400623d5c5e6059c2b0b2fd1be784f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a58af7f588a295d37bff856afa1796a7d318a687cf764567ed2daa6a2c8427d5",
     "sha256": "a58af7f588a295d37bff856afa1796a7d318a687cf764567ed2daa6a2c8427d5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dunwall.json at edition 76",
+      "world/politics/veyr-regional-security.md — Dunwall and the immediate present",
+      "world/politics/geography-seats.md — Dornal basin and Dunwall",
+      "world/politics/history.md — Dunwall occupation",
+      "world/politics/foundations-divinity.md — Dunwall civic identity"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked broken charter protection, suspended council, continuing civic identity and occupation supplies against veyr-regional-security and history. Geography-seats confirms lower Dornal navigation, alternatives to the crossing and upstream rapids; the revised summary no longer implies continuous boats from Drusk’s highlands. All local entrances, shops, paths, ovens, gardens and sheds remain edition-76 facts. No liberated council, current uprising scene or guaranteed alternate crossing is asserted.",
+    "collection_review": "Read the full bridge town, twelve districts and twenty sites as a connected plan. Both banks, the city-side stair, eastern waiting yard and downstream warehouses agree. Civic loss is balanced with supper, garden tending, woodwork, barrel repair and canvas yards. The charter hall and crossing landmarks add historical and strategic scope; small shops and stairs supply physical details without repeating the entire occupation narrative.",
     "evidence": {
       "identity": "Worn steps provide the shortest walk from Riverwall’s homes and work yards to the quays.",
       "useful_detail": "Dockers and sail-menders use them to reach the waterfront beyond the warehouse roofs.",
-      "review_note": "Keeps the shortest pedestrian route between Riverwall households and the quays."
+      "review_note": "Worn steps connect workers’ homes and yards with quays beyond warehouse roofs. The adopted shortest pedestrian route is useful local orientation, with no claim that carts can use it."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dunwall.json",
-      "entry": "location:lamp-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   }
 }

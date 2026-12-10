@@ -5,7 +5,7 @@
   "state": "Vathrune",
   "region": "Namarra",
   "parent_world_name": "Vathrune",
-  "summary": "Vathrune is an independent pilgrimage state and port on northern Namarra, built around Tiamat’s tomb. Pilgrims approach through hostel streets and colonnades, carrying offerings or five-wick lamps. They come to worship, mourn, commemorate dragonborn liberation, or combine those traditions. Sworn tomb custodians regulate entry beyond the public foregate.\n\nThree authorities share the city. The resident council governs its harbor, markets, streets and ordinary law. The custodians protect the burial precinct. The Compact Assembly receives delegates from the five dispersed custodial city-states and other represented communities to discuss shared obligations; its elected Vanquisher does not rule Vathrune’s households. Visitors should take local business to the council and pilgrimage questions to the custodians. Beyond the ceremonial courts, potters, coopers, lampmakers and net menders supply a working port that supports residents as well as travelers.",
+  "summary": "Vathrune is an independent pilgrimage state and port on northern Namarra, built around Tiamat’s tomb. Pilgrims approach through hostel streets and colonnades, carrying offerings or five-wick lamps. They come to worship, mourn, commemorate dragonborn liberation, or combine those traditions. The same lamp can express different forms of belonging; homage to Tiamat and support for the captivity of her killers are not identical convictions.\n\nThree authorities share the city. The resident council governs its harbor, markets, streets and ordinary law. Sworn tomb custodians protect the burial precinct and regulate entry beyond the public foregate. The Compact Assembly receives delegates from the five dispersed custodial city-states and other represented communities for shared affairs. Its elected Vanquisher does not rule Vathrune’s households.\n\nSea arrivals collect baggage inside the harbor moles before entering the pilgrimage streets. Beneath awnings, residents buy provisions alongside travelers; potters supply hostel kitchens and local homes, and lampmakers repair familiar household lamps as well as selling new ones. Net menders stretch their work between doorways in the eastern lanes, clearing space for handbarrows. These homes and workshops sustain the port between its ceremonial gatherings.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "burial-precinct",
       "name": "Burial Precinct",
-      "description": "Sworn custodians maintain Tiamat’s burial grounds and regulate entry at the public foregate. Worshippers, mourners and people commemorating dragonborn liberation gather outside the same walls. The five Great Wyrms killed Tiamat before their separate captures; the tomb belongs to that shared history.",
+      "description": "Sworn custodians maintain the walled burial grounds and regulate entry at the public foregate. Worshippers, mourners and people commemorating dragonborn liberation gather outside the same boundary. Vathrune’s ordinary streets lead here, but crossing from the public approach into Tiamat’s burial grounds remains a matter for the custodians.",
       "polygon": [
         [
           500,
@@ -717,7 +717,7 @@
     {
       "id": "lampmakers-hill",
       "name": "Lampmakers’ Hill",
-      "description": "Artisans and their families occupy close northern lanes. Lampwrights, bronze repairers and wick sellers make and maintain the five-wick lamps used in household remembrance. Visitors can seek repairs as well as newly made lamps.",
+      "description": "Artisans and their families occupy the close northern lanes. Lampwrights, bronze repairers and wick sellers maintain the five-wick lamps used in household remembrance as well as making new ones. Repaired household objects connect this working neighborhood to the city’s ceremonial emblem.",
       "polygon": [
         [
           292,
@@ -960,7 +960,7 @@
         684,
         338
       ],
-      "description": "Sworn custodians guard Tiamat’s tomb within this coastal precinct. Five Great Wyrms killed her before the Convergence, then were captured separately by dragonborn while weakened by that battle.\n\nPilgrims come for worship, mourning and the history of dragonborn liberation. Tiamat’s death ended the spells of her ordinary clergy. Public vigils take place outside, and custodians regulate entry to the burial grounds.",
+      "description": "Tiamat’s tomb lies within Vathrune’s coastal burial precinct, guarded by sworn custodians. Pilgrims reach its public foregate through the avenue and colonnades; vigils can be kept outside, while the custodians regulate entry to the burial grounds.\n\nFive Great Wyrms slew Tiamat before the Convergence. Their battle wounds enabled separate dragonborn captures, giving this grave a place in both religious mourning and the history of liberation from dragon rule. Her death ended the spells of her ordinary clergy. Burial here does not establish the location of every divine fragment.\n\nVisitors come to worship, grieve or honor dragonborn history without necessarily sharing the same beliefs. Five-wick lamps carried through the city can express remembrance and belonging without endorsing the continued imprisonment of the five Great Wyrms. The tomb is protected as a shared place: no compact member may seize it or claim exclusive possession of Tiamat’s remains.",
       "status": "established",
       "zone": "burial-precinct",
       "origin": "existing",
@@ -996,7 +996,7 @@
         1088,
         300
       ],
-      "description": "Representatives of the five custodial city-states and other communities meet here over common pilgrimage, aid, trade, arbitration and delegated diplomacy. The Assembly’s authority covers those shared affairs; Vathrune’s resident council governs the city itself.",
+      "description": "Representatives of the five custodial city-states and other communities meet in Compact Close over common pilgrimage, aid, trade, arbitration and delegated diplomacy. Garden courts adjoin their halls, accommodating discussions between sessions for envoys who may be weeks from home by sea.\n\nThe elected Vanquisher coordinates agreed defense and diplomacy, while the Assembly approves major shared obligations. Neither governs Vathrune’s domestic affairs; those belong to its resident council. The same separation preserves the independence of the dispersed custodial states, each responsible for its own Great Wyrm.",
       "status": "established",
       "zone": "compact-close",
       "origin": "existing",
@@ -1032,7 +1032,7 @@
         144,
         550
       ],
-      "description": "Vathrune’s resident council governs the city’s markets, harbor, public works and ordinary law. Residents and visiting shipmasters bring local civic business here.",
+      "description": "The resident council receives local business in offices around the planted courts of Council Gardens. Markets, harbor leases, public works and ordinary law belong to its remit. Residents and visiting shipmasters come here rather than to the Compact Assembly for the city’s civic affairs.",
       "status": "established",
       "zone": "council-gardens",
       "origin": "existing",
@@ -1194,7 +1194,7 @@
         1232,
         712
       ],
-      "description": "Net menders stretch their work between doorways along this rising residential lane. They clear the path for passing handbarrows; visitors can find local fishing-gear workers at their homes.",
+      "description": "Net menders stretch their work between doorways along this rising residential lane, clearing the path for passing handbarrows. The terrace landings overlook workshops and the commercial quays where their finished fishing gear is used.",
       "status": "design",
       "zone": "eastern-rooftops",
       "origin": "design",
@@ -1211,7 +1211,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Tiamat’s grave lies at the center of Vathrune’s pilgrimage precinct. Sworn custodians control entry from Tomb Foregate, while visitors can keep vigil in the public courts outside.",
+      "description": "Tiamat’s grave is the destination at the center of Vathrune’s pilgrimage precinct. The approach leads through hostel streets and colonnades to Tomb Foregate, where sworn custodians regulate entry. Visitors may keep vigil in the public courts outside; the grave’s presence grants no general access to the burial grounds.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Tiamat’s tomb",

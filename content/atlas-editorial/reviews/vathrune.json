@@ -1,873 +1,1104 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "46f87c8c6ed7dce5be145901ee17c1be49c6acbb231f00cd2e68983cc6463e97",
+    "sha256": "7bb09f36ee8c8ba113aaefa239c089f09170d90680bc2c7cdcf876cde9e82025",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vathrune.json#summary",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ed981147778e1e32e2fe4a03785d0a72e69da457e7970bcffabc7fb0366346e0",
-    "sha256": "46f87c8c6ed7dce5be145901ee17c1be49c6acbb231f00cd2e68983cc6463e97",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Vathrune is an independent pilgrimage state and port on northern Namarra, built around Tiamat’s tomb.",
-      "useful_detail": "Beyond the ceremonial courts, potters, coopers, lampmakers and net menders supply a working port that supports residents as well as travelers.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "The same lamp can express different forms of belonging",
+      "review_note": "The port remains a lived city of pottery, lamp repair and net work alongside its tomb. Multiple meanings of a shared object are supported, and three authorities stay distinct."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:burial-precinct": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b6bfc2c1169af1e94bae061d66beea8a3134b31113576c7d2fdcf86b0ad8ced7",
+    "sha256": "f9e64068a703d94ddc8ebf25e9c67a4f876c1bc58c1f4119f129bfea3e3bd6c5",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vathrune.json#district:burial-precinct",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b6a2d898832217c6334370f9bb309d636c732cc5f1f99a1d87729495aa31ee5e",
-    "sha256": "b6bfc2c1169af1e94bae061d66beea8a3134b31113576c7d2fdcf86b0ad8ced7",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
-      "identity": "Sworn custodians maintain Tiamat’s burial grounds and regulate entry at the public foregate.",
-      "useful_detail": "The five Great Wyrms killed Tiamat before their separate captures; the tomb belongs to that shared history.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "identity": "Sworn custodians maintain the walled burial grounds and regulate entry at the public foregate.",
+      "useful_detail": "Worshippers, mourners and people commemorating dragonborn liberation",
+      "review_note": "The public boundary and varied purposes make the precinct legible without promising entry or equating all visitors’ beliefs."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:burial-precinct",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:pilgrims-crescent": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:pilgrims-crescent",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3317690fe0855e2efb72af33cb096a1dc92ec7a98d09af8fa162762e4738acd2",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "dc9464a6c341c2a1d83f7d08e7d7c1b8047fd9d4c5d7722b3cf6d6c0aea98b56",
     "sha256": "dc9464a6c341c2a1d83f7d08e7d7c1b8047fd9d4c5d7722b3cf6d6c0aea98b56",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Colonnades shelter waiting pilgrims along the route between the south avenue and the tomb gate.",
-      "useful_detail": "Groups gather at Five-Petal Court before continuing, leaving the processional approach clear.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "food for vigils, memorials and offerings",
+      "review_note": "Colonnades, food and gathering petals show actual pilgrimage activity while preserving a clear approach."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:pilgrims-crescent",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:compact-close": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:compact-close",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e5009aafa7d650e0c4f42c3a062195da4f0a71769b0168829c5ae85edf28a0a1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "68cd93301b6b29b6e980a0e47c830572d46e8d48c10f86e72d100501449d3ebb",
     "sha256": "68cd93301b6b29b6e980a0e47c830572d46e8d48c10f86e72d100501449d3ebb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Delegates from the custodial city-states and chartered communities meet in this walled precinct.",
-      "useful_detail": "Envoys, sometimes weeks from home by sea, have halls and garden courts for discussion between meetings.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "sometimes weeks from home by sea",
+      "review_note": "Delegated politics has physical halls/gardens and a meaningful human timescale of distance."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:compact-close",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:council-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:council-gardens",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ce278b7714d308785acd44cb324a7675adcc70a16b8b0da86888c597253937ad",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "73fe637c94e227f06c12160961dbe8cb892bee2b8cdca86f21852083f4f6db7f",
     "sha256": "73fe637c94e227f06c12160961dbe8cb892bee2b8cdca86f21852083f4f6db7f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Vathrune’s resident government occupies offices around planted courts on the western side of the city.",
-      "useful_detail": "Covered arcades in Petition Garden shelter people waiting for the offices to open.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "offices around planted courts",
+      "review_note": "The resident council’s local work is separate from tomb and Compact business, in a clear planted/covered setting."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:council-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:harbor-basin": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:harbor-basin",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "271092a8c8184f00d33269ecdfb6a3601aa9ccf27ea5b38715da0d800bc12fdc",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6838233f3ec071da48883338a6b8a5ef0b8fabc9ef0199045915c6c22e31251a",
     "sha256": "6838233f3ec071da48883338a6b8a5ef0b8fabc9ef0199045915c6c22e31251a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Moles protect the landing stages from the open sea.",
-      "useful_detail": "Pilgrims arriving by ship collect their baggage at the inner landing before entering the crowded streets toward the ceremonial grounds.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Moles protect the landing stages",
+      "review_note": "The harbor form and passenger-baggage path give a practical arrival without assuming tomb admission."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:harbor-basin",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:coopers-strand": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:coopers-strand",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6bdc5d2dc75a25a595a0bbce4c3cc2598f654dca5c5c84165eaf9eb008f95d2c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f88d51eace1513b9d3922bd19bd24dc564d36bbd979a4b8d6452a967c3e55713",
     "sha256": "f88d51eace1513b9d3922bd19bd24dc564d36bbd979a4b8d6452a967c3e55713",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Storage buildings line the working waterfront, with small yards where drays can turn.",
-      "useful_detail": "Cargo waits under the long roofs of Waterside Stores for a suitable tide or inspection.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Coopers, porters and rope suppliers",
+      "review_note": "Specific work and turning yards connect stored cargo to vessels awaiting a suitable tide or inspection."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:coopers-strand",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:kilnward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:kilnward",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4fa212892a26c9856cacc138cb5b49f73bf23855f59b7adf9585cd1dd592a3e9",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "da6cf75fb93015e0817ee24f56764cc2af67c915ad375aed9a9f0aa610bf4c8b",
     "sha256": "da6cf75fb93015e0817ee24f56764cc2af67c915ad375aed9a9f0aa610bf4c8b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Potters’ workshops and soot-dark roofs stand downwind of the eastern harbor approach.",
-      "useful_detail": "Working streets connect the kilns to the larger waterfront stores.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Finished vessels cool in open yards",
+      "review_note": "Soot-dark roofs, cooling pottery and multiple everyday customers distinguish an ordinary production quarter."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:kilnward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:southgate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:southgate",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ef996cc0206fbc043868b6efcee9a7a2d3a104b198ffeacef32631fb5ba64b42",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "dbefeb60a4d2efa6abc174f13bc5db3f032f8d33980018d47d2381ddd9f81d6c",
     "sha256": "dbefeb60a4d2efa6abc174f13bc5db3f032f8d33980018d47d2381ddd9f81d6c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "The main pilgrimage road enters between paired towers and passes inns and hostels.",
-      "useful_detail": "Guides collect incoming travelers at the gate before taking them toward the ceremonial courts.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Balconies overlook the processional avenue",
+      "review_note": "Paired towers, lodging and guides give overland pilgrimage a recognizable inhabited entrance."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:southgate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:shaded-bazaars": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:shaded-bazaars",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b6535c31dae4dc11a9f02489b5e8a7a689c6baba063bffc4e9c77958094ee1cd",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d4dd871551a3fcbb1b9cb3aac90e10ccf544b97500102786461921520eda7733",
     "sha256": "d4dd871551a3fcbb1b9cb3aac90e10ccf544b97500102786461921520eda7733",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Arcaded market streets link the south avenue with the eastern workshops.",
-      "useful_detail": "Residents and pilgrims both buy provisions here, so the markets remain busy beyond ceremonial gatherings.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Residents and pilgrims both buy provisions",
+      "review_note": "The arcaded markets are used outside ceremonies, with actual customers and an unobstructed processional relation."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:shaded-bazaars",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:lampmakers-hill": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "61156e1c4d161e305566ab581e451ebcbcdc8e8ae14972c7a48b9b3fb560f5f3",
+    "sha256": "e87fa77f4f680d894526c46fe60e00c6a264ce5573ebf66d73e5e9c207ff77e0",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vathrune.json#district:lampmakers-hill",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "caa5ee41982fbf700a0b0573df12136e0d6a9ec11293053f3334a6f848d09070",
-    "sha256": "61156e1c4d161e305566ab581e451ebcbcdc8e8ae14972c7a48b9b3fb560f5f3",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
-      "identity": "Artisans and their families occupy close northern lanes.",
-      "useful_detail": "Visitors can seek repairs as well as newly made lamps.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "identity": "Artisans and their families occupy the close northern lanes.",
+      "useful_detail": "maintain the five-wick lamps",
+      "review_note": "Repairs and household remembrance tie a material working neighborhood to shared symbolism without imposing one interpretation."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:lampmakers-hill",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 96.5,
+    "failed_tests": []
   },
   "district:hostel-lanes": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:hostel-lanes",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a436d6e3efaed434c56cd6141ba056d821b9439a8b74d015b33687ae8268362a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "486e74c48e103bd1b5a4d02c304066dd95a000cd2ec461b32ec340cc2fc5326e",
     "sha256": "486e74c48e103bd1b5a4d02c304066dd95a000cd2ec461b32ec340cc2fc5326e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Lodging courts and long-established homes accommodate visitors outside the main ceremonial grounds.",
-      "useful_detail": "Traveling companions staying in different houses can gather at Travellers’ Well.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Kitchens, stables and household shrines",
+      "review_note": "Behind-front domestic arrangements and the meeting well make lodging feel inhabited beyond guests waiting for the plot."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:hostel-lanes",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:eastern-rooftops": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#district:eastern-rooftops",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bec9981f82049f0cbcb6bbd79e3f95773399e7bb9b64f965e82951670709f49a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0abd09ccd783e0a38b2d9df30272fa9e820e2bb28d542d28fbd08effbc06d4dc",
     "sha256": "0abd09ccd783e0a38b2d9df30272fa9e820e2bb28d542d28fbd08effbc06d4dc",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Attached homes and narrow lanes fill the southeastern corner inside the wall.",
-      "useful_detail": "Terrace landings look across the workshops toward the commercial quays where their finished gear is used.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Net menders work between doorways",
+      "review_note": "Domestic lanes, handbarrows and a view to the gear’s destination connect family work to the port."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "district:eastern-rooftops",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:tomb-foregate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:tomb-foregate",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7b01de4e4fed9f4645fce783ad8d35350a44d98f11b4c25c406cc8a9b58a5be3",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "91394c5595bb15896bbe7e356b782079ad6de1672c0850ce19a30be7c94f0929",
     "sha256": "91394c5595bb15896bbe7e356b782079ad6de1672c0850ce19a30be7c94f0929",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "This is the public threshold of Tiamat’s burial grounds.",
-      "useful_detail": "Pilgrims assemble after coming up the avenue; sworn custodians decide access beyond the gate.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "sworn custodians decide access beyond the gate",
+      "review_note": "A concise threshold preserves useful public assembly and the exact authority governing entry."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:tomb-foregate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 95.0,
+    "failed_tests": []
   },
   "location:tiamat-s-burial-precinct": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "736d2d574f1724b1c2f8a23e45593887e2b05d4d41e4f471097eb4e28d3ded55",
+    "sha256": "9377c5c5d49bd087263e7497a922048b7fe2b410cfceeab5b6986244228080ca",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vathrune.json#location:tiamat-s-burial-precinct",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a9b9dea91b2a7ec010efce266ddd0ec2be9f90f931250a66b275f6b9531356b9",
-    "sha256": "736d2d574f1724b1c2f8a23e45593887e2b05d4d41e4f471097eb4e28d3ded55",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
-      "identity": "Sworn custodians guard Tiamat’s tomb within this coastal precinct.",
-      "useful_detail": "Public vigils take place outside, and custodians regulate entry to the burial grounds.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "identity": "Tiamat’s tomb lies within Vathrune’s coastal burial precinct, guarded by sworn custodians.",
+      "useful_detail": "Burial here does not establish the location of every divine fragment",
+      "review_note": "The expanded sacred landmark connects physical approach, divine death, liberation and living disagreement. It preserves clergy-spell loss, fragment uncertainty and shared protection without invented powers."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:tiamat-s-burial-precinct",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 5.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 98.0,
+    "failed_tests": []
   },
   "location:five-petal-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:five-petal-court",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "137e5054e2f1921fd79507e69b63a2ee8667d5008de32b2871bb142d63cc270a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "53fef7ef3774230527eba497c94e9fa28bd82b28cfa9b52ef70d7d7757db44c2",
     "sha256": "53fef7ef3774230527eba497c94e9fa28bd82b28cfa9b52ef70d7d7757db44c2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Five inlaid stone loops surround an open center.",
-      "useful_detail": "Pilgrim groups meet at individual petals while leaving the center clear for the procession to the tomb gate.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Five inlaid stone loops surround an open center",
+      "review_note": "A precise physical motif also organizes groups and passage, providing recognition and practical use without overexplaining symbolism."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:five-petal-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:compact-assembly": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ddf9a1d672441f241cf9cb0e30121b7a2dca4dda6f7cd33c26f6f79e99851f1c",
+    "sha256": "00c11ab521d9a85c47163a120b63af349710085217ba90a7a6a9201488e24b21",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vathrune.json#location:compact-assembly",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c18f6a38b7e64136bcad40d4f6a5c744942279c23d1ba11c77172299074fa4d9",
-    "sha256": "ddf9a1d672441f241cf9cb0e30121b7a2dca4dda6f7cd33c26f6f79e99851f1c",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
-      "identity": "Representatives of the five custodial city-states and other communities meet here over common pilgrimage, aid, trade, arbitration and delegated diplomacy.",
-      "useful_detail": "The Assembly’s authority covers those shared affairs; Vathrune’s resident council governs the city itself.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "identity": "Representatives of the five custodial city-states and other communities meet in Compact Close over common pilgrimage, aid, trade, arbitration and delegated diplomacy.",
+      "useful_detail": "envoys who may be weeks from home by sea",
+      "review_note": "The halls and gardens support real delegated affairs; the Vanquisher’s limited role and independent custody remain clear at a major civic site."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:compact-assembly",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 96.5,
+    "failed_tests": []
   },
   "location:envoys-garden": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:envoys-garden",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2adde7aa10c5f5cc1f246b4c30cce3a747b277a2b0873941040aced7f18ce221",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "caf366f5ec711a031c56dca51f3c0d38a3b80fbc2436021a4aff5a682bc34f0b",
     "sha256": "caf366f5ec711a031c56dca51f3c0d38a3b80fbc2436021a4aff5a682bc34f0b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Shaded walks encircle a geometric garden adjoining the Assembly halls.",
-      "useful_detail": "Delegates can meet between sessions and return through separate doors to the surrounding halls.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "return through separate doors",
+      "review_note": "Geometric garden, shaded walks and multiple doors give a tangible place for between-session discussions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:envoys-garden",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ],
-    "initial_review_status": "needs-correction"
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:resident-civic-council": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e551722a6dfeea1d3df495f90be9b72bbc0bb98c4674673c0556e84028a0ca2e",
+    "sha256": "0f988a87ba968fe6c5ae5263387be23c27be9686c15380a7e433410bc6358df9",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vathrune.json#location:resident-civic-council",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "839a3710ee61fb0cc6f0f9714e48f7b449e562df55d92fe6d84d6ea16af190ab",
-    "sha256": "e551722a6dfeea1d3df495f90be9b72bbc0bb98c4674673c0556e84028a0ca2e",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
-      "identity": "Vathrune’s resident council governs the city’s markets, harbor, public works and ordinary law.",
-      "useful_detail": "Residents and visiting shipmasters bring local civic business here.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "identity": "The resident council receives local business in offices around the planted courts of Council Gardens.",
+      "useful_detail": "offices around the planted courts",
+      "review_note": "The current revision adds local physical setting while preserving actual harbor/civic authority and separation from the Compact."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:resident-civic-council",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:petition-garden": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:petition-garden",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d90314e3e7b2b00693e5661d12f488a3a6f3d9c03219aa65dfe9b5a9eff93981",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b0218e7c114380d5cc5e8c75e68781cebf9c051f6b7f441fa596e7882704f0a3",
     "sha256": "b0218e7c114380d5cc5e8c75e68781cebf9c051f6b7f441fa596e7882704f0a3",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Covered arcades shelter people waiting for the resident council’s offices to open.",
-      "useful_detail": "The garden serves callers with local civic business.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Covered arcades shelter people waiting",
+      "review_note": "A modest civic waiting garden has concrete shelter and users, adequate at this scale without invented traditions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:petition-garden",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "location:inner-harbor-landing": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:inner-harbor-landing",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bc2eceba34a4835c5bbc7d110b1b2632628b94c8b149522c3d63f534cb9398d3",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "73d833c2d88bcfe913b823c1d454e29f9f4dc28138e5f10f8a6eec8c3cfcdfaa",
     "sha256": "73d833c2d88bcfe913b823c1d454e29f9f4dc28138e5f10f8a6eec8c3cfcdfaa",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Passengers gather their baggage at the landward end of this quay.",
-      "useful_detail": "It keeps arriving travelers separate from the freight crews before they enter the crowded city streets.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "landward end of this quay",
+      "review_note": "Baggage gathering and separation from working freight establish a useful passenger arrival point."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:inner-harbor-landing",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:waterside-stores": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:waterside-stores",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "63c336ade59c27b76efde90abd1ae239f71852b56231651f8bd4c9cdbed7a495",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "30b6e13ce7e9adc09fe42ec90656fd87570030be679062c61adcf62fbc26f8cb",
     "sha256": "30b6e13ce7e9adc09fe42ec90656fd87570030be679062c61adcf62fbc26f8cb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Long storage roofs shelter goods awaiting tide or inspection.",
-      "useful_detail": "Porters keep turning space clear in the yard so wagons can deliver supplies to the ships.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Porters keep turning space clear",
+      "review_note": "Long roofs, tide/inspection waits and wagon space make the store’s actual work legible."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:waterside-stores",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:potters-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:potters-yard",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "cffe89af53d54437585d5a6cd29312709f4c57f5fbd169df899b328a8ef329b6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3c12a7b292c59850f95d8adcdd4727cbeb8df702c2493188be727881e77d01d2",
     "sha256": "3c12a7b292c59850f95d8adcdd4727cbeb8df702c2493188be727881e77d01d2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Clay vessels cool between the working sheds before sale and packing.",
-      "useful_detail": "Buyers supply hostel kitchens, ships, taverns and local households from the finished wares.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "Clay vessels cool between the working sheds",
+      "review_note": "Specific craft process and household/hostel/ship customers give an ordinary yard strong independent life."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:potters-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:south-pilgrim-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:south-pilgrim-gate",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "96ca834a61ca30a97a240fb88c7b4ea51062d6bd27596d100f93cf2f3202dbcd",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2cd6e89d9117ea6d3cb0e2d20752217b1080719dc75fa77847c83fd5f9948f9b",
     "sha256": "2cd6e89d9117ea6d3cb0e2d20752217b1080719dc75fa77847c83fd5f9948f9b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "City guides meet incoming caravans at these paired towers.",
-      "useful_detail": "The avenue north leads through the lodging streets to the ceremonial courts.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "The avenue north leads through the lodging streets",
+      "review_note": "The paired tower arrival and exact avenue relation make a clear public approach with guides."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:south-pilgrim-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:awning-square": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:awning-square",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "12c3c2c09eee993de35c4e9254908789e310e55bafac36d1433285fba8f381cf",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f304c83a12722cd0223a367e931c24997cd3b06695aec28c66d40f7978e6936c",
     "sha256": "f304c83a12722cd0223a367e931c24997cd3b06695aec28c66d40f7978e6936c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Merchants display their goods beneath cloth canopies around a small tree-lined square.",
-      "useful_detail": "Buyers can browse clear of the south avenue’s procession traffic.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "cloth canopies around a small tree-lined square",
+      "review_note": "A comfortable tangible market setting sits outside procession traffic and serves browsing without a quest."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:awning-square",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:wick-sellers-rise": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:wick-sellers-rise",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4dbd572665469b4d517cdd231f448c06181d486479cdf6f6b7d206c2c7cd1056",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7b60296eaa1a53ecd42eb7d2bd41d6349d2a2e57323444b23a390b4577493019",
     "sha256": "7b60296eaa1a53ecd42eb7d2bd41d6349d2a2e57323444b23a390b4577493019",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "Lampwrights, bronze repairers and wick sellers share the lanes above the burial precinct.",
-      "useful_detail": "Households bring five-wick lamps here for maintenance as well as replacement.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "maintenance as well as replacement",
+      "review_note": "Working repair trades and the familiar five-wick object give this little lane cultural meaning without invented ritual."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:wick-sellers-rise",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 96.5,
+    "failed_tests": []
   },
   "location:travellers-well": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vathrune.json#location:travellers-well",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "64ceadbc7ecbdba30144d0c7a6af6c8a9db1168b8b6776695618a4edc74db949",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9c7abb7474fd374f8989ecaa1a32f6cce21ae600334888ffc8452e288568d25e",
     "sha256": "9c7abb7474fd374f8989ecaa1a32f6cce21ae600334888ffc8452e288568d25e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
+    ],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
       "identity": "This round well is a common meeting point for travelers lodging in different nearby houses.",
-      "useful_detail": "Groups assemble here before setting out toward Pilgrims’ Crescent.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "useful_detail": "travelers lodging in different nearby houses",
+      "review_note": "A round well has a specific shared rendezvous function appropriate to a lodging district."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:travellers-well",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "location:netters-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d5336f7228a49afe9469433b7b1c2152e15e2e4d33da81a0403de52363e5d440",
+    "sha256": "e683ecc5604cce613851290a38ce4c315a32415573fbd474de72f94debcb65dd",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vathrune.json#location:netters-steps",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "56e0ff3447ca86aa1b546d6106576afdf1cfb610f005ae25c5512f572dfba2cb",
-    "sha256": "d5336f7228a49afe9469433b7b1c2152e15e2e4d33da81a0403de52363e5d440",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
-      "identity": "Net menders stretch their work between doorways along this rising residential lane.",
-      "useful_detail": "They clear the path for passing handbarrows; visitors can find local fishing-gear workers at their homes.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "identity": "Net menders stretch their work between doorways along this rising residential lane, clearing the path for passing handbarrows.",
+      "useful_detail": "clearing the path for passing handbarrows",
+      "review_note": "Household production and negotiated space are visible in one ordinary lane, tied to quays where the gear is used."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:netters-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:world-tiamat-s-tomb": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "68a52c31bb03e32c52cdb644afc0f594d4aa555b7d1bfbbfa2f33d845186fa66",
+    "sha256": "1bb03b58c30d560b9cc52f3c179c41d660f7e1ae6d39cd866f4792b5fe84232d",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vathrune.json#location:world-tiamat-s-tomb",
-      "world/politics/dragonborn-vathrune.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/vathrune.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Vathrune government, fivefold symbolism and compact",
+      "world/politics/geography-seats.md — northern Namarra pilgrimage state"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "31ab96c5f2efd778ee2f36f2828dbd11dee0fc014873919859b37919b7a829b8",
-    "sha256": "68a52c31bb03e32c52cdb644afc0f594d4aa555b7d1bfbbfa2f33d845186fa66",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current and complete edition-76 entries. Checked added summary work and material detail against child sites. Verified Tiamat’s death, ordinary clergy’s lost spells, five separate captures before the Convergence, household-lamp meanings, unresolved fragments, three authorities and prohibition on exclusive tomb possession against the dragonborn owner. No access to divine remains or unseen magical effect is invented.",
+    "collection_review": "Read twelve districts and sixteen sites alongside the city profile. Port households, pottery, lamps, food and net work coexist with pilgrimage; local civic government is distinct from Compact and tomb authority. Full sacred-history prose is concentrated in the landmark, while the duplicate regional-style tomb point remains a concise approach locator. Different beliefs are preserved without prescribing V’s response.",
     "evidence": {
-      "identity": "Tiamat’s grave lies at the center of Vathrune’s pilgrimage precinct.",
-      "useful_detail": "Sworn custodians control entry from Tomb Foregate, while visitors can keep vigil in the public courts outside.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the independent pilgrimage city, Tiamat’s pre-Convergence death and the end of her ordinary clerics’ spells. Compact Assembly, resident government and tomb custody remain separate; the Vanquisher coordinates rather than rules every dragonborn state."
+      "identity": "Tiamat’s grave is the destination at the center of Vathrune’s pilgrimage precinct.",
+      "useful_detail": "Visitors may keep vigil in the public courts outside",
+      "review_note": "The shorter map-scale tomb locator preserves approach and access while the fuller precinct entry carries history, avoiding repeated full exposition."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vathrune.json",
-      "entry": "location:world-tiamat-s-tomb",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/dragonborn-vathrune.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   }
 }

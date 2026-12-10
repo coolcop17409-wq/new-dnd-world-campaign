@@ -1,782 +1,990 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c56bf193b706a090896f24a32a88d8eb96a32344bd766abbac35a9c8b6d78f55",
+    "sha256": "dce8fa97a9887effa69c407319fd840458d9f94278cdb0dc245207006c85f262",
+    "decision": "revised",
     "source": [
-      "content/city-maps/thalanor.json#summary",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "28ab4ade9225ce3eadcdede1ebd51c9371a99ced2db620f700a94055d8081098",
-    "sha256": "c56bf193b706a090896f24a32a88d8eb96a32344bd766abbac35a9c8b6d78f55",
-    "failed_tests": [],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Thalanor is the Elderweald’s royal settlement, spread across the ground in a forest basin of streams, orchards and inhabited clearings.",
-      "useful_detail": "Local introductions are useful for finding a route through the basin and understanding whose land it crosses.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "Long-established human residents may possess rights an unfamiliar elf does not.",
+      "review_note": "The ground-level forest city gains distinctive social meaning through actual relationships, managed woodland and returning travelers rather than ancestry stereotypes."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:royal-green": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#district:royal-green",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6a7071548ce7f948e2e16c30e553e1cb1cfa8535519e4ced29bf63fba066d127",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "de55d21f259102575e1a2282c5e295e716f2c7c869dd9f78667b21dc3587c27d",
     "sha256": "de55d21f259102575e1a2282c5e295e716f2c7c869dd9f78667b21dc3587c27d",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Meeting halls surround the clearing used for royal diplomacy and shared business.",
-      "useful_detail": "Witness Green gives people from different clearings room to speak within hearing of one another; proximity to the crown does not erase their existing rights.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "proximity to the crown does not erase their existing rights",
+      "review_note": "The meeting clearing explains what royal mediation can do and whose interests remain present."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:royal-green",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:fallsmeet": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#district:fallsmeet",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "040e6ea6399793aa90d2b1291279c19357c14fa9a2853cdd4bc41304eb7ea37f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "640caa523f95f403d2d3838b6d74167ee9280c7ce286ac99783a596f67ef9dab",
     "sha256": "640caa523f95f403d2d3838b6d74167ee9280c7ce286ac99783a596f67ef9dab",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Homes and footpaths stand back from a stream below a small waterfall.",
-      "useful_detail": "Seasonal shifts in the stream can alter the waterside paths, so older directions may need checking with residents.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "Seasonal shifts in the stream can alter the waterside paths",
+      "review_note": "Homes, fishing and a narrow bridge fit a changing stream environment with a meaningful limit to old directions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:fallsmeet",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:leafwrights-walk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "636473988672d6a07ba20527c9757007ec0cf10f0d8a3a267a239bea22bc0288",
+    "sha256": "92b5d47ccdd59e5921f9fa36c5a9619714f29064041a93cfd583928dce10c946",
+    "decision": "revised",
     "source": [
-      "content/city-maps/thalanor.json#district:leafwrights-walk",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f4b74643a92024263779eb52dc50171559f1f0bc00c6e530aff84d3bc2a95225",
-    "sha256": "636473988672d6a07ba20527c9757007ec0cf10f0d8a3a267a239bea22bc0288",
-    "failed_tests": [],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
-      "identity": "Small workshops occupy clearings beside the stream roads.",
-      "useful_detail": "At Bentwood Yard, craftspeople sort timber by its natural curves for different uses.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "identity": "Woodworkers and leatherworkers occupy small clearings beside the stream roads.",
+      "useful_detail": "mature trees standing between the yards",
+      "review_note": "The workshops' material flow and retained trees make ground-level craft life legible."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:leafwrights-walk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:old-orchard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0b043bac702fdea47ad6100adede5e160f792e24bcce53c6ab570ffb44d779e1",
+    "sha256": "14ce35949538897ab78568caee6ef27cd84a9e28df969d7d8a3730997970e47c",
+    "decision": "revised",
     "source": [
-      "content/city-maps/thalanor.json#district:old-orchard",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "11b0588a478770848dc752fce6eefe567756f0d4a3fd4aae0cfb38cda1187fd8",
-    "sha256": "0b043bac702fdea47ad6100adede5e160f792e24bcce53c6ab570ffb44d779e1",
-    "failed_tests": [],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Homes face gardens, fruit rows and grazing clearings behind the western banks.",
-      "useful_detail": "At Ring Orchard, households bring fruit to the common path to weigh and divide it without sending crowds through the rows.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "a place to divide the fruit",
+      "review_note": "Homes, grazing and inherited paths explain the orchard's social use during harvest."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:old-orchard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:western-guest-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#district:western-guest-court",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "031e96a62ebe56645dc600eea2bbd00e239b4d0c0e1b23eb739f3c8965e7cfda",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "582184c12266be185e8afd7c4b60a2bab83933f02a311a7403866aa304982bd8",
     "sha256": "582184c12266be185e8afd7c4b60a2bab83933f02a311a7403866aa304982bd8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Horse yards and lodging ranges receive travelers from the west road.",
-      "useful_detail": "Guests leave horses at the paddock before taking the narrower walking paths into the clearings.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "households with rights along their intended route",
+      "review_note": "Horses, lodging and introductions give actual travel context without granting every neighboring right."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:western-guest-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:returning-walk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#district:returning-walk",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "966822c840c17ede94230816a94c43dc82b3dda657eee74176ae99479a11f7c0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "66706ab789c2e90321952f74078e127f33a3c9ea00d9fedd50290f74caeb5861",
     "sha256": "66706ab789c2e90321952f74078e127f33a3c9ea00d9fedd50290f74caeb5861",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Roads from the northern ridge meet a loose chain of halls and household courts.",
-      "useful_detail": "Hosts welcome returning travelers at Return Hall, where reports of washed-out banks and changed paths can reach neighbors preparing to use them.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "reports of washed-out banks and changed paths",
+      "review_note": "The returning-traveler custom has a concrete benefit for independent future journeys."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:returning-walk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:east-seedgrounds": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#district:east-seedgrounds",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2b9b89acb6667d37aadc2ce637e397fc222705906beef5bd28ab2fdb1cc06b04",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1d7a38a62b579c09fe71242d8815b6069b804d295e4cd63af2f0d6ea285a7974",
     "sha256": "1d7a38a62b579c09fe71242d8815b6069b804d295e4cd63af2f0d6ea285a7974",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Planted terraces rise toward the forest-edge road.",
-      "useful_detail": "Upper Nursery supplies young trees and useful shrubs, with narrow paths allowing baskets to be carried between the plots.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "overlapping seasonal rights",
+      "review_note": "Terraces, baskets and nursery plants express productive domestic land under specific continuing arrangements."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:east-seedgrounds",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:market-bridges": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#district:market-bridges",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0fb565d483a9eef37643a9ceca6abd95cbe4927f788530922ec13e3f15df09c4",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e574e5781af59256081a8e1927a4f72a4823c1d5080f8f474673d36e16dce74a",
     "sha256": "e574e5781af59256081a8e1927a4f72a4823c1d5080f8f474673d36e16dce74a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Short bridges connect the stream markets with paths from the eastern hills.",
-      "useful_detail": "Buyers meet sellers on the landings or at the covered Basket Market above, leaving the narrow spans open for traffic.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "baskets and hand-carried parcels",
+      "review_note": "Goods scale and stopping places fit the narrow stream spans and distinguish them from the cart crossing."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:market-bridges",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:coppice-bank": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f8a2214f7605347fedd929edb80db17a023c55716f15fe62c953b126dc5dfd4a",
+    "sha256": "58fc249c95c2638487cd51fe34c65ad1b5fde62879b4982aa48fb678b676cbfe",
+    "decision": "revised",
     "source": [
-      "content/city-maps/thalanor.json#district:coppice-bank",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "cb2e0278f1bf27615b95c53752adab14ea09538a20d2c423e76290ecd2b899b2",
-    "sha256": "f8a2214f7605347fedd929edb80db17a023c55716f15fe62c953b126dc5dfd4a",
-    "failed_tests": [],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
-      "identity": "Managed tree stands and working yards follow the middle stream.",
-      "useful_detail": "Bundled poles wait at Coppice Yard for handcart deliveries to the market bridges; buyers can ask which stand supplied a load.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "identity": "Managed stands and working yards follow the middle stream.",
+      "useful_detail": "leaving others to regrow",
+      "review_note": "Rotation, bundled poles and handcarts show a coherent managed resource within the lived forest."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:coppice-bank",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:weavers-bank": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#district:weavers-bank",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "8aa7c31b60b51553c90967b0710eee1104857111e11d176471624027caeff5c6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6d1fccca2c89e2476b8d07d23e6e509bd269d9acac16007cab35e899d1b0bdf6",
     "sha256": "6d1fccca2c89e2476b8d07d23e6e509bd269d9acac16007cab35e899d1b0bdf6",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Household looms and small shops occupy the denser eastern clearings.",
-      "useful_detail": "These homes produce the seasonal hangings used at gatherings across the basin.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "seasonal hangings used at gatherings across the basin",
+      "review_note": "Household looms and drying yards visibly support an established local art tradition."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:weavers-bank",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:south-watergate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#district:south-watergate",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "66184f617730f0963b78325aedd349976d5b871b54c681a391f677cba81c10ee",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "868871ecb92c8544a618e235b4d23f9fdfbd75887ae25cc2d5c16d2a8cbf9ced",
     "sha256": "868871ecb92c8544a618e235b4d23f9fdfbd75887ae25cc2d5c16d2a8cbf9ced",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "The southern road enters the settlement at a firm stream crossing used by loaded farm carts.",
-      "useful_detail": "Riverbank Hall provides a dry place to meet traveling companions when the road is muddy.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "a firm stream crossing used by loaded farm carts",
+      "review_note": "A distinct cart approach and dry meeting place provide reliable orientation without exact transport capacity."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "district:south-watergate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:royal-gathering-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:royal-gathering-hall",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e5e12e54db998f1d463a1f41e9f10a1e8ae27cd43fec12187a5bf2d7cf65f909",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "62159d2537783775077269d2c5c556015ff3e361443aa2479bca7b5b252fa744",
     "sha256": "62159d2537783775077269d2c5c556015ff3e361443aa2479bca7b5b252fa744",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Delegations meet in this hall on the common green.",
-      "useful_detail": "Royal diplomacy and defense business are heard here; local agreements still involve the households and communities whose rights are affected.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "the households and communities whose rights are affected",
+      "review_note": "Royal shared business and local agreements remain properly differentiated in the common-green hall."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:royal-gathering-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:witness-green": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:witness-green",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a2d2f592224ad366d1742e962c81df3a56f40d7fc461acfd590bbc8a617bb78e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ab2410e28c769cb5994ffec7ec036aa981e4a3daac23d30cd42f2f1715b8c8dc",
     "sha256": "ab2410e28c769cb5994ffec7ec036aa981e4a3daac23d30cd42f2f1715b8c8dc",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Affected households, seasonal communities and royal mediators meet in this open clearing.",
-      "useful_detail": "Witnesses can describe paths and land use before the people making competing claims.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "describe paths and land use",
+      "review_note": "An open clearing for affected parties gives testimony a specific material subject and no predetermined settlement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:witness-green",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:falls-footbridge": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:falls-footbridge",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "fdfbc43c0273fcb05faeb5f0cbbf358e5f8a03be6552ae5b4debd515d3721993",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2c0eacb916678d59cec50b1de349484862c96fe8b24d6165d3cc60b7301eaa4f",
     "sha256": "2c0eacb916678d59cec50b1de349484862c96fe8b24d6165d3cc60b7301eaa4f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "This short footbridge crosses the stream below a small fall and connects the upper clearings.",
-      "useful_detail": "It saves walkers the longer journey down to the cart crossing at South Watergate.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "the longer journey down to the cart crossing at South Watergate",
+      "review_note": "The short span has a clear local alternative and explains why walkers use this upper connection."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:falls-footbridge",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:bentwood-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:bentwood-yard",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "757373574eba0e9b6c68cc842e7c3c37fad90cfbc70de867007499f9d6bea3da",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f4fa6ed1a914ddc77025e3cf5785c6eb349c160a4508312936281a95230123f5",
     "sha256": "f4fa6ed1a914ddc77025e3cf5785c6eb349c160a4508312936281a95230123f5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Workers sort split timber by its grain and natural curve beneath a long, low roof.",
-      "useful_detail": "Craftspeople select pieces suited to hoops, handles and other work before they go to neighboring workshops.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "its grain and natural curve",
+      "review_note": "Selected timber, a low work roof and named uses make an ordinary craftyard distinctive."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:bentwood-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:ring-orchard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:ring-orchard",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "50fa5ab73ac5315857840b455d9e13e7e612ca745d3b999e7bcc65221174ed10",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "47ee0d7208df44d436159294d2ef6641bd7662e22bb079103caad05ba9271c41",
     "sha256": "47ee0d7208df44d436159294d2ef6641bd7662e22bb079103caad05ba9271c41",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Fruit rows curve around established trees beside a common path.",
-      "useful_detail": "Households use the path to weigh and divide their harvest while keeping ordinary foot traffic out of the planted rows.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "weigh and divide their harvest",
+      "review_note": "Curving fruit rows and an established common path connect food work to shared access concretely."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:ring-orchard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:guest-paddock": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:guest-paddock",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "838ef8544ab11136e0c301124ffef8da115da3db92c98a5e13531a18b38e83a5",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c325cc66408e72299aee5db0469bbc799bb767300335122dac1dc3d8be9a36a0",
     "sha256": "c325cc66408e72299aee5db0469bbc799bb767300335122dac1dc3d8be9a36a0",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Travelers arriving by the west road water and unsaddle horses in this low range.",
-      "useful_detail": "Hosts in the nearby lodging courts can help arrange onward visits through the narrower clearings.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "water and unsaddle horses",
+      "review_note": "The west-road arrival point explains the change from animal travel to narrower hosted visits."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:guest-paddock",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:return-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:return-hall",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "fd82740abeb3d4126ebaad085825a3f1b31c8cf2e565ba298fb39d9cf761b959",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "af2a0d7ef8c98b88d90dfb68f18fd27ea2901ea2e2e73789041270bb862e6e5e",
     "sha256": "af2a0d7ef8c98b88d90dfb68f18fd27ea2901ea2e2e73789041270bb862e6e5e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "A tall timber roof shelters the common room where returning travelers meet hosts and share news.",
-      "useful_detail": "Reports of changed paths or washed-out banks help residents plan their own journeys.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "help residents plan their own journeys",
+      "review_note": "A common timber room makes welcome and current travel knowledge part of everyday independent life."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:return-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 96.0,
+    "failed_tests": []
   },
   "location:upper-nursery": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:upper-nursery",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "95e485392b5661894e09e0bbe648a4ec45f292de9d8954603dfab29c040fde24",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "52d1cb062fe1c5e0160844df7716bb34289fc512fc4e5910d14d31f2196ff1c3",
     "sha256": "52d1cb062fe1c5e0160844df7716bb34289fc512fc4e5910d14d31f2196ff1c3",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Terraced beds grow young trees and useful shrubs.",
-      "useful_detail": "Narrow paths let gardeners and buyers carry baskets between the plots without crossing another household’s beds.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "without crossing another household’s beds",
+      "review_note": "Terraced young plants and narrow basket paths embody the local land-sharing arrangement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:upper-nursery",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:market-footbridge": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:market-footbridge",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9b8f9aad35492c743f290cc56719b3e4a054853b27ddcf568174a0a3875b668d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "52ac6c016c1c560c19e2d6af8d8b4ebd5ae13b5794737c1adec27fb7180804e8",
     "sha256": "52ac6c016c1c560c19e2d6af8d8b4ebd5ae13b5794737c1adec27fb7180804e8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Households carry goods across this narrow bridge from both banks.",
-      "useful_detail": "Buyers and sellers meet on the landings, where they can stop without blocking the span.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "meet on the landings",
+      "review_note": "The narrow crossing separates motion from bargaining in an immediately understandable way."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:market-footbridge",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:basket-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:basket-market",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "1dd3cdad03059a31390cbc2f070dda2888fc901c30f2ac90aecb3d2027b85c20",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d46e9166bb5fe30ba8006c429563891940e5f819034fa0712e11d64f44ead434",
     "sha256": "d46e9166bb5fe30ba8006c429563891940e5f819034fa0712e11d64f44ead434",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Covered counters line a small lane above the crossing.",
-      "useful_detail": "Goods carried in from neighboring clearings can be set down, compared and traded clear of the footbridge traffic.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "Covered counters line a small lane above the crossing.",
+      "review_note": "The market has a recognizable sheltered form and a clear role for goods carried from clearings."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:basket-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:coppice-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "dbfe69ffd0b077c07f4699b5688de2dad75ae67594285d471ed06eccc5b3646c",
+    "sha256": "040601737efb6316aa57404335bea02a8b995b2c476e2311cca3a6f98d23a8e8",
+    "decision": "revised",
     "source": [
-      "content/city-maps/thalanor.json#location:coppice-yard",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "445be4c9410a6eb5b9050c6a209b4ace04e78a5764fbffe2fc184f86866448e3",
-    "sha256": "dbfe69ffd0b077c07f4699b5688de2dad75ae67594285d471ed06eccc5b3646c",
-    "failed_tests": [],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
-      "identity": "Bundles of cut wood are stacked beside a working roof for sale and sorting.",
-      "useful_detail": "Handcarts carry them to the neighboring market bridges.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "identity": "Bundles from the managed stands of Coppice Bank are stacked beside a working roof for sorting and sale.",
+      "useful_detail": "Handcarts carry the poles to the neighboring market bridges",
+      "review_note": "Managed stands, a sorting roof and onward carriage situate the timber yard; the last clause is explanatory but relevant."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:coppice-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:dyewalk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:dyewalk",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ae74095187e1d28c159c9157575bc682f306f40c94e1c66f275b0ff613fd8e46",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "973b0a30d5cca3e678dcfd84fb67338cb6a180e2d32295cf06bc630bedf59073",
     "sha256": "973b0a30d5cca3e678dcfd84fb67338cb6a180e2d32295cf06bc630bedf59073",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "This path runs between homes with yards for washing and drying dyed cloth.",
-      "useful_detail": "Household looms nearby supply the seasonal hangings displayed at local gatherings.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "seasonal hangings displayed at local gatherings",
+      "review_note": "Domestic workyards and colored cloth connect an observable path to local cultural practice."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:dyewalk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:south-road-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:south-road-gate",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6c6760339dc15a3c46918f889b77fa8d4e95c131a1415e3a37db4edfa7998127",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6f712d2b40878d2524cfcef249bcb64c4ecd1e0db28444119780495bbf299331",
     "sha256": "6f712d2b40878d2524cfcef249bcb64c4ecd1e0db28444119780495bbf299331",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "Two posts mark the entrance used by farm carts on the firm southern approach.",
-      "useful_detail": "Smaller paths follow the stream into occupied clearings with their own local access rights.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "Two posts mark the entrance",
+      "review_note": "A modest cart gateway is physically clear and does not imply that entry grants every inner path right."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:south-road-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:riverbank-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/thalanor.json#location:riverbank-hall",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d89d702a1c73198ffd8aabc6303d3d78557cbd721c980cca164a52a9e5492a02",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b8e0cbf54abb93e641d82437e86824236b809836fe196ace2e253e81fb13faae",
     "sha256": "b8e0cbf54abb93e641d82437e86824236b809836fe196ace2e253e81fb13faae",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/thalanor.json at edition 76",
+      "world/politics/elves-underdark.md — Elderweald",
+      "world/politics/geography-seats.md — Elderweald basin"
+    ],
+    "source_verification": "Read all 26 current descriptions and the changed edition-76 originals. Verified ground-level inhabited clearings, community and seasonal rights, royal mediation, returning travelers, managed woods and seasonal hangings against the elven owner. Existing local sites supply the basins, stream crossings, gardens and paths. No ancestry-based universal access, magical construction or new forest claim is invented.",
+    "collection_review": "Read the entire city collection. Royal functions, household rights and paths remain distinct; the cart crossing is separate from footbridges. Crafts, gardens, returning travelers and cloth show the city as a lived forest settlement. Each small site gives a particular spatial or material detail, with some necessary standalone rights context.",
     "evidence": {
       "identity": "A long riverside roof provides a dry meeting place beside the southern approach.",
-      "useful_detail": "Neighbors and travelers wait here when rain makes the road muddy and the crossings slippery.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains a ground-built Elderweald capital, established communities’ rights, managed woodland and seasonal shared uses. Royal defense/diplomacy is not rewritten as unrestricted power over local land or forest rights."
+      "useful_detail": "rain makes the road muddy and the crossings slippery",
+      "review_note": "A long riverside roof gives neighbors and travelers a concrete weather refuge and meeting point."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/thalanor.json",
-      "entry": "location:riverbank-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   }
 }

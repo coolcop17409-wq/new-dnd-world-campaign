@@ -5,7 +5,7 @@
   "state": "Wandering Wood",
   "region": "Namarra",
   "parent_world_name": "Stillglade",
-  "summary": "Stillglade is the meeting place of the Wandering Wood’s communities in the Mossmere Uplands. Its low buildings, orchards and gardens occupy separate clearings among the trees. Forest gnomes conceal their settlements with misleading paths and illusions; visitors meet a host at the Guest Clearing and follow the paths their guide identifies as open.\n\nEach community speaks for itself on the Delegates’ Green. Rain Hall shelters the gathering in wet weather, and orchard households accommodate guests when the meeting houses fill. Between gatherings, residents tend garden beds, exchange seed and work coppiced poles into baskets and hurdles. The Guests’ Table is the place to share a meal and meet a guide. Guests seeking craftwork can ask their host about the Wattle Yard.",
+  "summary": "Stillglade is the meeting place of the Wandering Wood’s communities in the Mossmere Uplands. Low buildings, orchards and gardens occupy separate clearings among the trees. Forest gnomes conceal their settlements with misleading paths and illusions; visitors meet a host at the Guest Clearing and follow the paths their guide identifies as open. An invitation here does not open every neighboring settlement.\n\nEach community speaks for itself on the Delegates’ Green. Rain Hall shelters the gathering in wet weather, and orchard households accommodate guests when the meeting houses fill. Stillglade hosts common business without governing the whole wood. Between gatherings, residents exchange seed, cultivate breaks in the canopy and work coppiced poles into baskets and hurdles. At the Guests’ Table, a shared meal accompanies the wait for a host or guide.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "hazel-court",
       "name": "Hazel Court",
-      "description": "Low meeting buildings border an open green used by delegates from the woodland communities. Each community speaks for itself here. Visitors seeking a shared discussion can approach the gathering on the Delegates’ Green; Rain Hall provides shelter when the weather turns.",
+      "description": "Low meeting buildings border the green where the woodland communities gather. Each speaks for itself here; Stillglade’s common business does not give one settlement authority over its neighbors. The open Delegates’ Green and adjoining Rain Hall allow the same gathering to meet outdoors or under a roof.",
       "polygon": [
         [
           338,
@@ -191,7 +191,7 @@
     {
       "id": "wattle-end",
       "name": "Wattle End",
-      "description": "Coppice workers sort young poles beside cottage gardens and woven fences. At the Wattle Yard, gardeners and hurdle makers share materials and reuse sound cuttings. Bring damaged garden panels here to discuss repair with the people making them.",
+      "description": "Cottage gardens and woven fences stand beside the coppice workers’ sorting grounds. Gardeners and hurdle makers share materials at the Wattle Yard, reusing sound cuttings and repairing damaged panels. Cultivation and craftwork occupy the same domestic spaces.",
       "polygon": [
         [
           983,
@@ -356,7 +356,7 @@
         522
       ],
       "category": "Assembly",
-      "description": "Woodland communities hold their joint gatherings on this open strip of grass. Each speaks for itself, making the green a place where a visitor can address several communities together.",
+      "description": "An open strip of grass between Hazel Court’s low meeting buildings holds joint gatherings of the woodland communities. Each community speaks for itself. A visitor can address several together here without treating Stillglade as the ruler of their separate affairs.",
       "status": "established",
       "zone": "hazel-court",
       "origin": "existing",
@@ -374,7 +374,7 @@
         420
       ],
       "category": "Shelter",
-      "description": "A long roof beside the Delegates’ Green shelters speakers, listeners and guests in wet weather. Gatherings can continue here when rain drives them off the grass.",
+      "description": "Beside the Delegates’ Green, this long-roofed hall receives the speakers, listeners and guests when rain interrupts an outdoor gathering. It is the covered counterpart of Hazel Court’s grass meeting ground.",
       "status": "design",
       "zone": "hazel-court",
       "origin": "design",
@@ -392,7 +392,7 @@
         102
       ],
       "category": "Agriculture",
-      "description": "Neighbors bring dried seed here to sort, compare and exchange with growers from other clearings in the uplands.",
+      "description": "Growers from the Upper Orchard and other upland clearings bring dried seed to this shared exchange. Neighbors sort and compare it together before it returns to garden beds across the woodland communities.",
       "status": "design",
       "zone": "upper-orchard",
       "origin": "design",

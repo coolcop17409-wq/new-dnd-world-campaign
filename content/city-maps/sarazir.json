@@ -5,7 +5,7 @@
   "state": "Zafira",
   "region": "Arden",
   "parent_world_name": "Sarazir",
-  "summary": "Sarazir, Zafira’s capital, stands on the Serevan above Deepgate Gorge. Barges unload grain below raised royal storehouses, and narrow waterfront streets bring millers, bread sellers and measurers close to the cargo. Inland carts exchange loads on the southern road. Passengers seeking river travel meet pilots at the last city berths above the gorge.\n\nWater shapes both the city and its government. Channels feed terraced gardens and orchards, while keepers report intake measurements to the Water Court. The crown oversees irrigation and provincial contributions from the halls above. Landowners and canal associations hold influence through established rights; tenants who tend the crops may have less say in how water is allotted.\n\nVisitors can buy produce at South Bridge Square, find spices and dyes in the shaded lanes, or seek a craftworker along Coppercut. Those traveling toward Deepgate should ask a pilot about the intended stretch and current conditions. A boat tied at a city landing does not establish a safe route through the gorge.",
+  "summary": "Sarazir, Zafira’s capital, stands on the Serevan above Deepgate Gorge. Barges unload grain beneath raised royal storehouses, and narrow waterfront streets bring millers, bread sellers and measurers close to the sacks. Light boats slip between the southern waterfront houses while larger hulls moor across the river. Inland teams arrive through broad southern yards before the streets climb toward the palace.\n\nWater shapes the high city as well as its government. Springs descend through walled orchards and garden terraces; below the palace, channel keepers present their measurements at the Water Court. The crown oversees irrigation and provincial contributions, but landowners and canal associations hold influence through established rights. Tenant growers may tend the crops without an equal voice in water decisions.\n\nShaded lanes hold spices, oils and dyes. Coppercut’s shared kilns supply household cups and river jars, while fruit growers sell smaller lots at South Bridge Square and estate harvests at the Court of Figs. Pilots meet passengers at the last city berths above Deepgate. Passage depends on the intended stretch, hull and water conditions; these berths alone establish no safe route through the gorge.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -81,7 +81,7 @@
     {
       "id": "the-hanging-gardens",
       "name": "The Hanging Gardens",
-      "description": "Springs descend the royal hill through sheltered terraces and walled orchards. Gardeners maintain channels and steps between the plantings. Spring Stair follows the water toward a turning basin, offering a walk through the working irrigation of the gardens.",
+      "description": "Springs descend the royal hill through sheltered terraces and walled orchards. Gardeners maintain the channels and steps between the plantings. Spring Stair follows this working water system downhill, linking the elevated gardens to the turning basin below.",
       "polygon": [
         [
           625,
@@ -293,7 +293,7 @@
     {
       "id": "crown-granaries",
       "name": "Crown Granaries",
-      "description": "Parallel storehouses beside the main crossing keep grain reserves above the ordinary flood line. Quay doors receive incoming sacks, while market doors serve carts collecting them. The separate approaches prevent unloading crews and buyers from competing for the same yard.",
+      "description": "Parallel storehouses beside the main crossing keep royal grain reserves above the ordinary flood line. The buildings face both quay and market, placing the stored harvest between river arrivals and the carts of the lower city. Their raised floors distinguish this reserve quarter from the narrow trading streets nearby.",
       "polygon": [
         [
           709,
@@ -332,7 +332,7 @@
     {
       "id": "house-of-waters",
       "name": "House of Waters",
-      "description": "Irrigation officials work on linked terraces below the palace. Channel keepers bring measurements to the Water Court, where established land and water claims influence decisions. Growers seeking a hearing can begin with the keeper who inspected the channel in question.",
+      "description": "Irrigation officials occupy linked terraces below the palace. Channel keepers bring measurements from the working waterways to the Water Court, where land and water claims are heard. The terraces connect the crown’s oversight to rights held by growers, landowners and canal associations throughout the basin.",
       "polygon": [
         [
           893,
@@ -379,7 +379,7 @@
     {
       "id": "gorgeward",
       "name": "Gorgeward",
-      "description": "Tight lanes and sloping courtyards reach the last city berths above Deepgate Gorge. Pilots lead passengers down to small boats at the steps. Ask about the particular route and water conditions before setting out; different stretches and hulls require different arrangements.",
+      "description": "Tight lanes and sloping courtyards descend to Sarazir’s last berths above Deepgate Gorge. Pilots lead passengers down to small boats at the steps. Boats, routes and water conditions vary by stretch; a departure here does not imply passage through the whole gorge.",
       "polygon": [
         [
           1087,
@@ -477,7 +477,7 @@
     {
       "id": "bridge-market",
       "name": "Bridge Market",
-      "description": "Market lanes branch into the lower city from the southern bridge. Fruit growers, smallholders and boat crews trade at South Bridge Square. Visitors can buy small lots directly or speak to carriers about taking a purchase onward by river.",
+      "description": "Market lanes spread into the lower city from the southern bridge. Fruit growers, smallholders and boat crews meet at South Bridge Square, trading the smaller lots that pass between gardens, kitchens and river carriers. The market forms a public counterpart to the estate-scale business in the Planted Courts.",
       "polygon": [
         [
           522,
@@ -634,7 +634,7 @@
     {
       "id": "carter-s-rise",
       "name": "Carter's Rise",
-      "description": "Wagon yards and low granaries surround the southern road. Weighers divide mixed loads for inland estates at South Cart Exchange before teams continue toward the river or climb to the palace. The broad yards provide space to turn and rearrange freight.",
+      "description": "Wagon yards and low granaries surround the southern road before it reaches the steeper city streets. Teams bound for the river and palace gather here, with broad courts for dividing mixed estate loads. South Cart Exchange occupies the approach where inland carriage meets the dense river capital.",
       "polygon": [
         [
           823,
@@ -823,7 +823,7 @@
         449
       ],
       "category": "Navigation",
-      "description": "Pilots take passengers down to small boats at the last city berths before Deepgate Gorge. Ask which stretch the boat will travel and what conditions permit before boarding.",
+      "description": "Pilots take passengers down these steps to small boats at Sarazir’s last berths before Deepgate Gorge. Arrangements concern a particular river stretch and the conditions a hull can handle; the landing offers no assurance of a passage through the entire gorge.",
       "status": "design",
       "zone": "gorgeward",
       "origin": "design",

@@ -1,0 +1,59 @@
+{
+  "edition": 77,
+  "rubric": "ADS-1",
+  "descriptions": 1564,
+  "changed": 756,
+  "retained": 808,
+  "counts_by_type": {
+    "summary": 34,
+    "district": 402,
+    "location": 600,
+    "major": 29,
+    "minor": 150,
+    "region": 7,
+    "world": 329,
+    "journey": 13
+  },
+  "changed_by_type": {
+    "summary": 33,
+    "district": 124,
+    "location": 172,
+    "major": 29,
+    "minor": 139,
+    "region": 7,
+    "world": 240,
+    "journey": 12
+  },
+  "retained_by_type": {
+    "district": 278,
+    "location": 428,
+    "summary": 1,
+    "minor": 11,
+    "world": 89,
+    "journey": 1
+  },
+  "independent_reviewers": {
+    "root-independent-editor": 557,
+    "revise_cities_b-independent": 338,
+    "revise_world-independent-editor": 323,
+    "revise_cities_a-independent": 346
+  },
+  "lowest_recorded_score": 85.5,
+  "highest_recorded_score": 100.0,
+  "score_bands": {
+    "95–100": 472,
+    "90–94.9": 1025,
+    "85–89.9": 67
+  },
+  "known_history_blocks_before": 0,
+  "known_history_blocks_after": 220,
+  "word_count_before": 61475,
+  "word_count_after": 74643,
+  "exact_prose_reviews_verified": 1564,
+  "city_nonprose_unchanged": 34,
+  "inline_scripts_syntax_checked": 3,
+  "master_source_and_pack_city_records_match": true,
+  "master_source_political_world_and_journey_text_match": true,
+  "master_sha256": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+  "city_pack_sha256": "25b577cdb1765e1b5ad87c6a4b6a22bd2391c0d5d75fd1569b8faa3a82ce7cfe"
+}

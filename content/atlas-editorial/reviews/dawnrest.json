@@ -1,1059 +1,1282 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "49ab2df5547564be4b8c724a5db0817839655425c699c8d7ad771ea0c30163a5",
+    "sha256": "c9561b1409d0cabecb7e46adbac46cca83b85fc6fb23085c70ff05f01dfcb671",
+    "decision": "revised",
     "source": [
-      "content/city-maps/dawnrest.json#summary",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f03fbf9994bbb7bcc50ed9b6df1a04f36638d4eee229fa0edd92bc1a7f262692",
-    "sha256": "49ab2df5547564be4b8c724a5db0817839655425c699c8d7ad771ea0c30163a5",
-    "failed_tests": [],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
-      "identity": "Dawnrest grew around Lathander’s final sanctuary in Lastlight.",
-      "useful_detail": "At Dawnrest’s Common Hall they face a recurring question: how to sustain the promise of shelter when ships bring more hungry people than the stores can easily feed.",
-      "review_note": "Clarifies that refuge followed Lathander's death; retains lost clerical spells, shipping connections and the governing compact."
+      "identity": "Dawnrest is Lastlight’s harbor city, rising from working quays toward the terraced courts of Lathander’s final sanctuary.",
+      "useful_detail": "Residents, defenders and sanctuary custodians share responsibility for government, and the Common Hall hears the continuing arguments over contributions, supplies and hospitality.",
+      "review_note": "Working quays, terraced courts, hospices and domestic ovens make the harbor city tangible before the history develops. Lathander’s death and lost clerical spells remain consequential, while first meals and supply debates show a refuge sustained by ordinary people rather than perpetual miracles."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ],
-    "initial_review_status": "needs-correction"
+    "total": 99.0,
+    "failed_tests": []
   },
   "district:final-sanctuary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:final-sanctuary",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "73a337cd31516613da4ae75564f3b5f6984a3756c1d7f47bcaad889bd350de85",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "43ab480672742a2b94a327e11ce28fd54fab10c64508d22e2da8ad4b1678ffd7",
     "sha256": "43ab480672742a2b94a327e11ce28fd54fab10c64508d22e2da8ad4b1678ffd7",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Terraced courts surround Lathander’s final sanctuary above Dawnrest.",
       "useful_detail": "The Garden of First Light offers quieter seating beside the ceremonial courts after a gathering disperses.",
-      "review_note": "Names the elevated sanctuary courts, daybreak gathering and quieter adjoining garden."
+      "review_note": "Terraces and the broad daybreak approach contrast with quiet garden seating. The district gives the crowd’s daily rhythm, leaving the foundation of Lastlight and Names at Dawn to the landmark entry."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:final-sanctuary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:memorial-terraces": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:memorial-terraces",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "254affd5e5b47306213e60a6de883b691de2e540f8f84ac45791b63b45d15f94",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6d03d6b7a216c328c522b9c317c0f9d821aca32454a225e31537b79e72f138c8",
     "sha256": "6d03d6b7a216c328c522b9c317c0f9d821aca32454a225e31537b79e72f138c8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Garden plots and stone markers climb toward the northern wall above the sanctuary.",
       "useful_detail": "East Remembrance Walk provides space for a household to gather without joining the daybreak crowd.",
-      "review_note": "Distinguishes household remembrance terraces from the crowded public processional approach."
+      "review_note": "Stone markers and plots climb above the sanctuary toward the wall. Private family remembrance adds a different scale and emotional register from the main processional court."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:memorial-terraces",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 96.0,
+    "failed_tests": []
   },
   "district:the-hospices": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:the-hospices",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ec600b62c69a92136f5ae5089ac4915e64f4155ac7ac48cdba09b3f5d024c9a8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ffd253a730ce5be13b8a13f0b8f4d2efe3b035ff60eced4fe971a4a2a76a4a23",
     "sha256": "ffd253a730ce5be13b8a13f0b8f4d2efe3b035ff60eced4fe971a4a2a76a4a23",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Long golden-roofed buildings enclose sheltered gardens near the east road.",
       "useful_detail": "First Meal Hall provides food nearby, while supplies reach the district from the harbor below.",
-      "review_note": "Identifies the care, sleeping and meal buildings beside sheltered gardens near the east road."
+      "review_note": "Golden roofs enclosing gardens, kitchens and sleeping ranges make care spatially visible. The east-road and harbor connections explain arrival and provisioning without treating all guests as pilgrims."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:the-hospices",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:dawnway": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:dawnway",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d2aca459e8a0d8b4f2eeb2202c3101da628ec78f88a1e9f9b1c6c639c0b1a266",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "293287069c876c42d56474a3589241a9fc96d00b9095917da1732827e7cec03e",
     "sha256": "293287069c876c42d56474a3589241a9fc96d00b9095917da1732827e7cec03e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "The straight sanctuary approach descends to a fountain square, then branches into streets of inns, scribes and provision sellers.",
       "useful_detail": "Innkeepers here serve many guests preparing for the early sanctuary observances.",
-      "review_note": "Connects the straight sanctuary avenue with inns, provisions and the meeting fountain."
+      "review_note": "The straight approach branches at a fountain into inns and practical shops. Crews and pilgrims share the meeting point but have different lodging needs, giving a useful independent city rhythm."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:dawnway",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 96.0,
+    "failed_tests": []
   },
   "district:west-orchard-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:west-orchard-ward",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4aaf34dbbbf463b03fee90cb04e2d4b921ad0cd7a2270c7b97f366ae3bd0179f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7bd01e389cca8c82dbed277d973380a2c54f7dc62717739ea4ea8f7e12421fe4",
     "sha256": "7bd01e389cca8c82dbed277d973380a2c54f7dc62717739ea4ea8f7e12421fe4",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Fruit trees, household gardens and larger estates share the gentler slope between the rocks and the upper sanctuary road.",
       "useful_detail": "Orchard Steps, marked by a ring of trees, provides a recognizable meeting point among the garden entrances.",
-      "review_note": "Describes household and estate gardens with a specific ring-of-trees meeting point."
+      "review_note": "Trees, household plots and larger estates occupy a gentler slope linked to the old harbor. Winding lanes and the tree-ring landmark distinguish this residential district from civic and sanctuary terraces."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:west-orchard-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 96.0,
+    "failed_tests": []
   },
   "district:old-harbor": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:old-harbor",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "63390aafa76421dc4ee54391984efe17160a184d3192c75c2cbc68cea67de87e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f229008217560d0a992bae3d798d87ce9da4248298b1850f9c3b279913ea8e53",
     "sha256": "f229008217560d0a992bae3d798d87ce9da4248298b1850f9c3b279913ea8e53",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Small quays fit between the western rocks below Dawnrest’s oldest streets.",
       "useful_detail": "Pilot Steps connects sheltered landings to a short outfitting street; larger freight vessels use the deeper berths farther along the shore.",
-      "review_note": "Defines rocky shallow-boat quays and the pilot-outfitter route apart from deep freight berths."
+      "review_note": "Quays fitted between rocks and a cramped outfitting waterfront explain the shallow-boat population. The deeper freight alternative is an important physical distinction, not a promise about any vessel’s clearance."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:old-harbor",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:long-quays": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:long-quays",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4cab7e9c7a8841ca3865da9986c15a83900e6977ac8149ae3edc49d033e69c9e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "de7b5243c6ad45b59a900592dca05ecd7643be8b1d380fd9f9e951af853ccc82",
     "sha256": "de7b5243c6ad45b59a900592dca05ecd7643be8b1d380fd9f9e951af853ccc82",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Broad freight wharves reach into deep water along the western waterfront.",
       "useful_detail": "Goods are sorted here before beginning the climb toward the markets and upper neighborhoods.",
-      "review_note": "Explains deep-water unloading, nearby shelter and the climb to upper districts."
+      "review_note": "Broad deep-water wharves, covered sheds and waiting carters form a legible unloading sequence. The uphill destination integrates harbor work with the city’s slope."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:long-quays",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:the-exchanges": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:the-exchanges",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "682765d756aecddd81c691b0c547c7e9be7946e10599865cb8fec161f01bc970",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2b25fa74b2d19d06c66d28f7e9595f19c46acc8755dd2f43a0887369e8d6fa27",
     "sha256": "2b25fa74b2d19d06c66d28f7e9595f19c46acc8755dd2f43a0887369e8d6fa27",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Agents, weighers and suppliers work in the commercial streets above the freight wharves.",
       "useful_detail": "Municipal halls nearby hear questions about public purchases and spending.",
-      "review_note": "Names the grain buyers, weighers and uphill carriage business near municipal halls."
+      "review_note": "Grain buyers serving hospices, bakeries and merchants give the commercial district varied customers. Its position above the wharves and nearby spending hearings link food supply with civic responsibility."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:the-exchanges",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:common-hall-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:common-hall-ward",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4c67f5b434b3533d15a6530f38e1acbc39a381d31bb2cb3eb636a043d30610f6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0d269d9d7077392b3b0ab98a460dee4ceed035018abeeaaf7bcf1c17244f4a5e",
     "sha256": "0d269d9d7077392b3b0ab98a460dee4ceed035018abeeaaf7bcf1c17244f4a5e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Dawnrest’s civic hall stands among busy streets below the processional square.",
       "useful_detail": "The green outside offers a meeting place for people coming from different wards.",
-      "review_note": "Identifies a civic place for the practical question of funding hospitality."
+      "review_note": "A civic green below the processional square gathers workers, residents and arrivals over hospitality costs. It distinguishes municipal debate from sanctuary observance without inventing precise offices."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:common-hall-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 96.0,
+    "failed_tests": []
   },
   "district:millstream": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:millstream",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d80064ef3e836d89b623a0b81a2c9712ad952a6c139a21f7b7bad199afc6d0e5",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "de3f15026d6b456d0265974e961696a7c893bda4d547fc5822309a3da8692e69",
     "sha256": "de3f15026d6b456d0265974e961696a7c893bda4d547fc5822309a3da8692e69",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "A small channel winds between houses and storeyards before reaching the harbor.",
       "useful_detail": "Red Roof Crossing lies above the tidal reach; bulky deliveries go to the narrow Streamfoot Storeyard farther down.",
-      "review_note": "Distinguishes channel crossings above tide from the confined stores below."
+      "review_note": "The channel through homes and storeyards has a clear upper pedestrian/lower tidal division. Everyday neighbors and delivery needs explain why its crossings and storage sites differ."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:millstream",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:breakwater-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:breakwater-ward",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "66b9dd94b44d52b49464557e4464787b91dd89a5a2f1cdd8b45303fbd6bd74aa",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b35e2cfb3e90f5de108009efea6e88c8ffa50a9e01a1b4f02b4be818570ccb4f",
     "sha256": "b35e2cfb3e90f5de108009efea6e88c8ffa50a9e01a1b4f02b4be818570ccb4f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Quays and a rocky fortified breakwater shelter the southern basin.",
       "useful_detail": "Harbor Light marks the entrance from seaward.",
-      "review_note": "Keeps fishing, coastal supplies, the breakwater and the seaward entrance light."
+      "review_note": "Rocky defenses shelter a southern basin used for both fishing and coastal provisioning. The entrance light supplies orientation distinct from the rocky Old Harbor and deep freight quays."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:breakwater-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:new-hearths": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:new-hearths",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "83b3c9e8ef803a39bfd24b4050fdf3ae46691c602885099d11980c8b643944bf",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "594e87274d57bc2e02d9eb61440b21b8559d72e451ba5e877a0dde991b206071",
     "sha256": "594e87274d57bc2e02d9eb61440b21b8559d72e451ba5e877a0dde991b206071",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "New arrivals from overseas settle among older households in the tightly packed southern streets.",
       "useful_detail": "At the shared Courtyard Bakehouse, residents bring dough from homes too small for their own ovens and exchange local news while it bakes.",
-      "review_note": "Connects arriving families, nearby employment and shared neighborhood baking."
+      "review_note": "Crowded homes near work explain why neighbors share an oven. New and older households exchange news while dough bakes, making settlement and belonging visible without a new named refugee story."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:new-hearths",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:kiln-road": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#district:kiln-road",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "1baf23154909b632e23af6f3b33b936b4cee54ddc4572774bcfcce8a08db3d42",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "bb7bae0f6ed3acc500aa5041cce42a3c3ae7821205871f32788a4dafea147b49",
     "sha256": "bb7bae0f6ed3acc500aa5041cce42a3c3ae7821205871f32788a4dafea147b49",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Workshops, sheds and smoke-darkened yards line the southeastern slope near the wall.",
       "useful_detail": "Buyers can inspect work at the Glaziers’ Yards before arranging transport.",
-      "review_note": "Names industrial yards and a southern supply route clear of sanctuary processions."
+      "review_note": "Smoke-darkened yards and the southeastern slope separate workshop fuel and packed wares from the processional streets. The specific southern-road route gives the district a working pattern."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "district:kiln-road",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:lathander-s-final-sanctuary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6894b0fc3850019744be912e0277e1b4b862d28b30949ac5792a0826035b54ab",
+    "sha256": "8f930f1934cedac74422766235e1c0f1cdeddaebd1500c96721a2cdcd0980ba8",
+    "decision": "revised",
     "source": [
-      "content/city-maps/dawnrest.json#location:lathander-s-final-sanctuary",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "56cf6874e10f559be1d96134e86a05ff742fc8013a846c1aa209c2e914439a7c",
-    "sha256": "6894b0fc3850019744be912e0277e1b4b862d28b30949ac5792a0826035b54ab",
-    "failed_tests": [],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
-      "identity": "This sanctuary marks the place where Lathander’s light last shone.",
-      "useful_detail": "The god’s ordinary clergy lost their spells when he died, and the surviving traditions emphasize remembrance, teaching and practical care.",
-      "review_note": "Preserves the founding sanctuary, loss of ordinary divine spells and continuing practical traditions."
+      "identity": "Lathander’s final sanctuary stands within terraced courts above Dawnrest, marking the place where his light last shone.",
+      "useful_detail": "Dawnrest’s hospices and First Meal Hall carry that founding obligation into ordinary life below the sanctuary.",
+      "review_note": "The sanctuary’s terraced approach and nearby household remembrance retain its physical presence. Founding refuge, spell loss and anniversary readings supply public history and emotional scale, with no invented surviving divine effect or unknown enemy."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:lathander-s-final-sanctuary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 99.0,
+    "failed_tests": []
   },
   "location:garden-of-first-light": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:garden-of-first-light",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6ffc772bbd6e1ed05cf7f45b96a93bc2afb4794261c1d080ad7e32230250b6f8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "097d5ea1a892e61d01cad1a1975abd27e068d51803a392b3bacb00e0ad393660",
     "sha256": "097d5ea1a892e61d01cad1a1975abd27e068d51803a392b3bacb00e0ad393660",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Small planted courts beside the sanctuary provide quiet seats after the daybreak gathering.",
       "useful_detail": "Families can wait or remember their dead here away from the crowded approach.",
-      "review_note": "Describes quiet planted seating beside the public dawn gathering."
+      "review_note": "Small courts and seats serve the quiet period after the crowd disperses. The garden has an ordinary family use and a specific relationship to the sanctuary’s daybreak gathering."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:garden-of-first-light",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "location:east-remembrance-walk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:east-remembrance-walk",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "14affa1cd502b19e34626ac1dd166f8fc230997b31512a0c9999941d5e2b51ac",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7614f181e2cddd7500174cecf461cee6b5714b4ed64b11bcb051a849a05c651a",
     "sha256": "7614f181e2cddd7500174cecf461cee6b5714b4ed64b11bcb051a849a05c651a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Families gather along this planted terrace above the sanctuary roofs.",
       "useful_detail": "It offers room to stop together outside the broad avenue used for public observances.",
-      "review_note": "Provides a household remembrance space above the sanctuary roofs."
+      "review_note": "A planted terrace above the roofs offers space for an entire household to pause. Its separation from the public avenue gives meaningful choice without instructing the reader how to grieve."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:east-remembrance-walk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "location:east-hospice-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:east-hospice-court",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9d3d0e53a1a8062ebc7d3e11e988068fea8f4f5a91d4feef0c88e80289b44032",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3d55da164e1a70c73074ae9aedca26796eb029fdf319b5faef46eaad90be4e88",
     "sha256": "3d55da164e1a70c73074ae9aedca26796eb029fdf319b5faef46eaad90be4e88",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "This sheltered court connects hospice kitchens, benches and sleeping ranges near the east road.",
       "useful_detail": "Guests can move between meals, receiving areas and rest without returning through the harbor crowds.",
-      "review_note": "Explains the sheltered connection among kitchens, receiving areas and sleeping ranges."
+      "review_note": "Benches, sleeping ranges and kitchens surround a sheltered connection for guests. The east-road placement and avoidance of harbor crowds give care a concrete and useful layout."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:east-hospice-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "location:first-meal-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1675c9927b937098334aa783665a9bc91e9749dae82768ecae1c983ccf8aa16a",
+    "sha256": "9ed56c6e3220652a765efc150a076a929bb2cbef5c2ee5deb71d63ae606fec88",
+    "decision": "revised",
     "source": [
-      "content/city-maps/dawnrest.json#location:first-meal-hall",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9d834aebd0a7681821040cf35cd6bce9ea762069aa5769268e18fc2d5361c6d0",
-    "sha256": "1675c9927b937098334aa783665a9bc91e9749dae82768ecae1c983ccf8aa16a",
-    "failed_tests": [],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
-      "identity": "Hungry arrivals are offered a first meal in this hall beside the hospice gardens.",
-      "useful_detail": "Emergency food is part of Lastlight’s refuge tradition, before questions of work or permanent residence.",
-      "review_note": "Preserves the First Meal custom verified in human-states.md: emergency welcome precedes work and residency questions."
+      "identity": "Hungry arrivals receive a first meal in this hall beside the hospice gardens.",
+      "useful_detail": "The neighboring hospice court leads to receiving areas and places to rest.",
+      "review_note": "Emergency food precedes payment, work and residence questions, making the founding promise materially useful. Waterfront supplies and the neighboring rest areas show how that welcome operates; the final route sentence was tightened during independent review."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:first-meal-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "location:meeting-fountain": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:meeting-fountain",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "754e513ea8b88275d4bf894d4410a9fd72350f216a4a6dac3f5a803b55cd350e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e91b1f417dcb0049b5aaecb57df303757351c38525947533c8c4715dfc7e7d00",
     "sha256": "e91b1f417dcb0049b5aaecb57df303757351c38525947533c8c4715dfc7e7d00",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Ships’ crews and pilgrims use this fountain as a meeting point where Dawnway branches into the lower streets.",
       "useful_detail": "The straight avenue from the basin leads uphill toward the sanctuary gate.",
-      "review_note": "Defines a clear fountain rendezvous and the uphill sanctuary avenue."
+      "review_note": "The branch point of Dawnway gives crews and pilgrims a shared marker. The fountain basin and straight uphill approach provide orientation without confusing it with the harbor basin."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:meeting-fountain",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:orchard-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:orchard-steps",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e5352646a851264f34c2a458081ab41fb6cde33d7a5eeac6ca9f0a1d6be80a76",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "80272bd1edf9b04d48b655eef7a25d43e999fcd44f3a9d95aa91459d3e7571b2",
     "sha256": "80272bd1edf9b04d48b655eef7a25d43e999fcd44f3a9d95aa91459d3e7571b2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "A stepped road and garden walks meet at this ring of trees above the old harbor.",
       "useful_detail": "Residents use it as a landmark among the winding approaches to houses and estates.",
-      "review_note": "Names the stepped-road meeting point among garden approaches."
+      "review_note": "A ring of trees at the junction of stepped road and garden walks supplies a recognizable local landmark. Houses and estates reached by winding approaches explain its ordinary usefulness."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:orchard-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:pilot-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:pilot-steps",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "96ad0011988bb9b1e7d827c97b7ea1a5fbf1a0214f534fac198101f0fd38db43",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "06736607b8e8e3acb5eba2c47f0172af0aa364d53af9bf4edbe51dda5d997045",
     "sha256": "06736607b8e8e3acb5eba2c47f0172af0aa364d53af9bf4edbe51dda5d997045",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Pilots climb from sheltered small-boat landings to a short street of outfitters here.",
       "useful_detail": "Shallow craft can come ashore near both harbor expertise and ship’s stores.",
-      "review_note": "Explains the pilots' connection from small-boat landings to outfitters."
+      "review_note": "The climb from sheltered small-boat landings to an outfitting street connects physical approach with specialized harbor work. Access to expertise is an inquiry opportunity, not guaranteed pilot service."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:pilot-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:covered-freight-sheds": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:covered-freight-sheds",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5e2ff4cdb39e8b421f424843deb02bce0c1fce936124cbfcc3775c678c514d5f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7ce2de5a2db0492bbd8aa9f3dc7f79000db2e4fb915102fef7d93391b030f111",
     "sha256": "7ce2de5a2db0492bbd8aa9f3dc7f79000db2e4fb915102fef7d93391b030f111",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Porters bring cargo straight from the freight quays into these long sheds.",
       "useful_detail": "Carters wait on the landward side to collect it; an unloaded consignment may remain here after its vessel departs.",
-      "review_note": "Keeps cargo storage independent of whether its unloading vessel remains alongside."
+      "review_note": "Long sheds sit between quay porters and landward carters. Cargo remaining after a vessel leaves is a useful custody-and-timing detail beyond the parent wharf’s broad movement pattern."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:covered-freight-sheds",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:grain-exchange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:grain-exchange",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e7d4ddb26fdb24836c78576dc35513c5fa0d3b5b6bf3e0657e23bcc344ccb095",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "266b706c5909bb8805b8f4e4f0cccf3621e1e7d90496689053db6cc20022ced8",
     "sha256": "266b706c5909bb8805b8f4e4f0cccf3621e1e7d90496689053db6cc20022ced8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Agents inspect grain samples beneath these arcades before buying for hospices, bakeries or merchant stores.",
       "useful_detail": "Buyers can compare a cargo’s quality and arrange its onward delivery.",
-      "review_note": "Names sample inspection for different grain buyers without inventing a guaranteed purchase."
+      "review_note": "Samples beneath arcades give the exchange a visible activity. Hospice, bakery and store buyers make the food’s destinations specific; comparison and delivery are appropriate services without invented prices."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:grain-exchange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:quay-weighhouse": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:quay-weighhouse",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ffa82d992d7fb5b650d2e1ad8ae394f078660c18c81619bb6dc7f69bfd866545",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0c7bdba51b33a442fc07fc48c74c6ca5e8c9634efcce29487dfa7c368f43b50f",
     "sha256": "0c7bdba51b33a442fc07fc48c74c6ca5e8c9634efcce29487dfa7c368f43b50f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Freight from the western berths is weighed here before being carted inland.",
       "useful_detail": "The weighhouse marks the transfer from waterfront handling to city delivery.",
-      "review_note": "Defines the weighhouse's place between waterfront handling and inland cartage."
+      "review_note": "The weighhouse is concise but clearly placed between western berths and inland carting. Its material context is less rich than the grain arcades, while its distinct transfer function remains useful and sufficient for a small working site."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:quay-weighhouse",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:common-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:common-hall",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "31628b5749d5844a89499e6c4dc9cdd7bcb2f748554cbd4abebadf3625f7a815",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "364e8a084c44420f4574a5f3dd6c73b01b97c328ebcca7d033c220de030eb483",
     "sha256": "364e8a084c44420f4574a5f3dd6c73b01b97c328ebcca7d033c220de030eb483",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Public business is heard in this civic hall below the processional square.",
       "useful_detail": "Residents bring questions about harbor contributions, supplies and hospitality for arrivals; the green outside serves as a gathering place.",
-      "review_note": "Identifies civic hearings concerning contributions, supplies and arrivals."
+      "review_note": "Public questions about contributions, supplies and hospitality make the civic hall meaningful. The green and processional square locate it without inventing a council constitution beyond the adopted compact."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:common-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:streamfoot-storeyard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1e7b634f35286a8ec4e2d20154b7e552f0a3a6be2022434d6e042cdda42b434f",
+    "sha256": "ce42d3a4881dc9b8d9afa9cccb0e5087d378100fa569b3f092fca0e3a80166a4",
+    "decision": "revised",
     "source": [
-      "content/city-maps/dawnrest.json#location:streamfoot-storeyard",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dc196f0d9d1b9cd7c4dad603a1a1b365e48f7ab94adea9a2ff01212b93c457ae",
-    "sha256": "1e7b634f35286a8ec4e2d20154b7e552f0a3a6be2022434d6e042cdda42b434f",
-    "failed_tests": [],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
-      "identity": "Carts deliver to narrow stores beside the channel’s tidal lower reach.",
-      "useful_detail": "Space for a loaded team to turn is limited, so drivers need to identify the right store before entering.",
-      "review_note": "Describes confined waterside storage and the turning problem for a loaded cart."
+      "identity": "Narrow stores crowd the channel’s tidal lower reach.",
+      "useful_detail": "Above the tidal reach, pedestrians use Red Roof Crossing, separate from this confined loading ground.",
+      "review_note": "Cramped stores on the tidal reach create a clear turning constraint. The upper pedestrian alternative is named directly, replacing generic advice to locate the correct store before entering."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:streamfoot-storeyard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 98.0,
+    "failed_tests": []
   },
   "location:red-roof-crossing": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:red-roof-crossing",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b5ee4e426bb7775309431f63c9bf9a4443b3a796ddaf8d144969add100f5d5ba",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1db74a78c0b0de69bb4b9512e94cd730b70d9aef9e27f3070a8de9ebf42f3c8e",
     "sha256": "1db74a78c0b0de69bb4b9512e94cd730b70d9aef9e27f3070a8de9ebf42f3c8e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "This short bridge joins working streets on opposite banks above the tidal reach.",
       "useful_detail": "It is a convenient pedestrian crossing and meeting point away from the loading yard below.",
-      "review_note": "Keeps a short bridge above tidal reach as a pedestrian crossing and meeting point."
+      "review_note": "The short bridge connects working streets above tidal water. Its distance from the confined loading yard creates a useful meeting and walking place without an invented danger."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:red-roof-crossing",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:harbor-light": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:harbor-light",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "84e118ce1c631b0c03395f0a064805bd812e417f34acaf8e43f6b62cecb95e0b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "dd732f51c8274ce2ce4895528c57f5f9aa76f99ca9b2e012d2085d3ea47b0de2",
     "sha256": "dd732f51c8274ce2ce4895528c57f5f9aa76f99ca9b2e012d2085d3ea47b0de2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "A seaward light stands on the rock at the entrance to Dawnrest’s southern basin.",
       "useful_detail": "It guides approaching crews toward the sheltered quays and marks the way back to open water.",
-      "review_note": "Identifies the seaward light at the southern basin entrance."
+      "review_note": "A light on the entrance rock identifies the southern basin from both approach and departure. It provides a precise navigational role without specifying unsupported fuel, technology or magical reach."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:harbor-light",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   },
   "location:southern-fish-sheds": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:southern-fish-sheds",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "327d1f8cda1cebd860763d8b60f60185d1854dc6e63103487c7dc495c44529ea",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b7bbe00dd7b2114c87c8f83fa534902500f66cc90ab629460ddc0f61d10fa401",
     "sha256": "b7bbe00dd7b2114c87c8f83fa534902500f66cc90ab629460ddc0f61d10fa401",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Fishing boats land at this sheltered quay, where the catch can be sorted under cover.",
       "useful_detail": "The sheds serve fish dealers and kitchen suppliers beside the boat landings.",
-      "review_note": "Describes sheltered fish landing and sorting for dealers and kitchens."
+      "review_note": "A sheltered landing and covered sorting area connect the boats with dealers and kitchens. The site remains a fish-working quay, distinct from the grain exchange and large freight sheds."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:southern-fish-sheds",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:courtyard-bakehouse": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:courtyard-bakehouse",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "cd3227d095b6b48de837e862ab434e5a940e19b3be114bacb306c2b540918cba",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "480a691dde147964bc71deddf337ed5756a1bb06eeddaaa51f798da3b5671b1f",
     "sha256": "480a691dde147964bc71deddf337ed5756a1bb06eeddaaa51f798da3b5671b1f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "A shared oven opens onto several lanes in New Hearths.",
       "useful_detail": "Neighbors bring dough from houses with little space for a private hearth and wait together for the firing.",
-      "review_note": "Explains shared baking for homes without enough hearth space."
+      "review_note": "Several lanes open onto an oven that small homes cannot provide individually. Waiting neighbors and their dough show the social value of shared equipment with exceptional economy."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:courtyard-bakehouse",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 99.5,
+    "failed_tests": []
   },
   "location:glaziers-yards": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/dawnrest.json#location:glaziers-yards",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3e2c44a91dac36e853a7ceb99624ef76f10b1487a45036bc7334c3fdb7b96606",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "87f8f4a4e20a32cbb865148b2400013d2739dc0712160ebb4df0d454a37e1583",
     "sha256": "87f8f4a4e20a32cbb865148b2400013d2739dc0712160ebb4df0d454a37e1583",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/dawnrest.json at edition 76",
+      "world/politics/human-states.md — Lastlight",
+      "world/politics/history.md — Lathander’s final battle and Dawnrest Settlement",
+      "world/politics/foundations-divinity.md — Lathander and Lastlight",
+      "world/politics/geography-seats.md — Lastlight and Vigil Sea"
+    ],
+    "source_verification": "Read all 32 current descriptions and the changed edition-76 originals. Verified the final sanctuary/refuge, approximate three-century history, loss of ordinary clerical spells, compact participants, First Meal and Names at Dawn against the owning political and divine-history sources. Maritime partners match human-states. All terrace, harbor, tidal-channel, kitchen and workshop details remain adopted city facts; no resurrection, new divine effect or unplayed emergency is introduced.",
+    "collection_review": "Read the full city and its 13 districts/18 sites together. Harbor work materially sustains refuge, while private remembrance, orchard homes, craft yards and shared ovens prevent every entry from becoming a shrine or supply receipt. The sanctuary landmark carries history beyond its district’s approach pattern. Independent review tightened First Meal Hall’s last sentence; other repeated orientation is needed for entries opened alone.",
     "evidence": {
       "identity": "Kiln sheds surround an open court used for fuel stacks, packing glazed wares and meeting suppliers.",
       "useful_detail": "Loads enter and leave by the southern road, avoiding the sanctuary crowds.",
-      "review_note": "Defines fuel, packing and supplier uses of the kiln court and southern road."
+      "review_note": "Kiln sheds enclose fuel and packing work around an open court. Southern-road access makes the relationship to the city’s religious crowds practical without turning craftwork into a permit problem."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/dawnrest.json",
-      "entry": "location:glaziers-yards",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   }
 }

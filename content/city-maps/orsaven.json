@@ -84,7 +84,7 @@
         161,
         184
       ],
-      "description": "Joiners and small waterfront businesses work beside the northern landing. Customers bring modest repairs directly to craftspeople, including the North Quay Glazier. Larger shipping contracts and underwriting are handled farther along the waterfront at the Exchange.",
+      "description": "Joiners, glassworkers and small waterfront businesses occupy the northern landing. Customers bring panes and modest craft repairs directly to workshops such as North Quay Glazier. The neighborhood’s scale is local work around the landing; larger shipping contracts and underwriting are handled farther along the waterfront at the Exchange.",
       "existing_name": "North Quay",
       "parent": "freight",
       "status": "Established district; newly drawn boundary"
@@ -296,7 +296,7 @@
         730,
         201
       ],
-      "description": "Scholars, workshops and Lamplight College occupy the planned northern streets. Surveyor’s Rule undertakes work for builders and carriers, and Kingsway Fountain is a useful meeting point. Astronomers’ Fall is a separate destination about two city miles uphill from Breakwater.",
+      "description": "Lamplight College, scholarly households and workshops occupy the planned northern streets. Surveyor’s Rule undertakes practical work for builders and carriers, while Kingsway Fountain marks a meeting point among the wider avenues. Astronomers’ Fall is a separate observatory about two city miles uphill from Breakwater, not a building within the college courts.",
       "existing_name": null,
       "parent": null,
       "status": "New map designation"
@@ -412,7 +412,7 @@
         922,
         535
       ],
-      "description": "Estates and walled garden compounds occupy the ground between the inner and outer walls. Gardenwall Court is a landmark among these quieter residential properties. Callers should confirm which household is receiving them; reaching the ward does not give access to its enclosed gardens.",
+      "description": "Estates and walled garden compounds occupy the ground between Orsaven’s inner and outer walls. Gardenwall Court marks this quieter residential belt beyond the denser center. The enclosing walls divide separate household gardens; a visit to one does not open the others.",
       "existing_name": null,
       "parent": null,
       "status": "New map designation"
@@ -460,7 +460,7 @@
         960,
         796
       ],
-      "description": "A broad plaza inside the eastern wall gate gathers arrivals from the Caereth road before streets divide toward the markets. Travelers can meet companions or arrange directions here. Nearby shops serve local households as well as coach passengers.",
+      "description": "A broad plaza lies just inside the eastern wall gate, where Caereth-road arrivals gather before the streets divide toward the markets. Coach passengers and nearby households share the surrounding shops. The open arrival space gives way to narrower market streets farther in.",
       "existing_name": null,
       "parent": null,
       "status": "New map designation"
@@ -676,7 +676,7 @@
         378,
         1143
       ],
-      "description": "Cooperages and carters’ courts serve the southwestern fortified crossing and western road. The western gate infirmary has also acted as the city’s dispatch point for hospice correspondence. Travelers can arrange freight handling, cask work or inquire about the relay here.",
+      "description": "Cooperages and carters’ courts serve the southwestern fortified crossing and western road. Cask work and road freight share this approach to the city’s exit. The western gate infirmary is also a dispatch point associated with the hospice-road correspondence relay.\n\nKnown history: On Day 165, two sealed letters were entrusted through that relay; the dispatch office is distinct from Nalia Sedgewick’s private household.",
       "existing_name": null,
       "parent": null,
       "status": "New map designation"
@@ -732,7 +732,7 @@
         626,
         1052
       ],
-      "description": "Crowded craft yards and workers’ homes follow the older southern defenses. The old wall helps orient visitors among the lanes. For scaffold frames, trestles and lifting tackle, nearby Hammer Court’s Old Arch yard is the more precise destination.",
+      "description": "Crowded craft yards and workers’ homes follow Orsaven’s older southern defenses. The old wall remains a landmark among the close lanes. Nearby Hammer Court supplies more specialized building support through Old Arch Scaffold Yard, whose frames and lifting tackle serve work beyond the household yards.",
       "existing_name": null,
       "parent": null,
       "status": "New map designation"
@@ -808,7 +808,7 @@
         590,
         368
       ],
-      "description": "Aristocratic households occupy this old quarter. Family claims and the Belgrave–Rethwyn remembrance preserve disagreements dating to Ossent’s division from Crownsunder. Formal receptions and private business take place in separate household rooms; callers need an introduction or appointment with the person they seek.",
+      "description": "Aristocratic households occupy this old quarter, with separate rooms for formal receptions and private business. Introductions, witnessed accounts and household reputation carry weight among families whose claims reach back across the division of Ossent and Crownsunder.\n\nKnown history: The Belgrave–Rethwyn remembrance honored a family’s dead while preserving disagreement over the Harrowfield Saber’s provenance. A private household visit and the public exhibition at Three Bells Square were different occasions.",
       "existing_name": "Old Crown Ward",
       "parent": null,
       "status": "Established district; newly drawn boundary"
@@ -944,7 +944,7 @@
         333,
         501
       ],
-      "description": "Inns, shops and household trades surround Three Bells Square. House Belgrave exhibited the Harrowfield Saber there, while Petronel Clove teaches fencing and makes masks nearby. Carters know a working yard by its blue shutters behind the quarter’s public frontage.",
+      "description": "Inns, shops and household trades surround Three Bells Square. Petronel Clove teaches fencing and makes masks nearby, while a working carters’ yard lies behind the public frontage, recognizable by blue shutters.\n\nKnown history: House Belgrave exhibited the Harrowfield Saber in the square, bringing a contested family heirloom into the quarter’s public life.",
       "existing_name": null,
       "parent": null,
       "status": "New map designation"
@@ -1000,7 +1000,7 @@
         303,
         698
       ],
-      "description": "Silk workshops stand beside workers’ lodgings and galleries. The party has heard workers making music in a drying gallery, and the Folded Stage provides a formal performance venue. A Watch-governed public stair and a separately owned covered arcade offer different routes through the neighborhood.",
+      "description": "Silk workshops, workers’ lodgings and drying galleries occupy the western silk market. The Folded Stage supplies a formal performance venue among them. A Watch-governed public stair and a separately owned covered arcade offer different routes through the neighborhood.\n\nKnown history: The party heard workers making music in a drying gallery during its earlier city visits; that gathering was part of workshop life, not a standing public performance service.",
       "existing_name": "Western silk market",
       "parent": null,
       "status": "Established district; newly drawn boundary"
@@ -1084,7 +1084,7 @@
         587,
         760
       ],
-      "description": "The courthouse, Arsenal pay hall and royal land-records office occupy Orsaven’s old civic quarter. Between them are dining rooms, The Ninth Shelf’s maps and manuscripts, and Osprey Lane’s former apothecary. Visitors should name the relevant office when seeking a hearing, payment or record.",
+      "description": "The courthouse, Arsenal pay hall and royal land-records office occupy Orsaven’s old civic quarter. Dining rooms and manuscript shops sit among the offices, including Wren’s Table and The Ninth Shelf. Osprey Lane preserves the address of Tavian Brune’s former apothecary, a separate household-scale setting amid the public institutions.",
       "existing_name": "Crownward",
       "parent": null,
       "status": "Established district; newly drawn boundary"
@@ -1192,7 +1192,7 @@
         847,
         731
       ],
-      "description": "Religious, scholarly and residential compounds occupy the inner city’s eastern arc. Walled gardens shape the streets, but the buildings belong to separate institutions. Visitors seeking counsel, records or admission need the name of the particular house they wish to approach.",
+      "description": "Religious, scholarly and residential compounds follow the inner city’s eastern arc. Walled gardens shape the streets between them. Separate institutions and households occupy the compounds and set their own access arrangements.",
       "existing_name": null,
       "parent": null,
       "status": "New map designation"
@@ -1256,7 +1256,7 @@
         403,
         870
       ],
-      "description": "Stalls, cloth sellers, inns and craft shops fill the compact old center. Old Crown Market has a tailor who fitted the party’s formal clothes; the Marigold Playhouse offers evening performances. Allow time for alterations or other commissioned work before collection.",
+      "description": "Stalls, cloth sellers, inns and craft shops crowd the compact old center. Old Crown Market’s tailoring and the Marigold Playhouse’s evening performances serve different parts of the neighborhood’s day. Commissions and alterations are collected later, while ordinary shopping continues in the surrounding lanes.\n\nKnown history: The party’s formal outfits were fitted here and collected after alteration.",
       "existing_name": null,
       "parent": null,
       "status": "New map designation"
@@ -1396,7 +1396,7 @@
         180,
         521
       ],
-      "description": "Bonded stores, the passenger ferry and Orsaven Exchange occupy the central waterfront. Merchants arrange freight and identify their goods; the Watch handles custody when an investigation requires it. Exchange Hall provides commercial introductions, while the ferry’s counting office handles ferry business.",
+      "description": "Bonded stores, the passenger ferry and Orsaven Exchange occupy the central waterfront. Exchange Hall connects carriers, buyers and underwriters, while the ferry keeps its own counting office. The public Riverwalk follows this working bank, giving the quay a place for an evening stroll as well as business.\n\nKnown history: In the salvage inquiry, merchants identified their property and the Watch took custody at Harrowgate Yard; commercial introductions and official custody remained separate roles.",
       "existing_name": "West Quay",
       "parent": "freight",
       "status": "Established district; newly drawn boundary"
@@ -1496,7 +1496,7 @@
         222,
         995
       ],
-      "description": "Bonded stores and heavy repair yards line the southern waterfront. A red-wheel gate identifies the wool warehouse; Breakwater Smithy repairs boat fittings, gaffs and fishing spears. The Lower Waterworks control a gate whose last recorded failure required an apprentice’s rescue.",
+      "description": "Bonded stores and heavy repair yards line the southern waterfront. A red wheel painted on a gate identifies the wool warehouse; Breakwater Smithy repairs boat fittings, gaffs and fishing spears, while Southbank Repairs handles salvage work. The Lower Waterworks stands among this river infrastructure.\n\nKnown history: Its gate failed on Day 163 and V rescued an apprentice. The last recorded account left repair pending; the atlas does not establish a later return to service.",
       "existing_name": "South Quay",
       "parent": "freight",
       "status": "Established district; newly drawn boundary"
@@ -1511,7 +1511,7 @@
         130,
         445
       ],
-      "description": "Orsaven’s western quays receive goods through its protected commercial channel. North Quay serves smaller craft trades, West Quay combines shipping business and ferry traffic, and South Quay handles bonded cargo and heavier repairs. Brokers, crews and Watch officers work here with different responsibilities.",
+      "description": "Orsaven’s western quays receive goods through its protected commercial channel. North Quay’s smaller craft trades give way to West Quay’s Exchange and ferry, then South Quay’s bonded cargo and heavier repairs. Crews, traders, underwriters and Watch officers share the waterfront without sharing the same authority over a shipment or investigation.",
       "existing_name": "Western freight district",
       "parent": null,
       "status": "Established district; newly drawn boundary",
@@ -1578,7 +1578,7 @@
       "category": "District",
       "xy": null,
       "zone": "old-crown",
-      "description": "This aristocratic quarter is associated with the Belgrave–Rethwyn remembrance and conflicting family accounts of the Harrowfield Saber. Household visits offer a more personal view of that history than its public exhibition at Three Bells Square.",
+      "description": "Old Crown Ward’s aristocratic homes hold formal receptions and private household business. They belong to the old capital’s culture of inherited claims, witnessed accounts and family reputation.\n\nKnown history: The Belgrave–Rethwyn remembrance concerned the Harrowfield Saber. The family honored its dead while a lender retained custody; conflicting accounts of the blade’s provenance remained unresolved.",
       "world_name": "Old Crown Ward",
       "placement": "district boundary; newly assigned",
       "source_key": "states"
@@ -1593,7 +1593,7 @@
         539
       ],
       "zone": "bell",
-      "description": "A public meeting square surrounded by inns, shops and household trades. House Belgrave exhibited the Harrowfield Saber here, bringing a disputed family heirloom before the city.",
+      "description": "Inns, shops and household trades surround this public meeting square in Three Bells Ward. Petronel Clove’s fencing and maskmaking establishment lies nearby.\n\nKnown history: House Belgrave exhibited the Harrowfield Saber here, bringing a disputed family heirloom before the city without settling the rival family accounts.",
       "world_name": "Three Bells Square",
       "placement": "new schematic city position",
       "source_key": "states"
@@ -1605,7 +1605,7 @@
       "category": "District",
       "xy": null,
       "zone": "freight",
-      "description": "Orsaven’s western quays handle shipping, stores and repairs. Exchange contacts arrange freight; individual yards receive it. Bellmont’s inventory helped identify recovered goods at Harrowgate during the salvage inquiry.",
+      "description": "Orsaven’s western waterfront holds shipping offices, stores and repair yards along a protected trade channel. Exchange contacts arrange freight, while individual yards receive goods.\n\nKnown history: During the salvage inquiry, Bellmont’s inventory helped identify recovered property at Harrowgate Yard. The Watch’s custody was separate from the trading house’s ownership evidence.",
       "world_name": "Western freight district",
       "placement": "district boundary; newly assigned",
       "source_key": "states"
@@ -1620,7 +1620,7 @@
         558
       ],
       "zone": "west-quay",
-      "description": "A bonded freight yard on West Quay. During the salvage inquiry, Bellmont identified goods from its inventory here and the Watch took custody of goods and detained suspects.",
+      "description": "A bonded freight yard on West Quay, where merchants’ goods pass into yard storage. It belongs to the central waterfront’s network of warehouses, ferry business and Exchange contacts.\n\nKnown history: During the Day 163 salvage inquiry, Bellmont identified property from its inventory here. The Watch took custody of recovered goods and detained suspects; those actions did not establish a verdict against every person at the yard.",
       "world_name": "Harrowgate Yard",
       "placement": "new schematic city position",
       "source_key": "states"
@@ -1647,7 +1647,7 @@
         361
       ],
       "zone": "eastgate",
-      "description": "An Eastgate inn offering rooms, horse stabling and correspondence. It accommodated the party and all four horses on Day 324, making it an established address for a return visit or waiting letter.",
+      "description": "The Copper Hart is an Eastgate inn with rooms, horse stabling and correspondence services, among the coach yards serving the Caereth road.\n\nKnown history: It accommodated the party and all four horses on Day 324. The inn is an established correspondence address.",
       "world_name": "Copper Hart",
       "placement": "new schematic city position",
       "source_key": "a3"
@@ -1659,7 +1659,7 @@
       "category": "District",
       "xy": null,
       "zone": "west-quay",
-      "description": "The central waterfront combines bonded stores, the passenger ferry and the Exchange. Bluewater warehouse and Harrowgate Yard are separate stops associated with the waterfront fire and salvage inquiries.",
+      "description": "West Quay’s central waterfront combines bonded stores, the passenger ferry and Orsaven Exchange. Riverwalk runs beside this working bank.\n\nKnown history: Bluewater warehouse and Harrowgate Yard were separate stops in the fire and salvage inquiries, with different evidence and custody roles.",
       "world_name": "West Quay",
       "placement": "district boundary; newly assigned",
       "source_key": "a3"
@@ -1674,7 +1674,7 @@
         605
       ],
       "zone": "west-quay",
-      "description": "A West Quay warehouse that reported 340 gp of missing wool, dye, brass and linen during the fire inquiry. Its stock discrepancy was evidence of lost property; it did not establish what caused the fires.",
+      "description": "Bluewater is a warehouse on West Quay, among the central waterfront’s stores and shipping businesses.\n\nKnown history: During the Day 162 fire inquiry, it reported 340 gp of missing stock, including wool, dye, brass and linen. The discrepancy evidenced missing property; it did not establish the cause of the fires.",
       "world_name": "Bluewater warehouse",
       "placement": "new schematic city position",
       "source_key": "a3"
@@ -1689,7 +1689,7 @@
         1148
       ],
       "zone": "south-quay",
-      "description": "A salvage contractor’s premises on South Quay. Original records secured here helped the waterfront inquiry. Visitors with questions about recovered material or salvage work can seek the contractor at this yard.",
+      "description": "Southbank Repairs is a salvage contractor’s yard among South Quay’s storage and repair premises. Recovered material and salvage work belong to its ordinary business.\n\nKnown history: Original records secured here during the waterfront inquiry supplied evidence about the salvage operation.",
       "world_name": "Southbank Repairs",
       "placement": "new schematic city position",
       "source_key": "a3"
@@ -1704,7 +1704,7 @@
         1190
       ],
       "zone": "south-quay",
-      "description": "A water-control gate on South Quay. On Day 163, V rescued a seventeen-year-old apprentice from a ledge above the torrent after the gate failed. Repair was still pending when the party left; confirm its condition with the crew before relying on it.",
+      "description": "A water-control gate on South Quay, with a ledge above the flow through the works. Its last recorded condition followed a failure, with repair still pending; safe operation has not subsequently been established in the atlas.\n\nKnown history: On Day 163, V rescued a seventeen-year-old apprentice from the ledge above the torrent.",
       "world_name": "Lower Waterworks",
       "placement": "new schematic city position",
       "source_key": "a3"
@@ -1719,7 +1719,7 @@
         674
       ],
       "zone": "silk",
-      "description": "A religious institution in the western silk market whose records were examined during an inquiry. The records area had suffered genuine water damage. Custodian permission is required for restricted material.",
+      "description": "Saint Orlan’s is a religious institution in the western silk market with a restricted records area. Custodians control access to that material.\n\nKnown history: The party examined records here during its inquiry on Day 164. The records area had suffered genuine water damage; permission for that examination was specific to the visit.",
       "world_name": "Saint Orlan’s",
       "placement": "new schematic city position",
       "source_key": "a3"
@@ -1734,7 +1734,7 @@
         388
       ],
       "zone": "old-crown",
-      "description": "An Old Crown Ward venue with a private rooftop available by arrangement. V and Elara previously booked it for an evening through the following morning for 8 gp; a future booking requires its own terms.",
+      "description": "The Gilded Heron is an Old Crown Ward venue with a private rooftop available by arrangement.\n\nKnown history: V and Elara booked the rooftop for the evening of Day 164 through the following morning for 8 gp. Those terms record that visit; a future booking requires its own agreement.",
       "world_name": "Gilded Heron",
       "placement": "new schematic city position",
       "source_key": "a3"
@@ -1746,7 +1746,7 @@
       "category": "District",
       "xy": null,
       "zone": "crownward",
-      "description": "Orsaven’s civic quarter contains the courthouse, pay hall and record offices. The Quenwood inquiry connected its public proceedings with nearby households and Tavian Brune’s former apothecary on Osprey Lane.",
+      "description": "Crownward is Orsaven’s old civic quarter, with the courthouse, military pay hall and royal records offices among dining rooms and manuscript shops.\n\nKnown history: The Quenwood inquiry connected public proceedings here with nearby households and Tavian Brune’s former apothecary on Osprey Lane. Those are separate places within the quarter.",
       "world_name": "Crownward",
       "placement": "district boundary; newly assigned",
       "source_key": "a4"
@@ -1761,7 +1761,7 @@
         704
       ],
       "zone": "crownward",
-      "description": "The Crownward lane where Tavian Brune kept his apothecary. It is a known address from the inquiry, but the former business does not establish a shop operating there now.",
+      "description": "Osprey Lane is a Crownward address associated with Tavian Brune’s former apothecary, among the old civic quarter’s households and offices.\n\nKnown history: The party visited Brune in the Day 165 inquiry. That former business establishes a known address, not a shop confirmed to be operating there now.",
       "world_name": "Osprey Lane",
       "placement": "new schematic city position",
       "source_key": "a4"
@@ -1776,7 +1776,7 @@
         755
       ],
       "zone": "crownward",
-      "description": "A Crownward residential courtyard visited during the investigation. The Sedgewick connection also figured in two sealed letters entrusted to Nalia for the old western infirmary relay.",
+      "description": "A residential courtyard in Crownward, with a gate and washhouse belonging to its ordinary household setting. Nalia Sedgewick is the party’s known contact here.\n\nKnown history: The party visited on Day 165 during the investigation. Nalia later entrusted two sealed letters to the old western infirmary relay; this private household is distinct from the relay’s city dispatch office.",
       "world_name": "Sedgewick courtyard",
       "placement": "new schematic city position",
       "source_key": "a4"
@@ -1791,7 +1791,7 @@
         701
       ],
       "zone": "crownward",
-      "description": "A Crownward seller of maps and manuscripts. The party bought six Ossent maps and a botanical manuscript here; original royal surveys are held separately in the Crown’s supervised collection.",
+      "description": "The Ninth Shelf sells maps and manuscripts among Crownward’s civic offices and dining rooms. Its stock is separate from the original royal surveys held in the Crown’s supervised collection.\n\nKnown history: The party bought six Ossent maps and a botanical manuscript here.",
       "world_name": "The Ninth Shelf",
       "placement": "new schematic city position",
       "source_key": "a5"
@@ -1821,7 +1821,7 @@
         553
       ],
       "zone": "bell",
-      "description": "Petronel Clove’s fencing and maskmaking establishment near Three Bells. The party has fenced here; visitors can ask about instruction or the maskmaking trade.",
+      "description": "Petronel Clove teaches fencing and makes masks at this establishment near Three Bells.\n\nKnown history: The party has fenced here; further instruction or mask work remains a matter to discuss with Clove.",
       "world_name": "Left-Hand Glove",
       "placement": "new schematic city position",
       "source_key": "a5"
@@ -1836,7 +1836,7 @@
         700
       ],
       "zone": "crownward",
-      "description": "A Crownward dining room where V, Mara and Elara shared a meal. It provides a place to meet or dine among the quarter’s civic offices.",
+      "description": "Wren’s Table is a dining room among Crownward’s civic offices, a place for a meal or a meeting within the old quarter.\n\nKnown history: V, Mara and Elara shared a meal here during their earlier city visits.",
       "world_name": "Wren’s Table",
       "placement": "new schematic city position",
       "source_key": "a5"
@@ -1851,7 +1851,7 @@
         670
       ],
       "zone": "silk",
-      "description": "A working drying gallery in the western silk market where the party heard workers making music. Its gatherings are part of workshop life, rather than a separately established public performance service.",
+      "description": "A working drying gallery among the western silk market’s workshops and lodgings. It belongs to the neighborhood’s cloth work rather than a separately established public performance service.\n\nKnown history: The party heard workers making music here during its city visits.",
       "world_name": "Workers’ drying gallery",
       "placement": "new schematic city position",
       "source_key": "a5"
@@ -1866,7 +1866,7 @@
         463
       ],
       "zone": "west-quay",
-      "description": "A public riverside promenade on West Quay. V and Elara walked here after dinner; it remains a waterfront destination for a stroll without needing a boat or shipping business.",
+      "description": "A public riverside promenade follows West Quay beside its stores, ferry and Exchange business. It provides a walk along the working waterfront.\n\nKnown history: V and Elara walked here after dinner.",
       "world_name": "Riverwalk",
       "placement": "new schematic city position",
       "source_key": "a5"
@@ -1881,7 +1881,7 @@
         851
       ],
       "zone": "market",
-      "description": "An Old Market theater with its own troupe, wardrobe staff and box office. On Day 170 the company staged the public funeral of Madame Velvet’s stage name. Ask the box office about performances or the company about troupe business.",
+      "description": "The Marigold is an Old Market theater with its own troupe, wardrobe staff and box office, among the compact center’s inns and craft shops.\n\nKnown history: On Day 170, the company staged a public funeral for Madame Velvet’s stage name. It was the retirement of a theatrical identity, not a report of the performer’s death.",
       "world_name": "Marigold Playhouse",
       "placement": "new schematic city position",
       "source_key": "a6"
@@ -1896,7 +1896,7 @@
         1126
       ],
       "zone": "bridgeward",
-      "description": "A working cooper’s yard in Bridgeward, linked to the Marigold inquiry on Day 170. A witness identified a green door and yellow sun behind the yard; those details matter when retracing the particular address.",
+      "description": "A working cooper’s yard in Bridgeward, among the cask makers and road trades serving the western crossing.\n\nKnown history: During the Day 170 Marigold inquiry, a witness identified a green door and yellow sun behind the yard.",
       "world_name": "Cooper’s Yard",
       "placement": "new schematic city position",
       "source_key": "a6"
@@ -1926,7 +1926,7 @@
         469
       ],
       "zone": "palace",
-      "description": "The Crown’s griffons are housed and tended in the royal mews. The buildings lie within the controlled palace precinct, so a visit requires arranged access.",
+      "description": "The Crown’s griffons are housed and tended in the royal mews within the controlled palace precinct. Keepers use a hawking shed and reinforced enclosure to feed and handle the animals; a visit requires arranged access.\n\nKnown history: On Day 171, V helped keeper Perrin Gorse bring the escaped griffon Bracken back alive and unharmed. Feeding cuts had contributed to her hunger. Edda Renn ordered full rations restored; sustained compliance with that order was not established by the visit.",
       "world_name": "Royal mews",
       "placement": "new schematic city position",
       "source_key": "a6"
@@ -1941,7 +1941,7 @@
         839
       ],
       "zone": "crownward",
-      "description": "A public Crownward office handling military pay. Pensioners brought a protest here, making it a known contact for the capital’s military payment system.",
+      "description": "The Arsenal pay hall is a public Crownward office handling military pay, separate from the guarded Royal Treasury. Pensioners and their dependents have practical reasons to deal with this part of the capital’s civic quarter.\n\nKnown history: Pensioners brought a protest here. That recorded protest establishes neither a later settlement nor payment to every claimant.",
       "world_name": "Arsenal pay hall",
       "placement": "new schematic city position",
       "source_key": "a6"
@@ -1956,7 +1956,7 @@
         502
       ],
       "zone": "west-quay",
-      "description": "The Exchange connects carriers, underwriters and buyers on West Quay. It has paid for evidence concerning merchant losses and offers commercial introductions; any contract still depends on the parties agreeing to its terms.",
+      "description": "Orsaven Exchange connects carriers, underwriters and buyers on West Quay. Its hall provides commercial introductions and hosts the Lowland Contracts Reception, bringing prospective partners into the same room. Each contract depends on its parties’ agreement.\n\nKnown history: The Exchange paid for evidence concerning merchant losses in the waterfront inquiry; that role did not transfer the Watch’s custody powers to merchants.",
       "world_name": "Orsaven Exchange",
       "placement": "new schematic city position",
       "source_key": "a6"
@@ -1986,7 +1986,7 @@
         875
       ],
       "zone": "market",
-      "description": "A trading place within Old Market Ward, including the tailor who fitted formal outfits for V, Mara and Cirren. The clothes required alteration and a later collection visit.",
+      "description": "Old Crown Market is a trading place within Old Market Ward, including a tailor who undertakes fitted formal clothing among the neighborhood’s shops.\n\nKnown history: V, Mara and Cirren were fitted here on Day 171. The altered outfits were collected that evening.",
       "world_name": "Old Crown Market",
       "placement": "new schematic city position",
       "source_key": "a6"
@@ -2001,7 +2001,7 @@
         1261
       ],
       "zone": "bridgeward",
-      "description": "The infirmary has served as Orsaven’s dispatch point for the western hospice-road relay. Two sealed letters were traced through that network. For a new dispatch, confirm the current carrier and reply arrangements.",
+      "description": "The western gate infirmary is Orsaven’s city dispatch point for the hospice-road relay, distinct from Nalia Sedgewick’s household. The route’s first scheduled destination is Morncombe, about forty-five road miles west; smaller hospices lie on branches beyond.\n\nKnown history: Two sealed letters were entrusted to the relay on Day 165. That dispatch alone did not establish arrival at the final recipients, and new correspondence requires its own carrier and reply arrangements.",
       "world_name": "Western gate infirmary",
       "placement": "new schematic city position",
       "source_key": "a6"
@@ -2016,7 +2016,7 @@
         746
       ],
       "zone": "silk",
-      "description": "The local Watch office covers routes including the silk market’s public stair. The neighboring covered arcade is separately owned, so identify the exact passage when reporting an access problem.",
+      "description": "The local Watch annex covers public routes including the silk market stair. The neighboring covered arcade belongs to a separate private owner, so the two passages have different authorities.\n\nKnown history: Sgt Rill Desen received evidence and arranged witness interviews here during the city inquiries; those particular cases do not grant the party general Watch powers.",
       "world_name": "Western District Watch Annex",
       "placement": "new schematic city position",
       "source_key": "a6"
@@ -2028,7 +2028,7 @@
       "category": "Unplaced",
       "xy": null,
       "zone": null,
-      "description": "A Keeper-tended burial place in the Orsaven area. Its exact position remains unestablished. It is distinct from the burial ground north of Rethwyn manor.",
+      "description": "A Keeper-tended burial place in the Orsaven area. Its exact position remains unestablished. It is distinct from the burial ground north of Rethwyn manor.\n\nKnown history: On Day 170, V and Cirren rescued an injured Keeper here. The Keepers then cordoned the site for repair and inspection.",
       "world_name": "Burial hillside",
       "placement": "exact city location remains open",
       "source_key": "a6"
@@ -2040,7 +2040,7 @@
       "category": "District",
       "xy": null,
       "zone": "north-quay",
-      "description": "The northern landing serves joiners and small waterfront businesses. Bring a modest craft or repair job here; freight contracts and underwriting are handled at the Exchange farther along the waterfront.",
+      "description": "Joiners and small waterfront businesses work beside Orsaven’s northern landing. Glass fitting and modest craft repairs belong to this part of the quays, while freight contracts and underwriting are handled farther along at the Exchange.",
       "world_name": "North Quay",
       "placement": "district boundary; newly assigned",
       "source_key": "a6"
@@ -2067,7 +2067,7 @@
         384
       ],
       "zone": "eastgate",
-      "description": "An Eastgate coach dealer where the party bought its carriage. Travelers seeking a vehicle can inquire here before taking the Caereth road; the nearby Spare Axle handles outfitting and repairs.",
+      "description": "Vossick’s sells coaches in Eastgate, among the yards and stables serving the Caereth road. Nearby Spare Axle undertakes outfitting and repairs, keeping vehicle purchase and workshop service distinct.\n\nKnown history: The party bought its carriage at Vossick’s.",
       "world_name": "Vossick’s coach yard",
       "placement": "new schematic city position",
       "source_key": "a6"
@@ -2082,7 +2082,7 @@
         776
       ],
       "zone": "crownward",
-      "description": "The Crownward courthouse hosted the Quenwood trial. It is the destination for the case’s public legal proceedings, separate from the neighborhood sites and household accounts involved in the investigation.",
+      "description": "Orsaven’s courthouse is one of Crownward’s public civic institutions, among the pay hall, records offices and dining rooms.\n\nKnown history: It hosted the Quenwood trial. The public legal proceedings here were distinct from the household visits and neighborhood evidence that formed the investigation.",
       "world_name": "Orsaven courthouse",
       "placement": "new schematic city position",
       "source_key": "q"
@@ -2157,7 +2157,7 @@
         421
       ],
       "zone": "west-quay",
-      "description": "A West Quay workshop for canvas repairs and rope splicing. Boat crews and other customers can bring torn coverings or damaged lines for assessment.",
+      "description": "A West Quay workshop repairing canvas and splicing rope for boat crews. Damaged lines and coverings are assessed here for repair.",
       "world_name": "Reedbank Sail Loft",
       "placement": "new schematic city position",
       "source_key": "market"
@@ -2172,7 +2172,7 @@
         307
       ],
       "zone": "eastgate",
-      "description": "An Eastgate repairer of surveying instruments. Staff can assess a requested alteration and quote for feasible custom work. Route surveys themselves are undertaken by Surveyor’s Rule in Lamplight Ward.",
+      "description": "An Eastgate workshop repairing surveying instruments and assessing custom alterations. Route surveys themselves are commissioned separately at Surveyor’s Rule in Lamplight Ward.",
       "world_name": "Gatehouse Instrument Repair",
       "placement": "new schematic city position",
       "source_key": "market"
@@ -2187,7 +2187,7 @@
         243
       ],
       "zone": "green",
-      "description": "A Green Court bakery supplying bread to local households and inns. Groups preparing provisions can ask about the quantity and timing of an order.",
+      "description": "Bread from this Green Court bakery supplies local households and inns. Orders for a traveling group need an agreed quantity and timing.",
       "world_name": "Ember Crust Bakehouse",
       "placement": "new schematic city position",
       "source_key": "market"
@@ -2217,7 +2217,7 @@
         728
       ],
       "zone": "silk",
-      "description": "A silk-market clothier repairing coats and making weatherproof clothing for drovers. It serves practical road wear; the party’s formal outfits came from the Old Crown Market tailor.",
+      "description": "Coat repairs and weatherproof drovers’ clothing are the specialty of this silk-market clothier.",
       "world_name": "Two Spindles Clothiers",
       "placement": "new schematic city position",
       "source_key": "market"
@@ -2232,7 +2232,7 @@
         253
       ],
       "zone": "avenue",
-      "description": "A Kingsway business helping residents compose household letters and petitions. The writer can prepare a clear request; the receiving office decides whether to grant it.",
+      "description": "A Kingsway writing business for household letters and petitions, serving residents who need help putting their news or requests into words.",
       "world_name": "Lark Street Letter Writer",
       "placement": "new schematic city position",
       "source_key": "market"
@@ -2247,7 +2247,7 @@
         790
       ],
       "zone": "south-quay",
-      "description": "A South Quay smith repairing fishing spears, gaffs and metal boat fittings. Bring individual metalwork here; full hull work belongs at a shipwright’s yard.",
+      "description": "Fishing spears, gaffs and metal boat fittings are repaired at this South Quay smithy. Work on a whole hull belongs to a shipwright’s yard.",
       "world_name": "Breakwater Smithy",
       "placement": "new schematic city position",
       "source_key": "market"
@@ -2262,7 +2262,7 @@
         1122
       ],
       "zone": "south-garden",
-      "description": "A Southgarden repair shop specializing in resoling boots for dispatch riders and foot couriers. Travelers can bring worn footwear for assessment before another journey.",
+      "description": "A Southgarden boot-repair shop serving dispatch riders, foot couriers and other travelers. Its specialty is resoling footwear for the next stretch of road.",
       "world_name": "Last Turn Boot Repair",
       "placement": "new schematic city position",
       "source_key": "market"
@@ -2307,7 +2307,7 @@
         1000
       ],
       "zone": "artisans",
-      "description": "A Hammer Court yard renting scaffold frames, trestles and lifting tackle. Builders can hire equipment for repairs and heavy work, with transport and use arranged for the particular job.",
+      "description": "Scaffold frames, trestles and lifting tackle are hired from this Hammer Court yard. Its equipment serves repairs and heavy building work; transport and use are settled for each job.",
       "world_name": "Old Arch Scaffold Yard",
       "placement": "new schematic city position",
       "source_key": "market"
@@ -2322,7 +2322,7 @@
         532
       ],
       "zone": "west-quay",
-      "description": "A West Quay trading house whose inventory identified goods recovered during the salvage inquiry. Bellmont established its ownership claims; the Watch handled custody at Harrowgate Yard.",
+      "description": "A West Quay trading house whose commercial inventory provided a reference for identifying recovered cargo.\n\nKnown history: During the Days 163–164 salvage inquiry, Bellmont established ownership claims to recovered goods. The Watch held the seized material at Harrowgate Yard.",
       "world_name": "Bellmont Trading House",
       "placement": "new schematic city position",
       "source_key": "states"
@@ -2337,7 +2337,7 @@
         507
       ],
       "zone": "west-quay",
-      "description": "The Exchange’s hall hosts the Lowland Contracts Reception and provides a public commercial-records area. The party made inquiries here on Day 327. Receptions offer introductions to buyers, carriers and underwriters.",
+      "description": "The Exchange hall hosts the Lowland Contracts Reception, bringing buyers, carriers and underwriters together for introductions. It also provides a public commercial-records area.\n\nKnown history: The party made inquiries here on Day 327.",
       "world_name": "Exchange Hall",
       "placement": "new schematic city position",
       "source_key": "states"
@@ -2352,7 +2352,7 @@
         555
       ],
       "zone": "bell",
-      "description": "A blue-shuttered carters’ yard near Three Bells, identified during the Day 165 investigation. It is separate from the carters’ court at Bridgeward.",
+      "description": "A blue-shuttered carters’ yard near Three Bells, separate from the carters’ court at Bridgeward.\n\nKnown history: The yard was identified during the Day 165 investigation.",
       "world_name": "Three Bells carters’ yard",
       "placement": "new schematic city position",
       "source_key": "a4"
@@ -2367,7 +2367,7 @@
         543
       ],
       "zone": null,
-      "description": "The protected waterway serving Orsaven’s shipwrights, freight quays and passenger ferry has no recorded proper name. It belongs to a different river system from the Miregate. Reach Miregate Keep by the southern land road before arranging passage there.",
+      "description": "Orsaven’s protected commercial waterway serves its shipwrights, freight quays and passenger ferry. It belongs to a different river system from the Miregate; the route to Miregate Keep begins by land through the southern approach. The channel’s proper name remains unrecorded.",
       "world_name": "Orsaven’s principal trade channel",
       "placement": "new schematic city position",
       "source_key": "geo"
@@ -2382,7 +2382,7 @@
         717
       ],
       "zone": "crownward",
-      "description": "The royal collection holds the original post-Convergence survey of the collapsed western crossing. On Day 325 its keeper supervised the party’s examination and provided an authenticated copy. The original remained in Crown custody; the map room’s street address is unrecorded.",
+      "description": "The royal map collection preserves the original post-Convergence survey of the collapsed western crossing. The map room’s street address is unrecorded.\n\nKnown history: On Day 325 the keeper supervised the party’s examination and provided an authenticated copy. The original remained in Crown custody.",
       "world_name": "Orsaven map room",
       "placement": "new schematic city position",
       "source_key": "keeper325"
@@ -2397,7 +2397,7 @@
         732
       ],
       "zone": "crownward",
-      "description": "The Crown keeps the western service-house parcel register here; its conditional instrument was recorded on Day 326. Separate Day 347 instruments cover inspection, preservation and safe recovery at the western tower and ancestral seat. Final title requires a disposable parcel, safe access or isolated hazards, and protection of residents, the public and competing claims. Surrounding land and mineral rights are excluded; Silverward service house has separate terms.",
+      "description": "The Crown keeps parcel registers and conditional land instruments here, including the western service-house record.\n\nKnown history: The service-house instrument was recorded on Day 326. Separate Day 347 instruments authorized inspection, preservation and safe recovery at the western tower and ancestral seat. Those grants made final title conditional on a disposable parcel, safe access or isolated hazards, and protection of residents, the public and competing claims. They excluded surrounding land and mineral rights; Silverward service house had separate terms.",
       "world_name": "Orsaven royal land-records office",
       "placement": "new schematic city position",
       "source_key": "grant326"
@@ -2412,7 +2412,7 @@
         550
       ],
       "zone": "palace",
-      "description": "The Crown receives invited visitors at Orsaven’s royal palace. A royal councillor met the party in a private audience chamber on Day 326. Admission to that audience did not confer general access to the precinct.",
+      "description": "The Crown receives invited visitors at this palace in Crownward, within the royal enclosure shared with the Crown Gardens. The outer receiving court handles callers presenting their business.\n\nKnown history: A royal councillor met the party in a private audience chamber on Day 326. Admission to that audience did not confer general access to the precinct.",
       "world_name": "Royal Palace of Orsaven",
       "placement": "new schematic city position",
       "source_key": "pal326"
@@ -2427,7 +2427,7 @@
         1138
       ],
       "zone": "south-quay",
-      "description": "A shipwright’s yard on Orsaven’s principal commercial river. A quay stair reaches the skiff-pen service chamber. On Day 326 the shipwright’s daughter offered downstream piloting or collection by arrangement; confirm a new trip with her before relying on it.",
+      "description": "A working shipwright’s yard on Orsaven’s principal commercial river, with a quay stair reaching the skiff-pen service chamber.\n\nKnown history: On Day 326 the shipwright’s daughter offered downstream piloting or collection by arrangement. A later trip would require a fresh agreement.",
       "world_name": "Orsaven shipwright’s yard",
       "placement": "new schematic city position",
       "source_key": "yard326"
@@ -2442,7 +2442,7 @@
         638
       ],
       "zone": "west-quay",
-      "description": "The passenger ferry’s landing includes a counting office used by its paymaster. The party visited on Day 326. Public observation of transfers is possible from the separate assessment landing steps.",
+      "description": "The passenger ferry’s landing includes a counting office used by its paymaster. The separate assessment landing steps provide a public view of transfers at the lower landing.\n\nKnown history: The party visited on Day 326.",
       "world_name": "Orsaven passenger ferry landing",
       "placement": "new schematic city position",
       "source_key": "ferry326"
@@ -2457,7 +2457,7 @@
         666
       ],
       "zone": "west-quay",
-      "description": "Public steps overlook the lower ferry landing and fenders from about twenty-five feet above. The party watched a transfer here on Day 326, then followed the public towpath toward Riverside Storehouse No. 1.",
+      "description": "Public steps overlook the lower ferry landing and fenders from about twenty-five feet above. A public towpath continues toward Riverside Storehouse No. 1.\n\nKnown history: The party watched a transfer here on Day 326 before following that towpath.",
       "world_name": "Assessment landing",
       "placement": "new schematic city position",
       "source_key": "steps326"
@@ -2502,7 +2502,7 @@
         679
       ],
       "zone": "west-quay",
-      "description": "A public counting counter stands about 200 feet uphill from Riverside Storehouse No. 1. Route broker Orren Vaskel rents an upstairs office; the party met him by arrangement on Day 328.",
+      "description": "A public counting counter stands about 200 feet uphill from Riverside Storehouse No. 1. Route broker Orren Vaskel rents an upstairs office.\n\nKnown history: The party met him here by arrangement on Day 328.",
       "world_name": "Uphill counting shop",
       "placement": "new schematic city position",
       "source_key": "counter326"
@@ -2517,7 +2517,7 @@
         378
       ],
       "zone": "old-crown",
-      "description": "An Old Crown Ward townhouse with separate rooms for receptions and private business. The house received callers on Day 327, and Jorveth Sallow later met the party by appointment. Ask for the particular host when arranging a visit.",
+      "description": "An Old Crown Ward townhouse with separate rooms for receptions and private business.\n\nKnown history: The house received the party on Day 327, and Jorveth Sallow met them later by appointment.",
       "world_name": "House Veldrake townhouse",
       "placement": "new schematic city position",
       "source_key": "veldrake327"
@@ -2532,7 +2532,7 @@
         522
       ],
       "zone": "west-quay",
-      "description": "Noldren Tavosk receives commercial approaches at this public petition office in the Exchange district. The party presented a letter of introduction here on Day 327.",
+      "description": "Noldren Tavosk receives commercial approaches at this public petition office in the Exchange district. The room has tall windows, a dark wooden desk and orderly folded petitions.\n\nKnown history: The party presented a letter of introduction here on Day 327.",
       "world_name": "Tavosk’s public petition office",
       "placement": "new schematic city position",
       "source_key": "tavosk327"
@@ -2547,7 +2547,7 @@
         377
       ],
       "zone": "old-crown",
-      "description": "Sabine Okoro’s office handles confidential correspondence and provides neutral space for private meetings. The party visited twice on Day 368 while Cirren received and answered Tobin’s invitation. Its precise street remains unrecorded.",
+      "description": "Sabine Okoro’s Concord office handles confidential correspondence and provides neutral space for private meetings. Its precise street remains unrecorded.\n\nKnown history: During two visits on Day 368, Cirren received Tobin’s invitation and entrusted a sealed response to Sabine for forwarding. The response proposed a meeting; that exchange alone did not confirm its date or Tobin’s acceptance of the venue.",
       "world_name": "Sabine Okoro's Concord office",
       "placement": "new schematic city position",
       "source_key": "sabine368"
@@ -2559,7 +2559,7 @@
       "category": "Outlying",
       "xy": null,
       "zone": null,
-      "description": "Grazing ground eight road miles beyond Orsaven’s western gate: six along the trade road, then two on the grass drove to the west wool-gate. The party walked it in three hours on Day 370. Inside, a northern ramp reaches a stone lookout about fifteen feet high; the sheep road follows a sunken cut on the south.",
+      "description": "Grazing ground eight road miles beyond Orsaven’s western gate: six along the trade road, then two on the grass drove to the west wool-gate. Inside, a northern ramp reaches a stone lookout about fifteen feet high; the sheep road follows a sunken cut on the south.\n\nKnown history: The party walked the route in three hours on Day 370.",
       "world_name": "West Common",
       "placement": "outside city map",
       "source_key": "west370"
@@ -2574,7 +2574,7 @@
         142
       ],
       "zone": "scholars",
-      "description": "An observatory about two city miles uphill from Breakwater. An intact exterior maintenance stair begins at the safe public entrance and reaches the archive floor without passing through the guardian chamber.",
+      "description": "An observatory about two city miles uphill from Breakwater. An intact exterior maintenance stair begins at the safe public entrance and reaches the archive floor without passing through the guardian chamber.\n\nKnown history: On Day 416 the party used the exterior stair to escort two assistants safely out. The caretaker secured access afterward.",
       "world_name": "Astronomers’ Fall observatory",
       "placement": "new schematic city position",
       "source_key": "atlasD429Orsaven"
@@ -2589,7 +2589,7 @@
         473
       ],
       "zone": "palace",
-      "description": "Orsaven’s permanent inbound teleportation circle occupies a guarded room off the palace receiving complex. V knows its sequence for an eligible arrival. The Crown still controls passenger permission and access beyond the chamber.",
+      "description": "Orsaven’s permanent inbound teleportation circle occupies a guarded room off the palace receiving complex. The Crown controls passenger permission and access beyond the chamber.\n\nKnown history: V learned the circle’s sequence under supervision on Day 416 and knows it for an eligible arrival.",
       "world_name": "Orsaven Crown arrival chamber",
       "placement": "new schematic city position",
       "source_key": "atlasD429Orsaven"
@@ -2643,7 +2643,7 @@
         1297
       ],
       "zone": "bridgeward",
-      "description": "The western exit leads to the trade road toward West Common. From the gate, travel six road miles and then two along the grass drove to the west wool-gate. The city plan shows the crossing approach schematically.",
+      "description": "The western gate opens onto the trade road; the grass drove to West Common branches off six road miles beyond it. The west wool-gate is a further two miles along that drove. The city plan shows the crossing approach schematically.",
       "placement": "new map designation; no played visit implied"
     },
     {
@@ -2669,7 +2669,7 @@
         178
       ],
       "zone": "avenue",
-      "description": "Orsaven’s broad northern avenue runs through the planned expansion, lined with merchant houses and shops. Use a named frontage or Kingsway Fountain when arranging a meeting along its length.",
+      "description": "Merchant houses and shops line this broad avenue through Orsaven’s northern planned expansion. Kingsway Fountain marks a circular junction along its length.",
       "placement": "new map designation; no played visit implied"
     },
     {
@@ -2747,7 +2747,7 @@
         516
       ],
       "zone": "east-terrace",
-      "description": "An enclosed garden court among the eastern estates. It is a useful local landmark; visits to the surrounding compounds depend on the receiving household.",
+      "description": "An enclosed garden court among the eastern estates, marking the neighboring household compounds. Visits to those compounds depend on the receiving house.",
       "placement": "new map designation; no played visit implied"
     },
     {
@@ -2864,7 +2864,7 @@
         957
       ],
       "zone": "south-quay",
-      "description": "A broad bonded-freight yard with space to lay out consignments for inspection. The atlas does not establish the current officeholder, inspection service or dues; carriers must confirm arrangements for their load.",
+      "description": "A broad South Quay yard where bonded consignments can be laid out for inspection. Current staffing, inspection arrangements and dues remain unconfirmed.",
       "placement": "new map designation; no played visit implied"
     },
     {
@@ -2941,5 +2941,5 @@
     "The known observatory uphill route and storehouse distances control over image spacing.",
     "Orsaven’s principal trade channel remains unnamed and separate from the Miregate River."
   ],
-  "summary": "Orsaven is Ossent’s old royal capital. The crown retained its treasury, offices and archives here when the succession war divided Ossent and Crownsunder about eighty years ago. Aristocratic households still dispute memories and claims from that division; the Harrowfield Saber’s exhibition at Three Bells Square brought one such history before the public.\n\nThe western waterfront supplies much of the city’s trade. North Quay has joiners and small craft businesses, West Quay houses the Exchange and passenger ferry, and South Quay handles bonded freight and heavier repairs. Carriers, underwriters, merchants and the Watch have separate responsibilities, so the right contact depends on the work.\n\nInland, Old Market offers clothing, craft shops and the Marigold Playhouse. Crownward holds civic offices alongside dining rooms and manuscript sellers. Eastgate’s coach yards, inn and outfitters serve the Caereth road. For Miregate Keep, take the southern land route: Orsaven’s protected trade channel belongs to a different river system. The northern scholarly wards and southern public gardens provide destinations beyond court and quay."
+  "summary": "Orsaven is Ossent’s old royal capital in the western lowlands. Its crooked inner streets give way to the broad avenues and regular blocks of the planned northern wards. The protected western waterfront runs from North Quay’s joiners and small craft businesses, through West Quay’s Exchange and passenger ferry, to the bonded stores and heavy repairs of South Quay. Coach yards and stables cluster by Eastgate on the Caereth road.\n\nThe crown retained its treasury, offices and archives here when the succession war divided Ossent and Crownsunder about eighty years ago. Royal receiving courts, formal gardens and griffon mews occupy the controlled palace precinct. In Old Crown Ward, household reputation, witnessed accounts and inherited claims still matter. The Harrowfield Saber’s public exhibition and the later Belgrave–Rethwyn remembrance showed how a royal grant and a family’s memory could coexist without agreement about the past.\n\nBeyond court and quay, Orsaven has a busy life of its own: tailors and craft shops in Old Market, plays at the Marigold and Folded Stage, maps and manuscripts at The Ninth Shelf, dining rooms among Crownward’s offices, and gardens in the southern expansion. North of the old center, scholars and survey workshops occupy Lamplight Ward. For Miregate Keep, the practical connection is the southern land route; Orsaven’s unnamed trade channel belongs to a different river system."
 }

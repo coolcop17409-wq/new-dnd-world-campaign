@@ -1,618 +1,838 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7c7322aea96e85d9bc1f83286ec71d9d51b9f40bad6d8f09af42cf24536517af",
+    "sha256": "17b195e8cd513bdaa40a3a81e238a12b0eb2d9acae2b68021bea8ae302ec6947",
+    "decision": "revised",
     "source": [
-      "content/city-maps/prismhollow.json#summary",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a3ea6e0f24b9cee95dd20fb37aec96dcd0154d4f1c2ff0f56d74a2c0b87eb520",
-    "sha256": "7c7322aea96e85d9bc1f83286ec71d9d51b9f40bad6d8f09af42cf24536517af",
-    "failed_tests": [],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Prismhollow is the seat of the Glass Warrens, a rock gnomish federation in the Lethren Hills.",
-      "useful_detail": "Heavy stone and fittings travel by the outer roads and delivery yards, keeping bulky loads and cutting dust out of the finer workshops.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Practical contribution and inherited advantage meet in the same workshops.",
+      "review_note": "The hillside form and visible practices express both prized expertise and unequal access, with concrete domestic context."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:glass-courts": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "35ff0080cc51ba75917779def86492ddf447d4d1e6ca6ae2e09ea34ef72d9ea0",
+    "sha256": "edfe15f5bceed6e3a59a4ede8ebe3d740cc23c8f32381eed1160d08c47f0cac5",
+    "decision": "revised",
     "source": [
-      "content/city-maps/prismhollow.json#district:glass-courts",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4b7af3537dce112ab0dd7685e51b8ad7e62408bf6864bd1c7b8419efd500ae73",
-    "sha256": "35ff0080cc51ba75917779def86492ddf447d4d1e6ca6ae2e09ea34ef72d9ea0",
-    "failed_tests": [],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Translucent roofs cover the federation’s meeting halls.",
-      "useful_detail": "Nearby, craftspeople bring disputed tools and repairs to the West Demonstration Hall for others to examine and test.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "lamps visible when sittings continue after dark",
+      "review_note": "The translucent civic rooms connect observable form to a culture of argument and tested claims."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:glass-courts",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.0,
+    "failed_tests": []
   },
   "district:north-galleries": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#district:north-galleries",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "23c9b2dd2b196b3519a4fdba7a8c3c0ae2222c3413f7a5bd84d88581025e04d7",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f16e8ac06a77d8e8570a09638d8c75db33290da43a5ef5189ede83bfc2032399",
     "sha256": "f16e8ac06a77d8e8570a09638d8c75db33290da43a5ef5189ede83bfc2032399",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Quiet rooms and short passages occupy a broad shelf of stone above the market.",
-      "useful_detail": "Apprentices and repairers consult these records when an unfamiliar instrument requires more than a clean diagram.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "more than a clean diagram",
+      "review_note": "Annotated working knowledge gives the quiet gallery district a specific purpose and cultural texture."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:north-galleries",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:skyward-rise": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4eb46e51b2f3d7ea63bff8b7ed50e06f35c1d897278b3feee00857e2ca695cb7",
+    "sha256": "800977b003be9ff95333ff5f230eed6360d88ec50d0302032493e898eecba628",
+    "decision": "revised",
     "source": [
-      "content/city-maps/prismhollow.json#district:skyward-rise",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5fa24c20813126869120f397ffaf23ca8a46ce79c27ff100f9014cc730b6d621",
-    "sha256": "4eb46e51b2f3d7ea63bff8b7ed50e06f35c1d897278b3feee00857e2ca695cb7",
-    "failed_tests": [],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
-      "identity": "An upper gallery leads to the observatory on the open ridge.",
-      "useful_detail": "The climb connects the workshops below with the conditions their instruments are meant to measure.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "An upper gallery climbs toward the small observatory dome on the open ridge.",
+      "useful_detail": "this clear horizon for testing",
+      "review_note": "The exposed ridge has a functional relationship to the enclosed workshops, creating a clear change in place."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:skyward-rise",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.0,
+    "failed_tests": []
   },
   "district:kiln-galleries": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#district:kiln-galleries",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "279ee2039ed478a98fa456850f2febb8d30ffcd5a1c008121b89632fcedcc910",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a704d38a1b9dd14d822620af8bcfe6aa9649a81b0c22d686850a9e3fd93215e8",
     "sha256": "a704d38a1b9dd14d822620af8bcfe6aa9649a81b0c22d686850a9e3fd93215e8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Vented chambers house glass furnaces and the bulky, noisy work surrounding them.",
-      "useful_detail": "The arrangement keeps heat, raw materials and heavy fittings away from the delicate instrument shops.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "keeps heat, raw materials and heavy fittings away",
+      "review_note": "The spatial division follows craft constraints rather than decorative industrial language."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:kiln-galleries",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:upper-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#district:upper-gardens",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "086e71eb6e98f819a4ac934dfd7388527c2e41d578b0ccdc026a1ac9a376aa49",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a61ca4219fed82ed1f6deb5c726d80d60791c24e5bdb80d887e711fe9cf7086b",
     "sha256": "a61ca4219fed82ed1f6deb5c726d80d60791c24e5bdb80d887e711fe9cf7086b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Walled gardens and old stone houses follow the upper contour.",
-      "useful_detail": "The basin at Terrace Garden provides a quiet place for neighboring makers to meet.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "access to a collection valuable to an apprentice",
+      "review_note": "Gardens and inherited objects show household influence through an understandable opportunity and limitation."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:upper-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:measure-row": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#district:measure-row",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "08805f5da21ca1ac32ac9d457b91a38578be3e8cd2a87b55cba370473613a09c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ebb1106754d5514f67e05b5a6d2b8b814c96158423261a40ead4464366f93989",
     "sha256": "ebb1106754d5514f67e05b5a6d2b8b814c96158423261a40ead4464366f93989",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Specialist shops build and repair balanced, level or precisely fitted instruments.",
-      "useful_detail": "At the Repair Exchange, households trade spare parts and bench time so owners can find the skills a repair requires.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "a case maker, glass cutter and setter",
+      "review_note": "Complementary trades and exchanged bench time establish a useful culture of interdependent craft."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:measure-row",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:fountain-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "bce027dde5108d9b6e61d197df4eeb842ec6afe4ee5c8468070eaacd2175b282",
+    "sha256": "eb3d76a74439996d8de85588e8e69be7f777b93ec44a82f7f27cd663226aa985",
+    "decision": "revised",
     "source": [
-      "content/city-maps/prismhollow.json#district:fountain-market",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d4ddd25a7d5767a093964990f01bfaeca51403712cdb0b9baa711e1ffbb9dfd5",
-    "sha256": "bce027dde5108d9b6e61d197df4eeb842ec6afe4ee5c8468070eaacd2175b282",
-    "failed_tests": [],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
-      "identity": "Stalls surround the fountain below the glass halls.",
-      "useful_detail": "Buyers can compare prices and watch an instrument work before commissioning or purchasing it.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Stalls ring the fountain below the glass halls, with open paving between them for demonstrations.",
+      "useful_detail": "Tool sellers dispute one another’s claims in front of buyers.",
+      "review_note": "Open paving and public testing make a particular kind of marketplace, with room for reader judgment."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:fountain-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.0,
+    "failed_tests": []
   },
   "district:cutter-s-bank": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#district:cutter-s-bank",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "8ac0e7d37eec32b24bc350f7837f3b8edd5c3fad5c39b5ad1db0cd448ed0cd30",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3e32be6b01a656f75905ac3f8cc226e073ce73f348f67535bd24effa7d2e33ce",
     "sha256": "3e32be6b01a656f75905ac3f8cc226e073ce73f348f67535bd24effa7d2e33ce",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Stonecutters work open benches beside terraced quarry beds at the upper edge of town.",
-      "useful_detail": "Masons can inspect the exposed beds before choosing material.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "keeping stone dust and broad loads away from fine workshops",
+      "review_note": "The quarry's placement and outer cart route have a clear, consequential cause."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:cutter-s-bank",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:south-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "313f45a6bab36b475a4bd9ecf75b71efe99db7d3ea636280265ebba899ebce51",
+    "sha256": "deafbce076617afc114af768cd2a06b3d27d2b67e2fa6fa87b2fcc75de47993d",
+    "decision": "revised",
     "source": [
-      "content/city-maps/prismhollow.json#district:south-steps",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4c124150381286899ad0c4b7564ae87b5237f72d7a5c45001b5f7df4e4a22559",
-    "sha256": "313f45a6bab36b475a4bd9ecf75b71efe99db7d3ea636280265ebba899ebce51",
-    "failed_tests": [],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Homes, public ovens and planted yards occupy the warmer slope below the courts.",
-      "useful_detail": "Broad landings give carriers a place to rest or transfer parcels without blocking the narrow steps.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Homes, public ovens and planted yards",
+      "review_note": "Domestic activity and market climbing share a warmer slope without becoming a forced destination list."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:south-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:lower-spinney": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#district:lower-spinney",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d2d1e3543cb0c179f45f5f409686a33e8f86b6ac29d23852a416ce2f5f8cafa8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4eb2c55ff143e4dc78d023ab7ccacfc4571579ba3877a4332059076015ffc388",
     "sha256": "4eb2c55ff143e4dc78d023ab7ccacfc4571579ba3877a4332059076015ffc388",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Hillside housing follows switchbacks around private garden courts.",
-      "useful_detail": "Deliveries too broad for the lanes are broken into smaller loads at Fittings Yard before being carried to household benches.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "broken into smaller loads at Fittings Yard",
+      "review_note": "Switchbacks, gardens and constrained deliveries explain the lived shape of the residential workshops."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "district:lower-spinney",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:federal-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:federal-court",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "01cdc5c398051f80db0769c0ccf3f7fb00febb1508f97068cb34a5db578ebc76",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "fe9093dc075afc3889b947ff8f9bd22b2e939951a03e7728feed83eb81c94903",
     "sha256": "fe9093dc075afc3889b947ff8f9bd22b2e939951a03e7728feed83eb81c94903",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Delegates from the Glass Warrens’ hillside communities meet beneath translucent roofs.",
-      "useful_detail": "Lamps reveal late sittings, with workshops and the public demonstration hall nearby.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Lamps reveal late sittings",
+      "review_note": "A spare civic entry combines a recognizable roof with independent deliberation and nearby working life."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:federal-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:west-demonstration-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:west-demonstration-hall",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e64fd45fc4daf01b1bf2cc103cef62e90f88f0edf43e0a03d8470a4a135d3472",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f1627e9dabe66ec35a277374c8a5b053f2c2fc7d31fa8465d62f083e4a5643db",
     "sha256": "f1627e9dabe66ec35a277374c8a5b053f2c2fc7d31fa8465d62f083e4a5643db",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Makers bring working tools and instruments here for peers to test.",
-      "useful_detail": "Buyers can hear a claim and watch others examine whether the piece performs as promised.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "watch others examine whether the piece performs as promised",
+      "review_note": "Public verification gives the hall both cultural meaning and practical agency without prescribing trust."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:west-demonstration-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.0,
+    "failed_tests": []
   },
   "location:pattern-library": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:pattern-library",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "178831f6783755302c7e97183c2575a7b66707bc1ab19b66eb3e62a681680fed",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b45d0da3c7c6c7324fdc8179c276c86ce15ed62d58d2766f8d2a6e85ce5d3d9e",
     "sha256": "b45d0da3c7c6c7324fdc8179c276c86ce15ed62d58d2766f8d2a6e85ce5d3d9e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Working drawings and earlier makers’ notes are kept in these quiet galleries.",
-      "useful_detail": "Apprentices and repairers consult the annotated plans for unfamiliar designs and previous alterations.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "previous alterations",
+      "review_note": "Drawings plus makers' notes distinguish a useful working library from a generic store of books."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:pattern-library",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:ridge-observatory": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:ridge-observatory",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "77cf33fb1177533470f6fd31c5dd3fd93aec7a4d5967c15d43723a4bd2cf660a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c225b64479a468af461c24485386749d978bd92aaff2d360d6e1c19cc0dd8ec5",
     "sha256": "c225b64479a468af461c24485386749d978bd92aaff2d360d6e1c19cc0dd8ec5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "A small dome on the crest provides a clear horizon above town.",
-      "useful_detail": "Observers and lens makers use distant sightings to test their instruments.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "distant sightings to test their instruments",
+      "review_note": "The crest, dome and clear horizon make the modest observatory's work tangible and causally sound."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:ridge-observatory",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:upper-glass-furnaces": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:upper-glass-furnaces",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7718797485f810d1c8343f123094af3e965a7ec0898062ba665beb483ece0146",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "44cfd74f902e7fc598111e88e97ba1b76b14e4ae22115e5e0f5af2bb59ab9395",
     "sha256": "44cfd74f902e7fc598111e88e97ba1b76b14e4ae22115e5e0f5af2bb59ab9395",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Vented brick furnaces supply hot glass at one end of a long chamber.",
-      "useful_detail": "A clear passage leads to the benches where smaller pieces are worked.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Vented brick furnaces",
+      "review_note": "Materials, ventilation and a clear work passage define the ordinary manufacturing site economically."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:upper-glass-furnaces",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:terrace-garden": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:terrace-garden",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ee0d291b920f346ae7b52ca8023e72e695327b06ca2b1c526eba6e9d73488ff0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9a69f840c1e9769acdd5be2381b72566d9883393123b9827c13d7b8c13d9fda3",
     "sha256": "9a69f840c1e9769acdd5be2381b72566d9883393123b9827c13d7b8c13d9fda3",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Walled walks meet at a basin overlooked by several hillside houses.",
-      "useful_detail": "Makers use the sheltered garden for quieter conversations away from the public courts.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "quieter conversations away from the public courts",
+      "review_note": "A sheltered basin garden offers a distinct social setting amid nearby hillside houses."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:terrace-garden",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 90.5,
+    "failed_tests": []
   },
   "location:repair-exchange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:repair-exchange",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c8d40b9dba95aaa61be3104e4e5e99d6e63be381290b0f9b6e14b336abd17208",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e294713a09122527de2f8994850265c418aeae7b2d5e5aaeeb012d4bd47d1450",
     "sha256": "e294713a09122527de2f8994850265c418aeae7b2d5e5aaeeb012d4bd47d1450",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Craft households exchange damaged instruments, spare fittings and time at specialist benches.",
-      "useful_detail": "Owners can arrange repairs requiring several different trades through the same gathering.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "time at specialist benches",
+      "review_note": "Exchanging skilled access as well as parts gives the gathering specific communal and practical value."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:repair-exchange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:fountain-exchange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:fountain-exchange",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3102b9b07be00f5fdace0fdd955218d0b4353d8381a885fc07b644a165d210a9",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7baf133afd19423483c2c1b2eaac5977cd16efa4b23b12951a73a587d3126c1b",
     "sha256": "7baf133afd19423483c2c1b2eaac5977cd16efa4b23b12951a73a587d3126c1b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Small stalls ring the fountain, leaving open paving for tool demonstrations.",
-      "useful_detail": "Buyers can compare goods and watch them tested before making a purchase.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "watch them tested before making a purchase",
+      "review_note": "The fountain ring and demonstration space explain a clear opportunity to judge workmanship."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:fountain-exchange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:east-quarry": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:east-quarry",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2b41c6fa85f8d46ccc2d5f0c7d0be1dafb2d674048507642605e2cee0a2206e8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8710e02667d6fdd655ae8843d2278740ac618fb198b9058c8ff6951111d3f229",
     "sha256": "8710e02667d6fdd655ae8843d2278740ac618fb198b9058c8ff6951111d3f229",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Terraced workings expose several stone beds above the outer cart road.",
-      "useful_detail": "Masons choose material here, and heavy loads leave without passing through the instrument workshops.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "without passing through the instrument workshops",
+      "review_note": "Exposed beds and the outer cart road make the stone source coherent with neighboring fine work."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:east-quarry",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 89.5,
+    "failed_tests": []
   },
   "location:landing-at-the-turn": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:landing-at-the-turn",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "11e97abff38eb4a68ceada2ed7bbbeaa3b4804673c50fd9d77427907185a7d9b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0250670f59f689367aa5d87519d8b108ad446ca59f9c772366e245f8d2cc98a9",
     "sha256": "0250670f59f689367aa5d87519d8b108ad446ca59f9c772366e245f8d2cc98a9",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "A broad landing interrupts the steep steps between gate and market.",
-      "useful_detail": "Carriers can set down a handcart or transfer a heavy parcel while leaving room for others to pass.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "transfer a heavy parcel while leaving room for others",
+      "review_note": "The stair landing supports a real carrying choice and shows independent public movement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:landing-at-the-turn",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:fittings-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/prismhollow.json#location:fittings-yard",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c4e39d45b298d7fcbcb8ef7496254f118ee985df87edaf7461247217151177a6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f6b38be2a679e90e9d4f9fb7782e4a566f8c91c210e11c4aa7d26766626476c3",
     "sha256": "f6b38be2a679e90e9d4f9fb7782e4a566f8c91c210e11c4aa7d26766626476c3",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/prismhollow.json at edition 76",
+      "world/politics/dwarves-accord.md — Glass Warrens",
+      "world/politics/geography-seats.md — Accord placements"
+    ],
+    "source_verification": "Read all 22 current entries and all changed edition-76 descriptions. The political owner supports public demonstrations, annotated inheritance, repair exchanges and expertise-based privilege. Roofs, galleries, observatory, furnaces, gardens and goods routes are established in the city record; no new magical device or capability is asserted.",
+    "collection_review": "Read the whole city collection. Demonstration, testing, library study, repair and manufacturing remain related but distinct functions. Household ovens, gardens and deliveries prevent expertise from replacing ordinary life. Parent descriptions establish a pattern; pins identify a specific room, tool practice or approach.",
     "evidence": {
       "identity": "Metal and timber deliveries arrive in this shared yard when they are too broad for the housing lanes.",
-      "useful_detail": "Workers divide the loads for carriage to the smaller workshops.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "too broad for the housing lanes",
+      "review_note": "A shared breakup point makes sense of deliveries to the tightly arranged household workshops."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/prismhollow.json",
-      "entry": "location:fittings-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/prismhollow.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 90.0,
+    "failed_tests": []
   }
 }

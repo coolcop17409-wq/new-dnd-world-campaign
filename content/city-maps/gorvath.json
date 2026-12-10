@@ -5,7 +5,7 @@
   "state": "Iron Dominion",
   "region": "Arden",
   "parent_world_name": "Gorvath",
-  "summary": "Gorvath is the Iron Dominion’s inland river capital. Gruumsh rules the empire; beneath him, the mortal emperor directs its government and campaigns. The broad southern avenue leads from produce stalls to military courts and the guarded imperial household. Along the river, barges unload grain into walled reserves that feed the capital and its armies.\n\nFounding clans hold estates, workshops and influential offices. Their compounds contain memorial gardens where households recite the names of their dead. Seven Ovens has a different rhythm: orc, hobgoblin and goblin families share ovens while preserving their own histories. Enslaved workers live and labor behind the gates of the Bond Yards.\n\nRed Quays is the place to ask about river passage, crews and freight. The Potmarket and Low Kilns supply household wares and small repairs. Public ceremonies take place at Ash Court; an imperial audience requires admission through the palace courts. Gorvath offers work, patronage and trade, but status determines whose voice is heard and who can move freely.",
+  "summary": "Gorvath is the Iron Dominion’s inland river capital, supplied by agricultural estates and roads serving its armies. The broad southern avenue leads from canvas produce stalls to military courts and the guarded imperial household. Along the river bend, stepped quays lie beneath walled grain reserves; barge crews unload while officials allocate provisions between the city and campaigns.\n\nGruumsh rules the empire, with all institutional authority delegated beneath him. The mortal emperor directs government and conquest from the palace. Founding clans retain advantages in estates, workshops and appointments, and their old compounds shelter memorial gardens where households recite their own honored dead. Those family memories coexist with imperial histories that can erase inconvenient contributions.\n\nOther lives occupy narrower streets. Orc, hobgoblin and goblin households share Seven Ovens’ hearths and buy flat loaves beneath the Bakers’ Green trees. Potters, river traders and former soldiers sell ordinary wares around the old green west of the avenue. In the southwest Bond Yards, enslaved people live and work behind gates: finished goods leave freely where their makers cannot. Gorvath’s trade, household care and opportunities for patronage are real, as are the status distinctions and coercion that determine who benefits from them.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -167,7 +167,7 @@
     {
       "id": "first-hearths",
       "name": "First Hearths",
-      "description": "The founding clans maintain old compounds and memorial gardens behind high walls. Each household honors its own ancestors, and senior families retain advantages in land and imperial appointments. Visitors joining a remembrance should ask which household is receiving them; the gardens belong to distinct families.",
+      "description": "The founding clans maintain old compounds and memorial gardens behind high walls. Each household honors its own ancestors, while senior families retain advantages in land and imperial appointments. Visiting relatives bring names to be recited at Hearthkeepers’ Garden; each family keeps its own list, and reception belongs to the particular household hosting the remembrance.",
       "polygon": [
         [
           227,
@@ -222,7 +222,7 @@
     {
       "id": "north-causeway",
       "name": "North Causeway",
-      "description": "Carters’ lodgings, smiths’ yards and older houses line the road to the north gate. Imperial riders change mounts at North Road Stables, alongside travelers preparing to leave the city. The approach offers practical help with a horse, wagon or overnight stop.",
+      "description": "Carters’ lodgings, smiths’ yards and older houses line the road to the north gate. At North Road Stables, between gate and palace, imperial riders change mounts alongside travelers preparing to leave the city. Horses, repairs and rooms bring official journeys into the same approach used by ordinary road traffic.",
       "polygon": [
         [
           627,
@@ -653,7 +653,7 @@
     {
       "id": "avenue-market",
       "name": "Avenue Market",
-      "description": "Produce stalls interrupt the ceremonial avenue above the southern wards. Farmers’ goods supply residents and soldiers, with canvas stalls fitted between permanent booths. South Victualing Market is a practical stop for food before heading toward the palace or the road.",
+      "description": "Produce stalls interrupt the ceremonial avenue above the southern wards. Canvas pitches fit between permanent booths and the road, supplying residents and soldiers from surrounding estates. The South Victualing Market brings ordinary food shopping onto the route toward the imperial courts.",
       "polygon": [
         [
           694,
@@ -704,7 +704,7 @@
         297
       ],
       "category": "Government",
-      "description": "The emperor governs the Dominion beneath Gruumsh from this guarded palace. Petitions and delegations enter through the public audience hall; further courts lead to the imperial household. Each threshold requires its own admission.",
+      "description": "The emperor directs the Dominion’s government and campaigns from this guarded palace at the head of Gorvath’s southern avenue. Delegations and petitioners approach through the public audience hall, while further courts lead into the imperial household and separate gates receive deliveries. Admission to an outer court does not open the precinct beyond it.\n\nAppointments, campaigns and major resource allocations pass through imperial administration. That power remains delegated by living Gruumsh, who can replace the emperor; neither palace officials nor founding clans possess an independent sovereignty.",
       "status": "design",
       "zone": "crown-enclosure",
       "origin": "design",
@@ -794,7 +794,7 @@
         248
       ],
       "category": "Workshop",
-      "description": "Furnace crews cast heavy fittings and replacement parts for military wagons. This is a working hall for army equipment, within the workshop quarter of Braziers’ Close.",
+      "description": "Furnace crews cast heavy fittings and replacement parts for military wagons in Braziers’ Close. Heat and hammering mark the working hall between the imperial courts and supply districts, where repairing army equipment continues alongside the capital’s public ceremonies.",
       "status": "design",
       "zone": "braziers-close",
       "origin": "design",
@@ -902,7 +902,7 @@
         651
       ],
       "category": "Labor yard",
-      "description": "Guards assign enslaved workers their tasks and receive raw materials in this enclosed yard. Visitors cannot assume free access to the workers or their living quarters.",
+      "description": "Guards assign tasks to enslaved workers and receive raw materials in this enclosed court within the Bond Yards. Overseers control contact with the workforce and entry to their living quarters; the people making goods here cannot leave with the products sent through the gates.",
       "status": "design",
       "zone": "bond-yards",
       "origin": "design",

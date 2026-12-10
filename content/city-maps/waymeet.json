@@ -5,7 +5,7 @@
   "state": "Unbarred March",
   "region": "Namarra",
   "parent_world_name": "Waymeet",
-  "summary": "Waymeet is the assembly town of the Unbarred March, a frontier republic whose charter protects open roads and common land. Farm stalls and traveling merchants line the market approaches while leaving room for wagons through the middle. At the town’s edges, public paths pass kitchen plots, hedges and drainage ditches where the needs of travelers and residents can conflict.\n\nOpen grievance hearings take place in the March Assembly Hall. Road inspections begin at Boundary Walk Fork, and watch suppers bring travelers’ reports to neighbors who know the routes. Communal raising days start on the green: residents prepare building frames in the shared yard, then carry the pieces to the chosen site. Visitors can rest teams at Caravan Yard, find a carter near Brook Road Stables or join local work and conversation without needing entry to a private patron’s household.",
+  "summary": "Waymeet is the assembly town of the Unbarred March, a frontier republic whose charter protects open roads and common land. Farm stalls and traveling merchants line the market approaches while leaving wagon tracks through the middle. At the town’s edges, public paths pass kitchen plots, hedges and drainage ditches where travelers’ needs can conflict with residents’ use of the land.\n\nOpen grievance hearings take place in the March Assembly Hall. Road inspections begin at Boundary Walk Fork, and watch suppers bring travelers’ reports to neighbors who know the routes. These practices put the founding charter into ordinary use; claims to common land still have consequences for the people already using it.\n\nCommunal raising days start beneath the trees by the green. Residents prepare building frames in the shared yard, number the pieces and carry them to the chosen site. Nearby households can contribute without closing their own shops and kitchens. Caravan teams rest in the broad Wagon Ground, while feed sellers, stables and carters work beside the stream crossing.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "common-green",
       "name": "Common Green",
-      "description": "Market stalls stand around the edge of this planted green, leaving the worn cart tracks open. Neighbors meet beneath the Green Oak before communal raising days. Travelers can stop to trade at the edges without blocking through traffic.",
+      "description": "Market stalls stand around this planted green, leaving worn cart tracks through the middle. The Green Oak gathering place sits beside the market, where neighbors meet before communal raising days. Trade and shared work begin on the same open ground.",
       "polygon": [
         [
           584,
@@ -364,7 +364,7 @@
     {
       "id": "brookside-road",
       "name": "Brookside Road",
-      "description": "Travelers water stock, buy feed and seek carters near the stream crossing. House lanes branch away from the wet ground. Brook Road Stables lets drivers arrange a team’s care before entering the crowded market.",
+      "description": "Feed sellers, carters and stables cluster near the stream crossing. House lanes branch away from the wet ground, while travelers stop with their stock before reaching the market’s tighter turns. Brook Road Stables belongs to this working approach.",
       "polygon": [
         [
           169,

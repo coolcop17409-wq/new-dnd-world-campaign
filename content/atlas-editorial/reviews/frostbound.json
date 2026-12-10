@@ -1,933 +1,1104 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "92079a2c6e03e03485218286f23320c9beeb54817c602308cf16cf5aff7aeb15",
+    "sha256": "8d0f4ba7a98b15589e4def1234d65c2b13879115c9e06b0edb4168f2efd42b60",
+    "decision": "revised",
     "source": [
-      "content/city-maps/frostbound.json#summary",
-      "world/politics/dragonborn-vathrune.md#frostbound",
-      "world/politics/geography-seats.md"
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f7efc35b186214bd4450c8a0533cc4b5ca04ae373a49f58dfcc5280e55e8a79e",
-    "sha256": "92079a2c6e03e03485218286f23320c9beeb54817c602308cf16cf5aff7aeb15",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
-      "identity": "Frostbound is a dragonborn city-state in a steep valley of northwestern Arden.",
-      "useful_detail": "The town’s ceremonial and muster halls offer contact with its custodians, but they are not entrances to the prison.",
-      "review_note": "Keeps the lower-valley supply economy, three houses and the separation of city halls from remote prison custody."
+      "identity": "Frostbound occupies a steep valley in northwestern Arden, with barley terraces below its walls and Hunt Hall high on a spur above the streets.",
+      "useful_detail": "households share courts and clear the lanes of snow together",
+      "review_note": "A tangible valley city combines domestic winter routines, markets and a careful separation from its remote prisoner."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:high-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:high-hall",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4ddc0c97d8106e13c646edff3edd1bed45c61dc3f178de604c46b28c788d09c9",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4d04f0834a84ab69e61653e4192863b3ec0c4f91a46a125c882576667dc2439b",
     "sha256": "4d04f0834a84ab69e61653e4192863b3ec0c4f91a46a125c882576667dc2439b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "The ceremonial precinct stands on a spur above Frostbound, with a sheltered forecourt before Hunt Hall.",
-      "useful_detail": "The hall gathers city households; the captive Great Wyrm is held separately in the remote mountains.",
-      "review_note": "Defines the ceremonial spur and Skarven's remembrance without placing Iskora in town."
+      "useful_detail": "the captive Great Wyrm is held separately in the remote mountains",
+      "review_note": "The ceremonial spur and lineage claim are clear, with the crucial distinction between memory and custody retained."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:high-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.0,
+    "failed_tests": []
   },
   "district:westfold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:westfold",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2623eacb8621b00508250e978712d156bd6bc7e625a1c67e29568234ac8bb3b0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8c824ec8ca9c18c305a64064bff12ec991cf65d3c65187cdf2e4a5a0e03bc412",
     "sha256": "8c824ec8ca9c18c305a64064bff12ec991cf65d3c65187cdf2e4a5a0e03bc412",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Homes, narrow roofed stores and shared courts follow the western ridge.",
-      "useful_detail": "Westfold Court provides the neighborhood’s open meeting space among the sheltered buildings.",
-      "review_note": "Describes shared residential shelter and collective snow clearing on the western ridge."
+      "useful_detail": "Neighbors keep the common lanes clear of snow",
+      "review_note": "Ordinary shared labor reveals household interdependence through a practical winter constraint."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:westfold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:the-east-eyrie": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:the-east-eyrie",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "90b7fb752b01f6303530b32be7704a9e2e2aceef17f3a30db30a9e0bc679f53d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "62790a6c1976c261e39d89994e608f47982a2deeba7caffbbd28fa7a42502b4a",
     "sha256": "62790a6c1976c261e39d89994e608f47982a2deeba7caffbbd28fa7a42502b4a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Households occupy an enclosed terrace high above town, sharing a yard on a narrow rock shelf.",
-      "useful_detail": "A crowded path descends from the terrace to the streets below.",
-      "review_note": "Corrects reversed approach geography: the path descends from the high terrace to the lower streets."
+      "useful_detail": "sharing a yard on a narrow rock shelf",
+      "review_note": "A constrained elevated residential court has recognizable access and household use without invented residents."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:the-east-eyrie",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ],
-    "initial_review_status": "needs-correction"
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:watch-terrace": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:watch-terrace",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "78a7fa3f4275096dafbb6318da6a16fb1c582c997bed1359b8ebd0636116da91",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "cbd1d9608aa85f302133c1fcec4f50fbafc88e16ae6344014951a9c0e9fae42c",
     "sha256": "cbd1d9608aa85f302133c1fcec4f50fbafc88e16ae6344014951a9c0e9fae42c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Frostbound’s keepers gather at a public hall against the rock below High Hall.",
-      "useful_detail": "Visitors seeking a keeper in town can ask here without attempting the restricted mountain approach to the prison.",
-      "review_note": "Names the public town-side keeper contact and the restricted separate mountain approach."
+      "useful_detail": "assembling relief parties or returning from duty",
+      "review_note": "The town hall has a clear keeper routine and contact function distinct from the restricted mountain approach."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:watch-terrace",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:windbreak-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:windbreak-ward",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a259400870c72c7fbf4a8398b8e0e75f4e373e2039480f0af3855a0e2f17f777",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7841cc9113fc71a9892cfaedb70dd9bf0ac13ab6306076e43cacac358bf0b573",
     "sha256": "7841cc9113fc71a9892cfaedb70dd9bf0ac13ab6306076e43cacac358bf0b573",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Short rows of houses and old walls shelter this residential strip above the western workshops.",
-      "useful_detail": "Shelter Stairs marks one of these sheltered approaches between the exposed lanes and household entrances.",
-      "review_note": "Explains how walls and stair bends shelter residential doorways from drifting snow."
+      "useful_detail": "Turns in the steps protect doorways from drifting snow.",
+      "review_note": "Old walls and street bends visibly shape inhabited shelter from the local weather."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:windbreak-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:ironfold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:ironfold",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7233636a88e883943efa55faa608da8fd4a1853d1c87e09f3723f506cf9f7933",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "bad5a1944b86c779b09d2c0d97baac3736d164e4d45f7c14da8a51b48c46cefa",
     "sha256": "bad5a1944b86c779b09d2c0d97baac3736d164e4d45f7c14da8a51b48c46cefa",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Craft halls, sheds and quarriers’ homes line the town wall.",
-      "useful_detail": "Teamsters bring damaged equipment here before taking another load onto the winter roads.",
-      "review_note": "Defines the craft quarter's hauling repairs for winter supply traffic."
+      "useful_detail": "fit steel runners and repair hauling gear",
+      "review_note": "Specific winter equipment connects workshops and teamsters to the valley supply journeys they sustain."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:ironfold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:the-trade-hollow": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:the-trade-hollow",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2b4cb8758c73e0e218904fa04e75819d3f2c61e77f22720cfdc676f39059d545",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "319c2084aedeee73be369845cf923c72f72065f36f12aaaa8ea46b153ab64bfa",
     "sha256": "319c2084aedeee73be369845cf923c72f72065f36f12aaaa8ea46b153ab64bfa",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "The broad market square lies between the freight gate and High Hall.",
-      "useful_detail": "The Winter Exchange provides covered trading space beside the open Valley Measure.",
-      "review_note": "Names open grain measures and the covered trading alternative nearby."
+      "useful_detail": "households descend the slopes to buy it by the measure",
+      "review_note": "The square's position and users make market life distinct from lower storage and ceremonial High Hall."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:the-trade-hollow",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:stream-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "917f3521b667544366b32555f5ec81aa9e9a2c594ea1cac0c46be3b33c7f1683",
+    "sha256": "cb96dd82d70b82bfb9cd387d00885545b9d842ffa25c66c9a0977dd52ceae5c7",
+    "decision": "revised",
     "source": [
-      "content/city-maps/frostbound.json#district:stream-ward",
-      "world/politics/dragonborn-vathrune.md#frostbound"
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "668b5cd0af38870cc688e271431a2c9bfb44f803a830ca26d13d7f5a19e6d608",
-    "sha256": "917f3521b667544366b32555f5ec81aa9e9a2c594ea1cac0c46be3b33c7f1683",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Homes and merchant kitchens line both banks of the meltwater channel.",
-      "useful_detail": "Deliveries must reach the correct bank before climbing to a kitchen or household, making the short span a useful local landmark.",
-      "review_note": "Identifies kitchens on two banks and the short bridge connecting neighborhood deliveries."
+      "useful_detail": "a short stone span joining the two sides of everyday household traffic",
+      "review_note": "The bridge and banks orient the neighborhood; the last sentence repeats the delivery relationship, so economy is good rather than exceptional."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:stream-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 4.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 89.0,
+    "failed_tests": []
   },
   "district:lower-stores": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:lower-stores",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c1a0775f8d47af37a8edc43117259f8667fe9512e3f893a1b7a1f38f86b19373",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1d9e729b1ebb3b959374ee2349c840506faebb4ae38cc9d7ae3300fcfdc158f1",
     "sha256": "1d9e729b1ebb3b959374ee2349c840506faebb4ae38cc9d7ae3300fcfdc158f1",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "House Theskar handles valley provisions among sheltered freight yards and long store roofs.",
-      "useful_detail": "Teamsters working here know the practical costs and hazards of keeping the valley supplied through winter.",
-      "review_note": "Keeps Theskar's valley supply work, sorting yard and covered grain storage."
+      "useful_detail": "practical costs and hazards of keeping the valley supplied through winter",
+      "review_note": "Sorting and covered grain stores explain Theskar's material stake without asserting new shortages or crisis."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:lower-stores",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "district:freightgate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:freightgate",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e7b168bb9a4b23196b0f33650a2d3d33e8423ea33242bc856dc56c85be2ebdbe",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "335b5df211764a3deee18a0f15bbe742c3192e6f3635f56407eafc782e766644",
     "sha256": "335b5df211764a3deee18a0f15bbe742c3192e6f3635f56407eafc782e766644",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Teamsters, lodgers and the gate watch share the sheltered lower entrance to Frostbound.",
-      "useful_detail": "This route may remain usable when snow closes higher tracks; conditions above the city need separate advice.",
-      "review_note": "Distinguishes potentially usable lower roads from separately assessed high-track snow conditions."
+      "useful_detail": "when snow closes higher tracks",
+      "review_note": "The lower road's different winter conditions are a meaningful travel distinction, not a guarantee of access."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:freightgate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:barley-terraces": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:barley-terraces",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "89aa971be9b4f02778c252ee08b78127bf9bf02e9806f503043a668924f1e906",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0cdcf181cc688f520f14059b2a15bb63eb91ff160cfe99c0741051165ac93861",
     "sha256": "0cdcf181cc688f520f14059b2a15bb63eb91ff160cfe99c0741051165ac93861",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Cultivated shelves below the walls provide some of Frostbound’s food.",
-      "useful_detail": "After snow covers the paths, the field boundaries may remain visible even where a walking route is difficult to follow.",
-      "review_note": "Defines limited cultivated shelves and visible stone boundaries after snow."
+      "useful_detail": "field boundaries may remain visible even where a walking route is difficult to follow",
+      "review_note": "Cultivation, stone divisions and snow make both the food landscape and route uncertainty clear."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:barley-terraces",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:outlying-mountains": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#district:outlying-mountains",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4ad50b009f4dc25a663f5fda4bd85224cf17410a8d96c1be7914e3cc39983c79",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3a2bb439a858b2e95d474a37606c1ade4614e2517a0de6136708aba9e9dbf2ab",
     "sha256": "3a2bb439a858b2e95d474a37606c1ade4614e2517a0de6136708aba9e9dbf2ab",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Remote high terrain helps the custodians confine Iskora outside Frostbound.",
-      "useful_detail": "The town-side contact point is Keepers’ Muster Hall on Watch Terrace.",
-      "review_note": "Retains the remote prison's unspecified direction, route and distance and the town-side contact point."
+      "useful_detail": "its direction, route and distance from town remain unspecified",
+      "review_note": "Remote terrain has a causal custodial role and hazard; the entry preserves unknown geography and a useful town-side contact."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "district:outlying-mountains",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:hunt-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:hunt-hall",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "366417d15386f788a48578992929bb80cb6ed3528cdf4d9db99762108682ede4",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3b4d5d4a1c52ff66761bac334b1eb2176b1f5f5cd99b2a2a959379a9bf1006c7",
     "sha256": "3b4d5d4a1c52ff66761bac334b1eb2176b1f5f5cd99b2a2a959379a9bf1006c7",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Frostbound’s assembly hall stands high above the town and hosts remembrance of Iskora’s capture.",
-      "useful_detail": "House Skarven claims descent from the hunt’s organizers, though several houses took part in it.",
-      "review_note": "Preserves the multi-house hunt and Skarven's claim to descent from its organizers."
+      "useful_detail": "though several houses took part in it",
+      "review_note": "The high assembly hall's remembrance and lineage claim remain historically plural rather than a single-house capture myth."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:hunt-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:westfold-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:westfold-court",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d16a22d1707dafeae8e2c390d4191ccd9ddaa81eb86e43cf8a81fb7a7e7c9a48",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "311fc665975b6051c8b3e38e76371b2d66902ab27e1234b48343ff159d3c5532",
     "sha256": "311fc665975b6051c8b3e38e76371b2d66902ab27e1234b48343ff159d3c5532",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "A common lane passes the neighborhood hall through this shared residential court.",
-      "useful_detail": "Households clear and stack snow together to keep the route open along the western ridge.",
-      "review_note": "Explains why neighbors clear the shared lane together."
+      "useful_detail": "clear and stack snow together",
+      "review_note": "A simple common lane conveys recognizable form, collective work and winter neighborhood life."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:westfold-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:eyrie-close": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:eyrie-close",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a2d03be5eb98cdc93738336ba0858fdfd0f99809eb0fbd1ce0637f0123419d15",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ee7333a79d3af70bbd9fdfbe5705599cdcb15e062932ed2bb642d4ebcadf347a",
     "sha256": "ee7333a79d3af70bbd9fdfbe5705599cdcb15e062932ed2bb642d4ebcadf347a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Guarded household doors face this communal yard on the East Eyrie’s rock shelf.",
-      "useful_detail": "Callers wait here after the narrow climb until their hosts receive them.",
-      "review_note": "Names a common waiting yard outside guarded household doors."
+      "useful_detail": "after the narrow climb until their hosts receive them",
+      "review_note": "The rock-shelf yard and guarded household doors set a plausible, specific visit threshold without guaranteed welcome."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:eyrie-close",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "location:keepers-muster-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:keepers-muster-hall",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5ba0f324c93297da9d27714a89c98a39bd579a6bd1d72fcc5f927b4242919c9d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e5f4c6a02e8d8f0313341f6b23faba554f414253e4e52c30837004112633acfa",
     "sha256": "e5f4c6a02e8d8f0313341f6b23faba554f414253e4e52c30837004112633acfa",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Relief parties and off-duty keepers meet at this town-side hall on Watch Terrace.",
-      "useful_detail": "It offers a place to seek a custodian in Frostbound, separate from Iskora’s remote prison.",
-      "review_note": "Identifies a town-side meeting hall for relief parties and off-duty keepers."
+      "useful_detail": "separate from Iskora’s remote prison",
+      "review_note": "A compact statement of actual users, town-side location and contact avoids the map's most consequential possible confusion."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:keepers-muster-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:shelter-stairs": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:shelter-stairs",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d4a56af32256e17353e85a58a9e29cb279aa4ff0c34b0ce8b8846f797b4ff247",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e22f3a4361f9a331ef05de9b0fcc49ca098cbc0879ec84d9adf76c3e973d9427",
     "sha256": "e22f3a4361f9a331ef05de9b0fcc49ca098cbc0879ec84d9adf76c3e973d9427",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "A bend in these neighborhood steps and the surrounding walls protect several doorways from drifting snow.",
-      "useful_detail": "The sheltered turn connects homes with the more exposed lane.",
-      "review_note": "Explains the physical bend and walls sheltering nearby doorways."
+      "useful_detail": "protect several doorways from drifting snow",
+      "review_note": "An ordinary turn matters because of the established winter environment; the physical cause is easy to picture."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:shelter-stairs",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:sledge-iron-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:sledge-iron-yard",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3a07bf3ee4b2295cb994342c262ea453dd0934b64a6743e5af50f328e69799b3",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0236e4650be37db0ad5dba75d2a7ce8467cc9c660ba41186984f66f359ba90e5",
     "sha256": "0236e4650be37db0ad5dba75d2a7ce8467cc9c660ba41186984f66f359ba90e5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Smiths fit steel runners and repair hauling equipment in this working yard.",
-      "useful_detail": "Teamsters bring damaged sledges here before returning to the valley supply routes.",
-      "review_note": "Defines steel-runner and hauling-gear repairs for valley teams."
+      "useful_detail": "Teamsters bring damaged sledges here",
+      "review_note": "Specific materials and damaged hauling equipment connect the workshop to actual valley travel needs."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:sledge-iron-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "location:valley-measure": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:valley-measure",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "242f2057a2d7eba8828a856c8419ee214a070484c8455e7d3db3ce4d17192613",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "98bcbd04fd65c6d8a64e64553add3c782a6c3bd3fc2562846bb661161c1eb1d8",
     "sha256": "98bcbd04fd65c6d8a64e64553add3c782a6c3bd3fc2562846bb661161c1eb1d8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Grain sellers compare measures on this open ground in Trade Hollow.",
-      "useful_detail": "Buyers can inspect quantities side by side before purchasing from the lower-valley supplies.",
-      "review_note": "Names the open grain-measure comparison ground used by buyers."
+      "useful_detail": "inspect quantities side by side",
+      "review_note": "A short open-market location has a clear local supply origin and comparison use without decorative additions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:valley-measure",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 88.5,
+    "failed_tests": []
   },
   "location:coldwater-bridge": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:coldwater-bridge",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "fb980152cac3978b8eb57b70d1427be56f8b491cf621b25f3147d01961d90363",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8b8cce117b712e269cec9917ab3da70ab7bd770f2293be507133168f4b40571a",
     "sha256": "8b8cce117b712e269cec9917ab3da70ab7bd770f2293be507133168f4b40571a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "A short stone bridge carries the street across the meltwater channel.",
-      "useful_detail": "It connects the homes and merchant kitchens on Stream Ward’s two banks.",
-      "review_note": "Identifies the short stone connection between the two banks' households and kitchens."
+      "useful_detail": "homes and merchant kitchens on Stream Ward’s two banks",
+      "review_note": "Material, stream and endpoints provide all the practical identity needed for this neighborhood span."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:coldwater-bridge",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:the-covered-granary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:the-covered-granary",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "67c367c01c23487bdc3ac3105c632c3d38f89d336e4e20d237f3bdb9c83e3bad",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "737d8833075d53af54b700b801ca48adfaf91fe90e4b118ec2a9e98c2a46bb57",
     "sha256": "737d8833075d53af54b700b801ca48adfaf91fe90e4b118ec2a9e98c2a46bb57",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Packers unload grain along the sheltered face of this long storehouse.",
-      "useful_detail": "It receives supplies sorted in the lower-valley yards, keeping much of the handling under cover.",
-      "review_note": "Describes unloading under the long granary roof."
+      "useful_detail": "keeping much of the handling under cover",
+      "review_note": "A long sheltered face gives the grain store a concrete, locally useful operating form."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:the-covered-granary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 89.5,
+    "failed_tests": []
   },
   "location:road-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:road-gate",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e2f2d094decd4dc5921ab49e3b10fb030f1298fe4132b20bbb2c0664c59087b1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c84ebe0c96d7123e7942a9bb89ee74bc6abbc1421b15d21c08c9517b0e959e5c",
     "sha256": "c84ebe0c96d7123e7942a9bb89ee74bc6abbc1421b15d21c08c9517b0e959e5c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Twin stone towers flank the lower-valley freight road at Frostbound’s entrance.",
-      "useful_detail": "Incoming teams pass from here into Freightgate’s sheltered yards and stores.",
-      "review_note": "Marks the twin-towered lower-valley entrance into sheltered freight yards."
+      "useful_detail": "Twin stone towers flank the lower-valley freight road",
+      "review_note": "A distinct entrance image and immediate relation to yards support orientation at arrival."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:road-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:winter-furrows": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a1db191d80b5d6bfdb00b129b16485bc2a5c932e342134531870ac39952b94b3",
+    "sha256": "4fa0f8bc3db1dd625917c4400fbaa444ae4901092ffc67ee3c91d3a257d13d41",
+    "decision": "revised",
     "source": [
-      "content/city-maps/frostbound.json#location:winter-furrows",
-      "world/politics/dragonborn-vathrune.md#frostbound"
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "89a8263a61890cb734224b616ba2fb11f86d2bf0f4d93c56eea9343c010bcb4e",
-    "sha256": "a1db191d80b5d6bfdb00b129b16485bc2a5c932e342134531870ac39952b94b3",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
-      "identity": "Stone boundaries remain visible when snow covers the paths through these narrow farm strips below the city.",
-      "useful_detail": "Stone boundaries remain visible when snow covers the paths through these narrow farm strips below the city.",
-      "review_note": "Replaces a generic safety disclaimer with the actual visible stone boundaries beneath winter conditions."
+      "identity": "Narrow farm strips below Frostbound’s walls provide some of the town’s food.",
+      "useful_detail": "when the walking route is difficult to follow",
+      "review_note": "The expanded entry explains the farm strips before their winter landmark use; the final phrase reinforces rather than invents safe passage."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:winter-furrows",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ],
-    "initial_review_status": "needs-correction"
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:hunt-forecourt": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:hunt-forecourt",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c7021f0736b034bdacde193b260800aaa9894054838b2366ee67b1d67dd939f9",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "26632504a532d85d595270ef4b5a87ac147d8c6fe458202aeaad295f39d905a3",
     "sha256": "26632504a532d85d595270ef4b5a87ac147d8c6fe458202aeaad295f39d905a3",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "This small walled court shelters households waiting to enter Hunt Hall.",
-      "useful_detail": "It provides a meeting place after the climb through the steep streets.",
-      "review_note": "Identifies a sheltered meeting court before entering Hunt Hall."
+      "useful_detail": "after the climb through the steep streets",
+      "review_note": "A small walled waiting court is grounded in sheltered relief and its uphill arrival, proportionate to its role."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:hunt-forecourt",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "location:the-winter-exchange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/frostbound.json#location:the-winter-exchange",
-      "world/politics/dragonborn-vathrune.md#frostbound"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6ba6a5bf1172b6716b030410f8b6b2fed0c22f9c4cc3368988186df746ce6d36",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "61adaab6c055a1808ae24b74cfcb3d750f831284394eaad010e1dfa9817687f8",
     "sha256": "61adaab6c055a1808ae24b74cfcb3d750f831284394eaad010e1dfa9817687f8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
+    ],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Buyers and sellers move into this timber-fronted trading hall when weather makes the open market uncomfortable.",
-      "useful_detail": "It stands beside Valley Measure in Trade Hollow.",
-      "review_note": "Defines the timber-fronted weather shelter for market trading."
+      "useful_detail": "when weather makes the open market uncomfortable",
+      "review_note": "The timber frontage and covered alternative distinguish the exchange from adjacent outdoor grain comparison."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:the-winter-exchange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:east-load-houses": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e83cc655503f5c05ebcb01cb4ebabd2d642c2a60b52c588c22aa3465ee71947d",
+    "sha256": "c3f764a93f5a87656613906bd01667845d3bc3e31434cf82dff72d26360f72b9",
+    "decision": "revised",
     "source": [
-      "content/city-maps/frostbound.json#location:east-load-houses",
-      "world/politics/dragonborn-vathrune.md#frostbound"
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9873c9f1e11d6ae0243f2e58d717bfb21374f87b3cf9e9a32f7e80ca0680d628",
-    "sha256": "e83cc655503f5c05ebcb01cb4ebabd2d642c2a60b52c588c22aa3465ee71947d",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Teamsters separate mixed incoming loads in this higher freight yard before assigning them to the Lower Stores.",
-      "useful_detail": "Ask here where a consignment went after unloading.",
-      "review_note": "Explains the mixed-load sorting yard and where to ask about a delivered consignment."
+      "useful_detail": "before its grain or other provisions pass into the sheltered storehouses",
+      "review_note": "The yard's role in sorting mixed loads is explicit. The second sentence is explanatory but adds delivery sequence."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:east-load-houses",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 89.0,
+    "failed_tests": []
   },
   "location:the-field-shed": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b58eb569c845d6ac78225a01f149b8eaf4acb02fd69711a65bd48eede491a8f4",
+    "sha256": "a76681e44ead92073beee2494766dd86789a5532245209b62e4760e15b162b1d",
+    "decision": "revised",
     "source": [
-      "content/city-maps/frostbound.json#location:the-field-shed",
-      "world/politics/dragonborn-vathrune.md#frostbound"
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d8125329c7101882e4d029dbc674e9734ef3b3e590e0d46933fc019bff204ebe",
-    "sha256": "b58eb569c845d6ac78225a01f149b8eaf4acb02fd69711a65bd48eede491a8f4",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
-      "identity": "Barley workers store tools and scarce timber in this dry shed among the terraces.",
-      "useful_detail": "Keeping equipment beside the fields saves carrying it through Road Gate after every use.",
-      "review_note": "Keeps barley tools and scarce timber stored beside the fields."
+      "identity": "Barley workers keep tools and scarce timber in this dry shed among the narrow terraces below Frostbound.",
+      "useful_detail": "on the outer side of Road Gate",
+      "review_note": "The dry equipment store is situated among working terraces outside the gate, with appropriate modest significance."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:the-field-shed",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:iskora-prison": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ab2718bb24b5998c5783f47592ab2fd3f4331e6057f5876d048fdfbd65c5630b",
+    "sha256": "fad25a43aaf455176566c58a23a8311f9db3f14dee6200ed1f8d5fee1ac31b4e",
+    "decision": "revised",
     "source": [
-      "content/city-maps/frostbound.json#location:iskora-prison",
-      "world/politics/dragonborn-vathrune.md#frostbound"
+      "content/city-maps/frostbound.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Frostbound and captivity",
+      "world/politics/geography-seats.md — northwestern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d114eccb6c8da6ab202b926c1b0b55841879d0530d68767a88fa79c97c225165",
-    "sha256": "ab2718bb24b5998c5783f47592ab2fd3f4331e6057f5876d048fdfbd65c5630b",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry to the edition-76 city and relevant parent/child descriptions. Verified the three custodial houses, multi-house capture, remote terrain, disputed shorter route and limited ice harvesting against the dragonborn owner. The town-side hall remains separate from the prison, and no bearing, distance, access or resolved winter route is invented.",
+    "collection_review": "Read all 29 entries together. The collection differentiates sheltered domestic lanes, lower-valley freight and hazardous high terrain. Descriptions do not treat Hunt Hall as the prison; the regional inset remains an unmeasured locator. Everyday snow clearing, market trade and hauling work balance custody.",
     "evidence": {
       "identity": "Iskora, the Winter Fang, is confined in remote mountain terrain outside Frostbound.",
-      "useful_detail": "Access to the actual prison is restricted, and its bearing and distance from the city remain unknown.",
-      "review_note": "Preserves capture while wounded, ongoing remote custody and the unknown bearing and distance; no new prison entrance is invented."
+      "useful_detail": "No new route or resolution is established.",
+      "review_note": "Terrain, winter supplies and disputed access create a strong remote landmark while keeping present knowledge, dangerous autonomy and limited ice use honest."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/frostbound.json",
-      "entry": "location:iskora-prison",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   }
 }

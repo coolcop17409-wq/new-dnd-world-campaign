@@ -1,71 +1,51 @@
 # Player-facing atlas descriptions
 
-**Editorial standard v2 · December 10, 2026.** The owner rejected the previous edition's prose despite its high recorded scores. Those scores are historical assessments, not evidence that the writing is useful. This revision requires a separate reading of every changed entry, grounded in its exact words and sources.
+**Editorial standard v3 — ADS-1 · December 10, 2026.** The owner directed a complete review and revision using the [Atlas Description Rubric](rubric.md). Apply it at each entry's own scale. Edition 76 is the starting point for this application; preserve its intervening corrections.
 
-The atlas should help a player picture a place and decide what it offers, what it means, or how to approach it. A description succeeds when the reader can explain what is actually there after one reading. A courtyard may be a place to wait, a workshop may repair one particular kind of equipment, and a ruined road may establish a useful route. None needs an invented mystery or a forced adventure hook.
+A good description makes a place understandable, imaginable, distinctive and worth knowing. It helps the reader recognize, interpret, orient, choose or act. Ordinary places can excel through precise local context and credible daily life. Additional length, names, dangers and magical effects earn no points by themselves.
 
-## Write at the right scale
+## Writing and information hierarchy
 
-| Entry | What the player should learn |
-| --- | --- |
-| City | The physical setting, its inhabitants, the work and institutions shaping daily life, and the experiences that distinguish a visit. |
-| District or zone | What occupies this part of the city, who uses it, its recognizable character, and how it relates to nearby places. |
-| Point or building | What stands here, its actual use or known history, and the relevant service, contact, sight, approach or limitation. |
-| State or community | Who lives and governs here, how the landscape supports them, a concrete custom or conflict, and what that means for a traveler. |
-| Route or natural feature | The ground or water involved, useful landmarks and connections, travel mode, and established conditions or uncertainty. |
+Lead with identity. Select tangible details and independent activity grounded in the place's environment and community. Connect relevant history, culture, ecology and power to understandable consequences. Explain unfamiliar names by their role.
 
-Lead with a literal identity or function. Add specific physical detail, activity or custom where the source supports it. State the practical consequence directly when it matters. A useful sentence might explain where to find a pilot, which stair reaches an archive, or why an abandoned tower remains unsafe. Avoid explaining that a baker makes food or that a bridge connects its banks.
+Retain useful routes, hazards, access limits and uncertainty. Where substantial dated evidence crowds the enduring description, place it in a clearly headed **Known history** paragraph. Critical limitations remain visible. A past visit, private arrangement or planned journey must not become a guaranteed public service.
 
-Do not pad a short source to reach a word count. Ordinary points often need one to three sentences; districts one focused paragraph; cities and states a few connected paragraphs. Retain a necessary safety condition, history or route detail even when it takes more space. Keep cartographic provenance and editorial workflow out of the description unless uncertainty affects the player's decision.
+Cut obvious explanations, repeated conclusions and generic visitor advice. Read city, district and location together so each level adds information. A collection should offer the range of work, leisure, faith, relationships, environment, history and public fantasy supported by its actual sources. No entry requires a forced quest or secret.
 
-## Sources and review
+## Ten criteria
 
-1. Read the current city or regional record, its neighbors, the map and the applicable political or played sources. Keep map provenance in metadata. Preserve identities, aliases, boundaries, pins, played dates and uncertainty about access, placement and discovery.
-2. Identify the actual problem in the original: missing purpose, unclear cause, generic detail, repetition, unsupported claim, excessive qualification or abstract commentary. Record the source and what the reader needs. Where a necessary detail lacks support, use the established uncertainty or develop it through the proper world owner; do not improvise a fact merely to fill the paragraph.
-3. Rewrite the entry at its own scale. Connect districts to local trades and institutions, ports to their hinterlands, routes to observed conditions and landmarks to their public significance. Preserve what a resident or the player could know.
-4. Read neighboring entries together, then pass every finished entry to a reviewer who did not write it. The reviewer reads the original and replacement in full, checks material canon, and applies the tests below. Correct failures and review the corrected wording. A keyword scan, shorter word count or a hash match cannot replace that reading.
-5. Store the independent verdict, reviewer, source references, concrete evidence from the prose, original-text hash and final UTF-8 prose hash under `reviews/`. Use `status: pass` only after the reading and corrections. Keep unresolved failures explicit. Run `python automation/check_atlas_descriptions.py` before publication to verify exact coverage, complete evidence and unchanged reviewed wording. This is a structural check of review records, not an automatic judge of prose.
+| ID | Criterion | Weight |
+|---|---|---:|
+| A01 | Immediate identity and function | 15 |
+| A02 | Distinctive local identity | 15 |
+| A03 | Tangible physical character | 10 |
+| A04 | Independent life and activity | 10 |
+| A05 | Causal and geographic integration | 10 |
+| A06 | Relevant cultural, historical or environmental meaning | 10 |
+| A07 | Reader usefulness and agency | 10 |
+| A08 | Interest and emotional resonance | 5 |
+| A09 | Prose quality, focus and hierarchy | 10 |
+| A10 | Canon, map and knowledge integrity | 5 |
 
-### Mandatory clarity gates
+Score 0–5 using [ADS-1's detailed anchors](rubric.md). Weighted points equal weight × rating / 5. Publication requires at least 85/100, A01–A09 each at least 3, A10 at 5 and all applicable gates passed. Aim for 95 for flagship profiles and major landmarks without padding or invented detail.
 
-- **Literal meaning:** The opening identifies a place, community, route or feature. Every sentence has an understandable subject and claim.
-- **Useful specificity:** The entry adds a supported detail beyond the name and generic type. That detail informs a visit, an interpretation of the place, or a decision.
-- **Coherent world:** Activities, geography, culture and any magic fit together. The wording does not invent a capability, access right, institution, schedule or consequence.
-- **Economy of prose:** Remove repeated lessons, obvious explanations and conclusions such as “the distinction matters” when the preceding fact already makes the point. Keep cultural and fantastic detail that gives the place its identity.
-- **Knowledge and history:** Preserve material dates, uncertainty, actual access limits and meaningful accepted events. Past hospitality or one completed voyage does not become a public service. DM-only preparation remains out of all public atlas content.
+Missing material evidence is **UNVERIFIED**: leave that criterion unscored and report only a provisional subtotal for the reviewed weights. Do not rescale it into a final /100 score. A profile score never certifies its children, and an atlas average cannot override a weak entry or monotonous collection.
 
-All five gates must pass. A numerical score cannot compensate for a failed gate.
+## Source and independent review
 
-### Eight diagnostic criteria
+1. Read the current record, parent, neighbors and relevant owning sources. Preserve identities, aliases, geometry, images, accepted history and player knowledge. Unsupported factual development cannot enter through a stylistic rewrite.
+2. Review every entry in scope. Revise weaknesses; retain excellent wording when another change would lower quality. Record a concrete reason for either decision.
+3. Have a different reviewer read every resulting entry in full against its baseline and applicable sources. Assess all ten criteria, factual boundaries and neighboring entries. Automated scores and hash equality cannot replace this reading.
+4. Correct failures and review the corrected wording. Preserve uncertainty where the evidence remains uncertain.
+5. Store author, independent reviewer, exact baseline/final prose hashes, source references, individual ratings, literal excerpts, a text-specific finding and failed gates in `reviews/`.
+6. Run `python automation/check_atlas_descriptions.py`. It verifies coverage, reviewer independence, exact text, scoring arithmetic and declared gates. It does not judge prose or prove source accuracy.
+7. Publish through the existing [atlas procedure](../../automation/jobs/definitions/atlas.md#publish-the-interactive-atlas), with the same master, Site, available city pack and guarded writes.
 
-| Criterion | Weight |
-| --- | ---: |
-| Purpose and function | 15 |
-| Distinctive identity | 15 |
-| Daily life and atmosphere | 15 |
-| World integration | 15 |
-| Player usefulness | 15 |
-| Social and political depth | 10 |
-| Writing quality | 10 |
-| Canon and geographic accuracy | 5 |
+## Hard failures and collection checks
 
-These weights remain available for comparing development priorities. If scoring is used, mark each from 0 to 5 and show the evidence for the judgment; 85 is the earlier publication target and 95 the aspiration for major entries. This edition does not award replacement numerical scores. Publication depends on the mandatory gates and an independent, text-specific review. A plain, useful short description can pass without being embellished to earn points in every category.
+Hold material contradictions with canon, accepted play, geography or established capabilities; unsupported consequential assertions; private truths exposed to the player; invented accepted events; predetermined player decisions or outcomes; and material causal/spatial contradictions. Missing optional atmosphere is an editorial weakness, not a continuity failure. Honest uncertainty can pass.
 
-### Ten editorial tests
+Read collections for new information at each level, local differentiation, subject and emotional range, repeated syntax, geographic consistency and the balance between enduring identity and campaign history. These are editorial judgments rather than word bans, sensory checklists or encounter quotas.
 
-| Test | Reviewer’s question |
-| --- | --- |
-| Name swap | Would the wording lose accuracy if another place’s name were substituted? |
-| Removal | What worthwhile knowledge would disappear with this entry? |
-| Living world | Who uses the place, or what happens here, independently of V? |
-| Player choice | What decision, observation or interpretation does this inform? |
-| Neighbors | Do its relationships hold alongside nearby entries? |
-| Map | Do the directions, scale, placement certainty and access match the map? |
-| Repetition | Does this contribute something beyond its parent and its neighbors? |
-| Readability | Can a reader identify its purpose and follow it on the first reading? |
-| Spoilers | Is every detail suitable for the player at the recorded state of discovery? |
-| Canon | Can each factual claim be traced to evidence or approved worldbuilding? |
+City prose lives in [city overlays](../city-maps/). [polities.json](polities.json) owns political/geographic profiles; [world.json](world.json) owns regional and journey text. [ADS-1](rubric.md) contains the full anchors, scale guidance and evaluation sheet. Earlier assessments remain historical in Git; present readiness depends on the exact current wording and its independent review.
 
-Read the entry aloud or paraphrase it without its wording. If a reader cannot say what the place is, why its detail matters, or what a pronoun refers to, revise it. Read a group of neighboring descriptions together to catch repeated endings and distinctions already explained elsewhere. Preserve wonder through concrete established things—griffons, inhabited cavern ledges, a captive Great Wyrm, a concealed forest path—rather than vague claims that a location embodies memory, power or possibility.
-
-City prose lives in the [city overlays](../city-maps/). Regional register entries and journey introductions use [world.json](world.json). Political and geographic profiles use [polities.json](polities.json). Keys retain the atlas’s exact public names and journey IDs. The [review records](reviews/) cover the distinct descriptions at each map scale. A location can appear at more than one scale.

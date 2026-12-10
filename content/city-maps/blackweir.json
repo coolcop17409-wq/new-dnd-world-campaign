@@ -5,7 +5,7 @@
   "state": "Blackweir",
   "region": "Broken Isles",
   "parent_world_name": "Blackweir",
-  "summary": "Blackweir is a dragonborn island city in the Broken Isles. Basalt quarries rise above its crowded streets, and timber lands at sheltered quays beside the shipyards. Loaded teams descend the quarry road past workers’ homes, while contractors occupy walled courts on the ridge. Fishing boats and small traders use the older Inner Haven.\n\nA roofed stronghold on the southeastern reef confines Mordrath, the Hollow Maw. House Vordak organizes contributions to the works, Mezhar holds quarry and transport interests, Ulvek supplies experienced keepers, and Tareth represents supporting estates and communities. Custody is costly, and those houses disagree over who bears the risks and expense. Ships approaching the islands face another danger: strong southward currents in the Greyreach can drive vessels onto the Blackweir reefs. A sheltered berth does not make the offshore crossing safe.",
+  "summary": "Blackweir is a dragonborn island city in the Broken Isles, built between basalt quarry shelves and sheltered working coves. Loaded teams descend through streets of houses and workshops; the road widens at Teamsters’ Turn where wagons can pass. Below, timber moves from sheltered stacks to shipways, and a new hull’s ribs show beneath the Great Slipway’s open roof. Fishing boats and small traders keep to the older Inner Haven.\n\nThe city also has its domestic slopes: bread shops at a bend in the neighborhood stair, narrow food gardens behind the western sea wall, and contractors’ planted courts higher on the ridge. A stone channel carries the high ground’s runoff through Drainfall Ward, audible beside the shops in wet weather.\n\nAcross the causeway, a roofed stronghold on the southeastern reef confines Mordrath, the Hollow Maw. House Vordak organizes contributions, Mezhar has quarry and transport interests, Ulvek supplies experienced keepers, and Tareth represents supporting estates and communities. Their disagreement over a proposed acid-diversion chamber turns on uncertain revenue, vulnerable connections and who pays for the risk; the proposal is not approved. Offshore, strong southward Greyreach currents can drive ships onto the Blackweir reefs. The protected coves are no measure of safety on that crossing.",
   "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
@@ -163,7 +163,7 @@
     {
       "id": "the-contractor-courts",
       "name": "The Contractor Courts",
-      "description": "Prosperous construction and transport contractors keep walled homes, gardens and yards on the central ridge. The Basin Garden lies among these premises, sheltered from the busiest quarry and harbor traffic. This is a residential and business quarter for those arranging large jobs, rather than a place to collect stone or timber.",
+      "description": "Prosperous construction and transport contractors keep walled homes, gardens and yards on the central ridge. The Basin Garden offers a sheltered meeting space among these premises, above the busy quarry and harbor routes. Large jobs are arranged in this residential quarter while stone and timber are handled farther down the working slopes.",
       "polygon": [
         [
           771,
@@ -372,7 +372,7 @@
     {
       "id": "shedwater",
       "name": "Shedwater",
-      "description": "Blackweir’s eastern shipbuilding cove contains covered slipways and fitting shops. Shipwrights raise hulls beneath the Great Slipway roof, while joiners make deck fittings in the Outer Fitting Shed. House Mezhar’s workshop and transport interests are active here. Ask for the hull crew or fitting shop according to the work needed.",
+      "description": "Blackweir’s eastern shipbuilding cove contains covered slipways and fitting shops. Hull ribs stand beneath the Great Slipway’s high, open-fronted roof, while joiners make deck fittings in the separate Outer Fitting Shed. House Mezhar’s workshop and transport interests are active among the crews building and equipping these vessels.",
       "polygon": [
         [
           1124,
@@ -721,7 +721,7 @@
     {
       "id": "inner-haven",
       "name": "Inner Haven",
-      "description": "The old harbor arm shelters fishing boats and small trading craft. Crews tie up at Hook Quay’s short jetties, separate from the larger shipbuilding operations in Shedwater. Travelers seeking a small boat or a recent account of conditions offshore can start among these working berths.",
+      "description": "The old harbor arm shelters fishing boats and small trading craft at Hook Quay’s short jetties. This is a working small-boat haven apart from Shedwater’s larger shipbuilding operations. Recently returned crews bring news of offshore conditions, and the berths are a place to seek a boat suited to local work.",
       "polygon": [
         [
           315,
@@ -888,7 +888,7 @@
     {
       "id": "outer-works",
       "name": "Outer Works",
-      "description": "A roofed enclosure occupies the southeastern reef and holds Mordrath’s prison. Its closed portal faces the harbor across the causeway. The public can identify the compound from the city, but the enclosure and its working passages are restricted; the harbor view reveals no safe route through them.",
+      "description": "Mordrath’s prison occupies a roofed stone enclosure on the southeastern reef, reached from the inhabited island by the causeway. Its closed Outer Portal faces the harbor. Within, keepers maintain barriers, drainage and replaceable structures; the enclosure and working passages remain restricted. The city’s view across the water reveals the compound, not a safe course through it.",
       "polygon": [
         [
           1224,
@@ -1135,7 +1135,7 @@
         739
       ],
       "category": "Harbor",
-      "description": "Fishing crews and small traders tie up at short jetties inside the old harbor arm. Ask among these berths for a small working boat or news from crews recently offshore.",
+      "description": "Fishing crews and small traders tie up at short jetties inside the old harbor arm. These are working-boat berths, with crews recently offshore able to give accounts of the conditions they encountered; a sheltered mooring does not settle what lies beyond the haven.",
       "status": "design",
       "zone": "inner-haven",
       "origin": "design",
@@ -1276,7 +1276,7 @@
         795
       ],
       "category": "Great Wyrm prison",
-      "description": "The black Great Wyrm Mordrath is confined in a roofed stone stronghold on the reef southeast of Blackweir. After Tiamat fell, he devastated settlements while seeking refuge; a coalition captured him before he recovered. The Outer Portal can be seen across the water from the harbor.\n\nKeeping him confined requires barriers, drainage works, guarded passages and regular replacement of damaged structures. Quarry crews, builders and supporting estates bear that expense. Mordrath remains dangerous and cannot be treated as a reliable source of power or income.",
+      "description": "A roofed stone stronghold on the reef southeast of Blackweir confines Mordrath, the Hollow Maw. The black Great Wyrm’s closed Outer Portal faces the harbor across the causeway. His containment extends through barriers, drainage works, sacrificial chambers and guarded passages, maintained by keepers and rebuilt with the labor of the island’s quarries and workshops. Access to the enclosure is restricted.\n\nAfter Tiamat’s fall, Mordrath devastated settlements while seeking refuge. A coalition captured him before he recovered; continuing confinement now depends on maintained works, supplemented by finite magical protection. Occasional acid attacks can be diverted into prepared chambers for selected material processing, but irregular output, corrosion and opportunities for sabotage defeat any promise of a dependable industry. A proposed new diversion chamber remains disputed and unapproved. The harbor sees the prison’s roof and portal; supporting households bear the expense of what those walls contain.",
       "aliases": [
         "Elder Wyrm prison",
         "Great Wyrm prison",

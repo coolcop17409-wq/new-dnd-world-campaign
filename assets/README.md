@@ -11,6 +11,8 @@ When the GitHub migration is activated, retain the same image cadence, tone rule
 
 ## Atlas review
 
+**Edition 77 · Full ADS-1 atlas review · December 10, 2026.** Applied the adopted [atlas-description rubric](../content/atlas-editorial/rubric.md) to all 1,564 descriptions: 756 revised and 808 retained after full independent reading. Each final entry has ten criterion scores, literal evidence, source and collection checks, and an exact text fingerprint. All meet the 85-point publication threshold and integrity gates. Revisions strengthen place identity, everyday activity, physical relationships and readable history while removing repetitive or unsupported claims. Existing artwork, names, IDs, coordinates, map relationships and Day 454 geographic coverage are preserved. The existing master and city pack are updated, and the same owner-private Site is published. [Release evidence and verification](../content/atlas-editorial/edition-77.md).
+
 **Edition 76 · Plain-language descriptions · December 10, 2026.** Rewrote all 1,564 atlas descriptions and completed a separate full-prose review of every replacement. Entries now identify the place, describe concrete activity or character, and preserve useful history, routes and access limits. The revised [editorial standard](../content/atlas-editorial/README.md) requires text-specific evidence; earlier numerical scores remain historical. The existing master is version 76, the city download pack is version 3, and the same private Site is published and browser-verified. All artwork, names, IDs, map geometry and Day 454 geographic coverage are retained. [Release evidence and verification](../content/atlas-editorial/edition-76.md).
 
 **Edition 75 · Source-reference correction · December 9, 2026.** Restored the two missing Silverward and Wayfarer source lookup keys used by 15 regional entries, pointing to their adopted public geography. The private Site and existing master were saved and independently verified. Descriptions, names, pins, base artwork, city records and regional Day 454 coverage are unchanged. The current Day 462 handoff was reviewed: temporary trail obstacles and an unscouted alternative do not establish a new permanent route or arrival. [Run evidence](../automation/jobs/results/JOB-SCHEDULED-ATLAS-20261209.json). The legacy standalone derivative blocker below remains open.
@@ -27,7 +29,7 @@ Open a city from its directory card, the world gazetteer or an atlas search resu
 
 [Download all city maps and transparent overlays](https://chatgpt.com/library?file_id=libfile_0a4501de30dc81919ffecee24643c03e&account_id=personal) · [City register and release metadata](../content/atlas-index.json) · [City-specific JSON records](../content/city-maps/) · [Publication procedure](../automation/jobs/definitions/atlas.md#publish-the-interactive-atlas)
 
-The verified standalone master has SHA-256 `bf7dc2984615af609a491d3384201bed1f0aa6e8da595831bb9c9b6f0b32dc9f`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
+The verified standalone master has SHA-256 `711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa`. The JSON city records are extracted from the master. For live play, open only the city record relevant to the scene. A map designation records the atlas design. Discovery, custody and events stay with their respective campaign records.
 
 ### Earlier Orsaven edition
 
@@ -60,3 +62,4 @@ Previous editions: [Day 429 Orsaven, Wayfarer and Briar publication](https://git
 - [Day 326 Orsaven edition and jurisdiction correction](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/48d439b56e43de987a346ce2f1f3b23db91249e8/assets/README.md#atlas-review).
 - [Day 320 review and original publication record](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/eda85dac75afe77cc3dd003685504975ab0c5295/assets/README.md#atlas-review). The verified Day 320 route edition covered the Crownsunder-side memorial. The November 24 worldbuilding update recorded the 150 adopted minor entities, lower-Zafira Serefen and Stonefold League on the Saltward Basin rim.
 - [Earlier verified edition](../archive/continuity/continuity-readme-before-live-fastpath-20261123.md#atlas-review).
+

@@ -1,794 +1,1256 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#summary; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "229cece0bd1b59159eb55345e58cb44b863541f08365f75178393a9b29d85407",
-    "sha256": "d36c0e545558d08e5aa9f64f64dd73e24f96399ffaaa7bcb45fddcaab3bda57b",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d36c0e545558d08e5aa9f64f64dd73e24f96399ffaaa7bcb45fddcaab3bda57b",
+    "sha256": "4a5716ec731a3be3612c5e80ee0bbb822fc2c9aafbf984b09ccfaaf75c45e966",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
-      "identity": "Ilarath is the royal seat of high elven Ilvaran, built on wooded terraces in a basin of the Silareth Ridges.",
-      "useful_detail": "Access to the inner houses and sanctuaries depends on the receiving household; an invitation to one is not admission to all.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Ilarath, the royal seat of high elven Ilvaran, occupies wooded terraces in a basin of the Silareth Ridges.",
+      "useful_detail": "Inner houses and sanctuaries retain their own reception arrangements; admission to one does not open them all.",
+      "review_note": "The city’s wooded basin and descending water connect homes, teaching, polishing and maintenance. Generational architecture and answering art convey longevity through lived practices, while ordinary repairs and foreign lodgings broaden the royal seat beyond elite courts."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.0,
+    "failed_tests": []
   },
   "district:crown-terrace": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:crown-terrace; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "cc429bf9da6b519b53f1c27b2f7ab1b81568d9b3bc082ca37641a20144852eae",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4177f90399c16c9ba0b85368c8a3c15f80ba31f81f08a37b7b39270521f64fbd",
     "sha256": "4177f90399c16c9ba0b85368c8a3c15f80ba31f81f08a37b7b39270521f64fbd",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Ilvaran’s royal court receives delegations on this high terrace beneath the long pale roof of the Basin Audience Hall.",
       "useful_detail": "Visitors seek audiences concerning the crown’s affairs or the particular houses whose work brought them to Ilarath.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The high terrace and long pale audience roof give the royal quarter an image. Lineage, learning, patronage and stewardship explain standing without making property the only measure or promising universal admission."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:crown-terrace",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:older-houses": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:older-houses; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "97266bfb0a6514d181ae2e2a11378739512b75c20f28c2388d2e23c950f17e1a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9d3f47724267b2875be54f176f9c2bffab22d838602b8ee0cbc609ba83d2c066",
     "sha256": "9d3f47724267b2875be54f176f9c2bffab22d838602b8ee0cbc609ba83d2c066",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Ancestral homes stand behind garden walls on short loops of road.",
       "useful_detail": "At Pearl Arch Court, stewards direct callers according to the household named on their invitation.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Generational additions can join frontages while garden walls and invitations preserve distinct households. This combines elven time, architecture and a meaningful access distinction economically."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:older-houses",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:mist-courts": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:mist-courts; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b37871f88dd6f2cd60aa0a4110efaae82b29dfcbe519f845dd742894e53ecf49",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5e0449d3524d5b160e05b2e224583c96c927a412d95a70f7ad382c21ec40c7a0",
     "sha256": "5e0449d3524d5b160e05b2e224583c96c927a412d95a70f7ad382c21ec40c7a0",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Secluded residential courts follow the old high water road.",
       "useful_detail": "Classes reserve the arches in advance.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Cascade sound over residential walls and sheltered classes studying falling light make a strong setting. Reservations belong to a specific teaching space, with no new sensory magic implied."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:mist-courts",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:winter-teaching-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:winter-teaching-court; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3251a75ade58d94715be4e25b4baa7c959801408fe4c2a65ae219d39e32ec9a9",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "866508bc87e986ed24040b407d0e6e5b021c26f8c9c38e3db7fbeb049749b335",
     "sha256": "866508bc87e986ed24040b407d0e6e5b021c26f8c9c38e3db7fbeb049749b335",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Cloisters link lecture rooms, gardens and work spaces used by masters and pupils.",
       "useful_detail": "At the Stone Model Hall, apprentices test arches and water channels before undertaking full-sized terrace work.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Cloisters join rooms, gardens and workshops, with weather-dependent demonstrations and miniature engineering tests. The school’s activity is practical and visible without assuming automatic high-level magic."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:winter-teaching-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:archival-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:archival-gardens; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "abd58cdf12af96b0d21ae233585926d5e7e1ba6efa8cdce76116a5eed03d1997",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "08c521f7b760c791a81ce92e62e2b85d5351a412db3b7f4b940432e753a29f90",
     "sha256": "08c521f7b760c791a81ce92e62e2b85d5351a412db3b7f4b940432e753a29f90",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Gardeners and manuscript keepers maintain a collection of plants around a reading pavilion.",
       "useful_detail": "The beds and records are studied together, including where an old account no longer matches what grows.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Living specimens beside manuscripts allow old accounts to be checked rather than treated as infallible. Gardeners, keepers and readers give the collection ordinary work and cultural meaning."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:archival-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.5,
+    "failed_tests": []
   },
   "district:sunward-houses": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:sunward-houses; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e878b141a7472335bbbaae379b101709c12571b37634d8818340e4424c7a2d96",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3d2f86b4066d7cb917a3d5dfe62b7d65006946b1cf9fc1afc323aa4e488d544e",
     "sha256": "3d2f86b4066d7cb917a3d5dfe62b7d65006946b1cf9fc1afc323aa4e488d544e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Guarded approaches lead into residential courts of long-established houses.",
       "useful_detail": "Around Gnomon Walk, adjoining households share the upkeep of a paved court whose stone markers tell time by their shadows.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Gate workshops maintain paving, inlaid doors and roof ornaments for long-established homes. Shared shadow markers give the guarded residential courts a specific cooperative practice."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:sunward-houses",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:gate-of-streams": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:gate-of-streams; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "50c00ba9be8198f45b56c5834773c31f108bddc35b818636102392de54a24ad1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5087e90883c02f9a5afdefbcd29b90edf4a67fa8351417d86c7a103e6b2fa33e",
     "sha256": "5087e90883c02f9a5afdefbcd29b90edf4a67fa8351417d86c7a103e6b2fa33e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "The eastern valley road enters Ilarath on a narrow shelf below the upper terraces.",
       "useful_detail": "Water flows the other way, powering small polishing wheels as it descends past the workshops.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Carriers climb from a narrow valley shelf while descending water powers polishing wheels. Opposed movement connects topography and craft without an invented river navigation route."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:gate-of-streams",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:answering-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:answering-court; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "958c9ff52da1c7aac6926798d75877d39c6a7d84c59310ebd5c4f8a272bfea78",
-    "sha256": "dcb190530eabc9afb438b6e9fe7b517cfd509eeb8381613301f5664676206211",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "dcb190530eabc9afb438b6e9fe7b517cfd509eeb8381613301f5664676206211",
+    "sha256": "874d2d5afb2c1130cfa03bc4ed94c1d85b7b6dcb9405d759fc5bb1da9eaf7951",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
-      "identity": "A round performance space and covered arcade serve Ilarath’s answering tradition.",
-      "useful_detail": "Ask what is being answered to follow the references in an unfamiliar piece.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "A round paved performance space and covered arcade serve Ilarath’s answering tradition.",
+      "useful_detail": "Knowing the earlier song, pattern or performance gives a newcomer the references needed to hear what the new work changes.",
+      "review_note": "A paved circle and covered arcade support performances answering earlier works. Living listeners’ generational memory explains the culture, and knowing the reference gives newcomers a useful way to understand it."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:answering-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.0,
+    "failed_tests": []
   },
   "district:west-approach": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:west-approach; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a4b0aa6519cad062582e8d92569eef488a37862c0bed16258ba001240f8a8e1b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "94eff64ce8c53c7e9be399f54e9a1759b60420bd9e1b78324527e9835baf4a53",
     "sha256": "94eff64ce8c53c7e9be399f54e9a1759b60420bd9e1b78324527e9835baf4a53",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Carpenters, guides and porters work below the gateway from the western pass.",
       "useful_detail": "Travelers with awkward or heavy loads can arrange help while there is still room to unload and sort them.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The broad unloading approach narrows into sloping residential lanes. Carpenters, guides and porters occupy a specific terrain-driven service point rather than a generic gate market."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:west-approach",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:glasscutters-fall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:glasscutters-fall; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ef5cd83669de57aade99201579ef9504ada70a9548d313c78a852e3778385093",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f8c7cf3939e82c1bb5497a9cbb5c0ed96eaf4712cb01e20f8a33f66d9bc8829a",
     "sha256": "f8c7cf3939e82c1bb5497a9cbb5c0ed96eaf4712cb01e20f8a33f66d9bc8829a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Lens makers and glassworkers occupy workshops stepped among the trees.",
       "useful_detail": "Buyers inspect glass and fine metalwork in the good light of Polishers’ Bench Court before it is wrapped for transport.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Tree-stepped workshops, gentler packing routes and light-facing inspection make fragile craftwork spatially understandable. Buyers can assess finishes without a promise of particular inventory."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:glasscutters-fall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:bridge-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:bridge-gardens; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "28775cbb797f8bcba81459f7b1dc14a21633f5e53fabdba4d50efb3fd811ae01",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5e686c67d1a89220af662c1e2d5d730378dd949e96ea03a526e43bc058e1a19b",
     "sha256": "5e686c67d1a89220af662c1e2d5d730378dd949e96ea03a526e43bc058e1a19b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Woodland gardens, pavilions and homes occupy the stepped bank between the western crossings.",
       "useful_detail": "Water-Listeners’ Lodge provides a garden hall for sketching, teaching and remembering earlier makers whose work is still cared for here.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Pavilions, homes and stream paths occupy a stepped bank between crossings. Teaching, sketching and care for earlier makers’ gardens join beauty with maintenance instead of merely describing scenery."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:bridge-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:southward-artisans": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:southward-artisans; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b3f4fb1298f52fea4162dd39f941d8a2723c60f1cbed9fc715125b1b9cb9a9e8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0f40b0ab43a5de59a9a93557f41749dd5df0c6ef34e8f0e6985c084b0a3e095e",
     "sha256": "0f40b0ab43a5de59a9a93557f41749dd5df0c6ef34e8f0e6985c084b0a3e095e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Small houses and specialist workshops climb above the middle road.",
       "useful_detail": "Visitors can bring a damaged piece or sample to the common hall for assessment.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Climbing houses and specialist workshops center repair of furniture, doors and instrument cases. Comparing surviving material makes older objects part of continuing household use."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:southward-artisans",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 96.0,
+    "failed_tests": []
   },
   "district:lower-water-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:lower-water-steps; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e121e00f63a0727adb001ca51b27fe62a45571d5eae596c718232b6b1b1599b6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b4285bed54f376775a632ffc85afad2a3ae1dd37e6e3942339a4ff65885890f1",
     "sha256": "b4285bed54f376775a632ffc85afad2a3ae1dd37e6e3942339a4ff65885890f1",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Catch basins distribute water among homes and garden plots along the inner road.",
       "useful_detail": "Basin Water Hall stores their lifting gear and replacement channels, and receives questions about the local supply.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Catch basins, diverted channels and cleaning crews explain ordinary water care. The hall’s gear gives the district maintained infrastructure without unlimited magic or an invented breakdown."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:lower-water-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.0,
+    "failed_tests": []
   },
   "district:eastwork-lanes": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:eastwork-lanes; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5ded9a71ef3cb0857cf54247cf92574273538151d7fc3b3de59c6dbc1e18d275",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c2b525689324c552b1540bf1748edc8fafa06b78538641e1d08c0302695be07c",
     "sha256": "c2b525689324c552b1540bf1748edc8fafa06b78538641e1d08c0302695be07c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "An older rental quarter supplies the eastern gardens and households with cloth, shoes and tools.",
       "useful_detail": "Customers matching new thread or glaze to older work bring samples here.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "An older rental quarter supplies common shoes, cloth and tools. Samples compared in good light give its trade a precise visual activity distinct from palace patronage."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:eastwork-lanes",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:south-gate-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#district:south-gate-market; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0357fdf4448003b36c257c109766f65909b16e18eee01b389cb5e0da383c4ff6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "cdb70ced02de3e4b5c6deb5248e53773126e8303cf71ebcd2f57590b59711b6f",
     "sha256": "cdb70ced02de3e4b5c6deb5248e53773126e8303cf71ebcd2f57590b59711b6f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Freight yards, lodgings and shops occupy the ground between the main gateways.",
       "useful_detail": "Valley Carriers’ Court lists porterage prices by destination; receiving households control admission farther in.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Lodgings and unloading yards between gates support foreign arrivals before the terrace climb. Posted destinations and separate household admission make costs and access useful without a generic permission lecture."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "district:south-gate-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:basin-audience-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:basin-audience-hall; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "73ba115420bda59fc01da2d2f8e666ecbe0c150fa1c3429eda36ce61e199798a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b3f878906bbd72c762166db08a7ec8a429627f2dcf1db73e7ff6c42ec20bcddb",
     "sha256": "b3f878906bbd72c762166db08a7ec8a429627f2dcf1db73e7ff6c42ec20bcddb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Ilvaran’s royal court receives delegations beneath a long pale roof on the upper terrace.",
       "useful_detail": "Courtiers arrange audiences according to the business brought before the crown.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "A long pale roof on the upper terrace identifies the royal receiving hall. Courtiers arrange audiences by business, while the district supplies the broader cultural account of noble standing."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:basin-audience-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:pearl-arch-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:pearl-arch-court; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a75a46a8ffda27673912b2d64e34557e090561616c4383361d31ce323f5bacb3",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8f4039a3530d2421ec2a0e4fe2f3b82c226dff8f6faaead3c19d0fef56415b22",
     "sha256": "8f4039a3530d2421ec2a0e4fe2f3b82c226dff8f6faaead3c19d0fef56415b22",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Stewards receive callers among adjoining ancestral houses.",
       "useful_detail": "The arches join additions from different generations; invitations identify which household a visitor may enter.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Arches joining generations of additions make inherited time physically visible. Invitations specify a household rather than treating adjoining architecture as one owner or open precinct."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:pearl-arch-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.5,
+    "failed_tests": []
   },
   "location:cascade-galleries": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:cascade-galleries; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2a5ea7fe5a9188646b6ea1494e16cb75ee50ab3ebd7d4441bc324b4e57aef048",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b3b6ea2ed10c1e075cba4d5e7134665d072391ba8fecbcc1bd323b12574ae0d3",
     "sha256": "b3b6ea2ed10c1e075cba4d5e7134665d072391ba8fecbcc1bd323b12574ae0d3",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Covered arches shelter classes studying light on the falling water.",
       "useful_detail": "Teachers book the space in advance, and the cascades can be heard from the surrounding courts.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Covered arches shelter study of falling light, with cascade sound reaching surrounding courts. Advance booking preserves the actual use of the teaching space without invented classes or instructors."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:cascade-galleries",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:college-quadrangle": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:college-quadrangle; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ec08df8646130daa0bb289871ad279a1ca45d201a90816b5beabb27860709cef",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3b7ae387fb1a2840324d28d91f088a672ae75c05f397c3e0bacc394a8d0c00d2",
     "sha256": "3b7ae387fb1a2840324d28d91f088a672ae75c05f397c3e0bacc394a8d0c00d2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Covered walks connect teaching rooms around this open court.",
       "useful_detail": "In fair weather, public demonstrations let visitors watch a master or pupil at work.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Covered walks connect rooms around a court used for fair-weather demonstrations. Public observation is a specific ordinary opportunity, bounded by the established weather condition."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:college-quadrangle",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:stone-model-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:stone-model-hall; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "135db7430b222ff969821df57618658d80838b610e1edd4918bba3310c6c2f34",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "cdfdbaa89e6ca0f08e4418157a9d807cfb8c9aae45b73b9bf332188d430db700",
     "sha256": "cdfdbaa89e6ca0f08e4418157a9d807cfb8c9aae45b73b9bf332188d430db700",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Apprentices build and test miniature arches and channels before taking terrace commissions.",
       "useful_detail": "Tutors examine whether the stone bears its load and the water follows the intended course.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Miniature arches and channels undergo load and flow tests before full terrace commissions. The precise learning practice integrates architecture, water and maintained expertise without claiming innate mastery."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:stone-model-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.5,
+    "failed_tests": []
   },
   "location:garden-reading-pavilion": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:garden-reading-pavilion; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f7a3fecf6481f9b000a305b2a9d4ba3f42828a87893c1de786194ac48e45757d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "393b8300cdce57a12df43db2fdea0913a0bb49a3c8134455690e30b46655067f",
     "sha256": "393b8300cdce57a12df43db2fdea0913a0bb49a3c8134455690e30b46655067f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Manuscripts here describe the living specimens in the surrounding Archival Gardens.",
       "useful_detail": "Readers can take a question from the written account directly to the relevant planting.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "A reader can move from manuscript claim to living specimen in the surrounding beds. This gives a small pavilion exceptional intellectual and physical coherence without an invented scholarly mystery."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:garden-reading-pavilion",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.5,
+    "failed_tests": []
   },
   "location:gnomon-walk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:gnomon-walk; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "891c3244241d5f94d5eff001c2b312a7bc850827fe0aeee14ac975e7ae00ca53",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5acff99f0cbc52ac163b87eac2ab64b8e6509725f1929e66f9f421e6ab2a742f",
     "sha256": "5acff99f0cbc52ac163b87eac2ab64b8e6509725f1929e66f9f421e6ab2a742f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Slender stone markers cast timekeeping shadows across a paved residential court.",
       "useful_detail": "The adjoining households share responsibility for keeping the markers and paving in order.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Slender markers cast timekeeping shadows on a residential court. Shared upkeep connects the elegant objects to ordinary household responsibility."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:gnomon-walk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:eastern-valley-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:eastern-valley-gate; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "84dd7bff0383df782626395bc2644675a2b8d63aa70efe25b0aa57f0360f64c4",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5c58292c3bfa3fbc55cd8d4d9473722c0eac8269f8ef9a18849786b46fd2701a",
     "sha256": "5c58292c3bfa3fbc55cd8d4d9473722c0eac8269f8ef9a18849786b46fd2701a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Carriers arriving from the wooded valley stop here before taking Ilarath’s climbing roads.",
       "useful_detail": "Merchants can confirm a load’s destination and arrange its onward carry.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The wooded-valley arrival point precedes the climbing roads. Confirming destinations and arranging a carry are proportionate services for this small gateway, without an invented toll or guaranteed porter."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:eastern-valley-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:circle-of-replies": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:circle-of-replies; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "227bf1fb28c886de7a3f55c69d600c98ee960de9e5faed94080539528c6d4c08",
-    "sha256": "9d98a98081f524ed560517a49061fcf7ae1d77e17e02e2428c442f76dda5de03",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9d98a98081f524ed560517a49061fcf7ae1d77e17e02e2428c442f76dda5de03",
+    "sha256": "9bd675f6c29e9ff2f2a9c0bd703df208900f992137c4365dff5e24c93dd0549e",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
-      "identity": "Performers use this round paved space to answer an earlier song, pattern or work.",
-      "useful_detail": "Listeners sit around the circle; asking about the original helps newcomers follow the response.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Listeners sit around this round paved performance space beside Answering Court’s covered arcade.",
+      "useful_detail": "For long-lived residents, memory can be firsthand: Ilvaran’s answering art allows an old composition to remain part of a changing public conversation instead of surviving only as something repeated.",
+      "review_note": "The circle and arcade frame a performance that living listeners may compare with generations-old firsthand memory. Newcomers can learn the reference, while the ending conveys a changing public conversation. Independent review cut one redundant metaphorical sentence."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:circle-of-replies",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.0,
+    "failed_tests": []
   },
   "location:western-valley-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:western-valley-gate; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "480512a2ef106bc29811b09e9614a727cc5a2bd2ddca1418c7d2d18042ec66ea",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "feaa724ce65416c19c640f138e674ea3e6ee8dbd2fe00504aeb9faf89276fc7c",
     "sha256": "feaa724ce65416c19c640f138e674ea3e6ee8dbd2fe00504aeb9faf89276fc7c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "The road from the western pass enters Ilarath’s sloping residential lanes through this gate.",
       "useful_detail": "Guides and porters work on the broader approach below.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The western-pass road narrows into residential slopes after a broad guide/porter approach. It is a clear terrain-based entrance, distinct from the water-powered eastern valley side."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:western-valley-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.0,
+    "failed_tests": []
   },
   "location:polishers-bench-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:polishers-bench-court; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9994a56eb5aad4f03da120cd218c8fd95881ce5861aefba10261b0c10f2f8a12",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "df68d48e83048ef847c7b99415abc3dbada8414baeb7630c9fef2bee96bc64f9",
     "sha256": "df68d48e83048ef847c7b99415abc3dbada8414baeb7630c9fef2bee96bc64f9",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Glassworkers and fine-metal workers inspect finished pieces at benches facing the light.",
       "useful_detail": "Buyers wait here to examine the polish before their purchases are packed.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Benches facing the light let makers and buyers inspect polish before packing. The physical arrangement serves fragile fine work and gives a precise ordinary reason to visit."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:polishers-bench-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:water-listeners-lodge": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:water-listeners-lodge; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a6e4da93325c1b422b33b4744da2ca2d69bae392596420c02d1253a924ae9fb5",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "192d11c0dcb8c315d6149b00e549ad674ea19567c38db1c431f7de12316976e0",
     "sha256": "192d11c0dcb8c315d6149b00e549ad674ea19567c38db1c431f7de12316976e0",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "This garden hall opens toward the stream between the western crossings.",
       "useful_detail": "Residents use it for sketching, teaching and remembrance of earlier makers whose gardens they maintain.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "A hall open toward the stream between crossings supports sketching, teaching and remembrance. Caring for earlier makers’ gardens makes longevity a continuing responsibility rather than passive antiquity."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:water-listeners-lodge",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.5,
+    "failed_tests": []
   },
   "location:inlayers-common-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:inlayers-common-hall; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "34d8b9040d5e9acc45bebfe241baa3a5ecfe25f7014076dc45baff8baa6204b3",
-    "sha256": "07d33b6f409ccf9ef4c59258afd03314619be3deb6a09534442c0b6cacd68cea",
-    "failed_tests": [],
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "07d33b6f409ccf9ef4c59258afd03314619be3deb6a09534442c0b6cacd68cea",
+    "sha256": "f5d3c781cda6f094adcdf05236dee91174d692d7e1a4a45591133f86f80b5a2a",
+    "decision": "revised",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
-      "identity": "Makers assess repairs to furniture, door panels and instrument cases here.",
-      "useful_detail": "Bring the damaged piece or a suitable sample so they can compare materials before quoting.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Inlayers assess repairs to furniture, door panels and instrument cases in this shared hall.",
+      "useful_detail": "Customers bring damaged pieces or samples, and makers compare the older materials before quoting for a repair that must fit what survives.",
+      "review_note": "Furniture, door panels and instrument cases make the shared repair hall specific. Comparing older materials before quoting preserves continuity and feasibility without promising every repair."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:inlayers-common-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "location:basin-water-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:basin-water-hall; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5fb5f7018653a19481b8498e203ddf545dc9273681e29854ef5e2fb46ba624e0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3f550be7eb29eb427a4f9f5defdbd6377142c920f42e1addbb995974aff0745c",
     "sha256": "3f550be7eb29eb427a4f9f5defdbd6377142c920f42e1addbb995974aff0745c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Caretakers store lifting gear and spare channels for the neighborhood’s catch basins.",
       "useful_detail": "Residents can consult the crew here about maintenance or a change in the water reaching their gardens.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Lifting gear and spare channels identify a practical maintenance base. Residents can ask about changes in their garden supply without the description manufacturing an actual fault."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:basin-water-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:pale-tile-walk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:pale-tile-walk; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f50d9f59a9d2f06f217a231c4c125e95f33c461052be3dfd8933ab4c2879f2d1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "094e990e62a37cc4529198be834c60a8a4b1a88f1d07b6938df9c3fc2f156e58",
     "sha256": "094e990e62a37cc4529198be834c60a8a4b1a88f1d07b6938df9c3fc2f156e58",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Sheltered shopfronts provide steady light for comparing cloth, glazes and dyed thread.",
       "useful_detail": "Customers bring samples when matching a new piece to older work.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Steady light under sheltered fronts makes matching cloth, glaze and thread visually understandable. Carried samples connect new purchases to surviving household work."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:pale-tile-walk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:valley-carriers-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:valley-carriers-court; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "8589bd8a05e125295a8ecbc988a0d49b0a450ad55b2a2c7c6b7087c1f44ddcc0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d41e06122adbe151f014dad3b93011098c5af42ebbd5ae6e6a9bde360570b0dd",
     "sha256": "d41e06122adbe151f014dad3b93011098c5af42ebbd5ae6e6a9bde360570b0dd",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "Porters receive packs for delivery to the terraces.",
       "useful_detail": "Posted prices name major destinations, allowing merchants to arrange the uphill carry before their goods leave the market.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Posted prices by destination make the terrace climb a concrete service rather than vague porter availability. Goods remain in the market until the carry is arranged."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:valley-carriers-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:lower-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": "content/city-maps/ilarath.json#location:lower-gate; world/politics/elves-underdark.md#ilvaran",
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "66936ed54419cc6dc40e05ff3c9a870f98d917d8f24c728df534c1fcb5271044",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c0ca151563a8e63aff856be1b82a5d5872078deb751a5a98d603b08ba9fcc007",
     "sha256": "c0ca151563a8e63aff856be1b82a5d5872078deb751a5a98d603b08ba9fcc007",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ilarath.json at edition 76",
+      "world/politics/elves-underdark.md — Ilvaran, longevity and art",
+      "world/politics/geography-seats.md — Ilvaran and Silareth Ridges"
+    ],
+    "source_verification": "Read all 33 current descriptions and the changed edition-76 originals. Checked high-elven monarchy, the several sources of noble standing, maintained rather than automatic mastery, answering performances, useful art and selective inner access against elves-underdark. The Silareth basin location matches geography-seats. Water mechanics, galleries, specimens, workshops and posted carrier prices remain edition-76 city facts. No Corellon location, inherited protective artifact, unlimited magic or new access privilege is introduced.",
+    "collection_review": "Read the royal city, fifteen districts and seventeen sites together. Water follows a coherent descent through study, craft and household maintenance, while generational memory appears differently in houses, performances, repair and gardens. Public market access stays distinct from inner household reception. Independent review cut one redundant sentence at Circle of Replies; its fuller cultural explanation remains beyond the district’s recognition and visitor-use account.",
     "evidence": {
       "identity": "The outer gate admits visitors and carts to the market neighborhood before the main city wall.",
       "useful_detail": "Lodgings, carriers and trade contacts can be found between the entrances.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The outer gate opens to a market zone before the main wall. Its lodgings and carriers give travelers an immediate stopping place without suggesting free entry to upper households."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ilarath.json",
-      "entry": "location:lower-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.0,
+    "failed_tests": []
   }
 }

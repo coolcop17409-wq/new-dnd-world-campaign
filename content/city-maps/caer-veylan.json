@@ -5,7 +5,7 @@
   "state": "Veyran Commonwealth",
   "region": "Orath",
   "parent_world_name": "Caer Veylan",
-  "summary": "Caer Veylan is a western Veyran road city between the Crownsunder approach and the inland carriage route to Eastwatch. Travelers arriving from Tarnford have already crossed the international border before reaching the city’s cultivated outskirts. Inside the Western Gate, inns, stables and repair shops serve coaches and pack trains. The Freight Exchange posts eastbound departures; the drivers decide whether a traveler can accompany their particular convoy.\n\nAway from the yards, tilemakers dry their work beneath northern awnings and weavers share loft space along the south wall. Food stalls and performances draw residents into the public arcade. Civic Square holds boundary stones from several administrations, while the garrison drills at a separate court open to spectators from the public side.",
+  "summary": "Caer Veylan is a western Veyran road city between the Crownsunder approach and the inland carriage route to Eastwatch. Arrivals from Tarnford have already crossed the international border before reaching its cultivated outskirts. Inside the Western Gate, inns, stables and small repair workshops gather around coaches and pack trains. Hessa’s Copper Hearth keeps horses and conveyances close to their travelers; Oatcake Court feeds waiting teamsters beside local households.\n\nBeyond the dispatch yards, the city climbs into other work and homes. Fresh roof tiles dry beneath shallow awnings on the northern slope, where houses stand on terraces rebuilt at different heights. Weavers share drying space above a southern market, clear of the buyers below. Covered courts link craft benches, food stalls and performances, giving residents a place to spend time between the civic offices and northern houses.\n\nIn Civic Square, boundary stones from several administrations stand beside the present offices. The garrison drills at its own ground, visible from the public side. Freight Exchange notices and roadbooks offer eastbound travel information, but the wagonmasters decide whether a coach can accompany a particular departure at their freight pace.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "caer-veylan-merchant-quarter",
       "name": "Caer Veylan merchant quarter",
-      "description": "Inns, stables and repair shops serve travelers inside the western gate. Drivers can arrange feed and coach space while passengers eat or stay at Hessa’s Copper Hearth. The smaller workshops repair luggage, leather fittings, jewelry and measuring instruments. This is the natural first stop after the road from Crownsunder.",
+      "description": "Inns, stables and repair shops serve travelers inside the western gate. Drivers arrange feed and coach space while passengers eat or stay at Hessa’s Copper Hearth. Smaller workshops handle luggage, fitted leatherwork, jewelry and measuring instruments, giving the first streets after the Crownsunder road several trades beyond the care of horses.",
       "status": "Established name · mapped boundary",
       "polygon": [
         [
@@ -306,7 +306,7 @@
     {
       "id": "garrison-ward",
       "name": "Garrison Ward",
-      "description": "Veyran soldiers occupy barracks inside the southeastern wall, with stables and service trades in the surrounding lanes. Drills take place at the parade ground. Spectators may watch from the public side of the parade ground.",
+      "description": "Veyran barracks stand inside the southeastern wall, with stables and service trades in the surrounding lanes. Soldiers drill on the parade ground, where spectators can watch from the public side. The viewing area remains separate from the soldiers’ quarters.",
       "status": "New map designation",
       "polygon": [
         [
@@ -361,7 +361,7 @@
     {
       "id": "orchard-close",
       "name": "Orchard Close",
-      "description": "Detached homes and fruit-tree courts occupy the higher northeastern ground. Narrow lanes lead uphill from the public offices into the residential quarter. The Keld household, where the party met the keeper of the identity register, is a private home here; ordinary civic inquiries belong at the offices below.",
+      "description": "Detached homes and fruit-tree courts occupy the higher northeastern ground. Narrow lanes climb from the public offices into this residential quarter. The Keld household is a private home here; general civic inquiries belong at the offices below.\n\nKnown history: V visited the register’s keeper, Garrick Voss, here on Day 277.",
       "status": "New map designation",
       "polygon": [
         [
@@ -911,7 +911,7 @@
     {
       "id": "harrow-pike",
       "name": "Harrow & Pike",
-      "description": "This private freight brokerage has its own dispatch yard. On Day 277 its clerk introduced V to the drivers of an eastbound consignment, whose wagonmaster allowed the coach to accompany that departure at freight pace. Future travel requires the relevant driver’s agreement.",
+      "description": "Harrow & Pike is a private freight brokerage with its own dispatch yard. Its drivers arrange accompanying travel for individual departures; company introductions do not grant a standing place in a convoy.\n\nKnown history: On Day 277, the clerk introduced V to the eastbound consignment’s drivers. Wagonmaster Sella Brant agreed that V’s coach could accompany the planned Day 278 departure at freight pace. This was a voluntary, no-fee arrangement for that journey, without a hired escort or guard-duty obligation.",
       "district": "freight-courts",
       "xy": [
         276,
@@ -930,7 +930,7 @@
     {
       "id": "freight-exchange",
       "name": "Freight Exchange",
-      "description": "The public Freight Exchange posts eastbound departures and holds roadbooks for the inland route to Eastwatch. Cirren obtained a road note here on Day 277. Notices identify traffic to ask about; the brokers and drivers arrange any accompanying travel.",
+      "description": "The public Freight Exchange posts eastbound departures and keeps roadbooks for the inland route to Eastwatch. Notices identify traffic to inquire about; brokers and drivers arrange any accompanying travel.\n\nKnown history: Cirren obtained an eastbound road note here on Day 277.",
       "district": "freight-courts",
       "xy": [
         379,
@@ -949,7 +949,7 @@
     {
       "id": "civic-survey-stones",
       "name": "Civic survey stones",
-      "description": "Boundary stones from several administrations are displayed together off Civic Square. Visitors can compare their inscriptions and survey marks. Mara copied examples during the party’s Day 277 visit.",
+      "description": "Boundary stones from several administrations stand together off Civic Square. Their inscriptions and survey marks can be compared beside the city’s current public offices.\n\nKnown history: Mara copied examples during the party’s Day 277 visit; the copying established no ancestry match.",
       "district": "civic-square",
       "xy": [
         801,
@@ -1005,7 +1005,7 @@
     {
       "id": "garrison-parade-ground",
       "name": "Garrison parade ground",
-      "description": "Veyran soldiers drill here while spectators watch from the public side. Fenar observed their exercises on Day 277. The viewing area is separate from the soldiers’ quarters.",
+      "description": "Veyran soldiers drill on this ground while spectators watch from the public side. The viewing area is separate from the soldiers’ quarters.\n\nKnown history: Fenar observed the exercises on Day 277.",
       "district": "garrison-ward",
       "xy": [
         1169,
@@ -1024,7 +1024,7 @@
     {
       "id": "keld-household",
       "name": "Keld household",
-      "description": "This private home in Orchard Close is where the party met the keeper of the identity register. It is a household contact, rather than a public office for general register inquiries.",
+      "description": "The Keld household occupies a private home in Orchard Close’s residential quarter. General register inquiries belong at the civic offices, not at this family’s door.\n\nKnown history: V visited the register’s keeper, Garrick Voss, here on Day 277.",
       "district": "orchard-close",
       "xy": [
         1069,
@@ -1138,7 +1138,7 @@
       "category": "District",
       "zone": "caer-veylan-merchant-quarter",
       "xy": null,
-      "description": "The western merchant quarter supplies horse feed, meals, stabling and road repairs. During the Day 276 visit, the party identified Hessa’s Copper Hearth and five specialist businesses here, covering baggage, leatherwork, stage supplies, jewelry and measuring equipment.",
+      "description": "The western merchant quarter supplies horse feed, meals, stabling and road repairs inside Caer Veylan’s gate. Specialist workshops handle baggage, leatherwork, stage supplies, jewelry and measuring equipment.\n\nKnown history: During the Day 276 visit, the party identified Hessa’s Copper Hearth and five businesses serving those specialist trades.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Caer Veylan merchant quarter",
@@ -1152,7 +1152,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Long Cast Rodmaker sells walking poles and fishing rods in Caer Veylan. The party learned its name on Day 294; the street address remains unknown.",
+      "description": "Long Cast Rodmaker sells walking poles and fishing rods in Caer Veylan. Its street address remains unknown.\n\nKnown history: The party learned the business’s name on Day 294.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Long Cast Rodmaker",
@@ -1166,7 +1166,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Quickstep Goldsmith repairs fine rings and chains in Caer Veylan. The party learned the name on Day 294, but its address remains unrecorded.",
+      "description": "Quickstep Goldsmith repairs fine rings and chains in Caer Veylan. Its address remains unrecorded.\n\nKnown history: The party learned the name on Day 294.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Quickstep Goldsmith",

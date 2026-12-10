@@ -5,7 +5,7 @@
   "state": "Honeymeads",
   "region": "Namarra",
   "parent_world_name": "Hearthwick",
-  "summary": "Hearthwick is the market and assembly town of the Honeymeads, a halfling commonwealth. Orchard villages send representatives here along the same lanes used by apple carts and grain wagons. In picking season, wet pomace scents the press yards; throughout the year, bakers use the heat left after breadmaking to cook their neighbors’ pies.\n\nThe market sells everyday produce, while the Grainhalls handle sacks, seed and food stored for winter. Some pantry stocks are already pledged to households unable to provide enough for themselves. Communal help is part of local life, though newcomers must still find a place among established households.\n\nBoundary disputes often concern a hedge, a garden path or access to a bee yard. Parties meet on the Petition Porch and gather at Blossom Common before walking the ground together. A visitor can shop around Market Ring, find the beekeeper responsible for a particular row of hives, or attend the commonwealth’s public assembly.",
+  "summary": "Hearthwick is the market and assembly town of the Honeymeads, a halfling commonwealth. Orchard villages send representatives along the lanes used by apple carts and grain wagons. In picking season, wet pomace scents the press yards; throughout the year, bakers use the heat left after breadmaking to cook their neighbors’ pies.\n\nCanvas stalls curve around Market Ring, with room for baskets, handcarts and performers’ audiences. Larger purchases belong to the Grainhalls, where seed and sacks are weighed beside food stored for winter. Some pantry stocks are already pledged to households unable to provide enough for themselves. Such help is part of local belonging, though newcomers must still find a place among established families.\n\nNarrow house fronts conceal long kitchen plots whose shared paths make a hedge dispute matter to several neighbors. Parties compare accounts on the Petition Porch, then meet beneath Blossom Common’s flowering trees to walk the ground together. Along the outer hedges, beekeepers tend household rows of skeps with shared access paths. The Honeymeads custom of telling household news to the bees carries family life even into the bee yards.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -313,7 +313,7 @@
     {
       "id": "brookside",
       "name": "Brookside",
-      "description": "Homes and kitchen gardens stand around the stream crossings. Residents carry washing and food over the Lower Footbridge, leaving the upstream bridge to carts. Clear banks and approaches keep both household errands and market deliveries moving.",
+      "description": "Homes and kitchen gardens stand around the stream crossings. Residents carry washing and food across the low Lower Footbridge, while market carts use the larger upstream span. The two crossings separate household foot traffic from deliveries without dividing the neighborhood’s gardens from its homes.",
       "polygon": [
         [
           77,
@@ -451,7 +451,7 @@
     {
       "id": "beehedge",
       "name": "Beehedge",
-      "description": "Household hives and kitchen gardens line the town’s outer hedges. Beekeepers tend identifiable rows of skeps, while commons keepers oversee shared access across adjoining holdings. Ask who tends a row before treating its hives as communal property.",
+      "description": "Household hives and kitchen gardens line the town’s outer hedges. Beekeepers tend identifiable rows of skeps, while commons keepers oversee shared paths across adjoining holdings. The Honeymeads custom of telling household news to bees belongs to this culture of domestic tending; a row still has its own responsible household, even where access is shared.",
       "polygon": [
         [
           1106,

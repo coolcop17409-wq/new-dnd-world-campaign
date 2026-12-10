@@ -5,7 +5,7 @@
   "state": "Charter Coast",
   "region": "Arden",
   "parent_world_name": "Veyport",
-  "summary": "Veyport is the Arden seat of the Charter Coast’s Assembly of Harbors. Canals divide old merchant gardens, countinghouses, rented rooms and crowded shipyards. Deep-water quays handle cargo auctions, while smaller canal boats carry passengers, pilots and dispatches between the banks.\n\nThe republic’s member ports govern their own waterfronts and send delegates here to settle common tariffs, diplomacy and naval obligations. The elected admiral depends on ships, crews and money contributed by those ports. Owners and crews negotiate the terms at Muster Leases Court; guilds and crew representatives approach delegates at the Petition Arcade. Wealthy merchant households carry more political weight than the workers who build and sail their vessels. The Charter Coast won independence from Talassar after conflict over naval taxation and foreign trade, but compensation and service obligations remain disputed. Ordinary visitors can compare freight offers at Tally Court, hire canal passage or seek repairs at the working slips.",
+  "summary": "Veyport is the Arden seat of the Charter Coast’s Assembly of Harbors. Canals divide old merchant gardens, countinghouses, rented rooms and crowded shipyards. Deep-water quays front auction halls and stores, while narrow boats carry passengers, pilots and dispatches between the banks. Short bridges connect dockworkers’ homes with the repair sheds and outer yards.\n\nThe republic’s member ports govern their own waterfronts and send delegates here to settle common tariffs, diplomacy and naval obligations. The elected admiral depends on their ships, crews and money. Merchant households and influential guilds carry more political weight than many of the workers who build and sail those vessels. At Muster Leases Court, owners and crews negotiate service; under the Petition Arcade, workers bring its effects on their livelihoods to delegates.\n\nThe Charter Coast won independence from Talassar after conflict over naval taxation and foreign trade, but the compensation and naval concessions agreed afterward remain disputed. The city also rests on less formal maritime ties: sailors exchange departure news while filling water casks, dockworkers share the oven and bench at Bridgefoot Kitchen, and Stranded Berth House supplies bunks and a meal while a damaged ship’s future is decided.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -132,7 +132,7 @@
     {
       "id": "the-north-ledger",
       "name": "The North Ledger",
-      "description": "Countinghouses crowd the strip between the northern wall and canal. Pack trains arrive with valuable goods, passing the Gate Weighhouse before private storage. Its covered scale lets sellers and carriers witness the weight of bales at handover.",
+      "description": "Countinghouses occupy the narrow strip between the northern wall and canal. Pack trains bring valuable goods through the Gate Weighhouse before they enter private storage. The district receives overland wealth at the edge of a city whose larger exchanges face the water.",
       "polygon": [
         [
           320,
@@ -324,7 +324,7 @@
     {
       "id": "the-long-ledger",
       "name": "The Long Ledger",
-      "description": "Merchants’ archives, ink sellers and independent brokers occupy a narrow strip between river and canal. Factors advertise freight offers on the slates at Tally Court, then settle concluded business indoors. Smaller traders can compare competing offers on foot.",
+      "description": "Merchants’ archives, ink sellers and independent brokers occupy a narrow strip between river and canal. Tally Court puts freight offers on public slates outside the rooms where completed business is settled. This commercial neighborhood gives smaller traders a public view of competing offers alongside the private records of established firms.",
       "polygon": [
         [
           648,
@@ -481,7 +481,7 @@
     {
       "id": "exchange-quays",
       "name": "Exchange Quays",
-      "description": "Deep-water wharves front long-roofed auction halls and stores. Cargo can be weighed, sold and moved into storage along one street. Brokers display sample lots inside the Long Auction Hall, leaving the quay clear for unloading.",
+      "description": "Deep-water wharves front long-roofed auction halls and stores. Weighing, bargaining and storage occupy the same waterfront street, with full consignments unloading outside and sample lots displayed in the Long Auction Hall. The broad cargo frontage differs from the smaller canal landings inland.",
       "polygon": [
         [
           612,
@@ -780,7 +780,7 @@
         184
       ],
       "category": "Naval",
-      "description": "Shipowners, crews and the admiral’s agents negotiate vessels’ terms of common service here. They must agree how long a ship will be away from ordinary trade and what the voyage requires.",
+      "description": "Shipowners, crews and the elected admiral’s agents meet in this court near the Assembly to negotiate a vessel’s common service. Duration, pay and duties determine what those aboard accept and how long the ship leaves ordinary trade. The admiral depends on the member ports’ vessels and funding.",
       "status": "design",
       "zone": "admiral-s-reach",
       "origin": "design",
@@ -798,7 +798,7 @@
         451
       ],
       "category": "Government",
-      "description": "Delegates from the Charter Coast’s member ports meet over common tariffs, diplomacy, ships and treaty obligations. Each port retains local government. The elected admiral relies on their vessels and funding; relations with Talassar still involve compensation and naval concessions agreed at independence.",
+      "description": "The Charter Coast’s member ports send delegates to this assembly amid public stairs and commercial halls. They settle common tariffs, diplomacy, naval contributions and treaty obligations; each port retains its own government. The elected admiral depends on vessels and funding the ports provide.\n\nMerchant households and influential guilds carry the strongest voice, while crews and other workers approach delegates through the neighboring Petition Arcade. Older Arden ports defend founding privileges as growing Namarra members seek greater representation and naval spending. Across the sea, Talassar still claims compensation and naval concessions under the independence settlement.",
       "status": "established",
       "zone": "assembly-bank",
       "origin": "existing",

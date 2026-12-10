@@ -1,745 +1,1028 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d17b7555736d89f0ad56050a05ffaa4888fe1288515a2fb1c7f94ccacc6f2d04",
+    "sha256": "29d229e5fad304fc43bdf094ab5e370a898a93214543d311e1d941b1649fe7fa",
+    "decision": "revised",
     "source": [
-      "content/city-maps/sarazir.json#summary",
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4d39f997b75f7ff0f4dd2885be3793932d5349c16c47c36a60b52e9884a4885e",
-    "sha256": "d17b7555736d89f0ad56050a05ffaa4888fe1288515a2fb1c7f94ccacc6f2d04",
-    "failed_tests": [],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Sarazir, Zafira’s capital, stands on the Serevan above Deepgate Gorge.",
-      "useful_detail": "A boat tied at a city landing does not establish a safe route through the gorge.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Tenant growers may tend the crops without an equal voice",
+      "review_note": "A strong river capital combines the physical water hierarchy with unequal influence, small goods and careful navigation limits."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:crown-terrace": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#district:crown-terrace",
-      "world/politics/human-states.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6065330d5fedfed6f20b0c70cac9b8f911b4ee37724d6be2ab8eb516395d87aa",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2045c0fbd9678cfe419601a9d47ab50c2ee3b490ea0cf55757074e22ee9417f7",
     "sha256": "2045c0fbd9678cfe419601a9d47ab50c2ee3b490ea0cf55757074e22ee9417f7",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Royal reception halls overlook the Serevan from shaded upper courts.",
-      "useful_detail": "Appeals reach the crown here, but securing witnesses and a hearing can be costly for ordinary growers.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "costly for ordinary growers",
+      "review_note": "Shaded courts and shared climbing routes make royal power and the unequal expense of appeal tangible."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:crown-terrace",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:the-hanging-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "26aa77e844690224e25c892ac843206e574fee06d63ae89089c223ea476c3ec5",
+    "sha256": "d9b9470c65bb6be89056f3d6c80d1bf3b5d3e951016aee85a0033e29a7a3d200",
+    "decision": "revised",
     "source": [
-      "content/city-maps/sarazir.json#district:the-hanging-gardens",
-      "world/politics/human-states.md"
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d3d541fdef7bd1ba46b8503162adf5c5968feabf0094443db4f5aeffa0a0b85d",
-    "sha256": "26aa77e844690224e25c892ac843206e574fee06d63ae89089c223ea476c3ec5",
-    "failed_tests": [],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Springs descend the royal hill through sheltered terraces and walled orchards.",
-      "useful_detail": "Spring Stair follows the water toward a turning basin, offering a walk through the working irrigation of the gardens.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Gardeners maintain the channels and steps",
+      "review_note": "Springs, successive gardens and a basin form a coherent working landscape rather than scenery alone."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:the-hanging-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.0,
+    "failed_tests": []
   },
   "district:canalhead": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#district:canalhead",
-      "world/politics/human-states.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f188d4763c36b70c77facce54eaaf9a4c94f693c7dbe9409bd139a164810375d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5832cd47167478be0afc6452481c86ea5126a253ff001a6b5d462e3c2d7864b1",
     "sha256": "5832cd47167478be0afc6452481c86ea5126a253ff001a6b5d462e3c2d7864b1",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Irrigators and orchard owners live and work beside the main headworks.",
-      "useful_detail": "The nearby intake allows people disputing a measurement to inspect the same water level together.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "inspect the same water level together",
+      "review_note": "The nearby intake gives conflicting claims a physical referent and explains who works in the quarter."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:canalhead",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:saffron-lanes": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#district:saffron-lanes",
-      "world/politics/human-states.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3dd2934d45cd4923743e2fea053677fac79bb9d49ed05f72aa3034ae895f8b25",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e59217dfadd35242992134efb4e3987736254eca04dcd2654c592ca9dc708b1f",
     "sha256": "e59217dfadd35242992134efb4e3987736254eca04dcd2654c592ca9dc708b1f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Spice sellers, dyers and other small workshops occupy shaded streets serving grain boats and rural estates.",
-      "useful_detail": "Buyers can obtain smaller quantities here than in the bulk stores.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "keep oils, dyes and spices out of the sun",
+      "review_note": "Sheltered goods, small workshops and smaller quantities distinguish these lanes from bulk grain stores."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:saffron-lanes",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:wheat-landing": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#district:wheat-landing",
-      "world/politics/human-states.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e6d24aae6966d97a26f7dc1b29a71e002169fdd5a08aa07faf5958246892de2a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "48b6ebb1410aea53c471b32ee4fc442c591323540b600237460c576921117d63",
     "sha256": "48b6ebb1410aea53c471b32ee4fc442c591323540b600237460c576921117d63",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Grain barges berth beneath a narrow strip of mills, stalls and measuring yards.",
-      "useful_detail": "Boat crews, millers and bread sellers work close enough to discuss a disputed lot while it is still at the landing.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "while it is still at the landing",
+      "review_note": "Mills, bread sellers and sacks connect river delivery to work, with immediate access to the people involved."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:wheat-landing",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:crown-granaries": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "908654ed62de7e32d552813ec86aac9a243b64168c9c860983512c51e9bed54a",
+    "sha256": "77973f90313e4bfbed85259781c01102f0aa03d321b1ca98bf28e03dad6336a3",
+    "decision": "revised",
     "source": [
-      "content/city-maps/sarazir.json#district:crown-granaries",
-      "world/politics/human-states.md"
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "245ca0a5bdef33a498d5307c00d8e9fbb13a21e2a851213d56e4507b8b0bf881",
-    "sha256": "908654ed62de7e32d552813ec86aac9a243b64168c9c860983512c51e9bed54a",
-    "failed_tests": [],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
-      "identity": "Parallel storehouses beside the main crossing keep grain reserves above the ordinary flood line.",
-      "useful_detail": "The separate approaches prevent unloading crews and buyers from competing for the same yard.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Parallel storehouses beside the main crossing keep royal grain reserves above the ordinary flood line.",
+      "useful_detail": "above the ordinary flood line",
+      "review_note": "Parallel raised stores and quay/market faces give the royal reserve a distinct material form and purpose."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:crown-granaries",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:house-of-waters": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8c27a7f44af7d0a7fffb3552812b3a1099b6c08f5e9e9bea56c3acc75407278e",
+    "sha256": "2a77fa056c2c2ec886ec481a6f8ae268962e8bd76763ef3b097938b9a7ade94f",
+    "decision": "revised",
     "source": [
-      "content/city-maps/sarazir.json#district:house-of-waters",
-      "world/politics/human-states.md"
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a0eb51b1d137054fe8cfda8eab516eebdd3461adeb409b5cb2894e1d209484bd",
-    "sha256": "8c27a7f44af7d0a7fffb3552812b3a1099b6c08f5e9e9bea56c3acc75407278e",
-    "failed_tests": [],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
-      "identity": "Irrigation officials work on linked terraces below the palace.",
-      "useful_detail": "Growers seeking a hearing can begin with the keeper who inspected the channel in question.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Irrigation officials occupy linked terraces below the palace.",
+      "useful_detail": "rights held by growers, landowners and canal associations",
+      "review_note": "Measurements and rights remain different factors in royal oversight, with the working channels linked to the court terraces."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:house-of-waters",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.0,
+    "failed_tests": []
   },
   "district:gorgeward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "183e40db9fd1d0e9280b5f0ff1f34e6cbc8d172214f7ef3abad54122449d908d",
+    "sha256": "a4bb295a72c3fa0d8930fc78d825e9f44fe66fefa1212901b4d6ca82e242de42",
+    "decision": "revised",
     "source": [
-      "content/city-maps/sarazir.json#district:gorgeward",
-      "world/politics/human-states.md"
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ef07ab0dbae8134902708fa68878b91b73b622bd4607be7e4bf0e2b066e953a2",
-    "sha256": "183e40db9fd1d0e9280b5f0ff1f34e6cbc8d172214f7ef3abad54122449d908d",
-    "failed_tests": [],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
-      "identity": "Tight lanes and sloping courtyards reach the last city berths above Deepgate Gorge.",
-      "useful_detail": "Ask about the particular route and water conditions before setting out; different stretches and hulls require different arrangements.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Tight lanes and sloping courtyards descend to Sarazir’s last berths above Deepgate Gorge.",
+      "useful_detail": "a departure here does not imply passage through the whole gorge",
+      "review_note": "Sloping lanes and small boats make the district recognizable while preserving a consequential route limit."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:gorgeward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:boatmen-s-bank": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#district:boatmen-s-bank",
-      "world/politics/human-states.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2d10ba6ee3d552c019539e32be6e68fd30c4befb0fac690ccbddd4bec03faaee",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c197eac9987dc5f8a0400f051ddb919512252a9c04c4facf8f3e8db921a63f70",
     "sha256": "c197eac9987dc5f8a0400f051ddb919512252a9c04c4facf8f3e8db921a63f70",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "River families, ferry hands and sailmakers occupy the southern waterfront.",
-      "useful_detail": "Reedboat Wharf serves small passenger transfers and deliveries unsuited to deep-loaded hulls.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "narrow landings tucked between houses",
+      "review_note": "Family waterfront life and light craft differ clearly from the opposite larger-hull berths."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:boatmen-s-bank",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:bridge-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4c0ed5a7f32481017d9fe7efb5bd9ff93399f9ff1ef53df0e7dcb43eea0e805f",
+    "sha256": "83d548dc79838158bef2745d2a6e46833486a70b885667b8f4e10f53b4c440e7",
+    "decision": "revised",
     "source": [
-      "content/city-maps/sarazir.json#district:bridge-market",
-      "world/politics/human-states.md"
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bf8d79edd7f74939779021a9a7ca40d9c8778637c83166838a0ecb2333b706fe",
-    "sha256": "4c0ed5a7f32481017d9fe7efb5bd9ff93399f9ff1ef53df0e7dcb43eea0e805f",
-    "failed_tests": [],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
-      "identity": "Market lanes branch into the lower city from the southern bridge.",
-      "useful_detail": "Visitors can buy small lots directly or speak to carriers about taking a purchase onward by river.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Market lanes spread into the lower city from the southern bridge.",
+      "useful_detail": "smaller lots that pass between gardens, kitchens and river carriers",
+      "review_note": "The bridge market's customers and lot sizes distinguish it from estate-scale orchard business."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:bridge-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:coppercut": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#district:coppercut",
-      "world/politics/human-states.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "31665938530c2ff757a537f836fd3e0f59dbfa17333985d6bf1ea164e5188998",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d27acf84bb1339fb41f08de28b1923acafdad82ca1be44e66a3f4cd201054c93",
     "sha256": "d27acf84bb1339fb41f08de28b1923acafdad82ca1be44e66a3f4cd201054c93",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Metal repairers and potters share close-set yards on the lower river bend.",
-      "useful_detail": "Potters’ Alley offers river jars and drinking vessels from the same shared kilns.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "river jars and drinking vessels from the same shared kilns",
+      "review_note": "Shared craft work serves households and commerce together in close riverbend yards."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:coppercut",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:the-planted-courts": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#district:the-planted-courts",
-      "world/politics/human-states.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3bb57af730144e7f611a1d21fce6200424a077fd913ea639ce714a4a69c8985f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "31581b1f2a66bdc06b3d5829292d7b76729578bcc66da776ea7fc90484854f60",
     "sha256": "31581b1f2a66bdc06b3d5829292d7b76729578bcc66da776ea7fc90484854f60",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Landowners’ walled houses and fruit gardens stand behind the southern waterfront.",
-      "useful_detail": "Produce auctions and meetings with tenant growers take place at the Court of Figs; private household access remains separate.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "meetings with tenant growers",
+      "review_note": "Walled homes, working alleys and estate auctions place privilege alongside the people cultivating its land."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:the-planted-courts",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:carter-s-rise": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "dc429ac1edf888b3b944e4a76768fbe40ba79805f2f1285c75edc9ae986ad403",
+    "sha256": "9f53867f143d917168a887f6f6f023efa84c6f23816372da46f565c7e58aa368",
+    "decision": "revised",
     "source": [
-      "content/city-maps/sarazir.json#district:carter-s-rise",
-      "world/politics/human-states.md"
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "30bddb8345179a665e54d8ff58cb8525abe91d049fc6d11b12fcddd566d3a473",
-    "sha256": "dc429ac1edf888b3b944e4a76768fbe40ba79805f2f1285c75edc9ae986ad403",
-    "failed_tests": [],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
-      "identity": "Wagon yards and low granaries surround the southern road.",
-      "useful_detail": "The broad yards provide space to turn and rearrange freight.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Wagon yards and low granaries surround the southern road before it reaches the steeper city streets.",
+      "useful_detail": "before it reaches the steeper city streets",
+      "review_note": "Broad turn yards and mixed-load handling explain the transition from inland carriage to dense streets."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "district:carter-s-rise",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:royal-audience-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:royal-audience-court",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:crown-terrace"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "571765d13e86fabb95aa47b97947ce98cdebedfabe888a2f9f589efae7f7d63c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "fea4ffdf5460fbc9fc162968f949623597e95644af8aed2bff6b7a5b68586c69",
     "sha256": "fea4ffdf5460fbc9fc162968f949623597e95644af8aed2bff6b7a5b68586c69",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Petitioners wait in a shaded outer court while officials bring provincial matters to the royal halls.",
-      "useful_detail": "The reception stair leads upward from the city’s water courts.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "leads upward from the city’s water courts",
+      "review_note": "The shaded waiting court is spatially and institutionally connected to the water government below."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:royal-audience-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.0,
+    "failed_tests": []
   },
   "location:spring-stair": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:spring-stair",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:the-hanging-gardens"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "36ba21def13ec8626ebe51e1075c8f7915885b0c4680a88322983dd3babde1c8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "103fe87f36e419f93e1ca60f9fba7f1dae287ce70ee2d6c762c078b252da6aa3",
     "sha256": "103fe87f36e419f93e1ca60f9fba7f1dae287ce70ee2d6c762c078b252da6aa3",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "A stepped garden walk follows the royal hill’s springs down to a turning basin.",
-      "useful_detail": "Channels carry the water through successive terraces of walled orchards.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "successive terraces of walled orchards",
+      "review_note": "The garden walk follows a visible water sequence, giving both physical beauty and functional meaning."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:spring-stair",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:canal-factors-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:canal-factors-court",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:canalhead"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "51d6aa131f6e5dac1cea1cc14af005f4690027d337a3b97e035ac6ec10454783",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "21ed6096fda400e30e9653fafd45302db88134076d95e7476dd5fe83b8aa725c",
     "sha256": "21ed6096fda400e30e9653fafd45302db88134076d95e7476dd5fe83b8aa725c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Growers and channel keepers meet near the main intake to discuss flows and water claims.",
-      "useful_detail": "Disputed measurements can be checked at the headworks a short walk away.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "checked at the headworks a short walk away",
+      "review_note": "The meeting court has a useful physical relation to disputed flow measurements without inventing a judgment."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:canal-factors-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:the-long-shade": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:the-long-shade",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:saffron-lanes"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "db8c8af473c48d92dd27128fdf5d15992a13e8eb8ff9a2dda468d103aed73493",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7ac18abf042be1b246467266965ed4f736b7f24453264189ce94e8e137c2cbe5",
     "sha256": "7ac18abf042be1b246467266965ed4f736b7f24453264189ce94e8e137c2cbe5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Sheltered shop courts store spices, dyes and oils between journeys by boat or cart.",
-      "useful_detail": "Buyers can inspect smaller lots without entering the bulk granaries.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "spices, dyes and oils between journeys by boat or cart",
+      "review_note": "Sheltered courts and small-lot inspection define a specific modest shopping destination."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:the-long-shade",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:north-weigh-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:north-weigh-court",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:wheat-landing"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bf98a43fb91581fb20eb308025791d1a0547205f70df09dba6eefb4bf7f6f5d2",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "093ed9f18dbf9d21167acbe6d738d01068f849ba99b24cfba22cfcff4612af65",
     "sha256": "093ed9f18dbf9d21167acbe6d738d01068f849ba99b24cfba22cfcff4612af65",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Buyers inspect and weigh grain at a public measure before it enters storage.",
-      "useful_detail": "The nearby landing keeps disputed sacks within reach of the boat crew and seller.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "within reach of the boat crew and seller",
+      "review_note": "The grain measure's location makes a purchase check meaningful without detaching it from the cargo and users."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:north-weigh-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:river-storehouses": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:river-storehouses",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:crown-granaries"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f87143c58a1d0d078a7719af7ee86449a9c9bd69c99bf98f4c0c25f69ad42aea",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2e9406dc3401332271ba2ff121e70a3f465f0cf451c2a756688db1d658c762b8",
     "sha256": "2e9406dc3401332271ba2ff121e70a3f465f0cf451c2a756688db1d658c762b8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Raised granaries open toward both quay and market.",
-      "useful_detail": "Incoming sacks enter from the water; collecting carts use the opposite doors, keeping the two flows of traffic apart.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "collecting carts use the opposite doors",
+      "review_note": "Raised stores with opposite entrances give a clean, concrete explanation of their working arrangement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:river-storehouses",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.0,
+    "failed_tests": []
   },
   "location:water-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:water-court",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:house-of-waters"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6cb6fc52a2d0d2125df7490d9465bdeba2211e94591726877933bd5dff3ed98e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2cd179bcf9caf5d2c7d1a68563f4c808afeaaaa476d72ecb6c569cdd582c9cfb",
     "sha256": "2cd179bcf9caf5d2c7d1a68563f4c808afeaaaa476d72ecb6c569cdd582c9cfb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Channel keepers present measurements in this shaded hearing court below the palace.",
-      "useful_detail": "Irrigation disputes concern both the observed flow and the established rights of those claiming it.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "both the observed flow and the established rights",
+      "review_note": "A concise institution makes clear why measurements alone do not settle local water claims."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:water-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.0,
+    "failed_tests": []
   },
   "location:pilots-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "fc5aeb390f60a6dd9f3adcc4ed1f66f07234a7944f0177bb79089b2fea9da77f",
+    "sha256": "5d620d303f49c7c8f5a02d08f9dca1ea3fab2d3eb85241adddea4f0ca053b35d",
+    "decision": "revised",
     "source": [
-      "content/city-maps/sarazir.json#location:pilots-steps",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:gorgeward"
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6f7264a09f4cd1ed0e6e0decdb0a7fa3353007f06424fa0de68c85a7d617998e",
-    "sha256": "fc5aeb390f60a6dd9f3adcc4ed1f66f07234a7944f0177bb79089b2fea9da77f",
-    "failed_tests": [],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
-      "identity": "Pilots take passengers down to small boats at the last city berths before Deepgate Gorge.",
-      "useful_detail": "Ask which stretch the boat will travel and what conditions permit before boarding.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Pilots take passengers down these steps to small boats at Sarazir’s last berths before Deepgate Gorge.",
+      "useful_detail": "the conditions a hull can handle",
+      "review_note": "The actual descent to small boats is clear, with a justified limit on how far a departure can carry passengers."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:pilots-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:reedboat-wharf": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:reedboat-wharf",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:boatmen-s-bank"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "208c6ce756118c43d8205b25b67313e252a88e14852d2369163e41bb3164196b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "906f1910bee3629e4a67c6c272705a21abeadedb4280d68eb3d872d6fd8788f8",
     "sha256": "906f1910bee3629e4a67c6c272705a21abeadedb4280d68eb3d872d6fd8788f8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Light boats use sheltered landings between waterfront houses.",
-      "useful_detail": "Larger hulls moor across the river; this bank is useful for small transfers and short passenger trips.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "between waterfront houses",
+      "review_note": "The small sheltered landings and larger opposite hulls provide a real transport distinction."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:reedboat-wharf",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:south-bridge-square": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:south-bridge-square",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:bridge-market"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "1f537d0d615b230c17767fca1312684e1d4853861f335133dd89346c56b59015",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a64712f1de19501b3c9acd939b6c954c5cefddb4be6f70f572284362cc3e203e",
     "sha256": "a64712f1de19501b3c9acd939b6c954c5cefddb4be6f70f572284362cc3e203e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Fruit growers, smallholders and boat crews trade at the southern crossing.",
-      "useful_detail": "Buyers can purchase small lots and speak directly with possible river carriers.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "speak directly with possible river carriers",
+      "review_note": "Growers and boat crews meet over small purchases, with prospective carriage left a choice."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:south-bridge-square",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:potters-alley": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:potters-alley",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:coppercut"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "10e357125ad735ff10d3f0076828e040afc2748fefaf780c039b5393d2ca489f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "434c0642fe239801d3999920bdf767cafe78e5f867ca8d148565149fc1600671",
     "sha256": "434c0642fe239801d3999920bdf767cafe78e5f867ca8d148565149fc1600671",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Clay workers stack river jars and household vessels in shared yards between firings.",
-      "useful_detail": "Buyers can compare the pots before taking a single cup or a cargo of containers.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "a single cup or a cargo of containers",
+      "review_note": "Shared yards, firings and different quantities make household ceramics part of the same working craft."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:potters-alley",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:court-of-figs": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:court-of-figs",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:the-planted-courts"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d8e22935f46f7cd8d9e014dae5685dd7fbbfd4f9bfb79dd1bf84e5f8af0f9679",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "377d5f9ea443785cec9ab8b2ef09370f9b833f3eeaa9191510aa229b9ae74ae4",
     "sha256": "377d5f9ea443785cec9ab8b2ef09370f9b833f3eeaa9191510aa229b9ae74ae4",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "This orchard court hosts produce auctions and meetings between landowners and tenant growers.",
-      "useful_detail": "Buyers seeking estate-sized lots come through the service approach.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "estate-sized lots",
+      "review_note": "The orchard court serves landowners, tenants and bulk buyers through a specific service approach."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:court-of-figs",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:south-cart-exchange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/sarazir.json#location:south-cart-exchange",
-      "world/politics/human-states.md",
-      "content/city-maps/sarazir.json#district:carter-s-rise"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e00c81e1deb9e5f06488dc06a89409b1d86808f2711a4cb92c88322603fcdc7b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "aee18ef86f59568a959d63e954862504991ae6b7f8b309a7c76e71d2e98b78f5",
     "sha256": "aee18ef86f59568a959d63e954862504991ae6b7f8b309a7c76e71d2e98b78f5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/sarazir.json at edition 76",
+      "world/politics/human-states.md — Zafira and Oathmark",
+      "world/politics/geography-seats.md — Serevan and Deepgate"
+    ],
+    "source_verification": "Read all 27 current descriptions and changed edition-76 baseline entries. Verified royal river oversight, established water rights and unequal representation in the human-state owner. Springs, raised stores, separate boat berths and craft sites are established local details. The Deepgate text retains hull/stretch/condition limits and claims no safe through-passage.",
+    "collection_review": "Read the city as a whole. Royal, canal, estate and small-grower settings express different relationships to the same water system. Gardens, household pottery and small trading boats provide everyday life; the world-scale gorge is not reduced to an ordinary ferry connection.",
     "evidence": {
       "identity": "Weighers divide mixed estate loads in wide courts where mule teams can turn.",
-      "useful_detail": "Carriers arrange inland deliveries here before freight enters the steeper city streets.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "wide courts where mule teams can turn",
+      "review_note": "Space, sorting and the change to steeper streets explain the ordinary transport exchange."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/sarazir.json",
-      "entry": "location:south-cart-exchange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/sarazir.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.0,
+    "failed_tests": []
   }
 }

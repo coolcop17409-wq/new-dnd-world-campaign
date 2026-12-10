@@ -5,7 +5,7 @@
   "state": "Aundar",
   "region": "Arden",
   "parent_world_name": "Embercrown",
-  "summary": "Embercrown is the royal capital of Aundar, a gold dwarven kingdom in the Ambercrags. Royal halls surround a great ceremonial forge, while heavy furnaces work through separate service galleries below. Craft households display inherited pieces beside new work, and apprentices present their skills before masters and elders.\n\nVisitors can seek introductions at Long Table Hall or compare commissions among the engravers, mosaic setters and small foundries of the Inlay Courts. Most residents live farther down, around shared kitchens and stair landings close to their workshops. The mountain’s warmth supports the craft districts, but the city’s food comes from its productive valleys. Carts unload at the Tonnage Vaults, grocers fill the Long Exchange, and the gate wards provide stabling, repairs and lodgings for the people carrying those supplies.",
+  "summary": "Embercrown, Aundar’s royal capital deep in the Ambercrags, gathers its high halls around an immense ceremonial forge. Apprentice presentations occupy the grand stair above the hearth. Behind the formal approaches, separate service galleries carry fuel, iron and cast pieces; heavy foundry work has wide doors and cooling courts of its own.\n\nGold dwarven craft households show inherited pieces beside current work. Long Table Hall offers public displays and introductions, while private rooms and apprentices’ quarters lie farther inside the old clan compounds. Prestige rests on ancestry as well as skill, leaving newcomers to seek a place among collections already generations old. At Pattern Court, even earlier mistakes have a use: corrected patterns remain for makers and students to compare.\n\nThe city’s comfort is shared unevenly. Copper-roofed homes surround planted courts above; ordinary households live near workshops on narrow stair landings, using communal baking and eating rooms where their homes lack space. Productive valleys supply the food moving through the vaulted wagon stores and covered Long Exchange. Between public showings, engravers’ courts, shared ovens and the great royal hearth, Embercrown gives both inherited work and present labor places in its daily life.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "the-forge-crown",
       "name": "The Forge Crown",
-      "description": "High royal halls surround Embercrown’s great ceremonial forge. Public approaches lead toward the court, while separate working passages carry materials and cast pieces to the hearth. Visitors seeking an audience should use the High Halls approach; access to the forge’s working areas is a separate matter.",
+      "description": "High royal halls surround Embercrown’s great ceremonial forge. The grand stair brings apprentice presentations into the public approaches, while separate working passages carry materials and cast pieces to the hearth. The audience route comes through High Halls; it gives no general access to the forge’s working areas.",
       "polygon": [
         [
           659,
@@ -383,7 +383,7 @@
     {
       "id": "west-gate-rows",
       "name": "West Gate Rows",
-      "description": "Carters from Aundar’s sheltered valleys enter among fodder stores, repair shops and lodgings. Produce wagons wait for unloading space near the Valley Gate, while families rent smaller courts behind the busy lanes. Travelers can arrange repairs and rooms before continuing into the city.",
+      "description": "Carters from Aundar’s sheltered valleys enter among fodder stores, repair shops and lodgings. Produce wagons wait for unloading space near the Valley Gate. Behind these busy lanes, families rent smaller courts, with rooms and repairs serving the people who carry the city’s food as well as other travelers.",
       "polygon": [
         [
           143,
@@ -591,7 +591,7 @@
     {
       "id": "tonnage-vaults",
       "name": "Tonnage Vaults",
-      "description": "Vaulted storage halls receive valley freight before it is divided for the uphill markets. Turnouts accommodate wagons, draft animals and bulky loads without blocking the south approach. The Vault of Valley Wagons is the first place to ask where an incoming consignment was unloaded.",
+      "description": "Vaulted storage halls receive valley freight before it is divided for the uphill markets. Turnouts accommodate wagons, draft animals and bulky loads off the south approach. In the Vault of Valley Wagons, drivers break up incoming loads for the climb, a change from valley cart traffic to the tighter market roads above.",
       "polygon": [
         [
           971,
@@ -697,7 +697,7 @@
         322
       ],
       "category": "Forge",
-      "description": "Aundar’s royal halls surround this immense ceremonial hearth. Apprentices present work on the stair above it, giving skilled making a prominent place in public court life. Heavy industrial casting is handled separately in the Coal Galleries.",
+      "description": "An immense ceremonial hearth stands at the center of Aundar’s royal halls. On the grand stair above it, apprentices present their work before masters, elders and families whose own examples may be generations old. Making has a visible place in the hereditary court, where craftsmanship and inherited prestige meet.\n\nPublic approaches lead through High Halls; the forge’s working passages have separate access. Nearby, the Hall of Stewardship hears accounts of entrusted materials and responsibilities. Heavy industrial casting belongs to the Coal Galleries, where wagon tracks and cooling courts accommodate pieces unsuited to these formal approaches. The Royal Forge remains a ceremonial heart within a much larger working city.",
       "status": "established",
       "zone": "the-forge-crown",
       "origin": "existing",
@@ -823,7 +823,7 @@
         477
       ],
       "category": "Gate",
-      "description": "Produce carts wait under this arch while drivers arrange space in nearby yards. Travelers bound for the farms can ask about returning teams among the valley traffic.",
+      "description": "Produce carts wait beneath this arch while drivers arrange unloading space in the nearby yards. Returning teams gather among the same traffic on their way back to Aundar’s sheltered farms, linking the gate’s rooms and repair shops to the valley road.",
       "status": "design",
       "zone": "west-gate-rows",
       "origin": "design",

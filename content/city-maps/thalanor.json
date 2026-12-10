@@ -5,7 +5,7 @@
   "state": "Elderweald",
   "region": "Namarra",
   "parent_world_name": "Thalanor",
-  "summary": "Thalanor is the Elderweald’s royal settlement, spread across the ground in a forest basin of streams, orchards and inhabited clearings. Footbridges link markets and workshops; farm carts use the firmer southern approach. Coppice workers, weavers and gardeners supply a town whose homes remain separated by mature trees.\n\nThe monarchy directs diplomacy and major defense, but households and communities retain their own rights to pasture, paths, cultivation and seasonal use. Long-established human residents may have rights that an unfamiliar elf does not. Royal mediators bring affected people together at the Witness Green when those claims conflict. Visitors arriving by the west road can stable horses and meet a host at the guest courts. Return Hall welcomes travelers with news of changed paths and riverbanks. Local introductions are useful for finding a route through the basin and understanding whose land it crosses.",
+  "summary": "Thalanor is the Elderweald’s royal settlement, spread across the ground in a forest basin of streams, orchards and inhabited clearings. Footbridges connect basket markets and workshops; loaded farm carts enter by the firmer southern crossing. Mature trees stand between homes and work yards. Coppice workers cut in rotation, fruit growers divide harvests beside common paths, and household looms supply the seasonal hangings displayed at gatherings.\n\nThe monarchy directs diplomacy and major defense, while communities retain their own pasture, path, cultivation and seasonal rights. Long-established human residents may possess rights an unfamiliar elf does not. Royal mediators bring affected households and communities to the Witness Green when claims conflict. The same basin contains royal halls, kitchen gardens and land used under agreements the crown cannot simply set aside.\n\nWestern guest courts receive horses and travelers before the narrower paths into the clearings. Return Hall welcomes people back with news of changed routes and riverbanks. Such reports pass from returning travelers to neighbors preparing journeys of their own; local introductions also help visitors understand whose paths their route follows.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -196,7 +196,7 @@
     {
       "id": "leafwrights-walk",
       "name": "Leafwrights’ Walk",
-      "description": "Small workshops occupy clearings beside the stream roads. Wood, leather and finished goods move between households along paths that leave mature trees standing between the yards. At Bentwood Yard, craftspeople sort timber by its natural curves for different uses.",
+      "description": "Woodworkers and leatherworkers occupy small clearings beside the stream roads. Finished goods move between households along paths that leave mature trees standing between the yards. Bentwood Yard supplies timber selected for its natural shape to the neighboring workshops.",
       "polygon": [
         [
           82,
@@ -263,7 +263,7 @@
     {
       "id": "old-orchard",
       "name": "Old Orchard",
-      "description": "Homes face gardens, fruit rows and grazing clearings behind the western banks. Old paths remain in use beside cultivated plots during harvest. At Ring Orchard, households bring fruit to the common path to weigh and divide it without sending crowds through the rows.",
+      "description": "Homes face gardens, fruit rows and grazing clearings behind the western banks. Established paths remain in use beside the cultivated plots during harvest. Ring Orchard’s common path becomes a place to divide the fruit, keeping the working orchards connected to the neighborhood around them.",
       "polygon": [
         [
           108,
@@ -642,7 +642,7 @@
     {
       "id": "coppice-bank",
       "name": "Coppice Bank",
-      "description": "Managed tree stands and working yards follow the middle stream. Neighbors cut the stands in rotation and leave others to regrow. Bundled poles wait at Coppice Yard for handcart deliveries to the market bridges; buyers can ask which stand supplied a load.",
+      "description": "Managed stands and working yards follow the middle stream. Neighbors cut some stands in rotation while leaving others to regrow. Bundled poles travel from Coppice Yard by handcart to the market bridges, connecting the basin’s wood supply to its small-scale transport.",
       "polygon": [
         [
           926,
@@ -1051,7 +1051,7 @@
         972,
         598
       ],
-      "description": "Bundles of cut wood are stacked beside a working roof for sale and sorting. Handcarts carry them to the neighboring market bridges.",
+      "description": "Bundles from the managed stands of Coppice Bank are stacked beside a working roof for sorting and sale. Handcarts carry the poles to the neighboring market bridges; the yard is the link between the cut woodland and the households using its timber.",
       "status": "design",
       "zone": "coppice-bank",
       "origin": "design",

@@ -1,800 +1,1104 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d7dea6b1bf7a783a3c455b3b93f58dc0fca437a2e15f7a2f1dde37c392fae3f5",
+    "sha256": "6eecf7b114eadc0ad1dd569352fe5c9cb95ceda4a1f924187f26325395bc2ed9",
+    "decision": "revised",
     "source": [
-      "content/city-maps/gorvath.json#summary",
-      "world/politics/iron-dominion.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ba16bb30d472dd9e1c0c8d2dc5473b41ac2a2837c8d8f3fd09ec31fbef1fd875",
-    "sha256": "d7dea6b1bf7a783a3c455b3b93f58dc0fca437a2e15f7a2f1dde37c392fae3f5",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
-      "identity": "Gorvath is the Iron Dominion’s inland river capital.",
-      "useful_detail": "Gorvath offers work, patronage and trade, but status determines whose voice is heard and who can move freely.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Gorvath is the Iron Dominion’s inland river capital, supplied by agricultural estates and roads serving its armies.",
+      "useful_detail": "Gorvath’s trade, household care and opportunities for patronage are real, as are the status distinctions and coercion that determine who benefits from them.",
+      "review_note": "A southern avenue, river stores, household compounds and gated labor yards organize the capital. Flat loaves, ordinary pottery and ancestral memory coexist with delegated divine rule and slavery, preserving both independent lives and the regime’s coercion without treating ancestry as uniform allegiance."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.0,
+    "failed_tests": []
   },
   "district:crown-enclosure": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:crown-enclosure",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dabadd68b7dd602ad69490f696b143fc107b93391d9f0821ea10c72a8ac98058",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "550ba14ab5186b581b9b4a3055aa42bd1ce311c30262838dc99fae0f73470f43",
     "sha256": "550ba14ab5186b581b9b4a3055aa42bd1ce311c30262838dc99fae0f73470f43",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "The imperial household occupies a walled precinct at the head of the southern avenue.",
       "useful_detail": "Admission to one court does not grant access to the household beyond it.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The walled household at the avenue’s head has distinct audience and delivery routes. Access is bounded by court rather than an invented blanket palace pass, while the landmark supplies the emperor’s political status."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:crown-enclosure",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:ash-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:ash-court",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "80bb10f2ca8405706b802bd776e712459f93843e8263c036a663aa0ab365a651",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ebf3df584588ff4866e99521b6725a057f97e38d29991c82171d29807d552ae4",
     "sha256": "ebf3df584588ff4866e99521b6725a057f97e38d29991c82171d29807d552ae4",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Gruumsh’s priests and the founding clans hold public rites in this ceremonial enclosure.",
       "useful_detail": "The Court of Witnessed Oaths is a place to hear a public commitment and learn which priests and households stand behind it.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Priests and founding clans use the enclosure for oaths and family mourning. The witnesses behind a promise give ceremonial life a specific public significance without assuming every priest speaks Gruumsh’s direct will."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:ash-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:command-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:command-steps",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "64a06adc17fad04dd2c6f7f635f6bdbfc3bcffe4cd9cf99b63d0734978053b51",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1d66e1d6fd705f5cc41dc5de89a4e6f090090f1926eb9c8defdcbfd19d3b6461",
     "sha256": "1d66e1d6fd705f5cc41dc5de89a4e6f090090f1926eb9c8defdcbfd19d3b6461",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Broad steps lead from the processional avenue into the military courts.",
       "useful_detail": "Parades are occasional spectacles; arranging troops and provisions is the quarter’s daily work.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Broad processional steps lead to active military courts. Routine messengers and supplies distinguish ordinary work from occasional parades, with no fresh deployment invented."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:command-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:first-hearths": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "29635b8e9f6eef0f89ed51957d1b07ac43c6954415558f26ea35ee88475f48b3",
+    "sha256": "afa1da07de76f5d9aff2c693375dd95109451217cda5d2225d55a012461e9eb7",
+    "decision": "revised",
     "source": [
-      "content/city-maps/gorvath.json#district:first-hearths",
-      "world/politics/iron-dominion.md"
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "50f7f6c3b0dafaed85d3b6e29481877cc70eb1efaac0fe6d1cc647aaaa5e0783",
-    "sha256": "29635b8e9f6eef0f89ed51957d1b07ac43c6954415558f26ea35ee88475f48b3",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "The founding clans maintain old compounds and memorial gardens behind high walls.",
-      "useful_detail": "Visitors joining a remembrance should ask which household is receiving them; the gardens belong to distinct families.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Visiting relatives bring names to be recited at Hearthkeepers’ Garden; each family keeps its own list, and reception belongs to the particular household hosting the remembrance.",
+      "review_note": "High walls protect old clan compounds and separate family memorial lists. Ancestral care and inherited appointment advantages give the district social meaning, while hosting remains household-specific."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:first-hearths",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:north-causeway": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5679c816759da7d659cada678e0d90d8b84bc885529ad3c58fdbe9239a630c48",
+    "sha256": "c78bd5368f18271b866c19f47153efa4dca0643645dcc143203fcefa78ac4cb1",
+    "decision": "revised",
     "source": [
-      "content/city-maps/gorvath.json#district:north-causeway",
-      "world/politics/iron-dominion.md"
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "447f5443b75ae9a35a2ea4d8e17db21bc2ddd89f784586029813afb1b2a6fa89",
-    "sha256": "5679c816759da7d659cada678e0d90d8b84bc885529ad3c58fdbe9239a630c48",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Carters’ lodgings, smiths’ yards and older houses line the road to the north gate.",
-      "useful_detail": "The approach offers practical help with a horse, wagon or overnight stop.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Horses, repairs and rooms bring official journeys into the same approach used by ordinary road traffic.",
+      "review_note": "Smiths, lodgings and older houses line the approach where imperial riders and other travelers change mounts. Shared services give the official road a civilian life beyond palace deliveries."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:north-causeway",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:braziers-close": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:braziers-close",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b7fbb520a6a2823905e0bfd16b585b28a343cf501ebc32975b9e485dff1a48af",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "acbbeafba4bd3c4766b978abe7de1c7a9c50d8db5a70e798604c4c8fab68cecb",
     "sha256": "acbbeafba4bd3c4766b978abe7de1c7a9c50d8db5a70e798604c4c8fab68cecb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Army workshops cluster around furnace yards between the imperial courts and the supply districts.",
       "useful_detail": "Heat, hammering and freight traffic mark a quarter whose workers keep military equipment in service.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Furnace yards, heavy fittings and freight mark a working zone between court and supplies. Heat and hammering are adopted local texture; no particular divine furnace enhancement is claimed."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:braziers-close",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:stores-of-the-eye": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:stores-of-the-eye",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a295c06117d8909e4c9cd344f860630da690f8dd986ebac9edc14b0b29ae3c7d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "73991e79600889c28a659b21da8c56d8202db926b04fc6c758e1446e41336113",
     "sha256": "73991e79600889c28a659b21da8c56d8202db926b04fc6c758e1446e41336113",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Walled granaries beside the quay hold produce from the surrounding estates.",
       "useful_detail": "Barge crews deliver here, but access to the reserves is controlled.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Walled reserves beside the quay and counted carts make allocation physically visible. Feeding city and armies from the same estate produce explains why officials control these bins."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:stores-of-the-eye",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:red-quays": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:red-quays",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b7185b6c1c836fd491256acb89cef7fd0becbfe7e21f583accf21b66e1f201ba",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "57fdb07d137acd6b86d3affcf231dbe29d4dc7c2424f2cf2bccf93cb44fea246",
     "sha256": "57fdb07d137acd6b86d3affcf231dbe29d4dc7c2424f2cf2bccf93cb44fea246",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Stepped landings follow the bend of the river.",
       "useful_detail": "At Barge Factors’ Court, travelers can ask about river passage and carriers can arrange crews or a berth.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Stepped landings follow a river bend below the grain stores. Barge families, tally clerks and bargaining carriers provide distinct participants in a working riverfront, with passage still dependent on an actual boat."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:red-quays",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:eastward-barracks": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:eastward-barracks",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5d59495d5fa37f436b07763a86f1263266275ec37e49723a5175b95efbec6013",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "33650cf6d755eb88f85b172d734e0516ed4ec4fcef04762084bfc0e1a2be9d6c",
     "sha256": "33650cf6d755eb88f85b172d734e0516ed4ec4fcef04762084bfc0e1a2be9d6c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Barrack blocks and parade yards occupy the eastern approach.",
       "useful_detail": "The surrounding streets are useful for practical supplies even when the military yards are closed to visitors.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Barrack blocks and parade yards support both road and river departures. Food, harness and repair businesses outside the yards make the neighborhood useful even without military entry."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:eastward-barracks",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:seven-ovens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:seven-ovens",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e06a8be798ab3b97b7186a8d398cda71bfce4c510640241ba1c74aa95065610e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a1cfdb9286488f8de204c01e852358d77ac8265b0a8bac6692d4b1a8de8ba28b",
     "sha256": "a1cfdb9286488f8de204c01e852358d77ac8265b0a8bac6692d4b1a8de8ba28b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Orc, hobgoblin and goblin households share ovens among narrow streets and small clan courts.",
       "useful_detail": "Bakers sell flat loaves at the green, giving visitors a place to eat and meet residents away from the imperial ceremonies.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Shared ovens and private clan courts house multiple ancestries with different histories. Flat loaves at the green provide a public domestic meeting place distinct from imperial rites."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:seven-ovens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "district:the-potmarket": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:the-potmarket",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e2ca05f9a7519e0d721316382ee2db66e37b29aba7f27a9ec8246a440af4a58b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8b76e05021a0581a172bc1128fc696c184c11021efa0f719998e69786a53f047",
     "sha256": "8b76e05021a0581a172bc1128fc696c184c11021efa0f719998e69786a53f047",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Potters, small traders and former soldiers earn their living in the streets west of the avenue.",
       "useful_detail": "Buyers can speak directly with kiln owners about replacing a vessel or commissioning ordinary pottery.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Potters, traders and former soldiers earn ordinary livelihoods west of the avenue. Local and upriver wares make the market’s supply legible without turning every veteran into an active combatant."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:the-potmarket",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:bond-yards": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:bond-yards",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b7237c6fe4b793289ecd2b807e85d0775668fc31039f22851b53862126b6ef60",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b696d1bc9cea27422937839c71a09d5949514d5686741592e49153d7245eb470",
     "sha256": "b696d1bc9cea27422937839c71a09d5949514d5686741592e49153d7245eb470",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Enslaved workers live and labor inside the walled yards of the southwest quarter.",
       "useful_detail": "Access to the workers is controlled by their overseers.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Walled living/work yards and gates make forced labor unmistakable. Goods move where their makers cannot; overseer-controlled contact is a consequential limit, while no invented escape network or current rescue is asserted."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:bond-yards",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 100.0,
+    "failed_tests": []
   },
   "district:low-kilns": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#district:low-kilns",
-      "world/politics/iron-dominion.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "22824cf202fdb7743dee023492ce09c60823be2ab39befd60a1a5ff7cc56737d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "62a8c1f90f7b2c86ee70f2c471b72dff0d845e1cb8248beaabaa6dfd7b7b17ec",
     "sha256": "62a8c1f90f7b2c86ee70f2c471b72dff0d845e1cb8248beaabaa6dfd7b7b17ec",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Dock laborers and industrial workers live in cramped lanes below the storeyards.",
       "useful_detail": "The quarter is a place to seek a modest repair or a local craftworker; its narrow passages leave little room for carts.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Dock laborers’ cramped lanes and shared furnace time show a different scale from army workshops. Small repairs fit the domestic quarter, with cart limits grounded in its adopted narrow passages."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:low-kilns",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:avenue-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "61d2aef816820686d023c333460a4199466c0020283f4fe4da204399dcd62475",
+    "sha256": "a84621f53c5b2e6880069dc46bdd400f6fc194dc1b41e82305235a8d10528163",
+    "decision": "revised",
     "source": [
-      "content/city-maps/gorvath.json#district:avenue-market",
-      "world/politics/iron-dominion.md"
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "401f107d283004f44c450f3b24e699d6da9d714f17d7784ca127b70f864d41ff",
-    "sha256": "61d2aef816820686d023c333460a4199466c0020283f4fe4da204399dcd62475",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Produce stalls interrupt the ceremonial avenue above the southern wards.",
-      "useful_detail": "South Victualing Market is a practical stop for food before heading toward the palace or the road.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "The South Victualing Market brings ordinary food shopping onto the route toward the imperial courts.",
+      "review_note": "Canvas pitches among permanent booths place food buying on a ceremonial route. Estate produce supplies both residents and soldiers, so the avenue is inhabited outside processions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "district:avenue-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:palace-of-the-iron-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9ddcba8f01ab608241bd3c20ad9530b4c6258b7995e3429b08a6b221cf570912",
+    "sha256": "9d95e61de107c542803dfc48ba1b9d5f195070fab275031aeeb597ddc1e08e69",
+    "decision": "revised",
     "source": [
-      "content/city-maps/gorvath.json#location:palace-of-the-iron-court",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:crown-enclosure"
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7f5c2befd3a9ea776937994565ee307351df745e68ce699af8c25bbcab0052df",
-    "sha256": "9ddcba8f01ab608241bd3c20ad9530b4c6258b7995e3429b08a6b221cf570912",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
-      "identity": "The emperor governs the Dominion beneath Gruumsh from this guarded palace.",
-      "useful_detail": "Each threshold requires its own admission.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "The emperor directs the Dominion’s government and campaigns from this guarded palace at the head of Gorvath’s southern avenue.",
+      "useful_detail": "That power remains delegated by living Gruumsh, who can replace the emperor; neither palace officials nor founding clans possess an independent sovereignty.",
+      "review_note": "The guarded palace has identifiable audience, household and delivery approaches. The emperor’s concrete administrative powers remain delegated by living Gruumsh, who can replace him; the redundant concluding restatement was removed after independent review."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:palace-of-the-iron-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:court-of-witnessed-oaths": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:court-of-witnessed-oaths",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:ash-court"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9f623df47c839c2193597b45095c3c828179ab313006cc7a5d2c28a1ee08a7f7",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4dd1c2031d16a8c60f9bf1773d876f0a735f0161db255a454dcbbbf7f397ec19",
     "sha256": "4dd1c2031d16a8c60f9bf1773d876f0a735f0161db255a454dcbbbf7f397ec19",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Priests and clan witnesses gather in this long forecourt to hear public oaths.",
       "useful_detail": "An oath’s witnesses can later speak to what was promised.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "A long forecourt joins priests and clan witnesses to soldiers and mourners. Witnesses’ later testimony gives the public promise practical meaning without inventing magical enforcement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:court-of-witnessed-oaths",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "location:the-muster-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:the-muster-court",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:command-steps"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "af1c0b14df9e8fb44104d4712e6820a556866fbe16d98567d615f77c4e16935c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2e1a44aae911b2ac265c7f55d284e577c7c8602baccc1d9379229e2813f3898f",
     "sha256": "2e1a44aae911b2ac265c7f55d284e577c7c8602baccc1d9379229e2813f3898f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Officers assemble units and receive their rolls in this paved enclosure off the central avenue.",
       "useful_detail": "Messengers and supply staff remain busy here after a procession has ended.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Rolls, officers and continuing messenger traffic animate the paved enclosure off the avenue. The site’s everyday work remains distinct from a passing parade."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:the-muster-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:hearthkeepers-garden": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:hearthkeepers-garden",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:first-hearths"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6f4cba4369ca9776b01ccd656d5d9ce2a1250ae01630bf345ba728aff7891146",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d95fd6835f80cdbe6299d5e65a0fe3abf110f2c510ae8ed039d139923bf4a969",
     "sha256": "d95fd6835f80cdbe6299d5e65a0fe3abf110f2c510ae8ed039d139923bf4a969",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Household hearths border a garden used for ancestral remembrance.",
       "useful_detail": "Visiting relatives bring names to be spoken, with each family maintaining its own list of honored dead.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Household hearths border a garden where relatives supply names for separate family lists. That concrete practice preserves private memory within an empire that controls public histories."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:hearthkeepers-garden",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.5,
+    "failed_tests": []
   },
   "location:north-road-stables": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:north-road-stables",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:north-causeway"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "972193a899cf818a8669ab98bb133f0d839d2f6c1722ae045074634b2ffe88d0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9f875688f1b6ec2b0df94d9e3c3d91872ee6a625bd8e3506b47a25693feadce2",
     "sha256": "9f875688f1b6ec2b0df94d9e3c3d91872ee6a625bd8e3506b47a25693feadce2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Riders change mounts in these lodging yards between the north gate and the palace.",
       "useful_detail": "Carters can also seek nearby lodgings and smiths before taking the north road.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Mount changing between gate and palace is a clear service and spatial identity. Nearby smiths and lodgings support ordinary carters without implying that military horses are available for hire."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:north-road-stables",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:bronze-casting-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "34cc12cbfd5b4e14e4fef78b448d1f3b6c93e8101299e6d006e4703a8209f765",
+    "sha256": "e133f9ed4119b305fa2fcf856c61fa8e713af75f669afca50a6fafaf1e62c14a",
+    "decision": "revised",
     "source": [
-      "content/city-maps/gorvath.json#location:bronze-casting-hall",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:braziers-close"
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e01b92ba6934f372ae8b258bd40d88c3d3ce2d576566790d10974a569c62989a",
-    "sha256": "34cc12cbfd5b4e14e4fef78b448d1f3b6c93e8101299e6d006e4703a8209f765",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
-      "identity": "Furnace crews cast heavy fittings and replacement parts for military wagons.",
-      "useful_detail": "This is a working hall for army equipment, within the workshop quarter of Braziers’ Close.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Furnace crews cast heavy fittings and replacement parts for military wagons in Braziers’ Close.",
+      "useful_detail": "Heat and hammering mark the working hall between the imperial courts and supply districts, where repairing army equipment continues alongside the capital’s public ceremonies.",
+      "review_note": "Heavy military wagon fittings and replacement work give the hall a precise craft purpose. Adopted heat and hammering locate the working building between the courts and supply districts; no new divine output is assigned."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:bronze-casting-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:eastern-grain-rounds": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:eastern-grain-rounds",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:stores-of-the-eye"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "554b44e0180a7d159b394dfd00637ea43509b2c2bae967c18ec97810ae43952c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d2fe435678303471d4676717391e050ec52a8067cce202dd11101ccfcb77bd8c",
     "sha256": "d2fe435678303471d4676717391e050ec52a8067cce202dd11101ccfcb77bd8c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Enclosed bins hold estate grain for Gorvath and its armies.",
       "useful_detail": "Crews deliver from the nearby quay, and guards tally every cart issued from the reserves.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Enclosed estate-grain bins and tallied outgoing carts define a controlled reserve. Nearby quay deliveries connect the site to both city food and military supply without inventing stock quantities."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:eastern-grain-rounds",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:barge-factors-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:barge-factors-court",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:red-quays"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "1bbad1dcdd49dec58282c230b2f04cfe7716b6fd0d3eac80f25ea773dd4e155d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "89567f2fae8861eec77e305e132ebfe53042c12f7e96cf019f5a917ab2d0e3ac",
     "sha256": "89567f2fae8861eec77e305e132ebfe53042c12f7e96cf019f5a917ab2d0e3ac",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Carriers bargain for crews and berths where two quays meet below the storeyards.",
       "useful_detail": "Travelers seeking river passage can ask which departing boats have room.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Two meeting quays below the stores provide a specific bargaining place for crews and berths. Travelers ask which boats have room, preserving availability rather than guaranteeing transport."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:barge-factors-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:east-drill-square": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:east-drill-square",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:eastward-barracks"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9fd2afb7b3082b6859cdb231a55ac1d0b203da13cca4e53cd59025af8b45fc7a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "caa590d0f882172326d25e26d9f320ec6852a5721744e1939eb2d0f89e339ac7",
     "sha256": "caa590d0f882172326d25e26d9f320ec6852a5721744e1939eb2d0f89e339ac7",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Units form on this long raised square before leaving by road or boat.",
       "useful_detail": "The surrounding streets supply harness, meals and repairs for departing soldiers and other travelers.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The long raised formation square has both road and boat departures. Neighboring meals, harness and repairs show the civilian businesses serving units and other travelers."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:east-drill-square",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:the-bakers-green": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:the-bakers-green",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:seven-ovens"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "92130261ab461e1156d794a9c26cf049fc660ebd15e163788414fd118eb0226b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "08b637f8fb8c9396e37925fc4de4cf19135c126ce28b98fd1a507e2898aa8bc2",
     "sha256": "08b637f8fb8c9396e37925fc4de4cf19135c126ce28b98fd1a507e2898aa8bc2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Bakers sell flat loaves beneath trees beside Seven Ovens’ busiest cross street.",
       "useful_detail": "The green offers a meal and a meeting place outside the neighborhood’s private clan courts.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Flat loaves under trees at the busy cross street make a memorable ordinary meeting place. The public green is distinct from neighboring private clan courts without claiming equal rights everywhere."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:the-bakers-green",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:west-pot-square": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:west-pot-square",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:the-potmarket"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "310fa1858fe5ad801e2c46557c1fa7b58fec14899dcdd4975418388ac796ebd6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "45b6e4eaf72a41b8b195f940fe64488470b49d60a5607ac1a661f779826796b2",
     "sha256": "45b6e4eaf72a41b8b195f940fe64488470b49d60a5607ac1a661f779826796b2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Kiln owners and river traders sell household wares around the old green.",
       "useful_detail": "Local pottery sits beside vessels brought upriver, and makers can discuss replacements or commissions.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "An old green gathers kiln owners and river traders with local and imported vessels. Replacements and commissions are concrete uses at the scale of everyday household pottery."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:west-pot-square",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:southwest-work-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "963ff6b75d371c5712d14bf9d1430fb0ebd8c91fd3ef498640fc27ad306db789",
+    "sha256": "855b78f89530ce12aa6a64419426dd481424467634939a031b8ca7400216cdc2",
+    "decision": "revised",
     "source": [
-      "content/city-maps/gorvath.json#location:southwest-work-court",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:bond-yards"
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c8a87b9c7b1c41e54ed88d6b2f5217d863acdc02738daf2cf9337ad72c11b387",
-    "sha256": "963ff6b75d371c5712d14bf9d1430fb0ebd8c91fd3ef498640fc27ad306db789",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
-      "identity": "Guards assign enslaved workers their tasks and receive raw materials in this enclosed yard.",
-      "useful_detail": "Visitors cannot assume free access to the workers or their living quarters.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Guards assign tasks to enslaved workers and receive raw materials in this enclosed court within the Bond Yards.",
+      "useful_detail": "Overseers control contact with the workforce and entry to their living quarters; the people making goods here cannot leave with the products sent through the gates.",
+      "review_note": "The enclosed court’s guards, incoming materials and restricted living quarters state forced labor directly. The goods/worker movement distinction preserves the human consequence without treating access to enslaved residents as a normal shopping service."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:southwest-work-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 99.0,
+    "failed_tests": []
   },
   "location:coppers-lane": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:coppers-lane",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:low-kilns"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "49676fdcb6c644fd45aefbacaccd9e28154b1507f9c2bd85a106650bf180d10f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ea1caf72ca09abc35c681863ec6c15e3272bc61c21d7f5e9d19640e37bcbd87b",
     "sha256": "ea1caf72ca09abc35c681863ec6c15e3272bc61c21d7f5e9d19640e37bcbd87b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Small metalworking shops share furnaces and fuel in this close-packed lane.",
       "useful_detail": "A customer can ask about a repair, though work must fit around the neighbors’ use of the hearths.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Shared hearths and fuel explain the close lane’s modest repair trade. Scheduling depends on neighbors’ use of equipment, a grounded constraint rather than a universal service guarantee."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:coppers-lane",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:south-victualing-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/gorvath.json#location:south-victualing-market",
-      "world/politics/iron-dominion.md",
-      "content/city-maps/gorvath.json#district:avenue-market"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4a88eadc009ea10a85b26c728960f4ebf894b53fe3e8f99fee8bc76cca8a3ea6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4ef80879fe5a3fc23b878751dae63e232198bb2588faa5e2cf17cb4da036c2ea",
     "sha256": "4ef80879fe5a3fc23b878751dae63e232198bb2588faa5e2cf17cb4da036c2ea",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/gorvath.json at edition 76",
+      "world/politics/iron-dominion.md — government, founding-clan cultures and coerced labor",
+      "world/politics/geography-seats.md — Gorvath and Dominion heartland"
+    ],
+    "source_verification": "Read all 29 current descriptions and the changed edition-76 originals. Read iron-dominion in full to verify living Gruumsh’s supremacy, the replaceable mortal emperor’s delegated administration, inherited founding-clan advantages, diverse household life, ancestral lists and coercive labor institutions. Gorvath’s inland river/estate/road setting matches geography-seats. Local gates, furnaces, ovens, market wares and courts remain adopted city detail. The emperor’s unresolved name, divine prize and any site-specific magical capabilities remain unstated.",
+    "collection_review": "Read the city, fourteen districts and fourteen sites as one collection. Military courts and stores are balanced with food, family remembrance, river households, ordinary pottery and small repairs; Bond Yards remains plainly coercive. The palace landmark explains authority while its district describes movement and thresholds. Independent review removed one redundant palace ending. No conflation with Veyr or a newly staged war appears.",
     "evidence": {
       "identity": "Canvas stalls fill the gaps between permanent booths and the road.",
       "useful_detail": "Sellers offer estate produce to residents and soldiers preparing provisions.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Canvas stalls occupy gaps between booths and the road, giving the market a compact visible layout. Estate food serves both ordinary residents and soldiers preparing provisions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/gorvath.json",
-      "entry": "location:south-victualing-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   }
 }

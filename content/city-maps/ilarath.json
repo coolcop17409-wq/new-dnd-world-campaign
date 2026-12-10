@@ -5,7 +5,7 @@
   "state": "Ilvaran",
   "region": "Orath",
   "parent_world_name": "Ilarath",
-  "summary": "Ilarath is the royal seat of high elven Ilvaran, built on wooded terraces in a basin of the Silareth Ridges. Water descends through cascades, polishing wheels and catch basins. The same steep streets that give the city its gardens make carrying fragile goods difficult; porters post their prices by terrace at Valley Carriers’ Court.\n\nThe hereditary crown and old noble households occupy the upper courts. Learning, magical patronage and the upkeep of gardens and buildings contribute to a house’s standing. Masters teach in the college cloisters, apprentices test stonework in miniature, and naturalists compare manuscripts with living plants in the Archival Gardens.\n\nAt the Circle of Replies, performers answer works that some listeners remember from generations before. Elsewhere, inlayers, glassworkers and cloth sellers serve ordinary households as well as wealthy patrons. Foreign travelers can find lodgings and trade contacts in South Gate Market. Access to the inner houses and sanctuaries depends on the receiving household; an invitation to one is not admission to all.",
+  "summary": "Ilarath, the royal seat of high elven Ilvaran, occupies wooded terraces in a basin of the Silareth Ridges. Water descends through cascades, small polishing wheels and catch basins. Behind the residential walls of Mist Courts it can be heard by classes studying light on the falls; lower down, caretakers clear channels and divert the flow while garden basins are cleaned.\n\nThe hereditary crown and old noble households occupy the upper courts. Lineage, learning, magical patronage and stewardship all contribute to standing. Ancestral houses have accumulated additions across generations, yet adjoining arches need not join their households. In teaching courts, apprentices test miniature arches and water channels; naturalists in the Archival Gardens compare old written accounts against living plants.\n\nAt the Circle of Replies, performers answer works that some listeners remember from generations before. Makers elsewhere care for ordinary objects: inlayers match old furniture and instrument cases, and customers carry cloth or glaze samples to the good light of Pale Tile Walk. Foreign travelers find lodgings and trade contacts in South Gate Market, with porterage prices posted for the climb. Inner houses and sanctuaries retain their own reception arrangements; admission to one does not open them all.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -407,7 +407,7 @@
     {
       "id": "answering-court",
       "name": "Answering Court",
-      "description": "A round performance space and covered arcade serve Ilarath’s answering tradition. Musicians and other performers respond to earlier works, sometimes remembered by listeners who heard them generations ago. Ask what is being answered to follow the references in an unfamiliar piece.",
+      "description": "A round paved performance space and covered arcade serve Ilarath’s answering tradition. Musicians and other performers respond to earlier works, sometimes remembered by listeners who heard them generations ago. Knowing the earlier song, pattern or performance gives a newcomer the references needed to hear what the new work changes.",
       "polygon": [
         [
           946,
@@ -999,7 +999,7 @@
         495
       ],
       "category": "Performance court",
-      "description": "Performers use this round paved space to answer an earlier song, pattern or work. Listeners sit around the circle; asking about the original helps newcomers follow the response.",
+      "description": "Listeners sit around this round paved performance space beside Answering Court’s covered arcade. A song, pattern or other work here may answer one made long before; some listeners remember the earlier performance from generations ago.\n\nFor a newcomer, learning what is being answered makes the allusions intelligible. For long-lived residents, memory can be firsthand: Ilvaran’s answering art allows an old composition to remain part of a changing public conversation instead of surviving only as something repeated.",
       "status": "design",
       "zone": "answering-court",
       "origin": "design",
@@ -1071,7 +1071,7 @@
         570
       ],
       "category": "Craft hall",
-      "description": "Makers assess repairs to furniture, door panels and instrument cases here. Bring the damaged piece or a suitable sample so they can compare materials before quoting.",
+      "description": "Inlayers assess repairs to furniture, door panels and instrument cases in this shared hall. Customers bring damaged pieces or samples, and makers compare the older materials before quoting for a repair that must fit what survives.",
       "status": "design",
       "zone": "southward-artisans",
       "origin": "design",

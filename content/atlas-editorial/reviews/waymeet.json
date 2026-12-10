@@ -1,591 +1,705 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c9e645da6994934674a6c0ebfb64ab34ae0c6d05a4acd1e2e2f673344de49f04",
+    "sha256": "f04deafa97fb1578d275789110178a9036f20bf779432dc48114a61755720504",
+    "decision": "revised",
     "source": [
-      "content/city-maps/waymeet.json#summary",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7a1632de210922c8bf2369b1744d1013b6207daa6ff82c39bb9c465797dc8fb2",
-    "sha256": "c9e645da6994934674a6c0ebfb64ab34ae0c6d05a4acd1e2e2f673344de49f04",
-    "failed_tests": [],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Waymeet is the assembly town of the Unbarred March, a frontier republic whose charter protects open roads and common land.",
-      "useful_detail": "Visitors can rest teams at Caravan Yard, find a carter near Brook Road Stables or join local work and conversation without needing entry to a private patron’s household.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "number the pieces and carry them to the chosen site",
+      "review_note": "The town's charter becomes visible through work, meals and contested paths while ordinary shops and kitchens remain active."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 96.5,
+    "failed_tests": []
   },
   "district:common-green": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "601b48cf5103cb4c89c1ec06a26b838e1aeb88f9d1ddab4932fe753424153792",
+    "sha256": "0134e5aa115229f9c00a04bbbe5eeccfe91787c77b638a9a552067ad096040bb",
+    "decision": "revised",
     "source": [
-      "content/city-maps/waymeet.json#district:common-green",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "91170618c9097e32eb3200f6f33c32378b2c48d17e70f421f6962665b94fbe4c",
-    "sha256": "601b48cf5103cb4c89c1ec06a26b838e1aeb88f9d1ddab4932fe753424153792",
-    "failed_tests": [],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
-      "identity": "Market stalls stand around the edge of this planted green, leaving the worn cart tracks open.",
-      "useful_detail": "Travelers can stop to trade at the edges without blocking through traffic.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "identity": "Market stalls stand around this planted green, leaving worn cart tracks through the middle.",
+      "useful_detail": "Trade and shared work begin on the same open ground.",
+      "review_note": "Cart tracks, stalls and a tree gathering place make a legible communal center."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "district:common-green",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:assembly-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#district:assembly-yard",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a36fa2ca8ee8c652e25daa1663beaead90daf1ce2d3fe12433ae708337c3bea2",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3f0c1fa0a7997e1ac52248300684094288080b75385740720cc60aa16cf01879",
     "sha256": "3f0c1fa0a7997e1ac52248300684094288080b75385740720cc60aa16cf01879",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "The March Assembly’s long hall and forecourt stand just off the main roads.",
-      "useful_detail": "The court is accessible from both the market and caravan area.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "roads, enclosures and common ground",
+      "review_note": "Open hearings fit a specific founding concern and a physically accessible hall without guaranteeing decisions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "district:assembly-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.0,
+    "failed_tests": []
   },
   "district:eastward-beds": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#district:eastward-beds",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ebea3aeb0cc5c0d5ae7a50bfaf9cfc8b87608dcdfa2c5b62a71b4144a7f335b2",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7e38bdb79e36b8e97cc7a449ad30f559433997b83c3946d582058062feee880c",
     "sha256": "7e38bdb79e36b8e97cc7a449ad30f559433997b83c3946d582058062feee880c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Kitchen gardens and orchard plots supply the nearby market and assembly kitchens.",
-      "useful_detail": "Public footpaths follow the plot ends, allowing walkers through without using the cart road or crossing planted beds.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "Public footpaths follow the plot ends",
+      "review_note": "Cultivation and public passage coexist through a clear arrangement rather than unrestricted access."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "district:eastward-beds",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:wagon-ground": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#district:wagon-ground",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b77112eafb5e9da5471ed7328d9a99c7be7e3f6a6cdce4204880350a099e82ed",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "78dc35343116dd90e754e9f075ce96f5cf9f2be60c0e73b520b434f7970f7c23",
     "sha256": "78dc35343116dd90e754e9f075ce96f5cf9f2be60c0e73b520b434f7970f7c23",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "A broad dirt court gives caravans room to unhitch, turn rigs and rest spare teams.",
-      "useful_detail": "Travelers can arrange repairs before attempting the tighter turns of the market.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "before attempting the tighter turns of the market",
+      "review_note": "A broad court and edge workshops make a useful contrast with narrow market movement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "district:wagon-ground",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:watch-common": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#district:watch-common",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "337e29ba2b2fa49a88c0263449b550e5399afc7f78deda3a1c55321751665167",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8d088640683a68c262c6d3fb66ee66f91f23b88bd9f85e84c736cef931ce40b4",
     "sha256": "8d088640683a68c262c6d3fb66ee66f91f23b88bd9f85e84c736cef931ce40b4",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "An open field and low sheds serve the local watches for practice, gear storage and repairs.",
-      "useful_detail": "Practice-night suppers let residents and travelers share road news with the people who patrol and use the routes.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "Practice-night suppers",
+      "review_note": "Ordinary food and road knowledge connect watch members to neighbors and travelers without a compulsory report."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "district:watch-common",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:raising-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#district:raising-yard",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "10562e49867db3ad9de4957518153b437206059c30f751d23592f77b021c64ad",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "cae4290bb96cacd3e554a4f5d3ace84aaf1b2cae9c09afa92f1158662e04bccf",
     "sha256": "cae4290bb96cacd3e554a4f5d3ace84aaf1b2cae9c09afa92f1158662e04bccf",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Neighbors dress posts and lay out full-size building frames in this common work yard.",
-      "useful_detail": "Nearby households can contribute part of the labor while keeping their own shops and kitchens open.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "keeping their own shops and kitchens open",
+      "review_note": "Prepared frames show communal labor that fits around independent household lives."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "district:raising-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 95.0,
+    "failed_tests": []
   },
   "district:brookside-road": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "8b120b301a505ae8c020990f49188859d844bdee12d7ebe43a8d15399c980b2c",
+    "sha256": "9dc2da70d5a47405423c0afc99cba8b0b78a5d301375af8c036f927b5b619c8e",
+    "decision": "revised",
     "source": [
-      "content/city-maps/waymeet.json#district:brookside-road",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c0c28c4143bcbb7769988d270dbae51cff80ee833dc88f50ccf065447e86b47a",
-    "sha256": "8b120b301a505ae8c020990f49188859d844bdee12d7ebe43a8d15399c980b2c",
-    "failed_tests": [],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
-      "identity": "Travelers water stock, buy feed and seek carters near the stream crossing.",
-      "useful_detail": "Brook Road Stables lets drivers arrange a team’s care before entering the crowded market.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "identity": "Feed sellers, carters and stables cluster near the stream crossing.",
+      "useful_detail": "House lanes branch away from the wet ground",
+      "review_note": "The stream, livestock services and drier domestic lanes create a coherent arrival quarter."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "district:brookside-road",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:northbound": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#district:northbound",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e4c881162623feb4efe76b26cb791ff945408d57e28aeefb274497ffcba38ce9",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "670be0e57ae8d3aa360568c94014a87f51d8879cb9c654394f11f7c212484b7f",
     "sha256": "670be0e57ae8d3aa360568c94014a87f51d8879cb9c654394f11f7c212484b7f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Homes and small businesses line the northern approach.",
-      "useful_detail": "Walkers gather at Boundary Walk Fork to inspect whether the routes protected by the founding charter remain open.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "garden gates, hedges and drainage ditches",
+      "review_note": "The charter's protected routes become actual lived boundaries and inspections."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "district:northbound",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:waymeet-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:waymeet-market",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ad7c3c165c69b2d8b8a8aa873b225a2290979df62e40516002f78af668538790",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0ad9ba9c00929da9ee2cf5c8fba3c82fdd5f99f905452867c1dca049795fd07d",
     "sha256": "0ad9ba9c00929da9ee2cf5c8fba3c82fdd5f99f905452867c1dca049795fd07d",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Farm families and traveling merchants set stalls along the approaches, leaving a clear route through the center for wagons.",
-      "useful_detail": "Buyers stop at the green’s edges to bargain.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "leaving a clear route through the center for wagons",
+      "review_note": "A particular open arrangement lets ordinary bargaining and through traffic coexist."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:waymeet-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:green-oak": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:green-oak",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4eef2e9f66d0c81d414d364067947672c728d4d04812ac8e28b9f2bc42d6af2e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "aef0acb1b340b9ea59a9214befab477f3a8650995abd7e4c9d638b6b3b068449",
     "sha256": "aef0acb1b340b9ea59a9214befab477f3a8650995abd7e4c9d638b6b3b068449",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "This small stand of trees is a meeting point beside the market.",
-      "useful_detail": "Neighbors gather here before raising days, and travelers use it to find companions among the wagons.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "This small stand of trees",
+      "review_note": "The named gathering is correctly a stand of trees, with raising-day and traveler use rather than invented monument lore."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:green-oak",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:march-assembly-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:march-assembly-hall",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6201ba1794a96df805450e6a5e4766f8ffb2f9aba6eb44768c6734c326157ab1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "93500808b14510f4d0e2fbe86cc06fbcf449a99f89100709f7fff783258caee1",
     "sha256": "93500808b14510f4d0e2fbe86cc06fbcf449a99f89100709f7fff783258caee1",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Open grievance hearings take place in this timber hall near the through roads.",
-      "useful_detail": "Disputes over paths, common land and enclosures bring the affected residents and travelers together.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "affected residents and travelers together",
+      "review_note": "A timber hall hears specific shared land concerns; its description is proportionate to a civic pin."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:march-assembly-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 92.0,
+    "failed_tests": []
   },
   "location:east-kitchen-plots": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:east-kitchen-plots",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2d50972e2f136663e94b1e7e014310ab5c7a0cf20d328340323d13de3659135a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d829c85cb40d6a9ddd8b3dcc74f469eb9aaa329d12af3562439c10a10edcae52",
     "sha256": "d829c85cb40d6a9ddd8b3dcc74f469eb9aaa329d12af3562439c10a10edcae52",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "These rectangular beds supply greens to the houses and kitchens beside the Assembly.",
-      "useful_detail": "Public paths run along their ends, keeping foot traffic out of the crops.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "keeping foot traffic out of the crops",
+      "review_note": "Rectangular food beds and edge paths give a usable small-scale spatial relationship."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:east-kitchen-plots",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:caravan-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:caravan-yard",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "286c6f1f7b245dffe18e8e28b9962e54b16972e322116d5d5cea076cd37b75ac",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1b1120a05903144e4b865894f331603dc6e344711f3f7428cf315d1bdab0c257",
     "sha256": "1b1120a05903144e4b865894f331603dc6e344711f3f7428cf315d1bdab0c257",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Wagons unhitch around a broad court where teams are watered and harness checked.",
-      "useful_detail": "There is room to inspect gear or change teams without blocking the approach.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "teams are watered and harness checked",
+      "review_note": "A broad turning and inspection court has a clear purpose in the arrival sequence."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:caravan-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "location:practice-field": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:practice-field",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7922df9d5adaca5203c229909e57b3680b19a49cf7aa46a553381031cbebc5bc",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5e41226266bb8515d7e31c9972c88c650055d090d4a2083e11c8d952f40aae10",
     "sha256": "5e41226266bb8515d7e31c9972c88c650055d090d4a2083e11c8d952f40aae10",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Local watch companies drill on this open strip beside their sheds.",
-      "useful_detail": "Road news can be brought to the watch here or shared at the supper after practice.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "the supper after practice",
+      "review_note": "The field has both watch work and an established informal channel for road news."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:practice-field",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:watch-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:watch-yard",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "53ae37848cbeccd9d79f81995db3159382b339af89bc297232b6884284ed3d26",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "07b6a42dcdcf0139ae275a4aab977adb1f277eb98254339787aa62ea2b630677",
     "sha256": "07b6a42dcdcf0139ae275a4aab977adb1f277eb98254339787aa62ea2b630677",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Benches, shelter and repair space adjoin the practice field.",
-      "useful_detail": "Watch members maintain gear here and meet people bringing reports from the roads.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "Benches, shelter and repair space",
+      "review_note": "Maintenance and visitors have a concrete place adjoining, but distinct from, the drill field."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:watch-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:communal-framing-floor": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:communal-framing-floor",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6660161043f36cda03aae742be460e38705ffabf05fa5e0a43c3b7273df3f0c8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f9dd777b68b11d7adf553640b37989e1a7c96497bfd2a998916da394577fd34b",
     "sha256": "f9dd777b68b11d7adf553640b37989e1a7c96497bfd2a998916da394577fd34b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Neighbors lay out a building frame at full size in this shared yard.",
-      "useful_detail": "They number the prepared pieces before carrying them to the raising site.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "number the prepared pieces",
+      "review_note": "Full-sized layout and numbered components reveal skilled collective building in a memorable brief scene."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:communal-framing-floor",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:brook-road-stables": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:brook-road-stables",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4b6f0e1e9f8d680433d77e4de16f47f4986fc4b03fb32a4b9f4bd70d427a2d16",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a9de6cc1d515de3b635a787308c364a10e48eec70219da8f7de178a9f7dc27c5",
     "sha256": "a9de6cc1d515de3b635a787308c364a10e48eec70219da8f7de178a9f7dc27c5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Travelers arrange stabling, water and feed near the stream junction.",
-      "useful_detail": "Drivers can seek a fresh animal or hire a carter before entering the market’s tighter turns.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "before entering the market’s tighter turns",
+      "review_note": "Water, feed and potential hired carriage fit this stream-junction approach without promised inventory."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:brook-road-stables",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:boundary-walk-fork": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/waymeet.json#location:boundary-walk-fork",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dbbbb09c83f2278f34f534a20c9bebebf9178fccc11846bd3ff5a13636f6f6e0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c4f86ac88cf83f04cf4260958b00057f2021d193997502571bd8de741a274ea0",
     "sha256": "c4f86ac88cf83f04cf4260958b00057f2021d193997502571bd8de741a274ea0",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/waymeet.json at edition 76",
+      "world/politics/dwarves-accord.md — Unbarred March"
+    ],
+    "source_verification": "Read all 19 entries and their changed edition-76 originals. Open-path inspections, communal raising days, watch suppers and contested common land are established in the political owner. The green, paths, beds, numbered frames and stream approach are supported by the city; public rights are not expanded into private plots or new policy.",
+    "collection_review": "Read the whole small town as a collection. The charter appears through concrete inspections, meals and building work rather than repeated abstractions. Public gardens, wagon space, workshops and domestic lanes have clear separate uses; no civic scene becomes a mandatory player errand.",
     "evidence": {
       "identity": "Residents meet at this junction for inspections of public roads and paths.",
-      "useful_detail": "They check encroaching hedges and drainage as well as whether the route remains passable.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Unbarred March’s open roads/common ground and frontier assembly. Market passage, grievance hearings, shared framing work, watch practice and road inspections remain concrete separate uses; no private patron is newly required."
+      "useful_detail": "encroaching hedges and drainage",
+      "review_note": "Concrete route maintenance gives the fork cultural and practical significance beyond an ordinary junction."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/waymeet.json",
-      "entry": "location:boundary-walk-fork",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md",
-      "world/politics/geography-seats.md"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   }
 }

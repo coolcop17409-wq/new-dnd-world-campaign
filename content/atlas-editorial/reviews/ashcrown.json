@@ -1,1059 +1,1256 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5c2fea62a5ba76fda9f60d29b86071abad8e5437d889d579d330cba649edc213",
+    "sha256": "5bb87b83b39da02b30c24fa83c6d984030fb6dd15d99b732faea074eb0ec2441",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#summary",
-      "world/politics/dragonborn-vathrune.md#ashcrown",
-      "world/politics/geography-seats.md"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bfd7c88605fca38aa3b889b2e5a2633509d08d55edac648e7e918da8187bd90c",
-    "sha256": "5c2fea62a5ba76fda9f60d29b86071abad8e5437d889d579d330cba649edc213",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
-      "identity": "Ashcrown is an independent dragonborn city-state on Arden’s southern peninsula.",
-      "useful_detail": "Visitors encounter the public celebrations uphill, builders at Engineers’ Rise, and valley households discussing those costs around the Small Moot.",
-      "review_note": "Keeps independent city-state status, the captured red Great Wyrm and the four houses' distinct contributions."
+      "identity": "Ashcrown climbs from valley farms and a river crossing toward the fortress of its former ruler: Varkhaz, the red Great Wyrm, still imprisoned above the city.",
+      "useful_detail": "potters work among crowded homes",
+      "review_note": "The overview gives a strong uphill image, ordinary inhabitants and the continuing political cost of a public historical victory."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 96.5,
+    "failed_tests": []
   },
   "district:crown-wall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#district:crown-wall",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f83b4b93c412f7860d9b572ca7fc17d70104379f087b5bd77472dad44698ccde",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "cc9cc72e1ae741760220e57c56f0551e7e0bc70ab9f3be6f409b7220612f4414",
     "sha256": "cc9cc72e1ae741760220e57c56f0551e7e0bc70ab9f3be6f409b7220612f4414",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Immense masonry rises above the northern streets along the city-facing edge of Varkhaz’s old stronghold.",
-      "useful_detail": "The fortress houses the captive Great Wyrm and remains closed to ordinary visitors; the Liberation Courts below provide the public places to learn about the uprising.",
-      "review_note": "Identifies the public fortress approach while retaining restricted prison access."
+      "useful_detail": "the city-facing edge of Varkhaz’s old stronghold",
+      "review_note": "The massive former seat is situated precisely relative to streets and public courts; restriction has a meaningful cause."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:crown-wall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:the-liberation-courts": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#district:the-liberation-courts",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "22e51dea158c61af478f8634d377f0e0e82bcd189c3cd6014213ad7588c5ef72",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3243ed8b4bc63e026381bd5abbe541167cf34471a76c1ab2ea283a55139eb707",
     "sha256": "3243ed8b4bc63e026381bd5abbe541167cf34471a76c1ab2ea283a55139eb707",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Halls and planted walks surround the square where Ashcrown commemorates its liberation.",
-      "useful_detail": "Visitors can join public observances around the Liberation Pillar or meet along the shaded garden walk.",
-      "review_note": "Connects the liberation monument and ceremonies with Rhazek's claim to standing."
+      "useful_detail": "the ceremonies also affirm its standing",
+      "review_note": "Planted walks and public observance show how liberation memory supports present leadership without deciding the player's response."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:the-liberation-courts",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 93.0,
+    "failed_tests": []
   },
   "district:engineers-rise": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#district:engineers-rise",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "364a7081765ca32c42974a0c075ce40bd172aa57f82667087b426013924787b7",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c5fe548955dffba9b14ab1d482294add8891cc3013c3e0f280aeea0175889451",
     "sha256": "c5fe548955dffba9b14ab1d482294add8891cc3013c3e0f280aeea0175889451",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "House Drazhun’s builders and keepers work among stone yards, lifting frames and model halls.",
-      "useful_detail": "Craftspeople come to compare designs and discuss repairs before crews raise the heavy pieces into place.",
-      "review_note": "Names the builders' yards, replacement stone and full-size timber patterns."
+      "useful_detail": "full-size examples of timber joints",
+      "review_note": "Replacement stone and joint models give custody's supporting trades an observable daily life."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:engineers-rise",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:the-copper-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#district:the-copper-yard",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "10d5dab330b9031c2045b3be917c6ca54ac2ae1e3854437f30dfda4d6f2c9f80",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d3052904743aa4aa7e1dde7a1ccd30b7d57c0ec479b8d35c3af38708798d24fa",
     "sha256": "d3052904743aa4aa7e1dde7a1ccd30b7d57c0ec479b8d35c3af38708798d24fa",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Red-roofed barracks and covered drill ranges surround the garrison’s muster ground below the eastern ridge.",
-      "useful_detail": "The public frontage overlooks the assembly ground; the barracks and working yards remain garrison premises.",
-      "review_note": "Distinguishes public views of a muster from the working garrison premises."
+      "useful_detail": "smaller groups train under the East Range roof",
+      "review_note": "The quarter distinguishes muster ground, covered instruction and private barracks with useful physical organization."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:the-copper-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "district:old-red-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9eab6d7ae25c62e585704e26a7d3e52143e13eec404ad2010a1e7409c62be190",
+    "sha256": "75e544635dfe4ce9bd8acf0578c594ab8075523c1919d0ac8a39b6389fc3d968",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#district:old-red-ward",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "736799e15824c6f88ffb0619bb680a1a803ad085666729edda74febf0308d28f",
-    "sha256": "9eab6d7ae25c62e585704e26a7d3e52143e13eec404ad2010a1e7409c62be190",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Close-set houses fill this older neighborhood west of the city center.",
-      "useful_detail": "It is a useful landmark when calling on a household among the densely packed streets.",
-      "review_note": "Gives the old residential quarter a concrete shaded meeting place."
+      "useful_detail": "a shaded paved square where households gather",
+      "review_note": "A domestic square interrupts dense lanes; the closing landmark sentence repeats some function but remains useful."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:old-red-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "district:crownway": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d29c63d48884db24e159375922e9fd9966cd06fa0932bfd390c9cd45efaaa7c6",
+    "sha256": "84f81404d25377517449f668d9f34d1085a400ca34729228043c15b8be2ebbd6",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#district:crownway",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "14c22484bd44682842adb5ded0d8eefedf697042caf0d2a6842f2e1eb34b5b17",
-    "sha256": "d29c63d48884db24e159375922e9fd9966cd06fa0932bfd390c9cd45efaaa7c6",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
-      "identity": "Shops line the winding route between Bronze Market and the ceremonial hill.",
-      "useful_detail": "The route returns downhill to the market stalls and their stepped water basin.",
-      "review_note": "Shows the shopping route between the market and ceremonial hill."
+      "identity": "Crownway winds uphill from Bronze Market’s stepped basin through streets of shops to Observance Gate.",
+      "useful_detail": "Ordinary shopping and the approach to public ceremonies share the same route.",
+      "review_note": "The route connects an everyday market to public ritual while keeping the prison threshold separate."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:crownway",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:east-bench": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a016e4ab0d570eefa27aa2852a8e44a4afd44c2bb267fe6829f96f6b79f660a6",
+    "sha256": "0f704175a3a7db341ff71017c865b98d944292b21c7d81fe3d94a9bf5b07eb8d",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#district:east-bench",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "869fb6284b4009bbd46ed03519e9f5d00068fc6387afcea957a026a81236df3d",
-    "sha256": "a016e4ab0d570eefa27aa2852a8e44a4afd44c2bb267fe6829f96f6b79f660a6",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "House fronts crowd the climb beside the eastern wall, giving way to terraced gardens higher up.",
-      "useful_detail": "The fountain’s open court provides room to set down a load and a recognizable meeting place on the rise.",
-      "review_note": "Connects crowded hillside housing with public water and a place to rest a carried load."
+      "useful_detail": "room to turn and set down their loads",
+      "review_note": "The steep residential climb is grounded in residents carrying water and a physically useful open court."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:east-bench",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:bronze-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "27800b71254b24c35e5e02fdc386c3c337cc28f94f7a04f8c38733ba376c91d3",
+    "sha256": "4d5958610c7c2183ab1563f684527987718b946830ee940e5ad701dd34c31e57",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#district:bronze-market",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "52c57ed614359c8a47aafe42f37e485aa705fff602af6d913d807d012e9f17e9",
-    "sha256": "27800b71254b24c35e5e02fdc386c3c337cc28f94f7a04f8c38733ba376c91d3",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Ashcrown’s main market forms a crooked ring around a stepped water basin.",
-      "useful_detail": "Buyers can compare goods around the basin before continuing along Crownway toward the ceremonial hill.",
-      "review_note": "Describes the market's ring around a stepped basin and mixed sellers."
+      "useful_detail": "a crooked ring around a stepped water basin",
+      "review_note": "A distinct spatial arrangement gives permanent and traveling sellers a recognizable common place."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:bronze-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:petitioners-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#district:petitioners-ward",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "ce44dad6b775d33a190310c71d12e28dd5852f6c85dbc5fb9af37db07a71db10",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c46a0868ffa71f79229ebdc03d008c6c5db517d08e4718de0eef1a5b05bf38e2",
     "sha256": "c46a0868ffa71f79229ebdc03d008c6c5db517d08e4718de0eef1a5b05bf38e2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Valley families lodge west of the market while visiting the capital.",
-      "useful_detail": "The Small Moot offers space for neighbors to speak together before bringing their concerns to the city’s leading houses.",
-      "review_note": "Retains visiting valley households and Kethran's representation of smaller communities."
+      "useful_detail": "Valley families lodge west of the market",
+      "review_note": "Lodging, collective discussion and lesser-lineage representation fit the quarter's specific civic role."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:petitioners-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "district:kiln-hollow": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "33ee64099ff429f62e021a1a305c3f0f24e2eb36c614316440d97fb7ea7af9f3",
+    "sha256": "1b5fb87441f1b0c9eb285a58d6ac30512f47f7ac51ebe594b421062998d239f9",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#district:kiln-hollow",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c4af06757764e93a3f057684870afe8f8bd4e8984b29c27f64ccaf3e6ff33296",
-    "sha256": "33ee64099ff429f62e021a1a305c3f0f24e2eb36c614316440d97fb7ea7af9f3",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Potters, other craftspeople and the merchants carrying their wares share short streets with crowded living quarters.",
-      "useful_detail": "Come here to look for household ceramics or speak directly with a maker about an order; merchants nearby handle larger consignments.",
-      "review_note": "Identifies ceramics, makers and larger consignments without inventing a named institution."
+      "useful_detail": "between the makers’ doors and a walled garden",
+      "review_note": "The workshop-water-garden setting and distinction between household and bulk orders create useful local texture."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:kiln-hollow",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "district:the-valley-stores": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#district:the-valley-stores",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "13a6d13035ac755f624419f0b99fb1512a52683bd77c87668460a6fb9ddb235d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1c0bf51cd5ae42277287357d47ff340014e87e44901284f9f602a2380cbe883a",
     "sha256": "1c0bf51cd5ae42277287357d47ff340014e87e44901284f9f602a2380cbe883a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Cart sheds and round granary towers receive produce just inside the outer wall.",
-      "useful_detail": "House Sarveth’s valley estates and supply finance support much of this traffic, giving those households a strong interest in how the capital spends its resources.",
-      "review_note": "Explains grain unloading and Sarveth's valley supply interests."
+      "useful_detail": "round granary towers receive produce just inside the outer wall",
+      "review_note": "Store form, covered load handling and the supplying house connect tangible supply work with legitimate political interests."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:the-valley-stores",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "district:bridgegate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#district:bridgegate",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f0cedce534f8ddbe521ad33f8d3f2a1acce6f4d2adc6d545939acb2d76d23c1d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7f533018d3fe10cb5993c37bfd26ce338da3e1fbb0c2d965571af5c8cb115f66",
     "sha256": "7f533018d3fe10cb5993c37bfd26ce338da3e1fbb0c2d965571af5c8cb115f66",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "The river bridge brings the valley road into Ashcrown through this southern gate quarter.",
-      "useful_detail": "Travelers with a wagon or animal can stop here before continuing into the tighter bends of the market streets.",
-      "review_note": "Names the southern river approach and the services needed before entering tighter streets."
+      "useful_detail": "before continuing into the tighter bends of the market streets",
+      "review_note": "The river-road entrance and nearby animal services provide a real arrival choice without mandatory procedure."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:bridgegate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "district:rosebank-terraces": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#district:rosebank-terraces",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7080a4a77eceeda08fd08e8bcf8356e9c56862eef850049f9cef4073ee539fe9",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "419cdf1973763b33c778328a0e71c7a6b395db38373b4113e0eac78188da1b5e",
     "sha256": "419cdf1973763b33c778328a0e71c7a6b395db38373b4113e0eac78188da1b5e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Strip fields and walled farm compounds cover the slopes along the valley road outside Ashcrown.",
-      "useful_detail": "The Terrace Steps connect working fields with the higher farm gardens.",
-      "review_note": "Connects outlying strip fields, the grange, river crossing and foot steps."
+      "useful_detail": "Strip fields and walled farm compounds",
+      "review_note": "A productive landscape and ordered river crossing make the urban food relationship legible."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "district:rosebank-terraces",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:the-closed-portal": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e7598300d0f6b3f6089889e7f5ce94366402686683053016a3ee17202e1c7d18",
+    "sha256": "94e011d70e70cb22471d6eef9082c68c9d261e84f23f08e2c9a03d77fbdf201a",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#location:the-closed-portal",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4d77cd2502f4d02bd1eded7cf986ee9441ac1ac6949f0643ad68df7b4feecb6a",
-    "sha256": "e7598300d0f6b3f6089889e7f5ce94366402686683053016a3ee17202e1c7d18",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
-      "identity": "The great doors in the northern fortress wall mark the public limit of the approach to Varkhaz’s prison.",
-      "useful_detail": "Visitors can view the stronghold from the paving below; the gate does not offer ordinary entry.",
-      "review_note": "Keeps the Closed Portal as the public limit, without implying prison admission."
+      "identity": "Great doors mark the public limit of the approach to Varkhaz’s former stronghold, now his prison.",
+      "useful_detail": "Liberation observances take place in the courts farther down the hill",
+      "review_note": "The great doors are a clear physical and access boundary, differentiated from public ceremonies below."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:the-closed-portal",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:liberation-pillar": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "bbbbeb6dad8d1cfc9d2d894edc5acbae3e23fae0bc24df8d566ae6ec7f846bfc",
+    "sha256": "ebbd991a696006cde2c2d0a30fea3a7d3f1684fcfecd4be8583f1b557b1aa2a9",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#location:liberation-pillar",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9163c30d23c375db92868ba80b19fb58615e0e63b56f7d23a93c97851a0d2ae7",
-    "sha256": "bbbbeb6dad8d1cfc9d2d894edc5acbae3e23fae0bc24df8d566ae6ec7f846bfc",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
-      "identity": "This monument at the head of the long public stair commemorates the uprising that imprisoned Varkhaz in his own fortress.",
-      "useful_detail": "The surrounding courts host Ashcrown’s liberation observances and overlook the city below.",
-      "review_note": "Identifies the monument's specific historical event and public observances."
+      "identity": "At the head of the long public stair, the Liberation Pillar commemorates rebels imprisoning Varkhaz in his own fortress.",
+      "useful_detail": "commemorates rebels imprisoning Varkhaz in his own fortress",
+      "review_note": "The monument has a specific historic subject, overlook and continuing political meaning; no hidden history is supplied."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:liberation-pillar",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:the-stone-derrick": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:the-stone-derrick",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b99b83f74dfb66830fb42f8df419fef2679955f28fe7acdfd96de7616b3bca8a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "23b672590999f75cac81d8fe4bf18d28685ac8c2a981b99bb7dd9a91e3593431",
     "sha256": "23b672590999f75cac81d8fe4bf18d28685ac8c2a981b99bb7dd9a91e3593431",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "A timber lifting frame stands over the replacement blocks in the western works yard.",
-      "useful_detail": "Masons use it to move heavy stone while fitting and preparing repairs.",
-      "review_note": "States what the lifting frame moves and where masons work."
+      "useful_detail": "A timber lifting frame stands over the replacement blocks",
+      "review_note": "A concise material image states exactly what workers do here and why the apparatus belongs in this works yard."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:the-stone-derrick",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:copper-muster-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:copper-muster-court",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9077b1262e41c09f72824dc9821fe5fbbfd2ead21924ad9ac9d7e09e3a5e4366",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "fa044640792b718f89c4260174e85db71375da4b9618536c478c414ead74790c",
     "sha256": "fa044640792b718f89c4260174e85db71375da4b9618536c478c414ead74790c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "The garrison forms up in this open court in front of the barracks.",
-      "useful_detail": "Covered ranges border the ground, and people on the public frontage can watch a muster without entering the troops’ working space.",
-      "review_note": "Explains the muster court and where public spectators can stand."
+      "useful_detail": "watch a muster without entering the troops’ working space",
+      "review_note": "The open court, bordering ranges and observation frontage give usable spatial distinctions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:copper-muster-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:fig-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:fig-court",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "009f66b2d55ce1c411cb19751e57e0eb8046cdae4e617b063aeb4ae6403b024f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f3035bea9c4454a34a7afbfb8b0864524835fe37c1a356ddfa7ac6c50b9a0a13",
     "sha256": "f3035bea9c4454a34a7afbfb8b0864524835fe37c1a356ddfa7ac6c50b9a0a13",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Households of Old Red Ward gather in this shaded paved square.",
-      "useful_detail": "Its open space makes it a convenient meeting place amid the narrow residential lanes.",
-      "review_note": "Defines the shaded neighborhood meeting square."
+      "useful_detail": "amid the narrow residential lanes",
+      "review_note": "A proportionate domestic landmark: shade, paving, neighbors and room to meet supply all that this ordinary square needs."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:fig-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:observance-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "17dc62f3c99493314dca22c6afe4a60f6882bbc56532eb6c80d480701cb693ab",
+    "sha256": "528182fb08240c599426731e82df6cfdb84555d19b5edd689a407b80900b00b8",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#location:observance-gate",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0eb88006c582eeebd618952b10555aa8a0fb52c9ed4ade6b17995eca28fb49a1",
-    "sha256": "17dc62f3c99493314dca22c6afe4a60f6882bbc56532eb6c80d480701cb693ab",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
-      "identity": "This gate marks the climb from Crownway’s shops to the Liberation Courts.",
-      "useful_detail": "Follow the approach through it for the public monument, below the separate Closed Portal of the fortress.",
-      "review_note": "Distinguishes the public ceremonial approach from the separate fortress portal."
+      "identity": "Observance Gate marks the climb from Crownway’s shops to the Liberation Courts and their public monument.",
+      "useful_detail": "the separate Closed Portal marks the limit",
+      "review_note": "A specific uphill ceremonial transition is described without confusing two gates or promising prison admission."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:observance-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:bench-fountain": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:bench-fountain",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4dc5e381b6b9555b2f665e4110ffa8d7a3cb77e6c20d690f6d3e3ddc065755ec",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d01146cf1f5af81deb1697247e36d5c3455b27f0f23098870a1badfd0fb78742",
     "sha256": "d01146cf1f5af81deb1697247e36d5c3455b27f0f23098870a1badfd0fb78742",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Residents draw water at this fountain on the East Bench climb.",
-      "useful_detail": "The surrounding court gives carriers room to turn and rest their loads before returning to the crowded lanes.",
-      "review_note": "Retains the fountain's water supply and turning space for carriers."
+      "useful_detail": "rest their loads before returning to the crowded lanes",
+      "review_note": "The local slope and carriers' use make the fountain useful and recognizable at modest scale."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:bench-fountain",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:the-market-basin": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:the-market-basin",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "82379bf36bb2d48df6fb85717d502ad0e60b29eb6290f5b3a237541469979363",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f915690527b26f4345aefa2ca292838642a90df3d650a19c6342ad40b135d1c7",
     "sha256": "f915690527b26f4345aefa2ca292838642a90df3d650a19c6342ad40b135d1c7",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Stepped paving surrounds the watering basin at the center of Bronze Market.",
-      "useful_detail": "Shops and traveling stalls gather around it, making the basin a clear meeting point for buyers.",
-      "review_note": "Makes the central market basin usable as a recognizable meeting point."
+      "useful_detail": "Stepped paving surrounds the watering basin",
+      "review_note": "The centerpiece's form and surrounding stalls support orientation and an ordinary meeting choice."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:the-market-basin",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:the-small-moot": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:the-small-moot",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "629ffa9d63eb77b8d22908956ee9d65e3a8b80423be815a59dc66eca4a03dc84",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c663c294a673d951062f4b98ae8fbf7aba4b21889683ff47de3a995078bfd0d2",
     "sha256": "c663c294a673d951062f4b98ae8fbf7aba4b21889683ff47de3a995078bfd0d2",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Valley households meet in this sheltered paved space within Petitioners’ Ward.",
-      "useful_detail": "Families staying in the lodging quarter use it to discuss common concerns away from the market traffic.",
-      "review_note": "Names the valley-household meeting place and its sheltered setting."
+      "useful_detail": "away from the market traffic",
+      "review_note": "Shelter and temporary valley households distinguish the common discussion space from the city's formal institutions."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:the-small-moot",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:potters-well": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:potters-well",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "285ecc9b5fe94cf88a53a109a37922883a66489b35a1c5853bf6c6446e4919a7",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1d089136d78fa5cd393d828b529088bf051f1d6e42501510e92d02cf14501580",
     "sha256": "1d089136d78fa5cd393d828b529088bf051f1d6e42501510e92d02cf14501580",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "This square well stands between Kiln Hollow’s workshops and a walled garden.",
-      "useful_detail": "Workers draw water close to their doors; it also marks the cluster of potters’ premises.",
-      "review_note": "Identifies a workshop water source and the potters' cluster."
+      "useful_detail": "between Kiln Hollow’s workshops and a walled garden",
+      "review_note": "The well's shape, position and nearby makers provide a concrete workshop landmark without extra lore."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:potters-well",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:the-round-granaries": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:the-round-granaries",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d62b337576ec254b511d83ec77773293ecd023c1c7357f67eeac011693d0d624",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b8bb92cddb6248a32b64704526c30a968011274cc34883ff90991db264ea71e5",
     "sha256": "b8bb92cddb6248a32b64704526c30a968011274cc34883ff90991db264ea71e5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "These towers store grain brought from Ashcrown’s valley farms.",
-      "useful_detail": "Carriers unload in the open yard after adjusting their loads at the nearby cart sheds.",
-      "review_note": "Explains grain storage after loads pass through the cart sheds."
+      "useful_detail": "after adjusting their loads at the nearby cart sheds",
+      "review_note": "The grain towers have a clear supply origin and relation to a separate handling area."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:the-round-granaries",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 89.5,
+    "failed_tests": []
   },
   "location:bridgegate-arch": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:bridgegate-arch",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9cdcab4e3b08da8a1bd0980e921186955b969f3f75af327e85e052bad96170a1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "78bd40d1370ee10bcafc2d8f8634eb6ec74720360ed86949677b10752cc5cd39",
     "sha256": "78bd40d1370ee10bcafc2d8f8634eb6ec74720360ed86949677b10752cc5cd39",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Twin towers flank the gate at the city end of the river bridge.",
-      "useful_detail": "The valley road passes through it, with stabling and lodgings nearby for teams arriving from the Rosebank farms.",
-      "review_note": "Locates the towered city end of the bridge and nearby transport services."
+      "useful_detail": "Twin towers flank the gate at the city end of the river bridge.",
+      "review_note": "A strong recognizable entrance links existing farms, crossing and stabling without a measured travel claim."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:bridgegate-arch",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:rosebank-grange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:rosebank-grange",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a245ae81b486cbe65f66b160941754a96c5b2662612c8c2433525de8183dbad2",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ce62d888bc827a51f42403f532733fbbcc688e0639d3de211170404447b8650f",
     "sha256": "ce62d888bc827a51f42403f532733fbbcc688e0639d3de211170404447b8650f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "This walled farmstead gathers produce from the surrounding strip fields.",
-      "useful_detail": "Loads bound for Ashcrown leave from the grange for the river crossing and city granaries.",
-      "review_note": "Keeps the farmstead's produce-collection function and onward river route."
+      "useful_detail": "gathers produce from the surrounding strip fields",
+      "review_note": "The farmstead's enclosure and destination make a concise local production-and-carriage relationship."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:rosebank-grange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:red-court-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:red-court-gardens",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bacd50447b88e0f970f7e38cf22d01251f1e6c5b94fdd44785209578d56b70ac",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "eb8fd779dbc9fd0689cf5b3928c9bd2b383ca3c422b1e048a2a0bfcb6fcaae51",
     "sha256": "eb8fd779dbc9fd0689cf5b3928c9bd2b383ca3c422b1e048a2a0bfcb6fcaae51",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Shaded planted walks run beside the ceremonial square.",
-      "useful_detail": "They offer a place to meet or rest near the Liberation Pillar without blocking the public stair during an observance.",
-      "review_note": "Provides a shaded place near the public observance without obstructing the stair."
+      "useful_detail": "without blocking the public stair during an observance",
+      "review_note": "A shaded resting place has a specific relation to the monument and public movement."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:red-court-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:hall-of-patterns": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:hall-of-patterns",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0a15a3630aacef5613519408e545aeffcaf30f28966dfe1f41a4185aa63f9f3c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ece9e820d5591adfe5c46413283ed30a1d20c4474d3ffff7b7db3f4f8878b001",
     "sha256": "ece9e820d5591adfe5c46413283ed30a1d20c4474d3ffff7b7db3f4f8878b001",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Builders and inspectors compare full-size timber joints in this long hall.",
-      "useful_detail": "Craftspeople can examine a disputed fit here before the pieces are used in a working frame.",
-      "review_note": "Identifies full-size joint comparisons and their use before construction."
+      "useful_detail": "compare full-size timber joints",
+      "review_note": "Concrete samples give the hall a recognizable craft function and explain how a disputed fit is examined."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:hall-of-patterns",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:east-range": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:east-range",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "39708975c4c8bca81d7c85d04c9e11d26ead409e2148312f3557cd42bb4809c6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "29425fd21957273099a32191cab200b5b6b0b8dc5e45b5ee6a4d9242f0017ad9",
     "sha256": "29425fd21957273099a32191cab200b5b6b0b8dc5e45b5ee6a4d9242f0017ad9",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Long covered bays shelter garrison drill and instruction.",
-      "useful_detail": "Small groups can train here in poor weather while the adjoining Copper Muster Court remains clear for a larger assembly.",
-      "review_note": "Explains covered small-group drills and their relation to the muster court."
+      "useful_detail": "while the adjoining Copper Muster Court remains clear",
+      "review_note": "Weather cover and different group sizes explain why the training bays complement the larger court."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:east-range",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 89.5,
+    "failed_tests": []
   },
   "location:valley-cart-shed": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:valley-cart-shed",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "688619be4a54c7e89ce1b898a0130928c347da15b7b436dcb3df9502378b61f1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0fe651980476124f49952203716728b4dbde7bfd17e94a4746a985bc0cce433c",
     "sha256": "0fe651980476124f49952203716728b4dbde7bfd17e94a4746a985bc0cce433c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "Long roofs cover a staging yard beside the gate approach.",
-      "useful_detail": "Drovers secure shifted loads here before entering the granary yard, leaving the main road clear for other teams.",
-      "review_note": "Describes the staging space for securing loads before grain unloading."
+      "useful_detail": "Drovers secure shifted loads here",
+      "review_note": "The covered staging yard has a clear task and position in the movement to the granaries."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:valley-cart-shed",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:terrace-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/ashcrown.json#location:terrace-steps",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e5d31df3aa2ff809e6a063663f1f4266240438d88867dc1bac4f090a5c6c4294",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "61f1d5e975242c1a18f76426eda7f90aa5670cccdf721ff7d9532eb10415c3bb",
     "sha256": "61f1d5e975242c1a18f76426eda7f90aa5670cccdf721ff7d9532eb10415c3bb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
+    ],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
       "identity": "These steps connect Rosebank’s working fields with the walled farm gardens above.",
-      "useful_detail": "They provide a foot approach to the higher household compounds.",
-      "review_note": "Defines the foot route between fields and higher farm compounds."
+      "useful_detail": "Rosebank’s working fields with the walled farm gardens above",
+      "review_note": "A short foot route is defined by its endpoints and change in ground, with no unnecessary history."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:terrace-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.0,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:varkhaz-prison": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ff170f5d17b46c13d9b135316650f39b8122acb829724a9a930d94b3aedad9e4",
+    "sha256": "78b4f47d1141562d15b2dd36e0549ad253e87173260f6ef8088d69a0eb5544a8",
+    "decision": "revised",
     "source": [
-      "content/city-maps/ashcrown.json#location:varkhaz-prison",
-      "world/politics/dragonborn-vathrune.md#ashcrown"
+      "content/city-maps/ashcrown.json at edition 76",
+      "world/politics/dragonborn-vathrune.md — Ashcrown and captivity",
+      "world/politics/geography-seats.md — southern Arden"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bc1543a269dae99676e6f955d92f152ac9965e04d9154a20649aa815dbcd24bd",
-    "sha256": "ff170f5d17b46c13d9b135316650f39b8122acb829724a9a930d94b3aedad9e4",
-    "failed_tests": [],
+    "source_verification": "Read the full edition-77 city and the edition-76 baseline, including every changed line. Checked the four houses, succession recognition, repair dispute, liberation history, continued containment and dragon autonomy in the dragonborn owner. Added physical detail comes from existing city records; no new weakness, prison plan, visitor right or imminent escape is asserted.",
+    "collection_review": "Read all 33 entries together. Ordinary homes, farm supply, water, workshops and the market retain independent purposes around the iconic custodial hill. Public ceremonial access is consistently distinguished from the fortress. House politics are concentrated at their relevant institutions rather than repeated in every site.",
     "evidence": {
-      "identity": "The red Great Wyrm Varkhaz remains confined in the fortress from which he once ruled.",
-      "useful_detail": "Access beyond it is restricted.",
-      "review_note": "Preserves capture history, present confinement, intelligent-captive danger and the restricted public limit."
+      "identity": "Varkhaz, the Crownfire, remains imprisoned in the fortress from which the red Great Wyrm once ruled.",
+      "useful_detail": "custody gives the city no reliable command over him",
+      "review_note": "A strong iconic entry connects fortress scale, liberation, maintained custody and catastrophic autonomy. Historical wounds are not misused as a present mechanism."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/ashcrown.json",
-      "entry": "location:varkhaz-prison",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 5.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.0,
+    "failed_tests": []
   }
 }

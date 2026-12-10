@@ -1,865 +1,1104 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7654d27c2fa4a71ce26934f4cd1d78b4541291435903833a782ec338d338b566",
+    "sha256": "de73acbaeea4501bf233034148decca46b7166b44ccc90dadc6e1a6a71a77225",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vhalzareth.json#summary",
-      "world/politics/elves-underdark.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2112dc73419f21a2f3c2c0cbf753d6c7ea4673b9e051b7e5531a56508128ba17",
-    "sha256": "7654d27c2fa4a71ce26934f4cd1d78b4541291435903833a782ec338d338b566",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Vhalzareth is the underground capital of a drow state beneath southeastern Namarra.",
-      "useful_detail": "In Many Steps, households share kitchens and crowded landings, while residents of the neglected Unclaimed galleries receive little dependable official protection.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "covered food kept for absent family members",
+      "review_note": "Seven ledges, sightlines, lighting and labor sustain a coherent underground city. Ordinary affection and beauty coexist with explicit coercion, while safe-conduct and public religious geography retain their limits."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:high-web": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#district:high-web",
-      "world/politics/elves-underdark.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "11fa165f1c128dc8caee3f93e58d5a9333974a8fb59eef80dc045098b3eb6bf8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e8d6ae86158f70bcedbf5b78204cec514024accaad65525da93264d7b38db54c",
     "sha256": "e8d6ae86158f70bcedbf5b78204cec514024accaad65525da93264d7b38db54c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Fortified noble compounds stand above the lower city, reached by guarded bridges.",
-      "useful_detail": "Visitors wait at household thresholds such as Garden Gate, where their escorts and companions are visible to the receiving house.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "escorts and companions are visible to the receiving house",
+      "review_note": "Guarded bridges and household thresholds physically express competing noble authority without promising foreign admission."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "district:high-web",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 95.0,
+    "failed_tests": []
   },
   "district:veiled-sanctum": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9a456992144076fff4ed3cd66f70212e0ba1fabec2c22870a41a89dc1a1b750c",
+    "sha256": "dbb2c94b71d1ff561746d27d2588d3deacbb4217788276f52748707c3ea71f30",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vhalzareth.json#district:veiled-sanctum",
-      "world/politics/elves-underdark.md"
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b6dc5751caaab48ddbf9b1e4a8d5f4838a36e0e0908f4696b9e848580634ed2e",
-    "sha256": "9a456992144076fff4ed3cd66f70212e0ba1fabec2c22870a41a89dc1a1b750c",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Public temples, religious schools and priestly residences occupy the eastern heights.",
-      "useful_detail": "Priestesses exercise religious authority across noble-house boundaries.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "distinct from Lolth’s concealed sanctuary",
+      "review_note": "Public courts, schools and residences retain a religious social function and are explicitly separated from the hidden divine site."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "district:veiled-sanctum",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 95.0,
+    "failed_tests": []
   },
   "district:many-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#district:many-steps",
-      "world/politics/elves-underdark.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2c89a1cd07760115b4c27642ef724ccd889c5f90ce252aa5f6e32d0bb0d8ced0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "656821165fb39ab7fff282ea202b28e6e6c7a82dfec27a798dc540ad5bec1256",
     "sha256": "656821165fb39ab7fff282ea202b28e6e6c7a82dfec27a798dc540ad5bec1256",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Common households rent rooms above workshops and narrow lanes.",
-      "useful_detail": "Stepside Kitchens occupies a sheltered landing; Rim Stair provides space to rest or shift a load before crossing the next bridge.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Shared ovens conserve fuel",
+      "review_note": "Steep inhabited lanes, delivered baskets and shared heat make common domestic life materially specific."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "district:many-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:lantern-exchange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#district:lantern-exchange",
-      "world/politics/elves-underdark.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d1c208b35ffc3708f6908094aafb32966c8133ddefb096874f184764aa70362a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f2959c246353f89ae0d9e68b1f48145155117dc6663367cc8bfb0c46ab242654",
     "sha256": "f2959c246353f89ae0d9e68b1f48145155117dc6663367cc8bfb0c46ab242654",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Trading halls, auctions, warehouses and protected guest quarters fill this broad ledge.",
-      "useful_detail": "Porters, bidders and escorts crowd the awning-covered walks; permission to trade here does not automatically extend to other ledges.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "permission to trade here does not automatically extend to other ledges",
+      "review_note": "Trading ledge, guest quarters and crowds are concrete; limited house protection has useful and exact spatial consequences."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "district:lantern-exchange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 95.0,
+    "failed_tests": []
   },
   "district:cisterns": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#district:cisterns",
-      "world/politics/elves-underdark.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7198f87eae1f758252e97f627cff5a2dc4d3c03849fe281cb35fe4ed93f87400",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "55d255c47e1754c87b196027223b0f62d2caf20f03aad82166ba9ebf1fafca02",
     "sha256": "55d255c47e1754c87b196027223b0f62d2caf20f03aad82166ba9ebf1fafca02",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Masonry dams store water on stepped levels above distribution channels.",
-      "useful_detail": "The Upper Distribution Pool shows the available supply; Lower Measuring Walk gives workers access to the outlets feeding households and growing estates.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Enslaved specialists and other crews maintain the outlets",
+      "review_note": "Stepped masonry storage and assigned delivery distinguish water authority from the skilled work that sustains it."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "district:cisterns",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 96.0,
+    "failed_tests": []
   },
   "district:low-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c2f693726e6a75ed03dd97d07f498e01cff60338a10c9b70b5ff7526ae6c2ef1",
+    "sha256": "f934926e31fab55e148dd89bc9d94aa36cb1b9d716a06a0d00cb993c66568cee",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vhalzareth.json#district:low-gardens",
-      "world/politics/elves-underdark.md"
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dabdcd8e92bd739cc549fc8003be1759c26b9c4089434bf701251153d82972c1",
-    "sha256": "c2f693726e6a75ed03dd97d07f498e01cff60338a10c9b70b5ff7526ae6c2ef1",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Cultivation beds, livestock pens and processing sheds occupy the ledge below the Exchange.",
-      "useful_detail": "Narrow uphill crossings carry the finished produce to markets and households.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Food production depends on real supplies",
+      "review_note": "Cultivation, pens, stores and uphill crossings explain the city’s food work without effortless underground abundance or erasing coerced labor."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "district:low-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:unclaimed": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#district:unclaimed",
-      "world/politics/elves-underdark.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "392193c2ff4d88a27aa8f530eb8eba85cf234f91ca38177b70d3776f2337818f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a55cd6e81268e6f97616f819f2fbb35e116e24d868cc1b368117f4b90cfa6f63",
     "sha256": "a55cd6e81268e6f97616f819f2fbb35e116e24d868cc1b368117f4b90cfa6f63",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Families occupy neglected galleries and old workings beyond dependable official protection.",
-      "useful_detail": "Neighbors share Gallery Common, while reclaimed platforms at Old Barrow Yard hold benches and handcarts clear of the narrow routes.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "reclaimed platforms at Old Barrow Yard",
+      "review_note": "Occupied neglected galleries and reused working space show resident agency despite unreliable official protection."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "district:unclaimed",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:garden-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:garden-gate",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:high-web"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b6f12b443f584c4ae55c0c0367faa3064047a52825206ae05020cc5372866d54",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2d04a727ad7fc74d86400a013354f1703c48a46d35dc3fc030764827b43b4f0d",
     "sha256": "2d04a727ad7fc74d86400a013354f1703c48a46d35dc3fc030764827b43b4f0d",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "This household threshold in High Web overlooks the bridge approach.",
-      "useful_detail": "Callers wait visibly with their escorts until received; commercial protection at Lantern Exchange does not itself grant entry here.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "overlooks the bridge approach",
+      "review_note": "A visible household waiting place has a precise sightline and preserves the limit of commercial protection."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:garden-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:upper-terraces": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:upper-terraces",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:high-web"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "282fc852b908a14a404fde28a8925f012c28fb16f368fae80e564604b367ea3b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4b51e15c5f6d748ea7554d96df3e3d8ad2c7c609b75c7b84e78bac7f7bb3b3f8",
     "sha256": "4b51e15c5f6d748ea7554d96df3e3d8ad2c7c609b75c7b84e78bac7f7bb3b3f8",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Planted courts separate the public approach from the great houses’ private doors.",
-      "useful_detail": "Household attendants control how far callers proceed through the gardens.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Planted courts separate the public approach",
+      "review_note": "Garden form, private doors and attendants give the approach a useful hierarchy at an appropriately brief scale."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:upper-terraces",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:violet-forecourt": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:violet-forecourt",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:veiled-sanctum"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2e4a87e5fd5a4adb5b339a3321fbfc95f5910ba87728436b9ac2a20299385785",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b4c42836f2675e0a96f5693b5e02f3f1de1e298418cdc456bf553f53de043f5a",
     "sha256": "b4c42836f2675e0a96f5693b5e02f3f1de1e298418cdc456bf553f53de043f5a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Crowds gather in this entrance court within sight of the public temple doors.",
-      "useful_detail": "It serves religious observances and callers seeking a priestly hearing.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "within sight of the public temple doors",
+      "review_note": "The open entrance court serves observance and petition while remaining distinct from the concealed divine sanctuary."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:violet-forecourt",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:school-terrace": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:school-terrace",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:veiled-sanctum"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6f240273aeaa9ee55966e3446f54bd443478b1c6016f889bdd33f36ea9adc052",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "97f1063058765c8d722fde194b1786ac928e94ca5350933c47e024f193cc7519",
     "sha256": "97f1063058765c8d722fde194b1786ac928e94ca5350933c47e024f193cc7519",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Low buildings enclose a court used for religious instruction and formal recitation.",
-      "useful_detail": "Lessons take place here, separate from the gatherings at Violet Forecourt.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Low buildings enclose a court",
+      "review_note": "Physical enclosure and recitation distinguish a teaching court from the adjoining public gathering place."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:school-terrace",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:stepside-kitchens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1135be4838341abcee67243aeb48bd7f89d7fc489ab5a56d5d0cb36ee8ee20d5",
+    "sha256": "07afb03b063553e984637ccc6095d36cdf6b01e928fbd7b30da0a1c0bb110459",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vhalzareth.json#location:stepside-kitchens",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:many-steps"
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6a4cbe7466c0db42b787c4512b9566673dd692a9faeb41c33beae1e27573778f",
-    "sha256": "1135be4838341abcee67243aeb48bd7f89d7fc489ab5a56d5d0cb36ee8ee20d5",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
-      "identity": "Several ovens share a sheltered landing where cooks receive delivery baskets.",
-      "useful_detail": "Households use the same fires to conserve fuel, and the crowded steps must remain clear enough to bring food in and out.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "identity": "Several ovens share a sheltered landing where cooks receive baskets delivered along Many Steps.",
+      "useful_detail": "Households use the same fires to conserve fuel",
+      "review_note": "Shared ovens on a sheltered landing connect fuel, delivery and domestic cooperation in the crowded stair district."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:stepside-kitchens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 96.5,
+    "failed_tests": []
   },
   "location:rim-stair": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:rim-stair",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:many-steps"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c4a5686462eaa475db2a88ab85c97ae2ff623d3e07c41525ca065bdc7019cda8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "afa60541350faaf563f6ac3a43c83090f2a2b7ab29ac78415a46c6271afa7a01",
     "sha256": "afa60541350faaf563f6ac3a43c83090f2a2b7ab29ac78415a46c6271afa7a01",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Carriers pause at this elbow in the stairs before the next bridge.",
-      "useful_detail": "The wider bend allows them to rest baskets, shift weight or hand a load onward.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "rest baskets, shift weight or hand a load onward",
+      "review_note": "The wider elbow has a concrete consequence for human carrying effort and a recognizable position before the bridge."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:rim-stair",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:safe-conduct-registry": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c6eb3a926150e4c01eb0844f51fd581b270d0d6baebcc80ecc33b03781aeffb3",
+    "sha256": "925d226bb4d413afad8e9d8e1f971681f3ac4aedded89ebc57817ed1cbdb52a7",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vhalzareth.json#location:safe-conduct-registry",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:lantern-exchange"
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "86c3dc9ae4df920a79946b37057bf60ef3cc85fec03a2e206a29c705545fc1ad",
-    "sha256": "c6eb3a926150e4c01eb0844f51fd581b270d0d6baebcc80ecc33b03781aeffb3",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
-      "identity": "House-issued safe-conducts are recorded here with each visitor’s identity, purpose and permitted routes.",
-      "useful_detail": "Foreign traders can establish the limits of their protection before hiring an escort beyond the trading ledge.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "identity": "House-issued safe-conducts are recorded here with a visitor’s identity, purpose, permitted routes and limited period.",
+      "useful_detail": "identity, purpose, permitted routes and limited period",
+      "review_note": "The registry keeps the adopted time and purpose boundaries visible. Protection remains specific rather than a general right of access."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:safe-conduct-registry",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 96.0,
+    "failed_tests": []
   },
   "location:awning-cross": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6edb3af7f0ba32246c4886449860c0150b62547b6cddbbfe33e9a3460cc75a16",
+    "sha256": "12da3f9f92d5feed7bbf314c02a9b8e62efff7bfaee9f9ed1d3f53b1eb961a07",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vhalzareth.json#location:awning-cross",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:lantern-exchange"
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f1b9664cc337041757b2ef359052b5e7edf954dbdedb61b28055a22d57892391",
-    "sha256": "6edb3af7f0ba32246c4886449860c0150b62547b6cddbbfe33e9a3460cc75a16",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
-      "identity": "Striped awnings divide the main trading walk into narrow passages.",
-      "useful_detail": "Porters, bidders and escorts converge here, so parties should agree where to regroup before entering the crush.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "identity": "Striped awnings divide Lantern Exchange’s main trading walk into narrow passages.",
+      "useful_detail": "Striped awnings divide Lantern Exchange’s main trading walk",
+      "review_note": "The revised physical landmark supplies meeting points and crowd movement without an unnecessary command to the traveler."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:awning-cross",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:upper-distribution-pool": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:upper-distribution-pool",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:cisterns"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5e0a098f7259c345a8819a4dcb32e1298fd6e7902a2aea2539f78266fe7211e9",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "993d4fb581b2f759051a982b300dd000d7fe0ee3d374481e989999d5e8f0e901",
     "sha256": "993d4fb581b2f759051a982b300dd000d7fe0ee3d374481e989999d5e8f0e901",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "This large basin supplies outlets along its lower arcade.",
-      "useful_detail": "Waiting water carriers can see changes in the level, though deliveries still depend on the assigned allocations and crews below.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Waiting water carriers can see changes in the level",
+      "review_note": "Visible supply and assigned delivery remain different facts, giving the basin practical local meaning without promising water rights."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:upper-distribution-pool",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:lower-measuring-walk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:lower-measuring-walk",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:cisterns"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "47fe0673624fc5aa2208c37ef124dba18e50e0e1b9e31db2065357d086c4d55a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "156e720fb6f9bf2ce090a74b99776662006f89bf3064e1490736be09d7ed24c0",
     "sha256": "156e720fb6f9bf2ce090a74b99776662006f89bf3064e1490736be09d7ed24c0",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "A narrow path between the basins lets maintenance crews reach the lower outlets.",
-      "useful_detail": "Workers here know how assigned water shares are directed through the channels.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "reach the lower outlets",
+      "review_note": "The narrow maintenance route and crew knowledge explain an ordinary waterworks component without invented technical machinery."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:lower-measuring-walk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:mushroom-terraces": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:mushroom-terraces",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:low-gardens"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "791c60c511e5b6dd37614d47d805a05159ff8429667663d46ea9f3ea4d25440e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c568511443bfc6ff1bf5128315f7599950321ac3336ef305abbd0df2134db2dc",
     "sha256": "c568511443bfc6ff1bf5128315f7599950321ac3336ef305abbd0df2134db2dc",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Workers harvest along narrow growing beds, then sort cuttings where the paths widen at each row’s end.",
-      "useful_detail": "Filled baskets are carried uphill toward the Exchange.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "sort cuttings where the paths widen",
+      "review_note": "Specific harvest handling and uphill carrying give food production physical work and geographical relation."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:mushroom-terraces",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:drovers-fold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5eb911ab82cacca8ff3c15870e6a071065f8d3e9c39011b849c7c0867c104aa8",
+    "sha256": "538de362d2b825963a828cc6115fd66f9c7324bff0cd1faa9dcbdc298c6fd466",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vhalzareth.json#location:drovers-fold",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:low-gardens"
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f3e0b4402e5abd9102b49c09ef3adf8d8f66afb19f5b485ae14e2d62ba66f2a9",
-    "sha256": "5eb911ab82cacca8ff3c15870e6a071065f8d3e9c39011b849c7c0867c104aa8",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
-      "identity": "Livestock enclosures stand beside the Low Gardens’ feed stores and processing sheds.",
-      "useful_detail": "Keeping the facilities together reduces the movement of live animals through the crowded trading routes.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "identity": "Livestock enclosures adjoin the Low Gardens’ feed stores and processing sheds.",
+      "useful_detail": "Livestock enclosures adjoin the Low Gardens’ feed stores",
+      "review_note": "Adjoining pens, supplies and processing explain why animals need not cross the busy trading ledge repeatedly."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:drovers-fold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:gallery-common": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c5ad4df574b4fcef1c020a57d837d79d62c51bfe3d2e8e8c89323be18942d38f",
+    "sha256": "2517c9495ea20258e797b02e498b150f8686799ae62b5ec02d6f65fb3f2b9b60",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vhalzareth.json#location:gallery-common",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:unclaimed"
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "0c4ddf5cb12fbd9e6c2443c24dc2f0a9b762090d3cd12c0df4841796299f33df",
-    "sha256": "c5ad4df574b4fcef1c020a57d837d79d62c51bfe3d2e8e8c89323be18942d38f",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
-      "identity": "Neighbors from several occupied galleries meet and work on this open landing.",
-      "useful_detail": "It is a gathering place in a district with little reliable official protection.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "identity": "Neighbors from several occupied galleries meet and work on this open landing among the Unclaimed’s worn stairs.",
+      "useful_detail": "shared daily tasks continue despite little reliable official protection",
+      "review_note": "An open landing among worn stairs is a real neighborhood working place whose residents retain independent lives."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:gallery-common",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:old-barrow-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:old-barrow-yard",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:unclaimed"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "49571075e2ef5ef8a43b842a79938b57e38e40cd04e706df47d5116edb9d864e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b7618a838522409180e45145fb66d430158c58aa35eedf7c6d1357497ca7fc48",
     "sha256": "b7618a838522409180e45145fb66d430158c58aa35eedf7c6d1357497ca7fc48",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Reclaimed platforms hold workbenches and handcarts that would otherwise obstruct the narrow galleries.",
-      "useful_detail": "Residents use the space for repairs and storage beside the occupied passages.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Reclaimed platforms hold workbenches and handcarts",
+      "review_note": "Reuse of constrained space supports repairs and storage, with a visible reason for the yard’s shape and position."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:old-barrow-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 95.0,
+    "failed_tests": []
   },
   "location:world-high-web": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:world-high-web",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:high-web"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c95bd286fcbf5b393602a312b5973c343238121a78842f76b240dd156e706942",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0296cd0c7a894a133949ebda2994d4e572e8d213f71582831b56fcd40e807133",
     "sha256": "0296cd0c7a894a133949ebda2994d4e572e8d213f71582831b56fcd40e807133",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Guarded bridges connect the capital’s fortified noble compounds.",
-      "useful_detail": "Garden Gate marks one household approach where callers and their escorts wait to be received.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Guarded bridges connect the capital’s fortified noble compounds",
+      "review_note": "The compact locator gives noble geography and a particular receiving threshold without repeating the full political overview."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:world-high-web",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:world-veiled-sanctum": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9271fcd7d34c21277eecc277fe415d4bceb80d95f376a6d0ffdc010177ab4e75",
+    "sha256": "0acd53c62363b923f4bf4d7a66b8b915c710a9e439c785f82b61eecc7e12d1ca",
+    "decision": "revised",
     "source": [
-      "content/city-maps/vhalzareth.json#location:world-veiled-sanctum",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:veiled-sanctum"
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d05f91688cd25403db60f234f12d75c9b1eb13edfbae136f83490b91dfc79921",
-    "sha256": "9271fcd7d34c21277eecc277fe415d4bceb80d95f376a6d0ffdc010177ab4e75",
-    "failed_tests": [],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
-      "identity": "Public temples and religious schools occupy the eastern heights.",
-      "useful_detail": "Violet Forecourt receives worshippers and petitioners, while separate teaching courts host instruction.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "identity": "Public temples and religious schools stand on the eastern heights.",
+      "useful_detail": "does not identify Lolth’s concealed sanctuary",
+      "review_note": "A public-quarter locator keeps religious uses distinct and prevents an unsupported revelation of the hidden site."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:world-veiled-sanctum",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 95.0,
+    "failed_tests": []
   },
   "location:world-many-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:world-many-steps",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:many-steps"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5365bd0049e645734ee67bb3e64748475d89bf4e1a9855fbf32783bdf4230ae9",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4a45482edc98752d70ad1df8153486e31e18a5fa5f09e1e49b62640a635095da",
     "sha256": "4a45482edc98752d70ad1df8153486e31e18a5fa5f09e1e49b62640a635095da",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Rented rooms, workshops and small shrines line the steep commoners’ neighborhood.",
-      "useful_detail": "Households share the ovens at Stepside Kitchens, and carriers rest their loads at Rim Stair.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Rented rooms, workshops and small shrines",
+      "review_note": "The concise neighborhood point preserves household, craft and shrine life with two concrete shared facilities."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:world-many-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:world-lantern-exchange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:world-lantern-exchange",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:lantern-exchange"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "de7094418609bfd8c346dd4328576e655132b45e187b0b73be599555ff7e70b7",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "30a6eee0bf9cdaac534a8924d61ef52af6f0e1f86bb3ec954d60979b3936de0d",
     "sha256": "30a6eee0bf9cdaac534a8924d61ef52af6f0e1f86bb3ec954d60979b3936de0d",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "The principal trading ledge offers inns, auctions and warehouses under specific house protection.",
-      "useful_detail": "Visitors register safe-conducts here before traveling on the routes their documents permit.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "inns, auctions and warehouses under specific house protection",
+      "review_note": "A brief trade locator names actual services and the document-limited onward route."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:world-lantern-exchange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:world-cisterns": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:world-cisterns",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:cisterns"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "618ede7a6c48315b6edd49b7d5a73481b78d214617b02a99fe480d44f0056f27",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7a9a01f103472c90dc1e383824804c455d0bf1baaabe87ec8507845b0a3c7078",
     "sha256": "7a9a01f103472c90dc1e383824804c455d0bf1baaabe87ec8507845b0a3c7078",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Stepped basins and channels distribute water to the inhabited ledges.",
-      "useful_detail": "Crews maintain the outlets, while officials determine allocations to households and estates.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "officials determine allocations to households and estates",
+      "review_note": "The summary point distinguishes infrastructure maintenance from political allocation without unnecessary repetition."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:world-cisterns",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:world-low-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:world-low-gardens",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:low-gardens"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f23c64f88c5ea378488a59c1243125dc09366573146db13588963392e6cf2e95",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "01582b648aace903afba93791e67dc1f07e245800086aecfe8381789544eeefa",
     "sha256": "01582b648aace903afba93791e67dc1f07e245800086aecfe8381789544eeefa",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Growing terraces, livestock enclosures and processing sheds supply the city beneath Lantern Exchange.",
-      "useful_detail": "Workers carry produce uphill over narrow crossings to reach buyers.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "Workers carry produce uphill over narrow crossings",
+      "review_note": "Terraces, animal facilities and processing remain physically related to the Exchange and consumers above."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:world-low-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:world-unclaimed": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_b",
+    "reviewer": "revise_world-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_c",
-    "reviewer": "atlas_cities_b",
-    "source": [
-      "content/city-maps/vhalzareth.json#location:world-unclaimed",
-      "world/politics/elves-underdark.md",
-      "content/city-maps/vhalzareth.json#district:unclaimed"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "827eb275b0a65284f5f96f5c69cd1e2fa28cb22fdda927d67a7304e8d2cb03a8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "012379d15f848c366955c90ba1d31e47c7b94531647c6df19380eb38187aae0f",
     "sha256": "012379d15f848c366955c90ba1d31e47c7b94531647c6df19380eb38187aae0f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/vhalzareth.json at edition 76",
+      "world/politics/elves-underdark.md — Vhalzareth society, labor, ledges, senses and safe-conduct",
+      "world/politics/geography-seats.md — southeastern Namarra Underdark"
+    ],
+    "source_verification": "Read all 29 current descriptions and complete edition-76 baselines. Checked added lighting/flag detail, household food and humor, slavery, nutrient and labor dependence, Council exclusion and limited-period safe-conduct against the elven owner. Public temples and schools remain separate from Lolth’s concealed sanctuary; no hidden location is revealed. Ordinary domestic life and resident skill do not erase coercion, and neither foreign protection nor free status is extended to enslaved people by implication.",
+    "collection_review": "Read seven districts and twenty-one sites as a single ledge city. Bridges, stairs, basins, nutrient-dependent cultivation and shared ovens establish physical and social causation. Noble, religious, commercial, domestic and neglected spaces remain distinct. Small labor sites carry useful ordinary detail; duplicate world-style points remain concise locators rather than repeating the full summary.",
     "evidence": {
       "identity": "Residents have made homes and workshops in neglected galleries beyond dependable official protection.",
-      "useful_detail": "Gallery Common and Old Barrow Yard are shared working spaces among the occupied passages.",
-      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains seven inhabited ledges, ordinary darkvision, competing matrons and cross-house priestly power, enslaved specialists, food/water dependence and limited house safe-conducts. Veiled Sanctum remains a public religious quarter, not Lolth’s hidden personal sanctuary."
+      "useful_detail": "shared working spaces among the occupied passages",
+      "review_note": "The short district marker gives residents homes and productive common spaces rather than presenting neglect as empty scenery."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/vhalzareth.json",
-      "entry": "location:world-unclaimed",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/elves-underdark.md"
-    ]
+    "total": 95.0,
+    "failed_tests": []
   }
 }

@@ -1,745 +1,1028 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#summary",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "367fcb201dce0cec544a81ccf07104e66c80689eacf952c6ec99953e424b5318",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d049abd2b7bdde1d3780710f7f3a6d9d25e520a1e57ae51e56bb4936ec9a6f7f",
     "sha256": "d049abd2b7bdde1d3780710f7f3a6d9d25e520a1e57ae51e56bb4936ec9a6f7f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Harrowdelve is the royal capital of the shield dwarven kingdom of Kheldorn, built on opposing shelves of a chasm in the Ironspine.",
-      "useful_detail": "Travelers can find trade at Centerbridge Exchange, arrange heavy hauling at Stone Haulers’ Yard, or provision for the road at the southern stores.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "neighbors prepare meals for returning crews",
+      "review_note": "The chasm plan, shared bridge maintenance and vulnerable frontier households combine clear orientation with an inhabited culture."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:royal-shelf": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#district:royal-shelf",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "38a5417129677cc2aab5dcd7a6fb22f0c7c87f8775fac13fc9a40684993a28d1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2d305c1a86ec42497bccc84a731f590e66b978b078110e4d1ffe93373f18fdf9",
     "sha256": "2d305c1a86ec42497bccc84a731f590e66b978b078110e4d1ffe93373f18fdf9",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "The royal hall stands high above the older western settlement.",
-      "useful_detail": "Delegations approach together, though family members may disagree about whether to return home or remain in the capital.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "whether to return home or remain in the capital",
+      "review_note": "The elevated royal hall has understandable users and a human tension within household delegations rather than a uniform political position."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:royal-shelf",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:the-upper-watch": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b9eb26952c0d65f9c7af372e3a0036828237b84e69c44dcf231656406ec8b54f",
+    "sha256": "247f44b070e8d8ac55ff5ec7c7326bf5d8fef407f6f91eb96f26b53aa45637a2",
+    "decision": "revised",
     "source": [
-      "content/city-maps/harrowdelve.json#district:the-upper-watch",
-      "world/politics/dwarves-accord.md"
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3109f3d47ec7f0f141eb4357af370b5d0ec64f62b6459b1d8c1bc72e1030e5d5",
-    "sha256": "b9eb26952c0d65f9c7af372e3a0036828237b84e69c44dcf231656406ec8b54f",
-    "failed_tests": [],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
-      "identity": "Fortified houses and watch posts guard the upper approach to the chasm.",
-      "useful_detail": "Travelers can ask about the approaches before bringing laden animals down into the city.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Fortified houses and watch posts guard the upper approach to Harrowdelve’s chasm.",
+      "useful_detail": "cut into the rock above the descending road",
+      "review_note": "The watch's visible position and advice about laden animals make the upper arrival route tangible and useful."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:the-upper-watch",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:west-hearths": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#district:west-hearths",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3ce1c1a65e9715fd6743727b604f95767596c0e28c5bb02be6a39a3c04974624",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "fe97f294c5928728858757458483d509bc4aba4c78a6ffd5f5a353427b8ef1ac",
     "sha256": "fe97f294c5928728858757458483d509bc4aba4c78a6ffd5f5a353427b8ef1ac",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Families live in tight streets and sheltered courts below the high halls.",
-      "useful_detail": "Meals can spread into the lanes, bringing workers together with the relatives who waited for them.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Meals can spread into the lanes",
+      "review_note": "Sheltered homes, returned crews and waiting relatives show a warm local practice with physical presence."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:west-hearths",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.0,
+    "failed_tests": []
   },
   "district:bridge-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ccdc7a51201010b65d1e39c4a844b53739205ed4385ae58c847c2a18a77a3b36",
+    "sha256": "8e43e6fbbebea2ec6433ae6e176855d8ce41376c844ebbc334bd64d8cd290a07",
+    "decision": "revised",
     "source": [
-      "content/city-maps/harrowdelve.json#district:bridge-market",
-      "world/politics/dwarves-accord.md"
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "00863f4cea11e1696f5e0f972351bab7f70ef884332e789b99aa015ee09ea22d",
-    "sha256": "ccdc7a51201010b65d1e39c4a844b53739205ed4385ae58c847c2a18a77a3b36",
-    "failed_tests": [],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "A sunken market surrounds the western end of the main bridge.",
-      "useful_detail": "It is a convenient meeting place for buyers and carriers; bulky ore and timber belong at the freight yards instead.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "bulky ore and timber are handled in the separate freight yards",
+      "review_note": "The sunken market, rescue passage and separate heavy freight fit a constrained bridge approach."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:bridge-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:masons-stair": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#district:masons-stair",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4a780fe102c8990f0cb79f0c0d678ca6637cb7322f6234835212bdad0e616a44",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "68a620fe826d2bc94bb1e0cc607711d64376b0d44302dd53bda675ed79988e58",
     "sha256": "68a620fe826d2bc94bb1e0cc607711d64376b0d44302dd53bda675ed79988e58",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Cut-stone shops line a stair down the western shelf.",
-      "useful_detail": "At Levelmakers’ Court, masons buy and repair tools for checking bridges, retaining walls and settling piers.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "occupied houses stand above old stone-storage cellars",
+      "review_note": "The masonry quarter has lived layers and tools connected specifically to the chasm city's maintenance."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:masons-stair",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:the-lower-beck": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#district:the-lower-beck",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9609a237a03527c40d7a118e7c344505ba7e149fcf3332476fa9e3f30e7386cb",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "1703a20b8877de7f32f0fff672306254398ba2152fc2cad82b80fa5006082fdd",
     "sha256": "1703a20b8877de7f32f0fff672306254398ba2152fc2cad82b80fa5006082fdd",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Wells and drains run through this low western neighborhood.",
-      "useful_detail": "The channels below the basin carry drainage; they are not the drinking-water source.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "they are not the drinking-water source",
+      "review_note": "The basin, broad landing and drainage are spatially intelligible; an important water distinction is kept clear."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:the-lower-beck",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:southroad-houses": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "7a8af983eb4bb91ef022c5000ce68b7b6ba1091e6cd6b92074f992b419618427",
+    "sha256": "98022cbf8a6e67701707c18c7b12d0862b5fff48c7d6fd037e646d6e1c33868b",
+    "decision": "revised",
     "source": [
-      "content/city-maps/harrowdelve.json#district:southroad-houses",
-      "world/politics/dwarves-accord.md"
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b3a5f77ccf37cf289a7566e2404bd24e2cd734bdf3ed2c1db0ff3ff52ce8b274",
-    "sha256": "7a8af983eb4bb91ef022c5000ce68b7b6ba1091e6cd6b92074f992b419618427",
-    "failed_tests": [],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Inns and family homes share the streets inside the southern wall.",
-      "useful_detail": "The quarter is a useful first stop for shelter and news from the southern road.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "families deciding where they can find temporary shelter",
+      "review_note": "Inns and homes share the quarter with displaced kin; shelter is sought, not guaranteed to every arrival."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:southroad-houses",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.0,
+    "failed_tests": []
   },
   "district:upper-clan-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#district:upper-clan-court",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3ebf92cfbd10c0e98481dc010738d4f009938aa6181a87cc252fc72329eb9007",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "655c6d5dbc9185f92d625563539f0b0be9c15a2017f7180dd55bebc19f8ee36e",
     "sha256": "655c6d5dbc9185f92d625563539f0b0be9c15a2017f7180dd55bebc19f8ee36e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Fortified clan halls occupy the upper eastern bank, with their own watches and work crews.",
-      "useful_detail": "Bridge inspections and urgent rescue work are organized nearer the crossing below.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "their own watches and work crews",
+      "review_note": "The fortified eastern households retain authority distinct from the royal shelf, with rescue organized nearer the bridge."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:upper-clan-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:moradin-s-terrace": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#district:moradin-s-terrace",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "792b2670866e3bc1f289243706546ea6979e0dd12da95eec91e5850c4b94f185",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "fa8ec6510fa67638c15253df1cf6772d616f9674d9d3981678e98c16b35d2360",
     "sha256": "fa8ec6510fa67638c15253df1cf6772d616f9674d9d3981678e98c16b35d2360",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "A green-roofed temple serves the eastern shelves.",
-      "useful_detail": "Travelers carrying firsthand news may find people waiting for it here.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "families here await news from the exposed holdings",
+      "review_note": "A living god's defense is connected to ordinary relatives waiting for news, preserving danger and human uncertainty."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:moradin-s-terrace",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:bridgeward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "261860588fa528f662e6e51a9c749016b9f68f5172e2ec1144782fab79336645",
+    "sha256": "4ed8eab4f3aac7e3a6bc9816aff429e3616439f6400fe49d434338cd6f84e5fb",
+    "decision": "revised",
     "source": [
-      "content/city-maps/harrowdelve.json#district:bridgeward",
-      "world/politics/dwarves-accord.md"
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bafbbca94f1125bc95ba0ef99e2253c618810f38f4b80db1fd8ceb607517151c",
-    "sha256": "261860588fa528f662e6e51a9c749016b9f68f5172e2ec1144782fab79336645",
-    "failed_tests": [],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Compact lanes converge on the eastern landing of the main bridge.",
-      "useful_detail": "Carts must leave enough room for rope crews to reach the crossing.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "the eastern landing of the main bridge",
+      "review_note": "Compact approach lanes, household inspection and nearby rope crews explain the district's particular civic work."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:bridgeward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "district:granary-ledge": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#district:granary-ledge",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "1a70b14340c6dd8099cdbe976fa0ddb09eb34b06378980177441d311995f9022",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "18ea3d5e97a1b995d503464544b0d37d540cdc14063eda82cc2e2e52f071f3cb",
     "sha256": "18ea3d5e97a1b995d503464544b0d37d540cdc14063eda82cc2e2e52f071f3cb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Round grain stores stand above a secondary bridge.",
-      "useful_detail": "This ledge helps feed the eastern households without sending every load through the main market.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "without sending every load through the main market",
+      "review_note": "Separate stores and a secondary bridge show a coherent supply alternative without overclaiming infrastructure precision."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:granary-ledge",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.0,
+    "failed_tests": []
   },
   "district:ore-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#district:ore-steps",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6c8eecf39bd82bab4de2473cd89564456fb383200e8d0e2544ff850dc0574433",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0f739e2346165130a3028d6c36a19cb1b4adc46012458f4f1fce0977a0d85758",
     "sha256": "0f739e2346165130a3028d6c36a19cb1b4adc46012458f4f1fce0977a0d85758",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Workyards surround the main cart road beside the cliff.",
-      "useful_detail": "Stone Haulers’ Yard is the place to arrange a suitable cart or crew for a heavy load.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "the main cart road beside the cliff",
+      "review_note": "A recognizable heavy-goods district explains where freight changes carriage before the workshop climb."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:ore-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:gateward-reserve": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "edbfd1508d1281d9fa7327230bda14216545f12b01eb93a32060f2b898278800",
+    "sha256": "5ad33a1666aada9d519a4015a0be1e656ca3daedccd2d67f8ad1377a57a24d59",
+    "decision": "revised",
     "source": [
-      "content/city-maps/harrowdelve.json#district:gateward-reserve",
-      "world/politics/dwarves-accord.md"
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "97a57d66621393d5d819018921b5af6377e49adefc643420e60e952d9c8883b9",
-    "sha256": "edbfd1508d1281d9fa7327230bda14216545f12b01eb93a32060f2b898278800",
-    "failed_tests": [],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Stores just inside the southern wall supply nearby valleys and the road.",
-      "useful_detail": "Travelers preparing to leave for the frontier can seek provisions here.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "without climbing through the eastern streets",
+      "review_note": "The southern stock route serves road workers and relief traffic directly; the closing phrase reinforces useful orientation."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "district:gateward-reserve",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:hall-of-the-stone-crown": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5b0f3ff0adca80a0b34d8e32e233e6b366c50bba3058ea908237965bc4a468bc",
+    "sha256": "46d1889d2e446031990b5483d461c2af57be3499eb37223d60362c230b5a075f",
+    "decision": "revised",
     "source": [
-      "content/city-maps/harrowdelve.json#location:hall-of-the-stone-crown",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:royal-shelf"
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f8ecee55bdadf9dee4f1d002ccd470c867a9205a794813799bccbd7f20935d1b",
-    "sha256": "5b0f3ff0adca80a0b34d8e32e233e6b366c50bba3058ea908237965bc4a468bc",
-    "failed_tests": [],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
-      "identity": "Kheldorn’s crown receives household delegations in the great hall above a broad stair.",
-      "useful_detail": "Frontier petitions concern exposed holdings, their defense and shelter for displaced kin.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Kheldorn’s crown receives household delegations in this great hall above a broad stair on the Royal Shelf.",
+      "useful_detail": "protecting an ancestral holding and protecting its inhabitants",
+      "review_note": "The royal hall's chasm position and conflicting household concerns give the institution physical and human significance, retaining the localized state of conflict."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:hall-of-the-stone-crown",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:high-watch-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#location:high-watch-gate",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:the-upper-watch"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "8bb8866ce8f5ec0c2e80bfc47a88d8574e61917a2a3530a8afb4fc6f7c502cb1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "67b295f9c34460497ed8e5b24b88061cc09a1fd8edd3a7e43d262f4941c77ad4",
     "sha256": "67b295f9c34460497ed8e5b24b88061cc09a1fd8edd3a7e43d262f4941c77ad4",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "A gatehouse cut into the rock overlooks both upper approaches.",
-      "useful_detail": "Guards can advise arriving travelers about the descent toward the nearest crossing.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "A gatehouse cut into the rock overlooks both upper approaches.",
+      "review_note": "The rock-cut watch offers clear recognition and relevant advice without assuming a current encounter or guaranteed safety."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:high-watch-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:the-return-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#location:the-return-hall",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:west-hearths"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "21e54ce31381d52c63fb02b9d67b4bc71d0aff5089fbd7ec595bcf2f79c3efce",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "255e89f0375c2b5f7e3e1609509787ddf3a2b83074a0342fb719f9159a90075d",
     "sha256": "255e89f0375c2b5f7e3e1609509787ddf3a2b83074a0342fb719f9159a90075d",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Neighborhood cooks use this shared hall for meals after bridge inspections and rescues.",
-      "useful_detail": "Families gather here to welcome returning crews and ask after people who worked with them.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "welcome returning crews and ask after people who worked with them",
+      "review_note": "A shared meal practice conveys skilled work, reciprocal care and possible uncertainty through a concise ordinary scene."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:the-return-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:centerbridge-exchange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6bc1cb1da9a3963a1565db7ef136877809daf76952627cb5356671a573fdf886",
+    "sha256": "09e2ec19df89b2c77f0a7f4e8df498bc5f22624e68706d71b09c883df38c47a7",
+    "decision": "revised",
     "source": [
-      "content/city-maps/harrowdelve.json#location:centerbridge-exchange",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:bridge-market"
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7b9bb9de3c907c040e9ca9e403211364614fa2718706ef1478fa568185d74b01",
-    "sha256": "6bc1cb1da9a3963a1565db7ef136877809daf76952627cb5356671a573fdf886",
-    "failed_tests": [],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
-      "identity": "Traders meet in a circular market at the western end of the central crossing.",
-      "useful_detail": "Its open center is a useful landmark; the surrounding passages must stay clear for rescue traffic.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Traders meet around the open center of this circular market at the main crossing’s western end.",
+      "useful_detail": "The sunken square gives buyers and carriers a common landmark",
+      "review_note": "Circular form and rescue access ground the market in the chasm crossing rather than generic trading activity."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:centerbridge-exchange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:levelmakers-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#location:levelmakers-court",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:masons-stair"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dd8c641044062bbde0bc94afeb84886e5f047426bd78056ca73682438bc6c1e1",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e02665b7b7910179d3e060b32af83576be7193393a44825017b8be250946c73f",
     "sha256": "e02665b7b7910179d3e060b32af83576be7193393a44825017b8be250946c73f",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Masons sell and repair instruments for measuring bridge levels, pier settlement and retaining walls.",
-      "useful_detail": "Working crews bring their tools here for comparison and maintenance.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "bridge levels, pier settlement and retaining walls",
+      "review_note": "Specific measuring work gives the small craft court local purpose and consequences for the city's structures."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:levelmakers-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:blue-basin": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5f658523c4b77de98509c993a09ddb4910bbeac1a943943a8dee2e14cd94ac53",
+    "sha256": "9ce0ace0c3d86edf673a0f0d9ce503260fe6ec31e2be9cf84e358dc47b70f6b2",
+    "decision": "revised",
     "source": [
-      "content/city-maps/harrowdelve.json#location:blue-basin",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:the-lower-beck"
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "138b39cbf4875901545dca97b1230aa164f5f04651dd46f34841d0815e398b66",
-    "sha256": "5f658523c4b77de98509c993a09ddb4910bbeac1a943943a8dee2e14cd94ac53",
-    "failed_tests": [],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "A stone basin at a broad stair landing collects clean water for Lower Beck households.",
-      "useful_detail": "Use the basin itself; the channels farther down carry the neighborhood’s drainage.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "drainage separately from the basin’s drinking water",
+      "review_note": "The broad landing serves water gathering and meetings, while revised prose preserves the crucial clean-water separation."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:blue-basin",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:roadkin-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#location:roadkin-hall",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:southroad-houses"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bfe40b1f7896c3b141f762ebf3dcd21a23614b6f88addbead844fcedeb7b779a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "2e3c0d9e81a097030fad8a91e56041b6a24d5259236ac7afd9bdd97fc99bb222",
     "sha256": "2e3c0d9e81a097030fad8a91e56041b6a24d5259236ac7afd9bdd97fc99bb222",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Kin and sworn neighbors share tables in this long hall near the southern gate.",
-      "useful_detail": "Displaced households come here to look for relatives and temporary shelter; nearby inns also take travelers.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Kin and sworn neighbors share tables",
+      "review_note": "The hall's users and sought shelter reveal the local obligations to displaced households without promising rooms."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:roadkin-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:upper-hold-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#location:upper-hold-hall",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:upper-clan-court"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "308f02f748810231ec8858a1cd35af080ce2593c67b143764d3fc430b9492c67",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0b0e27950324ed49e866715e1e771c559d2c013787040f0988953feac1e8c8ee",
     "sha256": "0b0e27950324ed49e866715e1e771c559d2c013787040f0988953feac1e8c8ee",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "A fortified clan household receives visitors through several small courts.",
-      "useful_detail": "It maintains its own watch and work crews; urgent bridge rescue is organized at East Rescue House below.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "through several small courts",
+      "review_note": "The independent fortified household's approach and crews distinguish it from the royal hall and bridge rescue station."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:upper-hold-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:temple-of-the-bridgewardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "16540cc9a4e5b4bc05a5bee109d0a8d19863956aba3f6755c2842a5dc2f3b092",
+    "sha256": "15f862c209baef1429c70abd792c0512ba469d8c301d39a09a4f2f26f734f3a1",
+    "decision": "revised",
     "source": [
-      "content/city-maps/harrowdelve.json#location:temple-of-the-bridgewardens",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:moradin-s-terrace"
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "7b2a520f63571b1c8aab428ec999a31094269314f95769211a59ff17bfc1784a",
-    "sha256": "16540cc9a4e5b4bc05a5bee109d0a8d19863956aba3f6755c2842a5dc2f3b092",
-    "failed_tests": [],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
-      "identity": "This public temple honors Moradin and remembers those lost in the passes.",
-      "useful_detail": "Families also gather here for news of frontier relatives and to give thanks for safe returns.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "The green-roofed Temple of the Bridgewardens serves Harrowdelve’s eastern shelves.",
+      "useful_detail": "the god’s participation does not remove the dangers",
+      "review_note": "The temple's visible roof, living faith and waiting families restore appropriate fantasy scale while keeping frontier uncertainty and public knowledge intact."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:temple-of-the-bridgewardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 96.5,
+    "failed_tests": []
   },
   "location:east-rescue-house": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#location:east-rescue-house",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:bridgeward"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "930d3508fad64b73b29ecfbded4e96c230539a9d2be38153718f3236bc490862",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c3f2f29d2672eabfcc567b577ccf48d481309750b8fe5cd0dea9eb73fac5cc30",
     "sha256": "c3f2f29d2672eabfcc567b577ccf48d481309750b8fe5cd0dea9eb73fac5cc30",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Rope crews store their gear beside the main bridge’s eastern landing.",
-      "useful_detail": "The short route to the crossing must remain clear when carts enter Bridgeward.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "beside the main bridge’s eastern landing",
+      "review_note": "Rope equipment and a short approach give this small emergency institution a specific spatial role."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:east-rescue-house",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:the-round-stores": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#location:the-round-stores",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:granary-ledge"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "06fbf1f36335387fcceba85d14dd06e30bcf0115e340cd10fe1aeb4edb5701b0",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "79b286e863c7a386ad4a45ecf96b9bdea7ea357e7d4b2ac251c8b54e2ae684dd",
     "sha256": "79b286e863c7a386ad4a45ecf96b9bdea7ea357e7d4b2ac251c8b54e2ae684dd",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Separate, squat buildings hold the eastern shelves’ grain.",
-      "useful_detail": "Deliveries use the secondary bridge, and each store can be inspected without opening the others.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "each store can be inspected without opening the others",
+      "review_note": "Separate squat buildings and secondary-bridge deliveries explain useful local granary organization."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:the-round-stores",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:stone-haulers-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#location:stone-haulers-yard",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:ore-steps"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "da509bddd9905814234995a3571852040b04202eae7696aa631c7ae5c1a1a186",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ae9cce9e8e9867a71cdb268577bc7462ec50152e56acd075aab8e10c761943f5",
     "sha256": "ae9cce9e8e9867a71cdb268577bc7462ec50152e56acd075aab8e10c761943f5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Crews sort ore, timber and block stone between sheds beside the cart road.",
-      "useful_detail": "Heavy purchases can be transferred here to a wagon suited to the climb toward the workshops.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "a wagon suited to the climb toward the workshops",
+      "review_note": "The sheds, sorted material and upward haul provide a concrete practical choice without invented capacity."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:stone-haulers-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.0,
+    "failed_tests": []
   },
   "location:south-bins": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/harrowdelve.json#location:south-bins",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/harrowdelve.json#district:gateward-reserve"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "98148b14e7cc7781c55207977ea33dea276199923ea524082cf0d85b264e5f91",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "3dfc46971e686f1bbb6e071ee1d0d55b4274df48459799f405931e8d5f7c423b",
     "sha256": "3dfc46971e686f1bbb6e071ee1d0d55b4274df48459799f405931e8d5f7c423b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/harrowdelve.json at edition 76",
+      "world/politics/dwarves-accord.md — Kheldorn",
+      "world/politics/geography-seats.md — Ironspine"
+    ],
+    "source_verification": "Read all current city descriptions against the edition-76 baseline and sibling sites. The dwarven political owner supports the chasm capital, independent fortified clans, rescue and return-meal customs, exposed frontier communities and Moradin active in their defense. The revisions retain localized conflict and do not invent a siege, new water source, bridge or protected route.",
+    "collection_review": "Read all 27 entries together. Opposing shelves, main and secondary bridges, freight routes and domestic stairs remain coherent. Rescue institutions, return meals and displaced kin connect civic life without turning every place into a crisis or confusing temple worship with guaranteed divine protection.",
     "evidence": {
       "identity": "Guarded storehouses by the southern road provision travelers, valley workers and relief wagons.",
-      "useful_detail": "Loads can leave directly without a trip through the upper city.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "without a trip through the upper city",
+      "review_note": "A compact road-side provision site is defined by its users and direct outward route."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/harrowdelve.json",
-      "entry": "location:south-bins",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 89.5,
+    "failed_tests": []
   }
 }

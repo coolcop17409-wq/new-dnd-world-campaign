@@ -1,694 +1,952 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "df025dea3912b708244cc8c0013138ae04c22eb3da7b83d6a4bd429c53293a5f",
+    "sha256": "a9e08afac05582a114398bedf0d0593c9756a60c3a5d25db7d7996772ec913a4",
+    "decision": "revised",
     "source": [
-      "content/city-maps/kithring.json#summary",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "d401eb567add28ccfcf2091034e72b66b82aadbebaeed8bcc6b3fedbd0358689",
-    "sha256": "df025dea3912b708244cc8c0013138ae04c22eb3da7b83d6a4bd429c53293a5f",
-    "failed_tests": [],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
-      "identity": "Kithring is Talveren’s capital, where seven founding holds share a meeting cavern near Lake Orun.",
-      "useful_detail": "Later arrivals can earn a reputation through skilled work and service, but inherited seats leave old households with influence newcomers must work to obtain.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Kithring, Talveren’s capital near Lake Orun, joins seven founding holds around a common meeting cavern.",
+      "useful_detail": "Kithring’s shared life extends beyond the council that names it.",
+      "review_note": "The seven distinct holds are immediately legible, with trees, blue roofs and full-sized stone patterns giving physical and domestic variety. Inherited seats and public service explain the federation without making its people only delegates or freight handlers."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:green-garth-hold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f45409d92f711c37773473c813784e34444f7189d6b86257b0996b975cdb1ba6",
+    "sha256": "33b581a3403492efc07ba416e2f0766c5bc276227a652530ec71cb95397cb287",
+    "decision": "revised",
     "source": [
-      "content/city-maps/kithring.json#district:green-garth-hold",
-      "world/politics/dwarves-accord.md"
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "58d32afccee6a3b6545738f18c6ca0c99ff3170315addd3a2dddb4308921adea",
-    "sha256": "f45409d92f711c37773473c813784e34444f7189d6b86257b0996b975cdb1ba6",
-    "failed_tests": [],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Gardens and storehouses break up the old lanes of this northern hold.",
-      "useful_detail": "Travelers can buy provisions locally or continue toward the common exchange without unloading here.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "The road continues toward the common cavern, leaving travelers a choice between this local stop and the wider exchange.",
+      "review_note": "Gardens, storehouses and court trees define the upland-facing neighborhood. Some cart/provisions context repeats the market pin, but the hold adds its old lanes and position on the road to the shared cavern."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "district:green-garth-hold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:kilnroof-hold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#district:kilnroof-hold",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a464c4853d4222080af7db40e36c507dd9a2acc38c6a87deefc4f4f2367e0244",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "134a12387e3e4965258475c27b5d5e90f9ccd7aa56ed3006016ed3a255028375",
     "sha256": "134a12387e3e4965258475c27b5d5e90f9ccd7aa56ed3006016ed3a255028375",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Family homes and foundries share streets around warm roofs and chimney courts.",
       "useful_detail": "Apprentices bring cooled work to Red Furnace Court, and independent masters inspect fittings at the Casting Bench.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Foundries coexist with family streets rather than occupying a detached industrial zone. Wagon and household lanes explain the scale change; apprentice presentation and independent inspection are distinct local practices."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "district:kilnroof-hold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.0,
+    "failed_tests": []
   },
   "district:ochre-gate-hold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0b87b07b1fd63b71d778168ac83c77caeaaa38859d51878c495537012233c168",
+    "sha256": "1e99f0664ac8adf76a87fdbb683bdf86bc3122ea76e35defaa9181dde165a402",
+    "decision": "revised",
     "source": [
-      "content/city-maps/kithring.json#district:ochre-gate-hold",
-      "world/politics/dwarves-accord.md"
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b4a0e607f963708023115bdd244144306f24f0f86a7ea6812e65b73157b319ce",
-    "sha256": "0b87b07b1fd63b71d778168ac83c77caeaaa38859d51878c495537012233c168",
-    "failed_tests": [],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "This yellow-stone western hold grew around a caravan refuge.",
-      "useful_detail": "Travelers can stop for repairs without blocking the road through the hold.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "Along Tanners’ Walk, leatherworkers repair packs and harness for teams stopped at Caravan Hearth, where the through lane remains clear beside the resting wagons.",
+      "review_note": "Yellow stone and the inherited caravan-refuge layout identify the western hold. The nearby leatherworking and resting wagons explain its continuing use, although through-lane context necessarily repeats the court pin."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "district:ochre-gate-hold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:orchard-stair-hold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#district:orchard-stair-hold",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2588897eda1bb2ff1a2ddffdca685ec4c8520e9a8b9ae2d35b52a02549081b88",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e21a007d4b8b186995272b7d8fdc58c7ff20df7bf781ccde8339397ded28288e",
     "sha256": "e21a007d4b8b186995272b7d8fdc58c7ff20df7bf781ccde8339397ded28288e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Orchards and planted courts occupy the eastern terraces.",
       "useful_detail": "Quieter gardens farther uphill link workshops and homes.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Terraces, stairs and a tree avenue establish a clear ascent from public meals to quieter gardens. It contributes a residential and social register absent from the workshop holds."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "district:orchard-stair-hold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.0,
+    "failed_tests": []
   },
   "district:stonewright-hold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#district:stonewright-hold",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "2285d5e25155ece03ef123fc11e9634715eac3487b9dc8f2f4c5fa3fc003b57c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "86dcec6605dd09d28e798d5e2fe2e697246996b87db3c0354071782b6854be03",
     "sha256": "86dcec6605dd09d28e798d5e2fe2e697246996b87db3c0354071782b6854be03",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Stonecutters and bridge crews live beside a fork leading to the freight tunnel and central bridge.",
       "useful_detail": "Carriers hire extra hands at Loadstone Court for stone too heavy to move through ordinary market traffic.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The freight-tunnel/bridge fork organizes the district, and full-sized patterns explain its masons’ work. Heavy lifting is connected to this stone industry rather than added as generic trading advice."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "district:stonewright-hold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 95.5,
+    "failed_tests": []
   },
   "district:pannier-hold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#district:pannier-hold",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "81c98b1b1faf8a07dfb346bb730165ef2a75043187b66af076fbed61095a827a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "71c520a620c59aac4ac92d57110fb5e340152cdf3620016a014d28958b6dad1a",
     "sha256": "71c520a620c59aac4ac92d57110fb5e340152cdf3620016a014d28958b6dad1a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Freight courts connect this lakeward hold with farms and Lake Orun transport.",
       "useful_detail": "Porters live around the market, with covered warehouses holding goods awaiting the next leg.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The lakeward transfer role is distinct from caravan repair and stone cutting. Porters’ homes and covered stores give the freight district an inhabited pattern; the individual market adds visible purchase-and-porterage arrangements."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "district:pannier-hold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:blue-slate-hold": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#district:blue-slate-hold",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dbbbf5f67e1ee2c3b79fd3cf8189c359701cb0582355d53e5d9a78e2c34ad541",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "c167a9edd18000cbb8af138151224868e89cdf42c664de775bb8a61984f20cef",
     "sha256": "c167a9edd18000cbb8af138151224868e89cdf42c664de775bb8a61984f20cef",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Blue-roofed streets, common kitchens and schools fill the large southern chamber.",
       "useful_detail": "Broad stairs descend to the shared cavern when a matter concerns the other holds as well.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Blue roofs in a southern chamber, schools and common kitchens form a strong neighborhood image. Stairs leading to the shared cavern make the difference between household and inter-hold affairs spatially understandable."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "district:blue-slate-hold",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 96.5,
+    "failed_tests": []
   },
   "district:meeting-cavern": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#district:meeting-cavern",
-      "world/politics/dwarves-accord.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b4fbbd1c46ef699e73e8e9b1d89594aafbf1f68194fc79d46ca749a6fff8741a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e3cddfe65289a3f9b38d71685d05460687852634e2ee328fad19e3afa6448bff",
     "sha256": "e3cddfe65289a3f9b38d71685d05460687852634e2ee328fad19e3afa6448bff",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "The seven holds conduct common business in a sequence of courts between the bridges.",
       "useful_detail": "Public compact readings at the main stair explain obligations for shared roads, bridges and other works.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Courts between bridges gather common government and cross-hold markets. Compact readings are relevant public activity; the landmark entry adds the historical origins and inherited privilege missing at district scale."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "district:meeting-cavern",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:the-trees-exchange": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:the-trees-exchange",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:green-garth-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "76728d8f194abf63be8888d3a8246f313f1a42695274e9eb34cb737ecd693eb8",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9ca3f91be955451d0a480dfa09902d0dbc46300cdc2e15309b53288c3f17940a",
     "sha256": "9ca3f91be955451d0a480dfa09902d0dbc46300cdc2e15309b53288c3f17940a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "An open market beneath old court trees serves the upland approach.",
       "useful_detail": "There is room to turn a cart, buy provisions and decide whether to continue to the common cavern.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Court trees and cart-turning space make this a recognizable upland market. Its practical choice is local provisions versus continuing to the common cavern; the scale stays appropriately small."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:the-trees-exchange",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:red-furnace-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:red-furnace-court",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:kilnroof-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a3a8cfdd88ccf06fbbd7c72505209d62755e902c9a09500b4d33597c7c444247",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "5b81ebb2cb8f39601d7164902362b9f52d6ab273acc45253c2f65c7990eee069",
     "sha256": "5b81ebb2cb8f39601d7164902362b9f52d6ab273acc45253c2f65c7990eee069",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Workshops share fuel deliveries around this clearing.",
       "useful_detail": "Apprentices bring cooled pieces out for inspection, and prospective customers can examine work before commissioning a replacement.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Shared fuel deliveries and cooled apprentice pieces make the court’s ordinary work specific. A customer can inspect actual work without an invented master, commission price or magical display."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:red-furnace-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 96.5,
+    "failed_tests": []
   },
   "location:caravan-hearth": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:caravan-hearth",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:ochre-gate-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b7ab686906fcf539fc1602927044f2936ec38bb3421a00b7b79a847d1d95d281",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a0885741494faa6f3ff1c1a4bb47a25676e66f0721bf810558103c25d39ed71d",
     "sha256": "a0885741494faa6f3ff1c1a4bb47a25676e66f0721bf810558103c25d39ed71d",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "A longstanding wagon court provides a stopping place in the western hold.",
       "useful_detail": "A clear lane lets drovers continue toward the Meeting Cavern while others seek repairs nearby.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The old wagon court retains its refuge function and a clear through lane. Repair access is grounded in the adjacent leatherworkers; it does not promise accommodation or a fixed caravan service."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:caravan-hearth",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:planted-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:planted-hall",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:orchard-stair-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "a130ca060b3222dcce67d8f749e26d873458a76d70c633fa01afbcab9f99bf89",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f9db04a7abd9d8a8396caf41ea1a26c8c9f349dae8924bf55dbe382743a798ed",
     "sha256": "f9db04a7abd9d8a8396caf41ea1a26c8c9f349dae8924bf55dbe382743a798ed",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "A timber-and-stone hall faces an avenue of trees used for public gatherings and outdoor meals.",
       "useful_detail": "It offers a place to meet residents of Orchard Stair without entering a private household.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Timber, stone and the facing tree avenue give both a building and a social setting. Outdoor meals are public while households remain private, a useful difference conveyed without an artificial encounter."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:planted-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:piermakers-yard": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:piermakers-yard",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:stonewright-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4c2f8953fbabe8941b2d752a10517d33cac5b2584228b9482bb084f8e50225cf",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "01431d2a00f8c43c33e8e747c11ea6ddf72185310490ddfbed8af85c7400f92b",
     "sha256": "01431d2a00f8c43c33e8e747c11ea6ddf72185310490ddfbed8af85c7400f92b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Masons lay full-sized patterns on the yard floor before cutting stone for shared works.",
       "useful_detail": "Bridge crews and cutters can inspect a joint together before its pieces leave for the crossing.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Full-sized floor patterns and the joint inspected before cutting make skilled work visible. The connection to shared bridges gives the process civic meaning without an explanatory moral."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:piermakers-yard",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 98.5,
+    "failed_tests": []
   },
   "location:pannier-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:pannier-market",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:pannier-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "52f1cee626b85d88a1c54900781e3b2fa4b5e7b3baa636a0db40f301ebf2089b",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6557df7181bb7ca6b4bee650222ac15d88d7beef4be09e0b1d9840e5ceac2fde",
     "sha256": "6557df7181bb7ca6b4bee650222ac15d88d7beef4be09e0b1d9840e5ceac2fde",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Farmers and freight factors trade beside a yard where road loads are divided for smaller carriers.",
       "useful_detail": "Customers can arrange onward porterage while the goods remain in view.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The yard divides road loads for smaller carriers while purchased goods remain in sight. This supplies a specific close view of transfer work, distinct from the hold’s housing and warehouses."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:pannier-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:south-commons": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:south-commons",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:blue-slate-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "f91f8609d3ce027ce316d6cf9ce68caac6ba914cf345212f595c5bcde15d0e18",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "bc2d5b30d0821f39a28f2c34432fac157a10736985436a1d644e93bbc8967984",
     "sha256": "bc2d5b30d0821f39a28f2c34432fac157a10736985436a1d644e93bbc8967984",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Household roads converge on this paved public space in Blue Slate Hold.",
       "useful_detail": "Local concerns receive a hearing here; matters shared with other holds go to the wider council.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Converging household roads make the paved commons a plausible local hearing place. Its political scope is clear and limited, with wider matters referred to the common council."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:south-commons",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:meeting-cavern": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a3dbbe570815f4e4efed9c95cf6b160a667c006150d6e6eb38c9c190d5bf3d13",
+    "sha256": "3f101b3b305f72211be2d9e78196815119cd4384425d86e8edc17929c989b629",
+    "decision": "revised",
     "source": [
-      "content/city-maps/kithring.json#location:meeting-cavern",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:meeting-cavern"
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "eb75e88a8a1ef38f01f990e6c0bdc5a5df1c008628531b63cb64257096159727",
-    "sha256": "a3dbbe570815f4e4efed9c95cf6b160a667c006150d6e6eb38c9c190d5bf3d13",
-    "failed_tests": [],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
-      "identity": "Delegates of the seven founding holds and Talveren’s elected high ruler meet in this common space.",
-      "useful_detail": "Public hearings concern shared obligations, including the roads and bridges joining the holds.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Courts between Kithring’s bridges form the common meeting place of Talveren’s seven founding holds.",
+      "useful_detail": "Public service can earn standing within it, but the founding seats remain inherited advantages that later arrivals do not automatically share.",
+      "review_note": "Courts, bridges, markets and the main stair locate the shared political space. The movement from settler refuges to common obligations and inherited seats gives the landmark significance beyond repeating its district’s function."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:meeting-cavern",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 97.5,
+    "failed_tests": []
   },
   "location:upland-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:upland-gate",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:green-garth-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9b89dcbb890f645f184bbcf58e78ec36197ca180f2417f5ae1e247ce8829559d",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "785a951c7593dc1e86a28b11efcb2165ae7b5ab355ddc8365cf7926fc7fbea47",
     "sha256": "785a951c7593dc1e86a28b11efcb2165ae7b5ab355ddc8365cf7926fc7fbea47",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Wagons enter Green Garth from the uplands through this gate.",
       "useful_detail": "Drivers can stop at the local market or follow the road toward Kithring’s common exchange.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The gate is modest but immediately usable: it names the upland approach and both onward destinations. It avoids inventing fees, guards or ceremonies just to enlarge a small feature."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:upland-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.0,
+    "failed_tests": []
   },
   "location:casting-bench": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "6ab7333f30ebec1cc5853ba2c5b19e3e8d3429f663b361ffc378b1b4f7844dfb",
+    "sha256": "f2c77e11f4f02f1d064b85d2515b707071b94bcb13a1a2f55547bde20ae75567",
+    "decision": "revised",
     "source": [
-      "content/city-maps/kithring.json#location:casting-bench",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:kilnroof-hold"
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "148a1fcbea7c5ff0dfdec1690655ecad59c4ffbaea9a03daf654243b137e3a33",
-    "sha256": "6ab7333f30ebec1cc5853ba2c5b19e3e8d3429f663b361ffc378b1b4f7844dfb",
-    "failed_tests": [],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
-      "identity": "Independent masters inspect small castings in a court off the furnace lanes.",
-      "useful_detail": "Talveren recognizes craft qualifications across its holds, so buyers can ask who examined a piece.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "identity": "Independent masters inspect small castings in this court off Kilnroof’s furnace lanes.",
+      "useful_detail": "Talveren recognizes craft qualifications across the holds, so the identity of the maker or examiner can carry standing beyond the workshop where a piece was cast.",
+      "review_note": "Independent inspection off furnace lanes supplies a concrete craft setting. Cross-hold qualifications explain why an examiner’s identity matters without treating the bench as the same apprentice presentation site as Red Furnace Court."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:casting-bench",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 96.0,
+    "failed_tests": []
   },
   "location:tanners-walk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:tanners-walk",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:ochre-gate-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "67479ea8ca7c468ea7062ee75acb1fbb3280d1ca3e7ac80943849d258e82089c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f77035ffe3027bacf7dac8920cb8761fba143025f2e7dfe5905e5edefc74c6d5",
     "sha256": "f77035ffe3027bacf7dac8920cb8761fba143025f2e7dfe5905e5edefc74c6d5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Leatherworkers sell belts and harness and repair traveling packs along this road.",
       "useful_detail": "Drivers stopped at Caravan Hearth can bring damaged straps to the working shops.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Belts, harness and damaged pack straps give a clear working street. Caravan Hearth supplies a specific local clientele; the entry promises ordinary repair assessment rather than stock of any unusual item."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:tanners-walk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 93.5,
+    "failed_tests": []
   },
   "location:upper-bridge-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:upper-bridge-gardens",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:orchard-stair-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9adc85ccf1e59cb4fbb364d7fca9ffb1945d2cdb204dc4e62bfefcb526065468",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ea7fab9c328f9c3f71aed3182b35d2e556f0625221630f36f9da699bad580fbb",
     "sha256": "ea7fab9c328f9c3f71aed3182b35d2e556f0625221630f36f9da699bad580fbb",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Planted courts connect workshops and homes on Orchard Stair’s sheltered upper terrace.",
       "useful_detail": "The paths offer a quieter walk above the larger gatherings beside the Planted Hall.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "The sheltered upper terrace and connecting homes/workshops distinguish this quiet walk from the avenue used for large meals. It offers interest through everyday spatial contrast rather than an added mystery."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:upper-bridge-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 96.0,
+    "failed_tests": []
   },
   "location:loadstone-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:loadstone-court",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:stonewright-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "aa4f51b03123310f7ebc18d88ffa86f254bd3c974f12bc0bf8d6c1a71498f416",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "b08c4f0b6de6649011ce6cb224d361342d907123973a768e32cc0a410e8e729c",
     "sha256": "b08c4f0b6de6649011ce6cb224d361342d907123973a768e32cc0a410e8e729c",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Carriers wait beside the cut-stone stalls to help move heavy pieces.",
       "useful_detail": "Buyers arrange extra hands here before taking a load toward the bridge or freight tunnel.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Cut-stone stalls and waiting carriers explain what extra labor is for. Bridge and freight-tunnel destinations relate it directly to Stonewright’s terrain and industry."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:loadstone-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 94.5,
+    "failed_tests": []
   },
   "location:lakeward-stores": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d57b0a51e6667a1234fa7e536e7da2911f30a71434a71d68e3f3fd4789cc3b62",
+    "sha256": "c97d5e12bbe17d310864852f1cdfd38eb47be3b72a73936ac2ebacce676c320b",
+    "decision": "revised",
     "source": [
-      "content/city-maps/kithring.json#location:lakeward-stores",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:pannier-hold"
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c2ac30b3fc83fa410fd6e289b794fc06590231f255372b94b369f0549d251289",
-    "sha256": "d57b0a51e6667a1234fa7e536e7da2911f30a71434a71d68e3f3fd4789cc3b62",
-    "failed_tests": [],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Goods from Lake Orun routes wait under cover while porters sort them into onward loads.",
-      "useful_detail": "Buyers collecting freight can inquire here after arranging the purchase at Pannier Market.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "useful_detail": "The warehouses hold freight traded at nearby Pannier Market between its purchase and collection by smaller carriers.",
+      "review_note": "Covered storage occupies a definite stage between lake trade and smaller carriers. It adds temporary custody and sorting to the nearby market’s transactions without implying a booked transport service."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:lakeward-stores",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:southern-road-gate": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:southern-road-gate",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:blue-slate-hold"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4317abfc914c1e44e0c9d530c3d533da487cc218071098e13083ba371634d4d6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "10ca13b8d37cd948f79619a87d481734f0302b97c5b3d2d12eaf58e22ea38dd5",
     "sha256": "10ca13b8d37cd948f79619a87d481734f0302b97c5b3d2d12eaf58e22ea38dd5",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Slow carts and pack trains enter Blue Slate Hold through this gate.",
       "useful_detail": "The broad approach leads toward household roads, South Commons and the stairs to the shared cavern.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Slow carts and pack trains identify this broad approach, and the sequence of household roads, commons and stairs makes arrival legible. Its domestic destination distinguishes the upland gate."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:southern-road-gate",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 92.0,
+    "failed_tests": []
   },
   "location:compact-square": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "revise_cities_b-independent",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_b",
-    "reviewer": "atlas_cities_a",
-    "source": [
-      "content/city-maps/kithring.json#location:compact-square",
-      "world/politics/dwarves-accord.md",
-      "content/city-maps/kithring.json#district:meeting-cavern"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "8e325a99363191ae60341617f73b95c6fd7e34ae1b3d662550b2c98be6bde42e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "99886de864dfb88d37452cda74243d0e57d8fe46db32133a9165f6fe01293ba0",
     "sha256": "99886de864dfb88d37452cda74243d0e57d8fe46db32133a9165f6fe01293ba0",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/kithring.json at edition 76",
+      "world/politics/dwarves-accord.md — Talveren and shared dwarven inheritance",
+      "world/politics/geography-seats.md — Talveren, Lake Orun and dwarven corridor"
+    ],
+    "source_verification": "Read all 25 current descriptions and the changed edition-76 originals. Checked the settler corridor, independent seven-hold government, elected high ruler, inherited founding advantage, cross-hold qualifications and public-service/compact customs against dwarves-accord; checked Lake Orun placement against geography-seats. Physical courts, gardens, roofs, trades and connections remain adopted city details. No underground garden constraint, monopoly over all routes or unplayed event is introduced.",
+    "collection_review": "Read the whole collection across all three levels. The overview and Meeting Cavern landmark now explain distinct social and historical scales. Workshop holds, orchard walks, domestic Blue Slate, court trees and markets produce variety. Small gates and repair sites remain ordinary. Shared road context sometimes repeats for standalone clarity, while the pins contribute close layouts or practices.",
     "evidence": {
       "identity": "Residents gather beside the main stair for public readings of Talveren’s founding agreement.",
       "useful_detail": "The readings explain obligations shared across the seven holds, including common roads and works.",
-      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+      "review_note": "Public readings beside the main stair turn a founding agreement into a continuing civic practice. The local roads and works named in the reading make the obligation understandable without bureaucratic detail."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/kithring.json",
-      "entry": "location:compact-square",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 4.5,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+    "total": 96.5,
+    "failed_tests": []
   }
 }

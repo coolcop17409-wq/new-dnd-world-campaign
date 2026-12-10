@@ -5,7 +5,7 @@
   "state": "Talassar",
   "region": "Arden",
   "parent_world_name": "Talaris",
-  "summary": "Talaris is Talassar’s royal capital on Arden and the principal harbor for equipping its fleet. Commercial wharves curve around the natural harbor, where owners advertise freight space and masters sign crews. The crown maintains a separate, guarded naval basin supplied by inland timber, local sailcloth workshops and crowded shipwrights’ yards.\n\nThe royal court and treasury stand above the port. Powerful shipping families influence a monarchy that depends on their ships, crews and revenue. Talassar also trades with the independent Charter Coast, whose settlement with the crown still governs compensation and naval concessions. Below the court, sailors find boarding rooms in Lantern Steps and carters rest teams at Northgate. At the annual Unanswered Bell remembrance, families publicly name ships and crews that never returned, even when their fate remains unknown. For passage or work at sea, start with the offers at Blue Slate Exchange.",
+  "summary": "Talaris is Talassar’s royal capital on Arden and the principal harbor for equipping its fleet. Commercial wharves curve around a natural harbor below the limestone royal compound. Shipowners post freight offers and masters sign crews near the waterfront; the crown equips naval vessels in a separate guarded basin. Timber roads, sailcloth workshops and shipwrights’ yards converge on those ships.\n\nThe court and treasury overlook a port whose powerful families supply the monarchy with ships, crews and revenue. The settlement recognizing Charter Coast independence still requires compensation and naval concessions, while Merovar’s merchants across the sea seek influence proportionate to their wealth. The crown appoints officers on both shores but depends on these maritime interests to make its authority effective.\n\nBelow the gardens and royal walls, copyists rent desks on the stair and teamsters unyoke their animals in Northgate’s inn yards. Sailors rent inexpensive rooms along Lantern Steps, where lamps mark the climb from the outlying piers. At the annual Unanswered Bell remembrance, families name ships and crews that never returned, even when their fate remains unknown. Blue Slate Exchange handles offers of passage and work for voyages that are still to come.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -128,7 +128,7 @@
     {
       "id": "northgate-lanes",
       "name": "Northgate Lanes",
-      "description": "Lodgings, stables and suppliers crowd the old gate approaches beneath the high city wall. Road merchants divide their loads for delivery through town. At the Four Mules, drivers can water and unyoke a team clear of the road before heading toward the commercial quays or naval stores.",
+      "description": "Lodgings, stables and suppliers crowd the old gate approaches beneath the high city wall. Road merchants divide their loads for deliveries toward the commercial quays or naval stores. The Four Mules’ large team yard belongs to this inland arrival quarter, before the freight disperses through town.",
       "polygon": [
         [
           397,
@@ -171,7 +171,7 @@
     {
       "id": "scribes-ridges",
       "name": "Scribes’ Ridges",
-      "description": "Money changers, scriveners and clerks rent rooms on the stepped lanes between the waterfront and palace. Copyists work at sheltered desks along the stair. Visitors can hire someone to prepare a letter and separately arrange its delivery downhill.",
+      "description": "Money changers, scriveners and clerks rent rooms on stepped lanes between waterfront and palace. Copyists work at sheltered desks along the stair. Letters and financial business pass through this inhabited climb between the ships below and the royal offices above.",
       "polygon": [
         [
           410,
@@ -226,7 +226,7 @@
     {
       "id": "shipowners-walk",
       "name": "Shipowners’ Walk",
-      "description": "Shipowners and naval factors occupy stone courts behind the waterfront. At Blue Slate Exchange, owners post freight offers beside the inn where masters sign crews. The crown also draws on local ships and labor, so anyone joining a voyage should establish its service and term.",
+      "description": "Shipowners and naval factors occupy stone courts behind the waterfront. At Blue Slate Exchange, freight offers stand beside an inn where masters sign crews. Private shipping and the crown’s demand for local ships and labor meet here; the service and term of any particular voyage remain matters for its own agreement.",
       "polygon": [
         [
           740,
@@ -273,7 +273,7 @@
     {
       "id": "the-crescent-quays",
       "name": "The Crescent Quays",
-      "description": "Commercial wharves curve around the natural harbor. Customs sheds and public scales stand between the carriage road and the water. Merchants bring declarations to the landward side of the Royal Customs House while crews wait under its seaward arcade.",
+      "description": "Commercial wharves curve around the natural harbor. Customs sheds and public scales occupy the strip between carriage road and water. The Royal Customs House faces both, with clerks receiving merchants from land and an arcade sheltering waiting crews on the seaward side.",
       "polygon": [
         [
           481,
@@ -340,7 +340,7 @@
     {
       "id": "shipwrights-bank",
       "name": "Shipwrights’ Bank",
-      "description": "Timber yards and shipwrights’ homes share the bank below the palace. Vessels under repair fill the ends of streets, and riggers need long working spaces for heavy rope. At Hawser Court, visitors can seek the lines and rigging needed for a major repair.",
+      "description": "Timber yards and shipwrights’ homes share the bank below the palace. Vessels under repair fill the ends of streets, and riggers stretch heavy rope through long work spaces at Hawser Court. Household lanes end in working hulls, joining the repair trade closely to the neighborhood around it.",
       "polygon": [
         [
           177,
@@ -706,7 +706,7 @@
         172
       ],
       "category": "Government",
-      "description": "The sovereign receives audiences in this limestone compound above the harbor. Powerful port families seek royal favor here, while the crown depends on their ships, crews and revenue. Talassar’s treaty with the independent Charter Coast governs compensation and naval concessions.",
+      "description": "The sovereign receives audiences in a limestone compound above the harbor, approached through the planted courts of Crown Heights. The treasury occupies a guarded inner range beside it. Port families seek royal favor here while supplying ships, crews and revenue on which the monarchy depends.\n\nThe court governs a maritime kingdom with territory on Arden and Namarra. Its appointed officers across the sea contend with influential port interests, including Merovar’s merchants. The independent Charter Coast remains bound by a settlement concerning compensation and naval concessions; its ports seek revisions the crown resists. Those relationships make the harbor below the royal walls a source of power as well as income.",
       "status": "established",
       "zone": "crown-heights",
       "origin": "existing",
@@ -850,7 +850,7 @@
         701
       ],
       "category": "Memorial",
-      "description": "Families gather on these steps for the annual remembrance of missing ships and crews. The Unanswered Bell custom allows a name to be spoken even when the person has never been declared dead.",
+      "description": "Among Lantern Steps’ sailors’ homes and boarding rooms, families gather on these steps for the annual remembrance of missing ships and crews. The Unanswered Bell custom allows a name to be spoken even when the person has never been declared dead.",
       "status": "design",
       "zone": "lantern-steps",
       "origin": "design",
@@ -922,7 +922,7 @@
         704
       ],
       "category": "Workshop",
-      "description": "Mechanics build and repair the wooden hauling gear used to move naval hulls and heavy cargo. Hawser Court supplies the long lines used with it.",
+      "description": "Mechanics build and repair wooden hauling gear in the workshops of the eastern seaward headland. Hawser Court supplies the long lines used with these capstans to move naval hulls and heavy cargo.",
       "status": "design",
       "zone": "the-outer-arsenal",
       "origin": "design",

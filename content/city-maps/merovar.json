@@ -5,7 +5,7 @@
   "state": "Talassar",
   "region": "Namarra",
   "parent_world_name": "Merovar",
-  "summary": "Merovar is Talassar’s leading Namarra port, facing the sea crossing to Lastlight. Two basins divide its work: deep-loaded trading vessels berth in the western harbor, while shipwrights build and repair hulls beneath the eastern cliff. Timber arrives by water and seasons above the spray. Lookouts on the point between the basins pass signals to both.\n\nThe royal court lies across the sea in Arden. Appointed officers receive petitions at Crown Terrace, but the crown depends on Merovar’s merchants to finance cargoes, fit out ships and hire crews. Those merchants seek greater influence at court in return.\n\nTravelers can ask about a Lastlight passage at the Convoy Berth Exchange or find a bed and arrange inland deliveries at the High Road. Chandlers’ Rise sells rope, sailcloth and food. At the Open Mess, shipwrights and mariners from several ports share stew and news, making the inn a useful place to hear about a prospective voyage.",
+  "summary": "Merovar is Talassar’s leading Namarra port, facing the sea crossing to Lastlight. Two basins divide its waterfront: deep-loaded trading vessels berth in the western harbor, while shipwrights build and repair hulls beneath the eastern cliff. Timber arrives by water and seasons above the spray. The point between the basins carries signals to both.\n\nThe royal court lies across the sea in Arden. Appointed officers receive petitions at Crown Terrace, but the crown depends on Merovar’s merchants to finance cargoes, fit out ships and hire crews. Those merchants seek influence at court to match the wealth they generate. Maritime custom also places obligations on owners and crews: rescuing lives comes before recovering cargo, and agreed shares support the dependents of sailors lost in service.\n\nClose-set homes climb the western wall above bakeries supplying ships and households. Chandlers’ Rise has rope and sailcloth below rooms for crews between voyages; the High Road receives inland carriers before the descent to either basin. Passages to Lastlight are arranged at the Convoy Berth Exchange. At the Open Mess, shipwrights and mariners from several ports share stew and news at long tables.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -73,7 +73,7 @@
     {
       "id": "the-enclosed-court",
       "name": "The Enclosed Court",
-      "description": "A prosperous trading household occupies the walled court above the western basin. Visiting factors rent storage rooms nearby and bring sealed samples to the Cypress Countinghouse. The bulk cargo remains under cover while brokers inspect samples and negotiate.",
+      "description": "A prosperous trading household occupies the walled court above the western basin. Nearby storage rooms are rented to visiting factors, who conduct business through the Cypress Countinghouse. The household’s private enclosure sits within a working cluster of stores and brokers’ rooms, above the public waterfront.",
       "polygon": [
         [
           271,
@@ -108,7 +108,7 @@
     {
       "id": "the-high-road",
       "name": "The High Road",
-      "description": "Shops and lodging houses line the northern gate road before it divides toward the two basins. At Inland Factors’ Rooms, carriers can book a bed, secure goods and arrange their next delivery. It is a practical stopping point before taking a loaded wagon downhill.",
+      "description": "Shops and lodging houses line the northern gate road before it divides toward the two basins. Inland carriers stop here with their goods, above the steep waterfront lanes. The Inland Factors’ Rooms combine lodging and delivery business at this meeting of land and sea traffic.",
       "polygon": [
         [
           448,
@@ -151,7 +151,7 @@
     {
       "id": "crown-terrace",
       "name": "Crown Terrace",
-      "description": "The Talassari crown’s officers receive merchants and carriers among terraced gardens above the harbor. Petitions and reports for the royal court must travel to Arden by sea. Local reception here does not guarantee an audience or decision overseas.",
+      "description": "Terraced gardens above the harbor surround the offices of the Talassari crown’s appointed officers. Merchants and carriers bring petitions and reports here for reception on the Namarra shore. Matters requiring the royal court continue across the sea to Arden; local reception promises neither an overseas audience nor a decision.",
       "polygon": [
         [
           788,
@@ -198,7 +198,7 @@
     {
       "id": "east-garden-houses",
       "name": "East Garden Houses",
-      "description": "Merchant families occupy elevated compounds overlooking the harbor. Captains and overseas guests are received in shaded courts, including rooms for families waiting to sail. The neighborhood provides a quieter setting for discussing passage than the crowded quays below.",
+      "description": "Merchant families occupy elevated compounds overlooking the harbor. Shaded courts receive captains and overseas guests, and rooms accommodate families waiting to sail. These household receptions bring the port’s passage business into gardens above the crowded quays.",
       "polygon": [
         [
           1055,
@@ -249,7 +249,7 @@
     {
       "id": "the-scale-streets",
       "name": "The Scale Streets",
-      "description": "Brokers, weighers and public notaries work in short commercial blocks between the road and the quays. The covered Stamped Weights yard lets buyers check a trader’s measure before completing a bargain. Shop doors open directly onto busy freight streets.",
+      "description": "Brokers, weighers and public notaries occupy short commercial blocks between the northern road and the quays. Shop doors open directly onto the freight streets; bargains and ownership records are handled close to the goods. The covered Stamped Weights yard provides a public check on the measures used here.",
       "polygon": [
         [
           471,
@@ -426,7 +426,7 @@
     {
       "id": "west-breakwater-ward",
       "name": "West Breakwater Ward",
-      "description": "An inhabited spur shelters the western basin. Warehouses face the inner quay, while the outer wall takes the swell. Raised thresholds at Whitecap Stores protect grain and hemp from spray and water thrown over the wall.",
+      "description": "An inhabited spur shelters the western basin. Warehouses face the inner quay, while the outer wall takes the swell. Whitecap Stores occupies this protected working side of a neighborhood whose seaward edge is also the harbor’s breakwater.",
       "polygon": [
         [
           138,
@@ -489,7 +489,7 @@
     {
       "id": "two-harbor-point",
       "name": "Two-Harbor Point",
-      "description": "The central headland separates the trading harbor from the eastern shipyards. Lookouts relay signals to both basins from the stone point. Pilots use those messages to learn which side needs a boat without waiting for a messenger to circle the waterfront.",
+      "description": "A stone headland separates the trading harbor from the eastern shipyards. Its lookouts and signal house serve both basins, linking quays and yards that lie on opposite sides of the point. Boats bound for the western trading berths and the eastern slips share this central landmark.",
       "polygon": [
         [
           822,
@@ -552,7 +552,7 @@
     {
       "id": "cliffship-yards",
       "name": "Cliffship Yards",
-      "description": "Boat sheds and stone-backed building yards descend the eastern cliff. Shipwrights season timber above the spray and lay out full-sized hull curves in the Great Mould Loft. Planks are then lowered toward the slips, linking dry workshop floors to the water below.",
+      "description": "Boat sheds and stone-backed building yards descend the eastern cliff. Shipwrights season timber above the spray, with dry work floors overlooking the slips. The Great Mould Loft occupies the upper part of this descending sequence of timber, workshops and water.",
       "polygon": [
         [
           1260,
@@ -611,7 +611,7 @@
     {
       "id": "pierward",
       "name": "Pierward",
-      "description": "Bakers, coopers and traders occupy the last level ground between the gardens and eastern basin. Their goods go directly to working boats. The Open Mess serves shipwrights and sailors at common tables, offering news from the yards and visiting ports.",
+      "description": "Bakers, coopers and traders occupy the last level ground between the gardens and eastern basin. Their goods go directly to working boats. Shipwrights and visiting mariners also meet here at the Open Mess, bringing the yard neighborhood into contact with crews from other ports.",
       "polygon": [
         [
           1006,
@@ -728,7 +728,7 @@
         164
       ],
       "category": "Government",
-      "description": "Talassari officers receive merchants, carriers, petitions and reports in this shaded outer court. Business for the royal court continues onward to Arden by sea.",
+      "description": "Talassari officers receive merchants and carriers in this shaded outer court above the harbor. Petitions and reports pass through their hands on the Namarra shore; business requiring the royal court must continue to Arden by sea.",
       "status": "design",
       "zone": "crown-terrace",
       "origin": "design",
@@ -764,7 +764,7 @@
         330
       ],
       "category": "Commerce",
-      "description": "Public test weights are kept in this covered yard beside traders’ scales. Buyers can check a doubtful measure before agreeing to a cargo purchase.",
+      "description": "Public test weights stand beside traders’ scales in this covered yard in the Scale Streets. A buyer can check a doubtful measure here before agreeing to a cargo purchase, with the brokers’ and notaries’ rooms close by.",
       "status": "design",
       "zone": "the-scale-streets",
       "origin": "design",
@@ -782,7 +782,7 @@
         461
       ],
       "category": "Navigation",
-      "description": "Pilots and factors arrange the crossing from Merovar to Lastlight. Travelers can inquire about passenger space alongside the freight and provisions being booked aboard.",
+      "description": "Pilots and factors arrange the Merovar–Lastlight crossing beside the deep berths of the western basin. Passenger inquiries join the cargo and provision bookings here; a place aboard depends on the passage being arranged.",
       "status": "design",
       "zone": "the-lastlight-quays",
       "origin": "design",

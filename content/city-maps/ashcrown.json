@@ -5,7 +5,7 @@
   "state": "Ashcrown",
   "region": "Arden",
   "parent_world_name": "Ashcrown",
-  "summary": "Ashcrown is an independent dragonborn city-state on Arden’s southern peninsula. Its streets climb from valley farms and the river crossing toward Varkhaz’s former fortress, where the red Great Wyrm remains imprisoned. Bronze Market and Crownway serve the ordinary trade below the Liberation Courts, whose pillar commemorates the uprising against him.\n\nFour major houses shape city affairs. Rhazek supplies traditional leadership candidates; Drazhun maintains the defenses; Sarveth finances valley supplies; and Kethran represents smaller lineages and outlying communities. A successor needs the houses’ recognition. Their shared pride in liberation does not settle who should pay for custody or who should learn of its risks. Visitors encounter the public celebrations uphill, builders at Engineers’ Rise, and valley households discussing those costs around the Small Moot.",
+  "summary": "Ashcrown climbs from valley farms and a river crossing toward the fortress of its former ruler: Varkhaz, the red Great Wyrm, still imprisoned above the city. This independent dragonborn state occupies Arden’s southern peninsula. Bronze Market circles a stepped water basin; Crownway winds uphill through shops to the Liberation Courts, where a pillar remembers the uprising that took the fortress. The public ceremonial approach ends below the prison’s Closed Portal.\n\nBuilders at Engineers’ Rise compare full-size timber joints and prepare replacement stone. Farther downhill, potters work among crowded homes, valley families lodge near the Small Moot, and grain enters the round towers by the outer wall. The captive’s continued confinement draws on those skills and supplies without replacing the ordinary life they sustain.\n\nFour major houses divide responsibility and influence. Rhazek claims leadership through the uprising’s principal commander; Drazhun supplies experienced keepers and engineers; Sarveth finances valley supplies; Kethran speaks for smaller lineages and outlying communities. Successors need the houses’ recognition. Their current disagreement over replacing an aging defense pits repairs against the timing of a major observance, spending scrutiny and disclosure to affected communities. Shared pride in liberation does not settle who bears its continuing cost.",
   "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
@@ -345,7 +345,7 @@
     {
       "id": "old-red-ward",
       "name": "Old Red Ward",
-      "description": "Close-set houses fill this older neighborhood west of the city center. Fig Court provides shade and room to meet away from the narrow residential lanes. It is a useful landmark when calling on a household among the densely packed streets.",
+      "description": "Close-set houses fill this older neighborhood west of the city center. The narrow residential lanes open into Fig Court, a shaded paved square where households gather. Its open ground provides a recognizable meeting place among the densely packed homes.",
       "polygon": [
         [
           190,
@@ -396,7 +396,7 @@
     {
       "id": "crownway",
       "name": "Crownway",
-      "description": "Shops line the winding route between Bronze Market and the ceremonial hill. Visitors climbing toward an observance pass through ordinary shopping streets before reaching Observance Gate. The route returns downhill to the market stalls and their stepped water basin.",
+      "description": "Crownway winds uphill from Bronze Market’s stepped basin through streets of shops to Observance Gate. Ordinary shopping and the approach to public ceremonies share the same route. Beyond the gate lie the Liberation Courts; the fortress entrance remains separate and restricted.",
       "polygon": [
         [
           495,
@@ -471,7 +471,7 @@
     {
       "id": "east-bench",
       "name": "East Bench",
-      "description": "House fronts crowd the climb beside the eastern wall, giving way to terraced gardens higher up. Residents carry water from Bench Fountain through the narrow lanes. The fountain’s open court provides room to set down a load and a recognizable meeting place on the rise.",
+      "description": "House fronts crowd the climb beside the eastern wall, giving way to terraced gardens higher up. Residents carry water from Bench Fountain through the narrow lanes. Around the fountain, an open court gives them room to turn and set down their loads on the rise.",
       "polygon": [
         [
           994,
@@ -534,7 +534,7 @@
     {
       "id": "bronze-market",
       "name": "Bronze Market",
-      "description": "Ashcrown’s main market forms a crooked ring around a stepped water basin. Permanent shops and roofed stalls stand beside the pitches of traveling sellers. Buyers can compare goods around the basin before continuing along Crownway toward the ceremonial hill.",
+      "description": "Ashcrown’s main market forms a crooked ring around a stepped water basin. Permanent shops and roofed stalls stand beside the pitches of traveling sellers, with buyers moving among them around the water. Crownway climbs from this trading square toward the public ceremonial hill.",
       "polygon": [
         [
           551,
@@ -665,7 +665,7 @@
     {
       "id": "kiln-hollow",
       "name": "Kiln Hollow",
-      "description": "Potters, other craftspeople and the merchants carrying their wares share short streets with crowded living quarters. Workshops cluster near Potters’ Well. Come here to look for household ceramics or speak directly with a maker about an order; merchants nearby handle larger consignments.",
+      "description": "Potters, other craftspeople and the merchants carrying their wares share short streets with crowded living quarters. Workshops cluster near Potters’ Well, between the makers’ doors and a walled garden. Household ceramics can be ordered directly from the potters; nearby merchants handle larger consignments.",
       "polygon": [
         [
           937,
@@ -918,7 +918,7 @@
         63
       ],
       "category": "Gate",
-      "description": "The great doors in the northern fortress wall mark the public limit of the approach to Varkhaz’s prison. Visitors can view the stronghold from the paving below; the gate does not offer ordinary entry.",
+      "description": "Great doors mark the public limit of the approach to Varkhaz’s former stronghold, now his prison. The paving below offers a view of the immense northern wall. Liberation observances take place in the courts farther down the hill; they do not open these doors to ordinary visitors.",
       "status": "design",
       "zone": "crown-wall",
       "origin": "design",
@@ -936,7 +936,7 @@
         228
       ],
       "category": "Monument",
-      "description": "This monument at the head of the long public stair commemorates the uprising that imprisoned Varkhaz in his own fortress. The surrounding courts host Ashcrown’s liberation observances and overlook the city below.",
+      "description": "At the head of the long public stair, the Liberation Pillar commemorates rebels imprisoning Varkhaz in his own fortress. The courts around it overlook the city that grew below the stronghold and host Ashcrown’s liberation observances. House Rhazek’s claim to descend from the uprising’s principal commander gives these ceremonies continuing political weight.",
       "status": "design",
       "zone": "the-liberation-courts",
       "origin": "design",
@@ -1008,7 +1008,7 @@
         338
       ],
       "category": "Gate",
-      "description": "This gate marks the climb from Crownway’s shops to the Liberation Courts. Follow the approach through it for the public monument, below the separate Closed Portal of the fortress.",
+      "description": "Observance Gate marks the climb from Crownway’s shops to the Liberation Courts and their public monument. It belongs to the ceremonial approach below the fortress; the separate Closed Portal marks the limit of ordinary access to Varkhaz’s prison.",
       "status": "design",
       "zone": "crownway",
       "origin": "design",
@@ -1243,7 +1243,7 @@
         52
       ],
       "category": "Great Wyrm prison",
-      "description": "The red Great Wyrm Varkhaz remains confined in the fortress from which he once ruled. After the five Great Wyrms killed Tiamat, dragonborn rebels captured him while he was wounded and took the stronghold. Ashcrown grew below it as an independent city.\n\nPresent-day confinement depends on maintained barriers, guards and restraints. It consumes skilled labor and supplies from the valley; Varkhaz remains an intelligent, dangerous captive. The Closed Portal provides a public view of the fortress. Access beyond it is restricted.",
+      "description": "Varkhaz, the Crownfire, remains imprisoned in the fortress from which the red Great Wyrm once ruled. Immense masonry rises above Ashcrown’s northern streets, with great doors facing the paved public approach. Beyond the Closed Portal lie restricted works whose barriers, guards and maintained restraints keep an intelligent ancient sovereign captive.\n\nAfter the five Great Wyrms killed Tiamat, rebels seized their wounded ruler in his own stronghold. Ashcrown’s liberation ceremonies remember that victory; its engineers, guards and supplying households sustain the confinement today. Varkhaz’s old wounds do not explain his continued imprisonment, and custody gives the city no reliable command over him. His release would expose his captors as well as their enemies to catastrophic danger. The public courts and fortress view convey the scale of Ashcrown’s victory without granting entry to the prison.",
       "aliases": [
         "Elder Wyrm prison",
         "Great Wyrm prison",

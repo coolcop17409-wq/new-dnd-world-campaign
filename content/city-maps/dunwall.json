@@ -5,7 +5,7 @@
   "state": "Dunwall · Veyran occupation",
   "region": "Orath",
   "parent_world_name": "Dunwall Crossing",
-  "summary": "Dunwall is a fortified bridge town and river port on the lower Dornal. The crossing connects farms and roads on both banks, while boats carry freight between the Drusk highlands, Allhaven and the southern coast. Grain enters through the southern gate and the riverside warehouses; ropeworkers, coopers and sail-menders serve the shipping below the bridge.\n\nDunwall was a free city until Veyr secured its submission with a promise to preserve the charter. An emergency military administration then suspended the council. The Old Charter Hall remains a familiar destination for petitioners, but the Bridge Gate Court now handles military dispatches and manifests. Civilian goods and occupation supplies use the same port, leaving local workers dependent on trade controlled by the force governing their city.",
+  "summary": "Dunwall is a fortified bridge town and river port on the lower Dornal. Its crossing joins farms and roads on both banks, while boats carry freight between Allhaven and Orath’s southern coast. High warehouse roofs line the downstream waterfront; above them, dockers and sail-menders live around open yards where canvas can be stretched against wall hooks. Ropeworkers and coopers supply the moorings from crooked courts farther uphill.\n\nOrdinary life continues around the crossing. Food stalls circle the tall stone in the Oval Market, with pedestrians inside and wagons around the edge. Gardeners share a well within the southern wall. In Northwall’s narrow yards, neighbors carry covered pots to bakers who sell the oven heat left after the day’s bread.\n\nDunwall was a free city until Veyr obtained its submission by promising to preserve the charter, then suspended its council through emergency military rule. Petitioners still follow the worn path to Old Charter Hall’s west steps. At Bridge Gate Court, military dispatches and manifests pass through the same narrow approach as civilian carriers. The port sustains local livelihoods and the occupation together; control of a crucial crossing has not made Veyr master of the whole river.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -132,7 +132,7 @@
     {
       "id": "wall-market",
       "name": "Westwall Shops",
-      "description": "Repair shops and covered scales line the narrow route from the western gate to the market. Valley carriers weigh their loads before continuing into the oval. A stopped cart can obstruct the approach, so teams leave space for following traffic while their goods are handled.",
+      "description": "Repair shops and covered scales line the narrow route from the western gate to the Oval Market. At Westgate Scales, a beam balance beneath a tiled awning weighs valley cartloads before sale. Teams waiting beside the shops share the confined approach with carriers still heading into the square.",
       "polygon": [
         [
           62,
@@ -746,7 +746,7 @@
         300
       ],
       "category": "Government",
-      "description": "Dunwall’s former council met in this hall above the market. Veyr promised to preserve the city charter when it obtained submission, then suspended the council under emergency military rule. Petitioners still come to the west steps, but current manifests and official dispatches go to Bridge Gate Court.",
+      "description": "Old Charter Hall stands above the market beside a garden, approached by a worn path across Petition Green to its west steps. Dunwall’s free-city council met here, and petitioners, messengers and clerks still use that familiar route.\n\nVeyr promised to preserve the city’s charter when it obtained submission, then suspended the council under emergency military administration. The hall’s surviving place in civic life does not restore that authority. Current manifests and military dispatches go to fortified Bridge Gate Court at the western bridgehead.",
       "status": "design",
       "zone": "charter-close",
       "origin": "design",
@@ -782,7 +782,7 @@
         469
       ],
       "category": "Commerce",
-      "description": "A beam balance beneath a tiled awning weighs valley cartloads on the western market approach. Drivers stop here before entering the trading oval and must leave room in the narrow lane.",
+      "description": "A beam balance beneath a tiled awning weighs valley cartloads on the western market approach. Drivers stop before entering the trading oval; the narrow lane leaves little standing space beside the scales for teams waiting their turn.",
       "status": "design",
       "zone": "wall-market",
       "origin": "design",
@@ -890,7 +890,7 @@
         398
       ],
       "category": "Transport",
-      "description": "This fortified bridge carries the road across the lower Dornal while boats pass beneath its arches. Gates control both ends, with teams queuing on the approaches. Together with the downstream port, the crossing lets Veyr move occupation supplies along routes also used by civilian trade.",
+      "description": "Dunwall’s fortified bridge carries the road across the lower Dornal while boats pass beneath its arches. Gates control both ends. Teams queue on the approaches, with Bridgehead Yard on the eastern road offering water and waiting space before the confined crossing. On the city side, Water Stair takes porters down beside the wall to boats below.\n\nTogether with the downstream port, the bridge gives Veyr a road and water route for occupation supplies, shared with civilian carriers. It is an important crossing rather than command of the entire watershed: ferries, lesser crossings and diversions exist, at greater cost or difficulty. No particular alternative route is established here.",
       "status": "established",
       "zone": "east-bridgehead",
       "origin": "existing",

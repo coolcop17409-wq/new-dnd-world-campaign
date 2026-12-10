@@ -5,7 +5,7 @@
   "state": "Crownsunder",
   "region": "Orath",
   "parent_world_name": "Caereth",
-  "summary": "Caereth is Crownsunder’s fortified inland capital. The royal stronghold stands on Crown Rock above a straight muster road, with older residential and trading lanes winding around it. Cavalry yards, livestock pens and farriers serve the eastern approaches. Noble households support a different trade in tailoring, jewelry repairs, hospitality and messages at court.\n\nCrownsunder emerged from the succession war with Ossent about eighty years ago. Its dynasty claims the old throne by hereditary right, while the Articles of Recognition require renewed guarantees to nobles and towns. Introductions and invitations matter at the palace, but much of the city runs on ordinary neighborhood relationships. Families choose their own guests for a Long Vigil, merchants arrange carriage at the Commercial Exchange, and drivers ask the eastern gate’s patrols about the road ahead.",
+  "summary": "Caereth is Crownsunder’s fortified inland capital. The royal stronghold stands on Crown Rock above a straight muster road, with older residential and trading lanes winding around it. Cavalry riders practice formations beside long stables; drovers bring animals to pens below the eastern wall, and smiths near the southern gate fit horseshoes and wheel rims. On the steps above the wagon routes, porters and messengers take the quieter pedestrian ways.\n\nNoble houses support tailors, linen workers, jewelers and couriers in the nearby courts. Servants bring worn coats, tablecloths and fittings for repair between receptions. Chapel Close supplies woven memorial bands and funeral lights, but households choose their own guests for a Long Vigil, including where family ties cross the border with Ossent. The Commercial Exchange serves everyday food and cloth shopping alongside freight introductions and messages.\n\nCrownsunder emerged from the succession war about eighty years ago. Its dynasty claims Ossent’s throne by hereditary right, while the Articles of Recognition require renewed guarantees to nobles and towns. That reliance on household and civic support is part of life beneath the fortified palace. Recognized introductions can help secure an audience; separate city houses, rural estates and royal rooms retain their own hosts, staff and knowledge.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "crown-rock",
       "name": "Crown Rock",
-      "description": "Crownsunder’s royal court occupies a separate fortified enclosure above Caereth. Invited visitors begin at the outer receiving courtyard, where staff check appointments and arrange escorts. The supervised arrival circle opens into the same reception area. An introduction from a recognized household can help arrange an audience, but access beyond reception depends on that appointment.",
+      "description": "Crownsunder’s royal court occupies a separate fortified enclosure above Caereth. Invited visitors begin at the outer receiving courtyard, where staff check appointments and arrange escorts. The guarded chamber containing the arrival circle adjoins that receiving courtyard. An introduction from a recognized household can help arrange an audience, but access beyond reception depends on that appointment.",
       "polygon": [
         [
           548,
@@ -89,7 +89,7 @@
     {
       "id": "court-district",
       "name": "Court district",
-      "description": "Noble families keep city houses, enclosed gardens and receiving rooms near the court. Lady Elara Rethwyn’s townhouse serves her business in the capital; her rural manor lies several road days southwest. Visitors should arrange which household will receive them rather than assume an invitation or news has reached both residences.",
+      "description": "Noble families keep city houses, enclosed gardens and receiving rooms near the court. Lady Elara Rethwyn’s townhouse serves her business in the capital; her rural manor lies roughly two normal road days southwest. The two residences have separate staff and visitors, and an invitation or news delivered to one has not necessarily reached the other.",
       "polygon": [
         [
           860,
@@ -140,7 +140,7 @@
     {
       "id": "northwest-road-ward",
       "name": "Northwest Road Ward",
-      "description": "Inn yards and packers serve travelers taking the upland road around the citadel rock. Teams can be stabled and baggage transferred from wagons to riding or pack animals. Ask here about a suitable load before choosing a route through the ridges.",
+      "description": "Inn yards and packers serve the upland road around the citadel rock. Teams are stabled here while baggage moves from wagons to riding or pack animals. At the Upland Carters’ Inn, travelers arrange a load suited to the ridge routes before leaving the city’s wagon yards behind.",
       "polygon": [
         [
           201,
@@ -426,7 +426,7 @@
     {
       "id": "eastwatch",
       "name": "Eastwatch",
-      "description": "Patrols, supply carts and visitors to nearby farms share Caereth’s fortified eastern approach. The gate staff can report current interruptions on the road toward Veyr. This district is Caereth’s Eastwatch ward, distinct from the Veyran city of Eastwatch.",
+      "description": "Patrols, supply carts and visitors to nearby farms share Caereth’s fortified eastern approach. Gate staff can report current interruptions on the road toward Veyr. This is Caereth’s Eastwatch ward, distinct from the separate inland city of Eastwatch; that city’s sovereignty remains unresolved in the geographic register.",
       "polygon": [
         [
           1121,
@@ -830,7 +830,7 @@
         121
       ],
       "category": "Royal palace",
-      "description": "Crownsunder’s dynasty governs from this fortified palace on Crown Rock. Its claim to Ossent’s throne rests on hereditary right, while its local authority is constrained by the Articles of Recognition. On Day 315, Elara’s household arranged a private council-chamber audience for the party and witnesses; reception began in the guarded outer court.",
+      "description": "Crownsunder’s dynasty governs from this fortified palace on Crown Rock above the city’s muster road. Its hereditary claim reaches toward Ossent’s throne, while the Articles of Recognition bind each monarch to renewed guarantees for nobles and towns. Invited visitors enter through the guarded outer receiving courtyard and are escorted to the chambers appropriate to their appointment.\n\nKnown history: On Day 315, Elara’s household arranged a private council-chamber audience for the party and accompanying witnesses. A security councillor and secretary received them; the monarch was not personally present.",
       "status": "established",
       "zone": "crown-rock",
       "origin": "existing",
@@ -867,7 +867,7 @@
         244
       ],
       "category": "Palace chamber",
-      "description": "Caereth’s supervised inbound teleportation circle stands off the outer royal receiving courtyard. Palace security requests advance coordination. On Day 404, guards identified V and Elara after their arrival from Blackthorn and escorted them through reception; circle use did not grant unrestricted palace access.",
+      "description": "A permanent inbound teleportation circle occupies this guarded chamber off the outer royal receiving courtyard. Its ten-foot ring of inscribed sigils is inset into the stone floor. Palace security requests advance coordination and controls onward access from the arrival room.\n\nKnown history: V inspected the circle under escort and learned its sequence on Day 386; this did not make the sequence public. On Day 404, V and Elara arrived from Blackthorn, were identified by the guards and escorted through reception. Neither visit granted unrestricted access to the palace.",
       "status": "established",
       "zone": "crown-rock",
       "origin": "existing",
@@ -885,7 +885,7 @@
         193
       ],
       "category": "Residence",
-      "description": "Lady Elara Rethwyn receives callers and conducts capital business from this townhouse in the court district. Her rural manor is a separate residence several road days southwest; confirm which house she is using before arranging a visit.",
+      "description": "Lady Elara Rethwyn receives callers and conducts capital business from this townhouse in the court district. Her rural manor is a separate residence roughly two normal road days southwest, with its own staff. A visit or message belongs to the particular house receiving it.",
       "status": "established",
       "zone": "court-district",
       "origin": "existing",
@@ -904,7 +904,7 @@
         185
       ],
       "category": "Residence",
-      "description": "Rennic Halewood receives callers by arrangement at this private home within walking distance of the Rethwyn city house.",
+      "description": "Rennic Halewood, a retired independent expedition mage, receives callers by arrangement at this private home within walking distance of the Rethwyn city house.",
       "status": "established",
       "zone": "court-district",
       "origin": "existing",
@@ -958,7 +958,7 @@
         364
       ],
       "category": "Hospice",
-      "description": "Mercy Steps Hospice provides patient care and nursing supplies in Caereth. The party identified its work during the Day 228 city inquiry. Its precise street address remains unconfirmed.",
+      "description": "Mercy Steps Hospice provides patient care and nursing supplies in Caereth. Its precise street address remains unconfirmed.\n\nKnown history: The party identified its work during the Day 228 city inquiry.",
       "status": "established",
       "zone": "chapel-close",
       "origin": "existing",
@@ -995,7 +995,7 @@
         396
       ],
       "category": "Workshop",
-      "description": "Courtlock Repairs maintains locks and strongboxes for court households and other customers. The business was identified on Day 228; its exact shopfront remains unconfirmed.",
+      "description": "Courtlock Repairs maintains locks and strongboxes for court households and other Caereth customers. Its exact shopfront remains unconfirmed.\n\nKnown history: The business was identified on Day 228.",
       "status": "established",
       "zone": "petitioners-rise",
       "origin": "existing",
@@ -1050,7 +1050,7 @@
         498
       ],
       "category": "Workshop",
-      "description": "Nightglass Optics repairs watch lanterns and night glasses for ordinary customers and people serving on watch. Its trade was identified on Day 228, but the exact address remains unconfirmed.",
+      "description": "Nightglass Optics repairs watch lanterns and night glasses for ordinary customers and people serving on watch. Its exact Caereth address remains unconfirmed.\n\nKnown history: The party identified the trade on Day 228.",
       "status": "established",
       "zone": "muster-court",
       "origin": "existing",
@@ -1069,7 +1069,7 @@
         346
       ],
       "category": "Artisans’ court",
-      "description": "This enclosed craft court contains the Copper Thimble sewing shop. The party walked here from Elara’s city house on Day 227; it is a known stop for household sewing work.",
+      "description": "The Copper Thimble sewing shop faces this enclosed craft court in Caereth’s Court Stitchers district. Clothing, table linen and household repairs bring customers to the shop.\n\nKnown history: The party walked here from Elara’s city house on Day 227.",
       "status": "established",
       "zone": "court-stitchers",
       "origin": "existing",
@@ -1106,7 +1106,7 @@
         350
       ],
       "category": "Jeweler",
-      "description": "This Caereth jeweler replaces worn clasps and repairs family silver. The party learned the business’s name on Day 314. Its address remains unrecorded.",
+      "description": "Gilt Thread Repairs replaces worn clasps and repairs family silver in Caereth. Its address remains unrecorded.\n\nKnown history: The party learned the jeweler’s name on Day 314.",
       "status": "established",
       "zone": "court-stitchers",
       "origin": "existing",
@@ -1125,7 +1125,7 @@
         473
       ],
       "category": "City gate",
-      "description": "Patrol horses, supply carts and travelers to the nearby farms use this fortified eastern gate. Ask the officers on duty about current road interruptions before leaving the walls.",
+      "description": "Patrol horses, supply carts and travelers to nearby farms pass through this fortified eastern gate. Officers on duty can report current interruptions on the road beyond the walls.",
       "status": "design",
       "zone": "eastwatch",
       "origin": "design",
@@ -1143,7 +1143,7 @@
         485
       ],
       "category": "Workshop",
-      "description": "Westbank Rigging supplies tow ropes, lifting tackle and replacement fittings. The party identified this independent business on Day 228; its street address remains unconfirmed.",
+      "description": "Westbank Rigging is an independent Caereth supplier of tow ropes, lifting tackle and replacement fittings. Its street address remains unconfirmed.\n\nKnown history: The party identified the business on Day 228.",
       "status": "established",
       "zone": "bankfoot",
       "origin": "existing",
@@ -1162,7 +1162,7 @@
         466
       ],
       "category": "Builders' yard",
-      "description": "Highspan rents braces and rigging to Caereth’s masons. The business was identified on Day 228. Its collection point remains unconfirmed, so arrange that before sending a wagon for bulky equipment.",
+      "description": "Highspan rents braces and rigging to Caereth’s masons. Its collection point remains unconfirmed, a necessary detail before sending a wagon for bulky equipment.\n\nKnown history: The business was identified on Day 228.",
       "status": "established",
       "zone": "bankfoot",
       "origin": "existing",
@@ -1181,7 +1181,7 @@
         475
       ],
       "category": "Workshop",
-      "description": "Copper Dial repairs small clockwork and lamps made to burn for measured intervals. The party identified the business on Day 228; its exact address remains unconfirmed.",
+      "description": "Copper Dial repairs small clockwork and lamps made to burn for measured intervals. Its exact address in Caereth remains unconfirmed.\n\nKnown history: The party identified the business on Day 228.",
       "status": "established",
       "zone": "lantern-streets",
       "origin": "existing",
@@ -1200,7 +1200,7 @@
         489
       ],
       "category": "Lamplighter",
-      "description": "Lantern & Lens replaces glass in public and household lanterns. The business is known from the Day 228 inquiry, though its precise address remains unrecorded.",
+      "description": "Lantern & Lens replaces glass in Caereth’s public and household lanterns. Its precise address remains unrecorded.\n\nKnown history: The business became known to the party during the Day 228 inquiry.",
       "status": "established",
       "zone": "lantern-streets",
       "origin": "existing",
@@ -1237,7 +1237,7 @@
         593
       ],
       "category": "Courier",
-      "description": "This desk arranges local messages and onward carriage through available connections. On Day 228 a dispatch used an Orsaven-homed pigeon; other legs used a Tarnford connection and local runner toward Blackthorn, or a courier from Orsaven toward Miregate. Ask about the entire route and confirmation of receipt; sending the first leg does not prove final delivery.",
+      "description": "The Commercial Exchange’s courier desk arranges local messages and onward carriage through available connections. A route can combine a bird’s home loft with further carriers; dispatch on the first leg does not confirm delivery at the destination.\n\nKnown history: On Day 228, an Orsaven-homed pigeon carried the party’s letters for onward forwarding. One route continued through a Tarnford connection and a local runner toward Blackthorn; the other used an ordinary courier from Orsaven toward Miregate. The first dispatch alone established no final receipt.",
       "status": "established",
       "zone": "commercial-exchange",
       "origin": "existing",
@@ -1256,7 +1256,7 @@
         606
       ],
       "category": "Guildhall",
-      "description": "The chartered guild holds public meetings here beside a courtyard and records room. On Day 315, the organizer arranged a quartermaster consultation for the party. Access to records or the armory requires the guild’s separate permission.",
+      "description": "The chartered guild holds public meetings in this hall beside a courtyard and records room. Access to records or the armory requires the guild’s separate permission.\n\nKnown history: On Day 315, the organizer arranged a quartermaster consultation for the party. Later that day, a peaceful public meeting adopted a bounded equipment-release protocol: the guild retained the armory’s keys and stock, and the private commander withdrew his unilateral seizure demand. The guild endorsed V and House Vaishnavi for the negotiated resolution; this created no permanent political seat or general authority over the stores.",
       "status": "established",
       "zone": "commercial-exchange",
       "origin": "existing",
@@ -1293,7 +1293,7 @@
         714
       ],
       "category": "Coach yard",
-      "description": "King’s Road Carters offers coach repairs, pack transport and baggage space. These services were identified on Day 228; the premises have no confirmed street address.",
+      "description": "King’s Road Carters offers coach repairs, pack transport and baggage space in Caereth. The premises have no confirmed street address.\n\nKnown history: These services were identified on Day 228.",
       "status": "established",
       "zone": "stableward",
       "origin": "existing",
@@ -1366,7 +1366,7 @@
         740
       ],
       "category": "Boot shop",
-      "description": "Quiet Heel repairs everyday courier shoes and fits softer soles. The party learned of it on Day 228; the exact address remains unrecorded.",
+      "description": "Quiet Heel repairs everyday courier shoes and fits softer soles in Caereth. The exact address remains unrecorded.\n\nKnown history: The party learned of the business on Day 228.",
       "status": "established",
       "zone": "southgate-steps",
       "origin": "existing",
@@ -1398,7 +1398,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "The coach road southwest from Caereth narrows to an estate track near Rethwyn’s rural manor. Played travel has taken roughly two days, depending on departure time. The party left the manor at dawn on Day 226 and reached Caereth late on Day 227; a midday city departure on Day 229 reached the manor late in the morning on Day 231. Northeast returns on Days 313–314 and 384–385 reached Elara’s city house late on the second afternoon.",
+      "description": "The coach road southwest from Caereth narrows to an estate track near Rethwyn’s rural manor. Played journeys support roughly two normal travel days; a later departure can spread the trip across parts of three calendar days.\n\nKnown history: The party left the manor at dawn on Day 226 and reached Caereth late on Day 227. A midday city departure on Day 229 reached the manor late in the morning on Day 231. Northeast returns on Days 313–314 and 384–385 reached Elara’s city house late on the second afternoon.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Caereth–manor farm road",
@@ -1412,7 +1412,7 @@
       "category": "District",
       "zone": "commercial-exchange",
       "xy": null,
-      "description": "Caereth’s Commercial Exchange connects market shoppers with freight factors and carriers. River freight factor Mila Sarn met the party here on the morning of Day 229. It remains a place to ask about carriage and compare terms for moving goods.",
+      "description": "Caereth’s Commercial Exchange connects market shoppers with freight factors and carriers. It offers contacts and terms for moving goods alongside everyday purchases.\n\nKnown history: River freight factor Mila Sarn met the party here on the morning of Day 229.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Commercial exchange",
@@ -1426,7 +1426,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Greywall is a Caereth builder and a known contact for dressed Blackthorn stone. Selda Berrow has discussed sound grade samples, available stock and delivery costs. Those talks do not guarantee a new order, and the premises remain unplaced.",
+      "description": "Greywall is a Caereth builder and a known contact for dressed Blackthorn stone. Its premises remain unplaced; earlier discussions do not guarantee a new order.\n\nKnown history: On Day 228, Selda Berrow discussed sound grade samples, available unreserved stock and delivery costs as conditions of any purchase.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Greywall Masonry Consortium",
@@ -1440,7 +1440,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Crownstep considers premium architectural stone for conservation work. Tavren Fells has asked about suitable cuts, finishes, samples and carriage terms. Its premises remain unplaced; a future purchase would need a separate agreement.",
+      "description": "Crownstep considers premium architectural stone for conservation work. Its Caereth premises remain unplaced, and a future purchase needs its own agreement.\n\nKnown history: On Day 228, Tavren Fells discussed suitable cuts, finishes, samples and carriage terms with the party.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Crownstep Restoration Atelier",
@@ -1454,7 +1454,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Westgate is a Caereth contact for ordinary sawn construction timber. Mira Cett has discussed straightness, moisture and delivered cost. The earlier talks establish a contact, without guaranteeing another order or fixing the workshop’s address.",
+      "description": "Westgate is a Caereth contact for ordinary sawn construction timber. The workshop’s address remains unrecorded, and the established contact gives no guarantee of another order.\n\nKnown history: On Day 228, Mira Cett discussed straightness, moisture and delivered cost as conditions of a purchase.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Westgate Wheelwrights",

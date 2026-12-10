@@ -5,7 +5,7 @@
   "state": "Lastlight",
   "region": "Namarra",
   "parent_world_name": "Dawnrest",
-  "summary": "Dawnrest grew around Lathander’s final sanctuary in Lastlight. After Lathander died about three centuries ago, soldiers, displaced families and former clergy took refuge at the place where his light had last shone. Pilgrims still gather at daybreak, but his ordinary clergy no longer receive spells from him. Hospices, schools, kitchens and rebuilding work carry on the refuge’s traditions.\n\nThe harbor brings newcomers and the food needed to support them. Talassar is Lastlight’s nearest major mainland trading partner, with Charter Coast shipping providing another connection. Deep freight quays supply the grain exchanges; shallow boats use the rocky Old Harbor. Residents, defenders and sanctuary custodians share responsibility for Lastlight’s government. At Dawnrest’s Common Hall they face a recurring question: how to sustain the promise of shelter when ships bring more hungry people than the stores can easily feed.",
+  "summary": "Dawnrest is Lastlight’s harbor city, rising from working quays toward the terraced courts of Lathander’s final sanctuary. Pilgrims gather on the broad approach at daybreak; households seeking quieter remembrance take the planted walks above the sanctuary roofs. Below, inns and scribes line Dawnway, and hospices enclose sheltered gardens near the east road.\n\nLathander died in battle about three centuries ago. Soldiers, displaced families and former clergy took refuge where his light had last shone, forming the community from which Lastlight grew. His ordinary clergy no longer receive spells from him. Teaching, care and rebuilding continue the refuge’s traditions, while First Meal Hall offers emergency food before questions of work, payment or permanent residence.\n\nThe harbor sustains that promise. Shallow boats use the rocky Old Harbor; deeper freight berths supply grain buyers, kitchens and bakehouses uphill. Talassar is the nearest major mainland trading partner, with Charter Coast shipping providing another connection. New arrivals also make homes among older households in New Hearths, sharing oven space and neighborhood news. Residents, defenders and sanctuary custodians share responsibility for government, and the Common Hall hears the continuing arguments over contributions, supplies and hospitality.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -1173,7 +1173,7 @@
         776,
         196
       ],
-      "description": "This sanctuary marks the place where Lathander’s light last shone. After his death, soldiers, displaced households and former clergy gathered here for shelter; their refuge became Lastlight. Pilgrims still assemble on the broad approach at daybreak. The god’s ordinary clergy lost their spells when he died, and the surviving traditions emphasize remembrance, teaching and practical care.",
+      "description": "Lathander’s final sanctuary stands within terraced courts above Dawnrest, marking the place where his light last shone. Pilgrims gather on its broad approach at daybreak. The Garden of First Light offers quiet seats nearby, while household remembrance continues on planted terraces above the roofs.\n\nAfter the god died in battle about three centuries ago, soldiers, displaced households and former clergy found refuge here. Their community became Lastlight. His ordinary clergy lost their spells, but remembrance, teaching and practical care survived. The founding-anniversary Names at Dawn readings name the dead and places rebuilt; what a community chooses to remember matters alongside the shelter it offers now. Dawnrest’s hospices and First Meal Hall carry that founding obligation into ordinary life below the sanctuary.",
       "status": "established",
       "zone": "final-sanctuary",
       "origin": "existing",
@@ -1246,7 +1246,7 @@
         1132,
         444
       ],
-      "description": "Hungry arrivals are offered a first meal in this hall beside the hospice gardens. Kitchen workers depend on grain, carriage and supplies from the waterfront. Emergency food is part of Lastlight’s refuge tradition, before questions of work or permanent residence.",
+      "description": "Hungry arrivals receive a first meal in this hall beside the hospice gardens. Kitchen workers rely on grain and supplies brought up from the waterfront. Lastlight’s emergency welcome comes before questions of payment, work or permanent residence; it does not require compulsory labor. The neighboring hospice court leads to receiving areas and places to rest.",
       "status": "design",
       "zone": "the-hospices",
       "origin": "design",
@@ -1390,7 +1390,7 @@
         610,
         800
       ],
-      "description": "Carts deliver to narrow stores beside the channel’s tidal lower reach. Space for a loaded team to turn is limited, so drivers need to identify the right store before entering.",
+      "description": "Narrow stores crowd the channel’s tidal lower reach. Carts deliver here with little room for a loaded team to turn. Above the tidal reach, pedestrians use Red Roof Crossing, separate from this confined loading ground.",
       "status": "design",
       "zone": "millstream",
       "origin": "design",

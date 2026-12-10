@@ -1,731 +1,838 @@
 {
   "summary": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ee57c84413882dbd9c6ccdf30c4e24a5d41290e498239817df058ddd8aaaee85",
+    "sha256": "186ef9bf6145ebff9910cf0bdb10beba24d142bfdaaaf5bccb7642f54c880da7",
+    "decision": "revised",
     "source": [
-      "content/city-maps/bellhaven.json#summary",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "35b73e64cd83595088a1fe2514c0cf7c17637ece2a089b0bfe3def66db8a63c9",
-    "sha256": "ee57c84413882dbd9c6ccdf30c4e24a5d41290e498239817df058ddd8aaaee85",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
-      "identity": "Bellhaven is the harbor seat of the Bellwether Coast, a halfling state on the Avel Sea.",
-      "useful_detail": "Above it, merchants, pilots and masters meet prospective backers in the Terrace Gardens to arrange shares in coming voyages.",
-      "review_note": "Identifies the halfling harbor state, fog signal, pilot work and voyage share arrangements."
+      "identity": "Bellhaven rises steeply from the Avel Sea beneath the headland bell that gave the Bellwether Coast its name.",
+      "useful_detail": "inexpensive apprentice bunks at the inn within hearing of the bell",
+      "review_note": "The overview connects coastal sound, steep streets, maritime skills, household trade and unequal voyage partnerships using established detail."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "summary",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 5.0,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 97.5,
+    "failed_tests": []
   },
   "district:bell-head": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "998601b566c9bd69a03b00a854ebc76a6e9d21ed9889a84289eac478f4bf59db",
+    "sha256": "654408bea1b40c9a8725cb3f9040ba56ed57950a19c4d6256c5b4f7985cf76a5",
+    "decision": "revised",
     "source": [
-      "content/city-maps/bellhaven.json#district:bell-head",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "4b53824605fa89da84653244f224272f1561e215903d6520c74f0c78ad677dab",
-    "sha256": "998601b566c9bd69a03b00a854ebc76a6e9d21ed9889a84289eac478f4bf59db",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "An exposed shoulder of rock holds Bellhaven’s historic harbor bell and watch.",
-      "useful_detail": "The path climbs from the sheltered slips onto the exposed headland.",
-      "review_note": "Replaces an unspecified difference in conditions with the supported climb from sheltered slips to exposed rock."
+      "useful_detail": "using a winding path with recesses at its turns",
+      "review_note": "Exposure, sound and relief travel make the headland tangible. The final foot-traffic observation is less necessary than the preceding concrete details."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:bell-head",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ],
-    "initial_review_status": "needs-correction"
+    "total": 91.0,
+    "failed_tests": []
   },
   "district:pilots-steps": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "675f11dfe05860b4293d58386b4a43ba82ec87292a1b368c6dc1af3af4f2c527",
+    "sha256": "d27e8576b056bafea55fcfd0e27c99267a4a856ebf7c2760b5980009fc605aff",
+    "decision": "revised",
     "source": [
-      "content/city-maps/bellhaven.json#district:pilots-steps",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "08b91b57b175b37216ce942ccaca85d77439d30462ee585409106cb39a724e52",
-    "sha256": "675f11dfe05860b4293d58386b4a43ba82ec87292a1b368c6dc1af3af4f2c527",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Pilot companies keep boats and watches at the foot of the bell hill.",
-      "useful_detail": "Ask here for a pilot before taking a laden vessel through an unfamiliar approach.",
-      "review_note": "Restores the long pilot apprenticeship while preserving boats, channels and changing tides."
+      "useful_detail": "long apprenticeships teach the harbor’s channels and the effect of a falling tide",
+      "review_note": "The landing joins ordinary watches to the reason pilots matter. It does not imply that a bell alone makes the entrance safe."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:pilots-steps",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ],
-    "initial_review_status": "needs-correction"
+    "total": 93.5,
+    "failed_tests": []
   },
   "district:west-cliff-lanes": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#district:west-cliff-lanes",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e2c237033ee1c7a2b4e9b7ee1f3e02225765c10d4b9de49bdf9a662872d3d769",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d1759c477fac211b60ce68ff6491acf3cd94e82ff018fbd6d42708334b105cbf",
     "sha256": "d1759c477fac211b60ce68ff6491acf3cd94e82ff018fbd6d42708334b105cbf",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Steep switchbacks link the quay to sailors’ lodgings and hillside houses.",
-      "useful_detail": "The Switchback Inn offers inexpensive bunks within hearing of the headland bell.",
-      "review_note": "Connects steep residential paths, sailors' lodgings and the affordable inn."
+      "useful_detail": "Water carriers and provision sellers climb the same paths",
+      "review_note": "Shared uphill work and lodging give these residential switchbacks a recognizable daily rhythm."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:west-cliff-lanes",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:quayside": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "78d5083feca1575c33badbb58e2b3ce8de6778bbd3ab719991cb1459b1a06c19",
+    "sha256": "2901648c7880cf8041120984c8ee3b06413b51511198beec62183fd3fe675c5a",
+    "decision": "revised",
     "source": [
-      "content/city-maps/bellhaven.json#district:quayside",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "571594ad43a572d335f22d44b84aa649b65adbe36998b4c22ac5ef7553457f15",
-    "sha256": "78d5083feca1575c33badbb58e2b3ce8de6778bbd3ab719991cb1459b1a06c19",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Short piers feed shore sheds and the narrow warehouse road.",
-      "useful_detail": "Several crews may need the same landing at once, so an obstructed road can delay ships throughout the working harbor.",
-      "review_note": "Explains cargo moving through short piers, sheds and a confined warehouse road."
+      "useful_detail": "inland carters collect it from the road behind them",
+      "review_note": "The revised orientation agrees with the Main Wharf and shows the compact strip between land and water."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:quayside",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "district:slipway-ward": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#district:slipway-ward",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "45ea399e8175e5f3881b3d6e510a9fd5d77dfb5f1ab1f9b202a64a5767ae41d3",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "0f62ed80db50b9fac330a6658efd919e29db2072093c13d715c279159d7d20de",
     "sha256": "0f62ed80db50b9fac330a6658efd919e29db2072093c13d715c279159d7d20de",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Open slipways and workshops occupy the harbor edge.",
-      "useful_detail": "At the Hull Cradle, owners and repairers can inspect the keel and underwater planking together before agreeing what work is needed.",
-      "review_note": "Defines the repair shore and the ability to inspect a hull above the tide."
+      "useful_detail": "inspect the keel and underwater planking together",
+      "review_note": "The raised boats and joint inspection convey skilled work and its ordinary consequences."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:slipway-ward",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "district:east-mole": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#district:east-mole",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "e4f6df6217796741dbe97bccc0c15eaa1685cfe4a49611f94ad663a687625c48",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e2aac7667a508c207bf2f33d2ad2f5ca38bfbeb70ea7a2934c6c0b179e2a3e3a",
     "sha256": "e2aac7667a508c207bf2f33d2ad2f5ca38bfbeb70ea7a2934c6c0b179e2a3e3a",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "The eastern headland has its own entrance watch and a sheltered working quay.",
-      "useful_detail": "News about the harbor approach can reach the watch through this quieter landing.",
-      "review_note": "Retains the independent eastern entrance watch, landing and relief supply route."
+      "useful_detail": "Relief crews land here clear of the main freight piers",
+      "review_note": "A distinct quieter approach explains the relationship among landing, supply house and beacon watch."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:east-mole",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "district:fishwives-rise": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#district:fishwives-rise",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "b4649969a6e7ac22c0bd9d99749978822b31a91f7fef4d1379066513bf990563",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "57a3533abfaf756641144548080da3db0a1042a329287e9b03bdfaccb336440e",
     "sha256": "57a3533abfaf756641144548080da3db0a1042a329287e9b03bdfaccb336440e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Fish dealers live and trade along the steep lanes above the quay.",
-      "useful_detail": "Basket Court gathers sellers where several residential lanes meet.",
-      "review_note": "Connects fish dealers' homes and household sales uphill from the waterfront."
+      "useful_detail": "smaller catches go uphill in baskets",
+      "review_note": "Load size, slope and household customers explain the district beyond a generic fish market."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:fishwives-rise",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "district:guild-stair": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#district:guild-stair",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "dd7ccd2ae874268f89967ebd096fcfeef32a3d7caf193ed3da8e60864ade9aba",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "a4c24dda979895eefbe4ce8eb474833f5b369d78f729b1f689dcaa5c14673c50",
     "sha256": "a4c24dda979895eefbe4ce8eb474833f5b369d78f729b1f689dcaa5c14673c50",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "A paved climb joins Bellhaven’s working waterfront to its civic halls.",
-      "useful_detail": "The Harbor Council Hall receives coastal business here, including disputes involving berths, pilots and voyage debts.",
-      "review_note": "Names the climb to coastal government and the harbor disputes heard there."
+      "useful_detail": "Pilot apprentices, petitioners and merchants share the benches",
+      "review_note": "The ascent and waiting users give this government district a public face without overexplaining procedures."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:guild-stair",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "district:gate-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#district:gate-market",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "be27c3b5e743f30f93e1abe45e7319e0a89ebf668c0f484b48f06c7554142645",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "f2223b7c856b6c8acb3d2d0979b4f26596e692ab47130d6abb48a96bfa33084d",
     "sha256": "f2223b7c856b6c8acb3d2d0979b4f26596e692ab47130d6abb48a96bfa33084d",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "The inland road reaches a sailors’ market just inside the south gate.",
-      "useful_detail": "Crews can buy here before carrying goods down to their vessels; departing carters use the same market.",
-      "review_note": "Identifies inland provisions and practical supplies for outgoing crews."
+      "useful_detail": "Pack trains bring fruit and provisions",
+      "review_note": "The inland-to-harbor route and mixed sailor/carter customers distinguish this supplies market from the quays."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:gate-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.5,
+    "failed_tests": []
   },
   "district:terrace-gardens": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#district:terrace-gardens",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "431a2669e0a48d200e79ec3c33cf23af4fb03b55948501af0f132a5a359c87ea",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "9db4dc1d89882c6896fa3a97b6ff0beb0b2f2f0ea371ac00e9763ef7ee28cb3e",
     "sha256": "9db4dc1d89882c6896fa3a97b6ff0beb0b2f2f0ea371ac00e9763ef7ee28cb3e",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Larger homes and enclosed courtyards overlook the harbor above the working shore.",
-      "useful_detail": "The Fountain Terraces provide a quieter place for those discussions than the freight quays.",
-      "review_note": "Explains private voyage finance and shared ownership without implying guaranteed backing."
+      "useful_detail": "divide the costs and ownership of a voyage",
+      "review_note": "Homes and quiet courts provide a legible social setting for the coast's shared ventures."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "district:terrace-gardens",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 4.5,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:headland-bell": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "73fcd2286038323ffb606dd53865a8a5dcff9de1d78121e010522aba83e23134",
+    "sha256": "1510eb8a1bc6bbd24ed2a7b637cdac28d6e134238cbf4e801cd1fa98052f69f1",
+    "decision": "revised",
     "source": [
-      "content/city-maps/bellhaven.json#location:headland-bell",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
     ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "18d8f388517c79b0d8a48acc0253c8b73ba5ebb5db3e3ec86ae5ee7d9f81bb67",
-    "sha256": "73fcd2286038323ffb606dd53865a8a5dcff9de1d78121e010522aba83e23134",
-    "failed_tests": [],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
-      "identity": "The fog bell above the harbor mouth gave the Bellwether Coast its name.",
-      "useful_detail": "Keepers sound it when vessels need a bearing through poor visibility; pilot boats operate from the landings below.",
-      "review_note": "Keeps the name-giving fog signal and pilot landings below it."
+      "identity": "The Headland Bell stands above Bellhaven’s harbor mouth on an exposed shoulder of rock.",
+      "useful_detail": "The bell provides a bearing; the pilots’ long-learned knowledge",
+      "review_note": "A strong landmark with public historical meaning, visible approach and a clear limit to its navigational role. The final synthesis slightly repeats the opening."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:headland-bell",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 5.0,
+      "A03": 5.0,
+      "A04": 4.5,
+      "A05": 5.0,
+      "A06": 5.0,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 4.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 95.5,
+    "failed_tests": []
   },
   "location:bell-walk": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:bell-walk",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "3f9c0b1de49f5422edfc50dc2d05cc561c814b3628c7291d8fba1d00c2574b50",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "4e21f24f5751309f33db9c9606e3281ff9b54052c7329089e01e574a189d93fa",
     "sha256": "4e21f24f5751309f33db9c9606e3281ff9b54052c7329089e01e574a189d93fa",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "This winding path connects the waterfront to the headland bell.",
       "useful_detail": "In fog, the bell can be heard before its keepers come into view.",
-      "review_note": "Removes the unestablished tower; retains relief crews, passing recesses and an audible fog bell."
+      "review_note": "The recesses and fog sound make a compact route both recognizable and usable."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:bell-walk",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ],
-    "initial_review_status": "needs-correction"
+    "total": 94.0,
+    "failed_tests": []
   },
   "location:pilot-landing": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:pilot-landing",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "bb5eb0e9eedc545bd4bbf9f1f0c157220b8d0702225da93213f4708b114fb1de",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "efc09cc878321b8c05f849c0544dffe6965dbc3118bbf515b17e5964e50484b3",
     "sha256": "efc09cc878321b8c05f849c0544dffe6965dbc3118bbf515b17e5964e50484b3",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Pilot companies keep boats and post their watches at this low quay beneath the bell hill.",
-      "useful_detail": "Skippers can find a crew here to meet or guide a vessel through the harbor entrance.",
-      "review_note": "Identifies the pilots' boats and watches at the low quay."
+      "useful_detail": "at this low quay beneath the bell hill",
+      "review_note": "A short entry states place, users and service without implying universal availability or a safe passage guarantee."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:pilot-landing",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 5.0,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   },
   "location:switchback-inn": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:switchback-inn",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "9b9504d02d75b674a10996f34abd599758cd5ff83c1820df7c6eff1bb2a5a17e",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "718e80d9cf2c7f0cc80d12b84e46a0b20b5c514661e1e651c096998386238abf",
     "sha256": "718e80d9cf2c7f0cc80d12b84e46a0b20b5c514661e1e651c096998386238abf",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "The inn at the hillside bend serves meals to returning crews and offers cheap bunks to apprentices.",
-      "useful_detail": "The headland bell remains audible here, and the switchback leads straight down toward the boats.",
-      "review_note": "Keeps meals, apprentice bunks and the direct path down to boats."
+      "useful_detail": "cheap bunks to apprentices",
+      "review_note": "Price level, patrons, audible bell and downhill boat access make an ordinary inn locally memorable."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:switchback-inn",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 93.0,
+    "failed_tests": []
   },
   "location:main-wharf": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:main-wharf",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "cf58f72fd606fa37a90c90f9adc55cf68419e31e2f1fb5b9a3540c27836c1906",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e2358f7a006c02b4cb0ea03390742a678836bcc6d942fe72640e94adbf82f9ac",
     "sha256": "e2358f7a006c02b4cb0ea03390742a678836bcc6d942fe72640e94adbf82f9ac",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Short piers connect moored vessels to long shore sheds.",
-      "useful_detail": "Porters carry cargo across this short route, while inland carters collect it from the warehouse road behind the sheds.",
-      "review_note": "Describes the short cargo carry between vessels, shore sheds and collecting carts."
+      "useful_detail": "inland carters collect it from the warehouse road behind the sheds",
+      "review_note": "The concise arrangement separates waterfront porters from inland cart collection and matches the district."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:main-wharf",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.0,
+    "failed_tests": []
   },
   "location:hull-cradle": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:hull-cradle",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "cc83903bf0031c0196705ad5f6dbc8cf54c9f44e48e4da1d14f89b055dbda6c4",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "ece0a365629bd32b2f5456f3b220232135e1d28b444d2809d8c2f98d40e62a07",
     "sha256": "ece0a365629bd32b2f5456f3b220232135e1d28b444d2809d8c2f98d40e62a07",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Timber frames hold boats clear of the tide for building and repairs.",
-      "useful_detail": "Crews can reach the keel and inspect planking that would normally be underwater.",
-      "review_note": "Explains the timber support and access to normally submerged planking."
+      "useful_detail": "inspect planking that would normally be underwater",
+      "review_note": "Timber frames and exposed boat undersides explain the craft site's identity and useful physical difference."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:hull-cradle",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:mole-house": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:mole-house",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "6921f90955d565943c71641047db38ad9bddfd5b970d249a8133d513afc49162",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "e8b1bbd6352fc170b4037bb67d6ed789d06bb0dcf96bf459b75112d35a7fb94b",
     "sha256": "e8b1bbd6352fc170b4037bb67d6ed789d06bb0dcf96bf459b75112d35a7fb94b",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Watch crews gather supplies here before relieving the beacon watch.",
-      "useful_detail": "The house stands by the sheltered landing at the base of the eastern mole; messages can go out with the next relief.",
-      "review_note": "Connects watch supplies and messages with the next beacon relief."
+      "useful_detail": "messages can go out with the next relief",
+      "review_note": "The supply-house function, sheltered landing and relief routine provide practical local context without promising delivery timing."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:mole-house",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 90.0,
+    "failed_tests": []
   },
   "location:basket-court": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:basket-court",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "c8792a89bad76b837f6c41543166619f6feb7db53188f0ff70f1b29a2cf9a254",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "44df012296777606e7acbc7bb0da8f8fb308d5937830b797fdf07fbb40fca309",
     "sha256": "44df012296777606e7acbc7bb0da8f8fb308d5937830b797fdf07fbb40fca309",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Fish dealers sell small catches where several hillside lanes meet.",
-      "useful_detail": "Household buyers can purchase straight from the baskets here before the catch goes through the dockside toll scales.",
-      "review_note": "Preserves the established small-catch sales before the dockside toll scales."
+      "useful_detail": "before the catch goes through the dockside toll scales",
+      "review_note": "Hillside household sales distinguish this court from bulk dock trade; the established sequencing is retained."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:basket-court",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 91.5,
+    "failed_tests": []
   },
   "location:harbor-council-hall": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:harbor-council-hall",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "5475ad3dd64d1204844951f5e50c8a8f6ba0aaabf58ec5b8cfbd9cc38af326e6",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "d53a1017708c8e3325c0f1639af83be4cf04eaff6a096a4ef0a8207c94fca043",
     "sha256": "d53a1017708c8e3325c0f1639af83be4cf04eaff6a096a4ef0a8207c94fca043",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Bellwether’s coastal government meets in this hall above the quays.",
-      "useful_detail": "Its forecourt receives petitioners from the waterfront, including shipowners and pilots bringing disputes about harbor business.",
-      "review_note": "Identifies the coastal government's hall and its waterfront petitioners."
+      "useful_detail": "shipowners and pilots bringing disputes about harbor business",
+      "review_note": "Coastal government, forecourt and relevant users give the hall an adequate civic identity at pin scale."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:harbor-council-hall",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 89.5,
+    "failed_tests": []
   },
   "location:south-gate-market": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:south-gate-market",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "acd61532c0077fbf018d947452a6f6e9d333201f44fdd40f0011e03d425f0efa",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "23090808c65b65d1dd9d3e08092d7d265f58c350a5eb9058da10c5e85c2ef3be",
     "sha256": "23090808c65b65d1dd9d3e08092d7d265f58c350a5eb9058da10c5e85c2ef3be",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Stalls fill the road fork inside the south gate, receiving pack trains from the coast road.",
-      "useful_detail": "Sailors buy provisions here and arrange carriage down to the harbor.",
-      "review_note": "Retains the gate-road fork, coastal pack traffic and carriage to the quays."
+      "useful_detail": "Stalls fill the road fork inside the south gate",
+      "review_note": "A clear road fork and harbor carriage make this market useful. The subject appropriately overlaps its small parent district."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:south-gate-market",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.0,
+      "A03": 4.0,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.0,
+      "A07": 5.0,
+      "A08": 3.5,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 89.5,
+    "failed_tests": []
   },
   "location:fountain-terraces": {
-    "schema_version": 2,
+    "schema_version": 3,
+    "rubric": "ADS-1",
     "status": "pass",
+    "author": "revise_cities_a",
+    "reviewer": "root-independent-editor",
     "review_date": "2026-12-10",
-    "author": "atlas_cities_a",
-    "reviewer": "atlas_cities_c",
-    "source": [
-      "content/city-maps/bellhaven.json#location:fountain-terraces",
-      "world/politics/dwarves-accord.md",
-      "world/politics/geography-seats.md"
-    ],
-    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-    "baseline_sha256": "989ed48168e43cb684abf3b3118018675e168bb092c19b95d024cfcbb52d870f",
+    "baseline_commit": "2d4fec4278053844143ba2931a13b04614ff6c64",
+    "baseline_sha256": "fc31d0832c2ae4a05c37b8adf8b733370998f23cc797be4030c0455a25dbd394",
     "sha256": "fc31d0832c2ae4a05c37b8adf8b733370998f23cc797be4030c0455a25dbd394",
-    "failed_tests": [],
+    "decision": "retained",
+    "source": [
+      "content/city-maps/bellhaven.json at edition 76",
+      "world/politics/dwarves-accord.md — Bellwether Coast",
+      "world/politics/geography-seats.md — Bellwether placement"
+    ],
+    "source_verification": "Compared every current entry with the edition-76 city and its parent/child descriptions. Verified the bell, return meals, pilot apprenticeships, boat shares and ownership tension in the Bellwether political owner. The revision keeps the bell on its exposed headland and adds no tower, compulsory custom or new navigation guarantee.",
+    "collection_review": "Read all 22 entries together. Waterfront, steep domestic lanes, repairs, civic ascent and gardens form a coherent vertical city; the bell and pilot landing retain distinct roles. Some shared context is necessary for isolated pins, with the practical local details carrying the shorter entries.",
     "evidence": {
       "identity": "Stone paths and a fountain form a quiet meeting place above the quays.",
-      "useful_detail": "Captains and prospective partners use the terraces to discuss funding and shares in a voyage.",
-      "review_note": "Describes a quiet place for captains and partners to discuss voyage shares."
+      "useful_detail": "discuss funding and shares in a voyage",
+      "review_note": "Stone paths and the quiet fountain host a specific local form of social business, without prescribing the visitor's interest."
     },
-    "previous_assessment": {
-      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
-      "path": "content/atlas-editorial/reviews/bellhaven.json",
-      "entry": "location:fountain-terraces",
-      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    "ratings": {
+      "A01": 5.0,
+      "A02": 4.5,
+      "A03": 4.5,
+      "A04": 4.5,
+      "A05": 4.5,
+      "A06": 4.5,
+      "A07": 4.5,
+      "A08": 4.0,
+      "A09": 5.0,
+      "A10": 5.0
     },
-    "peer_sources": [
-      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
-      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
-      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
-      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
-    ]
+    "total": 92.5,
+    "failed_tests": []
   }
 }

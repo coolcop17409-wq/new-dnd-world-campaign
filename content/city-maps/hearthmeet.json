@@ -5,7 +5,7 @@
   "state": "Oathmark",
   "region": "Arden",
   "parent_world_name": "Hearthmeet",
-  "summary": "Hearthmeet is Oathmark’s inland assembly town, where headwater roads meet the route south to Southwatch. Pack trains, livestock and coastbound wagons share the markets; eastern farms supply the granaries. Wheelwrights and carters work beside the beck and along the gate roads.\n\nRecognized households send delegates to the assembly. Tenants, apprentices and newcomers may contribute labor or give testimony without holding seats of their own. Witness Green is the public place to hear a dispute before delegates carry it into the Common Hall.\n\nWater connects Hearthmeet to farmers far downstream in Zafira. Before the growing season, households reckon their obligations to maintain channels and share the flow. Marked jars carried from First-Water Steps accompany those pledges. When floods rise locally, households on safe ground must offer hospitality; the Flood Hosts’ Kitchen feeds displaced families and work crews. Visitors can arrange shared travel at the Market Stone, seek upland contacts around Ridge Gate, or watch an assembly from the observers’ benches.",
+  "summary": "Hearthmeet is Oathmark’s inland assembly town, where headwater roads meet the route south to Southwatch. Pack trains, livestock and coastbound wagons share the broad market crossing. Eastern growers unload at the raised granary, while pegmakers and wheelwrights work beside the beck and gate roads.\n\nOathmark’s settlements broke from Zafira about 220 years ago after paying taxes without adequate protection. Authority here rests chiefly with recognized households: their delegates enter the Common Hall, while tenants, apprentices and newcomers may contribute labor or give testimony without seats of their own. At the Work Feast Yard, the people who repair roads and clear channels eat together despite that unequal political standing.\n\nThe headwaters still connect these households to farmers downstream in Zafira. Before the growing season, communities reckon channel work and water obligations. Marked jars carried from First-Water Steps accompany pledges of cooperation, without settling the actual rights to diversions. When floods rise locally, the Flood Hosts’ Kitchen’s high shelves and common kettles serve displaced families and helping crews. Witness Green, the observers’ benches and the shared market give this town’s public obligations places where they can be heard, disputed and fulfilled.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "the-household-green",
       "name": "The Household Green",
-      "description": "Assembly buildings and ordinary homes face this public green. Delegates represent recognized households; other residents and newcomers can give testimony at Witness Green. A visitor with a road or water concern can hear the discussion here before it goes inside the hall.",
+      "description": "Assembly buildings and ordinary homes face this public green. Delegates represent recognized households, while other residents and newcomers give testimony at Witness Green. Road, water and household concerns are heard in the open before delegates carry them inside the hall, so public speech extends beyond those who hold seats.",
       "polygon": [
         [
           279,
@@ -136,7 +136,7 @@
     {
       "id": "ridge-gate",
       "name": "Ridge Gate",
-      "description": "Carters, messengers and families with upland ties live beneath the northern wall. At the Muster Court, households bring wagons, tack and stores for inspection. Travelers seeking local knowledge of inland roads can start among these yards and lodgings.",
+      "description": "Carters, messengers and families with upland ties live beneath the northern wall. Households bring wagons, tack and stores to the Muster Court for inspection, avoiding the crowded market. Its yards and lodgings gather people familiar with the inland roads before they continue through town.",
       "polygon": [
         [
           573,
@@ -175,7 +175,7 @@
     {
       "id": "the-upper-beck",
       "name": "The Upper Beck",
-      "description": "Small workshops cluster around crossings of the stream between the northern homes and the east road. Pegmakers supply wheelwrights with seasoned timber fittings. The workshops offer practical help when a damaged wagon must be repaired before continuing its journey.",
+      "description": "Small workshops cluster around stream crossings between the northern homes and the east road. Pegmakers supply wheelwrights with seasoned timber fittings; road hardware waits by the workshop gate for damaged wagons arriving from the eastern approach. The beckside trades keep that route connected to the market town.",
       "polygon": [
         [
           819,
@@ -734,7 +734,7 @@
         650
       ],
       "category": "Public works",
-      "description": "At the annual water reckoning, households fill marked jars here to carry downstream as pledges of cooperation. The marks identify the contributing household or tributary; agreements about actual diversions are settled separately.",
+      "description": "At the annual water reckoning, households fill marked jars at these steps and carry them downstream as pledges of cooperation. The marks identify the contributing household or tributary. They give a personal origin to water obligations that connect Hearthmeet’s headwaters with communities farther down the basin.\n\nThe reckoning also includes inspections and decisions about maintenance before the growing season. A jar expresses the pledge; agreements over actual diversions are settled separately. On ordinary days, the steps remain a riverside landmark among Headwater Row’s close-set homes and workshops.",
       "status": "design",
       "zone": "headwater-row",
       "origin": "design",
