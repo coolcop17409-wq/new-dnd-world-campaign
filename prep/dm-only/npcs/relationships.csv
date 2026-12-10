@@ -10,3 +10,31 @@ oren-vath,dena-flintmeasure,,,,,,,Disputed local history of the missing bridge c
 stormhold-junior-custodian,stormhold-negotiator,,,,,,,Competing positions on a particular concession.,The custodian can seek evidence and a review. The fixer cannot command the custodians.,prep/dm-only/dm-orath-regional-arcs.md
 veyr-troupe-impresario,veyr-theatre-patron,,,,,,,Conflicting interests over a staged ending and audience safety.,The company owns its decision to perform or cancel. Knowledge of the sponsor requires evidence.,prep/dm-only/dm-orath-regional-arcs.md
 northern-bellfounder,foundry-claimant,,,,,,,Competing rights to the abandoned casting hall.,"Burial, recovery of the family pattern and restoring machinery are separate aims.",prep/dm-only/dm-orath-regional-arcs.md
+allhaven-melchior,allhaven-dario,,,,,,,"Seller and knowing buyer, finite private trade",Conditional Menagerie arrangement; no actual sale or shared knowledge claimed.,prep/dm-only/npcs/allhaven-melchior.md
+allhaven-dario,allhaven-melchior,,,,,,,Retain private beast-based trade and avoid exposure,Knowing buyer's unplayed aim; either can abandon or oppose other.,prep/dm-only/npcs/allhaven-dario.md
+allhaven-dario,allhaven-anika,,,,,,,Garden upkeep and coercive service,Keeper may seek exit; no ongoing accepted coercive event assumed.,prep/dm-only/npcs/allhaven-dario.md
+allhaven-anika,allhaven-dario,,,,,,,Safe exit from garden service,Private fear and separate interests in conditional opening; no numeric relationship asserted.,prep/dm-only/npcs/allhaven-anika.md
+allhaven-magda,allhaven-giles,,,,,,,Identify craft and defend reliable custody,Prepared professional overlap; both retain different priorities.,prep/dm-only/npcs/allhaven-magda.md
+allhaven-giles,allhaven-magda,,,,,,,Reliable maker testimony and fair transfer,Knows only actual evidence; no guaranteed aid.,prep/dm-only/npcs/allhaven-giles.md
+allhaven-magda,allhaven-cosimo,,,,,,,Ordinary company and safe care,Voluntary local companionship opportunity; no automatic trust.,prep/dm-only/npcs/allhaven-magda.md
+allhaven-cosimo,allhaven-viola,,,,,,,Shared bath games and public hospitality,"Prepared ordinary social connection, actual availability controls.",prep/dm-only/npcs/allhaven-cosimo.md
+allhaven-viola,allhaven-isabeau,,,,,,,Accessible cultural objects with owner consent,May disagree about original tile or copy; no guaranteed alliance.,prep/dm-only/npcs/allhaven-viola.md
+allhaven-isabeau,allhaven-cosimo,,,,,,,Bath ornament provenance and preservation,Safe work can coexist with heritage; remit limited.,prep/dm-only/npcs/allhaven-isabeau.md
+allhaven-ernestine,allhaven-balthus,,,,,,,Road skills exhibition and useful training,Friendly rivalry conditional on actual fair and attendance.,prep/dm-only/npcs/allhaven-ernestine.md
+allhaven-balthus,allhaven-ernestine,,,,,,,Fair competition and safe convoy techniques,"Independent aims, no forced participant.",prep/dm-only/npcs/allhaven-balthus.md
+allhaven-claudine,allhaven-ernestine,,,,,,,Safe wagon lodging and repairs,Ordinary work and news; real terms and availability.,prep/dm-only/npcs/allhaven-claudine.md
+allhaven-nella,allhaven-giles,,,,,,,Common measures and safety at actual warehouse,Disagree on unsupported closures or broad powers.,prep/dm-only/npcs/allhaven-nella.md
+allhaven-giles,allhaven-nella,,,,,,,Witness-based safety and lawful transfer,Limited respective authority; no automatic inspection.,prep/dm-only/npcs/allhaven-giles.md
+allhaven-nella,allhaven-sabina,,,,,,,Safe freight work,Voluntary worker cooperation and actual inspector remit.,prep/dm-only/npcs/allhaven-nella.md
+allhaven-sabina,allhaven-romain,,,,,,,New workers' practical protections versus protected seats,Can reach narrow compromise without abolishing ward rights.,prep/dm-only/npcs/allhaven-sabina.md
+allhaven-romain,allhaven-sabina,,,,,,,Common-use safety and representation,Constituent consent and evidence matter; no vote promise.,prep/dm-only/npcs/allhaven-romain.md
+allhaven-pietro,allhaven-nella,,,,,,,"Navigable quay, crew and safety",Pilot owns own practical decision; inspector can't command every boat.,prep/dm-only/npcs/allhaven-pietro.md
+allhaven-tomas,allhaven-sabina,,,,,,,Measured safe route and supply access,Actual repairs and alternative crews with consent.,prep/dm-only/npcs/allhaven-tomas.md
+allhaven-tomas,allhaven-aldis,,,,,,,Workyard access and proposed carrier protection,Tomas chooses safe method; contractor's bid isn't government mandate.,prep/dm-only/npcs/allhaven-tomas.md
+allhaven-aldis,allhaven-gerren,,,,,,,Finite hired protection work,Prepared contract premise; Aldis not automatically aware of unauthorized extortion.,prep/dm-only/npcs/allhaven-aldis.md
+allhaven-gerren,allhaven-aldis,,,,,,,Pay and attempted private leverage,Independent harmful plan can fail; no automatic employer complicity.,prep/dm-only/npcs/allhaven-gerren.md
+allhaven-aldis,allhaven-sabina,,,,,,,Protection bid versus open alternative,Negotiate narrower lawful service or refuse; no guaranteed exclusivity.,prep/dm-only/npcs/allhaven-aldis.md
+allhaven-sabina,allhaven-tomas,,,,,,,Alternative loading and worker safety,"Actual route, work and authority determine cooperation.",prep/dm-only/npcs/allhaven-sabina.md
+allhaven-viola,allhaven-sabina,,,,,,,Public access and new residents' voice,Ordinary gatherings or practical disagreement; no unified ward faction.,prep/dm-only/npcs/allhaven-viola.md
+allhaven-pietro,allhaven-giles,,,,,,,Witnessed loading and honest contracts,"Real boat ownership and payment, no magical communication.",prep/dm-only/npcs/allhaven-pietro.md
+allhaven-balthus,allhaven-claudine,,,,,,,Fair visitors and safe lodging,"Actual event and capacity, not guaranteed favor.",prep/dm-only/npcs/allhaven-balthus.md
