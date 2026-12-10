@@ -1,52 +1,64 @@
-# Orsaven · editorial review
+# Orsaven — Grand Adventure Review
 
-[The Firebird at the Marigold](../orsaven.md) · [City map](../../../../content/city-maps/orsaven.json)
+**Run ID CITY-CHAT-REVIEW-20261210-001.** Capital/metropolis. DM-only unplayed editorial preparation. Scoped to [The Firebird at the Marigold](../orsaven.md), independent alternatives and reviewed canon; not certification of entire city. Explicit owner authorization to rewrite; no fictional time, rolls, outcomes, introductions or live state changes.
 
-Previous edition’s weighted desk score **92.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Reviewed source revisions
 
-**Why here.** The Marigold rents scenery across a working river. Tenants who know which yards face a fire become witnesses against the people offering to buy them.
+- Original adventure blob e16be8370b31e1386b0916389fd75708110b91ff; previous review aa89e186c5fa76c02c20536c2b9b478f49349779 claimed 92.4/100, insufficiently supported. [Full rubric](../../../../campaign/continuity/city-adventure-rubric.md), all sections incl. C01–12, mandatory thresholds, T01–12 and automatic failures; [QDF-1](../../../../campaign/continuity/rules-quest-design.md) 99bcf5baef4439dfa2440b1addf86c891f30f3b9 (applicable principles, substantial/ordinary-route check, story, encounter, funding, readiness and world-development sections); architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3.
+- [Atlas](../../../../content/city-maps/orsaven.json) 3a6924754546780d23f18cae1e1b825794946bcd, district/pin IDs and relevant descriptions/coordinates; not all 96 descriptions or base art. [Human states](../../../../world/politics/human-states.md) c5cb200adace97ee7d8ecba99e70ff96272c628e; [geography seats](../../../../world/politics/geography-seats.md) 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d (Ossent/Crownsunder and principal river not Miregate/Dornal). [City cast](../../npcs/city-cast.csv) 40d766de4249277d5d6f37c9d0e3229ad82ab44e (eight established named roles); [Orsaven framework](../../dm-orsaven-framework.md) 0b6037cc857e4b8787d637ca4c4e4da9663d5037 (relevant historical relationships, accepted-play firewalls and prospective entries); [quests](../../../../campaign/continuity/quests.md) f9b16d7e6143408552355c88eaaf9c51d75ac685 (D171 Bracken closed, D205/D325 Quenwood, D416 observatory closed). Ossent ruler 671f96191996a981d9dc9a9a34fc04b993ecbe23 (name open; briefing needed). Atlas D170 Marigold, D163 Lower Waterworks, D326 audience, D416 circle access. QDF explicitly preserves D416 ordinary-route agency feedback. No replay of closed cases; historical recovery archives not exhaustively checked, confirm no further accepted reveal/terms before first introduction.
+- City adventure index f2ef73577f08af68f3a2429cb93e323be0e96274. 2014 bestiary commit 01b77a4f43acd1de2822250d1046f1a4d83334ec, blob ea2a16def25116746411fa1de80c346444228759, five linked ranges re-read. Selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f, combat/recovery c6706c269f072229f383be39a61cf5244322a70a. No 2024 import; later rest and resource corrections control. Root startup and migration protocol reviewed; scoped AGENTS files not found. No live runtime operation needed for editorial work.
 
-**Natural session breaks.** The matinee; the children’s refrain on the opposite quay; the buyers’ preview.
+## Specific defects and changes
 
-**Shortest route.** Silencing the song stops further spread and leaves the property scheme open to the tenants’ own response.
+1. "Take the play across the river" implies mapped Workers' drying gallery far bank. existing-020 lies in western silk market; existing-022 Old Market, existing-040 North Quay and design-026 South Quay. Keep cross-river performance/ferry as independent route, not mapped gallery. Public stair distinct from private arcade. No atlas scale or invented connection.
+2. "It returns to its furnace when sung the closing line" versus same line spreading fire: define intact vs split heart, three finite lit receivers, audible cue, physical damper, no duplication; destruction and cooling genuine shutdown. "Feather ... shows which workers" ungrounded: direction only; eyewitness and booking independently show transport. Local magic/hazard proposals explicitly subject to preflight, not blanket rule changes.
+3. "Whoever gets away knows who ordered the final lantern" omniscience replaced by specific paid order, runner knowledge, tenant, glazier and buyer testimony. Distinct buyers, finite crew/cart/boat, motive tied to repair capacity in protected capital, actual limits and attainable defeat. No fabricated royal contract or shared conspiracy.
+4. Preview owner/son now finite personal knowledge and authority, child optional corroborating witness. Under-yard inspection bay and preview hall have routes, objectives and actual retreat/escape. Defeated enemies stay defeated; no replacement or forced boss.
+5. 20-ft rack lanes and monster list insufficient. Key entrances, heights, visibility, fuel/cover, reachable actions and hazards. Fire Elemental does not fly, can fit inch gap; darkness not smoke, real senses control; no guarantee gate seals foe. Roster and resource balance before introduction, not mid-play. The G3 condition remains real.
+6. Unsupported winter-reserve250gp kept as prior unverified intent, not established terms. Bottom-up illustrative model 900−288−72−240−80−72−48=100 less40 next obligations=60; potential 40+20 only when independently funded/consented. Not an actual account or invented patron; bigger verified reward/actual prior agreed terms honored. Actual cash offer HOLD.
+7. Four side premises expanded with specific motives, sites, choices, evidence and endings; Empty Mews not Bracken replay. Optional distinct cultural event and ordinary relationships. New private interior/site keys and unnamed roles are prospective additions; no shared cast/atlas file rewritten.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** The Marigold rents scenery across a working river. Tenants who know which yards face a fire become witnesses against the people offering to buy them. |
-| C02 | 5 | **Geography and explorable locations.** Marigold Playhouse · North Quay Glazier · Workers’ drying gallery · Southern River Yard |
-| C03 | 5 | **Grand adventure.** Stop the fire crossing from the Marigold to the quay and find who stands to own the burned yards. |
-| C04 | 4 | **Politics and competing powers.** [Take the play across the river](../orsaven.md#take-the-play-across-the-river) |
-| C05 | 5 | **Player agency and branching design.** Silencing the song stops further spread and leaves the property scheme open to the tenants’ own response. |
-| C06 | 4 | **NPCs and relationships.** Kitty Cresswell, Pascal Rudge. [The landlords’ preview](../orsaven.md#the-landlords-preview) |
-| C07 | 4 | **Independent adventure portfolio.** The Empty Mews, The Borrowed Lark, The Ballast Garden, The Night Parliament. |
-| C08 | 5 | **Encounter and dungeon design.** The drying racks make three lanes about 20 feet long with a wet sheet or solid stair at each end. A cooling feather points toward its lit mate. The bird returns to its furnace; escaped fire follows fuel. |
-| C09 | 5 | **Living world and simulation.** When the final line is sung near a lit heart fragment, fire crosses to that lantern. An extinguished fragment can still be traced but carries no flame. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../orsaven.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../orsaven.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../orsaven.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+## Weighted assessment
 
-## Stress tests
+Rating × weight / 5; ratings based on actual reviewed scoped material, not volume or prior self-score. Before/after are desk judgments, not played quality.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Marigold Playhouse.
+| ID | Dimension | Weight | Before /5 | Before points | After /5 | After points | Evidence |
+|---|---|---:|---:|---:|---:|---:|---|
+| C01 | Identity | 10 | 3 | 6.0 | 4 | 8.0 | Before: Old capital and traveling theater, weak historical/institutional consequence. After: Protected river, royal/civilian supply, recognized institutions and household culture drive plot; specific to capital at scoped level. |
+| C02 | Geography | 10 | 2 | 4.0 | 4 | 8.0 | Before: Names and rack lanes; implied drying gallery across river. After: Atlas IDs, distinct ferry stop, six keyed site areas/real exits, no schematic distance conversion; full map not verified. |
+| C03 | Grand adventure | 10 | 2 | 4.0 | 4 | 8.0 | Before: One fire and small property scheme; largely anonymous buyers. After: Distinct hall, ferry, loft, furnace, gang bay, preview, consequence objectives with finite opposition, meaningful accomplishments and early victory; not full published campaign depth. |
+| C04 | Politics | 10 | 2 | 4.0 | 4 | 8.0 | Before: No meaningful institutions or buyer differentiation. After: Two conflicting buyers, tenants, Watch, Exchange, Crown courts, actual jurisdiction; broader power network not audited. |
+| C05 | Agency | 10 | 3 | 6.0 | 4 | 8.0 | Before: Multiple entrances and early shutdown, but thin transition logic. After: Two viable approaches, direct lever, independent witnesses/transport/physical evidence, partial victory, retreat and fair defeat. |
+| C06 | NPCs | 8 | 2 | 3.2 | 4 | 6.4 | Before: Three mannerisms, weak supporting cast. After: Eight named roles preserved; actor motives, knowledge, independent action, relationships; new local roles need master cast integration. |
+| C07 | Independent portfolio | 8 | 1 | 1.6 | 3 | 4.8 | Before: Four paragraph seeds. After: Four distinct developed bounded opportunities plus spectacle; existing independent city slate not certified. |
+| C08 | Encounters | 8 | 2 | 3.2 | 3 | 4.8 | Before: Three lanes, candidate profiles only. After: Keyed tactical space, finite assets, explicit local hazard mechanics, five 2014 references checked, actual G3/party validation incomplete. |
+| C09 | Simulation | 8 | 1 | 1.6 | 4 | 6.4 | Before: Only repeated song trigger. After: Independent actor means, physical cue, travel/notice and knowledge gates, stop/communication conditions; no pre-resolved events. |
+| C10 | Stakes/rewards | 6 | 1 | 1.2 | 3 | 3.6 | Before: 250gp unsupported reserve; weak persistent consequence. After: Specific local losses, preserved trade and culture, conditional funding model; real cash/consent not verified. |
+| C11 | Life | 6 | 2 | 2.4 | 4 | 4.8 | Before: One saved theater seat and generic yard description. After: Voluntary ordinary theater, carters, gardens, customs, relationships and aftermath with actual access; scope not all districts. |
+| C12 | Execution | 6 | 1 | 1.2 | 3 | 3.6 | Before: Tests cite passages but don't trace actions; mechanics/funding incomplete. After: Scene packet routing, keys, known facts and limits; exact encounter packets, wider city/atlas/registry and funding still HOLD. |
+| Total | | 100 | | **38.4** | | **74.4** | Scoped assessment only. |
 
-**T02 · Ignore the principal story.** Open [The Empty Mews](../orsaven.md#the-empty-mews) on its own. When the final line is sung near a lit heart fragment, fire crosses to that lantern. An extinguished fragment can still be traced but carries no flame.
+Before HOLD (primarily concept); after HOLD (incomplete capital setting). Target90, all dimensions >=3 in scoped review, C03/C05=4 but C12=3 fails mandatory gate. No 5 ratings, actual encounter balance/whole-city breadth unverified. 24 districts and96 pins are counts, not evidence of all meaningful sites, 50–100 recurring NPCs, 2–4 grand or 15–25 major independent adventures. Capital breadth not certified merely because scoped adventure improved.
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../orsaven.md#life-between-adventures).
+## T01–T12 desk stress traces, not played tests
 
-**T04 · Help an unexpected party.** [Take the play across the river](../orsaven.md#take-the-play-across-the-river) gives the party a potential ally whose interests differ from their own.
+| Test | Concrete trace | Verdict |
+|---|---|---|
+| T01 Arrive no job | Sit with Kitty after rehearsal or ride Pascal's ferry. Neither must offer emergency; actual observed flare or tenant threat can introduce situation. | PASS scoped |
+| T02 Ignore main | Meet Judith on actual distinct new mews issue with permission, investigate lark, or enjoy spectacle. Main advances only on actual means, lit cue, reports. | PASS scoped, full-city portfolio unverified |
+| T03 Unexpected site | Bridgeward Carters' Court design-025: seek willing carrier/load advice, decline; no forced crime clue. Distinct Three Bells yard. Other pin details not all checked. | PASS sampled; whole map UNVERIFIED |
+| T04 Unexpected alliance | Side with storage investor against arsonist or Bessamer to save brother. Each knows only own orders, can withdraw/refuse, no automatic pardon or control of other owners. | PASS scoped |
+| T05 Powerful opponent | Accuse speculator at preview with actual evidence; owner may reject own sale, Exchange warn own customers and Watch investigate on delivered evidence. Unsupported accusation may be challenged, no Crown warrant or retaliatory new gang by decree. | PASS scoped |
+| T06 Personal life | Kitty's voluntary rehearsal/supper, Felix asks consent for worker verse, Mara/Cirren interests and Fenar's own preferences; no friendship/romance meter or imposed quest. | PASS scoped |
+| T07 Unexpected strategy | Direct glazier lever, destroy shard or Silence cue, remove fuel; preserve complete prevention, ordinary fire/remaining extortion independently persists only if real. No substitute foe, forced intact heart assembly. | PASS design; G3 local magic pending |
+| T08 Lost clue | Miss courier or lose feather: booking/staff/glazier identify destinations. Glazier order/tenant witness, buyer copies and informed foreman separately corroborate; chest loss not sole gate. If all evidence lost, shutdown and partial closure still possible. Lock failure costs time/noise. | PASS scoped |
+| T09 Leave | Actual lit A at next performance, informed collector must travel, buyers need funds and actual owner consent; preview requires premises/notice. Watch can win without V. No magical daily escalation; news by real ferry/troupe/office witness chain. | PASS conditional model; simulation registry integration pending |
+| T10 Stay after finale | Intact recall or cold glass persists; no automatic new fire. Tenant supper, Lantern Court, Ballast Garden or actual race independent; closed quests stay closed. | PASS scoped |
+| T11 Ordinary route | A: hall safe, ask glazier directly, shut lever if accessible (full prevention); if actual prior armed allocation exists choose cover, alternate entrance, protect artisan or fight. Ordinary fire separately handled. Tenant/witness report can enable competent Watch; V may stop, or actively pursue real gang/preview objectives without merely approving routine staff steps. B: booking → douse B/loft and witness → foreman/yard via consenting owner or reconnaissance → stop C/armed coercion → expose/defeat buyer → optional bird restoration. Each real result changes threat/evidence/custody; direct seizure and exposure can finish earlier. No arbitrary additional gates. | PASS scoped narrative; delivery not observed |
+| T12 Canon/mechanics | Relevant IDs, geography, D170/D171/D205/D325/D416 and circle access checked; finite roster and five legacy profiles verified, no 2024. Exact selected party and proposed local effect, object/hazard, route details, funding and archive review not complete. | HOLD |
 
-**T05 · Oppose someone powerful.** [The firebird’s last flight](../orsaven.md#the-firebirds-last-flight) follows a public or personal choice with independent consequences.
+**QDF:** G1 PASS scoped narrative/finite conflict, progression, independent information paths and local ending. G2 PASS scoped unpriced lived openings and situation network; HOLD specific paid offers, unresolved actual route/access and newly proposed magic scenes until mechanical preflight. G3 HOLD particular consequential encounters until attending party, source profile/finite count, positioning, local effects/objects, hazards, informed witnesses, actual means/terms and 2014-selected rule checks complete. No actual rolls/tests of live balance; hypothetical regressions only. No current campaign event. Full city T03/T12 and broader sources still unverified. No critical defect hidden by score; unresolved source/funding/execution questions are explicitly held. Recheck before first consequential scene.
 
-**T06 · Pursue a relationship.** Kitty offers the company’s backstage hospitality and a part for anyone willing to rehearse. Rescued tenants can offer the use of their own courtyard when the play moves outside.
+## Master Review dependencies
 
-**T07 · Take a shortcut.** Silencing the song stops further spread and leaves the property scheme open to the tenants’ own response.
-
-**T08 · Miss a lead.** [The interrupted matinee](../orsaven.md#the-interrupted-matinee) supplies independent approaches; [The landlords’ preview](../orsaven.md#the-landlords-preview) gives another physical entry.
-
-**T09 · Leave the city.** When the final line is sung near a lit heart fragment, fire crosses to that lantern. An extinguished fragment can still be traced but carries no flame.
-
-**T10 · Stay after closure.** An intact firebird returns to its furnace. A quenched one survives as cold glass. Quay residents decide what to do about the buyers once they know who paid to frighten them. The Night Parliament can open independently.
-
-**T11 · Take an obvious approach.** Breaking up the singing or finding the glassblower early genuinely stops new fires. It does not rescue someone already in the drying loft or reveal which buyers employed Bessamer. Let the tenants decide if they want the party for that second fight.
-
-**T12 · Run from owners.** [Running the danger](../orsaven.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+Only adventure/review owned here; incidental writer lease is coordination only. Reconcile cast and recurring schemes/IDs with shared city-cast, adventure index, quest-delivery arcs/hooks/connections/news channels and world-development faction plans; no duplicate or pre-delivered hooks. Verify map base art and any new private routes, especially unmapped off-bank stop and proposed yard interior, no public pin change. Audit independent Orsaven framework/portfolio, wider actor/political network, remaining atlas descriptions and actual play for whole-city rubric. Preserve D171/D416 completed quests and all older accepted events. Check actual economic funding/consent before quote and local magic, hazards and exact attending-party lineup before binding clues. Next review at Master Review or actual compatible offer; no scheduled task or new event. Capital certification remains HOLD.
