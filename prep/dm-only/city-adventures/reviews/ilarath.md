@@ -2,51 +2,16 @@
 
 [The Valley That Stole a Voice](../ilarath.md) · [City map](../../../../content/city-maps/ilarath.json)
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+**2026-12-09 owner-requested coherence rewrite.** Prior scores superseded; no new numerical readiness certification or actual-play claim.
 
-**Why here.** Ilvaran’s model valley only works because people from different valleys bring their own listening practices. The missing reply belongs to those carriers.
+**Defect addressed.** The old stolen voices, moving reflection and falling cry had no legible relationship. The new version states the crystal's effect, gives three clue paths and ties the conflict to credit and access in Ilvaran.
 
-**Natural session breaks.** One voice returned; the disputed demonstration; a descent to the actual missing listeners.
+**Shortest ordinary route.** Stop the model, retrieve the listeners from the service chamber, release the voices; the patronage dispute can then be pursued or left alone.
 
-**Shortest route.** Smashing the crystal releases the voices but cannot pull a listener out of a shaft.
+**Alternative and setback.** At Circle of Replies or the carriers' court, hear both versions of the old call. Obtain the full sequence through private rehearsal, credited public performance or the archival notes at Garden Reading Pavilion. The valley musicians' testimony also exposes how the display was commissioned. No persuasion roll is required to hear an ordinary known song once the performer chooses to share it.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Ilvaran’s model valley only works because people from different valleys bring their own listening practices. The missing reply belongs to those carriers. |
-| C02 | 5 | **Geography and explorable locations.** Basin Audience Hall · Water-Listeners' Lodge · Stone Model Hall · Lower Gate |
-| C03 | 5 | **Grand adventure.** Return the valley listeners’ voices and discover who was meant to answer their falling cry. |
-| C04 | 4 | **Politics and competing powers.** [Songs the court never heard](../ilarath.md#songs-the-court-never-heard) |
-| C05 | 5 | **Player agency and branching design.** Smashing the crystal releases the voices but cannot pull a listener out of a shaft. |
-| C06 | 4 | **NPCs and relationships.** Calanthe Ildew, Emrys Ilmaris. [The stone choir](../ilarath.md#the-stone-choir) |
-| C07 | 4 | **Independent adventure portfolio.** The Stone Milky Way, The Inlayer’s Blue, The Widow’s Supper, The Gate of Falling Petals. |
-| C08 | 5 | **Encounter and dungeon design.** Three stone ribs span a 35-foot shaft. A listening bowl points toward a voice when its rim vibrates. The rope below the central rib reaches the acoustician; the channels above carry sound farther than speech in the shaft. |
-| C09 | 4 | **Living world and simulation.** A voice sounded over an active model channel is held after its first echo. Aurelian can close his demonstration once someone shows him a captive voice. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../ilarath.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../ilarath.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../ilarath.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+**Independent action.** The model can take another voice only when the crystal is operating and the relevant bowl is struck; Aurelian may stop the demonstration if confronted. Patrons can move sponsorship and artists can refuse participation on their own.
 
-## Stress tests
+**Resolution.** The listeners are accounted for and the dangerous crystal controlled. A public acknowledgment can restore credit, or the patrons may bury the embarrassment. Returned voices belong to their owners; no automatic copy or compelled performance.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Basin Audience Hall.
-
-**T02 · Ignore the principal story.** Open [The Stone Milky Way](../ilarath.md#the-stone-milky-way) on its own. A voice sounded over an active model channel is held after its first echo. Aurelian can close his demonstration once someone shows him a captive voice.
-
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../ilarath.md#life-between-adventures).
-
-**T04 · Help an unexpected party.** [Songs the court never heard](../ilarath.md#songs-the-court-never-heard) gives the party a potential ally whose interests differ from their own.
-
-**T05 · Oppose someone powerful.** [The answering valley](../ilarath.md#the-answering-valley) follows a public or personal choice with independent consequences.
-
-**T06 · Pursue a relationship.** Calanthe gives the smaller of her matched bowls to a rescuer and teaches them to hear where a voice last rang.
-
-**T07 · Take a shortcut.** Smashing the crystal releases the voices but cannot pull a listener out of a shaft.
-
-**T08 · Miss a lead.** [The missing answer](../ilarath.md#the-missing-answer) supplies independent approaches; [The stone choir](../ilarath.md#the-stone-choir) gives another physical entry.
-
-**T09 · Leave the city.** A voice sounded over an active model channel is held after its first echo. Aurelian can close his demonstration once someone shows him a captive voice.
-
-**T10 · Stay after closure.** A complete call preserves the lost music; separating the bowls returns voices to their owners. A broken crystal leaves the living listeners free to decide what they wish to sing again. The Gate of Falling Petals can open independently.
-
-**T11 · Take an obvious approach.** Breaking the crystal immediately stops it from taking more voices. The listeners in the galleries and the acoustician below them still need a way out. Flight or silence can solve real dangers without forcing an encore.
-
-**T12 · Run from owners.** [Running the danger](../ilarath.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+**Portfolio.** The Stone Milky Way; The Inlayer’s Blue; The Widow’s Supper; The Gate of Falling Petals. Every entry has a concrete objective and approach. Full encounter packets, funding verification, relationship/state integration, independent rubric scoring and actual-play testing remain required; this is an editorial pass, not G1/G2/G3 certification.

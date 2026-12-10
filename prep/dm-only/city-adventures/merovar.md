@@ -1,58 +1,58 @@
 # Merovar — The Shipwright’s Leviathan
 
-**The adventure.** Get the crew out of Merovar’s growing hull and guide the creature through the two working harbors.
+**The adventure.** A shipwright's illicit experiment has animated the remains of a buried sea leviathan inside an unfinished hull. Rescue its construction crew, stop it from destroying both harbors and expose the commercial ambitions that put the city at risk.
 
 Merovar is Talassar’s leading port on Namarra, with a sheltered trading basin facing the crossing to Lastlight and working yards cut into the cliff beside it. [City map](../../../content/city-maps/merovar.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Corazon Ensa.** Corazon taps a warped batten in the full-sized loft drawing. A black rib pushes through the boards and lifts her table. From the other end of the loft someone taps back the divers’ call to haul up.
-
-**Jacinta Abate.** Jacinta surfaces inside the harbor with a fistful of barnacles and a strange report. A ship under the mud has begun to grow teeth.
+Corazon Ensa sees a black rib burst through the Great Mould Loft's floor as a trapped diver signals for help. Jacinta Abate surfaces from the working harbor and reports that the half-built hull is moving without a crew.
 
 ## Behind the trouble
 
-Merovar’s loftwrights draw hulls at full size; its two harbors pass ships between different crews by signal. Galeno used a sea creature’s ribs as battens in the Great Mould Loft and built the matching hull over its buried spine. Tapping anywhere along the drawing now moves the corresponding bone. The first launch crew went in to detach the ribs. The creature woke with the unfinished ship still around it.
+Galeno incorporated bones from a magically preserved sea creature into a new hull and used an experimental binding to animate them. He intended to sell a self-propelled vessel to a convoy factor, circumventing ordinary crews. The binding links his full-size loft drawing to the frame: tapping marked control points moves particular ribs, but it does not grant control of the creature's instincts. The creature woke during the first attempt to detach it and its shifting frame trapped the launch crew. Galeno has concealed the danger to secure his investor's approval. The two harbors and their divided pilot authority make an uncontrolled crossing especially dangerous.
 
-**Galeno, wreckwright.** He has spent half his life listening to the harbor mud. He wants one person to call his creation beautiful before anyone puts it down.
+## People and competing interests
+
+Corazon wants the crew alive and the dangerous design stopped. Jacinta wants her fellow divers recovered and can guide a water approach. Lorenzo Mosto wants the convoy berth clear, but his investors may press him to salvage the hull rather than destroy it. Galeno wants recognition and fears the loss of his life's work; he may help once he accepts the cost. The Crown Receiver and factors differ over control of safety inspections and Merovar's voice at the distant Talassari court.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The boat drawn on the floor
 
-The loft floor bucks. Free the draughtsman or hold a rib still while Jacinta slips below the keel. A diver taps the rhythm crews use to signal “haul up.” Tapping back at the point marked as the eye brings the creature to the surface instead. This gives the first crew a way out and demonstrates a way to steer it. It also strands a convoy across the entrance to the second harbor.
+At the loft, secure the drawing and free workers on the floor. Jacinta can reach the bow by water; the rigging gallery provides another route. The divers' calls and the marked control points show which ribs are moving and where the crew is trapped. Stop the signal to prevent further commanded movement, but the creature still moves on its own.
 
 ### Two captains for one animal
 
-At the Two-Harbor Signal House the inner pilot wants to beach the animal. The outer pilot wants to draw it through deep water. Each sees only half the passage. Board the grounded convoy to free its rudder and see the missing stretch, or ask Corazon to put both pilots over the loft drawing. Galeno will reveal the animal’s ear chamber if it is given a chance to sail under its own power.
-
-At the signal house both pilots draw the launch they witnessed. Lay the sketches side by side and they seem to show two animals. Fold the harbor wall out of each drawing and the scars on the ribs line up. One pilot can see a clear turn; the other sees the grounded convoy directly across its end. They will each take a signal station if the party chooses who can call a halt.
+At Two-Harbor Signal House, compare the inside pilot's and outside pilot's maps. One proposes beaching the hull, the other a deep-water release. Survey the grounded convoy or ask the pilots to share their bearings at the loft. Galeno's sketches and a recovered rib establish the binding's source independently. Each safe route has real costs for the working harbor.
 
 ### Behind the gills
 
-Enter from the loft or dive to the open jaw. In the heart pool a chuul covets the brass mallet left by the crew. A shipwright has tied herself to the last living rib so she can tap a course; she will leave if someone takes her place or finds a sound that carries from shore. Unfastening the keel lets the animal turn independently. Cutting the luminous pearl kills it and frees the crew at once.
+Reach the creature's flooded interior via a deck hatch, the jaw opening or Jacinta's diving line. The trapped shipwright has tied herself to a rib to keep the crew from being crushed. Free her, isolate any predatory chuul in the heart pool and detach the remaining bindings. A recovered control mallet or Galeno's notes give alternate ways to stop the frame.
 
 ### The first voyage
 
-Sail the creature past The Open Mess with a caller on land and a pilot inside, or fight Galeno’s men at the bell before they summon it into the convoy berth. A party that chose the beach can save the quay by sacrificing the outer hull. With both pilots aboard, the crew can attempt a clean release. The survivor who taught it her call has a reason to return to this harbor each year.
+With the crew clear, beach and dismantle the hull, guide it into unoccupied deep water if that is safe, or defeat the animated frame from cleared docks. Galeno's investors may try to seize the drawing before it is destroyed; intercept their agents at the Convoy Berth Exchange or expose the contract to the Crown Receiver. The city's pilots can establish shared safety rules if they have authority, and Merovar's larger political dispute remains open.
 
-**If the party gets ahead.** Destroying the heart early ends the danger it poses. The stranded convoy and the people caught between bone and hull still have a rescue on their hands. If both are already clear, the story ends with the launch.
+**If the party gets ahead.** Secure the drawing and stop the command signal, reach the crew by the independent dive route, then detach or destroy the binding and clear the channel.
 
 ## Running the danger
 
-The mallet rests on a shell shelf 15 feet above the heart pool. Outer gill slits open on the harbor; tapping a corresponding rib on the drawing carries a signal directly to that part of the hull.
+Use the full-size drawing, the two harbor channels and three accessible hull compartments. Set which ribs can actually move and where people are located; the effect is a limited binding, not arbitrary control of an entire sea. Verify swimming, breath, 2014 monster profile, hazard and exits with the attending party. A huge creature may be terrain instead of a balanced combatant, if committed before play.
 
-**At play.** Give a less experienced party separated dock thieves on the signal platform and let it traverse the hull away from the chuul. A deep-water veteran party may face the chuul directly. Distinguish a fight for the bell from the danger inside the animal. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** At the convoy bell the creature moves toward the sound. It changes course for a stronger signal from a matching rib. Lorenzo clears whichever berth he can reach.
+**If the party walks away.** Galeno can attempt a demonstration only with the binding, crew and investor access. Harbor pilots can suspend the passage and Lorenzo may redirect an actual convoy. If the binding is destroyed, it stays destroyed.
 
 ## Afterward
 
-A living creature led beyond the outer harbor may answer its crew’s call in another season. A broken heart leaves a dead hull and ends that possibility.
+Recover or account for the launch crew and remove the dangerous hull from working channels. Galeno's work may be lost or preserved as an inert exhibit; the factors, workers and crown decide responsibility. A successful rescue does not require the player to endorse a monopoly.
 
-**Reward.** Lorenzo stakes 260 gp of his convoy’s salvage purse on a clear quay and a living crew. Corazon will make room for the survivors regardless of the hull’s fate.
-
-Corazon offers drawings for a rescue cradle of her own design. Jacinta takes a friend diving when the harbor grows quiet.
+**Reward.** Lorenzo's proposed 260 gp convoy salvage purse requires available funds and documented authority; settle the actual hull and cargo ownership separately. Corazon can offer loft work or introductions.
 
 ## People to play
 
@@ -64,32 +64,30 @@ Corazon offers drawings for a rescue cradle of her own design. Jacinta takes a f
 
 ## Life between adventures
 
-Jacinta makes people describe the sea they have never seen. The least plausible description becomes the name of the next loaf Corazon bakes.
-
-**Inland Factors’ Rooms.** Carriers can book a bed, rent a locked stall and arrange a delivery without entering either dock district.
+At Open Mess sailors share meals, Great Mould Loft hosts skilled apprentices, and the Saltwind Ovens provide a familiar breakfast. Jacinta trains divers; Corazon wants safer apprenticeships; Lorenzo pursues a new convoy route and court influence even after the story.
 
 ## Other adventures
 
 ### The Supper That Floated
 
-Dinner rises off the mess table one plate at a time. A grell has reached through the skylight and caught a diner too. Pull the awning over it or climb to the roof before it carries him over the harbor.
-
-One grell is just above the mess awning. Tables beneath give cover from the other diners’ sight, but the creature feels for its prey with its tentacles. From the roof a rescuer can reach the skylight without crossing its feeding place.
+A grell has reached through the mess skylight and caught a diner. Clear the tables, cover the opening with the awning or reach the roof from the service stair. Rescue the victim and clear the loft where the predator entered.
 
 ### The Saltwind Oven
 
-A baker mortared a ship’s old compass glass into the oven wall. At high tide it opens on the matching frame aboard the missing vessel. A fisher is clinging to the overturned hull. Draw the fire, throw a line through the glass or take a boat out on the bearing visible through the opening.
+A compass glass built into a baker's oven opens a limited view and passage to its matching frame on a missing ship at high tide. A fisher is trapped on the hull. Use the bearing to take a real boat, lower a line through the passage if safe or recover the matching frame; close the dangerous link afterward.
 
 ### The Stolen Figurehead
 
-A carved figurehead turns toward the last voice that greeted it aboard ship. It keeps turning in the thieves’ cart toward a warehouse instead of the docks. Follow the cart, or say the missing crew’s customary greeting at each warehouse and hear where the locked-in men answer back.
+A stolen enchanted figurehead turns toward the last crew member who gave it its ship's greeting. It points to a locked warehouse where sailors are being held after witnessing cargo theft. Follow the cart, trace the cargo receipts or search the warehouse with a witness. Return the crew and figurehead separately.
 
 ### The Last Convoy Race
 
-Two rival skippers round the same buoy and vanish into a bank of sunlit fog. From outside, their wake runs in circles. Enter against the wake to find their snapped masts or climb the buoy and ring for a home bearing.
+During a convoy race, two ships enter an enchanted fog bank that bends bearings into a circle. Survey the buoy, follow their wakes or send a known signal from the headland. Recover the damaged vessels and their crews; find the wrecked navigation focus that caused the fog and end the effect.
 
 ## Map and encounter references
 
 The Great Mould Loft · The Open Mess · The Two-Harbor Signal House · Convoy Berth Exchange
 
 2014 *Monster Manual*. [Chuul · p. 40](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L15194-L15335) · [Grell · p. 172](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L33637-L33767)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

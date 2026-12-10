@@ -2,51 +2,16 @@
 
 [The Orchard Beneath the Orchard](../hearthwick.md) · [City map](../../../../content/city-maps/hearthwick.json)
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+**2026-12-09 owner-requested coherence rewrite.** Prior scores superseded; no new numerical readiness certification or actual-play claim.
 
-**Why here.** The Honeymeads’ common bee yard serves separately owned orchards. A shaft under a working press forces a real choice about whose harvest to save.
+**Defect addressed.** The original upside-down orchard and disappearing faces obscured who was in danger and why. The rewrite makes the graft a defined resource conflict, preserves a hidden community and removes unnecessary spatial nonsense.
 
-**Natural session breaks.** A child rescued by lower growers; supper beneath the roots; reopening the press shaft or sharing a hive.
+**Shortest ordinary route.** Recover the child, cut the graft after clearing the vault entrance, then arrange a real alternative for the lower growers if desired.
 
-**Shortest route.** The simple cut saves the surface. Saving the lower growers asks something different of the town.
+**Alternative and setback.** Meet the lower growers through the vault's service corridor or the hive trail. Inspect their failing trees and dwindling food. Secure the keeper's cooperation by offering a credible alternative, or stop the graft before negotiating if surface collapse is imminent. Recover plans for the old sun shaft from the press records or the vault walls.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** The Honeymeads’ common bee yard serves separately owned orchards. A shaft under a working press forces a real choice about whose harvest to save. |
-| C02 | 5 | **Geography and explorable locations.** Blossom Common · Common Bee Yard · Winter Pantry · Commonwealth Assembly |
-| C03 | 5 | **Grand adventure.** Bring the missing child home and find out whether either orchard has to die to save the other. |
-| C04 | 4 | **Politics and competing powers.** [Guests at the lower harvest](../hearthwick.md#guests-at-the-lower-harvest) |
-| C05 | 5 | **Player agency and branching design.** The simple cut saves the surface. Saving the lower growers asks something different of the town. |
-| C06 | 4 | **NPCs and relationships.** Dulcie Tupper, Prudence Nettleshaw. [The sun shaft](../hearthwick.md#the-sun-shaft) |
-| C07 | 4 | **Independent adventure portfolio.** The Pantry Thief, The Scarecrow Dance, The Widow’s Autumn, The Honeycomb Heist, The Dog in the Cider Barrel. |
-| C08 | 5 | **Encounter and dungeon design.** The lower branches grow about 15 feet apart. Gravity reverses at the belt of exposed roots. The burrower feels movement in loose earth; the bedrock of the sun shaft provides a quieter approach. |
-| C09 | 4 | **Living world and simulation.** At full blossom, living trees joined to the graft begin to sink. Gustav empties the press house when its floor splits. Severed grafts stop the pull. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../hearthwick.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../hearthwick.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../hearthwick.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+**Independent action.** The graft advances only while connected and exposed to daylight; secure the surface area and decide the extent before activation. Dulcie can warn neighbors; the keeper may attempt to sever her own branch if threatened. Press owners and delegates can make proposals, not automatically appropriate land.
 
-## Stress tests
+**Resolution.** Child and workers rescued, both orchards saved if feasible, or one safely abandoned. The commonwealth may recognize the lower households, refuse membership or grant limited access. The winter harvest and lost equipment have real consequences without a mandated famine.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Blossom Common.
-
-**T02 · Ignore the principal story.** Open [The Pantry Thief](../hearthwick.md#the-pantry-thief) on its own. At full blossom, living trees joined to the graft begin to sink. Gustav empties the press house when its floor splits. Severed grafts stop the pull.
-
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../hearthwick.md#life-between-adventures).
-
-**T04 · Help an unexpected party.** [Guests at the lower harvest](../hearthwick.md#guests-at-the-lower-harvest) gives the party a potential ally whose interests differ from their own.
-
-**T05 · Oppose someone powerful.** [Blossom day](../hearthwick.md#blossom-day) follows a public or personal choice with independent consequences.
-
-**T06 · Pursue a relationship.** Dulcie offers a graft from her own surviving tree. Prudence will cook the first fallen apple for everyone who came home.
-
-**T07 · Take a shortcut.** The simple cut saves the surface. Saving the lower growers asks something different of the town.
-
-**T08 · Miss a lead.** [One child in two orchards](../hearthwick.md#one-child-in-two-orchards) supplies independent approaches; [The sun shaft](../hearthwick.md#the-sun-shaft) gives another physical entry.
-
-**T09 · Leave the city.** At full blossom, living trees joined to the graft begin to sink. Gustav empties the press house when its floor splits. Severed grafts stop the pull.
-
-**T10 · Stay after closure.** Cutting the graft saves the surface. Reopening the sun shaft or establishing a living surface graft keeps the lower growers’ harvest possible. The bee yard and the press house cannot promise each other’s land. The Dog in the Cider Barrel can open independently.
-
-**T11 · Take an obvious approach.** Cutting the graft on sight saves Hearthwick’s trees. Finding the child and deciding whether to save the lower orchard remain substantial, voluntary work. A successful early transplant can settle both.
-
-**T12 · Run from owners.** [Running the danger](../hearthwick.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+**Portfolio.** The Pantry Thief; The Scarecrow Dance; The Widow’s Autumn; The Honeycomb Heist; The Dog in the Cider Barrel. Every entry has a concrete objective and approach. Full encounter packets, funding verification, relationship/state integration, independent rubric scoring and actual-play testing remain required; this is an editorial pass, not G1/G2/G3 certification.

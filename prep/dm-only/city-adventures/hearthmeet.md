@@ -1,56 +1,58 @@
 # Hearthmeet — The House at the Bottom of the Flood
 
-**The adventure.** Get the missing families through the drowned house and give its last hostess a way to let them go.
+**The adventure.** An old flood refuge has reopened beneath Hearthmeet and is flooding occupied homes. Rescue the trapped households, discover why the refuge is still open and confront the question of who pays to protect the downstream water supply.
 
 Hearthmeet is Oathmark’s inland assembly town, at a junction where headwater roads bring the uplands within reach of Southwatch and the sea. [City map](../../../content/city-maps/hearthmeet.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Rehema Holbeck.** Rehema puts down a bowl when a hand knocks from under the kitchen floor. A little girl’s voice says, “Please open up. The water’s at the ceiling down here.”
-
-**Quincy Thrush.** Quincy watches a peg float *up* First-Water Steps. Beyond it, beneath the dry stones, he can see his childhood street on the night it drowned.
+Rehema Holbeck hears a child knocking under the kitchen floor during breakfast. At First-Water Steps, Quincy Thrush sees an old upstairs window beneath the dry stone, with people trapped inside. Hugo Brocket calls for help as neighbors discover water rising in their houses.
 
 ## Behind the trouble
 
-In Oathmark’s headwaters a flood host once opened an upper window for neighbors when the doors were underwater. Rehema’s kitchen stands over the drowned site. An old hostess’s daughter has come home and set her mother’s bowl on Rehema’s hearth directly above its old place. It joined the two kitchens for the first time in a lifetime. Opening a connecting *inside* door admits the water and draws down its matching living room. An outside window leads to daylight.
+During a historic flood, a hostess used an enchanted household bowl to keep a refuge connected to the dry world. The original house sank. Her surviving daughter has unknowingly placed the recovered bowl over its original hearth, reopening the connection. Opening an interior door in the buried refuge links the corresponding occupied room above to its flooded counterpart. Exterior windows remain routes to daylight. The daughter believes her mother survived; the hostess is a preserved echo tied to the rescue spell, not a general resurrection. The danger is compounded by the town's neglected drainage and the approaching water reckoning with downstream Zafira.
+
+## People and competing interests
+
+Rehema prioritizes guests over property. Quincy knows the old riverbank and wants the channels repaired. Hugo can call the muster but cannot impose funding on recognized households. The daughter wants a reunion and resists destroying the bowl. The delegates disagree over which estates must contribute labor and which homes merit priority; tenants and apprentices can organize relief without holding seats.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The first bowl
 
-Rescue the girl under the floor through Rehema’s washbasin, or walk down First-Water Steps to the exposed upstairs window. An overturned bowl holds a pocket of air against the ceiling. Get the girl and her grandfather past the warm pantry, where a snake has taken refuge. The girl knows which room was lost next. The grandfather is the only person who has seen the visitor carrying the old bowl.
+Secure Rehema's kitchen and rescue the first child and grandfather through the exposed upstairs window or the washbasin connection. A victim's description, Quincy's old flood marks and the matching hearth identify the linked rooms. Warn residents not to open interior doors until the effect is understood.
 
 ### Where the water used to go
 
-Quincy’s oldest pegs and a cut in the paddock wall show where the first riverbank ran. Go below with Quincy along that buried bank, or follow the affected houses from above with Hugo and find their outside windows. Each route gives a way to rescue a household without opening an inner door. At the last window an old woman is trying to get *in*. As a child she climbed out there alone.
-
-Aboveground, a woman who has lost her kitchen can still smell bread from its flooded window at the bottom of the old bank. She sends down the oven mitts her husband always burns. He recognizes the mending, lays his palm against the glass, and can show the rescuers where he wedged the nursery door open. A stranger breaking the wrong window first can still reach him, but will need to help him keep the nursery above water.
+Walk the old bank from First-Water Steps or trace affected houses with Hugo from the surface. The old exterior windows provide entrances; the buried paddock service route is an independent way in. Clear the flooded cellar's dangerous animals and rescue the households in the remaining rooms. The party can recruit local labor to brace the entrances, but someone must explore the submerged refuge.
 
 ### The woman in the dry room
 
-The daughter wants to show her mother she lived. Her mother hears a grown stranger and keeps the latch shut. Recover the child’s chipped basin from the floating bedroom, or ask the two to sing the flood-house welcome through opposite sides of the door. The party may instead clear the remaining households and let the women meet in private. Once they recognize each other the hostess can distinguish her own house from the living town.
+Find the hostess in the last dry room. Her daughter can prove her identity with childhood belongings or a family greeting. The party can also secure all captives and remove the bowl without a reunion. Through the preserved echo, learn how the old refuge spell was anchored and where the stored water will go when it ends.
 
 ### Open a window
 
-There is a choice about the last threshold. The hostess can let the flood pass and leave one dry exit. The daughter can walk her mother as far as the upstairs sill before letting go. A party that breaks the hearth instead must choose a window for the escaping water and clear the street on the far side. Rehema decides whether to keep answering that threshold on the next flood night.
+Open a safe exterior spill route, clear the street below it and close the hearth connection by returning the bowl to its proper place, with the hostess releasing her attachment, or by breaking the anchor. Witness Green and Common Hall then host the actual water-reckoning debate: repair the old drainage, allocate work to recognized households or seek a more inclusive relief agreement. No choice at the assembly is needed to complete the rescue.
 
-**If the party gets ahead.** If the party takes the bowl out of the kitchen early, the two houses stop drawing rooms together. That buys real time to use the outside windows. Evacuating everyone and closing the connection is a complete ending even if the women never speak.
+**If the party gets ahead.** Remove the bowl only after rescuing people via exterior windows and preparing a safe discharge path; the council's water policy remains independent.
 
 ## Running the danger
 
-An upturned table floats within 15 feet of the parlor window. Air remains under inverted bowls. A large snake cannot follow a child through the serving hatch. A door between rooms admits the flood.
+The buried house has a dry upper room, flooded pantry, exterior window and old bank passage. Define water height, breath limits, structural damage and any 2014 snake or other candidate creature before entry. The magical connection has one stated trigger; do not invent new linked houses when a player succeeds.
 
-**At play.** A small party can face an ordinary constrictor near a dry escape hatch, or avoid an adult entirely by going through the dresser. Strong swimmers may face a giant constrictor in the flooded passage. Avoid combining drowning with a lethal grapple without a reachable release. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** Each interior door opened from the flooded side pulls its counterpart below. Outside windows stay free. Hugo moves people onto Witness Green when a room begins to sink.
+**If the party walks away.** Further flooding requires an affected interior door to open while the bowl remains on the hearth. Rehema and Hugo warn households and organize shelter once they have evidence. The water reckoning and downstream supply change only as actual work and agreements occur.
 
 ## Afterward
 
-A family can go home as soon as it reaches daylight. If the hostess and her daughter choose a farewell, one dry threshold remains for the flood guests who follow.
+Close the refuge, account for the missing and honor the hostess's role in the original disaster without pretending a long-dead person can routinely return to life. Surviving families decide what to rebuild. The delegates may fund new flood protection or leave the unequal obligations unresolved.
 
-**Reward.** Hugo and three hosts pool 130 gp for bringing the families home. Rehema keeps her kitchen open to them whether the house survives or goes.
-
-Rehema gives shelter to the rescued in her own kitchen. She keeps the girl’s upside-down bowl on a shelf where every flood guest can see it.
+**Reward.** Verify Hugo's and the three hosts' proposed 130 gp pool against their available resources; settle repair and rescue costs separately. Rehema's hospitality remains voluntary.
 
 ## People to play
 
@@ -62,38 +64,34 @@ Rehema gives shelter to the rescued in her own kitchen. She keeps the girl’s u
 
 ## Life between adventures
 
-Rehema keeps a seat by the kitchen fire for anyone willing to tell a story in which they were spectacularly wrong. She goes first.
-
-**The Market Stone.** Carriers arrange shared wagons around a stone marker visible above the market benches.
+Work Feast Yard hosts communal meals after ditch clearing; at Market Stone carters exchange news, and at First-Water Steps people prepare the annual water pledge. Quincy teaches measuring flood marks; Rehema welcomes guests who simply want supper.
 
 ## Other adventures
 
 ### The Horn Under the Paddock
 
-Jabril hears the assembly horn under his mares. Two spiders have webbed a family into a relief cellar. Someone inside is blowing through a broken jar. Enter by the hayloft or the feeding hatch before the spiders wrap the horn blower.
-
-Two giant spiders web the inner feed door. The two cellar bays share a high hay chute. One trapped family can tap the jar, the other can only kick the wall. Clear the quiet bay as well as the noisy one.
+Jabril hears a trapped family's horn beneath the Long Paddock; spiders have entered an old relief cellar. Use the feed hatch or loft passage, cut the webs and free the captives. Then seal the cellar without destroying its emergency supplies.
 
 ### The Mare of Green Water
 
-A green mare leaps out of the river and bolts through the market with Rufus hanging from its mane. It will gallop straight back into deep water. Ride beside it or lead it to the abandoned ford where its foal still calls.
+A river spirit in the form of a mare bolts through Market Stone with Rufus clinging to its mane. Its foal is stranded at the old ford. Intercept the mare on dry ground or rescue the foal while protecting bystanders; return both to the river only if safe.
 
 ### The Walking Wound
 
-Verity closes a wrestler’s wound, and a spectator wearing the other half of his copper cuff cries out. The fixer’s enchanted knife moves its last cut between the two cuffs. Find the fixer before someone cuts again. Removing the cuffs side by side ends the transfer; a healer can then treat the injured spectator.
+A wrestling fixer has bound two copper cuffs to a knife that transfers wounds between wearers. Verity discovers the effect after treating one wrestler. Stop the bout, identify the fixer or remove the matched cuffs together; heal the actual injuries under the selected rules.
 
 ### The Feast for Nobody
 
-Soup trickles out from under an apparently empty bench at the work feast. The missing girl seated there was turned invisible by a thief’s stolen cloak. She dares not speak while the thief is near her captive brother. Follow the wet prints to her hiding place or draw the thief out by offering to buy the cloak.
+A thief has hidden a kidnapped girl's brother and left her under a stolen cloak of invisibility at the work feast. Follow her wet footprints, get her to a safe witness or arrange a controlled sale of the cloak. Rescue the brother and return the stolen object to its owner.
 
 ### The Door on the Green
 
-A door stands upright on Witness Green after a storm. Behind it, a giant’s hand sorts lost travelers by the sounds of their voices. Go in pretending to be lost, or get the whole green singing while the prisoners slip past.
-
-The door opens onto shelves of lost travelers in padded baskets. The giant hand reaches as far as it can hear a lone voice. Rehema can bring a mixed chorus to the green. In the silence between verses the highest basket bumps against the lintel.
+A storm exposed a stable magical door to a giant's refuge, where lost travelers are being held because the giant mistakes them for intruders. Identify the door's limits, negotiate from the threshold or use a distraction to reach prisoners. Close it after everyone who wants to leave is out.
 
 ## Map and encounter references
 
 Flood Hosts’ Kitchen · First-Water Steps · The Pegmakers’ Yard · Witness Green
 
 2014 *Monster Manual*. [Giant Constrictor Snake · p. 324](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27709-L27804) · [Giant Spider · p. 328](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691) · [Constrictor Snake · p. 320](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L16095-L16178)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

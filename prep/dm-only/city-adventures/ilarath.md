@@ -1,56 +1,58 @@
 # Ilarath — The Valley That Stole a Voice
 
-**The adventure.** Return the valley listeners’ voices and discover who was meant to answer their falling cry.
+**The adventure.** A court-sponsored acoustical experiment has trapped the voices of valley musicians and abducted two listeners. Rescue them, end the experiment and decide whether Ilvaran's crown should credit the communities whose knowledge made it possible.
 
 Ilarath is the seat of Ilvaran’s hereditary crown in a forested basin of the Silareth Ridges. [City map](../../../content/city-maps/ilarath.json) · [Regional lore](../../../world/politics/elves-underdark.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Calanthe Ildew.** Calanthe strikes a listening bowl. From its rim comes a friend’s scream, cut off in the middle of her name. Calanthe mouths an answer. Nothing comes out.
-
-**Emrys Ilmaris.** Emrys brings a silent passenger through Lower Gate. In the water channel beside them, her reflection keeps moving after she stops. A warning in her voice comes from farther down the channel.
+At Water-Listeners' Lodge, Calanthe Ildew strikes a bowl and hears a missing friend's scream before losing her own voice. Emrys Ilmaris brings a silent traveler through Lower Gate; the same warning echoes from a connected water channel. Both point toward Stone Model Hall.
 
 ## Behind the trouble
 
-Ilvaran’s seat makes working models of water and sound from its scattered valleys. Each valley’s listeners teach a different part of a very old call. Aurelian laid their bowls together in Stone Model Hall for the first time. An acoustician fitted a resonant crystal underneath to make the display audible in the audience hall. It repeats a voice once, then keeps it. The supposedly unfinished song is a warning call: the falling cry belongs to someone who was caught.
+Aurelian Ossir combined traditional valley calls in a public acoustic model. A resonant crystal installed underneath records a living voice and temporarily prevents its owner from speaking. The crystal draws listeners who try to retrieve their recorded voices into the service chamber beneath the model, where two are trapped. The incomplete call is a real old rescue signal, not a prophecy: one part indicates a person falling, the other tells a rescuer when to lower a line. The display has erased the source communities' names, and a rival patron is pressing Aurelian to demonstrate it before the crown regardless of the danger.
+
+## People and competing interests
+
+Calanthe wants the voices returned and her teachers credited. Emrys wants safe passage and recognition for lower-valley carriers. Aurelian wants to preserve his career but can choose to admit his mistake. Osmeril knows a second tradition of the call and refuses false attribution. College makers want the crystal studied; the crown's patrons disagree over safety and the public prestige of the demonstration.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The missing answer
 
-Trace Emrys’s passenger by the warning her shadow repeats. The “shadow” is a moving reflection cast by the polished water channels; it travels toward the bowl holding her voice. Calanthe can show this by shading a channel. Bring the bowl to the silent listener and she recovers enough speech to name the far valley whose answer is missing. Smashing the main crystal would also free the voices, at the price of every recording inside.
+Shade or interrupt the water channel, inspect the affected bowls and identify the repeated warning. The silent traveler can write or gesture, Calanthe can trace the resonant sound, and Aurelian's installation notes locate the crystal independently. Recover one bowl and temporarily restore its owner's voice away from the crystal; this proves the mechanism.
 
 ### Songs the court never heard
 
-Go to the carriers at Lower Gate and the players in the Circle of Replies. Each knows half a call. One valley refuses to sing under Aurelian’s name after another public model erased its contribution. Credit the carriers at a performance, recreate the call privately with Osmeril, or take the channel route through Cascade Galleries to hear the answer in the stone itself. Now the party knows what the cry signals and who is likely to be below.
-
-One carrier invites the court’s soloist to sing into a plain clay cup. Everyone hears a lovely note. Then she taps the rim twice and an older carrier immediately moves to catch a falling partner. That second sound is a working call the model stripped out of the song. A soloist who learns it can lead the rescue below; a carrier invited to conduct will insist that her partners share the bow.
+At Circle of Replies or the carriers' court, hear both versions of the old call. Obtain the full sequence through private rehearsal, credited public performance or the archival notes at Garden Reading Pavilion. The valley musicians' testimony also exposes how the display was commissioned. No persuasion roll is required to hear an ordinary known song once the performer chooses to share it.
 
 ### The stone choir
 
-Under the model, a phase spider hunts the silent listeners along three ribs. Set bowls ringing at one end or cross above its web and lower a line. An apprentice recognizes her own stolen solo. She wants it returned to her instead of to her patron’s exhibit. Free the listeners singly, carry the whole rack out intact, or break it before the predator returns. The acoustician hangs beneath the central shaft and can hear the rescue call.
+Descend beneath Stone Model Hall via the service channel or the college's maintenance stair. Two listeners are trapped among the bowl racks and a phase spider's web. Free them from the upper ribs, isolate the spider or fight it in its fixed chamber. A rope and the known call give a safe coordination method; destroying the crystal may release voices but will not teleport people out of danger.
 
 ### The answering valley
 
-A spoken answer and a rope will catch him; the crystal remembers the fall and the answering rescue as one complete call. Release the voices to their owners, leave a consensual copy in the model, or break the display once everyone is clear. Which voices people hear at the next royal demonstration depends on the agreements the party made at the gate.
+Once people are clear, remove, repair or destroy the resonant crystal; release the stored voices to their actual owners. At Basin Audience Hall, the planned demonstration can be canceled, redesigned with attribution and consent, or exposed as unsafe. The crown may grant the lower-valley artists independent patronage; they are free to decline. The player does not have to perform a concert to end the crisis.
 
-**If the party gets ahead.** Breaking the crystal immediately stops it from taking more voices. The listeners in the galleries and the acoustician below them still need a way out. Flight or silence can solve real dangers without forcing an encore.
+**If the party gets ahead.** Stop the model, retrieve the listeners from the service chamber, release the voices; the patronage dispute can then be pursued or left alone.
 
 ## Running the danger
 
-Three stone ribs span a 35-foot shaft. A listening bowl points toward a voice when its rim vibrates. The rope below the central rib reaches the acoustician; the channels above carry sound farther than speech in the shaft.
+The acoustic model sits above a service chamber with three stone ribs, a bowl rack and a maintenance stair. Fix the crystal's limited effect, its safe release condition, the phase spider's actual location and 2014 profile before a PC risks entering. It does not suppress all magic or steal a player character's abilities without established mechanics.
 
-**At play.** For a vulnerable party use a giant spider in an accessible side gallery or a phase spider busy wrapping its prey several galleries away, giving rescuers time to reach the exit. For a strong group use a phase spider hunting across both sides of the ribs. Its poison and an open drop count together when judging the scene. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** A voice sounded over an active model channel is held after its first echo. Aurelian can close his demonstration once someone shows him a captive voice.
+**If the party walks away.** The model can take another voice only when the crystal is operating and the relevant bowl is struck; Aurelian may stop the demonstration if confronted. Patrons can move sponsorship and artists can refuse participation on their own.
 
 ## Afterward
 
-A complete call preserves the lost music; separating the bowls returns voices to their owners. A broken crystal leaves the living listeners free to decide what they wish to sing again.
+The listeners are accounted for and the dangerous crystal controlled. A public acknowledgment can restore credit, or the patrons may bury the embarrassment. Returned voices belong to their owners; no automatic copy or compelled performance.
 
-**Reward.** Aurelian offers the 200 gp fee for his next demonstration to bring both missing listeners back. Calanthe’s gift is hers to offer separately.
-
-Calanthe gives the smaller of her matched bowls to a rescuer and teaches them to hear where a voice last rang.
+**Reward.** Aurelian's proposed 200 gp demonstration fee must be actually available and approved as a rescue offer. Calanthe's gift and future artistic patronage are voluntary and separate.
 
 ## People to play
 
@@ -62,32 +64,30 @@ Calanthe gives the smaller of her matched bowls to a rescuer and teaches them to
 
 ## Life between adventures
 
-At Gnomon Walk, join Emrys’s game of guessing which roof will lose its shadow first. The loser describes a place they miss. The carrier will offer another walk if someone remembers the place, without asking anything about the council.
-
-**Cascade Galleries.** Cascade Galleries shelters small classes looking at light on falling water.
+Listen at Circle of Replies, study terrace engineering at the college, commission a lens at Polishers' Bench Court or join a carrier's meal near Lower Gate. Emrys hopes to own his own pack team; Calanthe trains young listeners; neither needs the crystal crisis to progress.
 
 ## Other adventures
 
 ### The Stone Milky Way
 
-Vauno counts one more star each time a thief lifts a tile from a buried mosaic. The newest star is a missing visitor trying to climb out. Follow its moving light or make Lucero return the piece with both its hands on it.
-
-A loose gallery tile opens on a crawl behind the sky mosaic. From below, a rescuer can match Vauno’s taps to missing tiles. The thief waits on the upper scaffold and would rather leave with one valuable star than fall through the sky.
+Vauno discovers that a stolen mosaic tile projects the image of a trapped visitor as a moving star. The tile is part of an old pocket-room doorway. Trace the missing piece to Lucero, restore it to open the exit or find the maintenance access from the buried gallery.
 
 ### The Inlayer’s Blue
 
-Seluard’s lapis tray contains a sliver of the star gallery mosaic. Looking into it reveals the workshop that the rest of the mosaic hangs above. A thief with a lifting net is easing stones out of their setting. Enter from the gallery above, or keep watching the tray while another person finds the thief’s ladder.
+Seluard's lapis viewing tray shows the workshop beneath its matching mosaic. Someone is lifting valuable stones while workers are locked outside. Watch the tray to coordinate a rescue, enter by the gallery ladder or intercept the stolen tiles. The surveillance link is limited to the paired artifact.
 
 ### The Widow’s Supper
 
-Eulalie sets a place for her wife and a clay figure comes to dinner. It wants to visit its maker’s bench one last time. Two dealers recognize it in the street and bar the stair.
+A widow's late wife's animated clay apprentice has returned to visit its maker's bench; two dealers claim they bought it. Establish the actual commission and any rights the sentient construct possesses, protect it from forced seizure or negotiate its voluntary future. The widow's spouse is not resurrected.
 
 ### The Gate of Falling Petals
 
-Once each year the quarry masons hoist a cascade of carved petals on nearly invisible threads at Lower Gate. This year a youngster has caught a sleeve on the first petal. Climb beside the moving ropes or stop the old counterweight before the petal hits the crown block.
+During the annual stone-petal display a child catches a sleeve on the moving hoist. Stop the counterweight, climb the safe ladder or reach the child from the gate gallery. Inspect the damaged suspension before the celebration resumes.
 
 ## Map and encounter references
 
 Basin Audience Hall · Water-Listeners' Lodge · Stone Model Hall · Lower Gate
 
 2014 *Monster Manual*. [Phase Spider · p. 334](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L48736-L48857) · [Giant Spider · p. 328](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.
