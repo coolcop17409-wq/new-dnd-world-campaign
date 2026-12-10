@@ -5,10 +5,124 @@
   "mode": "scheduled",
   "pr_number": 81,
   "request_sha": "7471a360d76c44c3b41aeedc2180592caa097e04",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr81-336e3024",
   "started_at": "2026-12-10T10:07:09.365Z",
   "claim_expires_at": "2026-12-10T10:32:09.366Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-10T10:09:48.351Z",
+  "tested_sha": "d076d392f6c6d89d891b532b1051f7a44920cee7",
+  "phase_commits": {
+    "claim": "0d164134ad86005df0c6deb37df45ea57f31136a"
+  },
+  "summary": "Edition75 master, registered private Site version6/source and deployment agree. Fresh validation found no changed atlas edition due. Preserved the current release without duplicate publication. Three legacy standalone derivative records remain unavailable; no substitute identities, map changes or gameplay effects.",
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "marker_only": true,
+    "request_sha_matches": true,
+    "definition_pin_matches": true,
+    "profile_registry_pins_match": true,
+    "production_and_lane_enabled": true,
+    "smoke_complete_verified": true,
+    "source_commit_ancestor": true,
+    "prior_result_absent_at_expected_head": true,
+    "claim_readback_verified": true,
+    "writer_state": "IDLE; no owner batch needed, no cooperative lease acquired",
+    "live_state_unchanged": true
+  },
+  "master": {
+    "library_file_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "file_id": "file_000000000a8c81f8be86a4515049479e",
+    "version": 75,
+    "sha256": "0f703665c9d193e0475953a195891b97a0b5e403b871d1cadbd5d863abdd00e4",
+    "download_and_hash_verified": true
+  },
+  "site": {
+    "project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+    "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
+    "version_id": "appgprj_6b199a3047c88191aea676bfdb3dea41~appgver_4bd4cb3112b48191b3d25bfda5cc8c9f",
+    "source_commit": "14a485bedcb0dbadced97e405abaf8b9b1359677",
+    "deployment_id": "appgdep_6b19ba0106bc8191b194a9c9b3b4f2f3",
+    "version_number": 6,
+    "status": "succeeded",
+    "audience": "owner_private",
+    "source_checkout_matches_deployed_commit": true,
+    "hosted_files_match_master": 36,
+    "new_deployment": false
+  },
+  "commands": [
+    {
+      "command": "git merge-base --is-ancestor 07ee4ac2fbccd3ce9a639f730e4d76c2e612b0f5 d076d392f6c6d89d891b532b1051f7a44920cee7",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 automation/check_atlas_descriptions.py",
+      "exit_code": 0,
+      "result": "1564 current descriptions match review hashes, scores86–100."
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks",
+      "exit_code": 0,
+      "result": "world_atlas remains SOURCE_REVIEW_REQUIRED; no automated semantic PASS watermark fabricated."
+    },
+    {
+      "command": "Python site_files/city_records plus hash/dimension comparisons",
+      "exit_code": 0,
+      "result": "34 city JSON records exactly match owners;35 embedded images validated; original world PNG hash matches protected original at1774x887; extracted hosted HTML matches recorded release hash d3fab697e7f82ca977a16be82d8e0405945c719457a22554c16d37bf561bba6c."
+    },
+    {
+      "command": "python3 automation/build_atlas_site.py <verified-master> <existing-site-checkout> --records-dir content/city-maps --check",
+      "exit_code": 0,
+      "result": "36 actual hosted source files and34 city records match master; Site HEAD14a485bedcb0dbadced97e405abaf8b9b1359677 matches registered deployment."
+    }
+  ],
+  "scope": {
+    "accepted_day": 462,
+    "owner_coverage_day": 462,
+    "runtime_revision": 0,
+    "pending_count": 0,
+    "live_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "regional_coverage_day": 454,
+    "master_edition": 75,
+    "description_edition": 74,
+    "atlas_handoff_queue": "Existing sole atlas handoff complete; no pending request to replay.",
+    "source_review": "Compared current public owners, atlas sources, accepted state and estate/market handoff sources with last verified release. Only public world-source delta is the Vhalzareth darkvision/lighting clarification in world/politics/elves-underdark.md. Existing atlas overview does not assert dependence on illumination; no new location, route, access, geometry or conflicting player-facing statement identified. Undelivered/private facts and existing scoped ACKs retained. Current accepted scene unchanged; no new permanent geographic effect.",
+    "review_limit": "No new or materially revised prose, geometry, images or renderer. Existing representative browser verification retained as historical evidence; no fresh browser interaction or exhaustive export test claimed."
+  },
+  "source_shas": {
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition": "b64f6c16105aa8a00e187cfb10fb4774ee5d5011",
+    "atlas_index": "03da488bf18e29b392ab2922abe02ed13bb21082",
+    "assets": "a997fd2ec4fc9eacee342005f56830c1c29ee39d",
+    "profile": "3684026169db00997d665c5ff459a34f95464afe",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47"
+  },
+  "blocker": {
+    "type": "legacy_derivative_identity_unavailable",
+    "files": [
+      "libfile_9b506d61a5208191aaa86f32100ecfe0",
+      "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+      "libfile_58d6beffe2c481918bffb5c188806a48"
+    ],
+    "observed": "Each exact standalone Library identity individually returned404/NOT_FOUND. Master separately resolved successfully. Existing assets/README.md recovery evidence preserved. Interactive publication is not blocked by these standalone identities."
+  },
+  "next_trigger": "Resume only with explicit authorization referencing this partial evidence when original derivative records return, or when replacement identities are explicitly authorized. A future distinct eligible request may review newly changed sources; duplicate delivery must not replay this request.",
+  "recovery_notes": "Initial combined materialization failed; exact master-only lookup succeeded and the three derivative lookups independently failed. Sites source helper returned generic preparation error; direct authenticated read-only clone with fresh project-scoped credential succeeded and exact build --check passed. No credential retained in repository or receipt.",
+  "changed_owner_paths": [],
+  "owner_refs": [
+    "content/atlas-index.json",
+    "assets/README.md",
+    "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/"
+  ],
+  "safeguards": {
+    "base_map_unchanged": true,
+    "gameplay_unchanged": true,
+    "checkpoint_unchanged": true,
+    "other_jobs_invoked": false,
+    "automation_settings_changed": false,
+    "no_auto_merge": true
+  }
 }
