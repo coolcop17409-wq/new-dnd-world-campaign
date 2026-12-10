@@ -1,151 +1,87 @@
-# Southwatch — Who May Come Ashore?
+# Southwatch — The Song Thief of Lastlight Landing
 
-**DM only · unintroduced preparation.** [City map](../../../content/city-maps/southwatch.json) · [Political geography](../../../world/politics/geography-seats.md) · [Regional reference](../../../world/politics/human-states.md) · [Operating notes](README.md#running-one-city)
+**The adventure.** Keep the children ashore and take the drowned voices out of the singer’s hands.
 
-**Find at the table.** [Arrival](#arrival) · [People](#people-to-play) · [Chapters](#chapters) · [Expedition](#keyed-expedition) · [Clocks](#clocks-and-news) · [Other adventures](#other-adventures)
-
-**Map anchors.** Lastlight Landing · The Returning Banks Kitchen · The High Well · The Hill Meeting Hall
+Southwatch is Oathmark’s seaport on the Serean Sea. [City map](../../../content/city-maps/southwatch.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-Southwatch is Oathmark’s seaport on the Serean Sea. A sheltered southern inlet gives the federation a direct crossing to Lastlight and access to other ports without sending its goods through Zafira. Cargo from the headwaters comes by wagon. In the Caravan Ward it can be broken into smaller lots, stored at West Basin or taken to the deep berths, all before a ship is ready to receive it. Fishing families work a shallower cove where a boat can beach near its owner’s door. Those two stretches of shore make very different demands on people who share an assembly. Merchants want money spent on harbors and shipping. Inland households need safe roads and frontier protection, and their teams put the goods on Southwatch’s quays in the first place. In Household Close the people entitled to speak for recognized households can hear both cases. Someone traveling toward Hearthmeet should look for an experienced handler at Harness Court. Someone hoping to sail for Lastlight should find out from the pilots at the Serean Quays which ships are actually making the crossing.
+**Dinah Pember.** Dinah drops her spoon. Every child in the kitchen has started singing the same verse in a language none of them knew yesterday. Outside, the tide stops moving.
 
-**An afternoon of ordinary life.** Cosmas shares his way of telling how long a crossing felt by the song he could no longer bear to hear. Dinah has a song for exactly that occasion.
+**Cosmas Vico.** Cosmas’s crewmate walks out of the waves singing an old sea song. Cosmas buried her himself. She has come back for the sailor who sold her voice.
 
-**First opening · Dinah Pember.** Dinah sets a full bowl beside an empty traveler’s chest. “The chest has a place ashore. I want to introduce you to its owner.”
+## Behind the trouble
 
-**Independent opening · Cosmas Vico.** Cosmas shows a broken crew token to a family at the landing. He would like them to hear the promise before telling him what it cost.
+A singer aboard a traveling pleasure ship traps the last breaths of the drowned in glass whistles. He sells their voices to grieving families. A harpy learned his chorus and has begun calling living children to the pier with the voices of their dead.
 
-## What is really happening
-
-A ship arrives carrying families with household pledges from Southwatch sailors who died abroad. A carrier league argues that old pledges oblige the harbor to admit freight but never new households. A kitchen host wants to honor the promises; a Lastlight sailor fears that publicizing the list will expose families who chose to stay behind. The harbor can receive people without settling who inherits a berth.
-
-## People to play
-
-**Octavia Boyce, carrier factor.** Taps a spoon when someone confuses cargo and passage. Wants profitable passenger berths reserved for paying households. Can allocate space on her own boats, not speak for the port. Will give up one berth for a workable reciprocal agreement.
-
-**Dinah Pember, kitchen host.** Feeds two people from one bowl to demonstrate a point. Wants households to meet before anyone is entered on a list. Has cooks and a dry room, not housing for an entire ship. Will protect a family’s refusal to be named.
-
-**Cosmas Vico, Lastlight sailor.** Pauses as if listening for a fog bell. Wants his late crewmate’s sister received and has the original pledge and a broken token. Knows nothing about inland land rights. Will keep the others aboard by choice, not confinement.
+**Cantor Undertow, singer who sells the voices of the drowned.** He remembers each customer’s favorite verse and none of the dead by name. He carries one whistle he has never played.
 
 ## Chapters
 
-**First fieldwork.** Trace old pledges through the Inland Letter House or host a meal with the people who remember making them. The High Well committee has space for water allotments but no power to assign beds. Decide who can offer permanent homes and what to do for visitors who want only a safe return crossing.
+### Find the singer
 
-**The house that made two promises.** At the returning banks kitchen, a hostess named Nasrin learns both sailors her family pledged a bed to are alive. One secretly only wants a place to sleep before sailing back. A long-term believer in the port guarantee sees that as a test case and wants publicity. Meet them away from the landing; a private return passage can be the more generous result.
+The paid show floats off Lastlight Landing. Board as guests or let Cosmas take a boat beneath its stern windows. One whistle calls to a child on shore. Another speaks privately in the voice of someone the dead sailor loved.
 
-**A wider struggle.** Ship families can trial a guest house under several independent hosts instead of a citizenship condition at the harbor gate. A merchant offers to cover bread for one sitting, not an annual allowance. A meal, a sleeping place and a legal harbor claim are different achievements. Which survives when the next ship actually arrives depends on those who pledged it.
+**A personal stake.** The one voice Cosmas wants to keep is his dead crewmate’s. She wants one honest conversation with her sister. Bring the whistle to the kitchen before the performance or stay with the family while Nasrin fetches the sailor who knows the third verse.
 
-**A choice the city will remember.** The person who can name a missing passenger from the manifest owes passage money himself. He wants to meet the family at their table, where a factor cannot turn his testimony into a sale. Help him get to the meal, bring the family to the landing, or preserve his privacy and follow the crew instead. Opening a new welcome house requires an owner willing to host it for a second night.
+### Under the stage
 
-**The decisive undertaking.** A public landing can force households to declare whether they stand by their pledges; a privately organized series of invitations can accomplish admission with fewer exposed names. A crew can choose to sail onward. An accepted household invitation is a complete gain even if the port-wide rule fails.
+A narrow crawlway runs beneath the dancing floor. The singer keeps the whistles on the far side in a frame of seashells. A whistle played backward can return one voice. Break one and its owner falls silent forever.
 
-## Clues
+### The morning chorus
 
-The matching pieces of a crew token establish a particular promise; a surviving writer has a dated duplicate at the letter house; a packed meal vessel carries a family’s host mark recognized by someone outside the ship. Neither citizenship nor housing for all can be inferred from one.
+The harpy drops through the sailcloth as the singer takes his bow. Scatter the audience into the low cabins, battle her in the rigging, or let the dead join in through the open whistles and drown out her call while the children return inland.
 
-## Keyed expedition
+## Running the danger
 
-### The Old Landing Frame
+One harpy lands on the yardarm 30 feet up. Four rope ladders lead to the stage. The singer has two armed deckhands. Each will carry a child or defend a whistle, but neither will fight for him once they hear who is inside.
 
-The steep market ramp or waterside rail leads to an open boat shed, with a loft overlooking the pier and an inland kitchen door. Two Harpies have begun drawing solitary night workers toward a derelict crane beyond the occupied harbor. Lost ear coverings and a witness who can describe the call give warning. Keep listeners out of range, use an alternative landing, or face the singers on the open frame. Resolve their actual song saves from the profile.
+**If the party walks away.** At the next performance within earshot of shore, the harpy begins a new verse. Octavia takes the children uphill if Dinah can show her where the answering music comes from.
 
-**Distances in feet.** From the described approach use 30 feet to the first branch and 40 to the second. The two continuations to the common objective are 25 and 15 feet. The final egress leg is 35 feet. These interior distances apply within this site only.
+## Afterward
 
-**At the table.** Timber posts grant half cover and masonry screens block sight. Fifteen-foot drop at the loading loft. DC 13 Athletics to swing a passenger clear of the frame in haste. Test each harpy’s audible range before any song save.
+Free voices go back to the sea. One last message may be spoken by each willing owner. The singer’s promises are worthless afterward, but the town will remember who stood with it when the tide went still.
 
-**2014 reference sheets for this city’s expeditions.** Load only the creatures present at the chosen site. Read the linked full profile for defenses, actions, senses, movement and conditional abilities.
+**Reward.** Octavia offers 175 gp of the carriers’ own harbor rescue money to bring the children home. The dead have no debts to the singer.
 
-- [Harpy · MM p. 181](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35062-L35181) — CR 1, 38 average HP. Multiattack, Claws, Club, Luring Song.
-- [Gargoyle · MM p. 140](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L26398-L26544) — CR 2, 52 average HP. Multiattack, Bite, Claws.
+Dinah keeps a supper table open. Cosmas can offer a berth on his own next crossing to someone the crew has come to trust.
 
-## Clocks and news
+## People to play
 
-Octavia must secure a vote by carriers and actually refuse a passage before her plan changes supply. Dinah can find individual hosts over later visits, contingent on consent. Letters travel by named ship; families should not hear a rumor from a port no ship has reached.
+**Octavia Boyce, carrier factor.** Taps a spoon when someone confuses cargo and passage.
 
-Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
+**Dinah Pember, kitchen host.** Feeds two people from one bowl to demonstrate a point.
 
-## Legacy and return
+**Cosmas Vico, Lastlight sailor.** Pauses as if listening for a fog bell.
 
-Private hosts protect particular people. A reciprocal port practice can open future doors at real shipping cost. A rejected rule leaves free households to offer their own rooms. No visitor is forced to stay as proof of success.
+## Life between adventures
 
-**Who can offer what.** Dinah can provide meals within her own kitchen’s capacity. Cosmas may lend his personal sea chest or introductions to his own crew after a safe landing. He cannot convey a permanent berth or another household’s home.
+Cosmas shares his way of telling how long a crossing felt by the song he could no longer bear to hear. Dinah has a song for exactly that occasion.
 
-**A reason to come back.** A willing kitchen host can introduce a guest to a household. Real members can invite V back to the seamen’s supper; they cannot grant passage on another captain's ship.
+**The Watermarket.** Skiffs deliver baskets by water while yards on either side admit carts and pack animals.
 
 ## Other adventures
 
-### The Passenger Who Paid in Song
+### The Stone Passenger
 
-**What draws someone in.** A chorus comes ashore with one singer fewer than the passengers remembered. A singer jumped to a moored barge after recognizing the voice of a former press-master. The barge is tangled in a collapsing frame below the working harbor approach; neither hiding nor remaining aboard is now safe.
+Nasrin puts a warm coat over a motionless stranger on the quay. At sundown the gargoyle wakes. It wants asylum from the sculptor who broke its mate. A collector has followed it over the water with a stone cage.
 
-**Opportunities.** Recognize which harmony part went missing during a rehearsal at The Open Frame Hall, hear a runner’s account at The Inland Letter House, or speak to the fearful singer through the hull. A rival porter wants his boat freed first; he has another set of hands and an urgent reason, not secret knowledge.
-
-**At the site.** A sheltered kitchen quay and high timber walk reach the leaning frame. Its upper beam and the boat’s stern offer separate exits back to the populated landing. Two Gargoyles perch like old ballast carvings and defend a nest on the frame if it is dismantled. Save the singer through the stern, lure the creatures to clear air or shore the beam with the carters’ consent.
-
-**Closure.** The singer speaks or stays anonymous by choice. Rescuers can recover the porter’s craft separately and the choir can perform with a missing part, a new singer or a chosen silence.
+One gargoyle shelters beneath a low awning. The sculptor’s collector waits at the tidal stair with two armed rowers. Nasrin can move the stranger into the crowded kitchen or help it reach high ground before the tide floats the cage.
 
 ### The Basket Auction
 
-An elder seller wants her market cry passed on before her final auction. Compare its rhythm with a cargo rattle, try it with two apprentices and let the buyers hear both at The Basket Auction. The elder can teach two successors despite the buyers’ preference for one.
+A basket won at the harbor market contains a hidden child and a handful of bad pearls. The seller is following his buyer home. Give him the pearls, lead him to an empty stall or take the child by the rooftops.
 
 ### The Folded Roof
 
-An exciting new sail shelter at The Open Frame Hall collapses in a harmless test. Test the corners at Split Beam Warehouse, choose fixed or removable spars and negotiate with working crews before the next landing. The builder’s gain is a usable shelter and firsthand credit.
+A folded sail opens into a seaside cottage complete with a fire and a sleeping stranger. Unfold the last corner to wake her, but listen first. Someone outside her little window is sawing through the shutters.
 
-### The Captain’s Shore Day
+### Captain’s Shore Day
 
-An old captain wants one day inland without anyone asking for a weather judgment. Her crew tries to give her the perfect anonymous shore leave while the fish sellers plan a surprise public tribute. Learn what she actually wants at The Returning Banks Kitchen, stage a mock navigation game for her grandchildren or help her slip into a public concert on her own terms. When a genuine crew asks for another person to read a cargo list, a former rival can take the work. The captain may refuse both the tribute and a return to sea.
+An old captain wants a day ashore before the ghost tide calls him back. He has forgotten which scar his daughter would recognize. Share the day with him or race his dead crew to her kitchen door when the tide turns early.
 
-## One unplanned stop
+## Map and encounter references
 
-**The Watermarket.** Skiffs deliver baskets by water while yards on either side admit carts and pack animals. A basket can pass from one sort of carrier to another without going to the deep-water quays. That makes the narrow creeks useful to someone supplying a few households as well as to people moving cargo onward. The bridges above serve the road side of the same exchange.
+Lastlight Landing · The Returning Banks Kitchen · The High Well · The Hill Meeting Hall
 
-Use the occupants and access described on the map when the party chooses this stop. Someone seeking a meal, company or work can end their visit there.
-
-## Editorial review
-
-**Scope.** Desk review of the city map plus this edition of the adventure. Prior numerical baseline unverified. Scope for threshold: regional city. Score **85.2/100** against **85**. **Threshold met.** G1 and G2 for the two local openings. The live G3 check is per consequential scene. No playtest or delivered scene is inferred.
-
-| Dimension | Weight | Rating /5 | Points | Evidence |
-|---|---:|---:|---:|---|
-| C01 | 10 | 5 | 10 | city map and its everyday economy |
-| C02 | 10 | 4 | 8 | four map anchors, expedition and unplanned stop |
-| C03 | 10 | 4 | 8 | fixed conflict, fieldwork, personal chapter, escalation, decisive undertaking, legacy |
-| C04 | 10 | 4 | 8 | independent means and limits in People to play; contested decision in Chapters |
-| C05 | 10 | 5 | 10 | separate openings, authority to refuse, independent evidence and early resolution |
-| C06 | 8 | 4 | 6.4 | three full local profiles, recurring personal thread and independent casts |
-| C07 | 8 | 4 | 6.4 | four original independent stories, one with a second developed expedition |
-| C08 | 8 | 4 | 6.4 | keyed sites and original local terrain with linked 2014 profiles |
-| C09 | 8 | 4 | 6.4 | conditional plan, real elapsed time and limited news in Clocks and news |
-| C10 | 6 | 4 | 4.8 | identified owner, cost, permissions and local legacy |
-| C11 | 6 | 5 | 6 | ordinary afternoon, optional return and a mapped stop outside the story |
-| C12 | 6 | 4 | 4.8 | entry routes, scoped creature sheets, outcome authority and delivery records |
-
-**T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
-
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Cosmas shares his way of telling how long a crossing felt by the song he could no longer bear to hear.
-
-**T02 · Decline both openings.** Leave Dinah Pember to pursue the named prerequisites in Clocks and news. Play The Passenger Who Paid in Song or The Folded Roof with its own cause.
-
-**T03 · Choose a different map pin.** Use The Watermarket in One unplanned stop; its entered description supplies the activity and the limits of access.
-
-**T04 · Find an unexpected ally.** Offer Cosmas Vico an alliance. Pauses as if listening for a fog bell. Wants his late crewmate’s sister received and has the original pledge and a broken token. Knows nothing about inland land rights. Will keep the others aboard by choice, not confinement.
-
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Octavia Boyce, carrier factor. Taps a spoon when someone confuses cargo and passage. Wants profitable passenger berths reserved for paying households. Can allocate space on her own boats, not speak for the port. Will give up one berth for a workable reciprocal agreement. Apply Clocks and news before others learn of any confrontation.
-
-**T06 · Build a life here.** A willing kitchen host can introduce a guest to a household. Real members can invite V back to the seamen’s supper; they cannot grant passage on another captain's ship.
-
-**T07 · Try an early solution.** An accepted household invitation is a complete gain even if the port-wide rule fails.
-
-**T08 · Lose a lead.** The matching pieces of a crew token establish a particular promise; a surviving writer has a dated duplicate at the letter house; a packed meal vessel carries a family’s host mark recognized by someone outside the ship. Neither citizenship nor housing for all can be inferred from one.
-
-**T09 · Leave for a season.** Octavia must secure a vote by carriers and actually refuse a passage before her plan changes supply. Dinah can find individual hosts over later visits, contingent on consent. Letters travel by named ship; families should not hear a rumor from a port no ship has reached.
-
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Captain’s Shore Day with its own affected people and stakes; Dinah can provide meals within her own kitchen’s capacity.
-
-**T11 · Take the obvious route.** Trace old pledges through the Inland Letter House or host a meal with the people who remember making them. Follow the first fieldwork into the personal chapter “The house that made two promises” or reach the decisive undertaking early. The local decision is explicit in Chapters.
-
-**T12 · Run from the sources.** The Old Landing Frame: two approach branches, distances and local terrain; named profiles above. Verify the four map names, authority over the offered benefit and current party before resolving opposition.
-
-**Next editorial pass.** When play establishes a local ally, revisit The Passenger Who Paid in Song from that person’s independent perspective. Check whether the actual choices changed access to The Old Landing Frame.
+2014 *Monster Manual*. [Gargoyle · p. 140](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L26398-L26544) · [Harpy · p. 181](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35062-L35181)

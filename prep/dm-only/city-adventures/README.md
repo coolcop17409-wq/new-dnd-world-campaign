@@ -1,62 +1,55 @@
-# City adventures for the Solo DnD World DM
+# City adventures
 
-Each row opens one city that can host the party through arrival, an extended local conflict, a decisive ending and a life afterward. Choose by the party’s actual location. The final column gives the editorial score out of 100 followed by the applicable rubric threshold. The scores cover the written material and its published atlas context.
+**DM only.** Pick the party’s city. Each opening can stand on its own. The city page gives the cause, people worth meeting, places to fight or explore, what changes if the party leaves, and four or five unrelated adventures. Everything here is unplayed preparation.
 
-| City | Principal adventure | Independent expedition | Desk review |
-|---|---|---|---:|
-| [Allhaven](allhaven.md) | A Harbor for Those Without Sureties | The Grey Steps Menagerie | 90.8 / 90 |
-| [Ashcrown](ashcrown.md) | Who Raised the Pillar? | The Ash Beneath the Roses | 90.8 / 90 |
-| [Bellhaven](bellhaven.md) | When the Headland Sang Back | The Harbor That Forgot a Hull | 90.8 / 90 |
-| [Blackweir](blackweir.md) | The Ship That Carries a Neighborhood | The Reef in the Kitchen | 90.8 / 90 |
-| [Caer Veylan](caer-veylan.md) | The Play That Changes Its Audience | The Three Axles Company | 85.2 / 85 |
-| [Caereth](caereth.md) | The King’s Other Funeral | The Helm with Two Shadows | 90.8 / 90 |
-| [Dawnrest](dawnrest.md) | The Light That Eats the Morning | The Last Lightkeeper’s Breakfast | 90.8 / 90 |
-| [Dunrath](dunrath.md) | The Empty Speaker’s Chair | The Beast Between Two Roofs | 90.8 / 90 |
-| [Dunwall](dunwall.md) | Bread for Both Banks | The Boat That Ran Under the Bridge | 90.8 / 85 |
-| [Embercrown](embercrown.md) | The Last Pour of the Royal Forge | The Crown Mold | 91.2 / 90 |
-| [Frostbound](frostbound.md) | The Winter That Fits Indoors | The Herd Under Hunt Hall | 92.8 / 90 |
-| [Gorvath](gorvath.md) | The Army That Ate Its Own City | The Bronze Games | 92.8 / 90 |
-| [Harrowdelve](harrowdelve.md) | The Bridge That Must Come Down | The Meal Beneath the Bridge | 92.8 / 90 |
-| [Hearthmeet](hearthmeet.md) | The Oath That Outlived the Flood | The Horn Beneath the Paddock | 90.8 / 90 |
-| [Hearthwick](hearthwick.md) | The Hollow Beneath the Blossom | The Pantry Thief With Six Feet | 90.8 / 90 |
-| [Ilarath](ilarath.md) | The Valley That Answered Twice | The Stone Milky Way | 90.8 / 90 |
-| [Kithring](kithring.md) | The Eighth Hearth | The Lake Beneath the Hearth | 90.8 / 90 |
-| [Merovar](merovar.md) | The Ship Beneath the Loft | The Dinner Before the Voyage | 88.8 / 85 |
-| [Orsaven](orsaven.md) | The City That Would Not Burn | The Hour of the Empty Mews | 92.8 / 90 |
-| [Prismhollow](prismhollow.md) | The Room Inside the Lens | The Maker Who Vanished Between Applause | 90.8 / 90 |
-| [Sarazir](sarazir.md) | The River Goes to Court | A Night of Borrowed Stars | 90.8 / 90 |
-| [Selwick](selwick.md) | Under Old Hook | The Spar Court Regatta | 87.2 / 85 |
-| [Sevenarches](sevenarches.md) | The River Takes Its Houses Back | The Lantern Under the Feast | 90.8 / 90 |
-| [Southwatch](southwatch.md) | Who May Come Ashore? | The Passenger Who Paid in Song | 85.2 / 85 |
-| [Stillglade](stillglade.md) | The Forest That Welcomed Strangers | The House Where the Rain Fell Up | 90.8 / 90 |
-| [Stormhold](stormhold.md) | The Promise Written on the Wrong Shore | The Captain on Two Balconies | 90.8 / 90 |
-| [Talaris](talaris.md) | The Fleet That Couldn’t Sail Together | The Royal Boat in a Bottle | 92.8 / 90 |
-| [Thalanor](thalanor.md) | The Orchard of Returning Footsteps | The Hunt for the White Basket | 90.8 / 90 |
-| [Thornveil](thornveil.md) | A River in Three Voices | The Library of Green Shadows | 90.8 / 90 |
-| [Vathrune](vathrune.md) | Five Flames at Different Doors | The Sixth Lamp Bearer | 90.8 / 90 |
-| [Veyport](veyport.md) | The Harbor That Voted Twice | The Assembly Afloat | 90.8 / 90 |
-| [Veyrhold](veyrhold.md) | A Name for Every Missing Soldier | The Arsenal’s Third Key | 91.2 / 90 |
-| [Vhalzareth](vhalzareth.md) | The Hour Nobody Owns | The Feast of Unowned Names | 92.8 / 90 |
-| [Waymeet](waymeet.md) | The Road That Walked Away | The Festival at the End of the Brook | 90.8 / 90 |
-
-The register covers all 34 illustrated cities in the official atlas. Each has two independent opening channels, three principal local people with distinct knowledge and limits, an optional personal chapter and an expedition with branching approaches. Each also has four independent stories, including the expedition named in the table. Sixteen cities have another autonomous political conflict and third keyed site, developed in the second editorial pass: Allhaven, Bellhaven, Blackweir, Caereth, Dawnrest, Dunrath, Hearthmeet, Hearthwick, Kithring, Prismhollow, Sevenarches, Stillglade, Thalanor, Thornveil, Veyport, Waymeet. The 84 keyed sites cover both tactical and noncombat play. Atlas sites are the public geographic anchors. New rooms, people, private activity and prospective outcomes belong to these DM owners.
+| City | Grand adventure | What the party can do |
+|---|---|---|
+| [Allhaven](allhaven.md) | The Menagerie at Midnight | Get the stolen craftspeople home before their captor sails. |
+| [Ashcrown](ashcrown.md) | The Thief Beneath the Liberation Pillar | Get the stolen bronze heart out of the thief’s hands before the gargoyle brings down the derrick. |
+| [Bellhaven](bellhaven.md) | The Bell That Called the Wreckers | Save the next ship from the false bell and get the survivors off the wreck. |
+| [Blackweir](blackweir.md) | The Ship with a Hunger in Its Keel | Get the stolen eggs out of the keel and clear the people trapped under the moving ship. |
+| [Caer Veylan](caer-veylan.md) | An Encore for the Dead | Bring the stolen audience back before the ghost can sing his encore to the city. |
+| [Caereth](caereth.md) | The Riders at the Empty Funeral | Break the dead cavalry’s muster and bring its living riders back from under the stands. |
+| [Dawnrest](dawnrest.md) | The Lighthouse That Ate the Dawn | Get the crew out of the lighthouse lens and stop the sunrise from burning the harbor. |
+| [Dunrath](dunrath.md) | The Heart Hunters of West Crag | Free the people used as bait and stop the hunters before they sell the peryton chicks. |
+| [Dunwall](dunwall.md) | The People Under Three Ovens Yard | Get the captives out from under the ovens and take back the two cages on the river. |
+| [Embercrown](embercrown.md) | The Beast in the Royal Crucible | Get the hatchling out of the royal forge before its parent burns through the casting floor. |
+| [Frostbound](frostbound.md) | The Pack That Wore Familiar Voices | Find the stolen wolf cubs and get the prisoners out of the snow den. |
+| [Gorvath](gorvath.md) | The Beast Under the War Games | Keep the bulette out of the crowded stands and take the drum that directs it. |
+| [Harrowdelve](harrowdelve.md) | The Hungry Pillar of Centerbridge | Bring up the missing climbers before a second rescue team descends into the roper’s reach. |
+| [Hearthmeet](hearthmeet.md) | The House at the Bottom of the Flood | Bring the trapped families up through the drowned house before it pulls the living town under. |
+| [Hearthwick](hearthwick.md) | The Orchard Beneath the Orchard | Reach the child beneath Blossom Common and stop two orchards swallowing each other. |
+| [Ilarath](ilarath.md) | The Valley That Stole a Voice | Recover the stolen voices and catch the man the crystal needs to finish its song. |
+| [Kithring](kithring.md) | The Eighth Knock | Get the children out of the eighth hall and recover the hammer before the central bridge loses its piers. |
+| [Merovar](merovar.md) | The Shipwright’s Leviathan | Free the crew from the growing ship and keep it from ramming the quay. |
+| [Orsaven](orsaven.md) | The Firebird at the Marigold | Empty the burning playhouse, recover the firebird’s broken heart and keep the fire off North Quay. |
+| [Prismhollow](prismhollow.md) | The Burglar on the Other Side of the Glass | Steal the missing piece of night sky back before the mirror streets swallow their originals. |
+| [Sarazir](sarazir.md) | The Crocodile with the Sun in Its Teeth | Recover the sun disk and bring the people in the floating wreck down before the river falls. |
+| [Selwick](selwick.md) | The Last Dive Below Old Hook | Bring the trapped diver back from the idol before the tide shuts Old Hook. |
+| [Sevenarches](sevenarches.md) | The Ferryman at the Eighth Arch | Bring back the floating houses and the child who took the ferry to see her dead brother. |
+| [Southwatch](southwatch.md) | The Song Thief of Lastlight Landing | Keep the children ashore and take the drowned voices out of the singer’s hands. |
+| [Stillglade](stillglade.md) | The Wood That Learned to Hunt | Get the child off the mound’s trail and draw the stolen heart out of the hedge. |
+| [Stormhold](stormhold.md) | The Pirate Who Stole a Storm | Take the thunder horn before the pirate captain steals the cutter and its crew. |
+| [Talaris](talaris.md) | The Theft of the Royal Flagship | Retake the bottled flagship and release it somewhere it can safely float. |
+| [Thalanor](thalanor.md) | The Stag with a Door in Its Side | Heal the wounded white stag before the hunt kills the orchard inside it. |
+| [Thornveil](thornveil.md) | The Night the Shadows Went to Sea | Catch the stolen shadows before their black sail can carry them out to sea. |
+| [Vathrune](vathrune.md) | The Sixth Flame | Take the false sixth flame away from the thieves and turn the bronze guardians out of the crowd. |
+| [Veyport](veyport.md) | The Auction of the Stolen Tide | Take back the bottled tide before a pirate syndicate empties the harbor’s strongrooms. |
+| [Veyrhold](veyrhold.md) | The Irons That Marched at Midnight | Get the cadets clear and take command of the stolen armor before the midnight drill. |
+| [Vhalzareth](vhalzareth.md) | Nine Minutes of Darkness | Stop the sale on the hanging platform and give the captives a way off the ledge. |
+| [Waymeet](waymeet.md) | The Road That Walked Away | Return the giant’s shoe before the walking road carries off the heart of Waymeet. |
 
 ## Running one city
 
-1. **Enter.** Check the actual city, time, focus, contacts and consent. Load its Arrival and People sections and one mapped place. Begin with a person doing something visible. A player can build a life in the city, choose an unrelated adventure, or leave. Both openings in the delivery register require the listed actor or witnessed action. Keep compatible regional and companion hooks available.
-2. **Let the players investigate.** Use the fixed truth, who actually knows what, and the clue routes. A direct proof can settle the matter in the first session. Keep rescues, family decisions, political consequences and earned rewards independently resolvable. A revelation is never a compulsory assignment. The longer personal and civic chapters are available separately whenever their participants have cause.
-3. **Prepare the chosen encounter.** Use the keyed buildings, fixed occupants, sightlines, approach distances, limits and full source-linked 2014 sheets. Place everyone at the actual entry once. Establish light, sound, detection, exits and the danger to the present party before initiative. For an improvised maneuver use campaign RULES first, then selected 2014 checks, cover, movement, breath and visibility. State what failure costs before calling for a consequential roll. Ordinary competent actions succeed where appropriate. Use actual rolls for uncertain outcomes, including initiative; retain opposition and conditions once established. Apply genuine rests and time costs. Travel distances between atlas pins remain unestablished unless independently sourced.
-4. **Advance the city.** A hearing, repair, funeral, harvest or departure requires the stated people, resources, time and authority. Evaluate the relevant faction-plan candidates whenever an actual calendar crossing, regional signal or intervening event supplies that basis, including before a first visit or during an absence. A precondition can fail, a rival can go first and a season can pass quietly. Several months away do not entitle the DM to supply months of invented receipts. Record actual new actions and next triggers with the existing NPC, scheme, quest and recovery owners. The existing world clock owns enrolled schemes. The conditional catalogue identifies prospective local initiatives, including ones that have never reached V. It does not assign them historical starts or create timers in an existing saved game.
-5. **Bring news home.** Use the speaker, origin, route, actual delivery and scope of knowledge. Seeing changed doors on a return visit may reveal a public outcome without revealing a private bargain. Use the existing closure-to-news and quest-delivery evidence. When someone or something becomes consequential in actual play, carry the relationship and earned change into its owner.
-6. **Settle and stay.** Check the particular reward’s owner, disposable means, milestone, timing and any continuing duty before agreeing to a transfer. The supplied offers cover local property, time, permission or an introduction under finite control; record any actual transfer once. A new cash or magical offer requires the existing QDF-1 funding and custody check. An early solution earns the same agreed reward. Ask what the inhabitants do with the result, then keep the city open for personal life and the independent stories.
+Start at one opening and describe what the witness can see. Give the player time to act. If they follow a clever shortcut, take them straight to its result. Open a personal chapter when the people involved matter to the party. The other adventures can be played in any order, including after a grand adventure ends.
 
-## Review and edition scope
+Before a fight, use the listed occupants and terrain, the linked 2014 creature sheets, the actual party, and campaign rules. State what someone can see and where they can go. A monster defending its young, a robber trying to escape and a guardian holding a doorway each fight differently. Give the player fair warning of overwhelming danger. New magical phenomena belong to their specific sites. They grant a lasting power only when an owning record expressly says so.
 
-The [adopted rubric](../../../campaign/continuity/city-adventure-rubric.md) supplies all twelve weighted dimensions and all twelve stress tests. Each city’s Editorial review gives its evidence, rating, contribution and counterfactual walkthrough. The first pass identified 16 principal seats below target, chiefly through thin independent institutions, map depth and a single dominant political clock. Each now has a second citywide conflict, a separately keyed location, independently owned leverage, an elapsed-time trigger and a different possible legacy. The final worksheets assess the revised owners. Every established seat of principal political authority was reviewed to the capital threshold where its status was ambiguous. Regional ports and secondary centers use 85. Earlier atlas-description scores cover a different scope.
-
-G1 covers the underlying conflict and fixed truths. G2 covers the two compatible local openings. G3 applies to the encounter or material resolution about to be played, including actual party state, environmental conditions and custody. The review is an editorial walkthrough. A live table can give different evidence about pacing, emotional engagement and challenge; those findings belong in the existing review lane. The volume targets in the rubric guide later development in response to real play. A new established city receives its own owner, two independent opening channels, faction plan, news route and review through the existing quest worker.
+Let the threat develop when its stated trigger actually happens. People can flee, fight back or fail without V. Carry news through someone who witnessed what occurred. Offers of money, loot, training or refuge take effect only when earned and actually given. Carry any lasting change into the existing campaign records.
 
 ## Design sources
+
+The [adopted city rubric](../../../campaign/continuity/city-adventure-rubric.md) and [quest design rules](../../../campaign/continuity/rules-quest-design.md) govern these adventures. The [editorial worksheets](reviews/README.md) keep the evaluation outside the scenes.
 
 *Dragon Heist* informed the treatment of a city as a continuing home with rival powers and districts that matter after the finale. The four *Strixhaven* adventures informed the use of recurring occasions, elapsed seasons, friends and rivals with objectives beyond the investigation. *Keys from the Golden Vault* informed the separate expeditions: a legible objective, reconnaissance, several routes, finite opposition, a setback and a viable exit. The local characters, conflicts, maps of building interiors and outcomes in this collection were written for this campaign. Campus spells, character options and setting-specific factions do not enter its rules or history.
 
@@ -69,4 +62,4 @@ G1 covers the underlying conflict and fixed truths. G2 covers the two compatible
 
 ## Finding a person at the table
 
-Look up a principal or supporting character by city, full name, spoken name or role in the [city cast](../npcs/city-cast.csv). A short pronunciation hint is included where the spelling allows several readings. Introduce a person through the activity already in the scene. After the introduction, the spoken name is enough. The [established-name guide](../npcs/table-names.md) distinguishes older contacts whose names are already part of campaign history. The cast records known family ties, places of origin and affiliations where they matter to a name. See [matching a name to a person and a place](../npcs/README.md#matching-a-name-to-a-person-and-a-place).
+The [city cast](../npcs/city-cast.csv) gives each person’s full name, spoken name, role and home adventure. Use the [regional naming guide](../npcs/README.md#matching-a-name-to-a-person-and-a-place) for known ancestry, family and migration.

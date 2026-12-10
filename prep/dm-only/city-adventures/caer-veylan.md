@@ -1,153 +1,87 @@
-# Caer Veylan — The Play That Changes Its Audience
+# Caer Veylan — An Encore for the Dead
 
-**DM only · unintroduced preparation.** [City map](../../../content/city-maps/caer-veylan.json) · [Political geography](../../../world/politics/geography-seats.md) · [Regional reference](../../../world/politics/veyr-regional-security.md) · [Operating notes](README.md#running-one-city)
+**The adventure.** Bring the stolen audience back before the ghost can sing his encore to the city.
 
-**Find at the table.** [Arrival](#arrival) · [People](#people-to-play) · [Chapters](#chapters) · [Expedition](#keyed-expedition) · [Clocks](#clocks-and-news) · [Other adventures](#other-adventures)
-
-**Map anchors.** Artisan and performance arcade · The Copper Hearth · Garrison parade ground · The Cloth Loft
+Caer Veylan is the western Veyran city where the trade road from Crownsunder meets the inland carriage road to Eastwatch. [City map](../../../content/city-maps/caer-veylan.json) · [Regional lore](../../../world/politics/veyr-regional-security.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-Caer Veylan is the western Veyran city where the trade road from Crownsunder meets the inland carriage road to Eastwatch. Coming from Tarnford, a traveler has already crossed the international border by the time the cultivated fields give way to the Western Gate. A horse can be fed, a coach stabled and a torn pack put right in the merchant quarter without taking freight through the middle of town. Eastbound traffic has its own sequence. Read the public notices at the Freight Exchange, ask a broker which consignment is leaving, then speak to the wagonmaster about traveling with it.
+**Isadora Ravel.** Isadora bows. Her shadow stays upright and sings a line she has never rehearsed. A spectator in the front row disappears through his seat.
 
-The gate trade supports more than carriers. Tilemakers dry their work under northern awnings, weavers share a loft along the south wall, and the arcade sells a meal within hearing of a performance. Caer Veylan’s public life is particularly easy to see in Civic Square. Old boundary inscriptions from several administrations survive within reach of the present offices. The garrison drills openly at another court. Both places reward a traveler who has time between departures.
+**Otto Ferrant.** Otto hears garrison drums under the Cloth Loft. The regiment they are beating home was buried generations ago.
 
-**An afternoon of ordinary life.** Otto teaches a tune that sounds pompous played quickly and tender played slowly. He invites a second instrument back even if the two people disagreed about the show.
+## Behind the trouble
 
-**First opening · Isadora Ravel.** Isadora invites a guest to see the same scene twice. “Stay in the cheap seats both times. Tell me when the decision was made.”
+A dead impresario is stealing living spectators to fill the seats of his last performance. He can reach only places that hear his unfinished song. Tonight the manager intends an encore in the open arcade.
 
-**Independent opening · Otto Ferrant.** Otto has heard two supposedly improvised endings through the wall while his band was still tuning. He offers to play back the different cues at the Hearth.
-
-## What is really happening
-
-Two visiting companies advertise the same play, each promising to let spectators choose its ending. One manager privately sells priority seating to households whose answers suit his political patrons. A soldier’s sister who acts in both casts hears her own speech blamed on the other troupe. The dispute could put a civic stage under permanent garrison patronage. Keep the Keld household’s originals and all previous theatrical choices with their owners.
-
-## People to play
-
-**Benedict Noyes, the subscribing manager.** Counts seats on his knuckles. Wants secure winter wages and an audience he can sell. Has scenery and subscribers, no authority over the arcade. Will accept a public random distribution if the artists’ wages are protected by actual subscriptions.
-
-**Isadora Ravel, chorus lead.** Speaks more softly when interrupted. Wants to choose her own closing line without losing her brother’s trust. Can bring two performers together backstage. Has never seen the subscription book. Will walk out rather than impersonate a dissenter.
-
-**Otto Ferrant, garrison musician.** Knocks a rhythm on a chair when thinking. Wants soldiers and civilians to share a stage without being mistaken for its author. Has instruments and his own leave, not a unit to command. Plays at the Hearth when off duty; refuses orders from a patron.
+**Master Tippet, dead impresario.** He still remembers every actor’s entrance. The only line he cannot bear to hear is the one that ends the play.
 
 ## Chapters
 
-**First fieldwork.** Compare the two performances from ordinary seats, or ask a costume worker to follow who received which ribbon. Isadora can convene both choruses at the Cloth Loft. There the backing cloth reveals a second painted ending commissioned before a single vote. Give the rival troupes that leverage privately, present it at a rehearsal, or build an entirely different show.
+### Follow the applause
 
-**A season in two voices.** Hector, a retired comic, offers the arcade to an audience with coins sewn into seat cushions. The coins are donations for the actor who dares end a scene in silence. Build a rehearsal at Oatcake Court or perform the dangerous scene as a street ballad. The sponsor tries to book both venues on the same evening; rental is only effective where the owner accepts.
+Lift a sprung trap in the arcade or sing back the missing measure behind the Copper Hearth. Both open on a dusty theater under the stage. The audience is warm to the touch but cannot rise while the overture plays.
 
-**A wider struggle.** A silk merchant will underwrite one genuinely open performance if two understudies direct. They disagree on whether voting is itself the wrong way to end a tragedy. Help construct a double platform with a common exit, go on as an unrehearsed witness or give the company the stage and keep out. A shared rehearsal can expose the second paid ending without any raid.
+**A personal stake.** A captive actor knows the duet but once stole it from a living rival. The rival sings at the Copper Hearth. Win her help in an improvised singing match, or bring the two together backstage as the dead audience begins to clap. She chooses whose name the company puts on the revival.
 
-**A choice the city will remember.** An understudy is offered the lead on condition that she deliver the manager’s approved ending at the cheap seats. She wants the part and believes she can change the last gesture without breaking her word. Bring both audiences onto one floor, accompany her into the wings, or let her perform. A sold-out evening may make the company solvent while leaving someone unable to work there. An actor who walks away might teach an amateur company in a distinctly different neighborhood.
+### Backstage
 
-**The decisive undertaking.** At the arcade, the audience can choose a common ending, demand two productions, or disperse to the Hearth where no garrison sponsor owns a seat. A rival collector will collect the original backdrop if Benedict has actually pledged it. Taking it down early can settle the charge; let the company solve wages on its own terms.
+Rows of abandoned masks whisper lines from the captives’ lives. One dressing chest is a mimic that ate the prompter’s tuning fork. Bargain with scraps from the supper room, draw it out into the footlights, or take the fork while it lunges.
 
-## Clues
+### The curtain call
 
-Independent routes are an actor present at both casts’ paid rehearsals, subscribers exchanging their differently priced ribbons, and an underpainting visible by daylight through the unmounted drop. A lost witness closes one route. Audience ridicule can cost trust without making the paint disappear.
+The impresario enters in a coat of empty sleeves. Finish his duet and give the audience a final bow, fight his animated costumes while Otto leads the captives up, or pull the painted sky down over the pit and silence the orchestra. Benedict would rather lose the theater than the people inside.
 
-## Keyed expedition
+## Running the danger
 
-### The Double Stage
+Two empty costumes use animated armor. They guard a 30-foot orchestra pit crossed by two narrow planks. The dead impresario directs from behind the painted sky. His score survives only while the scenery stands.
 
-The front apron faces two wings. The left leads to the painted drop, the right to a public-side balcony; a crossover beneath the stage connects to the stage door. A worker caught in the hanging cloth can climb the fixed stair or be lowered from the crossover. Two hired Guards defend the subscribed drop against actual seizure; both will admit its owner and neither acts outside the building. If confrontation becomes a fight, visitors have both public exits.
+**If the party walks away.** Once the encore is sung outdoors, a second audience starts walking toward the stage. Isadora stops singing if she sees someone vanish.
 
-**Distances in feet.** From the described approach use 20 feet to the first branch and 30 to the second. The two continuations to the common objective are 20 and 15 feet. The final egress leg is 20 feet. These interior distances apply within this site only.
+## Afterward
 
-**At the table.** Scenery screens provide total concealment and thin cloth provides no missile cover. A 10-foot stage drop. DC 12 Dexterity with an applicable tool proficiency to release a jammed scene line under pressure; use the accessible counterweight with time.
+A completed last performance lays the impresario to rest. Burning his scenery frees the audience but costs the company its home. One rescued spectator remembers a song the living company can perform as its own.
 
-**2014 reference sheets for this city’s expeditions.** Load only the creatures present at the chosen site. Read the linked full profile for defenses, actions, senses, movement and conditional abilities.
+**Reward.** Benedict offers the 120 gp already held for an encore to anyone who gets the company and its audience out alive.
 
-- [Guard · MM p. 347](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L34256-L34382) — CR 1/8, 11 average HP. Spear.
-- [Mimic · MM p. 220](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L43314-L43462) — CR 2, 58 average HP. Pseudopod, Bite.
+Isadora offers a guest a verse and a place in her next chorus. Otto lends his spare instrument for rehearsals.
 
-## Clocks and news
+## People to play
 
-After a full run with enough subscribers Benedict can renew his claim on the arcade; a garrison patron has to sign independently. If Isadora leaves, the printed script survives but the second company can publicly disavow it. Playbills travel on the coach road, reports through returning spectators.
+**Benedict Noyes, the subscribing manager.** Counts seats on his knuckles.
 
-Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
+**Isadora Ravel, chorus lead.** Speaks more softly when interrupted.
 
-## Legacy and return
+**Otto Ferrant, garrison musician.** Knocks a rhythm on a chair when thinking.
 
-Control of the next season may go to the subscribers, a performers’ cooperative, or competing houses. A genuinely open performance still earns its credit if V never takes the stage. Individual friendships can survive a public defeat.
+## Life between adventures
 
-**Who can offer what.** Isadora can license her own closing verse for one performance with attribution. Otto can loan his spare instrument for a rehearsal, at the cost of leaving his band without its backup. Only actual performers decide their contracts.
+Otto teaches a tune that sounds pompous played quickly and tender played slowly. He invites a second instrument back even if the two people disagreed about the show.
 
-**A reason to come back.** After two voluntary rehearsals an understudy can offer an evening backstage as guest, never grant ownership of a script. Hector will happily share a cheap dinner even with someone who hated the show.
+**Tilemakers’ Steps.** Tilemakers’ Steps is the street where freshly formed roof tiles dry before firing.
 
 ## Other adventures
 
-### The Three Axles Company
+### The Three Axles
 
-**What draws someone in.** A coach at Three Axles Yard rolls in without the actor everyone saw board it inside the city. Two aspiring understudies desperately want the vacant role. The actor deliberately stayed in a prop trunk to elude a coercive manager, but the trunk went to a different warehouse than he had arranged.
+Hector’s comedy wagon bucks with someone trapped below the floor. A highway crew has hidden inside its trick horse. Climb aboard during the parade or draw the wagon into the empty drill yard.
 
-**Opportunities.** Question the willing understudies separately at The Copper Hearth, then follow the painted hinge to the Freight Exchange or reenact the coach turn that switched loads. The actor can be found without divulging his private plan to either employer. A prop maker trapped in the next room genuinely believes the rattling trunk is a creature.
+The wagon roof is open at the front and its trapdoor opens between the axles. Two bandits occupy the canvas horse, one steering. The driver stops for Hector’s familiar pratfall if she can see him over the crowd.
 
-**At the site.** A quiet cloth store, a cross gallery above the arcade, a crowded rehearsal lane and the river of spectators beneath the stage let the party switch loads, ask for public help or make a calm private recovery. A distinct salvage Mimic disguised as a packing case feeds on rats beside the wrong trunk; moving it by force creates the threat. Manager Leonard wants a premiere, not a dead leading man.
+### The Last Mask
 
-**Closure.** The actors can quit, negotiate a shared cast, or open on their own stage. The rescued actor retains his choice about being named. No subsidy or secret-service connection is implied.
+Leonard’s favorite mask keeps changing to resemble a missing actor. Wear it to see the actor’s last thirty steps. A jealous understudy is watching for whoever finds the concealed door.
 
-### The Missing Mile
+### The Mile of Ribbon
 
-A wheelwright challenges a survey apprentice to reconstruct a journey with a wheel that lost part of its rim. Compare the civic survey stones, the road dust on the replacement and a driver’s recollection at Three Axles Yard. Expose a false distance claim, or show an honest repair caused it. The apprentices can keep the teaching wheel with the maker’s consent.
+Fabian follows a ribbon through the arcade and comes back much older. Reel it in to locate the little room where his stolen years are fluttering like moths. Open the shutters before the collector nets them.
 
-### The Mask That Fits Two Faces
+### The Tin Soldier
 
-A costume maker has promised one display mask to two performers for the same matinee. At Stage Veil Cosmetics test the light on two silhouettes; at the arcade find whether the actors would share a scene. A split performance, a new papier model or a deliberately empty mask can satisfy different artists. An invited performer can attend next week’s rehearsal.
+A child winds a toy guardsman. A full-size armored figure at the parade ground begins the same march straight into the crowd. Catch the child’s runaway key, challenge the figure in the ring, or get the toy to salute.
 
-### Masks for the Western Gate
+## Map and encounter references
 
-A troupe is performing people’s confessions back to them in disguise. The organizer, off-duty porter Fabian, says the words came from abandoned props at a city sale. They are private rehearsal exercises that a rival promised to destroy. Track the traveling prop from the jeweler’s arcade, compare its lining with a costume made at The Cloth Loft, or let an actor recognize her own half-finished verse. At the last performance the audience can hear an entirely invented ending or witness the owners reclaim the pages. Solve the breach without compelling victims to perform their embarrassment.
+Artisan and performance arcade · The Copper Hearth · Garrison parade ground · The Cloth Loft
 
-## One unplanned stop
-
-**Tilemakers’ Steps.** Tilemakers’ Steps is the street where freshly formed roof tiles dry before firing. Shallow awnings protect the work outside the workshops. Among the different roof heights of Old Tilers, the tiles laid out at hand level give a visitor a much closer look at what it takes to replace a row overhead.
-
-Use the occupants and access described on the map when the party chooses this stop. Someone seeking a meal, company or work can end their visit there.
-
-## Editorial review
-
-**Scope.** Desk review of the city map plus this edition of the adventure. Prior numerical baseline unverified. Scope for threshold: regional city. Score **85.2/100** against **85**. **Threshold met.** G1 and G2 for the two local openings. The live G3 check is per consequential scene. No playtest or delivered scene is inferred.
-
-| Dimension | Weight | Rating /5 | Points | Evidence |
-|---|---:|---:|---:|---|
-| C01 | 10 | 5 | 10 | city map and its everyday economy |
-| C02 | 10 | 4 | 8 | four map anchors, expedition and unplanned stop |
-| C03 | 10 | 4 | 8 | fixed conflict, fieldwork, personal chapter, escalation, decisive undertaking, legacy |
-| C04 | 10 | 4 | 8 | independent means and limits in People to play; contested decision in Chapters |
-| C05 | 10 | 5 | 10 | separate openings, authority to refuse, independent evidence and early resolution |
-| C06 | 8 | 4 | 6.4 | three full local profiles, recurring personal thread and independent casts |
-| C07 | 8 | 4 | 6.4 | four original independent stories, one with a second developed expedition |
-| C08 | 8 | 4 | 6.4 | keyed sites and original local terrain with linked 2014 profiles |
-| C09 | 8 | 4 | 6.4 | conditional plan, real elapsed time and limited news in Clocks and news |
-| C10 | 6 | 4 | 4.8 | identified owner, cost, permissions and local legacy |
-| C11 | 6 | 5 | 6 | ordinary afternoon, optional return and a mapped stop outside the story |
-| C12 | 6 | 4 | 4.8 | entry routes, scoped creature sheets, outcome authority and delivery records |
-
-**T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
-
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Otto teaches a tune that sounds pompous played quickly and tender played slowly.
-
-**T02 · Decline both openings.** Leave Isadora Ravel to pursue the named prerequisites in Clocks and news. Play The Three Axles Company or The Mask That Fits Two Faces with its own cause.
-
-**T03 · Choose a different map pin.** Use Tilemakers’ Steps in One unplanned stop; its entered description supplies the activity and the limits of access.
-
-**T04 · Find an unexpected ally.** Offer Otto Ferrant an alliance. Knocks a rhythm on a chair when thinking. Wants soldiers and civilians to share a stage without being mistaken for its author. Has instruments and his own leave, not a unit to command. Plays at the Hearth when off duty; refuses orders from a patron.
-
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Benedict Noyes, the subscribing manager. Counts seats on his knuckles. Wants secure winter wages and an audience he can sell. Has scenery and subscribers, no authority over the arcade. Will accept a public random distribution if the artists’ wages are protected by actual subscriptions. Apply Clocks and news before others learn of any confrontation.
-
-**T06 · Build a life here.** After two voluntary rehearsals an understudy can offer an evening backstage as guest, never grant ownership of a script. Hector will happily share a cheap dinner even with someone who hated the show.
-
-**T07 · Try an early solution.** Taking it down early can settle the charge; let the company solve wages on its own terms.
-
-**T08 · Lose a lead.** Independent routes are an actor present at both casts’ paid rehearsals, subscribers exchanging their differently priced ribbons, and an underpainting visible by daylight through the unmounted drop. A lost witness closes one route. Audience ridicule can cost trust without making the paint disappear.
-
-**T09 · Leave for a season.** After a full run with enough subscribers Benedict can renew his claim on the arcade; a garrison patron has to sign independently. If Isadora leaves, the printed script survives but the second company can publicly disavow it. Playbills travel on the coach road, reports through returning spectators.
-
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open Masks for the Western Gate with its own affected people and stakes; Isadora can license her own closing verse for one performance with attribution.
-
-**T11 · Take the obvious route.** Compare the two performances from ordinary seats, or ask a costume worker to follow who received which ribbon. Follow the first fieldwork into the personal chapter “A season in two voices” or reach the decisive undertaking early. The local decision is explicit in Chapters.
-
-**T12 · Run from the sources.** The Double Stage: two approach branches, distances and local terrain; named profiles above. Verify the four map names, authority over the offered benefit and current party before resolving opposition.
-
-**Next editorial pass.** When play establishes a local ally, revisit The Three Axles Company from that person’s independent perspective. Check whether the actual choices changed access to The Double Stage.
+2014 *Monster Manual*. [Animated Armor · p. 19](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L7387-L7523) · [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Mimic · p. 220](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L43314-L43462)

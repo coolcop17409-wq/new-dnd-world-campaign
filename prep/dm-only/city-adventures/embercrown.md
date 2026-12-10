@@ -1,151 +1,87 @@
-# Embercrown — The Last Pour of the Royal Forge
+# Embercrown — The Beast in the Royal Crucible
 
-**DM only · unintroduced preparation.** [City map](../../../content/city-maps/embercrown.json) · [Political geography](../../../world/politics/geography-seats.md) · [Regional reference](../../../world/politics/dwarves-accord.md) · [Operating notes](README.md#running-one-city)
+**The adventure.** Get the hatchling out of the royal forge before its parent burns through the casting floor.
 
-**Find at the table.** [Arrival](#arrival) · [People](#people-to-play) · [Chapters](#chapters) · [Expedition](#keyed-expedition) · [Clocks](#clocks-and-news) · [Other adventures](#other-adventures)
-
-**Map anchors.** Royal Forge · Pattern Court · South Casting House · Hall of Stewardship
+Embercrown is the royal capital of Aundar, a gold dwarven kingdom whose households have worked the Ambercrags for generations. [City map](../../../content/city-maps/embercrown.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-Embercrown is the royal capital of Aundar, a gold dwarven kingdom whose households have worked the Ambercrags for generations. Its ceremonial forge stands inside a ring of royal halls. A petitioner approaching the crown takes a different passage from a worker bringing a casting to the hearth. In the High Halls an apprentice presents work before families whose own examples of good workmanship have been handed down for generations. A newcomer with a piece to show may find a household willing to set it on the same table as an heirloom. Farther down the mountain the stone is warm, but warmth feeds nobody. Valley farmers bring provisions through several gates. Their wagons unload in the vaults, and grocers sell their produce along the Long Exchange. For an introduction to a craft household, try the Long Table Hall. To commission fine work, begin in the Inlay Courts, where several masters can be visited on foot. The people sharing the oven in the Lower Hearths know what a place in one of those workshops costs a family in years of training.
+**Griselda Aurhammer.** Griselda tips a ladle and the molten bronze climbs back up the handle. On the far lip of the crucible, a hand of fire reaches for her apprentice.
 
-**An afternoon of ordinary life.** Griselda invites a visitor to play increasingly absurd tunes on cracked castings. Her first compliment is to leave a particularly ugly bell on their workbench.
+**Brodun Hollberg.** Brodun hears his family’s old casting bell ringing inside a sealed furnace. Between strokes someone trapped in the casting house shouts for water.
 
-**First opening · Griselda Aurhammer.** Griselda taps two identical-looking test bars, puts them in someone’s hands and asks which she should let the apprentices stand beside at the pour.
+## Behind the trouble
 
-**Independent opening · Brodun Hollberg.** A valley donor wants to know whether the metal from his mother’s kettle will call people to a rescue or command them to work. He still has its lid.
+A furnace thief sold the bronze collar off a salamander once bound to the royal forge. The creature has come looking for its missing hatchling, sealed inside the collar’s hollow plinth. The thief is melting the plinth to hide the sale.
 
-## What is really happening
-
-A commemorative bell is to be cast from returned household metal. A court steward wants the finished bell to summon every valley’s labor to the crown. The donors understand their gift as a bell to call mutual aid. A master founder discovers the proposed alloy would crack, and a rival has already cast a smaller, sound bell bearing only her own workshop mark. The bell’s physical making can change what royal service means.
-
-## People to play
-
-**Griselda Aurhammer, founder.** Sounds a cup before taking a drink. Wants a working bell and a named apprentice on the casting. Controls the mold and furnace shift, not the ceremony. Will break her own mold rather than hide a fatal flaw.
-
-**Albrecht Kupfer, royal steward.** Keeps his sleeves rolled up even at court. Wants a compulsory call after a valley failed to send aid. Has ceremonial sponsorship, needs actual donor consent for the proposed inscription.
-
-**Brodun Hollberg, valley donor.** Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
+**Hafgrim, furnace thief.** He cut the collar to pay his retired crew a winter share. When the young creature cries, he finally understands what he sold.
 
 ## Chapters
 
-**First fieldwork.** Sort contributions by maker at Pattern Court or listen to the small trial bell in a blind exhibition. An old broken casting shows that more metal will not correct the wrong mix. Decide what to remelt, whose metal to return and whether a chorus of smaller bells would serve better.
+### Across the casting floor
 
-**The bell for a silent valley.** A valley delegation cannot hear the trial bell from the lodging halls. A deaf apprentice named Erland lays a wet cloth on the sounding stone and makes the assembly feel the note through their feet. Invite him to test in the actual lower galleries, move the instrument or produce a paired visual signal. A supporter offers to buy all future rights; the apprentice decides what to license.
+Erland feels a small answering tap through the mold. Follow his signals across the raised mold beds or use the cool returns beneath Pattern Court. The thief’s buyer still has the collar and would gladly exchange it for a way out.
 
-**A wider struggle.** The first ceremonial summoning, if the bell is finished, can be tested by volunteers carrying real loads. A laborer might ignore it to assist a neighbor. The steward can revise the terms, publicly defend compulsion or withdraw sponsorship; no bell binds an absent household without its institutions. A working alternative lasts beyond the argument.
+**A personal stake.** The buyer displays the stolen collar at a private supper above the casting floor. Brodun knows the host and can get two guests in. Steal the collar as the course is served or tell the guests what it once held. Its hollow studs make the hatchling’s distress call audible.
 
-**A choice the city will remember.** A child recognizes a dent in a donated cooking pot after it appears in the wax pattern for a royal bell. Three valley donors want three different uses for a finished bell. Save the wax impression before the pour, cast a small test with consenting metal, or let the bell bear an unresolved dedication. The bell’s first use will belong to whoever can actually reach its rope. That can decide an emergency without settling its ownership.
+### The bell chamber
 
-**The decisive undertaking.** At the pour, a single canceled shift safeguards the workers but can cost a season of preparation. A revised mix, competing bells or a deliberate public refusal all give the donors a choice. A sounding demonstration can invalidate the required single royal bell before the mold is fired.
+The hatchling is caught under a pouring lip. Leading its parent to the chamber buys it an ally but puts the crew in danger. Turn the cradle and free the young one, or lower a cold mold between it and the next pour.
 
-## Clues
+### At the lip
 
-The founder can ring two unequal test bars; valley donors retain the matching handles to identifiable pieces; a junior caster can show bubbles exposed by the first failed pour. Together or separately these justify stopping for a genuine trial.
+The thief has climbed onto the swinging pour bridge. He threatens to dump the molten charge if cornered. Face him above the pool, get the strikers to swing the bridge to the empty casting pit, or leave him to the watch while the family reunites.
 
-## Keyed expedition
+## Running the danger
 
-### The Cooling Vault
+One salamander holds the hot channel. Two stone piers give cover from its reach. The hatchling’s plinth sits 20 feet beyond on a raised rail. The thief uses bandit statistics and avoids the parent.
 
-The forecourt branches to the mold loft and the stone pour floor. Each reaches the covered quench vault, with a narrow ore tram out to the provisioning yard. One Salamander dragged in with an old heated casting chain holds the vault and seeks a way back to intense heat. Sizzling hooks and receding workers telegraph its presence. Lead it to the abandoned furnace, evacuate by the tram, or contest the floor from stone cover. No new power belongs to the royal forge.
+**If the party walks away.** When the next furnace charge reaches pouring heat, the thief tips the plinth in. Albrecht clears the lower floor once the first walking flame appears.
 
-**Distances in feet.** From the described approach use 25 feet to the first branch and 35 to the second. The two continuations to the common objective are 25 and 15 feet. The final egress leg is 30 feet. These interior distances apply within this site only.
+## Afterward
 
-**At the table.** Brick furnace screens block line of sight. Stone mold rims grant half cover. The tram ledge stands 10 feet up. DC 14 Dexterity with applicable smith’s tools to seat a shutter immediately; cool and clear the mechanism to avoid the check.
+Reunited, the salamanders leave by the hot underchannel. Binding the parent again may save the forge at the cost of a new enemy. A flooded furnace cools for weeks.
 
-**2014 reference sheets for this city’s expeditions.** Load only the creatures present at the chosen site. Read the linked full profile for defenses, actions, senses, movement and conditional abilities.
+**Reward.** Griselda’s foundry crew offers 300 gp from its own pooled share of the royal casting to recover the hatchling and clear the crew. A ruined casting costs the court its bronze, not the rescuers their fee.
 
-- [Salamander · MM p. 266](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L53678-L53827) — CR 5, 90 average HP. Multiattack, Spear, Tail.
-- [Helmed Horror · MM p. 183](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35402-L35554) — CR 4, 60 average HP. Multiattack, Longsword.
+Griselda will cast a small bell bearing the helper’s mark and invite them back to hear its first note.
 
-## Clocks and news
+## People to play
 
-Albrecht must obtain donors and a free casting date. After a week spent collecting metal he can schedule only the quantity available. If Griselda refuses he needs an actual substitute workshop; her rival may prefer independent bells. A royal summons circulates only once signed.
+**Griselda Aurhammer, founder.** Sounds a cup before taking a drink.
 
-Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
+**Albrecht Kupfer, royal steward.** Keeps his sleeves rolled up even at court.
 
-## Legacy and return
+**Brodun Hollberg, valley donor.** Remembers who owned each ladle in the scrap.
 
-A mutual-aid bell lets villages call help without yielding their labor rights. A royal service bell carries the narrower consent actually gained. A chorus places the ability to call aid in several hands. Whatever was returned to a family remains theirs.
+## Life between adventures
 
-**Who can offer what.** Griselda can present a signed, sound test bell and permit a learner to attend one casting shift. Brodun can return one identifiable household object only with its owner's consent. A crown grant has no place on this funding card.
+Griselda invites a visitor to play increasingly absurd tunes on cracked castings. Her first compliment is to leave a particularly ugly bell on their workbench.
 
-**A reason to come back.** A founder can share a bench and a donor can return her own metal. Royal patronage requires the authorized sponsor. An original bell sung back by valley choirs is a societal reward with a real source.
+**The Green Well.** A fountain provides a cool meeting place among bright copper roofs and tended planting beds.
 
 ## Other adventures
 
 ### The Crown Mold
 
-**What draws someone in.** A mold from the royal works produces a tiny mark its maker never cut. A forger is using spare molds from South Casting House to manufacture false guarantees for valley workshops, creating a genuine risk that ordinary makers will lose their market. A falsely accused apprentice has taken refuge in the provision galleries.
+A helmed horror stands over a mold it was ordered to protect. An apprentice is trapped beneath it. Bring the mold to the apprentice through a side rail, face the guardian, or discover why it kneels to an unfinished crown.
 
-**Opportunities.** Compare a royal casting with a kitchen ladle at Long Table Hall, follow the apprentice’s supply route or use a consented public casting to discover which mold part leaves the extra mark. The forger’s traveling die is hidden inside a heavy model wagon; its wheels can move it out of the city unless stopped while still in the vault.
+One helmed horror stands beside the movable mold on a short rail. A viewing slit looks into the chamber before either door opens. The party can reach the rail handle through the slit using a long foundry hook.
 
-**At the site.** A loading recess opens onto a casting gallery and a narrow sample loft; both reach the vault of model wagons and a southern cart exit. One Helmed Horror left by a former exhibition owner guards the model cart; its fixed spell immunities are heat metal, lightning bolt and fireball. It will not chase a person who leaves the cart and workshops alone.
+### The Gilder’s Sun
 
-**Closure.** The apprentice can earn an acquittal, buyers can test their own pieces and the creator of a counterfeit can face an honest trial. Recovering the genuine mold does not promise the party royal gold.
+A gilt sun rolls downhill through Pattern Court, gilding everything it touches. A child is stuck to its rim. Turn it into a sand bed or catch it in one of the foundry’s great hanging ladles.
 
-### The Gilder’s Winter Sun
+### The Last Wagon
 
-An aging gilder wants the Rotunda’s dull winter light to reach his apprentice’s work. Compare metal surfaces at Gilders' Rotunda, angle a temporary panel at The Green Well and balance daylight against the gardeners’ shade. The apprentice chooses whether to share credit for the design.
+An heirloom wagon bursts through a wall on wheels of fire. Its driver went missing years ago. Leap aboard to release his hand from the brake or set the family’s old unhitching song echoing through the tunnel.
 
-### The Last Family Wagon
+### Supper of Seven Metals
 
-A wagon in the Vault of Valley Wagons appears to belong to two valleys. Test the removable body on both axles and interview the cousins who drove it through different winters. They may keep alternating the body, donate the restored vehicle or part it out. Its title remains a family matter.
+A spoon at a clan supper bends toward the person who poisoned its maker years ago. When it points, an assassin kills the lights. Protect the witness in the dark or track the escaping killer by the silver stain on one glove.
 
-### A Supper of Seven Metals
+## Map and encounter references
 
-A family wants to host a feast using a table service forged from its grandparents’ working tools. A famous smith claims one spoon came from stolen royal metal. Compare the grain of surviving tool heads, investigate a legitimate old exchange of scrap and ask the family which pieces it is prepared to melt for testing. A new sample or the smith’s public acknowledgment may save the service intact. At the feast, the most consequential result can be whom the family invites to eat from the disputed spoon.
+Royal Forge · Pattern Court · South Casting House · Hall of Stewardship
 
-## One unplanned stop
-
-**The Green Well.** A fountain provides a cool meeting place among bright copper roofs and tended planting beds. Guests arriving for a household showing can meet one another at the fountain before entering a private court. After the warmth of the galleries, the cool water and open beds help explain why families with room to spare have made gardens here.
-
-Use the occupants and access described on the map when the party chooses this stop. Someone seeking a meal, company or work can end their visit there.
-
-## Editorial review
-
-**Scope.** Desk review of the city map plus this edition of the adventure. Prior numerical baseline unverified. Scope for threshold: capital or principal political seat. Score **91.2/100** against **90**. **Threshold met.** G1 and G2 for the two local openings. The live G3 check is per consequential scene. No playtest or delivered scene is inferred.
-
-| Dimension | Weight | Rating /5 | Points | Evidence |
-|---|---:|---:|---:|---|
-| C01 | 10 | 5 | 10 | city map and its everyday economy |
-| C02 | 10 | 5 | 10 | four map anchors, expedition and unplanned stop |
-| C03 | 10 | 5 | 10 | fixed conflict, fieldwork, personal chapter, escalation, decisive undertaking, legacy |
-| C04 | 10 | 5 | 10 | independent means and limits in People to play; contested decision in Chapters |
-| C05 | 10 | 5 | 10 | separate openings, authority to refuse, independent evidence and early resolution |
-| C06 | 8 | 4 | 6.4 | three full local profiles, recurring personal thread and independent casts |
-| C07 | 8 | 4 | 6.4 | four original independent stories, one with a second developed expedition |
-| C08 | 8 | 4 | 6.4 | keyed sites and original local terrain with linked 2014 profiles |
-| C09 | 8 | 4 | 6.4 | conditional plan, real elapsed time and limited news in Clocks and news |
-| C10 | 6 | 4 | 4.8 | identified owner, cost, permissions and local legacy |
-| C11 | 6 | 5 | 6 | ordinary afternoon, optional return and a mapped stop outside the story |
-| C12 | 6 | 4 | 4.8 | entry routes, scoped creature sheets, outcome authority and delivery records |
-
-**T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
-
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Griselda invites a visitor to play increasingly absurd tunes on cracked castings.
-
-**T02 · Decline both openings.** Leave Griselda Aurhammer to pursue the named prerequisites in Clocks and news. Play The Crown Mold or The Last Family Wagon with its own cause.
-
-**T03 · Choose a different map pin.** Use The Green Well in One unplanned stop; its entered description supplies the activity and the limits of access.
-
-**T04 · Find an unexpected ally.** Offer Brodun Hollberg an alliance. Remembers who owned each ladle in the scrap. Wants ordinary donors heard and his rival's small bell included. Has donor marks and a willing choir, no power to speak for absent households.
-
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Griselda Aurhammer, founder. Sounds a cup before taking a drink. Wants a working bell and a named apprentice on the casting. Controls the mold and furnace shift, not the ceremony. Will break her own mold rather than hide a fatal flaw. Apply Clocks and news before others learn of any confrontation.
-
-**T06 · Build a life here.** A founder can share a bench and a donor can return her own metal. Royal patronage requires the authorized sponsor. An original bell sung back by valley choirs is a societal reward with a real source.
-
-**T07 · Try an early solution.** A sounding demonstration can invalidate the required single royal bell before the mold is fired.
-
-**T08 · Lose a lead.** The founder can ring two unequal test bars; valley donors retain the matching handles to identifiable pieces; a junior caster can show bubbles exposed by the first failed pour. Together or separately these justify stopping for a genuine trial.
-
-**T09 · Leave for a season.** Albrecht must obtain donors and a free casting date. After a week spent collecting metal he can schedule only the quantity available. If Griselda refuses he needs an actual substitute workshop; her rival may prefer independent bells. A royal summons circulates only once signed.
-
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open A Supper of Seven Metals with its own affected people and stakes; Griselda can present a signed, sound test bell and permit a learner to attend one casting shift.
-
-**T11 · Take the obvious route.** Sort contributions by maker at Pattern Court or listen to the small trial bell in a blind exhibition. Follow the first fieldwork into the personal chapter “The bell for a silent valley” or reach the decisive undertaking early. The local decision is explicit in Chapters.
-
-**T12 · Run from the sources.** The Cooling Vault: two approach branches, distances and local terrain; named profiles above. Verify the four map names, authority over the offered benefit and current party before resolving opposition.
-
-**Next editorial pass.** When play establishes a local ally, revisit The Crown Mold from that person’s independent perspective. Check whether the actual choices changed access to The Cooling Vault.
+2014 *Monster Manual*. [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Helmed Horror · p. 183](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35402-L35554) · [Salamander · p. 266](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L53678-L53827)

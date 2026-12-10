@@ -1,151 +1,85 @@
-# Sarazir — The River Goes to Court
+# Sarazir — The Crocodile with the Sun in Its Teeth
 
-**DM only · unintroduced preparation.** [City map](../../../content/city-maps/sarazir.json) · [Political geography](../../../world/politics/geography-seats.md) · [Regional reference](../../../world/politics/human-states.md) · [Operating notes](README.md#running-one-city)
+**The adventure.** Recover the sun disk and bring the people in the floating wreck down before the river falls.
 
-**Find at the table.** [Arrival](#arrival) · [People](#people-to-play) · [Chapters](#chapters) · [Expedition](#keyed-expedition) · [Clocks](#clocks-and-news) · [Other adventures](#other-adventures)
-
-**Map anchors.** Water Court · Pilots' Steps · River Storehouses · Spring Stair
+Sarazir is Zafira’s river capital, built on the Serevan where the last city berths stand above Deepgate Gorge. [City map](../../../content/city-maps/sarazir.json) · [Regional lore](../../../world/politics/human-states.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-Sarazir is Zafira’s river capital, built on the Serevan where the last city berths stand above Deepgate Gorge. Grain comes ashore within reach of the crown’s raised reserves. Farther up the royal terrace, officials bring in the day's measures of water and provincial contributions. Between the landing and the palace stand the people who make those figures mean something. A miller can inspect an actual sack on the public scale. A channel keeper can report what passed the intake. A tenant delivering fruit to a walled orchard court may be the first to know what a dry channel cost. Established landowners and canal associations carry weight when the river court hears competing claims. Even a successful appeal takes time and resources most growers cannot spare easily. A traveler seeking passage should ask at the Pilots’ Steps above the gorge. For a better sense of how one river sustains a kingdom, follow a load from Wheat Landing toward market and then climb to the terrace where the crown hears its accounts.
+**Hamid Qattan.** Hamid’s passenger points to a second sun under the water. A crocodile longer than the boat surfaces with something gold caught between its teeth.
 
-**An afternoon of ordinary life.** Hamid runs a game in which children pilot fig stems through little currents in a basin. He lets the youngest name the shoals and takes their names seriously.
+**Samira Zaboun.** Samira sees a man in a reed mask leap from the River Storehouses onto the animal’s back. The bronze spear he drops is carved with the mark of a missing pilot.
 
-**First opening · Hamid Qattan.** Hamid hands a visitor his depth pole. “The court says my ship made two arrivals. Find the mark where the second ship touched bottom.”
+## Behind the trouble
 
-**Independent opening · Samira Zaboun.** Samira remembers loading the same family sieve twice. She wants somebody independent beside the bags before the next shift moves them.
-
-## What is really happening
-
-A river lot unloaded twice is taken as proof that the pilots are withholding grain. A crown receiver intends to take control of the last safe berths above Deepgate Gorge. The cause is a sand tongue that stranded a loaded barge and forced its cargo ashore before reloading. Another boat is held as surety; her hungry crew can be freed without settling all river governance.
-
-## People to play
-
-**Djamila Najjar, berth receiver.** Cups her hand around every seal before presenting it. Wants a single authority for grain arrivals. Has clerks and one guarded store, no pilots or boats. Will release an individual surety against demonstrated identity of its cargo.
-
-**Hamid Qattan, river pilot.** Names the river by the last mistake it taught him. Wants pilot judgment to govern unsafe departures. Knows the last approaches, not the crown’s total reserves. Will forfeit his own berth to free an innocent crew.
-
-**Samira Zaboun, grain porter.** Ties a new knot each time someone offers to speak for her. Wants porters named on release tallies. Can reconstruct an unloading from torn sack ties. Refuses to put families in a demonstration boat.
+River thieves stole the sun disk from a pilot shrine to open a wreck buried in the old riverbed. A giant crocodile swallowed it. The disk makes water flow uphill at sunrise, and the thieves need only wait for the wreck to rise and the lower quay to empty into the sky.
 
 ## Chapters
 
-**First fieldwork.** Reconstruct the two dockings by walking loads between stores, or steer empty floats in sheltered water with the pilots. The disputed lot contains a repaired sieve that changed hands but remained aboard. A second merchant has actually concealed spoilage; exposing that fraud is optional and cannot disprove the sand tongue.
+### The river in reverse
 
-**The pilot’s second sounding.** A pilot who refused the unsafe tide is passed over for work at the port. Bahija asks someone to sit a night watch where he waited. A late independent boat can verify where the sand tongue moved, but its master wants to keep the best sounding for paying clients. Take original soundings in a sheltered test or bargain for a one-time public reading.
+Hamid can take the skiff up a curtain of falling water. From shore Bahija can follow the gold moving beneath the water steps. The crocodile sleeps beneath Spring Stair with a chain from the shrine snagged on one tooth.
 
-**A wider struggle.** At the royal stores, dry sacks are needed to separate the disputed grain before the next delivery. A store family offers its own clean floor while a wealthy factor offers a larger room conditional on taking the first sound lot. Make one physically viable split of a real cargo. Winning clearance will no longer leave half a stash spoiling in a legal argument.
+**A personal stake.** The sun disk shows an image of every boat that has ever passed the shrine at dawn. Bahija spots her mother’s final crossing. Take the disk into the light for a second look, risking a new surge, or ask the old pilots to identify the far bank while the disk stays under cover.
 
-**A choice the city will remember.** A young pilot has just completed her first independent passage. The disputed water mark would make her passage official twice and erase her mentor’s final voyage. She offers to repeat it at her own expense but cannot choose the river level. Compare cargo, seek the mentor’s witness ashore, or wait for genuinely comparable water. The council may clear a pilot while finding the disputed quay too shallow to reopen.
+### Inside the wreck
 
-**The decisive undertaking.** At the Water Court resolve the seized ship, contest crown control or negotiate stop-and-wait powers for pilots. A test on the harbor side of the last safe landing can show the need for pilot discretion. Entering the gorge is unnecessary. Releasing the held crew early is final.
+As the waters part, the wreck lies on its side above the quay. The gang is after a kingfisher of beaten gold. A water weird guards it and the lost pilot is clinging to its stone pedestal. Enter through the torn sail or walk up the anchor line.
 
-## Clues
+### Race the sunrise
 
-A shore porter can reconstruct the two unloading songs; the pilot’s depth pole bears two fresh marks from the same bar; an independently sealed consignment contains the same owner's repaired sieve on both lists. Each opens a route to the released cargo.
+Draw the crocodile into a side channel and recover the disk, fight the thieves on the upturned keel, or persuade the wounded pilot to call the shrine’s guardian back. When the disk drops from sunlight, the river falls. Choose where the boats and the people on board it will land.
 
-## Keyed expedition
+## Running the danger
 
-### The Silted Steps
+One giant crocodile holds the chained disk. It does not climb the stone steps. One water weird keeps to the wreck’s pedestal pool. Two masked thieves scale its outward face while the pilot is still inside.
 
-An upper weighing terrace divides into a dry storeroom walk and a low pilot stair. Both lead to a grounded barge; a stern ladder exits to shallow water alongside the harbor. A Giant Crocodile displaced by the new silt bed lurks off the low stair. Its slide marks and missing tethered goat precede it. Use the upper route, bring the barge closer without boarding, or lure it into open river. It does not pursue onto the high terrace.
+**If the party walks away.** At the next sunrise over an exposed disk, the high current reaches the storehouse roofs. Djamila has pilots take residents onto the stone steps if she sees the water rise.
 
-**Distances in feet.** From the described approach use 30 feet to the first branch and 40 to the second. The two continuations to the common objective are 20 and 20 feet. The final egress leg is 25 feet. These interior distances apply within this site only.
+## Afterward
 
-**At the table.** Grain stacks grant half cover, the high terrace is 15 feet above the lower water stair. DC 14 Athletics to haul a person from a moving barge by hand; securing the boat against the stair removes the moving gap.
+Returning the disk restores the shrine. Keeping the golden kingfisher angers its guardian. Leaving both treasures in the wreck lets the river bury them where no thief can follow.
 
-**2014 reference sheets for this city’s expeditions.** Load only the creatures present at the chosen site. Read the linked full profile for defenses, actions, senses, movement and conditional abilities.
+**Reward.** Djamila offers 210 gp from her own berth takings to get the lost pilot back and clear the landing. The shrine’s gold belongs to the shrine.
 
-- [Giant Crocodile · MM p. 324](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27910-L28022) — CR 5, 85 average HP. Multiattack, Bite, Tail.
-- [Water Weird · MM p. 299](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L64055-L64195) — CR 3, 58 average HP. Constrict.
+The rescued pilot offers the party her share of the loose silver recovered from her own skiff. Agree the split before risking a second dive.
 
-## Clocks and news
+## People to play
 
-Djamila needs actual merchant backing and a crown hearing before acquiring an additional berth. A week of handling grain can strengthen her argument if boats arrive safely; a grounded shipment can weaken it. Pilots exchange reports on their actual next crossing.
+**Djamila Najjar, berth receiver.** Cups her hand around every seal before presenting it.
 
-Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
+**Hamid Qattan, river pilot.** Names the river by the last mistake it taught him.
 
-## Legacy and return
+**Samira Zaboun, grain porter.** Ties a new knot each time someone offers to speak for her.
 
-Individual clearance restores one ship to its owners. A pilot veto averts dangerous departures but may delay stores. Crown control can fund berths while concentrating risk in one office. Evidence of independent spoilage follows its own lot.
+## Life between adventures
 
-**Who can offer what.** Hamid can offer supervised harbor soundings and Samira can have her own marks heard as evidence. A ship or a lot goes back only to its actual owner or authorized crew. No reward requires travel into the gorge.
+Hamid runs a game in which children pilot fig stems through little currents in a basin. He lets the youngest name the shoals and takes their names seriously.
 
-**A reason to come back.** Hamid can offer supervised practice reading ordinary shallows; no appointment as a gorge pilot follows automatically. Individual store owners can agree to one inspection or lend their scales.
+**Canal Factors' Court.** Growers and channel keepers meet in the court within walking distance of the main intake.
 
 ## Other adventures
 
-### A Night of Borrowed Stars
+### Borrowed Stars
 
-**What draws someone in.** At Reedboat Wharf star lights appear beneath the moored barges. A pilot’s daughter called Bahija has strung ordinary lamps to help find an earlier wreck. A collector backing the dive wants a carved stone taken from an ancestor’s grave; the missing pilot had been bringing it back. A second source of light comes from trapped air escaping an old harbor room.
+Bahija’s night ferry follows stars reflected in the river. Tonight someone has rearranged them with floating lamps to lead a medicine boat into a robbers’ inlet. Race ahead or quietly move one star.
 
-**Opportunities.** Question Bahija before the collector can claim her lamps, identify the stone’s lifting sling at the cart exchange or follow the bubbles at low water. The boat was intentionally grounded, not wrecked by the dead. A diver still alive behind a stone air pocket can say why.
+Three raiders wait on the bank beside a false landing light. The medicine boat rounds a blind turn before seeing them. Bahija knows the real landing appears on a boat’s left in the sky reflection but on its right in the water.
 
-**At the site.** Sheltered wharf stair and service well lead to a low landing, ruined tomb-goods store and lip opening to the river. One Water Weird in the isolated old ritual basin cannot enter the main river. Avoid its basin, hear the surviving diver by tapping from the dry storage wall, or interrupt the collector’s own descent. Handle drowning and breathing by real rules.
+### The Claymaker’s Shadow
 
-**Closure.** The named family can receive the stone, mark a new resting place or leave it under water. Credit Bahija’s rescue lights independently. A funerary object is not loot because a patron promised it.
-
-### Shadows for the Claymakers
-
-A potter’s favorite summer shade is about to be lost to a new awning on Potters' Alley. Test how the clay dries before and after noon, persuade two neighbors to try a shared shade, or move the firing day. One set of sound pots is enough to save a family order.
+A potter’s shadow keeps working after he leaves. Its wet statues copy people who vanish the next day. Smash the one still soft or hold a lamp behind the potter to see who is standing in his shadow.
 
 ### The Orchard’s Guest
 
-An orchard singer at Court of Figs is asked to perform a private mourning song as dock entertainment. Trace the tune to the original household and decide with them whether a new public version can be written. The pilot choir can offer a different song or a night of silence.
+An orchard canal brings in a sarcophagus full of live lotus flowers. Under them is a gasping swimmer and a sealed compartment something is scratching to leave. Get him out before deciding what to do with the lid.
 
-### The Festival of Empty Jars
+### The Empty Jar Festival
 
-Children racing decorated water jars discover one filled with dry seed instead of ballast. A bankrupt grower has been sending family seed to relatives in the procession because his creditors have a claim on this year’s produce, not necessarily on every seed. Inspect the dated marks, meet the relative at Court of Figs and decide whether to speak for private settlement or a public hearing. Ownership requires genuine terms. The child may keep a racing jar even if the seed changes hands.
+One musician blows across an empty jar and hears her dead sister answer. Another jar answers in a stranger’s voice and asks to be broken. Trace the sound under the festival paving before the potter smashes the whole bad firing.
 
-## One unplanned stop
+## Map and encounter references
 
-**Canal Factors' Court.** Growers and channel keepers meet in the court within walking distance of the main intake. If two orchards report different flows, the people gathered here can inspect the intake together before advancing a claim. Farmers farther downstream must rely on the accuracy of what is reported. Someone seeking a witness to a measurement has good reason to start in this court.
+Water Court · Pilots' Steps · River Storehouses · Spring Stair
 
-Use the occupants and access described on the map when the party chooses this stop. Someone seeking a meal, company or work can end their visit there.
-
-## Editorial review
-
-**Scope.** Desk review of the city map plus this edition of the adventure. Prior numerical baseline unverified. Scope for threshold: capital or principal political seat. Score **90.8/100** against **90**. **Threshold met.** G1 and G2 for the two local openings. The live G3 check is per consequential scene. No playtest or delivered scene is inferred.
-
-| Dimension | Weight | Rating /5 | Points | Evidence |
-|---|---:|---:|---:|---|
-| C01 | 10 | 5 | 10 | city map and its everyday economy |
-| C02 | 10 | 5 | 10 | four map anchors, expedition and unplanned stop |
-| C03 | 10 | 4 | 8 | fixed conflict, fieldwork, personal chapter, escalation, decisive undertaking, legacy |
-| C04 | 10 | 5 | 10 | independent means and limits in People to play; contested decision in Chapters |
-| C05 | 10 | 5 | 10 | separate openings, authority to refuse, independent evidence and early resolution |
-| C06 | 8 | 4 | 6.4 | three full local profiles, recurring personal thread and independent casts |
-| C07 | 8 | 4 | 6.4 | four original independent stories, one with a second developed expedition |
-| C08 | 8 | 4 | 6.4 | keyed sites and original local terrain with linked 2014 profiles |
-| C09 | 8 | 5 | 8 | conditional plan, real elapsed time and limited news in Clocks and news |
-| C10 | 6 | 4 | 4.8 | identified owner, cost, permissions and local legacy |
-| C11 | 6 | 5 | 6 | ordinary afternoon, optional return and a mapped stop outside the story |
-| C12 | 6 | 4 | 4.8 | entry routes, scoped creature sheets, outcome authority and delivery records |
-
-**T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
-
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Hamid runs a game in which children pilot fig stems through little currents in a basin.
-
-**T02 · Decline both openings.** Leave Hamid Qattan to pursue the named prerequisites in Clocks and news. Play A Night of Borrowed Stars or The Orchard’s Guest with its own cause.
-
-**T03 · Choose a different map pin.** Use Canal Factors' Court in One unplanned stop; its entered description supplies the activity and the limits of access.
-
-**T04 · Find an unexpected ally.** Offer Samira Zaboun an alliance. Ties a new knot each time someone offers to speak for her. Wants porters named on release tallies. Can reconstruct an unloading from torn sack ties. Refuses to put families in a demonstration boat.
-
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Djamila Najjar, berth receiver. Cups her hand around every seal before presenting it. Wants a single authority for grain arrivals. Has clerks and one guarded store, no pilots or boats. Will release an individual surety against demonstrated identity of its cargo. Apply Clocks and news before others learn of any confrontation.
-
-**T06 · Build a life here.** Hamid can offer supervised practice reading ordinary shallows; no appointment as a gorge pilot follows automatically. Individual store owners can agree to one inspection or lend their scales.
-
-**T07 · Try an early solution.** Releasing the held crew early is final.
-
-**T08 · Lose a lead.** A shore porter can reconstruct the two unloading songs; the pilot’s depth pole bears two fresh marks from the same bar; an independently sealed consignment contains the same owner's repaired sieve on both lists. Each opens a route to the released cargo.
-
-**T09 · Leave for a season.** Djamila needs actual merchant backing and a crown hearing before acquiring an additional berth. A week of handling grain can strengthen her argument if boats arrive safely; a grounded shipment can weaken it. Pilots exchange reports on their actual next crossing.
-
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Festival of Empty Jars with its own affected people and stakes; Hamid can offer supervised harbor soundings and Samira can have her own marks heard as evidence.
-
-**T11 · Take the obvious route.** Reconstruct the two dockings by walking loads between stores, or steer empty floats in sheltered water with the pilots. Follow the first fieldwork into the personal chapter “The pilot’s second sounding” or reach the decisive undertaking early. The local decision is explicit in Chapters.
-
-**T12 · Run from the sources.** The Silted Steps: two approach branches, distances and local terrain; named profiles above. Verify the four map names, authority over the offered benefit and current party before resolving opposition.
-
-**Next editorial pass.** When play establishes a local ally, revisit A Night of Borrowed Stars from that person’s independent perspective. Check whether the actual choices changed access to The Silted Steps.
+2014 *Monster Manual*. [Giant Crocodile · p. 324](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27910-L28022) · [Water Weird · p. 299](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L64055-L64195)

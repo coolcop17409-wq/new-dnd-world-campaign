@@ -268,9 +268,18 @@ class CityAdventureCoverageTests(unittest.TestCase):
                 self.assertTrue(any(p["source"] == owner and city in p["regions"].split() for p in plans))
                 self.assertIn("campaign/continuity/city-adventure-rubric.md",
                               (folder / "README.md").read_text())
+                review = (folder / "reviews" / (city + ".md")).read_text()
+                for heading in ("## Arrival", "## Behind the trouble", "## Chapters",
+                                "## Running the danger", "## Afterward", "## Other adventures"):
+                    self.assertIn(heading, text)
+                self.assertIn("**The adventure.** ", text)
+                sides = text.split("## Other adventures", 1)[1].split("## Map and encounter references", 1)[0]
+                self.assertGreaterEqual(sum(line.startswith("### ") for line in sides.splitlines()), 4)
+                self.assertIn("2014 *Monster Manual*", text)
+                self.assertNotIn("**T01 ·", text)
                 for position in range(1, 13):
-                    self.assertIn(f"| C{position:02} |", text)
-                    self.assertIn(f"**T{position:02} ·", text)
+                    self.assertIn(f"| C{position:02} |", review)
+                    self.assertIn(f"**T{position:02} ·", review)
 
 
 if __name__ == "__main__":

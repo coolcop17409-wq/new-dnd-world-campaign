@@ -1,152 +1,85 @@
-# Vhalzareth — The Hour Nobody Owns
+# Vhalzareth — Nine Minutes of Darkness
 
-**DM only · unintroduced preparation.** [City map](../../../content/city-maps/vhalzareth.json) · [Political geography](../../../world/politics/geography-seats.md) · [Regional reference](../../../world/politics/elves-underdark.md) · [Operating notes](README.md#running-one-city)
+**The adventure.** Stop the sale on the hanging platform and give the captives a way off the ledge.
 
-**Find at the table.** [Arrival](#arrival) · [People](#people-to-play) · [Chapters](#chapters) · [Expedition](#keyed-expedition) · [Clocks](#clocks-and-news) · [Other adventures](#other-adventures)
-
-**Map anchors.** Lantern Exchange · Stepside Kitchens · Lower Measuring Walk · Safe-Conduct Registry
+Vhalzareth is the underground capital of a drow state beneath southeastern Namarra. [City map](../../../content/city-maps/vhalzareth.json) · [Regional lore](../../../world/politics/elves-underdark.md) · [Other adventures](#other-adventures)
 
 ## Arrival
 
-Vhalzareth is the underground capital of a drow state beneath southeastern Namarra. A public time signal keeps work on seven inhabited ledges in step underground. Bridges and water channels link households that depend on one another for food. A newcomer seeking legitimate trade has a clear starting point in Lantern Exchange. House-issued safe-conducts specify a purpose and permitted routes. An invitation to buy goods on one ledge is a poor basis for strolling up to the guarded doors on another. Noble households answer to competing matrons, while Lolth's priestesses exercise religious authority across household lines. A person approaching the noble terraces encounters that power at a bridge. A person carrying water for the low growing beds encounters it in the allocation of a basin. The people maintaining the outlets include enslaved workers whose skill sustains homes and estates that give them no direct voice in the council. Elsewhere neighbors stretch fuel at common ovens or clear handcart space in neglected galleries. To see something of the city beyond its public audiences, pay attention to who can cross a bridge on their own terms, and who must wait to carry a basket across it for somebody else.
+**Vesper Ulmoth.** Vesper sees every lamp on one ledge go black in order. Nine minutes later they flare again. A row of soup bowls is still swinging and four diners are gone.
 
-**An afternoon of ordinary life.** Vesper keeps a tabletop garden made of chipped bowls. Guests name a ledge after a place they hope to eat again. If a name is dangerous he remembers it and wipes it away.
+**Silune Avarra.** Silune drums a measurement on a stone rail. From far beneath her feet the missing workers drum back. Then a second set of taps, much closer, starts copying her fingers.
 
-**First opening · Vesper Ulmoth.** At a freely accessible meal Vesper sets a portion aside. “Three cups left before the signal. Four came back. Ask me about the cups, not the people.”
+## Behind the trouble
 
-**Independent opening · Silune Avarra.** With a willing local introduction, Silune produces two assignment chits for one hour. “I can show you the sum. I choose who sees the names.”
-
-## What is really happening
-
-An extra work signal sounds between two normal public signals. A contractor is using it to move enslaved workers between ledges without their families knowing where they have gone. A group of workers has begun using the same interval to keep relatives together. Exposing the contractor could also expose the helpers. This is a distinct, private labor scheme; the canonically open causes of the Cisterns yield dispute are left open.
-
-## People to play
-
-**Silune Avarra, an enslaved measure reader.** Tells time in meals she has actually eaten. Wants each moved household to choose its destination. Knows her ledge and three trusted helpers, not the entire city. Can refuse to share a name even with a rescuer.
-
-**Xadros Irzun, an assignment broker.** Compliments the quality of a signature before disputing it. Wants a labor monopoly for his own transfers. Has private chits and two willing overseers; lacks authority over independent houses. Will trade release from a specific indenture he controls to save his post.
-
-**Vesper Ulmoth, kitchen steward.** Counts who returns to supper without writing the names. Wants the transfers stopped without leading guards to the helpers. Can offer a meal and a screened room. Will destroy a list if its owner asks, even at the cost of evidence.
+An assignment broker discovered a cloaker colony beneath the Lantern Exchange. His buyers use the creatures as living blackout curtains to move enslaved people unseen. Tonight the largest cloaker has torn free. It hunts by the sound of the gang’s recognition signal.
 
 ## Chapters
 
-**First fieldwork.** Track the false signal acoustically from admitted market passages or follow one volunteer’s paired meal tokens across shifts. The lower measuring walk reveals a portable resonator, not a fault in the public time signal. To free one group, gain genuine release, accompany workers using only terms they accept, or break the contractor’s control over the hours. Outsider safe-conduct covers named places and purposes only.
+### The descent
 
-**Supper at the wrong hour.** A household that moved under cover of the extra signal now asks Silune to destroy the cups by which its members were identified. Another asks to keep a set so an absent sibling can find them. Hold two private suppers or let each household mark a different kind of token. A house servant who offers protection can admit one visitor by name, never all displaced people.
+Silune teaches the wrong half of the signal as a decoy. Vesper can hide a descent through the kitchens. On the Lower Measuring Walk a survivor has scratched the shapes of the dripping stone teeth she passed while blindfolded. They point to the buyers’ ledge.
 
-**A wider struggle.** A distant family learns about the transfers only if a trusted carrier carries the information. On a later actual shift, gather willing relatives in a legitimately admitted workshop or make a safe, anonymous exchange at the Lantern Exchange. A registered release, a quiet crossing between ledges and reunion with family are separate projects with different authorities.
+**A personal stake.** One captive knows how to release the other platforms but has a sister on another buyer’s ledge. Help her across the chain, find a second climber or let her choose which rescue comes first. Vesper offers shelter without asking either sister to name their contacts.
 
-**A choice the city will remember.** Kitchen workers offer to repay a lost hour in meals so one worker can visit a sick friend. A broker wants names before he allows the exchange. Organize a meal already within the kitchen’s allotment, find another willing witness, or leave the request private. A public exposure can endanger the people it proves were cheated. A quiet victory buys a visit even if the larger system survives; privately ask which contacts wish to be known afterward.
+### The hanging market
 
-**The decisive undertaking.** The contractor plans his next reassignment on the extra signal. Silence the resonator, expose two incompatible chits to their issuers, or let workers choose to exploit one last false interval before it is revealed. Preserve their choice about destinations and exposure. If they have already gotten where they freely chose, never recapture them to stage a finale.
+Captives stand on a slung platform over a black cleft. Xadros knows the buyers and can be pressured into calling them away from the winch. Approach from the lantern chain to reach the platform first, or climb the balance shaft to take the winch.
 
-## Clues
+### Lights out
 
-A worker has both versions of her assignment; an independent kitchen heard the extra beat before the public signal moved; visible wear on the portable resonator matches the unwitnessed shift. A public finding can be made without presenting a family list.
+The loose cloaker drops on the person giving the signal. Fight beneath the buyers’ lamps, send the signal from an empty platform, or let it scatter the gang while the captives choose their own escape path. Cutting the platform loose lowers it to another inhabited ledge, not to freedom by itself.
 
-## Keyed expedition
+## Running the danger
 
-### The Uncounted Landing
+One loose cloaker roosts above a suspended platform 30 feet below the buyers. Two guards hold the winch. A balance shaft reaches the lower ledge. Buyers can hear the recognition signal from the platform but cannot see along the shaft.
 
-An admitted market terrace overlooks a service stair and a freight lift. Both reach the side landing; a screened measuring room has a second door back to the kitchens through a passage requiring local consent. Two Guards employed by the broker stand at his actual freight lot. A single Grell nests beyond an abandoned freight shelf; drifting scraps and hanging scratch marks telegraph its reach. It feeds on isolated movement and is no ally of either faction. A household may reject any proposed route.
+**If the party walks away.** When the last public lamp gutters, the buyers start winding up the platform. Vesper hides people who reach the kitchen but will not reveal another household’s refuge.
 
-**Distances in feet.** From the described approach use 30 feet to the first branch and 35 to the second. The two continuations to the common objective are 25 and 15 feet. The final egress leg is 30 feet. These interior distances apply within this site only.
+## Afterward
 
-**At the table.** Narrow freight rails provide half cover; masonry walls break sight and enormous vertical spaces do not confer automatic access. Twenty-foot drop off the freight shelf. DC 14 Athletics to arrest a slipping occupied lift under pressure. Its chains can be attended from above.
+Rescuing the captives ends this sale. Seizing the winch and exposing the buyers makes this route unusable. People who get out choose where to go and what, if anything, to tell Silune.
 
-**2014 reference sheets for this city’s expeditions.** Load only the creatures present at the chosen site. Read the linked full profile for defenses, actions, senses, movement and conditional abilities.
+**Reward.** Two buyers place 260 gp in a tray before the sale. The captives can use it to fund their escape and offer up to 100 gp to guides who agree before the descent.
 
-- [Guard · MM p. 347](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L34256-L34382) — CR 1/8, 11 average HP. Spear.
-- [Grell · MM p. 172](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L33637-L33767) — CR 3, 55 average HP. Multiattack, Tentacles, Beak.
-- [Cloaker · MM p. 41](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L15501-L15662) — CR 8, 78 average HP. Multiattack, Bite, Tail, Moan, Phantasms (Recharges after a Short or Long Rest).
+Vesper offers food and one night’s hiding. A willing escapee can teach a route across the dark that the brokers have never owned.
 
-## Clocks and news
+## People to play
 
-A transfer needs an actual receiving house, two overseers and use of the interval. Without all three the broker can issue chits but cannot move workers. After an actual reassignment news travels via relatives and shared meals; no message leaves the city without a real carrier.
+**Silune Avarra, an enslaved measure reader.** Tells time in meals she has actually eaten.
 
-Advance a step only when its elapsed time, people, means and opposition allow it. The alternative undertaking and quiet scene remain available on their own terms. Record an actual off-screen action when it occurs. News requires a separate witness, journey and receipt.
+**Xadros Irzun, an assignment broker.** Compliments the quality of a signature before disputing it.
 
-## Legacy and return
+**Vesper Ulmoth, kitchen steward.** Counts who returns to supper without writing the names.
 
-Retiring the signal prevents this particular transfer scheme. A quiet escape can free specific consenting people while leaving the system intact. Public testimony can win a narrower local concession at the cost of attention. No single rescue abolishes Vhalzareth’s institutions or grants strangers unrestricted travel.
+## Life between adventures
 
-**Who can offer what.** Silune can give the consenting household its own time chits and teach an agreed private recognition rhythm. A meal, temporary shelter, registered release and freedom to leave are distinct. The broker cannot promise anything a receiving house owns.
+Vesper keeps a tabletop garden made of chipped bowls. Guests name a ledge after a place they hope to eat again. If a name is dangerous he remembers it and wipes it away.
 
-**A reason to come back.** A guest can receive a private meal or remember a chosen name. Erasing a record can cost future discovery while protecting people now. Leave that choice with each affected household; the injured or enslaved have independent aims.
+**Awning Cross.** Striped awnings pinch the main trading walk into several narrow channels where porters, bidders and escorts converge.
 
 ## Other adventures
 
 ### The Feast of Unowned Names
 
-**What draws someone in.** An enslaved cook in Gallery Common prepares a feast whose dishes preserve the names of separated families. A house agent means to buy the serving vessels and obtain the list by force. The cook’s apprentice has already taken the vessels below. She wants willing families to have a choice about being reunited, recorded or forgotten.
+At a clandestine kitchen supper a diner’s name vanishes from everyone’s tongue. A grell above the vent has been dragging away anyone who gets up to search. Change the lamps to reveal its shadow or cross the roof above it.
 
-**Opportunities.** Reconstruct the serving order at Stepside Kitchens, inspect the original clay work at Old Barrow Yard or trace the apprentice through voluntary introductions. A house factor cannot identify families from the vessels without the cook’s knowledge. Keeping the list entirely oral may be a successful resolution.
+One grell reaches down through the kitchen vent. Its feeding ledge connects to the market by an outer chimney. A lamp on the floor reveals dangling tentacles before anyone steps beneath. A survivor can guide rescuers along the quieter chimney route.
 
-**At the site.** A former firing cell opens to two narrow shelving galleries, a cold oven chamber and a passage back to an inhabited terrace. A Cloaker hanging among discarded aprons feeds on solitary intruders. Its moan can warn others or endanger a family hiding nearby. A rival patron offers genuine but limited safe-conduct for a named meal, not immunity beyond it.
+### Taste of the Upper Pool
 
-**Closure.** A shared meal can restore one relationship without delivering names to the houses. Safe-conduct remains scoped, and departure, manumission and escape are different undertakings. Losing the vessels does not erase what consenting people remember.
-
-### The Taste of the Upper Pool
-
-A grower wants to reproduce a mushroom dish enjoyed before her family was split. Distinguish two harmless cultivated stocks at Mushroom Terraces, reconstruct the steam at Stepside Kitchens and let the family choose whether to share the recipe. A chef competing for prestige cannot acquire it without permission.
+A cook’s cup tastes of peaches in a city where none grow. A hidden spring leads to one little tree above the cavern ceiling. Make the ascent past a hanging predator or send a cup up for the gardener to find.
 
 ### Market Without Lamps
 
-A lamp merchant advertises a game that can be played in full dark by people with different senses. Test three sound pieces at Gallery Common, recruit a rival player and discover the heaviest token gives away every winning move. Repair it or design a different game. The club’s next invitation can remain private.
+A smuggler sells a minute of perfect darkness and uses it to steal a child’s glowing glass eye. Walk the market by touch to find him or turn all the other eyes toward the one light still moving.
 
-### The Buyer Who Could Not Hear
+### The Buyer Who Heard Nothing
 
-A free artisan is asked to make a silent instrument for an enslaved dancer. The patron intends to claim the finished work and sell the performance, but the dancer wants a beat she can feel through the floor. Test a small model at Gallery Common, locate a household willing to host a rehearsal without selling admission and negotiate who owns the instrument before it is delivered. A dancer may accept a constrained offer rather than welcome an outsider’s dangerous intervention. A freely chosen performance, a safe withdrawal or control over one working instrument are distinct victories.
+A deaf knife grinder has seen the signal for an ambush at Stepside Kitchens. The gang pockets his warning slate. Reach the kitchen by the ledge rail, or use a line of polished blades to flash his warning ahead.
 
-## One unplanned stop
+## Map and encounter references
 
-**Awning Cross.** Striped awnings pinch the main trading walk into several narrow channels where porters, bidders and escorts converge. It is possible to lose sight of a consignment within a few strides, simply because two laden porters cannot pass abreast beneath an awning. Agreeing on a meeting place before entering the crush saves a needless search. A trader moving farther on still needs the right house protection.
+Lantern Exchange · Stepside Kitchens · Lower Measuring Walk · Safe-Conduct Registry
 
-Use the occupants and access described on the map when the party chooses this stop. Someone seeking a meal, company or work can end their visit there.
-
-## Editorial review
-
-**Scope.** Desk review of the city map plus this edition of the adventure. Prior numerical baseline unverified. Scope for threshold: capital or principal political seat. Score **92.8/100** against **90**. **Threshold met.** G1 and G2 for the two local openings. The live G3 check is per consequential scene. No playtest or delivered scene is inferred.
-
-| Dimension | Weight | Rating /5 | Points | Evidence |
-|---|---:|---:|---:|---|
-| C01 | 10 | 5 | 10 | city map and its everyday economy |
-| C02 | 10 | 5 | 10 | four map anchors, expedition and unplanned stop |
-| C03 | 10 | 5 | 10 | fixed conflict, fieldwork, personal chapter, escalation, decisive undertaking, legacy |
-| C04 | 10 | 5 | 10 | independent means and limits in People to play; contested decision in Chapters |
-| C05 | 10 | 5 | 10 | separate openings, authority to refuse, independent evidence and early resolution |
-| C06 | 8 | 4 | 6.4 | three full local profiles, recurring personal thread and independent casts |
-| C07 | 8 | 4 | 6.4 | four original independent stories, one with a second developed expedition |
-| C08 | 8 | 4 | 6.4 | keyed sites and original local terrain with linked 2014 profiles |
-| C09 | 8 | 5 | 8 | conditional plan, real elapsed time and limited news in Clocks and news |
-| C10 | 6 | 4 | 4.8 | identified owner, cost, permissions and local legacy |
-| C11 | 6 | 5 | 6 | ordinary afternoon, optional return and a mapped stop outside the story |
-| C12 | 6 | 4 | 4.8 | entry routes, scoped creature sheets, outcome authority and delivery records |
-
-**T01–T12 scenario walkthroughs.** Each row traces the tested counterfactual in the written packet.
-
-**T01 · Arrive without a commission.** Begin with the ordinary afternoon in Arrival. Vesper keeps a tabletop garden made of chipped bowls.
-
-**T02 · Decline both openings.** Leave Vesper Ulmoth to pursue the named prerequisites in Clocks and news. Play The Feast of Unowned Names or Market Without Lamps with its own cause.
-
-**T03 · Choose a different map pin.** Use Awning Cross in One unplanned stop; its entered description supplies the activity and the limits of access.
-
-**T04 · Find an unexpected ally.** Offer Vesper Ulmoth an alliance. Counts who returns to supper without writing the names. Wants the transfers stopped without leading guards to the helpers. Can offer a meal and a screened room. Will destroy a list if its owner asks, even at the cost of evidence.
-
-**T05 · Oppose a local power.** Test the actual leverage in this profile: Silune Avarra, an enslaved measure reader. Tells time in meals she has actually eaten. Wants each moved household to choose its destination. Knows her ledge and three trusted helpers, not the entire city. Can refuse to share a name even with a rescuer. Apply Clocks and news before others learn of any confrontation.
-
-**T06 · Build a life here.** A guest can receive a private meal or remember a chosen name. Erasing a record can cost future discovery while protecting people now. Leave that choice with each affected household; the injured or enslaved have independent aims.
-
-**T07 · Try an early solution.** If they have already gotten where they freely chose, never recapture them to stage a finale.
-
-**T08 · Lose a lead.** A worker has both versions of her assignment; an independent kitchen heard the extra beat before the public signal moved; visible wear on the portable resonator matches the unwitnessed shift. A public finding can be made without presenting a family list.
-
-**T09 · Leave for a season.** A transfer needs an actual receiving house, two overseers and use of the interval. Without all three the broker can issue chits but cannot move workers. After an actual reassignment news travels via relatives and shared meals; no message leaves the city without a real carrier.
-
-**T10 · Stay after the finale.** Carry the ending in Legacy and return forward. Open The Buyer Who Could Not Hear with its own affected people and stakes; Silune can give the consenting household its own time chits and teach an agreed private recognition rhythm.
-
-**T11 · Take the obvious route.** Track the false signal acoustically from admitted market passages or follow one volunteer’s paired meal tokens across shifts. Follow the first fieldwork into the personal chapter “Supper at the wrong hour” or reach the decisive undertaking early. The local decision is explicit in Chapters.
-
-**T12 · Run from the sources.** The Uncounted Landing: two approach branches, distances and local terrain; named profiles above. Verify the four map names, authority over the offered benefit and current party before resolving opposition.
-
-**Next editorial pass.** When play establishes a local ally, revisit The Feast of Unowned Names from that person’s independent perspective. Check whether the actual choices changed access to The Uncounted Landing.
+2014 *Monster Manual*. [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Cloaker · p. 41](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L15501-L15662) · [Grell · p. 172](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L33637-L33767) · [Guard · p. 347](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L34256-L34382)
