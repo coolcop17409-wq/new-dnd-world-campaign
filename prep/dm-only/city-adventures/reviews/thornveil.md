@@ -1,52 +1,68 @@
-# Thornveil · editorial review
+# Thornveil — Grand City Adventure Review
 
-[The Night the Shadows Went to Sea](../thornveil.md) · [City map](../../../../content/city-maps/thornveil.json)
+**Run:** CITY-CHAT-REVIEW-20261210-001 · **Review date:** 2026-12-09 Pacific / 2026-12-10 UTC · **Scope:** independent editorial reassessment of [The Night the Shadows Went to Sea](../thornveil.md), its side portfolio and the atlas/canon it uses. DM-only, entirely unplayed. **Tier:** principal city of independent custodial state (capital target 90, conservative). **Readiness: HOLD.** No fictional time or outcomes advanced.
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Sources and baseline
 
-**Why here.** Cistern light passes down a chain of terrace shutters to the harbor. Readers and orchard keepers can interpret the shadows’ working gestures.
+Blob revisions reviewed:
+- README 3119692103b9c88557e82b32344efbb16d8890f2; AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81; continuity readme 9163f48bbe832e8a88919e47e1ad40008eeabfb4 (writer row is operational and may change).
+- [Rubric](../../../../campaign/continuity/city-adventure-rubric.md) 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3 (all sections, C01–C12, scale/gates/T01–T12); [QDF-1](../../../../campaign/continuity/rules-quest-design.md) 99bcf5baef4439dfa2440b1addf86c891f30f3b9; architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3; city register f2ef73577f08af68f3a2429cb93e323be0e96274.
+- Prior adventure 08fab1c0668b44ebf8c510b018e762407d8870fa; prior review 48905220fe1fd1d2c4e1d5565df36677da6476d5 (claimed 90.8, not accepted as new evidence).
+- [Atlas](../../../../content/city-maps/thornveil.json) 50cb36ead3ee07a0e7aa0f1f14c1fec4d40dbd71 (11 districts, 16 locations including prison, no surveyed distances); atlas editorial f634e27d04d27d120123e6dc19c3027b2cf007c9; [Dragonborn politics](../../../../world/politics/dragonborn-vathrune.md) 1c96bee755ea4ce880e714dc55f4022a292eee5c; geography seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d.
+- City cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e includes Tamzura, Bastun, Oshai, Damayra, Rohana, Belkira and Kuzan. Public/private registries and schemes scanned for city/names: no matching structured rows found (faf9f4c415acf79ae5cce24270fd16a7507a9165, c6bbea788e642cae4acdd492ad3e2246b5fb7a83, ddf1c451d51b3adcfea254a565337a8bf6c0207b, 056b967a2ee35cb1fb2f6913e9f0b4415c8352af); city cast retained. City-specific names not found in scoped current quest, NPC, log and state text or current live JSON: quests f9b16d7e6143408552355c88eaaf9c51d75ac685; NPCs 7fdae53bef6be21709926b1f447b8f20feef6229; session log 8ac90b706b183f8e11534511c743e763695e7bf9; legacy state bddb93c886db96d708dceddb158ad719598b07c7; live 93cc728a85407c96ed2e9781b33f2cde1c2d4972 (re-read immediately before drafting; city/name match: none). This is a scoped negative search, not proof about all archived history.
+- 2014 MM pinned mirror 01b77a4f43acd1de2822250d1046f1a4d83334ec, actual Shadow/Water Weird/Bandit/Captain profile ranges inspected; 2014 base cd6ee9e3ebe95e1f1c4f1a679a531b5559bcb11d, V ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f, combat c6706c269f072229f383be39a61cf5244322a70a, economy 8f03fce04e9d77d4f369c7484060fb97f9e68b48. No live roster or new ruleset changes.
 
-**Natural session breaks.** The first shadow asks to go back; the audience in the readers’ garden; the midpoint stitch in the sail.
+## Specific defects in prior adventure
 
-**Shortest route.** Confiscating the knife stops new cuts. Existing shadows still disagree about whether to sail.
+1. "Willow Landing" called a boat launch; atlas actually says residential carrier courtyard. "The cistern's dry overflow ledge reaches the back of the sail" similarly collapses Bowl/western stairs/Tidegate into one tactical room. No grounded route or surveyed scale. Repaired C4 to streets via Landed Market and E to mapped Upper Landing, with Willow as lookout. C1–C4 and D/E local keys are explicitly proposed sub-sites, not atlas edits.
+2. "His oldest clients have stopped obeying" did not establish who took the knife, who holds it, how the buyers and sail relate, how autonomy/reunion/stitches work, or what happens if cut new shadows cease. Distinguish coerced operators, willing escapees and undead; fixed finite means, clarify artifact and independent choices; no mandatory moral uncertainty over hostile MM monsters.
+3. "When the last shutter sends a strip ... the sail can take the boat to sea" lacked actual launch mechanics, material prerequisites, timing, custody and independent enemy actions. E now requires physical work, actual tide/handler/lines, no magical movement. Exact boat handling and effect validation still held.
+4. "Tamzura ... [shadows] can name the dealer's buyers" conflates testimony and knowledge; some would know, others would not. B and lattice restrict to firsthand sources. Original lacked a recognizable antagonist with limited plans, credible hostile target and political consequences. D criminal exchange and separate house responses now supply real stakes, not a chain of legal errands.
+5. "Returned travelers can offer half" of dealer's 230gp was unsupported title and payer capacity; rescued people do not own the fares by default. Preserve unplayed candidate amount, hold quote, require legitimate funding/restitution and voluntary agreement, no invented sponsor. Knife mechanics/custody not a transferable item.
+6. Side stories were largely single pitches, several rescues with no exits/keys. New independent site maps, concrete endings, different investigation, discovery, tactical and cultural experiences. Rain Reader resolves a recording, not another prisoner; wrong sister has physical evidence and retrieval; Green Door defines local effect and reversible release. Actual mechanics still require G3. Seven established names retained; no new named recurring NPC, no new lore about neighboring ruler or Wyrm.
+7. Earlier rating treated a paragraph about sessions and prior self-certification as sufficient. Actual scope is a compact local adventure, not a campaign book. T12 contradicted actual atlas; missing sources and incomplete mechanics/funding are automatic holds. A second desk pass caught a contradictory sentence about dim light and an ambiguous cistern bypass. Corrected the 2014 darkvision distinction and keyed C3 on a local 5-ft grid with the bypass 15 ft from the pool edge, winch within reach. Both ordinary routes, early knife win, failed witness, lawful reward limits and daylight were checked without invented dice.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Cistern light passes down a chain of terrace shutters to the harbor. Readers and orchard keepers can interpret the shadows’ working gestures. |
-| C02 | 5 | **Geography and explorable locations.** Cascade Steps · Cloister Library · The Round Cistern · The Audience Steps |
-| C03 | 5 | **Grand adventure.** Return the stolen shadows that want to go home and reach the sail before it leaves Thornveil. |
-| C04 | 4 | **Politics and competing powers.** [The reader’s audience](../thornveil.md#the-readers-audience) |
-| C05 | 5 | **Player agency and branching design.** Confiscating the knife stops new cuts. Existing shadows still disagree about whether to sail. |
-| C06 | 4 | **NPCs and relationships.** Oshai Telhun, Bastun Kabir. [The cistern workshop](../thornveil.md#the-cistern-workshop) |
-| C07 | 4 | **Independent adventure portfolio.** Library of Green Shadows, The Pear Across the Sea, The Rain Reader, The Wrong Sister, The Green Door. |
-| C08 | 5 | **Encounter and dungeon design.** The cistern’s dry overflow ledge reaches the back of the sail. A shutter brightens one section of rigging at a time. A shadow can travel down the chain of reflected light only while those shutters align. |
-| C09 | 4 | **Living world and simulation.** When the last shutter sends a strip of reflected light down to Willow Landing, the sail can take the boat to sea. Tamzura can question shadows only while the light shows their hands. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../thornveil.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../thornveil.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../thornveil.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+## C01–C12 before / after
 
-## Stress tests
+Rating scale 0 missing, 1 fragment, 2 developed concept, 3 functional, 4 play-ready at bounded scope, 5 exceptional comparable to published campaign. Weighted = rating × weight / 5. Ratings assess the inspected adventure + atlas portions, NOT unreviewed complete city or actual experience. No 5 assigned. The earlier 90.8 is historical self-score, not validated.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Cascade Steps.
+| ID / dimension | W | Before rating / points | After rating / points | Specific evidence and residual gap |
+|---|---:|---:|---:|---|
+| C01 identity |10|3 / 6.0|4 / 8.0| Atlas and political canon establish water, freedom/custody and knowledge economy. Before pear/shadow flavor, after the same magic depends on slope and testimony, distinct houses and liberation custom. Actual society/population details open. |
+| C02 geography |10|2 / 4.0|4 / 8.0| Before mislocated sail/overflow. After all 16 map points with access, local C/D/E keys, private proposals; no surveyed distances or comprehensive interiors. |
+| C03 grand story |10|2 / 4.0|4 / 8.0| A–E have distinct changes: reunion, witness protection, end new cuts, break buyer business, free/launch sail. Can finish early; several sessions if pursued. Not yet a capital-sized campaign book. |
+| C04 powers |10|1 / 2.0|4 / 8.0| Before no houses acting. After Sareth/Namaris/Velkhar and buyer/dealer constraints, testimony dispute and custody reactions. Roles, no invented regime change; actual broader scheme integration absent. |
+| C05 agency |10|3 / 6.0|4 / 8.0| Prior good early knife capture but ambiguous release. After independent clues, two routes, credible early closure, refusal, competing endpoints, no mandatory audience or fight. Custom effect still needs verification. |
+| C06 characters |8|2 / 3.2|4 / 6.4| Seven city cast names, wants and limits; lullaby, garden and graft relationships, antagonist demand; broader recurring cast/relationship records sparse. |
+| C07 portfolio |8|2 / 3.2|3 / 4.8| Five old pitches now keyed and independent plus one bounded cultural scenario, varied stakes; still short/medium, insufficient for entire capital and paid/encounter holds. |
+| C08 encounters |8|2 / 3.2|3 / 4.8| C pool, D loft/cargo, E deck/rigging, daylight and physical actions; verified MM profiles not fixed roster, custom effects and boat unresolved. |
+| C09 simulation |8|1 / 1.6|4 / 6.4| Actual prerequisites and finite actions, informed reports, independent departure/stall, no automatic elapsed time; shared scheme registration pending. |
+| C10 stakes/rewards |6|1 / 1.2|3 / 3.6| Prior unsupported half-fares. New recovery authority/funding HOLD, personal and political payoff, irreversible closures, no automatic magic loot. No funded significant reward yet. |
+| C11 immersion |6|2 / 2.4|4 / 4.8| Day in town, pear story, night net, witnessed song, quiet meetings and voluntary rituals; broad calendar/housing/commerce not audited. |
+| C12 execution |6|1 / 1.2|3 / 3.6| Compact roles, clue matrix, keys, source pointers, conditions/withdrawal. No actual fixed roster, full source/rules validation of custom effects, pay or whole-city execution. |
+| **Total** |100|**38.0**|**74.4**| Before primarily worldbuilding/concept; after incomplete campaign setting (60–74.9), improved but below 85/90. |
 
-**T02 · Ignore the principal story.** Open [Library of Green Shadows](../thornveil.md#library-of-green-shadows) on its own. When the last shutter sends a strip of reflected light down to Willow Landing, the sail can take the boat to sea. Tamzura can question shadows only while the light shows their hands.
+Independent score calculation: before ratings 3,2,2,1,3,2,2,2,1,1,2,1; after 4,4,4,4,4,4,3,3,4,3,4,3. C03 and C05 clear 4, C12 fails required 4; after all dimensions ≥3 within scope, but whole-city unverified. Actual played experience N/E, no inference about player reaction.
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../thornveil.md#life-between-adventures).
+## Stress tests (desk traces; no dice/events)
 
-**T04 · Help an unexpected party.** [The reader’s audience](../thornveil.md#the-readers-audience) gives the party a potential ally whose interests differ from their own.
+| Test | Trace / evidence | Result |
+|---|---|---|
+| T01 arrival | From Landward Gate arrange lodging and porter, watch carriers at Market Well, taste a pear at Old Orchard Lane or meet readers. No accepted quest and no mandatory inciting event. | PASS scoped |
+| T02 ignore | Go to library memorial independently; its shadow and safe exits do not rely on knife. Buyer requires actual meeting and boat tasks; no V intervention or preselected outcome. | PASS scoped |
+| T03 unexpected | Choose Ridge Gate: actual public boundary, keeper outside if present, public reception back at Petition Court; no entry. Choose Headwater Arcade and see gravel settling, ask crew or take Rain Reader opening if eligible. All atlas points addressed; no comprehensive interiors. | PASS for sampled paths, whole-city unverified |
+| T04 unexpected alliance | Support Namaris private verification or aid buyer in getting the knife. Buyer bargains for its access, no automatic trust; coercion and independent witnesses can lead to opposition once informed. Sareth can seek custody but not seize private knowledge by magic. | PASS desk |
+| T05 oppose power | Publicly challenge Sareth's interpretation; need actual claim/witness, not treason by default. No fabricated arrest powers or access to prison. Velkhar checks only reported evidence. | PASS desk |
+| T06 personal | Bastun/Rohana graft conversation, Oshai/Kuzan night netting, Belkira/Tamzura memorial and a meal may be ordinary closure. No romance or loyalty predetermined. | PASS scoped |
+| T07 unanticipated | Remove knife without fighting, or tow a moored craft with actual means rather than raise sail. Seizing knife stops new cuts immediately; physical movement requires real handler/lines. No replacement artifact, spawn or time fudge. | PASS narrative, mechanical activation HOLD |
+| T08 loss | Tamzura absent, Damayra sails, records destroyed: use direct picker, inspect C, watch D/E or hear a harbor witness; if shed door forced unsuccessfully, external/landing route remains. Lost testimony affects public leverage; not all outcomes guaranteed. | PASS desk |
+| T09 absence | After actual work/time, buyer attempts handover or withdraws if no knife; cutters may finish/willingly depart only with workers/handler/wind/lines. If they do, no forced sequel. Later report needs traveled sailor/letter. | PASS scoped logic; no elapsed-time execution |
+| T10 after finale | Knife removal, reunions and buyer defeat stand; choose Pear Across the Sea, Green Door, ordinary relationships or separate political issue. No resurrected villain or Sythrava prison escalation. | PASS desk |
+| T11 ordinary route | Oshai -> Upper Landing boat immediately: discern knots and objectives, choose to hold mooring, release bound people, protect against actual hostile opposition; C/D optional if genuinely resolved. Alternate picker -> C -> evidence/knife -> D/E or stop after new cuts end. Cannot delegate entire solution to an NPC; informed helpers can legitimately succeed without V and early win retained. | PASS desk for narrative, encounter G3 HOLD |
+| T12 canon/mechanics | Willow vs Upper Landing corrected; C routes now exit into town streets; prison closed; cast names and separate Sythrava claim preserved. Profiles read at pinned 2014 sources; sunlight/Strength drain/weird confinement and condition/cover cautions recorded. Proposed site magic, actual party/ship mechanics and legitimate reward authority unresolved. | HOLD |
 
-**T05 · Oppose someone powerful.** [Set the sail](../thornveil.md#set-the-sail) follows a public or personal choice with independent consequences.
+## QDF gates / further work
 
-**T06 · Pursue a relationship.** Bastun offers a cut from his own best pear tree. Oshai gives the rescuers their first lesson in dipping nets by night.
+G1 scoped central premise and causality PASS; U/P/Q/S/E trace above. G2 ordinary city life and credible informational opening PASS when reachable, while paid offer and whole adventure activation HOLD: need exact actor/cast/scheme handoff, bounded local artifact clarification before first consequential use, funding/consent. G3 HOLD for each encounter and material resolution: actual party, fixed finite roster, selected homebrew rest and complete source packet, exact site-effect timing, ship action/speed/position and custody. No arbitrary retuning after first reveal. Basic environmental rules (vision/light, darkvision, movement, falling, suffocation, cover, grappling, underwater combat and special-care object interaction) cross-checked against official 2014 [Adventuring](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/adventuring), [Combat](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/combat) and [Monsters](https://www.dndbeyond.com/sources/dnd/basic-rules-2014/monsters). A third desk pass clarifies taut-line/rigging actions versus ordinary free interactions, underwater weapon limitations and suffocation. Actual scene application and special local effects still held. No new general rule is approved. T12 not passed, numerical threshold/C12 not met, so **no certification**.
 
-**T07 · Take a shortcut.** Confiscating the knife stops new cuts. Existing shadows still disagree about whether to sail.
-
-**T08 · Miss a lead.** [Catch the first shadow](../thornveil.md#catch-the-first-shadow) supplies independent approaches; [The cistern workshop](../thornveil.md#the-cistern-workshop) gives another physical entry.
-
-**T09 · Leave the city.** When the last shutter sends a strip of reflected light down to Willow Landing, the sail can take the boat to sea. Tamzura can question shadows only while the light shows their hands.
-
-**T10 · Stay after closure.** Unpicking a captive stitch frees its shadow to choose. The buyer routes close when the knife is lost or destroyed. The Elder Wyrm’s prison is untouched. The Green Door can open independently.
-
-**T11 · Take an obvious approach.** Taking the knife at the first meeting prevents new cuts. The stitched shadows are people with different wishes. A successful reunion or willing departure really resolves their part of the adventure.
-
-**T12 · Run from owners.** [Running the danger](../thornveil.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+Master Review shared follow-up (do not edit concurrently): register unnamed dealer and buyer roles and independent schemes in private NPC systems before first clue; expand cast and credible capital-scale independent adventure slate (not quota); coordinate actual local district/route submaps without altering player-facing IDs or exposing secrets; add appropriate city opportunity/index links only after scoped review; fund any offered commission from verified beneficiary/ownership; verify the site-specific artifact rules, choose fixed identities/rosters before clues and validate selected 2014 homebrew; keep Sythrava's open separate dispute and existing prison access. Audit wider archive only if relevant evidence of prior play surfaces. Next trigger: master review or before actual Thornveil delivery. Preserve all accepted evidence. No new schedule or city chat. Only this adventure and review are substantive owned changes.
