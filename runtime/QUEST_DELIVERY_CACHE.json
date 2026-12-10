@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "payload": {
-    "source_commit": "d6f101a6fbacd5a3c26bffe7b90569ca532410ce",
+    "source_commit": "29537cd512262ad6dc50223996091dc0c29ca8e1",
     "pins": {
       "automation/quest_delivery.py": "f1982ad63c767d1bad91a2f80643b25fba676bf7",
       "automation/recovery_format.py": "5797e4d5c8c7d8eb6768794518ecbf5adcaa40f9",
       "prep/dm-only/quest-delivery/README.md": "8bccb2d36d0805529e1e3ff3020bab4fb9c43f7b",
-      "prep/dm-only/quest-delivery/arcs.csv": "f4c66ab98fbe423a1a377400f6c580b3c2a136e1",
+      "prep/dm-only/quest-delivery/arcs.csv": "b5b019aa83be1a15cdbb4ec1cc549e3a1bafe97e",
       "prep/dm-only/quest-delivery/baseline.json": "714e2c05c20e91750cda746f329f4a2189d7aa75",
-      "prep/dm-only/quest-delivery/connections.csv": "a61374b3094759aa2761c16e9c5b12bc326c6919",
-      "prep/dm-only/quest-delivery/hooks.csv": "5563a66b51f9c4cfedc87453bc2b3a573d839a31",
-      "prep/dm-only/quest-delivery/news-channels.csv": "5351d495505052f9e5fbe037b1776789d8da4d61",
+      "prep/dm-only/quest-delivery/connections.csv": "8d0be4663d19944db75930ad9c4cbbc9f2a8690e",
+      "prep/dm-only/quest-delivery/hooks.csv": "eb6930622c98ad74cb53ac6d231ad5c69efbce87",
+      "prep/dm-only/quest-delivery/news-channels.csv": "a66a0289c088e8d4f3f003f646835a4234f3955b",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json": "dff3da2d028f28c6b2eea4e2449631a42985d82c",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json": "438c94f506149b961ac5a336a9d37f0a84f16dc5",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json": "25de5fea5ee45dcde7584bc8b69ab81029f2e238",
@@ -707,5 +707,5 @@
       "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
     ]
   },
-  "digest": "44069f5a4cfc828e17f1d5db644d5e5b724941d06767a170f234ce5aea6d9e24"
+  "digest": "adc6d40184726998b6297f457281bda7be3875d500b85c2975992495cc3b7649"
 }
