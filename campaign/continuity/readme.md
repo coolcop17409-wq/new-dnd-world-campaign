@@ -33,7 +33,7 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; active gameplay uses its separate atomic original/current transaction; the legacy single-file route is disabled unless explicitly rolled back.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=QUEST-PR83-20261210 | released_UTC=2026-12-10T13:51:36.320Z | owner_commit=efbb5963bff564d531c22487af546acdd88a4028 | recovery=automation/jobs/results/JOB-SCHEDULED-QUESTS-20261210.json
+CAMPAIGN_WRITER | state=ACTIVE | token=MAINT-PR85-20261210 | expires_UTC=2026-12-10T19:36:10.223Z | scope=validation-metadata | recovery=automation/jobs/results/JOB-SCHEDULED-MAINTENANCE-20261210.json
 
 ## Ruleset selection — OOC-RULESET-ISOLATION-20261208-001
 The active campaign profile and activation pin campaigns/valenthia/ruleset.json plus exact selected module sources. See ../../rulesets/README.md. Existing RULES remain the source-grounded detail and historical rulings for this instance; use the enabled module and scoped owner, not these campaign-specific excerpts as defaults for another campaign. Character overrides are separate from live counters. Any material approved compiled rule change requires source update, rebuild and independent validation before affected play. No automatic replay or resource change.
