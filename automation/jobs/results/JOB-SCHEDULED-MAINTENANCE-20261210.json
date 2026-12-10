@@ -5,10 +5,831 @@
   "mode": "scheduled",
   "pr_number": 85,
   "request_sha": "e77bee00bc3485fa509c88f18a568786f8f13dad",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr85-257e81e6",
   "started_at": "2026-12-10T19:24:33.198Z",
-  "claim_expires_at": "2026-12-10T19:54:33.198Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-10T19:26:52.097Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-10T19:26:52.097Z",
+  "tested_sha": "93d43bdb00697ff195c1149ef17f3d8db8c00bdc",
+  "phase_commits": {
+    "claim": "24048ce5e59cb8c3af95964b8a652c48f8540863",
+    "writer_lease": "49998dbcba60de2b871e06cb8214cf3fb62d330b"
+  },
+  "summary": "Bounded maintenance pass at unchanged Day462 11:00. No pending accepted projection. Recovery regressions and final continuity validation passed; quest validator evidence refreshed. NPC validation failed on newly added profile schema/path mismatches; no NPC PASS receipt published. Historical provenance, quest readiness and legacy atlas asset gaps remain explicit. No gameplay changes.",
+  "validation": [
+    {
+      "command": "python3 -m automation.domain_watermarks",
+      "result": "continuity, characters, estates and shops UNCHANGED_VERIFIED; npcs and quests dirty; world_atlas/rules source-review only"
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain npcs --domain quests",
+      "result": "Quest candidate PASS; NPC failed: Missing profile focus: sevenarches-bonnie-throssel"
+    },
+    {
+      "command": "python3 -m unittest automation.test_recovery_storage_path automation.test_recovery_chunk_bridge automation.test_recovery_chunks automation.test_historical_dice automation.test_auto_sync_submit -q",
+      "exit_code": 0,
+      "result": "62 tests OK"
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 0,
+      "result": "PASS, findings empty"
+    },
+    {
+      "command": "python3 automation/quest_delivery.py --verify-cache",
+      "result": "Completed parity check; retains eight HISTORY GAP diagnostics from existing quest receipt"
+    },
+    {
+      "command": "python3 automation/build_npc_active.py --check",
+      "exit_code": 1,
+      "result": "Missing profile focus: sevenarches-bonnie-throssel"
+    },
+    {
+      "command": "python3 automation/build_play_packet.py",
+      "exit_code": 0,
+      "result": "Generated PLAY_NOW byte-identical; git diff --stat empty"
+    },
+    {
+      "command": "Inline Python compatibility_journal on archive/continuity/accepted-d325-d462/boundary.json; verify indexed original Git blob hashes",
+      "exit_code": 0,
+      "result": "562 accepted entries; 562 original pins match; 794 indexed events"
+    },
+    {
+      "command": "Inline registry/profile contract inventory",
+      "result": "74 registered exact profile paths lack required **Focus.** heading; 55 registry rows use unsupported profile paths. Existing substantive content preserved; no schema relaxation or inferred NPC facts."
+    }
+  ],
+  "playable_continuity": {
+    "status": "verified_scoped",
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_projection": 0,
+    "live_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "checkpoint_chars": 3059,
+    "routing_chars": 6319,
+    "session_log_chars": 5842,
+    "active_journal_bytes": 43,
+    "generated_play_now_unchanged": true,
+    "region_prep_matches": true
+  },
+  "specialist_coverage": {
+    "status": "partial",
+    "atlas": "partial; three missing legacy derivative identities",
+    "estates": "no_change verified",
+    "quests": "partial; coverage assertions and eight history connections",
+    "shops": "no_change verified"
+  },
+  "historical_provenance": {
+    "status": "unverified",
+    "reason": "Eight original external dice execution attestations and historical migration gates remain unresolved; exact historical transcripts preserved, not reauthenticated."
+  },
+  "queue_review": {
+    "maintenance": "two requests terminal complete/superseded",
+    "legacy_repair": "all eleven open repair branch receipts complete/superseded; no replay",
+    "play_sync": "existing main results complete/blocked/superseded; no new pending accepted suffix",
+    "sync_marker": "stale D281 marker has existing completed request; no duplicate boundary",
+    "history_sealing": "revision zero; no complete 64-revision page"
+  },
+  "blockers": [
+    {
+      "scope": "npcs",
+      "reason": "New registry/profile formats do not satisfy current validator contract. Requires source-grounded schema reconciliation, including grouped profiles and exact locators, then regeneration and regression tests; no evidence that deleting rows or relaxing validation would preserve all intended coverage.",
+      "next_trigger": "Explicitly resumed repair or next authorized maintenance scope using these exact findings."
+    },
+    {
+      "scope": "quests",
+      "reason": "Existing eight history-connection diagnostics and two city coverage assertions remain unresolved; validator watermark is not semantic readiness."
+    },
+    {
+      "scope": "atlas",
+      "reason": "Existing three standalone Library derivative identities unavailable; atlas-owned resolution required."
+    },
+    {
+      "scope": "historical_provenance",
+      "reason": "Original external execution evidence unavailable; cannot manufacture it."
+    }
+  ],
+  "npc_contract_findings": [
+    {
+      "npc_id": "sevenarches-bonnie-throssel",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/sevenarches-bonnie-throssel.md"
+    },
+    {
+      "npc_id": "sevenarches-old-cormorant",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/sevenarches-old-cormorant.md"
+    },
+    {
+      "npc_id": "sevenarches-gilbert-odwell",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/sevenarches-gilbert-odwell.md"
+    },
+    {
+      "npc_id": "kithring-frida-koppel",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/kithring-frida-koppel.md"
+    },
+    {
+      "npc_id": "kithring-hannelore-kesselbach",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/kithring-hannelore-kesselbach.md"
+    },
+    {
+      "npc_id": "kithring-knut-brold",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/kithring-knut-brold.md"
+    },
+    {
+      "npc_id": "sarazir-hamid-qattan",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/sarazir-hamid-qattan.md"
+    },
+    {
+      "npc_id": "sarazir-samira-zaboun",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/sarazir-samira-zaboun.md"
+    },
+    {
+      "npc_id": "sarazir-djamila-najjar",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/sarazir-djamila-najjar.md"
+    },
+    {
+      "npc_id": "veyrhold-florian-metz",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/veyrhold-florian-metz.md"
+    },
+    {
+      "npc_id": "veyrhold-greta-hassel",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/veyrhold-greta-hassel.md"
+    },
+    {
+      "npc_id": "veyrhold-rudek-vorst",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/veyrhold-rudek-vorst.md"
+    },
+    {
+      "npc_id": "dunrath-muckle-jack",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-muckle-jack.md"
+    },
+    {
+      "npc_id": "dunrath-bridget-cooney",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-bridget-cooney.md"
+    },
+    {
+      "npc_id": "dunrath-alvin-roscoe",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-alvin-roscoe.md"
+    },
+    {
+      "npc_id": "dunrath-fergus-kinloch",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-fergus-kinloch.md"
+    },
+    {
+      "npc_id": "dunrath-lead-buyer",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-lead-buyer.md"
+    },
+    {
+      "npc_id": "dunrath-west-crag-steward",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-west-crag-steward.md"
+    },
+    {
+      "npc_id": "dunrath-morag-greeran",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-morag-greeran.md"
+    },
+    {
+      "npc_id": "dunrath-lachlan",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-lachlan.md"
+    },
+    {
+      "npc_id": "dunrath-deirdre",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-deirdre.md"
+    },
+    {
+      "npc_id": "dunrath-padraig",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/npcs/dunrath-cast.md",
+      "expected": "prep/dm-only/npcs/dunrath-padraig.md"
+    },
+    {
+      "npc_id": "ashcrown-nuzek",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ashcrown-nuzek.md"
+    },
+    {
+      "npc_id": "ashcrown-buyer",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ashcrown-buyer.md"
+    },
+    {
+      "npc_id": "ashcrown-arkhos",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ashcrown-arkhos.md"
+    },
+    {
+      "npc_id": "ashcrown-zaruki",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ashcrown-zaruki.md"
+    },
+    {
+      "npc_id": "ashcrown-bronzar",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ashcrown-bronzar.md"
+    },
+    {
+      "npc_id": "ashcrown-vezhra",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ashcrown-vezhra.md"
+    },
+    {
+      "npc_id": "ashcrown-sava",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ashcrown-sava.md"
+    },
+    {
+      "npc_id": "ashcrown-korran",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ashcrown-korran.md"
+    },
+    {
+      "npc_id": "ashcrown-maresh",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ashcrown-maresh.md"
+    },
+    {
+      "npc_id": "caereth-maud-hatherley",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-maud-hatherley.md"
+    },
+    {
+      "npc_id": "caereth-ivo-fenwick",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-ivo-fenwick.md"
+    },
+    {
+      "npc_id": "caereth-agnes-rooke",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-agnes-rooke.md"
+    },
+    {
+      "npc_id": "caereth-edric-sallow",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-edric-sallow.md"
+    },
+    {
+      "npc_id": "caereth-tilda-brannock",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-tilda-brannock.md"
+    },
+    {
+      "npc_id": "caereth-owen-harcourt",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-owen-harcourt.md"
+    },
+    {
+      "npc_id": "caereth-honora-becket",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-honora-becket.md"
+    },
+    {
+      "npc_id": "caereth-godfrey-larkham",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-godfrey-larkham.md"
+    },
+    {
+      "npc_id": "caereth-cecily-firth",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-cecily-firth.md"
+    },
+    {
+      "npc_id": "caereth-piers-whalley",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/caereth-piers-whalley.md"
+    },
+    {
+      "npc_id": "kithring-madoc",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-madoc.md"
+    },
+    {
+      "npc_id": "kithring-gudrun",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-gudrun.md"
+    },
+    {
+      "npc_id": "kithring-skeldin",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-skeldin.md"
+    },
+    {
+      "npc_id": "kithring-wilma",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-wilma.md"
+    },
+    {
+      "npc_id": "kithring-grete-lauter",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-grete-lauter.md"
+    },
+    {
+      "npc_id": "kithring-anselm-karg",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-anselm-karg.md"
+    },
+    {
+      "npc_id": "kithring-lukas-kern",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-lukas-kern.md"
+    },
+    {
+      "npc_id": "kithring-oskar-hohl",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-oskar-hohl.md"
+    },
+    {
+      "npc_id": "kithring-berta-kluge",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-berta-kluge.md"
+    },
+    {
+      "npc_id": "kithring-ingrid-weller",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-ingrid-weller.md"
+    },
+    {
+      "npc_id": "kithring-marta-rehm",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-marta-rehm.md"
+    },
+    {
+      "npc_id": "kithring-signe-harth",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-signe-harth.md"
+    },
+    {
+      "npc_id": "kithring-edda-stoll",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-edda-stoll.md"
+    },
+    {
+      "npc_id": "kithring-ragna-feld",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-ragna-feld.md"
+    },
+    {
+      "npc_id": "kithring-emil-roth",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-emil-roth.md"
+    },
+    {
+      "npc_id": "kithring-hugo-brandt",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/kithring/city-life.md",
+      "expected": "prep/dm-only/npcs/kithring-hugo-brandt.md"
+    },
+    {
+      "npc_id": "caer-veylan-master-tippet",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-master-tippet.md"
+    },
+    {
+      "npc_id": "caer-veylan-isadora-ravel",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-isadora-ravel.md"
+    },
+    {
+      "npc_id": "caer-veylan-otto-ferrant",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-otto-ferrant.md"
+    },
+    {
+      "npc_id": "caer-veylan-benedict-noyes",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-benedict-noyes.md"
+    },
+    {
+      "npc_id": "caer-veylan-rival-singer",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-rival-singer.md"
+    },
+    {
+      "npc_id": "caer-veylan-scenery-dealer",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-scenery-dealer.md"
+    },
+    {
+      "npc_id": "caer-veylan-cultural-liaison",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-cultural-liaison.md"
+    },
+    {
+      "npc_id": "caer-veylan-garrison-duty-officer",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-garrison-duty-officer.md"
+    },
+    {
+      "npc_id": "caer-veylan-hector",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-hector.md"
+    },
+    {
+      "npc_id": "caer-veylan-leonard",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-leonard.md"
+    },
+    {
+      "npc_id": "caer-veylan-fabian",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/support/caer-veylan.md",
+      "expected": "prep/dm-only/npcs/caer-veylan-fabian.md"
+    },
+    {
+      "npc_id": "thalanor-branna-holt",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-branna-holt.md"
+    },
+    {
+      "npc_id": "thalanor-ithelan-voss",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-ithelan-voss.md"
+    },
+    {
+      "npc_id": "thalanor-sedge-of-stone",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-sedge-of-stone.md"
+    },
+    {
+      "npc_id": "thalanor-marek-tallow",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-marek-tallow.md"
+    },
+    {
+      "npc_id": "thalanor-eirwen-leth",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-eirwen-leth.md"
+    },
+    {
+      "npc_id": "thalanor-savin-reed",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-savin-reed.md"
+    },
+    {
+      "npc_id": "thalanor-talan-marr",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-talan-marr.md"
+    },
+    {
+      "npc_id": "thalanor-miren-dell",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-miren-dell.md"
+    },
+    {
+      "npc_id": "thalanor-hollis-ash",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-hollis-ash.md"
+    },
+    {
+      "npc_id": "thalanor-seren-wren",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-seren-wren.md"
+    },
+    {
+      "npc_id": "thalanor-isolde-wren",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-isolde-wren.md"
+    },
+    {
+      "npc_id": "thalanor-mave-brook",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-mave-brook.md"
+    },
+    {
+      "npc_id": "thalanor-lethran-hush",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-lethran-hush.md"
+    },
+    {
+      "npc_id": "thalanor-yara-bend",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-yara-bend.md"
+    },
+    {
+      "npc_id": "thalanor-orrin-wick",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-orrin-wick.md"
+    },
+    {
+      "npc_id": "thalanor-keir-lark",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-keir-lark.md"
+    },
+    {
+      "npc_id": "thalanor-aldebran-essil",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-aldebran-essil.md"
+    },
+    {
+      "npc_id": "thalanor-ondine-caelia",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-ondine-caelia.md"
+    },
+    {
+      "npc_id": "thalanor-lysander-athil",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-lysander-athil.md"
+    },
+    {
+      "npc_id": "thalanor-otharel",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-otharel.md"
+    },
+    {
+      "npc_id": "thalanor-amaryllis",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-amaryllis.md"
+    },
+    {
+      "npc_id": "thalanor-cleon",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-cleon.md"
+    },
+    {
+      "npc_id": "thalanor-faelorn",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/thalanor-faelorn.md"
+    },
+    {
+      "npc_id": "embercrown-griselda-aurhammer",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-griselda-aurhammer.md"
+    },
+    {
+      "npc_id": "embercrown-albrecht-kupfer",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-albrecht-kupfer.md"
+    },
+    {
+      "npc_id": "embercrown-brodun-hollberg",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-brodun-hollberg.md"
+    },
+    {
+      "npc_id": "embercrown-erland",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-erland.md"
+    },
+    {
+      "npc_id": "embercrown-hafgrim",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-hafgrim.md"
+    },
+    {
+      "npc_id": "embercrown-wenzel-brack",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-wenzel-brack.md"
+    },
+    {
+      "npc_id": "embercrown-milda-rohde",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-milda-rohde.md"
+    },
+    {
+      "npc_id": "embercrown-othmar-berg",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-othmar-berg.md"
+    },
+    {
+      "npc_id": "embercrown-sibert-halm",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-sibert-halm.md"
+    },
+    {
+      "npc_id": "embercrown-raban-kies",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-raban-kies.md"
+    },
+    {
+      "npc_id": "embercrown-lisel-stein",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-lisel-stein.md"
+    },
+    {
+      "npc_id": "embercrown-jost-reiter",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-jost-reiter.md"
+    },
+    {
+      "npc_id": "embercrown-hedwig-bruckner",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-hedwig-bruckner.md"
+    },
+    {
+      "npc_id": "embercrown-gesa-noll",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-gesa-noll.md"
+    },
+    {
+      "npc_id": "embercrown-berit-faber",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-berit-faber.md"
+    },
+    {
+      "npc_id": "embercrown-tilo-kress",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-tilo-kress.md"
+    },
+    {
+      "npc_id": "embercrown-hanny-birk",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-hanny-birk.md"
+    },
+    {
+      "npc_id": "embercrown-ottilie-reis",
+      "issue": "profile_path_mismatch",
+      "registered": "prep/dm-only/city-adventures/embercrown/city-life.md",
+      "expected": "prep/dm-only/npcs/embercrown-ottilie-reis.md"
+    },
+    {
+      "npc_id": "ilarath-aurelian-ossir",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-aurelian-ossir.md"
+    },
+    {
+      "npc_id": "ilarath-calanthe-ildew",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-calanthe-ildew.md"
+    },
+    {
+      "npc_id": "ilarath-emrys-ilmaris",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-emrys-ilmaris.md"
+    },
+    {
+      "npc_id": "ilarath-osmeril",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-osmeril.md"
+    },
+    {
+      "npc_id": "ilarath-vauno",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-vauno.md"
+    },
+    {
+      "npc_id": "ilarath-lucero",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-lucero.md"
+    },
+    {
+      "npc_id": "ilarath-eulalie",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-eulalie.md"
+    },
+    {
+      "npc_id": "ilarath-seluard",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-seluard.md"
+    },
+    {
+      "npc_id": "ilarath-saevrin",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-saevrin.md"
+    },
+    {
+      "npc_id": "ilarath-ardos",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-ardos.md"
+    },
+    {
+      "npc_id": "ilarath-tiravelle",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-tiravelle.md"
+    },
+    {
+      "npc_id": "ilarath-halenwe",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-halenwe.md"
+    },
+    {
+      "npc_id": "ilarath-ostavel",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-ostavel.md"
+    },
+    {
+      "npc_id": "ilarath-virelai",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-virelai.md"
+    },
+    {
+      "npc_id": "ilarath-rillane",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-rillane.md"
+    },
+    {
+      "npc_id": "ilarath-iriane",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-iriane.md"
+    },
+    {
+      "npc_id": "ilarath-celynd",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-celynd.md"
+    },
+    {
+      "npc_id": "ilarath-nivor",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-nivor.md"
+    },
+    {
+      "npc_id": "ilarath-phaedra",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-phaedra.md"
+    },
+    {
+      "npc_id": "ilarath-ferith",
+      "issue": "missing_exact_focus_header",
+      "path": "prep/dm-only/npcs/ilarath-ferith.md"
+    }
+  ],
+  "owner_refs": [
+    "automation/jobs/watermarks/quests.json",
+    "automation/jobs/results/JOB-SCHEDULED-QUESTS-20261210.json",
+    "automation/jobs/results/JOB-SCHEDULED-ATLAS-20261210.json",
+    "archive/continuity/accepted-d325-d462/verification.json"
+  ],
+  "changed_owner_paths": [],
+  "next_trigger": "Preserve partial evidence. Resume this request only with explicit retry/resume; future new maintenance requests may address changed source evidence. No fabricated play or rerolls.",
+  "safeguards": {
+    "game_time_advanced": false,
+    "originals_changed": false,
+    "transport_merged": false,
+    "other_jobs_invoked": false
+  },
+  "writer_lease": {
+    "token": "MAINT-PR85-20261210",
+    "released_at": "2026-12-10T19:26:52.097Z"
+  }
 }
