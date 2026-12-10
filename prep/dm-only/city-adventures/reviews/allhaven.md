@@ -1,52 +1,68 @@
 # Allhaven · editorial review
 
-[The Menagerie at Midnight](../allhaven.md) · [City map](../../../../content/city-maps/allhaven.json)
+**Run:** CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 Pacific / 2026-12-10 UTC · owner-authorized DM-only design. Scope: Allhaven adventure and relevant atlas/canon/region, not all city or archived gameplay. No current events or gameplay changes. Apply conservative capital/metropolis target 90 as previous review: charter seat, 15 districts, 18 locations; no unsupported population assumption.
 
-Previous edition’s weighted desk score **90.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+[Adventure](../allhaven.md) · [City map](../../../../content/city-maps/allhaven.json) · [Full rubric](../../../../campaign/continuity/city-adventure-rubric.md) · [QDF-1](../../../../campaign/continuity/rules-quest-design.md).
 
-**Why here.** A wagon changes hands at the road-to-river transfer. The collector has already split six people between a barge and local buyers.
+## Sources and evidence
 
-**Natural session breaks.** Getting a statue out of the sheds; meeting an owner who will restore one in public; boarding the salve barge.
+Blob SHAs: original adventure da74be2dad7d07b7c9a6a2618acced6b8cfe9188; previous review c7661f0e4e718dd5fc13bdc952cce2f9ea8eba15 (claimed 90.4, not accepted as evidence); rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3 (all nine sections, C01–C12, gates, scales and tests); QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9 (principles, gates, rewards, ordinary route and revisions); city register f2ef73577f08af68f3a2429cb93e323be0e96274; integrated architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3; atlas 51ebf8fadd8eb5332111c3a28de85eaaf4460240 (all 15 district summaries/IDs and 18 location descriptions); human states c5cb200adace97ee7d8ecba99e70ff96272c628e (Drusk/Allhaven); geography seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d; minor polities c41c83e3da662ab79828a248ccb75f3aef0f8ecc (Warehouse Quarter, Dornal Gate/Boroughs/Commons); OR-AH-H/C/L scoped regional owner bc32428c6fb8a72dbdf9a4a0452bf181bcc90366; cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e; private NPC routing b24d0e977e6bb964b1fd0328cefb4fdcb42c258b; registry/contact c6bbea788e642cae4acdd492ad3e2246b5fb7a83 / 9c2f173fc814034c7e6356fffb672748304d95f6.
 
-**Shortest route.** A buyer’s refusal changes how the families find the last garden. No missing key has to be recovered twice.
+Accepted evidence scoped: active current 93cc728a85407c96ed2e9781b33f2cde1c2d4972, D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001 (Silareth Ridges, not Allhaven); current session log 8ac90b706b183f8e11534511c743e763695e7bf9, public quests f9b16d7e6143408552355c88eaaf9c51d75ac685, NPCs 7fdae53bef6be21709926b1f447b8f20feef6229, private registry/contact searches no matching Allhaven/name entries. No comprehensive archive/original history proof of no prior mention; register expressly labels city prep unplayed, preserve any later-discovered commitment. Root startup chain and applicable rules read; scoped AGENTS under prep, dm-only, city-adventures, reviews returned 404. Rules.md 8d695de1c085ccfcc1376206ba9e439e23d6e0a8; DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335; economy 8f03fce04e9d77d4f369c7484060fb97f9e68b48; selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f. Pinned 2014 mirror ref 01b77a4f43acd1de2822250d1046f1a4d83334ec: exact Basilisk, Bandit, Mimic, Thug, Veteran, Crocodile, Animated Armor and Water Weird profiles, MM blob ea2a16def25116746411fa1de80c346444228759; basilisk lore fluff 55777ca41d1f78d3229a2a8133450c7003c62721; Greater Restoration/Regenerate PHB 7e4ab1fb6e2961ed5d52cca76866b96946cf54b7. No 2024. Economic assumptions not recovered accounts.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** A wagon changes hands at the road-to-river transfer. The collector has already split six people between a barge and local buyers. |
-| C02 | 4 | **Geography and explorable locations.** Round Court Baths · Courtyard of Sureties · Longroof Bonded Sheds · Charter Assembly |
-| C03 | 5 | **Grand adventure.** Find the six missing artisans before their buyers disperse, and bring back the salve that can restore them. |
-| C04 | 4 | **Politics and competing powers.** [The buyers’ supper](../allhaven.md#the-buyers-supper) |
-| C05 | 5 | **Player agency and branching design.** A buyer’s refusal changes how the families find the last garden. No missing key has to be recovered twice. |
-| C06 | 5 | **NPCs and relationships.** Magda Dumont, Cosimo Lugani. [The menagerie](../allhaven.md#the-menagerie) |
-| C07 | 4 | **Independent adventure portfolio.** The Crocodile on the Ceiling, The Grey Steps Cage, Six Flights Down, The Inn at the End of the Rope, Masks at the Road Fair. |
-| C08 | 5 | **Encounter and dungeon design.** The loading bay is 30 feet across. Crates cut the basilisk’s sightline; a quay mirror gives an indirect view of the ramp. A handler on the crane can lower one sling while someone else watches the animal. |
-| C09 | 4 | **Living world and simulation.** When the Dornal tide floats the loaded barge, Melchior takes the unsold statues and salve downriver. The buyers keep the other three unless warned. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../allhaven.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../allhaven.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../allhaven.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+## Defects repaired
 
-## Stress tests
+Original Behind the trouble/Chapters/Last sailing: six people split between crates and buyers without exact locations; confusing handler/keeper/cage route. Fixed individual custody, independently discoverable addresses, actors' motives and finite resources. Kept barge-first success, original title, six people, names, five side premises. No seventh victim, protected villain or universal conspiracy. Original presses hand to wrist before salve; MM lore says absent parts remain absent; vital detached parts defeat oil restoration. Corrected, with separate verified Regenerate option but no guaranteed caster. Original lifting/30-ft gaze and quay mirror underdeveloped; correct tenfold weight, opaque barrier vs grille, mutual sight, reflection within 30 ft in bright light, no automatic cure. Inland Dornal tide wording unsupported, use real river stage/crew/loading. Provisional six applications not RAW recipe or verified current stock.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Round Court Baths.
+Original chapters mostly repeated recovery. New transfer interception, social exhibition, hazardous garden stronghold/feed cellar, barge finale and voluntary practical common-measures outcome; independent intermediate wins and political alternatives grounded in charter, not legal errands. Keyed sites and real routes. Actors never know unseen acts. New Span private bridge dungeon, expanded original independent incidents and two custom effects HOLD instead of inventing approved magic. Giles's 180gp is previous design ceiling, no proven reserve: QDF funding model, partials and quote gate. No other owner edits. Choices added without explicit detail guidance: local A1–6 custody labels, private interiors/dimensions, provisional dose/count/guard/funding model, buyer roles/knowledge and Span candidate. They are unplayed assumptions, not new public canon or accepted mechanics; verify at activation.
 
-**T02 · Ignore the principal story.** Open [The Crocodile on the Ceiling](../allhaven.md#the-crocodile-on-the-ceiling) on its own. When the Dornal tide floats the loaded barge, Melchior takes the unsold statues and salve downriver. The buyers keep the other three unless warned.
+## C01–C12 scoring
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../allhaven.md#life-between-adventures).
+Formula rating × weight / 5. Bounded editorial assessment of inspected city adventure/atlas/canon; no extrapolation to fully verified city. No points for previous self-certification, volume, promised work or alleged playtest.
 
-**T04 · Help an unexpected party.** [The buyers’ supper](../allhaven.md#the-buyers-supper) gives the party a potential ally whose interests differ from their own.
+| ID | Dimension | Weight | Before rating / points | After rating / points | Before evidence | After evidence / limit |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| C01 | Identity | 10 | 4 / 8.0 | 4 / 8.0 | Charter/geography present in canon, plot uses cargo transfer alone. | 500-year charter, protected minorities/newer workers and road/river witness chain drive local conflict. |
+| C02 | Geography | 10 | 3 / 6.0 | 4 / 8.0 | 15 districts/18 pins, minimal interiors. | Keyed baths, shed, hall/home, garden, slip/deck, Span; living pin access. Not every arbitrary interior. |
+| C03 | Grand adventure | 10 | 2 / 4.0 | 4 / 8.0 | Six recoveries and one remedy, short chapters. | Core has distinct evidence, social/stronghold/river objectives and optional practical charter outcome. Several substantial sessions plausible, not months of capital evidence. |
+| C04 | Politics | 10 | 2 / 4.0 | 4 / 8.0 | Buyers treated as clues; little authority detail. | Independent buyer motives, workers, inspector and founding voices; conditional compromise without automatic legislation. |
+| C05 | Agency | 10 | 3 / 6.0 | 4 / 8.0 | Useful barge-first shortcut, weak clue alternatives. | Independent paths, early seizure, violence/negotiation, meaningful loss and optional E, no enforced sequence. |
+| C06 | NPCs | 8 | 2 / 3.2 | 3 / 4.8 | Gestures and names, weak motivations/knowledge. | Cast motives, limits, reciprocal ordinary relationships; still need shared recurring decision-maker profiles. |
+| C07 | Independent portfolio | 8 | 2 / 3.2 | 3 / 4.8 | Five short concepts, custom effects unclear. | Expanded five at honest scale, new Span and linked OR-AH regional owner. Two effects HOLD; capital breadth still incomplete. |
+| C08 | Encounters | 8 | 2 / 3.2 | 3 / 4.8 | One 30-ft bay, cure/gaze and variable roster incomplete. | Actual keyed approaches, 2014 profiles, weight, mirror, finite roster, control/terrain. Actual party/objects and custom effects pending. |
+| C09 | Living world | 8 | 2 / 3.2 | 3 / 4.8 | Departure alone, unexplained tide, passive buyers. | Feasible river/crew prerequisites and independent informed moves; formal scheme integration pending, no simulation. |
+| C10 | Stakes/rewards | 6 | 2 / 2.4 | 3 / 3.6 | 180gp unexplained, hand cure wrong, vague aftermath. | Provisional bottom-up funding card and partials, individual autonomy and real cure/legacy, no new title; actual cash/dose pending. |
+| C11 | Immersion | 6 | 3 / 3.6 | 4 / 4.8 | Game bowl and exchange, stronger map than scenes. | 15 districts/18 pins, culture, personal interests, food/fair/quiet. No forced hooks. |
+| C12 | Execution | 6 | 2 / 2.4 | 3 / 3.6 | Link to party procedure not full G3. | State, cue/knowledge, layouts, source and gates; actual mechanics/party/funds and whole-city coverage unresolved. |
+| **Total** | **Scoped desk score** | **100** | **49.2** | **71.2** | Below 60, primarily worldbuilding/concepts | 60–74.9, incomplete city setting, improved core |
 
-**T05 · Oppose someone powerful.** [Last sailing](../allhaven.md#last-sailing) follows a public or personal choice with independent consequences.
+Original claimed 90.4 not upheld. After 71.2 < 90 target (nor 85), C12=3 <4, T12 HOLD, actual G2/G3 not complete. C03=4 at core design scope, not whole-capital published quality. Combat, exploration, magic, wonder, character, narrative, stakes, local mechanics and distinctiveness now support varied choices; actual engagement/encounter balance and citywide months-long breadth unverified.
 
-**T06 · Pursue a relationship.** Magda offers a bronze casting from her own workshop to anyone who brings an apprentice home. Cosimo keeps a warm bed for the people still waiting.
+## T01–T12 stress tests (hypothetical reasoning, no rolls)
 
-**T07 · Take a shortcut.** A buyer’s refusal changes how the families find the last garden. No missing key has to be recovered twice.
+| Test | Original | Revised trace and result |
+| --- | --- | --- |
+| T01 Arrive without quest | Partial | PASS scoped: breakfast at Bakers' Court, bath games, ordinary workers; hand/case only natural eligible clue, no forced offer. |
+| T02 Ignore grand adventure | Weak | PASS scoped: independent wagon mimic/Span/fair/OR-AH-C or quiet life; Melchior may depart on actual conditions; no secret link. |
+| T03 Unexpected atlas place | Weak | PASS sample: Orchard Stair cuttings/porters, Drovers' Corner pack repair/news, Witness Green multilingual gathering. Actual occupants/access; entire arbitrary city interior scope unverified. |
+| T04 Unexpected alliance | Weak | PASS design: B allows restoration at home or asks seller refund; B cannot control C. Founding delegate supports narrow safety practice but not loss of protected seats. |
+| T05 Powerful opposition | Weak | PASS design: inspector limited to facilities/remit, knows only evidence; C finite hired guards can lose, no citywide immunity/automatic punishment. |
+| T06 Personal life | Weak | PASS scoped: games with Cosimo, work with Magda, Viola's public gathering or fair skills, ordinary refusal/boundaries; actual relationships not tested. |
+| T07 Unanticipated strategy | Partial | PASS: bypass supper through public identification, seize box first via real mooring/crew, lift A6 by rated roof sling or use bright-light reflection under actual RAW. Success stands. |
+| T08 Failure/missing clue | Weak | PASS: burned list leaves independent delivery/scale witnesses, keeper/pilot; buyer refusal leaves in-place cure by consent or lawful/physical intervention. Destroyed oil a real loss, no moved remedy. Partial closure valid. |
+| T09 Months away | Weak | PASS conditional design: shipment needs real loading, stage, pilot; can stall/intervened/leave. Magda/Giles investigate within knowledge. Actual downstream report through carter/boat, no simulated outcome. Formal scheme registration pending. |
+| T10 Stay after finale | Partial | PASS: recovered remain recovered, operation ends; optional safeguard and workshop subject to consent, Span/fair/OR-AH-C independent. No forced sequel. |
+| T11 Ordinary route | Partial | PASS design: Magda→Longroof requires solving heavy handling and actual guard/custody, then box/stop ship and decide separately sold people; alternate public A4→B through testimony/delivery→C via porters→box; C first removes beast asset. A genuinely fast inspector/crew plan may solve real objectives; inspectors cannot automatically recover private victims. No routine confirmations. |
+| T12 Canon/mechanics/reward | HOLD | HOLD: 2014 sources and geography checked, hand/gaze/weight corrected; dose handling, liquidity, actual party/finite roster, load/object/river conditions, Crocodile/Inn effects, archive and recurring actor dependencies still require verification. |
 
-**T08 · Miss a lead.** [A missing hand](../allhaven.md#a-missing-hand) supplies independent approaches; [The menagerie](../allhaven.md#the-menagerie) gives another physical entry.
+QDF G1 PASS scoped core narrative, G2 CONDITIONAL actual opening/offer (source eligible contact, custody/time, local oil and funded terms), G3 HOLD actual consequential encounters until complete party-specific packet and effects. Side concepts at honest scope; candidate MM profiles verified, not custom magic. Q5 three independent paths where appropriate; direct question, missing clue, failed access, early kill/capture/seizure, refusal and departure traced. No mandatory failed roll, new superior or arbitrary moral penalty for defeating real attackers. No actual dice, advancement or playtesting.
 
-**T09 · Leave the city.** When the Dornal tide floats the loaded barge, Melchior takes the unsold statues and salve downriver. The buyers keep the other three unless warned.
+## Master Review follow-up / blockers
 
-**T10 · Stay after closure.** An artisan restored with a buyer present can identify the trade. A buyer who escapes may possess a person the city still counts as missing. The basilisk’s fate is a separate choice. Masks at the Road Fair can open independently.
+- 15 districts but only 18 atlas locations vs capital guidance 80–150+; need additional executable independent sites/relationships/stories and comparative review against other cities' repeated rescue motifs, not filler. C12 and C07 below capital expectations. Scoped core can support substantial sessions, not certify entire city.
+- Role-level recurring institutional figures need stable shared cast/profile/scheme/index integration and actual authority. Existing named contacts unchanged; preserve role distinctions and OR-AH-C elder/midwife/advocate/patron, separate political/funding case. No duplicate scheme rolls. Search any earlier actual history before activation; no new live contact or event from design.
+- OR-AH-C-A regional owner prints partial183gp vs total120gp; reconcile against exact funding card and latest authority in shared owner. Water Weird bound pool/actual effects require separate G3. OR-AH-H/C/L sites, payouts and identity untouched, not this city's edit.
+- Main dose handling/quantity, actual funding, rigging and tactical packet; Crocodile and Inn custom effects require rules/source verification or remain held; Span private proposal not mapped canon. Confirm actual city/attending party before clue; no current encounter activation. No wider rubric certification, no claim actual-play quality.
+- At actual compatible introduction, verify scoped G2/G3 and record actual evidence through existing owners. Reassess once blockers and whole-city breadth addressed, not automatic calendar task.
 
-**T11 · Take an obvious approach.** Taking the barge first secures the remedy and stops exports. Three petrified people are still in buyers’ houses in different buildings. Freeing those people is a second victory even if Melchior never escapes custody.
-
-**T12 · Run from owners.** [Running the danger](../allhaven.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+**Final readiness: HOLD city certification.** Substantially revised core and conditional nonmechanical opening only; exact encounter/resolution readiness pending. Domain edits restricted to adventure and review; temporary cooperative coordination line acquired/released as necessary. No state, atlas, public NPC/quest, economy or schedule changes.
