@@ -117,7 +117,7 @@ Record separately safety, culprit, actual evidence and targeted crews' fate. No 
 
 ## Life between adventures
 
-The [city life owner](gorvath/city-life.md) keys all 14 atlas districts at existing anchors, including public and private subareas, occupants, access, non-quest activities, 21 local actor roles/IDs (including established cast and unnamed roles), six conditional cultural gatherings and nine independent local scheme proposals. It is not a new atlas or accepted contact log. A resident can act without V, choose ordinary hospitality, refuse, compete or leave. Check actual elapsed time before resolving schemes; do not preplay from editorial notes.
+The [city life owner](gorvath/city-life.md) keys all 14 atlas districts at existing anchors, including public and private subareas, occupants, access, non-quest activities, 22 local actor roles/IDs (including established cast and unnamed roles), six conditional cultural gatherings and nine independent local scheme proposals. It is not a new atlas or accepted contact log. A resident can act without V, choose ordinary hospitality, refuse, compete or leave. Check actual elapsed time before resolving schemes; do not preplay from editorial notes.
 
 ## Other adventures — independent, not one conspiracy
 
