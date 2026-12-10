@@ -1,52 +1,63 @@
-# Veyport · editorial review
+# Veyport · Grand Adventure Review
 
-[The Auction Below the Waterline](../veyport.md) · [City map](../../../../content/city-maps/veyport.json)
+**Run ID:** CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 Pacific / 2026-12-10 UTC · DM-only editorial work. **Tier:** capital-scale design for Assembly seat, not a centralized capital. **Scope:** primary adventure, five inherited and two new independent candidates, all 12 existing mapped districts/13 public pins, eight named cast roles, applicable canon/rules and scoped play evidence; not certification of whole city.
+[Adventure](../veyport.md) · [Atlas](../../../../content/city-maps/veyport.json) · [Rubric](../../../../campaign/continuity/city-adventure-rubric.md) · [QDF-1](../../../../campaign/continuity/rules-quest-design.md).
 
-Previous edition’s weighted desk score **92.4/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Sources and revisions
 
-**Why here.** Veyport’s publicly bid harbor services, connected basins and low strongrooms make the auction a robbery with two affected waterfronts.
+Reviewed blobs: README 3119692103b9c88557e82b32344efbb16d8890f2; AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81; continuity readme 9163f48bbe832e8a88919e47e1ad40008eeabfb4; full adopted city rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9 (applicable U/P/Q/S/E, funding, ordinary route, gates and revision boundaries); architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3; city register f2ef73577f08af68f3a2429cb93e323be0e96274; atlas 1d9fdb82c5f197287bc042898cc81d2de3b34b65; human-states c5cb200adace97ee7d8ecba99e70ff96272c628e; geography-seats 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d; cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e; rules 8d695de1c085ccfcc1376206ba9e439e23d6e0a8; DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335; combat/recovery c6706c269f072229f383be39a61cf5244322a70a; selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f; setting 661324034b5e24fc31fdbc44810c6bcb268422eb; item recharge 8cc662114c4e9d65ad7a808f56bdecdb7f853750; adjudication integrity a5f68ad29743c30f2e23dc9cf7912d640468a5fe; ongoing protocol ad28a10d83c8c075e583d6a63c55cfbbb3628a5e. 2014 MM pinned mirror commit 01b77a4f43acd1de2822250d1046f1a4d83334ec, blob ea2a16def25116746411fa1de80c346444228759; bandit, captain and giant octopus retrieved directly.
 
-**Natural session breaks.** The first bid; the trapped families on the receiving basin; the pirate bidder’s own ship at risk.
+Baseline adventure ec7869d6b40ec44795f86fd23657f6dc9818d041; old review c65fab0e030222893db93c05890226f5129bda9c. Its 92.4/100 is previous desk judgment, not evidence. Re-scored independently. Scoped recent session-log 8ac90b706b183f8e11534511c743e695e7bf9, quests f9b16d7e6143408552355c88eaaf9c51d75ac685, NPCs 7fdae53bef6be21709926b1f447b8f20feef6229, public/private registries, private contacts/schemes produced no Veyport-specific accepted scene or named cast encounter. Quests lists unrelated retired Charter Coast escort offer (40gp per capable escort not accepted). GitHub search returned no hits even for known city material; full archive/live-original search NOT established. Private contact CSV checked; guessed public contact.csv not present. Preserve any later-found actual player-known facts, offers, routes and outcomes over design. No live state edit, actual scene, time, dice, custody, reward or migration claim.
 
-**Shortest route.** Taking the gauge halts diversion. Existing water and the next natural tide still obey the harbor’s geography.
+## Baseline critique
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Veyport’s publicly bid harbor services, connected basins and low strongrooms make the auction a robbery with two affected waterfronts. |
-| C02 | 5 | **Geography and explorable locations.** Seven Shutters Hall · Canal Pilots’ Stair · The Long Auction Hall · Assembly of Harbors |
-| C03 | 5 | **Grand adventure.** Find where the missing canal water went, then stop the strongroom theft without flooding the people at the other end. |
-| C04 | 4 | **Politics and competing powers.** [The basin nobody bid on](../veyport.md#the-basin-nobody-bid-on) |
-| C05 | 5 | **Player agency and branching design.** Taking the gauge halts diversion. Existing water and the next natural tide still obey the harbor’s geography. |
-| C06 | 4 | **NPCs and relationships.** Bianca Pirro, Basko Morillon. [The walk-in vault](../veyport.md#the-walk-in-vault) |
-| C07 | 4 | **Independent adventure portfolio.** The Assembly Afloat, The Pear Court Supper, Pump Race, The Auctioneer’s Tongue, The Boat Across the Rooftops. |
-| C08 | 5 | **Encounter and dungeon design.** The dry canal sits up to 35 feet below the auction gallery. Ladders on moored boats reach its bed. A separate relief gate on the old salt basin sends water away from the inhabited roofs. |
-| C09 | 5 | **Living world and simulation.** When the auctioneer raises the canal float the canal drains into the salt basin. The next real flood tide covers the pirates’ escape route. Grounded families remain in danger until the gates are set safely. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../veyport.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../veyport.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../veyport.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+Excellent original premise: public auction, opposite water changes, exposed strongrooms, family pirate, salvage. Four chapters amount to one acute emergency. Prior review gave 5 to a single vertical distance and ladders without tactical geometry, 5 to a repeated emergency for absence, 5 to one joke for daily life. "Taking the gauge" halts transfer but return depended on gauge; relief gate lacks access geometry, volume and tide limits; 35-ft elevation ambiguous. "Couple of thieves"/captain and octopus not complete combat prep. No redundant discovery routes, independently reachable vault, pre-bid prevention or durable intermediate accomplishments. Envoys have single-line voice but no authority boundaries, ignoring treaty and unequal political weight. Side snippets repeat abduction/rescue. Nicolau's 275gp reserve unsupported by actual means/authority. Obvious path risks NPC tells V to open gate, V approves, NPC tells V to return water. No award for prior self-certification.
 
-## Stress tests
+## Weighted C01–C12 reassessment
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at Seven Shutters Hall.
+Weight × rating / 5. Scoped editorial ratings, NOT verified entire-capital score. No 5 without published-quality depth. A 4 in one dimension does not override holds.
 
-**T02 · Ignore the principal story.** Open [The Assembly Afloat](../veyport.md#the-assembly-afloat) on its own. When the auctioneer raises the canal float the canal drains into the salt basin. The next real flood tide covers the pirates’ escape route. Grounded families remain in danger until the gates are set safely.
+| ID | Weight | Before rating / points | After rating / points | Evidence and remaining limit |
+|---|---:|---:|---:|---|
+| C01 | 10 | 3 / 6 | 4 / 8 | Local paired basins/auction now use independence 160 years, common fleet, full Namarra membership, rescue/pilot/absent-share customs; inequality and work shape story. Broader culture thin. |
+| C02 | 10 | 2 / 4 | 4 / 8 | 12 districts and 13 public pins with occupants/use/access, V1–V5 separate cistern/hoists/upper stair/escape. Local private footprint proposals, not surveyed; not every building keyed. |
+| C03 | 10 | 2 / 4 | 4 / 8 | Separate prevention, containment, hazardous basin exploration, vault infiltration/battle, conditional pursuit and fleet legacy with real gains and early closure. Several sessions plausible, not months verified. |
+| C04 | 10 | 2 / 4 | 4 / 8 | Actual treaty and distinct local/Assembly jurisdiction; opposing crew/owner/delegate objectives, finite ships and independent decisions; no automatic vote. Shared scheme coverage unverified. |
+| C05 | 10 | 3 / 6 | 4 / 8 | Gauge shortcut retained; three-way clues, independent vault/gate routes, halt/return, prior warning, two hoists, loss/retreat, optional legacy. |
+| C06 | 8 | 2 / 3.2 | 4 / 6.4 | Eight named roles preserved; aims, knowledge, voice, boundaries, rivalry and daily interaction. Actual reciprocal relationships unplayed. |
+| C07 | 8 | 2 / 3.2 | 3 / 4.8 | Five inherited premises elaborated, two independent new candidates (monster and fleet dispute), separate causes/access/closure. Short events not inflated into majors; magical mystery held; insufficient capital breadth. |
+| C08 | 8 | 2 / 3.2 | 3 / 4.8 | Keyed routes/cover/clock/exit, direct 2014 profiles, party preflight. Exact magic, hydraulic/tidal effects, loads and actual roster HOLD. |
+| C09 | 8 | 1 / 1.6 | 3 / 4.8 | Conditional trial, local response, actual repair/lease/communication triggers and no reset. Shared scheme execution unverified. |
+| C10 | 6 | 2 / 2.4 | 3 / 3.6 | Lives, cargo custody, harbor/fleet access, relationships; funding card retains conditional 275gp, no invented account. Actual liquidity/authority HOLD. |
+| C11 | 6 | 2 / 2.4 | 4 / 4.8 | Meals, knot contests, remembrance, launch, fair race, all public pins and consent; no forced crises. Broader calendar unverified. |
+| C12 | 6 | 1 / 1.2 | 3 / 3.6 | Scoped packets, source pins and explicit G2/G3 holds; exact magic, roster, funding and shared integration incomplete. |
+| **Total** | **100** | **41.2** | **72.8** | **+31.6; incomplete capital setting.** |
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../veyport.md#life-between-adventures).
+Distinctiveness test: paired canal and salt basin, public sample auction, low strongrooms, relief pilots/tug crews and common fleet depending on voluntary ships. Generic kingdom cannot run this without major changes. Magic/wonder, combat, hazardous exploration, human warmth and practical politics coexist. Capital breadth remains below scope for certification. Indicative rubric targets 15–30+ districts, 80–150+ points, 8–15+ powers, 50–100+ recurring NPCs, 2–4 grands, 15–25 independent substantial arcs, 10–20 tactical sites and schemes, 8–15 events; targets not quotas. Current reviewed 12 districts/13 pins and eight named roles. Whole-city coverage unverified; do not create redundant places merely for counts.
 
-**T04 · Help an unexpected party.** [The basin nobody bid on](../veyport.md#the-basin-nobody-bid-on) gives the party a potential ally whose interests differ from their own.
+## T01–T12 hypothetical desk traces (not gameplay)
 
-**T05 · Oppose someone powerful.** [The return of the water](../veyport.md#the-return-of-the-water) follows a public or personal choice with independent consequences.
+| Test | Concrete example and verdict |
+|---|---|
+| T01 arrival without job | Kitchen meal, public pilot stair, chandlers; no forced bid. PASS scoped. |
+| T02 ignore main | Pear Court heist and Keel monster have separate causes/goals; actual trial independently eligible. PASS scoped; months unverified. |
+| T03 unexpected pin | Gate Weighhouse publicly witnesses intact bales; Broad Keel requires crew consent for working yard; useful ordinary inspection. All current public pins addressed, not every building. PASS scoped. |
+| T04 unexpected ally | Save Pearl's family, she may withdraw one hoist team but pursue other absent bargain; cannot compel honest pilot. Marguerite can oppose envoys while supporting safety. PASS design. |
+| T05 powerful opposition | Publicly seize gauge, witnesses may seek local authority on observed conduct; seller can cooperate when shown danger. Assembly cannot command port patrol; hull owner may withdraw lease. PASS design. |
+| T06 personal life | Solange/Gaspar rivalry, Bianca's soup game, crew meal/remembrance and Heloise's confidentiality; no automatic romance. PASS scoped. |
+| T07 unanticipated strategy | Secure both hoists before trial or persuade seller to cancel, full achieved result, no invented flood or chase. Break gauge leaves actual water, manual isolation/ordinary inlet/relief. PASS narrative, exact interaction HOLD T12. |
+| T08 lost clue/failure | Model gone follow overflow and marks; seller absent inspect cistern/ask rower; jammed gate staged return or evacuation; custodian refuses use bed/hoist or secure exits; stolen load can truly escape. PASS narrative, hydraulics HOLD. |
+| T09 absence | Trial requires gear/low reach; local response follows evidence, after months actual repairs, leases and dispatches not reset. PASS conditional design, scheme execution unverified. |
+| T10 after finale | Peaceful race/meal or independent Pear Court/Keel Tenant; no sequel compulsion. PASS scoped. |
+| T11 ordinary route | Warn keeper/seller, inspect model or scout, physically secure gear; early prevention allowed. Active trial: choose divided priorities, dry stair vs bed/hoist, block sledge or bargain, pursue only actually escaped chest. Second route relief perimeter plus upper vault. Loss of one hoist doesn't require same check. Not merely approving NPC instructions. PASS narrative. |
+| T12 canon/mechanics | Canon jurisdiction/cast/atlas and MM profiles directly verified, Day185 underwater exception, darkness, falling/breath/rest caveats. Finite transfer volume candidate (120×30×15 = 54,000 cubic ft, equal effective receiving area 3,600 sqft, 15-ft full rise) resolves simple volume arithmetic but isn't verified geography, hydraulic outflow or magic. **HOLD** exact mechanism source/classification/energy/AC/HP/dispel, actual tide/capacity/heights/outlet, gear loads, actual roster/party, Tongue binding, towage authority/liquidity; archival evidence limited. |
 
-**T06 · Pursue a relationship.** Bianca gives a rescuer her own working canal chart. Nicolau will tow a stranded houseboat for a family whose chest and home both went into the mud.
+Regression repairs: (1) gauge destruction previously left restoration unclear; manual isolation and ordinary independent routes now preserve bypass, no water creation. T07/T08 narrative pass, mechanics held. (2) two physically separate hoists and conditional escape; if both secured no chase; T11 pass. (3) envoys request/rally, towage staff tow, Solange advises; actual capacity and local jurisdiction matter; T04/T05/T11 pass. (4) expanded side experiences separate deception, spectacle, monster, inspection/political dispute; race may just be race, no one villain; T02/T10 pass. (5) original 275gp is provisional, funding card rather than unsupported commitment; T12 remains held. No pre-roll or playtest asserted.
 
-**T07 · Take a shortcut.** Taking the gauge halts diversion. Existing water and the next natural tide still obey the harbor’s geography.
+## Gates, certification and Master Review dependencies
 
-**T08 · Miss a lead.** [The auction floor](../veyport.md#the-auction-floor) supplies independent approaches; [The walk-in vault](../veyport.md#the-walk-in-vault) gives another physical entry.
+G1 PASS scoped narrative for primary, adequate independent concepts; underlying fixed cause retained, U/P/Q/S/E and ordinary-route tested at design scope. G2 ordinary life and noncommittal pre-sale openings CONDITIONAL on eligible scene, access, knowledge; HOLD paid quote until funding and consequential magic until verified. Side offers conditional, Tongue magic HOLD G2/G3. G3 each specific encounter HOLD until actual party, source/complete finite roster and initial positions, geometry, movement, hazards, gear, clock, resources and rewards verified. No arbitrary change to fixed encounter.
 
-**T09 · Leave the city.** When the auctioneer raises the canal float the canal drains into the salt basin. The next real flood tide covers the pirates’ escape route. Grounded families remain in danger until the gates are set safely.
+**HOLD — 72.8 < 90, C12=3 < 4, T12 unresolved, whole-capital coverage unverified.** C03 and C05 4 only at scoped narrative level. No blanket certification. Actual engagement/balance not yet observed.
 
-**T10 · Stay after closure.** A staged return protects most hulls; an open relief gate saves the occupied basin. A chest recovered from a rooftop still belongs to whoever owned its contents before the auction. The Boat Across the Rooftops can open independently.
-
-**T11 · Take an obvious approach.** Buying, stealing or smashing the gauge at once stops further diversion; it does not put the water back where it was. A party that understands both basins can restore it early. Treat that as success even if the pirates take a chest while attention is elsewhere.
-
-**T12 · Run from owners.** [Running the danger](../veyport.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+Master Review only, not edited here: deepen atlas and recurring life; distinguish private proposed interiors from actual public locations; additional grand adventures and independent urban arcs not all rescues; register schemes/contacts for existing roles using verified IDs and actual evidence, no new named IDs; confirm finite device and Tongue effect under setting and selected rules, hydraulics/tide/gear; verify Nicolau's net liquidity and authority before quoting; check actual accepted originals/archives and prior player-known facts before delivery; attending-party preflight. No invented financial record, past scene or offer. Next review: Master Review city breadth/shared integration; actual eligible-scene G2/G3. No new scheduler or Work mode. Only these two city owners; cooperative lease metadata is operational.
