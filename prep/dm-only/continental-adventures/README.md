@@ -1,5 +1,11 @@
 # Grand continental and global adventures — private campaign router
 
+## Current creation direction — CONTINENTAL-20261210-007
+
+**Fresh campaign first.** The controlling reusable initial-creation definitions for all twelve continental/global tracks are now in [the shared continental-v1 library](../../../content/adventure-templates/continental-v1/README.md) and [template index](../../../content/adventure-templates/index.json). These are draft shared unplayed templates with source-pinned definitions, local maps and actual independent starting-condition choices. They never inherit a protagonist, a completed quest, another instance's current NPC knowledge, lineage, resources or history.
+
+**This directory retains the historical mixed and Valenthia-conditioned preparation, not a fresh-campaign seed.** Preserve the earlier evaluations and useful authored branches; curate any additional branch into a new shared definition before using it in a different campaign. Existing Valenthia continuity uses its actual owners and [instance-specific compatibility overlay](../../../campaigns/valenthia/preparation/continental-v1-overlay.md); a shared template never resets accepted play. No live state, selected ruleset, profile, actor data, job or production activation changed. The new-library diagnostic is [here](../../../content/adventure-templates/continental-v1/review.md); previous 100-point scores are historical assessments of a different combined draft scope.
+
 ## Current review and development — CONTINENTAL-20261210-006
 
 **Sixth revision — average 84.0/100; 12/12 at numerical 80+, all twelve improved, none at 90+. Full track acceptance remains HOLD.** [Sixth-pass score sheets](reviews/revision-6.md) · [Twelve Q expedition books and tactical maps](revision-6/) · [Execution and integration v6](reviews/execution-v6.md) · [Source-verified encounter and treasure cards](reviews/source-cards-v6.md) · [Five separate custody geometry proposals](reviews/containment-v6.md).

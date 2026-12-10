@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "id": "continental-v1-setting-scope",
+  "status": "shared_definition_reference_not_instance_seed",
+  "source_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+  "base_setting": {
+    "path": "world/baselines/new-unnamed-world-v1.json",
+    "id": "new-unnamed-world-v1",
+    "blob": "b638b537774f92b10381bdca3dc2b4eded52e9b9",
+    "unchanged": true
+  },
+  "source_policy": "Curated definition excerpts, not whole mixed sources. Approved era/starting conditions and discovery are explicit per instance. Not an expansion of initializer's hardcoded base discovery list.",
+  "sources": [
+    {
+      "id": "geography",
+      "path": "world/politics/geography-seats.md",
+      "blob": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d",
+      "classification": "Stable continents, rivers, political geography, travel bands; do not copy current control/discovery or an itinerary as actual travel."
+    },
+    {
+      "id": "veyr",
+      "path": "world/politics/veyr-regional-security.md",
+      "blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49",
+      "classification": "Institutions, political ideology, role definitions, historical Bane revolt; no current staffing outcomes, specific operation, knowledge, appointment/status by default."
+    },
+    {
+      "id": "dominion",
+      "path": "world/politics/iron-dominion.md",
+      "blob": "53b6f98da9f501f455bbefe96375e28cbb750d3a",
+      "classification": "Delegated imperial institutions, historical Maglubiyet defeat, ruler role definitions; actual war, settlement, emperor prize and status not inferred."
+    },
+    {
+      "id": "divinity",
+      "path": "world/politics/foundations-divinity.md",
+      "blob": "1aa4cdb60e1e29be22820ab1ec494c01658e4385",
+      "classification": "Shared physical divine vulnerability, historical pre-setting deaths, ordinary cleric loss, species; explicitly exclude individual protagonist lineage, personal Severing, recent dated deaths, current hidden/withdrawn status until selected era."
+    },
+    {
+      "id": "dwarven-states",
+      "path": "world/politics/dwarves-accord.md",
+      "blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e",
+      "classification": "Separate states and institutions; no automatic coalition or actual mobilization."
+    },
+    {
+      "id": "underdark",
+      "path": "world/politics/elves-underdark.md",
+      "blob": "f7df24583529d8fca1780d31d17aa670f1994a05",
+      "classification": "Stable institutions, independent underground societies and established caravan connection; do not import current supplies, actual escape, new captivity, specific crisis or knowledge."
+    },
+    {
+      "id": "custody",
+      "path": "world/politics/dragonborn-vathrune.md",
+      "blob": "1c96bee755ea4ce880e714dc55f4022a292eee5c",
+      "classification": "Five historic captures, individual Wyrm definitions and separate custodial polities; actual prisoner status, current disputes, access, repairs and knowledge require era/instance selection."
+    },
+    {
+      "id": "kestrel-activation-baseline",
+      "path": "prep/dm-only/veyr-western-program-field-operations-dm-only.md",
+      "blob": "bbe281e12ef5fcff90bdff4d0c05af1a6759cccc",
+      "classification": "Only original activation-baseline geometry, finite roster, subjects, proof routes, alarm and outcomes adapted into kestrel.md. Exclude ALL dated outcomes, custody, discovery, care, payment, actual clock and current revelation. Source is mixed; never bulk import."
+    },
+    {
+      "id": "atlas",
+      "path": "content/atlas-index.json",
+      "blob": "03da488bf18e29b392ab2922abe02ed13bb21082",
+      "classification": "Stable entry ID/name/region only. No current coordinates assumed, discovery, current conditions, jurisdiction changes, or player-known flag."
+    }
+  ],
+  "geography": [
+    {
+      "id": "atlas.dunwall-crossing.db40cd03",
+      "name": "Dunwall Crossing",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.dornal-river.db14db18",
+      "name": "Dornal River",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.grey-steps.bf6c63b6",
+      "name": "Grey Steps",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.allhaven.e1357ddf",
+      "name": "Allhaven",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.caer-veylan.02936c34",
+      "name": "Caer Veylan",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.tarnford.6080fee0",
+      "name": "Tarnford",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.tarnford-caer-veylan-trade-road.ba0c1ecb",
+      "name": "Tarnford–Caer Veylan Trade Road",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.western-veyr-commercial-crossing.def4a918",
+      "name": "Western Veyr commercial crossing",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.veyrhold.706f106d",
+      "name": "Veyrhold",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.ilarath.41384903",
+      "name": "Ilarath",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.caereth.f3c195d4",
+      "name": "Caereth",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.harrowdelve.b70772af",
+      "name": "Harrowdelve",
+      "region": "Arden",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.anvil-gates.716797fa",
+      "name": "Anvil Gates",
+      "region": "Arden",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.three-roads.4718257f",
+      "name": "Three Roads",
+      "region": "Arden",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.gorvath.47743971",
+      "name": "Gorvath",
+      "region": "Arden",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.kithring.2e36717e",
+      "name": "Kithring",
+      "region": "Arden",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.embercrown.0e441ee6",
+      "name": "Embercrown",
+      "region": "Arden",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.waymeet.9ba731f4",
+      "name": "Waymeet",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.stillglade.4aa6f967",
+      "name": "Stillglade",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.prismhollow.714710da",
+      "name": "Prismhollow",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.vhalzareth.9d8852bb",
+      "name": "Vhalzareth",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.durnak-hold.51621a10",
+      "name": "Durnak Hold",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.hushvaults.c790065d",
+      "name": "Hushvaults",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.sable-bloom.c3cde2d6",
+      "name": "Sable Bloom",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.bellwater.0799e1b0",
+      "name": "Bellwater",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.latch.76f79906",
+      "name": "Latch",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.vathrune.0c83a4e1",
+      "name": "Vathrune",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.ashcrown.0bb17393",
+      "name": "Ashcrown",
+      "region": "Arden",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.stormhold.b7363e96",
+      "name": "Stormhold",
+      "region": "Orath",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.thornveil.71ac2fc5",
+      "name": "Thornveil",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.blackweir.2a49341b",
+      "name": "Blackweir",
+      "region": "Meeting Seas",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.frostbound.64f87b6a",
+      "name": "Frostbound",
+      "region": "Arden",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.dawnrest.3bce0f54",
+      "name": "Dawnrest",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.merovar.a9f498ce",
+      "name": "Merovar",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    },
+    {
+      "id": "atlas.lantern-strait.00b8df1b",
+      "name": "Lantern Strait",
+      "region": "Namarra",
+      "scope": "stable reference; no discovery, actual visit or current control inferred"
+    }
+  ],
+  "stable_setting_facts": [
+    {
+      "id": "veyr-dom",
+      "source": "veyr",
+      "text": "Independent expansionist institutions on separate continents; historical Bane revolt underpins Commonwealth ideology."
+    },
+    {
+      "id": "dornal",
+      "source": "geography",
+      "text": "Dornal runs Drusk to Allhaven to Dunwall and southern coast; upper rapids and distinct river basins constrain navigation."
+    },
+    {
+      "id": "imperial",
+      "source": "dominion",
+      "text": "Dominion emperor governs beneath supreme Gruumsh; delegated granaries, roads, appointments, rival claims. Maglubiyet slain historically."
+    },
+    {
+      "id": "divine",
+      "source": "divinity",
+      "text": "Physical vulnerable gods, ordinary clergy lose spellcasting on actual patron death; fragments do not automatically convey power or restored clergy."
+    },
+    {
+      "id": "underdark-network",
+      "source": "underdark",
+      "text": "Vhalzareth and Durnak have a main caravan passage; Hushvaults, Sable Bloom, Bellwater and Latch distinct, other connections unestablished."
+    },
+    {
+      "id": "wyrm-history",
+      "source": "custody",
+      "text": "Five chromatic Wyrms slew Tiamat before Convergence and were separately captured; their own motives and separate custodial sovereignty are setting definitions."
+    }
+  ],
+  "mutable_starting_conditions": [
+    "starting era/date and clock",
+    "actual officeholders and party",
+    "whether Dunwall occupied or contested",
+    "whether Kestrel station intact/active or another independently evidenced stage selected",
+    "specific ongoing military allocations, local war and supplies",
+    "new minor deity identities, captivity and conditions, unique powers if approved",
+    "actual five Wyrm status, custody disputes, access and restraint adoption",
+    "existing named actor positions, relationships, knowledge and available resources",
+    "actual sites, local route access, selected scenario roster and item ownership",
+    "initial opportunities and accepted quests only from explicit instance selection or actual play"
+  ],
+  "excluded_from_new_campaign": [
+    "another campaign's accepted events or dates",
+    "player-specific ancestry, equipment, property, companions, status, discovery and relationships",
+    "another instance's completed quests and recorded current schemes",
+    "actual historical rescue or closure flags, actual official copies, care/payments, custody",
+    "current source-specific rule overrides and resource pools"
+  ],
+  "integration": "Shared template index selects only explicitly requested initial opportunities. A full curated baseline expansion and additional initializer geography/actor support require separate review and implementation; no production initializer or live profile changed."
+}
