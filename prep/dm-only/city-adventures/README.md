@@ -77,3 +77,12 @@ The [adopted city rubric](../../../campaign/continuity/city-adventure-rubric.md)
 ## Finding a person at the table
 
 The [city cast](../npcs/city-cast.csv) gives each person’s full name, spoken name, role and home adventure. Use the [regional naming guide](../npcs/README.md#matching-a-name-to-a-person-and-a-place) for known ancestry, family and migration.
+
+## Master-developed independent city supplements
+
+These private owning files add distinct pursuits without replacing the city's principal adventure. Use the indexed local independent channels only when actually eligible. They contain source-linked locations, actors, proposed finite means, scenario branches, encounter keys, conditional funding cards and readiness holds. No new public pins or actual events.
+
+- [Sevenarches — independent portfolio and civic life](support/sevenarches.md)
+- [Kithring — independent portfolio and civic life](support/kithring.md)
+- [Sarazir — independent portfolio and civic life](support/sarazir.md)
+- [Veyrhold — independent portfolio and civic life](support/veyrhold.md)
