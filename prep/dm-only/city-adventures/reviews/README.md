@@ -11,7 +11,7 @@ Snapshot 329419a81d012edc48aedf968fe749fb498331cf. Adventure/review blob prefixe
 | [Bellhaven](../bellhaven.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](bellhaven.md) | c340077a9be2 / 30b7327e1d95 |
 | [Blackweir](../blackweir.md) | 90.4 | — | — | PENDING CURRENT REVIEW | [Evidence](blackweir.md) | e719b389ae09 / 17b38cbc2f6c |
 | [Caer Veylan](../caer-veylan.md) | 88.8 | — | — | PENDING CURRENT REVIEW | [Evidence](caer-veylan.md) | 9cd1fcb6d5d4 / 9e602711eba6 |
-| [Caereth](../caereth.md) | 90.4 | 41.2 | 68.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](caereth.md) | 0e495a0338b6 / 822ba840d5f3 |
+| [Caereth](../caereth.md) | 90.4 | 41.2 | 80.0 | MINIMUM MET; CAPITAL HOLD | [Evidence](caereth.md) | 7794b7840f1b / 44531fee86e3 |
 | [Dawnrest](../dawnrest.md) | 90.8 | 44.0 | 67.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dawnrest.md) | 2830712c4359 / b35f457fbf1a |
 | [Dunrath](../dunrath.md) | 90.4 | 48.8 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dunrath.md) | e91bf22119b4 / f572258de81d |
 | [Dunwall](../dunwall.md) | 90.4 | 45.6 | 75.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dunwall.md) | 0256be776b9f / 6276a946ac83 |
