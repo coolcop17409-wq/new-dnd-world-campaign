@@ -14,7 +14,7 @@
 | [Dunrath](dunrath.md) | The Heart Hunters of West Crag | Free the stolen shepherds and expose the hunter making neighboring valleys blame one another. |
 | [Dunwall](dunwall.md) | The People Under Three Ovens Yard | Free the people below the ovens and break the gang’s route across occupied Dunwall. |
 | [Embercrown](embercrown.md) | The Beast in the Royal Crucible | Free the hatchling before the next pour and decide who gets the bronze that bound its parent. |
-| [Frostbound](frostbound.md) | The Pack That Wore Familiar Voices | Find the missing sledge crews and stop the pack using the valley’s welcome calls to hunt people. |
+| [Frostbound](frostbound.md) | The Pack That Wore Familiar Voices; [The Winter Levy](frostbound-winter-levy.md) | Find the missing sledge crews and stop the pack using the valley’s welcome calls to hunt people; defend public winter roads from independent raiders. [City fieldbook](frostbound-city.md) · [Expeditions](frostbound-expeditions.md) |
 | [Gorvath](gorvath.md) | The Beast Under the War Games | Stop the attack at the war games and give the river crews a chance to expose the frame-up. |
 | [Harrowdelve](harrowdelve.md) | The Hungry Pillar of Centerbridge | Bring both teams back from beneath Centerbridge and decide whether the rescue rig can be sacrificed. |
 | [Hearthmeet](hearthmeet.md) | The House at the Bottom of the Flood | Get the missing families through the drowned house and give its last hostess a way to let them go. |

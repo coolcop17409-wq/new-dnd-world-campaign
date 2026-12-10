@@ -158,3 +158,7 @@ city-waymeet,dwarves-accord,institution,Local authority and limits follow the na
 "city-veyrhold-hollow-wall","veyrhold-greta-hassel","person","Greta Hassel has a separate local interest and finite authority; actual contact required.","prep/dm-only/city-adventures/support/veyrhold.md"
 "city-veyrhold-hollow-wall","veyrhold-florian-metz","person","Florian Metz can provide an independent witnessed opening, not automatic knowledge.","prep/dm-only/city-adventures/support/veyrhold.md"
 "city-veyrhold-hollow-wall","city-veyrhold","adventure","Same city; independent cause and closure. Neither arc is a prerequisite or consequence of the other.","prep/dm-only/city-adventures/support/veyrhold.md"
+"city-frostbound-winter-levy","frostbound","place","Independent grand adventure on ordinary public valley roads; no custody access.","content/city-maps/frostbound.json"
+"city-frostbound-winter-levy","winter-furrows","place","Independent grower witness and ordinary terrace approach.","content/city-maps/frostbound.json"
+"city-frostbound-winter-levy","city-frostbound","adventure","Same city, independent threat, cause and closure; neither prerequisite.","prep/dm-only/city-adventures/frostbound-winter-levy.md"
+"city-frostbound-winter-levy","dragonborn-vathrune","institution","House authority and remote restricted custody remain the political owner's limits.","world/politics/dragonborn-vathrune.md"

@@ -16,7 +16,7 @@ Snapshot 329419a81d012edc48aedf968fe749fb498331cf. Adventure/review blob prefixe
 | [Dunrath](../dunrath.md) | 90.4 | 48.8 | 74.4 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dunrath.md) | e91bf22119b4 / f572258de81d |
 | [Dunwall](../dunwall.md) | 90.4 | 45.6 | 75.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](dunwall.md) | 0256be776b9f / 6276a946ac83 |
 | [Embercrown](../embercrown.md) | 90.8 | 41.6 | 67.6 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](embercrown.md) | 1e70ba9506d7 / 12cf26a63a1f |
-| [Frostbound](../frostbound.md) | 90.4 | 46.4 | 68.0 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](frostbound.md) | 0b3ebb62a6b5 / ec853d98114f |
+| [Frostbound](../frostbound.md) | 90.4 | 46.4 | 80.0 | SECOND REVISION SAVED; MINIMUM MET; CAPITAL HOLD | [Evidence](frostbound.md) | 8395b09b73e8 / becf08aa02737 |
 | [Gorvath](../gorvath.md) | 90.8 | — | — | PENDING CURRENT REVIEW | [Evidence](gorvath.md) | 00b37538f62d / acb6b638289c |
 | [Harrowdelve](../harrowdelve.md) | 90.0 | 46.0 | 67.2 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](harrowdelve.md) | 1168fd9412b0 / f13e43514c74 |
 | [Hearthmeet](../hearthmeet.md) | 90.8 | 45.2 | 70.8 | REWRITE SAVED; BELOW 80; HOLD | [Evidence](hearthmeet.md) | 1f856793dce0 / cd4cd0c45fdc |
