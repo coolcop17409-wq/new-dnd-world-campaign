@@ -20,7 +20,7 @@ A player can finish either grand adventure first, do them concurrently if actual
 
 ## Neighborhood keys: meaningful sublocations under existing atlas anchors
 
-The ten existing district IDs and eleven public pins remain untouched. The following 32 stable private subsite IDs describe actual interiors/adjacent work spaces reached on foot from the named atlas anchor. They are new local design, not invented coordinates or a claim there are already 43 public pins. Their positions relative to rooms and streets are enough for scenes; no surveyed city scale inferred from artwork. Verify actual access and occupancy when visiting. Master may later promote appropriate player-known places as public map locations using verified cartography. A household's private room is not an open public attraction.
+The ten existing district IDs and eleven public pins remain untouched. The following 33 stable private subsite IDs describe actual interiors/adjacent work spaces reached on foot from the named atlas anchor. They are new local design, not invented coordinates or a claim there are already 43 public pins. Their positions relative to rooms and streets are enough for scenes; no surveyed city scale inferred from artwork. Verify actual access and occupancy when visiting. Master may later promote appropriate player-known places as public map locations using verified cartography. A household's private room is not an open public attraction.
 
 | Subsite ID / atlas anchor | Layout, inhabitant, ordinary opportunity, conditional change |
 |---|---|
@@ -174,7 +174,7 @@ Recurring opportunities when actual organizer and time permit: open instrument t
 | Percival | 10 | 8 | 8 Last Cart | 0 |
 | Eamon | 2 | 5 | 1 Last Cart | 0 |
 | Damaris | — | — | 4 Three-Hand Trial (meal/service budget, not automatically coin) | 3 |
-| Total proposed | 50 | 55 | 25 maximum cash or actual service budget | 12 |
+| Total proposed | 50 | 55 | 35 maximum cash or actual service budget | 12 |
 
 For each recovery the actual whole-party award is from identified consenting individuals' owned cash. Mirror original Oswald 240 gp proposal remains provisional (no established purse ledger or authority; not simultaneously promised with this alternative). New 50 gp pool is economically bounded, independent work-oriented offer if the larger institution is not confirmed solvent; high-level party may decline/renegotiate or seek genuine sponsor, never punished. Mirror payment on intact clock handover, whole agreed fee even if only one action. Partial recovery terms agreed before departure, e.g. if actual payers agree designate up to 10 of agreed 50 for recovered identified tools and secured real relay, credited toward whole fee not extra. No reward condition on reflected people accepting a settlement. Pay cash only if actual payer means and consent support it.
 
