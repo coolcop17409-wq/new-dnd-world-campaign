@@ -1,56 +1,58 @@
 # Vathrune — The Sixth Flame
 
-**The adventure.** Get the false flame away from the thieves and recover the offerings already taken from the pilgrims.
+**The adventure.** An organized theft of ceremonial constructs is being used to terrorize pilgrims, rob delegations and undermine confidence in the Compact's ability to hold a safe gathering.
 
 Vathrune is the independent pilgrimage city on the northern Namarra coast where Tiamat is buried. [City map](../../../content/city-maps/vathrune.json) · [Regional lore](../../../world/politics/dragonborn-vathrune.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Zodan Irkesh.** Zodan trims the five lamps in Awning Square. A scrap of black wick stuck to his thumb burns with a sixth flame. A bronze guide steps off its plinth and turns to him, waiting for an order.
-
-**Ahmika Sagal.** Ahmika sees a bronze pilgrim climb down from its plinth. It steps around a child, kneels to a woman wearing a paper crown and draws a real sword.
+Zodan Irkesh notices a black wick producing an unfamiliar sixth-colored flame at Awning Square. A bronze procession guide leaves its plinth and obeys the bearer. At Five-Petal Court, Ahmika Sagal sees an armed guide clear a lane toward a visiting delegation whose leader never ordered it.
 
 ## Behind the trouble
 
-Vathrune belongs to the people who live around Tiamat’s burial precinct as well as to its visiting delegations. Resident wick makers supply the visiting lamp processions. The thieves stole bronze guides built to clear lanes after a long-ago crush. A newly forged sixth flame wakes them. The paper crown works only because its brim holds a stub of that same wick. Give the wick to another bearer and the guides follow the new bearer’s simple direction.
+The city's resident artisans once built bronze guides to direct crowds away from dangerous bottlenecks. A gang has stolen several and altered their command assembly using a new wick as the key. Its leader plans to divert a visiting delegation into a controlled lane, take its votive gifts and records, and sell a false account of the incident to a patron seeking advantage in Compact negotiations. The counterfeit flame is an artificer's device, not a new divine manifestation. Tiamat remains dead, the original five-flame observance has no central flame, and the Compact Assembly, resident council and tomb custodians retain separate authority.
+
+## People and competing interests
+
+Khalida Zekar wants pilgrims safe and the observance to continue if it can be conducted without danger. Zodan wants to clear his trade's reputation and recover the stolen wick supply. Ahmika wants her delegation safe and its documents recovered. The resident council wants control of its public streets, Compact delegates want a credible meeting, and the sworn tomb custodians will protect the burial precinct rather than follow outside commands. The gang's patron wants a rival delegation discredited; the patron may cut ties if evidence reaches the council.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### A bronze hand in the crowd
 
-Get the first pilgrim out from under a raised sword or let Tovu offer the guide an empty lamp. The guide moves aside for a child because it still carries its older duty to clear a safe lane. Watch which paper crown receives the next salute. Ahmika can stay with a targeted delegate, or follow the guide back to a market stall. A robber uses the uproar to steal a visiting household’s votive gift.
+Intervene in the bronze guide's attack, move the crowd through an alternate lane or trace the wick command to the person wearing the paper crown. Zodan can identify the oil and metal fittings; Ahmika can identify which delegation was targeted. Witnesses at the supply stalls and a discarded command stub independently point toward the wick makers' trade.
 
 ### The wick makers’ night
 
-Zodan recognizes the smell of the oil on the crown. Walk the night market from Wick Sellers’ Rise to the Potters’ Yard and meet the woman who folded it for her daughter. Stage a candlelit rehearsal with an empty suit, or follow a stolen consignment of votive figures through the harbor. Either route identifies the foundry. Returning the stolen gift lets its owners reveal that several separate processions have bought identical false crowns.
-
-During a rehearsal a visiting child trips. One bronze guide kneels and a second turns its sword outward to leave the child room. An elderly wick maker recognizes the posture from a real crowd crush. Let the party try an empty lamp and then a lit one in the rehearsal yard. Once the visiting bearers see which wick makes a guide turn, they can demonstrate the trick to their own processions without sending a child into danger.
+Follow the counterfeit wick through Wick Sellers' Rise and Potters' Yard, arrange a controlled demonstration of an inactive guide, or trace the missing votive crates from Waterside Stores. Discover the artisan who sold the altered command assembly and the gang's scheduled handoff. Obtain evidence of the patron's planned false accusation through a messenger or the stolen correspondence. The investigators can stop the gang early without waiting for the procession.
 
 ### Inside the foundry
 
-The crown mold hangs above bronze floor rings. The guides treat empty rings as open lanes. Thread those lanes, stage a procession of empty lamps, or fight the active guard while workers extinguish the others. The thieves can still make a sale among the delegates even if the foundry is taken. One attendant there saw the intended buyer collecting the household offerings at Five-Petal Court.
+In the foundry, reach the command molds through the service entrance or use the empty public delivery rings to enter with a witness. Workers know how to extinguish the control wicks but need protection from the active guards. Recover the master command, disable remaining guides and identify which stolen gifts have already been moved. The gang can still attempt a mundane theft if it has resources, not magically reactivate defeated guards.
 
 ### Five paths through the square
 
-The real procession meets at five separate loops. Let ward hosts hold individual lanes, challenge the crowned leader publicly, or move the false wick to a bearer who sends the figures home. The resident council can open the streets and visiting aides can move their own groups. Neither speaks for all the others. Catching the buyer saves the offerings already stolen. No one has to enter the burial precinct.
+Protect the actual procession lanes at Five-Petal Court, stop a handover near Inner Harbor Landing or expose the patron before the Compact Assembly. The resident council controls public access and the visiting delegations can change their own plans; a ceremonial wick grants no official authority. Return the stolen votive gifts and delegation records. A safely canceled procession is as valid as a successful public rescue.
 
-**If the party gets ahead.** Putting out the forged flame immediately stops all the bronze guides. The displaced pilgrims and stolen votive gifts can still bring the party after the traders, or the wards can handle that themselves.
+**If the party gets ahead.** Follow the counterfeit wick to the foundry, disable the master command, recover the delegation's people and property and prevent the handoff.
 
 ## Running the danger
 
-Ten-foot floor rings around the mold mark the old guides’ clearance lanes. A guide steps aside for a child. The crown’s wick is a physical object a rescuer can remove or extinguish.
+Treat guides as limited constructs with explicit command range, priority and duration. Their original crowd-clearing order can conflict with the stolen command, but no arbitrary mind reading. Prepare the foundry, its exits, actual 2014 construct profiles and any finite gang roster. The tomb's guards and access rules remain separate.
 
-**At play.** For a less experienced party wake one flying sword or one suit, with open rings to walk through. For a stronger party select several foundry defenders before entry; the inert procession is never a surprise army. Preserve the crowded lanes even when opponents change. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** The forged flame wakes the full rank when all five real lamps gather at Five-Petal Court. Individual guides can answer the false wick sooner.
+**If the party walks away.** The gang needs working guides, a command wick and a reachable delegation. Disabling any required component prevents that plan; remaining thieves can pursue only plausible mundane alternatives. The council, delegations and custodians act according to their existing jurisdictions.
 
 ## Afterward
 
-The bronze guides stop when the false flame goes out. Rescued delegations decide where their gifts will go. The deception never required access to Tiamat’s tomb.
+Recover people and property, demonstrate the counterfeit flame's origin and end the command-key operation. The political patron can be exposed through actual evidence or remain unidentified; no fabricated change to Compact obligations, tomb custody or the Vanquisher's authority.
 
-**Reward.** The visiting delegate offers 225 gp from the delegation’s escort purse to recover its people and votive gifts. Zodan’s five-cup lamp is a personal gift.
-
-Zodan gives a five-cup lamp he made to the people who recovered the real ones. Khalida will invite the bearers to walk beside her next time.
+**Reward.** A visiting delegate's proposed 225 gp escort purse needs confirmation of authority, available balance and rescue terms. Zodan may give his own five-cup lamp separately.
 
 ## People to play
 
@@ -62,32 +64,30 @@ Zodan gives a five-cup lamp he made to the people who recovered the real ones. K
 
 ## Life between adventures
 
-Zodan runs an evening guessing game at Awning Square by hiding familiar smells in covered clay lamps. On quiet nights he includes one lamp with nothing in it and enjoys the arguments.
-
-**Petition Garden.** Covered arcades give petitioners shelter while they wait for the council offices to open.
+Walk the colonnades, share pilgrim meals at Travellers' Well, learn wick making or sit in Envoys' Garden with visiting families. Khalida's work includes safe ceremonies and Zodan's reputation matters after the case is solved.
 
 ## Other adventures
 
 ### The Sixth Lamp Bearer
 
-Tovu notices an unlit lamp following the other five without a bearer. It belongs to a pilgrim caught in a well of shadow. Carry the lamp down into the dark or send a bright procession past to reveal the well mouth.
-
-The well lip sits beneath a market stall. Its spiral stair stops one pace above the trapped pilgrim. A flame seen from below throws the missing stair’s shadow into relief, wide enough for one foot at a time.
+A pilgrim disappeared into an unmarked well while his enchanted lamp continued along the procession route. Follow the lamp's tether to the well, secure a rescue line and address the collapsed masonry or shadow hazard that trapped him.
 
 ### The Harbor Guest
 
-A giant octopus rolls a large clay amphora up the beach and follows it into the shallows. A living diver is trapped in the air pocket inside; his bait pouch is snagged on the rim and the animal is trying to reach it. Tilt the vessel in shallow water without spilling its air, or lure the octopus away and let the diver work the jammed lid loose.
+An octopus is trying to reach a bait pouch caught on a clay vessel containing a trapped diver. Secure the amphora in shallows, distract the animal and open the jammed lid without losing the air pocket. The diver can explain the vessel's legitimate cargo.
 
 ### The Potter’s Handles
 
-Five handles on a glazed jug each open a view into a different guesthouse. A burglar is jumping through them. Switch the jug to an empty room to catch him or follow him through before the potter fires the glaze.
+A potter's jug contains five paired viewing apertures to specific guesthouse rooms. A burglar has learned to use one fixed passage. Identify the affected rooms, warn the hosts and intercept the burglar through an unoccupied aperture or ordinary doors; break or close the device safely.
 
 ### The Small Gods
 
-A toy maker makes a wish small enough to fit inside her own miniature shrine and shrinks when it comes true. The painted door opens only to a spoken invitation. Call through the window to find out what she wished for, or enter with a second tiny wish and take the hinges off from within.
+A toy maker's experimental miniature shrine has trapped her at reduced scale after an enchantment misfire. Speak through the window, find the maker's recorded invitation and release conditions, or enter by the documented access method. This is a mortal artifact, not evidence that a new deity granted a wish.
 
 ## Map and encounter references
 
 Five-Petal Court · Resident Civic Council · Awning Square · Compact Assembly
 
 2014 *Monster Manual*. [Animated Armor · p. 19](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L7387-L7523) · [Flying Sword · p. 20](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L25769-L25903) · [Giant Octopus · p. 326](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L28775-L28897)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

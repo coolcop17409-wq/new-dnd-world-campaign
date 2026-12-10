@@ -1,58 +1,58 @@
 # Waymeet — The Road That Walked Away
 
-**The adventure.** Get control of the walking mile and bring Waymeet’s occupied houses to a landing their residents can live with.
+**The adventure.** An enchanted road relic is dragging timber buildings toward a robber's hideout, threatening both lives and the Unbarred March's guarantee of open roads. Recover the relic and prevent opportunists from profiting from displaced households.
 
 Waymeet is the assembly town of the Unbarred March, a frontier republic whose founding charter keeps roads and common ground open. [City map](../../../content/city-maps/waymeet.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Whit Cobbett.** Whit feels the communal framing floor lurch beneath his boots. From its open doors he sees a timber-framed cottage slide past the Green Oak. The old woman in its doorway is still trying to shake out her rug.
-
-**Sybil Hext.** Sybil opens her kitchen door as her fenced garden slides into the road. Her neighbor has both hands on the gate, trying to hold it back. The stone doorstep stays exactly where it was.
+Whit Cobbett sees a timber cottage slide past Green Oak while its occupant still stands in the doorway. Sybil Hext watches her fence and garden frame move toward the road while its stone foundation remains fixed. Several old timbers bear the same faded construction mark.
 
 ## Behind the trouble
 
-Waymeet’s founders built timber frames that could be taken apart and raised again on common ground. A buried giant once stamped the original paths flat. His boot still draws each timber that touched its sole toward its missing iron shoe. Patch hung that shoe in her hideout to make lost valuables come to her. She did not know entire streets would follow. New stone houses stand still. Old frames carried to new plots pull in unexpected directions.
+An ancient road-building charm in a giant's iron shoe once drew marked timber toward a fixed construction site. Founders later reused some of those timbers in Waymeet's houses. Patch Crowfoot stole the shoe from a buried giant's boot near the stable road and activated it to attract marked valuable objects to her hideout. She did not realize occupied houses contain the same timbers. The charm pulls only directly marked material and attached structures within its established area, not entire roads or unmarked buildings. A land speculator sees a chance to buy abandoned plots, while residents fear losing rights under the charter if their homes are moved.
 
-**Patch Crowfoot, road robber.** She keeps an empty purse from her first robbery as a good-luck charm. Every road that walks away from Waymeet brings more people close to her door.
+## People and competing interests
+
+Whit wants people safe and reusable frames recovered. Sybil wants her household to retain its place and the road to remain open. Prosper Monton wants his land business protected; he can fund recovery but cannot promise plots he does not own. Patch wants stolen goods and escape; she may try to stop the charm when the damage exceeds her plan. Assembly members and watch volunteers disagree over how to preserve passage while resolving the displaced homes. A separate buyer may have encouraged Patch to target marked cargo.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### Catch the garden
 
-At Boundary Walk Fork the party can climb aboard Sybil’s moving garden, or keep their feet on stone and help people off. The old framing pegs all lean the same way. A new field gate stays still even when a house passes around it. Whit can mark one safe doorway. Blythe, the mapmaker, draws the route each house takes across her older street plan. The lines all point toward the stable road. A woman riding a moving house recognizes the community frame her family lost long before today.
+At Boundary Walk Fork, rescue people from the moving garden or cottage from stable stone ground. Inspect the marked timbers, follow their common direction or consult the framing records at Communal Framing Floor. Whit can identify unmarked structures that remain safe. Blythe's route survey and residents' sightings independently point toward the old stable road. Unpeg or cut marked timbers where feasible to stop individual structures moving.
 
 ### Meet the people who kept it
 
-Follow that frame to a row of houses riding the same timber, or trace the early peg marks across the Communal Framing Floor. Blanche wants to see her family’s old house again. The family living there rebuilt it after a storm. Asking both sides to take the frame apart saves it in pieces; leaving it whole offers a ride to Patch’s door. Either family knows the heel-shaped foundation only Waymeet’s oldest builders used.
+At Green Oak and the framing yard, meet households whose buildings contain reused marked beams. Compare genuine deeds, boundary records and witnesses before making assumptions about ownership. Blanche recognizes an old family frame now belonging to another household. Both can agree to recover it in pieces or seek compensation. Affected residents can clear the common road and refuse opportunistic purchases; they do not need the player to authorize routine assistance.
 
 ### Rob the heel house
 
-Patch keeps the shoe hanging over her mantel. One entrance is the robber’s kitchen, accessible on a passing house. The other goes through the boot toe from the old stable road, past a jelly grazing on the leather. Workers who remember assembling the giant frame can unpeg the wall instead of fighting through it. Find the shoe and the stolen heirlooms. Some goods belong to people who live along roads that no longer lead here.
-
-Above Patch’s kitchen hangs a door lintel covered in children’s height marks. Blanche has been trying for years to find the last mark her brother stood for. The family in the moving house added marks after hers. Once they see the whole sequence, either family can show how to lift the lintel out without bringing down the frame. Carrying it to the new landing gives both families a reason to visit.
+Follow the affected timber to Patch's hideout inside the buried boot structure off Brook Road Stables. Enter from the heel's ordinary kitchen passage, the old toe opening or a dismantled timber wall if structurally safe. Recover the shoe, discover its maker's release mark and seize any stolen cargo. A jelly in the old leather cavity is a distinct danger. Patch's buyer can be identified from actual receipts or a witness rather than an unexplained confession.
 
 ### The common mile
 
-Nail the shoe home from the heel or lay it in an empty field to lead the boot away from the Green Oak. Return the old streets, let willing neighbors move together, or save one moving orchard at the cost of a vacant frame. Catching Patch in the tree’s crown is possible while others steer, but optional. The first public meal afterward belongs in the spot Sybil chooses, wherever her garden ended up.
+Deactivate the shoe at its original socket or move it to a cleared staging field before breaking the connection. Return safe frames to their rightful households with actual labor and transport; decide the best route with affected residents. Present proof of theft and deceptive land offers at March Assembly Hall if desired. The assembly can protect common access or negotiate temporary placements, but cannot erase existing claims simply because a building moved.
 
-**If the party gets ahead.** Taking the shoe early gives the party the means to stop the boot. Ask where they use it and who is still riding the road. If they have those answers, stop the march at once.
+**If the party gets ahead.** Trace marked frames to Patch, remove or deactivate the shoe, rescue affected households and restore common passage. Settlement of plot disputes can occur separately.
 
 ## Running the danger
 
-The robber’s hearth is 20 feet above the boot toe. The old laces cross that gap. Stone doorsteps stay put; an old timber frame will shift on the next step even if it now belongs to a different house.
+Fix the relic's affected area, marked objects, movement rate, weight limits and release conditions before showing a consequential movement. Moving frames are hazards with exposed beams, unstable footing and clear stone refuges. Establish the boot's entrances, Patch's finite crew and any verified 2014 ooze before combat. No arbitrary new moving house appears to extend the story.
 
-**At play.** For a small party place one ordinary robber at the mantel and keep the jelly in a separate toe passage. A more capable party may face Patch as a bandit captain with riders on moving frames. Once set, the distances between frames change only when the boot steps. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** The boot takes a step toward its shoe when a timber from the old road is pegged to the ground. Whit can pause new work at his own floor once he sees the oak move.
+**If the party walks away.** The shoe pulls only while activated and within its specified limits. Patch may flee or abandon it once she realizes the damage. Residents organize clear lanes and safe lodging independently. Speculators can buy only through actual agreements, not automatic foreclosure after a disaster.
 
 ## Afterward
 
-A reshod boot settles. A boot led aside leaves some houses on changed plots. Returning a family’s frame and recognizing the home another family made inside it are separate choices.
+Stop the movement and account for residents and property. Rebuilding may take time; saved frames are not immediately rebuilt homes. The assembly's eventual protection of common passage or disputed plots follows actual decisions. A defeated or captured Patch need not be used to force the land dispute.
 
-**Reward.** Prosper stakes 200 gp of his own land-sale proceeds on saving the inhabited plots. Whit offers an evening at his bench to mend what the road carried home.
-
-Whit offers the floor and tools to mend anyone’s displaced house. Sybil sets the first meal at the spot where her garden comes to rest.
+**Reward.** Prosper's proposed 200 gp from personal land-sale proceeds must be checked against available funds and agreed rescue terms. Whit's voluntary repair work is distinct from a cash offer; no compulsory land transfer.
 
 ## People to play
 
@@ -64,38 +64,34 @@ Whit offers the floor and tools to mend anyone’s displaced house. Sybil sets t
 
 ## Life between adventures
 
-Whit offers a stool at the framing floor to anyone willing to whittle a crooked toy straight. The crooked ones go to a child who insists they travel faster.
-
-**Waymeet Market.** Farm families and traveling merchants set up along the approaches so people can pass through the middle.
+Join a raising day at the framing floor, practice at Watch Yard, trade at Waymeet Market or attend a public boundary walk. Whit teaches joinery, Sybil grows food and Prosper negotiates legitimate purchases independent of the crisis.
 
 ## Other adventures
 
 ### The Festival at the End of the Brook
 
-Blanche sees a festival tent reflected in a brook a week after it packed up. The performers still inside want out before the water dries. Enter by the reflection or walk the rain barrel holding their last exit upstream.
-
-The tent mouth sits just under the water’s reflection. The last performer holds the center pole from inside. Dip the full rain barrel beside it to give the performers a second exit before the brook uncovers the canvas.
+A festival troupe is trapped in a small reflected pavilion after its enchanted rain barrel was moved upstream. Trace the barrel, recover the fixed exit or enter the pavilion by its documented aperture. Help the performers resume their own itinerary rather than inventing an endless festival.
 
 ### Room to Pass
 
-Alphonse sees two rival racers vanish where a lane narrows to a finger’s width. The lane widens only for someone willing to let another person pass first. Race along its verge or send a matched pair in after them.
+A damaged experimental passage charm narrows a lane around two rival racers. Find the paired gate markers, stop the race and release the mechanism by its known two-person control. Provide an ordinary rescue route along the verge if the enchantment is disabled.
 
 ### The Dark Under the Oak
 
-A darkmantle has nested inside the Green Oak and swallowed a climber’s lamp. The trapped climber can still make it swing. Cross the branches by its rhythm or draw the predator toward a second lamp.
+A darkmantle nests in Green Oak and traps a climber in darkness. Use the climber's moving lamp and a second rope to reach him, or draw the predator toward an unoccupied branch. Clear the nest so the tree remains accessible.
 
 ### The Roadside Parliament
 
-Children offer a purse of buttons to deal with the troll under their toy bridge. The bridge is a joiner’s working model: at twilight a person can reach through its central arch to the real one. A missing child below the full-size bridge is using a troll mask to frighten off scavengers. Reach through the model to pull him out or go to the real arch and find what the mask has kept away.
+Children's working bridge model has a fixed twilight aperture to the full-size bridge, where a missing child uses a troll mask to frighten scavengers. Rescue him via the real arch or the model's documented opening; investigate the predator that blocked his climb.
 
 ### The Unfinished Mile
 
-A robber paved a short stretch of road with coins taken from passing travelers. Now the road demands a memory as a toll. Dig up the first coin under threat from its armed keeper, or let the road remember the story of its own making.
-
-The first coin lies under a milestone surrounded by nine loose stones. Each loose stone repeats a traveler’s memory. The armed keeper uses the loudest memory to mask his approach; listening from the grass lets a rescuer hear his footfalls instead.
+A robber's enchanted toll stones were made from stolen coins and take a specific memory from travelers who activate the charm. Warn travelers, recover the first coin or destroy the focus using its recorded release method. Identify the robber and return recovered coins; restoration of any memory depends on the fixed enchantment, not a vague moral lesson.
 
 ## Map and encounter references
 
 Green Oak · Boundary Walk Fork · Communal Framing Floor · March Assembly Hall
 
 2014 *Monster Manual*. [Bandit · p. 343](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420) · [Bandit Captain · p. 344](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9421-L9583) · [Darkmantle · p. 46](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L17611-L17715) · [Ochre Jelly · p. 243](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L46617-L46746)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.

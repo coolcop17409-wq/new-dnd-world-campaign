@@ -1,58 +1,58 @@
 # Veyrhold — The Irons That Marched at Midnight
 
-**The adventure.** Break Wolz’s hold on the cadets and let the willing recruits say what they want before the march.
+**The adventure.** A captain is abducting unwilling cadets to build a private company under the cover of state service. Expose his illegal recruitment before he can use a public military exercise to present his captives as volunteers.
 
 Veyrhold is the inland capital of the Veyran Commonwealth, built on both banks of the Veyr River. [City map](../../../content/city-maps/veyrhold.json) · [Regional lore](../../../world/politics/veyr-regional-security.md) · [Other adventures](#other-adventures)
 
+*DM-only unplayed revision. Existing campaign facts and accepted events take precedence; the new specifics below are conditional preparation.*
+
 ## Arrival
 
-**Florian Metz.** Florian wipes a boy’s slate clean. A boot with a familiar broken strap appears in wet chalk. He last saw the boy drawing that same boot before he went missing from the school.
-
-**Greta Hassel.** Greta hears marching after the horses are bedded down. Empty armor crosses Remount Court carrying a sleeping cadet. None of the horses will look at it.
+Florian Metz sees a missing pupil's familiar boot drawing appear on a bronze-framed muster slate at Westbank School. Greta Hassel independently sees empty armor carry a sleeping cadet across Remount Court after the horses have been bedded.
 
 ## Behind the trouble
 
-Veyr trains officers and engineers together. Captain Wolz can recruit through the Service Academy but cannot lawfully erase cadets from their households at Westbank School. He took the command plate from a retired helmed horror to move unwilling recruits at night. The academy once sent messages between a pair of bronze-framed muster slates. While the armor is near either one, a mark on one appears on the other. A cadet carried his pocket slate into the cell. Its mate hangs at Westbank. The mark now appearing at Westbank is a cadet drawing his father’s boot, the way he always did at school.
+Captain Wolz removed a command plate from a retired helmed horror and uses the construct to move unwilling recruits to a concealed academy holding room. The original paired slates relay markings while the armor is near one of them; a captive has a pocket slate and is signaling the school. Wolz hopes to present a well-drilled company as evidence of his merit and obtain a more powerful appointment. He recruits some willing students honestly, making it harder to distinguish his abuses. One senior officer is prepared to back the promotion if the demonstration succeeds, but has not necessarily approved the abductions. The Commonwealth's established military government and its history remain unchanged.
 
-**Captain Wolz, officer who commands the stolen armor.** He gives every recruit an engraved brass button and keeps a second button for each deserter. He calls that remembering their names.
+## People and competing interests
+
+Florian wants every missing pupil accounted for, not simply returned to his classroom. Greta knows stable routes and wants the horses and children safe. Rudek Vorst, a service instructor, believes voluntary training can offer opportunity and wants Wolz's abuses stopped. Wolz prizes advancement and believes his recruits owe him loyalty. The Service Directorate, Academy instructors, Central Command and concerned families have different interests and actual authority. Willing recruits may support Wolz's training while rejecting his coercion.
 
 ## Chapters
 
+These are connected situations, not a required order. A successful shortcut is a real success.
+
 ### The boy who drew a boot
 
-Florian knows the pupil who always draws the loose strap on that particular boot. Greta recognizes the strap from the old stable uniform; she once lent the boy her awl so he could repair it. Follow Greta and the horses’ reaction across Remount Court, or draw a return mark on the school slate. The cadet answers with the shape of the viewing stand. If someone outside signals when the viewing stand is empty, he can get one younger prisoner past the guard. He also says that some older cadets came willingly.
+Reply through the paired slate, trace Greta's stable sighting or ask families which pupils failed to return. Reach the holding room by the Remount Court maintenance route or a legitimate Academy visit. Free anyone reachable, identify the stolen plate's command marks and establish which cadets are being held. The paired slates are a communication channel, not an automatic tracking spell.
 
 ### A place in the company
 
-Enter the service yard as a sparring partner, come through the horse stalls with Greta, or wait at the Furnace Workers' Kitchen where recruited cadets eat without their officer. Wolz promises that skill will matter more than birth or accent. One veteran really did teach frightened pupils to defend themselves. One pupil wants to stay, one wants to leave with her brother. Let both have a say in how to reach the students locked below the ring.
+At Service Academy or Furnace Workers' Kitchen, speak privately with trainees who have different reasons for attending. Verify who volunteered and who was taken through testimony and enrollment records. A sympathetic engineer can identify the armor's original control system; the arsenal's retirement record gives the same information independently. Wolz may offer the player an instructor role or threaten to report interference, but cannot gain new authority through dialogue alone.
 
 ### The engineers’ trial
 
-At the Service Academy’s practice yard the command plate orders the armor across a sequence of obstacles. The engineer who designed the drill can bar one passage but will not turn her obstacle into a lethal trap for children. Use a public trial to draw the horror toward Remount Court, take the plate from Wolz during an inspection, or let the cadets win the confidence of their own sentries. They can hold a way out before the midnight march.
-
-The engineer offers a mounted cadet a choice of practice gates. At the first gate he must salute Wolz. At the second he can take his younger brother’s hand and walk away on foot. The lieutenant has been taught that everyone in formation volunteered. Let him see who gets barred at that second gate. He can dismiss his own sentries on the spot, even if he still refuses to arrest his captain.
+Enter the practice yard as a trainee, instructor's guest or through the established stable access. Recover the command plate during an actual exercise, contain the helmed horror behind a mechanical gate or defeat it using verified 2014 rules. The cadets can signal and use the route they know. Find Wolz's transfer orders, identify the officer expecting the company and preserve independent evidence before any hearing.
 
 ### When the cadets break ranks
 
-Wolz moves the remaining recruits toward Central Command under cover of a legitimate exercise. Confront him in the yard, defeat or divert the horror, or put willing cadets at the head of the column so they can lead it home. Showing where he exceeded his authority may turn the lieutenant. Taking the plate ends coercion; it does not entitle anyone else to decide which soldiers will volunteer in daylight.
+If Wolz still controls recruits, intercept his column at Parade Cross before it reaches Central Command. Otherwise bring the willing witnesses and transfer orders to the appropriate authority, or help the families secure the cadets without a public confrontation. Wolz may bargain, flee if he has a route, or resist arrest. Each recruit chooses where to go once free, subject to the actual laws and circumstances; no state institution automatically accepts the party's preferred outcome.
 
-**If the party gets ahead.** A direct theft of the plate stops the abductions. The prisoners below the ring can still be released and the older cadets can still decide what service means to them. If they are already free, do not stage a second forced march.
+**If the party gets ahead.** Use the slate or stable route to locate the cadets, seize the command plate and preserve transfer records. A successful early rescue need not become a parade battle.
 
 ## Running the danger
 
-A passage wide enough for one horse bypasses the reviewing stand. The command plate must be worn within the construct’s hearing to issue an order. The engineer’s gate can split the yard without trapping the cadets inside it.
+Set the holding room, practice yard, exits, finite guard roster and stolen plate's explicit effects before play. A helmed horror's actual 2014 abilities and defenses apply if selected; the plate is a local command mechanism, not a general power over constructs. Cadets are people with agency and do not become enemies merely by wearing uniforms.
 
-**At play.** For a small or low-level party field a guard or animated armor at the plate, with the unreached helmed horror on the drill track. For a high-level group the actual horror and veteran lieutenant can be on adjacent approaches. Determine its spell immunities before contact and retain them. [Prepare the actual encounter.](README.md#preparing-an-encounter-for-the-attending-party)
+[Prepare every actual encounter for the attending party.](README.md#preparing-an-encounter-for-the-attending-party) Candidate creatures are not established presences until committed at play. Use verified 2014 rules and actual party resources.
 
-**If the party walks away.** At the next midnight exercise Wolz moves the assembled recruits if he still commands the armor. Rudek can keep pupils who reach his school under shelter.
+**If the party walks away.** Wolz can present his company only with recruits, the planned exercise and access to command. Once his armor is disabled, he must use real personnel and means. Families seek missing pupils and instructors can suspend authorized activities. Witness intimidation requires an informed actor and actual opportunity.
 
 ## Afterward
 
-Taking the command plate ends the horror’s obedience to Wolz. Free cadets decide where they will go. Families can hear the warnings left on the old school slate.
+Release the captives and break the coercive recruitment scheme. Evidence may cost Wolz his appointment, implicate a knowing patron or be suppressed by a powerful official. The rescued pupils' safety and their choices are separate from any political victory.
 
-**Reward.** Rudek pledges 180 gp from his own officer’s savings for the return of his pupils. He gives it whether they agree to return to school or choose another life.
-
-Greta offers riding lessons on her own time. A freed cadet can bring a rescuer to meet the families who kept listening for their children at Westbank School.
+**Reward.** Rudek's proposed 180 gp from personal savings must be verified and agreed before offering it. The reward is not conditional on pupils returning to school or enlisting.
 
 ## People to play
 
@@ -64,32 +64,30 @@ Greta offers riding lessons on her own time. A freed cadet can bring a rescuer t
 
 ## Life between adventures
 
-Florian hosts a walk where each child names the river twice: once after what it carries, once after what it takes away. A visitor can participate or listen, without reporting a word to the academy.
-
-**Steps Bread Hall.** Steps Bread Hall bakes the morning loaves for the households below the academy.
+Attend a performance at Lantern Players' Yard, train at the Service Academy if admitted, share food at Steps Bread Hall or help repair at Bridge Carpenters' Shed. Florian mentors readers, Greta trains horses and Rudek teaches genuinely willing students.
 
 ## Other adventures
 
 ### The Arsenal’s Third Key
 
-Wolfram finds the spare arsenal key sticking out of an iron dog’s teeth. A thief has set it running laps between the arsenal and a waiting coach. Catch it at a jump or open the training gate onto the coach itself.
-
-The iron dog uses mastiff statistics, with a key clamped in its teeth. It follows the painted jump poles to the quiet coach yard. Wolfram knows a retired horse’s signal that makes it pause at the tallest jump.
+An animated iron training hound carries the stolen spare arsenal key to a waiting coach. Intercept it at its familiar jumps, redirect it through the training gate or catch the coach; expose the intended theft of a specific restricted shipment.
 
 ### The Furnace Choir
 
-A stoker hears his lost sister’s marching song through the furnace after the shift changes. A group trapped in a disused flue is singing in the intervals when the bellows stop. Shut the draft and listen from two openings to locate them, or enter above the hot work floor with a stoker who knows the old passage.
+Workers trapped in a disused furnace flue sing during pauses in the bellows. Shut down the draft safely, locate them from independent openings and reach the sealed service passage. Investigate the actual maintenance failure once the workers are out.
 
 ### The Empty Cistern
 
-A cadet jumps into a cistern on a dare and comes up in the reflection only. Lower a mirrored bucket or climb through the reflected service arch before the well cover swings shut.
+A cadet entered a cistern whose damaged reflection charm leads to a small maintenance refuge. Identify its matching aperture, secure the real well cover and recover the cadet via the fixed exit. The charm cannot duplicate a person or open an arbitrary portal.
 
 ### The Officer’s Last Bout
 
-A masked duelist has challenged three veterans and left each alive with a scorched hand. The fourth challenge is to a cadet. Take her place or follow the challenger to the forge where someone else is heating his blade.
+A masked duelist has injured veterans using a blade fitted with a concealed heat-producing enchantment and now challenges a cadet. Examine the previous injuries, trace the altered blade to its smith or intervene at the bout. Determine whether the duelist is settling a grievance or acting for a patron through evidence.
 
 ## Map and encounter references
 
 Westbank School · Remount Court · Service Academy · Central Command
 
 2014 *Monster Manual*. [Guard · p. 347](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L34256-L34382) · [Helmed Horror · p. 183](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35402-L35554) · [Mastiff · p. 332](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L42630-L42727) · [Veteran · p. 350](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L62921-L63081) · [Animated Armor · p. 19](https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L7387-L7523)
+
+Mapped names and candidate bestiary links are retained for source routing; verify access, interior details and selected profiles before activation. New interiors are prep, not new atlas pins.
