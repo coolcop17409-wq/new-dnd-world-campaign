@@ -5,10 +5,85 @@
   "mode": "scheduled",
   "pr_number": 84,
   "request_sha": "825c8ec3316fd2caeb67dd41b1f83482711fd3ae",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr84-8e7387ec",
   "started_at": "2026-12-10T15:46:52.633Z",
-  "claim_expires_at": "2026-12-10T16:16:52.633Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-10T15:49:13.215Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-10T15:49:13.215Z",
+  "tested_sha": "4266d0952e2dde6c597618ba4fde4889dbc93390",
+  "phase_commits": {
+    "claim": "fbbdb67a78174f5ea5d998a1b2bf563477ceadf3"
+  },
+  "summary": "Verified a bounded shops pass through Day462 11:00. Accepted state and all six market owners remain unchanged from verified coverage; no due reviews, unbound reviews, pending shops handoff or accepted owner effects. Lightweight market checks passed. Existing offers, custody, genuine draw provenance, review dates and per-consumer delivery conditions are preserved. No owner changes or gameplay advancement.",
+  "commands": [
+    {
+      "command": "python3 automation/sync_validate.py --scope shops",
+      "exit_code": 0,
+      "result": "PASS; findings=[], notes=[], affected_files=[]"
+    },
+    {
+      "command": "python3 automation/magic_shop_review_queue.py --campaign-day 462",
+      "exit_code": 0,
+      "result": "PASS; due_count=0; unbound_count=0"
+    },
+    {
+      "command": "git merge-base --is-ancestor 20d4a322654c3003a778104f8a507ac6f0e062c4 HEAD",
+      "exit_code": 0,
+      "result": "Request source commit is an ancestor of tested main."
+    }
+  ],
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "expected_branch": true,
+    "marker_only_diff": true,
+    "marker_request_sha_matches": true,
+    "source_commit_ancestor": true,
+    "definition_pin_matches": true,
+    "instance_pins_match": true,
+    "production_and_smoke_verified": true,
+    "claim_readback_verified": true,
+    "cooperative_writer": "IDLE at start and finish; no owner mutations and no cooperative lease required",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "pending_accepted_facts": 0,
+    "due_reviews": 0,
+    "unbound_reviews": 0,
+    "pending_shops_handoffs": 0,
+    "all_six_market_owner_blobs_match_prior_verified_pass": true,
+    "source_head_stable": true
+  },
+  "source_shas": {
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "request": "825c8ec3316fd2caeb67dd41b1f83482711fd3ae",
+    "definition": "a76f77750b5645a6a188800af1996fe3b80aea7e",
+    "config": "5152f771ba9a987e165e22df37bd76fbc2c8e755",
+    "profile": "3684026169db00997d665c5ff459a34f95464afe",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "activation": "ca16b9b63106b44025d193e69fac1b9e24363663",
+    "connector_bundle": "380d38506fcab776ef7f4c6bf816029de20f29d9",
+    "writer_lock": "323b4e6035def985e8fda19bf051e9275363a435",
+    "trackers/csv/magic-shops/dealers.csv": "9ba7a3d0281dbd6e53ed9aa85efac82fcc9ef075",
+    "trackers/csv/magic-shops/events.csv": "da8fba939bda20a38803f8722a1460139f897b51",
+    "trackers/csv/magic-shops/restock-candidates.csv": "b8addb036484432a00af18cf78a2ab69d04af3ec",
+    "trackers/csv/magic-shops/rules.csv": "75cd47483ee0f1dca3e5399f0048c66c3f7adba6",
+    "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c",
+    "trackers/csv/magic-shops/templates.csv": "3e6e3b2a3f760652bd473580d6435f257bf98fe0"
+  },
+  "owner_refs": [
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261206-01",
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261207-01",
+    "trackers/csv/magic-shops/dealers.csv",
+    "trackers/csv/magic-shops/stock.csv",
+    "automation/handoffs/results/shops/HANDOFF-D435-SHOPS-ELAPSED-DEALER-REVIEWS-001.json"
+  ],
+  "changed_owner_paths": [],
+  "blocker": null,
+  "next_trigger": "Existing earliest dealer review Day463, or a newly accepted relevant market commitment, owner-source change or shops handoff. Actual live-DM delivery remains gated by its original contact and discovery conditions.",
+  "limitations": "Current-cutoff market validation only; no new whole-catalogue source audit or claim of future maintenance completion. Generated local queue preview was not published; unrelated estate, character and quest audits were not run.",
+  "tool_notes": "Transient connector errors interrupted final runtime recheck and receipt publication. A fresh pinned openHot confirmed unchanged live state. Read-only git fetch and connector receipt read verified main still held this run's original claim before retrying publication; no owner effects were retried."
 }
