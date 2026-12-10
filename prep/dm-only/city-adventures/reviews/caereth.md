@@ -1,89 +1,85 @@
-# Caereth · Grand Adventure Review
+# Caereth · Grand Adventure Review — second revision
 
-**Run ID CITY-CHAT-REVIEW-20261210-001** · 2026-12-09 Pacific / 2026-12-10 UTC · Capital · Scoped DM-only reassessment of grand adventure, five independent adventures and selected city owners. No actual play, dice or fictional time advanced.
+**Run CITY-CHAT-REVIEW-20261210-001 · owner follow-up minimum 80, goal 90 · capital · scoped DM-only editorial preparation.** No accepted play, dice, fictional time, actual payment, ownership or shared political outcome changed.
 
-[Adventure](../caereth.md) · [Map](../../../../content/city-maps/caereth.json) · [Rubric](../../../../campaign/continuity/city-adventure-rubric.md) · [QDF-1](../../../../campaign/continuity/rules-quest-design.md)
+[Adventure](../caereth.md) · [Atlas](../../../../content/city-maps/caereth.json) · [full rubric](../../../../campaign/continuity/city-adventure-rubric.md) · [QDF-1](../../../../campaign/continuity/rules-quest-design.md) · [First revision evaluation](https://github.com/coolcop17409-wq/new-dnd-world-campaign/commit/f870b1eb746dbb5e98d3bac3688ec0ac57d96950). Previous carried-forward desk score 90.4 was not supported; independent baseline 41.2, first rewrite 68.4.
 
-## Evidence and source revisions
-
-Read root README → AGENTS → continuity README, actual full adopted rubric (645 lines), QDF-1 (297 lines), city register, architecture, scoped human-states/geography, city map district/location data, city cast, NPC registry/selected profiles, quests, recent session log and D404 original. Probes for scoped prep/adventure/review AGENTS returned 404. No evidence of introduction of this particular adventure in the inspected records; not a full historical recovery search. Preserve any later discovered player-known fixed facts. The active runtime was checked; no live write.
+## Evidence and source receipt
+Startup chain and actual full rubric (645 lines) and QDF-1 (297 lines) inspected in first pass; second pass reread current city files, relevant rubric scoring, QDF funding and ordinary-route, all map ward/location data, human-state politics, selected rules and accepted quest/NPC owners. D315 Defense closed paid2500, D386 frontier commission paid, D404 limited recognition, Elara's independent position, Halewood's separate completed helm/loan and scholarly collaboration preserved. OR-CR-CA-A/B OFFERED D314 UNACCEPTED exact 650/500 terms preserved. Exact D314 recovery-path probe returned404; regional owner and public quests substantiate status/terms, not every archive searched. No new Ossent reply/Veyr attack.
 
 | Source | Blob SHA read |
 |---|---|
-| Previous adventure | fd125928101f48e762ec5458adf5f579d3132a91 |
-| Previous review | 506c27037f262eb539936fabf4325de333abb524 |
-| Revised adventure | 0e495a0338b6082ccb4e1cc324ef01feb82e116f; commit 2fe1bfcc756986c9a41d91d870ecdb90a8a37177 |
+| First revised adventure | 0e495a0338b6082ccb4e1cc324ef01feb82e116f |
+| First review | 822ba840d5f3a7223ca728a2f09d92a6d35de5cb |
+| Second adventure (verified branch) | 74091429251856783857cd3bea2c81235cff71f3; commit e765b020e77366eafa5c3a61844ca91f75df70e9 |
+| Third adventure (main) | 7794b7840f1b4fe345d7d95f6ae39fb0c677344f; commit 0cce87014b8ddb4ae747c9afb4ed6de64e0ada23 |
 | Rubric | 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3 |
 | QDF-1 | 99bcf5baef4439dfa2440b1addf86c891f30f3b9 |
+| Atlas | 7a0c34b6379b72fc458b9fb9fa7a7c1d07186829 |
 | Human states | c5cb200adace97ee7d8ecba99e70ff96272c628e |
-| Map | 7a0c34b6379b72fc458b9fb9fa7a7c1d07186829 |
-| Architecture | 170cad3bba90dd0c31dbf82614d45851867a2bc3 |
-| Quest owner | f9b16d7e6143408552355c88eaaf9c51d75ac685 |
-| NPC owner | 7fdae53bef6be21709926b1f447b8f20feef6229 |
+| DM procedures | db690c3cfa61b3222a5e879b8c8a60f223ccc335 |
+| Economy | 8f03fce04e9d77d4f369c7484060fb97f9e68b48 |
+| OR-CR-CA regional owner | bc32428c6fb8a72dbdf9a4a0452bf181bcc90366 |
+| Public quests | f9b16d7e6143408552355c88eaaf9c51d75ac685 |
+| City cast | 40d766de4249277d5d6f37c9d0e3229ad82ab44e |
+| NPC registry | faf9f4c415acf79ae5cce24270fd16a7507a9165 |
+| Ruler | 04f0733ebd44e443029894db81db0949733dc1be |
 | Councillor | e10ae13a1f1835e34923c5a23d5f39510fb61fd8 |
 | Elara | ff7d688ec57973cbe5d15e44169d5031f27b38c2 |
-| D404 association original | 660d30b9cc1810c756b7b0761b6e9e1e48f627bb |
-| Selected ruleset | ca969553ad4d81b0358d69abd82a1345ecb5e88f |
-| City register | f2ef73577f08af68f3a2429cb93e323be0e96274 |
-| MM 2014 armor/sword | mirror commit 01b77a4f43acd1de2822250d1046f1a4d83334ec, bestiary blob ea2a16def25116746411fa1de80c346444228759 |
+| Halewood | 603f958aca8d17e8dc883f813a79746fdbec7825 |
+| Public schemes | ddf1c451d51b3adcfea254a565337a8bf6c0207b |
+| Private schemes | 056b967a2ee35cb1fb2f6913e9f0b4415c8352af |
+| Quest-delivery arcs | dae337f168d5c43798b5552de1f35e1752c4f030 |
 
-D315 Defense of Caereth closed and 2,500 gp received; D386 frontier commission paid. D404 limited recognition is not a seat/vote, merged property or blanket power to bind partners. Palace inbound circle leads to guarded reception; Elara's city house is not the manor. D314 heirloom and menagerie offers remain separate unaccepted offers. Ossent diplomacy and unresolved succession not altered. Existing cast names retained; new unnamed buyer motive, private geometry and finite scenario rules are editorial additions, not recovered history.
+2014 mirror pinned commit 01b77a4f43acd1de2822250d1046f1a4d83334ec: catalogue166cb5f9d971679acdc9746faf827065b5b36f22; MM ea2a16def25116746411fa1de80c346444228759; MTF acfdc49a791dda52bbc4907e66aae370406f6f94; VGM 096692c78697e6eb42fa2133565afca0a2a40baf; PHB 4652b6b159ccc19dc665d8e27137178bb23b7d3a; spells7e4ab1fb6e2961ed5d52cca76866b96946cf54b7. Direct records retrieved, relevant PHB grapples/mounts/visibility/falls/carry and spells, DMG object/XP/hazard sections read. No 2024 reprints or invented automated balance validation.
 
-## Independent before/after rubric
+## Before / after, full rubric
+Weight × rating /5. Ratings at reviewed design scope, not actual live G3 or unqualified capital certification. No 5 for volume; exceptional published-campaign-quality depth not demonstrated.
 
-Previous desk review asserted 90.4/100: naming locations was treated as keyed geography, a two-spur shortcut as grand adventure, and one hospice response as simulation. These claims lacked evidence. Score only the scoped material actually inspected; whole-city unreviewed coverage is UNVERIFIED, not extrapolated. Weight × rating / 5.
+| ID / dimension | W | Original /5 | First /5 | Second /5 | Second points | Evidence |
+|---|---:|---:|---:|---:|---:|---|
+| C01 Identity |10|3|4|4|8.0| War-divided families, Articles, cavalry and craft life, fortified terrain and distinct second masonry arc. |
+| C02 Geography |10|2|4|4|8.0| A–I tactical areas and physical alternate approaches; 16 ward visits, 36 atlas records including six regional/world; private interiors not official map survey. |
+| C03 Grand adventure |10|2|4|4|8.0| Riders multi-objective relic/pursuit/barrow network and independent Teeth upper/lower structural and monster network, each closure and intermediate gains. D315 remains closed. |
+| C04 Power centers |10|2|3|4|8.0| 11 centers/roles with motives, finite resources, restrictions, actual progression and communication; existing national/association/guild authority and knowledge preserved. |
+| C05 Agency |10|3|4|4|8.0| Original paired-spur early ending, remove curse/anchor/horn denial, physical exits/retreat; Teeth unload, negotiate, isolate or fight with independent results. No new required phase. |
+| C06 NPCs |8|2|4|4|6.4| Original ten named roles, established ruler/councillor/Elara/Halewood owner constraints, voluntary relationship opportunities and six named distinct work/rival roles with aims, means and limits. |
+| C07 Independent portfolio |8|2|3|4|6.4| Five existing titles expanded plus Mouth/Window/Cup/Open Field (nine local keyed packets with routes, opposition/objectives and endings), two protected offered regional arcs. Some intentionally short; not 15–25 major city adventures. |
+| C08 Encounters |8|2|3|4|6.4| Source-pinned MM/MTF/VGM profiles, mounted/grapple/object/curse, terrain, hazards, finite rosters/XP checks and side cards. Actual party/positions mandatory before reveal. |
+| C09 Living world |8|1|3|4|6.4| 11 conditional actor routes and existing scheme links, genuine shift/day/month progression prerequisites, distinct news and closure, ordinary calendar. No actual simulation fabricated. |
+| C10 Stakes/rewards |6|1|2|4|4.8| Explicit new original-role wage/cost/saving/pledge assumptions, V1 68 replacing unoffered220, R1 78 and eight bounded side offers, distinct milestones and ownership. Actual funds/consent not collected, prior 650/500 protected. |
+| C11 Immersion |6|2|3|4|4.8| 16 district activities, family rites, First Turning/Gathering Night/Long Vigil, ordinary work, relationships and competition. No forced event. |
+| C12 Execution |6|2|3|4|4.8| Scoped routes, keyed geometry, opponents and XP, exact source links, spell/object rules, reward and progression. Remaining activation checks labeled. |
+| Total |100|41.2|68.4|80.0|80.0| **Developed, requires improvement; owner 80 minimum reached at reviewed design scope. Capital certification HOLD.** |
 
-| ID | Dimension | Weight | Before rating | Before pts | After rating | After pts | Evidence and limitation |
-|---|---|---:|---:|---:|---:|---:|---|
-| C01 | Identity | 10 | 3 | 6.0 | 4 | 8.0 | Original vigil premise now grounded in hereditary claims, divided families, shared customs, cavalry and defense. Not a complete cultural survey. |
-| C02 | Geography | 10 | 2 | 4.0 | 4 | 8.0 | Named pins/20-ft arch replaced by connected A–E private layouts, exits and tactics. Atlas remains unchanged; no surveyed distances. |
-| C03 | Grand adventure | 10 | 2 | 4.0 | 4 | 8.0 | Four brief rescue chapters now separate pursuit, living rivalry, relic transaction and chamber expedition with intermediate gains. Several sessions plausible; not a proven months-long capital campaign. |
-| C04 | Politics | 10 | 2 | 4.0 | 3 | 6.0 | Buyer, veterans, cavalry, watch and court have different means and constraints. Whole capital faction network not verified. |
-| C05 | Agency | 10 | 3 | 6.0 | 4 | 8.0 | Original shortcut retained; horn denial, rival trade, physical alternate routes, partial closure, defeat/retreat. New contested mechanics held. |
-| C06 | NPCs | 8 | 2 | 3.2 | 4 | 6.4 | Existing names and voices expanded with bounded knowledge, independent motives, voluntary help/refusal and ordinary relationships. Shared profile promotion pending. |
-| C07 | Independent adventures | 8 | 2 | 3.2 | 3 | 4.8 | Five separate situations have routes, motives, terrain and endings; not capital-scale portfolio; profiles/funding held. |
-| C08 | Encounters | 8 | 2 | 3.2 | 3 | 4.8 | Moving interception, choke, public trial, dungeon geometry and two verified 2014 profiles; mount, capture and artifact mechanics unverified. No full tactical packet or G3 claim. |
-| C09 | Living world | 8 | 1 | 1.6 | 3 | 4.8 | Replaced vague recurring calls with physical horn/band prerequisites and responsive actors. Wider schemes and elapsed-time simulation not verified. |
-| C10 | Stakes/rewards | 6 | 1 | 1.2 | 2 | 2.4 | Concrete saved lives, custody and memorial consequences; unsupported 220 gp offer held, payer authority and available money missing. |
-| C11 | Immersion | 6 | 2 | 2.4 | 3 | 3.6 | Ordinary meals, garden, counters, horse training, craft and independent household life. Wider recurring calendar not audited. |
-| C12 | Execution | 6 | 2 | 2.4 | 3 | 3.6 | Front scene, actors, routes, clues, progress, endings and preflight labels. Actual roster, mechanics and funds not ready. |
-| **Total** | | **100** | | **41.2** | | **68.4** | **Incomplete campaign setting at reviewed scope; HOLD.** |
+Second +11.6, original +38.8. Capital minimum for certification remains90, all dimensions verified >=3 and C03/05/12>=4 plus stress/QDF gates. None rated5; a 36-record map, two major local designs, nine local side packets and two offered external-owner arcs are not a complete months-long capital campaign. Actual play and city-wide depth not verified.
 
-Capital requires 90+, every dimension >=3, C03/C05/C12 >=4; score, C10 and C12 fail, several tests and gates not passed. No city-level certification. Map contains 16 districts and 36 location records including regional/world entries; no assumption every pin is a keyed encounter. Scale targets are guidance, not quotas. Actual played experience is unverified.
+## Defects repaired
+Physical spectral horse uses verified Skeleton Horse, no extra charge/grab. Captain Wraith Warrior rather than Commander avoids invented summon and allows nonimmune psychic attacks; small party variant fixed before clues. Ordinary grapples/drag/mounts, object AC/HP, Remove Curse/Dispel/Antimagic distinctions explicitly defined. Not every veteran human survivor from eighty years ago. Added second independent fortification/masonry adventure with worker/neighbor/salvager objectives, flying predators, elemental worked-stone limit, actual structural cause and unloading bypass. Expanded side portfolio from concepts to finite sites, clues, foes, exits and local endings. Detailed district life and independent actor response routes. Funding bottom-up under QDF's original NPC private design allowance, not a real balance or payment; preserve actual earlier offers. No new faction conspiracy, mandatory ceremony, title, paperwork chain or replay.
 
-## Defects and repairs
-
-- “At each retreat call” did not specify caller, range, count, prerequisites or a way to prevent more abductions. Fixed physical horn custody, finite bands/targets and stop conditions; no recurring automatic capture.
-- “An empty suit turns toward a horn it can hear” relied on hearing without grounding it in the armor stat block. The verified 2014 armor uses blindsight, is deafened-immune, and has no mounted charge. Local enchantment triggers activation, not hearing; no assumed extra attacks or automatic transport. Both linked 2014 blocks checked; mounts, human opposition and artifact spell interactions still held.
-- The buyer and dawn trial had no means, motive or causal trigger. A finite relic transaction now has its own danger, intelligence, possible cancellation and consequences. No spare relic or forced chase.
-- “Return both spurs to his mount” was physically unclear. Return to captain's saddle pocket; all bands and horn denial support independent safety even if a spur is lost. Early closure preserved.
-- Original chapters mostly repeat freeing riders. New route choices change later opposition and safety through horn denial, relic recovery, yard protection and actual dungeon access. No compulsory reconciliation, hidden immunity, new gates after success or automatic NPC solution.
-- 220 gp purse lacked actual authority and net means. Retained as unoffered estimate with funding HOLD; no invented patron or retcon of any accepted offer. Stitched cover is voluntary mundane property.
-- Independent adventures now have physical sites, opposition, options and closure; coffin contradiction clarified, painted queen is fictional rather than new royal identity. No new shared conspiracy or claim all five are major campaigns.
-
-## T01–T12 desk stress tests
-
-| Test | Trace and outcome |
+## T01–T12 desk tests
+| Test | Trace and disposition |
 |---|---|
-| T01 | **Scoped PASS:** arrive at Cloth Scales or watch ordinary riding practice; Godfrey plays counters without mandatory incident. |
-| T02 | **Scoped CONDITIONAL:** ignore riders and choose Rosamund's distinct stage curse, move actor/light or fight sword. Main threat develops only through Piers/buyer and actual reports; side G3 held. |
-| T03 | **Scoped PASS; city UNVERIFIED:** choose Courtlock Repairs for ordinary fitting repair, exact address unknown; Upland Carters' Inn supports practical baggage decisions. No complete interior audit. |
-| T04 | **Scoped PASS:** cooperate with uninvited veterans; remount knowledge and voluntary help open one alternative; no compelled standard or military consent. |
-| T05 | **Scoped PASS:** confront a buyer with actual evidence; watch may act within jurisdiction. Oppose court access limits and appointment still governs; no invented emergency authority or automatic punishment. |
-| T06 | **Scoped PASS:** decline the contract, return to counters/supper/garden; reciprocal visits may be declined. Existing Elara relationships untouched. |
-| T07 | **Scoped PASS (design):** secure horn before dawn, trial cannot animate; use E or barricades and cut bands. Return both spurs early and end immediately. Artifact spell variant remains unverified, not assumed immune. |
-| T08 | **Scoped PASS (design):** buyer escapes and Piers refuses testimony; follow tracks B, scout D ramp or E; free all bands and deny horn. If all routes lost retreat is valid. |
-| T09 | **Scoped CONDITIONAL:** actual witnessed danger can prompt hospice relocation and Alban's drill suspension; Piers needs physical horn and access, buyer can flee, watch may solve without V. No month-scale scheme execution or remote outcome invented. |
-| T10 | **Scoped PASS:** both spurs returned ends muster; private life remains, Painted Queen/Last Dispatch independent. No forced sequel. |
-| T11 | **Scoped PASS (design):** witness→tracks→B→C discovers bands; D can be pursued for spur or bypassed. Different viable route Quentin→D→C, or horn denial and release. Player chooses real interception, approach and objectives. If genuinely clever direct success occurs, honor it. |
-| T12 | **HOLD:** political and local map anchors, D404 constraints, 2014 MM armor and sword verified; private routes authored. Mount/capture/hazard/object/spell interactions, actual encounter roster, funds, full city cast/schemes still missing. |
+| T01 | Scoped PASS: arrive at Cloth Scales, forge, ordinary drill or counters; no quest mandatory. |
+| T02 | Scoped design PASS: decline Riders, pursue Teeth/Window/Cup independently; actual offers still need preflight. |
+| T03 | Scoped PASS: choose unknown ward, actual pane repair at Lantern & Lens or packing at Upland Carters' Inn, both have purpose/access; unplaced shop addresses remain unknown. |
+| T04 | Scoped PASS: veterans' voluntary help or legitimate salvage claim, no compelled salute or political endorsement. |
+| T05 | Scoped PASS: report actual buyer violence to watch; oppose policy through actual competent officials, no new Assembly seat or emergency authority. |
+| T06 | Scoped PASS: garden reading, meal, counters, scholar visit or friendly competition; visits can be refused. |
+| T07 | Scoped design PASS: Remove Curse individual band/person or cut anchor/deny horn; returning both spurs early ends; Teeth unload then isolate worked gallery or negotiate if Terran possible; no new obstacle after success. |
+| T08 | Scoped PASS: lost buyer/Piers clue → physical tracks B, ramp D or E; free bands without second spur. Teeth blocked lower stair → I and alternate maintenance approach if feasible or retreat. |
+| T09 | Scoped design PASS: actual warnings/actor means can halt drill, evacuate/seek aid, cancel trial or solve independently; conditional weeks/months normal work and existing schemes; no adjudicated offscreen result. Actual elapsed-time simulation unverified. |
+| T10 | Scoped PASS: end muster, retain ordinary life and separate Teeth/side opportunities, no resurrection or mandatory sequel. |
+| T11 | Scoped design PASS: witness→tracks→B/C vs groom→D/C, real physical choices and opposition; horn denial/curse shortcuts honored. Teeth hoist stop then H maintenance or G nests, meaningful safety/seam choices, staff perform ordinary repair not forced entire solution. If staff actually solve, close. |
+| T12 | Conditional/HOLD certification: selected exact 2014 rules and sources, established politics/geography, finite candidates, XP and economic designs reviewed; actual attending party, precise chalk pit/travel, new nonstandard interactions and protected prior-offer funding/shared registry integration need verification. No live G3 or whole-capital pass. |
 
-Regression fixes after desk trace: removed hearing-dependent activation, automatic PC capture and arbitrary daily abduction; buyer's trial requires real horn; no re-tethered band without physical action; lost spur no longer blocks rescue. Tests are hypothetical analysis, not actual rolls or playtests.
+G1 scoped pass for two major and nine local independent designs. G2 prepared alternatives and prospective funding, actual delivery conditional on real situation and payer consent. G3 candidate mechanics/source packets ready for party-specific activation, not actual live verification. No rolls or playtests.
 
-## Gate disposition and Master Review handoff
+## Third quality pass — no inflated rating
 
-G1 scoped PASS for revised grand design. G2 CONDITIONAL for natural unpriced entry/ordinary life; consequential paid adventure HOLD pending credible funding and delivery preflight. G3 HOLD for actual attending party, roster, hazard, mount and capture mechanics, artifact interaction, custody and reward. Recalibrate only before first committing clue using actual resources and 2014 selected rules. Side concepts have their own unresolved gates. C03/C05 design improvement is not certification.
+New six recurring named local roles (Maud, Ivo, Agnes, Edric, Tilda, Owen) with separate aims, firsthand knowledge limits, actual means and relationship follow-through. Original funding IDs mapped once. Proactive apprenticeship, family remembrance and shared riding opportunities do not require emergencies. The Open Field adds a three-situation civic/social arc with competing legitimate aims, permission and safe competition, real alternative venues, refusal and repeat opportunities; no criminal conspiracy, compulsory reward or fight. Painted Queen adds a separate wonder/art result and explicitly protects the sole exterior foyer with known isolation risk before entry. Old duplicate summaries now point to one detailed packet.
 
-Master Review dependencies: confirm any additional accepted Caereth evidence before introducing new details; consider registering/promoting the buyer and existing cast through shared private owners, with independent schemes where warranted; verify public atlas anchors separately from new private interiors; build capital-wide independent portfolio and living-city depth; source actual vigil purse and authorization or negotiate affordable terms; finish relevant creature/scene mechanics before play. Update shared register and indexes only through Master Review. No other city or owner edited except temporary cooperative writer metadata; no migration/CI or live-play validation claimed.
+Repeat T02/T06/T07/T09/T10/T11: decline Open Field, solve with feasible alternate venue, negotiate a slot or honor refusal; owner and participants independently act or stop, no forced later crisis. Painted Queen intact foyer/linked interior route remains optional, breaking foyer needs actual egress solution; no automatic injury. T12 remains conditional. Strengthens C05/06/07/09/11/12 at 4/5; still no demonstrated exceptional published-campaign depth. Third score **80.0/100**, all twelve 4/5, capital certification HOLD.
 
-Next review: Master Review shared scope, or first actual compatible Caereth approach requiring verified G2/G3. No new recurring tasks or campaign checkpoint.
+## Toward 90 and coordination
+Feasible second-pass improvements implemented rather than recommendations alone. Still short of published-capital scope: more deeply interlocking long arcs, independent major expeditions and dungeons, actual recurring cast/schemes, individual interior density and diverse civic occasions, cross-city originality and actual play evidence. No unsupported 5. Master Review owns global register/delivery/cast/scheme synchronization, coordinate secondary arc and eligible side hooks from this owner; reconcile new private role IDs before introduction. No duplicate actor or shared CSV write. Existing city-caereth unintroduced per read; no new reveal. Master review file probe404, current shared index handled by master; no cross-chat acknowledgement claimed. Protect D314 terms despite historical funding gap; exact pit route remains narrow live preflight. Second pass was committed/read back on an isolated branch during competing writer leases. Third pass published on main under a freshly acquired exclusive scoped lease; no concurrent city changes overwritten. No campaign time/resources, other city or accepted event changed.
