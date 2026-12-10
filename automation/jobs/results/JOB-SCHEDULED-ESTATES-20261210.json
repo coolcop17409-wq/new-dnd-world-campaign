@@ -5,10 +5,148 @@
   "mode": "scheduled",
   "pr_number": 82,
   "request_sha": "3320041754e3c93445b361717d6611f507677ee4",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr82-770435d2",
   "started_at": "2026-12-10T11:49:24.291Z",
   "claim_expires_at": "2026-12-10T12:14:24.291Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-10T11:50:20.985Z",
+  "tested_sha": "ef8b8972474d9c20cef68008bb1c9e79cfb49cac",
+  "phase_commits": {
+    "claim": "083be2705da8fc20832a9fbbfbbe6e06dedb634c"
+  },
+  "commands": [
+    {
+      "command": "python3 automation/blackthorn_operations.py",
+      "exit_code": 0,
+      "output_sha256": "32649599b9fb6d2f73c93db2072371799b91587efc5d4f045431ce5353002cdc",
+      "result": {
+        "status": "PASS",
+        "event_count": 1716,
+        "findings": []
+      }
+    },
+    {
+      "command": "python3 automation/estate_ledger.py",
+      "exit_code": 0,
+      "output_sha256": "b7762a887a158c6ea55615b98be8f7ac470d748eb16027eb150379ce72e538e3",
+      "result": {
+        "status": "PASS",
+        "event_count": 8935,
+        "findings": []
+      }
+    },
+    {
+      "command": "python3 automation/blackthorn_tax.py",
+      "exit_code": 0,
+      "output_sha256": "e87ee44f99f94ac8e64a91da64faefaf31252c80e1ac42df243ee30b5dedfeee",
+      "result": {
+        "status": "PASS",
+        "posted_count": 0
+      }
+    },
+    {
+      "command": "python3 automation/tracker_validate.py",
+      "exit_code": 0,
+      "output_sha256": "fad86dbee21fb0d4afb035eb48c91f3d63adc693651cbe80e34f676a6e9b4df0",
+      "result": {
+        "status": "PASS",
+        "findings": []
+      }
+    },
+    {
+      "command": "python3 automation/routine_accruals.py --closed-through-day 461",
+      "exit_code": 0,
+      "output_sha256": "abe8647fca307d783513c1a4acf8297aa0dfae2310a0705418710f2410caf8b6",
+      "result": {
+        "status": "PASS",
+        "event_count": 0,
+        "conflicts": [],
+        "last_closed_day": 461,
+        "closed_through_day": 461
+      }
+    }
+  ],
+  "summary": "Verified the existing seven-account coverage through Day461 close and Day462 11:00. All69 current order references resolve; operations, ledger, tax, trackers and closed-day accrual preview pass. No newly elapsed interval, changed estate source or unposted eligible transaction found. Original outcomes and partial handoff dependencies preserved; no owner, cash, stock, time or draw changes.",
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "marker_only_diff": true,
+    "request_sha_matches_marker": true,
+    "definition_pin_matches": true,
+    "production_activation_verified": true,
+    "instance_pins_verified": true,
+    "source_commit_ancestor": true,
+    "prior_result_absent_at_expected_head": true,
+    "claim_readback_verified": true,
+    "cooperative_writer": "IDLE at start and finish; no owner mutation batch or lease needed",
+    "live_revision": 0,
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "pending_count": 0,
+    "closed_day": 461,
+    "partial_day": 462,
+    "partial_minute": 660,
+    "estate_accounts": 7,
+    "open_order_references": 69,
+    "missing_order_references": 0,
+    "live_head_unchanged": true
+  },
+  "source_shas": {
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "request": "3320041754e3c93445b361717d6611f507677ee4",
+    "definition": "839be88d20ad5f2412e92fd4e9111d8fa97e0a9f",
+    "config": "5152f771ba9a987e165e22df37bd76fbc2c8e755",
+    "profile": "3684026169db00997d665c5ff459a34f95464afe",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "activation_smoke": "fc3b3ea7cbaabc00166a58fbdb0aa5d940764369",
+    "live_head": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "writer": "94a5173d28f9d7422ea6b8885579edd445ec34ec"
+  },
+  "incremental_review": {
+    "command": "python3 -m automation.domain_watermarks",
+    "status": "UNCHANGED_VERIFIED",
+    "domain": "estates",
+    "prior_verified_estate_run": "JOB-SCHEDULED-ESTATES-20261209",
+    "scope_diff": "No changes since prior estates tested commit in estate journals, property schedules, estate economy rules, estate handoffs or accepted runtime state. Reused unchanged source context; independently rechecked all69 referenced orders and actual replay outputs."
+  },
+  "handoffs": {
+    "reviewed": [
+      "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
+      "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001"
+    ],
+    "preserved_terminal": [
+      "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001"
+    ],
+    "related_preserved": [
+      "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001"
+    ],
+    "outcome": "No new eligible step at this cutoff. Existing partial statuses are not completed or replayed."
+  },
+  "owner_refs": [
+    "data/estate/README.md",
+    "data/estate/operational-checkpoint.csv#D462-1100-FIELD-DESK",
+    "data/estate/operational-checkpoint.csv#D462-EST-PORTFOLIO",
+    "data/estate/routine-accrual-meta.json",
+    "data/estate/events.csv",
+    "data/estate/blackthorn-operations-events.csv",
+    "reports/estate-ledger.json",
+    "reports/blackthorn-operations.json"
+  ],
+  "remaining_dependencies": [
+    "Day462 afternoon: witnessed dry/wet loaded Seat threshold retest after bedding settles; do not perform at11:00.",
+    "Day462 remaining shifts, storage nights, evening placements and Fort return are not yet elapsed.",
+    "Day463 buyer pickup and original finite orders; Day464 earliest Silverward reply receipt; honor actual later service dates.",
+    "Existing carrier, mineral, cart-route and insurance dependencies remain limited to their documented authority and evidence."
+  ],
+  "limitations": [
+    "This is a bounded no-change estates pass, not completion of ongoing mandates or historical migration checks.",
+    "Existing partial handoffs remain partial; no new delivery, consumer ACK, collection or survey permission inferred.",
+    "Local generated verification reports were not published because owning data did not change."
+  ],
+  "changed_owner_paths": [],
+  "blocker": null,
+  "next_trigger": "Accepted campaign time advances beyond Day462 11:00, or evidence changes an operational prerequisite. Preserve original rolls, order dates, and partial handoff dependencies."
 }
