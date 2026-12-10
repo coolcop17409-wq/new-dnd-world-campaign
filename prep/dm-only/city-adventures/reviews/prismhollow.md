@@ -1,52 +1,66 @@
-# Prismhollow · editorial review
+# Prismhollow · Grand City Adventure editorial review
 
-[The Burglar on the Other Side of the Glass](../prismhollow.md) · [City map](../../../../content/city-maps/prismhollow.json)
+**Run ID CITY-CHAT-REVIEW-20261210-001 · 2026-12-09 Pacific / Dec 10 UTC · DM-only unplayed desk reassessment.** [Adventure](../prismhollow.md) · [Atlas](../../../../content/city-maps/prismhollow.json). Federal seat/capital of Glass Warrens, not of Open Table Accord; 90+ required. Prior worksheet self-score 90.8/100 not supported by its citations. No actual rolls, events, time advancement, quest acceptance, reward, or live state change.
 
-Previous edition’s weighted desk score **90.8/100**. Rubric target **90**. Actual play and encounter balance remain to be observed.
+## Sources reviewed and pins
 
-**Why here.** Public demonstrations in the Glass Warrens reveal optical patterns to rivals. The copies of apprentices who created those patterns now have their own work to protect.
+Mandatory startup README 3119692103b9c88557e82b32344efbb16d8890f2, AGENTS 4272faf801f42cb50e9aa60d861e6f10a2b16f81, continuity readme 9163f48bbe832e8a88919e47e1ad40008eeabfb4 (mutable lease). No scoped AGENTS in prep/dm-only, city-adventures or reviews (404). Full adopted rubric 3f0f148e21b1e3fc25e3300f72f6dfb1b86be2d3; QDF-1 99bcf5baef4439dfa2440b1addf86c891f30f3b9; architecture 170cad3bba90dd0c31dbf82614d45851867a2bc3; city register f2ef73577f08af68f3a2429cb93e323be0e96274; ongoing protocol ad28a10d83c8c075e583d6a63c55cfbbb3628a5e. Old adventure 271cd2d163e594efe2025198ac1cf2bd6da9d2f8, old review 83916314e71ae85e086aacf1d14ce43b600e44ce. Atlas b5e1615b26290c0adf34f7a5b50e7d844c340de9 (10 districts, 11 pins); Accord 5c76f89d9a1b2c93e76b49709b3901da297f548e, geography 50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d, magic/trade 8d7040b204ed52986fa456b8606767a34b2b78d8. City cast 40d766de4249277d5d6f37c9d0e3229ad82ab44e: seven exact names preserved; private NPC guide b24d0e977e6bb964b1fd0328cefb4fdcb42c258b; public/private registries faf9f4c415acf79ae5cce24270fd16a7507a9165 / c6bbea788e642cae4acdd492ad3e2246b5fb7a83 and schemes ddf1c451d51b3adcfea254a565337a8bf6c0207b / 056b967a2ee35cb1fb2f6913e9f0b4415c8352af (no matching city entries).
 
-**Natural session breaks.** A witnessed theft; supper or a bargain with the copies; the public sale of the sky piece.
+Rules 8d695de1c085ccfcc1376206ba9e439e23d6e0a8; DM procedures db690c3cfa61b3222a5e879b8c8a60f223ccc335; travel 235bfeece3111e79105a94f5e93c44f04650fd36; economy 8f03fce04e9d77d4f369c7484060fb97f9e68b48; selected ruleset ca969553ad4d81b0358d69abd82a1345ecb5e88f; activation ca16b9b63106b44025d193e69fac1b9e24363663. Actual pinned 2014 MM/PHB/DMG source records inspected at 01b77a4f43acd1de2822250d1046f1a4d83334ec, blobs ea2a16def25116746411fa1de80c346444228759 / 4652b6b159ccc19dc665d8e27137178bb23b7d3a / 3677ede9c7db3f7718f954501a850f8fc30a08e4. Source links in adventure. Inspired by adopted city register, no copied plot or new mechanics from Strixhaven.
 
-**Shortest route.** An early recovery still leaves makers who need to decide which side of the glass to live on.
+Accepted-play scope: live current 93cc728a85407c96ed2e9781b33f2cde1c2d4972 and coverage bddb93c886db96d708dceddb158ad719598b07c7 at D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001. Recent log 8ac90b706b183f8e11534511c743e763695e7bf9; quests f9b16d7e6143408552355c88eaaf9c51d75ac685; NPCs 7fdae53bef6be21709926b1f447b8f20feef6229; searched contents for city/state and names, no matches. Connector code search returned no results, not proof of absence from archives. City register identifies prep as unplayed. No city-specific accepted play located in scoped evidence; check actual original if older contact/terms surface. D416 Astronomer's Fall is unrelated and closed, used only for ordinary-route lesson.
 
-| Dimension | Prior rating / 5 | Evidence in this edition |
-|---|---:|---|
-| C01 | 5 | **City identity and worldbuilding.** Public demonstrations in the Glass Warrens reveal optical patterns to rivals. The copies of apprentices who created those patterns now have their own work to protect. |
-| C02 | 5 | **Geography and explorable locations.** West Demonstration Hall · Pattern Library · Ridge Observatory · Upper Glass Furnaces |
-| C03 | 5 | **Grand adventure.** Recover the observatory’s stolen sky piece and bring the people on both sides of the glass to a choice. |
-| C04 | 4 | **Politics and competing powers.** [Meet the other makers](../prismhollow.md#meet-the-other-makers) |
-| C05 | 5 | **Player agency and branching design.** An early recovery still leaves makers who need to decide which side of the glass to live on. |
-| C06 | 4 | **NPCs and relationships.** Roxane Virel, Tibbet Pendrell. [The burglar’s public auction](../prismhollow.md#the-burglars-public-auction) |
-| C07 | 4 | **Independent adventure portfolio.** Applause in the Furnace, The Maker’s Left Hand, The Walking Observatory, The Garden of Failures, Noon on the Moon. |
-| C08 | 5 | **Encounter and dungeon design.** A crank turns the ring of gallery mirrors. A person at the crank can cover one crossing while an ally is on the floor. A shuttered or misaligned pair offers no route uphill for either burglar or pursuer. |
-| C09 | 4 | **Living world and simulation.** At the next clear moonrise, unpaired domes turn apart. Anyone between them can cross only along a sightline still held open. Oswald can cover windows people have not agreed to share. |
-| C10 | 4 | **Stakes, rewards, and consequences.** [Afterward](../prismhollow.md#afterward) |
-| C11 | 5 | **Immersion and everyday life.** [Life between adventures](../prismhollow.md#life-between-adventures) |
-| C12 | 4 | **DM execution readiness.** [Running the danger](../prismhollow.md#running-the-danger) and the linked party preparation procedure. Exact lineup is set at play. |
+## Defects and repairs
 
-## Stress tests
+- “Behind the trouble” implied clock absence sustains passage while “A street of their own” and “Afterward” implied automatic restoration and reunification. Split synchronization, catch and finite reserve; ordinary closure, misalignment, depletion and reinstatement have distinct consequences; actual local/ward verification held. No arbitrary doubling of currency or forced merger.
+- “A burglary in full view” conflated washer image and real copy; runner now carries already transferred piece; matching physical mount, witness and survey independently reveal real route. “The burglar's public auction” gave no vault/custody/cause for buyer, frame or blank: Y supply node, buyer's independent test, preexisting V vault and alternate R/L approaches. No compulsory auction.
+- “Gargoyles hunt by what paired mirrors can show them” lacked optics/senses, implied construct substitution. Actual MM elemental darkvision/flight, mirrored viewing arc physically occluded, ordinary darkness not blindness; no supernatural targeting. Fixed local positions, cover, screens, actions, alternate routes; actual party G3 required.
+- Quibble had a joke but no finite means or decisive objective. Added one key/runner/prospective buyer and precommitted bounded guard group; voluntary surrender, lethal confrontation, early capture and genuine escape/defeat. Supporting NPCs can secure shutters, not prescribe a complete raid.
+- Side adventures retained but expanded into furnace containment, extortion/heist, survey/fault, wonder pursuit and eclipse exploration. Unique leads, site layouts, distinct gains and genuine closure; no universal conspiracy or repeated compulsory rescue.
+- 240 gp exhibition purse unsupported. Preserve provisional unoffered amount, bottom-up authority/liquidity card and noncash gains, full agreed reward on early return; no invented patron or clerical quest.
+- Regression repairs during tracing: originally lost runner or missed auction meant no route; added independent real ring survey and physical V3 search, M1 broad/M2 service paths. Without key, reachable ordinary shutter/catch still works; depleted charge is real failure, not reset. Without grinder testimony, original/child/new work can show divergence but cannot speak for another person. Re-tested in T07/T08/T11.
 
-**T01 · Arrive without a job.** Use the ordinary stop with a resident at West Demonstration Hall.
+## Weighted rubric
 
-**T02 · Ignore the principal story.** Open [Applause in the Furnace](../prismhollow.md#applause-in-the-furnace) on its own. At the next clear moonrise, unpaired domes turn apart. Anyone between them can cross only along a sightline still held open. Oswald can cover windows people have not agreed to share.
+Rating / contribution = weight × rating / 5. Scoped adventure and available city support, not verified whole capital. Ratings 4 are strong scoped design; no 5 awarded merely for amount. Score weights validated to 100 and 12 dimensions.
 
-**T03 · Choose an unexpected place.** Use the mapped stop under [Life between adventures](../prismhollow.md#life-between-adventures).
+| Dimension | Weight | Before rating / points | After rating / points | Evidence |
+|---|---:|---:|---:|---|
+| C01 Identity | 10 | 4 / 8.0 | 4 / 8.0 | Optical premise and Accord lore strong, limited lived context. Shared tests, inherited tools, supporting labor, federal sovereignty materially shape conflict. |
+| C02 Geography | 10 | 2 / 4.0 | 3 / 6.0 | Four pin names, no real routes or interiors. Eleven pins actionable, physically connected H/L/Y/R/M/V and side-site keys; capital atlas breadth lacking. |
+| C03 Grand adventure | 10 | 2 / 4.0 | 4 / 8.0 | Four sketches, no substantial pursuit, vault layout or villain endpoint. Seven distinct situations with intermediate wins, pursuit, heist/battle, discovery, optional settlement; not whole capital months. |
+| C04 Politics | 10 | 1 / 2.0 | 3 / 6.0 | Sponsor and buyer without authority or independent schemes. Federal/local powers, sponsor, buyers, custodians, reflected makers and thief have bounded means and responses; wider politics missing. |
+| C05 Agency | 10 | 2 / 4.0 | 4 / 8.0 | Early win stated but no robust routes or lost clue treatment. Direct R raid and H/Y/L route, alternatives, failure, early recovery, retreat, consent and lawful magic. |
+| C06 NPCs | 8 | 2 / 3.2 | 4 / 6.4 | Three voices; thin remaining cast. Seven retained names, differentiated ambitions, knowledge, limits, recurring nonquest ties; shared profiles pending. |
+| C07 Independent portfolio | 8 | 2 / 3.2 | 3 / 4.8 | Five sketches, repeated rescues, only two small tactical details. Five separate keyed situations with distinct aims/opposition/closure; not capital breadth. |
+| C08 Encounters | 8 | 2 / 3.2 | 4 / 6.4 | Generic crank and gargoyle, no detection or tactical map, type confusion. Source-checked 2014 opposition, geometry, routes, cover, tactics and exits; actual party/local effect G3 pending. |
+| C09 Simulation | 8 | 2 / 3.2 | 3 / 4.8 | Moonrise without finite time/resources, shallow motives. Conditional charge/time/weather, actors' finite actions/stop conditions and knowledge routes; shared scheme ownership pending. |
+| C10 Stakes/rewards | 6 | 2 / 2.4 | 3 / 3.6 | 240 gp unsupported; universal residence ambiguity. Recovery, safety, livelihood, individual choices, funding card and provisional fee; paid G2 remains held. |
+| C11 Everyday life | 6 | 2 / 2.4 | 4 / 4.8 | Constellation joke and garden. All 11 locations have activities, genuine personal interactions, work/quiet culture. |
+| C12 Execution | 6 | 2 / 2.4 | 3 / 3.6 | Links only, uncertain apparatus, no full packet. Discovery/terrain/state/activation cards and source pins; effect, funding, actual party and broader cast gaps. |
+| **Total** | 100 | **42.0** | **70.4** | +28.4; prior 90.8 not accepted. |
 
-**T04 · Help an unexpected party.** [Meet the other makers](../prismhollow.md#meet-the-other-makers) gives the party a potential ally whose interests differ from their own.
+Before below 60 primarily worldbuilding; after incomplete campaign setting (60–74.9). **HOLD**: below 90 (also below 85), C12 3 fails minimum 4, though each post dimension ≥3 and C03/C05 4. Critical mechanic/reward/whole-city coverage gaps. This is an editorial judgment, not playtest or certification.
 
-**T05 · Oppose someone powerful.** [A street of their own](../prismhollow.md#a-street-of-their-own) follows a public or personal choice with independent consequences.
+## T01–T12 concrete desk tests
 
-**T06 · Pursue a relationship.** Tibbet gives the crew a tracing of her own lens pattern. Roxane opens the observatory to them on the first night the true stars return.
+| Test | Trace and result |
+|---|---|
+| T01 Arrival | Scoped PASS: Landing → Fountain, bread/tool comparison without quest; Tibbet/Roxane only if actual eligible witness. Decline freely. |
+| T02 Ignore story | Scoped PASS: Walking Observatory survey/instrument/optional rescue via quarry track independent; Furnace/Garden distinct. Quibble progresses only on actual key/buyer/charge. Full capital portfolio HOLD. |
+| T03 Unexpected location | Scoped PASS 11 pins: Repair Exchange trades bench skills; Fittings Yard actual delivery or ordinary work; Terrace Garden quiet chat; East Quarry safe access. No surveyed street distance. |
+| T04 Unexpected alliance | Scoped PASS: help reflected grinder obtain daylight and credit; can tell route but refuse forced closure. Collector may demand genuine test/refuse illicit deal or buy authorized pattern, not automatically enemy. |
+| T05 Oppose powerful institution | Scoped PASS: oppose Oswald closure by showing divergent work; sponsor may refuse his own exhibition resources, custodians may close actual instruments; court only informed jurisdiction. No automatic arrests or nationwide rule. |
+| T06 Personal life | Scoped PASS: shared imperfect lens cut with Tibbet, invent stars with Roxane, supper with Thomasine; reciprocal actual choices, no automatic affection. |
+| T07 Unexpected strategy | Design PASS / G3 HOLD: cover H to stop theft there, wedge R if reachable, bargain buyer before sale; lawful magic according to actual ward, not invented immunity. Solve both goals early and finish. |
+| T08 Failure | Scoped PASS: runner escapes/H closes, old library marks lead to real ridge; if library unavailable Roxane survey still works; R' direct V3 search or L' → M2 service route. Failed lock alternate approach/force; zero charge may genuinely strand/defeat. |
+| T09 Absence | CONDITIONAL: actual time/weather and charge, informed runner handoff/closure/buyer refusal, reflected supplies and actual crafts traveler news. No registered city schemes or elapsed-play result verified; Master follow-up. |
+| T10 After finale | Scoped PASS: returned clock stays returned, bench-sharing/Garden/Noon on Moon/relationships continue on own causes. No mandatory sequel. |
+| T11 Ordinary route | Scoped narrative PASS: ask Roxane, observe missing socket, choose R control, cross if eligible, fight/evade real vault foes, seize piece and use chosen actual retreat. Observer can't do it or supply entire recipe. Alternative H catch/follow → Y cut sale → L'/M2 service path → vault via V2; different stakes, no forced auction. Early capture earns same agreed reward, optional residence. Side ordinary routes: flue doesn't erase breath/burst; hand can't solve unrelated locks/kill kidnappers; telescope doesn't clear fault; shade doesn't auto-capture stag; signal lamp doesn't defeat darkmantle. |
+| T12 Canon/mechanics | HOLD: city/seven names and 11 pins consistent, source-verified 2014 stat candidates, PHB vision/cover/net/squeeze/fall and DMG framework; still verify paired-space and eclipse class/ward, recharge/supply, stag creature nature, actual party, complete chosen stats/dependencies and funding/custody. No invented global rule or rebalanced fixed roster. |
 
-**T07 · Take a shortcut.** An early recovery still leaves makers who need to decide which side of the glass to live on.
+## QDF and Master Review
 
-**T08 · Miss a lead.** [A burglary in full view](../prismhollow.md#a-burglary-in-full-view) supplies independent approaches; [The burglar’s public auction](../prismhollow.md#the-burglars-public-auction) gives another physical entry.
+G1 PASS bounded narrative network, deliberate independent arc with finite endpoint, varied encounters, no hidden ancestry. Five side concepts functional, no capital blanket pass. G2 conditional actual mundane opening, HOLD paid recovery until exhibition authority, real receipts/obligations/liquidity and terms; HOLD traversable optical effects and related hazardous introductions until verified local physics/ward. G3 HOLD for every consequential encounter until actual attending participants/current stats, exact source/profile/dependencies, finite count/positions, XP/action economy/control/recovery, environmental conditions, payout/custody and actual exits fixed before clues. 24 pair-hours, local apertures, DC/HP, winding, stag/eclipses are explicit unplayed design choices, not world-rule approvals. No fake dice or time.
 
-**T09 · Leave the city.** At the next clear moonrise, unpaired domes turn apart. Anyone between them can cross only along a sightline still held open. Oswald can cover windows people have not agreed to share.
-
-**T10 · Stay after closure.** Returning the sky piece reunites the domes. An open shutter gives willing reflections a passage. Closed shutters leave a second town with its own inhabitants. Noon on the Moon can open independently.
-
-**T11 · Take an obvious approach.** A clean theft at the demonstration can end Quibble’s crime in an afternoon. The people he left on the other side are still making their own choices. If the party also provides a crossing, let both problems stay solved.
-
-**T12 · Run from owners.** [Running the danger](../prismhollow.md#running-the-danger) covers the location, alternate opposition, and the point where the DM commits to a roster.
+Master Review dependencies (do not concurrently edit shared owners): capital scale 10 districts/11 pins/7 existing names, far short of typical capital planning targets; expand grounded meaningful places, power centers and distinct major independent adventures, not quotas. Reconcile cast and aliases, profile and scheme records/delivery routes using existing shared IDs, no duplicate actors or independent scheme rolls. Confirm world setting and ward compatibility for optical space/independent eclipse, finite specialist recharge and reflected residents' supplies/needs, stag effect. Verify actual exhibition economic account and authority without inventing income. Check older accepted originals if relevant contact surfaces. Next review before actual eligible entry/offer or Master portfolio; after actual play use real experience evidence. No migration checks marked passed. Shared files not rewritten except required short cooperative lease bookkeeping if main publication possible.
