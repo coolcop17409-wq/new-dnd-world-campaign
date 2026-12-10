@@ -107,10 +107,10 @@ These are repeatable opportunities, not compulsory events, money sources, romanc
 |---|---|---|---|
 | Aurelian, personal specialist teaching | 20 skilled teaching days ×2=40 | food/room18, materials4, dues3 =25; net15 | 6 retained cycles ×15=90; **60** principal, 0 other offers, 30 uncommitted |
 | Osmeril, independent paid performances/teaching | 18 specialist days ×2=36 | household18, instrument4, dues2 =24; net12 | 3 cycles=36; **18** principal only, 18 free |
-| Tiravelle, own design/commission brokering business (not crown) | 6 accepted commissions ×20 service income=120 | paid makers/assistants48, tools/rent12, household24, dues6 =90; net30 | 6 cycles=180; **60** Open Stair and **30** Night Lens, 90 uncommitted |
+| Tiravelle, own design/commission brokering business (not crown) | 6 accepted commissions ×20 gross commission income=120 | paid makers/assistants48, tools/rent12, household24, dues6 =90; net30 | 6 cycles=180; **60** Open Stair and **30** Night Lens, 90 uncommitted |
 | Virelai, lens workshop | 8 finished commissions ×12=96 | glass/abrasives30, helper wages12 (20×.6), bench/upkeep8, household24, dues6=80; net16 | 5 cycles=80; **24** Night Lens and **24** water access, 32 free |
-| Halenwe, independent skilled repair side jobs separate from duty crew | 20 paid days ×2=40 | household18, tools4, dues3=25; net15 | 4 cycles=60; **18** Open Stair, 0 other, 42 free |
-| Emrys's own small consenting carrier partnership, only his identified share | 12 carried commissions ×6=72 gross | four laborers ×15 workdays ×.6=36, sling repair8, hired storage4, dues4=52; net20, Emrys share 10 after 10 other partners | 4 retained cycles ×10=40; **18** Open Stair, 22 free |
+| Halenwe, personal skilled maintenance/repair earnings, not a public account | 20 paid days ×2=40 | household18, tools4, dues3=25; net15 | 4 cycles=60; **18** Open Stair, 0 other, 42 free |
+| Emrys's own small consenting carrier partnership, only his identified share | 18 carried commissions ×6=108 gross | four working partners ×20 workdays ×.6=48, sling repair8, hired storage4, dues4=64; business net44, four equal shares11; Emrys's own paid labor12 + share11 − household18 =5 personal net | 6 retained cycles ×5=30; **18** Open Stair, 12 free |
 | Lucero, mosaic buyer/seller | 4 lawful resales ×25=100 | purchases56, carriage6, household18, dues5=85; net15 | 4 cycles=60; **36** Stone Milky Way (only actual lawful owner/benefit), 24 free |
 | Seluard, inlay workshop | 6 jobs ×12=72 | paid helper12, stock24, tools6, household18, dues4=64; net8 | 6 cycles=48; **24** Inlayer's Blue, 0 other, 24 free |
 | Ferith, quarry guide | 20 skilled guide days ×2=40 | household18, tools6, dues2=26; net14 | 5 cycles=70; **42** Old Root Gallery (own legitimate guide/record opportunity), 28 free |
@@ -118,7 +118,7 @@ These are repeatable opportunities, not compulsory events, money sources, romanc
 | Celynd, own rest-house service | 60 bed/meals ×1=60 | food/fuel22, helper wages12, maintenance6, household12, dues3=55; net5 | 4 cycles=20; no combat commission, discretionary actual hospitality/normal trade only |
 | Phaedra, honest broker | 5 commissions ×12 service fee=60 | travel/materials10, assistance6, household18, dues4=38; net22 | 4 cycles=88; **30** Roofs That Remember only if actual roof buyer/tenant benefit established; 58 free |
 
-The Emrys partnership net is not assumed to be his full personal take; 10 gp share after other partners, minus household commitments already covered by his own ordinary paid labor share; if actual wage or obligations differ, recalculate. Halenwe's paid repair days and duty days cannot overlap. Tuition and household costs are design priors, not unspent emergency reserves or actual tax rates; no mandatory household donation. Aggregate maximum across all plans never exceeds account's available design cash.
+Emrys is one of four working partners; each is paid 12 gp for 20 actual days and receives an 11 gp net share only if that work clears the modeled revenue. His own 18 gp household obligation leaves 5 gp personal surplus. No partner's share is counted twice. Halenwe uses only personal pay for actual worked days, never the crew's operating money; no extra side income or overlapping shifts. Tuition and household costs are design priors, not unspent emergency reserves or actual tax rates; no mandatory household donation. Aggregate maximum across all plans never exceeds account's available design cash.
 
 **Offer cards, whole-party once per earned milestone, not per NPC or per PC.** Give only actual consenting funded shares at first offer, and if a share is not present adjust quote before acceptance. Payment on verification of physical accomplishment, no bureaucratic errand; actual custody and liquidity recheck before posting.
 
@@ -134,7 +134,24 @@ The Emrys partnership net is not assumed to be his full personal take; 10 gp sha
 | Roofs That Remember | Phaedra30 only if proven actual own stake; otherwise seek genuine affected household or unpaid help by choice. | 30 on durable removal of actual lethal threat or accepted permanent safe relocation. No arbitrary cash from court. |
 | House Without an Heir / ordinary craft / widow | no advertised pay, possible ordinary fee if independently negotiated for work; Eulalie owns her possessions, no assumed inheritance. | Useful repair, explicit consent/mentor choice, personal legacy and ordinary life, not promise of property or title. |
 
-**Stress calculation:** all design net × retained cycles, maximum allocations <= available (Aurelian 60<=90, Osmeril18<=36, Tiravelle90<=180, Virelai48<=80, Halenwe18<=60, Emrys18<=40, Lucero36<=60, Seluard24<=48, Ferith42<=70, Rillane24<=48, Phaedra30<=88). No invented actual income/expense, magic item or paid contract. If a previously relied-on quote appears, preserve it and resolve funding honestly. At actual encounter verify chosen roster, actual access, resources and consent; G2 funding model is scoped prospective, actual payment G3 remains live.
+**Stress calculation:** all design net × retained cycles, maximum allocations <= available (Aurelian 60<=90, Osmeril18<=36, Tiravelle90<=180, Virelai48<=80, Halenwe18<=60, Emrys18<=30, Lucero36<=60, Seluard24<=48, Ferith42<=70, Rillane24<=48, Phaedra30<=88). No invented actual income/expense, magic item or paid contract. If a previously relied-on quote appears, preserve it and resolve funding honestly. At actual encounter verify chosen roster, actual access, resources and consent; G2 funding model is scoped prospective, actual payment G3 remains live.
+
+## Compact encounter/delivery table
+
+| ID and owner | Actual source/eligibility | First useful action; retain before activation |
+|---|---|---|
+| VTV · principal K1–K6 | Calanthe, Emrys or Aurelian; actual first trial and finite paired stands | inspect/shut off/release; freeze four stands and bowl positions, shaft/light, finite spider and factor roster; [principal device interactions](ilarath.md#bounded-model-mechanics), actual 78 gp offer eligibility and independent rescue or release closure |
+| LOS · Open Stair A1–A5 | Emrys/Virelai/Ostavel; actual consignment, actual attack or contract interference | secure goods or alternate path; finite cell and actual witness, physical freight route, actual ownership and 96 gp terms before offer; no public law change |
+| E01 Night Lens · N1–N4 | Virelai/Tiravelle actual exhibition | secure ordinary lens/observe experiment; actual title/one thief if any, 54 gp model |
+| E02 Teeth · W1–W4 | Halenwe/Virelai actual work interruption | observe safely beyond pool, isolate or confront; one bound Water Weird, actual dry routes/24 gp |
+| E03 Old Root · R1–R5 | Ferith/Rillane actual permission and exterior evidence | safe survey, optional deep route; freeze one Roper or Mimic, 66 gp model and real permission |
+| E04 Roofs · G1–G4 | Vauno/actual resident report, access | observe and plan roof entry/alternative; finite Gargoyle(s), actual light/fall, conditional 30 gp |
+| E05–E10 · independent local arcs | actual willing owner, artist, teacher, household or witness | personal/work/competition/recovery choices; no invented paid contract or compulsory skill check |
+| E11 Mountain · M1–M5 | Rillane/caretaker actual path damage/stone contact | consent/communication and safe survey; actual Galeb Duhr choice, one hostile Earth Elemental or two Dust Mephits precommitted; no automatic ally or cash |
+| Original independent stories | original Vauno/Seluard/Eulalie/gate masons on actual eligibility | separate actual site, title/permissions, objective, creature/incident if any, supported pay only |
+| OR-IL-IA/A/B | regional owner actual opening | retain original actors, source-specific roster/terms and routes; no blanket re-certification |
+
+**Before first consequential clue:** record actual checkpoint/attending actors, V design level, exact HP/resources/mobility and rests, chosen finite roster/positions/lighting, printed source and abilities, actual route/cover/conditions, terrain and retreat, thresholds/first-round control and damage, possible Help, actual owner/consent/pay/custody and eligible news route. Then reveal only what the witnesses/party know. No reroll/replacement, new obstacle or award reduction to extend an early success. Local ordinary visit needs only its actual contact and access. G3 is an encounter-specific live gate, not a requirement to pre-roll or invent a party in editorial prep.
 
 ## Compact city opening packet
 
