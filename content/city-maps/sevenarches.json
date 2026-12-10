@@ -5,7 +5,7 @@
   "state": "Crooked Bridges",
   "region": "Namarra",
   "parent_world_name": "Sevenarches",
-  "summary": "Sevenarches is the river seat of the Crooked Bridges, a league of halfling market towns along the Tarrow. The richest patch of waterfront for a barge master is on the inside of the bend, where several trading houses can be sounded out on one walk. A passenger has a different calculation. The Common Boat Steps keep people clear of bulk freight, while a small craft on the lesser branch can put in beside Westbridge and find supper without working around the bend.\n\nThe crossings give the league a common interest and its residents a common danger. Bridge sponsors share the town with cooks, boatwrights and carriers whose customers disappear when traffic stops. On Eastbank a knock on the door can mean the lower houses need to move. The gardens and stone courts of Terrace Rise then come to serve a different part of town, with room for bedding and livestock above the water. Whether seeking a berth or a place as an apprentice, a newcomer will often get farther at an inn table with someone willing to make an introduction.",
+  "summary": "Sevenarches is the seat of the Crooked Bridges, a league of halfling market towns along the Tarrow. Inns, trading halls and boatyards crowd the river crossings. Barges unload at Long Quay on the inside bend, while passenger boats use separate steps and smaller western landings. The League Halls overlook the traffic their delegates help regulate.\n\nThe town lives by introductions as well as trade. Innkeepers, carriers and bridge sponsors can help a newcomer find work or passage, but established firms are easier to approach with someone to vouch for you. Performers gather in the Bridgegarden while travelers wait for boats. Floods periodically empty the lowest Eastbank houses; families carry bedding and livestock to the gardens and courts on Terrace Rise. Boat repairs, road transport and a safe place above the water are everyday concerns here.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "bridgehead-market",
       "name": "Bridgehead Market",
-      "description": "A string of inns and trading houses funnels people into the old bridge market. Stallholders depend on the crossings staying open during the busiest stretches of the season. The main stalls can take hand-carried goods from the quay alongside produce coming by cart. A blocked bridge means an empty table as surely for the cook in the inn as for the trader paying to maintain the crossing.",
+      "description": "Bridgehead Market gathers stalls, inns and trading houses around the old crossing. Carts bring produce from inland while porters carry goods up from the quay. Travelers can buy provisions here or find an inn among the traders and bridge sponsors who depend on the crossing staying open.",
       "polygon": [
         [
           384,
@@ -85,7 +85,7 @@
     {
       "id": "league-close",
       "name": "League Close",
-      "description": "The league conducts common business in the halls at the bend. Delegates heading back to their home towns can walk down to a landing before the next boat leaves. The Measure Court makes a practical neighbor to the halls. Delegates trying to settle a difference between markets can have the goods and scales brought off the bridge, where arguing over a sample will hold up no one.",
+      "description": "League Close contains the halls where delegates from the river towns settle shared business. Landings at the bend keep the halls within reach of visiting representatives. The adjoining Measure Court lets merchants compare disputed weights or samples without blocking the bridge.",
       "polygon": [
         [
           660,
@@ -140,7 +140,7 @@
     {
       "id": "long-quay",
       "name": "Long Quay",
-      "description": "Long sheds and hard standings line the inside of the bend. Barge masters bargain with half a dozen firms on one short walk. Freight crews can move between the sheds while passengers go down the separate Common Boat Steps. For someone changing from boat to road, the River Exchange is a better place to arrange carriage than the edge of a working wharf.",
+      "description": "Long sheds and loading yards line the inside of the river bend. Barge masters can visit several trading houses on foot to arrange storage or onward carriage. Passengers use the Common Boat Steps, leaving the working wharves to freight crews.",
       "polygon": [
         [
           660,
@@ -195,7 +195,7 @@
     {
       "id": "eastbank",
       "name": "Eastbank",
-      "description": "Short, crowded streets connect homes and businesses on the outer bend. People who see the water rising first come up to knock at the doors nearest the river. The first warning of high water passes door to door here. Lower households can carry what they need towards the High Refuge Terraces, while boat crews at the East Bridge Inn wait for a safer current.",
+      "description": "Eastbank is a crowded neighborhood of homes and small businesses on the outer bend. Residents warn one another door to door when the river rises. The lowest households then move toward the High Refuge Terraces; bargemen waiting for safer water gather at the East Bridge Inn.",
       "polygon": [
         [
           1091,
@@ -254,7 +254,7 @@
     {
       "id": "terrace-rise",
       "name": "Terrace Rise",
-      "description": "High ground above the upper curve supports gardens, stone houses and open courts. In flood season people from the lower lanes bring bedding and livestock up here. These are gardens and houses for much of the year. Their courts become shared refuge when the Tarrow reaches Eastbank doorsteps. A person trying to help move a household must allow room for animals as well as for a family's bedrolls.",
+      "description": "Gardens, stone houses and open courts occupy the high ground above the river. In flood season, the courts shelter families and livestock from the lower streets. The High Refuge Terraces are the place to seek dry ground or help neighbors arriving with their belongings.",
       "polygon": [
         [
           891,
@@ -325,7 +325,7 @@
     {
       "id": "north-market-streets",
       "name": "North Market Streets",
-      "description": "Long-established trades fill streets curving with the river. An introduction at the right table can find an apprentice a place or persuade a firm to carry unfamiliar goods. Knowing a carrier matters on streets this crowded. At Carriers’ Court a trader can hand over a consignment clear of the crossings, and a young worker can see which firms have enough deliveries to need another pair of hands.",
+      "description": "Established trades occupy the streets curving north along the river. Carriers’ Court handles deliveries before they reach the bridges. Trusted introductions help apprentices find work and newcomers approach firms that already have long-standing partners.",
       "polygon": [
         [
           184,
@@ -404,7 +404,7 @@
     {
       "id": "westbridge",
       "name": "Westbridge",
-      "description": "The western landings feed a neighborhood of cooks, lodgings and bridge sponsors. Small boats can put a traveler ashore here without rounding the busiest bend. A boatman waiting on a party ashore can find company in the Bridgegarden, where performers have room to gather listeners. The inns and landing make a useful pair for someone arriving in a small boat towards supper.",
+      "description": "Westbridge is a neighborhood of inns, cooks and bridge sponsors beside the western landings. Small boats can put passengers ashore without rounding the busiest river bend. The sheltered Bridgegarden offers a place to meet someone or listen to performers while waiting for a boat.",
       "polygon": [
         [
           61,
@@ -459,7 +459,7 @@
     {
       "id": "south-slips",
       "name": "South Slips",
-      "description": "Low workshops line the bank below the south crossing. Boatwrights haul craft out into narrow cradles where a plank can be replaced with the next load of timber close at hand. A crew with a leaking boat needs a way to lift the hull as well as a carpenter. The inclined frames here bring the damaged planking within reach of both the yard's workers and timber arriving along the bank.",
+      "description": "Boatwrights work in low riverside sheds below the south crossing. Inclined cradles lift damaged boats out of the water for replanking and caulking, with timber delivered along the bank. Crews come here for hull repairs rather than a trading berth.",
       "polygon": [
         [
           753,
@@ -526,7 +526,7 @@
     {
       "id": "southbank-orchards",
       "name": "Southbank Orchards",
-      "description": "The raised south approach runs between garden plots and boatmen’s houses. The ground is open enough for temporary shelters when the lower foreshore floods. The gardens do double duty. Their produce goes into kitchens on both banks in ordinary weather, and their open ground above the foreshore leaves boat families somewhere to put up a temporary shelter in flood.",
+      "description": "Garden plots and boatmen’s houses flank the raised southern approach. Their produce supplies kitchens on both banks. Open ground above the low foreshore also provides space for temporary shelters when river households have to move out.",
       "polygon": [
         [
           123,
@@ -593,7 +593,7 @@
         481
       ],
       "category": "Market",
-      "description": "Carts can draw up to the stalls from the inland lanes while hand porters arrive from the quay. A buyer can compare a basket just unloaded by a porter with a cartload brought in by road. That meeting of two kinds of traffic explains why a delay at the crossing so quickly reaches the stalls.",
+      "description": "The main market stands where inland carts meet porters from the quay. Its stalls sell goods arriving by both road and river; the surrounding inns serve traders waiting to cross.",
       "status": "design",
       "zone": "bridgehead-market",
       "origin": "design",
@@ -611,7 +611,7 @@
         389
       ],
       "category": "Government",
-      "description": "The League Halls overlook the crossings that bind the Crooked Bridges together. Delegates come from separate river towns to settle common business. A dispute involving several markets can be heard here, with the Measure Court close enough to bring in an actual weight or sample.",
+      "description": "Delegates from the Crooked Bridges meet in these halls overlooking the river crossings. Shared market and bridge disputes come here, with the Measure Court nearby for comparing goods and weights.",
       "status": "established",
       "zone": "league-close",
       "origin": "existing",
@@ -629,7 +629,7 @@
         410
       ],
       "category": "Trade",
-      "description": "The enclosed court gives merchants somewhere off the busy approaches to check scales and samples. If two firms have used different measures, they can put them beside one another before either has to move a laden cart. The space inside the court also gives a merchant time to look closely at the sample on which a purchase depends.",
+      "description": "Merchants use this enclosed court to compare scales, weights and samples away from the bridge traffic. There is room to inspect a purchase before moving a laden cart.",
       "status": "design",
       "zone": "league-close",
       "origin": "design",
@@ -647,7 +647,7 @@
         502
       ],
       "category": "Trade",
-      "description": "A long riverside hall lets boat owners and trading houses meet halfway between the road and the quay. An owner can discuss the next stretch of a shipment with a trading house here, then reach either the carrier on shore or the waiting boat by a short walk. A passenger looking only to embark should ask for the Common Boat Steps.",
+      "description": "Boat owners and trading houses meet in this riverside hall to arrange shipments and onward transport. It stands between the road and the working quay.",
       "status": "design",
       "zone": "long-quay",
       "origin": "design",
@@ -665,7 +665,7 @@
         625
       ],
       "category": "Passenger landing",
-      "description": "Passenger craft land at the Common Boat Steps, away from the barge crews moving bulk cargo between boat and shed. Companions can bring their baggage to the quay and wait together for their boat without getting in the way of a load coming ashore.",
+      "description": "Passenger boats land at these steps, separate from the wharves used for bulk freight. Travelers can gather with their baggage without obstructing the loading crews.",
       "status": "design",
       "zone": "long-quay",
       "origin": "design",
@@ -683,7 +683,7 @@
         461
       ],
       "category": "Inn",
-      "description": "An inn on the east approach serves bargemen waiting for the current to slacken and traders waiting for company. The current determines how long some of the patrons stay, and that can give a trader time to find a suitable boat or an introduction. From the bank outside, the crew can see when the water is fit for departure.",
+      "description": "This inn on the east approach serves bargemen waiting for safer currents and traders seeking company for the next leg. Crews can watch the river from the bank outside.",
       "status": "design",
       "zone": "eastbank",
       "origin": "design",
@@ -701,7 +701,7 @@
         154
       ],
       "category": "Public refuge",
-      "description": "Several terraces above the Tarrow can receive people while the lowest streets are under water. Families bring bedding and livestock up from Eastbank when the Tarrow enters the lower houses. A dry terrace has to take the animals too if a household is to leave quickly, which is why the open courts matter as much as the houses here.",
+      "description": "These high terraces shelter Eastbank families when the lowest streets flood. Their open courts have room for bedding, belongings and livestock as well as people.",
       "status": "design",
       "zone": "terrace-rise",
       "origin": "design",
@@ -719,7 +719,7 @@
         276
       ],
       "category": "Transport",
-      "description": "Several delivery lanes meet here before they reach the bridges. Two drivers with a consignment to pass between them can bring their carts alongside each other in the court. They have room to shift an awkward load while traffic continues over the crossing.",
+      "description": "Delivery lanes meet in this court before reaching the bridges. Drivers transfer loads between carts here, clear of crossing traffic.",
       "status": "design",
       "zone": "north-market-streets",
       "origin": "design",
@@ -737,7 +737,7 @@
         389
       ],
       "category": "Ferry",
-      "description": "A landing on the lesser branch takes small craft beside the old crossing. For a passenger bound for the inns or garden on the western bank, the lesser branch offers a shorter landing. Crews taking a bulk consignment to the large trading houses generally need Long Quay farther round the bend.",
+      "description": "Small craft use this landing on the lesser river branch beside the old crossing. It gives passengers direct access to Westbridge’s inns and garden.",
       "status": "design",
       "zone": "westbridge",
       "origin": "design",
@@ -755,7 +755,7 @@
         553
       ],
       "category": "Garden",
-      "description": "A sheltered public garden gives performers and those waiting for a boat an audience well away from loaded carts. The audience includes people with a little time before their boat leaves, a different crowd from the buyers in the bridge market. A traveler who has arranged to meet someone here can linger without getting a carrier's load in the way.",
+      "description": "Performers gather an audience in this sheltered public garden near the western landings. It is a comfortable place to meet companions or wait for a boat away from the cart lanes.",
       "status": "design",
       "zone": "westbridge",
       "origin": "design",
@@ -773,7 +773,7 @@
         788
       ],
       "category": "Shipyard",
-      "description": "Boats come up the inclined frames beside the workshops for replanking and caulking. Drawing a hull onto the incline puts its seams within reach while keeping the next delivery of timber close. A boat owner who wants to see which planks need replacing can inspect them beside the boatwright working on them.",
+      "description": "Inclined timber frames draw boats out of the water for replanking and caulking. Owners can inspect damaged seams with the boatwrights beside the workshops.",
       "status": "design",
       "zone": "south-slips",
       "origin": "design",
@@ -791,7 +791,7 @@
         758
       ],
       "category": "Agriculture",
-      "description": "Plots tucked beneath the approach supply the inns and kitchens on both riverbanks. Food raised below the approach can go to either bank while the crossings are open. A cook who has to feed a crowded house in flood season has reason to know which gardeners and carriers can still reach the kitchen.",
+      "description": "These plots beneath the southern approach supply produce to inns and kitchens on both riverbanks. Flooding can interrupt the crossings used to carry their harvest.",
       "status": "design",
       "zone": "southbank-orchards",
       "origin": "design",

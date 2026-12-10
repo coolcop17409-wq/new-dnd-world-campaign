@@ -1,27 +1,694 @@
 {
-  "summary": {"baseline": [4, 4, 4, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#summary", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "d401eb567add28ccfcf2091034e72b66b82aadbebaeed8bcc6b3fedbd0358689", "review_note": "Local hearings and common bridge obligations remain distinguishable across seven holds."},
-  "district:green-garth-hold": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#district:green-garth-hold", "world/politics/dwarves-accord.md"], "sha256": "58d32afccee6a3b6545738f18c6ca0c99ff3170315addd3a2dddb4308921adea"},
-  "district:kilnroof-hold": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#district:kilnroof-hold", "world/politics/dwarves-accord.md"], "sha256": "a464c4853d4222080af7db40e36c507dd9a2acc38c6a87deefc4f4f2367e0244"},
-  "district:ochre-gate-hold": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#district:ochre-gate-hold", "world/politics/dwarves-accord.md"], "sha256": "b4a0e607f963708023115bdd244144306f24f0f86a7ea6812e65b73157b319ce"},
-  "district:orchard-stair-hold": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#district:orchard-stair-hold", "world/politics/dwarves-accord.md"], "sha256": "2588897eda1bb2ff1a2ddffdca685ec4c8520e9a8b9ae2d35b52a02549081b88"},
-  "district:stonewright-hold": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#district:stonewright-hold", "world/politics/dwarves-accord.md"], "sha256": "2285d5e25155ece03ef123fc11e9634715eac3487b9dc8f2f4c5fa3fc003b57c"},
-  "district:pannier-hold": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#district:pannier-hold", "world/politics/dwarves-accord.md"], "sha256": "81c98b1b1faf8a07dfb346bb730165ef2a75043187b66af076fbed61095a827a"},
-  "district:blue-slate-hold": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#district:blue-slate-hold", "world/politics/dwarves-accord.md"], "sha256": "dbbbf5f67e1ee2c3b79fd3cf8189c359701cb0582355d53e5d9a78e2c34ad541"},
-  "district:meeting-cavern": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#district:meeting-cavern", "world/politics/dwarves-accord.md"], "sha256": "b4fbbd1c46ef699e73e8e9b1d89594aafbf1f68194fc79d46ca749a6fff8741a"},
-  "location:the-trees-exchange": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:the-trees-exchange", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:green-garth-hold"], "sha256": "76728d8f194abf63be8888d3a8246f313f1a42695274e9eb34cb737ecd693eb8"},
-  "location:red-furnace-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:red-furnace-court", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:kilnroof-hold"], "sha256": "a3a8cfdd88ccf06fbbd7c72505209d62755e902c9a09500b4d33597c7c444247"},
-  "location:caravan-hearth": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:caravan-hearth", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:ochre-gate-hold"], "sha256": "b7ab686906fcf539fc1602927044f2936ec38bb3421a00b7b79a847d1d95d281"},
-  "location:planted-hall": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:planted-hall", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:orchard-stair-hold"], "sha256": "a130ca060b3222dcce67d8f749e26d873458a76d70c633fa01afbcab9f99bf89"},
-  "location:piermakers-yard": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:piermakers-yard", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:stonewright-hold"], "sha256": "4c2f8953fbabe8941b2d752a10517d33cac5b2584228b9482bb084f8e50225cf"},
-  "location:pannier-market": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:pannier-market", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:pannier-hold"], "sha256": "52f1cee626b85d88a1c54900781e3b2fa4b5e7b3baa636a0db40f301ebf2089b"},
-  "location:south-commons": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:south-commons", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:blue-slate-hold"], "sha256": "f91f8609d3ce027ce316d6cf9ce68caac6ba914cf345212f595c5bcde15d0e18"},
-  "location:meeting-cavern": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:meeting-cavern", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:meeting-cavern"], "sha256": "eb75e88a8a1ef38f01f990e6c0bdc5a5df1c008628531b63cb64257096159727"},
-  "location:upland-gate": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:upland-gate", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:green-garth-hold"], "sha256": "9b89dcbb890f645f184bbcf58e78ec36197ca180f2417f5ae1e247ce8829559d"},
-  "location:casting-bench": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 4, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:casting-bench", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:kilnroof-hold"], "sha256": "148a1fcbea7c5ff0dfdec1690655ecad59c4ffbaea9a03daf654243b137e3a33"},
-  "location:tanners-walk": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:tanners-walk", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:ochre-gate-hold"], "sha256": "67479ea8ca7c468ea7062ee75acb1fbb3280d1ca3e7ac80943849d258e82089c"},
-  "location:upper-bridge-gardens": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:upper-bridge-gardens", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:orchard-stair-hold"], "sha256": "9adc85ccf1e59cb4fbb364d7fca9ffb1945d2cdb204dc4e62bfefcb526065468"},
-  "location:loadstone-court": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:loadstone-court", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:stonewright-hold"], "sha256": "aa4f51b03123310f7ebc18d88ffa86f254bd3c974f12bc0bf8d6c1a71498f416"},
-  "location:lakeward-stores": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:lakeward-stores", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:pannier-hold"], "sha256": "c2ac30b3fc83fa410fd6e289b794fc06590231f255372b94b369f0549d251289", "review_note": "The revised store entry follows the arrival of lake consignments while keeping their onward destinations open."},
-  "location:southern-road-gate": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:southern-road-gate", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:blue-slate-hold"], "sha256": "4317abfc914c1e44e0c9d530c3d533da487cc218071098e13083ba371634d4d6"},
-  "location:compact-square": {"baseline": [4, 4, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/kithring.json#location:compact-square", "world/politics/dwarves-accord.md", "content/city-maps/kithring.json#district:meeting-cavern"], "sha256": "8e325a99363191ae60341617f73b95c6fd7e34ae1b3d662550b2c98be6bde42e"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#summary",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d401eb567add28ccfcf2091034e72b66b82aadbebaeed8bcc6b3fedbd0358689",
+    "sha256": "df025dea3912b708244cc8c0013138ae04c22eb3da7b83d6a4bd429c53293a5f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Kithring is Talveren’s capital, where seven founding holds share a meeting cavern near Lake Orun.",
+      "useful_detail": "Later arrivals can earn a reputation through skilled work and service, but inherited seats leave old households with influence newcomers must work to obtain.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:green-garth-hold": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#district:green-garth-hold",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "58d32afccee6a3b6545738f18c6ca0c99ff3170315addd3a2dddb4308921adea",
+    "sha256": "f45409d92f711c37773473c813784e34444f7189d6b86257b0996b975cdb1ba6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Gardens and storehouses break up the old lanes of this northern hold.",
+      "useful_detail": "Travelers can buy provisions locally or continue toward the common exchange without unloading here.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "district:green-garth-hold",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:kilnroof-hold": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#district:kilnroof-hold",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a464c4853d4222080af7db40e36c507dd9a2acc38c6a87deefc4f4f2367e0244",
+    "sha256": "134a12387e3e4965258475c27b5d5e90f9ccd7aa56ed3006016ed3a255028375",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Family homes and foundries share streets around warm roofs and chimney courts.",
+      "useful_detail": "Apprentices bring cooled work to Red Furnace Court, and independent masters inspect fittings at the Casting Bench.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "district:kilnroof-hold",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:ochre-gate-hold": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#district:ochre-gate-hold",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b4a0e607f963708023115bdd244144306f24f0f86a7ea6812e65b73157b319ce",
+    "sha256": "0b87b07b1fd63b71d778168ac83c77caeaaa38859d51878c495537012233c168",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This yellow-stone western hold grew around a caravan refuge.",
+      "useful_detail": "Travelers can stop for repairs without blocking the road through the hold.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "district:ochre-gate-hold",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:orchard-stair-hold": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#district:orchard-stair-hold",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2588897eda1bb2ff1a2ddffdca685ec4c8520e9a8b9ae2d35b52a02549081b88",
+    "sha256": "e21a007d4b8b186995272b7d8fdc58c7ff20df7bf781ccde8339397ded28288e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Orchards and planted courts occupy the eastern terraces.",
+      "useful_detail": "Quieter gardens farther uphill link workshops and homes.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "district:orchard-stair-hold",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:stonewright-hold": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#district:stonewright-hold",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2285d5e25155ece03ef123fc11e9634715eac3487b9dc8f2f4c5fa3fc003b57c",
+    "sha256": "86dcec6605dd09d28e798d5e2fe2e697246996b87db3c0354071782b6854be03",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stonecutters and bridge crews live beside a fork leading to the freight tunnel and central bridge.",
+      "useful_detail": "Carriers hire extra hands at Loadstone Court for stone too heavy to move through ordinary market traffic.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "district:stonewright-hold",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:pannier-hold": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#district:pannier-hold",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "81c98b1b1faf8a07dfb346bb730165ef2a75043187b66af076fbed61095a827a",
+    "sha256": "71c520a620c59aac4ac92d57110fb5e340152cdf3620016a014d28958b6dad1a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Freight courts connect this lakeward hold with farms and Lake Orun transport.",
+      "useful_detail": "Porters live around the market, with covered warehouses holding goods awaiting the next leg.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "district:pannier-hold",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:blue-slate-hold": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#district:blue-slate-hold",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "dbbbf5f67e1ee2c3b79fd3cf8189c359701cb0582355d53e5d9a78e2c34ad541",
+    "sha256": "c167a9edd18000cbb8af138151224868e89cdf42c664de775bb8a61984f20cef",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Blue-roofed streets, common kitchens and schools fill the large southern chamber.",
+      "useful_detail": "Broad stairs descend to the shared cavern when a matter concerns the other holds as well.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "district:blue-slate-hold",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:meeting-cavern": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#district:meeting-cavern",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b4fbbd1c46ef699e73e8e9b1d89594aafbf1f68194fc79d46ca749a6fff8741a",
+    "sha256": "e3cddfe65289a3f9b38d71685d05460687852634e2ee328fad19e3afa6448bff",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The seven holds conduct common business in a sequence of courts between the bridges.",
+      "useful_detail": "Public compact readings at the main stair explain obligations for shared roads, bridges and other works.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "district:meeting-cavern",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-trees-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:the-trees-exchange",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:green-garth-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "76728d8f194abf63be8888d3a8246f313f1a42695274e9eb34cb737ecd693eb8",
+    "sha256": "9ca3f91be955451d0a480dfa09902d0dbc46300cdc2e15309b53288c3f17940a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "An open market beneath old court trees serves the upland approach.",
+      "useful_detail": "There is room to turn a cart, buy provisions and decide whether to continue to the common cavern.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:the-trees-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:red-furnace-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:red-furnace-court",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:kilnroof-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a3a8cfdd88ccf06fbbd7c72505209d62755e902c9a09500b4d33597c7c444247",
+    "sha256": "5b81ebb2cb8f39601d7164902362b9f52d6ab273acc45253c2f65c7990eee069",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Workshops share fuel deliveries around this clearing.",
+      "useful_detail": "Apprentices bring cooled pieces out for inspection, and prospective customers can examine work before commissioning a replacement.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:red-furnace-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:caravan-hearth": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:caravan-hearth",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:ochre-gate-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b7ab686906fcf539fc1602927044f2936ec38bb3421a00b7b79a847d1d95d281",
+    "sha256": "a0885741494faa6f3ff1c1a4bb47a25676e66f0721bf810558103c25d39ed71d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A longstanding wagon court provides a stopping place in the western hold.",
+      "useful_detail": "A clear lane lets drovers continue toward the Meeting Cavern while others seek repairs nearby.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:caravan-hearth",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:planted-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:planted-hall",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:orchard-stair-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a130ca060b3222dcce67d8f749e26d873458a76d70c633fa01afbcab9f99bf89",
+    "sha256": "f9db04a7abd9d8a8396caf41ea1a26c8c9f349dae8924bf55dbe382743a798ed",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A timber-and-stone hall faces an avenue of trees used for public gatherings and outdoor meals.",
+      "useful_detail": "It offers a place to meet residents of Orchard Stair without entering a private household.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:planted-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:piermakers-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:piermakers-yard",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:stonewright-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4c2f8953fbabe8941b2d752a10517d33cac5b2584228b9482bb084f8e50225cf",
+    "sha256": "01431d2a00f8c43c33e8e747c11ea6ddf72185310490ddfbed8af85c7400f92b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Masons lay full-sized patterns on the yard floor before cutting stone for shared works.",
+      "useful_detail": "Bridge crews and cutters can inspect a joint together before its pieces leave for the crossing.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:piermakers-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:pannier-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:pannier-market",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:pannier-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "52f1cee626b85d88a1c54900781e3b2fa4b5e7b3baa636a0db40f301ebf2089b",
+    "sha256": "6557df7181bb7ca6b4bee650222ac15d88d7beef4be09e0b1d9840e5ceac2fde",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Farmers and freight factors trade beside a yard where road loads are divided for smaller carriers.",
+      "useful_detail": "Customers can arrange onward porterage while the goods remain in view.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:pannier-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:south-commons": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:south-commons",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:blue-slate-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f91f8609d3ce027ce316d6cf9ce68caac6ba914cf345212f595c5bcde15d0e18",
+    "sha256": "bc2d5b30d0821f39a28f2c34432fac157a10736985436a1d644e93bbc8967984",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Household roads converge on this paved public space in Blue Slate Hold.",
+      "useful_detail": "Local concerns receive a hearing here; matters shared with other holds go to the wider council.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:south-commons",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:meeting-cavern": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:meeting-cavern",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:meeting-cavern"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "eb75e88a8a1ef38f01f990e6c0bdc5a5df1c008628531b63cb64257096159727",
+    "sha256": "a3dbbe570815f4e4efed9c95cf6b160a667c006150d6e6eb38c9c190d5bf3d13",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Delegates of the seven founding holds and Talveren’s elected high ruler meet in this common space.",
+      "useful_detail": "Public hearings concern shared obligations, including the roads and bridges joining the holds.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:meeting-cavern",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:upland-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:upland-gate",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:green-garth-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9b89dcbb890f645f184bbcf58e78ec36197ca180f2417f5ae1e247ce8829559d",
+    "sha256": "785a951c7593dc1e86a28b11efcb2165ae7b5ab355ddc8365cf7926fc7fbea47",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Wagons enter Green Garth from the uplands through this gate.",
+      "useful_detail": "Drivers can stop at the local market or follow the road toward Kithring’s common exchange.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:upland-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:casting-bench": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:casting-bench",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:kilnroof-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "148a1fcbea7c5ff0dfdec1690655ecad59c4ffbaea9a03daf654243b137e3a33",
+    "sha256": "6ab7333f30ebec1cc5853ba2c5b19e3e8d3429f663b361ffc378b1b4f7844dfb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Independent masters inspect small castings in a court off the furnace lanes.",
+      "useful_detail": "Talveren recognizes craft qualifications across its holds, so buyers can ask who examined a piece.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:casting-bench",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:tanners-walk": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:tanners-walk",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:ochre-gate-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "67479ea8ca7c468ea7062ee75acb1fbb3280d1ca3e7ac80943849d258e82089c",
+    "sha256": "f77035ffe3027bacf7dac8920cb8761fba143025f2e7dfe5905e5edefc74c6d5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Leatherworkers sell belts and harness and repair traveling packs along this road.",
+      "useful_detail": "Drivers stopped at Caravan Hearth can bring damaged straps to the working shops.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:tanners-walk",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:upper-bridge-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:upper-bridge-gardens",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:orchard-stair-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9adc85ccf1e59cb4fbb364d7fca9ffb1945d2cdb204dc4e62bfefcb526065468",
+    "sha256": "ea7fab9c328f9c3f71aed3182b35d2e556f0625221630f36f9da699bad580fbb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Planted courts connect workshops and homes on Orchard Stair’s sheltered upper terrace.",
+      "useful_detail": "The paths offer a quieter walk above the larger gatherings beside the Planted Hall.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:upper-bridge-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:loadstone-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:loadstone-court",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:stonewright-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "aa4f51b03123310f7ebc18d88ffa86f254bd3c974f12bc0bf8d6c1a71498f416",
+    "sha256": "b08c4f0b6de6649011ce6cb224d361342d907123973a768e32cc0a410e8e729c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carriers wait beside the cut-stone stalls to help move heavy pieces.",
+      "useful_detail": "Buyers arrange extra hands here before taking a load toward the bridge or freight tunnel.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:loadstone-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:lakeward-stores": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:lakeward-stores",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:pannier-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c2ac30b3fc83fa410fd6e289b794fc06590231f255372b94b369f0549d251289",
+    "sha256": "d57b0a51e6667a1234fa7e536e7da2911f30a71434a71d68e3f3fd4789cc3b62",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Goods from Lake Orun routes wait under cover while porters sort them into onward loads.",
+      "useful_detail": "Buyers collecting freight can inquire here after arranging the purchase at Pannier Market.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:lakeward-stores",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:southern-road-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:southern-road-gate",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:blue-slate-hold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4317abfc914c1e44e0c9d530c3d533da487cc218071098e13083ba371634d4d6",
+    "sha256": "10ca13b8d37cd948f79619a87d481734f0302b97c5b3d2d12eaf58e22ea38dd5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Slow carts and pack trains enter Blue Slate Hold through this gate.",
+      "useful_detail": "The broad approach leads toward household roads, South Commons and the stairs to the shared cavern.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:southern-road-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:compact-square": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/kithring.json#location:compact-square",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/kithring.json#district:meeting-cavern"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8e325a99363191ae60341617f73b95c6fd7e34ae1b3d662550b2c98be6bde42e",
+    "sha256": "99886de864dfb88d37452cda74243d0e57d8fe46db32133a9165f6fe01293ba0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Residents gather beside the main stair for public readings of Talveren’s founding agreement.",
+      "useful_detail": "The readings explain obligations shared across the seven holds, including common roads and works.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/kithring.json",
+      "entry": "location:compact-square",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/kithring.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  }
 }

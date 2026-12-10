@@ -5,7 +5,7 @@
   "state": "Drusk Confederacy",
   "region": "Orath",
   "parent_world_name": "Dunrath",
-  "summary": "Dunrath is the highland meeting town where Drusk’s member valleys, chartered towns and lordships send delegations to the First Speaker. Their roads meet on the green. A shepherd taking stock down to the pens, a delegate buying winter stores and a family waiting to hear an agreement all have business on the same ground. Above them, each of the houses on the rocky spurs receives its own guests. A host willing to answer for a stranger can make as much difference to a visit as the journey over the pass.\n\nThe assembly elects its First Speaker for seven years. The office can arbitrate disputes and coordinate agreed defenses. New levies or extraordinary taxes have to go home to people who control their own tolls, roads and stores. That distinction comes down to the price of a wagon journey. Ask a carter which passes a load must cross, then listen at the Witness Market to what each party is willing to promise before returning to its valley.",
+  "summary": "Dunrath is Drusk’s highland assembly town, where roads from member valleys, chartered towns and lordships meet. Delegates gather above a green shared with shepherds, carters and families waiting for news. Fortified households occupy the rocky spurs, each receiving its own guests. In a society that values household responsibility, a host willing to answer for a visitor can make introductions easier.\n\nDelegations elect the First Speaker for seven years. The office arbitrates disputes and coordinates agreed defenses, but new levies, extraordinary taxes and permanent foreign garrisons require member consent. Dunrath’s markets reflect that divided authority: traders have bargains witnessed before returning through passes with different tolls and rulers. Wool workers, livestock pens and wagon yards serve travelers and the valley households that supply the town.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "assembly-green",
       "name": "Assembly Green",
-      "description": "Assembly Green is the place where the roads from Drusk’s member territories meet below their common hall. Shepherds, carters and relatives waiting for news occupy the turf alongside visiting delegations. Agreements are repeated before witnesses in the open. Someone whose household must furnish guides, provisions or money can hear what was agreed while the people who spoke for the valley are still in Dunrath.",
+      "description": "Roads from Drusk’s member territories meet on the green below the common assembly hall. Delegates mingle with shepherds, carters and families awaiting news. Witnesses repeat agreements in the open, where households can hear what their representatives have promised in guides, money or supplies.",
       "polygon": [
         [
           636,
@@ -97,7 +97,7 @@
     {
       "id": "three-high-courts",
       "name": "Three High Courts",
-      "description": "The Three High Courts are separate residences on the rocky spurs north of Assembly Green. Each house lodges delegations, keeps its own steward and decides whom to receive. A caller setting out from the green needs both the right spur and the name of a host. The distinction matters in a confederacy where assembling below one roof leaves household obligations very much intact.",
+      "description": "Three separate household residences stand on rocky spurs north of Assembly Green. Each has its own steward, guest lodgings and rules for receiving visitors. Confirm the host and courtyard before climbing from the green; an invitation to one house does not include the others.",
       "polygon": [
         [
           707,
@@ -148,7 +148,7 @@
     {
       "id": "west-crag",
       "name": "West Crag",
-      "description": "West Crag is the residential spur guarding the turn on Dunrath’s stock road. A fortified hall rises above smaller roofs in the shelter of the ridge. Visitors can stable an animal below before climbing to call on kin. Someone bringing sheep to market and someone invited up to the hall may follow the same road to the bend and part company there.",
+      "description": "A fortified hall overlooks the bend in Dunrath’s stock road, with smaller homes sheltered beneath the ridge. Visiting kin stable their animals below before climbing to the household. Livestock traffic continues around the bend toward the market.",
       "polygon": [
         [
           244,
@@ -195,7 +195,7 @@
     {
       "id": "upper-mill-road",
       "name": "Upper Mill Road",
-      "description": "Upper Mill Road carries local traffic between the stream and the house terraces. People on foot take short paths up the slope. A wagon needs the whole bend and can leave neighbors waiting to get by. Turnwheel Yard offers a way to lift or set down a heavy piece clear of the road, a consideration for anyone planning a delivery above the stream.",
+      "description": "This local road climbs between the stream and the house terraces. Pedestrians use shorter paths, while wagons need the full width of the bends. Turnwheel Yard provides space and lifting equipment for heavy deliveries that cannot be handled safely on the narrow slope.",
       "polygon": [
         [
           948,
@@ -246,7 +246,7 @@
     {
       "id": "road-peace-market",
       "name": "Road Peace Market",
-      "description": "Road Peace Market serves traders whose journeys cross from one Drusk authority to another. Open stalls, stone storehouses and a place to exchange witness tokens fill the loop on the lower approach. A carrier can hear news, change money and settle the terms of a sale before the parties go home by different roads. At Guest Table House, the equally important business of finding a local host begins over a meal.",
+      "description": "Open stalls and stone storehouses serve trade between Drusk’s separate authorities. Buyers exchange money, road news and witness tokens before returning to different valleys. Guest Table House also offers visiting families a place to meet residents who may agree to host them.",
       "polygon": [
         [
           462,
@@ -301,7 +301,7 @@
     {
       "id": "spinners-slope",
       "name": "Spinners' Slope",
-      "description": "Spinners’ Slope works the wool that passes through Dunrath on the backs of sheep. Households on the sheltered side of the western wall wash and sort fleeces, weave cloth and mend worn material within earshot of the droves. Buyers can compare finished lengths under cover at Hillcloth Hall. The less costly wool has its own customers among people needing pack pads and warm blankets for the return road.",
+      "description": "Households wash and sort wool, weave cloth and mend worn material on the sheltered western slope. Hillcloth Hall provides covered space to inspect finished lengths. Coarser wool supplies pack pads and warm blankets for the journey home.",
       "polygon": [
         [
           141,
@@ -352,7 +352,7 @@
     {
       "id": "foldmarket",
       "name": "Foldmarket",
-      "description": "Foldmarket is Dunrath’s livestock quarter, uphill of the wagon yards. Walled pens keep flocks apart while buyers compare breeding animals and delegations bargain for winter supplies. Sheltered sheds and separate upper folds let a drover sort the animals before committing them to a steep valley road. The transaction on the green and the safe handling of the flock on the way home both shape a sale.",
+      "description": "Walled livestock pens and sheltered sheds stand above the wagon yards. Drovers keep flocks apart while buyers inspect breeding animals and negotiate winter supplies. The Upper Sheep Folds let handlers separate stock for the steep roads leading back to their valleys.",
       "polygon": [
         [
           407,
@@ -403,7 +403,7 @@
     {
       "id": "carters-close",
       "name": "Carters' Close",
-      "description": "Carters’ Close handles the change from heavy wagons to the lighter loads that can manage the smaller valley roads. Inside Dunrath’s southern gate the ground opens out enough for teams to stand side by side. Wheel shops and stables share the inner wall. Arrive with a load too wide for its last leg and the shared wagon yard is the useful place to stop.",
+      "description": "Stables, wheel shops and a level wagon yard occupy the inside of Dunrath’s southern gate. Heavy loads arriving from the main roads are divided among lighter carts or pack animals for narrow valley routes. Teams can stand side by side here while freight is transferred.",
       "polygon": [
         [
           381,
@@ -454,7 +454,7 @@
     {
       "id": "hammerbank",
       "name": "Hammerbank",
-      "description": "Hammerbank supplies ironwork to Drusk’s flocks, carts and stoneworkers from a run of sooty yards on the lower eastern road. The smiths share deliveries of charcoal. Military contracts bring in work, but a worn sheep tool or a broken fitting keeps a hearth busy between them. A traveler who needs a replacement can bring the old piece to Seven Hearths for a pattern.",
+      "description": "Smiths work in sooty yards along the lower eastern road, sharing charcoal deliveries. They repair tools for herders, carts and stoneworkers as well as taking military orders. Seven Hearths accepts worn fittings as patterns for replacements.",
       "polygon": [
         [
           1060,
@@ -501,7 +501,7 @@
     {
       "id": "garden-gate",
       "name": "Garden Gate",
-      "description": "Garden Gate grows vegetables and herbs on the terraces inside Dunrath’s northeastern enclosure. Hedged kitchen plots and houses overlook the eastern approach, with service lanes back toward the assembly road. Households feeding guests can arrange for a share of the crop before autumn. In a town full of visiting delegations, the movement of food along these lanes is part of public life.",
+      "description": "Hedged kitchen gardens and homes occupy terraces inside the northeastern enclosure. Hardy vegetables and herbs supply households receiving guests and delegations. Stewards can arrange a share of the crop before autumn, with service lanes connecting the gardens to the assembly road.",
       "polygon": [
         [
           1236,
@@ -560,7 +560,7 @@
         347
       ],
       "category": "Assembly hall",
-      "description": "The Confederate Assembly is where Drusk’s member valleys, lordships and chartered towns decide what they will undertake together. Their delegations elect the First Speaker for seven years. The Speaker can arbitrate and coordinate agreed defenses, but a new levy, extraordinary tax or permanent foreign garrison requires the members’ consent. A valley may promise guides where another offers money or troops. The people gathered on the green below have a direct interest in which promise their delegates make.",
+      "description": "Delegations from Drusk’s valleys, lordships and chartered towns meet here and elect the First Speaker for seven years. The Speaker arbitrates and coordinates agreed defenses; new levies, extraordinary taxes or permanent foreign garrisons require the members’ consent. Contributions may take the form of guides, troops, money or supplies.",
       "status": "established",
       "zone": "assembly-green",
       "origin": "existing",
@@ -578,7 +578,7 @@
         466
       ],
       "category": "Public green",
-      "description": "Delegates’ Green is the open waiting ground below Dunrath’s assembly hall. Families gather to meet their own delegation and hear its witnesses repeat an agreement. The crowd breaks up along several valley roads afterwards, carrying word to households whose money, guides or winter stores may figure in what was promised.",
+      "description": "Families wait below the assembly hall to meet their delegation and hear agreements repeated by witnesses. The valley roads branch from this shared gathering ground.",
       "status": "design",
       "zone": "assembly-green",
       "origin": "design",
@@ -596,7 +596,7 @@
         102
       ],
       "category": "Clan house",
-      "description": "Middle Spur Court receives visitors to one of the houses above Assembly Green. At the end of the steep lane its steward asks which member of the household is expecting the caller. Establishing that name down on the green can save a considerable climb to the wrong courtyard.",
+      "description": "One of the households above Assembly Green receives visitors at this court. Its steward asks who is expecting the caller at the top of the steep approach.",
       "status": "design",
       "zone": "three-high-courts",
       "origin": "design",
@@ -614,7 +614,7 @@
         187
       ],
       "category": "Clan house",
-      "description": "West Crag Hall is the fortified household above the stock-road bend. Its stable court takes the animals of visiting kin, and its hosts receive their own guests and answer for their own obligations. A visitor arriving on family business can arrange the horse below before approaching the hall on the ridge.",
+      "description": "This fortified household stands above the stock-road bend. Visiting kin can leave animals in its stable court before approaching the hall; the hosts decide whom they receive.",
       "status": "design",
       "zone": "west-crag",
       "origin": "design",
@@ -632,7 +632,7 @@
         322
       ],
       "category": "Workshop",
-      "description": "Turnwheel Yard rents lifting wheels for handling household loads on Dunrath’s upper slope. A heavy piece can be raised or turned inside the shared yard while the through-road remains usable. Someone moving a household up the terraced lane needs to think about that last lift as well as the wagon journey.",
+      "description": "Lifting wheels can be hired in this shared yard to raise or turn heavy household loads. The working space keeps difficult deliveries clear of the narrow upper road.",
       "status": "design",
       "zone": "upper-mill-road",
       "origin": "design",
@@ -650,7 +650,7 @@
         606
       ],
       "category": "Trading square",
-      "description": "Valley Witness Market is where buyers and sellers have a bargain witnessed before they return to different parts of Drusk. Beyond Dunrath, passes have their own rulers, tolls and customs. An agreement heard by people from both sides gives a carrier something to appeal to after the parties have taken separate roads.",
+      "description": "Traders have their bargains witnessed here before returning through Drusk’s different valley jurisdictions. Witnesses and tokens help establish the agreed terms after the parties separate.",
       "status": "design",
       "zone": "road-peace-market",
       "origin": "design",
@@ -668,7 +668,7 @@
         582
       ],
       "category": "Meeting hall",
-      "description": "Guest Table House brings visiting families to a meal with residents who may agree to act as their hosts. In Drusk, answering for a guest carries an obligation. Time at the table lets both parties learn what is being asked before either household gives its word.",
+      "description": "Visiting families share a meal with residents who may agree to host them. Because a Drusk household takes responsibility for its guests, both sides discuss the arrangement before giving their word.",
       "status": "design",
       "zone": "road-peace-market",
       "origin": "design",
@@ -686,7 +686,7 @@
         494
       ],
       "category": "Craft hall",
-      "description": "Hillcloth Hall measures finished cloth under a dry roof on Spinners’ Slope. A buyer can inspect a length here while households outside sort the cheaper wool for pack pads and blankets. Someone outfitting a household and someone fitting out a pack train will look at different parts of the same fleece.",
+      "description": "Finished cloth is measured and inspected beneath this dry roof on Spinners’ Slope. Nearby households also sort coarser wool for blankets and pack pads.",
       "status": "design",
       "zone": "spinners-slope",
       "origin": "design",
@@ -704,7 +704,7 @@
         714
       ],
       "category": "Livestock market",
-      "description": "The Upper Sheep Folds keep visiting flocks apart with stone dividers. Drovers use the pens on the upper edge to separate animals for the steep road home. A buyer can follow a chosen animal to the right pen before several drovers set out for different valleys.",
+      "description": "Stone dividers keep visiting flocks separate at the upper edge of Foldmarket. Drovers sort animals into manageable groups before taking the steep valley roads home.",
       "status": "design",
       "zone": "foldmarket",
       "origin": "design",
@@ -722,7 +722,7 @@
         838
       ],
       "category": "Transport",
-      "description": "South Gate Wagon Yard transfers freight between the loaded carts that reach Dunrath and the lighter wagons or pack animals that leave for individual valleys. Vehicles can stand side by side on this level ground. A driver with several destinations can split a mixed load before tackling the first narrow ascent.",
+      "description": "Freight is transferred here from heavy carts to lighter wagons or pack animals. The level yard has room for teams side by side while mixed loads are divided among valley destinations.",
       "status": "design",
       "zone": "carters-close",
       "origin": "design",
@@ -740,7 +740,7 @@
         670
       ],
       "category": "Smithy",
-      "description": "Seven Hearths Smithy shares one work yard among several hearths on Hammerbank. Customers bring worn tools so a smith can use the old shape as a pattern. For a herder or carter accustomed to a particular fitting, the damaged piece can be the clearest description of what the replacement must do.",
+      "description": "Several smiths share this Hammerbank work yard. Customers bring worn tools and fittings to serve as patterns when a replacement must match familiar equipment.",
       "status": "design",
       "zone": "hammerbank",
       "origin": "design",
@@ -758,7 +758,7 @@
         380
       ],
       "category": "Gardens",
-      "description": "The East Terrace Kitchen Gardens raise hardy vegetables and herbs in sheltered plots behind the Garden Gate hedges. Kitchen stewards can buy a share before autumn. A household in Dunrath deciding how many guests it can feed has good reason to find out what those terraces will yield.",
+      "description": "Hardy vegetables and herbs grow in sheltered plots behind the Garden Gate hedges. Household stewards can buy a share of the crop before autumn to help provision their guests.",
       "status": "design",
       "zone": "garden-gate",
       "origin": "design",

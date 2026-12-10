@@ -1,30 +1,815 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#summary", "world/politics/dragonborn-vathrune.md#thornveil", "world/politics/geography-seats.md"], "sha256": "1072cdfaf62feebd1b285110d91b6c5c8c73898510d1d13a4b755174b789a573", "review_note": "The movement of water, cargo and correspondence traces three different civic functions."},
-  "district:upper-catchments": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:upper-catchments", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "6356ec512262d38a07e52a96e5116cac7059ea3352ca1e715cfde4a56a9c333b"},
-  "district:petition-court": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:petition-court", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "09a22d08c3a92ecf544b2e56e6f505c2c92bd36f2777ee34584729ebae85db4f"},
-  "district:scholars-close": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:scholars-close", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "58c5ad3c370930d73fbba99123ec63d1822df4d27441e749f42513ed66e89147"},
-  "district:the-enclosed-gardens": {"baseline": [3, 2, 2, 2, 2, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:the-enclosed-gardens", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "726392717f48eca490cd8ace703181dd986786b475037ae772ea5ff6912fc842"},
-  "district:upper-rooks": {"baseline": [3, 3, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:upper-rooks", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "44a0e0c2af904961179dbaf8ba79f93371809cc2d5a01421f43a4bad870a5f68"},
-  "district:willow-stairs": {"baseline": [3, 3, 3, 2, 2, 3, 4, 5], "final": [5, 5, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:willow-stairs", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "b3546576bfbd835dae1d4af6500177d1f5364a37a5af84de2fd91589f30ba0e9"},
-  "district:the-bowl": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:the-bowl", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "b26b813db23cf97ab180503c03cad34be32e95dc033c62bf7cf9ab6632da7c0e", "review_note": "The choice between descending to the water and hiring a seller makes the slope tangible."},
-  "district:landed-market": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:landed-market", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "07238412a5769bc055e4f9f33e55b10d3a64af6b09e6c954032314a7964b3e40"},
-  "district:tidegate": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:tidegate", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "bb5f0ef159f408aa37838c9b88c548b8e8a09c4f1000d6ecceb4cc77c5c1b639"},
-  "district:the-lower-gate": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:the-lower-gate", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "cbc74db3caa444237c7e9a80b31eebcc267ecddeb7ec151edefecdb6e398f1ae"},
-  "district:ridge-enclosure": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#district:ridge-enclosure", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "b84a15e641545c83f658bf779dc028fb2cfa9b306afc5ce3616b8d78f9cbaccc"},
-  "location:cascade-steps": {"baseline": [3, 3, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 4, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:cascade-steps", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "aeaede13087dcb7bd59942804a7ff59b52fac9a8e3da19a72de5f9056948d442"},
-  "location:the-audience-steps": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:the-audience-steps", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "0e8b663b42ac73394ba1feff5f6c4e26a2697d8fbe42bb8b31d556375d98c619"},
-  "location:cloister-library": {"baseline": [3, 3, 3, 2, 2, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:cloister-library", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "43494baf553d351f9e0021ae74e44f3dcb908132b72c39a3e5f1acb7b36fd605"},
-  "location:pear-court": {"baseline": [3, 3, 3, 2, 2, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:pear-court", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "5d5e978f63873434d525d1c060dde79f255462dad5d2fe0d7d0fbb2c746f21e2"},
-  "location:old-orchard-lane": {"baseline": [3, 3, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:old-orchard-lane", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "4bc1107e23253637f81f6671c7046dd122f656fd25458761ad01c9f27d7ad645"},
-  "location:the-willow-landing": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:the-willow-landing", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "bb8b64685a920f2c617faab7df9c3022d2061c4753611b94f3bc109977ab12cd"},
-  "location:the-round-cistern": {"baseline": [3, 3, 3, 3, 2, 3, 4, 5], "final": [5, 5, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:the-round-cistern", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "03baf9969fabd784d49fa50369e37aeea547a46bf18b39e965fc3b5a290511ef"},
-  "location:the-market-well": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:the-market-well", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "99861f90a01e3671ae909e99e36c6f4b740d0d22a88c9edb2ee327f8f13f84e1"},
-  "location:harbor-weighhouse": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:harbor-weighhouse", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "2a92c26a45fbcba538a8cffdbd5135811a556304d9d821642229dd80f6bbc4fc"},
-  "location:landward-gate": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:landward-gate", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "8e695eb78e6e923875db52bb6a92a0cfd66318ef3b340405b46b5353e80bf130"},
-  "location:ridge-gate": {"baseline": [3, 3, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:ridge-gate", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "3f713b778ee348402a078dfbc8967b760d1de0c37ee634b40474ae957fd4c3f9"},
-  "location:headwater-arcade": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:headwater-arcade", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "a3019ccf0c0e8582a815cea2be27e6819873ef6b9a0b33c9643249c2c40f7ed8"},
-  "location:readers-garden": {"baseline": [3, 3, 3, 2, 2, 3, 4, 5], "final": [5, 5, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:readers-garden", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "09e12399aa0aa5ea42b5ce6e61d6fec50676b6738c3f4fae6859a69c2698f78f"},
-  "location:petitioners-square": {"baseline": [3, 3, 3, 2, 2, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:petitioners-square", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "f2b083743189b6d7112b8557467cd43a0aeb671ce82379919e97e9e5fe903a5b"},
-  "location:the-upper-landing": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:the-upper-landing", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "949d95c94bb1a5e663d150c3b81a4bed56ffc85624ae718a04cdafa61fa63654"},
-  "location:sythrava-prison": {"baseline": [4, 4, 3, 5, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/thornveil.json#location:sythrava-prison", "world/politics/dragonborn-vathrune.md#thornveil"], "sha256": "37e90b567f9bca5feab53930d3c31b8474e5ed1563a670b25db58249418ff372", "review_note": "The gate is the limit of public access; no road beyond it is described."}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#summary",
+      "world/politics/dragonborn-vathrune.md#thornveil",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1072cdfaf62feebd1b285110d91b6c5c8c73898510d1d13a4b755174b789a573",
+    "sha256": "cef924387fe6821385171aa4c8b3fe3f4bfd7bc90769e6688ce36335abe65059",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Thornveil is an independent dragonborn city-state in the watered foothills of southwestern Namarra.",
+      "useful_detail": "Between these institutions lie orchard lanes, crowded stairways and family gardens supplied by the same limited water and harbor.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:upper-catchments": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:upper-catchments",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6356ec512262d38a07e52a96e5116cac7059ea3352ca1e715cfde4a56a9c333b",
+    "sha256": "4e02d493ec1287bfd160bfc6b74ca720817d3b91bb140bf0939be691512135ad",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Masonry terraces carry runoff from the wooded hills toward town through a series of falls and settling basins.",
+      "useful_detail": "Headwater Arcade traps gravel before it reaches the lower supply, keeping the catchments usable by the neighborhoods below.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:upper-catchments",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:petition-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:petition-court",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "09a22d08c3a92ecf544b2e56e6f505c2c92bd36f2777ee34584729ebae85db4f",
+    "sha256": "5c2024fbfb04afe4ffe79b9e8eb5703c10dc514ca9f5db303a989aff1fc554b4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "House Sareth receives formal visitors and correspondence in this hillside precinct.",
+      "useful_detail": "Companions can wait below while a caller enters the reception hall.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:petition-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:scholars-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:scholars-close",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "58c5ad3c370930d73fbba99123ec63d1822df4d27441e749f42513ed66e89147",
+    "sha256": "59b1ffb776138fa1e220c4eb1f993affc25961b0db503c8b5cc8fd08e769de77",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Copyists, scholars and visiting envoys work in sheltered courts around the domed library.",
+      "useful_detail": "Readers’ Garden provides a quieter place for conversation beside the hall.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:scholars-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:the-enclosed-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:the-enclosed-gardens",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "726392717f48eca490cd8ace703181dd986786b475037ae772ea5ff6912fc842",
+    "sha256": "198b0b8ad239852b9744bc65abc5cddab9695e1f5f9c0e76cb1c126fc248c811",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Family compounds cluster beneath the eastern ramparts.",
+      "useful_detail": "The fountain at Pear Court marks one of these household approaches.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:the-enclosed-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:upper-rooks": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:upper-rooks",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "44a0e0c2af904961179dbaf8ba79f93371809cc2d5a01421f43a4bad870a5f68",
+    "sha256": "167d1190e913e7420335185752caa6a18de21832e54b6784cbfef9719df0fc1b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Old hillside homes curve around surviving trees and small planted courts.",
+      "useful_detail": "Its turns connect the upper houses without cutting through the orchard.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:upper-rooks",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:willow-stairs": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:willow-stairs",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b3546576bfbd835dae1d4af6500177d1f5364a37a5af84de2fd91589f30ba0e9",
+    "sha256": "1244da42bb9f62618e4d16d9254373491dc9c6b7c6b36b46cb36a524bd9c316d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Residents and laden traders share the narrow climbing streets of this densely settled western slope.",
+      "useful_detail": "At Willow Landing, a wider bend gives carriers room to rest baskets or adjust a load before continuing uphill.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:willow-stairs",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:the-bowl": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:the-bowl",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b26b813db23cf97ab180503c03cad34be32e95dc033c62bf7cf9ab6632da7c0e",
+    "sha256": "38419d665fb3d228394ee89462d817a28c33289de58b1234f75d95628c450f49",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Water sellers and small craft workshops occupy lanes around a sunken public basin.",
+      "useful_detail": "Residents can collect water themselves or buy it from carriers who shoulder the climb back to street level.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:the-bowl",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:landed-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:landed-market",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "07238412a5769bc055e4f9f33e55b10d3a64af6b09e6c954032314a7964b3e40",
+    "sha256": "1cacb28e77df48f85169ca5167b75e221d181c8c80fb555dc0088d8beb04207f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Sea imports are divided into smaller lots at this market above Tidegate.",
+      "useful_detail": "Local buyers come here for quantities they can store, after carriers have brought whole shipments uphill from the harbor.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:landed-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:tidegate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:tidegate",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bb5f0ef159f408aa37838c9b88c548b8e8a09c4f1000d6ecceb4cc77c5c1b639",
+    "sha256": "4a861612c93274158b5cc3f370250b5ddf4bf34d830a8eb3144e68390335ce38",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Narrow slips and covered storehouses form Thornveil’s small import harbor.",
+      "useful_detail": "Small craft can unload at the Upper Landing close to the uphill lanes leading to Landed Market.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:tidegate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:the-lower-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:the-lower-gate",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "cbc74db3caa444237c7e9a80b31eebcc267ecddeb7ec151edefecdb6e398f1ae",
+    "sha256": "269955b1a05aba5b690a5474885a8210f0137b499a3c2c4d57a2f52f69f13078",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Inns, stables and family homes line the road from the southern terraces.",
+      "useful_detail": "Travelers arriving overland can find lodging and help with loads before entering the steeper market streets.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:the-lower-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "district:ridge-enclosure": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#district:ridge-enclosure",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b84a15e641545c83f658bf779dc028fb2cfa9b306afc5ce3616b8d78f9cbaccc",
+    "sha256": "1532b78d198fe0a09b496de04878879896891d0ffdc57fd6669363c5d536d604",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "House Velkhar oversees Sythrava’s prison in this wooded northeastern precinct.",
+      "useful_detail": "The closed outer gate marks the limit of public access; formal visitors to the city are received at Petition Court.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "district:ridge-enclosure",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:cascade-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:cascade-steps",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "aeaede13087dcb7bd59942804a7ff59b52fac9a8e3da19a72de5f9056948d442",
+    "sha256": "68308cf9c7856a466d3027e79c0f053b7e43404cb3bd72f29fa9c5737d934570",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stone weirs slow the runoff descending from the wooded hills.",
+      "useful_detail": "Maintenance paths follow the series of basins as water continues toward town.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:cascade-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:the-audience-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:the-audience-steps",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0e8b663b42ac73394ba1feff5f6c4e26a2697d8fbe42bb8b31d556375d98c619",
+    "sha256": "00f99b9a98f2ba3d3aed1498f1c31447367c9f61325870e158695e6013f623d1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Couriers and petitioners climb this shaded approach to House Sareth’s reception hall.",
+      "useful_detail": "Delegations can assemble in the open square at its foot.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:the-audience-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:cloister-library": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:cloister-library",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "43494baf553d351f9e0021ae74e44f3dcb908132b72c39a3e5f1acb7b36fd605",
+    "sha256": "c3103e931e2c57e3f1fdc9735c7810efba5d4f89c5333a6f2bb2af21945abc87",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Copyists and readers work in this domed hall in House Namaris’s scholarly quarter.",
+      "useful_detail": "The adjoining enclosed garden offers space to discuss an account away from the copying desks.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:cloister-library",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:pear-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:pear-court",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5d5e978f63873434d525d1c060dde79f255462dad5d2fe0d7d0fbb2c746f21e2",
+    "sha256": "23a2b158869a43df29934c405a1694cbb115c9564e68efcce8adc9db26e3cc2f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A small fountain marks the turn from the garden alleys into this tiled household courtyard beneath the eastern ramparts.",
+      "useful_detail": "A small fountain marks the turn from the garden alleys into this tiled household courtyard beneath the eastern ramparts.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:pear-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:old-orchard-lane": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:old-orchard-lane",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4bc1107e23253637f81f6671c7046dd122f656fd25458761ad01c9f27d7ad645",
+    "sha256": "6bfc50350045af7049d531157392f26ea0df9a8aa647fc65f90bc2a17ca7b242",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This sloping residential street bends around an orchard that survives among the hill houses.",
+      "useful_detail": "The trees make its curve a useful landmark in Upper Rooks.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:old-orchard-lane",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:the-willow-landing": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:the-willow-landing",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bb8b64685a920f2c617faab7df9c3022d2061c4753611b94f3bc109977ab12cd",
+    "sha256": "2a497d02c915902438f33274b5704140fc706705e0838e11507123ca72e683d3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carriers and basket traders rest at this wider bend in the western climb.",
+      "useful_detail": "There is room to put a load down and adjust it before continuing past the closely spaced houses.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:the-willow-landing",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:the-round-cistern": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:the-round-cistern",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "03baf9969fabd784d49fa50369e37aeea547a46bf18b39e965fc3b5a290511ef",
+    "sha256": "3d38ea5c2292ff355966ea72d30d90fb94bd14137499a0a04ea5644bed285a5d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Water carriers descend broad steps to this public basin below the streets of the Bowl.",
+      "useful_detail": "The same steps serve people returning with filled vessels.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:the-round-cistern",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:the-market-well": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:the-market-well",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "99861f90a01e3671ae909e99e36c6f4b740d0d22a88c9edb2ee327f8f13f84e1",
+    "sha256": "19a146746b2fa5e1a424637c00d617725691957916dbb1f544db7bf7f3d739a2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This round well stands in the square where imported cargo is split into lots for local shops.",
+      "useful_detail": "Buyers use it as a meeting point among the stalls.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:the-market-well",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:harbor-weighhouse": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:harbor-weighhouse",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2a92c26a45fbcba538a8cffdbd5135811a556304d9d821642229dd80f6bbc4fc",
+    "sha256": "3c5cbe5d72042acf969532a40134ccc416eb854d9a0d74b9e143514108c2c435",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Cargo is weighed under cover beside Tidegate’s slips.",
+      "useful_detail": "Baskets and bolts of cloth stay dry here before porters carry them uphill to Landed Market.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:harbor-weighhouse",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:landward-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:landward-gate",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8e695eb78e6e923875db52bb6a92a0cfd66318ef3b340405b46b5353e80bf130",
+    "sha256": "2643b84eaab0f5b7967551330c3c4066b3c525530bc16bcb4a6012cd8535ad65",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A double gateway admits traffic from the southern terraces.",
+      "useful_detail": "Porters wait inside, with inns and stables close by for arriving drivers and their teams.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:landward-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:ridge-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:ridge-gate",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3f713b778ee348402a078dfbc8967b760d1de0c37ee634b40474ae957fd4c3f9",
+    "sha256": "c11d186546c0a99601ef7510ba1e3d4270b42af6838979951744f2e61b5de1bb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This closed outer portal marks the public limit on the road to Sythrava’s prison.",
+      "useful_detail": "The approach turns before the masonry enclosure.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:ridge-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:headwater-arcade": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:headwater-arcade",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a3019ccf0c0e8582a815cea2be27e6819873ef6b9a0b33c9643249c2c40f7ed8",
+    "sha256": "0b803ab373d1ac05551cd8ed617176d0e202e567c5ea9dd338e593a1f042ad75",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Small settling basins catch gravel before hill water descends to the city.",
+      "useful_detail": "Workers must clear the accumulated material to keep the supply flowing.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:headwater-arcade",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:readers-garden": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:readers-garden",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "09e12399aa0aa5ea42b5ce6e61d6fec50676b6738c3f4fae6859a69c2698f78f",
+    "sha256": "312dc76cba0151685b60aa1667d959176efbf2c920f95d4dc516cc6f3fbd39a5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Paths circle a planted center in this walled garden adjoining the library.",
+      "useful_detail": "Scholars and envoys can meet here without interrupting the readers and copyists inside.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:readers-garden",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:petitioners-square": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:petitioners-square",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f2b083743189b6d7112b8557467cd43a0aeb671ce82379919e97e9e5fe903a5b",
+    "sha256": "a7caa3a575d6b7fbedd097a776b8a87c14950128724d0f51d80c048f9e893f25",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Delegations gather in this paved square below the Audience Steps.",
+      "useful_detail": "Companions also wait here while individual callers attend the hillside reception halls.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:petitioners-square",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:the-upper-landing": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:the-upper-landing",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "949d95c94bb1a5e663d150c3b81a4bed56ffc85624ae718a04cdafa61fa63654",
+    "sha256": "11dec8aa1132269c243866b24a9d161efa1b1b99f4ce295726959190b4ffd492",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Small craft unload at this part of Tidegate close to the uphill lanes.",
+      "useful_detail": "Carriers have a shorter route from the boat to Landed Market.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:the-upper-landing",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  },
+  "location:sythrava-prison": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/thornveil.json#location:sythrava-prison",
+      "world/politics/dragonborn-vathrune.md#thornveil"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "37e90b567f9bca5feab53930d3c31b8474e5ed1563a670b25db58249418ff372",
+    "sha256": "29109ce5a517598ceafe9dfc592b026a6c1141f53d2eb73668e76d85eb4e513d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The green Great Wyrm Sythrava, called the Whispering Queen, is confined in the walled compound above Thornveil’s northeastern treeline.",
+      "useful_detail": "In town, House Namaris maintains outside contacts for checking claims, while House Sareth controls formal audiences and correspondence.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the wooded foothill setting, managed water and contained but independently acting Sythrava. Sareth audience privileges, Velkhar confinement and Namaris independent verification remain separate. Public approaches do not disclose unrevealed plans."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/thornveil.json",
+      "entry": "location:sythrava-prison",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dragonborn-vathrune.md"
+    ]
+  }
 }

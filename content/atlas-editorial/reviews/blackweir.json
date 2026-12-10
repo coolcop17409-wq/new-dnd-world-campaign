@@ -1,35 +1,1060 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#summary", "world/politics/dragonborn-vathrune.md#blackweir", "world/politics/geography-seats.md"], "sha256": "20c66680960cd79c1bb110dbb9d42fb190279bf13e88ffb6d06035a9620ebd29", "review_note": "The quarry turnaround and contractors’ gardens put interests across the supply chain into view."},
-  "district:the-quarry-benches": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:the-quarry-benches", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "1d22f7d95014c2317cae7b1a351bbfc321b035320d95f3bbee10f6ea3dce229b"},
-  "district:works-hill": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:works-hill", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "694f68191aba3c1266063a8603432610b057e43637b66434623691e2f9492aa8"},
-  "district:the-contractor-courts": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:the-contractor-courts", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "b1c151a2534030e34f61acc4bce35657ec2207545e9b3dc7a170260b17cf79b3"},
-  "district:the-quarry-road": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:the-quarry-road", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "286e43670094e8a1157e7a35bf206d9cd61d989dd9f0cef285ddc6cc3e22dcdc"},
-  "district:drainfall-ward": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:drainfall-ward", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "c031abd0ca2940bea783e7139471eb964965ee9d20a6dca0118408916b131c87"},
-  "district:shedwater": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:shedwater", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "f5e273c6ee96373c979d1fd243116d0daaf70d18a87d1748eb8689a1940be30a"},
-  "district:timber-quays": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:timber-quays", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "6da7ba176cc0ab657da3fd846e5541875420aea1128fe8d372e14f5d7886a747"},
-  "district:the-stone-exchange": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:the-stone-exchange", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "fea9a20590334156305dead271332911fc45415b82dc8a9fb3216b596f632fa8"},
-  "district:lower-rows": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:lower-rows", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "afa885d5d4d2450b40531b9f13e557bbd40dcece157e0ee4e67cf83ba8b1c4b5"},
-  "district:the-west-plots": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:the-west-plots", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "ebf44598ad508c6f9c746de56abb36b685b92a452d8698de625713760d5569dd"},
-  "district:inner-haven": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:inner-haven", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "3d51a557f5da64e76154f81fe361fb0f4ef646cda139ec59cee67e32c435022a"},
-  "district:the-sea-gate": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:the-sea-gate", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "ca1452b17272264c6a6dd35c7d433e3ba7979b46c33e8c96589e8abe3340bdad"},
-  "district:outer-works": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#district:outer-works", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "0fffc169eeda83cdfc06860eb94b96616138afecbff31d16e7ea4a985c719f1c"},
-  "location:lower-dressing-floor": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:lower-dressing-floor", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "ac3ce5ab6735413c679584f0a14ca07302a6c6ddd75afd0d24bed0d635917df6"},
-  "location:works-hall": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:works-hall", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "716f9c52e52151ded746f94ca99aec3c0dacadfaff4d0bacdcb7ae9ca750a228"},
-  "location:the-basin-garden": {"baseline": [3, 3, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:the-basin-garden", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "65c953154a64f19cde2e7376fdce8a94d699b4e7b096102a4c89463c1fe7efed"},
-  "location:the-teamsters-turn": {"baseline": [3, 3, 3, 3, 2, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:the-teamsters-turn", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "d1798f3411c1920d7834338ccee5b1e8a3f21fffd5789091ffa2e9e3afbf1fcc", "review_note": "Loaded and empty teams have separate interests in the same piece of street."},
-  "location:the-spill-stair": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:the-spill-stair", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "5f6776b473872964dc66e4b1f00ec39536d93c4ef853be9268364235aa8327f8"},
-  "location:the-great-slipway": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:the-great-slipway", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "e495ba54dbac488a85610611a68117879cdde96a1f251f0847aedca78fe85f41"},
-  "location:the-timber-stage": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:the-timber-stage", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "4a9e7a9764ecbf12b0f71007fb35f9ce9d0891f26cb4be593cb1fcc9b5112c60"},
-  "location:exchange-fountain": {"baseline": [3, 3, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:exchange-fountain", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "de4b16b960943810315aa66acb154cea840ac5708d1b98da6fc5e9dfe84bab83"},
-  "location:the-bread-steps": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:the-bread-steps", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "5366836eb6ab264c76250a703b04954dd47f3940f50a863b485fa73bfb64998f"},
-  "location:the-kitchen-strips": {"baseline": [3, 3, 3, 2, 2, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:the-kitchen-strips", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "0dcdfdb402a423c23f361d91cc9adea9507d5bf6e1edf70f21eb9248721cf941", "review_note": "The revised contrast rests on the size of the fields rather than a sightline."},
-  "location:hook-quay": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:hook-quay", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "f7095df5803bdbfa5d09ec1f4fc3a53e2163039f5fbcb0f26eb487e099568bff"},
-  "location:causeway-gate": {"baseline": [3, 3, 3, 2, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:causeway-gate", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "58b832a45ffbdc14622bb825862644f59a20ee1e306631b69328db0362c10fa6"},
-  "location:outer-portal": {"baseline": [3, 3, 3, 2, 2, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:outer-portal", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "c739f98fe651d23cfb7759e6cc09634ec31c3569926420f0f87856fb9b26410c"},
-  "location:stone-road-head": {"baseline": [3, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:stone-road-head", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "d54af89910e7bc605be6639bf3a493fe58b5ab7eadc19edb715dcd6c955bf95f"},
-  "location:outer-fitting-shed": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:outer-fitting-shed", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "932765d81d6062dcfd1946f27969fc7db2550425665d7779cd40e7166cc7a30b"},
-  "location:samples-hall": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:samples-hall", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "261902b983d374f32819d3d62d6f9db6a1ce8efcb8736d930bd44a26f01fd7fe"},
-  "location:plank-landing": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:plank-landing", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "8c48a1371897fa281cd4ef33189ecc1d80638dbe011b60c0503490b4195c2dbd"},
-  "location:world-blackweir-reefs": {"baseline": [5, 4, 3, 5, 4, 3, 5, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:world-blackweir-reefs", "world/politics/dragonborn-vathrune.md#blackweir", "world/politics/geography-seats.md"], "sha256": "2fffadc3dc05bf2279b2e53a45c89998aba2ac781d84fe57b3192e79d0f69775", "review_note": "A sailor can weigh a documented hazard against the coastal route without assuming a safe channel."},
-  "location:mordrath-prison": {"baseline": [5, 4, 3, 5, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/blackweir.json#location:mordrath-prison", "world/politics/dragonborn-vathrune.md#blackweir"], "sha256": "f2db3d9b8f9777cae978dc4893ae30577be7f0e33b50d758b170ea21029e09f7", "review_note": "Its appearance from the quay connects the closed site with the burden shared by island households."}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#summary",
+      "world/politics/dragonborn-vathrune.md#blackweir",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "20c66680960cd79c1bb110dbb9d42fb190279bf13e88ffb6d06035a9620ebd29",
+    "sha256": "49bf78e1228689156971aa5668c818b4c39ebf94611c7053b3ea40728f0c6c40",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Blackweir is a dragonborn island city in the Broken Isles.",
+      "useful_detail": "A sheltered berth does not make the offshore crossing safe.",
+      "review_note": "Keeps island quarry and shipbuilding trades, distinct custodial houses and offshore reef danger."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-quarry-benches": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:the-quarry-benches",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1d22f7d95014c2317cae7b1a351bbfc321b035320d95f3bbee10f6ea3dce229b",
+    "sha256": "767aea04f89f271079b996729482873f2d152337fac5b1747e8dca4db29d374e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Basalt is cut on working shelves above Blackweir.",
+      "useful_detail": "Buyers usually inspect samples down in the city, while the heavy stone waits here for its descent.",
+      "review_note": "Explains basalt cutting, dressing and the start of the haul route under Mezhar interests."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:the-quarry-benches",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:works-hill": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:works-hill",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "694f68191aba3c1266063a8603432610b057e43637b66434623691e2f9492aa8",
+    "sha256": "c5d692e044866b5961c83ba5b654d254a0dda42ea3810757b74d38519bae10b1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Meeting halls and planted courts occupy the slope above the harbor.",
+      "useful_detail": "Quarrying households, carriers and supporting estates all have a stake in the decisions made here.",
+      "review_note": "Names meeting halls and the parties affected by public-works contributions."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:works-hill",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-contractor-courts": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:the-contractor-courts",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b1c151a2534030e34f61acc4bce35657ec2207545e9b3dc7a170260b17cf79b3",
+    "sha256": "1e4973941954548934d15c6e53f198b3e63a0a59ad1f67614b70a5e14ab5944b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Prosperous construction and transport contractors keep walled homes, gardens and yards on the central ridge.",
+      "useful_detail": "This is a residential and business quarter for those arranging large jobs, rather than a place to collect stone or timber.",
+      "review_note": "Identifies contractors' residences and gardens on the ridge."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:the-contractor-courts",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-quarry-road": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:the-quarry-road",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "286e43670094e8a1157e7a35bf206d9cd61d989dd9f0cef285ddc6cc3e22dcdc",
+    "sha256": "347fceea69501c50e5ed39d67012224e4724317e696f984e80bf40c4db4657a9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The old basalt haul road descends between houses and workshops from the quarry entrance.",
+      "useful_detail": "Teamsters’ Turn provides one of the few widened spaces where wagons can wait for each other to pass.",
+      "review_note": "Connects the steep haul road, nearby homes and the limited passing space."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:the-quarry-road",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:drainfall-ward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:drainfall-ward",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c031abd0ca2940bea783e7139471eb964965ee9d20a6dca0118408916b131c87",
+    "sha256": "ae0c02c7d511c2ebf4fbcf8a3e26204206c3df29d7fd507001fed471dd7d7018",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shops line the stone channel draining Blackweir’s high ground.",
+      "useful_detail": "The channel carries water through a densely built slope; during rain, expect wet crossings and water noise beside the shopfronts.",
+      "review_note": "Explains the rain channel, shallow drops and audible runoff beside shops."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:drainfall-ward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:shedwater": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:shedwater",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f5e273c6ee96373c979d1fd243116d0daaf70d18a87d1748eb8689a1940be30a",
+    "sha256": "05bae518f9663557616bce84cd5ad0c85dbb4774d87a5cd5d4de9cfa055faa41",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Blackweir’s eastern shipbuilding cove contains covered slipways and fitting shops.",
+      "useful_detail": "Ask for the hull crew or fitting shop according to the work needed.",
+      "review_note": "Distinguishes hull building from deck fitting within the eastern shipbuilding cove."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:shedwater",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:timber-quays": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:timber-quays",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6da7ba176cc0ab657da3fd846e5541875420aea1128fe8d372e14f5d7886a747",
+    "sha256": "bcd15774e65c9d5ec185f11bf6a8a31275bcc254735791f3b0e93c47240651e6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Timber lands here and moves directly into sheltered stacks.",
+      "useful_detail": "The quays serve both merchants storing incoming wood and builders collecting material for a vessel.",
+      "review_note": "Keeps the direct timber-to-storage-to-shipway route clear of the market lane."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:timber-quays",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-stone-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:the-stone-exchange",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "fea9a20590334156305dead271332911fc45415b82dc8a9fb3216b596f632fa8",
+    "sha256": "0311ff5ae07bf7faadf6143938086d52dd62e963e94690607cdcdf2210d1b260",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stone dealers and carriers meet around this square on the cross-slope road.",
+      "useful_detail": "Buyers can compare the cut and quality before arranging delivery from the quarry benches; haulage is a separate part of the price.",
+      "review_note": "Describes stone samples and the separate expense of hauling blocks from the benches."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:the-stone-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:lower-rows": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:lower-rows",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "afa885d5d4d2450b40531b9f13e557bbd40dcece157e0ee4e67cf83ba8b1c4b5",
+    "sha256": "45d332bb4db440de3b4eea3296b1538d182c94f6b2c7a38ac797248a09703bcc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Workers’ homes fill the slope between the stone market and the western gardens.",
+      "useful_detail": "Bread Steps is the neighborhood’s familiar stopping place for a loaf.",
+      "review_note": "Locates workers' homes and everyday bread shopping on the lower slope."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:lower-rows",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-west-plots": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:the-west-plots",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ebf44598ad508c6f9c746de56abb36b685b92a452d8698de625713760d5569dd",
+    "sha256": "4824832dfb8b16d9ef5de3257c5734e0716a18be74dd8c7b99b677d4c0a05930",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stone houses and enclosed food gardens occupy a narrow shelf behind the western sea wall.",
+      "useful_detail": "These gardens belong to the agricultural side of Blackweir, whose estates and communities House Tareth represents in debates over contributions to the works.",
+      "review_note": "Keeps household growing plots and Tareth's representation of supporting estates."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:the-west-plots",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:inner-haven": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:inner-haven",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3d51a557f5da64e76154f81fe361fb0f4ef646cda139ec59cee67e32c435022a",
+    "sha256": "7aa4a103adf7f2fc3ad1e30920c3f6755d34f171f04cd8523f6cc55b32d3d4cf",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The old harbor arm shelters fishing boats and small trading craft.",
+      "useful_detail": "Travelers seeking a small boat or a recent account of conditions offshore can start among these working berths.",
+      "review_note": "Identifies sheltered small-boat berths and a place to seek recent offshore news."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:inner-haven",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-sea-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:the-sea-gate",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ca1452b17272264c6a6dd35c7d433e3ba7979b46c33e8c96589e8abe3340bdad",
+    "sha256": "915a2581ef211e07881f605d50a4aa6ea47767757ddeedd66ba94bcd1345c1b5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This gate quarter marks the start of the causeway from the inhabited island toward the outer works.",
+      "useful_detail": "Keeper and inspection traffic passes through here; the separate Outer Portal closes the approach to the prison farther out.",
+      "review_note": "Distinguishes the public bridge end from the outer prison portal."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:the-sea-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:outer-works": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#district:outer-works",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0fffc169eeda83cdfc06860eb94b96616138afecbff31d16e7ea4a985c719f1c",
+    "sha256": "510a99fb1844fdca525ec166447b7ed9e0543633c8e97e93a0ea2edf5099bb96",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A roofed enclosure occupies the southeastern reef and holds Mordrath’s prison.",
+      "useful_detail": "The public can identify the compound from the city, but the enclosure and its working passages are restricted; the harbor view reveals no safe route through them.",
+      "review_note": "Keeps the visible reef enclosure and restricted prison passages."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "district:outer-works",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:lower-dressing-floor": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:lower-dressing-floor",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ac3ce5ab6735413c679584f0a14ca07302a6c6ddd75afd0d24bed0d635917df6",
+    "sha256": "d1bb3fcdf043bc4f8e6a0749a14dadfc0d623ea2bc3cedb761a5dac0e6a32fef",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Cutters shape basalt blocks on this level floor below the quarry face.",
+      "useful_detail": "Finished pieces wait here to be loaded for the descent into Blackweir.",
+      "review_note": "Defines the level basalt dressing floor and loading stage."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:lower-dressing-floor",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:works-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:works-hall",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "716f9c52e52151ded746f94ca99aec3c0dacadfaff4d0bacdcb7ae9ca750a228",
+    "sha256": "175b6ecc023dbe148960aacf34a052f6dc781751cdbc743737c5a47e369ecb1c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Representatives of Blackweir’s public works meet in this long, pale-roofed hall above the harbor.",
+      "useful_detail": "House Vordak conducts business concerning collective contributions here.",
+      "review_note": "Names the public-works meeting hall and Vordak's contribution business."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:works-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-basin-garden": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:the-basin-garden",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "65c953154a64f19cde2e7376fdce8a94d699b4e7b096102a4c89463c1fe7efed",
+    "sha256": "737eaaa648c3a2328dd600e7d1c4df444b83099873c2cb6519f4354327cdd78d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A walled, planted courtyard lies among the contractors’ premises on the upper ridge.",
+      "useful_detail": "It provides a sheltered meeting space away from the freight traffic below.",
+      "review_note": "Identifies the walled planted court among contractors' ridge premises."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:the-basin-garden",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-teamsters-turn": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:the-teamsters-turn",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d1798f3411c1920d7834338ccee5b1e8a3f21fffd5789091ffa2e9e3afbf1fcc",
+    "sha256": "0150820033067a9577f3e8821316dc6b378072246fc2e854fb0ce0e54b2b5d1a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The quarry road widens here so a team can wait for another wagon.",
+      "useful_detail": "Loaded basalt carts have little room to pass along the adjoining stretch between houses and workshops.",
+      "review_note": "Explains exactly how the widening lets quarry wagons pass."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:the-teamsters-turn",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-spill-stair": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:the-spill-stair",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5f6776b473872964dc66e4b1f00ec39536d93c4ef853be9268364235aa8327f8",
+    "sha256": "67aa7cf001037cd81ae7ce8329fd42f204e150a6bf54c5e9fe5aaf1a7ca6ef6e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shallow stone drops carry runoff down Drainfall Ward toward the harbor.",
+      "useful_detail": "In wet weather the flowing water can be heard from the neighboring shop lanes.",
+      "review_note": "Describes the runoff steps and a source-supported wet-weather sound."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:the-spill-stair",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-great-slipway": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:the-great-slipway",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e495ba54dbac488a85610611a68117879cdde96a1f251f0847aedca78fe85f41",
+    "sha256": "198970e8dad55db9838153f99fec24e2676bdfc223c4dad34d30e76e3c42af05",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shipwrights build hulls under this high, open-fronted roof in Shedwater.",
+      "useful_detail": "A vessel’s ribs can be seen from the cove while crews work beneath them.",
+      "review_note": "Shows hull construction beneath the high open roof visible from the cove."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:the-great-slipway",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-timber-stage": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:the-timber-stage",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4a9e7a9764ecbf12b0f71007fb35f9ce9d0891f26cb4be593cb1fcc9b5112c60",
+    "sha256": "e0213f721a32a03e63f049d47da6cf983896ada85a03d87ebabc0338351423aa",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carriers unload timber here and move it directly into sheltered stacks.",
+      "useful_detail": "This is the landing for incoming wood, before it is seasoned or collected for the shipyards.",
+      "review_note": "Defines the incoming timber landing before seasoning and shipyard use."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:the-timber-stage",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:exchange-fountain": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:exchange-fountain",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "de4b16b960943810315aa66acb154cea840ac5708d1b98da6fc5e9dfe84bab83",
+    "sha256": "96917852ee7d3409c5aee5adc6ba57347d5fe157be8b2597ebf2341668846326",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Dealers inspect stone samples around this fountain in the Stone Exchange.",
+      "useful_detail": "Buyers can meet carriers nearby or move into Samples Hall if rain prevents an outdoor inspection.",
+      "review_note": "Explains outdoor sample inspection and the nearby covered alternative."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:exchange-fountain",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-bread-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:the-bread-steps",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5366836eb6ab264c76250a703b04954dd47f3940f50a863b485fa73bfb64998f",
+    "sha256": "d8d12f62b2b92a87ab0d670b18bf915c2329b3668e934ea9e0f7d1378b7a19e7",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bread shops stand at this bend in the neighborhood stair through Lower Rows.",
+      "useful_detail": "Householders stop here on their walk between the market and home.",
+      "review_note": "Names the bread shops on the residential stair."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:the-bread-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-kitchen-strips": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:the-kitchen-strips",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0dcdfdb402a423c23f361d91cc9adea9507d5bf6e1edf70f21eb9248721cf941",
+    "sha256": "4b8f6ba5a0305f456be779ddd7df664abca4e48398258a95d625f843d95a91c7",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Narrow household gardens lie behind the western sea wall.",
+      "useful_detail": "Low boundaries divide the sheltered shelf into small growing plots beside the stone houses.",
+      "review_note": "Keeps small household gardens behind the western sea wall."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:the-kitchen-strips",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:hook-quay": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:hook-quay",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f7095df5803bdbfa5d09ec1f4fc3a53e2163039f5fbcb0f26eb487e099568bff",
+    "sha256": "582dceac556c4e6b1dd8639663b1cdde7b9731215b0c552c52c0d3f1c855f128",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Fishing crews and small traders tie up at short jetties inside the old harbor arm.",
+      "useful_detail": "Ask among these berths for a small working boat or news from crews recently offshore.",
+      "review_note": "Identifies the short fishing and small-trader jetties and likely boat contacts."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:hook-quay",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:causeway-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:causeway-gate",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "58b832a45ffbdc14622bb825862644f59a20ee1e306631b69328db0362c10fa6",
+    "sha256": "97d73aa3b38927b6cc5d1a47897ba3f3b55ee4e7c941710c5d44448cb0125b1f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Twin towers mark the public end of the bridge leading out from Blackweir’s inner wall.",
+      "useful_detail": "They provide a clear meeting point on the city side of the restricted outer works.",
+      "review_note": "Marks the city-side public bridge towers without allowing prison entry."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:causeway-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:outer-portal": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:outer-portal",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c739f98fe651d23cfb7759e6cc09634ec31c3569926420f0f87856fb9b26410c",
+    "sha256": "eca8c91779660c8fdd94151135a066cddb156beeed72d151b9519869b62e71e3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The prison’s closed entrance stands at the far end of the bridge, facing the harbor.",
+      "useful_detail": "It is the most recognizable part of the roofed enclosure seen from Blackweir.",
+      "review_note": "Identifies the closed prison entrance visible across the water."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:outer-portal",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:stone-road-head": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:stone-road-head",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d54af89910e7bc605be6639bf3a493fe58b5ab7eadc19edb715dcd6c955bf95f",
+    "sha256": "112ab361efd2fbe49edc923ba2983243233e60e08d21e9b2f56cbf8ac1b1281b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Teams queue where the lowest quarry bench joins the cart road into town.",
+      "useful_detail": "Blocks from the dressing floor are loaded here before the steep descent.",
+      "review_note": "Explains the quarry-to-cart-road loading and queueing point."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:stone-road-head",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:outer-fitting-shed": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:outer-fitting-shed",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "932765d81d6062dcfd1946f27969fc7db2550425665d7779cd40e7166cc7a30b",
+    "sha256": "71b14cace7f204a38e8a2ada4ef548be89b10f24899c972fcf5ca3292f9ec5e2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Joiners make deck fittings beneath this long roof beside the slipways.",
+      "useful_detail": "The shop works separately from the crews building the neighboring hulls.",
+      "review_note": "Defines the deck-fitting workshop separately from nearby hull crews."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:outer-fitting-shed",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:samples-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:samples-hall",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "261902b983d374f32819d3d62d6f9db6a1ce8efcb8736d930bd44a26f01fd7fe",
+    "sha256": "fd98f5272e3a3a460bfa0fa42dc8dad974000f044dbecc673e85c5e5e9e17515",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stone dealers display quarry samples in this dry hall off the Exchange square.",
+      "useful_detail": "Buyers can examine pieces without climbing to the benches and arrange transport with the carriers nearby.",
+      "review_note": "Retains indoor sample comparison and access to transport contacts."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:samples-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:plank-landing": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:plank-landing",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8c48a1371897fa281cd4ef33189ecc1d80638dbe011b60c0503490b4195c2dbd",
+    "sha256": "80a5c74c962b65b3a20a58bd501d82b11b682ea83d4d3b955b7e28bcce5a6cb2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Seasoned boards pass from the timber racks to the covered shipways through this landing.",
+      "useful_detail": "The route avoids the crowded market lane and serves builders collecting wood ready for use.",
+      "review_note": "Names the route for seasoned boards that avoids the market lane."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:plank-landing",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-blackweir-reefs": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:world-blackweir-reefs",
+      "world/politics/dragonborn-vathrune.md#blackweir",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2fffadc3dc05bf2279b2e53a45c89998aba2ac781d84fe57b3192e79d0f69775",
+    "sha256": "9d9a9f647b6df688b695e9c22f840bb8913e178e0de6a5bfef279f641dcae993",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The Blackweir reefs threaten ships on the Orath–Arden crossing through waters influenced by the Greyreach Sea.",
+      "useful_detail": "The reef’s full extent and a reliable safe channel remain unconfirmed; no precise course or sailing time is established.",
+      "review_note": "Retains southward-current danger, the long alternative and unresolved reef extent and safe channel."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:world-blackweir-reefs",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:mordrath-prison": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/blackweir.json#location:mordrath-prison",
+      "world/politics/dragonborn-vathrune.md#blackweir"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f2db3d9b8f9777cae978dc4893ae30577be7f0e33b50d758b170ea21029e09f7",
+    "sha256": "806d64c61da07bf236911074a4a531e8f29e5667e6e9bbf612a2851b48f57883",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The black Great Wyrm Mordrath is confined in a roofed stone stronghold on the reef southeast of Blackweir.",
+      "useful_detail": "Mordrath remains dangerous and cannot be treated as a reliable source of power or income.",
+      "review_note": "Preserves Mordrath's capture, current dangerous custody and maintenance burden without implying an obedient industrial resource."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/blackweir.json",
+      "entry": "location:mordrath-prison",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  }
 }

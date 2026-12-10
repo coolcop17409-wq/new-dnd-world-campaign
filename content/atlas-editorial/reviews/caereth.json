@@ -1,55 +1,1542 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [5, 5, 5, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#summary; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "9bc10620c7e55cd4df94b5fbe53907e93df79cde3328eb43cf0275b4d7cda307"},
-  "district:crown-rock": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:crown-rock; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "06cf1bc34fc09aacf617515ed01477bb3595da22915d854b871dd54280cccac0"},
-  "district:court-district": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:court-district; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "fc69b5da337578ad58a69c6f260cabb03cbf0b9414412fd2a6c710b0fad4ac74"},
-  "district:northwest-road-ward": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:northwest-road-ward; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "76ce38bafd910c305d82e7235741201eaff01c3054d089e1ca4ca8d023aa4a87"},
-  "district:chapel-close": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:chapel-close; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "1c59b995e401bf79071b2f9bb55eb4901a1f4492476a78615287e1ad770a7973"},
-  "district:petitioners-rise": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:petitioners-rise; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "7d0af2d67fa18f30a701be18b85a6abb9b0da7475ac23d7af47e209d4330e87c"},
-  "district:lance-yards": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:lance-yards; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "eccae629d7466e4d8893c4d8bcdf34137b1ed8bb371b6a953bde707c92e4c26a"},
-  "district:muster-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:muster-court; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "4dbf8de62330ecb5bb458c78c5570d447f070f90412c56a7a0519c0f10e1c3c0"},
-  "district:court-stitchers": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:court-stitchers; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "c99a92a0ceb19c98176a6c41355e9013c818517f45b4ce9a931d45cefd6f16b1"},
-  "district:eastwatch": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:eastwatch; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "5f78a475dd2251a21de416564c5ce4851c18f8d5f8779bd9c40d5c92a67e2c99"},
-  "district:bankfoot": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:bankfoot; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "d26e359a6d8f03184d6a50f5f95dabca3994a43d7fede9a3e68f3dd099a938d9"},
-  "district:lantern-streets": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:lantern-streets; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "4efc6e4a2d8cd9823dd96d3b4460ae83a290107acab2d8cf684f8d6a974245a3"},
-  "district:commercial-exchange": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:commercial-exchange; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "e2e23edbeccb0465429cab06a213daf685f126fd179a14e20781134f43950ee5"},
-  "district:stableward": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:stableward; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "a6e87f0c8ec91a6787bb2fe26329226b5dd631c914a2fc5e07d7c942e32028b7"},
-  "district:beast-fair": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:beast-fair; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "b62f6d5a2ed0f5641d4633fa60fbca42a1e3705294bd58b0779e30d27e12ec32"},
-  "district:bellows-row": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:bellows-row; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "8a947b90f3c09b1ea019edd71ecc336e8dd8b01397d7ae469e5b05e0c1616e7a"},
-  "district:southgate-steps": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#district:southgate-steps; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "96e799d34160709559c6f8b355af255f7789ec5f346f64704167158ae0d4f325"},
-  "location:caereth-palace": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:caereth-palace; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "439398007a1ad24b507dad17ae32508dddb01dfa82006a3a934a5d5cf5ae38c5"},
-  "location:outer-royal-receiving-courtyard": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:outer-royal-receiving-courtyard; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "bb980e4027ba094bca3a32d5aec57e7d0e91d12d561a9c84ee4e9b839ca1ac1e"},
-  "location:crown-arrival-chamber": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:crown-arrival-chamber; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "99577533445cc6731ae63d85a6aca6219464dd371a5049c02cf7cb2dd22d9423"},
-  "location:rethwyn-city-house": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:rethwyn-city-house; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "0774c63237a1b193370fc80e0bd00c3390d6796161ad69e7d1c7a6270c68ce83"},
-  "location:rennic-halewood-s-residence": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:rennic-halewood-s-residence; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "4c3946c33d645d5cdd97f3f01207a460f945df6543b7775ebb5b0b622473fa8b"},
-  "location:upland-carters-inn": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:upland-carters-inn; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "b2147aeb2963565e35052e64b1cc8b509ffc52178d95bd50ace88bce2737caad"},
-  "location:long-vigil-chapel": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:long-vigil-chapel; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "2bae81f9ed75f23ee50f9911ee5d01e427fedd58681dd3380a4ce66c115f3d8f"},
-  "location:mercy-steps-hospice": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:mercy-steps-hospice; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "a97416ab9267d30ce40cfeaf393e5eaf0b707b326e806cee44d32b8f3b5352eb"},
-  "location:petition-hall": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:petition-hall; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "89f8addf2c923ef45f29d9c53b062ffa669ac2deebba97f38d3d78750601c26a"},
-  "location:courtlock-repairs": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:courtlock-repairs; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "73d6e31da02e8f7e67cb146179854844cd593518132095fcfebe9e88204fc0d2"},
-  "location:cavalry-exercise-yard": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:cavalry-exercise-yard; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "aab5c3a2c046cb9bb1ed534eef9685d10caa5d12aaa75b4ee841291cc1e64011"},
-  "location:old-muster-hall": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:old-muster-hall; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "901f8eb9d54480bcbedfebc282ec9c65ca30db3250683e6a9b68f0b2c64c2d46"},
-  "location:nightglass-optics": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:nightglass-optics; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "8424def909f94c19d76479ac89e19b0bd29943c55b0c847e89f855128a449ce9"},
-  "location:weaver-s-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:weaver-s-court; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "bf7ef1c85ba0201cf8be6c16c1b552112d13831d504b42e55f1e2ade25aaffe0"},
-  "location:copper-thimble": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:copper-thimble; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "21dbf115657ce6210596b5c99914f5f312185b5736e6dd6e322cbe32af7e5a62"},
-  "location:gilt-thread-repairs": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:gilt-thread-repairs; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "c2d8264ee19426a576f41f37708a242f3327f39d0aee0a4b252cc17a171c59a6"},
-  "location:eastern-watch-gate": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:eastern-watch-gate; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "117ef8985a4b0ad11ff2d48669ac4bf76b31c381c87a66dbc0c17d3ceaf48830"},
-  "location:westbank-rigging": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:westbank-rigging; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "df0ace55fc43de31fa5b35391596afd35e028708b03a9e261345ca8c45fea76a"},
-  "location:highspan-scaffold-yard": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:highspan-scaffold-yard; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "e5bcd4c138971de7d8a8a832f7d1957ed0cfd5c8b4e5e1ad384e15e3e794c6a6"},
-  "location:copper-dial-watchmaker": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:copper-dial-watchmaker; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "a1677ed17ae5015a494b2487f627c67635d20ee1e9422cb748ed7bd413b428b5"},
-  "location:lantern-lens": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:lantern-lens; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "90c3c1e80173cb620b55aa491c1cd74eaf46d0885dc90ec283ab669b81710d4c"},
-  "location:thistlepoint-cutlery": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:thistlepoint-cutlery; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "43a4c2c6f61dc7744fd879e2868a12b908084edec94cb647aa5289a3e4748a4a"},
-  "location:commercial-courier-desk": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:commercial-courier-desk; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "b202a6a5d288d0951fade1b56fdccd8369236092f9d44f73bac214258226eb7c"},
-  "location:chartered-guildhall-and-courtyard": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:chartered-guildhall-and-courtyard; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "6951bfd2b0f9da08e277283f0818827f5320df3893503701e70f59f4471a8dbe"},
-  "location:cloth-scales": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:cloth-scales; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "600cc1d6a443f0827d407d760a39ac7965db30db2216aa64e934b33d9054585a"},
-  "location:king-s-road-carters": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:king-s-road-carters; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "5250a00f07b20fbff4206b8d8433f727fac79b973d35c101c21af427c0d5e104"},
-  "location:lower-cattle-pens": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:lower-cattle-pens; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "b48981bf3db1e4e7edb6b2434801a808096274a16443880ab2caece913818ff2"},
-  "location:public-shoe-forge": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:public-shoe-forge; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "16377770008ff3105acc5db917503b64e94f1b83b25bf22c806fc02731ee7277"},
-  "location:stairwright-s-last": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:stairwright-s-last; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "c1df8389d43df8e32554ea757e9fc72951ab31720ae21157e0c95338a662b8b5"},
-  "location:quiet-heel-bootworks": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:quiet-heel-bootworks; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "f7cfb10643155867421762990438e0f77b1f5fa3e7c800e690f0171019d995b7"},
-  "location:world-court-district": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:world-court-district; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "4363e008b0304c31747d670140fd3569aa434c42b1218ca6d6f1104ad5156ac9"},
-  "location:world-caereth-manor-farm-road": {"baseline": [4, 3, 2, 4, 4, 2, 2, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:world-caereth-manor-farm-road; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "39c6bd8fd65cb175db9c4985f51319eee17f7e6a17fb720ba05ff34a01d73bc9"},
-  "location:world-commercial-exchange": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:world-commercial-exchange; world/politics/human-states.md#ossent-and-crownsunder", "sha256": "f5df570590be4b4562d2d8621164ade88c453eaf5b57bf16397f8d5adf414d3e"},
-  "location:world-greywall-masonry-consortium": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:world-greywall-masonry-consortium; world/politics/human-states.md#ossent-and-crownsunder; trackers/csv/property/blackthorn-agreements.csv#D228", "sha256": "1b218d5b8b9e0238d19690129984d69cb871d155be9e42f396a086d0a8609259"},
-  "location:world-crownstep-restoration-atelier": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:world-crownstep-restoration-atelier; world/politics/human-states.md#ossent-and-crownsunder; trackers/csv/property/blackthorn-agreements.csv#D228", "sha256": "7cc37d4d1f8c09a73bf7a788ba14251cdcd495125b5652e7d2a659f9f1857a40"},
-  "location:world-westgate-wheelwrights": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caereth.json#location:world-westgate-wheelwrights; world/politics/human-states.md#ossent-and-crownsunder; trackers/csv/property/blackthorn-agreements.csv#D228", "sha256": "b71f32ccaf39accd7b897b45810a6946035577124b7027d33e5bd56689b2caae"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#summary; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9bc10620c7e55cd4df94b5fbe53907e93df79cde3328eb43cf0275b4d7cda307",
+    "sha256": "a70d16bcb68cb37b2ba1c6991611450bec3bdd16d4bc5057cc147064e7281852",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Caereth is Crownsunder’s fortified inland capital.",
+      "useful_detail": "Families choose their own guests for a Long Vigil, merchants arrange carriage at the Commercial Exchange, and drivers ask the eastern gate’s patrols about the road ahead.",
+      "review_note": "Explains the fortified capital, hereditary claim and Articles of Recognition alongside ordinary local services."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:crown-rock": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:crown-rock; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "06cf1bc34fc09aacf617515ed01477bb3595da22915d854b871dd54280cccac0",
+    "sha256": "3ce82bbe7e569ddfc76d7282bf19fdfce3fb75bc31fe729a48efd2238e88f0b8",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Crownsunder’s royal court occupies a separate fortified enclosure above Caereth.",
+      "useful_detail": "An introduction from a recognized household can help arrange an audience, but access beyond reception depends on that appointment.",
+      "review_note": "Keeps invited reception and supervised magical arrival within the same restricted royal enclosure."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:crown-rock",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:court-district": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:court-district; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "fc69b5da337578ad58a69c6f260cabb03cbf0b9414412fd2a6c710b0fad4ac74",
+    "sha256": "2ac4169447cdfc4b8105de07ef944ab8376d4a175f145f87e21b6dd3ecd36e9d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Noble families keep city houses, enclosed gardens and receiving rooms near the court.",
+      "useful_detail": "Visitors should arrange which household will receive them rather than assume an invitation or news has reached both residences.",
+      "review_note": "Distinguishes noble city houses from rural estates, people and invitations."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:court-district",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:northwest-road-ward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:northwest-road-ward; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "76ce38bafd910c305d82e7235741201eaff01c3054d089e1ca4ca8d023aa4a87",
+    "sha256": "3e75d79e4789c12707a0271f27653cc9de2daf6d770fa388e0d8b83136729345",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Inn yards and packers serve travelers taking the upland road around the citadel rock.",
+      "useful_detail": "Ask here about a suitable load before choosing a route through the ridges.",
+      "review_note": "Defines the transfer from wagons to animals before the upland route."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:northwest-road-ward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:chapel-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:chapel-close; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1c59b995e401bf79071b2f9bb55eb4901a1f4492476a78615287e1ad770a7973",
+    "sha256": "4cdf932b081d9b4c8bb5cf5d12ebbe1040cbdc4e3583b958ce07fbbdbcb9c141",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Quiet streets around Long Vigil Chapel serve mourning households and people needing care.",
+      "useful_detail": "Families receive guests behind the chapel and decide whom to include in a vigil; a visible mourning band does not make a household observance public.",
+      "review_note": "Preserves family-controlled vigils, mourning bands and funeral supplies."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:chapel-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:petitioners-rise": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:petitioners-rise; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7d0af2d67fa18f30a701be18b85a6abb9b0da7475ac23d7af47e209d4330e87c",
+    "sha256": "2e540b960fc98de1663eea37fcb4cdc1704ad1048e3401b4361e7752d90ab112",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Petition writers and messengers work along the climb toward Crown Rock.",
+      "useful_detail": "This is the public approach for court business before the guarded royal enclosure.",
+      "review_note": "Identifies the public petition approach before the guarded court."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:petitioners-rise",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:lance-yards": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:lance-yards; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "eccae629d7466e4d8893c4d8bcdf34137b1ed8bb371b6a953bde707c92e4c26a",
+    "sha256": "a2d855d86a5d1a7dba936be546a2143508aa0586900600cb4025dfa43cba2025",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Long stables surround the cavalry exercise ground beside the main avenue.",
+      "useful_detail": "Riders dismount before crossing the horse lanes between the avenue, stables and yard.",
+      "review_note": "Restores the established custom that riders dismount before crossing the horse lanes."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:lance-yards",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ],
+    "initial_review_status": "needs-correction"
+  },
+  "district:muster-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:muster-court; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4dbf8de62330ecb5bb458c78c5570d447f070f90412c56a7a0519c0f10e1c3c0",
+    "sha256": "e5b29c83a5f7d04cce0c4ab9675ff147524feda75f73e21fd98542276df2701d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Barracks surround the supply court east of the main avenue.",
+      "useful_detail": "Old Muster Hall coordinates equipment and deliveries for the companies, making it the place to ask which unit is expecting a consignment.",
+      "review_note": "Names the barrack supply court, adjacent trades and company delivery contact."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:muster-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:court-stitchers": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:court-stitchers; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c99a92a0ceb19c98176a6c41355e9013c818517f45b4ce9a931d45cefd6f16b1",
+    "sha256": "d1942bb0b1239be3ebfb5501c6b74b8200de6c433bd35d756175dcbd3211bec8",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Tailors, linen workers and repairers occupy small courts south of the noble gardens.",
+      "useful_detail": "Weaver’s Court and the Copper Thimble are within walking distance of the Rethwyn city house.",
+      "review_note": "Defines the sewing and repair trades supporting nearby households."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:court-stitchers",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:eastwatch": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:eastwatch; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5f78a475dd2251a21de416564c5ce4851c18f8d5f8779bd9c40d5c92a67e2c99",
+    "sha256": "5f576ca8c6ac49ca4ca58e66c5488800fc5119db6ecdd055f6d227858f7a19d5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Patrols, supply carts and visitors to nearby farms share Caereth’s fortified eastern approach.",
+      "useful_detail": "This district is Caereth’s Eastwatch ward, distinct from the Veyran city of Eastwatch.",
+      "review_note": "Explicitly distinguishes Caereth's Eastwatch ward from the separate Veyran city."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:eastwatch",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:bankfoot": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:bankfoot; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d26e359a6d8f03184d6a50f5f95dabca3994a43d7fede9a3e68f3dd099a938d9",
+    "sha256": "f73e83f286662016207f0d9a330d1eaad2c39a505b945fcebb1317101eb1f746",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Riggers and suppliers work in narrow premises inside the western wall.",
+      "useful_detail": "Bulky orders need space for collection, so crews should confirm a supplier’s premises before bringing a wagon through the lanes.",
+      "review_note": "Identifies rigging and scaffold trades while retaining uncertainty about individual supplier premises."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:bankfoot",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:lantern-streets": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:lantern-streets; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4efc6e4a2d8cd9823dd96d3b4460ae83a290107acab2d8cf684f8d6a974245a3",
+    "sha256": "27455e731a63ce4f7abbd5110fb3184f5d69ceae4a080034fa6c2720edde0539",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Couriers, lamplighters and clock repairers work among the bends of Caereth’s older lanes.",
+      "useful_detail": "The district’s trades include repairs to lantern glass, clockwork and lamps designed to burn for a measured interval.",
+      "review_note": "Explains lantern glass, clockwork and interval-lamp repairs as distinct practical work."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:lantern-streets",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:commercial-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:commercial-exchange; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e2e23edbeccb0465429cab06a213daf685f126fd179a14e20781134f43950ee5",
+    "sha256": "d3d98eb604b4b12d1d4413cd16aa49dc0f531fdd0293641abe0c4432e1a861c5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Food and cloth stalls surround an open turning square used by wagons, freight factors and dispatch clerks.",
+      "useful_detail": "Visitors come for everyday purchases as well as carriage contacts and outgoing messages.",
+      "review_note": "Connects ordinary market stalls with freight factors, scales, cutlers and couriers."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:commercial-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:stableward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:stableward; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a6e87f0c8ec91a6787bb2fe26329226b5dd631c914a2fc5e07d7c942e32028b7",
+    "sha256": "0d351a31ae3b511b9b510c7be120d34dcfed0fce087117458ce406fb1a7eda60",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Coachmakers and carriers occupy small roofed yards between Beast Fair and the southern gate.",
+      "useful_detail": "Drivers can ask about alternative pack carriage when a damaged vehicle would delay the journey.",
+      "review_note": "Names coach repair, baggage space and alternative pack carriage."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:stableward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:beast-fair": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:beast-fair; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b62f6d5a2ed0f5641d4633fa60fbca42a1e3705294bd58b0779e30d27e12ec32",
+    "sha256": "a490efced6b09b74e1758f50b8a21bda2c577538dd8cada343c39703f3dc3296",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Livestock pens sit at the foot of the eastern wall, taking animals off the road for inspection and sale.",
+      "useful_detail": "The Lower Cattle Pens are the main place to look over stock.",
+      "review_note": "Explains livestock inspection off the road and the nearby feed market."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:beast-fair",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:bellows-row": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:bellows-row; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8a947b90f3c09b1ea019edd71ecc336e8dd8b01397d7ae469e5b05e0c1616e7a",
+    "sha256": "f5f9cd8cdac42a12bc290d85d3ea041b58d731f88f19a4994a28733f9f0e05ea",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Forgewrights, blade fitters and tinkers serve traffic near Caereth’s southern gate.",
+      "useful_detail": "The Public Shoe Forge handles horseshoes and wheel rims, allowing drivers coming from the livestock market to repair their equipment before leaving town.",
+      "review_note": "Retains horseshoe and wheel-rim work near the southern approach."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:bellows-row",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:southgate-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#district:southgate-steps; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "96e799d34160709559c6f8b355af255f7789ec5f346f64704167158ae0d4f325",
+    "sha256": "c902b409a29e769b4c28bf150e219c60e1354d1c3ca6e7f1c98dc543faee8e32",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stepped lanes give pedestrians routes around the wagons at the southern approach.",
+      "useful_detail": "Boot repairers serve both, from heavy working footwear to softer shoes for daily rounds.",
+      "review_note": "Explains pedestrian stair routes and their porters', messengers' and cobblers' uses."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "district:southgate-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:caereth-palace": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:caereth-palace; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "439398007a1ad24b507dad17ae32508dddb01dfa82006a3a934a5d5cf5ae38c5",
+    "sha256": "fe881a13a8534adc8b44fa62c3f81ad2cfedf0c618ffaaa565596c8fb682bb69",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Crownsunder’s dynasty governs from this fortified palace on Crown Rock.",
+      "useful_detail": "On Day 315, Elara’s household arranged a private council-chamber audience for the party and witnesses; reception began in the guarded outer court.",
+      "review_note": "Preserves the dynasty's political limits and the specific Day 315 private audience."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:caereth-palace",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:outer-royal-receiving-courtyard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:outer-royal-receiving-courtyard; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bb980e4027ba094bca3a32d5aec57e7d0e91d12d561a9c84ee4e9b839ca1ac1e",
+    "sha256": "e8c1537e30f33286f99b927ea7cd41dffa8b3e2e9b7d281820b8d0703886d432",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Formal palace visitors are received in this guarded outer court.",
+      "useful_detail": "Staff check appointments, identify accompanying witnesses and arrange escorts to the appropriate chambers.",
+      "review_note": "Defines guarded reception and the checking of expected people and witnesses."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:outer-royal-receiving-courtyard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:crown-arrival-chamber": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:crown-arrival-chamber; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "99577533445cc6731ae63d85a6aca6219464dd371a5049c02cf7cb2dd22d9423",
+    "sha256": "8c37f62057989d4aeccb9dc1d26747ee16eb875d0963ebd58de4b9d23cc42841",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Caereth’s supervised inbound teleportation circle stands off the outer royal receiving courtyard.",
+      "useful_detail": "On Day 404, guards identified V and Elara after their arrival from Blackthorn and escorted them through reception; circle use did not grant unrestricted palace access.",
+      "review_note": "Retains the known inbound circle, requested coordination and escorted Day 404 arrival."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:crown-arrival-chamber",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:rethwyn-city-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:rethwyn-city-house; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0774c63237a1b193370fc80e0bd00c3390d6796161ad69e7d1c7a6270c68ce83",
+    "sha256": "9797c94e2efdea062b13bc61a94ef48a5719eaf408ffde33882c0a5c2d3d2fa1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Lady Elara Rethwyn receives callers and conducts capital business from this townhouse in the court district.",
+      "useful_detail": "Her rural manor is a separate residence several road days southwest; confirm which house she is using before arranging a visit.",
+      "review_note": "Keeps Elara's capital residence distinct from the rural manor southwest."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:rethwyn-city-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:rennic-halewood-s-residence": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:rennic-halewood-s-residence; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4c3946c33d645d5cdd97f3f01207a460f945df6543b7775ebb5b0b622473fa8b",
+    "sha256": "e81057493b8ec5e035484cb4ea5be9687a184eb8bc795a483588605795ee4bd5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Rennic Halewood receives callers by arrangement at this private home within walking distance of the Rethwyn city house.",
+      "useful_detail": "Rennic Halewood receives callers by arrangement at this private home within walking distance of the Rethwyn city house.",
+      "review_note": "Preserves visits by arrangement and walking proximity without adding a formal invitation requirement."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:rennic-halewood-s-residence",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ],
+    "initial_review_status": "needs-correction"
+  },
+  "location:upland-carters-inn": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:upland-carters-inn; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b2147aeb2963565e35052e64b1cc8b509ffc52178d95bd50ace88bce2737caad",
+    "sha256": "f8d59f0efbc12ccbf4d6e94301ba37b68b2e5c547492b1241eb21121832fc249",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The inn yard offers space to transfer baggage between wagons and riding or pack animals before taking the northwestern upland road.",
+      "useful_detail": "Packers help travelers arrange carriage suited to the next stretch.",
+      "review_note": "Defines a place to change baggage carriage for the upland route."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:upland-carters-inn",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:long-vigil-chapel": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:long-vigil-chapel; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2bae81f9ed75f23ee50f9911ee5d01e427fedd58681dd3380a4ce66c115f3d8f",
+    "sha256": "2d72d37aa0e89d5661acffe0e0ecb6c7dda37959ad706fc276b883d5d8639e92",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Families gather here to keep watch for their dead, bringing traditional woven bands.",
+      "useful_detail": "Each household decides who joins its remembrance, including when old family ties cross the Ossent–Crownsunder divide.",
+      "review_note": "Preserves woven bands and households' choices about mourning across the dynastic divide."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:long-vigil-chapel",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:mercy-steps-hospice": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:mercy-steps-hospice; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a97416ab9267d30ce40cfeaf393e5eaf0b707b326e806cee44d32b8f3b5352eb",
+    "sha256": "30449640756ee2e0b8377ad532363e08d430d2b899852deab0b30584f8225bce",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Mercy Steps Hospice provides patient care and nursing supplies in Caereth.",
+      "useful_detail": "Its precise street address remains unconfirmed.",
+      "review_note": "Retains nursing services, Day 228 identification and an unconfirmed street address."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:mercy-steps-hospice",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:petition-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:petition-hall; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "89f8addf2c923ef45f29d9c53b062ffa669ac2deebba97f38d3d78750601c26a",
+    "sha256": "f21a3edb36b9f2223df29075e72fecd15fc82d7a48881bd189a8c6f8eee58a15",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Clerks receive signed court requests here and relay the names of returning visitors.",
+      "useful_detail": "Petitioners wait in the square on the Rise before proceeding to the guarded royal approach.",
+      "review_note": "Explains the intake of signed requests and returning visitors' names."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:petition-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:courtlock-repairs": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:courtlock-repairs; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "73d6e31da02e8f7e67cb146179854844cd593518132095fcfebe9e88204fc0d2",
+    "sha256": "1ff2eebc9f5cdba2e143acaace592d56caadc597e35a15de003b59c13f53515c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Courtlock Repairs maintains locks and strongboxes for court households and other customers.",
+      "useful_detail": "The business was identified on Day 228; its exact shopfront remains unconfirmed.",
+      "review_note": "Keeps the lock and strongbox repair trade and unconfirmed premises."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:courtlock-repairs",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:cavalry-exercise-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:cavalry-exercise-yard; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "aab5c3a2c046cb9bb1ed534eef9685d10caa5d12aaa75b4ee841291cc1e64011",
+    "sha256": "009e300e6c65a52937eda0a9b24db6cf75a4a9ed53d15a7f17798df011a21e5f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Caereth’s riders practice formations and coordinated turns on this ground.",
+      "useful_detail": "Horse lanes connect it with the stables and avenue; wait clear while the ranks are moving.",
+      "review_note": "Identifies the cavalry drill ground and moving horse lanes without creating a combat scene."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:cavalry-exercise-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:old-muster-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:old-muster-hall; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "901f8eb9d54480bcbedfebc282ec9c65ca30db3250683e6a9b68f0b2c64c2d46",
+    "sha256": "d83fdf35069ba815db5d2b4c0673bf7e7e78307b28c5390335d708a8ffe707e2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Equipment lists and delivery instructions for the local companies are gathered here.",
+      "useful_detail": "Suppliers can ask which unit is expecting a load before porters carry it into the barrack court.",
+      "review_note": "Names the company equipment and delivery coordination point."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:old-muster-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:nightglass-optics": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:nightglass-optics; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8424def909f94c19d76479ac89e19b0bd29943c55b0c847e89f855128a449ce9",
+    "sha256": "154e49ef617e6314f5ba97c67e390c299a3214074f02389efd9bd7e9f8150715",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Nightglass Optics repairs watch lanterns and night glasses for ordinary customers and people serving on watch.",
+      "useful_detail": "Its trade was identified on Day 228, but the exact address remains unconfirmed.",
+      "review_note": "Retains precision optical repairs and the unknown address after Day 228 inquiry."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:nightglass-optics",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:weaver-s-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:weaver-s-court; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bf7ef1c85ba0201cf8be6c16c1b552112d13831d504b42e55f1e2ade25aaffe0",
+    "sha256": "e36eeb3d191d53f72112647769dd4c506e6da0dd776d92ec96054fd742650e48",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This enclosed craft court contains the Copper Thimble sewing shop.",
+      "useful_detail": "The party walked here from Elara’s city house on Day 227; it is a known stop for household sewing work.",
+      "review_note": "Preserves the Copper Thimble connection and Day 227 walk from Elara's house."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:weaver-s-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:copper-thimble": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:copper-thimble; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "21dbf115657ce6210596b5c99914f5f312185b5736e6dd6e322cbe32af7e5a62",
+    "sha256": "5d66b11be0995b6cfb5c316b4d6400463532e83d8e1532559af0551a99872fdd",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The Copper Thimble is the sewing shop facing Weaver’s Court.",
+      "useful_detail": "It serves household needs for clothing, table linen and repairs in Caereth’s Court Stitchers district.",
+      "review_note": "Identifies the sewing shop and its household clothing, linen and repair work."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:copper-thimble",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:gilt-thread-repairs": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:gilt-thread-repairs; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c2d8264ee19426a576f41f37708a242f3327f39d0aee0a4b252cc17a171c59a6",
+    "sha256": "d0fb0b2ec9d4712c812dbe527877d3f4276b3cc875cb9252ebc2a8b93626b378",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This Caereth jeweler replaces worn clasps and repairs family silver.",
+      "useful_detail": "Its address remains unrecorded.",
+      "review_note": "Keeps the Day 314 jewelry contact and unrecorded address."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:gilt-thread-repairs",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:eastern-watch-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:eastern-watch-gate; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "117ef8985a4b0ad11ff2d48669ac4bf76b31c381c87a66dbc0c17d3ceaf48830",
+    "sha256": "feee884cc67715f5c173f56c1f5f48e474bfcf5cb51d51c6bb2d9efb3408011f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Patrol horses, supply carts and travelers to the nearby farms use this fortified eastern gate.",
+      "useful_detail": "Ask the officers on duty about current road interruptions before leaving the walls.",
+      "review_note": "Defines the eastern road gate and officers who know current interruptions."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:eastern-watch-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:westbank-rigging": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:westbank-rigging; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "df0ace55fc43de31fa5b35391596afd35e028708b03a9e261345ca8c45fea76a",
+    "sha256": "a65da36063b70f5685284e49726096d4ffaad8a9c3580478b6f72056e12f9e59",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Westbank Rigging supplies tow ropes, lifting tackle and replacement fittings.",
+      "useful_detail": "The party identified this independent business on Day 228; its street address remains unconfirmed.",
+      "review_note": "Retains rope and lifting supplies, independent business status and unknown address."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:westbank-rigging",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:highspan-scaffold-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:highspan-scaffold-yard; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e5bcd4c138971de7d8a8a832f7d1957ed0cfd5c8b4e5e1ad384e15e3e794c6a6",
+    "sha256": "f07b8bf86e75b2f1bfc050128b872d35e2e719ac1c4ea9c6dd6af0e917bf8183",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Highspan rents braces and rigging to Caereth’s masons.",
+      "useful_detail": "Its collection point remains unconfirmed, so arrange that before sending a wagon for bulky equipment.",
+      "review_note": "Keeps scaffold rental and the need to establish the still-unconfirmed collection point."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:highspan-scaffold-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:copper-dial-watchmaker": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:copper-dial-watchmaker; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a1677ed17ae5015a494b2487f627c67635d20ee1e9422cb748ed7bd413b428b5",
+    "sha256": "955086fa438eca220633a8d31b4b543370b2c5c38eb456849e705afa252e56fb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Copper Dial repairs small clockwork and lamps made to burn for measured intervals.",
+      "useful_detail": "The party identified the business on Day 228; its exact address remains unconfirmed.",
+      "review_note": "Distinguishes measured-interval lamp and clockwork repairs while preserving address uncertainty."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:copper-dial-watchmaker",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:lantern-lens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:lantern-lens; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "90c3c1e80173cb620b55aa491c1cd74eaf46d0885dc90ec283ab669b81710d4c",
+    "sha256": "02eeb433ee634d366e8f90db0aac3fe128415b14c6fc7bc9a0aee2e236dbb6aa",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Lantern & Lens replaces glass in public and household lanterns.",
+      "useful_detail": "The business is known from the Day 228 inquiry, though its precise address remains unrecorded.",
+      "review_note": "Defines replacement lantern glass and retains the unknown premises."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:lantern-lens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:thistlepoint-cutlery": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:thistlepoint-cutlery; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "43a4c2c6f61dc7744fd879e2868a12b908084edec94cb647aa5289a3e4748a4a",
+    "sha256": "0a529e5ddacfbdadd156e1eee508369d3f0485c601b4fce05d5cefa0634db63a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Thistlepoint maintains kitchen tools and fencing blades at a bench near the exchange’s food stalls.",
+      "useful_detail": "Householders and court customers bring working edges here for attention.",
+      "review_note": "Identifies both kitchen and fencing blade work near the food stalls."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:thistlepoint-cutlery",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:commercial-courier-desk": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:commercial-courier-desk; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b202a6a5d288d0951fade1b56fdccd8369236092f9d44f73bac214258226eb7c",
+    "sha256": "baa22e0d61e3d98cf2cf40f4d81d3926cdb53354c76b5f2787991511df2a0605",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This desk arranges local messages and onward carriage through available connections.",
+      "useful_detail": "Ask about the entire route and confirmation of receipt; sending the first leg does not prove final delivery.",
+      "review_note": "Preserves the actual multi-leg courier connections and separates dispatch from confirmed receipt."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:commercial-courier-desk",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:chartered-guildhall-and-courtyard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:chartered-guildhall-and-courtyard; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6951bfd2b0f9da08e277283f0818827f5320df3893503701e70f59f4471a8dbe",
+    "sha256": "48f1dc703328b4d0ae4fe5517a2c50e5ec3e3ebdc6a1b3e66b59852a9386283f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The chartered guild holds public meetings here beside a courtyard and records room.",
+      "useful_detail": "Access to records or the armory requires the guild’s separate permission.",
+      "review_note": "Keeps public guild meetings distinct from the specifically arranged Day 315 consultation and private stores."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:chartered-guildhall-and-courtyard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:cloth-scales": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:cloth-scales; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "600cc1d6a443f0827d407d760a39ac7965db30db2216aa64e934b33d9054585a",
+    "sha256": "fded5726710a21fd4ab28f4c14f291451bd589a5cc10c315da61516a936a8180",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Merchants use these common weights at the Commercial Exchange to measure folded bolts of cloth.",
+      "useful_detail": "Buyers and sellers can agree a quantity without spreading the fabric through crowded stalls.",
+      "review_note": "Explains common weights for measuring folded cloth without obstructing stalls."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:cloth-scales",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:king-s-road-carters": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:king-s-road-carters; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5250a00f07b20fbff4206b8d8433f727fac79b973d35c101c21af427c0d5e104",
+    "sha256": "bb590d6b0dc9e2a1b26f08374cfd9927f93a3a41a3e7c5822ba37389e4aa9edb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "King’s Road Carters offers coach repairs, pack transport and baggage space.",
+      "useful_detail": "These services were identified on Day 228; the premises have no confirmed street address.",
+      "review_note": "Retains coach, pack and baggage services with no invented street address."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:king-s-road-carters",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:lower-cattle-pens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:lower-cattle-pens; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b48981bf3db1e4e7edb6b2434801a808096274a16443880ab2caece913818ff2",
+    "sha256": "32397cfe42390624c3489bbea6498f5fc4865021cf5d5b359c7fcedb2badb9cb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Drovers hold livestock in these pens for buyers at Beast Fair.",
+      "useful_detail": "Animals can be examined away from the road, with feed dealers nearby for anyone planning to keep or transport a purchase.",
+      "review_note": "Defines livestock inspection and nearby feed for onward transport."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:lower-cattle-pens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:public-shoe-forge": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:public-shoe-forge; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "16377770008ff3105acc5db917503b64e94f1b83b25bf22c806fc02731ee7277",
+    "sha256": "806af4d2025da966d539e7c80ab599b0752025471dac9bc61307eb37016da048",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Drivers queue at this forge for horseshoes and wheel-rim repairs between Beast Fair and the southern gate.",
+      "useful_detail": "It serves animals and vehicles preparing to return to the road.",
+      "review_note": "Names the forge's horseshoe and wheel-rim work before road departure."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:public-shoe-forge",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:stairwright-s-last": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:stairwright-s-last; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c1df8389d43df8e32554ea757e9fc72951ab31720ae21157e0c95338a662b8b5",
+    "sha256": "af06d5bb65bae9025a9b74b433e7228451f7d2a553315e15383d94f7da45ba5a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This cobbler fits and repairs sturdy working boots for Caereth’s stair porters and messengers.",
+      "useful_detail": "This cobbler fits and repairs sturdy working boots for Caereth’s stair porters and messengers.",
+      "review_note": "Removes the unintelligible phrase 'load-bearing wear' while preserving the cobbler's actual customers and services."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:stairwright-s-last",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ],
+    "initial_review_status": "needs-correction"
+  },
+  "location:quiet-heel-bootworks": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:quiet-heel-bootworks; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f7cfb10643155867421762990438e0f77b1f5fa3e7c800e690f0171019d995b7",
+    "sha256": "d30e9e771bf505d72c179c8dc3be3cecb61a272e32e6e36390d0fb931232d9be",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Quiet Heel repairs everyday courier shoes and fits softer soles.",
+      "useful_detail": "The party learned of it on Day 228; the exact address remains unrecorded.",
+      "review_note": "Retains soft-soled courier shoe repair and the unrecorded address."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:quiet-heel-bootworks",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-court-district": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:world-court-district; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4363e008b0304c31747d670140fd3569aa434c42b1218ca6d6f1104ad5156ac9",
+    "sha256": "eda1279db4b78a4aeffcd6c8e78915f4b68149a50b56edfb87ba4bfb3365a0bc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Noble families maintain city residences in this district, including Lady Elara Rethwyn’s townhouse.",
+      "useful_detail": "It offers a place to arrange household visits in the capital, separate from their rural estates and staff.",
+      "review_note": "Keeps noble urban households distinct from the rural estates and staff."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:world-court-district",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-caereth-manor-farm-road": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:world-caereth-manor-farm-road; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "39c6bd8fd65cb175db9c4985f51319eee17f7e6a17fb720ba05ff34a01d73bc9",
+    "sha256": "0306f6a8721845cdb4151c50c2fad08119ad7d64cb73dfde51243053126e3f22",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The coach road southwest from Caereth narrows to an estate track near Rethwyn’s rural manor.",
+      "useful_detail": "Northeast returns on Days 313–314 and 384–385 reached Elara’s city house late on the second afternoon.",
+      "review_note": "Preserves all four played journey date ranges and makes duration dependent on departure time."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:world-caereth-manor-farm-road",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-commercial-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:world-commercial-exchange; world/politics/human-states.md#ossent-and-crownsunder",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f5df570590be4b4562d2d8621164ade88c453eaf5b57bf16397f8d5adf414d3e",
+    "sha256": "4e83fb20f770b17f5f310888e2dec7482697a2f5070743beae65e30e408beaf2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Caereth’s Commercial Exchange connects market shoppers with freight factors and carriers.",
+      "useful_detail": "It remains a place to ask about carriage and compare terms for moving goods.",
+      "review_note": "Keeps Mila Sarn's actual Day 229 meeting and freight-carriage contact."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:world-commercial-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-greywall-masonry-consortium": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:world-greywall-masonry-consortium; world/politics/human-states.md#ossent-and-crownsunder; trackers/csv/property/blackthorn-agreements.csv#D228",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1b218d5b8b9e0238d19690129984d69cb871d155be9e42f396a086d0a8609259",
+    "sha256": "082296e06fc493a641112d44ae588a746a0d1cf0148ae821e82e14fd18d37b13",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Greywall is a Caereth builder and a known contact for dressed Blackthorn stone.",
+      "useful_detail": "Those talks do not guarantee a new order, and the premises remain unplaced.",
+      "review_note": "Preserves Selda Berrow's sample discussions without turning them into an order or fixed premises."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:world-greywall-masonry-consortium",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-crownstep-restoration-atelier": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:world-crownstep-restoration-atelier; world/politics/human-states.md#ossent-and-crownsunder; trackers/csv/property/blackthorn-agreements.csv#D228",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7cc37d4d1f8c09a73bf7a788ba14251cdcd495125b5652e7d2a659f9f1857a40",
+    "sha256": "c67b2433d5204e7865722ed2dedee28e627865e83c54f646e980c9d61ceffe9d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Crownstep considers premium architectural stone for conservation work.",
+      "useful_detail": "Its premises remain unplaced; a future purchase would need a separate agreement.",
+      "review_note": "Preserves Tavren Fells's premium-stone interests and the open purchase and address questions."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:world-crownstep-restoration-atelier",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-westgate-wheelwrights": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caereth.json#location:world-westgate-wheelwrights; world/politics/human-states.md#ossent-and-crownsunder; trackers/csv/property/blackthorn-agreements.csv#D228",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b71f32ccaf39accd7b897b45810a6946035577124b7027d33e5bd56689b2caae",
+    "sha256": "124b79fc43575bf82c8ff5d1ea8fc9bc7a8d8dd09fb3de3723b6a13ef5c9639b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Westgate is a Caereth contact for ordinary sawn construction timber.",
+      "useful_detail": "The earlier talks establish a contact, without guaranteeing another order or fixing the workshop’s address.",
+      "review_note": "Preserves Mira Cett's timber requirements without guaranteeing a future order or workshop location."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caereth.json",
+      "entry": "location:world-westgate-wheelwrights",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  }
 }

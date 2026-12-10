@@ -5,7 +5,7 @@
   "state": "Thornveil",
   "region": "Namarra",
   "parent_world_name": "Thornveil",
-  "summary": "Thornveil is a dragonborn city-state in a watered pocket of the foothills on Namarra’s southwestern coast. Stand at the catchments and you can follow one of the things that keeps it alive. Stone weirs break the fall of hill water, and small basins settle out gravel before the water descends to town. At the other end of the city, Tidegate’s landing sheds keep bolts of cloth dry while porters weigh the baskets brought off the boats. Carriers take the goods uphill to be divided among the shops of Landed Market.\n\nThornveil also lives by what it can learn. House Sareth receives correspondence and controls formal audiences. House Namaris brings scholars into contact with envoys and merchants who can check a story against experience beyond the ridges. House Velkhar supervises access to the prison of Sythrava, the green Great Wyrm, in the enclosure northeast of town. For a traveller with a message, the steps at Petition Court are the obvious destination. For someone with a question about whether an account is true, the conversations at Scholars’ Close offer another starting point.",
+  "summary": "Thornveil is an independent dragonborn city-state in the watered foothills of southwestern Namarra. Terraced catchments bring hill water down to its steep neighborhoods. Sea imports arrive through Tidegate’s slips and covered stores, then travel uphill to Landed Market for sale to local shops.\n\nThe city is also a center for audiences, scholarship and correspondence. House Sareth receives formal visitors, while House Namaris maintains contacts with scholars, envoys and merchants who can check accounts against experience elsewhere. Above the northeastern treeline, House Velkhar supervises access to the prison of Sythrava, the green Great Wyrm called the Whispering Queen. Public access ends at Ridge Gate. Visitors with formal business go to Petition Court; the library and Readers’ Garden offer places to consult written accounts and meet scholars. Between these institutions lie orchard lanes, crowded stairways and family gardens supplied by the same limited water and harbor.",
   "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
@@ -31,7 +31,7 @@
     {
       "id": "upper-catchments",
       "name": "Upper Catchments",
-      "description": "The Upper Catchments keep the wooded hills’ runoff usable for the town below. A series of masonry terraces breaks the descent into short falls and quieter basins. Maintenance paths follow the water, and Headwater Arcade allows gravel to settle out along the way. In this watered corner of southwestern Namarra, following the catchments explains why so many households and trades can share the ground below.",
+      "description": "Masonry terraces carry runoff from the wooded hills toward town through a series of falls and settling basins. Maintenance paths follow the water. Headwater Arcade traps gravel before it reaches the lower supply, keeping the catchments usable by the neighborhoods below.",
       "polygon": [
         [
           588,
@@ -86,7 +86,7 @@
     {
       "id": "petition-court",
       "name": "Petition Court",
-      "description": "Petition Court is the hillside precinct where House Sareth receives formal visitors. Couriers, petitioners and foreign speakers come together in a broad forecourt before going up the Audience Steps. They may all have something to say, but only some have come to speak on their own behalf. Anyone bringing formal correspondence can find the approach here, and companions can wait below in the square.",
+      "description": "House Sareth receives formal visitors and correspondence in this hillside precinct. Couriers, petitioners and delegations gather in the broad square before climbing the shaded Audience Steps. Companions can wait below while a caller enters the reception hall.",
       "polygon": [
         [
           617,
@@ -142,7 +142,7 @@
     {
       "id": "scholars-close",
       "name": "Scholars’ Close",
-      "description": "Scholars’ Close gives copyists, visiting scholars and envoys places to read and exchange accounts in sheltered courts. House Namaris maintains commercial and diplomatic contacts beyond the city, useful when a claim made in a formal audience needs another witness. The domed library and its adjoining garden make a natural pair for a visitor who wants first to read a text and then to discuss it.",
+      "description": "Copyists, scholars and visiting envoys work in sheltered courts around the domed library. House Namaris maintains outside contacts who can help check accounts against other testimony. Readers’ Garden provides a quieter place for conversation beside the hall.",
       "polygon": [
         [
           955,
@@ -194,7 +194,7 @@
     {
       "id": "the-enclosed-gardens",
       "name": "The Enclosed Gardens",
-      "description": "The Enclosed Gardens are a cluster of family compounds beneath Thornveil’s eastern ramparts. Several households use the same outer road, while garden alleys lead into spaces closer to home. The little fountain at Pear Court marks one such turn. For a caller this distinction matters, since following the common road takes you past the compounds rather than to a particular courtyard.",
+      "description": "Family compounds cluster beneath the eastern ramparts. A shared outer road passes their walls, while smaller garden alleys lead to individual courts. The fountain at Pear Court marks one of these household approaches.",
       "polygon": [
         [
           1218,
@@ -253,7 +253,7 @@
     {
       "id": "upper-rooks",
       "name": "Upper Rooks",
-      "description": "Upper Rooks is a residential neighborhood where old houses and surviving trees share the hill. Its pitched streets bend around small planted courts, and Old Orchard Lane makes room for an orchard that still occupies ground among the roofs. Walking the curve instead of looking for a straight climb is often the simplest way to understand directions here.",
+      "description": "Old hillside homes curve around surviving trees and small planted courts. Old Orchard Lane bends around fruit trees still growing among the roofs. Its turns connect the upper houses without cutting through the orchard.",
       "polygon": [
         [
           235,
@@ -312,7 +312,7 @@
     {
       "id": "willow-stairs",
       "name": "Willow Stairs",
-      "description": "Willow Stairs is the densely settled western slope below the old northern approach. The climb is shared by residents on foot and traders with things to carry. At the Willow Landing a bend gives a laden traveller enough space to put a basket down and redistribute the weight. That small provision matters on streets where doors open close together.",
+      "description": "Residents and laden traders share the narrow climbing streets of this densely settled western slope. At Willow Landing, a wider bend gives carriers room to rest baskets or adjust a load before continuing uphill.",
       "polygon": [
         [
           134,
@@ -367,7 +367,7 @@
     {
       "id": "the-bowl",
       "name": "The Bowl",
-      "description": "The Bowl is the working neighborhood around a sunken public basin. Water sellers share the surrounding lanes with small craftspeople, and the stepped access to the Round Cistern puts water within reach below street level. Someone seeking water to carry can descend to the basin or look for a water seller in the lanes. The difference is who shoulders the climb back up.",
+      "description": "Water sellers and small craft workshops occupy lanes around a sunken public basin. Steps lead down to the Round Cistern. Residents can collect water themselves or buy it from carriers who shoulder the climb back to street level.",
       "polygon": [
         [
           476,
@@ -418,7 +418,7 @@
     {
       "id": "landed-market",
       "name": "Landed Market",
-      "description": "Landed Market is the exchange where Thornveil’s seaborne imports are divided for local sale. The short haul from the docks brings cargo to the square, where shopkeepers can buy quantities they have room to store. Stalls and permanent frontages stand together around the Market Well. For a buyer who needs less than a whole shipment, this is the useful stop after Tidegate.",
+      "description": "Sea imports are divided into smaller lots at this market above Tidegate. Stalls and permanent shops surround the Market Well. Local buyers come here for quantities they can store, after carriers have brought whole shipments uphill from the harbor.",
       "polygon": [
         [
           316,
@@ -469,7 +469,7 @@
     {
       "id": "tidegate",
       "name": "Tidegate",
-      "description": "Tidegate is the small import harbor that supplements what Thornveil’s watered foothills can supply. Narrow slips and sheltered storehouses follow the coast, leaving carriers a short but uphill journey to Landed Market. The Harbor Weighhouse handles goods that need cover, while the Upper Landing lets small craft set down close to the lanes. Those are different considerations for a wet bolt of cloth and a boatload of bulky freight.",
+      "description": "Narrow slips and covered storehouses form Thornveil’s small import harbor. The Harbor Weighhouse keeps goods dry during weighing. Small craft can unload at the Upper Landing close to the uphill lanes leading to Landed Market.",
       "polygon": [
         [
           151,
@@ -528,7 +528,7 @@
     {
       "id": "the-lower-gate",
       "name": "The Lower Gate",
-      "description": "The Lower Gate is the lodging and stabling quarter on the approach from the southern terraces. Family dwellings stand among the inns, and porters gather inside the double gate in anticipation of the first carts. Someone arriving overland with an animal or a load can arrange the next part of the journey before venturing into the market lanes.",
+      "description": "Inns, stables and family homes line the road from the southern terraces. Porters gather inside the double gateway to meet incoming carts. Travelers arriving overland can find lodging and help with loads before entering the steeper market streets.",
       "polygon": [
         [
           541,
@@ -591,7 +591,7 @@
     {
       "id": "ridge-enclosure",
       "name": "Ridge Enclosure",
-      "description": "Ridge Enclosure is the wooded northeastern precinct where House Velkhar oversees the custody of Sythrava. Above the crowded town a masonry compound commands the ridge approach. The road turns at its closed outer gate, the limit of public access. Thornveil’s envoys and correspondence have their own reception grounds at Petition Court, so a message for the city need not be carried onto this ridge.",
+      "description": "House Velkhar oversees Sythrava’s prison in this wooded northeastern precinct. A masonry compound stands above the town and controls the ridge approach. The closed outer gate marks the limit of public access; formal visitors to the city are received at Petition Court.",
       "polygon": [
         [
           1342,
@@ -647,7 +647,7 @@
         188
       ],
       "category": "Waterworks",
-      "description": "Cascade Steps is the series of stone weirs above Thornveil. Water that comes down in a rush from the wooded heights drops into one quiet basin after another. A walker on the maintenance paths can see the purpose of each rise and fall before the water continues toward town.",
+      "description": "Stone weirs slow the runoff descending from the wooded hills. Maintenance paths follow the series of basins as water continues toward town.",
       "status": "design",
       "zone": "upper-catchments",
       "origin": "design",
@@ -665,7 +665,7 @@
         366
       ],
       "category": "Civic hall",
-      "description": "The Audience Steps are the shaded approach to Thornveil’s formal reception hall. A courier carrying someone else’s words and a petitioner hoping to speak in person share the same climb. This is the public approach to House Sareth’s audiences. The open square at the foot gives a party room to assemble first.",
+      "description": "Couriers and petitioners climb this shaded approach to House Sareth’s reception hall. Delegations can assemble in the open square at its foot.",
       "status": "design",
       "zone": "petition-court",
       "origin": "design",
@@ -683,7 +683,7 @@
         437
       ],
       "category": "Scholarship",
-      "description": "Cloister Library is the domed reading hall in House Namaris’s scholarly quarter. Copyists and readers have an enclosed garden just beyond the hall, where an argument about a passage can continue away from the work of copying. Ask here about a written account, then seek someone able to check it against first-hand knowledge.",
+      "description": "Copyists and readers work in this domed hall in House Namaris’s scholarly quarter. The adjoining enclosed garden offers space to discuss an account away from the copying desks.",
       "status": "design",
       "zone": "scholars-close",
       "origin": "design",
@@ -701,7 +701,7 @@
         555
       ],
       "category": "Garden",
-      "description": "Pear Court is a tiled household courtyard reached from the garden alleys. A small fountain marks the turn, a more reliable direction for a caller than the long stretch of wall along the shared road. From the fountain a visitor can tell where the approach gives way to the court itself.",
+      "description": "A small fountain marks the turn from the garden alleys into this tiled household courtyard beneath the eastern ramparts.",
       "status": "design",
       "zone": "the-enclosed-gardens",
       "origin": "design",
@@ -719,7 +719,7 @@
         261
       ],
       "category": "Neighborhood",
-      "description": "Old Orchard Lane is the pitched street that bends around an orchard among the hill houses. It links the uphill roofs without cutting across the planted ground. For someone finding their way through Upper Rooks, the trees explain an otherwise inconvenient-looking turn and make it easy to recognize on the way back.",
+      "description": "This sloping residential street bends around an orchard that survives among the hill houses. The trees make its curve a useful landmark in Upper Rooks.",
       "status": "design",
       "zone": "upper-rooks",
       "origin": "design",
@@ -737,7 +737,7 @@
         414
       ],
       "category": "Courtyard",
-      "description": "The Willow Landing gives pack carriers and basket traders a resting place at a bend in the western climb. A strap can be shortened or a load shifted before the next stretch past the houses. Anyone carrying a purchase uphill will see why a flat patch at a turn has acquired its own name.",
+      "description": "Carriers and basket traders rest at this wider bend in the western climb. There is room to put a load down and adjust it before continuing past the closely spaced houses.",
       "status": "design",
       "zone": "willow-stairs",
       "origin": "design",
@@ -755,7 +755,7 @@
         528
       ],
       "category": "Waterworks",
-      "description": "The Round Cistern is a public basin sunk below the streets of the Bowl. Its stepped edge gives water carriers a way down to the water and back up with a filled vessel. A person approaching from the craft lanes should allow room for people already on the steps carrying the heavier load.",
+      "description": "Water carriers descend broad steps to this public basin below the streets of the Bowl. The same steps serve people returning with filled vessels.",
       "status": "design",
       "zone": "the-bowl",
       "origin": "design",
@@ -773,7 +773,7 @@
         675
       ],
       "category": "Market",
-      "description": "The Market Well marks the square where merchants break landed cargo into shop-sized lots. Bolts or baskets that passed through the Harbor Weighhouse together may leave this square with several different buyers. A newcomer looking for local quantities can arrange to meet a seller at the round well.",
+      "description": "This round well stands in the square where imported cargo is split into lots for local shops. Buyers use it as a meeting point among the stalls.",
       "status": "design",
       "zone": "landed-market",
       "origin": "design",
@@ -791,7 +791,7 @@
         682
       ],
       "category": "Commerce",
-      "description": "Harbor Weighhouse weighs cargo under cover beside Tidegate’s slips. Baskets and bolts of cloth can stay dry for the weighing before carriers take them toward Landed Market. For a merchant receiving a consignment, the sheds provide a place to see it together before the market divides it among the shops.",
+      "description": "Cargo is weighed under cover beside Tidegate’s slips. Baskets and bolts of cloth stay dry here before porters carry them uphill to Landed Market.",
       "status": "design",
       "zone": "tidegate",
       "origin": "design",
@@ -809,7 +809,7 @@
         884
       ],
       "category": "Gate",
-      "description": "Landward Gate admits traffic from the southern terraces through a double gateway. Porters gather on the inside before the first carts arrive. A driver can look for help as soon as the team has cleared the gates, with inns and stabling close by in the Lower Gate quarter.",
+      "description": "A double gateway admits traffic from the southern terraces. Porters wait inside, with inns and stables close by for arriving drivers and their teams.",
       "status": "design",
       "zone": "the-lower-gate",
       "origin": "design",
@@ -827,7 +827,7 @@
         73
       ],
       "category": "Gate",
-      "description": "Ridge Gate is the closed outer portal on the approach to Sythrava’s prison. The road turns before the masonry enclosure, making the end of public access legible even to someone seeing it for the first time. The public halls for meetings and audiences lie back in the hillside town.",
+      "description": "This closed outer portal marks the public limit on the road to Sythrava’s prison. The approach turns before the masonry enclosure.",
       "status": "design",
       "zone": "ridge-enclosure",
       "origin": "design",
@@ -845,7 +845,7 @@
         123
       ],
       "category": "Waterworks",
-      "description": "Headwater Arcade catches gravel in small settling basins before the hill water goes down to the city. Water can pass on while the heavier material stays behind. For someone interested in what it takes to supply the lower lanes, this is the part of the catchments that has to be cleared again after it has done its work.",
+      "description": "Small settling basins catch gravel before hill water descends to the city. Workers must clear the accumulated material to keep the supply flowing.",
       "status": "design",
       "zone": "upper-catchments",
       "origin": "design",
@@ -863,7 +863,7 @@
         503
       ],
       "category": "Garden",
-      "description": "Readers’ Garden is the walled court adjoining the library. Walks around a planted center leave room for two people to continue a discussion without standing over a copyist’s work. For meeting a scholar or visiting envoy who has come to read, the garden is a more considerate rendezvous than the reading hall.",
+      "description": "Paths circle a planted center in this walled garden adjoining the library. Scholars and envoys can meet here without interrupting the readers and copyists inside.",
       "status": "design",
       "zone": "scholars-close",
       "origin": "design",
@@ -881,7 +881,7 @@
         442
       ],
       "category": "Square",
-      "description": "Petitioners’ Square is the paved gathering place below the Audience Steps. There is room here for a delegation to find its members before going up, or for a companion to wait while someone else speaks. From the square it is easy to pick out the shared approach to the hillside halls.",
+      "description": "Delegations gather in this paved square below the Audience Steps. Companions also wait here while individual callers attend the hillside reception halls.",
       "status": "design",
       "zone": "petition-court",
       "origin": "design",
@@ -899,7 +899,7 @@
         658
       ],
       "category": "Harbor",
-      "description": "The Upper Landing is the part of Tidegate where a small craft can unload close to the uphill lanes. That saves a stretch of carrying along the waterfront, an advantage when several trips are needed for one boat. Someone meeting a small delivery bound for the old market has good reason to wait here.",
+      "description": "Small craft unload at this part of Tidegate close to the uphill lanes. Carriers have a shorter route from the boat to Landed Market.",
       "status": "design",
       "zone": "tidegate",
       "origin": "design",
@@ -918,7 +918,7 @@
         91
       ],
       "category": "Great Wyrm prison",
-      "description": "Sythrava’s prison is the walled compound above Thornveil’s northeastern treeline. The green Great Wyrm came seeking shelter after Tiamat’s fall and was confined during negotiations. Public access ends at the turn by Ridge Gate. Beyond it House Velkhar supervises access to the captive called the Whispering Queen.\n\nHer history gives an old civic question particular weight here. Hearing something from a powerful speaker and knowing where it can be checked are two different privileges. In town, House Sareth receives speakers and correspondence, while scholars and envoys of House Namaris maintain contacts beyond the city. A visitor can see those institutions at work without crossing the public boundary at the prison.",
+      "description": "The green Great Wyrm Sythrava, called the Whispering Queen, is confined in the walled compound above Thornveil’s northeastern treeline. She sought shelter after Tiamat’s fall and was imprisoned during negotiations. Public access ends at Ridge Gate.\n\nHouse Velkhar supervises access and confinement. Sythrava’s disclosures are treated cautiously: accurate information can still serve her interests. In town, House Namaris maintains outside contacts for checking claims, while House Sareth controls formal audiences and correspondence.",
       "aliases": [
         "Elder Wyrm prison",
         "Great Wyrm prison",

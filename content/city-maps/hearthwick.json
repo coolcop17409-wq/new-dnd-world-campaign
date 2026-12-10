@@ -5,7 +5,7 @@
   "state": "Honeymeads",
   "region": "Namarra",
   "parent_world_name": "Hearthwick",
-  "summary": "Hearthwick is the market and assembly town of the Honeymeads. The halfling villages that send delegates down its orchard lanes also send in the apples to be pressed, grain to be weighed and produce to be put by for winter. Picking season is easy to smell before the apple carts come into sight. In the Grainhalls the buyers are concerned with more than what will sell today. Some of the dried food at the foot of the court is already pledged to households that cannot see out the winter on their own stores.\n\nThe commonwealth conducts much of its business at walking pace. A dispute described on the Petition Porch can turn on exactly where a hedge runs or who has always reached a bee yard through it. Parties set out from Blossom Common to walk the bounds. A newcomer trying to learn the town might begin with the bakers, who fire bread for the market and leave enough heat for a neighbor’s pie, or the beekeepers who can name the families tending each row of skeps.",
+  "summary": "Hearthwick is the market and assembly town of the Honeymeads, a halfling commonwealth. Orchard villages send representatives here along the same lanes used by apple carts and grain wagons. In picking season, wet pomace scents the press yards; throughout the year, bakers use the heat left after breadmaking to cook their neighbors’ pies.\n\nThe market sells everyday produce, while the Grainhalls handle sacks, seed and food stored for winter. Some pantry stocks are already pledged to households unable to provide enough for themselves. Communal help is part of local life, though newcomers must still find a place among established households.\n\nBoundary disputes often concern a hedge, a garden path or access to a bee yard. Parties meet on the Petition Porch and gather at Blossom Common before walking the ground together. A visitor can shop around Market Ring, find the beekeeper responsible for a particular row of hives, or attend the commonwealth’s public assembly.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "assembly-close",
       "name": "Assembly Close",
-      "description": "Paths from the orchard villages converge on a timber hall and a pair of flanking houses. A grower with a boundary dispute can hear several neighbors give different accounts of the same hedge. The Petition Porch leaves people time to find someone from the village on the other side of a claim. In a commonwealth that walks its bounds, knowing which hedge a speaker means can matter as much as getting a turn in the hall.",
+      "description": "Orchard lanes converge on a timber assembly hall and its flanking houses. Village representatives receive petitions here about shared roads, hedges and access to common ground. The covered porch gives visitors a place to find the relevant delegate before the hall fills.",
       "polygon": [
         [
           522,
@@ -93,7 +93,7 @@
     {
       "id": "apple-press-end",
       "name": "Apple Press End",
-      "description": "Sloped gardens and rows of fruit trees supply the yards beneath them. In picking season cart teams queue for the presses and the air smells of wet pomace. A grower looking at the line of carts can judge whether to sell fruit whole in Market Ring or take it through the Upper Press Yard. Barrels give the orchard crop a life beyond the few weeks when everyone is picking.",
+      "description": "Orchards and sloping gardens supply the press yards below. Apple carts queue in picking season, and the air smells of wet pomace. Growers bring fruit to the vats for pressing and barreling, or sell it whole in Market Ring.",
       "polygon": [
         [
           922,
@@ -148,7 +148,7 @@
     {
       "id": "grainhalls",
       "name": "Grainhalls",
-      "description": "Long storehouses face a cart court. The heavy end of town trades in sacks, seed and promises to release stored food before the next crop comes in. A buyer who knows only the asking price can still miss something important here. A share of the food at the Winter Pantry is pledged already, and several households may be counting on the same cart making its delivery.",
+      "description": "Long storehouses face a cart court where buyers compare grain measures, purchase seed and arrange larger loads. At the lower end, the Winter Pantry holds dried food already pledged to households short of supplies. These reserves are not all available for ordinary sale.",
       "polygon": [
         [
           937,
@@ -199,7 +199,7 @@
     {
       "id": "market-ring",
       "name": "Market Ring",
-      "description": "Market Ring is the open circuit where Hearthwick’s households shop for produce brought in along the short orchard lanes. A householder can see what several growers are asking before filling a basket. Meanwhile a performer has room to draw an audience between the stalls, especially when the carters come looking for the next batch from the West Oven Lanes.",
+      "description": "A circuit of produce stalls serves households arriving from the orchard lanes. Shoppers can move through with baskets or handcarts, compare growers’ prices and pick up bread from the nearby ovens. Performers gather an audience in the spaces between stalls.",
       "polygon": [
         [
           568,
@@ -246,7 +246,7 @@
     {
       "id": "west-oven-lanes",
       "name": "West Oven Lanes",
-      "description": "Small trades share warm rear yards and alleys running down to the stream. Bread comes out in batches timed for the market and the returning carters. Old heat serves the neighborhood after the bakers have drawn their loaves. A family carrying a covered dish towards Cross-Ovens Court can get a meal cooked in the same oven that fed the carters earlier.",
+      "description": "Bakers and other small trades share warm yards above the stream. Bread is timed for the market and returning carters. After the loaves come out, neighbors bring covered dishes to use the remaining oven heat at Cross-Ovens Court.",
       "polygon": [
         [
           200,
@@ -313,7 +313,7 @@
     {
       "id": "brookside",
       "name": "Brookside",
-      "description": "Homes and garden plots tuck against the stream crossings. Washing, cart traffic and kitchen deliveries all depend on keeping the banks and little bridges clear. A handcart on a bridge can hold up a good deal more than one delivery. Families crossing with their washing or a basket of food can use the lower footbridge and leave the upstream crossing to the larger teams.",
+      "description": "Homes and kitchen gardens stand around the stream crossings. Residents carry washing and food over the Lower Footbridge, leaving the upstream bridge to carts. Clear banks and approaches keep both household errands and market deliveries moving.",
       "polygon": [
         [
           77,
@@ -372,7 +372,7 @@
     {
       "id": "south-crofts",
       "name": "South Crofts",
-      "description": "Families share long strips of kitchen ground behind tightly packed street fronts. The planted round common makes an easy place for visitors and hosts to find each other. The long gardens explain why a boundary walk matters to the families meeting at Blossom Common. A footpath at the end of one strip can be another family's means of reaching its ground.",
+      "description": "Narrow street fronts open onto long strips of kitchen ground. Families share paths between the plots, so a disputed hedge can obstruct a neighbor’s access. Visitors and boundary-walking parties meet beneath the flowering trees at Blossom Common.",
       "polygon": [
         [
           384,
@@ -451,7 +451,7 @@
     {
       "id": "beehedge",
       "name": "Beehedge",
-      "description": "Managed hives and kitchen gardens sit inside the last row of houses. Commons keepers work along the hedges with the households that owe them access. The approach to a hive may cross several people's holdings. For a question about a particular row the beekeepers know its household, while the commons keepers can explain which hedge must remain passable.",
+      "description": "Household hives and kitchen gardens line the town’s outer hedges. Beekeepers tend identifiable rows of skeps, while commons keepers oversee shared access across adjoining holdings. Ask who tends a row before treating its hives as communal property.",
       "polygon": [
         [
           1106,
@@ -506,7 +506,7 @@
         195
       ],
       "category": "Government",
-      "description": "Villages send representatives to the hall above the market. Growers and carters can wait in the forecourt while the assembly sits. A carter can bring the assembly news about a failing crossing as readily as a grower can bring a boundary question. It helps to find the representative from the affected village on the porch before the hall fills.",
+      "description": "Representatives from Honeymeads villages meet in this timber hall above the market. Growers and carters wait in the forecourt to raise village concerns or hear the proceedings.",
       "status": "established",
       "zone": "assembly-close",
       "origin": "existing",
@@ -524,7 +524,7 @@
         256
       ],
       "category": "Public meeting place",
-      "description": "A long roof shelters people rehearsing a case or looking for another village’s representative. Waiting under one roof lets a petitioner compare recollections before speaking in the hall. The other witness to an old hedge line may be standing in the same shelter, having come in along a different orchard lane.",
+      "description": "A long roof shelters petitioners and village representatives outside the assembly. Neighbors use the waiting space to compare accounts of roads, hedges and shared access before a hearing.",
       "status": "design",
       "zone": "assembly-close",
       "origin": "design",
@@ -542,7 +542,7 @@
         246
       ],
       "category": "Workshop",
-      "description": "A pair of round vats and a long shed give growers room to press, settle and barrel a harvest. Whole fruit comes down the slope and can leave this yard as a barrel. A buyer interested in what the press can supply will learn more beside the vats than by judging a crop from the unpicked trees.",
+      "description": "Two round vats and a long shed provide space to press fruit, let the juice settle and fill barrels. Growers bring their orchard harvest down the slope to the yard.",
       "status": "design",
       "zone": "apple-press-end",
       "origin": "design",
@@ -560,7 +560,7 @@
         451
       ],
       "category": "Granary",
-      "description": "Wagons can turn beneath the long shed. Clerks and household buyers compare measures at its edge. This is the place to see a sack weighed before taking it home, or to make room for several wagons dealing in a whole crop. The dried food set aside for winter sits farther down the court.",
+      "description": "Wagons turn beneath a long shed while clerks and household buyers compare grain measures. This is the place to have a sack weighed or arrange a larger crop purchase.",
       "status": "design",
       "zone": "grainhalls",
       "origin": "design",
@@ -578,7 +578,7 @@
         532
       ],
       "category": "Storehouse",
-      "description": "Bays at the foot of the court hold dried produce pledged to households short of winter stores. These stores give the commonwealth’s promise of a spare plate a practical limit and a practical meaning. A household may depend on its pledged food long before the next grower has anything ready to sell.",
+      "description": "Storage bays at the foot of the grain court hold dried produce pledged to households lacking winter stores. The stock supports those families until fresh food is available.",
       "status": "design",
       "zone": "grainhalls",
       "origin": "design",
@@ -596,7 +596,7 @@
         399
       ],
       "category": "Market",
-      "description": "Canvas-covered stalls form a circuit that can be worked from either side with a basket or handcart. Following the circuit takes a shopper past the growers without forcing a loaded handcart to turn around. Bread from the West Oven Lanes and fruit from the press end can meet in one family's shopping basket here.",
+      "description": "Canvas-covered stalls form a circuit wide enough for baskets and handcarts. Growers sell orchard produce beside other household food, with bread arriving from the nearby oven lanes.",
       "status": "design",
       "zone": "market-ring",
       "origin": "design",
@@ -614,7 +614,7 @@
         389
       ],
       "category": "Bakery",
-      "description": "Bakers share firing space around the little court. Neighbors bring pies in their own dishes after the bread is out. One firing serves two sets of households. Bakers need the hottest oven for bread, and the people coming in behind them can make use of the remaining heat. Bring a dish when the loaves are coming out.",
+      "description": "Bakers share ovens around this small court. Neighbors bring pies in their own dishes after the bread is drawn, making use of the remaining heat.",
       "status": "design",
       "zone": "west-oven-lanes",
       "origin": "design",
@@ -632,7 +632,7 @@
         655
       ],
       "category": "Crossing",
-      "description": "A low crossing carries baskets and foot traffic clear of the upstream cart bridge. Under a load of produce, the difference between the two crossings matters. A person on foot can use the lower span to reach the houses and kitchen plots without squeezing past a cart headed towards market.",
+      "description": "This low bridge carries foot traffic, washing and produce baskets between the houses and kitchen plots. The larger upstream crossing serves market carts.",
       "status": "design",
       "zone": "brookside",
       "origin": "design",
@@ -650,7 +650,7 @@
         604
       ],
       "category": "Garden",
-      "description": "A circular path surrounds the flowering trees. Walking parties assemble here before going out to inspect the bounds. For someone asked to witness a boundary, this is where to find the walking party before it splits into the garden lanes. The ring of flowering trees is easier for a stranger to recognize than the particular hedge under discussion.",
+      "description": "A circular path surrounds flowering trees on the common. Parties meet here before walking garden and field boundaries with the households concerned.",
       "status": "design",
       "zone": "south-crofts",
       "origin": "design",
@@ -668,7 +668,7 @@
         696
       ],
       "category": "Agriculture",
-      "description": "Rows of skeps catch the sun below a sheltered hedge. Beekeepers can point visitors toward the household responsible for each row. The hives belong to identifiable households even where access to them is held in common. Someone wanting to speak to the right beekeeper can start at the sunny row in question rather than treating the whole yard as one person's property.",
+      "description": "Rows of skeps stand in the sun below a sheltered hedge. Each row has a responsible household; the beekeepers can direct visitors to it and explain the shared access paths.",
       "status": "design",
       "zone": "beehedge",
       "origin": "design",

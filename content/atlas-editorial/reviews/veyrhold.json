@@ -1,40 +1,1029 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [5, 5, 5, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#summary; world/politics/veyr-regional-security.md", "sha256": "2e194631fbf3a7810485c50c161c3de2af92eeba0cfdee46b42a42deb16c15dd"},
-  "district:command-heights": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:command-heights; world/politics/veyr-regional-security.md", "sha256": "6a507e517a6d41e35433fbd781dab547fb14d68491318b2233d4980d09e8064c"},
-  "district:directorate-enclosure": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:directorate-enclosure; world/politics/veyr-regional-security.md", "sha256": "86c5ef4ed456fb93c4e21956a78a21b34168f27f1fd940b67071e2e25135abf5"},
-  "district:upper-temple-ward": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:upper-temple-ward; world/politics/veyr-regional-security.md", "sha256": "e752ba5b67c58ffaf4d60a867954de0bd1b8b5091dccf003b29c2e64839b02f3"},
-  "district:ministries-row": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:ministries-row; world/politics/veyr-regional-security.md", "sha256": "ca700ebb1d534be96022374a60ffce5f3d331c4bf56180273129d2a4bddec07c"},
-  "district:parade-avenue": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:parade-avenue; world/politics/veyr-regional-security.md", "sha256": "67067344549ea21aff8f4673a73b424dfb7b27aebedceb30f7ed0c2c865b76c6"},
-  "district:academy-courts": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:academy-courts; world/politics/veyr-regional-security.md", "sha256": "b1da29ff808aa6d45e10a8d256a1116eff4e6a43ecd05f21ef5643c3aa113b75"},
-  "district:officers-gardens": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:officers-gardens; world/politics/veyr-regional-security.md", "sha256": "390ee6399836306d3fb1cace8009794b163b2e87486c0426d0ff239b459c52f5"},
-  "district:bricklayers-steps": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:bricklayers-steps; world/politics/veyr-regional-security.md", "sha256": "945b159d93795bbbc14ca32f50c21dd7ea20cf35d667dd7d48cf730ac447c601"},
-  "district:furnace-bank": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:furnace-bank; world/politics/veyr-regional-security.md", "sha256": "d42dc2ed640c031708d536638e699b7fc52617abca83f795a45a6d71467ae3e7"},
-  "district:lower-freight-quays": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:lower-freight-quays; world/politics/veyr-regional-security.md", "sha256": "46d0185e7b0d32da8c9d20e21a9a1cf2ddaf546037938b58bd2d8997e335b9ae"},
-  "district:upper-wharf-street": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:upper-wharf-street; world/politics/veyr-regional-security.md", "sha256": "d305aefb24c1f606a27b5736e8c96e02672c46b3e1fdb18396fbb204f8e2e875"},
-  "district:old-market-wards": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:old-market-wards; world/politics/veyr-regional-security.md", "sha256": "8b5c134731b2444ad894fde79f3cacde744bf6fad39c445e000036bb1fc55344"},
-  "district:coldwell-ward": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:coldwell-ward; world/politics/veyr-regional-security.md", "sha256": "d241702713d273087cf6ad38621069a49242f72c7f75a9ef628c0a964fbeb609"},
-  "district:lantern-playhouses": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:lantern-playhouses; world/politics/veyr-regional-security.md", "sha256": "1ba6fd11829216910965b1cc6fb70f4c331a12affe4ae399c4d8aa994c8cbf08"},
-  "district:old-baths-quarter": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:old-baths-quarter; world/politics/veyr-regional-security.md", "sha256": "b02bb2607a3e0653b34a6c8467f039c0b462d6cb0aa8d962364efa9a1d59562c"},
-  "district:bridge-end": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#district:bridge-end; world/politics/veyr-regional-security.md", "sha256": "18a495610d937bcfe0b84384d12ab4490b6937f64201407277e2a3e386d7d1a3"},
-  "location:central-command": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:central-command; world/politics/veyr-regional-security.md", "sha256": "313b9f98a486e808cc26ae6563affccf673ca63c0829338a6a2d22220e27c397"},
-  "location:command-ramp": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:command-ramp; world/politics/veyr-regional-security.md", "sha256": "af22de5604a273edc16ac6b855c3906ed782798fdb273b5eee8bf7da2c7355e1"},
-  "location:service-directorate-headquarters": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:service-directorate-headquarters; world/politics/veyr-regional-security.md", "sha256": "6a34cd1c3d477b522fd672e8ab465d08d089f19e1eba3e0b5ef6949cd3ea4c83"},
-  "location:fortified-sacred-precinct": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:fortified-sacred-precinct; world/politics/veyr-regional-security.md", "sha256": "e226760629e0362675fbaa40979ca89400e00a7070ba8faff9b4dddb0e0eb0a0"},
-  "location:river-works-office": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:river-works-office; world/politics/veyr-regional-security.md", "sha256": "d85767d34d8cf127358889e6cc43f19fa1e33cbe1a7811d97ed01a2e6af9b478"},
-  "location:provision-accounts-hall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:provision-accounts-hall; world/politics/veyr-regional-security.md", "sha256": "dd17cd315581627c8967b9a8f67ca42bd7cf21592cf05f1a8fc5a7eb7719edec"},
-  "location:parade-cross": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:parade-cross; world/politics/veyr-regional-security.md", "sha256": "b10fcf82a7b54f7a8699c2bb6589498eb16774df1b6f0f0702d0b0a059e59ff3"},
-  "location:service-academy": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:service-academy; world/politics/veyr-regional-security.md", "sha256": "6745632ffeb9529f0f211e62cc60c6cfdf046ce5c52e17906f161c89608c15c6"},
-  "location:remount-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:remount-court; world/politics/veyr-regional-security.md", "sha256": "38e72a506b395523aef6b9637eccf95d5e1d89366299f1b03a542dcd24da3aad"},
-  "location:eastbank-garden-room": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:eastbank-garden-room; world/politics/veyr-regional-security.md", "sha256": "5e233b205a3bef9d744fcf10bc121aff59863bb4472b6e1b444c8a7b6fc9fe93"},
-  "location:steps-bread-hall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:steps-bread-hall; world/politics/veyr-regional-security.md", "sha256": "a85112e32fccb6356b7cbc3acbb835d0fdbee9f2cf4bb24dd485906c07ab3594"},
-  "location:state-arsenal-yard": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:state-arsenal-yard; world/politics/veyr-regional-security.md", "sha256": "0b3c7c452202be10ebf5e7d27fbd74e81beecbe4714693a60b424e71a006314e"},
-  "location:furnace-workers-kitchen": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:furnace-workers-kitchen; world/politics/veyr-regional-security.md", "sha256": "c62713ddba052f31928244a216f64c7ffdb4c00fd7ac133cf698034b580f3082"},
-  "location:freight-weighhouse": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:freight-weighhouse; world/politics/veyr-regional-security.md", "sha256": "e4306e6ca52c1eb20a069fe82ee146782c1933ae2d5f836d5762cdf89903dd8f"},
-  "location:upper-landing": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:upper-landing; world/politics/veyr-regional-security.md", "sha256": "b0b98c5f350d0e0293fa046976f5cd0ad5e908528e5836eab64de1be8d830b69"},
-  "location:old-cloth-hall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:old-cloth-hall; world/politics/veyr-regional-security.md", "sha256": "e3873821002628a95c61215c3718792b509780b14a7e1931144a64cc2ad3e647"},
-  "location:upper-coldwell": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:upper-coldwell; world/politics/veyr-regional-security.md", "sha256": "045f7fa99f943d926605a50e1ab27fec1cf6483e9d7064c5e633b38ebed13ec8"},
-  "location:lantern-players-yard": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:lantern-players-yard; world/politics/veyr-regional-security.md", "sha256": "14224220c83f505730bd3c2a036b3c56f928410b68ccd637e95b19eafe75cb18"},
-  "location:cistern-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:cistern-court; world/politics/veyr-regional-security.md", "sha256": "14511458f4080621007e1c92d7f7065ab6f9b1072d8f0a77f406f6a7ed08f55f"},
-  "location:westbank-school": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:westbank-school; world/politics/veyr-regional-security.md", "sha256": "390a26223556ee03708cb7eeb72cf5efda520593283a55eee349ee45373e81bd"},
-  "location:bridge-carpenters-shed": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/veyrhold.json#location:bridge-carpenters-shed; world/politics/veyr-regional-security.md", "sha256": "a72eba8cf4c1ff4c01d53dcec0e60ea857bbca589d06619acae1588ed297264c"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#summary; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2e194631fbf3a7810485c50c161c3de2af92eeba0cfdee46b42a42deb16c15dd",
+    "sha256": "5bad356f492d806a62cb7e633a229bf5419eb4b908572224c0a06824189ccf9d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Veyrhold is the inland capital of the Veyran Commonwealth, built on both banks of the Veyr River.",
+      "useful_detail": "Travelers can find passenger boats at Upper Landing and commercial trades in the old west-bank streets, apart from the restricted institutions above.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "initial_review_status": "needs-correction"
+  },
+  "district:command-heights": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:command-heights; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6a507e517a6d41e35433fbd781dab547fb14d68491318b2233d4980d09e8064c",
+    "sha256": "0e3a88a7b19ff68d724ad710aeeba2c53bd03f685a70a24b975e98b34a942add",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Veyr’s military government occupies this hilltop compound above the central avenue.",
+      "useful_detail": "Couriers present dispatches at buildings along the stone ramp; delivering a message does not grant access to the upper command court.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:command-heights",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:directorate-enclosure": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:directorate-enclosure; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "86c5ef4ed456fb93c4e21956a78a21b34168f27f1fd940b67071e2e25135abf5",
+    "sha256": "5b4f7c8d1f9ffb36087d053247255f824aadbcc49ea196be52928ae17468a923",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The Service Directorate occupies its own enclosure apart from Central Command.",
+      "useful_detail": "Ordinary visitors reach a public-facing entrance below the inner courts, where inquiries can affect careers and households.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:directorate-enclosure",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:upper-temple-ward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:upper-temple-ward; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e752ba5b67c58ffaf4d60a867954de0bd1b8b5091dccf003b29c2e64839b02f3",
+    "sha256": "67f7fdd647c01ff736d6f76e539095150dcc49f98bba12ee73da6f3f8a2e22b9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A fortified sacred precinct stands above the administrative street.",
+      "useful_detail": "Ceremonial and working approaches are separate; the gates mark the boundary of the protected grounds.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:upper-temple-ward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:ministries-row": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:ministries-row; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ca700ebb1d534be96022374a60ffce5f3d331c4bf56180273129d2a4bddec07c",
+    "sha256": "354aa4fb67568b9c4267b428d17461e55e4b891b4869c72a18c2a82e66406f03",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Civil offices face the parade boulevard in long chambers with room for waiting carts outside.",
+      "useful_detail": "Provision Accounts compares deliveries against granary tallies, serving the everyday administration of the capital.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:ministries-row",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:parade-avenue": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:parade-avenue; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "67067344549ea21aff8f4673a73b424dfb7b27aebedceb30f7ed0c2c865b76c6",
+    "sha256": "f871466ef812616f10771bd55b852493cdafb0e357520a06f9dc63f0ba6a4391",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The capital’s broad planned avenue crosses an older eastbound road near the bridges.",
+      "useful_detail": "Spectators and sellers gather for public movements, while ordinary carts and pedestrians use the same route between them.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:parade-avenue",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:academy-courts": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:academy-courts; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b1da29ff808aa6d45e10a8d256a1116eff4e6a43ecd05f21ef5643c3aa113b75",
+    "sha256": "98e78b5335334305f64ae0965ea3bbbd8513c73da99a24b3f2322ec60fff932c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The Commonwealth trains officers and engineers in classrooms opening onto barrack and drill yards.",
+      "useful_detail": "Roof repairers, bedding suppliers and harness workers also enter the courts to keep the academy functioning.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:academy-courts",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:officers-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:officers-gardens; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "390ee6399836306d3fb1cace8009794b163b2e87486c0426d0ff239b459c52f5",
+    "sha256": "e9172d12e8ac2211b3000fe4afb1a8209a0dda43bad301445ce16fe36e8d859b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Military households occupy hedged plots above the east bank.",
+      "useful_detail": "Eastbank Garden Room can be hired for family meals, music lessons or association dinners among the larger homes.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:officers-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:bricklayers-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:bricklayers-steps; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "945b159d93795bbbc14ca32f50c21dd7ea20cf35d667dd7d48cf730ac447c601",
+    "sha256": "5eb2cd0bf0c571ae3383e8d98b37ac386029f31833747f3286c4b5362ae0714c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Working families live in uneven rows below the academy, within walking distance of the arsenal, river sheds and ministry kitchens.",
+      "useful_detail": "At Steps Bread Hall, neighbors bring covered pots to use the ovens’ heat after the morning loaves come out.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:bricklayers-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:furnace-bank": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:furnace-bank; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d42dc2ed640c031708d536638e699b7fc52617abca83f795a45a6d71467ae3e7",
+    "sha256": "c439477bb841846d49610f5d3fd87a13b87684a1595b8669ce3393bc6f968446",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Barges deliver fuel and heavy blanks to manufacturing yards on the inside river bend.",
+      "useful_detail": "Foundry workers eat between shifts at the covered tables of Furnace Workers’ Kitchen.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:furnace-bank",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:lower-freight-quays": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:lower-freight-quays; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "46d0185e7b0d32da8c9d20e21a9a1cf2ddaf546037938b58bd2d8997e335b9ae",
+    "sha256": "b4420349aa458c114d68622349b217680098f7a79a3b8488e66022bc428003f4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bulk cargo moves between river stairs, long warehouses and the road through the lower gate.",
+      "useful_detail": "Public scales at the Freight Weighhouse determine the weight used for handling charges.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:lower-freight-quays",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:upper-wharf-street": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:upper-wharf-street; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d305aefb24c1f606a27b5736e8c96e02672c46b3e1fdb18396fbb204f8e2e875",
+    "sha256": "753d089945db52a4e7cb86ab80e1a74b4203aafdd083e8515566c08d3408b8b7",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Older west-bank quays receive mixed cargo and passengers from shallow-draft boats.",
+      "useful_detail": "Small valuable consignments often move through these narrower routes by hand.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:upper-wharf-street",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:old-market-wards": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:old-market-wards; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8b5c134731b2444ad894fde79f3cacde744bf6fad39c445e000036bb1fc55344",
+    "sha256": "a5768872ea4a5290e6d5b79e221665d683ca14d8a1c21ee4b196aa6abd51a470",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Established shops and guild frontages line streets bending around older house plots near the bridge.",
+      "useful_detail": "Cloth factors rent covered tables at Old Cloth Hall, where they can display full lengths without blocking the lanes.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:old-market-wards",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:coldwell-ward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:coldwell-ward; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d241702713d273087cf6ad38621069a49242f72c7f75a9ef628c0a964fbeb609",
+    "sha256": "8d7dc64351994edb14d9d4cd3e2aad4c5ae08eaccf72f5ff3be94eef757d5eb8",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Tenants occupy small courts on the crowded western terraces.",
+      "useful_detail": "Stone paving around the well keeps mud out of buckets filled for the uphill homes.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:coldwell-ward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:lantern-playhouses": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:lantern-playhouses; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1ba6fd11829216910965b1cc6fb70f4c331a12affe4ae399c4d8aa994c8cbf08",
+    "sha256": "f9c34e264b7b047ddff31e0d9685eead05a2a59acbb8f8b4621dfaeb2e9cb6d2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Performance companies rent rooms and courtyards among schools and copyists on the west bank.",
+      "useful_detail": "At Lantern Players’ Yard, neighbors rent upper windows to spectators when a popular company appears.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:lantern-playhouses",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:old-baths-quarter": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:old-baths-quarter; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b02bb2607a3e0653b34a6c8467f039c0b462d6cb0aa8d962364efa9a1d59562c",
+    "sha256": "081e8b9f30d54fca39a81808417e1288d43c3f1bcda0dc99e7788212ea23fd40",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Baths, schools and shaded working courts serve this densely housed west-bank neighborhood.",
+      "useful_detail": "Nearby, Westbank School teaches letters and the commercial writing used by local merchants.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:old-baths-quarter",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:bridge-end": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#district:bridge-end; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "18a495610d937bcfe0b84384d12ab4490b6937f64201407277e2a3e386d7d1a3",
+    "sha256": "a57ca32993f4bdfa7d1652a4369678c5c515c9d37cd8c85cc757891d30dbb44c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bridge carpenters and warehouse hands live above the lower crossing.",
+      "useful_detail": "Crews working on the bridge can be found at the carpenters’ shed.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "district:bridge-end",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:central-command": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:central-command; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "313b9f98a486e808cc26ae6563affccf673ca63c0829338a6a2d22220e27c397",
+    "sha256": "83b1a399f0f44254cdcf088b49dd90aa94d8d53c9b83eb5404ca1ee110a10179",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The Commonwealth’s military government occupies this hilltop compound.",
+      "useful_detail": "Separate courts receive officers, supply officials and petitioners arriving up the ramp.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:central-command",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:command-ramp": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:command-ramp; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "af22de5604a273edc16ac6b855c3906ed782798fdb273b5eee8bf7da2c7355e1",
+    "sha256": "80a4b1c71d23857ac62b6337ab45745f3b27bd407a41865465b8c6bde96c0a17",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Couriers climb this working approach from Parade Avenue to present dispatches at designated buildings.",
+      "useful_detail": "The upper command court requires separate admission.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:command-ramp",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:service-directorate-headquarters": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:service-directorate-headquarters; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6a34cd1c3d477b522fd672e8ab465d08d089f19e1eba3e0b5ef6949cd3ea4c83",
+    "sha256": "bdd3ca0290645c7e296862c5e352e590874ca629c8c5325a2df320b91dd61200",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The Service Directorate oversees political reliability in civilian and military life from this enclosed headquarters.",
+      "useful_detail": "Public business begins at the lower entrance; its inquiries can affect employment, service and households.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:service-directorate-headquarters",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:fortified-sacred-precinct": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:fortified-sacred-precinct; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e226760629e0362675fbaa40979ca89400e00a7070ba8faff9b4dddb0e0eb0a0",
+    "sha256": "3e0d780281bd2173ddcb96a8abff4d2874390335806aaa551b3f6266e9964931",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bane’s stationary hand is preserved within this fortified precinct.",
+      "useful_detail": "Veyr commemorates this as the First Mortal Godslaying, and its military government claims responsibility for guarding that legacy.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:fortified-sacred-precinct",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:river-works-office": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:river-works-office; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d85767d34d8cf127358889e6cc43f19fa1e33cbe1a7811d97ed01a2e6af9b478",
+    "sha256": "197e9ee65b6806c50e884d0a72940868b4abf60f87c01be41d5b4fd9f72f07a6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A public petition window receives water-level observations and bridge-repair requests from both banks.",
+      "useful_detail": "Reports should identify the affected bridge or stretch of river.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:river-works-office",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:provision-accounts-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:provision-accounts-hall; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "dd17cd315581627c8967b9a8f67ca42bd7cf21592cf05f1a8fc5a7eb7719edec",
+    "sha256": "a0e8ec85734c6e84e7e9467b386f77a31b91edbe8fe6beeb79be3dbc0acda722",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Clerks compare incoming wagon loads with signed granary tallies here.",
+      "useful_detail": "Drivers and warehouse staff can bring discrepancies in a delivery to the same office.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:provision-accounts-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:parade-cross": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:parade-cross; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b10fcf82a7b54f7a8699c2bb6589498eb16774df1b6f0f0702d0b0a059e59ff3",
+    "sha256": "0cb87eac6a0f73df9051cf8cfff461b6046b987fd8974d8bbeccdafa89d9e9bc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This wide junction gives troops room to turn between Parade Avenue and the bridge road.",
+      "useful_detail": "Carts and pedestrians use the crossing when formations are absent.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:parade-cross",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:service-academy": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:service-academy; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6745632ffeb9529f0f211e62cc60c6cfdf046ce5c52e17906f161c89608c15c6",
+    "sha256": "998b9f54ae3e464a6fd9d42808e334776c4bd6f5ff0a1dd2d5ca0c74f8b478ce",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Officers and engineers train in classrooms opening onto a drill yard.",
+      "useful_detail": "Instructors observe practical exercises as well as lessons, and performance can shape a student’s service career.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:service-academy",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:remount-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:remount-court; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "38e72a506b395523aef6b9637eccf95d5e1d89366299f1b03a542dcd24da3aad",
+    "sha256": "c82251289a58361e9558283b57f89e71a194d43f7e3fd13713bdc0329a19689c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Grooms walk horses around the packed court while quartermasters inspect riders’ equipment.",
+      "useful_detail": "Animals and tack are examined together before duty.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:remount-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:eastbank-garden-room": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:eastbank-garden-room; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5e233b205a3bef9d744fcf10bc121aff59863bb4472b6e1b444c8a7b6fc9fe93",
+    "sha256": "ead7e7cede5757584b611294bdcd351f27391d516634f291fb1b7062123bf8f6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This room among the officers’ houses is available for hire.",
+      "useful_detail": "Families, associations and teachers use it for suppers, dinners and music lessons.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:eastbank-garden-room",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:steps-bread-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:steps-bread-hall; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a85112e32fccb6356b7cbc3acbb835d0fdbee9f2cf4bb24dd485906c07ab3594",
+    "sha256": "46de45e7bbd57636364f83c51429a71a9802cfbea96b52b5b1a49053edda92fb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Morning bread is baked for the households below the academy.",
+      "useful_detail": "Once the loaves are out, neighbors bring covered pots through the loading door to use the ovens’ remaining heat.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:steps-bread-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:state-arsenal-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:state-arsenal-yard; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0b3c7c452202be10ebf5e7d27fbd74e81beecbe4714693a60b424e71a006314e",
+    "sha256": "51ebeae5b761081406e421ac959642d5e0f280a182694370220d721dbf005970",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Finished fittings from Furnace Bank’s workshops are stored under cover here until carts collect them.",
+      "useful_detail": "Carriers come to these stores for completed orders.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:state-arsenal-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:furnace-workers-kitchen": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:furnace-workers-kitchen; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c62713ddba052f31928244a216f64c7ffdb4c00fd7ac133cf698034b580f3082",
+    "sha256": "a396dff5c8bdc85debdb52ea4615a66b4ea7bff588853710b1d956fe30ca4f3c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Foundry workers eat between shifts at deep covered tables away from Furnace Bank’s dusty yards.",
+      "useful_detail": "The kitchen provides a place to meet someone during a break.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:furnace-workers-kitchen",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:freight-weighhouse": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:freight-weighhouse; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e4306e6ca52c1eb20a069fe82ee146782c1933ae2d5f836d5762cdf89903dd8f",
+    "sha256": "25453e6a2152558adfdd549784e6ff553e41cfa7006c57e800062e5175069a70",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Public scales weigh bales moved between the river stairs and lower-gate road.",
+      "useful_detail": "The recorded weight determines freight-handling charges.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:freight-weighhouse",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:upper-landing": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:upper-landing; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b0b98c5f350d0e0293fa046976f5cd0ad5e908528e5836eab64de1be8d830b69",
+    "sha256": "6526b834adc256c865806649f44cc57681788396342902da1289d22c159ff8f4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shallow-draft boats land near the upper bridge, carrying passengers and small market bundles.",
+      "useful_detail": "Stairs lead between the storehouses to the workshops above.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:upper-landing",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:old-cloth-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:old-cloth-hall; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e3873821002628a95c61215c3718792b509780b14a7e1931144a64cc2ad3e647",
+    "sha256": "2db89a6a09dab782322e37d9705b8364e81c03fecd74e7bbfe144236723a5a6c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Cloth factors rent covered tables to unroll lengths and compare colors.",
+      "useful_detail": "Buyers can inspect full bolts away from the crowded old-market streets.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:old-cloth-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:upper-coldwell": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:upper-coldwell; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "045f7fa99f943d926605a50e1ab27fec1cf6483e9d7064c5e633b38ebed13ec8",
+    "sha256": "726cd8679376d6f3d0558d33869a49ea56f85971c0b02fb3e59d02962e516dfe",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Residents draw water at this well on the western terraces.",
+      "useful_detail": "Paving keeps mud away from the buckets, and travelers can refill after the climb.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:upper-coldwell",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:lantern-players-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:lantern-players-yard; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "14224220c83f505730bd3c2a036b3c56f928410b68ccd637e95b19eafe75cb18",
+    "sha256": "0d6e71bfa564cff342c6dde03eebf79348de873f4b63e8d900ddaafd26477689",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A portable stage fills this deep residential courtyard during performances.",
+      "useful_detail": "Neighbors rent upper windows as viewing places when popular companies appear.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:lantern-players-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:cistern-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:cistern-court; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "14511458f4080621007e1c92d7f7065ab6f9b1072d8f0a77f406f6a7ed08f55f",
+    "sha256": "26230dfe2695282dd41961ca099e0fdb713d2c4e620ecd5e76e80aa6f2c5e343",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bath entrance tokens are sold in this open court.",
+      "useful_detail": "A separate basin lets visitors wash their hands without entering the baths.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:cistern-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:westbank-school": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:westbank-school; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "390a26223556ee03708cb7eeb72cf5efda520593283a55eee349ee45373e81bd",
+    "sha256": "65df3897a454a014ffbbcd8cfb5142c3031cb0dd46b815f3d3b22324d9b4b453",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Children learn letters and practical commercial writing here.",
+      "useful_detail": "Older pupils practice copying accounts used in the city’s shops and countinghouses.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:westbank-school",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:bridge-carpenters-shed": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": "content/city-maps/veyrhold.json#location:bridge-carpenters-shed; world/politics/veyr-regional-security.md",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a72eba8cf4c1ff4c01d53dcec0e60ea857bbca589d06619acae1588ed297264c",
+    "sha256": "dda4e8e2d1987595ea28af5fcce410355dcafb96f99b458bcbfe902de236444f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Long timbers, spare railings and lifting tackle for the lower crossing are stored above the waterline beside the crews’ berths.",
+      "useful_detail": "Bridge damage can be reported to the workers here and to River Works.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Veyr’s capital, its claim to the First Mortal Godslaying, Bane’s stationary displayed hand and the Service Directorate’s political function. Broad parade space remains observable urban layout, without adding unsupported engineering claims about the bridges."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyrhold.json",
+      "entry": "location:bridge-carpenters-shed",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  }
 }

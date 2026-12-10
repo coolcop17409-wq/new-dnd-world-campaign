@@ -1,25 +1,704 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#summary", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "573eb5689ef179707ef62d19b7dbb05b726b4a7ce559a76daed9100301fc4700", "review_note": "Keeps Oathmark’s independent southern crossing and inland connections distinct."},
-  "district:caravan-ward": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:caravan-ward", "world/politics/human-states.md"], "sha256": "272f80416fe2f2912e51cb4a45312114c4c4f610ec111be7dce72c551fc3f471"},
-  "district:the-headland-commons": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:the-headland-commons", "world/politics/human-states.md"], "sha256": "6c3e9d0d7a1e550848bc1bfb97e455e3d1016e7241ff54853a950b697e1ea3e0"},
-  "district:household-close": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:household-close", "world/politics/human-states.md"], "sha256": "9cc1c4a795ea75982db3a833dd4f4b4abf9c8662215647a7cd886efa7e0598d9", "review_note": "Outdoor household preparations and petitions now distinguish approach from proceedings in Hill Meeting Hall."},
-  "district:the-twin-inlets": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:the-twin-inlets", "world/politics/human-states.md"], "sha256": "76239ed5789efaab1f84873c0fdd279fc6fea49a100d94b4cd86516c1efc8a42"},
-  "district:garden-steps": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:garden-steps", "world/politics/human-states.md"], "sha256": "24329883d230bd428ee8e87056a4e78a9909a58912884792f73e34339b2ead89"},
-  "district:haulers-market": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:haulers-market", "world/politics/human-states.md"], "sha256": "8e269719ffbf45efb3d0ef27da73e0832c89c2f6af3d3901250ba0953263d2d3"},
-  "district:west-basin-stores": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:west-basin-stores", "world/politics/human-states.md"], "sha256": "27388f81166b1a1f06edfa12df41c56f89de0812a500ffc711eae6a095e725b1"},
-  "district:fishhook-cove": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:fishhook-cove", "world/politics/human-states.md"], "sha256": "9cb9666df3469864a54607f1fdd511fb24e2be55ec396c6f449804f366cfed49"},
-  "district:serean-quays": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:serean-quays", "world/politics/human-states.md"], "sha256": "21c393d814d4e9ef49282524281a836509cbde76c5aaf960662bcb2befefeabf"},
-  "district:the-frame-yards": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:the-frame-yards", "world/politics/human-states.md"], "sha256": "755fb239d2f24019aee9f4e343e6df9bf2f00cccde140e105ab1c5cf7d0f2adb"},
-  "district:ridgeward": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#district:ridgeward", "world/politics/human-states.md"], "sha256": "515dd5ef94cff6b30553abe0bca8266d2ac46f1abf5b7b87180038700ab0b162"},
-  "location:the-harness-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:the-harness-court", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:caravan-ward"], "sha256": "05a9e5ab79941c3736229636df9059cb3a9e689f1b64c9c0f880f706f6da58c8"},
-  "location:the-high-well": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:the-high-well", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:the-headland-commons"], "sha256": "652d3921bdd93cd0077ff2755eb89ab325c5bc1ca9055eed47856d2027b9306e"},
-  "location:the-hill-meeting-hall": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:the-hill-meeting-hall", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:household-close"], "sha256": "d636af3af68a84737bbf7c7ac93ea3d5173356e8f5da79003f33d3dfd31d0c20"},
-  "location:the-watermarket": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:the-watermarket", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:the-twin-inlets"], "sha256": "e3e2a1296f88d225833563774f9dfcc55c92c1d1c9669bc4921c773774957f1e"},
-  "location:the-inland-letter-house": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:the-inland-letter-house", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:garden-steps"], "sha256": "938b8ecf7228b09976fdcda04948b8b7aaed48fa29b45f01875303990048196c"},
-  "location:coast-carriers-market": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:coast-carriers-market", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:haulers-market"], "sha256": "b942be6c91da3b047f5c5e5a88416459599b37898618f0d8d5f9d76d5b447263"},
-  "location:split-beam-warehouse": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:split-beam-warehouse", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:west-basin-stores"], "sha256": "ea13d5a39f9bb305280e94c3818e1f8e661f498a1501264dd514c255ecf2388e"},
-  "location:the-basket-auction": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:the-basket-auction", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:fishhook-cove"], "sha256": "1f94f2deaeec0e1a2612db4591b8cd7b2d9d1932f484ce4b52994498c2094761"},
-  "location:lastlight-landing": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:lastlight-landing", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:serean-quays"], "sha256": "96c621ea8e915665f91d0c5fba8d7c84c62240f4ae71b4ab9648768f21947f94"},
-  "location:the-open-frame-hall": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:the-open-frame-hall", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:the-frame-yards"], "sha256": "1c5908fa06b829593e528e768a644f1f657d927a984a8626095508f0e4bdba9a"},
-  "location:the-returning-banks-kitchen": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/southwatch.json#location:the-returning-banks-kitchen", "world/politics/human-states.md", "content/city-maps/southwatch.json#district:ridgeward"], "sha256": "6f562b5dba1e715d1acabbb5e99f9ecd2e4129c3748d4fab703fc27c638d7bad"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#summary",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "573eb5689ef179707ef62d19b7dbb05b726b4a7ce559a76daed9100301fc4700",
+    "sha256": "0c87baebd68908d7afeb1858737d23f03bef3c0dfe6a753797740f70e76a945f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Southwatch is Oathmark’s seaport on the Serean Sea, with a sheltered inlet and a direct sea crossing to Lastlight.",
+      "useful_detail": "Travelers can seek inland company at Harness Court, ask pilots about actual departures for Lastlight, or find a hot meal among the night workers at Returning Banks Kitchen.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:caravan-ward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:caravan-ward",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "272f80416fe2f2912e51cb4a45312114c4c4f610ec111be7dce72c551fc3f471",
+    "sha256": "2cced36648a024e765dcd746b1d450a9f06abbe389c1a88f86acfb68857fc986",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The inland road widens here into cart courts, stables and long storage sheds.",
+      "useful_detail": "Harness Court is a useful place to find handlers and traveling company for the road to Hearthmeet.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:caravan-ward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-headland-commons": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:the-headland-commons",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6c3e9d0d7a1e550848bc1bfb97e455e3d1016e7241ff54853a950b697e1ea3e0",
+    "sha256": "55cf0e6172ed8db690ffa93ed8f3df0c043e0dbc4f1c342fadeb9e396452742d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Homes and working gardens climb the high ground behind the assembly buildings.",
+      "useful_detail": "Footpaths descend between the gardens to sheltered shoreline pools.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:the-headland-commons",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:household-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:household-close",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9cc1c4a795ea75982db3a833dd4f4b4abf9c8662215647a7cd886efa7e0598d9",
+    "sha256": "ec56526adb06ddac38d5c2f2b28e3cd0842002e51c338a1a9c45d9c39dda09a0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Oathmark’s recognized households send representatives to the assembly buildings above the market.",
+      "useful_detail": "Coastal merchants and inland carriers both come to speak with delegates about the roads and harbor they use.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:household-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-twin-inlets": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:the-twin-inlets",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "76239ed5789efaab1f84873c0fdd279fc6fea49a100d94b4cd86516c1efc8a42",
+    "sha256": "53c80cc5a2d09888f7ef77499234b7d95452740f76f8d82095bc229641f9e53e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Two narrow creeks run beneath bridges nearly to the market.",
+      "useful_detail": "At the Watermarket, skiffs unload baskets close to yards accessible by carts and pack animals, making this a busy place for smaller deliveries.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:the-twin-inlets",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:garden-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:garden-steps",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "24329883d230bd428ee8e87056a4e78a9909a58912884792f73e34339b2ead89",
+    "sha256": "effa908b9d295a5940263af0cae3c0673ff66db9c7802e5dc8cd7331c65b0aa5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Merchant homes, orchards and shared gardens occupy stepped lanes above the overseas quays.",
+      "useful_detail": "Couriers carry sea-borne packets up to the Inland Letter House, which sends correspondence onward to households along the headwater roads.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:garden-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:haulers-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:haulers-market",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8e269719ffbf45efb3d0ef27da73e0832c89c2f6af3d3901250ba0953263d2d3",
+    "sha256": "eabc865fafd5cad38643c28bf2edcdab790d71c87454be904cfcf3ea22ac9085",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Roads from the inland gate converge around covered market buildings before narrowing toward the wharves.",
+      "useful_detail": "A traveler seeking space for baggage can ask firms already making the inland journey.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:haulers-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:west-basin-stores": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:west-basin-stores",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "27388f81166b1a1f06edfa12df41c56f89de0812a500ffc711eae6a095e725b1",
+    "sha256": "e52b285e91e2c0972ecebc6f539ea194ac1799af6a768cfea4463fe73ec41cfc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Warehouses above small piers hold freight between a wagon’s arrival and a ship’s departure.",
+      "useful_detail": "Split Beam Warehouse separates damp sailcloth from dry goods, an important consideration when choosing where to unload.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:west-basin-stores",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:fishhook-cove": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:fishhook-cove",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9cb9666df3469864a54607f1fdd511fb24e2be55ec396c6f449804f366cfed49",
+    "sha256": "b61af2c9dea830bfcd3e49595bf0d703452ed1dfef8d09e0450b0715d806944e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Fishing families beach their boats in this shallow pocket harbor, close to their homes.",
+      "useful_detail": "Come here for local fish and fishing crews rather than deep-water passage.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:fishhook-cove",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:serean-quays": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:serean-quays",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "21c393d814d4e9ef49282524281a836509cbde76c5aaf960662bcb2befefeabf",
+    "sha256": "34248f1854167f039ae80e9aad34eed20f931c786f8ffc3aff796744dbf8836c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Southwatch’s deeper berths receive overseas ships.",
+      "useful_detail": "Lastlight Landing handles passengers and lighter loads; ask the people working here which ships are actually making the crossing.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:serean-quays",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-frame-yards": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:the-frame-yards",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "755fb239d2f24019aee9f4e343e6df9bf2f00cccde140e105ab1c5cf7d0f2adb",
+    "sha256": "6af5d27f40558629a91fb2313815c4df9670f406b2b1caf2a4922ba564ccaa63",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Long sheds and open slips occupy the eastern shore.",
+      "useful_detail": "The Open Frame Hall provides covered space for raising large timber frames.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:the-frame-yards",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:ridgeward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#district:ridgeward",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "515dd5ef94cff6b30553abe0bca8266d2ac46f1abf5b7b87180038700ab0b162",
+    "sha256": "69db159d4763f4f4e2310d1d4b949905b03a2e6374e61640881b54d08e051485",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Repair crews, fishers and sailors live in crowded streets above the shipyards.",
+      "useful_detail": "When high water forces people out of the lower lanes, neighbors also use its public room for shelter.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "district:ridgeward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-harness-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:the-harness-court",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:caravan-ward"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "05a9e5ab79941c3736229636df9059cb3a9e689f1b64c9c0f880f706f6da58c8",
+    "sha256": "c01dec96ab6788d2376ec1d6638272710756123a05be38273e5fb0d4aa6023be",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carters stable teams, mend collars and seek handlers familiar with the road to Hearthmeet.",
+      "useful_detail": "Drivers arriving from inland can also provide recent road news and introductions to traveling company.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:the-harness-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-high-well": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:the-high-well",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:the-headland-commons"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "652d3921bdd93cd0077ff2755eb89ab325c5bc1ca9055eed47856d2027b9306e",
+    "sha256": "d3ea997b6cb6e50b8681667717e3dcbe50e66a6e0db941b7852277dcf62017d8",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This shared stone well stands above the tidal reach.",
+      "useful_detail": "Water carriers fill carts here for the lower streets, so the approach is part of the town’s daily working traffic.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:the-high-well",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-hill-meeting-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:the-hill-meeting-hall",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:household-close"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d636af3af68a84737bbf7c7ac93ea3d5173356e8f5da79003f33d3dfd31d0c20",
+    "sha256": "4c163aabe4887d340f2d3147dcaa5138fb8ac90226ee3cab9dc3492745f7fab6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Representatives of recognized households meet here to debate Oathmark’s affairs.",
+      "useful_detail": "Harbor spending and inland road needs bring coastal merchants and carriers into the same room.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:the-hill-meeting-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-watermarket": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:the-watermarket",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:the-twin-inlets"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e3e2a1296f88d225833563774f9dfcc55c92c1d1c9669bc4921c773774957f1e",
+    "sha256": "e93d9b8a3b4e06b79588069b9558e28201b5c3fbbe967f9554046a8d36605922",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Skiffs unload baskets beside market yards reached by carts and pack animals.",
+      "useful_detail": "Small deliveries can change hands here without passing through the deep-water quays.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:the-watermarket",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-inland-letter-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:the-inland-letter-house",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:garden-steps"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "938b8ecf7228b09976fdcda04948b8b7aaed48fa29b45f01875303990048196c",
+    "sha256": "31abd3f71cafc2a773f850db6a7373ca56f3cf4abc2b1e4db30e9cc2dcb04516",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Couriers exchange sea-borne packets and letters for households along the headwater roads.",
+      "useful_detail": "It is the place to ask about inland correspondence after arriving by ship.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:the-inland-letter-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:coast-carriers-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:coast-carriers-market",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:haulers-market"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b942be6c91da3b047f5c5e5a88416459599b37898618f0d8d5f9d76d5b447263",
+    "sha256": "56a75b359a695754083da6d6bc2e759fd5e3b5c2a98f365d3aeccf6b92ca121f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Under this covered roof, freighters arrange transport for whole cartloads or individual chests.",
+      "useful_detail": "The market sits before the narrow approach to the wharves.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:coast-carriers-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:split-beam-warehouse": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:split-beam-warehouse",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:west-basin-stores"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ea13d5a39f9bb305280e94c3818e1f8e661f498a1501264dd514c255ecf2388e",
+    "sha256": "796eadb0637913267f3e5ca3eec52e73cb197b22bcb1b3131b66f33a988be5e3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Separate entrances lead to storage for dry freight and damp sailcloth on opposite sides of the yard.",
+      "useful_detail": "Drivers must use the receiving side suited to their cargo.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:split-beam-warehouse",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-basket-auction": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:the-basket-auction",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:fishhook-cove"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1f94f2deaeec0e1a2612db4591b8cd7b2d9d1932f484ce4b52994498c2094761",
+    "sha256": "125c8618180b870e0c103c65042220ab259b452b544a6845babb84d0df6a4833",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Fishers sell their catches by the basket in a narrow court above the beach.",
+      "useful_detail": "Fresh fish can be carried straight from the boats to the buyers and nearby smokehouses.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:the-basket-auction",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:lastlight-landing": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:lastlight-landing",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:serean-quays"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "96c621ea8e915665f91d0c5fba8d7c84c62240f4ae71b4ab9648768f21947f94",
+    "sha256": "ae501c8c0c4dec717d68b950e092bbe935811091bb6be4b0448bd16064af8e46",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Passengers and lighter cargo use this wharf for the crossing to Lastlight.",
+      "useful_detail": "Nearby pilots and crew bosses can identify ships currently preparing to sail.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:lastlight-landing",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-open-frame-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:the-open-frame-hall",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:the-frame-yards"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1c5908fa06b829593e528e768a644f1f657d927a984a8626095508f0e4bdba9a",
+    "sha256": "99292781bab1a3d4f94fffd63505f801709bf2fee7ee0e2b8f640e46220894d6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carpenters raise hull frames beneath broad rafters, then haul them toward the inlet.",
+      "useful_detail": "Owners bring damaged vessels here for repairs that need room beyond an ordinary berth.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:the-open-frame-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-returning-banks-kitchen": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/southwatch.json#location:the-returning-banks-kitchen",
+      "world/politics/human-states.md",
+      "content/city-maps/southwatch.json#district:ridgeward"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6f562b5dba1e715d1acabbb5e99f9ecd2e4129c3748d4fab703fc27c638d7bad",
+    "sha256": "81cf9e52e9eac644dd1d78304e6d9159ba14b5940b746a590eb593d4eb7ac7c6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This public room serves hot meals to night workers from the waterfront.",
+      "useful_detail": "It also makes space for displaced neighbors when high water floods the lower streets.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Oathmark household representation and Southwatch’s direct overseas harbor function. Deep-water berths, shallow fishing water, ship repair and public household approaches remain distinct; no sailing timetable or unearned household access is promised."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/southwatch.json",
+      "entry": "location:the-returning-banks-kitchen",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  }
 }

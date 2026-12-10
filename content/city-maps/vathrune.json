@@ -5,7 +5,7 @@
   "state": "Vathrune",
   "region": "Namarra",
   "parent_world_name": "Vathrune",
-  "summary": "Vathrune is the independent pilgrimage city on the northern Namarra coast where Tiamat is buried. A pilgrim coming in by the South Gate can follow the avenue past the hostels and into the crescent of colonnades. At the Tomb Foregate the sworn custodians decide who may enter the burial precinct. People come this far to worship, to mourn, or to remember the liberation of the dragonborn. Two people carrying the same five-wick lamp need not mean the same thing by lighting it.\n\nBeyond the tomb, Vathrune is a port with pots to deliver, nets to mend and berths that two ships may want at once. Those matters go to the resident council. Delegates from widely separated dragonborn city-states also come here to settle common obligations in the Compact Assembly. Even its elected Vanquisher has no power to govern a Vathrune household or admit someone to the tomb. The physical distance between the foregate, the council gardens and the envoys’ halls is a useful lesson for a visitor deciding whose word they actually need.",
+  "summary": "Vathrune is an independent pilgrimage state and port on northern Namarra, built around Tiamat’s tomb. Pilgrims approach through hostel streets and colonnades, carrying offerings or five-wick lamps. They come to worship, mourn, commemorate dragonborn liberation, or combine those traditions. Sworn tomb custodians regulate entry beyond the public foregate.\n\nThree authorities share the city. The resident council governs its harbor, markets, streets and ordinary law. The custodians protect the burial precinct. The Compact Assembly receives delegates from the five dispersed custodial city-states and other represented communities to discuss shared obligations; its elected Vanquisher does not rule Vathrune’s households. Visitors should take local business to the council and pilgrimage questions to the custodians. Beyond the ceremonial courts, potters, coopers, lampmakers and net menders supply a working port that supports residents as well as travelers.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "burial-precinct",
       "name": "Burial Precinct",
-      "description": "Sworn tomb custodians keep Tiamat’s burial grounds and regulate entry from the public foregate. Pilgrims approach the same walls with very different histories. To one household they mark a place of mourning, to another the aftermath of fighting in which the five Great Wyrms killed Tiamat and were themselves taken captive. The custodians must receive both.",
+      "description": "Sworn custodians maintain Tiamat’s burial grounds and regulate entry at the public foregate. Worshippers, mourners and people commemorating dragonborn liberation gather outside the same walls. The five Great Wyrms killed Tiamat before their separate captures; the tomb belongs to that shared history.",
       "polygon": [
         [
           500,
@@ -105,7 +105,7 @@
     {
       "id": "pilgrims-crescent",
       "name": "Pilgrims’ Crescent",
-      "description": "Colonnades hold waiting crowds while keeping a clear path between the south avenue and the tomb gate. Offerings, memorials and food for a long vigil are sold beneath the arches. A company spending hours in remembrance can buy a meal here and meet again at the Five-Petal Court. That leaves the approach to the foregate free for those who have already assembled and wish to go on.",
+      "description": "Colonnades shelter waiting pilgrims along the route between the south avenue and the tomb gate. Sellers offer food for vigils, memorials and offerings beneath the arches. Groups gather at Five-Petal Court before continuing, leaving the processional approach clear.",
       "polygon": [
         [
           458,
@@ -180,7 +180,7 @@
     {
       "id": "compact-close",
       "name": "Compact Close",
-      "description": "The Assembly hears delegated common business in this walled precinct. Chartered communities and custodial city-states send representatives to its courts. Some delegates have crossed seas to get here. The courts give them room to discuss aid, trade or common guarantees without taking over the resident city's affairs. A question about the public harbor still goes to the Council Gardens.",
+      "description": "Delegates from the custodial city-states and chartered communities meet in this walled precinct. The Assembly handles shared pilgrimage, trade, aid and other delegated affairs. Envoys, sometimes weeks from home by sea, have halls and garden courts for discussion between meetings.",
       "polygon": [
         [
           930,
@@ -255,7 +255,7 @@
     {
       "id": "council-gardens",
       "name": "Council Gardens",
-      "description": "Resident offices face a set of planted courts on the western side of the city. Here a harbor lease, a broken drain and a local market dispute all belong to the same civic government. Merchants and residents who arrive while the offices are closed can wait under the arcades in the Petition Garden. A compact envoy may live and work within walking distance, but ordinary disputes over this city’s streets are heard by its own council.",
+      "description": "Vathrune’s resident government occupies offices around planted courts on the western side of the city. Harbor leases, public works and local market disputes are handled here. Covered arcades in Petition Garden shelter people waiting for the offices to open.",
       "polygon": [
         [
           62,
@@ -322,7 +322,7 @@
     {
       "id": "harbor-basin",
       "name": "Harbor Basin",
-      "description": "Moles shield the landing stages from the open sea. Resident port officers direct traffic to separate loading berths and passenger landings. Pilgrims can be put ashore with their baggage without crossing the work of the loading crews. Once at the inner landing they enter a city whose waterfront is administered by the residents, even when the vessel that brought them flies a foreign standard.",
+      "description": "Moles protect the landing stages from the open sea. Resident port officers separate loading berths from passenger landings. Pilgrims arriving by ship collect their baggage at the inner landing before entering the crowded streets toward the ceremonial grounds.",
       "polygon": [
         [
           1012,
@@ -449,7 +449,7 @@
     {
       "id": "coopers-strand",
       "name": "Coopers’ Strand",
-      "description": "Deep storage buildings line the working waterfront. Drays turn in small yards where a fresh barrel or a replacement rope can reach a ship on the same tide. If a ship must sail on the tide, there is little good in finding the right barrel on a street where a dray cannot turn. The waterside yards give porters and coopers space to fit supplies around the other business of the port.",
+      "description": "Storage buildings line the working waterfront, with small yards where drays can turn. Coopers, porters and rope suppliers serve ships preparing to sail. Cargo waits under the long roofs of Waterside Stores for a suitable tide or inspection.",
       "polygon": [
         [
           1240,
@@ -512,7 +512,7 @@
     {
       "id": "kilnward",
       "name": "Kilnward",
-      "description": "Soot-dark roofs and working yards stand downwind of the eastern harbor approach. The streets lead from workshops to the larger storage yards near the water. A pot cooled in the open yard may end up in a hostel kitchen or aboard a pilgrim vessel. Taking the working streets toward the stores lets bulk deliveries reach either customer without having to fight the crowds going up to the tomb.",
+      "description": "Potters’ workshops and soot-dark roofs stand downwind of the eastern harbor approach. Finished vessels cool in open yards before delivery to ships, hostels and local homes. Working streets connect the kilns to the larger waterfront stores.",
       "polygon": [
         [
           1298,
@@ -579,7 +579,7 @@
     {
       "id": "southgate",
       "name": "Southgate",
-      "description": "The main pilgrimage road enters between towers and crosses several blocks of inns and hostels. Balconies and upper rooms overlook the processional way. The paired towers give guides a place to collect their travelers and turn them onto the avenue. Lodgings on that route offer a view of the procession, while the smaller courts in Hostel Lanes suit groups that would rather meet away from it.",
+      "description": "The main pilgrimage road enters between paired towers and passes inns and hostels. Balconies overlook the processional avenue. Guides collect incoming travelers at the gate before taking them toward the ceremonial courts.",
       "polygon": [
         [
           430,
@@ -654,7 +654,7 @@
     {
       "id": "shaded-bazaars",
       "name": "Shaded Bazaars",
-      "description": "Several market streets join the south avenue and eastern workshops. Arcades give caravan sellers room to unpack out of the procession route. A group bound for the tomb can step aside to buy provisions here. Merchants unloading goods under the arcades reach local customers coming from the workshops as well as pilgrims, so business can continue after a procession has passed.",
+      "description": "Arcaded market streets link the south avenue with the eastern workshops. Caravan sellers unpack beneath awnings, clear of the procession route. Residents and pilgrims both buy provisions here, so the markets remain busy beyond ceremonial gatherings.",
       "polygon": [
         [
           792,
@@ -717,7 +717,7 @@
     {
       "id": "lampmakers-hill",
       "name": "Lampmakers’ Hill",
-      "description": "Artisans and their households live in close-set northern lanes. Shops make and mend the five-wick household lamps used for remembrance across the city. A household that keeps a five-wick lamp needs more than an object to put on a shelf. Bronze repairers, wick sellers and lampwrights share these lanes, serving people who light it for family remembrance as well as visitors drawn by the public rites.",
+      "description": "Artisans and their families occupy close northern lanes. Lampwrights, bronze repairers and wick sellers make and maintain the five-wick lamps used in household remembrance. Visitors can seek repairs as well as newly made lamps.",
       "polygon": [
         [
           292,
@@ -788,7 +788,7 @@
     {
       "id": "hostel-lanes",
       "name": "Hostel Lanes",
-      "description": "Long-established houses and small lodging courts accommodate visitors outside the main ceremonial grounds. Kitchens, stables and household shrines fill spaces behind the street fronts. Finding a traveling party split between several houses is easier at the round well than at an unfamiliar shrine behind someone's door. The hostel keepers' kitchens and stables let a group spend a night away from the ceremonial crowds without leaving the city.",
+      "description": "Lodging courts and long-established homes accommodate visitors outside the main ceremonial grounds. Kitchens, stables and household shrines occupy the spaces behind street fronts. Traveling companions staying in different houses can gather at Travellers’ Well.",
       "polygon": [
         [
           226,
@@ -867,7 +867,7 @@
     {
       "id": "eastern-rooftops",
       "name": "Eastern Rooftops",
-      "description": "Narrow lanes and attached dwellings fill the southeastern corner inside the wall. Terrace landings look toward the commercial quays across the workshops. Netters mend at the doorways, making room when a handbarrow needs the lane. Someone looking down from a landing can see where the finished gear is wanted on the working waterfront, though reaching it means passing the workshops below.",
+      "description": "Attached homes and narrow lanes fill the southeastern corner inside the wall. Net menders work between doorways, clearing space for passing handbarrows. Terrace landings look across the workshops toward the commercial quays where their finished gear is used.",
       "polygon": [
         [
           1104,
@@ -942,7 +942,7 @@
         684,
         478
       ],
-      "description": "The Tomb Foregate is the public threshold of Tiamat’s burial grounds. A party can assemble here after coming up the avenue. What happens beyond the gate is a matter for the sworn custodians, whatever position a visitor might hold in the Compact or the resident government.",
+      "description": "This is the public threshold of Tiamat’s burial grounds. Pilgrims assemble after coming up the avenue; sworn custodians decide access beyond the gate.",
       "status": "design",
       "zone": "burial-precinct",
       "origin": "design",
@@ -960,7 +960,7 @@
         684,
         338
       ],
-      "description": "Tiamat’s Burial Precinct encloses the tomb of the dragon goddess on the Namarra coast. Before the Convergence five Great Wyrms killed Tiamat. Their wounds made it possible for dragonborn to capture them separately. The captive wyrms are held by the five custodial states across the seas. In Vathrune, sworn custodians guard a grave. Worship and mourning carry on although Tiamat’s death ended her ordinary clergy’s spells. Someone keeping vigil here may be remembering a god, a people’s liberation, or both.",
+      "description": "Sworn custodians guard Tiamat’s tomb within this coastal precinct. Five Great Wyrms killed her before the Convergence, then were captured separately by dragonborn while weakened by that battle.\n\nPilgrims come for worship, mourning and the history of dragonborn liberation. Tiamat’s death ended the spells of her ordinary clergy. Public vigils take place outside, and custodians regulate entry to the burial grounds.",
       "status": "established",
       "zone": "burial-precinct",
       "origin": "existing",
@@ -978,7 +978,7 @@
         682,
         596
       ],
-      "description": "Five inlaid stone loops spread around a common center. Groups can meet at the edges without blocking the onward procession. For a large party arriving piecemeal the loops have a practical use. People can wait at a particular petal and leave the center open for a group already on its way from the south avenue to the foregate.",
+      "description": "Five inlaid stone loops surround an open center. Pilgrim groups meet at individual petals while leaving the center clear for the procession to the tomb gate.",
       "status": "design",
       "zone": "pilgrims-crescent",
       "origin": "design",
@@ -996,7 +996,7 @@
         1088,
         300
       ],
-      "description": "The Compact Assembly is where the five custodial city-states and other represented communities address the matters they hold in common. Those include pilgrimage, aid, trade, arbitration and delegated diplomacy. The sovereign states are often weeks apart by sea, a reason their delegates need a standing place to meet. A request about Vathrune's own market or a broken drain belongs to the resident council across the city.",
+      "description": "Representatives of the five custodial city-states and other communities meet here over common pilgrimage, aid, trade, arbitration and delegated diplomacy. The Assembly’s authority covers those shared affairs; Vathrune’s resident council governs the city itself.",
       "status": "established",
       "zone": "compact-close",
       "origin": "existing",
@@ -1014,7 +1014,7 @@
         1094,
         366
       ],
-      "description": "Shaded walks ring a geometric meeting garden, with several doors back into the surrounding halls. The courts around the Assembly receive representatives whose homes may be weeks apart by sea. The garden gives two of them somewhere to talk within reach of their respective halls before a meeting resumes.",
+      "description": "Shaded walks encircle a geometric garden adjoining the Assembly halls. Delegates can meet between sessions and return through separate doors to the surrounding halls.",
       "status": "design",
       "zone": "compact-close",
       "origin": "design",
@@ -1032,7 +1032,7 @@
         144,
         550
       ],
-      "description": "The resident council governs markets, harbors, public works and ordinary law in Vathrune. A resident with a grievance about a lease and a shipmaster asking about a berth both have business under this council's authority. An envoy staying in the Compact Close still depends on the resident government for the ordinary running of these streets.",
+      "description": "Vathrune’s resident council governs the city’s markets, harbor, public works and ordinary law. Residents and visiting shipmasters bring local civic business here.",
       "status": "established",
       "zone": "council-gardens",
       "origin": "existing",
@@ -1050,7 +1050,7 @@
         222,
         652
       ],
-      "description": "Covered arcades give petitioners shelter while they wait for the council offices to open. People with business at different offices can wait in one place without sitting out in the weather. For someone unsure where to take a local problem, the petitioners and the opening of the council doors are better guides than a procession headed for the tomb.",
+      "description": "Covered arcades shelter people waiting for the resident council’s offices to open. The garden serves callers with local civic business.",
       "status": "design",
       "zone": "council-gardens",
       "origin": "design",
@@ -1068,7 +1068,7 @@
         1260,
         240
       ],
-      "description": "Baggage changes hands on the landward end of this quay before travelers enter the crowded city streets. Separating people and baggage from the freight work farther out keeps the landward passage open. A party arriving by sea can gather its belongings here before attempting the crowded streets leading towards the burial grounds.",
+      "description": "Passengers gather their baggage at the landward end of this quay. It keeps arriving travelers separate from the freight crews before they enter the crowded city streets.",
       "status": "design",
       "zone": "harbor-basin",
       "origin": "design",
@@ -1086,7 +1086,7 @@
         1354,
         338
       ],
-      "description": "Long roofs shelter goods waiting for tide or inspection. Porters keep the yard clear enough for a wagon to turn. A clear turning space can make the difference between getting a barrel to a ship on the tide and sending it back under cover. A supplier arriving from the Kilnward can hand over a load without carrying everything to the end of a pier.",
+      "description": "Long storage roofs shelter goods awaiting tide or inspection. Porters keep turning space clear in the yard so wagons can deliver supplies to the ships.",
       "status": "design",
       "zone": "coopers-strand",
       "origin": "design",
@@ -1104,7 +1104,7 @@
         1376,
         522
       ],
-      "description": "Clay vessels cool in the open space between the working sheds before delivery to taverns, ships and households. A buyer for a hostel kitchen can compare finished vessels while a ship’s supplier collects pottery headed for the waterside stores. The open space gives both room to inspect wares that have to cool before they can be packed for delivery.",
+      "description": "Clay vessels cool between the working sheds before sale and packing. Buyers supply hostel kitchens, ships, taverns and local households from the finished wares.",
       "status": "design",
       "zone": "kilnward",
       "origin": "design",
@@ -1122,7 +1122,7 @@
         684,
         802
       ],
-      "description": "Caravans meet their city guides at the paired towers. The avenue north leads directly to the ceremonial courts. A guide can count a party at the gate before the road fills with groups coming from different lodgings. For someone whose companions reach town by different roads, the two towers make a more definite meeting point than the length of the processional way.",
+      "description": "City guides meet incoming caravans at these paired towers. The avenue north leads through the lodging streets to the ceremonial courts.",
       "status": "design",
       "zone": "southgate",
       "origin": "design",
@@ -1140,7 +1140,7 @@
         952,
         696
       ],
-      "description": "Cloth canopies gather around a small tree-lined square where merchants display goods at street level. A caravan seller can lay a load out under a canopy where someone passing on foot can see what is offered. Waiting here to make a purchase keeps the south avenue clear for people making the whole approach to the tomb.",
+      "description": "Merchants display their goods beneath cloth canopies around a small tree-lined square. Buyers can browse clear of the south avenue’s procession traffic.",
       "status": "design",
       "zone": "shaded-bazaars",
       "origin": "design",
@@ -1158,7 +1158,7 @@
         470,
         148
       ],
-      "description": "Lampwrights, bronze repairers and wick sellers share intersecting lanes above the burial precinct. A bent branch, spent wick and damaged bronze vessel call for different hands in these adjoining shops. Someone wanting to keep an old household lamp in use can have it seen to here instead of having to replace a piece of family remembrance.",
+      "description": "Lampwrights, bronze repairers and wick sellers share the lanes above the burial precinct. Households bring five-wick lamps here for maintenance as well as replacement.",
       "status": "design",
       "zone": "lampmakers-hill",
       "origin": "design",
@@ -1176,7 +1176,7 @@
         352,
         402
       ],
-      "description": "The round well gives travelers staying in different households a landmark they can all find. A party bound for the Pilgrims’ Crescent can gather here without taking up a stranger’s courtyard. A late arrival can look for familiar faces around the wellhead instead of knocking at kitchen doors.",
+      "description": "This round well is a common meeting point for travelers lodging in different nearby houses. Groups assemble here before setting out toward Pilgrims’ Crescent.",
       "status": "design",
       "zone": "hostel-lanes",
       "origin": "design",
@@ -1194,7 +1194,7 @@
         1232,
         712
       ],
-      "description": "Menders stretch their nets between doorways along this rising lane, clearing a way when a handbarrow comes through. The work takes the width of a lane until another neighbor needs to pass. A visitor looking for someone who knows the local fishing gear can find it spread out at household doors, well above the quays where the nets go back aboard.",
+      "description": "Net menders stretch their work between doorways along this rising residential lane. They clear the path for passing handbarrows; visitors can find local fishing-gear workers at their homes.",
       "status": "design",
       "zone": "eastern-rooftops",
       "origin": "design",
@@ -1211,7 +1211,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Tiamat’s tomb is the grave at the heart of Vathrune’s pilgrimage. Guides from the southern road can bring a company to the Tomb Foregate, and sworn custodians govern access from there. A visitor may keep a vigil in the public courts without entering the tomb. Once the procession leaves, the city’s lampmakers and hostels still serve households for whom remembrance is part of ordinary life.",
+      "description": "Tiamat’s grave lies at the center of Vathrune’s pilgrimage precinct. Sworn custodians control entry from Tomb Foregate, while visitors can keep vigil in the public courts outside.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Tiamat’s tomb",

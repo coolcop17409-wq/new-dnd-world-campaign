@@ -1,24 +1,608 @@
 {
-  "summary": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#summary", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "aeca93c19ece271a6b1a336121fb6fdd91bf7f79179626c1416747bdc8473840", "review_note": "Household representation and the downstream jar custom trace different interests through the same town."},
-  "district:the-household-green": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:the-household-green", "world/politics/human-states.md"], "sha256": "71c97a2a6105c0099a313f40b151893d1f57c692df51318a3338e44d91037ba5"},
-  "district:the-hall-close": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:the-hall-close", "world/politics/human-states.md"], "sha256": "3f2cdf4d2313b1eade8fee467b0932ad04facd03423e701a66f00dfa12f3a98c"},
-  "district:ridge-gate": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:ridge-gate", "world/politics/human-states.md"], "sha256": "1941d538629fc9bb853206e6d08b86d0d9169d2fa1f8ff88bfd44352646da1e4"},
-  "district:the-upper-beck": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:the-upper-beck", "world/politics/human-states.md"], "sha256": "02bb1bf1d91bf5fe95da6495c7f6f207e77edd4d104e0ce48bf9de8352113ef4"},
-  "district:fieldsward": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:fieldsward", "world/politics/human-states.md"], "sha256": "a39de58a8a2d380e5ec1eb04363e526b45faec4b23f1b2b8b29e2eaa324613d1"},
-  "district:three-roads-market": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:three-roads-market", "world/politics/human-states.md"], "sha256": "7b5263fe5ad98e4d0c93fc120fe61a4c409497c06d97fa9e3018e67f45bf27a0"},
-  "district:west-beckside": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:west-beckside", "world/politics/human-states.md"], "sha256": "92b497e71a6dbd461657c17975ca70d60015f03e1d25abfb9f958140e2ab2b13"},
-  "district:drovers-fold": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:drovers-fold", "world/politics/human-states.md"], "sha256": "ff093db71de2c7a5b77a28fffd77fdb4142c403796cfb4b6cbf64e28b3d2e7ec"},
-  "district:headwater-row": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:headwater-row", "world/politics/human-states.md"], "sha256": "46471fa5de3214bf4cf50e0ef75121a7d9743757ebdca1d0ce724e2530b3e78e"},
-  "district:coast-road-yards": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#district:coast-road-yards", "world/politics/human-states.md"], "sha256": "94f13a8b8c902c685356ea465ea7dbf5fcfa9ce71ab5603140fa78c419445e9d"},
-  "location:witness-green": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:witness-green", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:the-household-green"], "sha256": "796285f2b7c2ca3e30133c47f736a4b97a1a54f5f641603e75f4d2dce0113d82"},
-  "location:the-common-hall": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:the-common-hall", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:the-hall-close"], "sha256": "725e93345fbbfec08a161d4995d6cbc427b5974e939faac73c32ba2858fdd177"},
-  "location:work-feast-yard": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:work-feast-yard", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:the-hall-close"], "sha256": "6389e8445bb043e4f41f6a5bb644286cd88a5a3e6ac9e4c1184f6ae3e9795225"},
-  "location:the-muster-court": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:the-muster-court", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:ridge-gate"], "sha256": "d5ee609c94326262e20ea1ebe032987543a6696b6263ab5754a044701e4909fc"},
-  "location:the-pegmakers-yard": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:the-pegmakers-yard", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:the-upper-beck"], "sha256": "08ad5a879007d3dbac02d0b2c97ed29af05a811d46271fdde9392ea3b4ed8250"},
-  "location:the-stone-granary": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:the-stone-granary", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:fieldsward"], "sha256": "adafccabff56d7531589e330c32f4e86e8eac6c948b40dbf1ba47fe2a9e01ee9"},
-  "location:the-market-stone": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:the-market-stone", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:three-roads-market"], "sha256": "88af597dc5a1cd8d9770db81e60216444428bd8536e1dffcc59b24f405354ff2"},
-  "location:flood-hosts-kitchen": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:flood-hosts-kitchen", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:west-beckside"], "sha256": "20e6b27465b956fa7bfd0225307ed4c537b2026c4856f163b041fd049e93152f"},
-  "location:the-long-paddock": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:the-long-paddock", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:drovers-fold"], "sha256": "bfaa3cc2e1f784368ad66f28a30037584417174b893f6bdbbb1b765465c72a21"},
-  "location:first-water-steps": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:first-water-steps", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:headwater-row"], "sha256": "a1abdc70e2c612cb0da21b0b73c5b99fcae69a6c922be50e58aa3825a4313189"},
-  "location:the-southbound-wagon-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthmeet.json#location:the-southbound-wagon-court", "world/politics/human-states.md", "content/city-maps/hearthmeet.json#district:coast-road-yards"], "sha256": "5255ecbb25f4e5dbd515634e87cb8b67e5be51c4f95286262735a2ae620b2235"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#summary",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "aeca93c19ece271a6b1a336121fb6fdd91bf7f79179626c1416747bdc8473840",
+    "sha256": "f7d10b2dd37ea001739ebfc0bf84d4a06f007b3cc2d6d85680c22c3ec05e65a9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Hearthmeet is Oathmark’s inland assembly town, where headwater roads meet the route south to Southwatch.",
+      "useful_detail": "Visitors can arrange shared travel at the Market Stone, seek upland contacts around Ridge Gate, or watch an assembly from the observers’ benches.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-household-green": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:the-household-green",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "71c97a2a6105c0099a313f40b151893d1f57c692df51318a3338e44d91037ba5",
+    "sha256": "8b7484619075901311fb912565ccc1708c84b46522be8456f953869bb633684a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Assembly buildings and ordinary homes face this public green.",
+      "useful_detail": "A visitor with a road or water concern can hear the discussion here before it goes inside the hall.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:the-household-green",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-hall-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:the-hall-close",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3f2cdf4d2313b1eade8fee467b0932ad04facd03423e701a66f00dfa12f3a98c",
+    "sha256": "b4d25bdf651d9be9ec15141fd7b260fea4116c248a052ff24168e287ffa5b64e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Community halls and kitchens overlook an irregular public space.",
+      "useful_detail": "The meals gather the people who repaired roads or channels, including tenants and apprentices without assembly seats of their own.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:the-hall-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:ridge-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:ridge-gate",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1941d538629fc9bb853206e6d08b86d0d9169d2fa1f8ff88bfd44352646da1e4",
+    "sha256": "27d049f99b24ef341fe6419c2bafcc065a1df2033bd5d0c5548a9ae1fca0d587",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carters, messengers and families with upland ties live beneath the northern wall.",
+      "useful_detail": "Travelers seeking local knowledge of inland roads can start among these yards and lodgings.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:ridge-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-upper-beck": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:the-upper-beck",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "02bb1bf1d91bf5fe95da6495c7f6f207e77edd4d104e0ce48bf9de8352113ef4",
+    "sha256": "2549a3fa6b96a5c79bfd46a9e916200fb0c1381628d22c625e185180957ff602",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Small workshops cluster around crossings of the stream between the northern homes and the east road.",
+      "useful_detail": "The workshops offer practical help when a damaged wagon must be repaired before continuing its journey.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:the-upper-beck",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:fieldsward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:fieldsward",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a39de58a8a2d380e5ec1eb04363e526b45faec4b23f1b2b8b29e2eaa324613d1",
+    "sha256": "bafe79c092cd9086834fe6739185a3db13a266e6281f9eef25282b752010ffa0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Granaries, stables and working plots line the road to the eastern farms.",
+      "useful_detail": "The yards also make room for farm animals and carts.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:fieldsward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:three-roads-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:three-roads-market",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7b5263fe5ad98e4d0c93fc120fe61a4c409497c06d97fa9e3018e67f45bf27a0",
+    "sha256": "025aac2e89ba5ad15024900ca1a707c8a6c13472a58c541327a6a99b95b80dd4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Pack trains and southbound wagons meet at this broad crossing.",
+      "useful_detail": "The Market Stone rises above the benches, serving as a meeting point for travelers arranging a shared wagon.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:three-roads-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:west-beckside": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:west-beckside",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "92b497e71a6dbd461657c17975ca70d60015f03e1d25abfb9f958140e2ab2b13",
+    "sha256": "39a0b9fe50f11377538313e22f784db9573ed22833e2dbd9c24f907170856744",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Homes stand between the older stream and the market road.",
+      "useful_detail": "During floods, the Flood Hosts’ Kitchen uses its high shelves and common kettles to feed displaced families and the crews helping them.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:west-beckside",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:drovers-fold": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:drovers-fold",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ff093db71de2c7a5b77a28fffd77fdb4142c403796cfb4b6cbf64e28b3d2e7ec",
+    "sha256": "70a7cf855b40b573fb4e74e9f9bd11f1ba11b2e572882866389b1f65f7935c87",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Fenced freight yards and stables fill the southwest quarter.",
+      "useful_detail": "Small gates separate livestock from the wagons continuing toward the coast.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:drovers-fold",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:headwater-row": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:headwater-row",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "46471fa5de3214bf4cf50e0ef75121a7d9743757ebdca1d0ce724e2530b3e78e",
+    "sha256": "4da2b16c406db447cce8fd09f74e0e4a27f42e546798956c71d1ac4d67967fb3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Household workshops and closely packed homes line the southward road.",
+      "useful_detail": "First-Water Steps is both a daily riverside landmark and the departure point for marked jars pledged to downstream neighbors.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:headwater-row",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:coast-road-yards": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#district:coast-road-yards",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "94f13a8b8c902c685356ea465ea7dbf5fcfa9ce71ab5603140fa78c419445e9d",
+    "sha256": "65596ca6702517e8719645d9ac08e6b0c9f4abfc41160fb5036b30688a5e2761",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Long sheds, repair yards and freight courts serve traffic toward Southwatch.",
+      "useful_detail": "The Southbound Wagon Court is a place to find someone already carrying goods toward the harbor.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "district:coast-road-yards",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:witness-green": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:witness-green",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:the-household-green"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "796285f2b7c2ca3e30133c47f736a4b97a1a54f5f641603e75f4d2dce0113d82",
+    "sha256": "aed663bc78c3397535025bb1ceec97364dfd4d3071c2f493ca9e13313e5530b5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Delegates hear public testimony here before taking a matter into the assembly.",
+      "useful_detail": "Tenants and newcomers can speak about roads, water or household concerns even when they hold no assembly seat.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:witness-green",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-common-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:the-common-hall",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:the-hall-close"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "725e93345fbbfec08a161d4995d6cbc427b5974e939faac73c32ba2858fdd177",
+    "sha256": "4024b34651d9e1fcae799934081b225cda6a93930c4ba2ae376f0154245b941c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Recognized household delegates meet beneath this long roof.",
+      "useful_detail": "Benches also accommodate relatives, petitioners and observers, allowing visitors to hear how local obligations are debated.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:the-common-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:work-feast-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:work-feast-yard",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:the-hall-close"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6389e8445bb043e4f41f6a5bb644286cd88a5a3e6ac9e4c1184f6ae3e9795225",
+    "sha256": "1c92dee8be67cce84d0406105c359dcfe2287d1685cc6ded645f0c5fe8e1756d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Households set out ovens, trestles and barrels here after collective work.",
+      "useful_detail": "Cooks and laborers share a meal following road repairs, channel clearing and similar public tasks.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:work-feast-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-muster-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:the-muster-court",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:ridge-gate"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d5ee609c94326262e20ea1ebe032987543a6696b6263ab5754a044701e4909fc",
+    "sha256": "81699637ad8149b1c9a4b09fbe1614ff47d49953aa7dbec2feeb9e06f1fd5d14",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Upland households bring wagons, tack and stores into this yard for inspection.",
+      "useful_detail": "Its position by Ridge Gate lets loaded teams avoid the crowded market.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:the-muster-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-pegmakers-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:the-pegmakers-yard",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:the-upper-beck"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "08ad5a879007d3dbac02d0b2c97ed29af05a811d46271fdde9392ea3b4ed8250",
+    "sha256": "db3c3f2e777fd80e92026720af6bfcb76756f195da52609815075fc265157d1d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The workshop supplies seasoned pegs and timber fittings to wheelwrights.",
+      "useful_detail": "Road hardware waits by the gate for repairs needed along the eastward approach.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:the-pegmakers-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-stone-granary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:the-stone-granary",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:fieldsward"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "adafccabff56d7531589e330c32f4e86e8eac6c948b40dbf1ba47fe2a9e01ee9",
+    "sha256": "791ad3430605488f0e25e585fd9ef7fc7982075a8b5b495d5b67f13d4aedaaa1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Growers unload grain on the field side of this raised storehouse.",
+      "useful_detail": "Townspeople buy and collect it from the opposite side, keeping household customers out of the laden teams’ path.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:the-stone-granary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-market-stone": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:the-market-stone",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:three-roads-market"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "88af597dc5a1cd8d9770db81e60216444428bd8536e1dffcc59b24f405354ff2",
+    "sha256": "702a767add178d9a106cfb4c02849dffed4c30c8c48d7b0fccb54443399c85e3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carriers arrange shared wagons around a tall marker visible above the market benches.",
+      "useful_detail": "It is the usual meeting point for travelers seeking an onward ride or space for a small load.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:the-market-stone",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:flood-hosts-kitchen": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:flood-hosts-kitchen",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:west-beckside"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "20e6b27465b956fa7bfd0225307ed4c537b2026c4856f163b041fd049e93152f",
+    "sha256": "d696be3a20418eb54dafc5883cc60f98a21964ac5e293e68da5fdaf2c63ecef2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "High dry shelves and common kettles serve families sheltering above flooded ground.",
+      "useful_detail": "Safe-ground households provide hospitality here, feeding displaced neighbors and the crews assisting them.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:flood-hosts-kitchen",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-long-paddock": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:the-long-paddock",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:drovers-fold"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bfaa3cc2e1f784368ad66f28a30037584417174b893f6bdbbb1b765465c72a21",
+    "sha256": "9753c07b1c144f1c090a607318a5c27d006055e29f27519e8d278ef834c86044",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Divided enclosures allow drovers to rest a herd while teams are shod in the adjoining lane.",
+      "useful_detail": "Wagons can continue toward the coast without passing through the livestock.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:the-long-paddock",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:first-water-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:first-water-steps",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:headwater-row"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a1abdc70e2c612cb0da21b0b73c5b99fcae69a6c922be50e58aa3825a4313189",
+    "sha256": "9fce10ded48096527337c003a98d4d24b6adb12803c28bf8ee2c9ffe6dea6749",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "At the annual water reckoning, households fill marked jars here to carry downstream as pledges of cooperation.",
+      "useful_detail": "The marks identify the contributing household or tributary; agreements about actual diversions are settled separately.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:first-water-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-southbound-wagon-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthmeet.json#location:the-southbound-wagon-court",
+      "world/politics/human-states.md",
+      "content/city-maps/hearthmeet.json#district:coast-road-yards"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5255ecbb25f4e5dbd515634e87cb8b67e5be51c4f95286262735a2ae620b2235",
+    "sha256": "b936f9606fb402f870cb3fb2f1a01ed75430f39d7fbc751383f4ca1aa9354ea1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carriers sort and redistribute bulk loads in long yards beside the road to Southwatch.",
+      "useful_detail": "Travelers can ask about space on a departing wagon or carriage for goods.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthmeet.json",
+      "entry": "location:the-southbound-wagon-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthmeet.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  }
 }

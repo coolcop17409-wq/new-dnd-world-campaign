@@ -1,31 +1,800 @@
 {
-  "summary": {"baseline": [4, 3, 4, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#summary", "world/politics/iron-dominion.md", "world/politics/geography-seats.md"], "sha256": "ba16bb30d472dd9e1c0c8d2dc5473b41ac2a2837c8d8f3fd09ec31fbef1fd875", "review_note": "Separates divine and mortal authority and follows power down to grain, bondage and household memory."},
-  "district:crown-enclosure": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:crown-enclosure", "world/politics/iron-dominion.md"], "sha256": "dabadd68b7dd602ad69490f696b143fc107b93391d9f0821ea10c72a8ac98058"},
-  "district:ash-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:ash-court", "world/politics/iron-dominion.md"], "sha256": "80bb10f2ca8405706b802bd776e712459f93843e8263c036a663aa0ab365a651"},
-  "district:command-steps": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:command-steps", "world/politics/iron-dominion.md"], "sha256": "64a06adc17fad04dd2c6f7f635f6bdbfc3bcffe4cd9cf99b63d0734978053b51"},
-  "district:first-hearths": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:first-hearths", "world/politics/iron-dominion.md"], "sha256": "50f7f6c3b0dafaed85d3b6e29481877cc70eb1efaac0fe6d1cc647aaaa5e0783"},
-  "district:north-causeway": {"baseline": [4, 3, 3, 3, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:north-causeway", "world/politics/iron-dominion.md"], "sha256": "447f5443b75ae9a35a2ea4d8e17db21bc2ddd89f784586029813afb1b2a6fa89"},
-  "district:braziers-close": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:braziers-close", "world/politics/iron-dominion.md"], "sha256": "b7fbb520a6a2823905e0bfd16b585b28a343cf501ebc32975b9e485dff1a48af"},
-  "district:stores-of-the-eye": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:stores-of-the-eye", "world/politics/iron-dominion.md"], "sha256": "a295c06117d8909e4c9cd344f860630da690f8dd986ebac9edc14b0b29ae3c7d"},
-  "district:red-quays": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:red-quays", "world/politics/iron-dominion.md"], "sha256": "b7185b6c1c836fd491256acb89cef7fd0becbfe7e21f583accf21b66e1f201ba"},
-  "district:eastward-barracks": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:eastward-barracks", "world/politics/iron-dominion.md"], "sha256": "5d59495d5fa37f436b07763a86f1263266275ec37e49723a5175b95efbec6013"},
-  "district:seven-ovens": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:seven-ovens", "world/politics/iron-dominion.md"], "sha256": "e06a8be798ab3b97b7186a8d398cda71bfce4c510640241ba1c74aa95065610e"},
-  "district:the-potmarket": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:the-potmarket", "world/politics/iron-dominion.md"], "sha256": "e2ca05f9a7519e0d721316382ee2db66e37b29aba7f27a9ec8246a440af4a58b"},
-  "district:bond-yards": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:bond-yards", "world/politics/iron-dominion.md"], "sha256": "b7237c6fe4b793289ecd2b807e85d0775668fc31039f22851b53862126b6ef60"},
-  "district:low-kilns": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:low-kilns", "world/politics/iron-dominion.md"], "sha256": "22824cf202fdb7743dee023492ce09c60823be2ab39befd60a1a5ff7cc56737d"},
-  "district:avenue-market": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#district:avenue-market", "world/politics/iron-dominion.md"], "sha256": "401f107d283004f44c450f3b24e699d6da9d714f17d7784ca127b70f864d41ff"},
-  "location:palace-of-the-iron-court": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:palace-of-the-iron-court", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:crown-enclosure"], "sha256": "7f5c2befd3a9ea776937994565ee307351df745e68ce699af8c25bbcab0052df"},
-  "location:court-of-witnessed-oaths": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:court-of-witnessed-oaths", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:ash-court"], "sha256": "9f623df47c839c2193597b45095c3c828179ab313006cc7a5d2c28a1ee08a7f7"},
-  "location:the-muster-court": {"baseline": [4, 4, 3, 3, 2, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:the-muster-court", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:command-steps"], "sha256": "af1c0b14df9e8fb44104d4712e6820a556866fbe16d98567d615f77c4e16935c"},
-  "location:hearthkeepers-garden": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:hearthkeepers-garden", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:first-hearths"], "sha256": "6f4cba4369ca9776b01ccd656d5d9ce2a1250ae01630bf345ba728aff7891146"},
-  "location:north-road-stables": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:north-road-stables", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:north-causeway"], "sha256": "972193a899cf818a8669ab98bb133f0d839d2f6c1722ae045074634b2ffe88d0"},
-  "location:bronze-casting-hall": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:bronze-casting-hall", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:braziers-close"], "sha256": "e01b92ba6934f372ae8b258bd40d88c3d3ce2d576566790d10974a569c62989a"},
-  "location:eastern-grain-rounds": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:eastern-grain-rounds", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:stores-of-the-eye"], "sha256": "554b44e0180a7d159b394dfd00637ea43509b2c2bae967c18ec97810ae43952c"},
-  "location:barge-factors-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:barge-factors-court", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:red-quays"], "sha256": "1bbad1dcdd49dec58282c230b2f04cfe7716b6fd0d3eac80f25ea773dd4e155d"},
-  "location:east-drill-square": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:east-drill-square", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:eastward-barracks"], "sha256": "9fd2afb7b3082b6859cdb231a55ac1d0b203da13cca4e53cd59025af8b45fc7a"},
-  "location:the-bakers-green": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:the-bakers-green", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:seven-ovens"], "sha256": "92130261ab461e1156d794a9c26cf049fc660ebd15e163788414fd118eb0226b"},
-  "location:west-pot-square": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:west-pot-square", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:the-potmarket"], "sha256": "310fa1858fe5ad801e2c46557c1fa7b58fec14899dcdd4975418388ac796ebd6"},
-  "location:southwest-work-court": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:southwest-work-court", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:bond-yards"], "sha256": "c8a87b9c7b1c41e54ed88d6b2f5217d863acdc02738daf2cf9337ad72c11b387", "review_note": "Guards and enslaved workers are identified directly. No named person or escape route is disclosed."},
-  "location:coppers-lane": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:coppers-lane", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:low-kilns"], "sha256": "49676fdcb6c644fd45aefbacaccd9e28154b1507f9c2bd85a106650bf180d10f"},
-  "location:south-victualing-market": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/gorvath.json#location:south-victualing-market", "world/politics/iron-dominion.md", "content/city-maps/gorvath.json#district:avenue-market"], "sha256": "4a88eadc009ea10a85b26c728960f4ebf894b53fe3e8f99fee8bc76cca8a3ea6"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#summary",
+      "world/politics/iron-dominion.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ba16bb30d472dd9e1c0c8d2dc5473b41ac2a2837c8d8f3fd09ec31fbef1fd875",
+    "sha256": "d7dea6b1bf7a783a3c455b3b93f58dc0fca437a2e15f7a2f1dde37c392fae3f5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Gorvath is the Iron Dominion’s inland river capital.",
+      "useful_detail": "Gorvath offers work, patronage and trade, but status determines whose voice is heard and who can move freely.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:crown-enclosure": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:crown-enclosure",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "dabadd68b7dd602ad69490f696b143fc107b93391d9f0821ea10c72a8ac98058",
+    "sha256": "550ba14ab5186b581b9b4a3055aa42bd1ce311c30262838dc99fae0f73470f43",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The imperial household occupies a walled precinct at the head of the southern avenue.",
+      "useful_detail": "Admission to one court does not grant access to the household beyond it.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:crown-enclosure",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:ash-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:ash-court",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "80bb10f2ca8405706b802bd776e712459f93843e8263c036a663aa0ab365a651",
+    "sha256": "ebf3df584588ff4866e99521b6725a057f97e38d29991c82171d29807d552ae4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Gruumsh’s priests and the founding clans hold public rites in this ceremonial enclosure.",
+      "useful_detail": "The Court of Witnessed Oaths is a place to hear a public commitment and learn which priests and households stand behind it.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:ash-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:command-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:command-steps",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "64a06adc17fad04dd2c6f7f635f6bdbfc3bcffe4cd9cf99b63d0734978053b51",
+    "sha256": "1d66e1d6fd705f5cc41dc5de89a4e6f090090f1926eb9c8defdcbfd19d3b6461",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Broad steps lead from the processional avenue into the military courts.",
+      "useful_detail": "Parades are occasional spectacles; arranging troops and provisions is the quarter’s daily work.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:command-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:first-hearths": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:first-hearths",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "50f7f6c3b0dafaed85d3b6e29481877cc70eb1efaac0fe6d1cc647aaaa5e0783",
+    "sha256": "29635b8e9f6eef0f89ed51957d1b07ac43c6954415558f26ea35ee88475f48b3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The founding clans maintain old compounds and memorial gardens behind high walls.",
+      "useful_detail": "Visitors joining a remembrance should ask which household is receiving them; the gardens belong to distinct families.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:first-hearths",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:north-causeway": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:north-causeway",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "447f5443b75ae9a35a2ea4d8e17db21bc2ddd89f784586029813afb1b2a6fa89",
+    "sha256": "5679c816759da7d659cada678e0d90d8b84bc885529ad3c58fdbe9239a630c48",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carters’ lodgings, smiths’ yards and older houses line the road to the north gate.",
+      "useful_detail": "The approach offers practical help with a horse, wagon or overnight stop.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:north-causeway",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:braziers-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:braziers-close",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b7fbb520a6a2823905e0bfd16b585b28a343cf501ebc32975b9e485dff1a48af",
+    "sha256": "acbbeafba4bd3c4766b978abe7de1c7a9c50d8db5a70e798604c4c8fab68cecb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Army workshops cluster around furnace yards between the imperial courts and the supply districts.",
+      "useful_detail": "Heat, hammering and freight traffic mark a quarter whose workers keep military equipment in service.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:braziers-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:stores-of-the-eye": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:stores-of-the-eye",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a295c06117d8909e4c9cd344f860630da690f8dd986ebac9edc14b0b29ae3c7d",
+    "sha256": "73991e79600889c28a659b21da8c56d8202db926b04fc6c758e1446e41336113",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Walled granaries beside the quay hold produce from the surrounding estates.",
+      "useful_detail": "Barge crews deliver here, but access to the reserves is controlled.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:stores-of-the-eye",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:red-quays": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:red-quays",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b7185b6c1c836fd491256acb89cef7fd0becbfe7e21f583accf21b66e1f201ba",
+    "sha256": "57fdb07d137acd6b86d3affcf231dbe29d4dc7c2424f2cf2bccf93cb44fea246",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stepped landings follow the bend of the river.",
+      "useful_detail": "At Barge Factors’ Court, travelers can ask about river passage and carriers can arrange crews or a berth.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:red-quays",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:eastward-barracks": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:eastward-barracks",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5d59495d5fa37f436b07763a86f1263266275ec37e49723a5175b95efbec6013",
+    "sha256": "33650cf6d755eb88f85b172d734e0516ed4ec4fcef04762084bfc0e1a2be9d6c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Barrack blocks and parade yards occupy the eastern approach.",
+      "useful_detail": "The surrounding streets are useful for practical supplies even when the military yards are closed to visitors.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:eastward-barracks",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:seven-ovens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:seven-ovens",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e06a8be798ab3b97b7186a8d398cda71bfce4c510640241ba1c74aa95065610e",
+    "sha256": "a1cfdb9286488f8de204c01e852358d77ac8265b0a8bac6692d4b1a8de8ba28b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Orc, hobgoblin and goblin households share ovens among narrow streets and small clan courts.",
+      "useful_detail": "Bakers sell flat loaves at the green, giving visitors a place to eat and meet residents away from the imperial ceremonies.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:seven-ovens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-potmarket": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:the-potmarket",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e2ca05f9a7519e0d721316382ee2db66e37b29aba7f27a9ec8246a440af4a58b",
+    "sha256": "8b76e05021a0581a172bc1128fc696c184c11021efa0f719998e69786a53f047",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Potters, small traders and former soldiers earn their living in the streets west of the avenue.",
+      "useful_detail": "Buyers can speak directly with kiln owners about replacing a vessel or commissioning ordinary pottery.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:the-potmarket",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:bond-yards": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:bond-yards",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b7237c6fe4b793289ecd2b807e85d0775668fc31039f22851b53862126b6ef60",
+    "sha256": "b696d1bc9cea27422937839c71a09d5949514d5686741592e49153d7245eb470",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Enslaved workers live and labor inside the walled yards of the southwest quarter.",
+      "useful_detail": "Access to the workers is controlled by their overseers.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:bond-yards",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:low-kilns": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:low-kilns",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "22824cf202fdb7743dee023492ce09c60823be2ab39befd60a1a5ff7cc56737d",
+    "sha256": "62a8c1f90f7b2c86ee70f2c471b72dff0d845e1cb8248beaabaa6dfd7b7b17ec",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Dock laborers and industrial workers live in cramped lanes below the storeyards.",
+      "useful_detail": "The quarter is a place to seek a modest repair or a local craftworker; its narrow passages leave little room for carts.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:low-kilns",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:avenue-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#district:avenue-market",
+      "world/politics/iron-dominion.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "401f107d283004f44c450f3b24e699d6da9d714f17d7784ca127b70f864d41ff",
+    "sha256": "61d2aef816820686d023c333460a4199466c0020283f4fe4da204399dcd62475",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Produce stalls interrupt the ceremonial avenue above the southern wards.",
+      "useful_detail": "South Victualing Market is a practical stop for food before heading toward the palace or the road.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "district:avenue-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:palace-of-the-iron-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:palace-of-the-iron-court",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:crown-enclosure"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7f5c2befd3a9ea776937994565ee307351df745e68ce699af8c25bbcab0052df",
+    "sha256": "9ddcba8f01ab608241bd3c20ad9530b4c6258b7995e3429b08a6b221cf570912",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The emperor governs the Dominion beneath Gruumsh from this guarded palace.",
+      "useful_detail": "Each threshold requires its own admission.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:palace-of-the-iron-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:court-of-witnessed-oaths": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:court-of-witnessed-oaths",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:ash-court"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9f623df47c839c2193597b45095c3c828179ab313006cc7a5d2c28a1ee08a7f7",
+    "sha256": "4dd1c2031d16a8c60f9bf1773d876f0a735f0161db255a454dcbbbf7f397ec19",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Priests and clan witnesses gather in this long forecourt to hear public oaths.",
+      "useful_detail": "An oath’s witnesses can later speak to what was promised.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:court-of-witnessed-oaths",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-muster-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:the-muster-court",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:command-steps"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "af1c0b14df9e8fb44104d4712e6820a556866fbe16d98567d615f77c4e16935c",
+    "sha256": "2e1a44aae911b2ac265c7f55d284e577c7c8602baccc1d9379229e2813f3898f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Officers assemble units and receive their rolls in this paved enclosure off the central avenue.",
+      "useful_detail": "Messengers and supply staff remain busy here after a procession has ended.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:the-muster-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:hearthkeepers-garden": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:hearthkeepers-garden",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:first-hearths"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6f4cba4369ca9776b01ccd656d5d9ce2a1250ae01630bf345ba728aff7891146",
+    "sha256": "d95fd6835f80cdbe6299d5e65a0fe3abf110f2c510ae8ed039d139923bf4a969",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Household hearths border a garden used for ancestral remembrance.",
+      "useful_detail": "Visiting relatives bring names to be spoken, with each family maintaining its own list of honored dead.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:hearthkeepers-garden",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:north-road-stables": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:north-road-stables",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:north-causeway"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "972193a899cf818a8669ab98bb133f0d839d2f6c1722ae045074634b2ffe88d0",
+    "sha256": "9f875688f1b6ec2b0df94d9e3c3d91872ee6a625bd8e3506b47a25693feadce2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Riders change mounts in these lodging yards between the north gate and the palace.",
+      "useful_detail": "Carters can also seek nearby lodgings and smiths before taking the north road.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:north-road-stables",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:bronze-casting-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:bronze-casting-hall",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:braziers-close"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e01b92ba6934f372ae8b258bd40d88c3d3ce2d576566790d10974a569c62989a",
+    "sha256": "34cc12cbfd5b4e14e4fef78b448d1f3b6c93e8101299e6d006e4703a8209f765",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Furnace crews cast heavy fittings and replacement parts for military wagons.",
+      "useful_detail": "This is a working hall for army equipment, within the workshop quarter of Braziers’ Close.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:bronze-casting-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:eastern-grain-rounds": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:eastern-grain-rounds",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:stores-of-the-eye"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "554b44e0180a7d159b394dfd00637ea43509b2c2bae967c18ec97810ae43952c",
+    "sha256": "d2fe435678303471d4676717391e050ec52a8067cce202dd11101ccfcb77bd8c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Enclosed bins hold estate grain for Gorvath and its armies.",
+      "useful_detail": "Crews deliver from the nearby quay, and guards tally every cart issued from the reserves.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:eastern-grain-rounds",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:barge-factors-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:barge-factors-court",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:red-quays"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1bbad1dcdd49dec58282c230b2f04cfe7716b6fd0d3eac80f25ea773dd4e155d",
+    "sha256": "89567f2fae8861eec77e305e132ebfe53042c12f7e96cf019f5a917ab2d0e3ac",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carriers bargain for crews and berths where two quays meet below the storeyards.",
+      "useful_detail": "Travelers seeking river passage can ask which departing boats have room.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:barge-factors-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:east-drill-square": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:east-drill-square",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:eastward-barracks"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9fd2afb7b3082b6859cdb231a55ac1d0b203da13cca4e53cd59025af8b45fc7a",
+    "sha256": "caa590d0f882172326d25e26d9f320ec6852a5721744e1939eb2d0f89e339ac7",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Units form on this long raised square before leaving by road or boat.",
+      "useful_detail": "The surrounding streets supply harness, meals and repairs for departing soldiers and other travelers.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:east-drill-square",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-bakers-green": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:the-bakers-green",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:seven-ovens"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "92130261ab461e1156d794a9c26cf049fc660ebd15e163788414fd118eb0226b",
+    "sha256": "08b637f8fb8c9396e37925fc4de4cf19135c126ce28b98fd1a507e2898aa8bc2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bakers sell flat loaves beneath trees beside Seven Ovens’ busiest cross street.",
+      "useful_detail": "The green offers a meal and a meeting place outside the neighborhood’s private clan courts.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:the-bakers-green",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:west-pot-square": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:west-pot-square",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:the-potmarket"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "310fa1858fe5ad801e2c46557c1fa7b58fec14899dcdd4975418388ac796ebd6",
+    "sha256": "45b6e4eaf72a41b8b195f940fe64488470b49d60a5607ac1a661f779826796b2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Kiln owners and river traders sell household wares around the old green.",
+      "useful_detail": "Local pottery sits beside vessels brought upriver, and makers can discuss replacements or commissions.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:west-pot-square",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:southwest-work-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:southwest-work-court",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:bond-yards"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c8a87b9c7b1c41e54ed88d6b2f5217d863acdc02738daf2cf9337ad72c11b387",
+    "sha256": "963ff6b75d371c5712d14bf9d1430fb0ebd8c91fd3ef498640fc27ad306db789",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Guards assign enslaved workers their tasks and receive raw materials in this enclosed yard.",
+      "useful_detail": "Visitors cannot assume free access to the workers or their living quarters.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:southwest-work-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:coppers-lane": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:coppers-lane",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:low-kilns"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "49676fdcb6c644fd45aefbacaccd9e28154b1507f9c2bd85a106650bf180d10f",
+    "sha256": "ea1caf72ca09abc35c681863ec6c15e3272bc61c21d7f5e9d19640e37bcbd87b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Small metalworking shops share furnaces and fuel in this close-packed lane.",
+      "useful_detail": "A customer can ask about a repair, though work must fit around the neighbors’ use of the hearths.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:coppers-lane",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:south-victualing-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/gorvath.json#location:south-victualing-market",
+      "world/politics/iron-dominion.md",
+      "content/city-maps/gorvath.json#district:avenue-market"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4a88eadc009ea10a85b26c728960f4ebf894b53fe3e8f99fee8bc76cca8a3ea6",
+    "sha256": "4ef80879fe5a3fc23b878751dae63e232198bb2588faa5e2cf17cb4da036c2ea",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Canvas stalls fill the gaps between permanent booths and the road.",
+      "useful_detail": "Sellers offer estate produce to residents and soldiers preparing provisions.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/gorvath.json",
+      "entry": "location:south-victualing-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/gorvath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  }
 }

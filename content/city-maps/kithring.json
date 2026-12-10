@@ -5,7 +5,7 @@
   "state": "Talveren",
   "region": "Arden",
   "parent_world_name": "Kithring",
-  "summary": "Kithring is the capital of Talveren, where seven founding holds share a cavern near Lake Orun. Gold and shield dwarven settlers once needed refuges on the long journey between the ancestral kingdoms of Aundar and Kheldorn. Their descendants govern a state of their own. The high ruler is elected, and the founding holds have seats on the council. Each also keeps its own halls and gate. A dispute about a southern household road might receive a local hearing at South Commons. A bridge carrying freight from several holds is another matter. At Piermakers’ Yard the masons can lay stone patterns out full size, while at Compact Square a resident can hear what the founding agreement says about common obligations. Public maintenance carries standing, and a qualification recognized by other holds can make a craftworker welcome beyond their own gate. Later arrivals still have to make their way among households whose seats are older than their claims. Upland wagons and freight coming up from the lake give those questions an everyday urgency. The next team to cross a repaired bridge may never know the names of the people who argued for the stone.",
+  "summary": "Kithring is Talveren’s capital, where seven founding holds share a meeting cavern near Lake Orun. Gold and shield dwarf settlers established caravan refuges along the long corridor between Aundar and Kheldorn; their descendants now govern an independent state. The founding holds retain council seats and elect a high ruler, while each maintains its own halls, gates and neighborhoods.\n\nFreight arrives from the lake and upland roads. Green Garth serves northern travelers, Ochre Gate repairs caravan gear, and Pannier Hold sorts lakeward loads for smaller carriers. Stonewright’s crews build works used by all seven holds. Public service contributes to standing, and craft qualifications are recognized across hold boundaries.\n\nLocal concerns receive hearings within a hold; shared roads and bridges bring delegates to the Meeting Cavern. Compact Square hosts public readings of the founding agreement. Later arrivals can earn a reputation through skilled work and service, but inherited seats leave old households with influence newcomers must work to obtain.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "green-garth-hold",
       "name": "Green Garth Hold",
-      "description": "Sheltered gardens and storehouses break up the old lanes of this northern hold. A local market supplies travelers entering from the upland road. Carts can turn under the court trees before their drivers decide whether to trade here or continue to the common cavern. A traveler buying food for the next stretch of upland road has little reason to make that longer circuit. The gate and local market give this hold an economic life of its own.",
+      "description": "Gardens and storehouses break up the old lanes of this northern hold. An open market beneath court trees serves wagons arriving from the uplands. Travelers can buy provisions locally or continue toward the common exchange without unloading here.",
       "polygon": [
         [
           236,
@@ -109,7 +109,7 @@
     {
       "id": "kilnroof-hold",
       "name": "Kilnroof Hold",
-      "description": "Warm roofs and chimney courts cluster around the upper workshops. Family hearths intertwine with foundries, with the heaviest wagon traffic routed to the hold gate. Apprentices carry cooled work across Red Furnace Court to be inspected. A master at the Casting Bench can judge a small fitting without asking a loaded wagon into the household lanes. The streets bear the demands of both kinds of work, keeping a home warm and getting a consignment out on time.",
+      "description": "Family homes and foundries share streets around warm roofs and chimney courts. Heavy wagons use the hold gate, leaving smaller lanes for household traffic. Apprentices bring cooled work to Red Furnace Court, and independent masters inspect fittings at the Casting Bench.",
       "polygon": [
         [
           817,
@@ -192,7 +192,7 @@
     {
       "id": "ochre-gate-hold",
       "name": "Ochre Gate Hold",
-      "description": "An old caravan refuge grew into the yellow-stone western hold. Rents and repairs still follow the width of the cart roads between its courts. Caravan Hearth still has a clear lane into the common cavern. Leatherworkers along Tanners’ Walk can show a driver exactly what a split harness needs before the team is put back on the road. Here the founding story of a refuge survives in work that gives travelers a reason to stop today.",
+      "description": "This yellow-stone western hold grew around a caravan refuge. Wagon courts still leave a route open toward the Meeting Cavern, and leatherworkers repair harness and packs along Tanners’ Walk. Travelers can stop for repairs without blocking the road through the hold.",
       "polygon": [
         [
           51,
@@ -267,7 +267,7 @@
     {
       "id": "orchard-stair-hold",
       "name": "Orchard Stair Hold",
-      "description": "The eastern hold's upper terraces carry orchards, halls and planted courtyards. Its best-known stairs connect the shared bridge with a long green avenue. At the Planted Hall a public meal can spill out among the trees, putting neighbors and people who have just crossed the bridge on the same stretch of open ground. Climbing farther brings a visitor to gardens shared by workshops and homes. The steps connect two scales of gathering within the hold.",
+      "description": "Orchards and planted courts occupy the eastern terraces. Stairs connect the shared bridge to a green avenue beside the Planted Hall, where public gatherings and meals take place. Quieter gardens farther uphill link workshops and homes.",
       "polygon": [
         [
           1061,
@@ -346,7 +346,7 @@
     {
       "id": "stonewright-hold",
       "name": "Stonewright Hold",
-      "description": "Stonecutters and bridgehands live around a fork of inner roads. The hold's gates open directly to both a freight tunnel and the central bridge. The fork serves people with very different loads. A mason working out a pier can reach the public bridge, and a carrier of heavy cut stone can turn into the freight tunnel. The shared road does political work here too. A repair made by one hold may have to bear the wagons of all seven.",
+      "description": "Stonecutters and bridge crews live beside a fork leading to the freight tunnel and central bridge. Masons lay out full-sized patterns at Piermakers’ Yard before cutting pieces. Carriers hire extra hands at Loadstone Court for stone too heavy to move through ordinary market traffic.",
       "polygon": [
         [
           106,
@@ -417,7 +417,7 @@
     {
       "id": "pannier-hold",
       "name": "Pannier Hold",
-      "description": "Freight courts on the lakeward side bind this hold to valley farms and lake transport. Porters' houses wrap around the market and long warehouses. A wagon reaches Pannier Market as a single load and may leave it as several smaller ones. Lakeward Stores keeps goods under cover while the porters arrange the final division. The households living between the yards know the cost of carrying farm produce the distance the wagon cannot go.",
+      "description": "Freight courts connect this lakeward hold with farms and Lake Orun transport. Factors and growers trade beside yards where wagonloads are divided among smaller carriers. Porters live around the market, with covered warehouses holding goods awaiting the next leg.",
       "polygon": [
         [
           938,
@@ -496,7 +496,7 @@
     {
       "id": "blue-slate-hold",
       "name": "Blue Slate Hold",
-      "description": "The largest southern chamber is a community of blue-roofed streets, common kitchens and schools. Broad stairs lead from its council hall to the common cavern. Local business can be brought to a hearing at South Commons among people who live off the same roads. A matter touching the other six holds has farther to go, down the broad stair to the Meeting Cavern. The distance is a useful reminder that a local decision and a compact obligation have different audiences.",
+      "description": "Blue-roofed streets, common kitchens and schools fill the large southern chamber. Household roads meet at South Commons for local hearings. Broad stairs descend to the shared cavern when a matter concerns the other holds as well.",
       "polygon": [
         [
           465,
@@ -591,7 +591,7 @@
     {
       "id": "meeting-cavern",
       "name": "Meeting Cavern",
-      "description": "The holds conduct their shared business in this common cavern. Council hearings, public readings and the market share a sequence of courts between the bridges. A reading at Compact Square can bring residents from every gate within earshot of the same words. The argument that follows may concern a bridge whose stone is cut in one hold and whose greatest users carry produce from another. Anyone trading in several markets has a reason to pay attention to the outcome.",
+      "description": "The seven holds conduct common business in a sequence of courts between the bridges. Delegates and the elected high ruler meet here, while nearby markets bring together traders from different holds. Public compact readings at the main stair explain obligations for shared roads, bridges and other works.",
       "polygon": [
         [
           510,
@@ -694,7 +694,7 @@
         162
       ],
       "category": "Market",
-      "description": "An open market beneath the surviving court trees provides room for carts to turn. A team from the uplands can stop here before the driver decides whether the common exchange justifies another leg of the trip. There is room beneath the trees to turn a wagon around. For the household buying provisions locally, that small convenience helps bring goods to its door.",
+      "description": "An open market beneath old court trees serves the upland approach. There is room to turn a cart, buy provisions and decide whether to continue to the common cavern.",
       "status": "design",
       "zone": "green-garth-hold",
       "origin": "design",
@@ -712,7 +712,7 @@
         150
       ],
       "category": "Foundry",
-      "description": "The workshops share fuel deliveries and a clearing where apprentices bring cooled work for inspection. Bringing a casting across the clearing lets a worker see it when it is cool enough to handle. Masters can discuss the result within sight of the furnaces that produced it. A visitor seeking someone to make a replacement can inspect a comparable piece before agreeing to a commission.",
+      "description": "Workshops share fuel deliveries around this clearing. Apprentices bring cooled pieces out for inspection, and prospective customers can examine work before commissioning a replacement.",
       "status": "design",
       "zone": "kilnroof-hold",
       "origin": "design",
@@ -730,7 +730,7 @@
         371
       ],
       "category": "Lodging",
-      "description": "A long-established wagon court leaves a lane open for drovers headed toward the meeting cavern. Drivers can pause in the western hold without blocking someone else's way through. Tanners’ Walk is close at hand for the harness and packs that wear on a long journey. The court still earns its place on the route much as the old caravan refuge did.",
+      "description": "A longstanding wagon court provides a stopping place in the western hold. A clear lane lets drovers continue toward the Meeting Cavern while others seek repairs nearby.",
       "status": "design",
       "zone": "ochre-gate-hold",
       "origin": "design",
@@ -748,7 +748,7 @@
         317
       ],
       "category": "Clan hall",
-      "description": "The timber and stone hall looks down a line of trees used for public gatherings and outdoor meals. The line of trees gives a household gathering space to grow when neighbors come across the bridge. An introduction over a meal need not begin inside a private home. For someone newly arrived in the eastern hold, the avenue makes a natural place to join public company.",
+      "description": "A timber-and-stone hall faces an avenue of trees used for public gatherings and outdoor meals. It offers a place to meet residents of Orchard Stair without entering a private household.",
       "status": "design",
       "zone": "orchard-stair-hold",
       "origin": "design",
@@ -766,7 +766,7 @@
         651
       ],
       "category": "Workshop",
-      "description": "Masons lay full-sized stone patterns on the yard floor before cutting pieces for shared works. A full-sized pattern on the ground gives a bridgehand and a cutter something they can inspect together. If a joint needs changing, the correction costs much less here than it would at the bridge itself. Work done on this floor can be judged by crews from several holds.",
+      "description": "Masons lay full-sized patterns on the yard floor before cutting stone for shared works. Bridge crews and cutters can inspect a joint together before its pieces leave for the crossing.",
       "status": "design",
       "zone": "stonewright-hold",
       "origin": "design",
@@ -784,7 +784,7 @@
         623
       ],
       "category": "Market",
-      "description": "Farmers and freight factors meet beside the yard where road loads are divided for smaller carriers. A factor buying a wagonload needs to know what the porters can take and what must wait under cover. Farmers can hear those arrangements while their goods are still in sight. A person moving one awkward parcel can find the right size of carrier before it disappears behind a warehouse door.",
+      "description": "Farmers and freight factors trade beside a yard where road loads are divided for smaller carriers. Customers can arrange onward porterage while the goods remain in view.",
       "status": "design",
       "zone": "pannier-hold",
       "origin": "design",
@@ -802,7 +802,7 @@
         799
       ],
       "category": "Community",
-      "description": "Several household roads meet at a paved public space where local matters can receive a hearing. Households can hear a question about their own streets discussed here before deciding whether it belongs before the wider compact. An unfamiliar traveler can tell which body to approach by asking who else uses the disputed place. An obligation shared across seven holds outgrows the southern road meeting.",
+      "description": "Household roads converge on this paved public space in Blue Slate Hold. Local concerns receive a hearing here; matters shared with other holds go to the wider council.",
       "status": "design",
       "zone": "blue-slate-hold",
       "origin": "design",
@@ -820,7 +820,7 @@
         432
       ],
       "category": "Assembly",
-      "description": "The shared meeting place links the seven founding holds. Delegates and the elected high ruler conduct the business of the compact here. Meeting in common leaves the seven communities with arguments worth bringing together. The workers of Stonewright Hold can make a case about a shared bridge that the porters from Pannier Hold know by the weight they take across it. Listen at a public reading in Compact Square to hear the terms under which those neighbors must cooperate.",
+      "description": "Delegates of the seven founding holds and Talveren’s elected high ruler meet in this common space. Public hearings concern shared obligations, including the roads and bridges joining the holds.",
       "status": "established",
       "zone": "meeting-cavern",
       "origin": "existing",
@@ -838,7 +838,7 @@
         121
       ],
       "category": "Gate",
-      "description": "Wagons from the uplands pass this gate before choosing a hold market or the common exchange. Green Garth has a market where the court trees shelter an open turning space. A hungry traveler can buy food there. A merchant hoping to reach people from several holds can keep the wagon moving toward the cavern. The choice begins on entering this particular gate.",
+      "description": "Wagons enter Green Garth from the uplands through this gate. Drivers can stop at the local market or follow the road toward Kithring’s common exchange.",
       "status": "design",
       "zone": "green-garth-hold",
       "origin": "design",
@@ -856,7 +856,7 @@
         129
       ],
       "category": "Craft",
-      "description": "Independent masters inspect small castings in a long court off the furnace lanes. A fitting brought out of the furnace can be examined here by the people responsible for the finished piece. Talveren recognizes qualifications across its holds. Asking who inspected a casting can therefore tell a buyer something meaningful even after it has crossed another hold's gate.",
+      "description": "Independent masters inspect small castings in a court off the furnace lanes. Talveren recognizes craft qualifications across its holds, so buyers can ask who examined a piece.",
       "status": "design",
       "zone": "kilnroof-hold",
       "origin": "design",
@@ -874,7 +874,7 @@
         446
       ],
       "category": "Craft",
-      "description": "Leatherworkers line the road with their belts, harness and repaired packs. A driver waiting at Caravan Hearth can bring a damaged strap down this line of working doors. Handling a repaired example lets a customer judge whether it will take the strain of another stage. The trade makes particular sense on a road that was a refuge for caravans before it became a hold.",
+      "description": "Leatherworkers sell belts and harness and repair traveling packs along this road. Drivers stopped at Caravan Hearth can bring damaged straps to the working shops.",
       "status": "design",
       "zone": "ochre-gate-hold",
       "origin": "design",
@@ -892,7 +892,7 @@
         371
       ],
       "category": "Garden",
-      "description": "A series of gardens links workshops and homes on the sheltered upper terrace. Walking this quieter line of planted courts brings the everyday life of the eastern hold into view. Workshops and household doors share the space above the bridge. Below, the avenue by the Planted Hall has room for the larger public meals that gather neighbors from several streets.",
+      "description": "Planted courts connect workshops and homes on Orchard Stair’s sheltered upper terrace. The paths offer a quieter walk above the larger gatherings beside the Planted Hall.",
       "status": "design",
       "zone": "orchard-stair-hold",
       "origin": "design",
@@ -910,7 +910,7 @@
         717
       ],
       "category": "Craft",
-      "description": "Carriers stop beside the cut-stone stalls to hire additional hands for heavy pieces. A patterned stone may leave Piermakers' Yard as one piece even when it takes several people to move it. In this court the makers' trade meets the carriers' judgment. It pays to arrange the extra hands before taking a heavy cart onto either branch of the inner road.",
+      "description": "Carriers wait beside the cut-stone stalls to help move heavy pieces. Buyers arrange extra hands here before taking a load toward the bridge or freight tunnel.",
       "status": "design",
       "zone": "stonewright-hold",
       "origin": "design",
@@ -928,7 +928,7 @@
         657
       ],
       "category": "Warehouse",
-      "description": "Goods from the Lake Orun routes wait under cover here during the final division of freight. Goods reaching Kithring from lake transport seldom fit neatly into the next set of loads. Covered storage buys time to sort consignments for collection and to arrange the next carrier. Someone collecting a lot can check here once the sellers at Pannier Market have completed the division.",
+      "description": "Goods from Lake Orun routes wait under cover while porters sort them into onward loads. Buyers collecting freight can inquire here after arranging the purchase at Pannier Market.",
       "status": "design",
       "zone": "pannier-hold",
       "origin": "design",
@@ -946,7 +946,7 @@
         924
       ],
       "category": "Gate",
-      "description": "This gate admits the slow carts and pack trains into the southern hold. Blue Slate Hold’s broad streets give a slow pack train a way into the city before its driver must choose among narrower household roads. The nearby commons is the place to ask about matters local to this approach. Beyond the stairs, decisions belong to the wider council.",
+      "description": "Slow carts and pack trains enter Blue Slate Hold through this gate. The broad approach leads toward household roads, South Commons and the stairs to the shared cavern.",
       "status": "design",
       "zone": "blue-slate-hold",
       "origin": "design",
@@ -964,7 +964,7 @@
         502
       ],
       "category": "Civic",
-      "description": "Residents from any hold can gather for public readings of the compact beside the main stair. Standing beside someone from a different hold to hear the same clause read aloud is a civic act in Talveren. It is also practical. A resident who has helped repair a common road can hear what the founding agreement requires, even without inheriting a founding seat.",
+      "description": "Residents gather beside the main stair for public readings of Talveren’s founding agreement. The readings explain obligations shared across the seven holds, including common roads and works.",
       "status": "design",
       "zone": "meeting-cavern",
       "origin": "design",

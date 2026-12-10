@@ -1,24 +1,684 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#summary", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "8659d184d8230202bb8cc2c81247d3f0373ccc6d03a04b9eb1525f45991e9f88", "review_note": "Crossing traffic and flood refuge explain why the league depends on the river even when it becomes dangerous."},
-  "district:bridgehead-market": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#district:bridgehead-market", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "9cb7b3c588e00b4e62b0838020db7c9f2c9d6101347de7acb209b7a96251e365"},
-  "district:league-close": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#district:league-close", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "2920eb3eec1c6c8a515cdeb1c4606876d99508d42b0dca86b1e0a39a735dcec8"},
-  "district:long-quay": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#district:long-quay", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "7046fe1ce0faad5e81c3b62cda066e0ba8532c307a45cfe5f58c97fc4534bdca"},
-  "district:eastbank": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#district:eastbank", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "c5744a1260a7e6a4dab77036206f6824be1be4b9470b4dc5b12c1f5a20982c4f"},
-  "district:terrace-rise": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#district:terrace-rise", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "e55c95fe574b8d2157edc3adb8c167878f4ae7e12726abf39332259f33b621db"},
-  "district:north-market-streets": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#district:north-market-streets", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "e1fce8b51661024538475a0941c51a8a0a6281ccad85f3c36b205ee204e3b646"},
-  "district:westbridge": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#district:westbridge", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "1ee831f16e86adfa273c4ab2477fc5960b7ee39ab141ed44eb653267c71157e7"},
-  "district:south-slips": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#district:south-slips", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "571a19cdc7c3f916f7695b20f590e8cec4b2b18bd195e922f9a8cf9c6ec8e0b7"},
-  "district:southbank-orchards": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#district:southbank-orchards", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "77f55bd0c18ac84feca5e4216a41b5cc2975797f997cec9905d5ddafe43c36f8"},
-  "location:bridgehead-market": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:bridgehead-market", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "3f2bc7348a2c945c3fd69e6327e340616591c2885906959c59433342fda341f9"},
-  "location:league-halls": {"baseline": [4, 2, 2, 4, 2, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:league-halls", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "330ac39f88f1c61a1b9484313b5fc028f50bab20f9c1ca0c6f2141daea673988"},
-  "location:measure-court": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:measure-court", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "25cefa2e0154636aa0f1b585643749cac8b255570b9bfd04a74d52a4f4a098d5"},
-  "location:river-exchange": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:river-exchange", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "bf7943e1911292f17616a716412568f6cd5f03713f9c4d2405be8f42838a6983"},
-  "location:common-boat-steps": {"baseline": [3, 2, 3, 3, 2, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:common-boat-steps", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "34e64568573201a493503fecb43a46fdec7f9e4b156a7a2b070bb73eb58a1eca"},
-  "location:east-bridge-inn": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:east-bridge-inn", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "5d2f57e31ac85d8d9a38d1d17013cc01545b2a2dddb7040576ef5f80d76537b8"},
-  "location:high-refuge-terraces": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:high-refuge-terraces", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "4ff17af0b56d2b1d788ac5aaff150ad5917c8526661d7ac1dcf84f5bfa9e9818", "review_note": "High ground has a different use from an ordinary viewing terrace."},
-  "location:carriers-court": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:carriers-court", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "6b409e2216e0e417e6cd614d9930ee36f4c080ea339059e704cf8cbb6ac25512"},
-  "location:west-landing": {"baseline": [3, 2, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:west-landing", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "4b9afec25cec90b87f9cac48b67ddfe9b562153bb050e64de911a9b0866cbf14"},
-  "location:bridgegarden": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 4, 5, 4, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:bridgegarden", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "b1fdd3a9811b803201f8ea91b523f131e9beeb9ac5265071ec8d11e0bcbef5ff"},
-  "location:south-boat-cradle": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:south-boat-cradle", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "f229f8e14f27a57bc38724950649c17ae6de095fd228ca599091c87b2a55f6e5"},
-  "location:south-road-garden": {"baseline": [3, 2, 3, 3, 2, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/sevenarches.json#location:south-road-garden", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "e677dd616a04f38cb3f4b6727d75e163b076c1d72786133b9637c2a1369ba70e"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#summary",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8659d184d8230202bb8cc2c81247d3f0373ccc6d03a04b9eb1525f45991e9f88",
+    "sha256": "619c4c3a94ea7d80b3dbe403ab726ffd11544efe26151379cc0f9ee666ed9324",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Sevenarches is the seat of the Crooked Bridges, a league of halfling market towns along the Tarrow.",
+      "useful_detail": "Boat repairs, road transport and a safe place above the water are everyday concerns here.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:bridgehead-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#district:bridgehead-market",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9cb7b3c588e00b4e62b0838020db7c9f2c9d6101347de7acb209b7a96251e365",
+    "sha256": "0f0729262279df08f42fda7004f2cd4fa07edac193e25063d830fa2063013a59",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bridgehead Market gathers stalls, inns and trading houses around the old crossing.",
+      "useful_detail": "Travelers can buy provisions here or find an inn among the traders and bridge sponsors who depend on the crossing staying open.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "district:bridgehead-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:league-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#district:league-close",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2920eb3eec1c6c8a515cdeb1c4606876d99508d42b0dca86b1e0a39a735dcec8",
+    "sha256": "ea32198bb152be932fd00c752ffdce00127d06e5ebd2694d6de1d979ea82a969",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "League Close contains the halls where delegates from the river towns settle shared business.",
+      "useful_detail": "The adjoining Measure Court lets merchants compare disputed weights or samples without blocking the bridge.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "district:league-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:long-quay": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#district:long-quay",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7046fe1ce0faad5e81c3b62cda066e0ba8532c307a45cfe5f58c97fc4534bdca",
+    "sha256": "666d4a3e6ada96e503ed4f7a374608129581542ef56af0b06b2c42f14b74aa2c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Long sheds and loading yards line the inside of the river bend.",
+      "useful_detail": "Passengers use the Common Boat Steps, leaving the working wharves to freight crews.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "district:long-quay",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:eastbank": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#district:eastbank",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c5744a1260a7e6a4dab77036206f6824be1be4b9470b4dc5b12c1f5a20982c4f",
+    "sha256": "b89e1bb6957e607014fc91e5ec30d77636b92787fabfc48acc390b46ce393661",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Eastbank is a crowded neighborhood of homes and small businesses on the outer bend.",
+      "useful_detail": "The lowest households then move toward the High Refuge Terraces; bargemen waiting for safer water gather at the East Bridge Inn.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "district:eastbank",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:terrace-rise": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#district:terrace-rise",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e55c95fe574b8d2157edc3adb8c167878f4ae7e12726abf39332259f33b621db",
+    "sha256": "72c2671cf224c6b50856db833b8a219543846730af33b15367192677dcdf41f4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Gardens, stone houses and open courts occupy the high ground above the river.",
+      "useful_detail": "The High Refuge Terraces are the place to seek dry ground or help neighbors arriving with their belongings.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "district:terrace-rise",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:north-market-streets": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#district:north-market-streets",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e1fce8b51661024538475a0941c51a8a0a6281ccad85f3c36b205ee204e3b646",
+    "sha256": "8cf908a2faddaa7238453168669a7e08243c56495d706be91ab2693e1afff1a3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Established trades occupy the streets curving north along the river.",
+      "useful_detail": "Trusted introductions help apprentices find work and newcomers approach firms that already have long-standing partners.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "district:north-market-streets",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:westbridge": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#district:westbridge",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1ee831f16e86adfa273c4ab2477fc5960b7ee39ab141ed44eb653267c71157e7",
+    "sha256": "b3124b275f745d071fe7311edf11b126efc8d94cf7bf5fe754af5f60a4c91df4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Westbridge is a neighborhood of inns, cooks and bridge sponsors beside the western landings.",
+      "useful_detail": "The sheltered Bridgegarden offers a place to meet someone or listen to performers while waiting for a boat.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "district:westbridge",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:south-slips": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#district:south-slips",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "571a19cdc7c3f916f7695b20f590e8cec4b2b18bd195e922f9a8cf9c6ec8e0b7",
+    "sha256": "c2f17d5006345a5c30dd210f36b507d569838ca87dadb8856d405be3b31b70c1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Boatwrights work in low riverside sheds below the south crossing.",
+      "useful_detail": "Crews come here for hull repairs rather than a trading berth.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "district:south-slips",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:southbank-orchards": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#district:southbank-orchards",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "77f55bd0c18ac84feca5e4216a41b5cc2975797f997cec9905d5ddafe43c36f8",
+    "sha256": "7fc4d8c2fb6e22025843e26f2d364e1369985ea4f65e5e8a3cafc1d6d2af41f1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Garden plots and boatmen’s houses flank the raised southern approach.",
+      "useful_detail": "Open ground above the low foreshore also provides space for temporary shelters when river households have to move out.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "district:southbank-orchards",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:bridgehead-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:bridgehead-market",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3f2bc7348a2c945c3fd69e6327e340616591c2885906959c59433342fda341f9",
+    "sha256": "9c5ad809ff11d9a19f41add9aca226ae765667730b51e50daee655c7ef272efc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The main market stands where inland carts meet porters from the quay.",
+      "useful_detail": "Its stalls sell goods arriving by both road and river; the surrounding inns serve traders waiting to cross.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:bridgehead-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:league-halls": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:league-halls",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "330ac39f88f1c61a1b9484313b5fc028f50bab20f9c1ca0c6f2141daea673988",
+    "sha256": "a531c9038c4631ab2e1be6d350f139dcd67ff64c24604f0bb1fa1388e6f0c716",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Delegates from the Crooked Bridges meet in these halls overlooking the river crossings.",
+      "useful_detail": "Shared market and bridge disputes come here, with the Measure Court nearby for comparing goods and weights.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:league-halls",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:measure-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:measure-court",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "25cefa2e0154636aa0f1b585643749cac8b255570b9bfd04a74d52a4f4a098d5",
+    "sha256": "d3e7c28b22a85174c5ae23719902d65e740d30e1ff7d5efefeb4d7bcf45f2e0b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Merchants use this enclosed court to compare scales, weights and samples away from the bridge traffic.",
+      "useful_detail": "There is room to inspect a purchase before moving a laden cart.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:measure-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:river-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:river-exchange",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bf7943e1911292f17616a716412568f6cd5f03713f9c4d2405be8f42838a6983",
+    "sha256": "9ab6bc7c494cedf0bd1fe7803b812db2b852da39de51b9ddf89972b13f69691e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Boat owners and trading houses meet in this riverside hall to arrange shipments and onward transport.",
+      "useful_detail": "It stands between the road and the working quay.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:river-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:common-boat-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:common-boat-steps",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "34e64568573201a493503fecb43a46fdec7f9e4b156a7a2b070bb73eb58a1eca",
+    "sha256": "4fdf354177269f88cd36536d053de6735a161dbc0a51295f1fa70ab7971cb722",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Passenger boats land at these steps, separate from the wharves used for bulk freight.",
+      "useful_detail": "Travelers can gather with their baggage without obstructing the loading crews.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:common-boat-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:east-bridge-inn": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:east-bridge-inn",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5d2f57e31ac85d8d9a38d1d17013cc01545b2a2dddb7040576ef5f80d76537b8",
+    "sha256": "d57d485105236f468367252a0f349fbc96ecdd57108c676c5f13eb821623ef04",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This inn on the east approach serves bargemen waiting for safer currents and traders seeking company for the next leg.",
+      "useful_detail": "Crews can watch the river from the bank outside.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:east-bridge-inn",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:high-refuge-terraces": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:high-refuge-terraces",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4ff17af0b56d2b1d788ac5aaff150ad5917c8526661d7ac1dcf84f5bfa9e9818",
+    "sha256": "324f5e4e0dad761bd69c802b878e48aadeac6faf25739c962979e47184030b81",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "These high terraces shelter Eastbank families when the lowest streets flood.",
+      "useful_detail": "Their open courts have room for bedding, belongings and livestock as well as people.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:high-refuge-terraces",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:carriers-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:carriers-court",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6b409e2216e0e417e6cd614d9930ee36f4c080ea339059e704cf8cbb6ac25512",
+    "sha256": "39a80893bd5b54d9ae914eb9d0474209d7ebd0c710374d66864117a0384b28a4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Delivery lanes meet in this court before reaching the bridges.",
+      "useful_detail": "Drivers transfer loads between carts here, clear of crossing traffic.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:carriers-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:west-landing": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:west-landing",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4b9afec25cec90b87f9cac48b67ddfe9b562153bb050e64de911a9b0866cbf14",
+    "sha256": "db89abb34878e9cd1f8eceb72ac3e17c158db6d5721e855d42fc21d84091c391",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Small craft use this landing on the lesser river branch beside the old crossing.",
+      "useful_detail": "It gives passengers direct access to Westbridge’s inns and garden.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:west-landing",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:bridgegarden": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:bridgegarden",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b1fdd3a9811b803201f8ea91b523f131e9beeb9ac5265071ec8d11e0bcbef5ff",
+    "sha256": "fbf42d6d62be800fba00ef471297f2189d0081f0044e809f3d4e0358345fab11",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Performers gather an audience in this sheltered public garden near the western landings.",
+      "useful_detail": "It is a comfortable place to meet companions or wait for a boat away from the cart lanes.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:bridgegarden",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:south-boat-cradle": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:south-boat-cradle",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f229f8e14f27a57bc38724950649c17ae6de095fd228ca599091c87b2a55f6e5",
+    "sha256": "75b49260556bd7928403ee17e88c3a96348d534305cac3bd6705d326af326e2b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Inclined timber frames draw boats out of the water for replanking and caulking.",
+      "useful_detail": "Owners can inspect damaged seams with the boatwrights beside the workshops.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:south-boat-cradle",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:south-road-garden": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/sevenarches.json#location:south-road-garden",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e677dd616a04f38cb3f4b6727d75e163b076c1d72786133b9637c2a1369ba70e",
+    "sha256": "e5356ffecd68d3fa17a3ef8dc8c23788bba8292b9c798a578b3aa4c9748955bb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "These plots beneath the southern approach supply produce to inns and kitchens on both riverbanks.",
+      "useful_detail": "Flooding can interrupt the crossings used to carry their harvest.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains the Tarrow crossings, flood-conscious working riverfront and League institutions. Receiving visitors, trading, storing goods and crossing the bridges remain distinct functions; no universal access or new national authority is asserted."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/sevenarches.json",
+      "entry": "location:south-road-garden",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  }
 }

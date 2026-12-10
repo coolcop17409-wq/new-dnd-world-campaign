@@ -5,7 +5,7 @@
   "state": "Zafira",
   "region": "Arden",
   "parent_world_name": "Sarazir",
-  "summary": "Sarazir is Zafira’s river capital, built on the Serevan where the last city berths stand above Deepgate Gorge. Grain comes ashore within reach of the crown’s raised reserves. Farther up the royal terrace, officials bring in the day's measures of water and provincial contributions. Between the landing and the palace stand the people who make those figures mean something. A miller can inspect an actual sack on the public scale. A channel keeper can report what passed the intake. A tenant delivering fruit to a walled orchard court may be the first to know what a dry channel cost. Established landowners and canal associations carry weight when the river court hears competing claims. Even a successful appeal takes time and resources most growers cannot spare easily. A traveler seeking passage should ask at the Pilots’ Steps above the gorge. For a better sense of how one river sustains a kingdom, follow a load from Wheat Landing toward market and then climb to the terrace where the crown hears its accounts.",
+  "summary": "Sarazir, Zafira’s capital, stands on the Serevan above Deepgate Gorge. Barges unload grain below raised royal storehouses, and narrow waterfront streets bring millers, bread sellers and measurers close to the cargo. Inland carts exchange loads on the southern road. Passengers seeking river travel meet pilots at the last city berths above the gorge.\n\nWater shapes both the city and its government. Channels feed terraced gardens and orchards, while keepers report intake measurements to the Water Court. The crown oversees irrigation and provincial contributions from the halls above. Landowners and canal associations hold influence through established rights; tenants who tend the crops may have less say in how water is allotted.\n\nVisitors can buy produce at South Bridge Square, find spices and dyes in the shaded lanes, or seek a craftworker along Coppercut. Those traveling toward Deepgate should ask a pilot about the intended stretch and current conditions. A boat tied at a city landing does not establish a safe route through the gorge.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "crown-terrace",
       "name": "Crown Terrace",
-      "description": "Royal reception halls look down over the Serevan. The shaded upper courts open onto a long stepped approach from the city. Petitioners share the ascent with officials carrying measures from the water courts. A shortage that a grower has watched develop in a channel must reach these shaded reception halls as a case the crown can hear. Access to time, witnesses and the cost of an appeal can matter as much as the view from above.",
+      "description": "Royal reception halls overlook the Serevan from shaded upper courts. Petitioners climb the stepped approach alongside officials carrying water measurements and provincial accounts. Appeals reach the crown here, but securing witnesses and a hearing can be costly for ordinary growers.",
       "polygon": [
         [
           625,
@@ -81,7 +81,7 @@
     {
       "id": "the-hanging-gardens",
       "name": "The Hanging Gardens",
-      "description": "Sheltered terraces bring the royal hill's springs down in stages. Gardeners maintain the steps and watercourses between walled orchards. Follow Spring Stair down to the turning basin and the shape of the garden becomes clear. The water that pleases someone walking among fruit trees also needs a maintained course through each terrace. The gardeners who keep it moving share a practical concern with the channel keepers below.",
+      "description": "Springs descend the royal hill through sheltered terraces and walled orchards. Gardeners maintain channels and steps between the plantings. Spring Stair follows the water toward a turning basin, offering a walk through the working irrigation of the gardens.",
       "polygon": [
         [
           625,
@@ -136,7 +136,7 @@
     {
       "id": "canalhead",
       "name": "Canalhead",
-      "description": "Irrigators and orchard owners share short streets by the headworks. Water measurements here settle arguments far down the valley. An orchard owner can bring a channel keeper to the intake so both see the same level before a claim goes uphill. What they agree they saw and what either is entitled to receive are different questions. Canal Factors' Court gives them a place to discuss both within walking distance of the water.",
+      "description": "Irrigators and orchard owners live and work beside the main headworks. Channel keepers measure the flow, and growers meet at Canal Factors’ Court to discuss its distribution. The nearby intake allows people disputing a measurement to inspect the same water level together.",
       "polygon": [
         [
           231,
@@ -191,7 +191,7 @@
     {
       "id": "saffron-lanes",
       "name": "Saffron Lanes",
-      "description": "A maze of shaded workshops serves the grain boats and rural estates. Spice sellers and dyers rent narrow premises off the busier slopes. At the Long Shade the protection of a narrow shop court has commercial value. Oils, spices and dyes can wait out of the sun while someone arranges the next boat or cart. A purchaser after a small quantity can work through the sloping lanes without entering a granary built for bulk freight.",
+      "description": "Spice sellers, dyers and other small workshops occupy shaded streets serving grain boats and rural estates. Courts along the Long Shade keep oils, dyes and spices out of the sun while they await transport. Buyers can obtain smaller quantities here than in the bulk stores.",
       "polygon": [
         [
           205,
@@ -246,7 +246,7 @@
     {
       "id": "wheat-landing",
       "name": "Wheat Landing",
-      "description": "Barges berth below rows of stalls. Millers, bread sellers and grain measurers share a strip barely wider than a handful of streets. A load passes from boat crew to measurer within sight of the people who will grind and sell it. North Weigh Court lets a buyer inspect the grain before it goes indoors. A grower disputing the weight has the best chance of resolving the matter while sack, buyer and scale are still together.",
+      "description": "Grain barges berth beneath a narrow strip of mills, stalls and measuring yards. Buyers inspect sacks at North Weigh Court before they enter warehouses. Boat crews, millers and bread sellers work close enough to discuss a disputed lot while it is still at the landing.",
       "polygon": [
         [
           344,
@@ -293,7 +293,7 @@
     {
       "id": "crown-granaries",
       "name": "Crown Granaries",
-      "description": "Parallel storage halls flank the main crossing. Their raised floors keep the reserve above the ordinary flood line. Quay doors and market doors serve separate streams of traffic. If ordinary high water reaches the banks, the reserve stays on raised floors while access to it becomes a matter of boats, carts and usable road. Those who move the grain have as much to do with feeding Sarazir as those who own the stores.",
+      "description": "Parallel storehouses beside the main crossing keep grain reserves above the ordinary flood line. Quay doors receive incoming sacks, while market doors serve carts collecting them. The separate approaches prevent unloading crews and buyers from competing for the same yard.",
       "polygon": [
         [
           709,
@@ -332,7 +332,7 @@
     {
       "id": "house-of-waters",
       "name": "House of Waters",
-      "description": "Officials responsible for irrigation and provincial contributions work on linked terraces below the palace. A measurement from Canalhead can reach the Water Court before it reaches a royal audience. A landowner with established water rights has advantages here that a tenant who actually tended the crop may lack. Finding the keeper who saw the channel is a useful beginning for either one.",
+      "description": "Irrigation officials work on linked terraces below the palace. Channel keepers bring measurements to the Water Court, where established land and water claims influence decisions. Growers seeking a hearing can begin with the keeper who inspected the channel in question.",
       "polygon": [
         [
           893,
@@ -379,7 +379,7 @@
     {
       "id": "gorgeward",
       "name": "Gorgeward",
-      "description": "Tight lanes and sloping courtyards descend from the eastern wall to the last city berths before the gorge. At the Pilots’ Steps passengers can speak to the people who actually take small boats onto this reach. A berth at the city’s edge gives access to the river above Deepgate. It gives little assurance about what another hull can manage in the constriction below.",
+      "description": "Tight lanes and sloping courtyards reach the last city berths above Deepgate Gorge. Pilots lead passengers down to small boats at the steps. Ask about the particular route and water conditions before setting out; different stretches and hulls require different arrangements.",
       "polygon": [
         [
           1087,
@@ -430,7 +430,7 @@
     {
       "id": "boatmen-s-bank",
       "name": "Boatmen's Bank",
-      "description": "Ferry hands, sailmakers and river families crowd the southern waterfront. Boats can nose into the narrow landings between houses. At Reedboat Wharf a light craft can reach shelter too narrow for the larger hulls opposite. That makes a real difference to a passenger carrying one basket or to a sailmaker delivering work. The waterfront is easiest to navigate by asking what sort of boat the journey needs.",
+      "description": "River families, ferry hands and sailmakers occupy the southern waterfront. Light craft reach narrow landings tucked between houses, while larger vessels moor across the water. Reedboat Wharf serves small passenger transfers and deliveries unsuited to deep-loaded hulls.",
       "polygon": [
         [
           100,
@@ -477,7 +477,7 @@
     {
       "id": "bridge-market",
       "name": "Bridge Market",
-      "description": "The southern bridge approach opens into market lanes before branching through the lower city. South Bridge Square brings fruit growers and boat crews to the same crossing. A smallholder who has managed the journey by road can sell directly before deciding whether to take another load into town. The bridge makes those encounters possible while sending buyers onward through several lower neighborhoods.",
+      "description": "Market lanes branch into the lower city from the southern bridge. Fruit growers, smallholders and boat crews trade at South Bridge Square. Visitors can buy small lots directly or speak to carriers about taking a purchase onward by river.",
       "polygon": [
         [
           522,
@@ -528,7 +528,7 @@
     {
       "id": "coppercut",
       "name": "Coppercut",
-      "description": "Small houses and close-set yards fill the lower river bend. Metal repairers and potters sell to both town households and estate buyers. A jar for an estate shipment and a drinking vessel for a neighbor can come out of the same firing in Potters' Alley. Customers needing an everyday repair can seek the small yards along the bend. Here the people who keep the wider river trade equipped also make things for one another.",
+      "description": "Metal repairers and potters share close-set yards on the lower river bend. Workshops make household goods as well as containers and fittings for estate trade. Potters’ Alley offers river jars and drinking vessels from the same shared kilns.",
       "polygon": [
         [
           147,
@@ -579,7 +579,7 @@
     {
       "id": "the-planted-courts",
       "name": "The Planted Courts",
-      "description": "Landowners keep walled houses, fruit courts and channels behind the south waterfront. Service alleys give farm carts room to reach their kitchens. At the Court of Figs a landowner can meet tenants or offer produce for sale without going down to the public square. The farm carts arriving by the service alleys reveal which work sustains those private gardens. An introduction to an estate and a purchase from a grower call for different approaches.",
+      "description": "Landowners’ walled houses and fruit gardens stand behind the southern waterfront. Service alleys admit farm carts to kitchens and orchard courts. Produce auctions and meetings with tenant growers take place at the Court of Figs; private household access remains separate.",
       "polygon": [
         [
           778,
@@ -634,7 +634,7 @@
     {
       "id": "carter-s-rise",
       "name": "Carter's Rise",
-      "description": "Wagon yards and low granaries ring the southern road. Loads for inland estates change hands before the steep climb toward the palace. At the South Cart Exchange weighers can divide an estate's mixed consignment while the team still has space to turn. Carriers continuing up the royal approach have reason to shed the part bound elsewhere first. Ask here about an inland delivery before following the busier traffic toward the river.",
+      "description": "Wagon yards and low granaries surround the southern road. Weighers divide mixed loads for inland estates at South Cart Exchange before teams continue toward the river or climb to the palace. The broad yards provide space to turn and rearrange freight.",
       "polygon": [
         [
           823,
@@ -697,7 +697,7 @@
         100
       ],
       "category": "Government",
-      "description": "Petitioners gather in the outer court while river officials carry the day's figures up the stair. This is where provincial matters finally reach the monarch's reception halls. A channel keeper may know the river better than anyone waiting on the terrace, but a petitioner still needs someone to carry a claim through the court. The shaded waiting space gives those with business time to compare accounts.",
+      "description": "Petitioners wait in a shaded outer court while officials bring provincial matters to the royal halls. The reception stair leads upward from the city’s water courts.",
       "status": "design",
       "zone": "crown-terrace",
       "origin": "design",
@@ -715,7 +715,7 @@
         211
       ],
       "category": "Garden",
-      "description": "The stepped central walk follows the water from the upper garden to a turning basin. Walking down beside the water lets a visitor follow the gardeners’ work one terrace at a time. A branch kept clear or a basin turning water toward the next orchard makes the planting possible. It is an unusually legible piece of water management on the royal hill.",
+      "description": "A stepped garden walk follows the royal hill’s springs down to a turning basin. Channels carry the water through successive terraces of walled orchards.",
       "status": "design",
       "zone": "the-hanging-gardens",
       "origin": "design",
@@ -733,7 +733,7 @@
         170
       ],
       "category": "Trade",
-      "description": "Growers and channel keepers meet in the court within walking distance of the main intake. If two orchards report different flows, the people gathered here can inspect the intake together before advancing a claim. Farmers farther downstream must rely on the accuracy of what is reported. Someone seeking a witness to a measurement has good reason to start in this court.",
+      "description": "Growers and channel keepers meet near the main intake to discuss flows and water claims. Disputed measurements can be checked at the headworks a short walk away.",
       "status": "design",
       "zone": "canalhead",
       "origin": "design",
@@ -751,7 +751,7 @@
         299
       ],
       "category": "Market",
-      "description": "A ribbon of shop courts offers cool storage for spices, dyes and oils in transit. A trader can leave a small valuable lot under shelter between its arrival by boat and the departure of an estate cart. Buyers can compare goods in the same conditions. Here a shaded shop frontage is as much a part of moving merchandise as the road outside.",
+      "description": "Sheltered shop courts store spices, dyes and oils between journeys by boat or cart. Buyers can inspect smaller lots without entering the bulk granaries.",
       "status": "design",
       "zone": "saffron-lanes",
       "origin": "design",
@@ -769,7 +769,7 @@
         424
       ],
       "category": "Commerce",
-      "description": "A public measure stands in a paved court where buyers inspect grain before it enters a warehouse. Millers, bread sellers and measurers can all see a disputed sack weighed while it is still within reach of the barge crew. A grower fares better asking for a second look here than after the lot has joined the reserve behind closed doors.",
+      "description": "Buyers inspect and weigh grain at a public measure before it enters storage. The nearby landing keeps disputed sacks within reach of the boat crew and seller.",
       "status": "design",
       "zone": "wheat-landing",
       "origin": "design",
@@ -787,7 +787,7 @@
         485
       ],
       "category": "Warehouse",
-      "description": "Granary doors open toward both quay and market, letting carts circulate without crossing the unloading crews. The raised floors belong to the Crown Granaries' protection against ordinary floods. Someone collecting grain for market should use the cart side. Going down to the quay instead puts them into the incoming stream, where crews are trying to get the next sacks under cover.",
+      "description": "Raised granaries open toward both quay and market. Incoming sacks enter from the water; collecting carts use the opposite doors, keeping the two flows of traffic apart.",
       "status": "design",
       "zone": "crown-granaries",
       "origin": "design",
@@ -805,7 +805,7 @@
         266
       ],
       "category": "Civic",
-      "description": "Channel keepers bring their measurements to a shaded hearing court on the royal approach. A figure from the intake becomes evidence in a dispute once it reaches this court. Entitlement to a share of the water depends on land, established claims and the people prepared to speak for them. Bringing the keeper who made the measurement can matter more than bringing another copy of the number.",
+      "description": "Channel keepers present measurements in this shaded hearing court below the palace. Irrigation disputes concern both the observed flow and the established rights of those claiming it.",
       "status": "design",
       "zone": "house-of-waters",
       "origin": "design",
@@ -823,7 +823,7 @@
         449
       ],
       "category": "Navigation",
-      "description": "River pilots take passengers down a stair to small boats moored above the constricted channel. These are the last city berths before Deepgate Gorge. Before committing to a river journey, a passenger can ask which stretch a particular pilot will take and what the water is doing there. Seeing a boat at the stair alone cannot answer either question.",
+      "description": "Pilots take passengers down to small boats at the last city berths before Deepgate Gorge. Ask which stretch the boat will travel and what conditions permit before boarding.",
       "status": "design",
       "zone": "gorgeward",
       "origin": "design",
@@ -841,7 +841,7 @@
         569
       ],
       "category": "Landing",
-      "description": "Light boats use this protected stretch while larger hulls tie off at the opposite bank. The small landings tucked between houses make sense from aboard one of these light craft. A passenger with a basket can come close to home, while a trader with a deep-laden hull needs different arrangements. Ask on this bank for the shorter, smaller transfers.",
+      "description": "Light boats use sheltered landings between waterfront houses. Larger hulls moor across the river; this bank is useful for small transfers and short passenger trips.",
       "status": "design",
       "zone": "boatmen-s-bank",
       "origin": "design",
@@ -859,7 +859,7 @@
         674
       ],
       "category": "Market",
-      "description": "Fruit growers, boat crews and smallholders trade in a broad square at the crossing. A buyer here can speak to the person who grew the fruit and the person who might carry it away by river. Small lots have room beside the larger traffic. The bridge gives the square customers arriving from more than one part of the lower city.",
+      "description": "Fruit growers, smallholders and boat crews trade at the southern crossing. Buyers can purchase small lots and speak directly with possible river carriers.",
       "status": "design",
       "zone": "bridge-market",
       "origin": "design",
@@ -877,7 +877,7 @@
         782
       ],
       "category": "Craft",
-      "description": "Shared yards give clay workers space to stack river jars and drinking vessels between firings. A carrier buying jars for the river can check how a vessel sits against the next before loading a whole lot. Household customers come into the same yards for cups. Kiln space shared between those orders ties the river trade to what people drink from at home.",
+      "description": "Clay workers stack river jars and household vessels in shared yards between firings. Buyers can compare the pots before taking a single cup or a cargo of containers.",
       "status": "design",
       "zone": "coppercut",
       "origin": "design",
@@ -895,7 +895,7 @@
         725
       ],
       "category": "Estate",
-      "description": "An orchard court is used for produce auctions and meetings with tenant growers. A grower bringing fruit through the service alleys can see how an estate sale is organized from the landowner's side. For a buyer seeking a larger lot or an introduction to an estate, that gathering offers something the small public stalls at Bridge Market cannot.",
+      "description": "This orchard court hosts produce auctions and meetings between landowners and tenant growers. Buyers seeking estate-sized lots come through the service approach.",
       "status": "design",
       "zone": "the-planted-courts",
       "origin": "design",
@@ -913,7 +913,7 @@
         829
       ],
       "category": "Caravan yard",
-      "description": "Wide loading courts let mule teams turn while weighers divide mixed loads for nearby estates. A farmer collecting one share of a mixed load can have it weighed before the team takes the rest elsewhere. The broad turns make this easier than sorting on the steep palace road. Someone sending freight inland should find the people arranging that division here.",
+      "description": "Weighers divide mixed estate loads in wide courts where mule teams can turn. Carriers arrange inland deliveries here before freight enters the steeper city streets.",
       "status": "design",
       "zone": "carter-s-rise",
       "origin": "design",

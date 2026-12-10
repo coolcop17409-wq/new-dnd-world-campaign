@@ -5,7 +5,7 @@
   "state": "Kheldorn",
   "region": "Arden",
   "parent_world_name": "Harrowdelve",
-  "summary": "Harrowdelve is Kheldorn’s royal capital, built on opposite shelves of a chasm in the Ironspine. The crown receives petitioners high on the west bank. Across the gap, fortified clan halls command their own crews and watches. The people who keep the stone bridges sound make a city out of those separate holdings. Look at the edge of Bridge Market. Even when traders are pressed for room, porters leave a way through for rescue crews. Rope and hands wait on the eastern side, and neighbors prepare return meals on the west. Skirmishes with the Iron Dominion affect the frontier passes and outlying farms. In the capital their effects are felt at a family table where a displaced relative needs a place, or on the Royal Shelf where a household must decide whether to press its claim to an exposed holding. To inquire after kin, try Moradin’s Terrace or the rooms inside the southern wall. To take a heavy load across the city, ask first at the Ore Steps. The widest market street and the right freight road are not always the same.",
+  "summary": "Harrowdelve is the royal capital of the shield dwarven kingdom of Kheldorn, built on opposing shelves of a chasm in the Ironspine. Immense stone bridges connect the crown’s western halls with fortified clan holdings on the east. Stairs link homes, workshops and markets along the ledges; heavy freight follows the cart road through the Ore Steps.\n\nBridge maintenance shapes daily life. Rescue lines wait at the eastern landing, market porters keep the main crossing clear, and neighbors prepare meals for returning crews. Masons sell and repair inspection tools at Levelmakers’ Court. These are working institutions on which both banks depend.\n\nLocalized fighting with the Iron Dominion threatens the frontier passes, surface farms and mines. Displaced relatives seek rooms in Southroad Houses, while households bring petitions to the Royal Shelf. Moradin’s Terrace is a gathering place for families seeking news from the frontier. Travelers can find trade at Centerbridge Exchange, arrange heavy hauling at Stone Haulers’ Yard, or provision for the road at the southern stores.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "royal-shelf",
       "name": "Royal Shelf",
-      "description": "A high green-roofed hall overlooks the older west-bank settlement. Households from the frontier bring their petitions and kin claims up the long stair. A claim concerning an exposed farm or pass brings a whole household’s future up these steps. The crown must hear people who want the holding defended and kin who want its inhabitants brought home. The Hall of the Stone Crown makes room for a delegation to climb together, even when its members disagree.",
+      "description": "The royal hall stands high above the older western settlement. Frontier households climb its broad stair to seek protection, shelter for displaced kin or a hearing on an exposed holding. Delegations approach together, though family members may disagree about whether to return home or remain in the capital.",
       "polygon": [
         [
           176,
@@ -85,7 +85,7 @@
     {
       "id": "the-upper-watch",
       "name": "The Upper Watch",
-      "description": "Fortified houses control the upper approach to the chasm. A descending road serves watch posts and the nearest crossing. At High Watch Gate a guard has both upper approaches in sight. For traders bound into the city, getting through the gate and reaching a sound crossing are separate concerns. The Upper Watch sits where a traveler can ask about both before committing a laden animal to the descent.",
+      "description": "Fortified houses and watch posts guard the upper approach to the chasm. The road descends past High Watch Gate toward a crossing. Travelers can ask about the approaches before bringing laden animals down into the city.",
       "polygon": [
         [
           526,
@@ -136,7 +136,7 @@
     {
       "id": "west-hearths",
       "name": "West Hearths",
-      "description": "Families share tight streets and sheltered courts below the high halls. Return meals for bridge crews can stretch the length of a lane. The Return Hall gives cooks more room than an ordinary household kitchen when an entire party comes back together. Relatives who spent the day waiting can share a table with those who went out. Street by street, the work that keeps the chasm passable continues well beyond the bridge itself.",
+      "description": "Families live in tight streets and sheltered courts below the high halls. Neighbors use the Return Hall to cook for bridge crews coming back from inspections or rescues. Meals can spread into the lanes, bringing workers together with the relatives who waited for them.",
       "polygon": [
         [
           90,
@@ -191,7 +191,7 @@
     {
       "id": "bridge-market",
       "name": "Bridge Market",
-      "description": "The western end of the main bridge opens into a sunken market. Porters and buyers wait at the margins to keep a clear way for rescue traffic. Centerbridge Exchange draws buyers precisely where people are trying to get across the chasm. Its value depends on the open way that cuts into the space available for trade. Watch where a porter sets a load down. The clear route through the press matters to people on both banks.",
+      "description": "A sunken market surrounds the western end of the main bridge. Traders gather at Centerbridge Exchange while porters keep the crossing clear for rescue crews. It is a convenient meeting place for buyers and carriers; bulky ore and timber belong at the freight yards instead.",
       "polygon": [
         [
           430,
@@ -242,7 +242,7 @@
     {
       "id": "masons-stair",
       "name": "Masons' Stair",
-      "description": "Cut-stone shops follow a stair down the inhabited west shelf. Occupied houses stand over cellars that once held heaps of quarried stone. The tools sold and repaired at Levelmakers’ Court let working masons detect movement in stonework that looks perfectly sound to a passerby. The stair also records an older use of the ledge. Families now sleep above the very cellars that once kept the building stone close at hand.",
+      "description": "Cut-stone shops line a stair down the western shelf. Some occupied houses stand above old stone-storage cellars. At Levelmakers’ Court, masons buy and repair tools for checking bridges, retaining walls and settling piers.",
       "polygon": [
         [
           317,
@@ -297,7 +297,7 @@
     {
       "id": "the-lower-beck",
       "name": "The Lower Beck",
-      "description": "This low western neighborhood follows a run of wells and drains. A wide turn in the stair creates a common space among the houses. A person carrying a full vessel needs room to turn downhill, just where another neighbor wants to stop and talk. The wide landing gives both a place clear of the main descent. On a ledge with so little flat ground, that patch of ordinary meeting space is as carefully placed as the wells.",
+      "description": "Wells and drains run through this low western neighborhood. At a broad turn in the stair, residents collect clean water from Blue Basin and meet clear of the descent. The channels below the basin carry drainage; they are not the drinking-water source.",
       "polygon": [
         [
           162,
@@ -360,7 +360,7 @@
     {
       "id": "southroad-houses",
       "name": "Southroad Houses",
-      "description": "Inns and households share the stretch inside the southern wall. Displaced relatives and traders from the road can find temporary rooms here. At Roadkin Hall a place at a shared table can matter as much as a room. Kheldorn's frontier skirmishes displace people from exposed holdings, and a family may reach this gate with fewer goods than a passing trader. Relatives and sworn neighbors help decide who has somewhere to stay.",
+      "description": "Inns and family homes share the streets inside the southern wall. Traders take rooms here, and displaced frontier households seek relatives or sworn neighbors at Roadkin Hall. The quarter is a useful first stop for shelter and news from the southern road.",
       "polygon": [
         [
           252,
@@ -415,7 +415,7 @@
     {
       "id": "upper-clan-court",
       "name": "Upper Clan Court",
-      "description": "A fortified group of east-bank halls holds its own watch and work crews. Its upper courtyards overlook the less prestigious bridgehead. The upper stair ends in clan courts where visitors must seek a hearing on the household’s terms. Down at the bridgehead, the practical work of keeping the approaches sound falls to neighbors. Someone seeking help with a bridge inspection and someone bringing a claim to a clan have different destinations on this bank.",
+      "description": "Fortified clan halls occupy the upper eastern bank, with their own watches and work crews. Visitors pass through household courts to seek a hearing. Bridge inspections and urgent rescue work are organized nearer the crossing below.",
       "polygon": [
         [
           834,
@@ -470,7 +470,7 @@
     {
       "id": "moradin-s-terrace",
       "name": "Moradin's Terrace",
-      "description": "A green-roofed temple and surrounding streets serve the eastern shelves. Families from exposed holdings gather here to ask after relatives. Moradin fights in defense of Kheldorn's frontier while families in the capital wait for news. At the Temple of the Bridgewardens a household can give thanks for a safe crossing or remember someone lost in the passes. A question about a returning relative fits naturally into the life of these streets.",
+      "description": "A green-roofed temple serves the eastern shelves. Moradin actively fights in defense of Kheldorn’s frontier, while families here await news from the exposed holdings. They gather to give thanks for safe returns, remember those lost in the passes and ask after relatives. Travelers carrying firsthand news may find people waiting for it here.",
       "polygon": [
         [
           1067,
@@ -521,7 +521,7 @@
     {
       "id": "bridgeward",
       "name": "Bridgeward",
-      "description": "Compact lanes narrow where the eastern landing meets the main crossing. Local households store rescue lines and regularly inspect the approaches. East Rescue House gives the rope crews somewhere to collect gear before stepping onto the crossing. Keeping an approach clear here has consequences for a stranger bargaining across the chasm at Bridge Market. Anyone arriving with a load can help simply by waiting clear of the narrow passage.",
+      "description": "Compact lanes converge on the eastern landing of the main bridge. Local households inspect the approaches and keep rescue lines at East Rescue House. Carts must leave enough room for rope crews to reach the crossing.",
       "polygon": [
         [
           860,
@@ -576,7 +576,7 @@
     {
       "id": "granary-ledge",
       "name": "Granary Ledge",
-      "description": "Round stores sit above a secondary bridge. Grain arrives in smaller lots so the food reserves never depend on a single crossing. The Round Stores can be opened and inspected one at a time. Splitting stocks and deliveries takes more work than filling one great hall. It also means a problem at one door or one bridge need not put every household on the eastern shelves in the same predicament.",
+      "description": "Round grain stores stand above a secondary bridge. Supplies arrive in smaller lots, spreading deliveries across crossings and allowing individual buildings to be opened and inspected. This ledge helps feed the eastern households without sending every load through the main market.",
       "polygon": [
         [
           829,
@@ -619,7 +619,7 @@
     {
       "id": "ore-steps",
       "name": "Ore Steps",
-      "description": "Workyards turn around the main cart road near the cliff edge. Ore, timber and stone blocks can be shifted without going through the market. At Stone Haulers’ Yard carts turn before the next climb, and the material in a wagon determines how many hands can shift it. A traveler bringing a heavy piece to a craftworker can arrange that transfer here and spare both the wagon and the crowds at Centerbridge Exchange.",
+      "description": "Workyards surround the main cart road beside the cliff. Ore, timber and stone are sorted and transferred here before the climb to the workshops. Stone Haulers’ Yard is the place to arrange a suitable cart or crew for a heavy load.",
       "polygon": [
         [
           1288,
@@ -670,7 +670,7 @@
     {
       "id": "gateward-reserve",
       "name": "Gateward Reserve",
-      "description": "The southern stores sit just inside the city wall. Couriers and carters can supply the road without making the long climb up the east bank. South Bins can supply an arriving traveler as well as a relief party setting out. Food kept at the road end reaches people who might never make the climb to the inhabited shelves. A party provisioning for the frontier has reason to stop here before heading further into the city.",
+      "description": "Stores just inside the southern wall supply nearby valleys and the road. Couriers, workers and relief wagons can load at South Bins without climbing through the eastern streets. Travelers preparing to leave for the frontier can seek provisions here.",
       "polygon": [
         [
           940,
@@ -725,7 +725,7 @@
         180
       ],
       "category": "Government",
-      "description": "The great hall opens onto a stair broad enough for a clan's whole delegation to climb together. Inside, Kheldorn's crown hears household petitions and claims from the frontier. For displaced kin the important question may be who can shelter them now. For the same family an ancestral holding may still be worth defending. Coming up together lets a household put both needs before the crown in person.",
+      "description": "Kheldorn’s crown receives household delegations in the great hall above a broad stair. Frontier petitions concern exposed holdings, their defense and shelter for displaced kin.",
       "status": "design",
       "zone": "royal-shelf",
       "origin": "design",
@@ -743,7 +743,7 @@
         152
       ],
       "category": "Gate",
-      "description": "Guards can see both upper approaches from a gatehouse built into the rock. The gate stands where the upper road begins its descent toward a crossing. Someone coming from an outlying holding can ask about the nearer bridge while still on the high approach. Below, the market and facing bridgehead must keep space free for rescue traffic.",
+      "description": "A gatehouse cut into the rock overlooks both upper approaches. Guards can advise arriving travelers about the descent toward the nearest crossing.",
       "status": "design",
       "zone": "the-upper-watch",
       "origin": "design",
@@ -761,7 +761,7 @@
         352
       ],
       "category": "Community",
-      "description": "Neighborhood cooks borrow a shared hall when work parties come back from an inspection or rescue. Bridge work has an end that a whole street can recognize. Someone has to set out food for the people who carried the lines, and families who waited through a rescue want a place beside them. The return meal makes the ward a good place to ask after a work party.",
+      "description": "Neighborhood cooks use this shared hall for meals after bridge inspections and rescues. Families gather here to welcome returning crews and ask after people who worked with them.",
       "status": "design",
       "zone": "west-hearths",
       "origin": "design",
@@ -779,7 +779,7 @@
         459
       ],
       "category": "Market",
-      "description": "Traders gather in the circular open market where the central crossing meets the west-bank streets. A buyer arranging to meet a carrier can use the open circle as a landmark. The margins around it have to remain passable for rescue traffic. A bulky piece of ore or timber is much easier to handle at the sorting yards on the Ore Steps.",
+      "description": "Traders meet in a circular market at the western end of the central crossing. Its open center is a useful landmark; the surrounding passages must stay clear for rescue traffic.",
       "status": "design",
       "zone": "bridge-market",
       "origin": "design",
@@ -797,7 +797,7 @@
         586
       ],
       "category": "Craft",
-      "description": "Tools for checking bridge level, pier settlement and the soundness of retaining walls are sold and repaired here. A bridge crew can bring a doubtful instrument back to the same court that supplies the tools for its next inspection. When two measurements disagree, the condition of the level matters as much as the condition of the pier. Watching that comparison explains much of the city's confidence in its crossings.",
+      "description": "Masons sell and repair instruments for measuring bridge levels, pier settlement and retaining walls. Working crews bring their tools here for comparison and maintenance.",
       "status": "design",
       "zone": "masons-stair",
       "origin": "design",
@@ -815,7 +815,7 @@
         762
       ],
       "category": "Waterworks",
-      "description": "A stone basin set into the stair catches clean water before it reaches the drains. Lower Beck households have a common collection place at the broad turn in the stair. A traveler looking for water should stop at the basin itself. Farther down, the channels are already doing the different work of draining this low part of the shelf.",
+      "description": "A stone basin at a broad stair landing collects clean water for Lower Beck households. Use the basin itself; the channels farther down carry the neighborhood’s drainage.",
       "status": "design",
       "zone": "the-lower-beck",
       "origin": "design",
@@ -833,7 +833,7 @@
         866
       ],
       "category": "Lodging",
-      "description": "Kin and sworn neighbors share tables around this long hall near the gate. Traders and newly displaced relatives both pass through the Southroad Houses. A household that cannot reach its own hearth can look for kin or a sworn neighbor here before going farther uphill. For someone traveling alone, the nearby inns offer another way to find a room.",
+      "description": "Kin and sworn neighbors share tables in this long hall near the southern gate. Displaced households come here to look for relatives and temporary shelter; nearby inns also take travelers.",
       "status": "design",
       "zone": "southroad-houses",
       "origin": "design",
@@ -851,7 +851,7 @@
         104
       ],
       "category": "Clan hall",
-      "description": "Visitors enter through a series of small courts before reaching the main clan hall. This fortified household maintains watch and work crews of its own. A visitor must make introductions on the way in. An urgent matter concerning the eastern crossing may be taken up more readily at the East Rescue House below than carried through each of these clan courts.",
+      "description": "A fortified clan household receives visitors through several small courts. It maintains its own watch and work crews; urgent bridge rescue is organized at East Rescue House below.",
       "status": "design",
       "zone": "upper-clan-court",
       "origin": "design",
@@ -869,7 +869,7 @@
         340
       ],
       "category": "Temple",
-      "description": "The public hall gives thanks to Moradin and offers a place to remember those lost in the passes. Families from exposed holdings come to the terrace for news of relatives. A traveler with word of a party from the frontier can find people here for whom a single name matters. Thanksgiving for a safe return and remembrance of the dead have room under the same green roof.",
+      "description": "This public temple honors Moradin and remembers those lost in the passes. Families also gather here for news of frontier relatives and to give thanks for safe returns.",
       "status": "design",
       "zone": "moradin-s-terrace",
       "origin": "design",
@@ -887,7 +887,7 @@
         469
       ],
       "category": "Civic",
-      "description": "Rope crews can assemble and collect gear close to the main bridge. The short distance between the storage place and the eastern landing leaves crews less gear to carry through crowded lanes. Neighbors inspecting the approaches know what space a party with ropes will need. Leave the way from house to crossing clear when bringing a cart through Bridgeward.",
+      "description": "Rope crews store their gear beside the main bridge’s eastern landing. The short route to the crossing must remain clear when carts enter Bridgeward.",
       "status": "design",
       "zone": "bridgeward",
       "origin": "design",
@@ -905,7 +905,7 @@
         674
       ],
       "category": "Warehouse",
-      "description": "The squat storage buildings are individually opened and inspected to protect the mountain households' grain. A secondary bridge serves this ledge, and supplies arrive in smaller lots. Inspecting one building leaves the other reserves closed. A carrier bringing grain can therefore unload into the trade that keeps both banks fed without sending every sack through the main bridge market.",
+      "description": "Separate, squat buildings hold the eastern shelves’ grain. Deliveries use the secondary bridge, and each store can be inspected without opening the others.",
       "status": "design",
       "zone": "granary-ledge",
       "origin": "design",
@@ -923,7 +923,7 @@
         514
       ],
       "category": "Industry",
-      "description": "Carts turn between the sorting sheds and the road up to the higher workshops. Ore, timber and block stone each demand room to maneuver. The sheds give crews somewhere to sort them before committing a wagon to the climb. Ask about hands and a suitable cart here when a purchase is too heavy for the ordinary traffic at Centerbridge.",
+      "description": "Crews sort ore, timber and block stone between sheds beside the cart road. Heavy purchases can be transferred here to a wagon suited to the climb toward the workshops.",
       "status": "design",
       "zone": "ore-steps",
       "origin": "design",
@@ -941,7 +941,7 @@
         874
       ],
       "category": "Warehouse",
-      "description": "A line of guarded storehouses supplies relief wagons, travelers and workers from the near valleys. A party can load here beside the southern road before the climb up the eastern bank. That saves ordinary travelers time. For a relief wagon bound for an exposed holding, it also saves a heavy trip through the very bridge approaches that rescue crews need kept clear.",
+      "description": "Guarded storehouses by the southern road provision travelers, valley workers and relief wagons. Loads can leave directly without a trip through the upper city.",
       "status": "design",
       "zone": "gateward-reserve",
       "origin": "design",

@@ -1,21 +1,534 @@
 {
-  "summary": {"baseline": [4, 4, 4, 4, 4, 4, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#summary", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "7737e1f4cd63168d783e55a01e01f308e8746e020d6ed7af925e8ac9d94bc0cc", "review_note": "The route from croft and press to the commonwealth grain supply gives the assembly a concrete constituency."},
-  "district:assembly-close": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#district:assembly-close", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "2668df50a61b2720bfc135786c01b7093630185f0ccae70518ae308a105931af"},
-  "district:apple-press-end": {"baseline": [4, 4, 4, 4, 4, 4, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#district:apple-press-end", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "faf02ee0c88ef07ff08c76bca34b44cf39024d205ca8742a574ff6d450a48c1a"},
-  "district:grainhalls": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#district:grainhalls", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "5360a68bed9808043ffcdbdd9596331f9b889154f346df86543174901f8f9897"},
-  "district:market-ring": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#district:market-ring", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "c5327f34e742d927a5c21aded1bd05333fb543e5edb180532fac3f59db60f627"},
-  "district:west-oven-lanes": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#district:west-oven-lanes", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "e8e2a860a82ab0f830cf797b147927cab145db224c0456194f3be68ce0c265a2"},
-  "district:brookside": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 4, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#district:brookside", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "76bf3e433dc40021fd7fce622ea7e15de92efe186f2b7408a880c120cefaf7b5"},
-  "district:south-crofts": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#district:south-crofts", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "cefe4c1ea29d4349acea57c7fef0d78927b41f8732329cb1c4c1df6297399621"},
-  "district:beehedge": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#district:beehedge", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "0c76f6b8db61a3e8b1f28a345d757a29cafa2dac2a875ab3f6524852f9f56ad8"},
-  "location:commonwealth-assembly": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:commonwealth-assembly", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "13dda5a024231d023ed3e39dca602dcf1002497b75c98a0f724c1d4032d0a431"},
-  "location:petition-porch": {"baseline": [3, 2, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:petition-porch", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "a175992a97f8df1ad8bb6955dcb5b938481e9285fa96855f6c9f88b136762792"},
-  "location:upper-press-yard": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:upper-press-yard", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "a81306587ef55774a8a9138e2d52cc6db43642454562ac1c02912d079cc0bafd"},
-  "location:public-grain-court": {"baseline": [3, 2, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:public-grain-court", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "b65f0b74d707a8190b58a88284e0c4dfa67dcc2e14856afff791cc1b25ccfcc8"},
-  "location:winter-pantry": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:winter-pantry", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "4405b65f8c0c0cd54ee7763a835f001f4980574f314c98d05e78d82d3c281518", "review_note": "Winter stores supply a credible reason to seek the pantry independently of the covered grain court."},
-  "location:hearthwick-produce-market": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:hearthwick-produce-market", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "9d576a6287718a2bfbd4a8c3e4fb29d29223199a53642ff274dfb207ae34db1e"},
-  "location:cross-ovens-court": {"baseline": [4, 3, 3, 3, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:cross-ovens-court", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "358c074963e5cdbbfaea78d6b0cc27e54496580136b4d44be424179753ec28bb"},
-  "location:lower-footbridge": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:lower-footbridge", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "ce712e70035692d5c1c057c206cfd8cb349586af13f7bb32847ae6adacd01c6a"},
-  "location:blossom-common": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:blossom-common", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "dff19c386d050ad375bbf97a8100f07a2fb3bf09a95611abceb1966d44197b42"},
-  "location:common-bee-yard": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/hearthwick.json#location:common-bee-yard", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "82670c0028e5f33ff51d92291a330f333323e0802661781444b508107e23aac7"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#summary",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7737e1f4cd63168d783e55a01e01f308e8746e020d6ed7af925e8ac9d94bc0cc",
+    "sha256": "9b8a88a1be20fff550a66d69370bdb5e2fb6fdb8edee644b2bf53c8329d11576",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Hearthwick is the market and assembly town of the Honeymeads, a halfling commonwealth.",
+      "useful_detail": "A visitor can shop around Market Ring, find the beekeeper responsible for a particular row of hives, or attend the commonwealth’s public assembly.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:assembly-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#district:assembly-close",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2668df50a61b2720bfc135786c01b7093630185f0ccae70518ae308a105931af",
+    "sha256": "5e1f3b7b5c8add4780f3f294e00e3bac77ee3002a2ee7247abcc1c820a892112",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Orchard lanes converge on a timber assembly hall and its flanking houses.",
+      "useful_detail": "The covered porch gives visitors a place to find the relevant delegate before the hall fills.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "district:assembly-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:apple-press-end": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#district:apple-press-end",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "faf02ee0c88ef07ff08c76bca34b44cf39024d205ca8742a574ff6d450a48c1a",
+    "sha256": "f7815eccb013e3dd54aee2b47131ad8544ca99280595c8d743953af011c302d5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Orchards and sloping gardens supply the press yards below.",
+      "useful_detail": "Growers bring fruit to the vats for pressing and barreling, or sell it whole in Market Ring.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "district:apple-press-end",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:grainhalls": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#district:grainhalls",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5360a68bed9808043ffcdbdd9596331f9b889154f346df86543174901f8f9897",
+    "sha256": "258951d64733c528df0edf38c96cdfe266d76d742393672c5d6a95351b714f63",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Long storehouses face a cart court where buyers compare grain measures, purchase seed and arrange larger loads.",
+      "useful_detail": "These reserves are not all available for ordinary sale.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "district:grainhalls",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:market-ring": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#district:market-ring",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c5327f34e742d927a5c21aded1bd05333fb543e5edb180532fac3f59db60f627",
+    "sha256": "8fe8c64ee1d035ac1336dada208833cd2419ed5d18e0dbd508e6c29dc6bb6e86",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A circuit of produce stalls serves households arriving from the orchard lanes.",
+      "useful_detail": "Performers gather an audience in the spaces between stalls.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "district:market-ring",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:west-oven-lanes": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#district:west-oven-lanes",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e8e2a860a82ab0f830cf797b147927cab145db224c0456194f3be68ce0c265a2",
+    "sha256": "c040a254ae897e09a138dfb3fff3da64e2420dec04156a6b0afb71381ef27577",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bakers and other small trades share warm yards above the stream.",
+      "useful_detail": "After the loaves come out, neighbors bring covered dishes to use the remaining oven heat at Cross-Ovens Court.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "district:west-oven-lanes",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:brookside": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#district:brookside",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "76bf3e433dc40021fd7fce622ea7e15de92efe186f2b7408a880c120cefaf7b5",
+    "sha256": "88fd1676b9757c3d2923088f54d68de6c967bc09349bd4aee12062c442cc224f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Homes and kitchen gardens stand around the stream crossings.",
+      "useful_detail": "Clear banks and approaches keep both household errands and market deliveries moving.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "district:brookside",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:south-crofts": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#district:south-crofts",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "cefe4c1ea29d4349acea57c7fef0d78927b41f8732329cb1c4c1df6297399621",
+    "sha256": "01a9c359c82c5dfaf9c5d5fc8fd4b527a0e85402cd9ccc4c0431e25070e5aba3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Narrow street fronts open onto long strips of kitchen ground.",
+      "useful_detail": "Visitors and boundary-walking parties meet beneath the flowering trees at Blossom Common.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "district:south-crofts",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:beehedge": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#district:beehedge",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0c76f6b8db61a3e8b1f28a345d757a29cafa2dac2a875ab3f6524852f9f56ad8",
+    "sha256": "18dd85e99f23af65fc90ae162fe5ffd028ea92e5005fb30430dab6df3688bf46",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Household hives and kitchen gardens line the town’s outer hedges.",
+      "useful_detail": "Ask who tends a row before treating its hives as communal property.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "district:beehedge",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:commonwealth-assembly": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:commonwealth-assembly",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "13dda5a024231d023ed3e39dca602dcf1002497b75c98a0f724c1d4032d0a431",
+    "sha256": "604daa7da313d8d0b20406b7d716f28c0f699aaeefa4a12dc61e75afb1f8f100",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Representatives from Honeymeads villages meet in this timber hall above the market.",
+      "useful_detail": "Growers and carters wait in the forecourt to raise village concerns or hear the proceedings.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:commonwealth-assembly",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:petition-porch": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:petition-porch",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a175992a97f8df1ad8bb6955dcb5b938481e9285fa96855f6c9f88b136762792",
+    "sha256": "762caa0b35250a74aeb6dcf9443bbf299dd232c7e33f9cf15082727873ee5372",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A long roof shelters petitioners and village representatives outside the assembly.",
+      "useful_detail": "Neighbors use the waiting space to compare accounts of roads, hedges and shared access before a hearing.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:petition-porch",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:upper-press-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:upper-press-yard",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a81306587ef55774a8a9138e2d52cc6db43642454562ac1c02912d079cc0bafd",
+    "sha256": "73cfec93458cae580aa332b5e53d5dda03bab26889c78e591579322a88cfb9a4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Two round vats and a long shed provide space to press fruit, let the juice settle and fill barrels.",
+      "useful_detail": "Growers bring their orchard harvest down the slope to the yard.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:upper-press-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:public-grain-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:public-grain-court",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b65f0b74d707a8190b58a88284e0c4dfa67dcc2e14856afff791cc1b25ccfcc8",
+    "sha256": "53ad2a7090e545e43ec307c93d7cc9a03d557f8e4623f3491e6ea9b82314e752",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Wagons turn beneath a long shed while clerks and household buyers compare grain measures.",
+      "useful_detail": "This is the place to have a sack weighed or arrange a larger crop purchase.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:public-grain-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:winter-pantry": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:winter-pantry",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4405b65f8c0c0cd54ee7763a835f001f4980574f314c98d05e78d82d3c281518",
+    "sha256": "cb167d7f25725711b6eee0379cfecbc33921eef00dd4f6f92a657ddff4beae08",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Storage bays at the foot of the grain court hold dried produce pledged to households lacking winter stores.",
+      "useful_detail": "The stock supports those families until fresh food is available.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:winter-pantry",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:hearthwick-produce-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:hearthwick-produce-market",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9d576a6287718a2bfbd4a8c3e4fb29d29223199a53642ff274dfb207ae34db1e",
+    "sha256": "e30de305541c03edffefdec5fb43941a8addd0873e671949c8e43ca611dcad7e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Canvas-covered stalls form a circuit wide enough for baskets and handcarts.",
+      "useful_detail": "Growers sell orchard produce beside other household food, with bread arriving from the nearby oven lanes.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:hearthwick-produce-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:cross-ovens-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:cross-ovens-court",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "358c074963e5cdbbfaea78d6b0cc27e54496580136b4d44be424179753ec28bb",
+    "sha256": "cc02a85afe2cabbd640a3c3a65d91f15ec6ba31df0262a6a7a4d923f4536cf6f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bakers share ovens around this small court.",
+      "useful_detail": "Neighbors bring pies in their own dishes after the bread is drawn, making use of the remaining heat.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:cross-ovens-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:lower-footbridge": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:lower-footbridge",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ce712e70035692d5c1c057c206cfd8cb349586af13f7bb32847ae6adacd01c6a",
+    "sha256": "604d8980235a6222cff71c2b9c87cc6eac6125634e4c921e55e478112c19f416",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This low bridge carries foot traffic, washing and produce baskets between the houses and kitchen plots.",
+      "useful_detail": "The larger upstream crossing serves market carts.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:lower-footbridge",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:blossom-common": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:blossom-common",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "dff19c386d050ad375bbf97a8100f07a2fb3bf09a95611abceb1966d44197b42",
+    "sha256": "faaddb31506b604fd51929bc940d41f3e5a8045c17c5675601f66cb0314a779e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A circular path surrounds flowering trees on the common.",
+      "useful_detail": "Parties meet here before walking garden and field boundaries with the households concerned.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:blossom-common",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:common-bee-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/hearthwick.json#location:common-bee-yard",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "82670c0028e5f33ff51d92291a330f333323e0802661781444b508107e23aac7",
+    "sha256": "86685d96738a6709ee7d92a3d7f964e4976c3e8306e26aff5f09342820b60e38",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Rows of skeps stand in the sun below a sheltered hedge.",
+      "useful_detail": "Each row has a responsible household; the beekeepers can direct visitors to it and explain the shared access paths.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/hearthwick.json",
+      "entry": "location:common-bee-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/hearthwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  }
 }

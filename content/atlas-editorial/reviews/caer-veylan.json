@@ -1,36 +1,990 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#summary; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "de308ad47d6ff1d49bcaf9a1264b8dff703f5828201c4f89d71ac9cc3ee9e436"},
-  "district:caer-veylan-merchant-quarter": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:caer-veylan-merchant-quarter; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "68d15d72751f61fa32a2b8461295faf265e372df53e251944b332440ff4d698a"},
-  "district:freight-courts": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:freight-courts; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "686f04264eecf4a156df66d427593248efe5a67d04dcb2b9b20aea226990e022"},
-  "district:civic-square": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:civic-square; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "ca590eb1f5da09b0940e88f457e734c4b035553b40973f451f9273a3dfda2457"},
-  "district:arcade-streets": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:arcade-streets; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "5686771afa46e11857525b05c7ef4f2f91f9c8b5d18d16e34ae27acfc8e8d358"},
-  "district:garrison-ward": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:garrison-ward; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "47b88b3413c96260e96097eac41e85ec78848b4d46575f19da8d8f4d3e4fdd76"},
-  "district:orchard-close": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:orchard-close; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "41a2b7c6753181b69e86262cf56f3f1db397f6e2a959119b8c6207f44707894a"},
-  "district:old-tilers": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:old-tilers; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "5a7c16d8ff711fb37bcf01c88f87da6de85222fc283dbe180ecc50e41d34ce0b"},
-  "district:carter-s-rows": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:carter-s-rows; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "6e3678faa015889f71aa70d5d2f9f790d59ea2093a8712f03914e065aad2dd17"},
-  "district:the-long-lofts": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:the-long-lofts; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "7f9ce53b3ee0c558cad9f8c48b483737d02f543042fa2d79319d2084e9fea1c1"},
-  "district:inland-road": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:inland-road; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "e49976203e3db228e9fcdab0b89b4a53832cd7dacb5511c3074e1543f29126b1"},
-  "district:bakehouse-bank": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#district:bakehouse-bank; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "4ad41ebc76a4d5f8d81ec1527d2eb3b7e1570621f47424e80cf8dc5f2e85952a"},
-  "location:western-gate": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:western-gate; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "e7cf41c63af48552d61f2d6d2f8cc155f113d4fad41293a0b2d34d3cdf0a6eca"},
-  "location:the-copper-hearth": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:the-copper-hearth; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "908ced2fd308befbcf6a4b7f8434cd856112bc83cdaf5c8fbe4b787f2eb63ca8"},
-  "location:road-fold-luggage": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:road-fold-luggage; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "df4d25b40b5885a32f5945fda4de0418932eaf1d0d320aae76617a0fa7e99008"},
-  "location:long-pocket-leatherwork": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:long-pocket-leatherwork; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "2983053e0c2c4a58a170307e162a00cedb62309bcb174633f4c3062c5f6c242b"},
-  "location:stage-veil-cosmetics": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:stage-veil-cosmetics; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "3172e7eb65f3503e6aee75a83956f3a8c8980f394839b3b712b380fb4f144a42"},
-  "location:leaping-hart-jeweler": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:leaping-hart-jeweler; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "abdbbf2bcd52b41c5313dc25283c33af30ba03e2d0c01d8fcb28315fc6888b82"},
-  "location:bright-measure-assayer": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:bright-measure-assayer; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "d08a139552127a5a1da3ec4d97e7c171ed62736c650db29577b687cebc161288"},
-  "location:harrow-pike": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:harrow-pike; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "abf2a9673122f3531a6f6847a0607fa0bc53baebe8c7c77507510ea9ec84a54e"},
-  "location:freight-exchange": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:freight-exchange; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "bc47bc8d683000484efed6a420b8b7f84ef81d75c05cb8bebc5a127fdb530688"},
-  "location:civic-survey-stones": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:civic-survey-stones; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "74b196dfe702d8f6d53484044a3927854c9316a67edd84bfd4989e8b1c31fe9f"},
-  "location:petition-hall": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:petition-hall; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "aed9ceb8807c570ae8265f9d019b8809862ff48b505c5a8d03f0d28dd012602d"},
-  "location:artisan-and-performance-arcade": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:artisan-and-performance-arcade; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "f240a8509b55918feb86a6c3e96b3a707428bb3c8901a6213a598bae78ed2a14"},
-  "location:garrison-parade-ground": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:garrison-parade-ground; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "a43d3492a9c95a6554f2b7d1d1f8fb2597b09af33a1a8ff10fcbeaac35398456"},
-  "location:keld-household": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:keld-household; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "16241db81b42d861f0558252f0955b9541ee83f2d4d9950ce84f15f994bfb8be"},
-  "location:tilemakers-steps": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:tilemakers-steps; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "7463c6d23559c732de43f27d7bf0e3cda5144c220ac83b2d80ebc550edef9a3b"},
-  "location:three-axles-yard": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:three-axles-yard; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "ece8182d77c20b56419e7f129541eb504939bb01ed5d7ebacafcbfccc4f871ff"},
-  "location:the-cloth-loft": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:the-cloth-loft; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "3185e2e5438821dc3ffe5e2826366dfc21da50e4f024a9c5e5c8da9313ae580d"},
-  "location:inland-gate": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:inland-gate; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "127206837f9966a737acc4966bad4899972a4e7e99e15ef65002fd67994c9445"},
-  "location:oatcake-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:oatcake-court; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "ee95f51fb386a3ce13446ec0f0084a3b097c19257356257cb3a5a5ebce65a3c9"},
-  "location:world-caer-veylan-merchant-quarter": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:world-caer-veylan-merchant-quarter; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "a453201021fa4fb8ab60aa408d90fb15fba75a6124230b420b64fb35f5aae3ff"},
-  "location:world-long-cast-rodmaker": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:world-long-cast-rodmaker; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "9dc99034dc4571ce47aed186aa19a26d7f5062b738cddf27f9e9a4b5b426f504"},
-  "location:world-quickstep-goldsmith": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/caer-veylan.json#location:world-quickstep-goldsmith; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road", "sha256": "ecbbe2a336b61bbedc74b598997b7ba8ca3110d813b02010853b1a83a7588b67"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#summary; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "de308ad47d6ff1d49bcaf9a1264b8dff703f5828201c4f89d71ac9cc3ee9e436",
+    "sha256": "7bf89a893632e643aaac5dd696c19740f15070c2f85a299b68ede017cb54dcb9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Caer Veylan is a western Veyran road city between the Crownsunder approach and the inland carriage route to Eastwatch.",
+      "useful_detail": "Civic Square holds boundary stones from several administrations, while the garrison drills at a separate court open to spectators from the public side.",
+      "review_note": "Retains the border already crossed, road services and driver-specific convoy consent; removes a generic invitation to explore."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ],
+    "initial_review_status": "needs-correction"
+  },
+  "district:caer-veylan-merchant-quarter": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:caer-veylan-merchant-quarter; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "68d15d72751f61fa32a2b8461295faf265e372df53e251944b332440ff4d698a",
+    "sha256": "d0152992e27c42b62c5149a5fc342575ecf1a731459ce47992b6ef471dc82f38",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Inns, stables and repair shops serve travelers inside the western gate.",
+      "useful_detail": "This is the natural first stop after the road from Crownsunder.",
+      "review_note": "Names the inn, stables and specialist repair trades available after the western road."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:caer-veylan-merchant-quarter",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:freight-courts": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:freight-courts; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "686f04264eecf4a156df66d427593248efe5a67d04dcb2b9b20aea226990e022",
+    "sha256": "09e1006a448b8ce715df0e521bd6cc2889738e8b8284812494e24fe051ecccde",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carriers assemble teams and transfer consignments in Caer Veylan’s dispatch yards.",
+      "useful_detail": "A traveler seeking company must arrange it with the wagonmaster and expect to keep that convoy’s freight pace.",
+      "review_note": "Keeps public departure notices distinct from brokers and the wagonmaster's final agreement."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:freight-courts",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:civic-square": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:civic-square; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ca590eb1f5da09b0940e88f457e734c4b035553b40973f451f9273a3dfda2457",
+    "sha256": "365a09e0a480351a7f02027e5d4afa892d4be3d13d65512459a9e24cb69959a0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Public offices and Petition Hall face this central square.",
+      "useful_detail": "A group of old survey stones preserves boundary inscriptions from several administrations, available for visitors to examine beside the current offices.",
+      "review_note": "Explains civic hearings and the preserved survey inscriptions beside present offices."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:civic-square",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:arcade-streets": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:arcade-streets; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5686771afa46e11857525b05c7ef4f2f91f9c8b5d18d16e34ae27acfc8e8d358",
+    "sha256": "0fb9f0f727dc37caaeac3f900746ac4a803359e5663c193ff51c3c9bfe7b613e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Covered courts connect shops, craft benches, food stalls and performances between Civic Square and the northern houses.",
+      "useful_detail": "The public arcade is the district’s main gathering place.",
+      "review_note": "Identifies covered craft, food and performance courts as a public gathering area."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:arcade-streets",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:garrison-ward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:garrison-ward; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "47b88b3413c96260e96097eac41e85ec78848b4d46575f19da8d8f4d3e4fdd76",
+    "sha256": "f94c68fa7bca23d58f20fd984f510626fc33e00e70c1c0ebba2eddf09fd83ca3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Veyran soldiers occupy barracks inside the southeastern wall, with stables and service trades in the surrounding lanes.",
+      "useful_detail": "Spectators may watch from the public side of the parade ground.",
+      "review_note": "Retains the public drill viewing side while removing bureaucratic phrasing about conferred access."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:garrison-ward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ],
+    "initial_review_status": "needs-correction"
+  },
+  "district:orchard-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:orchard-close; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "41a2b7c6753181b69e86262cf56f3f1db397f6e2a959119b8c6207f44707894a",
+    "sha256": "e572461b5c816690db702d3509d37e56fcf5acb023a123d8fb137e320d13bdaf",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Detached homes and fruit-tree courts occupy the higher northeastern ground.",
+      "useful_detail": "The Keld household, where the party met the keeper of the identity register, is a private home here; ordinary civic inquiries belong at the offices below.",
+      "review_note": "Keeps the Keld connection as a private household, separate from general civic inquiries."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:orchard-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:old-tilers": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:old-tilers; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5a7c16d8ff711fb37bcf01c88f87da6de85222fc283dbe180ecc50e41d34ce0b",
+    "sha256": "201893351c62ef3e3bcf5f041df49889aaf8738c9cf3fa039defd94f0e49d8ad",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Roof-tile workshops crowd the northern slope beneath terraces rebuilt at different heights.",
+      "useful_detail": "Residents and builders can find the makers here among the houses their trade helps maintain.",
+      "review_note": "Connects tile drying and firing with the unevenly rebuilt terraces."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:old-tilers",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:carter-s-rows": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:carter-s-rows; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6e3678faa015889f71aa70d5d2f9f790d59ea2093a8712f03914e065aad2dd17",
+    "sha256": "e6cd4f433c4ee2985350fc86eabe677c05c4e277c6efd8cfe5f8226fdbf09da5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Teamsters and wheelwrights live around shared wells and courts near the western freight yards.",
+      "useful_detail": "Coaches coming in for repair share the narrow lanes with the families who work on them.",
+      "review_note": "Names wheelwrights, shared residential courts and space used by arriving repairs."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:carter-s-rows",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-long-lofts": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:the-long-lofts; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7f9ce53b3ee0c558cad9f8c48b483737d02f543042fa2d79319d2084e9fea1c1",
+    "sha256": "7a1126505da7eb7e2603828470d7637a671366e59083bad50b557ff6da43b566",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Workshops stand beneath loft homes along the south wall, with lodging for hired hands and paths to small kitchen plots.",
+      "useful_detail": "Trade and household work take place close together, leaving the ground lanes busy with both residents and buyers.",
+      "review_note": "Identifies workshops, loft homes and shared cloth-drying space above the market."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:the-long-lofts",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:inland-road": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:inland-road; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e49976203e3db228e9fcdab0b89b4a53832cd7dacb5511c3074e1543f29126b1",
+    "sha256": "69659fa30b715efbc77335d02a8f2f68e94c910eaaca4eac88d9d6dbd39ea5e4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stores and hostels line the eastbound approach between the city offices and Inland Gate.",
+      "useful_detail": "Those hoping to join a freight convoy should consult its drivers in Freight Courts before coming to the gate.",
+      "review_note": "Connects eastbound provisions with the Eastwatch road and prior convoy arrangements."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:inland-road",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:bakehouse-bank": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#district:bakehouse-bank; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4ad41ebc76a4d5f8d81ec1527d2eb3b7e1570621f47424e80cf8dc5f2e85952a",
+    "sha256": "0795256be7dfc6dfe365cb2e84a883fe335eacae3afa1987b7afe689b41ffc94",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Grain stores, bakehouses and small kitchens supply the neighborhoods below the civic courts.",
+      "useful_detail": "Teamsters waiting on freight buy provisions here alongside local households.",
+      "review_note": "Explains the kitchens and sheltered food sales used by residents and waiting teamsters."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "district:bakehouse-bank",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:western-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:western-gate; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e7cf41c63af48552d61f2d6d2f8cc155f113d4fad41293a0b2d34d3cdf0a6eca",
+    "sha256": "7693b73446ef697490ffb4f692329c12ad6f64d9db4dda0d4bb9cb4c37ed0d44",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The road from Crownsunder enters Caer Veylan here through cultivated outskirts.",
+      "useful_detail": "Inns, stables and repair shops lie just inside the city gate.",
+      "review_note": "Keeps the city gate distinct from the international border farther west."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:western-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-copper-hearth": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:the-copper-hearth; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "908ced2fd308befbcf6a4b7f8434cd856112bc83cdaf5c8fbe4b787f2eb63ca8",
+    "sha256": "9ea7c75f603c342e6d6931bdeafe442a8b706eb3ee9f6d3a2fecde8a88705463",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Hessa’s road inn offers meals, rooms, coach-yard space and stabling in the western merchant quarter.",
+      "useful_detail": "Travelers can rest here with their horses and conveyance nearby.",
+      "review_note": "Retains Hessa's meals, rooms, coach yard and stabling."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:the-copper-hearth",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:road-fold-luggage": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:road-fold-luggage; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "df4d25b40b5885a32f5945fda4de0418932eaf1d0d320aae76617a0fa7e99008",
+    "sha256": "68fafbb83eacd7b9ccd19fec4447eeb0cc454ee02d91b76244287e88352b3d38",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This merchant-quarter workshop repairs packs and road baggage.",
+      "useful_detail": "Travelers bring damaged bags here while their teams rest after the western approach.",
+      "review_note": "Defines the workshop's baggage-repair trade."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:road-fold-luggage",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:long-pocket-leatherwork": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:long-pocket-leatherwork; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2983053e0c2c4a58a170307e162a00cedb62309bcb174633f4c3062c5f6c242b",
+    "sha256": "fdadd314bbf95970f099003b895bbd6549758b339c48a77432a2b14de091eee5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The shop makes and repairs quivers, fitted travel cases and leather fittings.",
+      "useful_detail": "It serves travelers in the western merchant quarter who need smaller carrying gear put right.",
+      "review_note": "Distinguishes quivers and fitted leather cases from general road baggage."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:long-pocket-leatherwork",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:stage-veil-cosmetics": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:stage-veil-cosmetics; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3172e7eb65f3503e6aee75a83956f3a8c8980f394839b3b712b380fb4f144a42",
+    "sha256": "2575ee4b452740648c03394af031c783fbbc5fe9f14bc5e17566881559c857f2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Performers and stage hands buy makeup and pigments at this merchant-quarter counter.",
+      "useful_detail": "It supplies the materials used for appearances and performances around the city.",
+      "review_note": "Names stage makeup and pigments without inventing magical effects."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:stage-veil-cosmetics",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:leaping-hart-jeweler": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:leaping-hart-jeweler; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "abdbbf2bcd52b41c5313dc25283c33af30ba03e2d0c01d8fcb28315fc6888b82",
+    "sha256": "6de1c0da92f7bbfc67edf6a312d6da0b4d05655c468622ce4531eee0ff167e46",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This western merchant-quarter bench repairs rings, clasps and pendant settings.",
+      "useful_detail": "Travelers can bring loose fittings for attention before returning to the road.",
+      "review_note": "Keeps the jewelry repair bench's specific rings, clasps and settings."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:leaping-hart-jeweler",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:bright-measure-assayer": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:bright-measure-assayer; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d08a139552127a5a1da3ec4d97e7c171ed62736c650db29577b687cebc161288",
+    "sha256": "3652cc3941815e3277c3df9b6e380879823e8ccf05a977cdec0a402d49261f94",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bright Measure checks weights and purity and services survey instruments.",
+      "useful_detail": "Merchants and surveyors use the same counter to settle questions about their measures or equipment.",
+      "review_note": "Distinguishes assaying weights and purity from servicing survey equipment."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:bright-measure-assayer",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:harrow-pike": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:harrow-pike; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "abf2a9673122f3531a6f6847a0607fa0bc53baebe8c7c77507510ea9ec84a54e",
+    "sha256": "dc9b0124763a7fa2285ed961ffdbaa74af94ad46a082dd5e173979b67a7a9e6d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This private freight brokerage has its own dispatch yard.",
+      "useful_detail": "Future travel requires the relevant driver’s agreement.",
+      "review_note": "Preserves the specific Day 277 convoy permission rather than granting standing transport rights."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:harrow-pike",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:freight-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:freight-exchange; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bc47bc8d683000484efed6a420b8b7f84ef81d75c05cb8bebc5a127fdb530688",
+    "sha256": "391c3157bc601d0d3367fd2e4a30d674f0b278f422fb6dad2474adab5873c4b9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The public Freight Exchange posts eastbound departures and holds roadbooks for the inland route to Eastwatch.",
+      "useful_detail": "Notices identify traffic to ask about; the brokers and drivers arrange any accompanying travel.",
+      "review_note": "Keeps Cirren's Day 277 road note and the division between notices and actual travel arrangements."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:freight-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:civic-survey-stones": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:civic-survey-stones; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "74b196dfe702d8f6d53484044a3927854c9316a67edd84bfd4989e8b1c31fe9f",
+    "sha256": "d945b0be3ecaa50f7ab7010b12da2a7a200cbb2cd06ea4c280eee7c12f485a9f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Boundary stones from several administrations are displayed together off Civic Square.",
+      "useful_detail": "Mara copied examples during the party’s Day 277 visit.",
+      "review_note": "Retains Mara's Day 277 copying and the available comparative survey marks."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:civic-survey-stones",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:petition-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:petition-hall; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "aed9ceb8807c570ae8265f9d019b8809862ff48b505c5a8d03f0d28dd012602d",
+    "sha256": "1fa864d320b9c18e38a1226575ff89a9c4c79ec697c056f1a4cb0f944bbbf587",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "People seeking a hearing with Caer Veylan’s clerks wait on the benches in this public hall off Civic Square.",
+      "useful_detail": "It receives both neighborhood concerns and business brought in from the roads.",
+      "review_note": "Names the public waiting hall for both local and road-related inquiries."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:petition-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:artisan-and-performance-arcade": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:artisan-and-performance-arcade; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f240a8509b55918feb86a6c3e96b3a707428bb3c8901a6213a598bae78ed2a14",
+    "sha256": "5094f7c3b8cf2240a0483e047faf03010683652e475df8b3c3bbd778a48096df",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Craft benches, food stalls and performances share this covered public court.",
+      "useful_detail": "Visitors can watch work, buy a meal and stay for the entertainment among local customers.",
+      "review_note": "Identifies a covered court where visitors can watch crafts, eat and hear performances."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:artisan-and-performance-arcade",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:garrison-parade-ground": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:garrison-parade-ground; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a43d3492a9c95a6554f2b7d1d1f8fb2597b09af33a1a8ff10fcbeaac35398456",
+    "sha256": "b0ea32779a8aa8bc008af684a1645d3df8dceb267e11d394183caab62dde4dc8",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Veyran soldiers drill here while spectators watch from the public side.",
+      "useful_detail": "The viewing area is separate from the soldiers’ quarters.",
+      "review_note": "Retains Fenar's Day 277 visit and the public side separate from quarters."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:garrison-parade-ground",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:keld-household": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:keld-household; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "16241db81b42d861f0558252f0955b9541ee83f2d4d9950ce84f15f994bfb8be",
+    "sha256": "1ca328fe1cb88a1d297383e99ebf0a734d6f115e7fbd8bb0bf2bfeaa4d9986b0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This private home in Orchard Close is where the party met the keeper of the identity register.",
+      "useful_detail": "It is a household contact, rather than a public office for general register inquiries.",
+      "review_note": "Preserves the private Keld household contact rather than converting it into a public office."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:keld-household",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:tilemakers-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:tilemakers-steps; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7463c6d23559c732de43f27d7bf0e3cda5144c220ac83b2d80ebc550edef9a3b",
+    "sha256": "6920c27574519e1448a83fe75d03ecdb48ea58cafd97da52082eaef1351ce3bb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Tilemakers lay freshly formed roof tiles beneath shallow street awnings to dry before firing.",
+      "useful_detail": "The workshops stand among the terraced homes of Old Tilers.",
+      "review_note": "Explains fresh tile drying under awnings before firing."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:tilemakers-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:three-axles-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:three-axles-yard; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ece8182d77c20b56419e7f129541eb504939bb01ed5d7ebacafcbfccc4f871ff",
+    "sha256": "bbe2bfec2e6c2e226d78622acef18cd62e0c0feb74ff1979b46d28067d26dff4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Wheelwrights inspect damaged axles in this open court in Carter’s Rows.",
+      "useful_detail": "A driver can leave running gear here while arranging feed near the western gate.",
+      "review_note": "Defines wheelwright inspection of damaged running gear in the shared court."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:three-axles-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-cloth-loft": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:the-cloth-loft; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3185e2e5438821dc3ffe5e2826366dfc21da50e4f024a9c5e5c8da9313ae580d",
+    "sha256": "188014c3d9f060f354e5f2a94face91e53393cb0d552c23f3c5d1ac8d1102125",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Local weavers share covered space for drying cloth above a small market.",
+      "useful_detail": "Hanging fabric stays clear of the buyers and sellers using the ground below.",
+      "review_note": "Keeps cloth drying above the market and clear of trade below."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:the-cloth-loft",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:inland-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:inland-gate; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "127206837f9966a737acc4966bad4899972a4e7e99e15ef65002fd67994c9445",
+    "sha256": "568dc72cf7f90ac68c8c95ce3bdda481022d65288880df97e04e197c87b9d589",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Loaded coaches and wagons leave by this gate for the maintained carriage road east to Eastwatch.",
+      "useful_detail": "Stores and hostels line the approach inside the city.",
+      "review_note": "Identifies the eastern gate and maintained carriage route to Eastwatch."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:inland-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:oatcake-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:oatcake-court; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ee95f51fb386a3ce13446ec0f0084a3b097c19257356257cb3a5a5ebce65a3c9",
+    "sha256": "6159ecff0c6064d27af5b1ba3ccad6941a0f53a0d9c8de9bb812ff36c882f927",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bakehouse Bank kitchens sell road provisions from doors facing this sheltered yard.",
+      "useful_detail": "Teamsters waiting for freight can eat or buy food to carry away when their load is ready.",
+      "review_note": "Describes food from kitchen doors for departing or delayed teamsters."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:oatcake-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-caer-veylan-merchant-quarter": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:world-caer-veylan-merchant-quarter; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a453201021fa4fb8ab60aa408d90fb15fba75a6124230b420b64fb35f5aae3ff",
+    "sha256": "792c22f088ae08691e63b4521e69ffcdbd316f61f09dbfddeae56f976350290c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The western merchant quarter supplies horse feed, meals, stabling and road repairs.",
+      "useful_detail": "During the Day 276 visit, the party identified Hessa’s Copper Hearth and five specialist businesses here, covering baggage, leatherwork, stage supplies, jewelry and measuring equipment.",
+      "review_note": "Retains the Day 276 discovery of the inn and five distinct specialist businesses."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:world-caer-veylan-merchant-quarter",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-long-cast-rodmaker": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:world-long-cast-rodmaker; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9dc99034dc4571ce47aed186aa19a26d7f5062b738cddf27f9e9a4b5b426f504",
+    "sha256": "4404bf517532332c14d42697a453c51c96919e9bab6f86ffd6b48a7393c16490",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Long Cast Rodmaker sells walking poles and fishing rods in Caer Veylan.",
+      "useful_detail": "The party learned its name on Day 294; the street address remains unknown.",
+      "review_note": "Keeps the Day 294 business discovery and explicitly unknown address."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:world-long-cast-rodmaker",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:world-quickstep-goldsmith": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/caer-veylan.json#location:world-quickstep-goldsmith; world/politics/veyr-regional-security.md#tarnford–caer-veylan-trade-road",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ecbbe2a336b61bbedc74b598997b7ba8ca3110d813b02010853b1a83a7588b67",
+    "sha256": "a17056f95eaa38f1a902929bd188b37baaf9479799bb57a17b5d72a7637eae3e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Quickstep Goldsmith repairs fine rings and chains in Caer Veylan.",
+      "useful_detail": "The party learned the name on Day 294, but its address remains unrecorded.",
+      "review_note": "Keeps the Day 294 repair contact and explicitly unrecorded address."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/caer-veylan.json",
+      "entry": "location:world-quickstep-goldsmith",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  }
 }

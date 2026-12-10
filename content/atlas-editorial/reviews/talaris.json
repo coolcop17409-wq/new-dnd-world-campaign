@@ -1,29 +1,828 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#summary", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "84f39921f746d90f22808876049e75ba6c082db61ffc0f3ae45548585096865d", "review_note": "Court, open wharves, guarded naval basin and the remembrance custom provide clear bearings."},
-  "district:crown-heights": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:crown-heights", "world/politics/human-states.md"], "sha256": "18b0819e9958d45d7bb2dc1a6f40a1e34d0eb83e97aaae223af549b3082446b5"},
-  "district:laurel-terrace": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:laurel-terrace", "world/politics/human-states.md"], "sha256": "c30b304569a09686df4653ea95d52bf69dd6da0c3eb53de39c66cacd7e4c22ae"},
-  "district:northgate-lanes": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:northgate-lanes", "world/politics/human-states.md"], "sha256": "8612b784dd277a5442110a9b6d38277c0274fd274a4c0c04f8e54a4238d632f9"},
-  "district:scribes-ridges": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:scribes-ridges", "world/politics/human-states.md"], "sha256": "554f82b0436f9ac26255888980075d7cb93677c36d6784f5f9a3ae39e065f9a8"},
-  "district:shipowners-walk": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:shipowners-walk", "world/politics/human-states.md"], "sha256": "361b83d176e3e0470322c5f7bd38b7d021d675c71aad22571fe18b99afbb5935"},
-  "district:the-crescent-quays": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:the-crescent-quays", "world/politics/human-states.md"], "sha256": "d623a32a73f86a49f53b0ea5466192580aab53a6fde30607c85e96dfa9171f0e"},
-  "district:shipwrights-bank": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:shipwrights-bank", "world/politics/human-states.md"], "sha256": "bc9fb5ec213d215a350a74fd25a9c35f4a839f9ec4d062fe487ee15ff212a604"},
-  "district:lantern-steps": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:lantern-steps", "world/politics/human-states.md"], "sha256": "bf1501319e7607c7c4a9eeefdc28e800aeada325ce3d9f51c539096ccfbbfcdf"},
-  "district:sailcloth-ward": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:sailcloth-ward", "world/politics/human-states.md"], "sha256": "e2f67d753fd92d1454f3d551bf9f4ae00c5c97bb59124eaca551fce83d511d5d"},
-  "district:the-naval-basin": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:the-naval-basin", "world/politics/human-states.md"], "sha256": "1445a50c6b71442e39b54a77d21953dda218876c7a245a4819224ebbf1ee45e8"},
-  "district:the-outer-arsenal": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:the-outer-arsenal", "world/politics/human-states.md"], "sha256": "6fa0f7a48ba61041b8e015f30602995ea078972b68080a2feb72ce20249de77d"},
-  "district:the-windward-road": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#district:the-windward-road", "world/politics/human-states.md"], "sha256": "851698a272a9b529848a3172d6addaa2a2fc38984f3a5e1a21ff1d4f825fb983"},
-  "location:royal-court-of-talassar": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:royal-court-of-talassar", "world/politics/human-states.md", "content/city-maps/talaris.json#district:crown-heights"], "sha256": "aedf0a6465b9cfebe12dacdcdaa340e5e20cb6b14430c95e1f561f6ebf551afc"},
-  "location:royal-treasury": {"baseline": [4, 3, 3, 3, 2, 2, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:royal-treasury", "world/politics/human-states.md", "content/city-maps/talaris.json#district:crown-heights"], "sha256": "82ac1350ef1e808080503afba414f43751b0bc757bf3aea180e9e44401c3d8e4"},
-  "location:laurel-walk": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:laurel-walk", "world/politics/human-states.md", "content/city-maps/talaris.json#district:laurel-terrace"], "sha256": "c3ef6e3a7db2d7161a306e841dd6d2ca61c920ab1da254dc96ac3c3cd54e1502"},
-  "location:the-four-mules": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:the-four-mules", "world/politics/human-states.md", "content/city-maps/talaris.json#district:northgate-lanes"], "sha256": "aada7bccf07119e86b31ed88006cba9dd275ffa536adfe477f702f8729812804"},
-  "location:the-copyists-stair": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:the-copyists-stair", "world/politics/human-states.md", "content/city-maps/talaris.json#district:scribes-ridges"], "sha256": "1bbef638026670e98719b9827c6e8ab452b8cdc69006a5d9c2f94e6c001e79c7"},
-  "location:blue-slate-exchange": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:blue-slate-exchange", "world/politics/human-states.md", "content/city-maps/talaris.json#district:shipowners-walk"], "sha256": "285b3d3a3cf2760ab297a639a9dd734915be585ddf9669639f4343a676bd6a57"},
-  "location:royal-customs-house": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:royal-customs-house", "world/politics/human-states.md", "content/city-maps/talaris.json#district:the-crescent-quays"], "sha256": "59050bbd696c714d596f00b3ff3bce3aa3880d1a043976a67642a314c425b2e3"},
-  "location:hawser-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:hawser-court", "world/politics/human-states.md", "content/city-maps/talaris.json#district:shipwrights-bank"], "sha256": "03b4143e182709391359b85480ea875ce9a25b74263aa2e829762af499bd07c7"},
-  "location:the-unanswered-bell-steps": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:the-unanswered-bell-steps", "world/politics/human-states.md", "content/city-maps/talaris.json#district:lantern-steps"], "sha256": "381980e7007940f096595ff1434a3dbe533e4f513020f6845af04b34e2b47dde"},
-  "location:clothbuyers-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:clothbuyers-court", "world/politics/human-states.md", "content/city-maps/talaris.json#district:sailcloth-ward"], "sha256": "189f673fe9d749db412bee00002a9c8799c130736689b43584aca34aaa1d0935"},
-  "location:royal-dockyards": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:royal-dockyards", "world/politics/human-states.md", "content/city-maps/talaris.json#district:the-naval-basin"], "sha256": "6109b86f409ac8b0055e6fd83a9154eddc78640988bc9965efacc9b9908a9807"},
-  "location:west-basin-stores": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:west-basin-stores", "world/politics/human-states.md", "content/city-maps/talaris.json#district:the-naval-basin"], "sha256": "4aecec15eefe8d8615e76c907ab0ba9edbca775b8d527c7e09ea0d9b34d984b9"},
-  "location:capstan-yard": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:capstan-yard", "world/politics/human-states.md", "content/city-maps/talaris.json#district:the-outer-arsenal"], "sha256": "0ea49ea489ef2404882cc397bf0d14a7535ba7bcaa830579e94bf7b6935a5cb7"},
-  "location:the-provisioners-paddock": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/talaris.json#location:the-provisioners-paddock", "world/politics/human-states.md", "content/city-maps/talaris.json#district:the-windward-road"], "sha256": "33b15e3c8898815835d8a9d990497f95b7f7f62fe793f5126086384b95f96745"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#summary",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "84f39921f746d90f22808876049e75ba6c082db61ffc0f3ae45548585096865d",
+    "sha256": "e190824c1eab85460133c90551f61b02527c548f8098d50d055d79b05296d9be",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Talaris is Talassar’s royal capital on Arden and the principal harbor for equipping its fleet.",
+      "useful_detail": "For passage or work at sea, start with the offers at Blue Slate Exchange.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:crown-heights": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:crown-heights",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "18b0819e9958d45d7bb2dc1a6f40a1e34d0eb83e97aaae223af549b3082446b5",
+    "sha256": "d294df1ede95ac8b0bdce7c7136f5b21aad4fc8f502cab977e83d651c7e47d61",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The royal court, treasury and naval patrons occupy the heights above the port.",
+      "useful_detail": "Shipowners and port families come here over royal service, revenue and the fleet; the harbor’s masts remain visible below.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:crown-heights",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:laurel-terrace": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:laurel-terrace",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c30b304569a09686df4653ea95d52bf69dd6da0c3eb53de39c66cacd7e4c22ae",
+    "sha256": "10d906ea7d6e1d99f0c57a392b003731a395177004f579bf6e549acd81cc88ab",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Aristocratic homes and formal gardens cover the slope below the royal walls, giving way to narrow tenant lanes farther down.",
+      "useful_detail": "Introductions made among the influential households can help someone seeking a hearing at court.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:laurel-terrace",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:northgate-lanes": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:northgate-lanes",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8612b784dd277a5442110a9b6d38277c0274fd274a4c0c04f8e54a4238d632f9",
+    "sha256": "c4fede06752592e92a43b04a6939e6cdfca49b7eb20e7444ef889d9f6861f7c7",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Lodgings, stables and suppliers crowd the old gate approaches beneath the high city wall.",
+      "useful_detail": "At the Four Mules, drivers can water and unyoke a team clear of the road before heading toward the commercial quays or naval stores.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:northgate-lanes",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:scribes-ridges": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:scribes-ridges",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "554f82b0436f9ac26255888980075d7cb93677c36d6784f5f9a3ae39e065f9a8",
+    "sha256": "f89db1e168c5a90c23a28662b547a36083a3ea81b2bf6a59e1fbad7fd3ea7433",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Money changers, scriveners and clerks rent rooms on the stepped lanes between the waterfront and palace.",
+      "useful_detail": "Visitors can hire someone to prepare a letter and separately arrange its delivery downhill.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:scribes-ridges",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:shipowners-walk": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:shipowners-walk",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "361b83d176e3e0470322c5f7bd38b7d021d675c71aad22571fe18b99afbb5935",
+    "sha256": "a6e71b62aa96a02cacc5435cc965a1cea6e6b74dd0ebc00b6bcbe91d3edbb1ff",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shipowners and naval factors occupy stone courts behind the waterfront.",
+      "useful_detail": "The crown also draws on local ships and labor, so anyone joining a voyage should establish its service and term.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:shipowners-walk",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-crescent-quays": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:the-crescent-quays",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d623a32a73f86a49f53b0ea5466192580aab53a6fde30607c85e96dfa9171f0e",
+    "sha256": "ccbfa2a963b6007b533aa2686800e474bad19daa5e666da857ba015e5f44dc60",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Commercial wharves curve around the natural harbor.",
+      "useful_detail": "Merchants bring declarations to the landward side of the Royal Customs House while crews wait under its seaward arcade.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:the-crescent-quays",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:shipwrights-bank": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:shipwrights-bank",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bc9fb5ec213d215a350a74fd25a9c35f4a839f9ec4d062fe487ee15ff212a604",
+    "sha256": "ba4de9a8e78f085c193b30efbdab6c63e8913de8b046ee4b99e384489b700d5a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Timber yards and shipwrights’ homes share the bank below the palace.",
+      "useful_detail": "At Hawser Court, visitors can seek the lines and rigging needed for a major repair.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:shipwrights-bank",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:lantern-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:lantern-steps",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bf1501319e7607c7c4a9eeefdc28e800aeada325ce3d9f51c539096ccfbbfcdf",
+    "sha256": "c58bba8be1954892d8d4420e3b43ca6198da55a8ef50209c2211f95b453a7067",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Inexpensive boarding rooms and sailors’ homes crowd the southwest wall.",
+      "useful_detail": "Families gather at the Unanswered Bell Steps to remember missing crews, whether or not a lost relative has been declared dead.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:lantern-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:sailcloth-ward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:sailcloth-ward",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e2f67d753fd92d1454f3d551bf9f4ae00c5c97bb59124eaca551fce83d511d5d",
+    "sha256": "7d2595fbd29c414b81a1a714577e0fc06deab8a10af04343a65bb6653303d28e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Weavers, suppliers and households in naval service fill the eastern neighborhoods.",
+      "useful_detail": "The work supports both local households and the royal ships waiting in the guarded basin.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:sailcloth-ward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-naval-basin": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:the-naval-basin",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1445a50c6b71442e39b54a77d21953dda218876c7a245a4819224ebbf1ee45e8",
+    "sha256": "1f74b98794ea0d67d05d34b7c9d6f76b360ee25819e996707260d03e9eb7be13",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The crown equips its fleet at restricted quays and broad sheds behind a narrow guarded entrance.",
+      "useful_detail": "Ordinary commercial passage is arranged at the open waterfront outside this naval establishment.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:the-naval-basin",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-outer-arsenal": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:the-outer-arsenal",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6fa0f7a48ba61041b8e015f30602995ea078972b68080a2feb72ce20249de77d",
+    "sha256": "4ed8fd033b0490a1f2285b7faddb03f3a7efa0513230a73ad7a2c0343cf0886f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Heavy stores and support workshops occupy the eastern seaward headland.",
+      "useful_detail": "Access roads run inland of the exposed breakwater.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:the-outer-arsenal",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-windward-road": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#district:the-windward-road",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "851698a272a9b529848a3172d6addaa2a2fc38984f3a5e1a21ff1d4f825fb983",
+    "sha256": "310a0ba1a42ea46055e4d39e13373f4891ad227227d1551cbd370404bb8c55b8",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Walled streets link the inland farms to the royal basin.",
+      "useful_detail": "Drovers move animals through the Provisioners’ Paddock early, leaving room for the long timber loads that follow toward the dockyards.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "district:the-windward-road",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:royal-court-of-talassar": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:royal-court-of-talassar",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:crown-heights"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "aedf0a6465b9cfebe12dacdcdaa340e5e20cb6b14430c95e1f561f6ebf551afc",
+    "sha256": "973c600c687d6593cf59689bdd11c7836fa430635589b7b3760742182077218b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The sovereign receives audiences in this limestone compound above the harbor.",
+      "useful_detail": "Talassar’s treaty with the independent Charter Coast governs compensation and naval concessions.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:royal-court-of-talassar",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "initial_review_status": "needs-correction"
+  },
+  "location:royal-treasury": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:royal-treasury",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:crown-heights"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "82ac1350ef1e808080503afba414f43751b0bc757bf3aea180e9e44401c3d8e4",
+    "sha256": "0cbffe9c335a061672908d597a29ff26806a07749054cd81cf43548b52de94d3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The royal treasury occupies a guarded inner range beside the court.",
+      "useful_detail": "Port revenues and the cost of maintaining Talassar’s fleet bring financial business here; an audience at court does not itself authorize a payment.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:royal-treasury",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:laurel-walk": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:laurel-walk",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:laurel-terrace"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c3ef6e3a7db2d7161a306e841dd6d2ca61c920ab1da254dc96ac3c3cd54e1502",
+    "sha256": "13844a20e9efa79607e3fc60890f8d36d604a3730b594ac954492ffceb60bba9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Petitioners wait for audiences along this broad path through the gardens below the royal walls.",
+      "useful_detail": "It passes the homes of influential households who may provide an introduction.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:laurel-walk",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-four-mules": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:the-four-mules",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:northgate-lanes"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "aada7bccf07119e86b31ed88006cba9dd275ffa536adfe477f702f8729812804",
+    "sha256": "9e07bc2fb1e4028782a7e6e260b5989d8a9657ce4159c2d349484adbba69e562",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This inn’s large yard lets road travelers water and unyoke whole teams clear of Northgate’s traffic.",
+      "useful_detail": "Drivers rest the animals while merchants arrange deliveries into town.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:the-four-mules",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-copyists-stair": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:the-copyists-stair",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:scribes-ridges"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1bbef638026670e98719b9827c6e8ab452b8cdc69006a5d9c2f94e6c001e79c7",
+    "sha256": "ad98fce62afe3792d8fd7070f8c23b2b48d10b619ac76e8f6dc4d7f2c6b9086c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Copyists rent sheltered desks along this stair between port and palace.",
+      "useful_detail": "They prepare letters for customers and carry finished dispatches downhill for an additional fee.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:the-copyists-stair",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:blue-slate-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:blue-slate-exchange",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:shipowners-walk"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "285b3d3a3cf2760ab297a639a9dd734915be585ddf9669639f4343a676bd6a57",
+    "sha256": "090ae8b5d78dfa9a9480039901b67d41475fd4d2e74ef29247cc4418e311e378",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shipowners post offers of freight space beside an inn where masters sign crews.",
+      "useful_detail": "Travelers can ask about passage, cargo space or work on a specific voyage.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:blue-slate-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:royal-customs-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:royal-customs-house",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:the-crescent-quays"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "59050bbd696c714d596f00b3ff3bce3aa3880d1a043976a67642a314c425b2e3",
+    "sha256": "9912132d76ba5dd862f2201f18e2404c777e86da9f452a71b21c42f0603456db",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Clerks take cargo declarations on the landward side of this waterfront building.",
+      "useful_detail": "Crews wait beneath the seaward arcade, close to the goods and public scales.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:royal-customs-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:hawser-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:hawser-court",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:shipwrights-bank"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "03b4143e182709391359b85480ea875ce9a25b74263aa2e829762af499bd07c7",
+    "sha256": "a7dacad1ae39b0b8378cc28427cbb1fd94be88783efcc5fda345206af0208ead",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Riggers stretch, twist and inspect heavy ship’s rope in this long yard.",
+      "useful_detail": "Owners arranging major repairs come here for the warps used to haul and secure their vessels.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:hawser-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-unanswered-bell-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:the-unanswered-bell-steps",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:lantern-steps"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "381980e7007940f096595ff1434a3dbe533e4f513020f6845af04b34e2b47dde",
+    "sha256": "fcee9cd694c384ece92fbed3b36b92a035c53d181b4a9394b771b35f5c17aa0a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Families gather on these steps for the annual remembrance of missing ships and crews.",
+      "useful_detail": "The Unanswered Bell custom allows a name to be spoken even when the person has never been declared dead.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:the-unanswered-bell-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:clothbuyers-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:clothbuyers-court",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:sailcloth-ward"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "189f673fe9d749db412bee00002a9c8799c130736689b43584aca34aaa1d0935",
+    "sha256": "763530a074ac9935b6f0c5570079a7b641b669238cb037838b33966d9fd511cf",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Sailcloth is unfolded here for inspection in daylight before sealed lots are sent to fleet stores.",
+      "useful_detail": "Weavers and buyers can examine flaws while the full panels remain visible.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:clothbuyers-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:royal-dockyards": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:royal-dockyards",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:the-naval-basin"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6109b86f409ac8b0055e6fd83a9154eddc78640988bc9965efacc9b9908a9807",
+    "sha256": "d1714ce3f25b8d6365834c6a75ceb124cc64795f8fcecd771125d5f284a155c6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The crown outfits naval vessels in long sheds at the head of the guarded basin.",
+      "useful_detail": "Private shipowners seeking commercial hull repairs use Shipwrights’ Bank.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:royal-dockyards",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:west-basin-stores": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:west-basin-stores",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:the-naval-basin"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4aecec15eefe8d8615e76c907ab0ba9edbca775b8d527c7e09ea0d9b34d984b9",
+    "sha256": "5801cfb058b42bedaebcdbaa15cedfb10350c7771ae39e84894ce9506d046053",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "These naval stores have a landward entrance for carts and a separate door facing the water.",
+      "useful_detail": "Supplies pass through to ships being fitted out in the restricted basin.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:west-basin-stores",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:capstan-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:capstan-yard",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:the-outer-arsenal"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0ea49ea489ef2404882cc397bf0d14a7535ba7bcaa830579e94bf7b6935a5cb7",
+    "sha256": "5fc157441ab9e9defe6e238bf4b954709ef273d59f71d105b96dd20254299bba",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Mechanics build and repair the wooden hauling gear used to move naval hulls and heavy cargo.",
+      "useful_detail": "Hawser Court supplies the long lines used with it.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:capstan-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-provisioners-paddock": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/talaris.json#location:the-provisioners-paddock",
+      "world/politics/human-states.md",
+      "content/city-maps/talaris.json#district:the-windward-road"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "33b15e3c8898815835d8a9d990497f95b7f7f62fe793f5126086384b95f96745",
+    "sha256": "37442f899123564ebd36d5c7115a6e33922a20150355ae2258fb20c42d8956a8",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Drovers bring meat animals through this staging yard at first light.",
+      "useful_detail": "Clearing them early leaves the approach free for long loads of ship timber.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains Talassar’s monarchy, public court approach, river/road trades and the Charter Coast’s independence. Treaty language describes compensation and naval concessions without inventing exact financial or constitutional limits."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/talaris.json",
+      "entry": "location:the-provisioners-paddock",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  }
 }

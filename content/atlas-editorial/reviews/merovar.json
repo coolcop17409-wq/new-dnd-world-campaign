@@ -1,27 +1,702 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#summary", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "e2ac6c1112bdcd139e27ca87e83d7034025498f6c60087763b444041b2d3a0d2", "review_note": "The two basins and the overseas court give a merchant, sailor and petitioner distinct routes."},
-  "district:saltwind-steps": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:saltwind-steps", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "2aaacb11923179b03565d12f0e785da0e64ee80ee71fe75622ceb8c7ef9a808b"},
-  "district:the-enclosed-court": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:the-enclosed-court", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "9ca92cbfcb8c001e400615c3dad44a8e21f06a1c51f9f661c3b13cb42c7d9547"},
-  "district:the-high-road": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:the-high-road", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "fcb9babae6f987bee1770d9b8a3a37d99c60986776b009a73f162b7b248e80e2"},
-  "district:crown-terrace": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:crown-terrace", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "0cce998cc179bfd98cc8ef41bad806ed5e226a28588af05411c1f97e7c38565e"},
-  "district:east-garden-houses": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:east-garden-houses", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "8209ec55a3409c7166f098094cba402ddaf705705caede20bb41e57cd0e67ccc"},
-  "district:the-scale-streets": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:the-scale-streets", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "4ff3a60e90ca937075c4c4b92acb267a546ce604c44bcb73a87e843a12f8dc73"},
-  "district:the-lastlight-quays": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:the-lastlight-quays", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "cb1d47538af1597b049a5217f34fa83ce7861cef117bdaebe3060e4c0038cde6"},
-  "district:chandlers-rise": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:chandlers-rise", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "82013613e71025bc0d0f3e9264bea2ca7c7a76f247abd4d9fcdda50c1519356e"},
-  "district:west-breakwater-ward": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:west-breakwater-ward", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "60dc8c11d3886f395f5e76a59eb3da24a28eb1bdf1339755bf612578d2beaeef"},
-  "district:two-harbor-point": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:two-harbor-point", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "5519955428a4a108022a27d1f75a6763e0496830db9a30e0af066829966cfc03"},
-  "district:cliffship-yards": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:cliffship-yards", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "f94262ebb6ada523bb53693bbecc71b0725d8a7a46a60477677989f3d5375814"},
-  "district:pierward": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#district:pierward", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "14a772e73b25f72a83bfce13b0577fcc24a4c343b684ad9cd08f849d01215b5a"},
-  "location:the-saltwind-ovens": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:the-saltwind-ovens", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "484d7844e87d8eafbf4181b2e23c43d4bae81a7f961bed7ede2a6312d05f6b7a"},
-  "location:the-cypress-countinghouse": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:the-cypress-countinghouse", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "2d9180befc9eda11213503e17c1ff2fdc3d321ed467201e775d67baf4f785337"},
-  "location:inland-factors-rooms": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:inland-factors-rooms", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "5a8db091adf5ceb73cb81e40dc37278c7e075851dd4f53f102a38e91ce875dc4"},
-  "location:the-crown-receiver-s-terrace": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:the-crown-receiver-s-terrace", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "beef9df42dc1661037cc61c0b874baf0b5e8a52fe9dfd9418f30fd2648554464"},
-  "location:windward-hospitality-court": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:windward-hospitality-court", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "6c711938ad5fbe105e3eeaeae51222e0447124886ae15ee660e8dfa22adaa15a"},
-  "location:the-stamped-weights": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:the-stamped-weights", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "75f15b479ab5d95da6d7bbae785d39c1a4c13bb6746306b76d4a28b1b5015a8f"},
-  "location:convoy-berth-exchange": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:convoy-berth-exchange", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "a77c283daa39d8932d31e0a71e34148d73561a89bcc68c283756e14d54dc61db", "review_note": "The Lastlight crossing makes the passenger-versus-freight choice specific."},
-  "location:the-spliced-eye": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:the-spliced-eye", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "a8dda6afe8a2f6df7aaf4e92f0648537b200fae1eb4f5b3cefdc24abe9681cee"},
-  "location:whitecap-stores": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:whitecap-stores", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "7c5ff474edd11c25bf7461ef0a90166bf43969a83d793c738c96c69089f6d59b"},
-  "location:the-two-harbor-signal-house": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:the-two-harbor-signal-house", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "c111f0fabe8c56fff2329cfae906ad544d5405ed803606502cd28e1b7f928178"},
-  "location:the-great-mould-loft": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:the-great-mould-loft", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "2748ece45ef2f75385deb07b17307f01e17893e768a0f29efb7cb145491286a2"},
-  "location:the-open-mess": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/merovar.json#location:the-open-mess", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "789191bae75bfa58c2edf12b3c26392785f0d571c820dba29c951e17c7fc51a3"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#summary",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e2ac6c1112bdcd139e27ca87e83d7034025498f6c60087763b444041b2d3a0d2",
+    "sha256": "f92c1324511121f3b3b70ec592dd2a0fbc3a2c5cbaea7dcaee5de13f1ecfc461",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Merovar is Talassar’s leading Namarra port, facing the sea crossing to Lastlight.",
+      "useful_detail": "At the Open Mess, shipwrights and mariners from several ports share stew and news, making the inn a useful place to hear about a prospective voyage.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:saltwind-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:saltwind-steps",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2aaacb11923179b03565d12f0e785da0e64ee80ee71fe75622ceb8c7ef9a808b",
+    "sha256": "5f403735428b71a1aca6781b2a394c59c177ff2e1d49dce12b7ab34f18656fa3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shipwrights and sailmakers live in close rows of houses climbing the western wall.",
+      "useful_detail": "Joined bakeries send fresh loaves and sea biscuit downhill in handcarts, supplying crews ashore and ships preparing to leave.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:saltwind-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-enclosed-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:the-enclosed-court",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9ca92cbfcb8c001e400615c3dad44a8e21f06a1c51f9f661c3b13cb42c7d9547",
+    "sha256": "b72ed8bfa3fbe4a97c5af3331e1b550c230424bdb8953f377413b100a488aa3e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A prosperous trading household occupies the walled court above the western basin.",
+      "useful_detail": "The bulk cargo remains under cover while brokers inspect samples and negotiate.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:the-enclosed-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-high-road": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:the-high-road",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "fcb9babae6f987bee1770d9b8a3a37d99c60986776b009a73f162b7b248e80e2",
+    "sha256": "48167b1bfa1c3193a978ebdfa4eca089eca70749a34b0a3d4943a8c63d7ea0ed",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shops and lodging houses line the northern gate road before it divides toward the two basins.",
+      "useful_detail": "It is a practical stopping point before taking a loaded wagon downhill.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:the-high-road",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:crown-terrace": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:crown-terrace",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0cce998cc179bfd98cc8ef41bad806ed5e226a28588af05411c1f97e7c38565e",
+    "sha256": "a28d7cc6d24b293fe3edd888b4e1e8768e251f5948cb2274d7d895342c9f953d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The Talassari crown’s officers receive merchants and carriers among terraced gardens above the harbor.",
+      "useful_detail": "Local reception here does not guarantee an audience or decision overseas.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:crown-terrace",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:east-garden-houses": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:east-garden-houses",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8209ec55a3409c7166f098094cba402ddaf705705caede20bb41e57cd0e67ccc",
+    "sha256": "ac78d72ef32d8e6a332d9400550b1976cac26eb3377546bb16742d7e885e4be0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Merchant families occupy elevated compounds overlooking the harbor.",
+      "useful_detail": "The neighborhood provides a quieter setting for discussing passage than the crowded quays below.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:east-garden-houses",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-scale-streets": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:the-scale-streets",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4ff3a60e90ca937075c4c4b92acb267a546ce604c44bcb73a87e843a12f8dc73",
+    "sha256": "a0af1770839301cacead5c682fb49adcf7c231ec1451d31e4b23c0b682144771",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Brokers, weighers and public notaries work in short commercial blocks between the road and the quays.",
+      "useful_detail": "Shop doors open directly onto busy freight streets.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:the-scale-streets",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-lastlight-quays": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:the-lastlight-quays",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "cb1d47538af1597b049a5217f34fa83ce7861cef117bdaebe3060e4c0038cde6",
+    "sha256": "657a95c5fd1d7d294b10cbcbaa43c75aed79efa9ac649928edcd0fa69b02a090",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Deep-loaded trading vessels use the western basin for the crossing to Lastlight.",
+      "useful_detail": "Carriers keep the quay approaches open for loads being taken aboard.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:the-lastlight-quays",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:chandlers-rise": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:chandlers-rise",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "82013613e71025bc0d0f3e9264bea2ca7c7a76f247abd4d9fcdda50c1519356e",
+    "sha256": "3397aeaaca1d3e431b7e4f39b543743b69c66fbe05aacbda9c8f486eb92405c3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shops between the western wall and the water sell rope, sailcloth, baskets and hot food.",
+      "useful_detail": "Riggers at the Spliced Eye dry and repair lines, keeping supplies close to the boats that need them.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:chandlers-rise",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:west-breakwater-ward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:west-breakwater-ward",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "60dc8c11d3886f395f5e76a59eb3da24a28eb1bdf1339755bf612578d2beaeef",
+    "sha256": "e79a26ccda2bebdc79b97c4d8fbbd84501387e4dcb7f197d10547822b8baeae4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "An inhabited spur shelters the western basin.",
+      "useful_detail": "Raised thresholds at Whitecap Stores protect grain and hemp from spray and water thrown over the wall.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:west-breakwater-ward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:two-harbor-point": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:two-harbor-point",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5519955428a4a108022a27d1f75a6763e0496830db9a30e0af066829966cfc03",
+    "sha256": "44bc41848df0616d6466ff2dcfae0c2ceb6ed28258b154f2620be3e32b0d62e6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The central headland separates the trading harbor from the eastern shipyards.",
+      "useful_detail": "Pilots use those messages to learn which side needs a boat without waiting for a messenger to circle the waterfront.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:two-harbor-point",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:cliffship-yards": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:cliffship-yards",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f94262ebb6ada523bb53693bbecc71b0725d8a7a46a60477677989f3d5375814",
+    "sha256": "d875ca6277e318301867c8f4258294fa24b5c215b99f08516beebf6264096e52",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Boat sheds and stone-backed building yards descend the eastern cliff.",
+      "useful_detail": "Planks are then lowered toward the slips, linking dry workshop floors to the water below.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:cliffship-yards",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:pierward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#district:pierward",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "14a772e73b25f72a83bfce13b0577fcc24a4c343b684ad9cd08f849d01215b5a",
+    "sha256": "68cccdf303bbc0c83716c275e843bb2e29d322de5e1b068696dca3ca9013c4ab",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bakers, coopers and traders occupy the last level ground between the gardens and eastern basin.",
+      "useful_detail": "The Open Mess serves shipwrights and sailors at common tables, offering news from the yards and visiting ports.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "district:pierward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-saltwind-ovens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:the-saltwind-ovens",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "484d7844e87d8eafbf4181b2e23c43d4bae81a7f961bed7ede2a6312d05f6b7a",
+    "sha256": "5436986960b5210a82c4a701e751cb3e1fe3d2256bdd07f71c7da4546391424b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Three joined bakeries supply fresh loaves for crews ashore and biscuit for sea voyages.",
+      "useful_detail": "Slatted handcarts carry the bread down the steep lanes to the waterfront.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:the-saltwind-ovens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-cypress-countinghouse": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:the-cypress-countinghouse",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2d9180befc9eda11213503e17c1ff2fdc3d321ed467201e775d67baf4f785337",
+    "sha256": "509f8ece614ee803e8212fba60e6e540f6a1d61fa9fa77ad244b94cd60f6aa81",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Brokers meet in a shaded counting room while porters bring sealed samples from nearby stores.",
+      "useful_detail": "Buyers can inspect a cargo sample without moving the whole consignment into the private court.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:the-cypress-countinghouse",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:inland-factors-rooms": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:inland-factors-rooms",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5a8db091adf5ceb73cb81e40dc37278c7e075851dd4f53f102a38e91ce875dc4",
+    "sha256": "77bc7b8d45760339fd252c8e3b307ef4ec7f821dc61a05c46e8360048542061b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carriers can book a bed, rent a locked stall and arrange onward delivery near the northern gate.",
+      "useful_detail": "The rooms serve travelers before their loads descend to either harbor.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:inland-factors-rooms",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-crown-receiver-s-terrace": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:the-crown-receiver-s-terrace",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "beef9df42dc1661037cc61c0b874baf0b5e8a52fe9dfd9418f30fd2648554464",
+    "sha256": "98dea5e7ac511e173a3f1800a3779c738b50a9f6bca2134363b5664fbf9c462d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Talassari officers receive merchants, carriers, petitions and reports in this shaded outer court.",
+      "useful_detail": "Business for the royal court continues onward to Arden by sea.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:the-crown-receiver-s-terrace",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:windward-hospitality-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:windward-hospitality-court",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6c711938ad5fbe105e3eeaeae51222e0447124886ae15ee660e8dfa22adaa15a",
+    "sha256": "f77ca7e836a839e2f2a2dd7107b89757c0ee77d0dc62db95ee4ad6dc9d7b8391",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Overseas guests are received in a garden court with shaded rooms for families awaiting passage.",
+      "useful_detail": "Captains can meet travelers here before they bring their baggage to the quays.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:windward-hospitality-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-stamped-weights": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:the-stamped-weights",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "75f15b479ab5d95da6d7bbae785d39c1a4c13bb6746306b76d4a28b1b5015a8f",
+    "sha256": "7da9493406ce0aa34b17368e251d34a5ae3b59def9a581cdbf5304e50c81dbd4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Public test weights are kept in this covered yard beside traders’ scales.",
+      "useful_detail": "Buyers can check a doubtful measure before agreeing to a cargo purchase.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:the-stamped-weights",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:convoy-berth-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:convoy-berth-exchange",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a77c283daa39d8932d31e0a71e34148d73561a89bcc68c283756e14d54dc61db",
+    "sha256": "07987c3a523895a3f65edb7563be9edbfbe341f5a12145edd4154081eceec2a5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Pilots and factors arrange the crossing from Merovar to Lastlight.",
+      "useful_detail": "Travelers can inquire about passenger space alongside the freight and provisions being booked aboard.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:convoy-berth-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-spliced-eye": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:the-spliced-eye",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a8dda6afe8a2f6df7aaf4e92f0648537b200fae1eb4f5b3cefdc24abe9681cee",
+    "sha256": "bb3437f9aae847081805c632c63797132a96bc3a8f960d2debf6e6702cbf4db1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Riggers repair and splice rope beneath an open-sided loft.",
+      "useful_detail": "Long lines are laid out to dry, allowing crews to inspect worn or doubtful sections before taking them back aboard.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:the-spliced-eye",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:whitecap-stores": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:whitecap-stores",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7c5ff474edd11c25bf7461ef0a90166bf43969a83d793c738c96c69089f6d59b",
+    "sha256": "ea51d6899e1ad5aa21e64327a1dee5611bd43cb4a659e88e3692587b318959e7",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Raised thresholds protect stores of grain and hemp from water thrown over the breakwater.",
+      "useful_detail": "Carriers collect goods from the sheltered, landward side of the warehouses.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:whitecap-stores",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-two-harbor-signal-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:the-two-harbor-signal-house",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c111f0fabe8c56fff2329cfae906ad544d5405ed803606502cd28e1b7f928178",
+    "sha256": "4ca5a41a55e61d73ed52d36d01a31c62768980f461475a8f06c91dd8fee8b31a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Lookouts relay messages to boats in both basins from the central headland.",
+      "useful_detail": "The position lets them direct pilots toward the trading quays or the eastern yards.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:the-two-harbor-signal-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-great-mould-loft": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:the-great-mould-loft",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2748ece45ef2f75385deb07b17307f01e17893e768a0f29efb7cb145491286a2",
+    "sha256": "91b9d37af3a9764fb2ae8e18daa8c291a99100ca58385d80ad5bb487c4848546",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shipwrights draw full-sized hull curves on a long floor above the tide.",
+      "useful_detail": "Timber is fitted to those patterns before planks are lowered to the slips below.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:the-great-mould-loft",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-open-mess": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/merovar.json#location:the-open-mess",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "789191bae75bfa58c2edf12b3c26392785f0d571c820dba29c951e17c7fc51a3",
+    "sha256": "59d1c4547c0bc726a410d25c177d6315573f22d8909d28fef3c25cbb9f17a933",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "An inn yard serves stew at long tables shared by shipwrights and mariners from several ports.",
+      "useful_detail": "Travelers come for a meal and news of ships, crews and passages.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/merovar.json",
+      "entry": "location:the-open-mess",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/merovar.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  }
 }

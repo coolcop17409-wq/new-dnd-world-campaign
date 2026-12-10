@@ -5,7 +5,7 @@
   "state": "Charter Coast",
   "region": "Namarra",
   "parent_world_name": "Selwick",
-  "summary": "Selwick is a self-governing port of the Charter Coast on Namarra. The shape of the harbor tells part of its political history. A shallow boat can still slip between the rocks at Old Hook and empty a small catch almost at the fish stalls. At the Four Piers, cargoes from overseas arrive beside long banks of warehouses, with enough traffic to keep a weighhouse and a quarter of dockworkers busy. Those whose families worked the new quays have a claim on the city's prosperity even when they have less of a voice in its councils than the great trading households.\n\nSelwick sends representatives to the Assembly of Harbors in Veyport. As trade grows, its delegates want more say in common decisions and more money for naval protection. The older ports in Arden have founding privileges to defend. A householder can put a harbor grievance to a delegate at the Petition Pavement before it goes overseas. To hear what a lost ship means on the home shore, a visitor need only go inland from the piers to the Crew Share House, where families and surviving mariners settle an absent shipmate’s share.",
+  "summary": "Selwick is a self-governing Charter Coast port on Namarra. Shallow boats still land catches between the rocks of Old Hook, while overseas cargo fills the broad quays and warehouses of the Four Piers. Weighhouses, sample courts and freight yards link the harbor to the farms inland.\n\nThe local council sends representatives to the Assembly of Harbors in Veyport. Growing Namarra ports seek greater influence and naval protection, while older Arden ports defend their founding privileges. Selwick’s trading households and influential guilds also hold more political power than many of the crews and dockworkers who sustain the harbor. Residents can bring concerns to delegates on the Petition Pavement.\n\nA traveler can seek small-boat traffic at Old Hook, compare cargo samples in the Arcades, or arrange an inland team near Oxcart Gate. In Lantern Streets, mariners meet the families of lost shipmates at the Crew Share House to settle the agreed absent share. The neighborhood carries the human costs of voyages alongside their commercial rewards.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "old-hook",
       "name": "Old Hook",
-      "description": "The first wharves follow the ragged line of the shore. Small coastal boats still take advantage of its sheltered corners to unload near the fish stalls. The Hook Steps have landings at several heights, which makes this a useful shore for a boat that must go out again on a changing tide. It is also a shorter path from the catch to a household supper than the overseas warehouses.",
+      "description": "Selwick’s earliest wharves follow a ragged, sheltered shoreline. Small coastal boats unload close to fish stalls, using steps at different heights as the tide changes. The old harbor remains useful for catches and short coastal work despite the larger cargo piers farther east.",
       "polygon": [
         [
           146,
@@ -89,7 +89,7 @@
     {
       "id": "lightkeepers-rise",
       "name": "Lightkeepers’ Rise",
-      "description": "Small houses climb the seaward approach to an enclosed institutional quarter. Couriers can move quickly between the old harbor and council hill. Pilot families keep their signal gear under shelter above the shore. A messenger carrying word from the old wharves to the council can find people here who have seen the approach from a boat as well as from the rise.",
+      "description": "Pilot families live on the seaward slope between the old harbor and council hill. Flags and ropes dry in a sheltered court, and couriers carry news along the climb. It is a place to find people familiar with the approach from the water.",
       "polygon": [
         [
           407,
@@ -136,7 +136,7 @@
     {
       "id": "founders-lane",
       "name": "Founders’ Lane",
-      "description": "Tightly curved streets mark the older merchant settlement. Stores change hands, but their narrow entrances still follow the first cart tracks. A buyer with a disputed delivery can bring a measure to the Brass Scale before closing a deal. That old public check remains useful even to a merchant whose other business has moved to the broad quays of the Four Piers.",
+      "description": "Curving streets and narrow store entrances follow the first merchant cart tracks. The old Brass Scale still provides tested public weights for disputed deliveries. Merchants use these lanes for smaller dealings even as bulk freight moves through the Four Piers.",
       "polygon": [
         [
           486,
@@ -191,7 +191,7 @@
     {
       "id": "the-council-close",
       "name": "The Council Close",
-      "description": "The local council meets among open courts and arcades. Merchants can address a local officeholder here before a larger issue goes to Veyport. On the Petition Pavement people from the quays can speak where a local delegate can hear them. Whether their concern belongs to the city or must go on to the Assembly of Harbors changes how long they might have to wait for an answer.",
+      "description": "Open courts and arcades surround Selwick’s council hall. Crews, merchants and householders address local delegates on the Petition Pavement. The council handles city business; common naval spending and representation go onward to the Assembly of Harbors in Veyport.",
       "polygon": [
         [
           786,
@@ -246,7 +246,7 @@
     {
       "id": "orchard-wall",
       "name": "Orchard Wall",
-      "description": "Merchant houses and walled fruit gardens occupy the quieter stretch below the north wall. Their streets connect directly to the council quarter. The shared carriage turnout at the Three Orchard Houses suits a visiting factor carrying samples or correspondence. A household living here can receive a trader in the garden, then make the short journey to the offices governing the harbor.",
+      "description": "Merchant homes and walled fruit gardens occupy quieter streets below the north wall. Their entrances connect directly to the council quarter. Visiting factors use the shared carriage turnout at the Three Orchard Houses, where adjoining properties still belong to separate households.",
       "polygon": [
         [
           1027,
@@ -293,7 +293,7 @@
     {
       "id": "new-merchants-gardens",
       "name": "New Merchants’ Gardens",
-      "description": "Regular streets and landscaped squares give wealthy families room to expand. The workshops that supply these houses lie a few turns farther east. Bellflower Court gives a visitor shelter at the point of arrival. For the workers bringing fittings and timber from the east, the useful measure of a fine new house is whether its order will fit through that covered entrance.",
+      "description": "Regular streets and planted squares surround expanding wealthy households. Guests arrive under the covered passage at Bellflower Court. Workshops farther east supply the furnishings and building materials for these homes.",
       "polygon": [
         [
           1111,
@@ -344,7 +344,7 @@
     {
       "id": "the-four-piers",
       "name": "The Four Piers",
-      "description": "Long quays take overseas cargo straight into matching banks of warehouses. Traffic moves inland through a few heavily used junctions. A load weighed beside one pier can still sit behind a dray from the next at the exit. Inland teams wait at Oxcart Gate for a berth runner so that the limited space between warehouse and quay goes to freight already moving.",
+      "description": "Long overseas quays face matching rows of warehouses. Cargo passes through busy junctions on its way inland, with scales and tally desks beside the piers. Drays wait at Oxcart Gate until berth runners call them forward, keeping the unloading space usable.",
       "polygon": [
         [
           351,
@@ -455,7 +455,7 @@
     {
       "id": "the-arcades",
       "name": "The Arcades",
-      "description": "Warehouses give way to trade courts where cargoes can be seen and sampled in person. Rented rooms look down on the traffic. A broker can lay out cloth beside grain or oil in the Sample Arcade. It lets a potential buyer inspect a small sample in daylight before taking on the expense of moving a whole consignment out of the nearby stores.",
+      "description": "Trade courts connect the harbor warehouses with rented brokers’ rooms. At the Sample Arcade, buyers compare cloth, grain and oil beneath a colonnade. Samples let a merchant inspect a consignment before arranging its removal from the stores.",
       "polygon": [
         [
           527,
@@ -514,7 +514,7 @@
     {
       "id": "lantern-streets",
       "name": "Lantern Streets",
-      "description": "Dense residential blocks house the hands who built the new quays and keep them running. Inland squares provide a little daylight and a public pump. The public pump and the Crew Share House give these crowded streets places for things too large for a family room. Here a lost voyage means more than missing freight. Someone in the houses inland of the wharves may be waiting for the crew's absent share.",
+      "description": "Dockworkers and the families who built the new quays live in dense blocks inland of the harbor. Small squares provide daylight and a public pump. The Crew Share House brings mariners together with dependents of shipmates lost at sea.",
       "polygon": [
         [
           609,
@@ -581,7 +581,7 @@
     {
       "id": "oxcart-gate",
       "name": "Oxcart Gate",
-      "description": "Freight sheds line the southern approach from the farms. Drays park inland of the quays until a berth runner fetches them. A farm carter can take on another team here and still be within reach when the berth is ready. Holding the drays on the landward side leaves the already crowded junctions at the Four Piers open for loads coming off a ship.",
+      "description": "Freight sheds and teamsters’ yards line the southern road from the farms. Drays wait here for berth runners, and carriers can stable animals or hire another team. This keeps extra carts and livestock out of the crowded quay junctions.",
       "polygon": [
         [
           517,
@@ -632,7 +632,7 @@
     {
       "id": "the-makers-wall",
       "name": "The Makers’ Wall",
-      "description": "The outer workshops serve outgoing ships and the farms behind the city. Larger roofs mark broad work floors, timber stores and shared yards. In the Spar Court a long piece of timber can be seasoned and straightened without blocking a street. A ship’s master and an inland farmer both have reason to know the outer yards, even though they carry the finished work in opposite directions.",
+      "description": "Timber stores, workshops and shared yards serve ships and the farms behind Selwick. Carpenters use long protected work floors for pieces that will not fit in the inner streets. At the Spar Court, smaller masts are seasoned and trimmed before being moved to the harbor.",
       "polygon": [
         [
           1134,
@@ -691,7 +691,7 @@
         261
       ],
       "category": "Landing",
-      "description": "Low steps give shallow boats a place to land at different states of the tide. On a falling tide a boat can come alongside a lower step and still put its catch within reach of the stalls. The shape of this landing explains why small working craft continue to use the old hook after the big cargoes have moved east.",
+      "description": "Steps at several heights let shallow boats land as the tide rises or falls. Fishing crews can unload close to the old harbor’s stalls.",
       "status": "design",
       "zone": "old-hook",
       "origin": "design",
@@ -709,7 +709,7 @@
         131
       ],
       "category": "Navigation",
-      "description": "Pilot families keep signal gear in a sheltered court where damp flags and ropes can dry. A soaked signal flag is poor gear to put away for the next watch. A pilot preparing to take a boat back out can find families drying and mending what they will need within reach of both the old harbor and the couriers on the hill.",
+      "description": "Pilot families dry and mend flags, ropes and signal gear in this sheltered court. The site lies between the old harbor and the courier route up to council hill.",
       "status": "design",
       "zone": "lightkeepers-rise",
       "origin": "design",
@@ -727,7 +727,7 @@
         366
       ],
       "category": "Commerce",
-      "description": "A public set of tested weights serves merchants who need a second measure before closing a deal. A trader can have a weight checked publicly before goods and payment go their separate ways. At the Four Piers traders are trying to clear the next load, but here in the old lanes someone can stop over one disputed measure.",
+      "description": "Tested public weights let traders check a disputed measure before completing a sale. The scale serves the older merchant lanes near the harbor.",
       "status": "design",
       "zone": "founders-lane",
       "origin": "design",
@@ -745,7 +745,7 @@
         305
       ],
       "category": "Government",
-      "description": "The Council of Selwick governs the member port and sends representatives to the Assembly of Harbors at Veyport. Local harbor business can be heard here. Questions about naval contributions or representation among the ports must travel farther, even when the crews most affected are waiting outside the door.",
+      "description": "Selwick’s council governs the port and sends representatives to the Assembly of Harbors at Veyport. It receives local harbor business and concerns to be raised among the member ports.",
       "status": "established",
       "zone": "the-council-close",
       "origin": "existing",
@@ -763,7 +763,7 @@
         387
       ],
       "category": "Civic",
-      "description": "Public business spills from the hall into a paved square where delegates can hear crews and householders. A household without a private audience can still make its case in the hearing of a delegate arriving at the hall. For a dockworker with a grievance, this public stretch of paving offers different company from the merchant gardens a short walk away.",
+      "description": "Crews and householders address delegates in the paved square outside the council hall. The public space provides access to officeholders without a private household invitation.",
       "status": "design",
       "zone": "the-council-close",
       "origin": "design",
@@ -781,7 +781,7 @@
         156
       ],
       "category": "Estate",
-      "description": "Three courtyard houses share a garden wall and a carriage turnout wide enough for visiting factors. What looks from the street like one garden serves three distinct households. A caller with an invitation does well to ask for the host by name before going through a courtyard door.",
+      "description": "Three merchant courtyard houses share a garden wall and broad carriage turnout. Visiting factors should name their host, since the adjoining courts belong to separate households.",
       "status": "design",
       "zone": "orchard-wall",
       "origin": "design",
@@ -799,7 +799,7 @@
         348
       ],
       "category": "Estate",
-      "description": "The estate courtyard opens under a covered passage so guests can alight in shelter. A captain or factor coming off the quays can be received here without bringing the whole dockside party into the house. The sheltered passage is also where the city's less visible trade in fittings and household deliveries meets the formal garden.",
+      "description": "A covered passage shelters guests arriving at this estate courtyard. Captains and factors are received here before entering the household.",
       "status": "design",
       "zone": "new-merchants-gardens",
       "origin": "design",
@@ -817,7 +817,7 @@
         637
       ],
       "category": "Warehouse",
-      "description": "A covered scale and a row of tally desks let merchants clear goods while the next vessel is unloading. For a driver called forward from Oxcart Gate, an empty place at the pier is only part of the job. The desks can tell the driver which consignment is ready for the road.",
+      "description": "A covered scale and tally desks handle cargo beside the overseas quays. Called-forward drivers can confirm which consignment is ready for inland carriage.",
       "status": "design",
       "zone": "the-four-piers",
       "origin": "design",
@@ -835,7 +835,7 @@
         492
       ],
       "category": "Commerce",
-      "description": "Brokers set out folded cloth, graded grain and stoppered oil jars beneath the colonnade. A buyer can feel the cloth, look at the grain and inspect an oil sample within one colonnade. It is a useful first stop for somebody comparing firms who would otherwise have to visit several warehouses with a porter at every door.",
+      "description": "Brokers display folded cloth, graded grain and stoppered oil jars beneath a colonnade. Buyers compare samples here before committing to a larger consignment.",
       "status": "design",
       "zone": "the-arcades",
       "origin": "design",
@@ -853,7 +853,7 @@
         671
       ],
       "category": "Guildhall",
-      "description": "The Crew Share House is where mariners meet the dependents of someone lost at sea to arrange the agreed absent share. A voyage whose cargo has long since passed through the weighhouse can still have unfinished business on this street. The custom makes the surviving crew answerable to people ashore who never signed on themselves.",
+      "description": "Surviving mariners meet the dependents of lost shipmates here to arrange the agreed absent share. The house serves families in the residential streets behind the piers.",
       "status": "design",
       "zone": "lantern-streets",
       "origin": "design",
@@ -871,7 +871,7 @@
         804
       ],
       "category": "Caravanserai",
-      "description": "A freighter can hire a second team or stable an animal while cargo is being weighed. A driver with a tired animal can take it out of the traces here while the merchant waits for a weight from the quay. The second team is useful on the inland road, and hiring it here saves taking extra animals through the dock junctions.",
+      "description": "Freighters hire extra teams or stable tired animals while harbor cargo is weighed. The yard keeps spare animals off the crowded quay approaches.",
       "status": "design",
       "zone": "oxcart-gate",
       "origin": "design",
@@ -889,7 +889,7 @@
         730
       ],
       "category": "Workshop",
-      "description": "Carpenters season and trim smaller masts in a long, open yard protected by the wall. The wall gives carpenters a protected length of open ground on which to turn a spar. A master seeking a smaller mast can inspect the timber at full length before arranging the awkward trip from the Makers’ Wall down to the harbor.",
+      "description": "Carpenters season and trim smaller masts in a long yard sheltered by the outer wall. Buyers can inspect timber at full length before arranging its journey to the harbor.",
       "status": "design",
       "zone": "the-makers-wall",
       "origin": "design",

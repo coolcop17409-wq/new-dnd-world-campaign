@@ -1,29 +1,745 @@
 {
-  "summary": {"baseline": [4, 4, 4, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#summary", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "367fcb201dce0cec544a81ccf07104e66c80689eacf952c6ec99953e424b5318", "review_note": "Frontier skirmishes are distinguished from events within the chasm capital."},
-  "district:royal-shelf": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:royal-shelf", "world/politics/dwarves-accord.md"], "sha256": "38a5417129677cc2aab5dcd7a6fb22f0c7c87f8775fac13fc9a40684993a28d1"},
-  "district:the-upper-watch": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:the-upper-watch", "world/politics/dwarves-accord.md"], "sha256": "3109f3d47ec7f0f141eb4357af370b5d0ec64f62b6459b1d8c1bc72e1030e5d5"},
-  "district:west-hearths": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:west-hearths", "world/politics/dwarves-accord.md"], "sha256": "3ce1c1a65e9715fd6743727b604f95767596c0e28c5bb02be6a39a3c04974624"},
-  "district:bridge-market": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:bridge-market", "world/politics/dwarves-accord.md"], "sha256": "00863f4cea11e1696f5e0f972351bab7f70ef884332e789b99aa015ee09ea22d"},
-  "district:masons-stair": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:masons-stair", "world/politics/dwarves-accord.md"], "sha256": "4a780fe102c8990f0cb79f0c0d678ca6637cb7322f6234835212bdad0e616a44"},
-  "district:the-lower-beck": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:the-lower-beck", "world/politics/dwarves-accord.md"], "sha256": "9609a237a03527c40d7a118e7c344505ba7e149fcf3332476fa9e3f30e7386cb", "review_note": "The widened landing now gives the district a function distinct from the Blue Basin collection point."},
-  "district:southroad-houses": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:southroad-houses", "world/politics/dwarves-accord.md"], "sha256": "b3a5f77ccf37cf289a7566e2404bd24e2cd734bdf3ed2c1db0ff3ff52ce8b274"},
-  "district:upper-clan-court": {"baseline": [4, 4, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:upper-clan-court", "world/politics/dwarves-accord.md"], "sha256": "3ebf92cfbd10c0e98481dc010738d4f009938aa6181a87cc252fc72329eb9007"},
-  "district:moradin-s-terrace": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:moradin-s-terrace", "world/politics/dwarves-accord.md"], "sha256": "792b2670866e3bc1f289243706546ea6979e0dd12da95eec91e5850c4b94f185"},
-  "district:bridgeward": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:bridgeward", "world/politics/dwarves-accord.md"], "sha256": "bafbbca94f1125bc95ba0ef99e2253c618810f38f4b80db1fd8ceb607517151c"},
-  "district:granary-ledge": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:granary-ledge", "world/politics/dwarves-accord.md"], "sha256": "1a70b14340c6dd8099cdbe976fa0ddb09eb34b06378980177441d311995f9022"},
-  "district:ore-steps": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:ore-steps", "world/politics/dwarves-accord.md"], "sha256": "6c8eecf39bd82bab4de2473cd89564456fb383200e8d0e2544ff850dc0574433"},
-  "district:gateward-reserve": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#district:gateward-reserve", "world/politics/dwarves-accord.md"], "sha256": "97a57d66621393d5d819018921b5af6377e49adefc643420e60e952d9c8883b9"},
-  "location:hall-of-the-stone-crown": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:hall-of-the-stone-crown", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:royal-shelf"], "sha256": "f8ecee55bdadf9dee4f1d002ccd470c867a9205a794813799bccbd7f20935d1b"},
-  "location:high-watch-gate": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:high-watch-gate", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:the-upper-watch"], "sha256": "8bb8866ce8f5ec0c2e80bfc47a88d8574e61917a2a3530a8afb4fc6f7c502cb1"},
-  "location:the-return-hall": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:the-return-hall", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:west-hearths"], "sha256": "21e54ce31381d52c63fb02b9d67b4bc71d0aff5089fbd7ec595bcf2f79c3efce"},
-  "location:centerbridge-exchange": {"baseline": [4, 4, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:centerbridge-exchange", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:bridge-market"], "sha256": "7b9bb9de3c907c040e9ca9e403211364614fa2718706ef1478fa568185d74b01"},
-  "location:levelmakers-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:levelmakers-court", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:masons-stair"], "sha256": "dd8c641044062bbde0bc94afeb84886e5f047426bd78056ca73682438bc6c1e1"},
-  "location:blue-basin": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:blue-basin", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:the-lower-beck"], "sha256": "138b39cbf4875901545dca97b1230aa164f5f04651dd46f34841d0815e398b66"},
-  "location:roadkin-hall": {"baseline": [4, 4, 3, 3, 3, 3, 4, 5], "final": [5, 5, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:roadkin-hall", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:southroad-houses"], "sha256": "bfe40b1f7896c3b141f762ebf3dcd21a23614b6f88addbead844fcedeb7b779a"},
-  "location:upper-hold-hall": {"baseline": [4, 3, 2, 3, 2, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:upper-hold-hall", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:upper-clan-court"], "sha256": "308f02f748810231ec8858a1cd35af080ce2593c67b143764d3fc430b9492c67"},
-  "location:temple-of-the-bridgewardens": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:temple-of-the-bridgewardens", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:moradin-s-terrace"], "sha256": "7b2a520f63571b1c8aab428ec999a31094269314f95769211a59ff17bfc1784a"},
-  "location:east-rescue-house": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:east-rescue-house", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:bridgeward"], "sha256": "930d3508fad64b73b29ecfbded4e96c230539a9d2be38153718f3236bc490862"},
-  "location:the-round-stores": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:the-round-stores", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:granary-ledge"], "sha256": "06fbf1f36335387fcceba85d14dd06e30bcf0115e340cd10fe1aeb4edb5701b0"},
-  "location:stone-haulers-yard": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:stone-haulers-yard", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:ore-steps"], "sha256": "da509bddd9905814234995a3571852040b04202eae7696aa631c7ae5c1a1a186"},
-  "location:south-bins": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/harrowdelve.json#location:south-bins", "world/politics/dwarves-accord.md", "content/city-maps/harrowdelve.json#district:gateward-reserve"], "sha256": "98148b14e7cc7781c55207977ea33dea276199923ea524082cf0d85b264e5f91"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#summary",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "367fcb201dce0cec544a81ccf07104e66c80689eacf952c6ec99953e424b5318",
+    "sha256": "d049abd2b7bdde1d3780710f7f3a6d9d25e520a1e57ae51e56bb4936ec9a6f7f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Harrowdelve is the royal capital of the shield dwarven kingdom of Kheldorn, built on opposing shelves of a chasm in the Ironspine.",
+      "useful_detail": "Travelers can find trade at Centerbridge Exchange, arrange heavy hauling at Stone Haulers’ Yard, or provision for the road at the southern stores.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:royal-shelf": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:royal-shelf",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "38a5417129677cc2aab5dcd7a6fb22f0c7c87f8775fac13fc9a40684993a28d1",
+    "sha256": "2d305c1a86ec42497bccc84a731f590e66b978b078110e4d1ffe93373f18fdf9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The royal hall stands high above the older western settlement.",
+      "useful_detail": "Delegations approach together, though family members may disagree about whether to return home or remain in the capital.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:royal-shelf",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-upper-watch": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:the-upper-watch",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3109f3d47ec7f0f141eb4357af370b5d0ec64f62b6459b1d8c1bc72e1030e5d5",
+    "sha256": "b9eb26952c0d65f9c7af372e3a0036828237b84e69c44dcf231656406ec8b54f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Fortified houses and watch posts guard the upper approach to the chasm.",
+      "useful_detail": "Travelers can ask about the approaches before bringing laden animals down into the city.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:the-upper-watch",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:west-hearths": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:west-hearths",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3ce1c1a65e9715fd6743727b604f95767596c0e28c5bb02be6a39a3c04974624",
+    "sha256": "fe97f294c5928728858757458483d509bc4aba4c78a6ffd5f5a353427b8ef1ac",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Families live in tight streets and sheltered courts below the high halls.",
+      "useful_detail": "Meals can spread into the lanes, bringing workers together with the relatives who waited for them.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:west-hearths",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:bridge-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:bridge-market",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "00863f4cea11e1696f5e0f972351bab7f70ef884332e789b99aa015ee09ea22d",
+    "sha256": "ccdc7a51201010b65d1e39c4a844b53739205ed4385ae58c847c2a18a77a3b36",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A sunken market surrounds the western end of the main bridge.",
+      "useful_detail": "It is a convenient meeting place for buyers and carriers; bulky ore and timber belong at the freight yards instead.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:bridge-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:masons-stair": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:masons-stair",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4a780fe102c8990f0cb79f0c0d678ca6637cb7322f6234835212bdad0e616a44",
+    "sha256": "68a620fe826d2bc94bb1e0cc607711d64376b0d44302dd53bda675ed79988e58",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Cut-stone shops line a stair down the western shelf.",
+      "useful_detail": "At Levelmakers’ Court, masons buy and repair tools for checking bridges, retaining walls and settling piers.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:masons-stair",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-lower-beck": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:the-lower-beck",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9609a237a03527c40d7a118e7c344505ba7e149fcf3332476fa9e3f30e7386cb",
+    "sha256": "1703a20b8877de7f32f0fff672306254398ba2152fc2cad82b80fa5006082fdd",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Wells and drains run through this low western neighborhood.",
+      "useful_detail": "The channels below the basin carry drainage; they are not the drinking-water source.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:the-lower-beck",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:southroad-houses": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:southroad-houses",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b3a5f77ccf37cf289a7566e2404bd24e2cd734bdf3ed2c1db0ff3ff52ce8b274",
+    "sha256": "7a8af983eb4bb91ef022c5000ce68b7b6ba1091e6cd6b92074f992b419618427",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Inns and family homes share the streets inside the southern wall.",
+      "useful_detail": "The quarter is a useful first stop for shelter and news from the southern road.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:southroad-houses",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:upper-clan-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:upper-clan-court",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3ebf92cfbd10c0e98481dc010738d4f009938aa6181a87cc252fc72329eb9007",
+    "sha256": "655c6d5dbc9185f92d625563539f0b0be9c15a2017f7180dd55bebc19f8ee36e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Fortified clan halls occupy the upper eastern bank, with their own watches and work crews.",
+      "useful_detail": "Bridge inspections and urgent rescue work are organized nearer the crossing below.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:upper-clan-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:moradin-s-terrace": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:moradin-s-terrace",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "792b2670866e3bc1f289243706546ea6979e0dd12da95eec91e5850c4b94f185",
+    "sha256": "fa8ec6510fa67638c15253df1cf6772d616f9674d9d3981678e98c16b35d2360",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A green-roofed temple serves the eastern shelves.",
+      "useful_detail": "Travelers carrying firsthand news may find people waiting for it here.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:moradin-s-terrace",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:bridgeward": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:bridgeward",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bafbbca94f1125bc95ba0ef99e2253c618810f38f4b80db1fd8ceb607517151c",
+    "sha256": "261860588fa528f662e6e51a9c749016b9f68f5172e2ec1144782fab79336645",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Compact lanes converge on the eastern landing of the main bridge.",
+      "useful_detail": "Carts must leave enough room for rope crews to reach the crossing.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:bridgeward",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:granary-ledge": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:granary-ledge",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1a70b14340c6dd8099cdbe976fa0ddb09eb34b06378980177441d311995f9022",
+    "sha256": "18ea3d5e97a1b995d503464544b0d37d540cdc14063eda82cc2e2e52f071f3cb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Round grain stores stand above a secondary bridge.",
+      "useful_detail": "This ledge helps feed the eastern households without sending every load through the main market.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:granary-ledge",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:ore-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:ore-steps",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6c8eecf39bd82bab4de2473cd89564456fb383200e8d0e2544ff850dc0574433",
+    "sha256": "0f739e2346165130a3028d6c36a19cb1b4adc46012458f4f1fce0977a0d85758",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Workyards surround the main cart road beside the cliff.",
+      "useful_detail": "Stone Haulers’ Yard is the place to arrange a suitable cart or crew for a heavy load.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:ore-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:gateward-reserve": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#district:gateward-reserve",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "97a57d66621393d5d819018921b5af6377e49adefc643420e60e952d9c8883b9",
+    "sha256": "edbfd1508d1281d9fa7327230bda14216545f12b01eb93a32060f2b898278800",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stores just inside the southern wall supply nearby valleys and the road.",
+      "useful_detail": "Travelers preparing to leave for the frontier can seek provisions here.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "district:gateward-reserve",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:hall-of-the-stone-crown": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:hall-of-the-stone-crown",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:royal-shelf"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f8ecee55bdadf9dee4f1d002ccd470c867a9205a794813799bccbd7f20935d1b",
+    "sha256": "5b0f3ff0adca80a0b34d8e32e233e6b366c50bba3058ea908237965bc4a468bc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Kheldorn’s crown receives household delegations in the great hall above a broad stair.",
+      "useful_detail": "Frontier petitions concern exposed holdings, their defense and shelter for displaced kin.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:hall-of-the-stone-crown",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:high-watch-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:high-watch-gate",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:the-upper-watch"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8bb8866ce8f5ec0c2e80bfc47a88d8574e61917a2a3530a8afb4fc6f7c502cb1",
+    "sha256": "67b295f9c34460497ed8e5b24b88061cc09a1fd8edd3a7e43d262f4941c77ad4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A gatehouse cut into the rock overlooks both upper approaches.",
+      "useful_detail": "Guards can advise arriving travelers about the descent toward the nearest crossing.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:high-watch-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-return-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:the-return-hall",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:west-hearths"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "21e54ce31381d52c63fb02b9d67b4bc71d0aff5089fbd7ec595bcf2f79c3efce",
+    "sha256": "255e89f0375c2b5f7e3e1609509787ddf3a2b83074a0342fb719f9159a90075d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Neighborhood cooks use this shared hall for meals after bridge inspections and rescues.",
+      "useful_detail": "Families gather here to welcome returning crews and ask after people who worked with them.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:the-return-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:centerbridge-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:centerbridge-exchange",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:bridge-market"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7b9bb9de3c907c040e9ca9e403211364614fa2718706ef1478fa568185d74b01",
+    "sha256": "6bc1cb1da9a3963a1565db7ef136877809daf76952627cb5356671a573fdf886",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Traders meet in a circular market at the western end of the central crossing.",
+      "useful_detail": "Its open center is a useful landmark; the surrounding passages must stay clear for rescue traffic.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:centerbridge-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:levelmakers-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:levelmakers-court",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:masons-stair"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "dd8c641044062bbde0bc94afeb84886e5f047426bd78056ca73682438bc6c1e1",
+    "sha256": "e02665b7b7910179d3e060b32af83576be7193393a44825017b8be250946c73f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Masons sell and repair instruments for measuring bridge levels, pier settlement and retaining walls.",
+      "useful_detail": "Working crews bring their tools here for comparison and maintenance.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:levelmakers-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:blue-basin": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:blue-basin",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:the-lower-beck"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "138b39cbf4875901545dca97b1230aa164f5f04651dd46f34841d0815e398b66",
+    "sha256": "5f658523c4b77de98509c993a09ddb4910bbeac1a943943a8dee2e14cd94ac53",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A stone basin at a broad stair landing collects clean water for Lower Beck households.",
+      "useful_detail": "Use the basin itself; the channels farther down carry the neighborhood’s drainage.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:blue-basin",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:roadkin-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:roadkin-hall",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:southroad-houses"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bfe40b1f7896c3b141f762ebf3dcd21a23614b6f88addbead844fcedeb7b779a",
+    "sha256": "2e3c0d9e81a097030fad8a91e56041b6a24d5259236ac7afd9bdd97fc99bb222",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Kin and sworn neighbors share tables in this long hall near the southern gate.",
+      "useful_detail": "Displaced households come here to look for relatives and temporary shelter; nearby inns also take travelers.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:roadkin-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:upper-hold-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:upper-hold-hall",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:upper-clan-court"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "308f02f748810231ec8858a1cd35af080ce2593c67b143764d3fc430b9492c67",
+    "sha256": "0b0e27950324ed49e866715e1e771c559d2c013787040f0988953feac1e8c8ee",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A fortified clan household receives visitors through several small courts.",
+      "useful_detail": "It maintains its own watch and work crews; urgent bridge rescue is organized at East Rescue House below.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:upper-hold-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:temple-of-the-bridgewardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:temple-of-the-bridgewardens",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:moradin-s-terrace"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7b2a520f63571b1c8aab428ec999a31094269314f95769211a59ff17bfc1784a",
+    "sha256": "16540cc9a4e5b4bc05a5bee109d0a8d19863956aba3f6755c2842a5dc2f3b092",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This public temple honors Moradin and remembers those lost in the passes.",
+      "useful_detail": "Families also gather here for news of frontier relatives and to give thanks for safe returns.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:temple-of-the-bridgewardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:east-rescue-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:east-rescue-house",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:bridgeward"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "930d3508fad64b73b29ecfbded4e96c230539a9d2be38153718f3236bc490862",
+    "sha256": "c3f2f29d2672eabfcc567b577ccf48d481309750b8fe5cd0dea9eb73fac5cc30",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Rope crews store their gear beside the main bridge’s eastern landing.",
+      "useful_detail": "The short route to the crossing must remain clear when carts enter Bridgeward.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:east-rescue-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-round-stores": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:the-round-stores",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:granary-ledge"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "06fbf1f36335387fcceba85d14dd06e30bcf0115e340cd10fe1aeb4edb5701b0",
+    "sha256": "79b286e863c7a386ad4a45ecf96b9bdea7ea357e7d4b2ac251c8b54e2ae684dd",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Separate, squat buildings hold the eastern shelves’ grain.",
+      "useful_detail": "Deliveries use the secondary bridge, and each store can be inspected without opening the others.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:the-round-stores",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:stone-haulers-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:stone-haulers-yard",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:ore-steps"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "da509bddd9905814234995a3571852040b04202eae7696aa631c7ae5c1a1a186",
+    "sha256": "ae9cce9e8e9867a71cdb268577bc7462ec50152e56acd075aab8e10c761943f5",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Crews sort ore, timber and block stone between sheds beside the cart road.",
+      "useful_detail": "Heavy purchases can be transferred here to a wagon suited to the climb toward the workshops.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:stone-haulers-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:south-bins": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/harrowdelve.json#location:south-bins",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/harrowdelve.json#district:gateward-reserve"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "98148b14e7cc7781c55207977ea33dea276199923ea524082cf0d85b264e5f91",
+    "sha256": "3dfc46971e686f1bbb6e071ee1d0d55b4274df48459799f405931e8d5f7c423b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Guarded storehouses by the southern road provision travelers, valley workers and relief wagons.",
+      "useful_detail": "Loads can leave directly without a trip through the upper city.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/harrowdelve.json",
+      "entry": "location:south-bins",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/harrowdelve.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  }
 }

@@ -5,7 +5,7 @@
   "state": "Blackweir",
   "region": "Broken Isles",
   "parent_world_name": "Blackweir",
-  "summary": "Blackweir is a dragonborn island city in the Broken Isles, sustained by quarrying, shipbuilding and the households that feed both trades. Basalt comes down from working shelves above the town. Timber comes in by water, and seasoned planks can travel from the racks to the shipyards without crossing the market. Above the harbor, the gardens of prosperous contractors look out over a slope where a loaded team needs the width of a special turn just to wait for another wagon. A walk between the two gives a good sense of who profits from moving stone and who has to move it.\n\nOn the southeastern reef a roofed stronghold holds Mordrath, the Hollow Maw. House Vordak oversees collective contributions to works. Mezhar has quarry and transport interests, Ulvek supplies experienced keepers and inspectors, and Tareth speaks for estates and communities asked to bear part of the cost. At Works Hall these concerns can be heard as public business. Down at Hook Quay, small crews have a more immediate interest in the water beyond the walls. Southward currents in the Greyreach can drive ships onto the Blackweir reefs.",
+  "summary": "Blackweir is a dragonborn island city in the Broken Isles. Basalt quarries rise above its crowded streets, and timber lands at sheltered quays beside the shipyards. Loaded teams descend the quarry road past workers’ homes, while contractors occupy walled courts on the ridge. Fishing boats and small traders use the older Inner Haven.\n\nA roofed stronghold on the southeastern reef confines Mordrath, the Hollow Maw. House Vordak organizes contributions to the works, Mezhar holds quarry and transport interests, Ulvek supplies experienced keepers, and Tareth represents supporting estates and communities. Custody is costly, and those houses disagree over who bears the risks and expense. Ships approaching the islands face another danger: strong southward currents in the Greyreach can drive vessels onto the Blackweir reefs. A sheltered berth does not make the offshore crossing safe.",
   "edition": "WYRM-PRISONS-20261209-001",
   "base_image": {
     "width": 1536,
@@ -31,7 +31,7 @@
     {
       "id": "the-quarry-benches",
       "name": "The Quarry Benches",
-      "description": "The Quarry Benches are the working shelves where Blackweir cuts basalt above the city. At the lowest bench, the stone can be dressed on a level floor and brought to the head of the cart road. House Mezhar has interests in quarrying and transport alike. A buyer comparing stone at the Exchange and a teamster waiting up here see quite different stages of the same contract.",
+      "description": "Basalt is cut on working shelves above Blackweir. Cutters dress blocks on the level lower floor, then load teams at the head of the haul road. House Mezhar has interests in both quarrying and transport. Buyers usually inspect samples down in the city, while the heavy stone waits here for its descent.",
       "polygon": [
         [
           169,
@@ -99,7 +99,7 @@
     {
       "id": "works-hill",
       "name": "Works Hill",
-      "description": "Works Hill is the district where House Vordak and representatives of Blackweir’s works meet above the harbor. Meeting halls and planted courts occupy the upper slope, within sight of the trades expected to supply public construction. A contribution of stone, a contract to carry it and a demand on the agricultural estates all look like parts of one undertaking from this hill. They fall on different households below.",
+      "description": "Meeting halls and planted courts occupy the slope above the harbor. House Vordak and representatives of the public works discuss construction and collective contributions at Works Hall. Quarrying households, carriers and supporting estates all have a stake in the decisions made here.",
       "polygon": [
         [
           541,
@@ -163,7 +163,7 @@
     {
       "id": "the-contractor-courts",
       "name": "The Contractor Courts",
-      "description": "The Contractor Courts are the walled gardens and yards of prosperous contractors on the central ridge. The people who arrange construction and transport have space for sheltered planting here, visible evidence of how much business runs through their hands. The Basin Garden gives the ridge a quiet counterpart to the quays, where the timber and stone in those contracts have to be physically shifted.",
+      "description": "Prosperous construction and transport contractors keep walled homes, gardens and yards on the central ridge. The Basin Garden lies among these premises, sheltered from the busiest quarry and harbor traffic. This is a residential and business quarter for those arranging large jobs, rather than a place to collect stone or timber.",
       "polygon": [
         [
           771,
@@ -218,7 +218,7 @@
     {
       "id": "the-quarry-road",
       "name": "The Quarry Road",
-      "description": "The Quarry Road is the old haul route running down from the quarry entrance. Housing and workshops line ground that has to serve both household traffic and teams under load. At the Teamsters’ Turn the grade broadens just enough for a team to wait. Someone walking uphill with a cart coming down can see why space at that bend is valuable.",
+      "description": "The old basalt haul road descends between houses and workshops from the quarry entrance. Loaded teams share the steep route with ordinary household traffic. Teamsters’ Turn provides one of the few widened spaces where wagons can wait for each other to pass.",
       "polygon": [
         [
           250,
@@ -285,7 +285,7 @@
     {
       "id": "drainfall-ward",
       "name": "Drainfall Ward",
-      "description": "Drainfall Ward is the strip of shops along the channel that takes rain off Blackweir’s high ground. The channel is lined with stone, and shallow drops break the water’s fall before it enters the harbor. The shops depend on that unremarkable piece of engineering every time it rains. To see how Blackweir manages the steep ground under its ordinary streets, follow the channel to the Spill Stair.",
+      "description": "Shops line the stone channel draining Blackweir’s high ground. A series of shallow drops slows its descent toward the harbor at the Spill Stair. The channel carries water through a densely built slope; during rain, expect wet crossings and water noise beside the shopfronts.",
       "polygon": [
         [
           637,
@@ -372,7 +372,7 @@
     {
       "id": "shedwater",
       "name": "Shedwater",
-      "description": "Shedwater is the shipbuilding cove on the east side of Blackweir. Under the roof of the Great Slipway shipwrights shape a hull’s ribs, while joiners can finish its deck fittings separately in a nearby shed. House Mezhar’s workshop and transport interests meet here. Someone asking about the work on a vessel has a reason to say whether they need the people building the hull or those fitting it out.",
+      "description": "Blackweir’s eastern shipbuilding cove contains covered slipways and fitting shops. Shipwrights raise hulls beneath the Great Slipway roof, while joiners make deck fittings in the Outer Fitting Shed. House Mezhar’s workshop and transport interests are active here. Ask for the hull crew or fitting shop according to the work needed.",
       "polygon": [
         [
           1124,
@@ -440,7 +440,7 @@
     {
       "id": "timber-quays",
       "name": "Timber Quays",
-      "description": "Timber Quays is the part of Blackweir’s harbor arranged around the movement and storage of timber. Carriers bring it off the landing into sheltered stacks. Seasoned planks have a short route from the racks to Plank Landing and the covered shipways, clear of the main market lane. A merchant with a load to store and a builder collecting boards can use the same quays for opposite ends of the trade.",
+      "description": "Timber lands here and moves directly into sheltered stacks. Seasoned boards travel from the racks through Plank Landing to the shipways without crossing the main market lane. The quays serve both merchants storing incoming wood and builders collecting material for a vessel.",
       "polygon": [
         [
           852,
@@ -519,7 +519,7 @@
     {
       "id": "the-stone-exchange",
       "name": "The Stone Exchange",
-      "description": "The Stone Exchange is the square where Blackweir’s stone merchants, carriers and tradespeople meet on the cross-slope road. Dealers set out samples in the open near the fountain or take them under the roof of Samples Hall. A buyer can inspect the material here and discuss the separate expense of hauling it. The blocks themselves must still make the descent from the quarry benches.",
+      "description": "Stone dealers and carriers meet around this square on the cross-slope road. Samples are displayed near the fountain and under the roof of Samples Hall. Buyers can compare the cut and quality before arranging delivery from the quarry benches; haulage is a separate part of the price.",
       "polygon": [
         [
           384,
@@ -594,7 +594,7 @@
     {
       "id": "lower-rows",
       "name": "Lower Rows",
-      "description": "Lower Rows is the workers’ residential slope between the stone market and the garden strips at the western wall. Small shops opening directly onto the lanes serve people coming and going on foot. At the Bread Steps a household can buy its loaf on the way home. For a sense of what the quarry and harbor trades sustain, the evening trip through these streets is as telling as a visit to the Exchange.",
+      "description": "Workers’ homes fill the slope between the stone market and the western gardens. Small shops open directly onto the lanes, serving people walking home from the quarry and harbor. Bread Steps is the neighborhood’s familiar stopping place for a loaf.",
       "polygon": [
         [
           172,
@@ -665,7 +665,7 @@
     {
       "id": "the-west-plots",
       "name": "The West Plots",
-      "description": "The West Plots are Blackweir’s enclosed gardens and stone houses on the narrow shelf behind the sea wall. House Tareth represents agricultural estates and communities asked to help pay for the island’s works. Here the limited room for a household’s growing ground is visible in the low divisions of the Kitchen Strips. A demand for another contribution looks different when seen from one of these plots.",
+      "description": "Stone houses and enclosed food gardens occupy a narrow shelf behind the western sea wall. Low boundaries divide the limited growing ground into household plots. These gardens belong to the agricultural side of Blackweir, whose estates and communities House Tareth represents in debates over contributions to the works.",
       "polygon": [
         [
           111,
@@ -721,7 +721,7 @@
     {
       "id": "inner-haven",
       "name": "Inner Haven",
-      "description": "Inner Haven is Blackweir’s old harbor for small traders and fishing crews. Its long arm takes the force off the water at the short jetties of Hook Quay. Those landings serve a different trade from the hulls under construction in Shedwater. A traveller seeking a small working boat or word from people recently on the water can start inside the haven.",
+      "description": "The old harbor arm shelters fishing boats and small trading craft. Crews tie up at Hook Quay’s short jetties, separate from the larger shipbuilding operations in Shedwater. Travelers seeking a small boat or a recent account of conditions offshore can start among these working berths.",
       "polygon": [
         [
           315,
@@ -804,7 +804,7 @@
     {
       "id": "the-sea-gate",
       "name": "The Sea Gate",
-      "description": "The Sea Gate is the quarter where the island causeway leaves the inner wall. House Ulvek’s experienced keepers and inspectors have an interest in the traffic that passes toward the outer works. The public end of the bridge is easy to recognize by the towers. The closed portal facing the harbor is a separate landmark farther out, at the prison itself.",
+      "description": "This gate quarter marks the start of the causeway from the inhabited island toward the outer works. Twin towers stand over the public end of the bridge. Keeper and inspection traffic passes through here; the separate Outer Portal closes the approach to the prison farther out.",
       "polygon": [
         [
           742,
@@ -888,7 +888,7 @@
     {
       "id": "outer-works",
       "name": "Outer Works",
-      "description": "Outer Works is the enclosed prison precinct on the southeastern reef. One great roof distinguishes it from the many separate sheds along the shipbuilding cove. Its closed portal faces back toward the harbor, a familiar sight to people whose labor and contributions sustain the works. The reef marks the prison’s separation from the town. The public view extends to the enclosure and its approach.",
+      "description": "A roofed enclosure occupies the southeastern reef and holds Mordrath’s prison. Its closed portal faces the harbor across the causeway. The public can identify the compound from the city, but the enclosure and its working passages are restricted; the harbor view reveals no safe route through them.",
       "polygon": [
         [
           1224,
@@ -955,7 +955,7 @@
         204
       ],
       "category": "Quarry",
-      "description": "The Lower Dressing Floor is the level surface where cutters shape blocks below the rough quarry face. Stone can be worked here before it is loaded for the descent through town. Anyone interested in how a rough piece becomes a saleable block can see the work at a stage the finished samples in the market leave out.",
+      "description": "Cutters shape basalt blocks on this level floor below the quarry face. Finished pieces wait here to be loaded for the descent into Blackweir.",
       "status": "design",
       "zone": "the-quarry-benches",
       "origin": "design",
@@ -973,7 +973,7 @@
         171
       ],
       "category": "Civic hall",
-      "description": "Works Hall is the meeting place for representatives of Blackweir’s works. Its long pale roof stands out within the upper wall. A question about collective contributions belongs up here with House Vordak’s public business, while a buyer seeking an individual stone sample can go to the Exchange.",
+      "description": "Representatives of Blackweir’s public works meet in this long, pale-roofed hall above the harbor. House Vordak conducts business concerning collective contributions here.",
       "status": "design",
       "zone": "works-hill",
       "origin": "design",
@@ -991,7 +991,7 @@
         172
       ],
       "category": "Garden",
-      "description": "The Basin Garden is a sheltered courtyard among the contractors’ premises on the upper ridge. A wall and planted ground put a little quiet between this court and the working quays. The contrast is revealing in a town where a harbor job can pay for a garden high above the freight traffic.",
+      "description": "A walled, planted courtyard lies among the contractors’ premises on the upper ridge. It provides a sheltered meeting space away from the freight traffic below.",
       "status": "design",
       "zone": "the-contractor-courts",
       "origin": "design",
@@ -1009,7 +1009,7 @@
         340
       ],
       "category": "Transport",
-      "description": "The Teamsters’ Turn is the widening on Blackweir’s quarry descent where a waiting team can stand. Elsewhere the haul road has to fit between workers’ houses and workshops. Knowing about the turn matters to a carter going up empty as much as it does to the driver coming down with basalt.",
+      "description": "The quarry road widens here so a team can wait for another wagon. Loaded basalt carts have little room to pass along the adjoining stretch between houses and workshops.",
       "status": "design",
       "zone": "the-quarry-road",
       "origin": "design",
@@ -1027,7 +1027,7 @@
         421
       ],
       "category": "Waterworks",
-      "description": "The Spill Stair is a succession of shallow drops in the rain channel on its way to the harbor. The steps divide a steep fall into manageable stages beside the shops of Drainfall Ward. In wet weather the work they do is audible long before a walker reaches the foot of the channel.",
+      "description": "Shallow stone drops carry runoff down Drainfall Ward toward the harbor. In wet weather the flowing water can be heard from the neighboring shop lanes.",
       "status": "design",
       "zone": "drainfall-ward",
       "origin": "design",
@@ -1045,7 +1045,7 @@
         385
       ],
       "category": "Shipyard",
-      "description": "The Great Slipway is the covered berth where Shedwater’s shipwrights shape a hull. The high, open front leaves room for the ribs to rise under the roof and lets someone on the cove see the outline taking form. For work involving the hull itself, this is the place to ask.",
+      "description": "Shipwrights build hulls under this high, open-fronted roof in Shedwater. A vessel’s ribs can be seen from the cove while crews work beneath them.",
       "status": "design",
       "zone": "shedwater",
       "origin": "design",
@@ -1063,7 +1063,7 @@
         476
       ],
       "category": "Warehouse",
-      "description": "The Timber Stage receives wood from the landing and gives carriers a direct way to the sheltered stacks. On a quay where a long load takes up room at either end, shortening that carry is worth a great deal. Look here for timber coming into store before following finished planks toward the shipways.",
+      "description": "Carriers unload timber here and move it directly into sheltered stacks. This is the landing for incoming wood, before it is seasoned or collected for the shipyards.",
       "status": "design",
       "zone": "timber-quays",
       "origin": "design",
@@ -1081,7 +1081,7 @@
         472
       ],
       "category": "Market",
-      "description": "Exchange Fountain marks the open part of the stone market where dealers inspect samples. Buyers who want to look at several pieces in daylight can meet around the basin, with Samples Hall close by if the weather turns. The square also brings the people selling stone within reach of those who will have to carry it.",
+      "description": "Dealers inspect stone samples around this fountain in the Stone Exchange. Buyers can meet carriers nearby or move into Samples Hall if rain prevents an outdoor inspection.",
       "status": "design",
       "zone": "the-stone-exchange",
       "origin": "design",
@@ -1099,7 +1099,7 @@
         545
       ],
       "category": "Neighborhood",
-      "description": "The Bread Steps is the bend in the neighborhood stair where householders buy loaves from lane-front shops. The sale takes place along an ordinary walk through the workers’ housing, within reach of people carrying things home from the market. A visitor looking for bread has no need to search among the stone dealers.",
+      "description": "Bread shops stand at this bend in the neighborhood stair through Lower Rows. Householders stop here on their walk between the market and home.",
       "status": "design",
       "zone": "lower-rows",
       "origin": "design",
@@ -1117,7 +1117,7 @@
         616
       ],
       "category": "Garden",
-      "description": "The Kitchen Strips are the narrow household growing plots along Blackweir’s western wall. Low boundaries divide what little level ground the shelf provides behind its shelter. After the broad sheds and shipways of the working harbor, these thin strips give a traveller a different measure of the level ground available for growing food at home.",
+      "description": "Narrow household gardens lie behind the western sea wall. Low boundaries divide the sheltered shelf into small growing plots beside the stone houses.",
       "status": "design",
       "zone": "the-west-plots",
       "origin": "design",
@@ -1135,7 +1135,7 @@
         739
       ],
       "category": "Harbor",
-      "description": "Hook Quay serves the fishing boats and small traders sheltering inside the old harbor arm. Short jetties give the crews places to land close together. If you are meeting someone who has come in by a small boat, these sheltered berths are a more useful first stop than the covered shipyards.",
+      "description": "Fishing crews and small traders tie up at short jetties inside the old harbor arm. Ask among these berths for a small working boat or news from crews recently offshore.",
       "status": "design",
       "zone": "inner-haven",
       "origin": "design",
@@ -1153,7 +1153,7 @@
         701
       ],
       "category": "Gate",
-      "description": "Causeway Gate is the pair of towers over the public end of Blackweir’s bridge. It marks the point where the inner wall gives way to the island causeway. From the city side, these towers are a straightforward landmark for a meeting without venturing toward the closed Outer Portal.",
+      "description": "Twin towers mark the public end of the bridge leading out from Blackweir’s inner wall. They provide a clear meeting point on the city side of the restricted outer works.",
       "status": "design",
       "zone": "the-sea-gate",
       "origin": "design",
@@ -1171,7 +1171,7 @@
         806
       ],
       "category": "Gate",
-      "description": "The Outer Portal is the closed entrance at the end of the bridge facing Blackweir’s harbor. From town the enclosure presents one roof and one public-facing front. The gateway gives islanders a name for the place they can point out across the water without claiming to know what lies inside.",
+      "description": "The prison’s closed entrance stands at the far end of the bridge, facing the harbor. It is the most recognizable part of the roofed enclosure seen from Blackweir.",
       "status": "design",
       "zone": "outer-works",
       "origin": "design",
@@ -1189,7 +1189,7 @@
         245
       ],
       "category": "Transport",
-      "description": "Stone Road Head is the junction between the lowest graded quarry bench and the cart road down to Blackweir. Teams queue here before taking their loads into streets shared with houses and workshops. A carrier waiting for a block from the dressing floor has space to join the line before the descent.",
+      "description": "Teams queue where the lowest quarry bench joins the cart road into town. Blocks from the dressing floor are loaded here before the steep descent.",
       "status": "design",
       "zone": "the-quarry-benches",
       "origin": "design",
@@ -1207,7 +1207,7 @@
         370
       ],
       "category": "Workshop",
-      "description": "Outer Fitting Shed is the joiners’ workshop close to the slipways. Deck fittings can be finished beneath its long roof while the shipwrights work on the hull nearby. Anyone bringing a question about a fitting has a better chance of reaching the right hands here than by calling up into the ribs of a ship.",
+      "description": "Joiners make deck fittings beneath this long roof beside the slipways. The shop works separately from the crews building the neighboring hulls.",
       "status": "design",
       "zone": "shedwater",
       "origin": "design",
@@ -1225,7 +1225,7 @@
         468
       ],
       "category": "Commerce",
-      "description": "Samples Hall gives stone dealers a dry place to set out and compare what the quarries have cut. It opens off the same square as Exchange Fountain, so a buyer need not climb to the benches to examine a sample out of the rain. Arranging delivery is a further conversation with a carrier.",
+      "description": "Stone dealers display quarry samples in this dry hall off the Exchange square. Buyers can examine pieces without climbing to the benches and arrange transport with the carriers nearby.",
       "status": "design",
       "zone": "the-stone-exchange",
       "origin": "design",
@@ -1243,7 +1243,7 @@
         516
       ],
       "category": "Harbor",
-      "description": "Plank Landing is the transfer point for seasoned boards near the shipways. Carriers can move them straight from the racks without cutting through the main market lane. For someone meeting a delivery for a hull, that distinction separates the place where boards come out ready for use from the stage where timber first lands.",
+      "description": "Seasoned boards pass from the timber racks to the covered shipways through this landing. The route avoids the crowded market lane and serves builders collecting wood ready for use.",
       "status": "design",
       "zone": "timber-quays",
       "origin": "design",
@@ -1260,7 +1260,7 @@
       "category": "Water",
       "zone": null,
       "xy": null,
-      "description": "The Blackweir reefs are a shipwreck hazard on the Orath–Arden crossing influenced by the Greyreach Sea. A strong southward current can bear a vessel toward the reefs. The protected slips inside Blackweir’s harbor tell a sailor little about conditions on that crossing.\n\nFor a traveller choosing a passage, the known alternative is a long, shallow or coastal route that can take months. The extent of the reefs and the position of a safe channel remain uncertain. No precise course or sailing time has been established.",
+      "description": "The Blackweir reefs threaten ships on the Orath–Arden crossing through waters influenced by the Greyreach Sea. A strong southward current can carry a vessel toward them. The protected city harbor does not shelter ships on that offshore route.\n\nThe known alternative is a long, shallow or coastal passage that can take months. The reef’s full extent and a reliable safe channel remain unconfirmed; no precise course or sailing time is established.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Blackweir reefs",
@@ -1276,7 +1276,7 @@
         795
       ],
       "category": "Great Wyrm prison",
-      "description": "Mordrath’s prison is the roofed stone enclosure on the reef southeast of Blackweir. The black Great Wyrm devastated settlements while seeking refuge after Tiamat fell. A coalition captured the wounded wyrm, and the people of Blackweir have inherited the work of keeping the Hollow Maw confined. From the harbor one can see the Outer Portal facing the inhabited island.\n\nThe cost reaches much farther than the bridge. Blackweir has quarry workers, teamsters, builders and inspectors of its own, and estates that contribute to collective works. Seeing the stronghold from the quay after walking the basalt haul road gives some idea of what it means for an island community to maintain custody across generations.",
+      "description": "The black Great Wyrm Mordrath is confined in a roofed stone stronghold on the reef southeast of Blackweir. After Tiamat fell, he devastated settlements while seeking refuge; a coalition captured him before he recovered. The Outer Portal can be seen across the water from the harbor.\n\nKeeping him confined requires barriers, drainage works, guarded passages and regular replacement of damaged structures. Quarry crews, builders and supporting estates bear that expense. Mordrath remains dangerous and cannot be treated as a reliable source of power or income.",
       "aliases": [
         "Elder Wyrm prison",
         "Great Wyrm prison",

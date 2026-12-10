@@ -5,7 +5,7 @@
   "state": "Bellwether Coast",
   "region": "Namarra",
   "parent_world_name": "Bellhaven",
-  "summary": "Bellhaven is the harbor seat of the Bellwether Coast, a halfling state on the Avel Sea. Before the piers or even the cliffs come into view, a crew in fog can take a bearing from the old bell above the harbor mouth. The pilot boats wait at the foot of that hill. Knowing which of the slips will still float a laden vessel on a falling tide is part of a pilot’s long apprenticeship, and reason for a shipowner to listen to someone who may own very little of the hull.\n\nThe shortest way into the town depends on what you bring. Freight goes from the Main Wharf to the warehouse road. A boat in need of work belongs among the open timber frames in Slipway Ward. Inland pack trains meet skippers buying boots and provisions at South Gate Market. On the Guild Stair those people can all reach the coastal government on foot. In the gardens above, some of the same crews and merchants sit down to decide how much of the next voyage each can afford to own.",
+  "summary": "Bellhaven is the harbor seat of the Bellwether Coast, a halfling state on the Avel Sea. An old headland bell guides vessels toward the harbor in fog. Pilot boats wait below it, where crews must judge shallow slips and changing tides before bringing ships in.\n\nThe town rises steeply from the working shore. Cargo moves from short piers to warehouse sheds; boats needing repairs go to Slipway Ward. Fish dealers carry baskets uphill to household markets, while the south gate supplies sailors with inland produce, boots and rope. The Guild Stair leads from the quays to the coastal government. Above it, merchants, pilots and masters meet prospective backers in the Terrace Gardens to arrange shares in coming voyages.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "bell-head",
       "name": "Bell Head",
-      "description": "Bell Head is the harbor’s listening post. The bell on its exposed shoulder of rock carries a bearing out to vessels in fog, while the watch on the hill can sometimes hear a returning crew well before anyone sees its boat. The winding Bell Walk keeps the relief coming up from the water within earshot almost the whole way.",
+      "description": "An exposed shoulder of rock holds Bellhaven’s historic harbor bell and watch. Its sound gives vessels a bearing when fog hides the cliffs. Relief crews climb Bell Walk from the waterfront to keep the signal operating. The path climbs from the sheltered slips onto the exposed headland.",
       "polygon": [
         [
           108,
@@ -89,7 +89,7 @@
     {
       "id": "pilots-steps",
       "name": "Pilots’ Steps",
-      "description": "Pilots come and go from landings at the foot of the bell hill. Apprentices waiting for work learn which craft draw too much water for a falling tide. A skipper making for the harbor in poor visibility has good reason to ask who is on watch here. The best landing for a shallow pilot boat may have too little water for the vessel it has gone out to meet.",
+      "description": "Pilot companies keep boats and watches at the foot of the bell hill. Crews leave from these low landings to meet incoming vessels; long apprenticeships teach the harbor’s channels and the effect of a falling tide. Ask here for a pilot before taking a laden vessel through an unfamiliar approach.",
       "polygon": [
         [
           399,
@@ -164,7 +164,7 @@
     {
       "id": "west-cliff-lanes",
       "name": "West Cliff Lanes",
-      "description": "Fresh water and provisions reach the houses above Bellhaven’s quay by these steep switchbacks. A sailor choosing lodgings on the climb can hear a recall from the headland bell and be down at the boats by the same path the water carriers use. At the Switchback Inn the cheapest bunks are within reach of an apprentice.",
+      "description": "Steep switchbacks link the quay to sailors’ lodgings and hillside houses. Water carriers and provision sellers climb the same paths that crews use to reach their boats. The Switchback Inn offers inexpensive bunks within hearing of the headland bell.",
       "polygon": [
         [
           123,
@@ -223,7 +223,7 @@
     {
       "id": "quayside",
       "name": "Quayside",
-      "description": "Narrow slips feed the main warehouse road. Half the dockside negotiations concern which load can be shifted before another vessel ties up. The Main Wharf makes the problem plain from shore. A porter needs only a short run to the sheds, but a cart stopped in the warehouse road can hold up several crews whose vessels all need the same water.",
+      "description": "Short piers feed shore sheds and the narrow warehouse road. Porters carry cargo directly inland from the Main Wharf, while carts wait for room among the shed doors. Several crews may need the same landing at once, so an obstructed road can delay ships throughout the working harbor.",
       "polygon": [
         [
           538,
@@ -294,7 +294,7 @@
     {
       "id": "slipway-ward",
       "name": "Slipway Ward",
-      "description": "Work crews move planks, cordage and boat fittings between workshops and open slipways cut into the harbor edge. At the Hull Cradle the underside of a boat stands clear of the tide. A master trying to judge the amount of timber a repair will take can look at the planking alongside the people who will have to fit it.",
+      "description": "Open slipways and workshops occupy the harbor edge. Crews carry planks, cordage and fittings to boats raised above the tide. At the Hull Cradle, owners and repairers can inspect the keel and underwater planking together before agreeing what work is needed.",
       "polygon": [
         [
           1106,
@@ -349,7 +349,7 @@
     {
       "id": "east-mole",
       "name": "East Mole",
-      "description": "The eastern headland keeps its own watch over the entrance. A protected working quay lets relief crews land without crossing the main freight piers. Mole House supplies the crews who take that watch. Someone coming ashore with news about the approach can reach the people watching the entrance while the Main Wharf is still busy unloading.",
+      "description": "The eastern headland has its own entrance watch and a sheltered working quay. Relief crews land here clear of the main freight piers, then collect supplies at Mole House before heading to the beacon. News about the harbor approach can reach the watch through this quieter landing.",
       "polygon": [
         [
           1183,
@@ -400,7 +400,7 @@
     {
       "id": "fishwives-rise",
       "name": "Fishwives’ Rise",
-      "description": "Homes and small businesses climb above the salt air. Fish dealers keep their heavier stock below and carry baskets into the steep back lanes. Basket Court gives the dealers a choice. A heavy catch belongs down by the water, but a basket small enough to carry uphill can be sold where several lanes meet, close to the households buying supper.",
+      "description": "Fish dealers live and trade along the steep lanes above the quay. Heavy stock stays near the water; smaller catches go uphill in baskets to customers buying for their households. Basket Court gathers sellers where several residential lanes meet.",
       "polygon": [
         [
           123,
@@ -459,7 +459,7 @@
     {
       "id": "guild-stair",
       "name": "Guild Stair",
-      "description": "A paved climb links the working shore to its civic halls. Pilot apprentices share the benches with petitioners and people trying to settle a bill between voyages. A pilot’s dispute over a berth can make the whole climb alongside a merchant’s petition. At the Harbor Council Hall neither party is far enough above the working shore to forget the sound of the bell.",
+      "description": "A paved climb joins Bellhaven’s working waterfront to its civic halls. Pilot apprentices, petitioners and merchants share the benches outside while waiting to be heard. The Harbor Council Hall receives coastal business here, including disputes involving berths, pilots and voyage debts.",
       "polygon": [
         [
           645,
@@ -510,7 +510,7 @@
     {
       "id": "gate-market",
       "name": "Gate Market",
-      "description": "The inland road meets the sailors’ market inside the south gate. Rope, boots and provisions trade alongside fruit from the higher ground. Inbound carters and crews preparing to sail can provision on the same stop. A seller with produce to unload before putting down at an inn need only reach the fork above the gate.",
+      "description": "The inland road reaches a sailors’ market just inside the south gate. Pack trains bring fruit and provisions to stalls selling rope, boots and other voyage supplies. Crews can buy here before carrying goods down to their vessels; departing carters use the same market.",
       "polygon": [
         [
           399,
@@ -573,7 +573,7 @@
     {
       "id": "terrace-gardens",
       "name": "Terrace Gardens",
-      "description": "Enclosed courtyards and larger homes overlook the harbor. Pilots, merchants and masters come here to persuade investors to take a share in the next voyage. Ownership of a boat can be divided among people who bring different things to a voyage. Above the waterfront the Fountain Terraces give a pilot, a master and a prospective backer enough quiet to work out their respective shares.",
+      "description": "Larger homes and enclosed courtyards overlook the harbor above the working shore. Pilots, masters and merchants meet prospective investors here to divide the costs and ownership of a voyage. The Fountain Terraces provide a quieter place for those discussions than the freight quays.",
       "polygon": [
         [
           937,
@@ -656,7 +656,7 @@
         83
       ],
       "category": "Navigation",
-      "description": "The Headland Bell is the fog signal that gave the Bellwether Coast its name. When the Avel Sea hides the cliffs, a crew can still steer by its sound. From shore the bell seems to belong to the hill. Out on the water its keepers and the pilots below are doing two halves of the same job.",
+      "description": "The fog bell above the harbor mouth gave the Bellwether Coast its name. Keepers sound it when vessels need a bearing through poor visibility; pilot boats operate from the landings below.",
       "status": "established",
       "zone": "bell-head",
       "origin": "existing",
@@ -674,7 +674,7 @@
         133
       ],
       "category": "Lookout",
-      "description": "Bell Walk climbs from the water to the historic headland bell. Its turns have room to step off the path while a relief crew goes by. On a foggy climb, a visitor may hear the bell their ship steered by long before they see the people who ring it.",
+      "description": "This winding path connects the waterfront to the headland bell. Recesses at the turns let walkers stand aside for relief crews. In fog, the bell can be heard before its keepers come into view.",
       "status": "design",
       "zone": "bell-head",
       "origin": "design",
@@ -692,7 +692,7 @@
         205
       ],
       "category": "Harbor",
-      "description": "A low quay gives pilot boats a clear pull for the harbor mouth. Companies post watches close to their boats. A returning pilot has another passage to make once the ship is safely in. For a master looking to take someone out, the boats and the companies’ watches are here together at the foot of the hill.",
+      "description": "Pilot companies keep boats and post their watches at this low quay beneath the bell hill. Skippers can find a crew here to meet or guide a vessel through the harbor entrance.",
       "status": "design",
       "zone": "pilots-steps",
       "origin": "design",
@@ -710,7 +710,7 @@
         338
       ],
       "category": "Inn",
-      "description": "An inn at the turn of the hill keeps a table for returning crews and offers cheap bunks to apprentices. The bunks and the return table serve different stages of a sailor’s life. An apprentice can afford a bed on the same bend where an experienced crew sits down to its meal, with the headland bell still audible above them.",
+      "description": "The inn at the hillside bend serves meals to returning crews and offers cheap bunks to apprentices. The headland bell remains audible here, and the switchback leads straight down toward the boats.",
       "status": "design",
       "zone": "west-cliff-lanes",
       "origin": "design",
@@ -728,7 +728,7 @@
         430
       ],
       "category": "Trade",
-      "description": "Cargo goes from short piers into long shore sheds and straight onto the warehouse road. With a sack on a shoulder, the short distance from ship to shed is a considerable advantage. Someone waiting for an inland delivery can meet the carters on the road side while the porters have the pier to themselves.",
+      "description": "Short piers connect moored vessels to long shore sheds. Porters carry cargo across this short route, while inland carters collect it from the warehouse road behind the sheds.",
       "status": "design",
       "zone": "quayside",
       "origin": "design",
@@ -746,7 +746,7 @@
         358
       ],
       "category": "Shipyard",
-      "description": "A boat under construction is visible above the tide. Crews can reach the keel from the timber frames on either side. Standing beside the frames, a boat owner can inspect planks that would ordinarily be under water. A slip with room to draw a hull up is worth finding before going around the harbor for fittings or cordage.",
+      "description": "Timber frames hold boats clear of the tide for building and repairs. Crews can reach the keel and inspect planking that would normally be underwater.",
       "status": "design",
       "zone": "slipway-ward",
       "origin": "design",
@@ -764,7 +764,7 @@
         256
       ],
       "category": "Navigation",
-      "description": "Watch crews and supplies wait at the base of the mole before going out to its beacon. The change of watch begins on this sheltered side of the exposed headland. A message for the beacon can go out with the relief, and its next bearer can come back ashore away from the traffic on the freight piers.",
+      "description": "Watch crews gather supplies here before relieving the beacon watch. The house stands by the sheltered landing at the base of the eastern mole; messages can go out with the next relief.",
       "status": "design",
       "zone": "east-mole",
       "origin": "design",
@@ -782,7 +782,7 @@
         532
       ],
       "category": "Market",
-      "description": "Traders meet where several lanes fork and can sell a small catch before it reaches the dock toll scales. The court makes a modest catch worth carrying uphill. A householder can buy from the basket at the fork, and a dealer with little to sell gets a customer without taking the whole dockside route.",
+      "description": "Fish dealers sell small catches where several hillside lanes meet. Household buyers can purchase straight from the baskets here before the catch goes through the dockside toll scales.",
       "status": "design",
       "zone": "fishwives-rise",
       "origin": "design",
@@ -800,7 +800,7 @@
         563
       ],
       "category": "Government",
-      "description": "The Harbor Council Hall is the seat of coastal government on the paved climb above the water. Its forecourt takes petitioners straight from the quays. A shipowner arguing for a berth and a pilot explaining what the tide permits can each bring the council firsthand knowledge the other lacks.",
+      "description": "Bellwether’s coastal government meets in this hall above the quays. Its forecourt receives petitioners from the waterfront, including shipowners and pilots bringing disputes about harbor business.",
       "status": "design",
       "zone": "guild-stair",
       "origin": "design",
@@ -818,7 +818,7 @@
         768
       ],
       "category": "Market",
-      "description": "Market stalls fill the road fork above the gate, within easy reach of pack trains coming off the coast road. Someone buying provisions for a vessel can meet the people who carried them from inland and arrange the trip down to the water. For bulk cargo, the short piers at the Main Wharf have better access to the sheds.",
+      "description": "Stalls fill the road fork inside the south gate, receiving pack trains from the coast road. Sailors buy provisions here and arrange carriage down to the harbor.",
       "status": "design",
       "zone": "gate-market",
       "origin": "design",
@@ -836,7 +836,7 @@
         727
       ],
       "category": "Garden",
-      "description": "Stone paths and a fountain offer a quiet place to talk above the working quays. A captain seeking backing can sit with prospective partners here without competing with dockside noise. The harbor in view below supplies a useful point of reference when talk turns to the boat in which someone is being invited to buy a share.",
+      "description": "Stone paths and a fountain form a quiet meeting place above the quays. Captains and prospective partners use the terraces to discuss funding and shares in a voyage.",
       "status": "design",
       "zone": "terrace-gardens",
       "origin": "design",

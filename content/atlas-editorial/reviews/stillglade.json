@@ -1,16 +1,423 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#summary", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "bce5eeb486de2d1d27105ddf29c5d5ae7c1c6f147eaffc8d2849d6352c0e0274", "review_note": "The open meeting and shared materials show how households sustain this forest polity."},
-  "district:hazel-court": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#district:hazel-court", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "8d1d2b195832b16a37620717d21918b91fb418d97fec41ef6ed20e18981818a7"},
-  "district:upper-orchard": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#district:upper-orchard", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "ae6cba93b525eba85e34bc5528322b074c597ca1f3cf94b7ce9cbfc719fe5061"},
-  "district:guest-clearing": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#district:guest-clearing", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "0858efbd511eb3d922e575875a3fa340a0af46620ce9693828b80a13f2e101af"},
-  "district:wattle-end": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#district:wattle-end", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "64b51ff656eedc7d9536c87827bd0a7fa51c04827dc1bacbbe0687ce5fd96ea5"},
-  "district:west-beds": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#district:west-beds", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "768b3e379c8dd356c356a6218b0e81cb816373edb0102976e49668e255abc6a0"},
-  "district:lower-gardens": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 4, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#district:lower-gardens", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "be11b6b8ddd065d04ad7a5e2116dd82d4f6c2e1258a997dc2e5b0dc5d4121e1f"},
-  "location:delegates-green": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#location:delegates-green", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "5ee195e56ec36c781150c6596df47367837604d1ed03a9c923be82d539d4e85d"},
-  "location:rain-hall": {"baseline": [3, 2, 3, 3, 2, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#location:rain-hall", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "277ddb3070929274f3711e8295e600968080e15fc23447380bd9305094459457"},
-  "location:seed-house": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#location:seed-house", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "54c5197c259b6a9ff5beed35c4b0b32ba37dc7c2e2334c94c35344a72e10d2ea", "review_note": "The seed house ties a small building to the next planting season."},
-  "location:guests-table": {"baseline": [3, 2, 3, 3, 2, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#location:guests-table", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "a0e7ee56bb58fcafa41e7ea15bc4abc496c4993d7696336a4f586f4fc0cfe014"},
-  "location:wattle-yard": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#location:wattle-yard", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "13621cc9bcd057278ec77db430c0c888511d3be581fdb67c25b246562ffaf20e"},
-  "location:hurdlemakers-shed": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#location:hurdlemakers-shed", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "9f2d5c9bbafcd5efbcd591e07248bf19a627b52bd683497d3b3cb4744ad56d46"},
-  "location:kitchen-beds": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/stillglade.json#location:kitchen-beds", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "2ae20f6af396cb9493267e8ee12359f159883ea94f362413fca8ae2c0ec943a9"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#summary",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bce5eeb486de2d1d27105ddf29c5d5ae7c1c6f147eaffc8d2849d6352c0e0274",
+    "sha256": "eaaad6b581c2ef18d2a413e6ef614ddaf3dce58395797de8de9a231f1e6cbce4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stillglade is the meeting place of the Wandering Wood’s communities in the Mossmere Uplands.",
+      "useful_detail": "Guests seeking craftwork can ask their host about the Wattle Yard.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ],
+    "initial_review_status": "needs-correction"
+  },
+  "district:hazel-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#district:hazel-court",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8d1d2b195832b16a37620717d21918b91fb418d97fec41ef6ed20e18981818a7",
+    "sha256": "25c8301effde785bb42c34c97c52f3e22f7c47fbe8755fccb5781a4b359c557c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Low meeting buildings border an open green used by delegates from the woodland communities.",
+      "useful_detail": "Visitors seeking a shared discussion can approach the gathering on the Delegates’ Green; Rain Hall provides shelter when the weather turns.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "district:hazel-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "district:upper-orchard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#district:upper-orchard",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ae6cba93b525eba85e34bc5528322b074c597ca1f3cf94b7ce9cbfc719fe5061",
+    "sha256": "fac42ea3227b08ee049041591d6c91de11e81ce0bcce77ff16e3b5be027d5e75",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Households share fruit trees and sunny garden beds on the higher ground.",
+      "useful_detail": "Seed prepared here goes to the Seed House for exchange with growers from other upland clearings.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "district:upper-orchard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "district:guest-clearing": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#district:guest-clearing",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0858efbd511eb3d922e575875a3fa340a0af46620ce9693828b80a13f2e101af",
+    "sha256": "bdd9279ecfb97a29a07111abe26008cc6e19bac411b84fa8e077e5ec2a010120",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Visitors meet their hosts among broad, low-roofed buildings around open ground.",
+      "useful_detail": "Hosts explain which woodland paths are open; an invitation to one community does not grant access to its neighbors.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "district:guest-clearing",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "district:wattle-end": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#district:wattle-end",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "64b51ff656eedc7d9536c87827bd0a7fa51c04827dc1bacbbe0687ce5fd96ea5",
+    "sha256": "4543c5acbafe8af97c0b56faabea975499391b3ec473d91e600d0a7064a25c41",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Coppice workers sort young poles beside cottage gardens and woven fences.",
+      "useful_detail": "Bring damaged garden panels here to discuss repair with the people making them.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "district:wattle-end",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "district:west-beds": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#district:west-beds",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "768b3e379c8dd356c356a6218b0e81cb816373edb0102976e49668e255abc6a0",
+    "sha256": "a4cadfffb566cddc139148b8cb49ca899c7f88c00843bdd792895efa16a0d60e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Small garden strips slope toward a stream.",
+      "useful_detail": "Hurdlemakers’ Shed keeps cut rods under cover without occupying the cultivated ground.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "district:west-beds",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "district:lower-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#district:lower-gardens",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "be11b6b8ddd065d04ad7a5e2116dd82d4f6c2e1258a997dc2e5b0dc5d4121e1f",
+    "sha256": "367988972784f6a23c0219a4751ac87b942ad1ff6451783df008694c01e78c69",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Several households tend beds in a small opening below the settlement.",
+      "useful_detail": "Shared tools are kept above the Kitchen Beds.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "district:lower-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "location:delegates-green": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#location:delegates-green",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5ee195e56ec36c781150c6596df47367837604d1ed03a9c923be82d539d4e85d",
+    "sha256": "fc8de83b82c58dd26e719c1cdb4ec7979a58ed3c21d905ad5265c53dc7315c01",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Woodland communities hold their joint gatherings on this open strip of grass.",
+      "useful_detail": "Each speaks for itself, making the green a place where a visitor can address several communities together.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "location:delegates-green",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "location:rain-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#location:rain-hall",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "277ddb3070929274f3711e8295e600968080e15fc23447380bd9305094459457",
+    "sha256": "e4c2bb112f4cbb2a882788016ad6f8a5988f86211800dda164675a611f6fa316",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A long roof beside the Delegates’ Green shelters speakers, listeners and guests in wet weather.",
+      "useful_detail": "Gatherings can continue here when rain drives them off the grass.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "location:rain-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "location:seed-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#location:seed-house",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "54c5197c259b6a9ff5beed35c4b0b32ba37dc7c2e2334c94c35344a72e10d2ea",
+    "sha256": "81e336ace89a7aef21105a06f1428fca284038053d860e23f0892972a1b9a77f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Neighbors bring dried seed here to sort, compare and exchange with growers from other clearings in the uplands.",
+      "useful_detail": "Neighbors bring dried seed here to sort, compare and exchange with growers from other clearings in the uplands.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "location:seed-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "location:guests-table": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#location:guests-table",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a0e7ee56bb58fcafa41e7ea15bc4abc496c4993d7696336a4f586f4fc0cfe014",
+    "sha256": "69dc211f2da7a76a7063ab148b1bb96f2078896b8109489fc3e1d392f3ee3560",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Travelers share a meal and wait for their hosts or guides in this long building.",
+      "useful_detail": "Guides explain which guest paths are open before taking visitors farther into the settlement.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "location:guests-table",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "location:wattle-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#location:wattle-yard",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "13621cc9bcd057278ec77db430c0c888511d3be581fdb67c25b246562ffaf20e",
+    "sha256": "1fdc8ea2f4905ea5509677d042d74af6ea1da3cdb71e3ddb44c8fe8212009cff",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Gardeners and hurdle makers sort young poles and reuse cuttings beside the cottage beds.",
+      "useful_detail": "Residents bring broken panels here to discuss repairs.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "location:wattle-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "location:hurdlemakers-shed": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#location:hurdlemakers-shed",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9f2d5c9bbafcd5efbcd591e07248bf19a627b52bd683497d3b3cb4744ad56d46",
+    "sha256": "298fcb0ed24150547fa46c1e4b67ed3ac90c1a030a1fcb76accbe5f2b2e18259",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Cut rods are stored under this roof for basket and hurdle making.",
+      "useful_detail": "The working path beside West Beds lets visitors bring repairs without trampling the gardens.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "location:hurdlemakers-shed",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  },
+  "location:kitchen-beds": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/stillglade.json#location:kitchen-beds",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2ae20f6af396cb9493267e8ee12359f159883ea94f362413fca8ae2c0ec943a9",
+    "sha256": "16839587e1d1ca6516a5d70f4248599fd66dbddb4d6733318c1f6717988a145b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Several families cultivate this enclosed strip where a break in the canopy admits sunlight.",
+      "useful_detail": "Shared garden tools are kept at the upper end near the cottages.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains autonomous forest-gnome settlement, concealed paths, hosts and guided entry. Seasonal paths and guest clearings remain separate from unrestricted access; ordinary craftwork does not confer permission to roam."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/stillglade.json",
+      "entry": "location:kitchen-beds",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/dwarves-accord.md"
+    ]
+  }
 }

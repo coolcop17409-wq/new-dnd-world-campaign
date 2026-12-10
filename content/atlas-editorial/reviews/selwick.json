@@ -1,26 +1,674 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#summary", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "7ca01f71880e0b1cd6e70993c1ad5c07c0c6ba2cb2143bfe3198764603a929e4", "review_note": "Charter, inherited standing and newly made mercantile wealth are visible along different approaches."},
-  "district:old-hook": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:old-hook", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "657f94b88f51c264ee92472b4fc98fb1718dfde7fe74e8c320d77aa0d36fd461"},
-  "district:lightkeepers-rise": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:lightkeepers-rise", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "c8b0aea78c70cc2dcdc824142d05f59005bec8319ce7c70af16cbbce567cfc88"},
-  "district:founders-lane": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:founders-lane", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "a0c7fc14fba2363700efc31558f094b0d92dcb63637ff85d820b66dfbd1a3e23"},
-  "district:the-council-close": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:the-council-close", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "64bb644ad43168be9c855e70fe2ccc6eb25901106431ad332c5ad617c6e14de1"},
-  "district:orchard-wall": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:orchard-wall", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "bf40ba7b65c8772c6570ae391b7ff735214f3c1e3684d85b7a745a7e0cdef0d5"},
-  "district:new-merchants-gardens": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:new-merchants-gardens", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "6687359882a244adba8f5b87bbd86eb4e215e8531cc2477fd7983c14474c4249"},
-  "district:the-four-piers": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:the-four-piers", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "ed5ad479f5b32c9e9ce923822c1abd70d539d912aa04d3abf6da9af98a229224"},
-  "district:the-arcades": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:the-arcades", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "e6c4f9051e65736d204c215ae155091b12b3275a8c1176e6c928b5c4f82f7946"},
-  "district:lantern-streets": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:lantern-streets", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "3416459279852a380029677304cd4953d49b93c578a0d6af4fd0c751b14f8d97"},
-  "district:oxcart-gate": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:oxcart-gate", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "0d4bd70114882234bc7920befb756712854a06785a90b93b765406ec97292820"},
-  "district:the-makers-wall": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#district:the-makers-wall", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "50eb64c04a74640df43492f1e0afc85355070691afb33116ebe64b359d8ecdfc"},
-  "location:the-hook-steps": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:the-hook-steps", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "8eb79b02669a722af8c568339a8af44b61c6ed4e40a6a778a3c0b3c4042ce69c"},
-  "location:lightkeepers-court": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:lightkeepers-court", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "93fcd44f9ad0c74c8f96c20a9e7559ffcb21bc6aeea82eebca933ef365dd9e72"},
-  "location:the-brass-scale": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:the-brass-scale", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "c94e430a5912d4b643047335008cb421b5a38150bbb89d74289630b86d8760ac"},
-  "location:council-of-selwick": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:council-of-selwick", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "90ea63722dc6be488a52e4f14a4318bf42b360cf8ff6da9e0cb03c69d0d51240"},
-  "location:the-petition-pavement": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:the-petition-pavement", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "78435034e0e95306b0c9c668262adef8bd4a2535064b75e000ac1e9174ac74c7"},
-  "location:the-three-orchard-houses": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:the-three-orchard-houses", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "76a27e692da635114da5d85f4a92793454668ec8a1167dbfbb694bf42acb1ca9"},
-  "location:bellflower-court": {"baseline": [3, 2, 3, 3, 2, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:bellflower-court", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "18ed4b0a3e356437b99bf92d2dd58f0ed6ecb51da117c02fe6694bd339fab156"},
-  "location:four-piers-weighhouse": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:four-piers-weighhouse", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "589be740eff47c45372bf18bd52e871393abeec39d0bba87c95671e34f557000"},
-  "location:the-sample-arcade": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:the-sample-arcade", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "c5cea6438d538aa8e934e4967bcbb4736da780ff8932c44df974ed5235606808"},
-  "location:crew-share-house": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:crew-share-house", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "573b46d5ba3f389ba695c0c95d708f35cfd8e21c8be6ce43de0d140b530c6b5b", "review_note": "The crew share has a human stake distinct from dues on a consignment."},
-  "location:the-teamsters-yard": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:the-teamsters-yard", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "f7d33e5ab20d3819dc344bb3e1a0d22e8e0806534b0a6a83c1078338461f06e9"},
-  "location:the-spar-court": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/selwick.json#location:the-spar-court", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "ad6b0426d549a66c7944b4bc24d9eefeb81b329a4dd24d5d08ab7549b7dd40ba"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#summary",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7ca01f71880e0b1cd6e70993c1ad5c07c0c6ba2cb2143bfe3198764603a929e4",
+    "sha256": "4d971494cc330d6e0f87f6f48036964efda84ccee12c58f32d3c6e2e725da102",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Selwick is a self-governing Charter Coast port on Namarra.",
+      "useful_detail": "The neighborhood carries the human costs of voyages alongside their commercial rewards.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:old-hook": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:old-hook",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "657f94b88f51c264ee92472b4fc98fb1718dfde7fe74e8c320d77aa0d36fd461",
+    "sha256": "77612ca0f230c8a772e7eaebeb4ae610bd87e21c5212850f01cc085e6141ee0f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Selwick’s earliest wharves follow a ragged, sheltered shoreline.",
+      "useful_detail": "The old harbor remains useful for catches and short coastal work despite the larger cargo piers farther east.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:old-hook",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:lightkeepers-rise": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:lightkeepers-rise",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c8b0aea78c70cc2dcdc824142d05f59005bec8319ce7c70af16cbbce567cfc88",
+    "sha256": "e2d992603db0bdb9074559cf55c9f39ea721823d5427f036c779e5ea4b65b6ae",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Pilot families live on the seaward slope between the old harbor and council hill.",
+      "useful_detail": "It is a place to find people familiar with the approach from the water.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:lightkeepers-rise",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:founders-lane": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:founders-lane",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a0c7fc14fba2363700efc31558f094b0d92dcb63637ff85d820b66dfbd1a3e23",
+    "sha256": "75e003b43cbeb3151e72f4798ec6bf191bfd93a43a2d638fe19928295022c918",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Curving streets and narrow store entrances follow the first merchant cart tracks.",
+      "useful_detail": "Merchants use these lanes for smaller dealings even as bulk freight moves through the Four Piers.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:founders-lane",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-council-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:the-council-close",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "64bb644ad43168be9c855e70fe2ccc6eb25901106431ad332c5ad617c6e14de1",
+    "sha256": "0a4cb8630178471c5f4a0f070f3ffee728d19b55352a52b4275ef07d1528f42f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Open courts and arcades surround Selwick’s council hall.",
+      "useful_detail": "The council handles city business; common naval spending and representation go onward to the Assembly of Harbors in Veyport.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:the-council-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:orchard-wall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:orchard-wall",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bf40ba7b65c8772c6570ae391b7ff735214f3c1e3684d85b7a745a7e0cdef0d5",
+    "sha256": "7f2156d2ff73fbc83eb85327ceeb8ce615a48a3dc91da59ae97f45129bca2cab",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Merchant homes and walled fruit gardens occupy quieter streets below the north wall.",
+      "useful_detail": "Visiting factors use the shared carriage turnout at the Three Orchard Houses, where adjoining properties still belong to separate households.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:orchard-wall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:new-merchants-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:new-merchants-gardens",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6687359882a244adba8f5b87bbd86eb4e215e8531cc2477fd7983c14474c4249",
+    "sha256": "5646d871de510e362fd5c7c6d4baf0fa76853bedaa17ab59d637ed581137b824",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Regular streets and planted squares surround expanding wealthy households.",
+      "useful_detail": "Workshops farther east supply the furnishings and building materials for these homes.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:new-merchants-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-four-piers": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:the-four-piers",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ed5ad479f5b32c9e9ce923822c1abd70d539d912aa04d3abf6da9af98a229224",
+    "sha256": "e6d637b2079a37ddd74781d8d0dd560543a517538f751ec0a857eba0371de03c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Long overseas quays face matching rows of warehouses.",
+      "useful_detail": "Drays wait at Oxcart Gate until berth runners call them forward, keeping the unloading space usable.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:the-four-piers",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-arcades": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:the-arcades",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e6c4f9051e65736d204c215ae155091b12b3275a8c1176e6c928b5c4f82f7946",
+    "sha256": "5396c806340260227bdaae2145a9c09641b9e1a8cd7031f73b569007238c481f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Trade courts connect the harbor warehouses with rented brokers’ rooms.",
+      "useful_detail": "Samples let a merchant inspect a consignment before arranging its removal from the stores.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:the-arcades",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:lantern-streets": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:lantern-streets",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3416459279852a380029677304cd4953d49b93c578a0d6af4fd0c751b14f8d97",
+    "sha256": "8b05fd6ee15c4860da081712050ac752fc8ce70bab3ab8261b384d6677b20b1c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Dockworkers and the families who built the new quays live in dense blocks inland of the harbor.",
+      "useful_detail": "The Crew Share House brings mariners together with dependents of shipmates lost at sea.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:lantern-streets",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:oxcart-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:oxcart-gate",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0d4bd70114882234bc7920befb756712854a06785a90b93b765406ec97292820",
+    "sha256": "e654bf0731fa3bd5cd9b64ec2456c369d69cf2d973b73a85d87872ae22c77618",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Freight sheds and teamsters’ yards line the southern road from the farms.",
+      "useful_detail": "This keeps extra carts and livestock out of the crowded quay junctions.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:oxcart-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:the-makers-wall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#district:the-makers-wall",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "50eb64c04a74640df43492f1e0afc85355070691afb33116ebe64b359d8ecdfc",
+    "sha256": "b39f71f0bb5c05f559076a099e8b26b3623ca8b6799c8e37888502a12084d045",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Timber stores, workshops and shared yards serve ships and the farms behind Selwick.",
+      "useful_detail": "At the Spar Court, smaller masts are seasoned and trimmed before being moved to the harbor.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "district:the-makers-wall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-hook-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:the-hook-steps",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8eb79b02669a722af8c568339a8af44b61c6ed4e40a6a778a3c0b3c4042ce69c",
+    "sha256": "cafcb65bfa8943201c6050034de0a317ae32d3780204857aad4ab81ce3c9c7bb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Steps at several heights let shallow boats land as the tide rises or falls.",
+      "useful_detail": "Fishing crews can unload close to the old harbor’s stalls.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:the-hook-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:lightkeepers-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:lightkeepers-court",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "93fcd44f9ad0c74c8f96c20a9e7559ffcb21bc6aeea82eebca933ef365dd9e72",
+    "sha256": "4db6b3eb3cf60a087c48d00ad564aa43ce37a1d5c98225ae2f95e89c5f744060",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Pilot families dry and mend flags, ropes and signal gear in this sheltered court.",
+      "useful_detail": "The site lies between the old harbor and the courier route up to council hill.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:lightkeepers-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-brass-scale": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:the-brass-scale",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c94e430a5912d4b643047335008cb421b5a38150bbb89d74289630b86d8760ac",
+    "sha256": "bae2c36ad592875e1d46e553bf40298ea4bbe2027d905ea898f49dc1a66e9e56",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Tested public weights let traders check a disputed measure before completing a sale.",
+      "useful_detail": "The scale serves the older merchant lanes near the harbor.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:the-brass-scale",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:council-of-selwick": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:council-of-selwick",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "90ea63722dc6be488a52e4f14a4318bf42b360cf8ff6da9e0cb03c69d0d51240",
+    "sha256": "6c056521bc3d0900c93167e6b27288dd5947ca0b01d25fd2e12333e90f4d49fc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Selwick’s council governs the port and sends representatives to the Assembly of Harbors at Veyport.",
+      "useful_detail": "It receives local harbor business and concerns to be raised among the member ports.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:council-of-selwick",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-petition-pavement": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:the-petition-pavement",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "78435034e0e95306b0c9c668262adef8bd4a2535064b75e000ac1e9174ac74c7",
+    "sha256": "8974984dca62b055c3143627475860311ce5950771170f4e3d00e2fd3640805c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Crews and householders address delegates in the paved square outside the council hall.",
+      "useful_detail": "The public space provides access to officeholders without a private household invitation.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:the-petition-pavement",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-three-orchard-houses": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:the-three-orchard-houses",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "76a27e692da635114da5d85f4a92793454668ec8a1167dbfbb694bf42acb1ca9",
+    "sha256": "ba2065f6e1e1e9291bbeee1158ec1e943d4a0f26fb4e42e8501bef367d016e1e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Three merchant courtyard houses share a garden wall and broad carriage turnout.",
+      "useful_detail": "Visiting factors should name their host, since the adjoining courts belong to separate households.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:the-three-orchard-houses",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:bellflower-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:bellflower-court",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "18ed4b0a3e356437b99bf92d2dd58f0ed6ecb51da117c02fe6694bd339fab156",
+    "sha256": "bf7067ecc748f5f87e24abae389cd91d725b3005025f19c5598a090bd500bc4b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A covered passage shelters guests arriving at this estate courtyard.",
+      "useful_detail": "Captains and factors are received here before entering the household.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:bellflower-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:four-piers-weighhouse": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:four-piers-weighhouse",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "589be740eff47c45372bf18bd52e871393abeec39d0bba87c95671e34f557000",
+    "sha256": "daf73efaad78fea0b93618a125e3e5f0b380dc0858b97463ce6214b8096af3e8",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A covered scale and tally desks handle cargo beside the overseas quays.",
+      "useful_detail": "Called-forward drivers can confirm which consignment is ready for inland carriage.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:four-piers-weighhouse",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-sample-arcade": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:the-sample-arcade",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c5cea6438d538aa8e934e4967bcbb4736da780ff8932c44df974ed5235606808",
+    "sha256": "90d3e47806d8eedc2d004aea80378e21b41858eb09e1f22403d43c39b0a821e7",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Brokers display folded cloth, graded grain and stoppered oil jars beneath a colonnade.",
+      "useful_detail": "Buyers compare samples here before committing to a larger consignment.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:the-sample-arcade",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:crew-share-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:crew-share-house",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "573b46d5ba3f389ba695c0c95d708f35cfd8e21c8be6ce43de0d140b530c6b5b",
+    "sha256": "f6278c22ef37dc3bac852462a5ad79d46757c15ef686d59fb82fc3b0ad1a6f74",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Surviving mariners meet the dependents of lost shipmates here to arrange the agreed absent share.",
+      "useful_detail": "The house serves families in the residential streets behind the piers.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:crew-share-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-teamsters-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:the-teamsters-yard",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f7d33e5ab20d3819dc344bb3e1a0d22e8e0806534b0a6a83c1078338461f06e9",
+    "sha256": "d824c2e712425341b5d49f4ad2f328ab16212202de893304b189fabb777f1f3c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Freighters hire extra teams or stable tired animals while harbor cargo is weighed.",
+      "useful_detail": "The yard keeps spare animals off the crowded quay approaches.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:the-teamsters-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:the-spar-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": [
+      "content/city-maps/selwick.json#location:the-spar-court",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ad6b0426d549a66c7944b4bc24d9eefeb81b329a4dd24d5d08ab7549b7dd40ba",
+    "sha256": "cb815ba4668e33d202c23c30bc191162158b64778f49e31be2400903320768b6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carpenters season and trim smaller masts in a long yard sheltered by the outer wall.",
+      "useful_detail": "Buyers can inspect timber at full length before arranging its journey to the harbor.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/selwick.json",
+      "entry": "location:the-spar-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/selwick.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  }
 }

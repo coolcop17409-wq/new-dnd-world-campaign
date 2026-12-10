@@ -5,7 +5,7 @@
   "state": "Glass Warrens",
   "region": "Namarra",
   "parent_world_name": "Prismhollow",
-  "summary": "Prismhollow is the seat of the Glass Warrens, a rock gnomish federation in the Lethren Hills. Its public courts and workshops share the hillside. In the evening lamplight through the court roofs tells a person down at the fountain that the delegates are still talking. A maker with a disputed instrument can bring the piece itself into the West Demonstration Hall. There is considerable standing to be gained from showing that a claim will survive other hands testing it. Someone who lacks the right tools or an introduction to the benches starts at a disadvantage, however good the idea.\n\nThe tools have a geography of their own. Up on the ridge a lens can be checked against a clear horizon. A broken setting can pass between several workshops on Measure Row, and the inherited notes in the Pattern Library may explain why an earlier maker chose that particular curve. The hot, loud work goes on in the vented kiln galleries, while fittings too awkward for the house lanes change hands in the yard lower down. For a traveler buying an instrument, there is a world of difference between hearing an argument for its accuracy and watching it put to use.",
+  "summary": "Prismhollow is the seat of the Glass Warrens, a rock gnomish federation in the Lethren Hills. Glass-roofed halls, workshops and homes occupy shelves in the hillside. Lamps beneath the court roofs remain visible during late council sittings, while furnaces work in vented galleries away from delicate instrument benches.\n\nA craftworker gains standing by demonstrating work that others can test. At the West Demonstration Hall, peers examine a maker’s claims; beside the fountain, sellers show tools to prospective buyers. Expertise is prized, but access to inherited instruments, manuscripts and specialist benches gives established households an advantage.\n\nThe city offers several places to investigate or repair an unfamiliar device. Measure Row brings together case makers, glass cutters and setters. The Pattern Library preserves drawings with earlier makers’ notes, and the ridge observatory tests lenses against a clear horizon. Heavy stone and fittings travel by the outer roads and delivery yards, keeping bulky loads and cutting dust out of the finer workshops.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "glass-courts",
       "name": "Glass Courts",
-      "description": "Translucent roofs span the meeting halls, letting residents see how late an argument runs by the lamps overhead. Federation delegates share the courts with people demonstrating a new repair or tool. The same public habit serves two kinds of business here. A town delegate can defend a measure before the other members of the federation, while a maker can carry a disputed piece into the West Demonstration Hall and let others try it.",
+      "description": "Translucent roofs cover the federation’s meeting halls. Delegates gather here, and lamps show when a sitting continues after dark. Nearby, craftspeople bring disputed tools and repairs to the West Demonstration Hall for others to examine and test.",
       "polygon": [
         [
           630,
@@ -89,7 +89,7 @@
     {
       "id": "north-galleries",
       "name": "North Galleries",
-      "description": "Rectangular rooms occupy a shelf of good stone. Halls branch from short connecting passages and lend themselves to quiet work even when the market is crowded. The Pattern Library makes good use of that quiet. A smudge or an observation in an earlier hand can matter as much as the line it sits beside, especially to an apprentice who has to turn someone else's drawing back into a working instrument.",
+      "description": "Quiet rooms and short passages occupy a broad shelf of stone above the market. The Pattern Library preserves working drawings and annotations from earlier makers. Apprentices and repairers consult these records when an unfamiliar instrument requires more than a clean diagram.",
       "polygon": [
         [
           553,
@@ -160,7 +160,7 @@
     {
       "id": "skyward-rise",
       "name": "Skyward Rise",
-      "description": "An upper gallery reaches the observatory on the open ridge. Instrument makers carry lenses uphill to compare their work against sightings from the dome. The last test of a lens built lower down can mean carrying it all the way to the open crest. A buyer who wants to understand the difference between a clear piece of glass and a useful instrument can see what the observatory contributes.",
+      "description": "An upper gallery leads to the observatory on the open ridge. Instrument makers carry lenses uphill to test them against distant sightings and a clear horizon. The climb connects the workshops below with the conditions their instruments are meant to measure.",
       "polygon": [
         [
           799,
@@ -227,7 +227,7 @@
     {
       "id": "kiln-galleries",
       "name": "Kiln Galleries",
-      "description": "Vented chambers keep bulky hot work apart from the instrument benches. The noisier workshops near the furnace mouths handle fittings and repairs. Here the distinction between fine and rough trades becomes visible. A lens or balance eventually needs delicate hands, but only after people at the furnace mouths have managed heat, ventilation and bulky material on its behalf.",
+      "description": "Vented chambers house glass furnaces and the bulky, noisy work surrounding them. Clear passages lead toward benches for smaller pieces. The arrangement keeps heat, raw materials and heavy fittings away from the delicate instrument shops.",
       "polygon": [
         [
           922,
@@ -294,7 +294,7 @@
     {
       "id": "upper-gardens",
       "name": "Upper Gardens",
-      "description": "Enclosed gardens and high stone houses follow the upper contour. An inherited collection of tools can be worth more to a household here than the land under its walls. In these households an annotated tool or manuscript can pass on a livelihood as well as a memory. For an apprentice, access to what lies behind a garden wall may matter as much as the chance to display a finished piece below.",
+      "description": "Walled gardens and old stone houses follow the upper contour. Households preserve inherited tools and annotated manuscripts, making access to a collection valuable to an apprentice. The basin at Terrace Garden provides a quiet place for neighboring makers to meet.",
       "polygon": [
         [
           154,
@@ -349,7 +349,7 @@
     {
       "id": "measure-row",
       "name": "Measure Row",
-      "description": "The uphill workshops specialize in instruments that must be level, balanced or true. A repair can change hands three times between a case maker, a glass cutter and a setter. The Repair Exchange makes this divided skill useful to someone with a single broken instrument. A case can be sound while the glass is out of true, and the person who finds the fault may know which of the neighboring benches it should go to.",
+      "description": "Specialist shops build and repair balanced, level or precisely fitted instruments. A single piece may need a case maker, glass cutter and setter. At the Repair Exchange, households trade spare parts and bench time so owners can find the skills a repair requires.",
       "polygon": [
         [
           200,
@@ -416,7 +416,7 @@
     {
       "id": "fountain-market",
       "name": "Fountain Market",
-      "description": "The forecourt below the glass halls serves the whole town. Traders make elaborate arguments over the cost of a tool and then demonstrate it for whoever has gathered. Below the halls a merchant can make a price comparison in front of both the seller and the people who use the instrument. The open pavement beside the fountain lets a buyer ask for a demonstration without taking up a maker's bench.",
+      "description": "Stalls surround the fountain below the glass halls. Sellers argue the merits of their tools and demonstrate them on the open paving. Buyers can compare prices and watch an instrument work before commissioning or purchasing it.",
       "polygon": [
         [
           645,
@@ -471,7 +471,7 @@
     {
       "id": "cutter-s-bank",
       "name": "Cutter’s Bank",
-      "description": "Stonecutters work open benches at the upper edge of town. Their cart track takes the outside of the ridge, keeping powdered stone clear of the workshops below. The outer cart track benefits the cutters and the fine trades below. A rough block can leave the East Quarry without being dragged past a freshly worked lens, and the cutter can show a customer the stone in the bed it came from.",
+      "description": "Stonecutters work open benches beside terraced quarry beds at the upper edge of town. Heavy carts use the outside of the ridge, keeping stone dust and broad loads away from fine workshops. Masons can inspect the exposed beds before choosing material.",
       "polygon": [
         [
           1260,
@@ -522,7 +522,7 @@
     {
       "id": "south-steps",
       "name": "South Steps",
-      "description": "Homes, small public ovens and planted yards fill the warmer slope below the glass courts. A stair crooked at each landing carries people from gate to market. The turns in the stair give a laden neighbor or a visitor coming up from the gate somewhere to pause clear of the next person. Work at the market keeps food moving along a street that would be difficult to travel in one continuous pull.",
+      "description": "Homes, public ovens and planted yards occupy the warmer slope below the courts. A crooked stair climbs from the gate to the market. Broad landings give carriers a place to rest or transfer parcels without blocking the narrow steps.",
       "polygon": [
         [
           415,
@@ -589,7 +589,7 @@
     {
       "id": "lower-spinney",
       "name": "Lower Spinney",
-      "description": "Dense rows of hillside housing turn back on themselves to keep a tolerable grade. Workshops at the upper corners face the stream, and private gardens occupy the deeper courts. The shared Fittings Yard takes deliveries too wide for the inner lanes. A resident can leave a load there and carry the smaller pieces on to a household bench, keeping the tight switchbacks passable for neighbors going home.",
+      "description": "Hillside housing follows switchbacks around private garden courts. Workshops face the stream at the upper corners. Deliveries too broad for the lanes are broken into smaller loads at Fittings Yard before being carried to household benches.",
       "polygon": [
         [
           906,
@@ -668,7 +668,7 @@
         338
       ],
       "category": "Government",
-      "description": "The Federal Court houses the principal institutions of the Glass Warrens under roofs that show the lamps of a late sitting. Delegates represent several hillside communities here. When a matter turns on a practical claim, the workshops and the demonstration hall put people able to try it within walking distance.",
+      "description": "Delegates from the Glass Warrens’ hillside communities meet beneath translucent roofs. Lamps reveal late sittings, with workshops and the public demonstration hall nearby.",
       "status": "established",
       "zone": "glass-courts",
       "origin": "existing",
@@ -686,7 +686,7 @@
         328
       ],
       "category": "Public hall",
-      "description": "Craftspeople bring a working piece here so their peers can test the claim being made for it. If a balance binds or a lens fails to resolve what its maker promised, an audience can see the failure as well as the success. A buyer wanting independent eyes on a claim has a reason to come in from the market.",
+      "description": "Makers bring working tools and instruments here for peers to test. Buyers can hear a claim and watch others examine whether the piece performs as promised.",
       "status": "design",
       "zone": "glass-courts",
       "origin": "design",
@@ -704,7 +704,7 @@
         189
       ],
       "category": "Library",
-      "description": "Makers and apprentices compare working drawings and the notes earlier hands have left in the margins. A clean copy gives an apprentice a shape to follow. The marked-up working drawing can also show where someone was forced to depart from it, making these quiet rooms useful when a repair at Measure Row meets an unfamiliar piece.",
+      "description": "Working drawings and earlier makers’ notes are kept in these quiet galleries. Apprentices and repairers consult the annotated plans for unfamiliar designs and previous alterations.",
       "status": "design",
       "zone": "north-galleries",
       "origin": "design",
@@ -722,7 +722,7 @@
         82
       ],
       "category": "Observatory",
-      "description": "The little dome on the crest gives observers a clear horizon over the hillside town. A lens maker can carry a finished piece here to try it against an actual sighting. It is a different sort of test from looking through it across a crowded market, where a nearby roof can cut the horizon short.",
+      "description": "A small dome on the crest provides a clear horizon above town. Observers and lens makers use distant sightings to test their instruments.",
       "status": "design",
       "zone": "skyward-rise",
       "origin": "design",
@@ -740,7 +740,7 @@
         225
       ],
       "category": "Workshop",
-      "description": "Hot glass comes out of the vented brick furnaces at one end of this long chamber. A clear passage leads to the benches where smaller pieces are worked. Someone with a cracked instrument can ask whether it needs fresh glass here or whether a fitter on Measure Row might save the original.",
+      "description": "Vented brick furnaces supply hot glass at one end of a long chamber. A clear passage leads to the benches where smaller pieces are worked.",
       "status": "design",
       "zone": "kiln-galleries",
       "origin": "design",
@@ -758,7 +758,7 @@
         154
       ],
       "category": "Garden",
-      "description": "Walled walks converge at a basin overlooked by several houses on the hill. After hearing a tool demonstrated in public on the lower terraces, two makers can meet here for a quieter conversation. The question of its accuracy may be settled while the question of who gets to inherit it still stands.",
+      "description": "Walled walks meet at a basin overlooked by several hillside houses. Makers use the sheltered garden for quieter conversations away from the public courts.",
       "status": "design",
       "zone": "upper-gardens",
       "origin": "design",
@@ -776,7 +776,7 @@
         297
       ],
       "category": "Workshop",
-      "description": "Working households exchange damaged instruments, spare fittings and time at a specialist’s bench. A damaged instrument need not have been made under a single roof. Here a household can take on the case, find another hand for the setting and offer time at its own bench in return, sparing the owner a blind tour of workshops.",
+      "description": "Craft households exchange damaged instruments, spare fittings and time at specialist benches. Owners can arrange repairs requiring several different trades through the same gathering.",
       "status": "design",
       "zone": "measure-row",
       "origin": "design",
@@ -794,7 +794,7 @@
         481
       ],
       "category": "Market",
-      "description": "The paved square takes small stalls around its fountain, leaving room for a public demonstration. There is space beside the fountain to put what is being sold through its paces. A stranger choosing a tool can listen to the seller, then watch whether it works in the hands of another person standing in the square.",
+      "description": "Small stalls ring the fountain, leaving open paving for tool demonstrations. Buyers can compare goods and watch them tested before making a purchase.",
       "status": "design",
       "zone": "fountain-market",
       "origin": "design",
@@ -812,7 +812,7 @@
         174
       ],
       "category": "Quarry",
-      "description": "Terraced workings expose different stone beds above the cart road. A mason choosing material can compare the open beds before asking for a stone to be hauled down. The cart road outside the ridge gives the heavy loads a route that keeps the cutting dust away from the fine workshops.",
+      "description": "Terraced workings expose several stone beds above the outer cart road. Masons choose material here, and heavy loads leave without passing through the instrument workshops.",
       "status": "design",
       "zone": "cutter-s-bank",
       "origin": "design",
@@ -830,7 +830,7 @@
         635
       ],
       "category": "Public stairs",
-      "description": "The steep road breaks into steps beside a small landing wide enough to set down a handcart. A carrier can rest a handcart here without making everybody on the steps wait below it. A visitor coming from the gate might choose the landing to exchange a heavy parcel rather than trying to pass on the narrow climb.",
+      "description": "A broad landing interrupts the steep steps between gate and market. Carriers can set down a handcart or transfer a heavy parcel while leaving room for others to pass.",
       "status": "design",
       "zone": "south-steps",
       "origin": "design",
@@ -848,7 +848,7 @@
         614
       ],
       "category": "Workshop",
-      "description": "Workers who supply metal and timber fittings use the shared yard for deliveries that will not pass the tighter lanes. Deliveries can be broken down here before being carried to the shops facing the stream. A missing timber piece or metal fitting may hold up an elaborate instrument, and the workers at this yard know what has actually come through the lanes.",
+      "description": "Metal and timber deliveries arrive in this shared yard when they are too broad for the housing lanes. Workers divide the loads for carriage to the smaller workshops.",
       "status": "design",
       "zone": "lower-spinney",
       "origin": "design",

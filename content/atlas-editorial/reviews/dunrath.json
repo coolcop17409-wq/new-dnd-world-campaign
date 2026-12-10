@@ -1,25 +1,670 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#summary; world/politics/human-states.md#drusk-and-allhaven", "sha256": "c1301feacea73f7b7288672b36b61056d68f4b989aa02fd9b5e753c371f53a53"},
-  "district:assembly-green": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:assembly-green; world/politics/human-states.md#drusk-and-allhaven", "sha256": "0e7e87866b8f0b8ba322062745c221835f78110a896abcc3056a826fd91f485b"},
-  "district:three-high-courts": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:three-high-courts; world/politics/human-states.md#drusk-and-allhaven", "sha256": "4688f5c68f6d60f824eff5fbc6b12d6421db84fce35b55cc8852ece900b8bd64"},
-  "district:west-crag": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:west-crag; world/politics/human-states.md#drusk-and-allhaven", "sha256": "fce9647590713c2996eaf3ea126c9297264ab67765e321eb3349f3f234bb2cf7"},
-  "district:upper-mill-road": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:upper-mill-road; world/politics/human-states.md#drusk-and-allhaven", "sha256": "47d5d2a79da5c3cef77047107337465e9526ec157d5ddf70fee67c4fcd8ccc20"},
-  "district:road-peace-market": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:road-peace-market; world/politics/human-states.md#drusk-and-allhaven", "sha256": "ae7c6da1860f3407b30489bf0566be4022ae28d71338e95f58130ad98804f868"},
-  "district:spinners-slope": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:spinners-slope; world/politics/human-states.md#drusk-and-allhaven", "sha256": "5d035b8bd5c42863bc1ebf74cb62887947453abf90808117152fce13acfe70dd"},
-  "district:foldmarket": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:foldmarket; world/politics/human-states.md#drusk-and-allhaven", "sha256": "3af8a5111f716e393fdd1a5fbc377cb4873b24cecd2b69299c56117933e1f7cf"},
-  "district:carters-close": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:carters-close; world/politics/human-states.md#drusk-and-allhaven", "sha256": "235cf99d8ef84744453f70bc5489393c509a6596a7df6ae041cfac458f65d2c4"},
-  "district:hammerbank": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:hammerbank; world/politics/human-states.md#drusk-and-allhaven", "sha256": "6f7aee0a63a0974af993deeae5e67b5387bad33d9b6b788a7fea30067a7bcf04"},
-  "district:garden-gate": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#district:garden-gate; world/politics/human-states.md#drusk-and-allhaven", "sha256": "5aec7db01adb240c6364f655a4a9e8e39517527fb236e19a040ffe8b13f8f3c2"},
-  "location:confederate-assembly": {"baseline": [4, 4, 3, 4, 4, 3, 4, 5], "final": [5, 5, 5, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:confederate-assembly; world/politics/human-states.md#drusk-and-allhaven", "sha256": "570f5c545132a29b9c3da0df2450db21b24ff013ef9f38fd156c6f783157f1e7"},
-  "location:delegates-green": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:delegates-green; world/politics/human-states.md#drusk-and-allhaven", "sha256": "13673118c0be3867bb84b2816b4cdc7583b5a04a929c775cc452e2ced5715a00"},
-  "location:middle-spur-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:middle-spur-court; world/politics/human-states.md#drusk-and-allhaven", "sha256": "adf894d82f4793005fdefeaaac990dd3ea1534523c7d7d77fac2486b31e158b7"},
-  "location:west-crag-hall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:west-crag-hall; world/politics/human-states.md#drusk-and-allhaven", "sha256": "17b0e8de819a96be755a7f04fcecf3a7c98b9000d8e2bb40c8ebf92e9d7b83a3"},
-  "location:turnwheel-yard": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:turnwheel-yard; world/politics/human-states.md#drusk-and-allhaven", "sha256": "4da6822cebf1b05dcd593a31e74d4b0eae91fe64bd2e79f0a94c1a53a783df62"},
-  "location:valley-witness-market": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:valley-witness-market; world/politics/human-states.md#drusk-and-allhaven", "sha256": "7e7fb10472a873156ffac64c5110b37a092446ea1786ab560d0a9cee62232ec4"},
-  "location:guest-table-house": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:guest-table-house; world/politics/human-states.md#drusk-and-allhaven", "sha256": "c9fae89372f2b106332490a4f3b289cea51ba7f54a0d1d39fab23c14d20b35a1"},
-  "location:hillcloth-hall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:hillcloth-hall; world/politics/human-states.md#drusk-and-allhaven", "sha256": "f25c5e05221cd5658d4f539e34e3a387a25ae9ed8eb023c669631250907244ab"},
-  "location:upper-sheep-folds": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:upper-sheep-folds; world/politics/human-states.md#drusk-and-allhaven", "sha256": "e02ab8b740ca4948572ad7c71df2c2faed296681ad5afd6308f67b104556e89d"},
-  "location:south-gate-wagon-yard": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:south-gate-wagon-yard; world/politics/human-states.md#drusk-and-allhaven", "sha256": "1abdbb9e7ac31ab914a1ad50659d844acb12865bbd613bf51b1b73ebad00d2d4"},
-  "location:seven-hearths-smithy": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:seven-hearths-smithy; world/politics/human-states.md#drusk-and-allhaven", "sha256": "a3094fc3bfcc38ec8e0fe8e06c6592dd9bef512237833a4ccb1192d73b15038b"},
-  "location:east-terrace-kitchen-gardens": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/dunrath.json#location:east-terrace-kitchen-gardens; world/politics/human-states.md#drusk-and-allhaven", "sha256": "746b368b75c77fcb93d1940d0844416d5cb1e1dbb89eb7c3095ecbfcf7d9017e"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#summary; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c1301feacea73f7b7288672b36b61056d68f4b989aa02fd9b5e753c371f53a53",
+    "sha256": "bad8dcf6eab545fb800dc421160db112281effe7da9cbd4ab6bdf1092d939ad4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Dunrath is Drusk’s highland assembly town, where roads from member valleys, chartered towns and lordships meet.",
+      "useful_detail": "Wool workers, livestock pens and wagon yards serve travelers and the valley households that supply the town.",
+      "review_note": "Keeps seven-year elected leadership, member consent and practical valley trade and household obligations."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:assembly-green": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:assembly-green; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0e7e87866b8f0b8ba322062745c221835f78110a896abcc3056a826fd91f485b",
+    "sha256": "369a4f281389551f6708ec9a3e44cdcb78138dd7c25fd5c49ee949694332fd1c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Roads from Drusk’s member territories meet on the green below the common assembly hall.",
+      "useful_detail": "Witnesses repeat agreements in the open, where households can hear what their representatives have promised in guides, money or supplies.",
+      "review_note": "Explains public witnessing of actual delegation commitments below the assembly hall."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:assembly-green",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:three-high-courts": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:three-high-courts; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4688f5c68f6d60f824eff5fbc6b12d6421db84fce35b55cc8852ece900b8bd64",
+    "sha256": "0d614222929a010db62d52701ee997819e1fe1f2f73f8f63ebbada5caf0a6b27",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Three separate household residences stand on rocky spurs north of Assembly Green.",
+      "useful_detail": "Confirm the host and courtyard before climbing from the green; an invitation to one house does not include the others.",
+      "review_note": "Preserves three independent household hosts instead of treating the courts as common lodging."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:three-high-courts",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:west-crag": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:west-crag; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "fce9647590713c2996eaf3ea126c9297264ab67765e321eb3349f3f234bb2cf7",
+    "sha256": "6a7198ee2f3b5f27d4b577743811f79712a7c9ce52542853454b32eab69616a9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A fortified hall overlooks the bend in Dunrath’s stock road, with smaller homes sheltered beneath the ridge.",
+      "useful_detail": "Livestock traffic continues around the bend toward the market.",
+      "review_note": "Connects a fortified household, visitor stabling and the continuing livestock road."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:west-crag",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:upper-mill-road": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:upper-mill-road; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "47d5d2a79da5c3cef77047107337465e9526ec157d5ddf70fee67c4fcd8ccc20",
+    "sha256": "b14b28cdf29d09817015f0166effb1e27f183d5e6f537bada5109b0de3ac02a9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This local road climbs between the stream and the house terraces.",
+      "useful_detail": "Turnwheel Yard provides space and lifting equipment for heavy deliveries that cannot be handled safely on the narrow slope.",
+      "review_note": "Explains the narrow climbing road and the lifting yard off the through-route."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:upper-mill-road",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:road-peace-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:road-peace-market; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ae7c6da1860f3407b30489bf0566be4022ae28d71338e95f58130ad98804f868",
+    "sha256": "f581037b2f4b03a2de8a5a3dc2e1988feb5f6c6c145a2a81797ad39bbafe3385",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Open stalls and stone storehouses serve trade between Drusk’s separate authorities.",
+      "useful_detail": "Guest Table House also offers visiting families a place to meet residents who may agree to host them.",
+      "review_note": "Names trade between separate jurisdictions and the chance to meet a voluntary local host."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:road-peace-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:spinners-slope": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:spinners-slope; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5d035b8bd5c42863bc1ebf74cb62887947453abf90808117152fce13acfe70dd",
+    "sha256": "42c2113cd370e6d0f4433c56c1ab725ab6dba74db1dc3bc0726c6b6234a3beb0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Households wash and sort wool, weave cloth and mend worn material on the sheltered western slope.",
+      "useful_detail": "Coarser wool supplies pack pads and warm blankets for the journey home.",
+      "review_note": "Removes the misleading suggestion that wool blankets are made for flocks; retains cloth, pads and travelers' blankets."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:spinners-slope",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ],
+    "initial_review_status": "needs-correction"
+  },
+  "district:foldmarket": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:foldmarket; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3af8a5111f716e393fdd1a5fbc377cb4873b24cecd2b69299c56117933e1f7cf",
+    "sha256": "f5d8f38f1c5f3e8eaa61fdef923a75718dc2d314a39e36eb9692ccf2cf928989",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Walled livestock pens and sheltered sheds stand above the wagon yards.",
+      "useful_detail": "The Upper Sheep Folds let handlers separate stock for the steep roads leading back to their valleys.",
+      "review_note": "Identifies separated livestock pens and preparation for the steep valley roads."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:foldmarket",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:carters-close": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:carters-close; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "235cf99d8ef84744453f70bc5489393c509a6596a7df6ae041cfac458f65d2c4",
+    "sha256": "2e035c22b39da761ea70b0cdcc31f812b6611854b596cea6914d27a3d4d36091",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stables, wheel shops and a level wagon yard occupy the inside of Dunrath’s southern gate.",
+      "useful_detail": "Teams can stand side by side here while freight is transferred.",
+      "review_note": "Defines the transfer from heavy road freight to lighter valley transport."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:carters-close",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:hammerbank": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:hammerbank; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6f7aee0a63a0974af993deeae5e67b5387bad33d9b6b788a7fea30067a7bcf04",
+    "sha256": "f51aa95bb36cbc8c6b41f1e6623b24ed05418add7c17649b30e36178394e141c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Smiths work in sooty yards along the lower eastern road, sharing charcoal deliveries.",
+      "useful_detail": "Seven Hearths accepts worn fittings as patterns for replacements.",
+      "review_note": "Names shared charcoal supply and repairs for herders, carters and stoneworkers."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:hammerbank",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:garden-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#district:garden-gate; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5aec7db01adb240c6364f655a4a9e8e39517527fb236e19a040ffe8b13f8f3c2",
+    "sha256": "594f19a6826634d90844c8023a140aaf90a1d72588f9a9b0a01cc83e5f411618",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Hedged kitchen gardens and homes occupy terraces inside the northeastern enclosure.",
+      "useful_detail": "Stewards can arrange a share of the crop before autumn, with service lanes connecting the gardens to the assembly road.",
+      "review_note": "Connects food terraces with household guest provisioning and the assembly road."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "district:garden-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:confederate-assembly": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:confederate-assembly; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "570f5c545132a29b9c3da0df2450db21b24ff013ef9f38fd156c6f783157f1e7",
+    "sha256": "21fd1d8a2ccb8c5fafc67a67ff909fdc164fea1adf2cbead3767c60bf0fb7eb4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Delegations from Drusk’s valleys, lordships and chartered towns meet here and elect the First Speaker for seven years.",
+      "useful_detail": "Contributions may take the form of guides, troops, money or supplies.",
+      "review_note": "Retains the assembly's precise election term and limits on taxation, levies and foreign garrisons."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:confederate-assembly",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:delegates-green": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:delegates-green; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "13673118c0be3867bb84b2816b4cdc7583b5a04a929c775cc452e2ced5715a00",
+    "sha256": "3e5e3da36d639e78c585587f92c1f66b0b8e9c30d9df60e43248c496b99a7d0e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Families wait below the assembly hall to meet their delegation and hear agreements repeated by witnesses.",
+      "useful_detail": "The valley roads branch from this shared gathering ground.",
+      "review_note": "Defines the open meeting place for households to hear their delegation's agreement."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:delegates-green",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:middle-spur-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:middle-spur-court; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "adf894d82f4793005fdefeaaac990dd3ea1534523c7d7d77fac2486b31e158b7",
+    "sha256": "d8bf06491ee67c04ab837abe7916fe1c0e3f23467b1de50a0910c18ae4cd85b6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "One of the households above Assembly Green receives visitors at this court.",
+      "useful_detail": "Its steward asks who is expecting the caller at the top of the steep approach.",
+      "review_note": "Identifies one household's receiving court and its steward's inquiry about the expected caller."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:middle-spur-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:west-crag-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:west-crag-hall; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "17b0e8de819a96be755a7f04fcecf3a7c98b9000d8e2bb40c8ebf92e9d7b83a3",
+    "sha256": "bd13d90cec31b1694724e162d14ea9797d601a3b826363cc3267d733406b182a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This fortified household stands above the stock-road bend.",
+      "useful_detail": "Visiting kin can leave animals in its stable court before approaching the hall; the hosts decide whom they receive.",
+      "review_note": "Retains the fortified private household, kin's stabling and host-controlled reception."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:west-crag-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:turnwheel-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:turnwheel-yard; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4da6822cebf1b05dcd593a31e74d4b0eae91fe64bd2e79f0a94c1a53a783df62",
+    "sha256": "c4150d01fc27dc15dcafdb17cda0de4f58600b14a95b554430b4611e2ca20d26",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Lifting wheels can be hired in this shared yard to raise or turn heavy household loads.",
+      "useful_detail": "The working space keeps difficult deliveries clear of the narrow upper road.",
+      "review_note": "Explains hired lifting equipment and space clear of the narrow upper road."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:turnwheel-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:valley-witness-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:valley-witness-market; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7e7fb10472a873156ffac64c5110b37a092446ea1786ab560d0a9cee62232ec4",
+    "sha256": "6a6de019b9117e2fccce9b99767086578197c5f76bd3e27086c90ad7333227b6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Traders have their bargains witnessed here before returning through Drusk’s different valley jurisdictions.",
+      "useful_detail": "Witnesses and tokens help establish the agreed terms after the parties separate.",
+      "review_note": "Keeps witness tokens and witnessed bargains useful across different valley authorities."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:valley-witness-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:guest-table-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:guest-table-house; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c9fae89372f2b106332490a4f3b289cea51ba7f54a0d1d39fab23c14d20b35a1",
+    "sha256": "34e5fd98fa395e975837283046f238e7dfc32acfc26c0926372a6e179d08d8dc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Visiting families share a meal with residents who may agree to host them.",
+      "useful_detail": "Because a Drusk household takes responsibility for its guests, both sides discuss the arrangement before giving their word.",
+      "review_note": "Describes voluntary host discussions and the obligation involved in answering for a guest."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:guest-table-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:hillcloth-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:hillcloth-hall; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f25c5e05221cd5658d4f539e34e3a387a25ae9ed8eb023c669631250907244ab",
+    "sha256": "823a64c22401aa7309fd537b232333f8944e99f06edce927b5826e8966f43850",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Finished cloth is measured and inspected beneath this dry roof on Spinners’ Slope.",
+      "useful_detail": "Nearby households also sort coarser wool for blankets and pack pads.",
+      "review_note": "Defines covered cloth inspection and the separate use of coarser wool."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:hillcloth-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:upper-sheep-folds": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:upper-sheep-folds; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e02ab8b740ca4948572ad7c71df2c2faed296681ad5afd6308f67b104556e89d",
+    "sha256": "d5f8ec11655f570f7ab0189dc05793723a322235a015dc47ca1c954b76d41b3e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stone dividers keep visiting flocks separate at the upper edge of Foldmarket.",
+      "useful_detail": "Drovers sort animals into manageable groups before taking the steep valley roads home.",
+      "review_note": "Explains stone-divided pens and splitting flocks before departure."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:upper-sheep-folds",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:south-gate-wagon-yard": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:south-gate-wagon-yard; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1abdbb9e7ac31ab914a1ad50659d844acb12865bbd613bf51b1b73ebad00d2d4",
+    "sha256": "34502f01d2531268e4c36fa0f566da3671e3cce7075617dea98b346aba66fe4e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Freight is transferred here from heavy carts to lighter wagons or pack animals.",
+      "useful_detail": "The level yard has room for teams side by side while mixed loads are divided among valley destinations.",
+      "review_note": "Names the level space for transferring mixed loads between vehicle types."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:south-gate-wagon-yard",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:seven-hearths-smithy": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:seven-hearths-smithy; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a3094fc3bfcc38ec8e0fe8e06c6592dd9bef512237833a4ccb1192d73b15038b",
+    "sha256": "b5448c265f9e122ae34713cfab9722121b3224880e99da6d95f346c74811fc86",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Several smiths share this Hammerbank work yard.",
+      "useful_detail": "Customers bring worn tools and fittings to serve as patterns when a replacement must match familiar equipment.",
+      "review_note": "Describes repairs made to match a worn tool or fitting supplied by its owner."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:seven-hearths-smithy",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:east-terrace-kitchen-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": "content/city-maps/dunrath.json#location:east-terrace-kitchen-gardens; world/politics/human-states.md#drusk-and-allhaven",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "746b368b75c77fcb93d1940d0844416d5cb1e1dbb89eb7c3095ecbfcf7d9017e",
+    "sha256": "4135d5d60747744dca8abded290f0a13646391837fd5ef68cfa40d03360d6e2f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Hardy vegetables and herbs grow in sheltered plots behind the Garden Gate hedges.",
+      "useful_detail": "Household stewards can buy a share of the crop before autumn to help provision their guests.",
+      "review_note": "Retains hardy food crops and the established purchase of a pre-autumn share."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/dunrath.json",
+      "entry": "location:east-terrace-kitchen-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  }
 }

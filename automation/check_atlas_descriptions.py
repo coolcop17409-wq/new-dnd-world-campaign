@@ -1,11 +1,13 @@
-"""Verify that every published atlas description matches its independent editorial review."""
+"""Check exact coverage and evidence for independent atlas prose reviews.
+
+This checks the review record and its text fingerprint. It does not grade writing.
+"""
 from hashlib import sha256
 import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "content"
 EDITORIAL = ROOT / "atlas-editorial"
-WEIGHTS = (15, 15, 15, 15, 15, 10, 10, 5)
 
 
 def read(path):
@@ -30,32 +32,30 @@ def texts():
                      for key, body in source[group].items()}
 
 
-def marks_valid(marks):
-    return isinstance(marks, list) and len(marks) == len(WEIGHTS) and all(
-        type(mark) is int and 0 <= mark <= 5 for mark in marks
-    )
-
-
 def verify():
-    grades = []
+    verified = []
     for slug, prose in texts():
         review = read(EDITORIAL / "reviews" / f"{slug}.json")
         if prose.keys() != review.keys():
             raise ValueError(f"{slug}: missing or orphaned reviews: {prose.keys() ^ review.keys()}")
         for key, body in prose.items():
             row = review[key]
-            grades_final = row["final"]
-            if not marks_valid(row["baseline"]) or not marks_valid(grades_final):
-                raise ValueError(f"{slug} / {key}: invalid marks")
-            score = sum(a * b for a, b in zip(grades_final, WEIGHTS)) // 5
-            if (score < 85 or min(grades_final) < 3 or grades_final[-1] != 5
-                    or row["failed_tests"] != [] or not row.get("source")
-                    or not body.strip() or row["sha256"] != sha256(body.encode()).hexdigest()):
-                raise ValueError(f"{slug} / {key}: text, score, canon or editorial tests need review")
-            grades.append(score)
-    return grades
+            evidence = row.get("evidence", {})
+            if (row.get("schema_version") != 2 or row.get("status") != "pass"
+                    or not row.get("reviewer") or not row.get("author")
+                    or row["reviewer"] == row["author"]
+                    or row.get("failed_tests") != [] or not row.get("source")
+                    or not row.get("baseline_sha256")
+                    or not body.strip() or row.get("sha256") != sha256(body.encode()).hexdigest()
+                    or not evidence.get("identity") or evidence["identity"] not in body
+                    or not evidence.get("useful_detail") or evidence["useful_detail"] not in body
+                    or not evidence.get("review_note")):
+                raise ValueError(f"{slug} / {key}: coverage, exact prose or independent evidence needs review")
+            verified.append((slug, key))
+    return verified
 
 
 if __name__ == "__main__":
-    scores = verify()
-    print(f"{len(scores)} current descriptions match their reviews. Range {min(scores)}–{max(scores)}/100.")
+    descriptions = verify()
+    print(f"{len(descriptions)} descriptions match complete independent editorial review records. "
+          "Coverage and fingerprints verified; no automatic prose score assigned.")

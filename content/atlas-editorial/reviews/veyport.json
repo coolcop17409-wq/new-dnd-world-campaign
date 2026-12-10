@@ -1,28 +1,796 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#summary", "world/politics/human-states.md", "world/politics/geography-seats.md"], "sha256": "e8cef3576281905551c0ec0bfedfc6505df2e07e51de8b9c94ae49c04ad1d2ab", "review_note": "Explains member-port sovereignty, common naval commitments and who bears their costs."},
-  "district:founders-gardens": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:founders-gardens", "world/politics/human-states.md"], "sha256": "0d6116cf9c3215afa7c350a420cba48052f8a56313136138e3a7484931f5db08"},
-  "district:bellwater-bend": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:bellwater-bend", "world/politics/human-states.md"], "sha256": "4f68e6ab07d4711cce09aa9ab9c38ccc70b05c0a11b7171cc478dee5e73cc4ab"},
-  "district:the-north-ledger": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:the-north-ledger", "world/politics/human-states.md"], "sha256": "4b039faf5e981a6fc77b3644b6d8478e24ada1c81b61d1b9ffd299779e14fa6e"},
-  "district:saltmakers-bank": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:saltmakers-bank", "world/politics/human-states.md"], "sha256": "c0064329d7ef5e7bcaa779c231dc70d5393d8d55c799ec5a118647a76a2a0737"},
-  "district:old-hull-yards": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:old-hull-yards", "world/politics/human-states.md"], "sha256": "b752f2a1016f251be423b00be8624326a081db59bb228b41b948cad93a05cbcc"},
-  "district:crosswater": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:crosswater", "world/politics/human-states.md"], "sha256": "1924e3dbdfe2de55f48d2d0884f106fd589e0ee051bc602bd8ec82b88a10256d"},
-  "district:the-long-ledger": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:the-long-ledger", "world/politics/human-states.md"], "sha256": "c9d1ac0fca011533674ea8e602a564198b681902bd59c9811c07b8faeb7f91c1", "review_note": "The archive is explicitly on the merchants’ strip. Its exact position relative to the assembly remains open."},
-  "district:admiral-s-reach": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:admiral-s-reach", "world/politics/human-states.md"], "sha256": "8f006e77094f5025a46aa19f85c07fd8cb8e577aff8d481959ef8332c308b366"},
-  "district:assembly-bank": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:assembly-bank", "world/politics/human-states.md"], "sha256": "354bebb5c520af3a53a8fdaa5414d74545db891b986b0e42f7946913beaf3de7"},
-  "district:exchange-quays": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:exchange-quays", "world/politics/human-states.md"], "sha256": "9254cb51f941e5b879b8eeae6208a1673e22349ca82452a4d7debec932dba101"},
-  "district:east-canal": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:east-canal", "world/politics/human-states.md"], "sha256": "3fb8cd12f632217204a0913248b2fde4754e686a8da51aa43ad73060b7fda1ce"},
-  "district:the-outer-exchange": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#district:the-outer-exchange", "world/politics/human-states.md"], "sha256": "bdda5bb8a6cc822c94245764aa9a3c17677f8df3704439f082d038039d89597d"},
-  "location:the-pear-court": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:the-pear-court", "world/politics/human-states.md", "content/city-maps/veyport.json#district:founders-gardens"], "sha256": "434f5cf81085e286069f1f806603a4a93840e45147ed23bf511f9ba59cc3fa4f"},
-  "location:seven-shutters-hall": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:seven-shutters-hall", "world/politics/human-states.md", "content/city-maps/veyport.json#district:bellwater-bend"], "sha256": "7b3ad6a3004b580e3704885ff2a93d4ef4e77c422892f39d9a21cc5e2a8eb3bc"},
-  "location:gate-weighhouse": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:gate-weighhouse", "world/politics/human-states.md", "content/city-maps/veyport.json#district:the-north-ledger"], "sha256": "0ebcc1bc8de142c3d8dcdd1211ea6384c192c5a54de3c77591b6c47f1331e897"},
-  "location:twin-pump-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:twin-pump-court", "world/politics/human-states.md", "content/city-maps/veyport.json#district:saltmakers-bank"], "sha256": "d13f010026d6e0831e5eee6eb6af06fe80c2e0c91bc770efc39322413d39eee6"},
-  "location:broad-keel-slip": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:broad-keel-slip", "world/politics/human-states.md", "content/city-maps/veyport.json#district:old-hull-yards"], "sha256": "92395906452f845836160b8189aae0d02d8ff179255c5e1dce61492c5ccf00aa"},
-  "location:bridgefoot-kitchen": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:bridgefoot-kitchen", "world/politics/human-states.md", "content/city-maps/veyport.json#district:crosswater"], "sha256": "37ec17220632eeefb19ab0174acf838777595c6097550e998ca89b8f19cd425a"},
-  "location:tally-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:tally-court", "world/politics/human-states.md", "content/city-maps/veyport.json#district:the-long-ledger"], "sha256": "66fba22e7c387669d467c399642ddc8cd9c10c188d250c0f43d9b54d620d7061"},
-  "location:muster-leases-court": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:muster-leases-court", "world/politics/human-states.md", "content/city-maps/veyport.json#district:admiral-s-reach"], "sha256": "5384d3f77e33db98320a121b957dc552e130b353e580992f770b2a56a2bb6d94"},
-  "location:assembly-of-harbors": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:assembly-of-harbors", "world/politics/human-states.md", "content/city-maps/veyport.json#district:assembly-bank"], "sha256": "c6bea5ebc68eb27a9799f0488bffb7f927a98ed44b2f3628cb78947b1145f7fa"},
-  "location:the-petition-arcade": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:the-petition-arcade", "world/politics/human-states.md", "content/city-maps/veyport.json#district:assembly-bank"], "sha256": "f2f55e5e8fa1c67f696c25353c27512c9bcc08f2f74e020252fc3efce2275860"},
-  "location:the-long-auction-hall": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:the-long-auction-hall", "world/politics/human-states.md", "content/city-maps/veyport.json#district:exchange-quays"], "sha256": "50c0ff06261fca5f3d6a446837e380f5a96a33588a5e48c252e7bdd60f459ab5"},
-  "location:canal-pilots-stair": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:canal-pilots-stair", "world/politics/human-states.md", "content/city-maps/veyport.json#district:east-canal"], "sha256": "7f1bda47b2d7accce790fc26654a3f6a425938864581635d638404f99addbd04"},
-  "location:stranded-berth-house": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/veyport.json#location:stranded-berth-house", "world/politics/human-states.md", "content/city-maps/veyport.json#district:the-outer-exchange"], "sha256": "eec510d2f7fe7a1e2eb42a9f41977aa622b1dd72481470fb2c6cf035b87dfe94"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#summary",
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e8cef3576281905551c0ec0bfedfc6505df2e07e51de8b9c94ae49c04ad1d2ab",
+    "sha256": "5df3cd0e31bb746bddd7ab9ada6fd19eb1afab4b53d3ca7b17aba7ca4c0f9c5b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Veyport is the Arden seat of the Charter Coast’s Assembly of Harbors.",
+      "useful_detail": "Ordinary visitors can compare freight offers at Tally Court, hire canal passage or seek repairs at the working slips.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:founders-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:founders-gardens",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0d6116cf9c3215afa7c350a420cba48052f8a56313136138e3a7484931f5db08",
+    "sha256": "9ee1ef005e71fa892c8def090bc89fd61bfa458206ea98919673220378db2e5d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Old commercial households maintain narrow walled gardens beside the western canal.",
+      "useful_detail": "Servants use the nearby bridges to reach the market alongside shipyard workers traveling between their homes and jobs.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:founders-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:bellwater-bend": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:bellwater-bend",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4f68e6ab07d4711cce09aa9ab9c38ccc70b05c0a11b7171cc478dee5e73cc4ab",
+    "sha256": "4d6fcdc8be1f95500f94b692d75b541bc3e3084cb7fef44c300709ac6066126f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shops face the crossings of the crooked western canal.",
+      "useful_detail": "Handcarts carry small purchases from the canal lanes to the main thoroughfare.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:bellwater-bend",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-north-ledger": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:the-north-ledger",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "4b039faf5e981a6fc77b3644b6d8478e24ada1c81b61d1b9ffd299779e14fa6e",
+    "sha256": "fc500017cb39abd2f25b1fad71bd6030b8904fb2951484a2c5257630043f1d52",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Countinghouses crowd the strip between the northern wall and canal.",
+      "useful_detail": "Its covered scale lets sellers and carriers witness the weight of bales at handover.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:the-north-ledger",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:saltmakers-bank": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:saltmakers-bank",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c0064329d7ef5e7bcaa779c231dc70d5393d8d55c799ec5a118647a76a2a0737",
+    "sha256": "46f3c7f373fd2fc4f328c80d715642760a9a9ed78659af943f40f7edefff90e0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Dense courtyard homes and drying lofts line the western canal.",
+      "useful_detail": "Twin Pump Court provides an open yard where crews fill water casks and exchange news of sailings.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:saltmakers-bank",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:old-hull-yards": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:old-hull-yards",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b752f2a1016f251be423b00be8624326a081db59bb228b41b948cad93a05cbcc",
+    "sha256": "b074a0e004e78dfa54645bb4249a64518c923f1459590f5dcfd85177055671c1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Repair sheds and short building slips crowd this working waterfront.",
+      "useful_detail": "Broad Keel Slip allows crews to turn a hull on blocks, but the short slips limit which vessels the yards can handle.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:old-hull-yards",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:crosswater": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:crosswater",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "1924e3dbdfe2de55f48d2d0884f106fd589e0ee051bc602bd8ec82b88a10256d",
+    "sha256": "0c295e5eecd6e435f2a5e95484f1214ff2258638cc4e69fc2aa6139215565b0a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Short bridges connect dockworkers’ rented rooms, riverside workshops and the outer yards.",
+      "useful_detail": "Bridgefoot Kitchen offers a public oven and covered bench for workers arriving before a shift, including in wet weather.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:crosswater",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-long-ledger": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:the-long-ledger",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c9d1ac0fca011533674ea8e602a564198b681902bd59c9811c07b8faeb7f91c1",
+    "sha256": "4d9b5136c9e1750936b47b3f2bc81fa5cd6e29ee492be96ca1c04be22c18495e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Merchants’ archives, ink sellers and independent brokers occupy a narrow strip between river and canal.",
+      "useful_detail": "Smaller traders can compare competing offers on foot.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:the-long-ledger",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:admiral-s-reach": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:admiral-s-reach",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8f006e77094f5025a46aa19f85c07fd8cb8e577aff8d481959ef8332c308b366",
+    "sha256": "c9440122acc29f70b8ca64e646277aeb6dbc685b46d220055168930ff799d493",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The elected admiral’s agents meet shipowners near the Assembly to arrange vessels for common service.",
+      "useful_detail": "The length, pay and obligations of a voyage matter to everyone surrendering ordinary freight work to undertake it.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:admiral-s-reach",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:assembly-bank": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:assembly-bank",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "354bebb5c520af3a53a8fdaa5414d74545db891b986b0e42f7946913beaf3de7",
+    "sha256": "ef3a915d92028cfdc58d54b7c5bab6500707dfc898b0a8b1c12c2f504be85b6c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Public stairs and commercial halls surround the Assembly of Harbors.",
+      "useful_detail": "Merchant houses and influential guilds have the strongest voice in the chamber, but waterfront workers can present their concerns before a vote.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:assembly-bank",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:exchange-quays": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:exchange-quays",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9254cb51f941e5b879b8eeae6208a1673e22349ca82452a4d7debec932dba101",
+    "sha256": "20c23443b7ba007f0493235542207fc9cda3c29e927b39a7682a95274dfc8f29",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Deep-water wharves front long-roofed auction halls and stores.",
+      "useful_detail": "Brokers display sample lots inside the Long Auction Hall, leaving the quay clear for unloading.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:exchange-quays",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:east-canal": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:east-canal",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3fb8cd12f632217204a0913248b2fde4754e686a8da51aa43ad73060b7fda1ce",
+    "sha256": "d97afa19bf60ee48ae2dbf84b2d4ac7f78c869c8c0c1e559f2247398f3e10a79",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Merchant dynasty houses with private landings back onto taverns and tenements along the canal.",
+      "useful_detail": "Bridges interrupt the long waterside streets.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:east-canal",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "district:the-outer-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#district:the-outer-exchange",
+      "world/politics/human-states.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "bdda5bb8a6cc822c94245764aa9a3c17677f8df3704439f082d038039d89597d",
+    "sha256": "20541a7248b8ff6d93c52f154cec6416ee07970d278e4def467716e05f75e4cb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The newer eastern harbor takes mixed cargo and overflow from the main exchange.",
+      "useful_detail": "Stranded Berth House offers temporary bunks and a shared meal while a damaged ship is assessed.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "district:the-outer-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-pear-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:the-pear-court",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:founders-gardens"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "434f5cf81085e286069f1f806603a4a93840e45147ed23bf511f9ba59cc3fa4f",
+    "sha256": "3b099c753f552266f6eee229b05408c5303d0d531f6f6421b456222128f8b53b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shipowners negotiate privately in this walled garden court near the western bells.",
+      "useful_detail": "Public freight offers are displayed separately at Tally Court.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:the-pear-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:seven-shutters-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:seven-shutters-hall",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:bellwater-bend"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7b3ad6a3004b580e3704885ff2a93d4ef4e77c422892f39d9a21cc5e2a8eb3bc",
+    "sha256": "445bff7d7c31d31b41a2384674f133f137f10b6b503c4575c2100106c3571ebc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Chandlers take orders from ships’ pursers through a row of shuttered counters beside the canal.",
+      "useful_detail": "Small supplies can be collected by handcart.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:seven-shutters-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:gate-weighhouse": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:gate-weighhouse",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:the-north-ledger"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0ebcc1bc8de142c3d8dcdd1211ea6384c192c5a54de3c77591b6c47f1331e897",
+    "sha256": "af8ee97d7521998f7b7f44bdc0c708c2b0fb174e7130fa8a8cd70114b983995d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Bales from incoming pack trains are weighed on a covered public scale before entering private stores.",
+      "useful_detail": "Sellers, carriers and receiving merchants can witness the same measurement.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:gate-weighhouse",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:twin-pump-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:twin-pump-court",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:saltmakers-bank"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d13f010026d6e0831e5eee6eb6af06fe80c2e0c91bc770efc39322413d39eee6",
+    "sha256": "95efd255a20647614333b9227650710fd67fbcdbefa09015436459b898e0afac",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Two separate pumps serve the yard where crews fill shipboard water barrels.",
+      "useful_detail": "Sailors waiting to fill casks exchange news of expected departures.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:twin-pump-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:broad-keel-slip": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:broad-keel-slip",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:old-hull-yards"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "92395906452f845836160b8189aae0d02d8ff179255c5e1dce61492c5ccf00aa",
+    "sha256": "eb26e4a0daf76889a34be387c69ee05630432bca8b3d83d5b7e154bce2ecc83c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A wide repair slip beside parallel sheds gives crews room to turn a hull on its blocks.",
+      "useful_detail": "The yard’s short launch approach limits which vessels can use it.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:broad-keel-slip",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:bridgefoot-kitchen": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:bridgefoot-kitchen",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:crosswater"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "37ec17220632eeefb19ab0174acf838777595c6097550e998ca89b8f19cd425a",
+    "sha256": "b7f986fe1f7d731995dba47281bdb4170cb8300b33cc0dee78bb93664f8a59bc",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A public oven and covered bench serve dockworkers gathering before their shifts.",
+      "useful_detail": "The bridge nearby is also a place to find a crew hiring extra hands.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:bridgefoot-kitchen",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:tally-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:tally-court",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:the-long-ledger"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "66fba22e7c387669d467c399642ddc8cd9c10c188d250c0f43d9b54d620d7061",
+    "sha256": "2e2d0e923381be9b0ff4ff87f4bdf8f2a1e400d16798758d183a15f2f39d8ae6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Factors chalk freight offers beside the arcade and settle completed bargains indoors.",
+      "useful_detail": "Traders can compare the public offers before approaching a broker.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:tally-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:muster-leases-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:muster-leases-court",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:admiral-s-reach"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5384d3f77e33db98320a121b957dc552e130b353e580992f770b2a56a2bb6d94",
+    "sha256": "b3018b02e77cd6564981bc7a79f82c2054f7f02cbffe0ed3dc3796a92923ed43",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Shipowners, crews and the admiral’s agents negotiate vessels’ terms of common service here.",
+      "useful_detail": "They must agree how long a ship will be away from ordinary trade and what the voyage requires.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:muster-leases-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:assembly-of-harbors": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:assembly-of-harbors",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:assembly-bank"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c6bea5ebc68eb27a9799f0488bffb7f927a98ed44b2f3628cb78947b1145f7fa",
+    "sha256": "890b15cfd39d3e8577297370b082d78bfda3290e4522d84f7ec5aaa7a32b84e1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Delegates from the Charter Coast’s member ports meet over common tariffs, diplomacy, ships and treaty obligations.",
+      "useful_detail": "The elected admiral relies on their vessels and funding; relations with Talassar still involve compensation and naval concessions agreed at independence.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:assembly-of-harbors",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-petition-arcade": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:the-petition-arcade",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:assembly-bank"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f2f55e5e8fa1c67f696c25353c27512c9bcc08f2f74e020252fc3efce2275860",
+    "sha256": "c5cc7de1b55c9e1c16e4eccb8226d052d080f6f516ab96298e11e52a6ac539ba",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Crews and guilds approach Assembly delegates beneath this shaded arcade.",
+      "useful_detail": "Workers can present the effect of a levy or service demand on their livelihoods, though a hearing does not guarantee their proposal will prevail.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:the-petition-arcade",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:the-long-auction-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:the-long-auction-hall",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:exchange-quays"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "50c0ff06261fca5f3d6a446837e380f5a96a33588a5e48c252e7bdd60f459ab5",
+    "sha256": "c25717260a61ffd43f0ffa0c35897f2984453252f93f699a17c7ca23d1f8639d",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Brokers display sample lots on the covered floor beside the deep-water quays.",
+      "useful_detail": "Buyers can inspect goods without obstructing the wagons unloading the full consignments.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:the-long-auction-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:canal-pilots-stair": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:canal-pilots-stair",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:east-canal"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7f1bda47b2d7accce790fc26654a3f6a425938864581635d638404f99addbd04",
+    "sha256": "acb6d0d3929f0364597de31a14a18135d62042568fcea462498ab4eee49d7773",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This public stair joins the bank road to narrow boats carrying pilots, dispatches and passengers.",
+      "useful_detail": "It provides canal access without an invitation to a merchant’s private landing.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:canal-pilots-stair",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  },
+  "location:stranded-berth-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_c",
+    "reviewer": "atlas_cities_b",
+    "source": [
+      "content/city-maps/veyport.json#location:stranded-berth-house",
+      "world/politics/human-states.md",
+      "content/city-maps/veyport.json#district:the-outer-exchange"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "eec510d2f7fe7a1e2eb42a9f41977aa622b1dd72481470fb2c6cf035b87dfe94",
+    "sha256": "cf7a348fef0cbd42aceaee402dcb40141c78426bb6201a8e63ff541a405da02c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Temporary bunks and a shared meal shelter sailors while a damaged vessel is assessed.",
+      "useful_detail": "The port’s custom of providing a berth for stranded crews gives them somewhere to stay while repairs or salvage are decided.",
+      "review_note": "The opening identifies the settlement, district or point and its concrete purpose; the remaining text gives relevant use, physical detail, access or governing context without the former rhetorical explanation. The full old/new pair was read; the applicable city canon checks above were retained. City canon check: Retains canal/harbor functions, the Charter Coast’s member-port government and contractual naval obligations. Port authority, common Assembly and elected Admiral remain distinct; public trading approaches do not grant private-estate admission."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/veyport.json",
+      "entry": "location:stranded-berth-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md",
+      "world/politics/geography-seats.md"
+    ]
+  }
 }

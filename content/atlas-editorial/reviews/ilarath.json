@@ -1,35 +1,794 @@
 {
-  "summary": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [5, 5, 5, 5, 5, 5, 4, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#summary; world/politics/elves-underdark.md#ilvaran", "sha256": "229cece0bd1b59159eb55345e58cb44b863541f08365f75178393a9b29d85407"},
-  "district:crown-terrace": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:crown-terrace; world/politics/elves-underdark.md#ilvaran", "sha256": "cc429bf9da6b519b53f1c27b2f7ab1b81568d9b3bc082ca37641a20144852eae"},
-  "district:older-houses": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:older-houses; world/politics/elves-underdark.md#ilvaran", "sha256": "97266bfb0a6514d181ae2e2a11378739512b75c20f28c2388d2e23c950f17e1a"},
-  "district:mist-courts": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:mist-courts; world/politics/elves-underdark.md#ilvaran", "sha256": "b37871f88dd6f2cd60aa0a4110efaae82b29dfcbe519f845dd742894e53ecf49"},
-  "district:winter-teaching-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:winter-teaching-court; world/politics/elves-underdark.md#ilvaran", "sha256": "3251a75ade58d94715be4e25b4baa7c959801408fe4c2a65ae219d39e32ec9a9"},
-  "district:archival-gardens": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:archival-gardens; world/politics/elves-underdark.md#ilvaran", "sha256": "abd58cdf12af96b0d21ae233585926d5e7e1ba6efa8cdce76116a5eed03d1997"},
-  "district:sunward-houses": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:sunward-houses; world/politics/elves-underdark.md#ilvaran", "sha256": "e878b141a7472335bbbaae379b101709c12571b37634d8818340e4424c7a2d96"},
-  "district:gate-of-streams": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:gate-of-streams; world/politics/elves-underdark.md#ilvaran", "sha256": "50c00ba9be8198f45b56c5834773c31f108bddc35b818636102392de54a24ad1"},
-  "district:answering-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:answering-court; world/politics/elves-underdark.md#ilvaran", "sha256": "958c9ff52da1c7aac6926798d75877d39c6a7d84c59310ebd5c4f8a272bfea78"},
-  "district:west-approach": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:west-approach; world/politics/elves-underdark.md#ilvaran", "sha256": "a4b0aa6519cad062582e8d92569eef488a37862c0bed16258ba001240f8a8e1b"},
-  "district:glasscutters-fall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:glasscutters-fall; world/politics/elves-underdark.md#ilvaran", "sha256": "ef5cd83669de57aade99201579ef9504ada70a9548d313c78a852e3778385093"},
-  "district:bridge-gardens": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:bridge-gardens; world/politics/elves-underdark.md#ilvaran", "sha256": "28775cbb797f8bcba81459f7b1dc14a21633f5e53fabdba4d50efb3fd811ae01"},
-  "district:southward-artisans": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:southward-artisans; world/politics/elves-underdark.md#ilvaran", "sha256": "b3f4fb1298f52fea4162dd39f941d8a2723c60f1cbed9fc715125b1b9cb9a9e8"},
-  "district:lower-water-steps": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:lower-water-steps; world/politics/elves-underdark.md#ilvaran", "sha256": "e121e00f63a0727adb001ca51b27fe62a45571d5eae596c718232b6b1b1599b6"},
-  "district:eastwork-lanes": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:eastwork-lanes; world/politics/elves-underdark.md#ilvaran", "sha256": "5ded9a71ef3cb0857cf54247cf92574273538151d7fc3b3de59c6dbc1e18d275"},
-  "district:south-gate-market": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#district:south-gate-market; world/politics/elves-underdark.md#ilvaran", "sha256": "0357fdf4448003b36c257c109766f65909b16e18eee01b389cb5e0da383c4ff6"},
-  "location:basin-audience-hall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:basin-audience-hall; world/politics/elves-underdark.md#ilvaran", "sha256": "73ba115420bda59fc01da2d2f8e666ecbe0c150fa1c3429eda36ce61e199798a"},
-  "location:pearl-arch-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:pearl-arch-court; world/politics/elves-underdark.md#ilvaran", "sha256": "a75a46a8ffda27673912b2d64e34557e090561616c4383361d31ce323f5bacb3"},
-  "location:cascade-galleries": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:cascade-galleries; world/politics/elves-underdark.md#ilvaran", "sha256": "2a5ea7fe5a9188646b6ea1494e16cb75ee50ab3ebd7d4441bc324b4e57aef048"},
-  "location:college-quadrangle": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:college-quadrangle; world/politics/elves-underdark.md#ilvaran", "sha256": "ec08df8646130daa0bb289871ad279a1ca45d201a90816b5beabb27860709cef"},
-  "location:stone-model-hall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:stone-model-hall; world/politics/elves-underdark.md#ilvaran", "sha256": "135db7430b222ff969821df57618658d80838b610e1edd4918bba3310c6c2f34"},
-  "location:garden-reading-pavilion": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:garden-reading-pavilion; world/politics/elves-underdark.md#ilvaran", "sha256": "f7a3fecf6481f9b000a305b2a9d4ba3f42828a87893c1de786194ac48e45757d"},
-  "location:gnomon-walk": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:gnomon-walk; world/politics/elves-underdark.md#ilvaran", "sha256": "891c3244241d5f94d5eff001c2b312a7bc850827fe0aeee14ac975e7ae00ca53"},
-  "location:eastern-valley-gate": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:eastern-valley-gate; world/politics/elves-underdark.md#ilvaran", "sha256": "84dd7bff0383df782626395bc2644675a2b8d63aa70efe25b0aa57f0360f64c4"},
-  "location:circle-of-replies": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 5, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:circle-of-replies; world/politics/elves-underdark.md#ilvaran", "sha256": "227bf1fb28c886de7a3f55c69d600c98ee960de9e5faed94080539528c6d4c08"},
-  "location:western-valley-gate": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:western-valley-gate; world/politics/elves-underdark.md#ilvaran", "sha256": "480512a2ef106bc29811b09e9614a727cc5a2bd2ddca1418c7d2d18042ec66ea"},
-  "location:polishers-bench-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:polishers-bench-court; world/politics/elves-underdark.md#ilvaran", "sha256": "9994a56eb5aad4f03da120cd218c8fd95881ce5861aefba10261b0c10f2f8a12"},
-  "location:water-listeners-lodge": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:water-listeners-lodge; world/politics/elves-underdark.md#ilvaran", "sha256": "a6e4da93325c1b422b33b4744da2ca2d69bae392596420c02d1253a924ae9fb5"},
-  "location:inlayers-common-hall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:inlayers-common-hall; world/politics/elves-underdark.md#ilvaran", "sha256": "34d8b9040d5e9acc45bebfe241baa3a5ecfe25f7014076dc45baff8baa6204b3"},
-  "location:basin-water-hall": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:basin-water-hall; world/politics/elves-underdark.md#ilvaran", "sha256": "5fb5f7018653a19481b8498e203ddf545dc9273681e29854ef5e2fb46ba624e0"},
-  "location:pale-tile-walk": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:pale-tile-walk; world/politics/elves-underdark.md#ilvaran", "sha256": "f50d9f59a9d2f06f217a231c4c125e95f33c461052be3dfd8933ab4c2879f2d1"},
-  "location:valley-carriers-court": {"baseline": [3, 3, 3, 3, 3, 2, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:valley-carriers-court; world/politics/elves-underdark.md#ilvaran", "sha256": "8589bd8a05e125295a8ecbc988a0d49b0a450ad55b2a2c7c6b7087c1f44ddcc0"},
-  "location:lower-gate": {"baseline": [3, 2, 2, 2, 2, 1, 3, 5], "final": [4, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": "content/city-maps/ilarath.json#location:lower-gate; world/politics/elves-underdark.md#ilvaran", "sha256": "66936ed54419cc6dc40e05ff3c9a870f98d917d8f24c728df534c1fcb5271044"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#summary; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "229cece0bd1b59159eb55345e58cb44b863541f08365f75178393a9b29d85407",
+    "sha256": "d36c0e545558d08e5aa9f64f64dd73e24f96399ffaaa7bcb45fddcaab3bda57b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Ilarath is the royal seat of high elven Ilvaran, built on wooded terraces in a basin of the Silareth Ridges.",
+      "useful_detail": "Access to the inner houses and sanctuaries depends on the receiving household; an invitation to one is not admission to all.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:crown-terrace": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:crown-terrace; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "cc429bf9da6b519b53f1c27b2f7ab1b81568d9b3bc082ca37641a20144852eae",
+    "sha256": "4177f90399c16c9ba0b85368c8a3c15f80ba31f81f08a37b7b39270521f64fbd",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Ilvaran’s royal court receives delegations on this high terrace beneath the long pale roof of the Basin Audience Hall.",
+      "useful_detail": "Visitors seek audiences concerning the crown’s affairs or the particular houses whose work brought them to Ilarath.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:crown-terrace",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:older-houses": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:older-houses; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "97266bfb0a6514d181ae2e2a11378739512b75c20f28c2388d2e23c950f17e1a",
+    "sha256": "9d3f47724267b2875be54f176f9c2bffab22d838602b8ee0cbc609ba83d2c066",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Ancestral homes stand behind garden walls on short loops of road.",
+      "useful_detail": "At Pearl Arch Court, stewards direct callers according to the household named on their invitation.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:older-houses",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:mist-courts": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:mist-courts; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b37871f88dd6f2cd60aa0a4110efaae82b29dfcbe519f845dd742894e53ecf49",
+    "sha256": "5e0449d3524d5b160e05b2e224583c96c927a412d95a70f7ad382c21ec40c7a0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Secluded residential courts follow the old high water road.",
+      "useful_detail": "Classes reserve the arches in advance.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:mist-courts",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:winter-teaching-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:winter-teaching-court; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "3251a75ade58d94715be4e25b4baa7c959801408fe4c2a65ae219d39e32ec9a9",
+    "sha256": "866508bc87e986ed24040b407d0e6e5b021c26f8c9c38e3db7fbeb049749b335",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Cloisters link lecture rooms, gardens and work spaces used by masters and pupils.",
+      "useful_detail": "At the Stone Model Hall, apprentices test arches and water channels before undertaking full-sized terrace work.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:winter-teaching-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:archival-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:archival-gardens; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "abd58cdf12af96b0d21ae233585926d5e7e1ba6efa8cdce76116a5eed03d1997",
+    "sha256": "08c521f7b760c791a81ce92e62e2b85d5351a412db3b7f4b940432e753a29f90",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Gardeners and manuscript keepers maintain a collection of plants around a reading pavilion.",
+      "useful_detail": "The beds and records are studied together, including where an old account no longer matches what grows.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:archival-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:sunward-houses": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:sunward-houses; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e878b141a7472335bbbaae379b101709c12571b37634d8818340e4424c7a2d96",
+    "sha256": "3d2f86b4066d7cb917a3d5dfe62b7d65006946b1cf9fc1afc323aa4e488d544e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Guarded approaches lead into residential courts of long-established houses.",
+      "useful_detail": "Around Gnomon Walk, adjoining households share the upkeep of a paved court whose stone markers tell time by their shadows.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:sunward-houses",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:gate-of-streams": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:gate-of-streams; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "50c00ba9be8198f45b56c5834773c31f108bddc35b818636102392de54a24ad1",
+    "sha256": "5087e90883c02f9a5afdefbcd29b90edf4a67fa8351417d86c7a103e6b2fa33e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The eastern valley road enters Ilarath on a narrow shelf below the upper terraces.",
+      "useful_detail": "Water flows the other way, powering small polishing wheels as it descends past the workshops.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:gate-of-streams",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:answering-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:answering-court; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "958c9ff52da1c7aac6926798d75877d39c6a7d84c59310ebd5c4f8a272bfea78",
+    "sha256": "dcb190530eabc9afb438b6e9fe7b517cfd509eeb8381613301f5664676206211",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A round performance space and covered arcade serve Ilarath’s answering tradition.",
+      "useful_detail": "Ask what is being answered to follow the references in an unfamiliar piece.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:answering-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:west-approach": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:west-approach; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a4b0aa6519cad062582e8d92569eef488a37862c0bed16258ba001240f8a8e1b",
+    "sha256": "94eff64ce8c53c7e9be399f54e9a1759b60420bd9e1b78324527e9835baf4a53",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carpenters, guides and porters work below the gateway from the western pass.",
+      "useful_detail": "Travelers with awkward or heavy loads can arrange help while there is still room to unload and sort them.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:west-approach",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:glasscutters-fall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:glasscutters-fall; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ef5cd83669de57aade99201579ef9504ada70a9548d313c78a852e3778385093",
+    "sha256": "f8c7cf3939e82c1bb5497a9cbb5c0ed96eaf4712cb01e20f8a33f66d9bc8829a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Lens makers and glassworkers occupy workshops stepped among the trees.",
+      "useful_detail": "Buyers inspect glass and fine metalwork in the good light of Polishers’ Bench Court before it is wrapped for transport.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:glasscutters-fall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:bridge-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:bridge-gardens; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "28775cbb797f8bcba81459f7b1dc14a21633f5e53fabdba4d50efb3fd811ae01",
+    "sha256": "5e686c67d1a89220af662c1e2d5d730378dd949e96ea03a526e43bc058e1a19b",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Woodland gardens, pavilions and homes occupy the stepped bank between the western crossings.",
+      "useful_detail": "Water-Listeners’ Lodge provides a garden hall for sketching, teaching and remembering earlier makers whose work is still cared for here.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:bridge-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:southward-artisans": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:southward-artisans; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b3f4fb1298f52fea4162dd39f941d8a2723c60f1cbed9fc715125b1b9cb9a9e8",
+    "sha256": "0f40b0ab43a5de59a9a93557f41749dd5df0c6ef34e8f0e6985c084b0a3e095e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Small houses and specialist workshops climb above the middle road.",
+      "useful_detail": "Visitors can bring a damaged piece or sample to the common hall for assessment.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:southward-artisans",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:lower-water-steps": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:lower-water-steps; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e121e00f63a0727adb001ca51b27fe62a45571d5eae596c718232b6b1b1599b6",
+    "sha256": "b4285bed54f376775a632ffc85afad2a3ae1dd37e6e3942339a4ff65885890f1",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Catch basins distribute water among homes and garden plots along the inner road.",
+      "useful_detail": "Basin Water Hall stores their lifting gear and replacement channels, and receives questions about the local supply.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:lower-water-steps",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:eastwork-lanes": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:eastwork-lanes; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5ded9a71ef3cb0857cf54247cf92574273538151d7fc3b3de59c6dbc1e18d275",
+    "sha256": "c2b525689324c552b1540bf1748edc8fafa06b78538641e1d08c0302695be07c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "An older rental quarter supplies the eastern gardens and households with cloth, shoes and tools.",
+      "useful_detail": "Customers matching new thread or glaze to older work bring samples here.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:eastwork-lanes",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "district:south-gate-market": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#district:south-gate-market; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "0357fdf4448003b36c257c109766f65909b16e18eee01b389cb5e0da383c4ff6",
+    "sha256": "cdb70ced02de3e4b5c6deb5248e53773126e8303cf71ebcd2f57590b59711b6f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Freight yards, lodgings and shops occupy the ground between the main gateways.",
+      "useful_detail": "Valley Carriers’ Court lists porterage prices by destination; receiving households control admission farther in.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "district:south-gate-market",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:basin-audience-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:basin-audience-hall; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "73ba115420bda59fc01da2d2f8e666ecbe0c150fa1c3429eda36ce61e199798a",
+    "sha256": "b3f878906bbd72c762166db08a7ec8a429627f2dcf1db73e7ff6c42ec20bcddb",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Ilvaran’s royal court receives delegations beneath a long pale roof on the upper terrace.",
+      "useful_detail": "Courtiers arrange audiences according to the business brought before the crown.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:basin-audience-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:pearl-arch-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:pearl-arch-court; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a75a46a8ffda27673912b2d64e34557e090561616c4383361d31ce323f5bacb3",
+    "sha256": "8f4039a3530d2421ec2a0e4fe2f3b82c226dff8f6faaead3c19d0fef56415b22",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Stewards receive callers among adjoining ancestral houses.",
+      "useful_detail": "The arches join additions from different generations; invitations identify which household a visitor may enter.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:pearl-arch-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:cascade-galleries": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:cascade-galleries; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2a5ea7fe5a9188646b6ea1494e16cb75ee50ab3ebd7d4441bc324b4e57aef048",
+    "sha256": "b3b6ea2ed10c1e075cba4d5e7134665d072391ba8fecbcc1bd323b12574ae0d3",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Covered arches shelter classes studying light on the falling water.",
+      "useful_detail": "Teachers book the space in advance, and the cascades can be heard from the surrounding courts.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:cascade-galleries",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:college-quadrangle": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:college-quadrangle; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ec08df8646130daa0bb289871ad279a1ca45d201a90816b5beabb27860709cef",
+    "sha256": "3b7ae387fb1a2840324d28d91f088a672ae75c05f397c3e0bacc394a8d0c00d2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Covered walks connect teaching rooms around this open court.",
+      "useful_detail": "In fair weather, public demonstrations let visitors watch a master or pupil at work.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:college-quadrangle",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:stone-model-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:stone-model-hall; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "135db7430b222ff969821df57618658d80838b610e1edd4918bba3310c6c2f34",
+    "sha256": "cdfdbaa89e6ca0f08e4418157a9d807cfb8c9aae45b73b9bf332188d430db700",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Apprentices build and test miniature arches and channels before taking terrace commissions.",
+      "useful_detail": "Tutors examine whether the stone bears its load and the water follows the intended course.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:stone-model-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:garden-reading-pavilion": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:garden-reading-pavilion; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f7a3fecf6481f9b000a305b2a9d4ba3f42828a87893c1de786194ac48e45757d",
+    "sha256": "393b8300cdce57a12df43db2fdea0913a0bb49a3c8134455690e30b46655067f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Manuscripts here describe the living specimens in the surrounding Archival Gardens.",
+      "useful_detail": "Readers can take a question from the written account directly to the relevant planting.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:garden-reading-pavilion",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:gnomon-walk": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:gnomon-walk; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "891c3244241d5f94d5eff001c2b312a7bc850827fe0aeee14ac975e7ae00ca53",
+    "sha256": "5acff99f0cbc52ac163b87eac2ab64b8e6509725f1929e66f9f421e6ab2a742f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Slender stone markers cast timekeeping shadows across a paved residential court.",
+      "useful_detail": "The adjoining households share responsibility for keeping the markers and paving in order.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:gnomon-walk",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:eastern-valley-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:eastern-valley-gate; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "84dd7bff0383df782626395bc2644675a2b8d63aa70efe25b0aa57f0360f64c4",
+    "sha256": "5c58292c3bfa3fbc55cd8d4d9473722c0eac8269f8ef9a18849786b46fd2701a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carriers arriving from the wooded valley stop here before taking Ilarath’s climbing roads.",
+      "useful_detail": "Merchants can confirm a load’s destination and arrange its onward carry.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:eastern-valley-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:circle-of-replies": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:circle-of-replies; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "227bf1fb28c886de7a3f55c69d600c98ee960de9e5faed94080539528c6d4c08",
+    "sha256": "9d98a98081f524ed560517a49061fcf7ae1d77e17e02e2428c442f76dda5de03",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Performers use this round paved space to answer an earlier song, pattern or work.",
+      "useful_detail": "Listeners sit around the circle; asking about the original helps newcomers follow the response.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:circle-of-replies",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:western-valley-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:western-valley-gate; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "480512a2ef106bc29811b09e9614a727cc5a2bd2ddca1418c7d2d18042ec66ea",
+    "sha256": "feaa724ce65416c19c640f138e674ea3e6ee8dbd2fe00504aeb9faf89276fc7c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The road from the western pass enters Ilarath’s sloping residential lanes through this gate.",
+      "useful_detail": "Guides and porters work on the broader approach below.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:western-valley-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:polishers-bench-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:polishers-bench-court; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "9994a56eb5aad4f03da120cd218c8fd95881ce5861aefba10261b0c10f2f8a12",
+    "sha256": "df68d48e83048ef847c7b99415abc3dbada8414baeb7630c9fef2bee96bc64f9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Glassworkers and fine-metal workers inspect finished pieces at benches facing the light.",
+      "useful_detail": "Buyers wait here to examine the polish before their purchases are packed.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:polishers-bench-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:water-listeners-lodge": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:water-listeners-lodge; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "a6e4da93325c1b422b33b4744da2ca2d69bae392596420c02d1253a924ae9fb5",
+    "sha256": "192d11c0dcb8c315d6149b00e549ad674ea19567c38db1c431f7de12316976e0",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This garden hall opens toward the stream between the western crossings.",
+      "useful_detail": "Residents use it for sketching, teaching and remembrance of earlier makers whose gardens they maintain.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:water-listeners-lodge",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:inlayers-common-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:inlayers-common-hall; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "34d8b9040d5e9acc45bebfe241baa3a5ecfe25f7014076dc45baff8baa6204b3",
+    "sha256": "07d33b6f409ccf9ef4c59258afd03314619be3deb6a09534442c0b6cacd68cea",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Makers assess repairs to furniture, door panels and instrument cases here.",
+      "useful_detail": "Bring the damaged piece or a suitable sample so they can compare materials before quoting.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:inlayers-common-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:basin-water-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:basin-water-hall; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5fb5f7018653a19481b8498e203ddf545dc9273681e29854ef5e2fb46ba624e0",
+    "sha256": "3f550be7eb29eb427a4f9f5defdbd6377142c920f42e1addbb995974aff0745c",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Caretakers store lifting gear and spare channels for the neighborhood’s catch basins.",
+      "useful_detail": "Residents can consult the crew here about maintenance or a change in the water reaching their gardens.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:basin-water-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:pale-tile-walk": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:pale-tile-walk; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f50d9f59a9d2f06f217a231c4c125e95f33c461052be3dfd8933ab4c2879f2d1",
+    "sha256": "094e990e62a37cc4529198be834c60a8a4b1a88f1d07b6938df9c3fc2f156e58",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Sheltered shopfronts provide steady light for comparing cloth, glazes and dyed thread.",
+      "useful_detail": "Customers bring samples when matching a new piece to older work.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:pale-tile-walk",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:valley-carriers-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:valley-carriers-court; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8589bd8a05e125295a8ecbc988a0d49b0a450ad55b2a2c7c6b7087c1f44ddcc0",
+    "sha256": "d41e06122adbe151f014dad3b93011098c5af42ebbd5ae6e6a9bde360570b0dd",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Porters receive packs for delivery to the terraces.",
+      "useful_detail": "Posted prices name major destinations, allowing merchants to arrange the uphill carry before their goods leave the market.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:valley-carriers-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  },
+  "location:lower-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_b",
+    "reviewer": "atlas_cities_a",
+    "source": "content/city-maps/ilarath.json#location:lower-gate; world/politics/elves-underdark.md#ilvaran",
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "66936ed54419cc6dc40e05ff3c9a870f98d917d8f24c728df534c1fcb5271044",
+    "sha256": "c0ca151563a8e63aff856be1b82a5d5872078deb751a5a98d603b08ba9fcc007",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The outer gate admits visitors and carts to the market neighborhood before the main city wall.",
+      "useful_detail": "Lodgings, carriers and trade contacts can be found between the entrances.",
+      "review_note": "plain purpose or identity; concrete supported detail; useful at stated scale; no newly exposed DM secret; names/geography/access/history checked against original"
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/ilarath.json",
+      "entry": "location:lower-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": "content/city-maps/ilarath.json at 3945d42d409f6e332ac44cbfa500d165128190a5"
+  }
 }

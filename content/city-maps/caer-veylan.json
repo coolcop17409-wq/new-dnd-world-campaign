@@ -5,7 +5,7 @@
   "state": "Veyran Commonwealth",
   "region": "Orath",
   "parent_world_name": "Caer Veylan",
-  "summary": "Caer Veylan is the western Veyran city where the trade road from Crownsunder meets the inland carriage road to Eastwatch. Coming from Tarnford, a traveler has already crossed the international border by the time the cultivated fields give way to the Western Gate. A horse can be fed, a coach stabled and a torn pack put right in the merchant quarter without taking freight through the middle of town. Eastbound traffic has its own sequence. Read the public notices at the Freight Exchange, ask a broker which consignment is leaving, then speak to the wagonmaster about traveling with it.\n\nThe gate trade supports more than carriers. Tilemakers dry their work under northern awnings, weavers share a loft along the south wall, and the arcade sells a meal within hearing of a performance. Caer Veylan’s public life is particularly easy to see in Civic Square. Old boundary inscriptions from several administrations survive within reach of the present offices. The garrison drills openly at another court. Both places reward a traveler who has time between departures.",
+  "summary": "Caer Veylan is a western Veyran road city between the Crownsunder approach and the inland carriage route to Eastwatch. Travelers arriving from Tarnford have already crossed the international border before reaching the city’s cultivated outskirts. Inside the Western Gate, inns, stables and repair shops serve coaches and pack trains. The Freight Exchange posts eastbound departures; the drivers decide whether a traveler can accompany their particular convoy.\n\nAway from the yards, tilemakers dry their work beneath northern awnings and weavers share loft space along the south wall. Food stalls and performances draw residents into the public arcade. Civic Square holds boundary stones from several administrations, while the garrison drills at a separate court open to spectators from the public side.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "caer-veylan-merchant-quarter",
       "name": "Caer Veylan merchant quarter",
-      "description": "The merchant quarter is Caer Veylan’s first stop for road travelers coming through the western gate. Feed for a team, stabling for a coach and repairs to a troublesome bag can all be arranged here. At Hessa’s Copper Hearth, the passengers can sit down while their horses are seen to. Those continuing inland can put their gear in order here before looking for eastbound freight in the dispatch yards.",
+      "description": "Inns, stables and repair shops serve travelers inside the western gate. Drivers can arrange feed and coach space while passengers eat or stay at Hessa’s Copper Hearth. The smaller workshops repair luggage, leather fittings, jewelry and measuring instruments. This is the natural first stop after the road from Crownsunder.",
       "status": "Established name · mapped boundary",
       "polygon": [
         [
@@ -105,7 +105,7 @@
     {
       "id": "freight-courts",
       "name": "Freight Courts",
-      "description": "Freight Courts is where Caer Veylan’s carriers assemble teams and pass consignments from clerk to driver. A notice at the public Freight Exchange tells a traveler which traffic is going east. At Harrow & Pike, the dispatch clerk can put a name or a yard to that notice. The final conversation is with the people taking the load. Joining one willing wagonmaster gives a traveler company at that convoy’s pace.",
+      "description": "Carriers assemble teams and transfer consignments in Caer Veylan’s dispatch yards. The public Freight Exchange lists eastbound departures; private brokers such as Harrow & Pike can identify the responsible drivers. A traveler seeking company must arrange it with the wagonmaster and expect to keep that convoy’s freight pace.",
       "status": "New map designation",
       "polygon": [
         [
@@ -164,7 +164,7 @@
     {
       "id": "civic-square",
       "name": "Civic Square",
-      "description": "Civic Square gives Caer Veylan a public place to bring requests to its government. Carters and householders wait on the benches of Petition Hall while the city’s regional garrison and merchants do business within reach of the same crossing. The survey stones offer a longer view of authority. Several administrations have marked their boundaries here, and their surviving words can be compared by anyone in the square.",
+      "description": "Public offices and Petition Hall face this central square. Carters and householders wait for hearings, while merchants and garrison representatives conduct regional business nearby. A group of old survey stones preserves boundary inscriptions from several administrations, available for visitors to examine beside the current offices.",
       "status": "New map designation",
       "polygon": [
         [
@@ -239,7 +239,7 @@
     {
       "id": "arcade-streets",
       "name": "Arcade Streets",
-      "description": "The Arcade Streets bring Caer Veylan’s makers, cooks and performers together on the walk between Civic Square and the northern houses. Shop counters face covered courts, so someone waiting for work at a bench can eat and hear a performance close by. The public arcade is a good first stop for visitors interested in how townspeople spend an afternoon between the routines of gate and garrison.",
+      "description": "Covered courts connect shops, craft benches, food stalls and performances between Civic Square and the northern houses. Residents come to buy, eat and spend time together, and travelers can watch artisans at work while waiting in town. The public arcade is the district’s main gathering place.",
       "status": "New map designation",
       "polygon": [
         [
@@ -306,7 +306,7 @@
     {
       "id": "garrison-ward",
       "name": "Garrison Ward",
-      "description": "Garrison Ward houses Veyran soldiers inside the southeastern wall of Caer Veylan. Stabling and services fill the nearby lanes, where the day’s business goes on alongside the exercises. At the parade ground spectators can watch from the public side. That division gives a visitor a clear place to stand and a view of how formations move under orders.",
+      "description": "Veyran soldiers occupy barracks inside the southeastern wall, with stables and service trades in the surrounding lanes. Drills take place at the parade ground. Spectators may watch from the public side of the parade ground.",
       "status": "New map designation",
       "polygon": [
         [
@@ -361,7 +361,7 @@
     {
       "id": "orchard-close",
       "name": "Orchard Close",
-      "description": "Orchard Close is the residential neighborhood on the higher northeastern ground. Households in detached homes tend fruit trees in courts reached by narrow lanes from the public offices. The keeper of the identity register has received visitors at the Keld household here. Knowing which door belongs to a family matters in a quarter where a short walk from an office can bring a caller onto somebody’s private threshold.",
+      "description": "Detached homes and fruit-tree courts occupy the higher northeastern ground. Narrow lanes lead uphill from the public offices into the residential quarter. The Keld household, where the party met the keeper of the identity register, is a private home here; ordinary civic inquiries belong at the offices below.",
       "status": "New map designation",
       "polygon": [
         [
@@ -432,7 +432,7 @@
     {
       "id": "old-tilers",
       "name": "Old Tilers",
-      "description": "Old Tilers houses Caer Veylan’s roof-tile makers on the crowded northern slope. One row of houses rises to a different roofline from the next, marking the separate occasions when neighbors rebuilt their terraces. The Tilemakers’ Steps show the trade still at work below those roofs. Wet tiles dry beneath the street awnings before anyone attempts the journey to the kiln.",
+      "description": "Roof-tile workshops crowd the northern slope beneath terraces rebuilt at different heights. Freshly shaped tiles dry under shallow awnings along Tilemakers’ Steps before firing. Residents and builders can find the makers here among the houses their trade helps maintain.",
       "status": "New map designation",
       "polygon": [
         [
@@ -511,7 +511,7 @@
     {
       "id": "carter-s-rows",
       "name": "Carter’s Rows",
-      "description": "Carter’s Rows is a residential quarter for the teamsters and wheelwrights who serve the western freight yards. Several families share each court and well. A driver can leave a cracked axle at Three Axles Yard and walk on to arrange feed while a wheelwright examines it. For the households living round that yard, a coach with a split wheel is both an inconvenience in the lane and a day’s work.",
+      "description": "Teamsters and wheelwrights live around shared wells and courts near the western freight yards. At Three Axles Yard, drivers leave damaged running gear for inspection while arranging feed or lodgings nearby. Coaches coming in for repair share the narrow lanes with the families who work on them.",
       "status": "New map designation",
       "polygon": [
         [
@@ -570,7 +570,7 @@
     {
       "id": "the-long-lofts",
       "name": "The Long Lofts",
-      "description": "The Long Lofts makes room for three kinds of occupation along Caer Veylan’s south wall. The workshops stand below loft homes, hired hands take lodging among them, and paths between the houses reach the kitchen plots. In the Cloth Loft, a dry covered space is shared among weavers. Look up from the small market and the goods on the counters and the work overhead belong to the same trade.",
+      "description": "Workshops stand beneath loft homes along the south wall, with lodging for hired hands and paths to small kitchen plots. Weavers share covered drying space above the market at the Cloth Loft. Trade and household work take place close together, leaving the ground lanes busy with both residents and buyers.",
       "status": "New map designation",
       "polygon": [
         [
@@ -633,7 +633,7 @@
     {
       "id": "inland-road",
       "name": "Inland Road",
-      "description": "Inland Road provisions the eastbound coaches leaving Caer Veylan. Stores and hostels occupy the stretch between the city offices and the Inland Gate. A traveler who has settled business at Civic Square can come here for the last stretch through town, before the maintained road opens out toward Eastwatch. The freight notices back in the dispatch quarter are the place to consult about company for that journey.",
+      "description": "Stores and hostels line the eastbound approach between the city offices and Inland Gate. Travelers buy provisions here before taking the maintained carriage road toward Eastwatch. Those hoping to join a freight convoy should consult its drivers in Freight Courts before coming to the gate.",
       "status": "New map designation",
       "polygon": [
         [
@@ -712,7 +712,7 @@
     {
       "id": "bakehouse-bank",
       "name": "Bakehouse Bank",
-      "description": "Bakehouse Bank feeds the streets below Caer Veylan’s civic courts. Grain stores and small ovens supply kitchens that sell to neighbors and to drivers delayed by a load at the exchange. Down at Oatcake Court the kitchen doors face straight into a sheltered yard. A teamster can buy something to carry on the road while waiting to hear whether the freight is ready.",
+      "description": "Grain stores, bakehouses and small kitchens supply the neighborhoods below the civic courts. At Oatcake Court, food is sold directly from kitchen doors into a sheltered yard. Teamsters waiting on freight buy provisions here alongside local households.",
       "status": "New map designation",
       "polygon": [
         [
@@ -785,7 +785,7 @@
     {
       "id": "western-gate",
       "name": "Western Gate",
-      "description": "The Western Gate admits travelers coming through the cultivated outskirts on the road from Crownsunder. The international crossing lies farther west, before Caer Veylan. Once through this city gate a driver can turn to the merchant quarter for stabling, food and repairs, or make arrangements to carry on toward Eastwatch.",
+      "description": "The road from Crownsunder enters Caer Veylan here through cultivated outskirts. The international border is farther west. Inns, stables and repair shops lie just inside the city gate.",
       "district": "caer-veylan-merchant-quarter",
       "xy": [
         172,
@@ -803,7 +803,7 @@
     {
       "id": "the-copper-hearth",
       "name": "The Copper Hearth",
-      "description": "The Copper Hearth is Hessa’s road inn in Caer Veylan’s merchant quarter. A coach can stand in the yard and horses can be stabled while their passengers take a meal or a room. A party arriving together can keep its conveyance close at hand through an overnight stop.",
+      "description": "Hessa’s road inn offers meals, rooms, coach-yard space and stabling in the western merchant quarter. Travelers can rest here with their horses and conveyance nearby.",
       "district": "caer-veylan-merchant-quarter",
       "xy": [
         274,
@@ -821,7 +821,7 @@
     {
       "id": "road-fold-luggage",
       "name": "Road Fold Luggage",
-      "description": "Road Fold Luggage repairs the packs and baggage that arrive through Caer Veylan’s western gate. Bring the damaged bag itself. A traveler whose luggage has survived the pass only to start giving way in town can have it seen to while the team rests at the Copper Hearth.",
+      "description": "This merchant-quarter workshop repairs packs and road baggage. Travelers bring damaged bags here while their teams rest after the western approach.",
       "district": "caer-veylan-merchant-quarter",
       "xy": [
         250,
@@ -839,7 +839,7 @@
     {
       "id": "long-pocket-leatherwork",
       "name": "Long Pocket Leatherwork",
-      "description": "Long Pocket Leatherwork makes a business of the things a traveler carries against the body. Quivers, fitted travel cases and their leather fittings come to this merchant-quarter counter. Someone with a sound pack and a worn case can bring the smaller piece here while a companion sees to the road baggage at Road Fold.",
+      "description": "The shop makes and repairs quivers, fitted travel cases and leather fittings. It serves travelers in the western merchant quarter who need smaller carrying gear put right.",
       "district": "caer-veylan-merchant-quarter",
       "xy": [
         346,
@@ -857,7 +857,7 @@
     {
       "id": "stage-veil-cosmetics",
       "name": "Stage Veil Cosmetics",
-      "description": "Stage Veil Cosmetics supplies makeup and pigments to performers and stage hands. Among the stables and road shops of the merchant quarter, its customers are preparing to be seen from across a court. A visitor looking for the materials used in the city’s performances can begin with this counter.",
+      "description": "Performers and stage hands buy makeup and pigments at this merchant-quarter counter. It supplies the materials used for appearances and performances around the city.",
       "district": "caer-veylan-merchant-quarter",
       "xy": [
         438,
@@ -875,7 +875,7 @@
     {
       "id": "leaping-hart-jeweler",
       "name": "Leaping Hart Jeweler",
-      "description": "Leaping Hart Jeweler is a repair bench for rings, clasps and pendant settings in the western merchant quarter. A traveler can bring in a loose setting before another day’s jolting in a coach. The work is fine enough that it makes sense to bring the piece itself, alongside any part that has come free.",
+      "description": "This western merchant-quarter bench repairs rings, clasps and pendant settings. Travelers can bring loose fittings for attention before returning to the road.",
       "district": "caer-veylan-merchant-quarter",
       "xy": [
         395,
@@ -893,7 +893,7 @@
     {
       "id": "bright-measure-assayer",
       "name": "Bright Measure Assayer",
-      "description": "Bright Measure Assayer checks weights and purity and services survey instruments. Merchants on the Tarnford road can settle a question about a measure here before bargaining over the load. A surveyor returning from the fields has another reason to approach the same counter with an instrument in hand.",
+      "description": "Bright Measure checks weights and purity and services survey instruments. Merchants and surveyors use the same counter to settle questions about their measures or equipment.",
       "district": "caer-veylan-merchant-quarter",
       "xy": [
         467,
@@ -911,7 +911,7 @@
     {
       "id": "harrow-pike",
       "name": "Harrow & Pike",
-      "description": "Harrow & Pike is a private freight brokerage with a working dispatch yard. Its clerk directed V to the drivers of an eastbound consignment on Day 277. The wagonmaster agreed that the coach could accompany that particular departure at freight pace. Other travelers can use the same sequence of introductions, with each decision resting with the people taking the road.",
+      "description": "This private freight brokerage has its own dispatch yard. On Day 277 its clerk introduced V to the drivers of an eastbound consignment, whose wagonmaster allowed the coach to accompany that departure at freight pace. Future travel requires the relevant driver’s agreement.",
       "district": "freight-courts",
       "xy": [
         276,
@@ -930,7 +930,7 @@
     {
       "id": "freight-exchange",
       "name": "Freight Exchange",
-      "description": "The Freight Exchange publishes eastbound freight notices and keeps roadbooks for the inland road to Eastwatch. Cirren obtained a road note here on Day 277. Read the board to identify a departure, then take the consignment details to its broker or drivers. Harrow & Pike runs its own dispatch yard elsewhere in Freight Courts.",
+      "description": "The public Freight Exchange posts eastbound departures and holds roadbooks for the inland route to Eastwatch. Cirren obtained a road note here on Day 277. Notices identify traffic to ask about; the brokers and drivers arrange any accompanying travel.",
       "district": "freight-courts",
       "xy": [
         379,
@@ -949,7 +949,7 @@
     {
       "id": "civic-survey-stones",
       "name": "Civic survey stones",
-      "description": "The civic survey stones preserve boundary inscriptions from several administrations, displayed together off Civic Square. Differences in the marks and wording can be studied side by side. Mara copied examples during the party’s Day 277 visit. Someone trying to recognize an old boundary inscription can come here to compare forms.",
+      "description": "Boundary stones from several administrations are displayed together off Civic Square. Visitors can compare their inscriptions and survey marks. Mara copied examples during the party’s Day 277 visit.",
       "district": "civic-square",
       "xy": [
         801,
@@ -968,7 +968,7 @@
     {
       "id": "petition-hall",
       "name": "Petition Hall",
-      "description": "Petition Hall is the public waiting room for people seeking a hearing from Caer Veylan’s clerks. A carter with business on the road and a householder bringing a neighborhood concern share the benches off Civic Square. The hall gives both a place to approach the city administration directly.",
+      "description": "People seeking a hearing with Caer Veylan’s clerks wait on the benches in this public hall off Civic Square. It receives both neighborhood concerns and business brought in from the roads.",
       "district": "civic-square",
       "xy": [
         874,
@@ -986,7 +986,7 @@
     {
       "id": "artisan-and-performance-arcade",
       "name": "Artisan and performance arcade",
-      "description": "The artisan and performance arcade is a covered public court of workbenches, performances and food stalls. Visitors can watch a craft being practiced, then linger over a meal when a performance begins. It is one of the places where a freight traveler can spend time in the company of residents without doing business over a load.",
+      "description": "Craft benches, food stalls and performances share this covered public court. Visitors can watch work, buy a meal and stay for the entertainment among local customers.",
       "district": "arcade-streets",
       "xy": [
         834,
@@ -1005,7 +1005,7 @@
     {
       "id": "garrison-parade-ground",
       "name": "Garrison parade ground",
-      "description": "The garrison parade ground is Caer Veylan’s public vantage on a Veyran drill. Soldiers use the ground for exercises while onlookers watch from the public side. Fenar watched them here on Day 277. Someone interested in the regional garrison can see the conduct of a formation without entering its quarters.",
+      "description": "Veyran soldiers drill here while spectators watch from the public side. Fenar observed their exercises on Day 277. The viewing area is separate from the soldiers’ quarters.",
       "district": "garrison-ward",
       "xy": [
         1169,
@@ -1024,7 +1024,7 @@
     {
       "id": "keld-household",
       "name": "Keld household",
-      "description": "The Keld household is a private home in Orchard Close where the party met the keeper of the identity register. It identifies a particular household connection for someone following up on that meeting. A caller seeking general civic service can distinguish the family’s door from the public offices downhill.",
+      "description": "This private home in Orchard Close is where the party met the keeper of the identity register. It is a household contact, rather than a public office for general register inquiries.",
       "district": "orchard-close",
       "xy": [
         1069,
@@ -1043,7 +1043,7 @@
     {
       "id": "tilemakers-steps",
       "name": "Tilemakers’ Steps",
-      "description": "Tilemakers’ Steps is the street where freshly formed roof tiles dry before firing. Shallow awnings protect the work outside the workshops. Among the different roof heights of Old Tilers, the tiles laid out at hand level give a visitor a much closer look at what it takes to replace a row overhead.",
+      "description": "Tilemakers lay freshly formed roof tiles beneath shallow street awnings to dry before firing. The workshops stand among the terraced homes of Old Tilers.",
       "district": "old-tilers",
       "xy": [
         604,
@@ -1061,7 +1061,7 @@
     {
       "id": "three-axles-yard",
       "name": "Three Axles Yard",
-      "description": "Three Axles Yard receives damaged axles in an open court shared by the teamsters and wheelwrights of Carter’s Rows. A driver can leave a cracked axle here and arrange feed near the gate while the repair is assessed. That makes the yard a useful first call for a coach that arrives unable to continue.",
+      "description": "Wheelwrights inspect damaged axles in this open court in Carter’s Rows. A driver can leave running gear here while arranging feed near the western gate.",
       "district": "carter-s-rows",
       "xy": [
         379,
@@ -1079,7 +1079,7 @@
     {
       "id": "the-cloth-loft",
       "name": "The Cloth Loft",
-      "description": "The Cloth Loft gives local weavers covered space to dry cloth above a small market. Hanging work is kept out of the way of the people buying and selling underneath. A buyer interested in the making as well as the finished fabric can see why several households share a roof here.",
+      "description": "Local weavers share covered space for drying cloth above a small market. Hanging fabric stays clear of the buyers and sellers using the ground below.",
       "district": "the-long-lofts",
       "xy": [
         641,
@@ -1097,7 +1097,7 @@
     {
       "id": "inland-gate",
       "name": "Inland Gate",
-      "description": "The Inland Gate is the town exit for the maintained carriage road east to Eastwatch. Shops and hostels line the stretch behind it. A driver coming from the western merchant quarter can leave by this gate with a loaded coach or freight wagon for the inland leg of the journey.",
+      "description": "Loaded coaches and wagons leave by this gate for the maintained carriage road east to Eastwatch. Stores and hostels line the approach inside the city.",
       "district": "inland-road",
       "xy": [
         1292,
@@ -1115,7 +1115,7 @@
     {
       "id": "oatcake-court",
       "name": "Oatcake Court",
-      "description": "Oatcake Court sells road provisions from the doors of the Bakehouse Bank kitchens. The doors open into a sheltered yard, where teamsters waiting on freight can buy food for a departure that may come at short notice. Residents use the same ovens from the streets below the civic courts.",
+      "description": "Bakehouse Bank kitchens sell road provisions from doors facing this sheltered yard. Teamsters waiting for freight can eat or buy food to carry away when their load is ready.",
       "district": "bakehouse-bank",
       "xy": [
         600,
@@ -1138,7 +1138,7 @@
       "category": "District",
       "zone": "caer-veylan-merchant-quarter",
       "xy": null,
-      "description": "Caer Veylan’s merchant quarter supplies the western road with horse feed, meals, stabling and running repairs. During the Day 276 visit the party identified Hessa’s Copper Hearth and five businesses here. A damaged pack, a loose stone in a ring and a survey instrument that needs attention call for three different counters within the quarter.",
+      "description": "The western merchant quarter supplies horse feed, meals, stabling and road repairs. During the Day 276 visit, the party identified Hessa’s Copper Hearth and five specialist businesses here, covering baggage, leatherwork, stage supplies, jewelry and measuring equipment.",
       "placement": "District boundary is illustrative.",
       "public_institution": false,
       "world_name": "Caer Veylan merchant quarter",
@@ -1152,7 +1152,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Long Cast Rodmaker is a Caer Veylan business dealing in walking poles and fishing rods. Travelers asking after it can specify which of those two uses they have in mind. The party learned the name on Day 294. Its street address remains unknown.",
+      "description": "Long Cast Rodmaker sells walking poles and fishing rods in Caer Veylan. The party learned its name on Day 294; the street address remains unknown.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Long Cast Rodmaker",
@@ -1166,7 +1166,7 @@
       "category": "Local",
       "zone": null,
       "xy": null,
-      "description": "Quickstep Goldsmith repairs fine rings and chains in Caer Veylan. The party learned about the business on Day 294, giving a traveler with worn links another name to ask for in town. Leaping Hart is a known merchant-quarter jeweler, while Quickstep’s own street address remains unrecorded.",
+      "description": "Quickstep Goldsmith repairs fine rings and chains in Caer Veylan. The party learned the name on Day 294, but its address remains unrecorded.",
       "placement": "Regional atlas entry. No street-level position has been assigned.",
       "public_institution": false,
       "world_name": "Quickstep Goldsmith",

@@ -5,7 +5,7 @@
   "state": "Dunwall · Veyran occupation",
   "region": "Orath",
   "parent_world_name": "Dunwall Crossing",
-  "summary": "Dunwall commands a fortified crossing and river port on the lower Dornal. Grain from the surrounding farms comes in the south gate, the bridge carries carts over the river, and a porter at the Water Stair can step down to the boats serving the quays. The crossing matters far upstream. The Dornal links the Drusk highlands and Allhaven’s charter markets to the southern coast, though holding this bridge gives nobody command over the whole watershed.\n\nDunwall was a free city until Veyr secured its submission on a promise to preserve the charter. The emergency military administration then suspended the council. The old hall still stands above the market. Petitioners walk across its green, but carriers take manifests and official dispatches to the Bridge Gate Court. Down at the port, grain for civilian households and supplies for the occupying force pass through the same working waterfront. To understand what the change of government has meant, follow a sack or a petition from the market and see whose hands can send it on.",
+  "summary": "Dunwall is a fortified bridge town and river port on the lower Dornal. The crossing connects farms and roads on both banks, while boats carry freight between the Drusk highlands, Allhaven and the southern coast. Grain enters through the southern gate and the riverside warehouses; ropeworkers, coopers and sail-menders serve the shipping below the bridge.\n\nDunwall was a free city until Veyr secured its submission with a promise to preserve the charter. An emergency military administration then suspended the council. The Old Charter Hall remains a familiar destination for petitioners, but the Bridge Gate Court now handles military dispatches and manifests. Civilian goods and occupation supplies use the same port, leaving local workers dependent on trade controlled by the force governing their city.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "north-wall",
       "name": "Northwall Lanes",
-      "description": "Northwall Lanes is a neighborhood of tall houses pressed against Dunwall’s landward defenses. A wagon cannot enter some back yards, but neighbors can carry a covered pot through to the shared ovens. By evening, the last heat of the baking day is for hire. For someone staying among these houses, the route to a hot meal may end in a baker’s yard behind the street.",
+      "description": "Tall houses press against Dunwall’s landward defenses, with back yards too narrow for wagons. Neighbors carry food through these courts to the shared ovens. At Three Ovens Yard, bakers sell the remaining heat after the day’s bread is finished, giving households another place to cook supper.",
       "polygon": [
         [
           95,
@@ -81,7 +81,7 @@
     {
       "id": "charter-close",
       "name": "Charter Close",
-      "description": "Charter Close holds the hall and garden of Dunwall’s former free-city council. Its roofs still rise above the market, and petitioners continue up to the west steps. Since the occupation, the council’s authority has been suspended. The traffic across Petition Green shows what citizens still expect of their old institutions, even as manifests and military dispatches now go toward the bridge.",
+      "description": "Old Charter Hall and its garden stand above the market. Petitioners still cross the green to the west steps, although Veyr’s military administration has suspended the free-city council. Officials now handle military dispatches and cargo manifests at Bridge Gate Court.",
       "polygon": [
         [
           221,
@@ -132,7 +132,7 @@
     {
       "id": "wall-market",
       "name": "Westwall Shops",
-      "description": "Westwall Shops serves arrivals between the western gate and the open market. Tradespeople have little frontage to spare along the narrow lane. One stopped cart can hold every driver behind it. The covered scales give a carrier a practical reason to stop on the way in, before taking a valley load onward to the Oval Market.",
+      "description": "Repair shops and covered scales line the narrow route from the western gate to the market. Valley carriers weigh their loads before continuing into the oval. A stopped cart can obstruct the approach, so teams leave space for following traffic while their goods are handled.",
       "polygon": [
         [
           62,
@@ -183,7 +183,7 @@
     {
       "id": "oval-market",
       "name": "The Oval Market",
-      "description": "The Oval Market is Dunwall’s meeting and food market, with its canvas stalls turned inward on a tall stone. On foot, the shortest way through town can run straight across the oval. A wagon must keep to the outside. That difference makes the stone a useful rendezvous when a passenger and a driver need to find each other again.",
+      "description": "Food stalls turn inward around the tall Market Stone in Dunwall’s central oval. Pedestrians cross the open center; wagons circulate around the outside. The stone is a familiar meeting point, and Awning Row provides covered shopping in wet weather.",
       "polygon": [
         [
           222,
@@ -238,7 +238,7 @@
     {
       "id": "bridge-rise",
       "name": "Bridge Rise",
-      "description": "Bridge Rise carries people and goods down from the old charter quarter to the crossing. House fronts step down the cross streets, while the same buildings open at the back onto yards at different heights. At Turners’ Bend, wheel hubs and handles come out through wide doors. A traveler following the line of a roof downhill can miss the working entrance on the bend.",
+      "description": "Stepped streets descend from the charter quarter toward the bridge. Houses open onto yards at different heights, with workshop entrances on the wider bends. Turners’ Bend supplies wheel hubs and handles close to the road used by carriers approaching the crossing.",
       "polygon": [
         [
           433,
@@ -293,7 +293,7 @@
     {
       "id": "western-bridgehead",
       "name": "West Bridgehead",
-      "description": "West Bridgehead is the fortified city-side approach to the lower Dornal crossing. Military officials receive dispatches and manifests in the gate court, on the same narrow approach used by civilian carriers. A porter heading for a waiting boat can turn down the Water Stair. For anyone carrying goods through occupied Dunwall, a few paces separate the road into the river trade from the road to the administration.",
+      "description": "The fortified city-side approach holds Bridge Gate Court, where Veyran officials receive manifests and dispatches. Soldiers and civilian carts share the narrow paving. Porters can turn down Water Stair to the boats below, while wheeled traffic stays on the crossing approach.",
       "polygon": [
         [
           630,
@@ -348,7 +348,7 @@
     {
       "id": "east-bridgehead",
       "name": "East Bridgehead",
-      "description": "East Bridgehead secures the higher ground where the Dornal bridge reaches the opposite bank. Beyond its gate, the road winds among cottages and field walls before reaching open country. Drovers water their animals at Bridgehead Yard before crossing. Someone bringing a team into Dunwall can let it rest here while the tightly paved approach on the city side keeps moving.",
+      "description": "A fortified gate controls the higher bank at the far end of the Dornal bridge. The road continues through cottages and field walls toward open country. Drovers stop at Bridgehead Yard to water their animals before joining the confined crossing traffic.",
       "polygon": [
         [
           753,
@@ -407,7 +407,7 @@
     {
       "id": "garden-wall",
       "name": "Gardenwall",
-      "description": "Gardenwall is the strip of kitchen gardens between Dunwall’s southern defenses and the streets above. The allotments share a well on a lane running north to south. Beyond the curtain, a stream winds through the grain strips. The town’s tables draw on both landscapes, and the gardeners working these small inner plots do not have to take their buckets through a gate.",
+      "description": "Kitchen gardens lie between the southern defenses and the streets above them. Allotments share a well beside a north–south lane. A stream runs through larger grain strips beyond the wall, while these inner plots supply food close to the households tending them.",
       "polygon": [
         [
           102,
@@ -458,7 +458,7 @@
     {
       "id": "south-gate",
       "name": "Southgate Streets",
-      "description": "Southgate Streets brings the produce of Dunwall’s surrounding farms to the urban market. Flour wagons and bundles of cut reeds enter by one lane, edging past the inns, houses and farriers between the gate and the stalls. A wheel or fitting that needs attention can be rolled into Hinge Yard from two sides, an advantage whenever that one approach is full.",
+      "description": "Farm produce reaches the market through a single busy lane from the southern gate. Flour wagons and bundles of reeds pass inns, homes and farriers. Hinge Yard opens onto two lanes, allowing damaged wheels and fittings to be worked on clear of the main approach.",
       "polygon": [
         [
           321,
@@ -509,7 +509,7 @@
     {
       "id": "ropewalk",
       "name": "Ropemakers’ Rise",
-      "description": "Ropemakers’ Rise supplies the wharves from a tangle of crooked courts above the moorings. Ropemakers work alongside coopers fitting hoops to the barrels that carry river cargo. Getting a length of straight timber up these streets takes more room than fitting a hoop once it is there. The long pieces come up before the crowd fills the slope.",
+      "description": "Ropemakers and coopers occupy crooked courts above the moorings. Their ropes and casks supply the river trade below. Long timber is brought up before the lanes fill, and Hoop Court provides a sheltered working yard for fitting barrels.",
       "polygon": [
         [
           493,
@@ -564,7 +564,7 @@
     {
       "id": "lower-quays",
       "name": "Lower Dornal Quays",
-      "description": "The Lower Dornal Quays transfer cargo from boat decks into a line of long warehouses downstream of the bridge. Short landing stages give crews a direct carry to shelter. Civilian freight and the occupation’s supplies pass through the port together. For grain changing hands here, the distance from a hold to the slate-roofed granary can matter more than the grander view of the crossing upstream.",
+      "description": "Short landing stages connect boat decks with long downstream warehouses. Porters handle civilian freight and supplies for Veyr’s occupation along the same waterfront. Grain moves from the sheds into the slate-roofed Quay Granary, while other loads continue inland by cart.",
       "polygon": [
         [
           783,
@@ -631,7 +631,7 @@
     {
       "id": "river-wall",
       "name": "Riverwall Houses",
-      "description": "Riverwall Houses is the home quarter of many of Dunwall’s dockers and sail-menders. High warehouse roofs cut the light from long back plots. At Shuttle Yard, canvas can still be stretched from wall hooks in the open. The worn Lamp Steps give workers a short walk between home and the quays, useful to anyone trying to reach the water from the wall streets on foot.",
+      "description": "Dockers and sail-menders live in houses behind the high warehouse roofs. Open back plots provide space for canvas work that will not fit indoors. Shuttle Yard serves the sail-menders, and Lamp Steps gives residents a short pedestrian route down to the quays.",
       "polygon": [
         [
           480,
@@ -710,7 +710,7 @@
         197
       ],
       "category": "Industry",
-      "description": "Three Ovens Yard sells the heat left when the Northwall bakers have finished their day’s bread. Neighbors bring covered pots through yards too narrow for wagons. A household can have supper cooked in an oven already hot, and the baker earns something more from the fuel already burned.",
+      "description": "Bakers sell the remaining heat of their ovens here after finishing the day’s bread. Northwall neighbors bring covered pots through the narrow yards to cook supper.",
       "status": "design",
       "zone": "north-wall",
       "origin": "design",
@@ -728,7 +728,7 @@
         138
       ],
       "category": "Defense",
-      "description": "Northwall Stair connects the cramped house lanes to Dunwall’s river-facing parapet. It is a narrow ascent suited to a person on foot. For someone trying to understand how the landward defenses meet the river, the stair marks that change in level above the neighborhood’s house lanes.",
+      "description": "This narrow stair climbs from the Northwall house lanes to the river-facing parapet. It provides a pedestrian connection between the neighborhood and the wall above it.",
       "status": "design",
       "zone": "north-wall",
       "origin": "design",
@@ -746,7 +746,7 @@
         300
       ],
       "category": "Government",
-      "description": "Old Charter Hall was the civic seat of free Dunwall. Its west steps still open into the garden, and petitioners can still cross the green beneath the old council roofs. Veyr won Dunwall’s submission with a promise to preserve the charter, then suspended the council’s authority under an emergency military administration. The building survives as a familiar address for civic hopes. A carrier seeking the authorities who now receive manifests and dispatches must look down toward the fortified bridge.",
+      "description": "Dunwall’s former council met in this hall above the market. Veyr promised to preserve the city charter when it obtained submission, then suspended the council under emergency military rule. Petitioners still come to the west steps, but current manifests and official dispatches go to Bridge Gate Court.",
       "status": "design",
       "zone": "charter-close",
       "origin": "design",
@@ -764,7 +764,7 @@
         355
       ],
       "category": "Square",
-      "description": "Petition Green is the lawn between the Old Charter Hall steps and the market street. Messengers and clerks have worn a direct path across it, and petitioners still take that familiar line. The path records the hall’s long place in Dunwall’s public life, even while its council lacks authority under occupation.",
+      "description": "A worn path crosses this lawn between the market street and Old Charter Hall’s west steps. Petitioners, messengers and clerks still use the familiar approach despite the suspension of the council.",
       "status": "design",
       "zone": "charter-close",
       "origin": "design",
@@ -782,7 +782,7 @@
         469
       ],
       "category": "Commerce",
-      "description": "Westgate Scales weighs valley cartloads just inside the market approach. A beam balance stands under a tiled awning, where loads reaching town can be compared before entering the trading oval. A driver must allow room for the next team in the short lane serving the scales.",
+      "description": "A beam balance beneath a tiled awning weighs valley cartloads on the western market approach. Drivers stop here before entering the trading oval and must leave room in the narrow lane.",
       "status": "design",
       "zone": "wall-market",
       "origin": "design",
@@ -800,7 +800,7 @@
         473
       ],
       "category": "Square",
-      "description": "The Market Stone is the usual meeting point on Dunwall’s market days. It rises in the open center of the oval, visible from the inward-facing stalls. Arrange to meet here on foot. A driver taking a wagon around the outer edge has a different journey through the market.",
+      "description": "The tall stone in the center of the Oval Market is Dunwall’s usual market-day meeting point. It is reached on foot; wagons remain around the outer edge.",
       "status": "design",
       "zone": "oval-market",
       "origin": "design",
@@ -818,7 +818,7 @@
         457
       ],
       "category": "Commerce",
-      "description": "Awning Row is the covered inside curve of the Oval Market. On a wet morning butter, eggs and flour can be inspected under canvas before the buyer steps back into the open. Someone provisioning for a river passage can find everyday food here within the same pedestrian circuit.",
+      "description": "Butter, eggs, flour and other food are sold beneath the covered inner curve of the Oval Market. Buyers can inspect provisions here out of the rain.",
       "status": "design",
       "zone": "oval-market",
       "origin": "design",
@@ -836,7 +836,7 @@
         366
       ],
       "category": "Industry",
-      "description": "Turners’ Bend supplies wooden wheel hubs and tool handles in Bridge Rise. The work comes out through double doors on the turning street. A teamster bringing in a damaged hub can look for those broad doors among houses whose lane entrances and back yards lie on different levels.",
+      "description": "Woodworkers make wheel hubs and tool handles behind broad double doors on this bend in Bridge Rise. Carriers can bring damaged pieces here near the bridge approach.",
       "status": "design",
       "zone": "bridge-rise",
       "origin": "design",
@@ -854,7 +854,7 @@
         469
       ],
       "category": "Government",
-      "description": "Bridge Gate Court is where Dunwall’s Veyran military administration receives manifests and dispatches. Carriers present their business in the old fortified approach while soldiers use the same paving. For a person sent up from the port with a document, this is the working address of the occupation at the crossing.",
+      "description": "Veyr’s military administration receives manifests and dispatches in this fortified court at the western bridgehead. Civilian carriers and soldiers use the same narrow approach.",
       "status": "design",
       "zone": "western-bridgehead",
       "origin": "design",
@@ -872,7 +872,7 @@
         496
       ],
       "category": "Transport",
-      "description": "Water Stair brings porters from the west bridgehead down to the waiting boats. It runs along the fortified wall, giving a person carrying a manageable bundle a short way between road and water. A wagon must stay on the paved approach above.",
+      "description": "Porters descend beside the fortified wall from the western bridgehead to boats below. Water Stair suits people and hand-carried loads; wagons remain on the road above.",
       "status": "design",
       "zone": "western-bridgehead",
       "origin": "design",
@@ -890,7 +890,7 @@
         398
       ],
       "category": "Transport",
-      "description": "Dunwall Crossing is the fortified bridge over the lower Dornal, where a cart road and the river route to the southern coast pass at different heights. Boats move beneath its arches while teams queue for the gates on either bank. Holding the bridge and port allows Veyr to supply its occupation along the same routes that serve civilian trade. A driver arriving from the fields, a boat crew from upstream and an official carrying dispatches all need the crossing for different reasons.",
+      "description": "This fortified bridge carries the road across the lower Dornal while boats pass beneath its arches. Gates control both ends, with teams queuing on the approaches. Together with the downstream port, the crossing lets Veyr move occupation supplies along routes also used by civilian trade.",
       "status": "established",
       "zone": "east-bridgehead",
       "origin": "existing",
@@ -908,7 +908,7 @@
         335
       ],
       "category": "Transport",
-      "description": "Bridgehead Yard lets drovers pull off the eastern road to water their teams before entering Dunwall. The fortified bridge lies ahead, with narrow paving on the city side. Resting the animals here leaves the approaches usable for people and loaded carts still making the crossing.",
+      "description": "Drovers water and rest their teams in this yard beside the eastern road before crossing into Dunwall. It keeps waiting animals clear of the bridge’s narrow approaches.",
       "status": "design",
       "zone": "east-bridgehead",
       "origin": "design",
@@ -926,7 +926,7 @@
         702
       ],
       "category": "Infrastructure",
-      "description": "Gardeners’ Well supplies the allotments inside Dunwall’s southern curtain. Its position beside the north–south lane gives neighbors access to the same water as they tend their separate kitchen plots. Someone looking for the gardeners can follow that lane between the beds instead of leaving town for the stream.",
+      "description": "Allotment holders share this well inside the southern curtain wall. A north–south lane connects it with the kitchen plots on either side.",
       "status": "design",
       "zone": "garden-wall",
       "origin": "design",
@@ -944,7 +944,7 @@
         833
       ],
       "category": "Street",
-      "description": "The South Gate Approach is the farm road into the Southgate Streets. Flour comes in by wagon and cut reeds arrive in bundles, all funneled into a single lane toward the market. The crops coming through offer an immediate guide to what the households outside Dunwall’s defenses supply.",
+      "description": "Flour wagons and bundles of cut reeds enter Dunwall from the surrounding farms along this approach. The road narrows to a single lane through Southgate Streets toward the market.",
       "status": "design",
       "zone": "south-gate",
       "origin": "design",
@@ -962,7 +962,7 @@
         674
       ],
       "category": "Industry",
-      "description": "Hinge Yard fits iron hinges and bands in the Southgate Streets. Wheels can be rolled into the smiths’ working space from either of two lanes. A driver who has brought flour in through the crowded gate has room here to deal with a loose band off the main farm road.",
+      "description": "Smiths fit iron hinges and bands in this Southgate yard. Wheels can be rolled in from either of two lanes for work clear of the crowded farm-road approach.",
       "status": "design",
       "zone": "south-gate",
       "origin": "design",
@@ -980,7 +980,7 @@
         603
       ],
       "category": "Industry",
-      "description": "Hoop Court is a working yard where Dunwall’s coopers set barrel hoops outside a sheltered shed. The moorings lie downhill. A vessel needing sound casks can send someone up to the people who fit them, a shorter inquiry than looking along every crowded landing stage.",
+      "description": "Coopers fit barrel hoops in this yard beside a sheltered shed. The moorings lie downhill, making it a nearby repair stop for river crews needing sound casks.",
       "status": "design",
       "zone": "ropewalk",
       "origin": "design",
@@ -998,7 +998,7 @@
         648
       ],
       "category": "Transport",
-      "description": "Dunwall River Port serves crews moving between the Dornal towns and the southern coast. Long warehouses receive civilian freight alongside the supplies sustaining Veyr’s occupation. The bridge controls the road crossing upstream, while the port gives the administration an approach by water. Working either route still depends on the people carrying cargo between boat, short landing stage and store.",
+      "description": "Long warehouses and short landing stages serve boats between the Dornal towns and the southern coast. Civilian cargo and Veyran military supplies pass through the same port. It gives the occupation a water route as well as the road controlled at the bridge.",
       "status": "established",
       "zone": "lower-quays",
       "origin": "existing",
@@ -1016,7 +1016,7 @@
         751
       ],
       "category": "Commerce",
-      "description": "Quay Granary stores grain received in sacks from Dunwall’s riverside sheds. Its deep, slate-roofed interior puts a bulk cargo under cover after the shorter carry in from the deck. Someone tracing a shipment through the quays can distinguish this storage stop from its landing stage.",
+      "description": "Sacks of grain from the riverside sheds are stored in this deep, slate-roofed warehouse. It is a storage stop after unloading, separate from the landing stages.",
       "status": "design",
       "zone": "lower-quays",
       "origin": "design",
@@ -1034,7 +1034,7 @@
         754
       ],
       "category": "Industry",
-      "description": "Shuttle Yard is the Riverwall sail-menders’ open workspace. Crews spread canvas across the yard and secure the corners to iron hooks in the wall. Here a piece too large to handle inside a dark riverside house can be stretched out where the whole repair is visible.",
+      "description": "Sail-menders stretch canvas across this open yard and fasten its corners to hooks in the walls. The space lets crews inspect and repair sails too large for the neighboring houses.",
       "status": "design",
       "zone": "river-wall",
       "origin": "design",
@@ -1052,7 +1052,7 @@
         795
       ],
       "category": "Street",
-      "description": "Lamp Steps is the shortest walk from the Riverwall streets to Dunwall’s quays. The worn treads connect dockers’ homes and sail-menders’ plots with the waterfront just beyond the warehouse roofs. A pedestrian looking for the boats can follow the working route downhill.",
+      "description": "Worn steps provide the shortest walk from Riverwall’s homes and work yards to the quays. Dockers and sail-menders use them to reach the waterfront beyond the warehouse roofs.",
       "status": "design",
       "zone": "river-wall",
       "origin": "design",

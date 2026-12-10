@@ -5,7 +5,7 @@
   "state": "Lastlight",
   "region": "Namarra",
   "parent_world_name": "Dawnrest",
-  "summary": "Dawnrest is the harbor city that grew around Lathander’s final sanctuary in Lastlight. Soldiers, displaced civilians and former clergy once sought refuge where his light had last shone. About three centuries later people still gather on the approach at daybreak. A pilgrim can join them, walk among the remembrance terraces, then go down to the First Meal Hall and see what it costs to keep faith with a stranger in need of breakfast. The god's ordinary clergy lost their spells at his death. Teaching, cooking, caring for the sick and rebuilding have gone on.\n\nA ship from across the water can bring both the family asking for a bed and sacks of grain from which meals will be made. Talassar is Lastlight’s nearest major mainland trading partner, and ships of the Charter Coast offer another connection. Agents at the Grain Exchange bid against bakers and merchants even when they are buying for a hospice. At the Common Hall, residents, defenders and sanctuary interests have to consider how much the harbor can supply and how responsibility for shelter should be shared. A visitor can begin to understand the argument by spending a morning between the freight sheds and the kitchen door.",
+  "summary": "Dawnrest grew around Lathander’s final sanctuary in Lastlight. After Lathander died about three centuries ago, soldiers, displaced families and former clergy took refuge at the place where his light had last shone. Pilgrims still gather at daybreak, but his ordinary clergy no longer receive spells from him. Hospices, schools, kitchens and rebuilding work carry on the refuge’s traditions.\n\nThe harbor brings newcomers and the food needed to support them. Talassar is Lastlight’s nearest major mainland trading partner, with Charter Coast shipping providing another connection. Deep freight quays supply the grain exchanges; shallow boats use the rocky Old Harbor. Residents, defenders and sanctuary custodians share responsibility for Lastlight’s government. At Dawnrest’s Common Hall they face a recurring question: how to sustain the promise of shelter when ships bring more hungry people than the stores can easily feed.",
   "edition": "CITY-PLATES-20261209-001",
   "base_image": {
     "width": 1536,
@@ -30,7 +30,7 @@
     {
       "id": "final-sanctuary",
       "name": "Final Sanctuary",
-      "description": "Terraced courts rise above the city around Lathander’s final sanctuary. Dawn observances and memorial visits continue centuries after his death. People coming up the Dawnway see its gate before they reach the high courts. Once the daybreak gathering disperses, the little Garden of First Light offers room for a visitor who wants to stay awhile without standing in the next group’s way.",
+      "description": "Terraced courts surround Lathander’s final sanctuary above Dawnrest. Pilgrims gather on the broad approach at daybreak, and memorial visitors continue through the day. The Garden of First Light offers quieter seating beside the ceremonial courts after a gathering disperses.",
       "polygon": [
         [
           602,
@@ -109,7 +109,7 @@
     {
       "id": "memorial-terraces",
       "name": "Memorial Terraces",
-      "description": "Long banks of garden plots and stone markers climb toward the northern wall. The lanes between them give mourners space to walk in company or in silence. People come up from the port for different reasons. The East Remembrance Walk gives a family room to travel together, away from the broad approach where a crowd assembles for the public observance at daybreak.",
+      "description": "Garden plots and stone markers climb toward the northern wall above the sanctuary. Families walk the lanes together or stop for private remembrance away from the main processional approach. East Remembrance Walk provides space for a household to gather without joining the daybreak crowd.",
       "polygon": [
         [
           836,
@@ -172,7 +172,7 @@
     {
       "id": "the-hospices",
       "name": "The Hospices",
-      "description": "Long golden-roofed ranges open around sheltered gardens. The courts keep the foot traffic of meal service, rest and receiving new arrivals close to the east road. Here the practical demands of refuge are side by side. A person admitted from the east road may need a meal before a bed, and the people who cook it need a steady supply from the harbor regardless of how many ships have just arrived.",
+      "description": "Long golden-roofed buildings enclose sheltered gardens near the east road. Kitchens, sleeping ranges and receiving courts serve residents and new arrivals who need care or rest. First Meal Hall provides food nearby, while supplies reach the district from the harbor below.",
       "polygon": [
         [
           1014,
@@ -271,7 +271,7 @@
     {
       "id": "dawnway",
       "name": "Dawnway",
-      "description": "A straight descent from the sanctuary gives way to branching streets at a fountain square. Innkeepers, scribes and sellers of travelers’ provisions fill the surrounding blocks. Someone disembarking from a ship can arrange to meet a pilgrim at the Meeting Fountain and show them the sanctuary gate from there. For an innkeeper, a daybreak observance brings guests who must be fed and ready before the city has got to work.",
+      "description": "The straight sanctuary approach descends to a fountain square, then branches into streets of inns, scribes and provision sellers. Pilgrims and ships’ crews meet at the fountain before heading to separate lodgings. Innkeepers here serve many guests preparing for the early sanctuary observances.",
       "polygon": [
         [
           646,
@@ -354,7 +354,7 @@
     {
       "id": "west-orchard-ward",
       "name": "West Orchard Ward",
-      "description": "Fruit trees and walled household gardens fill the gentler slope between the rocks and the upper sanctuary road. Homes and a few larger estates share winding lanes. Because an estate and a household plot may open on the same stepped lane, an address described only as 'above the harbor' is little help. The ring of trees at Orchard Steps gives a traveler a recognizable place to meet a host.",
+      "description": "Fruit trees, household gardens and larger estates share the gentler slope between the rocks and the upper sanctuary road. Winding lanes connect the homes with the older harbor neighborhoods. Orchard Steps, marked by a ring of trees, provides a recognizable meeting point among the garden entrances.",
       "polygon": [
         [
           198,
@@ -441,7 +441,7 @@
     {
       "id": "old-harbor",
       "name": "Old Harbor",
-      "description": "Small quays follow the western rocks below the first streets of the city. Pilots, chandlers and owners of shallow boats share a cramped waterfront. A pilot carrying gear can get from the Pilot Steps to an outfitter without working past a deep-draught ship. On this older waterfront a sheltered corner for a shallow boat is more useful than the long straight unloading run available further along the shore.",
+      "description": "Small quays fit between the western rocks below Dawnrest’s oldest streets. Pilots, chandlers and shallow-boat crews share the cramped waterfront. Pilot Steps connects sheltered landings to a short outfitting street; larger freight vessels use the deeper berths farther along the shore.",
       "polygon": [
         [
           46,
@@ -520,7 +520,7 @@
     {
       "id": "long-quays",
       "name": "Long Quays",
-      "description": "The broad western freight wharves extend well into deep water. Warehouses sit close behind them so loads can be sorted before carts climb into the city. The Covered Freight Sheds let porters put goods down before a loaded cart has to begin the climb. A cargo of grain can thus go ashore while agents in the Exchanges are still settling whether it will feed a hospice, a bakery or a merchant's store.",
+      "description": "Broad freight wharves reach into deep water along the western waterfront. Porters move cargo into nearby covered sheds while carters wait on the landward edge for space to load. Goods are sorted here before beginning the climb toward the markets and upper neighborhoods.",
       "polygon": [
         [
           106,
@@ -631,7 +631,7 @@
     {
       "id": "the-exchanges",
       "name": "The Exchanges",
-      "description": "Commercial streets converge uphill from the wharves. Agents, weighers and suppliers work close to the municipal halls where public contracts can be heard. A purchase for a public kitchen must still bear inspection, be weighed and be moved uphill. Someone negotiating a price can reach the people who will do all three here, within walking distance of the halls that hear questions about public spending.",
+      "description": "Agents, weighers and suppliers work in the commercial streets above the freight wharves. Buyers for hospices, bakeries and merchant stores inspect grain and arrange carriage uphill. Municipal halls nearby hear questions about public purchases and spending.",
       "polygon": [
         [
           356,
@@ -706,7 +706,7 @@
     {
       "id": "common-hall-ward",
       "name": "Common Hall Ward",
-      "description": "Busy streets below the processional square gather around a civic hall. Questions about harbor burdens and public hospitality draw people from the farthest quays. To a hungry newcomer the city's first meal is immediate. To someone from the grain sheds it is also freight, cartage, storage and cooking time. Both experiences can be brought within hearing of those discussing public hospitality in the Common Hall.",
+      "description": "Dawnrest’s civic hall stands among busy streets below the processional square. Harbor workers, residents and newcomers gather here over questions of public hospitality and how to pay for it. The green outside offers a meeting place for people coming from different wards.",
       "polygon": [
         [
           574,
@@ -769,7 +769,7 @@
     {
       "id": "millstream",
       "name": "Millstream",
-      "description": "A small channel winds between close-set houses and storeyards on its way to the harbor. Bridges double as meeting places for neighbors who work on opposite banks. A cart headed for the Streamfoot Storeyard and a neighbor on foot cross the channel at different places for different reasons. Red Roof Crossing is a useful rendezvous above the tidal reach, out of the way of the waterside loading.",
+      "description": "A small channel winds between houses and storeyards before reaching the harbor. Footbridges connect neighbors living and working on opposite banks. Red Roof Crossing lies above the tidal reach; bulky deliveries go to the narrow Streamfoot Storeyard farther down.",
       "polygon": [
         [
           494,
@@ -856,7 +856,7 @@
     {
       "id": "breakwater-ward",
       "name": "Breakwater Ward",
-      "description": "A chain of quays and a fortified rocky breakwater shelter the southern basin. Fishing craft land beside larger sheds that supply ships along the coast. Harbor Light helps a crew judge the entrance from seaward. Just inside, a fishing family can put a catch under cover near the Fish Sheds while the larger coastal vessels seek supplies along the same line of quays.",
+      "description": "Quays and a rocky fortified breakwater shelter the southern basin. Fishing crews land beside covered sheds while larger coastal vessels take on supplies along the waterfront. Harbor Light marks the entrance from seaward.",
       "polygon": [
         [
           90,
@@ -983,7 +983,7 @@
     {
       "id": "new-hearths",
       "name": "New Hearths",
-      "description": "Tightly packed homes spread across the southern streets. Families arriving from overseas settle among older residents, near casual work at the quays and the eastern workshops. Shared space makes small homes livable. A family can carry its dough to the Courtyard Bakehouse and exchange word of a job or an arrival while waiting with neighbors who have known the streets much longer.",
+      "description": "New arrivals from overseas settle among older households in the tightly packed southern streets. The neighborhood is close to casual quay work and eastern workshops. At the shared Courtyard Bakehouse, residents bring dough from homes too small for their own ovens and exchange local news while it bakes.",
       "polygon": [
         [
           736,
@@ -1074,7 +1074,7 @@
     {
       "id": "kiln-road",
       "name": "Kiln Road",
-      "description": "Workshops, sheds and smoke-darkened yards occupy the southeastern slope near the wall. Their wares can take the southern road without passing through the sanctuary crowds. A buyer can come down from an inn or hospice to see work in the Glaziers’ Yards. For suppliers taking fuel in or packed wares out, the road by the wall offers a route that stays well clear of a daybreak procession.",
+      "description": "Workshops, sheds and smoke-darkened yards line the southeastern slope near the wall. Suppliers deliver fuel and collect packed wares through the southern road, clear of the sanctuary’s processional streets. Buyers can inspect work at the Glaziers’ Yards before arranging transport.",
       "polygon": [
         [
           1012,
@@ -1173,7 +1173,7 @@
         776,
         196
       ],
-      "description": "Lathander’s Final Sanctuary marks the place where the god’s light last shone. After he died, soldiers, displaced households and former clergy gathered here for shelter. Their refuge became Lastlight, governed through a compact among its communities, defenders and sanctuary custodians. Pilgrims still stand together on the broad approach at daybreak. A visitor wishing to understand what the observance means beyond these courts can follow the flow of people down towards the hospices. The first meal offered to a hungry stranger requires a kitchen, its workers and grain bought on the waterfront that morning or long before.",
+      "description": "This sanctuary marks the place where Lathander’s light last shone. After his death, soldiers, displaced households and former clergy gathered here for shelter; their refuge became Lastlight. Pilgrims still assemble on the broad approach at daybreak. The god’s ordinary clergy lost their spells when he died, and the surviving traditions emphasize remembrance, teaching and practical care.",
       "status": "established",
       "zone": "final-sanctuary",
       "origin": "existing",
@@ -1192,7 +1192,7 @@
         706,
         280
       ],
-      "description": "Rows of small planted courts provide a quiet place to sit as a procession leaves the sanctuary. The planted courts let a mourner wait while a crowded approach empties after daybreak. For a family coming to the final sanctuary together, a quiet seat here can matter as much as standing at the front of the public gathering.",
+      "description": "Small planted courts beside the sanctuary provide quiet seats after the daybreak gathering. Families can wait or remember their dead here away from the crowded approach.",
       "status": "design",
       "zone": "final-sanctuary",
       "origin": "design",
@@ -1210,7 +1210,7 @@
         974,
         130
       ],
-      "description": "Families gather along the planted terraces above the sanctuary roofs. There is room on the East Remembrance Walk for a household to stop together while the observance on the broad avenue carries on below. They can return to the harbor in their own time.",
+      "description": "Families gather along this planted terrace above the sanctuary roofs. It offers room to stop together outside the broad avenue used for public observances.",
       "status": "design",
       "zone": "memorial-terraces",
       "origin": "design",
@@ -1228,7 +1228,7 @@
         1166,
         332
       ],
-      "description": "Residents and guests can reach the kitchens, benches and sleeping ranges without crossing through the bustle of the harbor. A new arrival can move from a meal to a place to sit or rest without negotiating the docks a second time. The sheltered court also serves people receiving guests from the east road who have yet to find their way through Dawnrest.",
+      "description": "This sheltered court connects hospice kitchens, benches and sleeping ranges near the east road. Guests can move between meals, receiving areas and rest without returning through the harbor crowds.",
       "status": "design",
       "zone": "the-hospices",
       "origin": "design",
@@ -1246,7 +1246,7 @@
         1132,
         444
       ],
-      "description": "The First Meal Hall serves hungry arrivals beside the hospice gardens. What reaches its tables depends on a chain of people stretching across Dawnrest, from agents sampling grain at the exchange to porters, carters and kitchen workers. A traveler can come here to eat, a supplier to ask what the stores need. Both see the daily cost of a promise made by a city founded as a refuge.",
+      "description": "Hungry arrivals are offered a first meal in this hall beside the hospice gardens. Kitchen workers depend on grain, carriage and supplies from the waterfront. Emergency food is part of Lastlight’s refuge tradition, before questions of work or permanent residence.",
       "status": "design",
       "zone": "the-hospices",
       "origin": "design",
@@ -1264,7 +1264,7 @@
         774,
         480
       ],
-      "description": "Ships’ crews and pilgrims meet at the fountain. From the basin a sailor can point a new arrival straight up the avenue to the sanctuary gate. Companions splitting up for different inns and berths can agree to meet again here even if they have yet to find their lodgings.",
+      "description": "Ships’ crews and pilgrims use this fountain as a meeting point where Dawnway branches into the lower streets. The straight avenue from the basin leads uphill toward the sanctuary gate.",
       "status": "design",
       "zone": "dawnway",
       "origin": "design",
@@ -1282,7 +1282,7 @@
         362,
         224
       ],
-      "description": "Garden walks and a stepped road meet at a ring of trees, above the older harbor neighborhoods. A delivery from the gardens can come down here towards the old harbor neighborhoods. The ring of trees gives a visitor somewhere unmistakable to wait when a house or estate can be reached by more than one winding lane.",
+      "description": "A stepped road and garden walks meet at this ring of trees above the old harbor. Residents use it as a landmark among the winding approaches to houses and estates.",
       "status": "design",
       "zone": "west-orchard-ward",
       "origin": "design",
@@ -1300,7 +1300,7 @@
         150,
         316
       ],
-      "description": "Steps carry pilots from sheltered boat landings up to a short street of outfitters. A skipper arriving in a shallow craft can come ashore close enough to find both a pilot and the necessary ship’s stores. These steps suit the old rocky harbor better than the long freight berths used for deeper vessels.",
+      "description": "Pilots climb from sheltered small-boat landings to a short street of outfitters here. Shallow craft can come ashore near both harbor expertise and ship’s stores.",
       "status": "design",
       "zone": "old-harbor",
       "origin": "design",
@@ -1318,7 +1318,7 @@
         314,
         528
       ],
-      "description": "Long sheds face the quays. Carters wait on the landward edge while porters work the short run to the water. Loads can go under a roof close to the ship even while a team is still waiting uphill of the working space. A person sent to collect a consignment should ask for its shed rather than expecting the boat to remain alongside.",
+      "description": "Porters bring cargo straight from the freight quays into these long sheds. Carters wait on the landward side to collect it; an unloaded consignment may remain here after its vessel departs.",
       "status": "design",
       "zone": "long-quays",
       "origin": "design",
@@ -1336,7 +1336,7 @@
         512,
         502
       ],
-      "description": "Sacks can be sampled at the arcades before an agent commits to a shipload for a hospice, a baker or a merchant store. A grain agent may be buying bread for people who have just come ashore, while the next bidder intends to resell the same shipload. Sampling at the arcades gives both the chance to see what the flour is likely to be worth.",
+      "description": "Agents inspect grain samples beneath these arcades before buying for hospices, bakeries or merchant stores. Buyers can compare a cargo’s quality and arrange its onward delivery.",
       "status": "design",
       "zone": "the-exchanges",
       "origin": "design",
@@ -1354,7 +1354,7 @@
         424,
         510
       ],
-      "description": "Goods from the western freight berths are weighed here before passing inland. A consignment weighed before cartage gives a merchant, baker or hospice buyer something definite to receive at the far end. Someone following a missing part of a delivery can start with the point where it left the western freight berths.",
+      "description": "Freight from the western berths is weighed here before being carted inland. The weighhouse marks the transfer from waterfront handling to city delivery.",
       "status": "design",
       "zone": "the-exchanges",
       "origin": "design",
@@ -1372,7 +1372,7 @@
         712,
         558
       ],
-      "description": "The Common Hall receives public business below the processional square. How the harbor pays for hospitality matters here, both to families newly ashore and to the crews and kitchen workers who make a first meal possible. The green outside gives people coming from different wards a place to meet before going in.",
+      "description": "Public business is heard in this civic hall below the processional square. Residents bring questions about harbor contributions, supplies and hospitality for arrivals; the green outside serves as a gathering place.",
       "status": "design",
       "zone": "common-hall-ward",
       "origin": "design",
@@ -1390,7 +1390,7 @@
         610,
         800
       ],
-      "description": "Carts bring loads to the narrow waterside stores by the foot of the channel. Space by the narrow channel is limited, so a carter needs to reach the correct store before trying to turn a loaded team. For a smaller delivery or a meeting on foot, the crossing above the tidal reach is easier to use.",
+      "description": "Carts deliver to narrow stores beside the channel’s tidal lower reach. Space for a loaded team to turn is limited, so drivers need to identify the right store before entering.",
       "status": "design",
       "zone": "millstream",
       "origin": "design",
@@ -1408,7 +1408,7 @@
         712,
         760
       ],
-      "description": "A short crossing joins the working streets above the tidal reach. Neighbors on opposite sides of the channel can meet above the reach of the tide without going down to the crowded storeyard at its foot. The short span matters particularly to a worker whose home and livelihood lie on different banks.",
+      "description": "This short bridge joins working streets on opposite banks above the tidal reach. It is a convenient pedestrian crossing and meeting point away from the loading yard below.",
       "status": "design",
       "zone": "millstream",
       "origin": "design",
@@ -1426,7 +1426,7 @@
         104,
         786
       ],
-      "description": "The seaward light stands above the rock at the mouth of the southern basin. A crew approaching from outside needs the light before it can make out the sheltered places where fish and ship supplies are landed. From inside the basin the same landmark tells a newcomer which way leads back to open water.",
+      "description": "A seaward light stands on the rock at the entrance to Dawnrest’s southern basin. It guides approaching crews toward the sheltered quays and marks the way back to open water.",
       "status": "design",
       "zone": "breakwater-ward",
       "origin": "design",
@@ -1444,7 +1444,7 @@
         462,
         854
       ],
-      "description": "The sheltered quay gives fishers room to land catch and merchants a covered place to sort it. Putting a catch under cover leaves a fisher free to attend to the boat while merchants sort what can go straight into the kitchens. For a small boat seeking a landing, space on this sheltered quay matters more than proximity to the freight warehouses.",
+      "description": "Fishing boats land at this sheltered quay, where the catch can be sorted under cover. The sheds serve fish dealers and kitchen suppliers beside the boat landings.",
       "status": "design",
       "zone": "breakwater-ward",
       "origin": "design",
@@ -1462,7 +1462,7 @@
         840,
         828
       ],
-      "description": "The shared oven faces a knot of lanes. Neighbors carry dough down from houses with little room for a hearth of their own. At a firing, someone who came ashore only recently has a reason to stand and talk with a household that has baked here for years.",
+      "description": "A shared oven opens onto several lanes in New Hearths. Neighbors bring dough from houses with little space for a private hearth and wait together for the firing.",
       "status": "design",
       "zone": "new-hearths",
       "origin": "design",
@@ -1480,7 +1480,7 @@
         1256,
         704
       ],
-      "description": "Kiln sheds overlook an open court for stacking fuel, packing glazed wares and meeting suppliers. A supplier can see the fuel coming in on one side of the court and fragile finished wares being packed on the other. The southern road gives both a way out that avoids carrying loads through the sanctuary crowds.",
+      "description": "Kiln sheds surround an open court used for fuel stacks, packing glazed wares and meeting suppliers. Loads enter and leave by the southern road, avoiding the sanctuary crowds.",
       "status": "design",
       "zone": "kiln-road",
       "origin": "design",

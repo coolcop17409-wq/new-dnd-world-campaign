@@ -1,29 +1,880 @@
 {
-  "summary": {"baseline": [4, 3, 3, 4, 3, 3, 4, 5], "final": [5, 5, 5, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#summary", "world/politics/dwarves-accord.md", "world/politics/geography-seats.md"], "sha256": "b64d1f3e154c22b4ff0694f83b41b69c50bf2dd0ef8da67325d67da8642ac705", "review_note": "Forge, apprenticeship and food supply give three distinct ways into Aundar’s capital."},
-  "district:the-forge-crown": {"baseline": [4, 3, 2, 3, 2, 2, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:the-forge-crown", "world/politics/dwarves-accord.md"], "sha256": "e2ca2ac51134cc440fd5f121b5464f0e0dc38b977827b5f5fc045ee4c075d041"},
-  "district:high-halls": {"baseline": [4, 4, 3, 4, 3, 4, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:high-halls", "world/politics/dwarves-accord.md"], "sha256": "307df28b4317e1bf65ad800cd9dd38f160872e862eddbb16fc7b205bc4ad9fc5"},
-  "district:east-copper-gardens": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:east-copper-gardens", "world/politics/dwarves-accord.md"], "sha256": "d4b484d8136abc713de4dda944cb53bd189fa48874b06bd9ff4dfb3109cd6a77"},
-  "district:west-hearth-estates": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 4, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:west-hearth-estates", "world/politics/dwarves-accord.md"], "sha256": "f058d207aea3dc008ca5fd643d911256a7e04db819d0fa889ed526fd83fd4910"},
-  "district:slatewater": {"baseline": [4, 3, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:slatewater", "world/politics/dwarves-accord.md"], "sha256": "f8d727462a68a17996c4d0733d66f6379835b6a6a32fc16c54ea658189e620c3"},
-  "district:hall-of-measures": {"baseline": [4, 4, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:hall-of-measures", "world/politics/dwarves-accord.md"], "sha256": "c735e8e978caf214463bd72e93584f6cdbcedc11a8e4ce9edba87b6af9bef8a2"},
-  "district:the-inlay-courts": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:the-inlay-courts", "world/politics/dwarves-accord.md"], "sha256": "c815b849638b3fd1e558acd9a61393f020059451f585d1499d2eba49666ddf89"},
-  "district:west-gate-rows": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:west-gate-rows", "world/politics/dwarves-accord.md"], "sha256": "2208b3f68ebd0276702ee1e9b1744e97f282fa8a7fb4bc4a5d5e48fdce92b436"},
-  "district:the-coal-galleries": {"baseline": [4, 4, 3, 3, 3, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:the-coal-galleries", "world/politics/dwarves-accord.md"], "sha256": "ebb4b45c2bdc9b48db1136e43a70388d6e4c75f6abb9616a280ff0eca6226bc0"},
-  "district:the-long-exchange": {"baseline": [4, 4, 3, 4, 3, 3, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:the-long-exchange", "world/politics/dwarves-accord.md"], "sha256": "f6395328e3719be9fa2c30933ad230b4c1b16ef1725995a6d944167ac03a3f93"},
-  "district:lower-hearths": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:lower-hearths", "world/politics/dwarves-accord.md"], "sha256": "5bc5915beb189c1833e7b474c3f3748550f0f2f8efb1a2940de027f0f0f20306"},
-  "district:tonnage-vaults": {"baseline": [4, 4, 3, 4, 3, 1, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:tonnage-vaults", "world/politics/dwarves-accord.md"], "sha256": "29cf7fcc3c7a59dfbf2e822fbbfab2f4c24671d7335a23c05bee5e132c8ff22a"},
-  "district:south-approach": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 4, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#district:south-approach", "world/politics/dwarves-accord.md"], "sha256": "6b093eaba871f7badf1c8855ec62f3a6c8f1e0a7fff64e476754371124266cc0"},
-  "location:royal-forge": {"baseline": [4, 2, 2, 3, 1, 3, 4, 5], "final": [5, 5, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:royal-forge", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:the-forge-crown"], "sha256": "54816d9c4e1f9ef7341ab66813fc9859cad8057719e640504407cd9502fecff4", "review_note": "The ceremonial hearth remains distinct from heavy casting and from the public apprenticeship stair."},
-  "location:hall-of-stewardship": {"baseline": [4, 3, 2, 3, 2, 3, 4, 5], "final": [5, 5, 4, 4, 5, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:hall-of-stewardship", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:high-halls"], "sha256": "2e0ad845286616ebd5a29fce04014a102ea5e1a14bbf47868a3a8d4a26570727"},
-  "location:the-green-well": {"baseline": [4, 3, 3, 3, 2, 3, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:the-green-well", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:east-copper-gardens"], "sha256": "cbcdaf9507bb03ad04a7a7559cfe6805564d578c41578d2e6ca2b0a4e2147223"},
-  "location:long-table-hall": {"baseline": [4, 3, 3, 3, 3, 2, 4, 5], "final": [5, 4, 5, 4, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:long-table-hall", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:west-hearth-estates"], "sha256": "54b3f0500cc4cc4336aad96a6af6a891f96dcf739ac6644ad564010d693b1242"},
-  "location:the-high-cistern": {"baseline": [4, 3, 3, 3, 2, 3, 4, 5], "final": [5, 4, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:the-high-cistern", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:slatewater"], "sha256": "e920869d24da19cf05d5ac0e3bb0de1f6b769b6db87de5136dbf393724d5fa0b"},
-  "location:pattern-court": {"baseline": [4, 4, 3, 3, 3, 3, 4, 5], "final": [5, 5, 4, 5, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:pattern-court", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:hall-of-measures"], "sha256": "8bdd33c48395f54b663d8f3313000d4806a8cb12da4db6cccd440ce01182b36f"},
-  "location:gilders-rotunda": {"baseline": [4, 4, 3, 3, 2, 3, 4, 5], "final": [5, 4, 5, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:gilders-rotunda", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:the-inlay-courts"], "sha256": "2c10e2958579b39b86320b375669309793b1f7195f6a90ab8e5d97c0b4d5bce0"},
-  "location:the-valley-gate": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:the-valley-gate", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:west-gate-rows"], "sha256": "7f22a961f0be0e7b1dfd8fce03c98819ba56e8562cc9e40b30d475019dbc20a2"},
-  "location:south-casting-house": {"baseline": [4, 4, 3, 3, 3, 2, 4, 5], "final": [5, 4, 4, 5, 4, 5, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:south-casting-house", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:the-coal-galleries"], "sha256": "341aaf0b1d1b55a0b9f652e073371b8b45eab9e15f64b0d58a140833726299f5"},
-  "location:the-provision-galleries": {"baseline": [4, 4, 3, 3, 3, 3, 4, 5], "final": [5, 4, 4, 4, 5, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:the-provision-galleries", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:the-long-exchange"], "sha256": "08203fdc58a407917c83c9d57ca9a7938f8e7fc7dc6e0bdb306a0b821380cb53"},
-  "location:the-shared-oven": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 4, 5, 5, 4, 4, 5, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:the-shared-oven", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:lower-hearths"], "sha256": "036c231c6ea8f6701f0eeada8426df8b960687aec84852a035f8cfc73f13ceb7"},
-  "location:vault-of-valley-wagons": {"baseline": [4, 4, 3, 4, 3, 2, 4, 5], "final": [5, 5, 4, 4, 5, 4, 4, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:vault-of-valley-wagons", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:tonnage-vaults"], "sha256": "074f40f88608ba8c60a14d2929c60a7b72fa10f6db22db24fd7ea11aa3acb127"},
-  "location:south-gate-arch": {"baseline": [4, 4, 3, 3, 2, 3, 4, 5], "final": [5, 4, 4, 4, 5, 5, 4, 5], "failed_tests": [], "source": ["content/city-maps/embercrown.json#location:south-gate-arch", "world/politics/dwarves-accord.md", "content/city-maps/embercrown.json#district:south-approach"], "sha256": "f82dad7391ca0c785b9ab1cd5314b808ef3834d1b634227e2ce8121852ecf2b4"}
+  "summary": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#summary",
+      "world/politics/dwarves-accord.md",
+      "world/politics/geography-seats.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "b64d1f3e154c22b4ff0694f83b41b69c50bf2dd0ef8da67325d67da8642ac705",
+    "sha256": "ab1d1303cb4afc19639759ff09141099d2038e16c55f3ac526bfffec38dd726f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Embercrown is the royal capital of Aundar, a gold dwarven kingdom in the Ambercrags.",
+      "useful_detail": "Carts unload at the Tonnage Vaults, grocers fill the Long Exchange, and the gate wards provide stabling, repairs and lodgings for the people carrying those supplies.",
+      "review_note": "Keeps the gold dwarven capital, ceremonial and industrial forge distinction, craft introductions and valley food supply."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "summary",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-forge-crown": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:the-forge-crown",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e2ca2ac51134cc440fd5f121b5464f0e0dc38b977827b5f5fc045ee4c075d041",
+    "sha256": "217d86cb4bba8022f0cc457739f1d299dee24a496f9a80aec5d47a685f3f60bd",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "High royal halls surround Embercrown’s great ceremonial forge.",
+      "useful_detail": "Visitors seeking an audience should use the High Halls approach; access to the forge’s working areas is a separate matter.",
+      "review_note": "Distinguishes the audience approach from the forge's material and working passages."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:the-forge-crown",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:high-halls": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:high-halls",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "307df28b4317e1bf65ad800cd9dd38f160872e862eddbb16fc7b205bc4ad9fc5",
+    "sha256": "e2877ed87fbb01c27ca28104070a315cb717d16232fc0c641c7a1c2c0b2f58e9",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The hereditary crown receives craft masters, household elders and petitioners above the forge.",
+      "useful_detail": "Formal hearings and stewardship accounts are brought to the Hall of Stewardship.",
+      "review_note": "Retains hereditary court reception, apprentice presentations and formal stewardship hearings."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:high-halls",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:east-copper-gardens": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:east-copper-gardens",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "d4b484d8136abc713de4dda944cb53bd189fa48874b06bd9ff4dfb3109cd6a77",
+    "sha256": "fc8db51e923509596295955bc1198c02bcb022cc180a59f768c9fb0de3b27198",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Prosperous households keep planted courts around the warm galleries beneath copper roofs.",
+      "useful_detail": "Guests can meet at the Green Well before entering a private court.",
+      "review_note": "Connects prosperous household gardens, inherited work and new commissions shown by invitation."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:east-copper-gardens",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:west-hearth-estates": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:west-hearth-estates",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f058d207aea3dc008ca5fd643d911256a7e04db819d0fa889ed526fd83fd4910",
+    "sha256": "7c5c7da52f7f0ec3f60e6019c91b2b5d71a92dbaae0fe7df9cb54dd4a21e9c9e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Old clan compounds line the winding upper road, combining family homes, display rooms and apprentices’ quarters.",
+      "useful_detail": "The workshops and living rooms farther inside remain household spaces, reached by invitation.",
+      "review_note": "Keeps public introductions separate from private clan homes and workshops."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:west-hearth-estates",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:slatewater": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:slatewater",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f8d727462a68a17996c4d0733d66f6379835b6a6a32fc16c54ea658189e620c3",
+    "sha256": "25deaca37b85b10f998c2c9fc4cb4400d4125f9181c79f8ea6039faf672b9bd6",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A reservoir and stone service galleries occupy a sheltered pocket of the mountain.",
+      "useful_detail": "The basin and its masonry supply several levels of the city, making their upkeep a concern shared by households and makers.",
+      "review_note": "Explains the elevated reservoir and water supply to workshops and homes below."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:slatewater",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:hall-of-measures": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:hall-of-measures",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c735e8e978caf214463bd72e93584f6cdbcedc11a8e4ce9edba87b6af9bef8a2",
+    "sha256": "927a2af3c8b5a432d488a311429ec3db12a2afe2336186671b463751908e93bf",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Masters and apprentices share instruments and work halls west of the forge.",
+      "useful_detail": "At Pattern Court, clients can discuss matching parts and examine the fit before new material is committed.",
+      "review_note": "Names shared instruments, corrected patterns and checking the fit of commissioned parts."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:hall-of-measures",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-inlay-courts": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:the-inlay-courts",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "c815b849638b3fd1e558acd9a61393f020059451f585d1499d2eba49666ddf89",
+    "sha256": "fd94daeeb4c68927d0895d82eedfc81246b104bbdd122da574508aed0f4c0700",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Mosaic setters, engravers and small foundries occupy bright niches along the eastern approaches.",
+      "useful_detail": "Private workrooms lie beyond the public receiving court.",
+      "review_note": "Identifies engravers, mosaic setters and small foundries around a public receiving court."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:the-inlay-courts",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:west-gate-rows": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:west-gate-rows",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2208b3f68ebd0276702ee1e9b1744e97f282fa8a7fb4bc4a5d5e48fdce92b436",
+    "sha256": "73da0c3203ac0fdcd4c7610e2f8d857396af6e73a334882a7fe91345b180213f",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Carters from Aundar’s sheltered valleys enter among fodder stores, repair shops and lodgings.",
+      "useful_detail": "Travelers can arrange repairs and rooms before continuing into the city.",
+      "review_note": "Explains valley produce arrivals, gate repairs and quieter rentable courts."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:west-gate-rows",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-coal-galleries": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:the-coal-galleries",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "ebb4b45c2bdc9b48db1136e43a70388d6e4c75f6abb9616a280ff0eca6226bc0",
+    "sha256": "ed385e56897149ed9369b604b83bcec800ab06a5b9a6de42e59448a798af3c74",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Heavy furnaces operate away from the formal royal halls.",
+      "useful_detail": "South Casting House has wide doors, wagon tracks and an open cooling court for work too large or hot to move through the ceremonial approaches.",
+      "review_note": "Defines heavy casting, low service passages and cooling space apart from ceremonial halls."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:the-coal-galleries",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:the-long-exchange": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:the-long-exchange",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f6395328e3719be9fa2c30933ad230b4c1b16ef1725995a6d944167ac03a3f93",
+    "sha256": "5ac999918b2d926953453e136346c5804594189523f3b0e4018163c36a92caaf",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Covered merchant aisles follow the road carrying valley produce toward the forge.",
+      "useful_detail": "The Provision Galleries serve both families buying by the basket and clients arranging larger deliveries.",
+      "review_note": "Names covered food, tool and household trade supplied by the valleys."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:the-long-exchange",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:lower-hearths": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:lower-hearths",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "5bc5915beb189c1833e7b474c3f3748550f0f2f8efb1a2940de027f0f0f20306",
+    "sha256": "06a50cd552e4927aa42b17df715e7a423831664be74896b420f80f7fcbb18d0a",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Ordinary households occupy narrow stair landings near the craft galleries.",
+      "useful_detail": "At the Shared Oven, returning apprentices and neighbors can bake and eat together close to their rooms.",
+      "review_note": "Describes smaller homes and the shared kitchen and eating room serving apprentices and neighbors."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:lower-hearths",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:tonnage-vaults": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:tonnage-vaults",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "29cf7fcc3c7a59dfbf2e822fbbfab2f4c24671d7335a23c05bee5e132c8ff22a",
+    "sha256": "7c747373842e49559826dab8965ec685c8cf22ab505b3d0ae5f4af0a00dc1695",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Vaulted storage halls receive valley freight before it is divided for the uphill markets.",
+      "useful_detail": "The Vault of Valley Wagons is the first place to ask where an incoming consignment was unloaded.",
+      "review_note": "Explains freight storage and division before the uphill market journey."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:tonnage-vaults",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "district:south-approach": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#district:south-approach",
+      "world/politics/dwarves-accord.md"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "6b093eaba871f7badf1c8855ec62f3a6c8f1e0a7fff64e476754371124266cc0",
+    "sha256": "653cd3495e24b191587eb8c7d95be8593a547fe4f7ae50c7f9f41ed0cbb06a1e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The southern road connects Embercrown with the productive Ambercrag valleys.",
+      "useful_detail": "Travelers can find lodging here and continue on foot along the market road toward the Royal Forge.",
+      "review_note": "Connects the productive valleys with inns and turnouts before the climb."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "district:south-approach",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:royal-forge": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:royal-forge",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:the-forge-crown"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "54816d9c4e1f9ef7341ab66813fc9859cad8057719e640504407cd9502fecff4",
+    "sha256": "d18c7102fa0aed806ef5eff72af35b738af4aa0f8c2fb9420fa2dfde1e2a6536",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Aundar’s royal halls surround this immense ceremonial hearth.",
+      "useful_detail": "Heavy industrial casting is handled separately in the Coal Galleries.",
+      "review_note": "Identifies the ceremonial hearth and preserves the separation from heavy industrial casting."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:royal-forge",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:hall-of-stewardship": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:hall-of-stewardship",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:high-halls"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2e0ad845286616ebd5a29fce04014a102ea5e1a14bbf47868a3a8d4a26570727",
+    "sha256": "d8ef8cdc55d46c3e6e6faae2ac6ef7de5dd86cb8e79d0f1c26ea883e0159a248",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Craft households present stewardship accounts in this hall above the ceremonial forge.",
+      "useful_detail": "The crown hears how entrusted materials and responsibilities have been managed, alongside formal petitions from masters and elders.",
+      "review_note": "Defines stewardship accounts and formal court petitions without making them an adventure chore."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:hall-of-stewardship",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-green-well": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:the-green-well",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:east-copper-gardens"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "cbcdaf9507bb03ad04a7a7559cfe6805564d578c41578d2e6ca2b0a4e2147223",
+    "sha256": "8d0aa477fa1dcf6814a38c6568710bed5f6bfbb62001917f6f3dfe98afa5bf93",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "This fountain stands among planted courts and copper-roofed homes in East Copper Gardens.",
+      "useful_detail": "Guests use the cool, open space as a meeting point before household showings.",
+      "review_note": "Names the fountain as a cool meeting place before household showings."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:the-green-well",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:long-table-hall": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:long-table-hall",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:west-hearth-estates"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "54b3f0500cc4cc4336aad96a6af6a891f96dcf739ac6644ad564010d693b1242",
+    "sha256": "04313640d0b75efb0d3518e2b0357bfedbbedc5cfb571bbffb014484d73d67d2",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The public chamber hosts displays of household work and introductions to makers or patrons.",
+      "useful_detail": "Families show inherited pieces alongside newer work, while their private workshops remain deeper in the compounds.",
+      "review_note": "Explains public work displays and introductions, with private workshops farther inside."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:long-table-hall",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-high-cistern": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:the-high-cistern",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:slatewater"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "e920869d24da19cf05d5ac0e3bb0de1f6b769b6db87de5136dbf393724d5fa0b",
+    "sha256": "59df003dc6047e842fe42e19c511f0666046a52cff0054b4ecc5792324e13f0e",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "A masonry-protected rock basin stores cool water above the artisan galleries.",
+      "useful_detail": "Slatewater’s service paths carry it toward the homes and workshops on the lower levels.",
+      "review_note": "Describes the protected basin and service paths supplying lower levels."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:the-high-cistern",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:pattern-court": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:pattern-court",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:hall-of-measures"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "8bdd33c48395f54b663d8f3313000d4806a8cb12da4db6cccd440ce01182b36f",
+    "sha256": "2ee8c140d8e0d4e5944dcbf942d2a114dafa947c743b233340cb95d4d0c59576",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Makers and apprentices compare patterns and sample pieces in this broad hall.",
+      "useful_detail": "Earlier corrections are kept for reference, helping clients and craftspeople settle dimensions before matching parts are made.",
+      "review_note": "Keeps pattern comparison and retained corrections for matching parts."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:pattern-court",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:gilders-rotunda": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:gilders-rotunda",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:the-inlay-courts"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "2c10e2958579b39b86320b375669309793b1f7195f6a90ab8e5d97c0b4d5bce0",
+    "sha256": "bf7cdaf76174142bba80b2a50cd82a83ccbb1c8a7a2cd369884e181288c42768",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Metalworkers receive patrons in this round public court between the workshop streets.",
+      "useful_detail": "Clients can carry a sample between makers to discuss engraving, setting and finish without entering private workrooms.",
+      "review_note": "Defines a public place to discuss samples with several metalworkers."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:gilders-rotunda",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-valley-gate": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:the-valley-gate",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:west-gate-rows"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "7f22a961f0be0e7b1dfd8fce03c98819ba56e8562cc9e40b30d475019dbc20a2",
+    "sha256": "77e4d3926975ac50463e4df58cdadfa9e822344c70736d1cba25e8736190db40",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Produce carts wait under this arch while drivers arrange space in nearby yards.",
+      "useful_detail": "Travelers bound for the farms can ask about returning teams among the valley traffic.",
+      "review_note": "Explains produce-cart waiting and the opportunity to ask returning valley teams about travel."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:the-valley-gate",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:south-casting-house": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:south-casting-house",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:the-coal-galleries"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "341aaf0b1d1b55a0b9f652e073371b8b45eab9e15f64b0d58a140833726299f5",
+    "sha256": "4a9ace4d91c62fc29d63cd58997c98a39c986572a9721d81f6f3d188d939c376",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The foundry opens onto wagon tracks and a court where heavy castings cool before collection.",
+      "useful_detail": "Its wide doors serve pieces that cannot easily pass through the upper ceremonial galleries.",
+      "review_note": "Names the cooling court, tracks and wide doors needed to collect heavy castings."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:south-casting-house",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-provision-galleries": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:the-provision-galleries",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:the-long-exchange"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "08203fdc58a407917c83c9d57ca9a7938f8e7fc7dc6e0bdb306a0b821380cb53",
+    "sha256": "f8f206a91e4a865513b2f1acbe9f0e97412746e1a543be166927d89ad971a089",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Farmers and grocers sell food from permanent covered stalls along the Long Exchange.",
+      "useful_detail": "Households buy smaller quantities while suppliers arrange larger deliveries from valley growers.",
+      "review_note": "Distinguishes household food purchases from larger arrangements with valley growers."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:the-provision-galleries",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:the-shared-oven": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:the-shared-oven",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:lower-hearths"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "036c231c6ea8f6701f0eeada8426df8b960687aec84852a035f8cfc73f13ceb7",
+    "sha256": "5b98457ffe55146032aa1d6b2f5ec42b68390cc2052acb1ab8234c308c01b719",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "Neighboring families share a baking room and sheltered eating space here in the Lower Hearths.",
+      "useful_detail": "It serves homes with little kitchen space on the surrounding stair landings.",
+      "review_note": "Describes the shared baking and eating rooms serving small nearby homes."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:the-shared-oven",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:vault-of-valley-wagons": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:vault-of-valley-wagons",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:tonnage-vaults"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "074f40f88608ba8c60a14d2929c60a7b72fa10f6db22db24fd7ea11aa3acb127",
+    "sha256": "6146e1b9603f6971f0832201ad38d6a90e10366c6fe039e09c7b66f1443867e7",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "These vaulted rooms provide turnouts for wagons, animals and bulky freight.",
+      "useful_detail": "Drivers divide loads for the climb to market while keeping the south approach clear.",
+      "review_note": "Explains sheltered space to divide bulky loads clear of the southern approach."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:vault-of-valley-wagons",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  },
+  "location:south-gate-arch": {
+    "schema_version": 2,
+    "status": "pass",
+    "review_date": "2026-12-10",
+    "author": "atlas_cities_a",
+    "reviewer": "atlas_cities_c",
+    "source": [
+      "content/city-maps/embercrown.json#location:south-gate-arch",
+      "world/politics/dwarves-accord.md",
+      "content/city-maps/embercrown.json#district:south-approach"
+    ],
+    "baseline_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+    "baseline_sha256": "f82dad7391ca0c785b9ab1cd5314b808ef3834d1b634227e2ce8121852ecf2b4",
+    "sha256": "4d03b0b323052debe4782f57681319f9b6dab9fe31aa6bcd3f56cf6156cd5dd4",
+    "failed_tests": [],
+    "evidence": {
+      "identity": "The market road is visible through this outer arch before its final climb.",
+      "useful_detail": "Inns, stores and turnouts just inside let arriving drivers rest their teams or unload before proceeding uphill.",
+      "review_note": "Identifies the outer arch, visible market climb and nearby places to rest teams."
+    },
+    "previous_assessment": {
+      "commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+      "path": "content/atlas-editorial/reviews/embercrown.json",
+      "entry": "location:south-gate-arch",
+      "note": "Historical assessment of superseded prose; no replacement numerical score assigned."
+    },
+    "peer_sources": [
+      "world/politics/human-states.md: founding rights, Crownsunder, Drusk, Lastlight and known travel contacts",
+      "world/politics/dragonborn-vathrune.md: houses, Great Wyrm capture and ongoing custody",
+      "world/politics/dwarves-accord.md: Aundar and the Bellwether Coast",
+      "world/politics/foundations-divinity.md: Lastlight customs and non-spellcasting remembrance"
+    ]
+  }
 }
