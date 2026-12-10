@@ -2,7 +2,7 @@
   "schema_version": 1,
   "domain": "continuity",
   "status": "PASS",
-  "validated_commit": "4c52af19ad133270920c57c6b2d00ea957322f74",
+  "validated_commit": "b7bb121ba80aee4a2cf1e10f881cc49b8bfe8d1c",
   "covered_request": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
   "source_pins": {
     "automation/build_play_packet.py": "58c57f041c757125433cdad8c567016c65e50ebf",
@@ -15,7 +15,7 @@
     "campaign/continuity/rules-combat-recovery.md": "c6706c269f072229f383be39a61cf5244322a70a",
     "campaign/continuity/rules-dm-procedures.md": "db690c3cfa61b3222a5e879b8c8a60f223ccc335",
     "campaign/continuity/rules-estate-economy.md": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
-    "campaign/continuity/rules-quest-design.md": "5e5ba2d58a6fa6b5089d77d65737e214423ecd85",
+    "campaign/continuity/rules-quest-design.md": "99bcf5baef4439dfa2440b1addf86c891f30f3b9",
     "campaign/continuity/rules-travel-communication.md": "235bfeece3111e79105a94f5e93c44f04650fd36",
     "campaign/continuity/rules.md": "8d695de1c085ccfcc1376206ba9e439e23d6e0a8",
     "campaign/continuity/session-log.md": "8ac90b706b183f8e11534511c743e763695e7bf9",
@@ -46,7 +46,7 @@
     "rulesets/homebrew/weighted-resting/module.json": "e67808b043a47637a4344695d2747db17dd5542e",
     "rulesets/portable-adjudication.md": "b307c21d04eaac5c0f7ca98d628ee882e4a2921f",
     "world/baselines/README.md": "482ca11a2229f5aebc46bafed1c3eb5cc63b38ee",
-    "world/baselines/new-unnamed-world-v1.json": "57f177c7c7ad78a6d635e775c45c789161c693a4",
+    "world/baselines/new-unnamed-world-v1.json": "b638b537774f92b10381bdca3dc2b4eded52e9b9",
     "world/economy-models/grain-into-gold-inspired-v1.json": "87973df15712ea6469116ae2894155ad3590004f",
     "world/setting-rules/new-unnamed-world.json": "661324034b5e24fc31fdbc44810c6bcb268422eb"
   },
