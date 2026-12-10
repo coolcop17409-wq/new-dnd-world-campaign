@@ -1,5 +1,7 @@
 # GL-C01 — Five Chains, Five Kingdoms
 
+> **Owner-directed supersession — CONTINENTAL-20261210-005.** [Power scale v5](../reviews/power-scale-v5.md) controls all current proposed major-deity and Great Wyrm mechanics. The five captive chromatic Great Wyrms use the exact color-specific FTD p.168 CR27 blocks (AC22, 533 HP, Chromatic Awakening reset425), not enhanced ancient dragons. Major gods use CR30-like scale. Earlier lower-scale profiles, ancient-dragon damage geometry or approval-status statements about the FTD selection below are historical, not playable alternatives. Preserve distinct custody, minor-deity proposals, ordinary encounters and actual world facts; new restraint mechanics and individual deity profiles remain proposed. No accepted state changed.
+
 **CONTINENTAL-20261210-004 · DM-only · fourth-pass prospective chapter book.** [Track](../global-great-wyrms.md) · [Third revision](../revision-3/global-great-wyrms.md) · [Execution v4](../reviews/execution-v4.md) · [Integration v4](../reviews/integration-v4.md). New private layouts, counts, roles and events are authored design, not established facts, actual scenes or enrolled quests. Preserve accepted history and sources; fix actual eligibility, party, time, place and QDF before first clue. New divine/mechanical proposals held for adoption. No actual roll, spend, time or result.
 
 ## Five independent custody campaigns

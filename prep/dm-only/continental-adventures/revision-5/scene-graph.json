@@ -1,0 +1,1983 @@
+{
+  "version": "CONTINENTAL-20261210-005",
+  "status": "unplayed-prospective-design-not-runtime",
+  "source_commit": "e2a19c3571c452e7a5aa1db4feea8dcb1fb6717f",
+  "atlas_commit": "05431cbaf7ffba26019c5625b074894288811de1",
+  "scope": "Structure check only: edges represent choices if actual prerequisites established; not executable world-event rules, no RNG, automatic offer or state update.",
+  "tracks": [
+    {
+      "id": "OR-C01",
+      "owner": "orath-expansion.md",
+      "trigger": "Dunwall crossing actual disputed booking/order",
+      "public_anchor": "atlas.dunwall-crossing.db40cd03",
+      "independent_evidence": [
+        "pilot receipt",
+        "independent military allocation",
+        "observed specific loading"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 civilian booking/route",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 contested bank and specific lot",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 redoubt/second front",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "PROTECTED-PASSAGE",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "LOT-DENIED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "CORRIDOR-SETTLED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Nessa or actual pilot may independently win passage; other front remains distinct"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "PROTECTED-PASSAGE",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "LOT-DENIED",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "CORRIDOR-SETTLED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "OR-ROUTE-01",
+        "OR-LOAD-01"
+      ],
+      "gate_hold": "ordinary encounter candidate; actual site/order/party held"
+    },
+    {
+      "id": "OR-C02",
+      "owner": "orath-western-program.md",
+      "trigger": "actual informed recipient with existing certified copy or real new order",
+      "public_anchor": "atlas.caer-veylan.02936c34",
+      "independent_evidence": [
+        "actual independent recipient register",
+        "willing firsthand testimony",
+        "separately retained authenticated original chain"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 lawful accountability",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 actual surviving convoy",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 actual western logistics command",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "AUTHORIZATION-REVOKED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "COMPONENT-DENIED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "SURVIVING-COMMAND-ENDED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Lina or actual authority revokes; if program closed P2/P3 absent, Kestrel never repeated"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "AUTHORIZATION-REVOKED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "COMPONENT-DENIED",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "SURVIVING-COMMAND-ENDED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "OR-ORDER-01"
+      ],
+      "gate_hold": "peaceful existing owner G1/G2; surviving operation/site/roster held"
+    },
+    {
+      "id": "OR-C03",
+      "owner": "orath-godslaying.md",
+      "trigger": "actual informed keeper or actual existing personal dossier",
+      "public_anchor": "atlas.ilarath.41384903",
+      "independent_evidence": [
+        "actual petition or order",
+        "independent keeper recipient copy",
+        "witnessed expedition"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 pilgrimage/provenance",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 sanctuary/vessel",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 genuine independent divine conflict",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "SURVEY-REFUSED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "COLLECTION-DENIED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "TARGET-PROTECTED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "keeper may independently relocate willing target; no compulsory death or fragment"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "SURVEY-REFUSED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "COLLECTION-DENIED",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "TARGET-PROTECTED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "OR-VESSEL-01",
+        "OR-ORDER-01"
+      ],
+      "gate_hold": "new target/site and unique power/custody held"
+    },
+    {
+      "id": "AR-C01",
+      "owner": "arden-total-war.md",
+      "trigger": "actual returning household or informed commander",
+      "public_anchor": "atlas.harrowdelve.b70772af",
+      "independent_evidence": [
+        "actual surveyed trail",
+        "independent receiving requisition",
+        "observed specific freight/order"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 return road",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 winter granary",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 actual gate/territorial decision",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "ROUTE-PROTECTED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "LOT-DENIED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "FRONT-SETTLED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Bryn/Torvek independently secure route or gate; actual army and separate eastern front unaffected unless allocated"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "ROUTE-PROTECTED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "LOT-DENIED",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "FRONT-SETTLED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "AR-GATE-01",
+        "AR-PLATFORM-01"
+      ],
+      "gate_hold": "ordinary candidate local battle, actual site/mobilization and wider war held"
+    },
+    {
+      "id": "AR-C02",
+      "owner": "arden-siege-monsters.md",
+      "trigger": "actual new component order to consenting maker",
+      "public_anchor": "atlas.gorvath.47743971",
+      "independent_evidence": [
+        "maker specification",
+        "independent commissioning/test order",
+        "observed fitted part/actual cargo"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 foundry/consent",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 independent haul test or creature danger",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 stationary tower/weapon",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "SOLE-PART-DENIED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "HAUL-REJECTED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "ASSET-DENIED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Bera independently proves route unsafe; actual built tower remains real asset elsewhere"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "SOLE-PART-DENIED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "HAUL-REJECTED",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "ASSET-DENIED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "AR-PIN-01",
+        "AR-PLATFORM-01",
+        "AR-RAM-01",
+        "AR-BALLISTA-01"
+      ],
+      "gate_hold": "ordinary source siege/monster packets; actual route, deployment, bespoke movement/collapse held"
+    },
+    {
+      "id": "AR-C03",
+      "owner": "arden-god-battles.md",
+      "trigger": "actual informed keeper/memorial demand",
+      "public_anchor": "atlas.harrowdelve.b70772af",
+      "independent_evidence": [
+        "actual issue order",
+        "independent keeper receipt",
+        "observed actual escort"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 names/refuge",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 altar road/champion",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 separate actual divine battlefield",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "MEMORY-PROTECTED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "SHRINE-PROTECTED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "REFUGE-PROTECTED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Edda/actual defenders protect community independently; actual gods choose whether to act"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "MEMORY-PROTECTED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "SHRINE-PROTECTED",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "REFUGE-PROTECTED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "AR-SHRINE-01"
+      ],
+      "gate_hold": "actual sanctuary and divine individual mechanics/encounter held"
+    },
+    {
+      "id": "NA-C01",
+      "owner": "namarra-slave-trade.md",
+      "trigger": "actual traveler or guide/receiving contract",
+      "public_anchor": "atlas.waymeet.9ba731f4",
+      "independent_evidence": [
+        "actual sender ledger",
+        "independent buyer receipt",
+        "observed transfer/voluntary firsthand witness"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 missing wayfarers",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 Salt Steps/refuge",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 market/contract",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "FAMILY-PROTECTED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "PEOPLE-FREE",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "CONTRACT-ENDED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Pella/actual surface authority protects people or stops departure; no replacement captive"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "FAMILY-PROTECTED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "PEOPLE-FREE",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "CONTRACT-ENDED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "NA-TRANSFER-01",
+        "NA-BRANCH-01",
+        "NA-REFUGE-01"
+      ],
+      "gate_hold": "actual mapped deep route, patron, persons/custody and party held"
+    },
+    {
+      "id": "NA-C02",
+      "owner": "namarra-tunneling.md",
+      "trigger": "actual new measured ground anomaly",
+      "public_anchor": "atlas.waymeet.9ba731f4",
+      "independent_evidence": [
+        "old datum vs new measure",
+        "observed cut/flow",
+        "independent work record/witness"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 upper survey",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 lower waterway/repair",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 deep ecology",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "LOCAL-HAZARD-MAPPED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "TRACT-STABILIZED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "ALTERNATE-ROUTE-SECURED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Bramble/Mela independently mark/repair; optional natural creature persists only if actual ecology"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "LOCAL-HAZARD-MAPPED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "TRACT-STABILIZED",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "ALTERNATE-ROUTE-SECURED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "NA-BRANCH-01"
+      ],
+      "gate_hold": "actual tract/geology and hazard/repair feasibility held"
+    },
+    {
+      "id": "NA-C03",
+      "owner": "namarra-divine-captivity.md",
+      "trigger": "actual willing dependent or service order",
+      "public_anchor": "atlas.vhalzareth.9d8852bb",
+      "independent_evidence": [
+        "actual service commission",
+        "independent receiver copy",
+        "observed coercion/voluntary witness"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 dependent household",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 mortal ward",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 spring/keeper choices",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "DEPENDENT-PROTECTED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "ILYEN-FREE",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "SERVICE-ENDED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Miren/Adra independently secure refuge; Ilyen and Neris separately choose; no new hostage"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "DEPENDENT-PROTECTED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "ILYEN-FREE",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "SERVICE-ENDED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "NA-SERVICE-01",
+        "NA-TRANSFER-01",
+        "NA-BRANCH-01"
+      ],
+      "gate_hold": "actual captivity/route and new divine identity/profile held"
+    },
+    {
+      "id": "GL-C01",
+      "owner": "global-great-wyrms.md",
+      "trigger": "actual charter/audience or independent keeper maintenance problem",
+      "public_anchor": "atlas.stormhold.b7363e96",
+      "independent_evidence": [
+        "actual charter or issue record",
+        "independent keeper receipt/authorization",
+        "witnessed delivery or attempted access"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 one selected custody entry",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 distinct outer repair/keeper expedition",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 actual custody decision; no compulsory release",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "CHARTER-DENIED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "STATION-SECURED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "CUSTODY-PRESERVED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Kira or competent house denies actual access; other Wyrms independent"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "CHARTER-DENIED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "STATION-SECURED",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "CUSTODY-PRESERVED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "GL-CHARTER-01",
+        "GL-WYRM-01"
+      ],
+      "gate_hold": "FTD exact source selected; actual target/inner restraint/site/party held"
+    },
+    {
+      "id": "GL-C02",
+      "owner": "global-dying-gods.md",
+      "trigger": "actual caregiver/custody request",
+      "public_anchor": "atlas.dawnrest.3bce0f54",
+      "independent_evidence": [
+        "actual issuer proposal",
+        "independent lawful recipient copy",
+        "witnessed actual demand"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 ordinary care/history",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 refuge/actual voyage",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 last claim",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "CARE-PRESERVED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "REFUGE-PROTECTED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "MONOPOLY-ENDED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Lysa/Eran independently preserve care/record; no automatic death from delay"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "CARE-PRESERVED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "REFUGE-PROTECTED",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "MONOPOLY-ENDED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "GL-CUSTODY-01"
+      ],
+      "gate_hold": "actual deity identity/condition/unique power held"
+    },
+    {
+      "id": "GL-C03",
+      "owner": "global-demigods.md",
+      "trigger": "one actually reached employer/recruit consent",
+      "public_anchor": "atlas.veyrhold.706f106d",
+      "independent_evidence": [
+        "actual signed terms",
+        "independent employer copy",
+        "observed enforcement/willing firsthand witness"
+      ],
+      "states": [
+        {
+          "id": "ENTRY",
+          "type": "entry"
+        },
+        {
+          "id": "P1",
+          "type": "session",
+          "description": "P1 terms",
+          "g2": "HOLD actual trigger"
+        },
+        {
+          "id": "P2",
+          "type": "session",
+          "description": "P2 voluntary contest or defense",
+          "g2": "HOLD actual source/route",
+          "g3": "HOLD actual party and selected encounter"
+        },
+        {
+          "id": "P3",
+          "type": "session",
+          "description": "P3 independent charter court",
+          "g2": "HOLD actual objective survives",
+          "g3": "HOLD actual party and any novel mechanics"
+        },
+        {
+          "id": "TERMS-REFUSED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "VOLUNTARY-COMMISSION",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "EXCLUSIVE-PLEDGE-ENDED",
+          "type": "terminal",
+          "outcome": "only if actually achieved"
+        },
+        {
+          "id": "DECLINED",
+          "type": "terminal"
+        },
+        {
+          "id": "WITHDRAWN",
+          "type": "terminal"
+        },
+        {
+          "id": "INDEPENDENT-CLOSURE",
+          "type": "terminal",
+          "condition": "Tarin/Renn wins independently; no forced duel or ascent"
+        }
+      ],
+      "edges": [
+        {
+          "from": "ENTRY",
+          "to": "P1",
+          "condition": "actual informed opening"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P2",
+          "condition": "independent late-entry objective already verified"
+        },
+        {
+          "from": "ENTRY",
+          "to": "P3",
+          "condition": "independent late-entry surviving objective and reachability"
+        },
+        {
+          "from": "ENTRY",
+          "to": "DECLINED",
+          "condition": "player declines"
+        },
+        {
+          "from": "ENTRY",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        },
+        {
+          "from": "P1",
+          "to": "TERMS-REFUSED",
+          "condition": "actual local goal achieved; no further requirement"
+        },
+        {
+          "from": "P1",
+          "to": "P2",
+          "condition": "actual unresolved objective, player chooses"
+        },
+        {
+          "from": "P1",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "VOLUNTARY-COMMISSION",
+          "condition": "actual separate physical/protection goal achieved"
+        },
+        {
+          "from": "P2",
+          "to": "P3",
+          "condition": "actual surviving independent objective, player chooses"
+        },
+        {
+          "from": "P2",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P2",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual rival/authority win"
+        },
+        {
+          "from": "P3",
+          "to": "EXCLUSIVE-PLEDGE-ENDED",
+          "condition": "actual chosen high-tier goal achieved"
+        },
+        {
+          "from": "P3",
+          "to": "WITHDRAWN",
+          "condition": "retreat/decline"
+        },
+        {
+          "from": "P3",
+          "to": "INDEPENDENT-CLOSURE",
+          "condition": "actual independent win"
+        }
+      ],
+      "design_assets": [
+        "GL-PLEDGE-01"
+      ],
+      "gate_hold": "actual employer/consent/lineage and new unique power held"
+    }
+  ],
+  "structural_validation": {
+    "checks": [
+      {
+        "id": "OR-C01",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "OR-C02",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "OR-C03",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "AR-C01",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "AR-C02",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "AR-C03",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "NA-C01",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "NA-C02",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "NA-C03",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "GL-C01",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "GL-C02",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      },
+      {
+        "id": "GL-C03",
+        "checks": {
+          "unique_states": true,
+          "edges_resolve": true,
+          "anchor_in_current_atlas": true,
+          "three_independent_labeled_sources": true,
+          "all_states_reachable": true,
+          "each_session_can_close_without_required_P3": true,
+          "late_entry_P2_and_P3": true,
+          "decline_and_withdraw": true,
+          "independent_closure": true,
+          "distinct_outcome_paths": true,
+          "terminals_no_required_next": true
+        },
+        "pass": true
+      }
+    ],
+    "passed_tracks": 12,
+    "checks_per_track": 11,
+    "limitations": "Validates authored graph integrity and existing atlas anchor names only. Does not verify actual site geometry, evidence provenance, character status, encounter balance, owner adoption, funding, real eligibility, or an actual play outcome."
+  }
+}

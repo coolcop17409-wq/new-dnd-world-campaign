@@ -1,5 +1,7 @@
 # GL-C01 — second development pass: global great wyrms
 
+> **Owner-directed supersession — CONTINENTAL-20261210-005.** [Power scale v5](../reviews/power-scale-v5.md) controls all current proposed major-deity and Great Wyrm mechanics. The five captive chromatic Great Wyrms use the exact color-specific FTD p.168 CR27 blocks (AC22, 533 HP, Chromatic Awakening reset425), not enhanced ancient dragons. Major gods use CR30-like scale. Earlier lower-scale profiles, ancient-dragon damage geometry or approval-status statements about the FTD selection below are historical, not playable alternatives. Preserve distinct custody, minor-deity proposals, ordinary encounters and actual world facts; new restraint mechanics and individual deity profiles remain proposed. No accepted state changed.
+
 **DM only · CONTINENTAL-20261210-002 · OPEN DESIGN.** [Parent outline](../global-great-wyrms.md) · [Shared execution standard](../reviews/execution-standard.md) · [City interfaces](../city-links.md) · [Consequence contract](../consequences.md). New layouts, assignments, quantities, proposed persons and relative windows are candidate unplayed detail; source and actual-party reconcile before first clue. Existing canon and accepted play govern. No new current event, roll, spend, status or rule.
 
 ## Five prisons, five decisions

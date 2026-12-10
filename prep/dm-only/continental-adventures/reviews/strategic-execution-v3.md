@@ -1,5 +1,7 @@
 # Third revision: finite war, divine and expedition adjudication
 
+> **Owner-directed supersession — CONTINENTAL-20261210-005.** [Power scale v5](power-scale-v5.md) controls all current proposed major-deity and Great Wyrm mechanics. The five captive chromatic Great Wyrms use the exact color-specific FTD p.168 CR27 blocks (AC22, 533 HP, Chromatic Awakening reset425), not enhanced ancient dragons. Major gods use CR30-like scale. Earlier lower-scale profiles, ancient-dragon damage geometry or approval-status statements about the FTD selection below are historical, not playable alternatives. Preserve distinct custody, minor-deity proposals, ordinary encounters and actual world facts; new restraint mechanics and individual deity profiles remain proposed. No accepted state changed.
+
 **CONTINENTAL-20261210-003 · DM only · private prospective design.** This supplements the existing [execution standard](execution-standard.md). No new adopted homebrew, accepted event, resource, player commitment, or canon change. Proposed scenario quantities are fixed for the particular prospective scenario version if adopted, not evidence that any unit currently exists. If actual source conflicts, revise before first clue or discard; if player has relied on facts, preserve them. All source pins below read at main 05431cbaf7ffba26019c5625b074894288811de1 or the stated upstream source. No claim that actual live head, all scheme owners or all world records have been reconciled.
 
 ## A. Military expedition books: bounded detachments and actual battle objectives

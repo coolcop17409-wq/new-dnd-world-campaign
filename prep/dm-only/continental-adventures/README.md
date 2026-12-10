@@ -1,5 +1,11 @@
 # Grand continental and global adventures — private campaign router
 
+## Current review and development — CONTINENTAL-20261210-005
+
+**Fifth revision — average 81.5/100; 9/12 at numerical 80+, all twelve improved, none at 90+. Full track acceptance still HOLD.** [Fifth-pass evaluation](reviews/revision-5.md) · [Twelve P multi-session books](revision-5/) · [Owner-directed power scale and exact FTD Great Wyrm cards](reviews/power-scale-v5.md) · [Delivery, geography, encounter and consequence verification](reviews/execution-v5.md) · [Structural scene graphs](revision-5/scene-graph.json).
+
+**Controlling power direction:** powerful gods must be CR30-like, using legacy Aspect of Tiamat/Bahamut and 2014 Tarrasque benchmarks; the five chromatic Great Wyrms use exact color-specific FTD168 CR27 blocks, AC22, 533 HP and 425 HP awakening. The prior enhanced ancient and lower major-deity estimates are superseded. Individual new major deity statblocks, new identities, unique containment/harvesting effects and actual scene state remain proposed or held; no unapproved new mechanics, gameplay or release. Use P chapters with existing A–N maps, preserving prior outcomes and finite rosters; each can close independently. 132 structural design checks passed; no actual playtest or full gate certification. Historical evaluations below are not current scores.
+
 ## Current review and development — CONTINENTAL-20261210-004
 
 **Fourth revision — average 78.7/100; 3/12 at numerical 80+, all twelve improved, none at 90+. Full acceptance still HOLD.** [Current evaluation](reviews/revision-4.md) · [Twelve fourth-pass chapter books](revision-4/) · [Execution and funding manual](reviews/execution-v4.md) · [Theater integration and stress checks](reviews/integration-v4.md) · [Proposed individual deity and five Great Wyrm custody cards](reviews/divine-custody-v4.md).

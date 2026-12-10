@@ -1,5 +1,7 @@
 # AR-C03 — The Shrine Between Two Gods
 
+> **Owner-directed supersession — CONTINENTAL-20261210-005.** [Power scale v5](../reviews/power-scale-v5.md) controls all current proposed major-deity and Great Wyrm mechanics. The five captive chromatic Great Wyrms use the exact color-specific FTD p.168 CR27 blocks (AC22, 533 HP, Chromatic Awakening reset425), not enhanced ancient dragons. Major gods use CR30-like scale. Earlier lower-scale profiles, ancient-dragon damage geometry or approval-status statements about the FTD selection below are historical, not playable alternatives. Preserve distinct custody, minor-deity proposals, ordinary encounters and actual world facts; new restraint mechanics and individual deity profiles remain proposed. No accepted state changed.
+
 **CONTINENTAL-20261210-003 · DM-only · authored prospective scenario version.** [Parent](../arden-god-battles.md) · [Pass 2 development](../development/arden-god-battles.md) · [Strategic execution v3](../reviews/strategic-execution-v3.md). Candidate new sites, actors, counts, timing and contracts are private design, not current canon or accepted play. Reconcile actual owner and party before first clue; explicit new mechanics/identities need approval. No automatic event, payment, time or quest acceptance.
 
 ## A prospective divine battle with real mortal-scale stakes
