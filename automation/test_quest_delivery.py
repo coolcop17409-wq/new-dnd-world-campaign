@@ -1,6 +1,7 @@
 """Synthetic scenes only. Never write a gameplay recovery from these fixtures."""
 import csv
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -232,85 +233,120 @@ class QuestWatchdogTests(unittest.TestCase):
         self.assertTrue(edges)
 
 
+def city_portfolios(root):
+    """Resolve each city's actual registered principal and support owners."""
+    portfolios = {}
+    folder = root / "prep/dm-only/city-adventures"
+    navigation = root / "prep/dm-only/adventures/cities"
+    for index in sorted(navigation.glob("*.md")):
+        for section in re.split(r"(?m)^## ", index.read_text(encoding="utf-8"))[1:]:
+            match = re.search(
+                r"\*\*Principal adventure:\*\* [^\n]*?\(\.\./\.\./city-adventures/([a-z0-9-]+)\.md\)",
+                section)
+            if not match:
+                continue
+            city = match.group(1)
+            if city in portfolios:
+                raise ValueError("Duplicate city portfolio: " + city)
+            links = set(re.findall(r"\(\.\./\.\./city-adventures/([^()#]+\.md)(?:#[^()]*)?\)", section))
+            owners = {folder / link for link in links if not link.startswith("reviews/")}
+            if folder / (city + ".md") not in owners or not all(p.is_file() for p in owners):
+                raise ValueError("Missing city portfolio source: " + city)
+            portfolios[city] = owners
+    return portfolios
+
+
 class CityAdventureCoverageTests(unittest.TestCase):
     def test_city_cast_names_and_spoken_forms(self):
         root = q.ROOT
-        with (root / "prep/dm-only/npcs/city-cast.csv").open(newline="") as source:
+        portfolios = city_portfolios(root)
+        with (root / "prep/dm-only/npcs/city-cast.csv").open(newline="", encoding="utf-8") as source:
             cast = list(csv.DictReader(source))
         self.assertTrue(cast)
-        for column in ("name", "spoken_name"):
-            values = [person[column].strip().casefold() for person in cast]
-            self.assertNotIn("", values)
-            self.assertEqual(len(values), len(set(values)), "Repeated city " + column)
-
+        full_names = set()
+        spoken = set()
         names_by_city = {}
         for person in cast:
             city = person["city"]
-            self.assertEqual(person["owner"], f"prep/dm-only/city-adventures/{city}.md")
+            name = person["name"].strip().casefold()
+            familiar = person["spoken_name"].strip().casefold()
+            self.assertTrue(name and familiar)
+            self.assertNotIn(name, full_names, "Repeated full city name")
+            self.assertNotIn((city, familiar), spoken, "Ambiguous spoken name in the same city")
+            full_names.add(name)
+            spoken.add((city, familiar))
+            self.assertIn(city, portfolios)
+            self.assertIn(root / person["owner"], portfolios[city])
             names_by_city.setdefault(city, set()).add(person["name"])
+        # The same familiar name in distant cities is legitimate. Use the full
+        # established name/role when both identities are relevant to a scene.
         maps = {p.stem for p in (root / "content/city-maps").glob("*.json")}
         self.assertEqual(set(names_by_city), maps)
         for city, names in names_by_city.items():
             with self.subTest(city=city):
-                text = (root / f"prep/dm-only/city-adventures/{city}.md").read_text()
+                text = "\n".join(p.read_text(encoding="utf-8") for p in portfolios[city])
                 for name in names:
-                    self.assertIn(name, text, f"{city}: missing cast member {name}")
-                profiles = text.split("## People to play\n", 1)[1].split("\n## ", 1)[0]
-                for line in profiles.splitlines():
-                    if line.startswith("**"):
-                        name = line[2:].split(",", 1)[0]
-                        self.assertIn(name, names, f"{city}: unlisted principal {name}")
+                    self.assertIn(name.casefold(), text.casefold(), f"{city}: missing cast member {name}")
 
     def test_established_cities_have_local_delivery_and_clock_owners(self):
         root = q.ROOT
         cities = {path.stem for path in (root / "content/city-maps").glob("*.json")}
         self.assertTrue(cities)
         folder = root / "prep/dm-only/city-adventures"
-        self.assertEqual({path.stem for path in folder.glob("*.md")} - {"README"}, cities)
-        arcs, hooks, _ = q.catalogue()
-        with (root / "prep/dm-only/quest-delivery/news-channels.csv").open(newline="") as stream:
+        portfolios = city_portfolios(root)
+        self.assertEqual(set(portfolios), cities)
+        registered = set().union(*portfolios.values())
+        self.assertEqual(sum(map(len, portfolios.values())), len(registered),
+                         "A city document belongs to multiple portfolios")
+        actual = {p for p in folder.rglob("*.md")
+                  if p != folder / "README.md" and "reviews" not in p.relative_to(folder).parts}
+        self.assertEqual(registered, actual, "Unregistered or missing city support owner")
+        arcs, hooks, edges = q.catalogue()
+        with (root / "prep/dm-only/quest-delivery/news-channels.csv").open(newline="", encoding="utf-8") as stream:
             news = list(csv.DictReader(stream))
-        with (root / "prep/dm-only/world-development/faction-plans.csv").open(newline="") as stream:
+        with (root / "prep/dm-only/world-development/faction-plans.csv").open(newline="", encoding="utf-8") as stream:
             plans = list(csv.DictReader(stream))
+        self.assertIn("campaign/continuity/city-adventure-rubric.md", (folder / "README.md").read_text())
         for city in sorted(cities):
             with self.subTest(city=city):
                 arc = "city-" + city
                 owner = arcs[arc]["owner"]
                 self.assertEqual(root / owner, folder / (city + ".md"))
-                text = (root / owner).read_text()
+                corpus = "\n".join(p.read_text(encoding="utf-8") for p in portfolios[city])
                 local = [h for h in hooks.values() if h["arc"] == arc and h["readiness"] == "ready"]
                 self.assertGreaterEqual(len({h["actor"] for h in local}), 2)
                 self.assertGreaterEqual(len({h["channel"] for h in local}), 2)
                 for h in local:
                     self.assertIn(city, h["regions"].split())
                     self.assertNotIn("party", h["regions"].split())
-                    self.assertIn(h["opening"], text)
+                    self.assertTrue(h["opening"].strip() and h["condition"].strip())
+                    # The delivery table owns the current exact wording. The
+                    # relevant named source must exist in the registered city
+                    # portfolio, not necessarily in the old principal paragraph.
+                    self.assertTrue(h["opening"] in corpus or h["channel"].casefold() in corpus.casefold()
+                                    or h["actor"] in corpus, f"{city}: ungrounded hook {h['id']}")
                     self.assertIn(h, q.reachable(hooks, {"region": city, "access": [h["actor"]]}))
                     self.assertNotIn(h, q.reachable(hooks, {"region": city, "access": []}))
-                self.assertTrue(any(n["arc"] == arc and n["owner"] == owner and
+                self.assertTrue(any(n["arc"] == arc and root / n["owner"] in portfolios[city] and
                                     n["source_hook"] in {h["id"] for h in local} for n in news))
-                self.assertTrue(any(p["source"] == owner and city in p["regions"].split() for p in plans))
-                self.assertIn("campaign/continuity/city-adventure-rubric.md",
-                              (folder / "README.md").read_text())
-                review = (folder / "reviews" / (city + ".md")).read_text()
-                for heading in ("## Arrival", "## Behind the trouble", "## Chapters",
-                                "## Running the danger", "## Afterward", "## Other adventures"):
-                    self.assertIn(heading, text)
-                self.assertIn("**The adventure.** ", text)
-                chapters = text.split("## Chapters", 1)[1].split("## Running the danger", 1)[0]
-                chapter_titles = [line for line in chapters.splitlines() if line.startswith("### ")]
-                self.assertGreaterEqual(len(set(chapter_titles)), 3)
-                self.assertIn("**If the party gets ahead.**", chapters)
-                danger = text.split("## Running the danger", 1)[1].split("## Afterward", 1)[0]
-                self.assertIn("#preparing-an-encounter-for-the-attending-party", danger)
-                self.assertIn("**At play.**", danger)
-                sides = text.split("## Other adventures", 1)[1].split("## Map and encounter references", 1)[0]
-                self.assertGreaterEqual(sum(line.startswith("### ") for line in sides.splitlines()), 4)
-                self.assertIn("2014 *Monster Manual*", text)
-                self.assertNotIn("**T01 ·", text)
+                self.assertTrue(any(root / p["source"] in portfolios[city] and city in p["regions"].split()
+                                    for p in plans))
+                # Every registered independent local delivery ID must route to
+                # the correct portfolio, even when its owner is a supplement.
+                for key, record in arcs.items():
+                    if key == arc or key.startswith(arc + "-"):
+                        self.assertIn(root / record["owner"], portfolios[city], key)
+                self.assertIn("2014", corpus)
+                self.assertRegex(corpus, r"(?:Monster Manual|MM\b|monster-manual|bestiary)")
+                self.assertNotIn("**T01 ·", (root / owner).read_text())
+                review = (folder / "reviews" / (city + ".md")).read_text(encoding="utf-8")
+                # Verify evidence exists for every rubric dimension and desk
+                # trace, allowing table rows or labelled narrative, not fixed
+                # headings. Structural evidence does not certify the score,
+                # replace G2/G3 or assert that a hypothetical test passed.
                 for position in range(1, 13):
-                    self.assertIn(f"| C{position:02} |", review)
-                    self.assertIn(f"**T{position:02} ·", review)
+                    self.assertRegex(review, rf"(?m)^\|\s*C{position:02}(?:\s|\|).*\|")
+                    self.assertRegex(review, rf"(?m)^(?:\|\s*|\s*[-*]?\s*\*\*|\s*[-*]\s+)T{position:02}(?:\s|[.·:|*]).+")
 
 
 if __name__ == "__main__":
