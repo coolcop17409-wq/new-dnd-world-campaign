@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "payload": {
-    "source_commit": "c86a822e1dc08cdb31783840b3331023f73fd6a0",
+    "source_commit": "dc6ef90fa1173876d77cf9729ad7a93e53318a5c",
     "pins": {
-      "automation/quest_delivery.py": "f1982ad63c767d1bad91a2f80643b25fba676bf7",
+      "automation/quest_delivery.py": "a89248036def2b87842f266d0ac7ef3a03a7c215",
       "automation/recovery_format.py": "5797e4d5c8c7d8eb6768794518ecbf5adcaa40f9",
-      "prep/dm-only/quest-delivery/README.md": "8bccb2d36d0805529e1e3ff3020bab4fb9c43f7b",
-      "prep/dm-only/quest-delivery/arcs.csv": "dae337f168d5c43798b5552de1f35e1752c4f030",
+      "prep/dm-only/quest-delivery/README.md": "8309600452d955c7359391423751ebd5abc8fe87",
+      "prep/dm-only/quest-delivery/arcs.csv": "64d5a3fe67d52b858d1854ac56087569054feef5",
       "prep/dm-only/quest-delivery/baseline.json": "714e2c05c20e91750cda746f329f4a2189d7aa75",
-      "prep/dm-only/quest-delivery/connections.csv": "fa6e4edb7cc0c7b4043d6db9cfe31f39691389b2",
-      "prep/dm-only/quest-delivery/hooks.csv": "41b38aa929562fa19a9ec94e4e8893069cac0560",
-      "prep/dm-only/quest-delivery/news-channels.csv": "863ca88a3f331345f65b40c737a28c044dc54e0a",
+      "prep/dm-only/quest-delivery/connections.csv": "d9536996203e32773496494d454a599e46eb09eb",
+      "prep/dm-only/quest-delivery/hooks.csv": "dad47227d8e05407b80d3f7d5e15b8a572c748ec",
+      "prep/dm-only/quest-delivery/news-channels.csv": "635bf365a2344635bd11f7c6526c318de6142c9b",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json": "dff3da2d028f28c6b2eea4e2449631a42985d82c",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json": "438c94f506149b961ac5a336a9d37f0a84f16dc5",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json": "25de5fea5ee45dcde7584bc8b69ab81029f2e238",
@@ -623,6 +623,303 @@
         "days": 0,
         "hold": null,
         "last_event": null
+      },
+      "city-sevenarches-common-span": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-sevenarches-river-stone": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-kithring-work-without-crest": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-kithring-lake-wind": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-sarazir-garden-water": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-sarazir-astronomer-walk": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-veyrhold-measure-citizen": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-veyrhold-hollow-wall": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-frostbound-winter-levy": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-caereth-teeth": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-caereth-open-field": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-kithring-winter-standard": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-hearthmeet-reckoning": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-allhaven-bridge": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-allhaven-painted-pier": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-thalanor-river": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-thalanor-stone-under-roots": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-thalanor-brokers-lantern": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-thalanor-returning-song": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-thalanor-winter-chest": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-embercrown-second-heart": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-ilarath-open-stair": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-ilarath-night-lens": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-ilarath-teeth-in-water": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-ilarath-old-root-gallery": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-ilarath-roofs-remember": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
+      },
+      "city-ilarath-mountain-garden": {
+        "status": "unintroduced",
+        "last_intro": null,
+        "last_progress": null,
+        "misses": 0,
+        "total_misses": 0,
+        "last_miss": null,
+        "days": 0,
+        "hold": null,
+        "last_event": null
       }
     },
     "area": {
@@ -707,5 +1004,5 @@
       "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
     ]
   },
-  "digest": "a4d54b08ee45bfd51e82f4ef589b15b00f52d81c77a3c8e44f0252ef4c7f6b6a"
+  "digest": "f6ef3051170cad5e2c80c0efe8268361e91a5883578b48c4993cddf92c09e404"
 }
