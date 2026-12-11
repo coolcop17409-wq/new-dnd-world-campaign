@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, writeFileSync, rmSync, symlinkSync } from 'node:fs';
+import { mkdtempSync, writeFileSync, rmSync, symlinkSync, realpathSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
 import { loadCharacterCatalog } from '../src/character-catalog.mjs';
 
 function fixture(t, mutate = () => {}) {
-  const directory = mkdtempSync(join(tmpdir(), 'sdnd-creator-package-'));
+  const directory = realpathSync(mkdtempSync(join(tmpdir(), 'sdnd-creator-package-')));
   t.after(() => rmSync(directory, { recursive: true, force: true }));
   const data = { schemaVersion: 1, id: 'fixture-character-options', version: '1.0.0', edition: '2014', sources: [{ id: 'fixture' }], classes: [], subclasses: [], species: [], backgrounds: [], feats: [], equipment: [], spells: [] };
   mutate(data);
@@ -42,6 +42,6 @@ test('creator content refuses a symbolic catalogue directory', t => {
   const { directory } = fixture(t);
   const link = `${directory}-alias`;
   t.after(() => rmSync(link, { force: true }));
-  symlinkSync(directory, link, 'dir');
+  symlinkSync(directory, link, process.platform === 'win32' ? 'junction' : 'dir');
   assert.throws(() => loadCharacterCatalog(link), /symbolic/);
 });

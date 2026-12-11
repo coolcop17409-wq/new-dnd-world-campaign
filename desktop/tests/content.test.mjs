@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, writeFileSync, cpSync, rmSync, symlinkSync, mkdirSync } from 'node:fs';
+import { mkdtempSync, readFileSync, writeFileSync, cpSync, rmSync, symlinkSync, mkdirSync, realpathSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
@@ -9,7 +9,7 @@ import { loadBundledContent, loadContentFromDirectory, publicCatalog, validateCo
 const dir = fileURLToPath(new URL('../content/', import.meta.url));
 const sha = x => createHash('sha256').update(x).digest('hex');
 const clone = x => structuredClone(x);
-const temp = () => mkdtempSync(join(tmpdir(), 'solo-content-test-'));
+const temp = () => realpathSync(mkdtempSync(join(tmpdir(), 'solo-content-test-')));
 
 test('bundled preparation closes actor/site/mechanical dependencies with unplayed initialization', () => {
   const content = loadBundledContent();
