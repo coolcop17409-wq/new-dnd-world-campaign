@@ -1,4 +1,5 @@
 import { _electron as electron } from "playwright";
+import { runCreatorSmoke } from "./creator-ui-smoke.mjs";
 import { mkdtemp, mkdir, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -119,9 +120,14 @@ export async function runDesktopSmoke({
       .getByRole("button", { name: "Begin a campaign", exact: true })
       .click();
     await page
+      .getByRole("button", { name: "Use a preset", exact: true })
+      .click();
+    await page
+      .locator(".creation-preset")
       .getByLabel("Campaign name", { exact: true })
       .fill("UI verification campaign");
     await page
+      .locator(".creation-preset")
       .getByLabel("Character name", { exact: true })
       .fill("Test Adventurer");
     await page
@@ -270,6 +276,16 @@ export async function runDesktopSmoke({
       ],
       dataDirectory: data,
     };
+    await app.close();
+    app = null;
+    await runCreatorSmoke({
+      executablePath,
+      packaged,
+      outputPrefix: `${outputPrefix}-creator`,
+    });
+    report.checks.push(
+      "full custom character creator, compiled stats, export/import and exact restart",
+    );
     await writeFile(reportPath, JSON.stringify(report, null, 2));
     console.log(
       packaged

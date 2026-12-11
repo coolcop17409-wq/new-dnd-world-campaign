@@ -8,6 +8,7 @@ import React, {
 import { createRoot } from "react-dom/client";
 import "./styles.css";
 import { reviewIntent } from "./intent-review";
+import { CharacterCreator } from "./CharacterCreator";
 
 type Row = Record<string, any>;
 type Result = {
@@ -735,7 +736,7 @@ function App() {
               ))
             ) : (
               <p>
-                No campaigns yet. Start with a reviewed character and the
+                No campaigns yet. Build your own character and explore the
                 included opening region, or restore an exported save.
               </p>
             )}
@@ -786,7 +787,21 @@ function App() {
                   : "Saved locally"}
             </div>
           </div>
-          {view.maintenance?.status==='pending'&&<div className="maintenance-status" role="status" title={view.maintenance.error?.message||'The accepted campaign is saved; local reference coverage will retry on refresh.'}><Icon name="refresh" size={13}/><span>Your campaign is saved. A local journal update is still pending.</span></div>}
+          {view.maintenance?.status === "pending" && (
+            <div
+              className="maintenance-status"
+              role="status"
+              title={
+                view.maintenance.error?.message ||
+                "The accepted campaign is saved; local reference coverage will retry on refresh."
+              }
+            >
+              <Icon name="refresh" size={13} />
+              <span>
+                Your campaign is saved. A local journal update is still pending.
+              </span>
+            </div>
+          )}
           <main
             className="workspace"
             ref={main}
@@ -1156,6 +1171,9 @@ function App() {
           <CreateForm
             starters={starters}
             content={content}
+            onPreview={(characterChoices) =>
+              api("previewCharacter", { characterChoices })
+            }
             onCancel={() => setCreating(false)}
             onCreate={async (data) => {
               const created = await api("createCampaign", data);
@@ -1307,9 +1325,13 @@ function CharacterPanel({
         <span>
           Hit dice{" "}
           <b>
-            {typeof c.hitDice === "object"
-              ? `${c.hitDice.current ?? "—"} / ${c.hitDice.max ?? "—"} d${c.hitDice.sides ?? "?"}`
-              : label(c.hitDice, "—")}
+            {rows(c.hitDice?.pools).length > 1
+              ? rows(c.hitDice.pools)
+                  .map((p) => `${p.current}/${p.max} d${p.sides}`)
+                  .join(" · ")
+              : typeof c.hitDice === "object"
+                ? `${c.hitDice.current ?? "—"} / ${c.hitDice.max ?? "—"} d${c.hitDice.sides ?? "?"}`
+                : label(c.hitDice, "—")}
           </b>
         </span>
       </div>
@@ -2933,7 +2955,7 @@ function Modal({
         ref.current?.querySelectorAll<HTMLElement>(
           'button:not(:disabled),input,select,textarea,[tabindex="0"]',
         ) || [],
-      );
+      ).filter((element) => element.getClientRects().length > 0);
     focusable()[0]?.focus();
     function trap(e: KeyboardEvent) {
       if (e.key !== "Tab") return;
@@ -2986,7 +3008,58 @@ function Modal({
     </div>
   );
 }
-function CreateForm({
+function CreateForm(props: {
+  starters: Row[];
+  content: Row;
+  onPreview: (choices: Row) => Promise<any>;
+  onCreate: (data: Row) => Promise<any>;
+  onCancel: () => void;
+  onChooseFolder: () => Promise<any>;
+  saveFolder?: string;
+}) {
+  const [mode, setMode] = useState("custom");
+  return (
+    <div className="creation-flow">
+      <div
+        className="creation-mode"
+        role="group"
+        aria-label="Character creation mode"
+      >
+        <button
+          type="button"
+          className={mode === "custom" ? "active" : ""}
+          aria-pressed={mode === "custom"}
+          onClick={() => setMode("custom")}
+        >
+          Build a character
+        </button>
+        <button
+          type="button"
+          className={mode === "preset" ? "active" : ""}
+          aria-pressed={mode === "preset"}
+          onClick={() => setMode("preset")}
+        >
+          Use a preset
+        </button>
+      </div>
+      <div hidden={mode !== "custom"}>
+        <CharacterCreator
+          catalog={props.content.characterOptions || {}}
+          content={props.content}
+          onPreview={props.onPreview}
+          onCreate={props.onCreate}
+          onCancel={props.onCancel}
+          onChooseFolder={props.onChooseFolder}
+          saveFolder={props.saveFolder}
+        />
+      </div>
+      <div hidden={mode !== "preset"} className="creation-preset">
+        <PresetCreateForm {...props} />
+      </div>
+    </div>
+  );
+}
+function PresetCreateForm({
   starters,
   content,
   onCreate,
@@ -3192,7 +3265,9 @@ function IntentForm({
       command.options?.quantity ?? 0,
     ),
     [helperId, setHelperId] = useState(command.options?.helperIds?.[0] || ""),
-    [escortIds, setEscortIds] = useState<string[]>(command.options?.escortIds || []),
+    [escortIds, setEscortIds] = useState<string[]>(
+      command.options?.escortIds || [],
+    ),
     [slot, setSlot] = useState(
       command.options?.slotLevel ||
         rows(view.character?.spells).find((s) => s.id === command.spellId)
@@ -3200,11 +3275,49 @@ function IntentForm({
         1,
     ),
     [hitDice, setHitDice] = useState(command.options?.hitDice ?? 0),
+    [usePact, setUsePact] = useState(
+      command.options?.slotResourceId === "pactMagic",
+    ),
+    [castingClassId, setCastingClassId] = useState(
+      command.options?.castingClassId || "",
+    ),
+    [hitDiceByClass, setHitDiceByClass] = useState<Row>(
+      command.options?.hitDiceByClass || {},
+    ),
+    [recoverHitDiceByClass, setRecoverHitDiceByClass] = useState<Row>(
+      command.options?.recoverHitDiceByClass || {},
+    ),
     [destination, setDestination] = useState<Row>(
       command.options?.destination || { x: "", y: "" },
     );
-  const targets = [view.character,...rows(view.scene?.markers),...rows(view.party),...rows(view.known?.actors)].filter((x,i,all)=>x&&x.name&&x.visible!==false&&all.findIndex(a=>a?.id===x.id)===i);
+  const targets = [
+    view.character,
+    ...rows(view.scene?.markers),
+    ...rows(view.party),
+    ...rows(view.known?.actors),
+  ].filter(
+    (x, i, all) =>
+      x &&
+      x.name &&
+      x.visible !== false &&
+      all.findIndex((a) => a?.id === x.id) === i,
+  );
   const spell = rows(view.character?.spells).find((s) => s.id === spellId);
+  const castingProfiles = rows(spell?.castingProfiles).filter(
+    (profile) => profile.prepared !== false,
+  );
+  const hitDicePools = rows(view.character?.hitDice?.pools);
+  const pactPool = rows(view.character?.resources).find(
+    (r) => r.id === "pactMagic",
+  );
+  const missingHitDice = hitDicePools.reduce(
+    (n, p) => n + Math.max(0, p.max - p.current),
+    0,
+  );
+  const recoverCount = Math.min(
+    missingHitDice,
+    Math.max(1, Math.floor((view.character?.level || 1) / 2)),
+  );
   const exactCommand =
     kind === "transfer"
       ? {
@@ -3246,8 +3359,7 @@ function IntentForm({
         e.preventDefault();
         if (!review.valid) return;
         const next = { ...exactCommand };
-        if (kind === "travel")
-          next.options = { ...next.options, escortIds };
+        if (kind === "travel") next.options = { ...next.options, escortIds };
         if (kind === "mechanism" && command.options?.step === "lift")
           next.options = {
             ...next.options,
@@ -3257,9 +3369,30 @@ function IntentForm({
         if (location) next.locationId = location;
         if (spellId) next.spellId = spellId;
         if (attackId) next.attackId = attackId;
-        if (kind === "cast" && spell?.level > 0)
-          next.options = { ...next.options, slotLevel: Number(slot) };
-        if (kind === "short-rest") next.options = { ...next.options, hitDice };
+        if (kind === "cast" && castingProfiles.length > 1)
+          next.options = {
+            ...next.options,
+            castingClassId: castingClassId || castingProfiles[0].classId,
+          };
+        if (kind === "cast" && spell?.level > 0) {
+          next.options = {
+            ...next.options,
+            slotLevel: Number(usePact ? pactPool?.slotLevel : slot),
+          };
+          if (usePact) next.options.slotResourceId = "pactMagic";
+          else delete next.options.slotResourceId;
+        }
+        if (kind === "short-rest")
+          next.options =
+            hitDicePools.length > 1
+              ? { ...next.options, hitDiceByClass }
+              : { ...next.options, hitDice };
+        if (
+          kind === "long-rest" &&
+          hitDicePools.length > 1 &&
+          missingHitDice > 0
+        )
+          next.options = { ...next.options, recoverHitDiceByClass };
         if (
           (kind === "move" || spellId === "misty-step") &&
           destination.x !== "" &&
@@ -3280,6 +3413,14 @@ function IntentForm({
           target ? `Target: ${targetName}.` : "",
           location ? `Destination: ${locationName}.` : "",
           spellId ? `Spell: ${spell?.name || spellId}.` : "",
+          kind === "cast" && spell?.level > 0
+            ? `Use one level ${usePact ? pactPool?.slotLevel : slot} ${usePact ? "Pact Magic" : "standard spell"} slot.`
+            : "",
+          kind === "short-rest"
+            ? hitDicePools.length > 1
+              ? `Spend Hit Dice: ${hitDicePools.map((p) => `${hitDiceByClass[p.classId] || 0} ${p.classId} d${p.sides}`).join(", ")}.`
+              : `Spend ${hitDice} Hit Dice.`
+            : "",
           details,
         ]
           .filter(Boolean)
@@ -3382,15 +3523,27 @@ function IntentForm({
           <select
             multiple
             value={escortIds}
-            onChange={(e) => setEscortIds(Array.from(e.target.selectedOptions, (option) => option.value).slice(0, 2))}
+            onChange={(e) =>
+              setEscortIds(
+                Array.from(
+                  e.target.selectedOptions,
+                  (option) => option.value,
+                ).slice(0, 2),
+              )
+            }
           >
-            {transferTargets.filter((a) => a.id !== command.options?.guideId).map((a) => (
-              <option key={a.id} value={a.id}>{a.name}</option>
-            ))}
+            {transferTargets
+              .filter((a) => a.id !== command.options?.guideId)
+              .map((a) => (
+                <option key={a.id} value={a.id}>
+                  {a.name}
+                </option>
+              ))}
           </select>
           <small>
             Choose people who are present and have agreed to accompany you.
-            {command.options?.approach === "water-hatch" && " The skiff has room for one additional passenger beside you and the guide."}
+            {command.options?.approach === "water-hatch" &&
+              " The skiff has room for one additional passenger beside you and the guide."}
           </small>
         </label>
       )}
@@ -3450,6 +3603,7 @@ function IntentForm({
                 (s) => s.id === e.target.value,
               );
               setSlot(s?.level || 1);
+              setCastingClassId("");
             }}
           >
             <option value="">Choose a spell</option>
@@ -3461,49 +3615,175 @@ function IntentForm({
           </select>
         </label>
       )}
-      {kind === "cast" && spell?.level > 0 && (
+      {kind === "cast" && castingProfiles.length > 1 && (
         <label>
-          Spell slot level
+          Casting class
           <select
-            value={slot}
-            onChange={(e) => setSlot(Number(e.target.value))}
+            value={castingClassId || castingProfiles[0].classId}
+            onChange={(e) => setCastingClassId(e.target.value)}
           >
-            {Array.from(
-              { length: 9 - (spell?.level || 1) + 1 },
-              (_, i) => (spell?.level || 1) + i,
-            ).map((l) => (
-              <option key={l} value={l}>
-                Level {l} · availability checked before use
+            {castingProfiles.map((profile) => (
+              <option key={profile.classId} value={profile.classId}>
+                {words(profile.classId)} ·{" "}
+                {String(profile.ability).toUpperCase()} · attack{" "}
+                {signed(profile.spellAttackModifier)} · save DC{" "}
+                {profile.spellSaveDC}
               </option>
             ))}
           </select>
         </label>
       )}
-      {kind === "short-rest" && (
-        <label>
-          Hit Dice to spend
-          <select
-            value={hitDice}
-            onChange={(e) => setHitDice(Number(e.target.value))}
-          >
-            {Array.from(
-              {
-                length:
-                  (rows(view.character?.resources).find(
-                    (r) => r.id === "hitDice",
-                  )?.current ?? 0) + 1,
-              },
-              (_, i) => (
-                <option key={i} value={i}>
-                  {i === 0
-                    ? "None — do not spend Hit Dice"
-                    : `${i} Hit ${i === 1 ? "Die" : "Dice"}`}
+      {kind === "cast" && spell?.level > 0 && (
+        <>
+          {pactPool && (
+            <label>
+              Spell slot pool
+              <select
+                value={usePact ? "pactMagic" : "standard"}
+                onChange={(e) => setUsePact(e.target.value === "pactMagic")}
+              >
+                <option value="standard">Standard spell slots</option>
+                <option value="pactMagic">
+                  Pact Magic · level {pactPool.slotLevel} · {pactPool.current}/
+                  {pactPool.max} remaining
                 </option>
-              ),
-            )}
-          </select>
-        </label>
+              </select>
+            </label>
+          )}
+          {usePact ? (
+            <p className="fine">
+              Use one level {pactPool?.slotLevel} Pact Magic slot. Range, spell
+              eligibility and the remaining pool are rechecked before spending.
+            </p>
+          ) : (
+            <label>
+              Spell slot level
+              <select
+                value={slot}
+                onChange={(e) => setSlot(Number(e.target.value))}
+              >
+                {Array.from(
+                  { length: 10 - (spell?.level || 1) },
+                  (_, i) => (spell?.level || 1) + i,
+                ).map((level) => {
+                  const pool = rows(view.character?.resources).find(
+                    (r) => r.id === `spellSlots${level}`,
+                  );
+                  return (
+                    <option key={level} value={level}>
+                      Level {level} · {pool?.current ?? 0} remaining
+                    </option>
+                  );
+                })}
+              </select>
+            </label>
+          )}
+        </>
       )}
+      {kind === "short-rest" &&
+        (hitDicePools.length > 1 ? (
+          <fieldset>
+            <legend>Hit Dice to spend</legend>
+            <p className="fine">
+              Choose the actual dice by class. Zero spends nothing from that
+              pool.
+            </p>
+            {hitDicePools.map((pool) => (
+              <label key={pool.classId}>
+                {words(pool.classId)} Hit Dice · d{pool.sides}
+                <select
+                  value={hitDiceByClass[pool.classId] || 0}
+                  onChange={(e) =>
+                    setHitDiceByClass((old) => ({
+                      ...old,
+                      [pool.classId]: Number(e.target.value),
+                    }))
+                  }
+                >
+                  {Array.from({ length: pool.current + 1 }, (_, i) => (
+                    <option key={i} value={i}>
+                      {i === 0 ? "None" : `${i}d${pool.sides}`}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            ))}
+          </fieldset>
+        ) : (
+          <label>
+            Hit Dice to spend
+            <select
+              value={hitDice}
+              onChange={(e) => setHitDice(Number(e.target.value))}
+            >
+              {Array.from(
+                {
+                  length:
+                    (rows(view.character?.resources).find(
+                      (r) => r.id === "hitDice",
+                    )?.current ??
+                      view.character?.hitDice?.current ??
+                      0) + 1,
+                },
+                (_, i) => (
+                  <option key={i} value={i}>
+                    {i === 0
+                      ? "None — do not spend Hit Dice"
+                      : `${i} Hit ${i === 1 ? "Die" : "Dice"}`}
+                  </option>
+                ),
+              )}
+            </select>
+          </label>
+        ))}
+      {kind === "long-rest" &&
+        hitDicePools.length > 1 &&
+        missingHitDice > 0 && (
+          <fieldset>
+            <legend>Recover Hit Dice by class</legend>
+            <p className="fine">
+              Allocate {recoverCount} recovered Hit{" "}
+              {recoverCount === 1 ? "Die" : "Dice"}. A long rest does not
+              restore every spent Hit Die.
+            </p>
+            {hitDicePools
+              .filter((p) => p.current < p.max)
+              .map((pool) => (
+                <label key={pool.classId}>
+                  Recover {words(pool.classId)} d{pool.sides}
+                  <select
+                    value={recoverHitDiceByClass[pool.classId] || 0}
+                    onChange={(e) =>
+                      setRecoverHitDiceByClass((old) => ({
+                        ...old,
+                        [pool.classId]: Number(e.target.value),
+                      }))
+                    }
+                  >
+                    {Array.from(
+                      {
+                        length:
+                          Math.min(pool.max - pool.current, recoverCount) + 1,
+                      },
+                      (_, i) => (
+                        <option key={i} value={i}>
+                          {i}
+                        </option>
+                      ),
+                    )}
+                  </select>
+                </label>
+              ))}
+            <p className="fine">
+              Selected:{" "}
+              {Object.values(recoverHitDiceByClass).reduce(
+                (n: number, v: any) => n + Number(v),
+                0,
+              )}{" "}
+              / {recoverCount}
+            </p>
+          </fieldset>
+        )}
       {(kind === "move" || spellId === "misty-step") && (
         <div className="form-columns">
           <label>

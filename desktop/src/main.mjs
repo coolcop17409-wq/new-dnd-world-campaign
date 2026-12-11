@@ -7,6 +7,8 @@ import { CampaignStore } from './store.mjs';
 import { ChatGPTAuth } from './auth.mjs';
 import { ChatGPTProvider, USAGE_URL } from './provider.mjs';
 import { GameService } from './game.mjs';
+import { loadCharacterCatalog } from './character-catalog.mjs';
+import { previewCharacter } from './character-creator.mjs';
 import { refreshPlayerView } from './local-maintenance.mjs';
 import * as contentModule from './content.mjs';
 import { checkIPC, safeApplicationFile, allowedExternal, requireText } from './ipc-security.mjs';
@@ -15,15 +17,15 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 // Test harnesses get a separate empty application profile. No fixture mode or fake provider.
 if(process.env.SDND_TEST_USER_DATA) app.setPath('userData',path.resolve(process.env.SDND_TEST_USER_DATA));
 protocol.registerSchemesAsPrivileged([{scheme:'sdnd',privileges:{standard:true,secure:true,supportFetchAPI:true}}]);
-let win, store, auth, provider, service, content, config, configPath, models=[], activeId=null;
+let win, store, auth, provider, service, content, characterCatalog, config, configPath, models=[], activeId=null;
 let busy=false, pendingContentOffer=null;
 const CSP="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'";
 function event(payload){if(win&&!win.isDestroyed())win.webContents.send('solo-dnd:event',payload);}
 function persistConfig(next){
  const tmp=`${configPath}.tmp`;writeFileSync(tmp,JSON.stringify(next),'utf8');renameSync(tmp,configPath);config=next;
 }
-function createService(){service=new GameService({store,content,provider,model:config.model||null});}
-function publicContent(){return contentModule.publicCatalog(content);}
+function createService(){service=new GameService({store,content,provider,model:config.model||null,characterCatalog});}
+function publicContent(){return {...contentModule.publicCatalog(content),characterOptions:characterCatalog};}
 function currentView(id){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id});return {...view,maintenance};}
 async function bootstrap(){return {campaigns:store.list(),connection:auth.status(),models,model:config.model||null,content:publicContent(),saveFolder:store.directory,view:activeId?currentView(activeId):null};}
 function selected(args){
@@ -39,8 +41,9 @@ async function modelList(){
 async function dispatch(method,args){
  switch(method){
  case 'bootstrap': return bootstrap();
+ case 'previewCharacter':return previewCharacter(args.characterChoices||{},characterCatalog);
  case 'createCampaign':{
-  const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),starterId:requireText(args.starterId,'starter',100),delegateDice:args.delegateDice===true});
+  const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true});
   activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});return view;
  }
  case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=currentView(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});return view;}
@@ -87,13 +90,14 @@ async function dispatch(method,args){
  }
 }
 function publicError(error){return {code:typeof error?.code==='string'?error.code:'APP_ERROR',message:typeof error?.message==='string'?error.message:'The operation did not complete. Your last accepted state remains available.'};}
-const reads=new Set(['bootstrap','openSaveFolder','manageUsage','saveNote','savePreferences','cancel','searchTranscript']);
+const reads=new Set(['bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','savePreferences','cancel','searchTranscript']);
 async function initialize(){
  const userData=app.getPath('userData');mkdirSync(userData,{recursive:true,mode:0o700});configPath=path.join(userData,'preferences.json');
  const initial={saveFolder:path.join(userData,'campaigns'),model:null,lastCampaignId:null};
  if(existsSync(configPath)){try{config={...initial,...JSON.parse(readFileSync(configPath,'utf8'))};}catch{throw new Error('Application preferences could not be read. Campaign saves have not been changed.')}}else config=initial;
  store=new CampaignStore(config.saveFolder);
  content=await contentModule.loadBundledContent();
+ characterCatalog=loadCharacterCatalog();
  if(config.contentHash){if(!/^[a-f0-9]{64}$/.test(config.contentHash))throw new Error('Invalid saved content selection.');content=contentModule.loadContentFromDirectory(path.join(userData,'content-cache',config.contentHash));}
  auth=new ChatGPTAuth({storageDir:path.join(userData,'connection'),safeStorage,openExternal:async url=>{if(!allowedExternal(url))throw new Error('Unapproved sign-in address');await shell.openExternal(url);}});
  provider=new ChatGPTProvider({auth});createService();

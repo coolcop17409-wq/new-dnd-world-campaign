@@ -1,5 +1,5 @@
 const { contextBridge, ipcRenderer } = require('electron');
-const methods = new Set(['bootstrap','createCampaign','openCampaign','submit','retry','provideRolls','saveNote','savePreferences','searchTranscript','exportCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','manageUsage','checkContent','adoptContent']);
+const methods = new Set(['bootstrap','previewCharacter','createCampaign','openCampaign','submit','retry','provideRolls','saveNote','savePreferences','searchTranscript','exportCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','manageUsage','checkContent','adoptContent']);
 contextBridge.exposeInMainWorld('game', Object.freeze({
   invoke(method,args={}) {
     if (!methods.has(method)) return Promise.reject(new Error('Unknown command'));

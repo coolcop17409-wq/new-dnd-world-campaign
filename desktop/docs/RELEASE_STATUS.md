@@ -1,6 +1,6 @@
 # Desktop alpha — implementation and verification
 
-**December 11, 2026 · 0.1.0-alpha.1 · development review build, not a public release.**
+**December 11, 2026 · 0.2.0-alpha.1 · development review build, not a public release.**
 
 Source: [draft PR #97](https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/97). Repository baseline: `3935fb4e31c8550e1b51ce298a759783cd250770`. Changes are confined to `desktop/`, its CI workflow, and a link in `application/README.md`. Valenthia's activation, writer, owner records, source pins, accepted history and pending decision are unchanged. No development test is accepted campaign play.
 
@@ -8,7 +8,7 @@ Source: [draft PR #97](https://github.com/coolcop17409-wq/new-dnd-world-campaign
 
 The Electron application includes integrated chat and seven panels: character/skills, inventory, spells/features, available actions, atlas, notes/journal, and scene map. Its privileged main process owns a separate SQLite campaign writer, an official ChatGPT account adapter, local game tools and a verified read-only GitHub content cache. No personal campaign, transcript or credential is written to GitHub.
 
-New campaigns have independent identities, character choices, pinned content, notes, history, discoveries, relationships, resources and pending requests. The store atomically saves accepted evidence and state, independently reads it back, persists genuine dice receipts, refuses stale/duplicate changes, and exports/imports portable backups without account credentials. Unknown schemas are rejected; future migrations require a verified backup. Notes, map preferences and content maintenance do not advance play.
+New campaigns have independent identities, custom character choices or optional presets, pinned content, notes, history, discoveries, relationships, resources and pending requests. The store atomically saves accepted evidence and state, independently reads it back, persists genuine dice receipts, refuses stale/duplicate changes, and exports/imports portable backups without account credentials. Unknown schemas are rejected; future migrations require a verified backup. Notes, map preferences and content maintenance do not advance play.
 
 The prepared Orsaven starter, **Glass Below the Water**, has six connected chapters, two level-three characters, eight named NPCs, finite rewards, independent fictional-time plans, threats, routes and a consequential pressure mechanism. The bounded runtime implements actions, spells, combat/reactions, rests, resource limits, player-owned or explicitly delegated dice, quest terms, transfers, escorts, relationships and causal hazards. This is preparation intended for several sessions; no real sessions are claimed.
 
@@ -25,7 +25,31 @@ The atlas has 163 public directory entries, canonical Orsaven geometry and origi
 | E — package/test independently | Bundled Node/SQLite, Windows/Linux installers and Apple Silicon Mac archive; automated installed-app checks pass on Windows/Linux. | **Partial.** Native Mac execution, clean personal-computer installation, eligible account and independent player use remain unverified. |
 | F — release readiness | Compatibility, rights, security, backup behavior and acceptance gaps documented. | **Not release-approved.** No signing, notarization, license change, billing or public release. |
 
-## Verification evidence
+## Character creator update
+
+Begin campaign now opens a custom 2014-era creator. The original two presets remain shortcuts. Source-specific choices cover all 13 classes, subclasses, published player species, backgrounds, feats, equipment, spells and class decisions. The owner-selected species policy excludes changelings and options granting a flying speed, including later racial flight. Setting-book options are available without inventing setting membership or prior history; mechanical prerequisites still apply. NPC-only monster templates, Unearthed Arcana and 2024 rules are not published 2014 player options.
+
+The main-process compiler validates choices and derives the initial sheet. It supports levels 1–20, explicit multiclass order, standard array, 27-point buy, reported scores and HP rolls, fixed HP, proficiencies, ASIs/feats, class choices, source equipment packages or reported starting wealth, and per-class spell selections. The creation catalogue is independently hashed. Selected facts, source references and choices are saved; the entire catalogue is not repeated in every turn. Old saves do not recompile on import or resume.
+
+Catalogue breadth is not full combat automation. Many selected features and spells remain source-reference cards with explicit unsupported effects; the bounded action resolver must not silently invent them. The starter remains prepared for level three. Initial higher-level creation does not implement ongoing level-up or encounter scaling.
+
+### Current 0.2 verification
+
+The complete local suite passes **259 tests**, with none failed or skipped. TypeScript and the production renderer build pass. This includes 65 representative class/level builds across all 13 classes, plus an actual-catalogue sweep of all 231 permitted species at levels one and five and all 113 background packages (575 fixture builds). Additional cases cover known-spell learning limits, subclass schools, spell grants and replacements, required feat choices, racial and earned-level prerequisites, custom backgrounds/origins, actual reported HP/wealth faces, and multiclass spell/Hit Die pools.
+
+An independent historical compatibility check used the actual 0.1 source tree `9909ea5054d56fe704cfe61e477eb9e51376dfa1`: its writer created a synthetic accepted turn, notes and preferences. Version 0.2 reopened the database with the entire exported payload unchanged, imported a separate copy, continued revision 1 to 2, preserved the original evidence chain and retried without duplicate effects. This is synthetic save compatibility, not a personal-computer installer upgrade test.
+
+The Electron creator test uses real controls and the privileged compiler: custom creation by default, required choices, source search, package equipment, manual HP, custom background and origin, a multiclass/spell/feat draft, cancellation without changing an existing campaign, and exact export/import/restart. It verifies visible footer controls at 1400×1000, 1366×768 and 780×700. The original preset and synthetic turn tests also pass. Local execution uses the documented cloud singleton harness with Chromium's sandbox enabled; it does not prove the production singleton or real account. The same creator test is included in native packaged-executable checks.
+
+Native 0.2 installers are pending the new CI run at this source snapshot. The earlier 0.1 package evidence below is historical evidence only, not proof for a changed binary. Final download metadata identifies the exact tested source commit.
+
+### Catalogue and remaining scope
+
+The hashed creation package contains 13 classes, 124 subclass options, 231 permitted species/source variants, 113 backgrounds, 108 feats, 525 spells, 566 equipment records and 520 feature options from 45 sources. Counts include printed-source variants, not unique species. [Catalogue provenance](CHARACTER_CATALOG_PROVENANCE.md) records exact coverage and the digest.
+
+This update completes the broader creation flow, not universal 2014 gameplay automation. Reference-only class/feat/spell effects, some passive/conditional modifiers, companion operation, infusion application, armor donning/doffing and explicit casting-hand/mount changes remain internal implementation work. Selected companion definitions do not create an owned creature or a past summoning; learned infusion formulas do not manufacture items. Supported resolvers reject unsupported casts/effects where identified. Real-account access, native-platform evidence, signing and independent play acceptance remain separate gates.
+
+## Previous 0.1 verification evidence
 
 The development suite passes **144 tests** on Linux and Windows, with none skipped or failed. Coverage includes actual SQLite transactions and child-process crashes, account protocol fixtures, content/update isolation, action authority, combat/reactions/concentration, hidden information, independent plans, finite rewards and actual runtime pressure-mechanism/manual-save recovery. The alternate water route now has an accessible consenting guide, actual skiff/line/capacity checks, a durable crossing roll and a non-combat path; failed attempts consume fictional time without moving the party or rerolling. Local view/journal coverage is refreshed after accepted turns and on resume; coverage-write failures remain queued and are reported separately from accepted play. TypeScript checks and the production renderer build pass. Production dependency audit reports zero known vulnerabilities at this run.
 
@@ -38,7 +62,7 @@ The cloud Linux environment denies Unix-domain sockets. Early local harness runs
 
 Legacy read-only suites pass: runtime 152, rulesets 14, portability 11, adventure packages 21 and geography 8; connector bundle reproducibility also passes. These checks did not write or advance Valenthia. The source diff against the baseline is empty for protected campaign/runtime/rules/world/preparation paths.
 
-### Native packages
+### Previous 0.1 native packages
 
 Native evidence: [workflow run 48861241586](https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/runs/48861241586), source commit `f9416bac44326ab3c848ec62ae93df88ac7283e3` (source tree `eb1f2289363b3fb8d51d72c8e19c9ebc5cf484a6`). Subsequent documentation-only changes do not change that build's provenance.
 
@@ -88,6 +112,6 @@ All builds are unsigned; the Mac build is also unnotarized. Automated installers
 3. **Rights/artwork:** No software release license has been adopted; the package remains `UNLICENSED`. Owner confirmation is needed for software/setting distribution. SRD 5.1 attribution is included. Private atlas/portrait/scene assets and third-party catalogue material are not automatically redistributable. Approved scene/first-introduction art is missing; diagrams do not fulfill that policy.
 4. **Actual play acceptance:** The starter is reviewed and mechanically tested, but no independent player has completed it. Conversation quality, multi-session pacing and the complete experience require real play before a release claim.
 
-The alpha supports its two declared starters and bounded mechanics. Broader character creation, complete leveling, full illustrated atlases, estate/market simulation, software auto-update, additional scenarios and monetization are not implemented. Unsupported actions are disclosed rather than half-applied. Content adoption affects new campaigns, not prior accepted history. Storage failure between operation intent and durable result is held for evidence-based recovery rather than silently rerolled.
+The alpha supports custom character creation and its two original presets with bounded play mechanics. Complete ongoing leveling, automatic resolution of every selected feature/spell, full illustrated atlases, estate/market simulation, software auto-update, additional scenarios and monetization are not implemented. Unsupported actions are disclosed rather than half-applied. Content adoption affects new campaigns, not prior accepted history. Storage failure between operation intent and durable result is held for evidence-based recovery rather than silently rerolled.
 
 See [PLAYER_GUIDE.md](PLAYER_GUIDE.md), [ARCHITECTURE.md](ARCHITECTURE.md), [LOCAL_SAVE_FORMAT.md](LOCAL_SAVE_FORMAT.md), [ACCOUNT_CONNECTION.md](ACCOUNT_CONNECTION.md), and [content/RIGHTS.md](../content/RIGHTS.md).

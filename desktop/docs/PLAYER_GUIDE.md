@@ -6,7 +6,15 @@ This is a private alpha for new campaigns. It does not connect to, copy, or chan
 
 Install the package for your operating system, then open **Solo DnD World**. Windows uses a normal installer; Linux uses the Debian package or extracted application. Required application runtimes are included. Do not disable your operating system's security checks to launch an unsigned build; signing remains a release task.
 
-Choose a campaign name, character name and one of the supported starter characters. The review shows that character's starting equipment, abilities and selected 2014 rules. Creating a campaign establishes a starting position, not a history of completed adventures. You may create separate campaigns with the same account.
+Choose **Begin campaign** to build your own character. The creator covers identity, species, background, class and subclass, ability scores, skills and class choices, feats, equipment, spells and final review. Search or filter choices by source. The two original starter characters remain available through **Use a preset**.
+
+The catalogue uses 2014-era rules and source-specific versions. Species options that grant a flying speed, including flight gained at a later level, and changelings are excluded. A nonflying variant remains available when it has its own supported definition. A class feature or spell granting flight does not ban the class or spell. The species rule applies to newly created characters; it does not rewrite an existing character or Valenthia's campaign.
+
+Choose standard array, 27-point buy, or your own reported ability scores. For hit points, use fixed gains or enter your actual Hit Die rolls after first level. The app does not pretend to roll dice you enter yourself. Select class levels and any multiclass order explicitly; required subclass, proficiency, feat and spell decisions appear as you build. Optional origin customization is an explicit choice. The review calculates the sheet and lists missing or ineligible choices. Character creation remains separate from accepted play: it does not spend a campaign's resources or manufacture past adventures.
+
+The catalogue is broader than the automatic combat resolver. Source references and selected options are saved with your character; features or spells marked as references do not acquire automatic effects merely because you selected them. Unsupported action effects are held for a supported implementation. The prepared starter was built around level three; choosing another level does not silently rewrite or rebalance its encounters. Ongoing level-up is separate from initial character creation.
+
+You may create separate campaigns with the same account. Existing saves retain their original selected definitions and accepted state when the application or catalogue changes.
 
 Your saves live outside the application installation. **Open save folder** shows the folder. **Choose save folder** switches to a different local folder; it does not move or delete existing saves. Use export/import to copy a campaign deliberately.
 

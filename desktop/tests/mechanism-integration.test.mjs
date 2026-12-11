@@ -39,3 +39,14 @@ test('manual hazard save resumes the same area-damage receipt and commits effect
  assert.deepEqual(f.store.receipts(f.id,requestId).find(r=>r.operationId===damage.operationId).result,damage.result);
  await f.game.retry({campaignId:f.id,requestId});assert.equal(f.store.events(f.id).length,1);
 });
+
+test('nonproficient armor Dexterity hazard save retains prior damage and uses the lower reported d20',async t=>{
+ const f=setup(t,{manual:true}),s=f.store.load(f.id);s.id=randomUUID();s.character.castingBlockedByArmor=true;s.world.combatRounds=2;s.world.mechanism={id:'glass-pressure-engine',locationId:s.scene.id,pressureActive:true,flooded:false,history:[],hazard:{id:'synthetic-armor-risk',dueRound:2,dueSeconds:(s.clock.day*1440+s.clock.minute)*60,snapshot:structuredClone(s.scene.markers),resolved:false}};f.store.create(s);f.id=s.id;
+ scripted(f.rounds,call('resolve_hazard',{operationId:'pressure',basis:'The synthetic accepted warning has elapsed.'}));
+ const requestId=randomUUID();await assert.rejects(f.game.submit({campaignId:f.id,requestId,expectedRevision:0,input:'Resolve the established pressure release.',command:{kind:'chat'}}),e=>e.code==='PLAYER_ROLL_REQUIRED'&&e.details.count===2&&e.details.mode==='disadvantage');
+ const damage=f.store.receipts(f.id,requestId).find(r=>r.operationId.includes('pressure-release-damage')),required=f.game.view(f.id).pending[0].requiredRoll;
+ assert.equal(required.dc,12);await f.game.provideRolls({campaignId:f.id,requestId,purpose:required.purpose,faces:[19,1]});
+ const save=f.store.receipts(f.id,requestId).find(r=>r.operationId.startsWith('dice:')&&r.operationId.includes('pressure-release-save-hero')).result;
+ assert.equal(save.mode,'disadvantage');assert.equal(save.total,3);assert.equal(save.success,false);assert.equal(f.store.load(f.id).character.hp.current,28-damage.result.total);
+ assert.deepEqual(f.store.receipts(f.id,requestId).find(r=>r.operationId===damage.operationId).result,damage.result);assert.equal(f.store.events(f.id).length,1);
+});

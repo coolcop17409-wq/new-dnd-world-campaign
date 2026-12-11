@@ -20,6 +20,8 @@ The database uses WAL, full synchronous commits, foreign keys, strict tables and
 
 The store validates JSON, campaign identities, edition selection and revision transitions. The game service separately validates mechanics and player authority; a checksum cannot establish that a narrative or ruling was correct.
 
+Custom character initialization stores the exact submitted choices, verified character-catalogue identity/version/digest, compiled selected definitions and creation warnings. The separate creation catalogue is not a sixth world-content role and is not copied into every event. Imports and resume preserve the saved actor even if that catalogue is absent or updated. The original preset path and schema-1 saves remain supported. Creating or importing a character does not create an accepted gameplay event.
+
 ## Turn and operation durability
 
 1. Persist the player's original input and command before inference.
