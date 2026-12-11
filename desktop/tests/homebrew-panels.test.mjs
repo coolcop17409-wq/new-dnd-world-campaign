@@ -3,8 +3,9 @@ import assert from "node:assert/strict";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { build } from "esbuild";
+import { fileURLToPath } from "node:url";
 import { HOME_BREW_DEFINITIONS, normalizeHomebrew } from "../src/homebrew-rules.mjs";
-const compiled = await build({ entryPoints: [new URL("../src/renderer/HomebrewControls.tsx", import.meta.url).pathname], bundle: true, platform: "node", format: "esm", write: false, jsx: "automatic" });
+const compiled = await build({ entryPoints: [fileURLToPath(new URL("../src/renderer/HomebrewControls.tsx", import.meta.url))], bundle: true, platform: "node", format: "esm", write: false, jsx: "automatic" });
 const { SourceImportReview, HomebrewRulesSelector, HomebrewRestChoices } = await import(`data:text/javascript;base64,${Buffer.from(compiled.outputFiles[0].text).toString("base64")}`);
 
 test("source import review renders pinned coverage and disclosed party fields without arbitrary preparation", () => {
