@@ -27,6 +27,9 @@ Promote on demonstrated recurring stakes, sustained responsibility or a conseque
 
 ## Profile fields
 
+Disclosed profiles retain the exact single-file `**Focus.**` contract. Private profiles may use the explicitly supported city editorial layouts in `automation/build_npc_active.py`: a single named/stable-ID profile with a recognized substantive focus or actor paragraph, or one uniquely identified section/row in the registered Dunrath, Caer Veylan, Kithring or Embercrown cast owner. Arbitrary name mentions, duplicate sections, unsupported paths and metadata-only stubs fail. A private grouped profile is never a disclosed profile and does not enter the public scene lookup. Contact evidence remains mandatory for every profiled ID.
+
+
 Record identity (background, age, appearance, voice and mannerisms), psychology (beliefs, desires, fears, flaws and prejudices), immediate goal, long-term ambition, finite resources and influence, named ties and obligations, directional attitudes toward V, actual knowledge, suspicions and errors, and what the person can concede or refuses. Include last evidenced location, activity and interactions, how a decision changed them, and their next feasible action if V stays away. Use an explicit unknown where a missing age, belief or relationship matters. Distinguish testimony, observed fact, inference, private fixed truth and conditional design. Put undisclosed secrets, intentions and future hooks in the private owner with a discovery route. Earlier appearance descriptions and approved likenesses keep their existing source.
 
 ## Elapsed-time procedure

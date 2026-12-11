@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "template_id": "city-gorvath-v1",
+  "status": "draft_dependency_review",
+  "root": {
+    "path": "content/adventure-templates/city-v1/gorvath.md",
+    "blob": "cbbcc4e6682f60a7a4bfc06472fe28e450ce4da9"
+  },
+  "shared_dependencies": [
+    {
+      "path": "content/adventure-templates/city-v1/packets/gorvath/city-life.md",
+      "blob": "5ef41fe4729ee5b9127e38e6ea0a4128274f3751"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "blob": "5440bd5f6326e30f16c1b85dbf042188868aad12"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/gorvath/independent.md",
+      "blob": "e7a592febdd6c79c2351a5651b007a0b2ac03fe2"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/gorvath/second-arc.md",
+      "blob": "26c253303c33f6e31f7c413f7303bb1436165e12"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/gorvath/third-arc.md",
+      "blob": "195a552cd938cfec24bed5fb273ed2100f298580"
+    }
+  ],
+  "unresolved_operational_links": [],
+  "review_required": [
+    "external world, actor and atlas dependencies",
+    "semantic readiness and eligibility",
+    "independent campaign adoption"
+  ],
+  "note": "Pinned root and five converted support documents only. Historical provenance is not operational authority. This draft manifest is not a complete dependency closure or adoption approval."
+}

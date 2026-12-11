@@ -47,17 +47,103 @@ def evidence(path, private):
     return ref
 
 
+# Explicitly supported private editorial profile schemas. Public disclosure remains
+# the original single-file, exact-focus contract. Grouped locators never enter it.
+GROUPED = {
+    "prep/dm-only/npcs/dunrath-cast.md": ("dunrath-", "heading"),
+    "prep/dm-only/city-adventures/support/caer-veylan.md": ("caer-veylan-", "bullet"),
+    "prep/dm-only/city-adventures/kithring/city-life.md": ("kithring-", "table-name"),
+    "prep/dm-only/city-adventures/embercrown/city-life.md": ("embercrown-", "table-id"),
+}
+
+
+def profile_focus(row, folder, content=None):
+    """Resolve exactly one substantive profile, not arbitrary mentions of a name."""
+    actor, path = row["npc_id"], row["profile"]
+    expected = str((PUBLIC / "profiles" if folder == PUBLIC else PRIVATE) / (actor + ".md"))
+    grouped = GROUPED.get(path) if folder == PRIVATE else None
+    require(path == expected or (grouped and actor.startswith(grouped[0])),
+            f"Invalid profile path: {actor}")
+    if content is None:
+        content = read(evidence(path, folder == PRIVATE))
+
+    def one(matches):
+        matches = [m.strip() for m in matches if m.strip()]
+        require(len(matches) == 1, f"Missing or ambiguous profile focus: {actor}")
+        return matches[0]
+
+    if grouped:
+        prefix, kind = grouped
+        key = re.escape(actor)
+        if kind == "heading":
+            matches = re.findall(r"^## " + key + r" — [^\n]+\n\n([^\n]+)", content, re.M)
+        elif kind == "bullet":
+            matches = re.findall(r"^- \*\*" + key + r" · [^\n]+?\*\* (.+)$", content, re.M)
+        else:
+            # Table rows have explicit local labels and two characterization cells.
+            # Kithring has short KITH-* identifiers; exact registered names disambiguate.
+            name = re.escape(row["name"])
+            label = (r"KITH-[A-Z0-9-]+ / " + name + r" — [^|\n]+"
+                     if kind == "table-name" else re.escape(actor[len(prefix):]) + r" / " + name)
+            matches = [a.strip() + " " + b.strip() for a, b in re.findall(
+                r"^\| " + label + r" \| ([^|\n]+) \| ([^|\n]+) \|$", content, re.M)
+                if a.strip() and b.strip()]
+        return one(matches)
+
+    focus = re.findall(r"^\*\*Focus\.\*\* (.+)$", content, re.M)
+    if focus or folder == PUBLIC:
+        return one(focus)
+    # Alternatives belong only to named, private profiles. A valid filename by
+    # itself is not evidence that a focus exists or that the profile is usable.
+    title = re.escape(row["name"])
+    has_title = bool(re.search(r"^# " + title + r"(?:\s+—[^\n]+)?$", content, re.M))
+    if has_title:
+        focus = re.findall(r"^\*\*Focus and ambition\.\*\* (.+)$", content, re.M)
+        if focus:
+            return one(focus)
+    key = re.escape(actor)
+    stable = bool(re.search(r"^(?:\*\*Stable ID:\*\* " + key + r" \||Stable ID: " +
+                            r"\x60" + key + r"\x60 ·|\*\*Private recurring identity " +
+                            key + r" ·)", content, re.M))
+    require(stable, f"Missing profile focus or exact stable ID: {actor}")
+    focus = re.findall(r"^\*\*Voice, objective and knowledge:\*\* (.+)$", content, re.M)
+    if not focus:
+        focus = re.findall(r"^- \*\*Want and motive:\*\* (.+)$", content, re.M)
+    if focus:
+        return one(focus)
+    # Thalanor and Caereth use a source-pinned actor paragraph following the
+    # state declaration (or the Stable ID introduction). Do not accept a
+    # metadata-only stub or a different actor's paragraph.
+    paragraphs = [x.strip() for x in re.split(r"\n\s*\n", content) if x.strip()]
+    if actor.startswith("thalanor-"):
+        indexes = [i for i, x in enumerate(paragraphs) if x.startswith("**State:**")]
+    elif actor.startswith("caereth-"):
+        indexes = [i for i, x in enumerate(paragraphs) if x.startswith("Stable ID:")]
+    else:
+        indexes = []
+    require(len(indexes) == 1 and indexes[0] + 1 < len(paragraphs),
+            f"Missing profile focus: {actor}")
+    body = paragraphs[indexes[0] + 1]
+    require(len(body) >= 50 and not body.startswith(("#", "**Owning details", "**Sources")),
+            f"Missing substantive actor profile: {actor}")
+    if body.startswith("**"):
+        require(body.startswith("**" + actor.upper() + " —"),
+                f"Wrong actor in profile: {actor}")
+    return body.splitlines()[0]
+
+
 def validate_contacts(actors, contacts):
     seen = set()
     for row in contacts:
         actor = row["npc_id"]
         unique(seen, actor, "contact record")
-        require(actor in actors and actors[actor]["profile"], f"Contact requires a profiled actor: {actor}")
+        require(actor in actors and (actors[actor]["profile"] or actors[actor].get("tier") == "C"),
+                f"Contact requires a registered profiled or Tier C actor: {actor}")
         require(row["v_contact"] in {"met", "indirect_only", "unmet", "uncertain"}, f"Invalid contact state: {actor}")
         require(row["evidence"].strip(), f"Missing contact evidence: {actor}")
         evidence(row["source"], True)
     expected = {actor for actor, row in actors.items() if row["profile"]}
-    require(seen == expected, f"Missing contact records: {sorted(expected - seen)}")
+    require(expected <= seen, f"Missing contact records: {sorted(expected - seen)}")
 
 
 def validate():
@@ -71,9 +157,7 @@ def validate():
             evidence(row["evidence_path"], folder == PRIVATE)
             require(bool(row["lookup"]), f"Missing evidence locator: {actor}")
             if row["tier"] != "C" or row["profile"]:
-                expected = (PUBLIC / "profiles" if folder == PUBLIC else PRIVATE) / (actor + ".md")
-                require(row["profile"] == str(expected), f"Invalid profile path: {actor}")
-                require("**Focus.** " in read(expected), f"Missing profile focus: {actor}")
+                profile_focus(row, folder)
             actors[actor] = row
             if folder == PUBLIC:
                 shared.add(actor)
@@ -131,7 +215,7 @@ def render(cache, actors):
             row = actors[actor]
             path = row["profile"]
             content = read(path)
-            summary = next(line.removeprefix("**Focus.** ") for line in content.splitlines() if line.startswith("**Focus.** "))
+            summary = profile_focus(row, PUBLIC, content)
             pin = hashlib.sha256(content.encode("utf-8")).hexdigest()[:12]
             lines.append(f'- [{row["name"]}](../{path}) · {summary} Profile `{pin}`.')
         if not focus[group]:

@@ -1,7 +1,7 @@
 import json
 import unittest
 
-from automation.build_npc_active import CACHE, FOCUS, PRIVATE, ROOT, read, render, rows, validate, validate_contacts
+from automation.build_npc_active import CACHE, FOCUS, PRIVATE, ROOT, read, render, rows, validate, validate_contacts, profile_focus, PUBLIC
 
 
 class RecurringNPCPacketTests(unittest.TestCase):
@@ -39,6 +39,10 @@ class RecurringNPCPacketTests(unittest.TestCase):
                 self.assertIn("../" + row["profile"], packet)
                 self.assertNotIn("prep/dm-only", packet)
 
+    def test_registered_tier_c_may_retain_explicit_contact_evidence(self):
+        actor = {"profile": "", "tier": "C"}
+        validate_contacts({"minor": actor}, [{"npc_id": "minor", "v_contact": "unmet", "evidence": "Unintroduced fixture", "source": "README.md"}])
+
     def test_profile_without_contact_history_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "Missing contact records"):
             validate_contacts({"unseen": {"profile": "example.md"}}, [])
@@ -57,3 +61,34 @@ class RecurringNPCPacketTests(unittest.TestCase):
         focus["present"] = focus["reachable"] = [next(k for k, v in self.actors.items() if v["profile"])]
         with self.assertRaisesRegex(ValueError, "duplicate focused NPC"):
             render(self.scene(focus), self.actors)
+
+class ProfileLocatorTests(unittest.TestCase):
+    def test_grouped_private_section_requires_exact_unique_actor(self):
+        row = {"npc_id": "dunrath-fixture", "name": "Fixture",
+               "profile": "prep/dm-only/npcs/dunrath-cast.md"}
+        good = "## dunrath-fixture — Fixture (B)\n\nWants safe work and may decline unsafe offers.\n"
+        self.assertIn("safe work", profile_focus(row, PRIVATE, good))
+        with self.assertRaises(ValueError):
+            profile_focus(row, PRIVATE, good + "\n" + good)
+        with self.assertRaises(ValueError):
+            profile_focus(row, PRIVATE, good.replace("dunrath-fixture", "dunrath-other"))
+        with self.assertRaises(ValueError):
+            profile_focus(row, PUBLIC, good)
+
+    def test_private_table_requires_name_not_a_mention(self):
+        row = {"npc_id": "kithring-fixture", "name": "Fixture",
+               "profile": "prep/dm-only/city-adventures/kithring/city-life.md"}
+        good = "| KITH-FIXTURE / Fixture — guide | Wants safe routes. | Own ropes and a willing crew. |"
+        self.assertIn("Own ropes", profile_focus(row, PRIVATE, good))
+        with self.assertRaises(ValueError):
+            profile_focus(row, PRIVATE, "| KITH-OTHER / Other — guide | Mentions Fixture. | Own ropes. |")
+
+    def test_private_focus_variants_cannot_relax_public_schema(self):
+        row = {"npc_id": "fixture", "name": "Fixture", "profile": "prep/dm-only/npcs/fixture.md"}
+        body = "# Fixture\n\n**Focus and ambition.** Wants safe work and independent choices."
+        self.assertIn("safe work", profile_focus(row, PRIVATE, body))
+        with self.assertRaises(ValueError):
+            profile_focus({**row, "profile": "data/npcs/profiles/fixture.md"}, PUBLIC, body)
+        with self.assertRaises(ValueError):
+            profile_focus(row, PRIVATE, body.replace("# Fixture", "# Wrong person"))
+
