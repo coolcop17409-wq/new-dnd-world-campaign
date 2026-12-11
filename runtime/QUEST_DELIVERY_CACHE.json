@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "payload": {
-    "source_commit": "7116b38e407aee8c5a757f9c306abae2dc7b2024",
+    "source_commit": "a45ce4d8bd8f5e0db058f9bf5c6e958ab709feeb",
     "pins": {
       "automation/quest_delivery.py": "a89248036def2b87842f266d0ac7ef3a03a7c215",
       "automation/recovery_format.py": "5797e4d5c8c7d8eb6768794518ecbf5adcaa40f9",
@@ -10,7 +10,7 @@
       "prep/dm-only/quest-delivery/baseline.json": "714e2c05c20e91750cda746f329f4a2189d7aa75",
       "prep/dm-only/quest-delivery/connections.csv": "d9536996203e32773496494d454a599e46eb09eb",
       "prep/dm-only/quest-delivery/hooks.csv": "dad47227d8e05407b80d3f7d5e15b8a572c748ec",
-      "prep/dm-only/quest-delivery/news-channels.csv": "635bf365a2344635bd11f7c6526c318de6142c9b",
+      "prep/dm-only/quest-delivery/news-channels.csv": "9bba48c8f831af95e138d54777e6833729d51374",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json": "dff3da2d028f28c6b2eea4e2449631a42985d82c",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json": "438c94f506149b961ac5a336a9d37f0a84f16dc5",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D435-436-FARMERS-SAFE-CHAPLAINS-ONWARD-QUIET-CAMP-001.json": "25de5fea5ee45dcde7584bc8b69ab81029f2e238",
@@ -1004,5 +1004,5 @@
       "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
     ]
   },
-  "digest": "f652057b947486917e1b4d446b66f94795865631cd1ed0558a7f6c625fc2d1ab"
+  "digest": "1f3fb63921a9f6bd12fdef2564edde6ca7a69467d7eb27eb9db423ca99a706a5"
 }
