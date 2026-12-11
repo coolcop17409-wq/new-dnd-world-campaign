@@ -1,5 +1,7 @@
 # When the Anvil Gates Fall
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **AR-C01 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library and ownership contract](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design, no assumed party, clock, current discoveries or outcome; select and bind actual initial conditions per instance before cue. No compulsory chapters; prior success within that same instance remains won.
 
 **Conqueror / Malevolent.** An empire's pressure becomes a war only if the selected starting situation or real independent decision establishes it. Living Gruumsh rules above a mortal emperor; emperor wants to hold what generals conquer. Existing localized skirmishes may expand, stall or end. Kheldorn, Talveren and Aundar are independent states; Oathmark has its separate eastern approach. No single global army or automatic simultaneous conflict.

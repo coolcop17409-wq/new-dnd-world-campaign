@@ -1,0 +1,114 @@
+{
+  "schema_version": 2,
+  "template_id": "city-ilarath-v1",
+  "version": "1.1.0",
+  "status": "draft_dependency_review",
+  "root": {
+    "path": "content/adventure-templates/city-v1/ilarath.md",
+    "blob": "a5df06b4e3e48c923faf706a94769896e283633d"
+  },
+  "shared_dependencies": [
+    {
+      "path": "content/adventure-templates/city-v1/packets/ilarath/city.md",
+      "blob": "5b1ddc2e7b7cd501c16e245bb2a23579acd64617",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/ilarath/expeditions.md",
+      "blob": "779a13743f4061f702227608f16173eb2d324a1c",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/ilarath/open-stair.md",
+      "blob": "a3b4be7ff9f4eab801dbdffc37dad0b6187a1945",
+      "role": "support"
+    }
+  ],
+  "package_dependencies": [],
+  "reference_reviews": [
+    {
+      "from": "content/adventure-templates/city-v1/ilarath.md",
+      "target": "../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/ilarath/city.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/ilarath/city.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/ilarath-city.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/ilarath/expeditions.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/ilarath/expeditions.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/ilarath-expeditions.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/ilarath/open-stair.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/ilarath/open-stair.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/ilarath-open-stair.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    }
+  ],
+  "unresolved_operational_links": [
+    {
+      "from": "content/adventure-templates/city-v1/ilarath.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/items.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/ilarath.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/spells/spells-phb.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/ilarath.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orath-regional-arcs.md#or-il-ia--ilarath-capital",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/ilarath/city.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orath-regional-arcs.md#or-il-ia--ilarath-capital",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/ilarath/expeditions.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/ilarath/expeditions.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/README.md#preparing-an-encounter-for-the-attending-party",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    }
+  ],
+  "review_required": [
+    "Review semantic independence, non-link references, initial actors/factions, geography, rules, and funding.",
+    "Create and review explicit initial definitions and campaign eligibility before adoption.",
+    "Apply QDF and scoped readiness gates; source integrity is not an adventure quality score."
+  ],
+  "review": {
+    "status": "pending",
+    "basis": "Read-only link inventory and exact source pins; no readiness or campaign adoption approved."
+  },
+  "note": "Recursive local document inventory only. Remaining references are explicit holds. Selection does not introduce, accept, resolve or advance any adventure."
+}

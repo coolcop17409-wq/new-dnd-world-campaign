@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "template_id": "regional-or-vy-w-b-v1",
+  "version": "1.1.0",
+  "status": "draft_dependency_review",
+  "root": {
+    "path": "content/adventure-templates/regional-v1/or-vy-w.md",
+    "blob": "f86f0c96d413206bdf8cf44da61265b6681c3604"
+  },
+  "shared_dependencies": [
+    {
+      "path": "content/adventure-templates/regional-v1/execution.md",
+      "blob": "341f17251c17b99a39f5df0709c7d1640e4c4405",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/regional-v1/kestrel.md",
+      "blob": "c06590e8fe8f24c6efac9701c6d4719fbc094c0a",
+      "role": "support"
+    }
+  ],
+  "package_dependencies": [],
+  "reference_reviews": [
+    {
+      "from": "content/adventure-templates/regional-v1/kestrel.md",
+      "target": "../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/kestrel.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/kestrel.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-vgm.json",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/kestrel.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/3eb2b0eb8bfd65e85879dab62542437ccdcceb9c/content/adventure-templates/continental-v1/kestrel.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/kestrel.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/3eb2b0eb8bfd65e85879dab62542437ccdcceb9c/content/adventure-templates/continental-v1/mechanics.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/kestrel.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/a52b2ed7955faa9eaf7a1a46dc656d755403fb99/prep/dm-only/veyr-western-program-field-operations-dm-only.md#kestrel-execution-packet--ooc-d278-orath-prep-now-001",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/or-vy-w.md",
+      "target": "../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    }
+  ],
+  "unresolved_operational_links": [
+    {
+      "from": "content/adventure-templates/regional-v1/execution.md",
+      "target": "../../../prep/dm-only/bestiary-index/README.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/execution.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orath-regional-arcs.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/kestrel.md",
+      "target": "../../../prep/dm-only/veyr-western-program-field-operations-dm-only.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/or-vy-w.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orath-regional-arcs.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    }
+  ],
+  "review_required": [
+    "Review semantic independence, non-link references, initial actors/factions, geography, rules, and funding.",
+    "Create and review explicit initial definitions and campaign eligibility before adoption.",
+    "Apply QDF and scoped readiness gates; source integrity is not an adventure quality score."
+  ],
+  "review": {
+    "status": "pending",
+    "basis": "Read-only link inventory and exact source pins; no readiness or campaign adoption approved."
+  },
+  "note": "Recursive local document inventory only. Remaining references are explicit holds. Selection does not introduce, accept, resolve or advance any adventure."
+}

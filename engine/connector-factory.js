@@ -765,20 +765,95 @@
     return {elements,raw:packed,covered_revision:cut,compacted_revision:end};
   }
   return {partitionInventory,partitionPlan,verifyPartitions,historyDigest,pack,hydrate,compactPlan};
-})(R,S), X=(function createInterfaces(A,F){
+})(R,S), G=(function createGeography(){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},txt=x=>typeof x==="string"&&x.trim().length>0;
+  const norm=x=>x.trim().toLowerCase().replace(/\s+/g,"-");
+  const safe=p=>txt(p)&&!p.startsWith("/")&&!p.includes("\\")&&!p.split("/").some(x=>x===".."||x===".");
+  function compile(doc,tree){
+    req(doc&&doc.schema_version===1&&Array.isArray(doc.nodes)&&doc.nodes.length,"Invalid geographic hierarchy");
+    const nodes=new Map(),aliases=new Map(),ancestors=new Map();
+    function pin(source){
+      req(source&&safe(source.path)&&/^[a-f0-9]{40}$/.test(source.blob||"")&&txt(source.anchor),"Geography requires exact source evidence");
+      if(tree)req(tree[source.path]===source.blob,"Geography source pin changed: "+source.path);
+    }
+    function alias(name,id){const key=norm(name),set=aliases.get(key)||new Set();set.add(id);aliases.set(key,set)}
+    for(const n of doc.nodes){
+      req(n&&txt(n.id)&&txt(n.name)&&txt(n.kind)&&!nodes.has(n.id)&&Array.isArray(n.parent_ids)&&Array.isArray(n.aliases),"Invalid or duplicate geographic identity");
+      req(n.parent_ids.every(txt)&&new Set(n.parent_ids).size===n.parent_ids.length&&n.aliases.every(txt),"Invalid geographic parents or aliases");
+      pin(n.source);
+      if(n.identity_source)pin(n.identity_source);
+      if(n.city_map)pin(n.city_map);
+      if(n.parent_sources)for(const source of Object.values(n.parent_sources))pin(source);
+      nodes.set(n.id,n);alias(n.name,n.id);for(const name of n.aliases)alias(name,n.id);
+    }
+    for(const n of nodes.values())for(const id of n.parent_ids)req(nodes.has(id)&&id!==n.id,"Unknown or self geographic parent: "+n.id);
+    function visit(id,active=new Set()){
+      req(!active.has(id),"Geographic containment cycle: "+id);
+      if(ancestors.has(id))return ancestors.get(id);
+      const next=new Set(active);next.add(id);const found=new Set();
+      for(const parent of nodes.get(id).parent_ids){found.add(parent);for(const p of visit(parent,next))found.add(p)}
+      ancestors.set(id,found);return found;
+    }
+    for(const id of nodes.keys())visit(id);
+    function resolve(value){
+      req(txt(value),"Geographic scope requires nonempty names or IDs");
+      if(nodes.has(value))return {id:value,key:norm(value),known:true};
+      const key=norm(value),hits=aliases.get(key);
+      req(!hits||hits.size===1,"Ambiguous geographic alias; use a stable ID: "+value);
+      return hits?{id:[...hits][0],key,known:true}:{id:null,key,known:false};
+    }
+    function relation(query,location){
+      const q=typeof query==="string"?resolve(query):query,l=typeof location==="string"?resolve(location):location;
+      if(q.known&&l.known){
+        if(q.id===l.id)return "same_location";
+        if(ancestors.get(l.id).has(q.id))return "within_requested_area";
+        if(ancestors.get(q.id).has(l.id))return "containing_area";
+        return null;
+      }
+      return !q.known&&!l.known&&q.key===l.key?"exact_unmapped_tag":null;
+    }
+    function select(rows,regions,{emptyMatchesAll=false}={}){
+      req(Array.isArray(rows)&&Array.isArray(regions),"Explicit geographic rows and scope required");
+      const queries=regions.map(input=>({input,resolved:resolve(input)})),matches=[],selected=[];
+      for(const row of rows){
+        const locations=Array.isArray(row.location_ids)?row.location_ids:typeof row.regions==="string"?row.regions.trim().split(/\s+/).filter(Boolean):[];
+        const reasons=[];
+        if(!queries.length&&emptyMatchesAll){selected.push(row);matches.push({id:row.id,matches:[],scope:"unfiltered_inventory"});continue}
+        for(const location of locations){const resolved=resolve(location);for(const q of queries){const why=relation(q.resolved,resolved);if(why)reasons.push({query:q.input,requested_id:q.resolved.id,location,location_id:resolved.id,relation:why})}}
+        if(reasons.length){selected.push(row);matches.push({id:row.id,matches:reasons})}
+      }
+      return {rows:selected,matches};
+    }
+    return {resolve,relation,select,node_count:nodes.size};
+  }
+  return {compile};
+})(), X=(function createInterfaces(A,F,G){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},txt=x=>typeof x==="string"&&x.trim().length>0;
   const types=["faction","event","information","portfolio"];
-  function describe(profile){return {schema_version:1,campaign_id:profile.campaign_id,shared:{world:profile.shared_world_root,content:profile.shared_content_root},timeline:{root:profile.timeline_root,live:profile.live_root,recovery:profile.recovery_root},catalogues:{faction:profile.faction_catalog,event:profile.world_event_catalog,information:profile.information_network,portfolio:profile.portfolio_catalog},semantics:"Conditional design/read-only source discovery; only accepted original plus current state may advance this timeline"}}
-  function rows(kind,source,scope={}){
-    req(types.includes(kind)&&typeof source==="string","Unknown interface or source");
+  const eligibilityChecks=["current scenario and actor state","actual knowledge and willingness","travel and physical access","readiness, prerequisites and fictional time"];
+  function describe(profile){return {schema_version:1,campaign_id:profile.campaign_id,shared:{world:profile.shared_world_root,content:profile.shared_content_root,geography:profile.geography_catalog||null},timeline:{root:profile.timeline_root,live:profile.live_root,recovery:profile.recovery_root},catalogues:{faction:profile.faction_catalog,event:profile.world_event_catalog,information:profile.information_network,portfolio:profile.portfolio_catalog},semantics:"Conditional design/read-only source discovery; geographic relevance is not accessibility, knowledge, readiness, introduction or actual news. Only accepted original plus current state may advance this timeline"}}
+  function geography(source,tree){req(G,"Geographic resolver unavailable");return G.compile(JSON.parse(source),tree)}
+  function regional(rows,regions=[],resolver=null,emptyMatchesAll=false){
+    req(Array.isArray(regions)&&regions.every(txt),"Explicit names or stable geographic IDs required");
+    if(resolver)return resolver.select(rows,regions,{emptyMatchesAll});
+    return {rows:rows.filter(r=>!regions.length&&emptyMatchesAll||r.regions?.split(/\s+/).some(x=>regions.includes(x))),matches:[]};
+  }
+  function select(kind,source,scope={},resolver=null){
+    req(types.includes(kind)&&typeof source==="string"&&scope&&typeof scope==="object","Unknown interface or source");
     const all=A.csv(source),ids=new Set();
     for(const row of all){req(txt(row.id)&&!ids.has(row.id)&&txt(row.source),"Catalogue row lacks stable source or identity");ids.add(row.id)}
-    if(kind==="information")return F.select(all,scope);
-    return all.filter(r=>!scope.regions?.length||r.regions?.split(/\s+/).some(x=>scope.regions.includes(x)));
+    const result=regional(all,scope.regions||[],resolver,kind!=="information");
+    if(kind==="information"){
+      req(Array.isArray(scope.modes||[]),"Explicit information modes required");
+      if(scope.modes?.length){result.rows=result.rows.filter(r=>scope.modes.includes(r.mode));const kept=new Set(result.rows.map(r=>r.id));result.matches=result.matches.filter(m=>kept.has(m.id))}
+    }
+    return result;
   }
-  return {types,describe,rows};
-})(A,F), M=(function createMechanics(rules){
+  function rows(kind,source,scope={},resolver=null){return select(kind,source,scope,resolver).rows}
+  return {types,describe,rows,select,regional,geography,eligibilityChecks};
+})(A,F,G), M=(function createMechanics(rules){
   "use strict";
   const fail=m=>{throw Error(m)},req=(x,m)=>{if(!x)fail(m)};
   const int=x=>Number.isSafeInteger(x),nn=x=>int(x)&&x>=0,positive=x=>int(x)&&x>0;
@@ -1095,7 +1170,197 @@
     return {schema_version:1,campaign_id:profile.campaign_id,revision:head.revision,clock:{day:s.clock.day,minute:s.clock.minute},location:s.scene.location,party,atlas:[...places.values()].sort((a,b)=>a.name.localeCompare(b.name)),quests,inventory,estates,journal,coverage:"Allowlisted current party and explicit player-known facts only. Legacy quest, inventory, estate and journal details not automatically imported. No raw private data or access token."};
   }
   return {project};
-})(R), U=(function createInstances(R,K,H){
+})(R), J=(function createAdventurePackages(R){
+  "use strict";
+  const req=(x,m)=>{if(!x)throw Error(m)},obj=x=>x&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0;
+  const id=x=>typeof x==="string"&&/^[a-zA-Z0-9][a-zA-Z0-9._:-]{0,159}$/.test(x)&&!["constructor","prototype","__proto__"].includes(x);
+  const hex=x=>typeof x==="string"&&/^[a-f0-9]{40}$/.test(x),clone=R.clone;
+  const roles=["support","world","rules","geography","actors","factions"];
+  const fields={
+    actors:["id","name","description","motive","means","world_actor_id"],
+    factions:["id","name","description","objective"],
+    sites:["id","name","geography_id","description"],
+    arcs:["id","title","scale","description","geography_ids","actor_ids"],
+    hooks:["id","arc_id","actor_id","geography_id","trigger","opening"],
+    schemes:["id","actor_id","objective","means_and_dependencies","in_game_trigger","possible_consequences","wake_on"],
+    relationships:["id","from_actor","to_actor","disposition","knowledge","basis"]
+  };
+  function sharedPath(path){
+    req(txt(path)&&!path.includes("\\")&&!path.startsWith("/")&&!path.split("/").some(x=>x===".."||x==="."||!x)&&/^(content|world|rulesets)\//.test(path),"Unsafe or campaign-owned shared dependency: "+path);
+    return path;
+  }
+  function pin(row){req(obj(row)&&hex(row.blob),"Exact shared source pin required");sharedPath(row.path);return {path:row.path,blob:row.blob}}
+  function unique(rows,key,label){
+    req(Array.isArray(rows),"Missing "+label);const result=new Set();
+    for(const row of rows){req(obj(row)&&id(row[key])&&!result.has(row[key]),"Duplicate or invalid "+label+": "+row?.[key]);result.add(row[key])}
+    return result;
+  }
+  function noExtra(row,allowed,label){req(obj(row)&&Object.keys(row).every(k=>allowed.includes(k)),"Unsupported or historical field in "+label)}
+  function localTarget(from,target){
+    if(target.startsWith("#"))return from;
+    if(/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(target)||target.startsWith("//"))return null;
+    const clean=decodeURIComponent(target.split(/[?#]/)[0]);
+    req(clean&&!clean.startsWith("/")&&!clean.includes("\\"),"Unsafe shared link: "+target);
+    const parts=from.split("/").slice(0,-1);
+    for(const part of clean.split("/")){if(!part||part===".")continue;if(part===".."){req(parts.length,"Link leaves repository: "+target);parts.pop()}else parts.push(part)}
+    return parts.join("/");
+  }
+  function references(raw){
+    const found=[],definitions=new Map(),label=x=>x.trim().replace(/\s+/g," ").toLowerCase();
+    const inline=/\[[^\]\n]*\]\(\s*(?:<([^>\n]+)>|([^\s)]+))(?:\s+["'][^\n]*?["'])?\s*\)/g;
+    for(const m of raw.matchAll(inline))found.push(m[1]||m[2]);
+    // Unsupported complex inline destinations must hold readiness, not disappear.
+    req(!/\]\s*\(/.test(raw.replace(inline,"")),"Unsupported inline Markdown link; make its dependency explicit");
+    for(const m of raw.matchAll(/^ {0,3}\[([^\]\n]+)\]:\s*(?:<([^>\n]+)>|(\S+))/gm)){
+      const key=label(m[1]),target=m[2]||m[3];req(!definitions.has(key)||definitions.get(key)===target,"Conflicting Markdown reference definition");definitions.set(key,target);found.push(target);
+    }
+    for(const m of raw.matchAll(/\[([^\]\n]+)\]\s*\[([^\]\n]*)\]/g))req(definitions.has(label(m[2]||m[1])),"Unresolved Markdown reference link");
+    for(const m of raw.matchAll(/<([a-zA-Z][a-zA-Z0-9+.-]*:[^<>\s]+)>/g))found.push(m[1]);
+    for(const m of raw.matchAll(/<(?:a|img|iframe|source|link)\b[^>]*\b(?:href|src)=["']([^"']+)["'][^>]*>/gi))found.push(m[1]);
+    return [...new Set(found)];
+  }
+  function hasAnchor(raw,target){
+    if(!target.includes("#")||!target.split("#")[1])return true;
+    const wanted=decodeURIComponent(target.split("#").slice(1).join("#")),seen=new Map(),anchors=new Set();
+    for(const line of raw.split(/\r?\n/)){
+      const heading=/^ {0,3}#{1,6}\s+(.+?)(?:\s+#+\s*)?$/.exec(line);
+      if(heading){const base=heading[1].trim().toLowerCase().replace(/[^\p{L}\p{N}_\- ]/gu,"").replace(/ /g,"-"),n=seen.get(base)||0;seen.set(base,n+1);anchors.add(base+(n?"-"+n:""))}
+      for(const match of line.matchAll(/<(?:a|span)\s+[^>]*(?:id|name)=["']([^"']+)["']/gi))anchors.add(match[1]);
+    }
+    return anchors.has(wanted);
+  }
+  function validateDefinition(doc,template,baseline){
+    req(obj(doc)&&doc.schema_version===1&&doc.template_id===template,"Wrong initial definition identity");
+    noExtra(doc,["schema_version","template_id",...Object.keys(fields)],"initial definition");
+    const known=new Set(baseline.geography.map(x=>x.id));
+    for(const [kind,allowed] of Object.entries(fields)){
+      unique(doc[kind],"id",kind);
+      for(const row of doc[kind]){
+        noExtra(row,allowed,kind);
+        for(const key of allowed.filter(k=>!["world_actor_id","geography_ids","actor_ids","wake_on"].includes(k)))req(txt(row[key]),"Missing initial "+kind+" "+key);
+        if(kind==="actors"){
+          if(row.world_actor_id!==undefined)req(row.world_actor_id===row.id&&baseline.actors.some(x=>x.id===row.world_actor_id),"Shared actor must retain its canonical identity");
+          else req(!baseline.actors.some(x=>x.id===row.id),"Canonical shared actor requires explicit world_actor_id");
+        }
+        if(kind==="sites"||kind==="hooks")req(known.has(row.geography_id),"Unknown initial geography: "+row.geography_id);
+        if(kind==="arcs"){
+          req(["local","major"].includes(row.scale),"Unsupported initial arc scale");
+          req(Array.isArray(row.geography_ids)&&row.geography_ids.length&&new Set(row.geography_ids).size===row.geography_ids.length&&row.geography_ids.every(x=>known.has(x)),"Unknown or duplicate arc geography");
+          req(Array.isArray(row.actor_ids)&&new Set(row.actor_ids).size===row.actor_ids.length&&row.actor_ids.every(id),"Explicit initial arc actors required");
+        }
+        if(kind==="schemes")req(Array.isArray(row.wake_on)&&row.wake_on.length&&new Set(row.wake_on).size===row.wake_on.length&&row.wake_on.every(x=>typeof x==="string"&&/^[a-z0-9-]+$/.test(x)),"Explicit initial scheme signals required");
+      }
+    }
+    return doc;
+  }
+  function prepare(spec,{read,tree,hashBlob,hash,baseCommit,repository}){
+    req(obj(spec)&&/^[a-z][a-z0-9-]{1,47}$/.test(spec.campaign_id||"")&&!["valenthia","constructor","prototype"].includes(spec.campaign_id)&&["fixture","staged"].includes(spec.mode),"Isolated staged/fixture campaign required");
+    req(obj(spec.player)&&id(spec.player.id),"Explicit protagonist identity required");
+    req(hex(baseCommit)&&txt(repository)&&!Object.keys(tree).some(p=>p==="campaigns/"+spec.campaign_id||p.startsWith("campaigns/"+spec.campaign_id+"/")),"Preparation cannot overwrite an existing campaign");
+    const request=spec.preparation_request;
+    req(obj(request)&&request.schema_version===1&&obj(request.era)&&id(request.era.id)&&txt(request.era.basis),"Explicit era and preparation request required");
+    req(obj(request.approval)&&txt(request.approval.basis)&&request.approval.scope==="staged_preparation"&&["owner","synthetic_fixture"].includes(request.approval.kind),"Explicit staged preparation approval required");
+    req(request.approval.kind==="owner"||spec.mode==="fixture","Synthetic approval cannot initialize a real staged campaign");
+    const sources=new Map(),raws=new Map();
+    const exact=row=>{
+      const p=pin(row),previous=sources.get(p.path);req(!previous||previous.blob===p.blob,"Conflicting shared source versions: "+p.path);
+      req(tree[p.path]===p.blob,"Missing or stale selected source: "+p.path);
+      if(!raws.has(p.path)){const raw=read(p.path);req(typeof raw==="string"&&hashBlob(raw)===p.blob,"Changed selected source bytes: "+p.path);raws.set(p.path,raw)}
+      sources.set(p.path,p);return raws.get(p.path);
+    };
+    const baselinePin=pin(request.baseline),baseline=JSON.parse(exact(baselinePin));
+    req(baseline.id===spec.setting_baseline&&baselinePin.path===(spec.baseline_path||"world/baselines/"+spec.setting_baseline+".json"),"Preparation baseline differs from selected setting");
+    for(const k of ["geography","actors","factions"])unique(baseline[k],"id","baseline "+k);
+    req(Array.isArray(request.geography_ids)&&request.geography_ids.length&&new Set(request.geography_ids).size===request.geography_ids.length&&request.geography_ids.every(g=>baseline.geography.some(x=>x.id===g)),"Explicit allowed starting geography required");
+    const startingSite=baseline.geography.find(x=>x.id===request.starting_location_id);
+    req(startingSite&&request.geography_ids.includes(startingSite.id)&&[startingSite.id,startingSite.name].includes(spec.scene?.location),"Starting location must match an explicitly approved geography identity");
+    // V1 geography predates the kind field. Resolve its unchanged stable IDs
+    // through an exact current hierarchy pin, never guess a type from a name.
+    const hierarchyPath="world/geography/hierarchy-v1.json";
+    const hierarchyPin=baseline.geography_catalog||(!startingSite.kind&&tree[hierarchyPath]?{path:hierarchyPath,blob:tree[hierarchyPath]}:null);
+    const hierarchy=hierarchyPin?JSON.parse(exact(hierarchyPin)):null;
+    let startingKind=startingSite.kind;
+    if(hierarchy){
+      req(Array.isArray(hierarchy.nodes),"Invalid pinned geography hierarchy");
+      const matches=hierarchy.nodes.filter(n=>n.id===startingSite.id||(n.aliases||[]).includes(startingSite.id));
+      req(matches.length===1&&(!startingKind||startingKind===matches[0].kind),"Starting location kind differs from pinned geography");startingKind=matches[0].kind;
+    }
+    req(["city","district","site","place"].includes(startingKind),"Starting location must be a specific city, district, site or place");
+    const indexPin={path:"content/adventure-templates/index.json",blob:tree["content/adventure-templates/index.json"]},catalogue=JSON.parse(exact(indexPin));
+    unique(catalogue.templates,"id","template catalogue");const byId=new Map(catalogue.templates.map(x=>[x.id,x]));
+    unique(request.packages,"template_id","selected package");unique(spec.starting_adventures,"id","starting adventure");
+    req(R.equal([...request.packages.map(x=>x.template_id)].sort(),[...spec.starting_adventures.map(x=>x.id)].sort()),"Selected packages differ from starting opportunities");
+    const packages=new Map(),visiting=new Set(),definitions=Object.fromEntries(Object.keys(fields).map(k=>[k,new Map()]));
+    function visit(selection){
+      req(obj(selection)&&id(selection.template_id),"Package selection identity required");
+      const packagePin=pin(selection);req(packagePin.path.startsWith("content/adventure-templates/")&&packagePin.path.endsWith(".dependencies.json"),"Dependency manifest path required");
+      const prior=packages.get(selection.template_id);
+      if(prior){req(prior.source.path===packagePin.path&&prior.source.blob===packagePin.blob,"Conflicting package revisions");return}
+      req(!visiting.has(selection.template_id),"Cyclic package dependency: "+selection.template_id);visiting.add(selection.template_id);
+      const manifest=JSON.parse(exact(packagePin));
+      req(manifest.schema_version===2&&manifest.template_id===selection.template_id&&txt(manifest.version)&&manifest.status==="adoption_ready","Selected package is held or unsupported: "+selection.template_id);
+      const indexed=byId.get(manifest.template_id);req(indexed&&R.equal(pin(manifest.root),pin(indexed.source)),"Package root differs from catalogue");
+      req(Array.isArray(manifest.unresolved_operational_links)&&!manifest.unresolved_operational_links.length&&Array.isArray(manifest.review_required)&&!manifest.review_required.length,"Unresolved package readiness");
+      req(obj(manifest.review)&&manifest.review.status==="approved"&&txt(manifest.review.basis)&&manifest.review.complete_dependency_review===true&&manifest.review.initial_definition_review===true,"Explicit complete source and initial-definition review required");
+      exact(manifest.root);
+      req(Array.isArray(manifest.shared_dependencies),"Explicit shared dependencies required");
+      const depPaths=new Set();for(const dep of manifest.shared_dependencies){req(!depPaths.has(dep.path)&&dep.path!==manifest.root.path&&roles.includes(dep.role),"Duplicate/self/unknown dependency role");depPaths.add(dep.path);exact(dep)}
+      unique(manifest.package_dependencies,"template_id","package dependency");for(const dep of manifest.package_dependencies)visit(dep);
+      req(obj(manifest.initial_definition),"Reviewed initial definition required");
+      const definition=validateDefinition(JSON.parse(exact(manifest.initial_definition)),manifest.template_id,baseline);
+      req(definition.actors.every(row=>row.id!==spec.player.id),"Prepared independent actor cannot replace or control the protagonist");
+      const closure=new Set([packagePin.path,manifest.root.path,manifest.initial_definition.path,...manifest.shared_dependencies.map(x=>x.path)]);
+      for(const dep of manifest.package_dependencies)for(const p of packages.get(dep.template_id).source_paths)closure.add(p);
+      const identityClosure=Object.fromEntries(Object.keys(fields).map(k=>[k,new Set(definition[k].map(row=>row.id))]));
+      for(const dep of manifest.package_dependencies)for(const kind of Object.keys(fields))for(const value of packages.get(dep.template_id).definition_ids[kind])identityClosure[kind].add(value);
+      // Structured references obey the same declared closure as document links.
+      // Selecting an unrelated package must not conceal a missing dependency.
+      for(const row of definition.arcs)req(row.actor_ids.every(a=>identityClosure.actors.has(a)),"Arc actor outside declared package closure");
+      for(const row of definition.hooks)req(identityClosure.arcs.has(row.arc_id)&&identityClosure.actors.has(row.actor_id),"Hook identity outside declared package closure");
+      for(const row of definition.schemes)req(identityClosure.actors.has(row.actor_id),"Scheme actor outside declared package closure");
+      for(const row of definition.relationships)req(identityClosure.actors.has(row.from_actor)&&identityClosure.actors.has(row.to_actor),"Relationship actor outside declared package closure");
+      for(const kind of Object.keys(fields))for(const row of definition[kind]){
+        const previous=definitions[kind].get(row.id);
+        req(!previous||R.equal(previous.definition,row),"Conflicting initial "+kind+" identity: "+row.id);
+        if(!previous)definitions[kind].set(row.id,{definition:clone(row),sources:[pin(manifest.initial_definition)],templates:[manifest.template_id]});
+        else {previous.sources.push(pin(manifest.initial_definition));previous.templates.push(manifest.template_id)}
+      }
+      req(Array.isArray(manifest.reference_reviews),"Explicit reference review required");
+      const refs=new Map();for(const row of manifest.reference_reviews){
+        req(obj(row)&&txt(row.from)&&txt(row.target)&&["provenance","external_reference"].includes(row.kind)&&txt(row.basis),"Invalid reference review");
+        const key=row.from+"\n"+row.target;req(!refs.has(key),"Duplicate reference review");refs.set(key,row);
+      }
+      // Only this package's owned documents need this review. Transitive packages
+      // independently review their own exact documents; no inherited approval.
+      const used=new Set();for(const path of [manifest.root.path,...manifest.shared_dependencies.map(x=>x.path)])if(path.endsWith(".md")){
+        for(const target of references(raws.get(path))){
+          const key=path+"\n"+target,review=refs.get(key),resolved=localTarget(path,target);
+          if(review){used.add(key);if(review.kind==="external_reference")req(resolved===null,"Local operational reference cannot be marked external");continue}
+          req(resolved!==null&&closure.has(resolved),"Unresolved operational or unreviewed external link: "+path+" -> "+target);
+          if(resolved.endsWith(".md"))req(hasAnchor(raws.get(resolved),target),"Missing operational section anchor: "+path+" -> "+target);
+        }
+      }
+      req(used.size===refs.size,"Reference review does not match exact package text");
+      visiting.delete(manifest.template_id);packages.set(manifest.template_id,{template_id:manifest.template_id,version:manifest.version,source:packagePin,root:pin(manifest.root),initial_definition:pin(manifest.initial_definition),source_paths:[...closure].sort(),definition_ids:Object.fromEntries(Object.entries(identityClosure).map(([kind,ids])=>[kind,[...ids].sort()]))});
+    }
+    for(const selection of request.packages)visit(selection);
+    const records=Object.fromEntries(Object.entries(definitions).map(([kind,rows])=>[kind,[...rows.values()].sort((a,b)=>a.definition.id.localeCompare(b.definition.id))]));
+    const actors=new Set(records.actors.map(x=>x.definition.id)),arcs=new Set(records.arcs.map(x=>x.definition.id)),allowed=new Set(request.geography_ids);
+    req(!actors.has(spec.player.id),"Prepared independent actor cannot replace or control the protagonist");
+    for(const x of records.arcs){req(x.definition.actor_ids.every(a=>actors.has(a)),"Arc references unknown prepared actor");req(x.definition.geography_ids.every(g=>allowed.has(g)),"Arc outside approved starting geography")}
+    for(const x of records.sites)req(allowed.has(x.definition.geography_id),"Site outside approved starting geography");
+    for(const x of records.hooks){const h=x.definition;req(arcs.has(h.arc_id)&&actors.has(h.actor_id)&&allowed.has(h.geography_id),"Hook has unknown arc, actor or approved geography")}
+    for(const x of records.schemes)req(actors.has(x.definition.actor_id),"Scheme references unknown prepared actor");
+    for(const x of records.relationships)req(actors.has(x.definition.from_actor)&&actors.has(x.definition.to_actor),"Relationship references unknown prepared actor");
+    const input=clone(spec);delete input.preparation;
+    return {schema_version:1,kind:"isolated_campaign_preparation",campaign_id:spec.campaign_id,status:"approved_staged",source_commit:baseCommit,seed_sha256:hash(input),baseline:{...baselinePin,id:baseline.id},era:clone(request.era),geography_ids:clone(request.geography_ids),starting_location_id:startingSite.id,starting_location_kind:startingKind,selected_packages:clone(request.packages),packages:[...packages.values()].sort((a,b)=>a.template_id.localeCompare(b.template_id)),source_pins:[...sources.values()].sort((a,b)=>a.path.localeCompare(b.path)),definitions:records,approval:clone(request.approval),no_gameplay:true};
+  }
+  function verify(spec,context){
+    req(obj(spec.preparation),"Approved preparation receipt required before adventure initialization");
+    const expected=prepare(spec,context);req(R.equal(expected,spec.preparation),"Stale, edited or differently approved preparation receipt");return expected;
+  }
+  return {prepare,verify,sharedPath,references,localTarget};
+})(R), U=(function createInstances(R,K,H,J){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},txt=x=>typeof x==="string"&&x.trim().length>0,id=x=>typeof x==="string"&&/^[a-z][a-z0-9-]{1,47}$/.test(x)&&!["constructor","prototype","valenthia"].includes(x),nn=x=>Number.isSafeInteger(x)&&x>=0,clone=R.clone;
   const preferenceOptions={combat:["substantial_and_contextual","occasional","frequent"],tactics:["detailed","streamlined"],politics:["deep","light","balanced"],exploration:["open","guided"],economy:["detailed_when_relevant","light"],companions:["deep","light"],consequences:["persistent"],pacing:["decision_point"],narration:["immersive_concise","brief","detailed"],visuals:["existing_approved_at_transitions","minimal"],dice:["existing_exact_delegation","player_rolls","explicit_delegation_only"],romance:["consent_and_independent_npcs","not_featured"]};
@@ -1110,16 +1375,25 @@
     const cid=spec.campaign_id,root="campaigns/"+cid,files={},put=(path,value)=>{req(path.startsWith(root+"/")&&!Object.hasOwn(files,path),"Instance write outside root or repeated");files[path]=typeof value==="string"?value:R.json(value)};
     req(!Object.keys(tree).some(p=>p===root||p.startsWith(root+"/")),"Campaign already exists; initializer never overwrites");
     const exact=p=>{const raw=read(p);req(typeof raw==="string"&&tree[p]===hashBlob(raw),"Missing or stale shared source "+p);return raw};
-    const shared="world/baselines/new-unnamed-world-v1.json",templates="content/adventure-templates/index.json",economy="world/economy-models/grain-into-gold-inspired-v1.json",seed=JSON.parse(exact(shared)),tpl=JSON.parse(exact(templates)),model=JSON.parse(exact(economy));
+    req(typeof spec.setting_baseline==="string"&&/^[a-z][a-z0-9-]*$/.test(spec.setting_baseline),"Explicit supported setting baseline required");
+    const shared=spec.baseline_path||"world/baselines/"+spec.setting_baseline+".json";
+    req(/^world\/baselines\/[a-z][a-z0-9-]*\.json$/.test(shared),"Curated shared baseline path required");
+    const templates="content/adventure-templates/index.json",economy="world/economy-models/grain-into-gold-inspired-v1.json",seed=JSON.parse(exact(shared)),tpl=JSON.parse(exact(templates)),model=JSON.parse(exact(economy));
     req(spec.setting_baseline===seed.id&&Array.isArray(spec.modules)&&new Set(spec.modules).size===spec.modules.length,"Select exact setting and optional modules");
     req(spec.clock&&nn(spec.clock.day)&&nn(spec.clock.minute)&&spec.clock.minute<1440&&spec.clock.day<=9999,"Exact starting fictional clock required");
     req(spec.player&&id(spec.player.id)&&txt(spec.player.actor?.name)&&spec.player.actor.controller==="player"&&spec.player.actor.hp&&spec.player.actor.resources&&nn(spec.player.actor.purse_cp)&&txt(spec.character_basis),"Explicit approved starting actor, resources and basis required");
     req(spec.scene&&txt(spec.scene.id)&&txt(spec.scene.location)&&txt(spec.scene.description)&&txt(spec.scene.pending)&&txt(spec.scene.phase)&&R.equal(spec.scene.present,[spec.player.id])&&txt(spec.scene_basis),"Explicit starting scene with only the initialized protagonist required");
     req(spec.position&&Number.isSafeInteger(spec.position.x)&&Number.isSafeInteger(spec.position.y)&&spec.supplies&&Object.values(spec.supplies).every(nn),"Exact initial positions and supplies required");
     req(Array.isArray(spec.starting_discoveries)&&Array.isArray(spec.starting_factions)&&Array.isArray(spec.starting_npcs)&&Array.isArray(spec.starting_adventures),"Explicit starting knowledge and mutable conditions (empty lists permitted) required");
-    const list=(rows,defs,kind)=>{const seen=new Set();return rows.map(r=>{req(r&&defs.some(d=>d.id===r.id)&&!seen.has(r.id)&&txt(r.basis),"Unknown, repeated or unsupported starting "+kind);seen.add(r.id);return clone(r)})};
+    const list=(rows,defs,kind)=>{const seen=new Set();return rows.map(r=>{req(r&&Object.keys(r).every(k=>["id","basis"].includes(k))&&defs.some(d=>d.id===r.id)&&!seen.has(r.id)&&txt(r.basis),"Unknown, repeated or unsupported starting "+kind);seen.add(r.id);return clone(r)})};
     const known=list(spec.starting_discoveries,seed.geography,"discovery").map(r=>{const d=seed.geography.find(x=>x.id===r.id);return {id:d.id,name:d.name,region:d.region,status:"known",basis:r.basis}});
     const factions=list(spec.starting_factions,seed.factions,"faction"),npcs=list(spec.starting_npcs,seed.actors,"NPC"),adventures=list(spec.starting_adventures,tpl.templates,"adventure");
+    // Empty legacy synthetic fixtures remain usable. Every real staged seed and
+    // every nonempty selected adventure must pass the same exact preparation gate.
+    const needsPreparation=spec.mode==="staged"||adventures.length>0||spec.preparation!==undefined||spec.preparation_request!==undefined;
+    req(!needsPreparation||J,"Adventure preparation verifier is required");
+    const prepared=needsPreparation?J.verify(spec,{read,tree,hashBlob,hash,baseCommit,repository}):null;
+    const definitions=prepared?.definitions||Object.fromEntries(["actors","factions","sites","arcs","hooks","schemes","relationships"].map(k=>[k,[]]));
     const owner=root+"/owners",prep=root+"/prep",rec=root+"/recovery",live=root+"/live",ruleset=root+"/ruleset.json",overrides=root+"/character-overrides.json",ep=root+"/experience.json",discovery=root+"/atlas-discovery.json",manifest=root+"/timeline-manifest.json";
     const mods=spec.modules.map(m=>{req(typeof m==="string"&&/^[a-z][a-z-]*$/.test(m),"Invalid module id");return "rulesets/homebrew/"+m+"/module.json"});
     const characters=spec.character_overrides===null?{}:{[spec.player.id]:clone(spec.character_overrides)};
@@ -1127,23 +1401,34 @@
     put(ruleset,{schema_version:1,id:cid+"-rules",campaign_id:cid,base:"rulesets/dnd5e-2014/base.json",setting:"world/setting-rules/new-unnamed-world.json",modules:mods,character_overrides:overrides,status:spec.mode});
     const selected=K.collect(ruleset,p=>Object.hasOwn(files,p)?files[p]:exact(p)),rules=selected.rules;
     const profile={schema_version:1,repository,campaign_id:cid,live_root:live,activation_path:root+"/activation.json",player_id:spec.player.id,required_actor_ids:[spec.player.id],rest_progress_limit:rules.parameters.rest.progress_limit,character_names:{[spec.player.id]:spec.player.actor.name},supplies:{},owner_checkpoint:owner+"/checkpoint.md",context_paths:[owner+"/journal.md",owner+"/quests.json",owner+"/actors.json"],scheme_paths:[prep+"/schemes.csv"],owner_prefixes:[owner+"/",prep+"/"],recovery_root:rec+"/chunks",active_recovery:rec+"/active.json",boundary_root:rec+"/boundaries",boundary_index:rec+"/boundary-index.json",history_page_size:64,recovery_partition_root:rec+"/partitions",news_catalog:prep+"/arcs.csv",news_channels:prep+"/news-channels.csv",information_network:prep+"/information.csv",world_event_catalog:prep+"/events.csv",faction_catalog:prep+"/factions.csv",portfolio_catalog:prep+"/portfolios.csv",shared_world_root:"world",shared_content_root:"content",timeline_root:root,ruleset_path:ruleset,ruleset_id:rules.id,effective_rule_sources:["rulesets/portable-adjudication.md"],experience_path:ep,instance_manifest_path:manifest,discovery_path:discovery,player_view_actor_ids:[spec.player.id]};
+    if(seed.geography_catalog){req(seed.geography_catalog.path==="world/geography/hierarchy-v1.json"&&seed.geography_catalog.blob===tree[seed.geography_catalog.path],"Missing or stale selected geography hierarchy");exact(seed.geography_catalog.path);profile.geography_catalog=seed.geography_catalog.path}
+    if(prepared){profile.preparation_path=prep+"/preparation.json";profile.hook_catalog=prep+"/hooks.csv";profile.context_paths.push(profile.preparation_path)}
     exact("rulesets/portable-adjudication.md");K.profileCheck(profile,rules);
     put(root+"/profile.json",profile);put(ep,experience(cid,spec.preferences));
     put(discovery,{schema_version:1,campaign_id:cid,source:{path:shared,blob:tree[shared]},discoveries:known});
-    put(manifest,{schema_version:1,campaign_id:cid,shared_seed:shared,adventure_templates:templates,economy_model:economy,instance_owners:[owner+"/",prep+"/",live+"/",rec+"/",ruleset,overrides,discovery,ep],no_gameplay:true});
-    put(owner+"/actors.json",{schema_version:1,campaign_id:cid,initial_npcs:npcs,relationships:[],knowledge:[]});
-    put(owner+"/factions.json",{schema_version:1,campaign_id:cid,initial:factions,schemes:[],events:[]});
-    put(owner+"/quests.json",{schema_version:1,campaign_id:cid,initial_opportunities:adventures,outcomes:[]});
+    put(manifest,{schema_version:1,campaign_id:cid,shared_seed:shared,adventure_templates:templates,economy_model:economy,instance_owners:[owner+"/",prep+"/",live+"/",rec+"/",ruleset,overrides,discovery,ep],...(prepared?{preparation:profile.preparation_path,package_versions:prepared.packages}:{}),no_gameplay:true});
+    const rows=kind=>definitions[kind].map(x=>({...clone(x.definition),definition_sources:clone(x.sources),template_ids:clone(x.templates),initialization_only:true}));
+    put(owner+"/actors.json",{schema_version:1,campaign_id:cid,initial_npcs:npcs,prepared_definitions:rows("actors"),initial_relationships:rows("relationships"),relationships:[],knowledge:[]});
+    put(owner+"/factions.json",{schema_version:1,campaign_id:cid,initial:factions,prepared_definitions:rows("factions"),schemes:[],events:[]});
+    put(owner+"/quests.json",{schema_version:1,campaign_id:cid,initial_opportunities:adventures.map(x=>({...x,status:"unintroduced"})),outcomes:[]});
     put(owner+"/economy.json",{schema_version:1,campaign_id:cid,model:model.id,accounts:[],contracts:[],transactions:[]});
     put(owner+"/journal.md","# Initialized campaign — no accepted turns\n\n"+spec.approval_basis+"\n");
-    put(prep+"/schemes.csv","scheme_id,actor_id,objective,state,last_verified_milestone,next_attempt,in_game_trigger,means_and_dependencies,possible_consequences,source,next_check,wake_on,last_review\n");
-    put(prep+"/arcs.csv","id,title,scale,owner,chapter,blocker\n");put(prep+"/news-channels.csv","id,arc,regions,owner,condition\n");for(const n of ["information","events","factions","portfolios"])put(prep+"/"+n+".csv","id,regions,source\n");
+    const csv=(keys,values)=>keys.join(",")+"\n"+values.map(row=>keys.map(k=>{const s=String(row[k]??"");return /[,\"\r\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}).join(",")).map(x=>x+"\n").join("");
+    const schemeRows=definitions.schemes.map(x=>({scheme_id:x.definition.id,actor_id:x.definition.actor_id,objective:x.definition.objective,state:"prepared",last_verified_milestone:"Initial preparation only; no attempt or outcome",next_attempt:"Await actual eligible trigger",in_game_trigger:x.definition.in_game_trigger,means_and_dependencies:x.definition.means_and_dependencies,possible_consequences:x.definition.possible_consequences,source:x.sources[0].path,next_check:"signal",wake_on:x.definition.wake_on.join(" "),last_review:"initialization:"+cid+":"+x.definition.id}));
+    put(prep+"/schemes.csv",csv(["scheme_id","actor_id","objective","state","last_verified_milestone","next_attempt","in_game_trigger","means_and_dependencies","possible_consequences","source","next_check","wake_on","last_review"],schemeRows));
+    put(prep+"/arcs.csv",csv(["id","title","scale","owner","chapter","blocker"],definitions.arcs.map(x=>({id:x.definition.id,title:x.definition.title,scale:x.definition.scale,owner:prep+"/adventures.json",chapter:"unintroduced",blocker:"Actual eligibility and encounter review before introduction"}))));
+    put(prep+"/news-channels.csv","id,arc,regions,owner,condition\n");for(const n of ["information","events","factions","portfolios"])put(prep+"/"+n+".csv","id,regions,source\n");
+    if(prepared){
+      put(profile.preparation_path,prepared);
+      put(prep+"/adventures.json",{schema_version:1,campaign_id:cid,arcs:rows("arcs"),hooks:rows("hooks").map(x=>({...x,status:"unintroduced"})),sites:rows("sites"),no_gameplay:true});
+      put(profile.hook_catalog,csv(["id","arc","actor","regions","trigger","opening","status","source"],definitions.hooks.map(x=>({id:x.definition.id,arc:x.definition.arc_id,actor:x.definition.actor_id,regions:x.definition.geography_id,trigger:x.definition.trigger,opening:x.definition.opening,status:"unintroduced",source:x.sources[0].path}))));
+    }
     put(rec+"/active.json",{schema_version:1,entries:[]});
     const day=String(spec.clock.day).padStart(3,"0"),hh=String(Math.floor(spec.clock.minute/60)).padStart(2,"0"),mm=String(spec.clock.minute%60).padStart(2,"0"),mark="INIT-"+cid.toUpperCase(),cp="D"+day+"-"+hh+mm+"-"+mark;
     put(owner+"/checkpoint.md","# Initial owner coverage (initialization marker, not gameplay)\n\nCURRENT EXACT PLAYED CHECKPOINT — "+cp+"; latest event "+mark+".\n\n"+spec.scene_basis+"\n");
-    put(owner+"/initialization.json",{schema_version:1,campaign_id:cid,mode:spec.mode,initialization_only:true,approval_basis:spec.approval_basis,character_basis:spec.character_basis,scene_basis:spec.scene_basis,checkpoint:cp,shared_source_pins:{[shared]:tree[shared],[templates]:tree[templates],[economy]:tree[economy]},no_gameplay:true});
+    put(owner+"/initialization.json",{schema_version:1,campaign_id:cid,mode:spec.mode,initialization_only:true,approval_basis:spec.approval_basis,character_basis:spec.character_basis,scene_basis:spec.scene_basis,checkpoint:cp,shared_source_pins:{[shared]:tree[shared],[templates]:tree[templates],[economy]:tree[economy],...(prepared?Object.fromEntries(prepared.source_pins.map(x=>[x.path,x.blob])):{})},...(prepared?{preparation_sha256:hash(prepared)}:{}),no_gameplay:true});
     const schemePins={[profile.scheme_paths[0]]:hashBlob(files[profile.scheme_paths[0]])},recovery={count:0,sha256:hash({})},actorId=spec.player.id;
-    const state={clock:clone(spec.clock),actors:{[actorId]:clone(spec.player.actor)},positions:{[actorId]:clone(spec.position)},scene:clone(spec.scene),supplies:clone(spec.supplies),rest:{[actorId]:{progress:0,last_full_day:spec.clock.day}},item_state:{},travel:{},context:{},domain_facts:{},schemes:{},combat:null};
+    const state={clock:clone(spec.clock),actors:{[actorId]:clone(spec.player.actor)},positions:{[actorId]:clone(spec.position)},scene:clone(spec.scene),supplies:clone(spec.supplies),rest:{[actorId]:{progress:0,last_full_day:spec.clock.day}},item_state:{},travel:{},context:{},domain_facts:{},schemes:Object.fromEntries(schemeRows.map(x=>[x.scheme_id,{...x,owner_path:profile.scheme_paths[0]}])),combat:null};
     const h={schema_version:2,mode:spec.mode==="fixture"?"fixture":"active",campaign_id:cid,revision:0,checkpoint:cp,last_event_id:mark,baseline_commit:baseCommit,baseline_checkpoint:cp,baseline_request_id:mark,baseline_original:owner+"/initialization.json",baseline_sources:{[profile.owner_checkpoint]:hashBlob(files[profile.owner_checkpoint]),[owner+"/initialization.json"]:hashBlob(files[owner+"/initialization.json"])},turns:[],new_event_ids:[],new_rng_batch_ids:[],recovery,scheme_pins:schemePins,state};
     const history={schema_version:1,checkpoint:cp,source_commit:baseCommit,recovery,requests:[mark],events:[mark],rng_batches:[],accepted_interval_paths:[]};
     put(live+"/current.json",h);put(live+"/history-index.json",history);
@@ -1155,7 +1440,7 @@
     return {files,profile,rules,ruleFiles:selected.files,head:h,history,activation,initialization_only:true};
   }
   return {experience,validateExperience,init};
-})(R,K,H), P=(function createProduction(R,S,A,W,profile,N,rules,Actions){
+})(R,K,H,J), P=(function createProduction(R,S,A,W,profile,N,rules,Actions){
   "use strict";
   const req=(x,m)=>{if(!x)throw Error(m)},own=(o,k)=>o!==null&&typeof o==="object"&&Object.hasOwn(o,k),obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x),txt=x=>typeof x==="string"&&x.trim().length>0,nn=x=>Number.isSafeInteger(x)&&x>=0;
   const eq=R.equal,clone=R.clone,json=R.json,hash=x=>S.sha256(R.canon(x)),hex=x=>typeof x==="string"&&/^[0-9a-f]{40}$/.test(x);
@@ -1571,22 +1856,28 @@
     req(eq(recovered,b.head)&&eq(P.fingerprint(published.files),b.head.recovery),"Compaction changed logical state or accepted originals");
     return {status:"verified",commit,covered_revision:p.covered_revision,compacted_revision:p.compacted_revision};
   }
+  async function geography(b){
+    const path=P.profile.geography_catalog;
+    if(!path)return {resolver:null,pin:null};
+    const source=await b.read(path);
+    return {resolver:X.geography(source.content,b.tree.files),pin:{path,blob:source.sha}};
+  }
   async function catalogue(transport,branch,kind,scope,expectedRevision,expectedCheckpoint){
     const b=await base(transport,branch,false),h=b.head;
     req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale development lookup");
     const info=X.describe(P.profile),path=info.catalogues[kind];req(typeof path==="string","Unknown catalogue");
-    const source=await b.read(path),rows=X.rows(kind,source.content,scope);
+    const [source,geo]=await Promise.all([b.read(path),geography(b)]),selection=X.select(kind,source.content,scope,geo.resolver),rows=selection.rows;
     req(rows.every(r=>Object.hasOwn(b.tree.files,r.source)),"Catalogue owner source missing");
-    return {campaign_id:P.profile.campaign_id,revision:h.revision,checkpoint:h.checkpoint,source_pin:source.sha,kind,candidates:rows,read_only:true,conditional_only:true};
+    return {campaign_id:P.profile.campaign_id,revision:h.revision,checkpoint:h.checkpoint,source_pin:source.sha,geography_pin:geo.pin,geographic_matches:selection.matches,kind,candidates:rows,read_only:true,conditional_only:true,eligibility_evaluated:false,required_checks:X.eligibilityChecks};
   }
   async function newsChannels(transport,branch,expectedRevision,expectedCheckpoint,regions=[]){
     const b=await base(transport,branch,false),h=b.head;
     req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale news review scene");
     req(Array.isArray(regions)&&regions.every(s=>typeof s==="string"&&s.length),"Actual regional scope required");
-    const [channels,catalog]=await Promise.all([b.read(P.profile.news_channels),b.read(P.profile.news_catalog)]);
+    const [channels,catalog,geo]=await Promise.all([b.read(P.profile.news_channels),b.read(P.profile.news_catalog),geography(b)]);
     const major=new Set(A.csv(catalog.content).filter(a=>a.scale==="major").map(a=>a.id));
-    const rows=A.csv(channels.content).filter(r=>major.has(r.arc)&&r.regions.split(/\s+/).some(x=>regions.includes(x)));
-    return {revision:h.revision,checkpoint:h.checkpoint,source_pin:channels.sha,pending:h.world_news?.pending||[],candidates:rows,read_only:true,not_actual_news:true};
+    const selection=X.regional(A.csv(channels.content).filter(r=>major.has(r.arc)),regions,geo.resolver);
+    return {revision:h.revision,checkpoint:h.checkpoint,source_pin:channels.sha,geography_pin:geo.pin,geographic_matches:selection.matches,pending:h.world_news?.pending||[],candidates:selection.rows,read_only:true,not_actual_news:true,eligibility_evaluated:false,required_checks:X.eligibilityChecks};
   }
   async function playerView(transport,branch){
     const b=await base(transport,branch,false);req(V&&P.profile.discovery_path,"Player projection is unavailable for this profile");

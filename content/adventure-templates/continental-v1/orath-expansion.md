@@ -1,5 +1,7 @@
 # The Commonwealth's Long Shadow
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **OR-C01 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library and ownership contract](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design, no assumed party, clock, current discoveries or outcome; select and bind actual initial conditions per instance before cue. No compulsory chapters; prior success within that same instance remains won.
 
 **Conqueror / Schemer.** An expansionist state offers citizenship and productive security while annexing its neighbors' autonomy. The Dunwall bridge and port can be an occupied starting condition, if selected for the new era, or a contested objective if not. Crown Ossent, Crownsunder, Drusk and Allhaven have separate laws and forces. Their governments may defend their own interests, negotiate or win without a party; they cannot command the Commonwealth's Council. No universal war or compulsory patron.

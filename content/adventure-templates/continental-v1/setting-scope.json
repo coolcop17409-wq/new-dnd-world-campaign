@@ -2,68 +2,77 @@
   "schema_version": 1,
   "id": "continental-v1-setting-scope",
   "status": "shared_definition_reference_not_instance_seed",
-  "source_commit": "3945d42d409f6e332ac44cbfa500d165128190a5",
+  "source_commit": "3eb2b0eb8bfd65e85879dab62542437ccdcceb9c",
   "base_setting": {
     "path": "world/baselines/new-unnamed-world-v1.json",
     "id": "new-unnamed-world-v1",
     "blob": "b638b537774f92b10381bdca3dc2b4eded52e9b9",
     "unchanged": true
   },
-  "source_policy": "Curated definition excerpts, not whole mixed sources. Approved era/starting conditions and discovery are explicit per instance. Not an expansion of initializer's hardcoded base discovery list.",
+  "source_policy": "Curated stable definition excerpts only; explicit starting era and conditions per instance. Original PR source pins retained as provenance, current source pins below are for narrow review, not automatic import of mixed campaign history.",
   "sources": [
     {
       "id": "geography",
       "path": "world/politics/geography-seats.md",
       "blob": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d",
-      "classification": "Stable continents, rivers, political geography, travel bands; do not copy current control/discovery or an itinerary as actual travel."
+      "classification": "Stable continents, rivers, political geography, travel bands; do not copy current control/discovery or an itinerary as actual travel.",
+      "provenance_blob": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d"
     },
     {
       "id": "veyr",
       "path": "world/politics/veyr-regional-security.md",
       "blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49",
-      "classification": "Institutions, political ideology, role definitions, historical Bane revolt; no current staffing outcomes, specific operation, knowledge, appointment/status by default."
+      "classification": "Institutions, political ideology, role definitions, historical Bane revolt; no current staffing outcomes, specific operation, knowledge, appointment/status by default.",
+      "provenance_blob": "87b7d264e464ae27dfb32dd3e73a59e3da2c1d49"
     },
     {
       "id": "dominion",
       "path": "world/politics/iron-dominion.md",
       "blob": "53b6f98da9f501f455bbefe96375e28cbb750d3a",
-      "classification": "Delegated imperial institutions, historical Maglubiyet defeat, ruler role definitions; actual war, settlement, emperor prize and status not inferred."
+      "classification": "Delegated imperial institutions, historical Maglubiyet defeat, ruler role definitions; actual war, settlement, emperor prize and status not inferred.",
+      "provenance_blob": "53b6f98da9f501f455bbefe96375e28cbb750d3a"
     },
     {
       "id": "divinity",
       "path": "world/politics/foundations-divinity.md",
       "blob": "1aa4cdb60e1e29be22820ab1ec494c01658e4385",
-      "classification": "Shared physical divine vulnerability, historical pre-setting deaths, ordinary cleric loss, species; explicitly exclude individual protagonist lineage, personal Severing, recent dated deaths, current hidden/withdrawn status until selected era."
+      "classification": "Shared physical divine vulnerability, historical pre-setting deaths, ordinary cleric loss, species; explicitly exclude individual protagonist lineage, personal Severing, recent dated deaths, current hidden/withdrawn status until selected era.",
+      "provenance_blob": "1aa4cdb60e1e29be22820ab1ec494c01658e4385"
     },
     {
       "id": "dwarven-states",
       "path": "world/politics/dwarves-accord.md",
       "blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e",
-      "classification": "Separate states and institutions; no automatic coalition or actual mobilization."
+      "classification": "Separate states and institutions; no automatic coalition or actual mobilization.",
+      "provenance_blob": "5c76f89d9a1b2c93e76b49709b3901da297f548e"
     },
     {
       "id": "underdark",
       "path": "world/politics/elves-underdark.md",
       "blob": "f7df24583529d8fca1780d31d17aa670f1994a05",
-      "classification": "Stable institutions, independent underground societies and established caravan connection; do not import current supplies, actual escape, new captivity, specific crisis or knowledge."
+      "classification": "Stable institutions, independent underground societies and established caravan connection; do not import current supplies, actual escape, new captivity, specific crisis or knowledge.",
+      "provenance_blob": "f7df24583529d8fca1780d31d17aa670f1994a05"
     },
     {
       "id": "custody",
       "path": "world/politics/dragonborn-vathrune.md",
       "blob": "1c96bee755ea4ce880e714dc55f4022a292eee5c",
-      "classification": "Five historic captures, individual Wyrm definitions and separate custodial polities; actual prisoner status, current disputes, access, repairs and knowledge require era/instance selection."
+      "classification": "Five historic captures, individual Wyrm definitions and separate custodial polities; actual prisoner status, current disputes, access, repairs and knowledge require era/instance selection.",
+      "provenance_blob": "1c96bee755ea4ce880e714dc55f4022a292eee5c"
     },
     {
       "id": "kestrel-activation-baseline",
       "path": "prep/dm-only/veyr-western-program-field-operations-dm-only.md",
       "blob": "bbe281e12ef5fcff90bdff4d0c05af1a6759cccc",
-      "classification": "Only original activation-baseline geometry, finite roster, subjects, proof routes, alarm and outcomes adapted into the sole shared regional definition ../regional-v1/kestrel.md. Exclude ALL dated outcomes, custody, discovery, care, payment, actual clock and current revelation. Source is mixed; never bulk import."
+      "classification": "Historical provenance only. The sole reusable station is content/adventure-templates/regional-v1/kestrel.md, selected through regional-or-vy-w-v1. Do not import dated outcomes from this mixed source or create a second station.",
+      "provenance_blob": "bbe281e12ef5fcff90bdff4d0c05af1a6759cccc"
     },
     {
       "id": "atlas",
       "path": "content/atlas-index.json",
-      "blob": "03da488bf18e29b392ab2922abe02ed13bb21082",
-      "classification": "Stable entry ID/name/region only. No current coordinates assumed, discovery, current conditions, jurisdiction changes, or player-known flag."
+      "blob": "cb49910a0f4c6d15fcc0e1f6f5503450e86e1ed3",
+      "classification": "Stable entry ID/name/region only. No current coordinates assumed, discovery, current conditions, jurisdiction changes, or player-known flag.",
+      "provenance_blob": "03da488bf18e29b392ab2922abe02ed13bb21082"
     }
   ],
   "geography": [
@@ -329,5 +338,6 @@
     "actual historical rescue or closure flags, actual official copies, care/payments, custody",
     "current source-specific rule overrides and resource pools"
   ],
-  "integration": "Shared template index selects only explicitly requested initial opportunities. A full curated baseline expansion and additional initializer geography/actor support require separate review and implementation; no production initializer or live profile changed."
+  "integration": "Shared v1 references remain compatible. A separately validated baseline and staged preparation are required for any new instance. This draft package does not initialize actors, discoveries or schemes.",
+  "provenance_source_commit": "3945d42d409f6e332ac44cbfa500d165128190a5"
 }

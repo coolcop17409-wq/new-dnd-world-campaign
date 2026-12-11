@@ -86,5 +86,6 @@
     "cirren",
     "fenar",
     "mara"
-  ]
+  ],
+  "geography_catalog": "world/geography/hierarchy-v1.json"
 }

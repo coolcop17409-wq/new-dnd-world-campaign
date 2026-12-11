@@ -147,4 +147,4 @@ The [independent portfolio](packets/gorvath/independent.md) owns the detailed si
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/gorvath.md](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath.md) · blob `58710aebc9dd21a144e96c3d8dbb49d28f3fbb7c`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/gorvath.md](gorvath.md) · blob `58710aebc9dd21a144e96c3d8dbb49d28f3fbb7c`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

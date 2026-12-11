@@ -81,7 +81,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/allhaven.md",
-        "blob": "56e9dab6c4b7e78194f015e4d4497702de97695b",
+        "blob": "945d0b13e153f6b4ec205490abde108e0dd59797",
         "anchor": "The Menagerie at Midnight"
       },
       "status": "template_only",
@@ -95,7 +95,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/ashcrown.md",
-        "blob": "a706794203b89c61f4f32ca80bea93a9671d3420",
+        "blob": "2a475b3924e389b1dd5b8f939de630ab05b1714f",
         "anchor": "The Thief Beneath the Liberation Pillar"
       },
       "status": "template_only",
@@ -109,7 +109,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/bellhaven.md",
-        "blob": "106bae5159f96578c1fa79c908a608c86d25f2f2",
+        "blob": "4d7d00f8860dd8f62cbc8e337d10f0fb6e53b9fe",
         "anchor": "The Bell That Called the Wreckers"
       },
       "status": "template_only",
@@ -123,7 +123,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/blackweir.md",
-        "blob": "eb7bec92163402e694b188c594de07783c1ce241",
+        "blob": "2acf13934d50c80381a4f3554f1052fc811d6b13",
         "anchor": "The Ship with a Hunger in Its Keel"
       },
       "status": "template_only",
@@ -137,7 +137,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/caer-veylan.md",
-        "blob": "a0f73ddbccf5fd9dce169db466201d0cbac85825",
+        "blob": "ef59e5422e28f0845316941feacfe1a6a69eefa4",
         "anchor": "An Encore for the Dead"
       },
       "status": "template_only",
@@ -151,7 +151,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/caereth.md",
-        "blob": "9f3413654918d58bbcfaa68cd443422ffbfe770d",
+        "blob": "412ee30d85205861d4ecce638b67d2a4874a6668",
         "anchor": "The Riders at the Empty Funeral"
       },
       "status": "template_only",
@@ -165,7 +165,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/dawnrest.md",
-        "blob": "eca596425b551835a87eafbe8ea792a283b26d40",
+        "blob": "9e6a2b8f3488a15f34174bca21f79eb9e041914f",
         "anchor": "The Lighthouse That Ate the Dawn"
       },
       "status": "template_only",
@@ -179,7 +179,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/dunrath.md",
-        "blob": "f66b496667faa4c70a90c39f3238b5790012fb67",
+        "blob": "d9d27f5a2891006488121a30bfccc3308c7cf4b7",
         "anchor": "The Heart Hunters of West Crag"
       },
       "status": "template_only",
@@ -193,7 +193,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/dunwall.md",
-        "blob": "a07004231483a70041f3f6dba8a3a6ee97485fae",
+        "blob": "34080a2a0114700d91681fafbd14cc2baae93753",
         "anchor": "The People Under Three Ovens Yard"
       },
       "status": "template_only",
@@ -207,7 +207,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/embercrown.md",
-        "blob": "8ef0aee4c98f9a2c6cb2330298d2f5c51e2c6a5a",
+        "blob": "1bde17698c5cfdc26f9235d9e09cfd625a1b82df",
         "anchor": "The Beast in the Royal Crucible"
       },
       "status": "template_only",
@@ -221,7 +221,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/frostbound.md",
-        "blob": "35a290c183c0947b946791279bb408d4832b9309",
+        "blob": "354ef070c9272cd75752ff1484f9496c12404fc1",
         "anchor": "The Pack That Wore Familiar Voices"
       },
       "status": "template_only",
@@ -235,7 +235,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/gorvath.md",
-        "blob": "cbbcc4e6682f60a7a4bfc06472fe28e450ce4da9",
+        "blob": "a5bf1a5a935c006431621c9e55e16905927abe72",
         "anchor": "The Beast Under the War Games"
       },
       "status": "template_only",
@@ -249,7 +249,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/harrowdelve.md",
-        "blob": "b088d684159edb3964fab426f7d98809e8d64146",
+        "blob": "52d66babe1acc882325b316d5df2902bbb85faed",
         "anchor": "The Hungry Pillar of Centerbridge"
       },
       "status": "template_only",
@@ -263,7 +263,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/hearthmeet.md",
-        "blob": "ac18ca4edbc5166fcc238b75cc32eb75677cd5df",
+        "blob": "c5bea36db5bbc97b624f5f4571aaec776573c119",
         "anchor": "The House at the Bottom of the Flood"
       },
       "status": "template_only",
@@ -277,7 +277,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/hearthwick.md",
-        "blob": "33e84e87fb379bf3b5e8a7d8cd7fdb2ad4bf8b78",
+        "blob": "ccaff2e8aba989a6e396f063399c2d5596797d26",
         "anchor": "The Orchard Beneath the Orchard"
       },
       "status": "template_only",
@@ -291,7 +291,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/ilarath.md",
-        "blob": "f91180e93d0e36c648d81dd563a822c70fcfc8d5",
+        "blob": "a5df06b4e3e48c923faf706a94769896e283633d",
         "anchor": "The Valley That Stole a Voice"
       },
       "status": "template_only",
@@ -305,7 +305,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/kithring.md",
-        "blob": "9f4ffa81a7c01d0ff2e3baab01bb86ec2228aacc",
+        "blob": "53c9e2087a10556a4da86da0f5b5b24d786b1ba6",
         "anchor": "The Eighth Knock"
       },
       "status": "template_only",
@@ -319,7 +319,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/merovar.md",
-        "blob": "97307cb1f419da35d4dde3c811fbf930c55be794",
+        "blob": "9fb133aa140933ab77db4991e11cc1b643847d5b",
         "anchor": "The Shipwright’s Leviathan"
       },
       "status": "template_only",
@@ -333,7 +333,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/orsaven.md",
-        "blob": "080c125dbdb627dfe0023e4c3340eb4434dab2e2",
+        "blob": "417733d50ac1e9aa33460795b89a8a246dbda94d",
         "anchor": "The Firebird at the Marigold"
       },
       "status": "template_only",
@@ -347,7 +347,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/prismhollow.md",
-        "blob": "fa2a98d0bd6c3fe6f153d3a793502a795da3cc72",
+        "blob": "43e80711f0eff023b31dcd74f6dfd26d0888487f",
         "anchor": "The Burglar on the Other Side of the Glass"
       },
       "status": "template_only",
@@ -361,7 +361,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/sarazir.md",
-        "blob": "57a18097cd78c3776a037cf82d31adaf12fde21b",
+        "blob": "82c95211a9f9fbdae13abd6147e3feb646f6afa0",
         "anchor": "The Crocodile with the Sun in Its Teeth"
       },
       "status": "template_only",
@@ -375,7 +375,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/selwick.md",
-        "blob": "4fc729717dac338c841b48220fd4d62a043fc4b2",
+        "blob": "f619cb9ea3667892f56c7dc23681599e7f01e826",
         "anchor": "The Last Dive Below Old Hook"
       },
       "status": "template_only",
@@ -389,7 +389,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/sevenarches.md",
-        "blob": "f9947a6bc6a521d0cebae4a2f196faf5862cfbe5",
+        "blob": "2affc0751bafb104cd9f2350ae7e3f7d7ada545b",
         "anchor": "The Ferryman at the Eighth Arch"
       },
       "status": "template_only",
@@ -403,7 +403,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/southwatch.md",
-        "blob": "cc1b2e39032ac815ab69383dad794d3439a28383",
+        "blob": "56b554c748680277b3888a2f806659b7a313640d",
         "anchor": "The Song Thief of Lastlight Landing"
       },
       "status": "template_only",
@@ -417,7 +417,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/stillglade.md",
-        "blob": "8748db0fca14052deb2c93d7da14c2d59f134c4a",
+        "blob": "23c44558affee7f608e12d7b6f5d890701882432",
         "anchor": "The Wood That Learned to Hunt"
       },
       "status": "template_only",
@@ -431,7 +431,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/stormhold.md",
-        "blob": "5ee7c52839efe26ddb5753a602c4c9a59ad5e9e4",
+        "blob": "536a7b2660fd965d5ea7ee32f0b35dd0bb3cb30d",
         "anchor": "The Pirate Who Stole a Storm"
       },
       "status": "template_only",
@@ -445,7 +445,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/talaris.md",
-        "blob": "8f5f27601fff9acf909190f514137bb8e3265daa",
+        "blob": "0f2e34f346e549dc4a7003244c9e06b0eb7e177a",
         "anchor": "The Theft of the Royal Flagship"
       },
       "status": "template_only",
@@ -459,7 +459,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/thalanor.md",
-        "blob": "aa3086de09ea1704f54c2762e0fc2f451833605e",
+        "blob": "e92dfadb599d5f7afcf36f48aaf91d2b079fcc02",
         "anchor": "The Stag with a Door in Its Side"
       },
       "status": "template_only",
@@ -473,7 +473,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/thornveil.md",
-        "blob": "c50e90c0006c07210b189b03ecead38105f6e731",
+        "blob": "8a8784964d377e6d546a186b2147bf04f51b90e7",
         "anchor": "The Night the Shadows Went to Sea"
       },
       "status": "template_only",
@@ -487,7 +487,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/vathrune.md",
-        "blob": "9a693e0610c2bd5ff4620dd2f8a3bb20dd217d7a",
+        "blob": "56c6429cd24af0bf89be0d3493e81d6e1e24e688",
         "anchor": "The Sixth Flame"
       },
       "status": "template_only",
@@ -501,7 +501,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/veyport.md",
-        "blob": "e4816d96b9c9e5516d1142884adb0ff90a184dc9",
+        "blob": "e78212b5ddc90fefff9c5672a5f91d1bed427951",
         "anchor": "The Auction Below the Waterline"
       },
       "status": "template_only",
@@ -515,7 +515,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/veyrhold.md",
-        "blob": "97b1a77f574283a3b1e39d74d09591085f0af9d1",
+        "blob": "330a7d238fe1152f7417156b11ff401e5dd26f21",
         "anchor": "The Irons That Marched at Midnight"
       },
       "status": "template_only",
@@ -529,7 +529,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/vhalzareth.md",
-        "blob": "9e16ef58bbdcd6b47d85fe08587a13b75cc85d66",
+        "blob": "db1352772c857151a80d768c4bd28c1fcc440eba",
         "anchor": "Nine Minutes on the Freight Lift"
       },
       "status": "template_only",
@@ -543,7 +543,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/city-v1/waymeet.md",
-        "blob": "95436c762abbe9fc1b8dd8fdb2d0dc60f787060c",
+        "blob": "3eb03c0a87d11bf47e2382bafc47aa5c574e104b",
         "anchor": "The Road That Walked Away"
       },
       "status": "template_only",
@@ -1594,7 +1594,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/orath-expansion.md",
-        "blob": "9479e53e4234264405c80441479fdca24858dadc",
+        "blob": "00c3e8bfadea515491c734c1c0b0bb332f270f32",
         "anchor": "The Commonwealth's Long Shadow"
       },
       "status": "template_only",
@@ -1603,7 +1603,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/orath-expansion.dependencies.json"
     },
     {
       "id": "continental-or-c02-v1",
@@ -1613,7 +1614,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/orath-western-program.md",
-        "blob": "d221d76bd9073785f72b6210d282de1aa33f795a",
+        "blob": "ed210cb9a901022d2d99725c4b57299dd0b3358f",
         "anchor": "The Price of Mortal Freedom"
       },
       "status": "template_only",
@@ -1622,7 +1623,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/orath-western-program.dependencies.json"
     },
     {
       "id": "continental-or-c03-v1",
@@ -1632,7 +1634,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/orath-godslaying.md",
-        "blob": "d2e6800a648f92f38a29811a344530795dc46933",
+        "blob": "89226a930358b7bbf7e91ce30500fee4a80940e0",
         "anchor": "The Hands That Harvest Heaven"
       },
       "status": "template_only",
@@ -1641,7 +1643,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/orath-godslaying.dependencies.json"
     },
     {
       "id": "continental-ar-c01-v1",
@@ -1651,7 +1654,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/arden-total-war.md",
-        "blob": "59f31193ed677ee0dae6a9d23148e76c6ea2ee0d",
+        "blob": "b881baa17b48cf84b7cf00427b13dba29d3836e5",
         "anchor": "When the Anvil Gates Fall"
       },
       "status": "template_only",
@@ -1660,7 +1663,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/arden-total-war.dependencies.json"
     },
     {
       "id": "continental-ar-c02-v1",
@@ -1670,7 +1674,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/arden-siege-monsters.md",
-        "blob": "7ab2a9c04b7e7fee27efc7ea13fe628b1207c775",
+        "blob": "33652a6a66190a61c6f1fcd2d0c26bfd2ac6bbf7",
         "anchor": "The Walking Citadels"
       },
       "status": "template_only",
@@ -1679,7 +1683,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/arden-siege-monsters.dependencies.json"
     },
     {
       "id": "continental-ar-c03-v1",
@@ -1689,7 +1694,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/arden-god-battles.md",
-        "blob": "a4a16dbd1dadec990be9c39de0254278dffd98ff",
+        "blob": "8599ad6b8d378d2c2deeb91149a6513bc9f2b226",
         "anchor": "The War of Broken Altars"
       },
       "status": "template_only",
@@ -1698,7 +1703,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/arden-god-battles.dependencies.json"
     },
     {
       "id": "continental-na-c01-v1",
@@ -1708,7 +1714,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/namarra-slave-trade.md",
-        "blob": "1ae35097d871a71dc71c71e565473c360141ca43",
+        "blob": "5e8069dad38b14011c7a45437fb0ed61d5c13c99",
         "anchor": "The Chains Beneath the Sun"
       },
       "status": "template_only",
@@ -1717,7 +1723,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/namarra-slave-trade.dependencies.json"
     },
     {
       "id": "continental-na-c02-v1",
@@ -1727,7 +1734,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/namarra-tunneling.md",
-        "blob": "d217a315fed50c08a63100d91fb9631a09385f35",
+        "blob": "88d86363d8d2ffcb4d21cf4866a2d06748e9f05b",
         "anchor": "The Earth Opens Its Mouth"
       },
       "status": "template_only",
@@ -1736,7 +1743,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/namarra-tunneling.dependencies.json"
     },
     {
       "id": "continental-na-c03-v1",
@@ -1746,7 +1754,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/namarra-divine-captivity.md",
-        "blob": "3842518b61cfb9df940dd9b6eb03eb60066ee45f",
+        "blob": "8ef9b2cb86326fccca81db08c320bc0df7f9b634",
         "anchor": "The Prison of the Uncrowned Gods"
       },
       "status": "template_only",
@@ -1755,7 +1763,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/namarra-divine-captivity.dependencies.json"
     },
     {
       "id": "continental-gl-c01-v1",
@@ -1765,7 +1774,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/global-great-wyrms.md",
-        "blob": "d86292c63b7cc9f8e633a038f07b2107208325f4",
+        "blob": "01e2768325545b95bf180d755e7a80b4a6e9bb0c",
         "anchor": "The Five Broken Crowns"
       },
       "status": "template_only",
@@ -1774,7 +1783,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/global-great-wyrms.dependencies.json"
     },
     {
       "id": "continental-gl-c02-v1",
@@ -1784,7 +1794,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/global-dying-gods.md",
-        "blob": "d782cdc3b233ddcc1a4f6567c5a39f6926efb377",
+        "blob": "f0041c0272eb66db5c7858928010a70bdf8df05c",
         "anchor": "The Last Light of Heaven"
       },
       "status": "template_only",
@@ -1793,7 +1803,8 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/global-dying-gods.dependencies.json"
     },
     {
       "id": "continental-gl-c03-v1",
@@ -1803,7 +1814,7 @@
       "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
       "source": {
         "path": "content/adventure-templates/continental-v1/global-demigods.md",
-        "blob": "ba2d2bdc6405e854cee663ccfac9d7b3c1fe8ba2",
+        "blob": "4908422cb717479bea7de7389c9e289438a7c692",
         "anchor": "Heirs of the Shattered Sky"
       },
       "status": "template_only",
@@ -1812,9 +1823,18 @@
         5,
         15
       ],
-      "review": "shared_draft_semantic_and_instance_review_required"
+      "review": "draft_dependency_review",
+      "package": "content/adventure-templates/continental-v1/global-demigods.dependencies.json"
     }
   ],
   "limits": "Design templates only; selected IDs authorize consideration, never introduction, acceptance, actor recruitment, resources, dates, knowledge, events or outcomes. Recheck scope, source pins, era and readiness. Reserve/conditional-option regional routes and individual-only adventures are excluded; no remaining regional source holds in this inventory. The twelve continental/global definitions are selectable drafts from the reconciled shared-only PR #80 publication; original mixed material remains historical draft. OR-C02 references the single existing regional Kestrel definition and must not duplicate its station. Valenthia's actual history remains in its existing owners.",
-  "edition": "shared-city-regional-companion-continental-v1"
+  "edition": "shared-city-regional-companion-continental-v1",
+  "continental_library": {
+    "version": "continental-v1",
+    "path": "content/adventure-templates/continental-v1/README.md",
+    "status": "draft_dependency_review",
+    "source_pr": 80,
+    "source_commit": "3eb2b0eb8bfd65e85879dab62542437ccdcceb9c",
+    "scope": "Twelve unplayed continental/global definitions; no automatic adoption or live activation."
+  }
 }

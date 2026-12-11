@@ -81,7 +81,7 @@ All amounts gp, whole-party not per character. Adopted 0.6/1/2/5/12 gp per actua
 
 | Private opening design pool | Net cash assumption and authority | Maximum earmarked offer (not accepted) |
 |---|---|---|
-| FB-FUND-A Kadrum, own earned wages | 60 ×2 =120 gross; 60 household food/lodging +20 family obligations/gear +10 tax allowance =90; 30 available from personal cash, no other committed shares. Foreman can spend own money. | 24 main hunt, 6 ordinary contingency retained for his own obligations, not a the party estate reserve. |
+| FB-FUND-A Kadrum, own earned wages | 60 ×2 =120 gross; 60 household food/lodging +20 family obligations/gear +10 tax allowance =90; 30 available from personal cash, no other committed shares. Foreman can spend own money. | 24 main hunt, 6 ordinary contingency retained for his own obligations, not a reserve belonging to the party. |
 | FB-FUND-B Ugroth, own repair surplus | 48 days ×2 =96 net wage-like earnings after shop material costs in design, less 62 living/household, 10 tools/tax =24 cash. No claim about real shop sales. | 12 main hunt and 6 Hide incident; remaining 6 uncommitted. |
 | FB-FUND-C Dremma, kitchen business | 60 workdays, 10 meals/day ×0.2 =120 gross receipts; ingredients 60, fuel/rent 15, paid help 12, household/tax 20 =107; 13 cash. Design service volume, no guarantee actual customers. | 8 channel adventure, 5 uncommitted. |
 | FB-FUND-D Nerissek, own brokerage fees | 60 ×2 =120 earned net fees after direct costs, less 80 living/dependents and 15 tax/other =25 cash. | 12 lamp recovery, 10 counterfeit heirloom investigation, 3 uncommitted. |

@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "status": "reconciled_draft_library",
+  "source_pr": 80,
+  "source_commit": "3eb2b0eb8bfd65e85879dab62542437ccdcceb9c",
+  "prior_catalogue_ids": [
+    "regional-pressure",
+    "site-discovery",
+    "local-rescue",
+    "community-life",
+    "independent-ambition",
+    "news-consequence",
+    "city-allhaven-v1",
+    "city-ashcrown-v1",
+    "city-bellhaven-v1",
+    "city-blackweir-v1",
+    "city-caer-veylan-v1",
+    "city-caereth-v1",
+    "city-dawnrest-v1",
+    "city-dunrath-v1",
+    "city-dunwall-v1",
+    "city-embercrown-v1",
+    "city-frostbound-v1",
+    "city-gorvath-v1",
+    "city-harrowdelve-v1",
+    "city-hearthmeet-v1",
+    "city-hearthwick-v1",
+    "city-ilarath-v1",
+    "city-kithring-v1",
+    "city-merovar-v1",
+    "city-orsaven-v1",
+    "city-prismhollow-v1",
+    "city-sarazir-v1",
+    "city-selwick-v1",
+    "city-sevenarches-v1",
+    "city-southwatch-v1",
+    "city-stillglade-v1",
+    "city-stormhold-v1",
+    "city-talaris-v1",
+    "city-thalanor-v1",
+    "city-thornveil-v1",
+    "city-vathrune-v1",
+    "city-veyport-v1",
+    "city-veyrhold-v1",
+    "city-vhalzareth-v1",
+    "city-waymeet-v1",
+    "regional-or-vy-w-a-v1",
+    "regional-or-vy-w-b-v1",
+    "regional-or-vy-n-v1",
+    "regional-or-vy-n-a-v1",
+    "regional-or-vy-n-b-v1",
+    "regional-or-vy-e-v1",
+    "regional-or-vy-e-b-v1",
+    "regional-or-vy-s-v1",
+    "regional-or-vy-s-a-v1",
+    "regional-or-vy-s-b-v1",
+    "regional-or-vy-cv-v1",
+    "regional-or-vy-cv-a-v1",
+    "regional-or-vy-cv-b-v1",
+    "regional-or-vy-vh-v1",
+    "regional-or-vy-vh-a-v1",
+    "regional-or-vy-vh-b-v1",
+    "regional-or-os-w-b-v1",
+    "regional-or-os-e-a-v1",
+    "regional-or-os-or-a-v1",
+    "regional-or-os-or-b-v1",
+    "regional-or-cr-w-v1",
+    "regional-or-cr-w-a-v1",
+    "regional-or-cr-e-v1",
+    "regional-or-cr-e-b-v1",
+    "regional-or-cr-ca-v1",
+    "regional-or-cr-ca-a-v1",
+    "regional-or-cr-ca-b-v1",
+    "regional-or-il-o-v1",
+    "regional-or-il-o-a-v1",
+    "regional-or-il-o-b-v1",
+    "regional-or-il-i-v1",
+    "regional-or-il-i-a-v1",
+    "regional-or-il-ia-v1",
+    "regional-or-il-ia-a-v1",
+    "regional-or-il-ia-b-v1",
+    "regional-or-dr-u-v1",
+    "regional-or-dr-u-b-v1",
+    "regional-or-dr-l-v1",
+    "regional-or-dr-l-b-v1",
+    "regional-or-dr-du-v1",
+    "regional-or-dr-du-a-v1",
+    "regional-or-dr-du-b-v1",
+    "regional-or-ah-h-v1",
+    "regional-or-ah-h-a-v1",
+    "regional-or-ah-h-b-v1",
+    "regional-or-ah-l-v1",
+    "regional-or-ah-l-b-v1",
+    "regional-or-ah-c-v1",
+    "regional-or-ah-c-a-v1",
+    "regional-or-ah-c-b-v1",
+    "regional-or-dw-u-v1",
+    "regional-or-dw-u-a-v1",
+    "regional-or-dw-u-b-v1",
+    "regional-or-dw-l-v1",
+    "regional-or-dw-l-a-v1",
+    "regional-or-dw-l-b-v1",
+    "regional-or-dw-c-v1",
+    "regional-or-dw-c-a-v1",
+    "regional-or-dw-c-b-v1",
+    "regional-or-st-i-v1",
+    "regional-or-st-i-a-v1",
+    "regional-or-st-i-b-v1",
+    "regional-or-st-s-v1",
+    "regional-or-st-c-v1",
+    "regional-or-st-c-a-v1",
+    "regional-or-st-c-b-v1",
+    "regional-or-ew-c-a-v1",
+    "regional-wychstone-v1",
+    "companion-mara-convergence-v1",
+    "companion-fenar-refuge-v1",
+    "companion-cirren-witnesses-v1",
+    "regional-or-vy-w-v1",
+    "regional-or-os-w-a-v1",
+    "regional-or-cr-w-b-v1"
+  ],
+  "added_template_ids": [
+    "continental-or-c01-v1",
+    "continental-or-c02-v1",
+    "continental-or-c03-v1",
+    "continental-ar-c01-v1",
+    "continental-ar-c02-v1",
+    "continental-ar-c03-v1",
+    "continental-na-c01-v1",
+    "continental-na-c02-v1",
+    "continental-na-c03-v1",
+    "continental-gl-c01-v1",
+    "continental-gl-c02-v1",
+    "continental-gl-c03-v1"
+  ],
+  "kestrel_template_id": "regional-or-vy-w-v1",
+  "kestrel_path": "content/adventure-templates/regional-v1/kestrel.md",
+  "source_files": [
+    {
+      "path": "content/adventure-templates/continental-v1/README.md",
+      "blob": "d0828e8ae5b0765f11b92f30b7c989840d643878"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/arden-god-battles.md",
+      "blob": "a4a16dbd1dadec990be9c39de0254278dffd98ff"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/arden-siege-monsters.md",
+      "blob": "7ab2a9c04b7e7fee27efc7ea13fe628b1207c775"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/arden-total-war.md",
+      "blob": "59f31193ed677ee0dae6a9d23148e76c6ea2ee0d"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/divine.md",
+      "blob": "8ea8765415e24671aa8bb6bb5bf338d8b06eeda8"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/global-demigods.md",
+      "blob": "ba2d2bdc6405e854cee663ccfac9d7b3c1fe8ba2"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/global-dying-gods.md",
+      "blob": "d782cdc3b233ddcc1a4f6567c5a39f6926efb377"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/global-great-wyrms.md",
+      "blob": "d86292c63b7cc9f8e633a038f07b2107208325f4"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/arden-god-battles.json",
+      "blob": "b3504fc43121f768fcb9dc6c38d6352d797a3d84"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/arden-siege-monsters.json",
+      "blob": "e3ac3fc9ed3776f19a52ba5ede16d99d93cca22b"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/arden-total-war.json",
+      "blob": "fa9a0ebd35899c20a66f6ffa0f3341662a582d83"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/global-demigods.json",
+      "blob": "7645c3376c7a660d268b5b50726430dcd2ab65e5"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/global-dying-gods.json",
+      "blob": "c32a1aa991b282cd1cf3f7bfce105d46c5688d03"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/global-great-wyrms.json",
+      "blob": "36f3611409e644c8e47e543a4e887ca42c096eda"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/namarra-divine-captivity.json",
+      "blob": "20062209a9d68e3f5deef0a3c95893c6da4e660d"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/namarra-slave-trade.json",
+      "blob": "704c7e5009d872565ed1e474a58588163e194637"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/namarra-tunneling.json",
+      "blob": "e88db6e2d4e941c63b252a531fb866e09aa71369"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/orath-expansion.json",
+      "blob": "5b33517751c8229eb4f8b9351d8c6c195912abbe"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/orath-godslaying.json",
+      "blob": "2e371d75c6e20c4ff43d8513f66fbaeb78e05f91"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/orath-western-program.json",
+      "blob": "00e72be2134b0cad268c47bfa7eea9fae64e1ecf"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/mechanics.md",
+      "blob": "fb0d17b88b6171a07a5325fef3ff2e8e31e80ac7"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/namarra-divine-captivity.md",
+      "blob": "3842518b61cfb9df940dd9b6eb03eb60066ee45f"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/namarra-slave-trade.md",
+      "blob": "1ae35097d871a71dc71c71e565473c360141ca43"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/namarra-tunneling.md",
+      "blob": "d217a315fed50c08a63100d91fb9631a09385f35"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/orath-expansion.md",
+      "blob": "9479e53e4234264405c80441479fdca24858dadc"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/orath-godslaying.md",
+      "blob": "d2e6800a648f92f38a29811a344530795dc46933"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/orath-western-program.md",
+      "blob": "2bb1eec6de66f2661bd1f1d90b2316f65ec6e56c"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/review.md",
+      "blob": "40870aff6b7bfb46a653349eaceb3c64cf8b55e8"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/setting-scope.json",
+      "blob": "d4978b50dfc05e6a5c70bca35fa371842f20ecce"
+    }
+  ],
+  "imported_city_interfaces": 34,
+  "imported_outcome_interfaces": 24,
+  "limits": [
+    "No wholesale merge of PR #80 or its stale catalogue.",
+    "No adoption, party choice, campaign event, current actor, clock or accepted history change.",
+    "Prior editorial scores and mechanical source checks are attributed evidence, not new certification.",
+    "All twelve packages remain held pending preparation review."
+  ],
+  "prior_main_publication": {
+    "commit": "9d998409861f32e51c95d42202b2980c16f8ba75",
+    "path": "content/adventure-templates/continental-v1/publication.json",
+    "blob": "014d330ceeec74e46ead05b262b6a3c016a76c86",
+    "classification": "Historical receipt preserved unchanged; its pins describe the earlier publication, not this revision."
+  },
+  "reconciliation_note": "The same twelve template IDs were independently published on main before this integration finished. Retain those IDs and source contributions; this revision extends their dependency review, conditional interfaces and structural checks, without enrolling or duplicating any adventure."
+}

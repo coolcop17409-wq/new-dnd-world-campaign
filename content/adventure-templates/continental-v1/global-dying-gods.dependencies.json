@@ -1,39 +1,67 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "template_id": "continental-gl-c02-v1",
+  "version": "continental-v1",
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/continental-v1/global-dying-gods.md",
-    "blob": "d782cdc3b233ddcc1a4f6567c5a39f6926efb377"
+    "blob": "f0041c0272eb66db5c7858928010a70bdf8df05c"
   },
   "shared_dependencies": [
     {
-      "path": "content/adventure-templates/continental-v1/maps/global-dying-gods.json",
-      "blob": "c32a1aa991b282cd1cf3f7bfce105d46c5688d03"
-    },
-    {
       "path": "content/adventure-templates/continental-v1/README.md",
-      "blob": "ab83c440364d25c646da4b18eec34ba4a6102550"
+      "blob": "1cabdcc474c07e3a18ce4ceda51d0d5cb9539d15",
+      "role": "support"
     },
     {
       "path": "content/adventure-templates/continental-v1/mechanics.md",
-      "blob": "610ff350fe652c7d6db59586efe501d92b7f0fcd"
+      "blob": "cdf65536db4cf32497040d8683437a65a5d7bd6e",
+      "role": "rules"
     },
     {
       "path": "content/adventure-templates/continental-v1/divine.md",
-      "blob": "8ea8765415e24671aa8bb6bb5bf338d8b06eeda8"
+      "blob": "cdeb4d3da95d44e2892289f0633a2ca490d0d2d5",
+      "role": "support"
     },
     {
       "path": "content/adventure-templates/continental-v1/setting-scope.json",
-      "blob": "c3840472fdad2bb291da0256d71682101ff3dbfb"
+      "blob": "335faaf3f8b5626b6055268b66f80ee7f68c078c",
+      "role": "world"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/global-dying-gods.json",
+      "blob": "c32a1aa991b282cd1cf3f7bfce105d46c5688d03",
+      "role": "geography"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/city-interfaces.json",
+      "blob": "0a2576942c6aab6ce6f6fb5f3cf6c369bfb87340",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/outcome-interfaces.json",
+      "blob": "60cd25f514315964d3ed2b5c7311a207b355c8de",
+      "role": "support"
     }
   ],
+  "package_dependencies": [],
+  "reference_reviews": [],
   "unresolved_operational_links": [],
   "review_required": [
-    "review classified world-source pins against chosen era and current canon",
-    "resolve actor/faction definitions and independently starting state",
-    "verify selected rules, funding, G1/G2/G3 and all encounter prerequisites",
-    "recursive semantic dependency review and explicit instance adoption"
+    "recursive operational dependency and source-reference classification",
+    "package actor/faction definitions and isolated initial population",
+    "semantic readiness and selected-instance eligibility",
+    "distinct historical causes and actual current deity status",
+    "optional original minor deity identity, condition and abilities",
+    "real care capacity and one enforceable custodial claim"
   ],
-  "note": "Exact authored map and common shared support pins; not a claim that all semantic dependencies or actual scene inputs have been resolved."
+  "review": {
+    "status": "pending",
+    "basis": "Reconciled authored draft from PR #80. Structural integration is not editorial certification or adoption approval."
+  },
+  "provenance": {
+    "commit": "3eb2b0eb8bfd65e85879dab62542437ccdcceb9c",
+    "path": "content/adventure-templates/continental-v1/global-dying-gods.md"
+  },
+  "note": "Conditional cross-track and city interfaces do not automatically enroll another package. Select and validate any actual operational dependency separately. No copied campaign history."
 }

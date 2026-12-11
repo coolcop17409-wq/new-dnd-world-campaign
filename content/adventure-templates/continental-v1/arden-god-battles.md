@@ -1,5 +1,7 @@
 # The War of Broken Altars
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **AR-C03 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design; bind actual starting conditions per instance before cue. No assumed party, clock, discoveries or outcomes; no compulsory chapters.
 
 **Conqueror primary; divine sovereign conflict, not automatically Beyonder.** Living Gruumsh seeks territorial/divine spoils, Moradin independently defends Kheldorn. Maglubiyet's historical death remains fixed. No new divine casualty, hidden prize or actual war presumed. A god's comprehensible political ambition is not alien merely because divine. CR30-like major gods use individual proposed profiles, not routine bosses for level15.

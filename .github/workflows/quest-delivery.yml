@@ -9,26 +9,31 @@ on:
       - "prep/dm-only/npcs/city-cast.csv"
       - "prep/dm-only/world-development/faction-plans.csv"
       - "content/city-maps/*.json"
+      - "content/adventure-templates/**"
+      - "content/adventure-patterns.md"
+      - "automation/shared_adventure_packages.py"
+      - "automation/build_adventure_dependency_inventory.py"
+      - "automation/test_dependency_inventory.py"
+      - "automation/test_continental_packages.py"
+      - "automation/test_shared_adventure_packages.py"
+      - "automation/quest_delivery.py"
+      - "automation/test_quest_delivery.py"
+      - ".github/workflows/quest-delivery.yml"
       - "content/atlas-index.json"
       - "content/atlas-editorial/polities.json"
-      - "world/baselines/new-unnamed-world-v1.json"
+      - "world/baselines/**"
+      - "world/geography/**"
       - "automation/geographic_scope.py"
       - "automation/test_geographic_scope.py"
       - "automation/campaign_preparation.py"
       - "automation/test_campaign_preparation.py"
       - "engine/init-campaign.mjs"
-      - "content/adventure-templates/**"
-      - "content/adventure-patterns.md"
-      - "automation/shared_adventure_packages.py"
-      - "automation/test_shared_adventure_packages.py"
-      - "automation/quest_delivery.py"
-      - "automation/test_quest_delivery.py"
-      - ".github/workflows/quest-delivery.yml"
   pull_request:
     paths: *delivery_paths
   workflow_dispatch:
 permissions:
   contents: read
+
 jobs:
   review:
     runs-on: ubuntu-latest
@@ -41,12 +46,12 @@ jobs:
       - name: Exercise synthetic delivery transitions
         run: python3 -m unittest automation.test_quest_delivery -v
       - name: Validate shared adventure pins and draft dependencies
-        run: python3 -m unittest automation.test_shared_adventure_packages -v
-      - name: Validate geographic candidate hierarchy and generate navigation
+        run: python3 -m unittest automation.test_shared_adventure_packages automation.test_continental_packages automation.test_dependency_inventory -v
+      - name: Validate geographic candidate hierarchy
         run: |
           python3 -m unittest automation.test_geographic_scope -v
           python3 -m automation.geographic_scope --write --scope geo.polity.ilvaran
-      - name: Validate staged preparation and isolated initialization
+      - name: Validate draft preparation isolation
         run: python3 -m unittest automation.test_campaign_preparation -v
       - name: Replay accepted evidence and check coverage
         run: python3 -m automation.quest_delivery --incremental --write --actions --report

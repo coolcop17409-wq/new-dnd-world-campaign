@@ -1,5 +1,7 @@
 # The Chains Beneath the Sun
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **NA-C01 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design; bind actual starting conditions per instance before cue. No assumed party, clock, discoveries or outcomes; no compulsory chapters.
 
 **Malevolent / Schemer.** A named trafficking chain supplies coerced labor to a house-affiliated buyer; ordinary Vhalzareth institutions sustain slavery, even while rivals compete over trade. This is not a universal kidnapper network. Vhalzareth–Durnak Hold caravan passage is established geographic connection; Bellwater ferries, Hushvaults concealed communities, Latch's rejection of ownership claims and Sable Bloom ecology are separate. Exact alternative routes/costs need actual mapping. Surface Accord governments cannot command deep houses; real treaty and safe-conduct rights apply to named people/routes, not automatic universal liberation.

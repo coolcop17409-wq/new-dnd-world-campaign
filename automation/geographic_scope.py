@@ -1,34 +1,43 @@
-"""Source-grounded geographic candidate routing. Never establish scene eligibility."""
+"""Source-grounded geographic candidate routing. Never establish scene eligibility.
+
+Compatibility CLI over world/geography/hierarchy-v1.json. The runtime JSON is a
+regenerable view, not a second geography owner. Names, IDs, aliases and containment
+come only from the canonical source-pinned hierarchy used by the live connector.
+"""
 from __future__ import annotations
 import argparse
 import csv
 import hashlib
 import json
 import re
+import sys
 import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+if __package__ in {None, ""}:
+    sys.path.insert(0, str(ROOT))
+from automation.validate_shared_world import validate_hierarchy, verify_source
+
 OUTPUT = Path("runtime/GEOGRAPHIC_SCOPE.json")
-ATLAS = "content/atlas-index.json"
-POLITIES = "content/atlas-editorial/polities.json"
-BASELINE = "world/baselines/new-unnamed-world-v1.json"
-GEOGRAPHY = "world/politics/geography-seats.md"
+HIERARCHY = "world/geography/hierarchy-v1.json"
 TABLES = {
     "factions": "prep/dm-only/world-development/faction-plans.csv",
     "hooks": "prep/dm-only/quest-delivery/hooks.csv",
     "news": "prep/dm-only/quest-delivery/news-channels.csv",
 }
-# Existing source labels, not new sovereign entities or actual control.
-STATE_LABELS = {
-    "drusk-confederacy": "drusk",
-    "dunwall-veyran-occupation": None,
-}
 
 
 def slug(value):
+    """Legacy display slug helper; never use fuzzy matching for containment."""
     return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", value.casefold())
                   .encode("ascii", "ignore").decode()).strip("-")
+
+
+def normal(value):
+    if not isinstance(value, str) or not value.strip():
+        raise ValueError("Geographic scope requires a nonempty name or ID")
+    return re.sub(r"\s+", "-", value.strip().lower())
 
 
 def git_blob(data):
@@ -37,156 +46,119 @@ def git_blob(data):
 
 def build(root=ROOT):
     root = Path(root)
-    pins, nodes, cities = {}, {}, {}
-
-    def source(path):
-        raw = (root / path).read_bytes()
-        pins[str(path)] = git_blob(raw)
-        return json.loads(raw)
-
-    def node(id, kind, name, path, **extra):
-        if id in nodes:
-            raise ValueError(f"Duplicate geographic ID: {id}")
-        nodes[id] = {"kind": kind, "name": name, "source": str(path), **extra}
-        return id
-
-    def region(name, path):
-        key = "geo.region." + slug(name)
-        if not name or not slug(name):
-            raise ValueError("Empty source region")
-        if key not in nodes:
-            node(key, "region", name, path, tags=[slug(name)])
-        elif nodes[key]["name"] != name:
-            raise ValueError(f"Region ID collision: {name}")
-        return key
-
-    atlas, polities, baseline = source(ATLAS), source(POLITIES), source(BASELINE)
-    for name in polities["regions"]:
-        region(name, POLITIES)
-    state_by_label = {}
-    for kind in ("major", "minor"):
-        for name in polities[kind]:
-            token = slug(name)
-            key = node("geo.polity." + token.removeprefix("the-"), "polity", name, POLITIES,
-                       classification=kind, tags=sorted({token, token.removeprefix("the-")}))
-            for alias in nodes[key]["tags"]:
-                if alias in state_by_label:
-                    raise ValueError(f"Polity alias collision: {alias}")
-                state_by_label[alias] = key
-
-    # Exact existing shared faction IDs for alternate state labels. They do not
-    # grant authority, knowledge or a relationship in any campaign.
-    for f in baseline["factions"]:
-        key = state_by_label.get(slug(f["name"]))
-        if key is None and f["id"] in state_by_label:
-            key = state_by_label[f["id"]]
-        if key:
-            nodes[key]["tags"] = sorted(set(nodes[key]["tags"] + [f["id"]]))
-            state_by_label[f["id"]] = key
-
-    for id, record in atlas["entries"].items():
-        node(id, "place", record["name"], ATLAS, regions=[region(record["region"], ATLAS)],
-             visibility=record["visibility"], tags=[slug(record["name"])])
-
-    for path in sorted((root / "content/city-maps").glob("*.json")):
-        rel = path.relative_to(root).as_posix()
-        city = source(rel)
-        cid = city["city_id"]
-        matches = [k for k, v in atlas["entries"].items() if v["name"] == city["parent_world_name"]]
-        if len(matches) != 1:
-            raise ValueError(f"Missing or ambiguous city atlas parent: {cid}")
-        aid = matches[0]
-        if cid in cities or nodes[aid]["kind"] != "place":
-            raise ValueError(f"Duplicate city: {cid}")
-        source_region = city.get("region", atlas["entries"][aid]["region"])
-        regions = sorted(set(nodes[aid]["regions"] + [region(source_region, rel)]))
-        state = city.get("state")
-        if cid == "orsaven" and state is None:
-            # The v1 map predates state fields; the exact curated canon supplies
-            # the missing jurisdiction rather than a name-based guess.
-            facts = [f for f in baseline["facts"] if f["id"] == "river-trade"]
-            if len(facts) != 1 or "capital of Ossent" not in facts[0]["text"]:
-                raise ValueError("Orsaven polity evidence missing")
-            state = "Ossent"
-        if not state:
-            raise ValueError(f"Missing city polity label: {cid}")
-        label = slug(state)
-        canonical = STATE_LABELS.get(label, label)
-        if canonical is None:
-            pid = node("geo.jurisdiction." + cid, "jurisdiction", state, rel, tags=[cid])
-        else:
-            pid = state_by_label.get(canonical)
-            if not pid:
-                raise ValueError(f"Unmapped city polity {state}: {cid}")
-        # Region membership of a city is independent of the full territorial
-        # extent of its polity; maritime polities may span multiple landmasses.
-        nodes[aid].update(kind="city", city_id=cid, map_source=rel, regions=regions,
-                          polity=pid, polity_source_label=state,
-                          tags=sorted({cid, slug(city["city_name"]), *nodes[aid]["tags"]}))
-        cities[cid] = aid
-        districts = {}
-        for d in city["districts"]:
-            did = d["id"]
-            districts[did] = node(f"city.{cid}.district.{did}", "district", d["name"], rel,
-                                  city=aid, atlas_local_id=did, tags=[did])
-        for s in city["locations"]:
-            sid = s["id"]
-            parent = s.get("district") or s.get("zone")
-            node(f"city.{cid}.site.{sid}", "site", s["name"], rel, city=aid,
-                 district=districts.get(parent), atlas_local_id=sid, source_district=parent,
-                 tags=[sid])
-    # Do not convert atlas 'Location open', regional source labels, political
-    # prose, or incomplete minor-polity maps into invented containment.
-    return {"schema_version": 1, "scope": "dm_candidate_navigation_only", "source_pins": pins,
-            "nodes": nodes, "cities": cities,
-            "limits": "Preserves map IDs and exact source labels; no inferred travel, sovereignty, discovery, actor presence, hook readiness or eligibility."}
+    raw = (root / HIERARCHY).read_bytes()
+    hierarchy = json.loads(raw)
+    canonical = validate_hierarchy(hierarchy)
+    cache = {}
+    for node in canonical.values():
+        for source in [node["source"], node.get("identity_source"), node.get("city_map"),
+                       *node.get("parent_sources", {}).values()]:
+            if source:
+                verify_source(root, source, cache)
+    for hold in hierarchy["holds"]:
+        verify_source(root, hold["source"], cache)
+    # Keep the former dictionary-shaped navigation API; never synthesize edges
+    # from a city's presence on a regional map or from an atlas status label.
+    nodes = {}
+    for identity, node in canonical.items():
+        nodes[identity] = {**node, "tags": sorted({normal(node["name"]),
+                                                  *(normal(a) for a in node["aliases"])})}
+    return {
+        "schema_version": 1,
+        "scope": "dm_candidate_navigation_only",
+        "authority": HIERARCHY,
+        "source_pins": {HIERARCHY: git_blob(raw), **{p: value[0] for p, value in sorted(cache.items())}},
+        "nodes": nodes,
+        "cities": hierarchy["city_ids"],
+        "holds": hierarchy["holds"],
+        "limits": "Derived from the canonical hierarchy. Preserves source IDs and aliases; ancestry/descendancy is candidate relevance only. No inferred travel, sovereignty, discovery, actor presence, hook readiness, actual news or eligibility. Held navigation identities are not approved independent-campaign starting definitions.",
+    }
 
 
 def resolve(index, scope):
     nodes = index["nodes"]
     if scope in nodes:
         return scope
-    token = slug(scope)
+    token = normal(scope)
     matches = [k for k, v in nodes.items() if token in v.get("tags", [])]
     if len(matches) != 1:
         raise ValueError(f"Unknown or ambiguous geographic scope {scope!r}; choose exact ID: {matches[:12]}")
     return matches[0]
 
 
+def _ancestors(nodes, identity):
+    found, active = set(), set()
+    def visit(current):
+        if current not in nodes:
+            raise ValueError("Unknown geographic parent: " + current)
+        if current in active:
+            raise ValueError("Geographic containment cycle: " + current)
+        active.add(current)
+        for parent in nodes[current]["parent_ids"]:
+            if parent not in found:
+                visit(parent)
+                found.add(parent)
+        active.remove(current)
+    visit(identity)
+    return found
+
+
 def candidate_tags(index, scope):
-    id = resolve(index, scope)
+    identity = resolve(index, scope)
     nodes = index["nodes"]
-    n = nodes[id]
-    tags = set(n.get("tags", []))
-    if n["kind"] == "region":
-        # Never traverse from region through a polity into a city on another
-        # continent. Only exact recorded geographic city/place membership.
-        for v in nodes.values():
-            if id in v.get("regions", []):
-                tags.update(v.get("tags", []))
-    elif n["kind"] in {"polity", "jurisdiction"}:
-        for v in nodes.values():
-            if v.get("polity") == id:
-                tags.update(v.get("tags", []))
-    elif n["kind"] in {"district", "site"}:
-        tags.update(nodes[n["city"]]["tags"])
-    return id, sorted(tags)
+    # Symmetric ancestry for context; do not expand descendants of ancestors.
+    # A city's state may be relevant, but that does not include sibling cities.
+    related = {identity, *_ancestors(nodes, identity)}
+    related.update(key for key in nodes if identity in _ancestors(nodes, key))
+    tags = {tag for key in related for tag in [key, *nodes[key].get("tags", [])]}
+    return identity, sorted(tags)
+
+
+def _verify_index(index, root):
+    if index.get("authority") != HIERARCHY:
+        raise ValueError("Regenerate geographic view from the canonical hierarchy")
+    for path, pin in index["source_pins"].items():
+        relative = Path(path)
+        file = (root / relative).resolve()
+        if relative.is_absolute() or ".." in relative.parts or not file.is_relative_to(root.resolve()) or not file.is_file():
+            raise ValueError("Unsafe or missing geographic source: " + path)
+        if git_blob(file.read_bytes()) != pin:
+            raise ValueError("Stale geographic source pin: " + path)
+    if index != build(root):
+        raise ValueError("Generated geographic view differs from canonical hierarchy")
 
 
 def candidates(index, scope, kind, root=ROOT):
-    id, tags = candidate_tags(index, scope)
+    root = Path(root)
+    _verify_index(index, root)
+    identity, tags = candidate_tags(index, scope)
     path = TABLES[kind]
-    raw = (Path(root) / path).read_bytes()
+    raw = (root / path).read_bytes()
     rows = list(csv.DictReader(raw.decode("utf-8").splitlines()))
-    direct = set(index["nodes"][id].get("tags", []))
+    nodes = index["nodes"]
+    ancestors = {key: _ancestors(nodes, key) for key in nodes}
     result = []
     for row in rows:
-        matching = set(row["regions"].split()) & set(tags)
+        matching, direct = set(), False
+        for tag in row["regions"].split():
+            if tag in nodes:
+                location = tag
+            else:
+                hits = [key for key, node in nodes.items() if normal(tag) in node.get("tags", [])]
+                if len(hits) > 1:
+                    raise ValueError("Ambiguous geographic row tag; use a stable ID: " + tag)
+                if not hits:
+                    continue
+                location = hits[0]
+            if location == identity or identity in ancestors[location] or location in ancestors[identity]:
+                matching.add(tag)
+                direct = direct or location == identity
         if matching:
             result.append({"id": row["id"], "matching_tags": sorted(matching),
-                           "scope_match": "direct" if direct & matching else "descendant_or_local_context",
+                           "scope_match": "direct" if direct else "descendant_or_local_context",
                            "eligibility": "not_evaluated"})
-    return {"scope_id": id, "source": path, "blob": git_blob(raw), "candidate_tags": tags,
+    return {"scope_id": identity, "source": path, "blob": git_blob(raw), "candidate_tags": tags,
+            "geography_pin": {"path": HIERARCHY, "blob": index["source_pins"][HIERARCHY]},
             "candidates": result, "eligibility": "not_evaluated; verify actual travel, access, knowledge, time and readiness"}
 
 

@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "status": "draft_conditional_interfaces",
+  "provenance": {
+    "commit": "3eb2b0eb8bfd65e85879dab62542437ccdcceb9c",
+    "path": "prep/dm-only/continental-adventures/city-links.md",
+    "blob": "6602dbd128aea1240749d173cb02014e0c965970"
+  },
+  "policy": "An interface is an optional design relation, not an event, actor knowledge, new cause, assigned quest or automatic follow-up. Preserve independent city causes and closures. Evaluate shared asset/route, actual elapsed time, consent and independent actor decision; information must travel separately. Historical node letters were removed because the shared standalone tracks use bands/sites rather than the older chapter numbering.",
+  "interfaces": [
+    {
+      "id": "continental-city-allhaven",
+      "city_template_id": "city-allhaven-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/allhaven.md",
+        "blob": "945d0b13e153f6b4ec205490abde108e0dd59797"
+      },
+      "track_ids": [
+        "OR-C01",
+        "OR-C02"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Menagerie remains six artisans/finite statue trade. If its own perpetrators lose their assets, Magda Dumont or Giles Bedlow may vouch for specific consenting transport/craft contacts after an actual meeting.",
+      "track_to_city": "A real Dornal freight diversion or refugee arrival under OR-C01 may strain charter representation and supply; offer a separate charter/route choice. A safer route enables specific civilian transfers or witness travel. No new Veyran sponsor.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-ashcrown",
+      "city_template_id": "city-ashcrown-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/ashcrown.md",
+        "blob": "2a475b3924e389b1dd5b8f939de630ab05b1714f"
+      },
+      "track_ids": [
+        "GL-C01",
+        "AR-C02"
+      ],
+      "type": "Direct future policy + consequence",
+      "city_to_track": "Workshop guardian/heart and mold never control Varkhaz's prison. If common craft remains independent, Zaruki Volnar or Bronzar Ulk may help with a legitimate equipment assessment by actual expertise.",
+      "track_to_city": "GL-C01 can activate only a real Fellowship approach to aging defense procurement; the existing Rhazek/Drazhun/Sarveth/Kethran dispute becomes a meaningful choice over repair resources. Preserve separate craft win; no automatic dragon threat or imperial alliance.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-bellhaven",
+      "city_template_id": "city-bellhaven-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/bellhaven.md",
+        "blob": "4d7d00f8860dd8f62cbc8e337d10f0fb6e53b9fe"
+      },
+      "track_ids": [
+        "NA-C01"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Safe Headland Bell and surviving mariners can provide reliable sailing/pilot knowledge for NA-C01 if willing; wreck captain's defeat ends that independent crime.",
+      "track_to_city": "A verified trafficking charter arriving at Bellhaven may create a distinct harbor inspection/escort opportunity; closure of a real sea route changes specific carrier schedules, not the bell's cause.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-blackweir",
+      "city_template_id": "city-blackweir-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/blackweir.md",
+        "blob": "2acf13934d50c80381a4f3554f1052fc811d6b13"
+      },
+      "track_ids": [
+        "GL-C01",
+        "AR-C02"
+      ],
+      "type": "Direct future policy + consequence",
+      "city_to_track": "Ship/brood rescue, The Weight of the Island or Coast That Cannot Be Bought can preserve quarry and shipyard capacity; Druzhek Urd can inspect only actual works he knows.",
+      "track_to_city": "GL-C01 may involve a separate compromised custodial procurement, not clutch theft or a quarry route into Mordrath's prison. A lawful repaired supply chain removes a real weakness; no compulsory prison escalation. Industrial expertise may inform AR-C02 only after actual request and voyage.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-caer-veylan",
+      "city_template_id": "city-caer-veylan-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/caer-veylan.md",
+        "blob": "ef59e5422e28f0845316941feacfe1a6a69eefa4"
+      },
+      "track_ids": [
+        "OR-C01",
+        "OR-C02"
+      ],
+      "type": "Existing causal pressure",
+      "city_to_track": "The play's godslaying allegory and garrison dismissal are rooted in state culture; no Rhelka connection to the theater. If actors save the audience or preserve truthful testimony, informed witnesses may challenge specific Directorate cultural decisions.",
+      "track_to_city": "A real future service/transfer review drives OR-C01 or OR-C02 through the actual cultural authorities. Refusal, witness flight or state policy change affects specific theater people and lawful access; no replay of Tippet's show.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-caereth",
+      "city_template_id": "city-caereth-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/caereth.md",
+        "blob": "412ee30d85205861d4ecce638b67d2a4874a6668"
+      },
+      "track_ids": [
+        "OR-C01",
+        "OR-C03"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Veterans recovered and the dead captain stopped can restore actual willing defense/horse expertise; Godfrey Larkham's memories do not prove a Commonwealth sponsor.",
+      "track_to_city": "Real frontier pressure changes Crown Rock's competing defense commitments; the court can deploy real forces, seek help or refuse. Any later interest in the dead power needs independently proved provenance; no spark assumed.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-dawnrest",
+      "city_template_id": "city-dawnrest-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/dawnrest.md",
+        "blob": "9e6a2b8f3488a15f34174bca21f79eb9e041914f"
+      },
+      "track_ids": [
+        "GL-C02",
+        "NA-C01"
+      ],
+      "type": "Existing historical driver + consequence",
+      "city_to_track": "Lastlight's founding after Lathander's death already gives refuge stakes. A safe Harbor Light and independent Wells arc can preserve living relief capacity; Constance's actual willing service matters.",
+      "track_to_city": "GL-C02 or NA-C01 can bring verified survivors and specific needs through real ships. A disrupted harbor delays supplies, not divine events. A successful relief arrangement changes actual options, not the old deity's fate.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-dunrath",
+      "city_template_id": "city-dunrath-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/dunrath.md",
+        "blob": "d9d27f5a2891006488121a30bfccc3308c7cf4b7"
+      },
+      "track_ids": [
+        "OR-C01"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Jack's peryton/pasture crimes remain independent. If his operation ends, actual shepherds and route witnesses may participate in a later Drusk delegation or escort if willing.",
+      "track_to_city": "OR-C01's actual threat to valleys can drive a new voluntary defense debate under the First Speaker's limited authority. Saved local roads and mutual trust reduce real obstacles; no automatic valley unity.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-dunwall",
+      "city_template_id": "city-dunwall-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/dunwall.md",
+        "blob": "34080a2a0114700d91681fafbd14cc2baae93753"
+      },
+      "track_ids": [
+        "OR-C01",
+        "OR-C02"
+      ],
+      "type": "Existing causal driver",
+      "city_to_track": "Occupation suspended the charter, created fear exploited by Mudlark. Defeat her finite gang and restore actual ferry access; Imogen Sayer can later choose to guide civilian movement.",
+      "track_to_city": "OR-C01's actual garrison decisions affect the crossing, safety and civilian power. A liberated crossing may permit willing witnesses/care travel for OR-C02; no claim Mudlark supplied Rhelka. Ending occupation changes local authority without reopening the rescue.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-embercrown",
+      "city_template_id": "city-embercrown-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/embercrown.md",
+        "blob": "1bde17698c5cfdc26f9235d9e09cfd625a1b82df"
+      },
+      "track_ids": [
+        "AR-C02",
+        "AR-C01"
+      ],
+      "type": "Direct future demand + consequence",
+      "city_to_track": "Save hatchling, end local captive-fire business; preserve bronze provenance and maker relationships without making it an imperial engine part.",
+      "track_to_city": "A new specific imperial procurement bid or intercepted order can drive AR-C02 through real evidence, not retroactive culpability. Aundar may independently refuse, negotiate or supply its own defenses. Actual preserved makers may later assess a component.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-frostbound",
+      "city_template_id": "city-frostbound-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/frostbound.md",
+        "blob": "354ef070c9272cd75752ff1484f9496c12404fc1"
+      },
+      "track_ids": [
+        "GL-C01",
+        "AR-C01"
+      ],
+      "type": "Direct future policy + consequence",
+      "city_to_track": "The pack and Winter Levy have independent causes, not Iskora's escape. Restored winter routes and Kadrum's consenting transport knowledge give real supplies/alternatives.",
+      "track_to_city": "GL-C01's actual approach to route dispute can alter repair/security priorities. A stopped Fellowship contract protects specific custody works. A real Arden conflict may change winter road demand only through plausible distance and policy.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-gorvath",
+      "city_template_id": "city-gorvath-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/gorvath.md",
+        "blob": "a5bf1a5a935c006431621c9e55e16905927abe72"
+      },
+      "track_ids": [
+        "AR-C01",
+        "AR-C02",
+        "AR-C03"
+      ],
+      "type": "Existing causal pressure + direct future procurement",
+      "city_to_track": "War Games frame-up arises in a levied conquest economy; Kharzug's actual orders and Bolgar's chosen testimony may affect an assigned convoy. Unsworn Forge's Roka/Tovin and pattern remain local; Last Muster is a false divine claim.",
+      "track_to_city": "A real imperial mobilization or engine order may create new specific labor/supply pressure through existing institutions, or priestly contest through AR-C03. Ending Urshak/Vargan's finite crimes changes actual workers and contracts, not every imperial asset. No fake god resurrection.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-harrowdelve",
+      "city_template_id": "city-harrowdelve-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/harrowdelve.md",
+        "blob": "52d66babe1acc882325b316d5df2902bbb85faed"
+      },
+      "track_ids": [
+        "AR-C01",
+        "AR-C02",
+        "AR-C03"
+      ],
+      "type": "Existing causal driver",
+      "city_to_track": "Frontier raids already create relief needs in Crown Beneath the Chasm; Centerbridge roper/freight is separate. Saving crossings preserves actual relief route, Torhild's and Magnus's contacts. Sten's independent choices remain his.",
+      "track_to_city": "A genuine mobilization or siege threat drives new defensive action; AR-C02 engine loss may remove an actual threat, AR-C03 sanctuary security may affect genuine defenses. Do not establish a capital siege or universal Moradin intervention.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-hearthmeet",
+      "city_template_id": "city-hearthmeet-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/hearthmeet.md",
+        "blob": "c5bea36db5bbc97b624f5f4571aaec776573c119"
+      },
+      "track_ids": [
+        "AR-C01"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Drowned house remains its own magic and salvage conflict. A resolved rescue or fair recovery may preserve consenting refuge hosts, local roads and stores.",
+      "track_to_city": "AR-C01 only if an actual eastward imperial approach threatens Oathmark. Assembly recognizes actual households and cannot spend without authority. A viable upstream refuge or wagon route matters in defense/evacuation; no flood retcon.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-hearthwick",
+      "city_template_id": "city-hearthwick-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/hearthwick.md",
+        "blob": "ccaff2e8aba989a6e396f063399c2d5596797d26"
+      },
+      "track_ids": [
+        "NA-C02",
+        "NA-C01"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Orchard and lower community's chosen settlement determines actual harvest and access; not evidence of the tunneling program or divine prison.",
+      "track_to_city": "A separately observed instability or real displacement can bring survey/food choices. A preserved consenting harvest or safe community can support actual relief under its own terms; no mandatory loss of either orchard.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-ilarath",
+      "city_template_id": "city-ilarath-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/ilarath.md",
+        "blob": "a5df06b4e3e48c923faf706a94769896e283633d"
+      },
+      "track_ids": [
+        "OR-C03",
+        "GL-C02"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Voice theft and exhibition conflict end independently; preserved local expertise and witnessed record may help compare actual evidence by consent. No device tied to Corellon or a divine weapon.",
+      "track_to_city": "A specific state expedition claim or independently credible threat can motivate a new archive/sanctuary decision under crown rules. Verified evidence may affect custody; Ilvaran's protective work/location unresolved, no compulsory disclosure.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-kithring",
+      "city_template_id": "city-kithring-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/kithring.md",
+        "blob": "53c9e2087a10556a4da86da0f5b5b24d786b1ba6"
+      },
+      "track_ids": [
+        "AR-C01",
+        "AR-C02"
+      ],
+      "type": "Existing political constraint + consequence",
+      "city_to_track": "Eighth Knock remains its own seam; Winter Standard concerns armed exclusive freight. Preserved crossings/voluntary escort and seven holds' actual consent determine available supplies.",
+      "track_to_city": "An independently mobilized campaign may make escort and craft requests urgent. No universal Talveren army. Actual approved route enables one relief operation; a captured/destroyed engine affects genuine later procurement only.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-merovar",
+      "city_template_id": "city-merovar-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/merovar.md",
+        "blob": "9fb133aa140933ab77db4991e11cc1b643847d5b"
+      },
+      "track_ids": [
+        "GL-C02",
+        "GL-C01",
+        "AR-C02"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Galeno's living hull, crew and technology remain local. Safe West Basin passage maintains actual route to Lastlight; consenting specialists can assess real maritime technology without granting ownership.",
+      "track_to_city": "Actual relief shipments or Fellowship transport may use these harbors only with agreement and passage. Loss or preservation of a ship changes capacity and prices causally; no Dominion contract unless independently proven.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-orsaven",
+      "city_template_id": "city-orsaven-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/orsaven.md",
+        "blob": "417733d50ac1e9aa33460795b89a8a246dbda94d"
+      },
+      "track_ids": [
+        "OR-C01",
+        "OR-C02",
+        "OR-C03"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Firebird's independent extortion and Long Vigil remain distinct. Preserved workshops/repair yards and actual Crown-recognized witnesses may support particular communications, supply or evidence custody. Main river not Miregate/Dornal.",
+      "track_to_city": "Actual refugee, military and accountability decisions can drive separate opportunities through existing Crown offices and contracts, not a forced new mission. A court's real response can permit or deny support; any Kestrel resolution already established in this instance stays closed.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-prismhollow",
+      "city_template_id": "city-prismhollow-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/prismhollow.md",
+        "blob": "43e80711f0eff023b31dcd74f6dfd26d0888487f"
+      },
+      "track_ids": [
+        "NA-C02",
+        "GL-C02"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Recovered sky piece and optical workshop's chosen settlement give possible expertise, not a tunneling/divinity device. Actual instrument-makers must consent to separate measurements.",
+      "track_to_city": "NA-C02 uses a new observable survey discrepancy; a verified measurement can affect a specific expedition or repair. If GL-C02 needs provenance, compare only real observations; missing gods remain missing.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-sarazir",
+      "city_template_id": "city-sarazir-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/sarazir.md",
+        "blob": "82c95211a9f9fbdae13abd6147e3feb646f6afa0"
+      },
+      "track_ids": [
+        "AR-C01",
+        "AR-C02"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Sun-disk navigation crisis and Stone Harvest independent. Safe Deepgate navigation and pilot knowledge affect a particular freight path only; no imperial artifact assumed.",
+      "track_to_city": "An actual threat to Serevan passage may spur Crown contracts/defense or trade disputes with Oathmark. Preserved alternative route can support a real relief convoy; successful local settlement survives.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-selwick",
+      "city_template_id": "city-selwick-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/selwick.md",
+        "blob": "f619cb9ea3667892f56c7dc23681599e7f01e826"
+      },
+      "track_ids": [
+        "NA-C01",
+        "GL-C02"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Old Hook divers/crew's share and consent over passage remain local. An actual safe pilot route can help one refugee or relief voyage with permission.",
+      "track_to_city": "A specific trafficker or relic charter may reach Four Piers; local council controls berths, Assembly handles wider diplomacy. Denied carrier loses actual passage, no global ban by city fiat.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-sevenarches",
+      "city_template_id": "city-sevenarches-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/sevenarches.md",
+        "blob": "2affc0751bafb104cd9f2350ae7e3f7d7ada545b"
+      },
+      "track_ids": [
+        "NA-C02",
+        "NA-C01"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Eighth Arch houses and siblings retain their own closure. Recovered crossings, High Refuge Terraces and consenting pilots can help real evacuation or movement.",
+      "track_to_city": "A separate actual bridge-foundation/water report can drive NA-C02; an agreed alternate crossing may keep local commerce and willing escapees moving. No claim ferryman caused tunneling.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-southwatch",
+      "city_template_id": "city-southwatch-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/southwatch.md",
+        "blob": "56b554c748680277b3888a2f806659b7a313640d"
+      },
+      "track_ids": [
+        "AR-C01",
+        "GL-C02"
+      ],
+      "type": "Existing historical ties + consequence",
+      "city_to_track": "Song Thief harpy and drowned voices are independent; protection of living/dead and Oathmark's direct route to Lastlight matter. Existing Lathander loss stays historical.",
+      "track_to_city": "Actual Arden mobilization/relief can change assembly harbor spending; a verified divine loss claim can reach caregivers by ship. Safe port permits one agreed aid shipment, not restored clerical magic.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-stillglade",
+      "city_template_id": "city-stillglade-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/stillglade.md",
+        "blob": "23c44558affee7f608e12d7b6f5d890701882432"
+      },
+      "track_ids": [
+        "NA-C01",
+        "NA-C02"
+      ],
+      "type": "Direct future threat + consequence",
+      "city_to_track": "Original Wood hunt and route buyer remain finite. Protecting guest screens and guides secures privacy and the right to choose contacts, not automatic proof of slavery.",
+      "track_to_city": "A new documented trafficking buyer may seek a specific route as NA-C01, or a real sinkhole threatens one path. If local buyers defeated, the named stolen access is gone. No betrayal by every guide; consent governs later refuges.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-stormhold",
+      "city_template_id": "city-stormhold-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/stormhold.md",
+        "blob": "536a7b2660fd965d5ea7ee32f0b35dd0bb3cb30d"
+      },
+      "track_ids": [
+        "GL-C01",
+        "OR-C01"
+      ],
+      "type": "Direct future policy + consequence",
+      "city_to_track": "Mazhul/weather horn and Wall That Walks are independent; rescued pilots and Orzhan's actual witness role matter. Horn not prison power.",
+      "track_to_city": "GL-C01 uses only established separate concession issue and actual new approach; safer harbor and trustworthy witnesses affect a real negotiation/transport. Any Veyran demand is a distinct sovereign decision, no automatic dragon deployment.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-talaris",
+      "city_template_id": "city-talaris-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/talaris.md",
+        "blob": "0f2e34f346e549dc4a7003244c9e06b0eb7e177a"
+      },
+      "track_ids": [
+        "AR-C01",
+        "AR-C02",
+        "GL-C01"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Restored flagship/watch and pilot trust affect actual naval readiness; bottled glass does not automatically enter mass production. Keep Teeth and Pilots' Word independent.",
+      "track_to_city": "Talassar's actual court may assign a convoy or decline foreign military commitments; Charter Coast treaty limits apply. An actual Fellowship or relief voyage needs a real ship; preserved hull/crew affects one assignment.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-thalanor",
+      "city_template_id": "city-thalanor-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/thalanor.md",
+        "blob": "e92dfadb599d5f7afcf36f48aaf91d2b079fcc02"
+      },
+      "track_ids": [
+        "NA-C01",
+        "NA-C02"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Stag refuge and river rights remain separate. Voluntary shelter and basin agreements can yield actual refuge or water knowledge, with household consent.",
+      "track_to_city": "New trafficking threats or geology changes may drive specific protection/survey requests only through real reports. A restored reach or safe shelter can support a consenting group, not all Namarra; no forced return.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-thornveil",
+      "city_template_id": "city-thornveil-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/thornveil.md",
+        "blob": "8a8784964d377e6d546a186b2147bf04f51b90e7"
+      },
+      "track_ids": [
+        "GL-C01",
+        "NA-C01"
+      ],
+      "type": "Direct future policy + consequence",
+      "city_to_track": "Shadow theft does not involve Sythrava. Tamzura/Damayra and independent reader practices may support verification if consenting and present.",
+      "track_to_city": "GL-C01 develops the separate existing disclosure dispute after actual correspondence; no target or truth invented. Safe harbor can support lawful refugee travel only if an actual route and agreement; custody remains independent.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-vathrune",
+      "city_template_id": "city-vathrune-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/vathrune.md",
+        "blob": "56c6429cd24af0bf89be0d3493e81d6e1e24e688"
+      },
+      "track_ids": [
+        "GL-C01",
+        "GL-C02"
+      ],
+      "type": "Existing history + direct future diplomacy",
+      "city_to_track": "Sixth Flame's false command and stolen offerings stay a local crime. Ahmika's limited actual delegate access and Khalida's ceremonial relationships can give legitimate contact after actual local outcomes.",
+      "track_to_city": "A specific Fellowship proposal or relic custody claim can arrive through Compact diplomacy. Council/custodians/assembly have different jurisdiction. No new Tiamat remnant or authority over five sovereign prisons.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-veyport",
+      "city_template_id": "city-veyport-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/veyport.md",
+        "blob": "e78212b5ddc90fefff9c5672a5f91d1bed427951"
+      },
+      "track_ids": [
+        "AR-C01",
+        "GL-C01",
+        "GL-C02"
+      ],
+      "type": "Consequence",
+      "city_to_track": "Auction Below Waterline and Common Sail maintain their own endings. Saved strongrooms, water access, and actual Assembly/crew relationships affect real naval contribution and route reliability.",
+      "track_to_city": "A genuine Arden convoy request or cross-sea custody/transport contract reaches competent ports through actual messages. Assembly may decline, allocate finite ships or act itself; no automatic pirate/dragon connection.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-veyrhold",
+      "city_template_id": "city-veyrhold-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/veyrhold.md",
+        "blob": "330a7d238fe1152f7417156b11ff401e5dd26f21"
+      },
+      "track_ids": [
+        "OR-C01",
+        "OR-C02",
+        "OR-C03"
+      ],
+      "type": "Existing causal driver + direct future commission",
+      "city_to_track": "Wolz's academy coercion exploits service culture; Last Free Forge is independent. Rudek Vorst and Gisela Brandt may willingly testify or supply within actual bounds. Ending Wolz/Riegel does not prove Rhelka's role.",
+      "track_to_city": "A real mobilization, service transfer or authorized Bane-hand petition can drive OR-C01R2-C/OR-C03. Actual blocked requisition/verified evidence may change a specific decision; no broad policy victory from a local fight.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-vhalzareth",
+      "city_template_id": "city-vhalzareth-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/vhalzareth.md",
+        "blob": "db1352772c857151a80d768c4bd28c1fcc440eba"
+      },
+      "track_ids": [
+        "NA-C01",
+        "NA-C02",
+        "NA-C03"
+      ],
+      "type": "Existing causal driver + direct future institution",
+      "city_to_track": "Slavery and unequal water authority already drive Freight Lift/Cisterns. Silune's contacts and actual safe ledges may support NA-C01; Xadros is finite. School of Borrowed Thoughts remains isolated.",
+      "track_to_city": "A verified new contract, excavation or priestly service demand may create a distinct continental operation through the city's institutions. Water rights, safe transfer and actual released persons change available resources. No secret route to Lolth, no Hollow Voice divine connection.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    },
+    {
+      "id": "continental-city-waymeet",
+      "city_template_id": "city-waymeet-v1",
+      "city_source": {
+        "path": "content/adventure-templates/city-v1/waymeet.md",
+        "blob": "3eb03c0a87d11bf47e2382bafc47aa5c574e104b"
+      },
+      "track_ids": [
+        "NA-C01",
+        "NA-C02"
+      ],
+      "type": "Direct future threat + consequence",
+      "city_to_track": "Walking Mile is local magic; its residents choose where to land. A saved common road and willing assembly/households may shelter actual travelers.",
+      "track_to_city": "A new trafficking attempt or real measured sinkhole can drive separate NA-C01A2-A on a verified tract; earlier road success makes a concrete alternate route possible, not proof that the road was moved by burrowers.",
+      "eligibility": "conditional_only",
+      "review": "source_route_reconciled; selected scene and actual causal dependency require review"
+    }
+  ]
+}

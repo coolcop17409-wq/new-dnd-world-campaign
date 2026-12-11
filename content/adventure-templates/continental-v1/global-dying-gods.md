@@ -1,5 +1,7 @@
 # The Last Light of Heaven
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **GL-C02 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design; bind actual starting conditions per instance before cue. No assumed party, clock, discoveries or outcomes; no compulsory chapters.
 
 **Schemer / Malevolent where knowingly exploiting vulnerability.** This is a struggle over survival after distinct divine deaths, not a universal disease, inevitable apocalypse or automatic single Godslayer. Pre-setting historical Bane, Tiamat, Lathander and Maglubiyet deaths retain distinct world causes. Other deities' actual status in the chosen starting era must be set. Hidden or withdrawn does not mean dead. Ordinary clerics of dead gods lose spells. A genuinely alien new threat could be a Beyonder only if separately created with coherent motive/limits; don't force that archetype. 

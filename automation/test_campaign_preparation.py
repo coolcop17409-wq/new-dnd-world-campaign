@@ -58,7 +58,7 @@ class CampaignPreparationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "new campaign ID"):
             prepare(x, "a"*40)
 
-    def test_exact_preparation_cli_and_isolated_staged_export(self):
+    def test_draft_planning_cli_verifies_but_cannot_bypass_adoption(self):
         with tempfile.TemporaryDirectory() as d:
             folder = Path(d)
             raw = folder / "seed.json"
@@ -71,14 +71,12 @@ class CampaignPreparationTests(unittest.TestCase):
             checked = subprocess.check_output(["python3", "-m", "automation.campaign_preparation",
                                                str(prepared), "--verify"], cwd=ROOT, text=True)
             self.assertEqual(json.loads(checked)["status"], "verified")
-            subprocess.check_output(["node", "engine/init-campaign.mjs", str(prepared), str(out)],
-                                    cwd=ROOT, text=True)
-            base = out / "campaigns/fixture-preparation-staged"
-            self.assertEqual(json.loads((base / "activation.json").read_text())["mode"], "staged")
-            live = json.loads((base / "live/current.json").read_text())
-            self.assertEqual(live["revision"], 0)
-            self.assertEqual(live["state"]["schemes"], {})
-            self.assertEqual(json.loads((base / "prep/preparation.json").read_text()), json.loads(p))
+            self.assertFalse(json.loads(checked)["initializer_input_allowed"])
+            with self.assertRaises(subprocess.CalledProcessError) as rejected:
+                subprocess.check_output(["node", "engine/init-campaign.mjs", str(prepared), str(out)],
+                                        cwd=ROOT, text=True, stderr=subprocess.STDOUT)
+            self.assertIn("Draft planning reports cannot initialize", rejected.exception.output)
+            self.assertFalse(out.exists())
             self.assertFalse((ROOT / "campaigns/fixture-preparation-staged").exists())
             changed = json.loads(p)
             changed["source_pins"]["content/adventure-templates/index.json"] = "0"*40

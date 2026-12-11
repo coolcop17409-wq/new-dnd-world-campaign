@@ -1,7 +1,9 @@
-"""Stage explicit independent campaign inputs and exact draft dependencies.
+"""Inventory explicit independent campaign inputs and exact draft dependencies.
 
 This does not make a quest offered/accepted, initialize a live writer, import
-another campaign's state, or certify a draft package as adoption-ready.
+another campaign's state, or certify a draft package as adoption-ready. This
+compatibility report is never an initializer input. Adoption uses the single
+engine/adventure-packages.js gate via engine/prepare-campaign.mjs.
 """
 from __future__ import annotations
 import argparse
@@ -53,7 +55,10 @@ def package_snapshot(root, template_id, catalogue=None):
     source = template["source"]
     verify_pin(root, source)
     pins = {source["path"]: source["blob"]}
-    manifest_path = Path(source["path"]).with_suffix(".dependencies.json")
+    matches = [(p, load(root, p.relative_to(root))) for p in (root / LIB).rglob("*.dependencies.json")]
+    matches = [(p, m) for p, m in matches if m.get("template_id") == template_id]
+    need(len(matches) <= 1, "Duplicate dependency manifest identity")
+    manifest_path = matches[0][0].relative_to(root) if matches else Path(source["path"]).with_suffix(".dependencies.json")
     manifest = None
     if (root / manifest_path).is_file():
         manifest = load(root, manifest_path)
@@ -93,7 +98,8 @@ def package_snapshot(root, template_id, catalogue=None):
         if manifest["status"] != "adoption_ready":
             holds.append("Package remains draft; independent adoption and readiness review required.")
         holds.extend(manifest.get("review_required", []))
-        holds.extend("Unresolved operational link: " + v for v in manifest.get("unresolved_operational_links", []))
+        holds.extend("Unresolved operational link: " + (v if isinstance(v, str) else json.dumps(v, sort_keys=True))
+                     for v in manifest.get("unresolved_operational_links", []))
     if legacy:
         holds.append("Legacy references require semantic classification; history is not an operational dependency.")
     # Even an empty list of structural holds is not authority to activate.
@@ -123,7 +129,9 @@ def prepare(spec, base_commit, root=ROOT):
          "Isolated new campaign ID required; never overwrite")
     need(spec.get("mode") in {"staged", "fixture"} and text(spec.get("approval_basis")),
          "Explicit staged/fixture approval basis required")
-    seed = load(root, BASELINE)
+    baseline = spec.get("baseline_path") or f"world/baselines/{spec.get('setting_baseline', '')}.json"
+    need(re.fullmatch(r"world/baselines/[a-z][a-z0-9-]*\.json", baseline), "Curated baseline path required")
+    seed = load(root, baseline)
     catalogue = load(root, CATALOGUE)["templates"]
     need(spec.get("setting_baseline") == seed["id"], "Unsupported setting baseline")
     p = spec.get("preparation")
@@ -160,7 +168,7 @@ def prepare(spec, base_commit, root=ROOT):
          all(isinstance(m, str) and re.fullmatch(r"[a-z][a-z-]*", m) for m in modules),
          "Exact selected module IDs required")
     pins = {**geo["source_pins"]}
-    for path in [BASELINE, CATALOGUE, *CORE, *(f"rulesets/homebrew/{m}/module.json" for m in modules)]:
+    for path in [baseline, CATALOGUE, *CORE, *(f"rulesets/homebrew/{m}/module.json" for m in modules)]:
         pins[str(path)] = exact(root, path)
     packages = [package_snapshot(root, row["id"], catalogue) for row in selected]
     # Shared definition ID is the canonical asset identity; selecting a
@@ -180,8 +188,8 @@ def prepare(spec, base_commit, root=ROOT):
             "seed": spec, "source_pins": dict(sorted(pins.items())),
             "starting_actor_definitions": actors, "starting_faction_definitions": factions,
             "packages": packages, "canonical_definition_ids": sorted(canonical_ids), "adoption_holds": holds,
-            "production_activation_allowed": False, "actual_gameplay_advanced": False,
-            "limits": "Preparation/selection only. No enrolled scheme, offered quest, meeting or outcome. Semantic review and verified consumers required before any actual activation."}
+            "production_activation_allowed": False, "initializer_input_allowed": False, "actual_gameplay_advanced": False,
+            "limits": "Draft planning inventory only, not an adoption receipt or initializer input. No enrolled scheme, offered quest, meeting or outcome. Use engine/prepare-campaign.mjs with reviewed version-2 packages before isolated initialization; production consumers remain separately gated."}
 
 
 def main():
@@ -195,7 +203,7 @@ def main():
         need(value.get("kind") == "campaign_preparation", "Not a preparation record")
         need(value == prepare(value["seed"], head), "Preparation record/source pins changed; restage and review")
         print(json.dumps({"status": "verified", "campaign_id": value["campaign_id"],
-                          "production_activation_allowed": False}))
+                          "production_activation_allowed": False, "initializer_input_allowed": False}))
     else:
         print(json.dumps(prepare(value, head), indent=2, ensure_ascii=False))
 

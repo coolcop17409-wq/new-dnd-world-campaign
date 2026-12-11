@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "status": "draft_conditional_interfaces",
+  "provenance": {
+    "commit": "3eb2b0eb8bfd65e85879dab62542437ccdcceb9c",
+    "path": "prep/dm-only/continental-adventures/consequences.md",
+    "blob": "cda5ca24567ef049716b6f79ba26b5c1ef3f20a6"
+  },
+  "policy": "No automatic state transition. Record only adjudicated consequences in the chosen campaign. A prepared edge cannot create a fact, force a sequel, revive a removed asset, grant a reward or deliver news. Reuse actual event IDs; use each edge once per concrete source event and target asset. Geography and travel are independent gates.",
+  "edges": [
+    {
+      "id": "E01",
+      "trigger": "OR-C01 secure Dunwall civilian crossing",
+      "effect": "OR-C02 and OR-C03: actual safe passage for consenting witness, care or sanctuary contact; Dunwall's jurisdiction may change",
+      "guard": "Confirm who owns/guards crossing and travel; no witness obliged",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E02",
+      "trigger": "OR-C01 destroys/seizes actual assigned depot stock",
+      "effect": "OR-C02 or OR-C03: remove only listed allocated consignment or transport",
+      "guard": "Require shared asset/order ID; other operations retain own stock",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E03",
+      "trigger": "OR-C02 authenticates specific command responsibility and delivers it",
+      "effect": "OR-C01 and local Directorate chapter: actual recipient can review authorization or impose verified restriction",
+      "guard": "Refusal or independent policy allowed; no automatic Marshal guilt",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E04",
+      "trigger": "OR-C02 disables a verified shared experiment/command",
+      "effect": "OR-C03: remove actual apparatus/agents and their dependent action",
+      "guard": "Past deaths unchanged; no new substitute lab",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E05",
+      "trigger": "OR-C03 saves a sanctuary or ends named expedition",
+      "effect": "GL-C02 & OR-C01: protect actual target, remove expedition demand, possible diplomatic reaction",
+      "guard": "Divine being remains independent; only informed authorities react",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E06",
+      "trigger": "OR-C03 completes individual evidence dossier",
+      "effect": "GL-C02L3-B: chosen disclosure or private closure changes actual accessible evidence",
+      "guard": "No mandatory sequel/public ancestry or double milestone",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E07",
+      "trigger": "Harrowdelve crossing / Kithring voluntary escort success",
+      "effect": "AR-C01: available actual route/consenting convoy",
+      "guard": "Check actual logistics, consent and surviving state",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E08",
+      "trigger": "AR-C02 destroys or captures named engine",
+      "effect": "AR-C01 loses actual assigned siege capability; defense may be easier or unnecessary",
+      "guard": "Require same engine/assignment; no replacement; conventional units may act independently",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E09",
+      "trigger": "AR-C02 removes actual monster from enemy control",
+      "effect": "AR-C01: no deployed captive creature; AR-C02 may remain wild threat only if actually free and dangerous",
+      "guard": "Track creature's actual fate and independent action, not automatic allegiance",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E10",
+      "trigger": "AR-C03 disables verified divine-powered infrastructure",
+      "effect": "AR-C01/2: specific capacity unavailable; affected city/workers may need genuine alternative",
+      "guard": "Establish exact component, allocation and civilian dependence; no universal spell failure",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E11",
+      "trigger": "AR-C01 ends specific front",
+      "effect": "AR-C02 deployment canceled/changed by actual command; Harrowdelve/Oathmark displaced people may decide return",
+      "guard": "No automatic all-Arden peace or restoration of every property",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E12",
+      "trigger": "AR-C03 protects god or resolves actual divine battle",
+      "effect": "GL-C02: verified status and news; GL-C03 actual claimant may react",
+      "guard": "No death/fragment unless actual evidence; delayed communication",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E13",
+      "trigger": "Vhalzareth local workers gain real safe access or freedom",
+      "effect": "NA-C01: specific guides/witnesses may choose assistance; local victory remains",
+      "guard": "Consent, custody, house law, and actual route",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E14",
+      "trigger": "NA-C01 closes actual trafficking branch/market",
+      "effect": "NA-C03 loses its transfer/worker service only if proven same contract; local households may move",
+      "guard": "No automatic divine prisoner rescue or alternate trafficking route",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E15",
+      "trigger": "NA-C02 closes or stabilizes actual tunnel",
+      "effect": "NA-C01A3-C: that passage unavailable or safer; verified alternative may open",
+      "guard": "Source-linked geometry; no global tunnel effect or new secret path",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E16",
+      "trigger": "NA-C01/2 secure actual refuge/crossing",
+      "effect": "NA-C03: viable evacuation for willing prisoner/crew if physical connection and safe access",
+      "guard": "Prisoner may refuse; no guaranteed transport",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E17",
+      "trigger": "NA-C03 frees an actual divine captive",
+      "effect": "GL-C02L3-F/H: independent person can accept, reject or make new claim; actual exploited service ends",
+      "guard": "Verify divine identity, actual release, communication and voluntary choice",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E18",
+      "trigger": "GL-C01 stops named Fellowship patron/access operation",
+      "effect": "Target city GL-C01 attempt canceled or limited; local work/guard capacity preserved",
+      "guard": "No forced release; other distinct independent agents act if real",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E19",
+      "trigger": "GL-C01 actual wyrm release or continued custody",
+      "effect": "Specific city/nearby shipping/defense/cross-theater transport changes through real dragon behavior, knowledge, decisions",
+      "guard": "One wyrm's release doesn't free others; no controllable strategic weapon",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E20",
+      "trigger": "GL-C02 ends actual monopoly or settles actual relic custody",
+      "effect": "GL-C03: claimant must deal with new legitimate custody or lost asset; regional recipient may benefit",
+      "guard": "No automatic spark, transfer or inheritance",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E21",
+      "trigger": "GL-C03 ends coercive patron/recruitment operation",
+      "effect": "Named participating cities and regional authorities lose actual contract/agents; freed persons choose paths",
+      "guard": "Not all demigods join party; local independent faction may continue",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E22",
+      "trigger": "City harbor/road/industry physically preserved or lost (34 city links)",
+      "effect": "Specific continental node's route, supply, shelter or expert capacity changed",
+      "guard": "Check named tangible asset and authority; not generic bonus/penalty",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E23",
+      "trigger": "An actual regional emergency resolved before player arrival by authority/rival",
+      "effect": "Remove unavailable target; allow genuine new aftermath, ordinary life or independent arc",
+      "guard": "No forced replacement threat or stolen reward if actual contract earned",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    },
+    {
+      "id": "E24",
+      "trigger": "Party refuses, retreats or loses a meaningful objective",
+      "effect": "Affected actor can use real surviving assets/time; genuine loss may close a route or permit hostile action",
+      "guard": "Do not punish unrelated locations, pre-resolve outcomes, or alter prior victory",
+      "status": "dormant_until_actual_evidence",
+      "requires": [
+        "actual_origin_event",
+        "same_named_asset_actor_or_route",
+        "target_state_and_access",
+        "independent_actor_decision_when_needed",
+        "separate_information_route"
+      ],
+      "idempotence_key": "origin_event_id + edge_id + target_instance_asset_id"
+    }
+  ]
+}

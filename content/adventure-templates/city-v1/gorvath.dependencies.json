@@ -1,38 +1,158 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "template_id": "city-gorvath-v1",
+  "version": "1.1.0",
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/gorvath.md",
-    "blob": "cbbcc4e6682f60a7a4bfc06472fe28e450ce4da9"
+    "blob": "a5bf1a5a935c006431621c9e55e16905927abe72"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/gorvath/city-life.md",
-      "blob": "5ef41fe4729ee5b9127e38e6ea0a4128274f3751"
+      "blob": "5ef41fe4729ee5b9127e38e6ea0a4128274f3751",
+      "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
-      "blob": "5440bd5f6326e30f16c1b85dbf042188868aad12"
+      "blob": "56df48383d71365fe33cfd83a6251216712a05d2",
+      "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/gorvath/independent.md",
-      "blob": "e7a592febdd6c79c2351a5651b007a0b2ac03fe2"
+      "blob": "41ff1bab100d5e634d39722c945ae83fd013a75e",
+      "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/gorvath/second-arc.md",
-      "blob": "26c253303c33f6e31f7c413f7303bb1436165e12"
+      "blob": "84abcb8971a3e00f41b43bbd20f5766c0fcca22d",
+      "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/gorvath/third-arc.md",
-      "blob": "195a552cd938cfec24bed5fb273ed2100f298580"
+      "blob": "17244343f15684fb53d2562aefa14d58632bc9e3",
+      "role": "support"
     }
   ],
-  "unresolved_operational_links": [],
-  "review_required": [
-    "external world, actor and atlas dependencies",
-    "semantic readiness and eligibility",
-    "independent campaign adoption"
+  "package_dependencies": [],
+  "reference_reviews": [
+    {
+      "from": "content/adventure-templates/city-v1/gorvath.md",
+      "target": "../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/city-life.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/city-life.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath/city-life.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath/encounters.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/independent.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/independent.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath/independent.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/second-arc.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/second-arc.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath/second-arc.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/third-arc.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/third-arc.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath/third-arc.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    }
   ],
-  "note": "Pinned root and five converted support documents only. Historical provenance is not operational authority. This draft manifest is not a complete dependency closure or adoption approval."
+  "unresolved_operational_links": [
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mtf.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-vgm.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/book/book-dmg.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/book/book-phb.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/spells/spells-phb.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-estate-economy.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-quest-design.md#quest-rewards-grounded-in-the-economy",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    }
+  ],
+  "review_required": [
+    "Review semantic independence, non-link references, initial actors/factions, geography, rules, and funding.",
+    "Create and review explicit initial definitions and campaign eligibility before adoption.",
+    "Apply QDF and scoped readiness gates; source integrity is not an adventure quality score."
+  ],
+  "review": {
+    "status": "pending",
+    "basis": "Read-only link inventory and exact source pins; no readiness or campaign adoption approved."
+  },
+  "note": "Recursive local document inventory only. Remaining references are explicit holds. Selection does not introduce, accept, resolve or advance any adventure."
 }

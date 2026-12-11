@@ -150,4 +150,4 @@ Independent source and readiness review remains required for the shared edition.
 
 ## Editorial provenance
 
-[Original owner at source revision](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/harrowdelve/independent.md) · blob `9506e57bf6cd73039c956595b3ee75ef92653034`. The historical companion scene is replaced by the shared companion route; old review passes do not transfer. All sixteen local openings remain prospective. No prior offer, outcome, gift or history is inherited.
+[Original owner at source revision](independent.md) · blob `9506e57bf6cd73039c956595b3ee75ef92653034`. The historical companion scene is replaced by the shared companion route; old review passes do not transfer. All sixteen local openings remain prospective. No prior offer, outcome, gift or history is inherited.

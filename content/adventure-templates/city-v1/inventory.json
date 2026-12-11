@@ -9,55 +9,55 @@
       "source": "prep/dm-only/city-adventures/allhaven-city-packets.md",
       "source_blob": "1eca8f573bf4d415124e4ab75d427b25c54f7f3d",
       "path": "content/adventure-templates/city-v1/packets/allhaven/city-packets.md",
-      "blob": "e10d2d130f396a69024cb611664d2ea186b7f6ac"
+      "blob": "702052a925ccfceb6a1e08e1dc738a2e15984eeb"
     },
     {
       "source": "prep/dm-only/city-adventures/allhaven.md",
       "source_blob": "732637da68f06feaea03c791cbee7de9b07d5ace",
       "path": "content/adventure-templates/city-v1/allhaven.md",
-      "blob": "56e9dab6c4b7e78194f015e4d4497702de97695b"
+      "blob": "945d0b13e153f6b4ec205490abde108e0dd59797"
     },
     {
       "source": "prep/dm-only/city-adventures/ashcrown-packets.md",
       "source_blob": "5bc7291f7c6fbc2bd7e9f08c8b86ec5d3fd225f1",
       "path": "content/adventure-templates/city-v1/packets/ashcrown/packets.md",
-      "blob": "4d7f8a5a908d5be1feebe7b173c8b08350d02d67"
+      "blob": "2fb997f07997491b463734e3b6f34cf477f43814"
     },
     {
       "source": "prep/dm-only/city-adventures/ashcrown.md",
       "source_blob": "2f1ab8e1af7f0e58e09b58dd110bbea3fbd19b02",
       "path": "content/adventure-templates/city-v1/ashcrown.md",
-      "blob": "a706794203b89c61f4f32ca80bea93a9671d3420"
+      "blob": "2a475b3924e389b1dd5b8f939de630ab05b1714f"
     },
     {
       "source": "prep/dm-only/city-adventures/bellhaven.md",
       "source_blob": "101cdb8181ff0185043654a43b45e5eada6afc98",
       "path": "content/adventure-templates/city-v1/bellhaven.md",
-      "blob": "106bae5159f96578c1fa79c908a608c86d25f2f2"
+      "blob": "4d7d00f8860dd8f62cbc8e337d10f0fb6e53b9fe"
     },
     {
       "source": "prep/dm-only/city-adventures/blackweir.md",
       "source_blob": "0817c2ee269b3bc70350b6ce6f1693ffad215725",
       "path": "content/adventure-templates/city-v1/blackweir.md",
-      "blob": "eb7bec92163402e694b188c594de07783c1ce241"
+      "blob": "2acf13934d50c80381a4f3554f1052fc811d6b13"
     },
     {
       "source": "prep/dm-only/city-adventures/caer-veylan.md",
       "source_blob": "8e8490af3cf3ca2d4dc683a6dd423401c8de337b",
       "path": "content/adventure-templates/city-v1/caer-veylan.md",
-      "blob": "a0f73ddbccf5fd9dce169db466201d0cbac85825"
+      "blob": "ef59e5422e28f0845316941feacfe1a6a69eefa4"
     },
     {
       "source": "prep/dm-only/city-adventures/caereth.md",
       "source_blob": "7794b7840f1b4fe345d7d95f6ae39fb0c677344f",
       "path": "content/adventure-templates/city-v1/caereth.md",
-      "blob": "9f3413654918d58bbcfaa68cd443422ffbfe770d"
+      "blob": "412ee30d85205861d4ecce638b67d2a4874a6668"
     },
     {
       "source": "prep/dm-only/city-adventures/dawnrest.md",
       "source_blob": "f564b0815cce3816a4e467b22d5dea84d871bcf0",
       "path": "content/adventure-templates/city-v1/dawnrest.md",
-      "blob": "eca596425b551835a87eafbe8ea792a283b26d40"
+      "blob": "9e6a2b8f3488a15f34174bca21f79eb9e041914f"
     },
     {
       "source": "prep/dm-only/city-adventures/dawnrest/city-life.md",
@@ -75,7 +75,7 @@
       "source": "prep/dm-only/city-adventures/dawnrest/independent.md",
       "source_blob": "26dc05465088dfa006d687af7283267134b0f794",
       "path": "content/adventure-templates/city-v1/packets/dawnrest/independent.md",
-      "blob": "90bd2a4834ae37d014c557eb5a70ada51a20f1f7"
+      "blob": "c969d09c8da5605fa0cd635b5f5ab4aa0aadf523"
     },
     {
       "source": "prep/dm-only/city-adventures/dawnrest/wells.md",
@@ -87,31 +87,31 @@
       "source": "prep/dm-only/city-adventures/dunrath-encounters.md",
       "source_blob": "2cede244e5f378dd24aa0dbd547c0bf48c07993f",
       "path": "content/adventure-templates/city-v1/packets/dunrath/encounters.md",
-      "blob": "327f7f4869f361e555010060220e5db002989964"
+      "blob": "6620e99ed34bacdecdabc3e1907f038661c707c0"
     },
     {
       "source": "prep/dm-only/city-adventures/dunrath.md",
       "source_blob": "47f0b438b24ce185f771ab2d98ab2d64e3dd5d0a",
       "path": "content/adventure-templates/city-v1/dunrath.md",
-      "blob": "f66b496667faa4c70a90c39f3238b5790012fb67"
+      "blob": "d9d27f5a2891006488121a30bfccc3308c7cf4b7"
     },
     {
       "source": "prep/dm-only/city-adventures/dunwall.md",
       "source_blob": "4312930c73ec5d19617579c767310950032d0362",
       "path": "content/adventure-templates/city-v1/dunwall.md",
-      "blob": "a07004231483a70041f3f6dba8a3a6ee97485fae"
+      "blob": "34080a2a0114700d91681fafbd14cc2baae93753"
     },
     {
       "source": "prep/dm-only/city-adventures/embercrown.md",
       "source_blob": "049db4b4940629323405290b669c4402eb3b3ee4",
       "path": "content/adventure-templates/city-v1/embercrown.md",
-      "blob": "8ef0aee4c98f9a2c6cb2330298d2f5c51e2c6a5a"
+      "blob": "1bde17698c5cfdc26f9235d9e09cfd625a1b82df"
     },
     {
       "source": "prep/dm-only/city-adventures/embercrown/city-life.md",
       "source_blob": "3aaeb15b72823ca8109f8ff91672d8c57f95ae57",
       "path": "content/adventure-templates/city-v1/packets/embercrown/city-life.md",
-      "blob": "a32163495e2f2debd7abc93d567db6663064fc18"
+      "blob": "ef8f6694e0e41dda8debbc568edf374e6da1fdd8"
     },
     {
       "source": "prep/dm-only/city-adventures/embercrown/execution.md",
@@ -141,7 +141,7 @@
       "source": "prep/dm-only/city-adventures/frostbound-city.md",
       "source_blob": "a2bd1bd41e6d140d8c2c160aff102081d22921f3",
       "path": "content/adventure-templates/city-v1/packets/frostbound/city.md",
-      "blob": "929d7b8b539dd20a4c2e285fcc6c71f72a97eeab"
+      "blob": "4621d17029506a581ff960a3510d4911b0b90273"
     },
     {
       "source": "prep/dm-only/city-adventures/frostbound-expeditions.md",
@@ -159,13 +159,13 @@
       "source": "prep/dm-only/city-adventures/frostbound.md",
       "source_blob": "8395b09b73e8352a001dacd8a0ac1000159e95be",
       "path": "content/adventure-templates/city-v1/frostbound.md",
-      "blob": "35a290c183c0947b946791279bb408d4832b9309"
+      "blob": "354ef070c9272cd75752ff1484f9496c12404fc1"
     },
     {
       "source": "prep/dm-only/city-adventures/gorvath.md",
       "source_blob": "58710aebc9dd21a144e96c3d8dbb49d28f3fbb7c",
       "path": "content/adventure-templates/city-v1/gorvath.md",
-      "blob": "cbbcc4e6682f60a7a4bfc06472fe28e450ce4da9"
+      "blob": "a5bf1a5a935c006431621c9e55e16905927abe72"
     },
     {
       "source": "prep/dm-only/city-adventures/gorvath/city-life.md",
@@ -177,31 +177,31 @@
       "source": "prep/dm-only/city-adventures/gorvath/encounters.md",
       "source_blob": "4b6a2e289e904f96513ba3560806b3771d76c311",
       "path": "content/adventure-templates/city-v1/packets/gorvath/encounters.md",
-      "blob": "5440bd5f6326e30f16c1b85dbf042188868aad12"
+      "blob": "56df48383d71365fe33cfd83a6251216712a05d2"
     },
     {
       "source": "prep/dm-only/city-adventures/gorvath/independent.md",
       "source_blob": "4e49dcdf147136b9e142b20a871ce985c44f5e81",
       "path": "content/adventure-templates/city-v1/packets/gorvath/independent.md",
-      "blob": "e7a592febdd6c79c2351a5651b007a0b2ac03fe2"
+      "blob": "41ff1bab100d5e634d39722c945ae83fd013a75e"
     },
     {
       "source": "prep/dm-only/city-adventures/gorvath/second-arc.md",
       "source_blob": "e12a4f8a4ccd93ec88845a8bae9ade564457e137",
       "path": "content/adventure-templates/city-v1/packets/gorvath/second-arc.md",
-      "blob": "26c253303c33f6e31f7c413f7303bb1436165e12"
+      "blob": "84abcb8971a3e00f41b43bbd20f5766c0fcca22d"
     },
     {
       "source": "prep/dm-only/city-adventures/gorvath/third-arc.md",
       "source_blob": "e48e12c33fe774b89b792df2f2f5416cd8c8a389",
       "path": "content/adventure-templates/city-v1/packets/gorvath/third-arc.md",
-      "blob": "195a552cd938cfec24bed5fb273ed2100f298580"
+      "blob": "17244343f15684fb53d2562aefa14d58632bc9e3"
     },
     {
       "source": "prep/dm-only/city-adventures/harrowdelve.md",
       "source_blob": "33aa80a0492675798242068cdf7c8770fc26fd0e",
       "path": "content/adventure-templates/city-v1/harrowdelve.md",
-      "blob": "b088d684159edb3964fab426f7d98809e8d64146"
+      "blob": "52d66babe1acc882325b316d5df2902bbb85faed"
     },
     {
       "source": "prep/dm-only/city-adventures/harrowdelve/capital.md",
@@ -213,19 +213,19 @@
       "source": "prep/dm-only/city-adventures/harrowdelve/encounters-and-rewards.md",
       "source_blob": "5f37565237e850787e93e8f60eae1206d93a5a7e",
       "path": "content/adventure-templates/city-v1/packets/harrowdelve/encounters-and-rewards.md",
-      "blob": "9bdb1720e14dfc76974d7a4147a6d8236a1f3de1"
+      "blob": "634825974cc2cb4f008e58910adaac92fc4b6274"
     },
     {
       "source": "prep/dm-only/city-adventures/harrowdelve/independent.md",
       "source_blob": "9506e57bf6cd73039c956595b3ee75ef92653034",
       "path": "content/adventure-templates/city-v1/packets/harrowdelve/independent.md",
-      "blob": "839530adfddf9a04183e93274d6c8964b49f5636"
+      "blob": "bf39b10db4a3326b72519465384aa65bced1f6d1"
     },
     {
       "source": "prep/dm-only/city-adventures/harrowdelve/people-and-life.md",
       "source_blob": "3dd7b70e0384e38311c780bcd4ca6ba1cbb1a504",
       "path": "content/adventure-templates/city-v1/packets/harrowdelve/people-and-life.md",
-      "blob": "529f564cab8347be9d11b47271234a0a1704adbc"
+      "blob": "207553048080c7aed0412c2b409cd2ea7b5764bd"
     },
     {
       "source": "prep/dm-only/city-adventures/hearthmeet-city.md",
@@ -237,7 +237,7 @@
       "source": "prep/dm-only/city-adventures/hearthmeet-encounters.md",
       "source_blob": "3c6ee2f9832b089b468c89b838fec0323f545bf1",
       "path": "content/adventure-templates/city-v1/packets/hearthmeet/encounters.md",
-      "blob": "1db602d81da9b57987bd8040c9ee90a24a58b848"
+      "blob": "36653ba5348db298b974971b6a34a9f8b9b8151e"
     },
     {
       "source": "prep/dm-only/city-adventures/hearthmeet-reckoning.md",
@@ -249,13 +249,13 @@
       "source": "prep/dm-only/city-adventures/hearthmeet.md",
       "source_blob": "e528d098e9bec9bbfd75c56cb6e8b646fe074a74",
       "path": "content/adventure-templates/city-v1/hearthmeet.md",
-      "blob": "ac18ca4edbc5166fcc238b75cc32eb75677cd5df"
+      "blob": "c5bea36db5bbc97b624f5f4571aaec776573c119"
     },
     {
       "source": "prep/dm-only/city-adventures/hearthwick.md",
       "source_blob": "f0d74a05e16782bd8c023c364fb3d74039b4bb26",
       "path": "content/adventure-templates/city-v1/hearthwick.md",
-      "blob": "33e84e87fb379bf3b5e8a7d8cd7fdb2ad4bf8b78"
+      "blob": "ccaff2e8aba989a6e396f063399c2d5596797d26"
     },
     {
       "source": "prep/dm-only/city-adventures/ilarath-city.md",
@@ -279,13 +279,13 @@
       "source": "prep/dm-only/city-adventures/ilarath.md",
       "source_blob": "c621d8fa6d0331da49476acbfb697f8f4d84ccbc",
       "path": "content/adventure-templates/city-v1/ilarath.md",
-      "blob": "f91180e93d0e36c648d81dd563a822c70fcfc8d5"
+      "blob": "a5df06b4e3e48c923faf706a94769896e283633d"
     },
     {
       "source": "prep/dm-only/city-adventures/kithring.md",
       "source_blob": "b2af437dfda1aa3724e645ebce3b4f4342a2f666",
       "path": "content/adventure-templates/city-v1/kithring.md",
-      "blob": "9f4ffa81a7c01d0ff2e3baab01bb86ec2228aacc"
+      "blob": "53c9e2087a10556a4da86da0f5b5b24d786b1ba6"
     },
     {
       "source": "prep/dm-only/city-adventures/kithring/city-life.md",
@@ -297,7 +297,7 @@
       "source": "prep/dm-only/city-adventures/kithring/execution.md",
       "source_blob": "deb204088bc991d73bc6e703bf112e77d6c24d33",
       "path": "content/adventure-templates/city-v1/packets/kithring/execution.md",
-      "blob": "196d5f701af8f22bab835c38d2da2b6b38920ec3"
+      "blob": "3c442cba796d53c3787e699434982612a10da19e"
     },
     {
       "source": "prep/dm-only/city-adventures/kithring/independent-adventures.md",
@@ -315,25 +315,25 @@
       "source": "prep/dm-only/city-adventures/merovar.md",
       "source_blob": "f811fce222ab920b7d9ec1eec8d3390d16bdb6d6",
       "path": "content/adventure-templates/city-v1/merovar.md",
-      "blob": "97307cb1f419da35d4dde3c811fbf930c55be794"
+      "blob": "9fb133aa140933ab77db4991e11cc1b643847d5b"
     },
     {
       "source": "prep/dm-only/city-adventures/orsaven.md",
       "source_blob": "4547ce7bf30e65ac692d0b68d229a52db2c50477",
       "path": "content/adventure-templates/city-v1/orsaven.md",
-      "blob": "080c125dbdb627dfe0023e4c3340eb4434dab2e2"
+      "blob": "417733d50ac1e9aa33460795b89a8a246dbda94d"
     },
     {
       "source": "prep/dm-only/city-adventures/orsaven/README.md",
       "source_blob": "90f48351bab130ce671f8d332f2f74a4afcc8a56",
       "path": "content/adventure-templates/city-v1/packets/orsaven/README.md",
-      "blob": "e7f1aedbdad29d78e0dd45d92e99a970aa7d476d"
+      "blob": "81fafb2d8fe164952b256f46d217cdf2c096a182"
     },
     {
       "source": "prep/dm-only/city-adventures/orsaven/encounters.md",
       "source_blob": "0d1a6ab5902b0f04cfd3fe9c317d554299c9ad64",
       "path": "content/adventure-templates/city-v1/packets/orsaven/encounters.md",
-      "blob": "9b87b708444f44b0fea68c564171992f1dc94879"
+      "blob": "588396a4a92523d9bc8093da88fdfa7a59d724ef"
     },
     {
       "source": "prep/dm-only/city-adventures/orsaven/funding.md",
@@ -351,19 +351,19 @@
       "source": "prep/dm-only/city-adventures/orsaven/long-vigil.md",
       "source_blob": "880a66e181f5a76c341dc78eba22b4e6e1141768",
       "path": "content/adventure-templates/city-v1/packets/orsaven/long-vigil.md",
-      "blob": "398768ff4c5e0c16ebba1c5784ce4e174f22d02a"
+      "blob": "72b3de03a612e71005ff87aa6e21dcb9cd6bacc2"
     },
     {
       "source": "prep/dm-only/city-adventures/prismhollow-support.md",
       "source_blob": "495c961e8eccaddd9e053a635df38508800c8427",
       "path": "content/adventure-templates/city-v1/packets/prismhollow/support.md",
-      "blob": "4f7962357d869dace36d2416890db62c83216046"
+      "blob": "8bbe459fbd01030619b9a956e91ed15646b27362"
     },
     {
       "source": "prep/dm-only/city-adventures/prismhollow.md",
       "source_blob": "1af280293dcfa4d16604bed4f0b0f915d8dbf16e",
       "path": "content/adventure-templates/city-v1/prismhollow.md",
-      "blob": "fa2a98d0bd6c3fe6f153d3a793502a795da3cc72"
+      "blob": "43e80711f0eff023b31dcd74f6dfd26d0888487f"
     },
     {
       "source": "prep/dm-only/city-adventures/sarazir-city-packet.md",
@@ -375,25 +375,25 @@
       "source": "prep/dm-only/city-adventures/sarazir.md",
       "source_blob": "bda6c6db7299d477471a17af2f1fc05a2ca985a2",
       "path": "content/adventure-templates/city-v1/sarazir.md",
-      "blob": "57a18097cd78c3776a037cf82d31adaf12fde21b"
+      "blob": "82c95211a9f9fbdae13abd6147e3feb646f6afa0"
     },
     {
       "source": "prep/dm-only/city-adventures/selwick.md",
       "source_blob": "f0bbac0570d2ff63ac51243ca8193369b6f0d1fc",
       "path": "content/adventure-templates/city-v1/selwick.md",
-      "blob": "4fc729717dac338c841b48220fd4d62a043fc4b2"
+      "blob": "f619cb9ea3667892f56c7dc23681599e7f01e826"
     },
     {
       "source": "prep/dm-only/city-adventures/selwick/fieldbook.md",
       "source_blob": "69b48bc0aa02d9ef47a7bd946652731d8bde50ee",
       "path": "content/adventure-templates/city-v1/packets/selwick/fieldbook.md",
-      "blob": "2e355f174436939859c4cba2b182ae2940c027b6"
+      "blob": "91540e122e4315ade0493c3e61502a84c2961d8e"
     },
     {
       "source": "prep/dm-only/city-adventures/sevenarches.md",
       "source_blob": "7ed43d56c3af99610d666ae15275c1ab92ce52d0",
       "path": "content/adventure-templates/city-v1/sevenarches.md",
-      "blob": "f9947a6bc6a521d0cebae4a2f196faf5862cfbe5"
+      "blob": "2affc0751bafb104cd9f2350ae7e3f7d7ada545b"
     },
     {
       "source": "prep/dm-only/city-adventures/southwatch-support.md",
@@ -405,25 +405,25 @@
       "source": "prep/dm-only/city-adventures/southwatch.md",
       "source_blob": "8c123b158fa2e8fc6b033a76daf658e6f76a85d2",
       "path": "content/adventure-templates/city-v1/southwatch.md",
-      "blob": "cc1b2e39032ac815ab69383dad794d3439a28383"
+      "blob": "56b554c748680277b3888a2f806659b7a313640d"
     },
     {
       "source": "prep/dm-only/city-adventures/stillglade-playbook.md",
       "source_blob": "29740ba37a4b981e72031024c20d256f0baa3d51",
       "path": "content/adventure-templates/city-v1/packets/stillglade/playbook.md",
-      "blob": "40c1bcdd80089115bc314f1666767618e1a357b9"
+      "blob": "105175ff3dc49855877615e93e7a689ee07405a7"
     },
     {
       "source": "prep/dm-only/city-adventures/stillglade.md",
       "source_blob": "9bf8a13438ee5bef6c97e4ab46451a82bb3d3400",
       "path": "content/adventure-templates/city-v1/stillglade.md",
-      "blob": "8748db0fca14052deb2c93d7da14c2d59f134c4a"
+      "blob": "23c44558affee7f608e12d7b6f5d890701882432"
     },
     {
       "source": "prep/dm-only/city-adventures/stormhold.md",
       "source_blob": "599a4adcf35efba4a3fb9c084be932061f445741",
       "path": "content/adventure-templates/city-v1/stormhold.md",
-      "blob": "5ee7c52839efe26ddb5753a602c4c9a59ad5e9e4"
+      "blob": "536a7b2660fd965d5ea7ee32f0b35dd0bb3cb30d"
     },
     {
       "source": "prep/dm-only/city-adventures/stormhold/expanded-city.md",
@@ -441,7 +441,7 @@
       "source": "prep/dm-only/city-adventures/support/bellhaven.md",
       "source_blob": "03b42607dc2adbd3aff116cd546dfd01ee168d0b",
       "path": "content/adventure-templates/city-v1/packets/bellhaven/support.md",
-      "blob": "f8f29246f1e975cd4367dd20df3d5e8ee3cf1d02"
+      "blob": "838545e61c4bc5d26aca350aa317ff9af0b1111f"
     },
     {
       "source": "prep/dm-only/city-adventures/support/blackweir.md",
@@ -453,25 +453,25 @@
       "source": "prep/dm-only/city-adventures/support/caer-veylan.md",
       "source_blob": "78d0a8665b35e4fac9cc5d8415234fbff85c9015",
       "path": "content/adventure-templates/city-v1/packets/caer-veylan/support.md",
-      "blob": "cb28704c6262881d3a1823712e4b6f18c4bbac01"
+      "blob": "fd6040e4525bbc3b6a2b41ea91c9ecf62abcf299"
     },
     {
       "source": "prep/dm-only/city-adventures/support/dunwall.md",
       "source_blob": "3917da6dc17a67f3a36cc932281a369a741b3946",
       "path": "content/adventure-templates/city-v1/packets/dunwall/support.md",
-      "blob": "d9dc1dea490eeb7148f9bb65563a49feed9db15e"
+      "blob": "1a6a7845b99a4f01cadb1a4abacebc6093c4a77c"
     },
     {
       "source": "prep/dm-only/city-adventures/support/kithring.md",
       "source_blob": "9d9e52dcf95fb1197fc8bef34a51fd6c7f376b98",
       "path": "content/adventure-templates/city-v1/packets/kithring/support.md",
-      "blob": "bf948c4552c1414efcd851775ab90a4889c4bc43"
+      "blob": "584343f80e1763c674f422f61c29fb1b5fa12a43"
     },
     {
       "source": "prep/dm-only/city-adventures/support/merovar-fieldbook.md",
       "source_blob": "e6a9e9dc26310ae67a30cc79ab9ae8f4b4d757c2",
       "path": "content/adventure-templates/city-v1/packets/merovar/support-fieldbook.md",
-      "blob": "b3e9d3bd2d9c67a6dd3c76efd21fa47edbde9cee"
+      "blob": "96f45b47e3eb78f08248426cf4f4a0c4710e83b5"
     },
     {
       "source": "prep/dm-only/city-adventures/support/merovar-portfolio.md",
@@ -483,49 +483,49 @@
       "source": "prep/dm-only/city-adventures/support/sarazir.md",
       "source_blob": "825efbadef0a6523af78ace8729e38752484446f",
       "path": "content/adventure-templates/city-v1/packets/sarazir/support.md",
-      "blob": "11659e3c169eded7c512e51e923db7773d64a1d9"
+      "blob": "e113be3978ba34f6aef7aaf5ddc1cda7b6ed910a"
     },
     {
       "source": "prep/dm-only/city-adventures/support/sevenarches.md",
       "source_blob": "4e379c904de26b1cc834f9d6aabc0f1f69d3d4af",
       "path": "content/adventure-templates/city-v1/packets/sevenarches/support.md",
-      "blob": "a29f284e6c8aba5d66d06a017343978d261d73e2"
+      "blob": "b16f0c7177736611845824be8cd91e655063528f"
     },
     {
       "source": "prep/dm-only/city-adventures/support/veyrhold.md",
       "source_blob": "7414e9a8f5bc3d418fddca70b5f54c07a33ad1d7",
       "path": "content/adventure-templates/city-v1/packets/veyrhold/support.md",
-      "blob": "a63eb5b68aea660b9bb4dbc9623909a48f5435c5"
+      "blob": "df53dde5cc372e020f9e500261d29c91a2e4f282"
     },
     {
       "source": "prep/dm-only/city-adventures/talaris-campaigns.md",
       "source_blob": "3d11f21bd7189f55a84d2a46faa1d086bedbad78",
       "path": "content/adventure-templates/city-v1/packets/talaris/campaigns.md",
-      "blob": "24529d338e91a18877e705b412819e20d429407a"
+      "blob": "7aa5d26b7606f09166e092d4f63a219a0f52ebc5"
     },
     {
       "source": "prep/dm-only/city-adventures/talaris-harbor-mechanics.md",
       "source_blob": "95c2ab6cc5a94a13404d621e43d86c921b06aea7",
       "path": "content/adventure-templates/city-v1/packets/talaris/harbor-mechanics.md",
-      "blob": "7fb3ec8fbc0eb4b0e31d8fc3531bf1183b927ed9"
+      "blob": "92ec1b7ac6e3bbec9bf7cee8853397c9b5b47ce7"
     },
     {
       "source": "prep/dm-only/city-adventures/talaris.md",
       "source_blob": "716e3da8339cf04d78e6aa99f2197196cc4d4f2d",
       "path": "content/adventure-templates/city-v1/talaris.md",
-      "blob": "8f5f27601fff9acf909190f514137bb8e3265daa"
+      "blob": "0f2e34f346e549dc4a7003244c9e06b0eb7e177a"
     },
     {
       "source": "prep/dm-only/city-adventures/thalanor.md",
       "source_blob": "da949fac1d9ddef4fc937fa67c3be30754a4cd68",
       "path": "content/adventure-templates/city-v1/thalanor.md",
-      "blob": "aa3086de09ea1704f54c2762e0fc2f451833605e"
+      "blob": "e92dfadb599d5f7afcf36f48aaf91d2b079fcc02"
     },
     {
       "source": "prep/dm-only/city-adventures/thalanor/execution.md",
       "source_blob": "d11f7e64c11370c89b1a9f101de901ed94b9b0ef",
       "path": "content/adventure-templates/city-v1/packets/thalanor/execution.md",
-      "blob": "a27daca7644be16811ca8c9908bd53a2c789add7"
+      "blob": "8ae3a0b8ba6920b354944522e9773c0ade38a522"
     },
     {
       "source": "prep/dm-only/city-adventures/thalanor/living-city.md",
@@ -537,25 +537,25 @@
       "source": "prep/dm-only/city-adventures/thalanor/portfolio.md",
       "source_blob": "3e657d973b5133a390aa5899e31c81f4789df3bf",
       "path": "content/adventure-templates/city-v1/packets/thalanor/portfolio.md",
-      "blob": "0a39a665b30bb34f7223f6f4e2335f1097ea95fb"
+      "blob": "bab2cc380a9e168da55089fd8291d2e2c0034b5a"
     },
     {
       "source": "prep/dm-only/city-adventures/thalanor/river.md",
       "source_blob": "3f168cd72e726f2fa122cf29e5b959f247ca9ada",
       "path": "content/adventure-templates/city-v1/packets/thalanor/river.md",
-      "blob": "17a7b42f6f134baf6098a89f64d29a27f8771193"
+      "blob": "aaa5c1c1191294731b426ed6ec6644b8ebd923e0"
     },
     {
       "source": "prep/dm-only/city-adventures/thornveil.md",
       "source_blob": "82bd063605007b6fca625caff7ac27fbf48c7c4e",
       "path": "content/adventure-templates/city-v1/thornveil.md",
-      "blob": "c50e90c0006c07210b189b03ecead38105f6e731"
+      "blob": "8a8784964d377e6d546a186b2147bf04f51b90e7"
     },
     {
       "source": "prep/dm-only/city-adventures/vathrune.md",
       "source_blob": "06c24d12e2caae67b06b3b0d526dcd70bbc9b035",
       "path": "content/adventure-templates/city-v1/vathrune.md",
-      "blob": "9a693e0610c2bd5ff4620dd2f8a3bb20dd217d7a"
+      "blob": "56c6429cd24af0bf89be0d3493e81d6e1e24e688"
     },
     {
       "source": "prep/dm-only/city-adventures/vathrune/adventures.md",
@@ -567,49 +567,49 @@
       "source": "prep/dm-only/city-adventures/vathrune/city.md",
       "source_blob": "245c9d9eff900695d20e05dfee4bbb4c27402f7b",
       "path": "content/adventure-templates/city-v1/packets/vathrune/city.md",
-      "blob": "60f4bf56ff4ba72dc913028cbdc02275fa7c27a5"
+      "blob": "2fa5acc32b2a94a6593d3e388b4e0cbf30e24b0a"
     },
     {
       "source": "prep/dm-only/city-adventures/vathrune/encounters.md",
       "source_blob": "9158da16b58d0210b8966ebf8f924c476d124a05",
       "path": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
-      "blob": "3b6f5cbe9d41d2c34a44a7dd224b9788c5597cc2"
+      "blob": "9133cc20abe90e76d1e2ab67a88c41c75e972fc1"
     },
     {
       "source": "prep/dm-only/city-adventures/veyport-campaign.md",
       "source_blob": "df44ccb8047001030041b7a88d6899c74c9de629",
       "path": "content/adventure-templates/city-v1/packets/veyport/campaign.md",
-      "blob": "370fe0b411cf96497e944a6d77ca9dd97d7e74e3"
+      "blob": "c78790ad154a731206a671117bd4d6f9b1e7046d"
     },
     {
       "source": "prep/dm-only/city-adventures/veyport.md",
       "source_blob": "f5beb6e7ee3c76ac9c067dd0d4708415867fccd2",
       "path": "content/adventure-templates/city-v1/veyport.md",
-      "blob": "e4816d96b9c9e5516d1142884adb0ff90a184dc9"
+      "blob": "e78212b5ddc90fefff9c5672a5f91d1bed427951"
     },
     {
       "source": "prep/dm-only/city-adventures/veyrhold.md",
       "source_blob": "74738edbccfe90ce371ebb0e0aa2637e3bd42bb5",
       "path": "content/adventure-templates/city-v1/veyrhold.md",
-      "blob": "97b1a77f574283a3b1e39d74d09591085f0af9d1"
+      "blob": "330a7d238fe1152f7417156b11ff401e5dd26f21"
     },
     {
       "source": "prep/dm-only/city-adventures/veyrhold/city-life.md",
       "source_blob": "8276ac39103832b51e4aa0c9e7a5204c6a144fad",
       "path": "content/adventure-templates/city-v1/packets/veyrhold/city-life.md",
-      "blob": "78e62de4a1f420164ca6b07216184aa9de8efc6f"
+      "blob": "f29a2e99e6ba4c6643ba4b71b4b1ae82498388c5"
     },
     {
       "source": "prep/dm-only/city-adventures/veyrhold/independent-adventures.md",
       "source_blob": "d830cc8d9e0e4ae1fc01ac278382ac28020d48a8",
       "path": "content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md",
-      "blob": "2e65a91a70b2e66932c4238d4b3e5b74fb17ff9d"
+      "blob": "66b2b757ca0e70bdaf3bc826e39374715541bd01"
     },
     {
       "source": "prep/dm-only/city-adventures/veyrhold/mechanics-funding.md",
       "source_blob": "d862b2ed882a0f66c0cac4aa3f617496cabb9d5e",
       "path": "content/adventure-templates/city-v1/packets/veyrhold/mechanics-funding.md",
-      "blob": "8f628cd24341bcba7c7a96cee5058e7afdf9e841"
+      "blob": "eee0c9cdfb40f1922332c0a127a234752dc6b683"
     },
     {
       "source": "prep/dm-only/city-adventures/veyrhold/second-grand-adventure.md",
@@ -621,19 +621,19 @@
       "source": "prep/dm-only/city-adventures/vhalzareth-borrowed-thoughts.md",
       "source_blob": "d10a8c766b82ece82c5f989a1174c3bec64f3583",
       "path": "content/adventure-templates/city-v1/packets/vhalzareth/borrowed-thoughts.md",
-      "blob": "04369b1dace6f3017ed27c0d66bde5235e0e616c"
+      "blob": "f24683a07de361acdc65a6487c9d4e055f03023f"
     },
     {
       "source": "prep/dm-only/city-adventures/vhalzareth-capital.md",
       "source_blob": "7086ca863a554033c29dc922f79c73cc00c75ee6",
       "path": "content/adventure-templates/city-v1/packets/vhalzareth/capital.md",
-      "blob": "7168acfd8765b00a65db14f8414028607f67972e"
+      "blob": "375a6eb5d456523b5e3314d9c1910452a57c5b0b"
     },
     {
       "source": "prep/dm-only/city-adventures/vhalzareth-field-packets.md",
       "source_blob": "fcf158c9c19aa0c8bb8fa67dee54e861e982ac3c",
       "path": "content/adventure-templates/city-v1/packets/vhalzareth/field-packets.md",
-      "blob": "5dbc88e3b2e4ea0e0958f7d7e4afc5f7c717cfd9"
+      "blob": "15d7b10c999b2bd734535245af3c78427e0fdd4d"
     },
     {
       "source": "prep/dm-only/city-adventures/vhalzareth-independent.md",
@@ -651,7 +651,7 @@
       "source": "prep/dm-only/city-adventures/vhalzareth.md",
       "source_blob": "2377ed1be30234cc58d72a6a868915eca3bf0ec8",
       "path": "content/adventure-templates/city-v1/vhalzareth.md",
-      "blob": "9e16ef58bbdcd6b47d85fe08587a13b75cc85d66"
+      "blob": "db1352772c857151a80d768c4bd28c1fcc440eba"
     },
     {
       "source": "prep/dm-only/city-adventures/waymeet-fieldbook.md",
@@ -663,7 +663,7 @@
       "source": "prep/dm-only/city-adventures/waymeet.md",
       "source_blob": "c351966da3c3ebe2ebc21c0b48768bfb93394796",
       "path": "content/adventure-templates/city-v1/waymeet.md",
-      "blob": "95436c762abbe9fc1b8dd8fdb2d0dc60f787060c"
+      "blob": "3eb03c0a87d11bf47e2382bafc47aa5c574e104b"
     }
   ],
   "delivery_route_crosswalk": [

@@ -256,7 +256,138 @@ def city_portfolios(root):
     return portfolios
 
 
+def markdown_sections(text):
+    """Read heading scopes without requiring a particular level or exact title."""
+    headings = list(re.finditer(r"(?m)^(#{1,6})\s+(.+)$", text))
+    sections = []
+    for index, heading in enumerate(headings):
+        level = len(heading[1])
+        end = next((other.start() for other in headings[index + 1:]
+                    if len(other[1]) <= level), len(text))
+        sections.append((heading[2], text[heading.end():end]))
+    return sections
+
+
+def narrative_words(text):
+    # Links and headings establish routing, not playable content. Table cells,
+    # labelled paragraphs and ordinary prose are all legitimate authoring forms.
+    text = re.sub(r"\[[^\]]*\]\([^)]*\)", "", text)
+    text = re.sub(r"(?m)^#{1,6}[^\n]*", "", text)
+    return len(re.findall(r"\b[\w’'-]+\b", text))
+
+
+def substantive_entries(text):
+    """Count separate definitions, not a contents list or repeated subheadings."""
+    headings = list(re.finditer(r"(?m)^(#{1,6})\s+(.+)$", text))
+    if headings:
+        level = min(len(h[1]) for h in headings)
+        starts = [h for h in headings if len(h[1]) == level]
+        entries = [(h[2], text[h.end():starts[i + 1].start() if i + 1 < len(starts) else len(text)])
+                   for i, h in enumerate(starts)]
+        prelude = text[:starts[0].start()]
+    else:
+        entries = []
+        prelude = text
+    # Several city owners use bold named entries or a situation matrix before
+    # their first subheading. Do not count labels inside an already counted node.
+    for paragraph in re.split(r"\n\s*\n", prelude):
+        label = re.match(r"\s*(?:[-*]\s+)?\*\*([^\n]+?)\*\*", paragraph)
+        if label:
+            entries.append((label[1], paragraph[label.end():]))
+    for row in prelude.splitlines():
+        if row.startswith("|"):
+            cells = row.strip("| ").split("|")
+            if len(cells) >= 2:
+                entries.append((cells[0], " ".join(cells[1:])))
+    return {re.sub(r"[^\w]+", " ", name).strip().casefold()
+            for name, body in entries if narrative_words(body) >= 40}
+
+
+def city_structure_findings(city, documents):
+    """Lower-bound content safeguards, not a narrative score or G2/G3 approval.
+
+    The author may organize prose as chapters, a situation network, tables or
+    linked support packets. Reviews/indices cannot stand in for actual scenes.
+    """
+    sections = [section for text in documents.values() for section in markdown_sections(text)]
+    principal = next(text for path, text in documents.items()
+                     if path.name == city + ".md" and path.parent.name == "city-adventures")
+    situations = [(title, body) for title, body in markdown_sections(principal)
+                  if re.search(r"situation|chapters|opening.*progress|network.*(?:sequence|adventures)|keyed (?:sites|places)|site keys", title, re.I)]
+    # The broadest matched section contains its nested headings; counting just
+    # one eligible network prevents counting the same scene twice.
+    scene_counts = [len(substantive_entries(body)) for _, body in situations
+                    if narrative_words(body) >= 300]
+    findings = []
+    if not scene_counts or max(scene_counts) < 3:
+        findings.append("at least three substantive situation definitions in the principal adventure")
+    situation_text = "\n".join(body for _, body in situations)
+    if not re.search(r"\b(?:alternative|bypass|withdraw|retreat|decline|leave|instead|either)\b", situation_text, re.I):
+        findings.append("player alternatives or withdrawal within the situation network")
+
+    independent = [(title, body) for title, body in sections
+                   if re.search(r"other adventures|independent adventure|independent.*(?:portfolio|slate)", title, re.I)]
+    side_entries = set().union(*(substantive_entries(body) for _, body in independent)) if independent else set()
+    if len(side_entries) < 4:
+        findings.append("at least four substantive independent adventure definitions, including registered supplements")
+
+    mechanics = "\n".join(body for title, body in sections if re.search(
+        r"mechanic|danger|hazard|encounter|combat|rules|opposition.*provenance|at play", title, re.I))
+    if narrative_words(mechanics) < 100 or len(set(re.findall(
+            r"\b(?:AC|HP|DC|save|attack|cover|terrain|movement|concentration|initiative)\b", mechanics, re.I))) < 3:
+        findings.append("substantive encounter mechanics and tactical conditions")
+    if not re.search(r"\b(?:G3|preflight|pre-activation|activation|attending.party|actual.party)\b", mechanics, re.I):
+        findings.append("actual-party encounter preparation gate")
+
+    aftermath = "\n".join(body for title, body in sections if re.search(
+        r"afterward|aftermath|ending|closure|outcome|consequence|lasting|independent.*(?:progress|movement|clock|time)|resolutions", title, re.I))
+    if narrative_words(aftermath) < 80:
+        findings.append("substantive independent progression, outcomes or aftermath")
+    return findings
+
+
 class CityAdventureCoverageTests(unittest.TestCase):
+    def test_city_adventures_retain_substantive_play_structure(self):
+        for city, owners in city_portfolios(q.ROOT).items():
+            with self.subTest(city=city):
+                documents = {path: path.read_text(encoding="utf-8") for path in owners}
+                self.assertEqual(city_structure_findings(city, documents), [])
+
+    def test_names_and_review_labels_cannot_replace_actual_adventures(self):
+        # Regression for the earlier routing-only tests: every name, channel,
+        # rule label and review can survive while the adventure itself is gone.
+        _, hooks, _ = q.catalogue()
+        with (q.ROOT / "prep/dm-only/npcs/city-cast.csv").open(newline="", encoding="utf-8") as source:
+            cast = list(csv.DictReader(source))
+        tokens = "\n".join([row["name"] for row in cast]
+                           + [h[key] for h in hooks.values() for key in ("actor", "channel")]
+                           + ["2014 Monster Manual", "G3 AC HP DC cover", "C01 T01"])
+        for city, owners in city_portfolios(q.ROOT).items():
+            with self.subTest(city=city):
+                findings = city_structure_findings(city, {path: tokens for path in owners})
+                self.assertTrue(any("situation definitions" in item for item in findings))
+                self.assertTrue(any("independent adventure definitions" in item for item in findings))
+                self.assertTrue(any("encounter mechanics" in item for item in findings))
+                self.assertTrue(any("aftermath" in item for item in findings))
+
+    def test_losing_main_situations_is_not_hidden_by_a_large_side_portfolio(self):
+        # Keep the rest of a substantial real portfolio, including its source
+        # labels and review. A large word count elsewhere cannot replace the
+        # principal adventure's missing playable situations.
+        city = "bellhaven"
+        owners = city_portfolios(q.ROOT)[city]
+        documents = {path: path.read_text(encoding="utf-8") for path in owners}
+        principal = q.ROOT / "prep/dm-only/city-adventures/bellhaven.md"
+        original = documents[principal]
+        candidates = [(title, body) for title, body in markdown_sections(original)
+                      if re.search(r"chapters|situation", title, re.I)
+                      and len(substantive_entries(body)) >= 3]
+        self.assertTrue(candidates, "The mutation needs a real multi-situation owner")
+        for _, body in candidates:
+            documents[principal] = documents[principal].replace(body, "\nNames, links and review retained.\n")
+        self.assertTrue(any("situation definitions" in item
+                            for item in city_structure_findings(city, documents)))
+
     def test_city_cast_names_and_spoken_forms(self):
         root = q.ROOT
         portfolios = city_portfolios(root)

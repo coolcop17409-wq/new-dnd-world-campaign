@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "template_id": "regional-pressure",
+  "version": "1.1.0",
+  "status": "draft_dependency_review",
+  "root": {
+    "path": "content/adventure-patterns.md",
+    "blob": "420a5c371c9d34560d7eead1b80a82456556452b"
+  },
+  "shared_dependencies": [],
+  "package_dependencies": [],
+  "reference_reviews": [],
+  "unresolved_operational_links": [],
+  "review_required": [
+    "Review semantic independence, non-link references, initial actors/factions, geography, rules, and funding.",
+    "Create and review explicit initial definitions and campaign eligibility before adoption.",
+    "Apply QDF and scoped readiness gates; source integrity is not an adventure quality score."
+  ],
+  "review": {
+    "status": "pending",
+    "basis": "Read-only link inventory and exact source pins; no readiness or campaign adoption approved."
+  },
+  "note": "Recursive local document inventory only. Remaining references are explicit holds. Selection does not introduce, accept, resolve or advance any adventure."
+}

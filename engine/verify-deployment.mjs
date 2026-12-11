@@ -1,6 +1,30 @@
 import {readFileSync} from "node:fs";
 import {execFileSync} from "node:child_process";
 import {createHash} from "node:crypto";
+import {pathToFileURL} from "node:url";
+
+export function verifyInitialSchemeSources({P,R,head,tree,baselineTree,reviewedSchemeTree,read,hashBlob}){
+ const req=(x,m)=>{if(!x)throw Error(m)};
+ req(head.revision===0&&R.checkPins(head.scheme_pins,baselineTree).ok,"Historical scheme snapshot pins changed");
+ // The city-design expansion adds prospective schemes, not accepted outcomes.
+ // Validate the exact reviewed source revision, retain every original row
+ // unchanged, and exercise the same current-owner refresh as the live runtime.
+ const scheme_tables = Object.fromEntries(P.profile.scheme_paths.map(p=>[p,{sha:tree[p],content:read(p)}]));
+ for(const p of P.profile.scheme_paths) {
+   req(tree[p]===head.scheme_pins[p] || tree[p]===reviewedSchemeTree[p],"Unreviewed prospective scheme source change: "+p);
+   req(hashBlob(scheme_tables[p].content)===tree[p],"Scheme owner content mismatch: "+p);
+ }
+ const currentSchemes=P.schemeSnapshot(head,tree,{scheme_tables});
+ for(const [id,row] of Object.entries(head.state.schemes)) req(R.equal(currentSchemes.schemes[id],row),"Baseline accepted scheme row changed: "+id);
+ for(const [id,row] of Object.entries(currentSchemes.schemes)) if(!Object.hasOwn(head.state.schemes,id)){
+   req(Object.hasOwn(tree,row.source),"Prospective scheme source missing: "+id);
+   req(row.last_review==="opening"||/^CITY-CHAT-REVIEW-20261210-001-(KITHRING|EMBERCROWN)-80$/.test(row.last_review),"Prospective scheme has unreviewed history: "+id);
+ }
+ req(R.equal(currentSchemes.pins,Object.fromEntries(P.profile.scheme_paths.map(p=>[p,tree[p]]))),"Current scheme refresh pin mismatch");
+ return {materialized_count:Object.keys(head.state.schemes).length,current_count:Object.keys(currentSchemes.schemes).length,reloaded:P.profile.scheme_paths.some(p=>head.scheme_pins[p]!==tree[p])};
+}
+
+export async function verifyDeployment(){
 const root=new URL("../",import.meta.url),read=p=>readFileSync(new URL(p,root),"utf8"),j=p=>JSON.parse(read(p)),load=p=>new Function("return "+read("engine/"+p))();
 const K=load("ruleset-loader.js")(),selection=K.collect("campaigns/valenthia/ruleset.json",read),rules=selection.rules;
 const R=load("runtime.js")(),S=load("shards.js")(R),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),F=load("information-network.js")(A),N=load("world-news.js")(R,A,W,F),H=load("storage-layout.js")(R,S),X=load("interfaces.js")(A,F),I=load("history-index.js")(R),C=load("turn-composer.js")(R),P=load("production.js")(R,S,A,W,j("campaigns/valenthia/profile.json"),N,rules);
@@ -31,26 +55,11 @@ for(const t of head.turns){
  const e=j(t.path);
  req(e.runtime_v2?.fixture!==true&&P.hash(e)===t.digest&&e.request_id===t.request_id&&e.source_checkpoint===t.source_checkpoint&&e.destination_checkpoint===t.destination_checkpoint&&R.equal(e.events.map(x=>x.event_id),t.event_ids),"Live original/projection proof mismatch");
 }
+let schemeSources=null;
 if(head.revision===0){
  req(owner[1]===head.checkpoint&&owner[2]===head.last_event_id&&route.pending_count===0,"Migration changed accepted pause");
  req(R.checkPins(head.baseline_sources,baselineTree).ok&&R.checkPins(head.scheme_pins,baselineTree).ok,"Migration historical baseline pins changed");
- // The city-design expansion adds prospective schemes, not accepted outcomes.
- // Validate the exact reviewed source revision, retain every original row
- // unchanged, and exercise the same current-owner refresh as the live runtime.
- const reviewedSchemeCommit = "9d998409861f32e51c95d42202b2980c16f8ba75";
- const reviewedSchemeTree = treeAt(reviewedSchemeCommit);
- const scheme_tables = Object.fromEntries(P.profile.scheme_paths.map(p=>[p,{sha:tree[p],content:read(p)}]));
- for(const p of P.profile.scheme_paths) {
-   req(tree[p]===head.scheme_pins[p] || tree[p]===reviewedSchemeTree[p],"Unreviewed prospective scheme source change: "+p);
-   req(hashBlob(scheme_tables[p].content)===tree[p],"Scheme owner content mismatch: "+p);
- }
- const currentSchemes=P.schemeSnapshot(head,tree,{scheme_tables});
- for(const [id,row] of Object.entries(head.state.schemes)) req(R.equal(currentSchemes.schemes[id],row),"Baseline accepted scheme row changed: "+id);
- for(const [id,row] of Object.entries(currentSchemes.schemes)) if(!Object.hasOwn(head.state.schemes,id)){
-   req(Object.hasOwn(tree,row.source),"Prospective scheme source missing: "+id);
-   req(row.last_review==="opening"||/^CITY-CHAT-REVIEW-20261210-001-(KITHRING|EMBERCROWN)-80$/.test(row.last_review),"Prospective scheme has unreviewed history: "+id);
- }
- req(R.equal(currentSchemes.pins,Object.fromEntries(P.profile.scheme_paths.map(p=>[p,tree[p]]))),"Current scheme refresh pin mismatch");
+ schemeSources=verifyInitialSchemeSources({P,R,head,tree,baselineTree,reviewedSchemeTree:treeAt("9d998409861f32e51c95d42202b2980c16f8ba75"),read,hashBlob});
  const authorizedRuleUpdates={"campaign/continuity/rules-dm-procedures.md":"OOC-WORLD-NEWS-20261208-001","campaign/continuity/rules-quest-design.md":"OOC-WORLD-NEWS-20261208-001","campaign/continuity/rules.md":"OOC-DM-INDEPENDENCE-20261208-001","campaign/continuity/rules-combat-recovery.md":"OOC-RULESET-ISOLATION-20261208-001"};
  // The regional preparation review refreshed two derived caches at the same accepted pause.
  // Pin just those reviewed bytes. Gameplay owners and later unreviewed cache edits remain guarded.
@@ -77,4 +86,7 @@ for(const lane of ["atlas","estates","quests","shops","maintenance"]){const text
 for(const p of ["README.md","AGENTS.md","campaign/continuity/readme.md","runtime/LIVE_DM_FAST_PATH.md","automation/recovery/CHUNKS.md","automation/handoffs/play-sync/README.md","migration/ONGOING_UPDATE_PROTOCOL.md"]){req(read(p).includes("engine/LIVE_RUNTIME.md"),"Missing active routing "+p)}
 req(j("automation/jobs/config.json").production_enabled===true&&Object.values(j("automation/jobs/config.json").jobs).every(x=>x.enabled),"Existing job disabled");
 if(act.mode==="active")req(act.new_event_writes_on_main===true&&head.mode==="active"&&act.deployment_gates&&Object.values(act.deployment_gates).every(x=>x===true),"Production gate not satisfied");
-console.log("PRODUCTION_DEPLOYMENT "+JSON.stringify({status:"PASS",mode:act.mode,checkpoint:head.checkpoint,revision:head.revision,owner_checkpoint:owner[1],pending:route.pending_count,historical_originals:originals.length,live_originals:head.turns.length,job_lanes:5,connector_blob:blob,gameplay_advanced:false}));
+console.log("PRODUCTION_DEPLOYMENT "+JSON.stringify({status:"PASS",mode:act.mode,checkpoint:head.checkpoint,revision:head.revision,owner_checkpoint:owner[1],pending:route.pending_count,historical_originals:originals.length,live_originals:head.turns.length,job_lanes:5,connector_blob:blob,scheme_sources:schemeSources,gameplay_advanced:false}));
+}
+
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)await verifyDeployment();
