@@ -213,11 +213,16 @@
       "source_id": "OR-OS-W-A",
       "title": "The common beneath the white stones",
       "unit": "OR-OS-W",
-      "scope": "source_hold",
+      "scope": "draft",
       "owner": "content/adventure-templates/regional-v1/or-os-w.md",
       "anchor": "OR-OS-W-A — The common beneath the white stones",
       "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
-      "hold": "The country owner has the sole fixed common/boar location and actual legacy evidence. Curate that site before selecting; no second boar story."
+      "reason": "Owner-designated shared adventure; original fixed local cause, site, roster and proposed funding curated without individual campaign history.",
+      "shared_origin": {
+        "path": "prep/dm-only/dm-border-countryside.md",
+        "commit": "1b2369db50d155468ebd84666067850787edddb8",
+        "blob": "4f755752b080e9c9cc97ec183fce758eb86b1afc"
+      }
     },
     {
       "id": "regional-or-os-w-b-v1",
@@ -322,11 +327,16 @@
       "source_id": "OR-CR-W-B",
       "title": "The old waystation spur",
       "unit": "OR-CR-W",
-      "scope": "source_hold",
+      "scope": "draft",
       "owner": "content/adventure-templates/regional-v1/or-cr-w.md",
       "anchor": "OR-CR-W-B — The old waystation spur",
       "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
-      "hold": "The country owner has the sole fixed waystation spur, so the route needs a separate clean curation and cannot be moved to another regional hub."
+      "reason": "Owner-designated shared adventure; original fixed local cause, site, roster and proposed funding curated without individual campaign history.",
+      "shared_origin": {
+        "path": "prep/dm-only/dm-border-countryside.md",
+        "commit": "1b2369db50d155468ebd84666067850787edddb8",
+        "blob": "4f755752b080e9c9cc97ec183fce758eb86b1afc"
+      }
     },
     {
       "id": "regional-or-cr-e-v1",

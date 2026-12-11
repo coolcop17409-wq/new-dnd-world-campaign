@@ -14,13 +14,25 @@ See [individual campaign routing](../../../campaigns/valenthia/preparation/indiv
 
 ## OR-OS-W-A — The common beneath the white stones
 
-Definition ID: `regional-or-os-w-a-v1` · Editorial status: **source_hold**.
+Definition ID: `regional-or-os-w-a-v1` · Editorial status: **draft — shared**.
 
-**Not selectable in this edition.** The country owner has the sole fixed common/boar location and actual legacy evidence. Curate that site before selecting; no second boar story.
+**Shared initial-creation draft; not a live incident.** Owner approved shared classification on 2026-12-10. Select this original finite scenario only in a compatible starting era with an actual reachable source, independently established conditions and verified rules. Preserve the fixed cause and roster; no extra threats or separate duplicate alias bounty. Before commitment check actual site access, terrain, visibility, party, selected ruleset, source profiles and funding; fresh scoped QDF G1/G2/G3 remain required. The selected campaign owns all actual actions and consequences.
 
-**Independent A — The common beneath the white stones:** expand the existing countryside boar/commons owner if selected; retain fixed cause and any terms already revealed. For an unoffered substantial version, a 40gp landowner/cooperative contract can cover ending the field danger without requiring a political verdict. Do not add opponents just to justify pay.
+### Opening and truth
 
-The original full scenario and tactical details remain in the pinned editorial source. No historical event or old offer is imported.
+From the western Ossent market settlement 48 road miles west of Orsaven, the common lies four road miles south, an ordinary local out-and-back day subject to actual pace. Carriers at the remount yards joke about a drover's missing boot. The drover has actually observed moved boundary stones and tracks if the selected incident is present. The manor tenant knowingly moved markers uphill to enclose a bank that shelters her lambs. A newly constructed estate fence interrupted the boars' former route into the woods; they are rooting through working fields. The old hedge identifies the true boundary, hoofprints funnel through the sunken lane and the tenant's testimony can establish her enclosure independently. The tenant may admit it when confronted with the hedge. Do not invent a political conspiracy. Herdsmen may offer guides and seasonal grazing in a paddock they control if passage is restored; establish genuine consent and terms. No automatic access to another person's land.
+
+### Finite local site and encounter
+
+Exactly one Giant Boar and two ordinary Boar sows with four dependent young. Local coordinates in feet: giant in lane (0,40); sows and young behind bank (30,60); 20-ft-wide broken-oak gap into the woods at (0,100); hay loft (-30,20,z10); fences x=±20. Establish actual movement around barriers, escape routes, sight and cover before combat. The giant charges actual threats; sows defend if cornered; young flee and do not attack, use ordinary Boar defenses only if directly threatened. Use source 2014 MM Giant Boar and Boar profiles; base XP 550 if all three adults contribute, adjust for actual party and relevant participants, not a fixed difficulty. No extra boars, reinforcements, pre-rolled combat or inflated reward.
+
+Village hurdles can be placed cautiously from loft-side cover to reopen the oak gap; hunt the giant from cover, drive animals along a real safe route, defend workers and stock, or arrange fencing changes with those who control them. Only a risky rushed redirection uses the authored Animal Handling DC13; failure produces warning/10-ft advance, not an automatic hidden fight. Resolve initiative when actual hostility occurs. No compulsory capture or hearing. If local people genuinely arrange their own hunt before the party acts, preserve that result; do not manufacture additional animals. The source's conditional later drive may threaten penned stock and people only if actually arranged and feasible.
+
+### Ends, payment and rights
+
+Protecting workers and stock is a real partial objective; a durable safe corridor or successful hunt ends the animal danger. Restoring common grazing is separate from earning a hunt payment. A shelter strip may satisfy both sides if agreed, while exposure of the unlawful enclosure may cost a household its lamb shelter. Residents can decide their own remedy. The candidate cooperative commission is 40 gp total, 13 gp for people/stock protected and 27 gp balance for ending the animal danger through hunt or corridor. Source funding model: 20 grazing households × 2 gp; 120 gp collective modeled free cash, 80 gp uncommitted after the proposed contribution. Verify actual independent means and agree terms before undertaking paid work. The manor may independently propose a hunt, but no stacking of overlapping payments or invented tenant terms. No estate claim, payment, political verdict or property acquired automatically.
+
+Editorial source pins: [country execution and original cause](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/1b2369db50d155468ebd84666067850787edddb8/prep/dm-only/dm-border-countryside.md) (blob `4f755752b080e9c9cc97ec183fce758eb86b1afc`), [regional execution and funding](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/1b2369db50d155468ebd84666067850787edddb8/prep/dm-only/dm-orath-regional-arcs.md) (blob `15c6783c3640ab3f44c08090a7501f28cac8fbaa`). These are provenance only; no previous encounter, promise, discovery, possession, party resource or outcome transfers.
 
 ## OR-OS-W-B — The medicine crossing
 

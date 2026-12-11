@@ -5,7 +5,7 @@
 | Library | Coverage | Status |
 | --- | --- | --- |
 | [City-v1](city-v1/README.md) | 34 city portfolios, 76 supporting fieldbooks; 61 source delivery routes cross-referenced | Curated drafts |
-| [Regional-v1](regional-v1/README.md) | 28 Orath units, 84 case routes, plus Wychstone Hold | 69 draft choices, 2 linked options, 8 reserves, 2 source holds, 4 individual entries |
+| [Regional-v1](regional-v1/README.md) | 28 Orath units, 84 case routes, plus Wychstone Hold | 71 draft choices, 2 linked options, 8 reserves, 0 source holds, 4 individual entries |
 | [Companion-v1](companion-v1/README.md) | Mara, Fenar, Cirren, with independent family/scholarly openings | 3 curated drafts |
 | [Continental development](../../prep/dm-only/adventures/continental-development.md) | 12 continent/global definitions | Separate draft PR #80, not adopted into main selection index |
 | [Generic patterns](../adventure-patterns.md) | 6 existing patterns | Retained unchanged |
@@ -14,11 +14,11 @@
 
 ## Shared versus individual classification
 
-[Kestrel](regional-v1/kestrel.md) is a shared intact starting scenario. The Ashen Regency, Hollow Pennant and Nightglass are individual campaign adventures, excluded from the shared selection index rather than awaiting generic conversion. [Individual campaign routing](../../campaigns/valenthia/preparation/individual-adventures.md). Preserve existing accepted outcomes and source paths; one shared station does not reset its completed counterpart in an existing campaign.
+[Kestrel](regional-v1/kestrel.md) is a shared intact starting scenario. The Ashen Regency, Hollow Pennant and Nightglass are individual campaign adventures, excluded from the shared selection index rather than awaiting generic conversion. [Individual campaign routing](../../campaigns/valenthia/preparation/individual-adventures.md). Preserve existing accepted outcomes and source paths; one shared station does not reset its completed counterpart in an existing campaign. [The common beneath the white stones](regional-v1/or-os-w.md#or-os-w-a--the-common-beneath-the-white-stones) and [The old waystation spur](regional-v1/or-cr-w.md#or-cr-w-b--the-old-waystation-spur) are also shared; no source-separation holds remain in the 84-case regional inventory.
 
 ## How to select and instantiate
 
-1. Establish campaign ID, approved world seed/era, selected ruleset, starting geography and player character. Browse only compatible definitions; select a stable template ID and an explicit reason. The selection index contains 112 template-only rows (6 existing generic patterns and 106 shared draft definitions), not a live quest register.
+1. Establish campaign ID, approved world seed/era, selected ruleset, starting geography and player character. Browse only compatible definitions; select a stable template ID and an explicit reason. The selection index contains 114 template-only rows (6 existing generic patterns and 108 shared draft definitions), not a live quest register.
 2. Read the exact pinned definition and only the applicable local packets. Reconcile geography and era with approved world facts; named actors, budgets, special magic and fixed initial rosters remain proposals until explicitly validated and locked for this instance. Check actual motives, knowledge, opposition, independent entry, funding, mechanics, party and meaningful exit under QDF-1 and G1/G2/G3 at the appropriate scope. Do not transfer historical review passes or another campaign's homebrew/party baseline. No artificial actor knowledge, compulsory quest acceptance or automatic ownership.
 3. Record actual initial adoption, choices, discoveries, NPC actions, ongoing clocks, inventory/custody, relationships, offers and outcomes only in the selected instance's owners. Templates remain immutable definitions; new editorial revisions use versioned content and fresh source pins. A selected scenario may change only through accepted instance actions and independent actors; no reset or duplicate activation.
 4. Preserve original legacy owners and all accepted history. Existing Valenthia play continues at its confirmed pause; this library is not a replacement source of truth, current-status overlay, scheduler or automatic activation. The main initializer recognizes selected template IDs but cannot itself certify readiness; the content expansion has not been exercised in a new live campaign.

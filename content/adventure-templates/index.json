@@ -781,7 +781,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-os-w.md",
-        "blob": "4ec54282cee92aac662694a0d61e7f736cbfa072",
+        "blob": "cee6c22be31b28617075a718f9a8340b8afc541b",
         "anchor": "OR-OS-W-B — The medicine crossing"
       },
       "status": "template_only",
@@ -837,7 +837,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-cr-w.md",
-        "blob": "be06a84d33e3e5ffd0849ba6ee8a09bc4bc03372",
+        "blob": "da088f3904bd1f468cbbf4c72fb2111d77a34964",
         "anchor": "OR-CR-W — Regional conflict — Western settled country and Caereth trade hinterland"
       },
       "status": "template_only",
@@ -851,7 +851,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-cr-w.md",
-        "blob": "be06a84d33e3e5ffd0849ba6ee8a09bc4bc03372",
+        "blob": "da088f3904bd1f468cbbf4c72fb2111d77a34964",
         "anchor": "OR-CR-W-A — The wool road"
       },
       "status": "template_only",
@@ -1557,8 +1557,36 @@
       "status": "template_only",
       "scope": "regional",
       "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-os-w-a-v1",
+      "title": "The common beneath the white stones",
+      "entry": "A drover or observable field damage reveals a local grazing and boar problem; investigate the boundary, protect workers or restore safe passage.",
+      "requirements": "Explicit compatible starting era, independent local contact, fixed site and finite roster; verify access, selected legacy ruleset, actual party, funding and scoped QDF G1/G2/G3. No inherited quest, property, knowledge, payment or outcome.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-os-w.md",
+        "blob": "cee6c22be31b28617075a718f9a8340b8afc541b",
+        "anchor": "OR-OS-W-A — The common beneath the white stones"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-cr-w-b-v1",
+      "title": "The old waystation spur",
+      "entry": "A waystation stoneworker or visible drainage evidence leads to a blocked municipal cistern; establish safe flow through exploration and maintenance.",
+      "requirements": "Explicit compatible starting era, independent local contact, fixed site and finite roster; verify access, selected legacy ruleset, actual party, funding and scoped QDF G1/G2/G3. No inherited quest, property, knowledge, payment or outcome.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-cr-w.md",
+        "blob": "da088f3904bd1f468cbbf4c72fb2111d77a34964",
+        "anchor": "OR-CR-W-B — The old waystation spur"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
     }
   ],
-  "limits": "Design templates only; selected IDs authorize consideration, never introduction, acceptance, actor recruitment, resources, dates, knowledge, events or outcomes. Recheck scope, source pins, era and readiness. Held/reserve/conditional-option regional routes and individual-only adventures are excluded. The wider continental PR #80 remains draft; Kestrel alone is published as a shared regional definition. Future OR-C02 selection must not duplicate its station. Valenthia's actual history remains in its existing owners.",
+  "limits": "Design templates only; selected IDs authorize consideration, never introduction, acceptance, actor recruitment, resources, dates, knowledge, events or outcomes. Recheck scope, source pins, era and readiness. Reserve/conditional-option regional routes and individual-only adventures are excluded; no remaining regional source holds in this inventory. The wider continental PR #80 remains draft; Kestrel alone is published as a shared regional definition. Future OR-C02 selection must not duplicate its station. Valenthia's actual history remains in its existing owners.",
   "edition": "shared-city-regional-companion-v1"
 }

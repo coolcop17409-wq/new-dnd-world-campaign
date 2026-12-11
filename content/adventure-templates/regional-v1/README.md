@@ -1,6 +1,6 @@
 # Regional-v1 — shared regional adventure library
 
-**Curated initial-creation drafts.** 28 Orath coverage units containing 84 original scenario IDs; additionally Wychstone Hold. 68 cases are draft selectable definitions, two are optional within a related route, eight are deliberately retired reserves, two require source separation before selection, and four regional entries belong to three individual-only storylines. Wychstone is separately selectable as a draft. No case begins by indexing it. [Creation rules](../README.md) · [Candidate execution keys](execution.md) · [Full case inventory](inventory.json).
+**Curated initial-creation drafts.** 28 Orath coverage units containing 84 original scenario IDs; additionally Wychstone Hold. 70 cases are draft selectable definitions, two are optional within a related route, eight are deliberately retired reserves, none remain on source-separation hold, and four regional entries belong to three individual-only storylines. Wychstone is separately selectable as a draft. No case begins by indexing it. [Creation rules](../README.md) · [Candidate execution keys](execution.md) · [Full case inventory](inventory.json).
 
 | Unit | Draft | Optional | Reserve | Hold | Individual |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -10,10 +10,10 @@
 | [OR-VY-S](or-vy-s.md) | 3 | 0 | 0 | 0 | 0 |
 | [OR-VY-CV](or-vy-cv.md) | 3 | 0 | 0 | 0 | 0 |
 | [OR-VY-VH](or-vy-vh.md) | 3 | 0 | 0 | 0 | 0 |
-| [OR-OS-W](or-os-w.md) | 1 | 0 | 0 | 1 | 1 |
+| [OR-OS-W](or-os-w.md) | 2 | 0 | 0 | 0 | 1 |
 | [OR-OS-E](or-os-e.md) | 1 | 0 | 1 | 0 | 1 |
 | [OR-OS-OR](or-os-or.md) | 2 | 0 | 0 | 0 | 1 |
-| [OR-CR-W](or-cr-w.md) | 2 | 0 | 0 | 1 | 0 |
+| [OR-CR-W](or-cr-w.md) | 3 | 0 | 0 | 0 | 0 |
 | [OR-CR-E](or-cr-e.md) | 2 | 0 | 1 | 0 | 0 |
 | [OR-CR-CA](or-cr-ca.md) | 3 | 0 | 0 | 0 | 0 |
 | [OR-IL-O](or-il-o.md) | 3 | 0 | 0 | 0 | 0 |
@@ -41,9 +41,6 @@
 
 The Ashen Regency (OR-OS-W and OR-OS-OR), Hollow Pennant (OR-OS-E) and Nightglass (OR-EW-C) belong to the individual campaign by explicit owner classification. See [Valenthia's individual adventure routes](../../../campaigns/valenthia/preparation/individual-adventures.md). They are not pending generic conversion; preserve their own history. Independent side adventures in those regional files remain distinct.
 
-## Remaining source holds
+## Shared countryside scenarios — final two source holds resolved
 
-- **OR-OS-W-A** — The country owner has the sole fixed common/boar location and actual legacy evidence. Curate that site before selecting; no second boar story.
-- **OR-CR-W-B** — The country owner has the sole fixed waystation spur, so the route needs a separate clean curation and cannot be moved to another regional hub.
-
-Additional country/personal/closed-history owners require scope-specific review where not covered. Do not infer a generic conversion of individual storylines.
+[The common beneath the white stones](or-os-w.md#or-os-w-a--the-common-beneath-the-white-stones) and [The old waystation spur](or-cr-w.md#or-cr-w-b--the-old-waystation-spur) are explicitly shared by owner direction. Both use the original fixed local sites and finite rosters, with clean initial conditions and independently verified funding. Their legacy individual outcomes remain unchanged. All 84 original regional cases are accounted for; there are no remaining source-separation holds within this inventory. Ordinary readiness gates remain; other legacy mixed owners outside this inventory still need scope-specific review if proposed for shared use.

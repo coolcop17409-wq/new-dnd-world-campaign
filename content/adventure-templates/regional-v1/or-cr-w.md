@@ -58,13 +58,29 @@ Settlement conditions: Existing first milestone 30gp; final increment 60gp. Whol
 
 ## OR-CR-W-B — The old waystation spur
 
-Definition ID: `regional-or-cr-w-b-v1` · Editorial status: **source_hold**.
+Definition ID: `regional-or-cr-w-b-v1` · Editorial status: **draft — shared**.
 
-**Not selectable in this edition.** The country owner has the sole fixed waystation spur, so the route needs a separate clean curation and cannot be moved to another regional hub.
+**Shared initial-creation draft; not a live incident.** Owner approved shared classification on 2026-12-10. Select this original finite scenario only in a compatible starting era with an actual reachable source, independently established conditions and verified rules. Preserve the fixed cause and roster; no extra threats or separate duplicate alias bounty. Before commitment check actual site access, terrain, visibility, party, selected ruleset, source profiles and funding; fresh scoped QDF G1/G2/G3 remain required. The selected campaign owns all actual actions and consequences.
 
-**Independent B — The old waystation spur:** reuse the actually unexamined upland spur in the countryside owner if geographically eligible. An independent stoneworker can later fund a 120gp exploration/recovery contract after a real report establishes a need. Its previously unentered endpoint is now privately prepared in the countryside owner, with no retroactive revelation.
+### Opening and truth
 
-The original full scenario and tactical details remain in the pinned editorial source. No historical event or old offer is imported.
+The anchor is the existing waystation on the last upland approach toward Blackthorn, not the market hub west of Caereth. The abandoned municipal cistern lies eight rough-path miles north of that waystation, pack animals only on the prepared spur; allow most of a walking day each way, plus actual site work and rests. Confirm compatible access and real directions. A stoneworker has repaired the first mile of drainage and observed water descending from the cistern. Independent upstream irrigation beneficiaries want stable water for the gardens below. Blocked settling stones trap spring water above the abandoned cistern. No relation to quarry works, personal ancestry or an earlier encounter; no fabricated missing people. The stoneworker is a knowledgeable source, not the sole payer.
+
+Three independent evidence routes: physical sediment line/field observations, the carved three-stage flow diagram, and a retired channel keeper's maintenance plates. Each establishes aspects of the safe control order. The archive contains the maintenance diagram/plan; no enemy is placed in the archive. The local situation can be diagnosed without accepting a paid commission.
+
+### Fixed local layout and finite guardians
+
+Use the source [U ruin and H5 candidate mechanical keys](execution.md#candidate-tactical-layout-keys): entry 20×20 ft at (0,0); 30-ft corridor to 40×40-ft chamber at (0,50), pillars at (-10,50)/(10,50); archive 20×30 at (0,100) behind wood door; outside stair enters archive via (-30,100), 30 ft above ground with intact rail. The south approach and outside stair are real alternatives. One Stone Defender protects the valve gallery against unauthorized hammering under its fixed original maintenance order. Two Skeletons remain behind a separately barred former watchroom, not in the archive. They cannot be summoned by the construct, and the defender does not leave the gallery. Opening the barred watchroom is optional. Its exact door/room position and relevant elevations, access, sightlines and party positions must be established from compatible source/design before the first committing clue; do not imply additional surveyed geometry.
+
+Both inlet handles closed satisfy the construct's maintenance order, permitting work but not general command. Inspect load and flow first; use the exterior stair or lawful maintenance plates, close both inlets, lift the settling screen/grate with actual loaned tackle, open relief then main gate. Slow correct work needs no roll. A wrong loaded lever produces the fixed H5 one-time counterweight strike, Dexterity save DC13, 2d6 bludgeoning, half on success; reset safely in 10 minutes with tackle. This is a scoped local hazard design, not a global rule. Actual simultaneous handle operation, equipment, visibility and safe positioning matter. The defender can be avoided through the correct order or alternate approach; fighting it or disturbing the watchroom is not required. Candidate exact legacy Stone Defender and Skeleton profiles (MTF and MM respectively); 1,100 XP for defender, 100 base for two Skeletons, combined 1,200 base only if actually joined. Calculate adjusted difficulty for the attending party, no inherited level or roster modification.
+
+### Ends and funding
+
+Restoring safe temporary flow to the gardens can earn the first milestone without clearing the whole ruin. Durable bypass and documented safe closure complete the objective. Leaving the system closed prevents immediate breach, but gardens still need hauled water; no invented time-to-death clock. An independent repair crew may achieve the remedy if actually informed and equipped. Restored water and useful local contacts can persist without a property grant or sequel.
+
+Candidate irrigation association payment 120 gp total: 40 gp for safe temporary flow, 80 gp balance for stable bypass/documented closure. Source model: six beneficiary garden businesses × 20 gp; combined modeled free cash 420 gp, 300 gp uncommitted afterward. Verify actual solvent willing contributors and explicit terms. No previous commission, alias bounty, inherited discovery, claim or payment.
+
+Editorial source pins: [country execution and original cause](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/1b2369db50d155468ebd84666067850787edddb8/prep/dm-only/dm-border-countryside.md) (blob `4f755752b080e9c9cc97ec183fce758eb86b1afc`), [regional execution and funding](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/1b2369db50d155468ebd84666067850787edddb8/prep/dm-only/dm-orath-regional-arcs.md) (blob `15c6783c3640ab3f44c08090a7501f28cac8fbaa`). These are provenance only; no previous encounter, promise, discovery, possession, party resource or outcome transfers.
 
 ## Source provenance
 
