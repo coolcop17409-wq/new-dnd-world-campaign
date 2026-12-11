@@ -1,0 +1,54 @@
+name: Verify campaign App CI authentication (isolated)
+on:
+  push:
+    branches: [codex/campaign-app-auth-probe-20261211]
+    paths: ['.github/workflows/campaign-app-auth-probe.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.repository == 'coolcop17409-wq/new-dnd-world-campaign'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        id: campaign-app
+        with:
+          client-id: ${{ vars.CAMPAIGN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CAMPAIGN_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+          permission-pull-requests: write
+      - name: Create isolated App-authored validation PR
+        env:
+          PROBE_TOKEN: ${{ steps.campaign-app.outputs.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.error, urllib.parse
+          from automation.campaign_jobs import API
+          api = API("coolcop17409-wq/new-dnd-world-campaign", os.environ["PROBE_TOKEN"])
+          branch = "codex/campaign-app-ci-result-20261211"
+          path = "automation/jobs/authentication-probes/APP-CI-20261211.json"
+          base = api.head("main")
+          try:
+              api.call("POST", "git/refs", {"ref":"refs/heads/"+branch,"sha":base})
+          except urllib.error.HTTPError as exc:
+              if exc.code != 422:
+                  raise
+              api.head(branch)
+          marker = json.dumps({"schema_version":1,"purpose":"isolated CI authentication test","advances_gameplay":False})+"\n"
+          if api.get_file(path, branch) is None:
+              api.write(branch, api.head(branch), {path:marker}, "Test App-authored CI without campaign changes")
+          head = api.head(branch)
+          existing = api.call("GET", "pulls?state=all&head="+urllib.parse.quote("coolcop17409-wq:"+branch,safe=""))
+          pr = existing[0] if existing else api.call("POST", "pulls", {
+              "title":"[CI-PROBE] Verify unattended App-authored campaign checks",
+              "head":branch,"base":"main","draft":True,
+              "body":"Isolated authentication test for PR #95. Branch-only metadata; no campaign events or worker request. Verify pull_request CI starts without approval. Close unmerged after verification."})
+          print(json.dumps({"pr":pr["number"],"url":pr["html_url"],"head":head,"author":pr["user"]["login"]}))
+          PY
