@@ -5,10 +5,87 @@
   "mode": "scheduled",
   "pr_number": 93,
   "request_sha": "620dad2f681f3119e382b02f1c25a224211e5d49",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr93-87bbcc84",
   "started_at": "2026-12-11T15:37:27.340Z",
   "claim_expires_at": "2026-12-11T16:06:27.340Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-11T15:38:23.319Z",
+  "tested_sha": "1a85d193c897780a1529b3645d34da488b0c337e",
+  "phase_commits": {
+    "claim": "2f03bbb9fa2eedfa21aad8c35d90e2761e90dd62"
+  },
+  "summary": "Verified bounded shops pass through Day462 11:00. All six market owners match prior verified coverage. No due/unbound reviews, new accepted market effects or pending shops handoffs. Existing private delivery conditions and future review dates preserved; no RNG, owner change or gameplay advancement.",
+  "commands": [
+    {
+      "command": "python3 automation/sync_validate.py --scope shops",
+      "exit_code": 0,
+      "output": "{\n  \"schema_version\": 1,\n  \"status\": \"PASS\",\n  \"scope\": \"shops\",\n  \"phase\": \"owners\",\n  \"findings\": [],\n  \"notes\": [],\n  \"affected_files\": [],\n  \"source_hashes\": {}\n}\n",
+      "sha256": "10185937f7d5dfcc6335ab94dcfd2d5324587d3785f2a83a747bdb2ebee15bc8"
+    },
+    {
+      "command": "python3 automation/magic_shop_review_queue.py --campaign-day 462",
+      "exit_code": 0,
+      "output": "{\n  \"status\": \"PASS\",\n  \"campaign_day\": 462,\n  \"due_count\": 0,\n  \"due_reviews\": [],\n  \"unbound_count\": 0,\n  \"note\": \"Queue only. Apply the Magic Shops Rules once for each elapsed due review; this script does not roll, reveal, or post turnover.\"\n}\n",
+      "sha256": "5495924a97ea7872390f933e2bd6957a07f4a6bf84ae3cf8f98456a313bbbbed"
+    },
+    {
+      "command": "git merge-base --is-ancestor 94c470ee829df849070967ee2c9088427695dba5 HEAD",
+      "exit_code": 0,
+      "output": "",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "marker_only_diff": true,
+    "request_pin_matches": true,
+    "definition_pin_matches": true,
+    "instance_pins_match": true,
+    "production_and_smoke_verified": true,
+    "source_commit_ancestor": true,
+    "prior_result_absent_at_expected_head": true,
+    "claim_readback_verified": true,
+    "cooperative_writer": "IDLE; receipt-only pass requires no owner lease",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "live_revision": 0,
+    "pending_accepted_facts": 0,
+    "due_reviews": 0,
+    "unbound_reviews": 0,
+    "pending_shops_handoffs": 0,
+    "market_owners_unchanged": true,
+    "source_head_stable": true
+  },
+  "source_shas": {
+    "trackers/csv/magic-shops/v-design-references.csv": "1a25be6b55321d2546e1a44da8a753bc689f20e0",
+    "trackers/csv/magic-shops/templates.csv": "3e6e3b2a3f760652bd473580d6435f257bf98fe0",
+    "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c",
+    "trackers/csv/magic-shops/rules.csv": "75cd47483ee0f1dca3e5399f0048c66c3f7adba6",
+    "trackers/csv/magic-shops/restock-candidates.csv": "b8addb036484432a00af18cf78a2ab69d04af3ec",
+    "trackers/csv/magic-shops/events.csv": "da8fba939bda20a38803f8722a1460139f897b51",
+    "trackers/csv/magic-shops/dealers.csv": "9ba7a3d0281dbd6e53ed9aa85efac82fcc9ef075",
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition": "21164e045c6e7b2e871ee34941f1fd12d846df09",
+    "profile": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "activation": "fb7be05411d06de7589f3669de6d6f8a6919bfcf",
+    "connector_bundle": "70ad7645ecdfd095503fb60b492519811a5c01f8",
+    "writer_lock": "1bcc234aeb28e10fa657a3cd675b371e46fb0b75"
+  },
+  "owner_refs": [
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261206-01",
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261207-01",
+    "trackers/csv/magic-shops/dealers.csv",
+    "trackers/csv/magic-shops/stock.csv",
+    "automation/handoffs/results/shops/HANDOFF-D435-SHOPS-ELAPSED-DEALER-REVIEWS-001.json"
+  ],
+  "changed_owner_paths": [],
+  "blocker": null,
+  "next_trigger": "Existing earliest dealer review Day463, or newly accepted relevant commitment, owner-source change or shops handoff. Actual disclosure remains subject to original contact and knowledge conditions.",
+  "limitations": "Current-cutoff market validation only; no new whole-catalogue source audit or all-future-maintenance completion. No unrelated specialty audit or generated preview publication."
 }
