@@ -5,10 +5,120 @@
   "mode": "scheduled",
   "pr_number": 90,
   "request_sha": "d868a88095979d7df282a82def846640efec1a66",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr90-65d4991e",
   "started_at": "2026-12-11T09:53:10.264Z",
-  "claim_expires_at": "2026-12-11T10:23:10.264Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-11T09:55:39.598Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-11T09:55:39.598Z",
+  "tested_sha": "620fdb8b601de0cb1c10ab0d1ab1b7f527b77562",
+  "phase_commits": {
+    "claim": "1996f5f2f61d6fc6d3d2b231e61ef6705fe0a6e9"
+  },
+  "definition_sha": "4c44acfd7e0313abb68417bd8ead320f11f034d2",
+  "executor_sha": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+  "summary": "Edition77 saved master matches repository release hash and current successful Site version8/source. All1564 description review records pass the coverage/fingerprint/arithmetic checker; local extraction matches34 city records and preserves original map. No newly accepted geographic effects or pending atlas queue request found. Three legacy derivative identities remain unavailable. Fresh Site source checkout failed, so hosted-byte and interactive browser verification are not claimed. No release, owner or gameplay changes.",
+  "commands": [
+    {
+      "command": "python3 automation/check_atlas_descriptions.py",
+      "exit_code": 0,
+      "result": "1564 descriptions match independent ADS-1 review records; declared gates, fingerprints and arithmetic pass; not a new independent prose review."
+    },
+    {
+      "command": "python3 automation/build_atlas_site.py <verified-master> /tmp/atlas90check",
+      "exit_code": 0,
+      "result": "Extracted local verification copy only; original world map hash checked."
+    },
+    {
+      "command": "python3 automation/build_atlas_site.py <verified-master> /tmp/atlas90check --check --records-dir content/city-maps",
+      "exit_code": 0,
+      "result": "Local generated assets and all34 canonical city JSON records match master; this checkout is a local verification copy, not hosted source."
+    },
+    {
+      "command": "node --check on three extracted executable scripts; PNG header/hash checks",
+      "exit_code": 0,
+      "result": "Three syntax checks pass. Original world1774x887; SHA2565e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767."
+    },
+    {
+      "command": "Sites site-workflow.mjs opening existing project with fresh scoped credential",
+      "exit_code": 1,
+      "result": "Unable to prepare the Site. No source opened or pushed; no new version/deployment created."
+    }
+  ],
+  "release": {
+    "master_library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "master_version": 77,
+    "master_sha256": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+    "edition": 77,
+    "geographic_coverage_day": 454,
+    "site": {
+      "project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+      "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
+      "version_id": "appgprj_6b199a3047c88191aea676bfdb3dea41~appgver_85c47078140481918dc8d444f6842d8f",
+      "source_commit": "ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3",
+      "deployment_id": "appgdep_6b1b2307d0a88191a750a4e48a89d826"
+    },
+    "site_version_number": 8,
+    "deployment_status": "succeeded",
+    "deployed_at": "2026-12-10T22:09:16.880787+00:00",
+    "fresh_hosted_file_comparison": false,
+    "browser_interaction_test": false
+  },
+  "validation": {
+    "same_repository": true,
+    "expected_draft_branch_base": true,
+    "marker_only_diff": true,
+    "marker_request_sha_matches": true,
+    "definition_pin_matches": true,
+    "instance_profile_pin": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry_pin": "1278635727c1e00435f34113e5cda0891798ca47",
+    "production_and_smoke_verified": true,
+    "source_ancestor": true,
+    "claim_readback_verified": true,
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "pending_effects": 0,
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "cooperative_writer": "IDLE at start/end; no owner mutation lease needed",
+    "release_index_blob": "cb49910a0f4c6d15fcc0e1f6f5503450e86e1ed3",
+    "tracked_files_unchanged": true
+  },
+  "handoffs": {
+    "atlas_queue": "Sole D320 request terminal complete; not replayed",
+    "pending_tables": "Existing estate and market source files unchanged since prior verified Day462 pass. Undelivered internal effects retain actual inspection/steward report triggers and existing scoped ACKs; no new accepted suffix or disclosure. No automatic ACK or private export."
+  },
+  "blockers": [
+    {
+      "scope": "legacy_derivatives",
+      "ids": [
+        "libfile_9b506d61a5208191aaa86f32100ecfe0",
+        "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+        "libfile_58d6beffe2c481918bffb5c188806a48"
+      ],
+      "evidence": "Each exact record independently returned404 NOT_FOUND this run.",
+      "next_trigger": "Original identity access restored, or explicit owner authorization for replacement identities."
+    },
+    {
+      "scope": "fresh_hosted_verification",
+      "evidence": "Supported source helper exited1: Unable to prepare the Site. Native metadata confirms existing successful deployment, but hosted byte comparison and fresh interactive checks remain unverified.",
+      "next_trigger": "Working project-scoped Site source access and browser verification on an authorized subsequent pass."
+    }
+  ],
+  "owner_refs": [
+    "content/atlas-index.json",
+    "content/atlas-editorial/edition-77.md",
+    "content/atlas-editorial/reviews/",
+    "assets/README.md",
+    "automation/handoffs/results/atlas/HANDOFF-D320-ATLAS-MINOR-JURISDICTION-TEXT-001.json"
+  ],
+  "changed_owner_paths": [],
+  "next_trigger": "Explicit retry/resume of this partial request with exact evidence, or a new authenticated atlas request. Preserve the verified edition77 release; no duplicate publication.",
+  "safeguards": {
+    "base_map_changed": false,
+    "gameplay_advanced": false,
+    "other_jobs_invoked": false,
+    "automation_settings_changed": false,
+    "transport_merged": false
+  }
 }
