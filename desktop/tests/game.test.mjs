@@ -135,3 +135,78 @@ test('normal same-world rules do not inherit Valenthia house resources',t=>{
 test('strict tools have no arbitrary filesystem, network, patch, or shell capability',()=>{
   assert.ok(GAME_TOOLS.every(t=>t.strict&&t.parameters.additionalProperties===false));assert.ok(!GAME_TOOLS.some(t=>/shell|file|execute|patch|fetch/.test(t.name)));
 });
+
+function combatContext(game,store,id,{wizard=false}={}) {
+  const state=store.load(id),enemy=state.world.actors.find(a=>a.id==='yard-guardian-1');
+  state.scene={id:'desktop.glasshouse.yard',name:'Synthetic yard combat',description:'Test diagram',mapId:'glasshouse-yard',markers:[{id:'hero',x:320,y:320,visible:true},{id:enemy.id,x:360,y:320,visible:true}],approximate:false,gridSize:40,gridWidth:800,gridHeight:520,feetPerCell:5,coordinateScale:0.125,solidAreas:[],cover:{}};
+  state.known.actors.push({id:enemy.id,name:enemy.name,description:'A visible skeleton'});enemy.visible=true;
+  state.combat={order:[{id:'hero',initiative:20},{id:enemy.id,initiative:10}],index:0,round:1,budgets:{hero:{action:1,bonus:1,reaction:1,movement:30},[enemy.id]:{action:1,bonus:1,reaction:1,movement:30}},pendingReaction:null,advantages:{}};
+  return {id,request:{requestId:'fixture-direct',command:{kind:'action',actionId:'attack',attackId:'longsword',targetId:enemy.id},input:'Explicit test action'},state,base:structuredClone(state),content:state.contentSnapshot,evidence:{operations:[],rolls:[],sources:[],outcomes:[],proposals:[]},performed:false,finished:false,changed:false,ooc:false,actionErrors:[]};
+}
+function deterministicDice(game,faces) {
+  game.draw=(ctx,op,purpose,spec)=>{const values=Array.from({length:spec.count||1},()=>faces.shift()??10);const r={id:`fixture-${op}-${purpose}`,...spec,purpose,faces:values,total:values.reduce((a,b)=>a+b,0)+(spec.modifier||0),source:'synthetic-arithmetic-fixture',success:spec.dc==null?undefined:values.reduce((a,b)=>a+b,0)+(spec.modifier||0)>=spec.dc};ctx.evidence.rolls.push(r);return r;};
+}
+
+test('combat attack uses exact pixels-to-feet range and consumes exactly one action',t=>{
+  const {game,store,id}=fixture(t);const ctx=combatContext(game,store,id);deterministicDice(game,[20,1,1]);
+  const result=game.perform(ctx,action('attack',{attackId:'longsword',targetId:'yard-guardian-1'}));
+  assert.equal(result.hit,true);assert.equal(result.critical,true);assert.equal(result.damage,7);assert.equal(ctx.state.combat.budgets.hero.action,0);assert.equal(ctx.state.world.actors.find(a=>a.id==='yard-guardian-1').hp.current,6);
+});
+
+test('a transferred weapon cannot still be attacked with through an old attack definition',t=>{
+  const {game,store,id}=fixture(t);const ctx=combatContext(game,store,id);ctx.state.character.inventory=ctx.state.character.inventory.filter(i=>i.id!=='longsword');let rolls=0;game.draw=()=>rolls++;
+  assert.throws(()=>game.perform(ctx,action('attack',{attackId:'longsword',targetId:'yard-guardian-1'})),/own and equip/);assert.equal(rolls,0);
+});
+
+test('Shield protects subsequent attacks until the start of the caster next turn',t=>{
+  const {game,store,id}=fixture(t,{starterId:'wizard'});const ctx=combatContext(game,store,id);const hero=ctx.state.character,enemy=ctx.state.world.actors.find(a=>a.id==='yard-guardian-1');hero.effects.push({id:'shield',acBonus:5});ctx.state.combat.index=1;deterministicDice(game,[10]);
+  const attack=game.attackRoll(ctx,'enemy',enemy,hero,enemy.attacks[0]);assert.equal(attack.total,14);assert.equal(attack.ac,17);assert.equal(attack.hit,false);
+  game.nextTurn(ctx.state);assert.equal(ctx.state.combat.order[ctx.state.combat.index].id,'hero');assert.ok(!hero.effects.some(e=>e.id==='shield'));
+});
+
+test('damage absorbed by temporary HP still causes a concentration saving throw',t=>{
+  const {game,store,id}=fixture(t,{starterId:'wizard'});const ctx=combatContext(game,store,id),hero=ctx.state.character;hero.hp.temp=10;hero.concentration={spell:'web'};deterministicDice(game,[1]);
+  const result=game.damage(ctx,'test-damage',hero,3,'bludgeoning');assert.equal(hero.hp.current,20);assert.equal(hero.hp.temp,7);assert.equal(result.concentration.dc,10);assert.equal(hero.concentration,null);
+});
+
+test('a dying character death save advances to the next actor instead of trapping the turn',t=>{
+  const {game,store,id}=fixture(t);const ctx=combatContext(game,store,id);ctx.state.character.hp.current=0;ctx.state.character.conditions=['unconscious','prone'];deterministicDice(game,[10]);
+  const outcome=game.deathSave(ctx,'save');assert.equal(outcome.deathSaves.successes,1);assert.equal(outcome.nextActorId,'yard-guardian-1');
+});
+
+test('independent melee NPC can approach and act with bounded actual movement',t=>{
+  const {game,store,id}=fixture(t);const ctx=combatContext(game,store,id),enemy=ctx.state.world.actors.find(a=>a.id==='yard-guardian-1');enemy.attacks=[enemy.attacks[0]];ctx.state.scene.markers[1].x=80;ctx.state.combat.index=1;deterministicDice(game,[1]);
+  const outcome=game.npcTurn(ctx,{operationId:'npc',actorId:enemy.id,targetId:'hero',action:'attack',basis:'Synthetic hostile guard approaches the known hero.'});assert.equal(outcome.hit,false);assert.equal(ctx.state.scene.markers[1].x,280);assert.equal(outcome.nextActorId,'hero');
+});
+
+test('secret disclosure rationale cannot reach player projection or narrator',async t=>{
+  const sentinel='SECRET-MOTIVE-SENTINEL';
+  const {game,store,provider,id:seed}=fixture(t,{rounds:[output([call('reveal',{operationId:'meet',kind:'actor',id:'nessa-reed',basis:sentinel}),finished(true)]),output()]});
+  const id=cloneCampaign(store,seed,s=>s.scene.id='atlas.north-quay-glazier.a8e604f7');await submit(game,id,'I greet the glazier.');
+  assert.ok(!JSON.stringify(game.view(id)).includes(sentinel));assert.ok(!JSON.stringify(provider.narration[0]).includes(sentinel));assert.ok(JSON.stringify(store.events(id)).includes(sentinel));
+});
+
+test('proposals refuse hidden transfer options before presenting player authority',t=>{
+  const {game,store,id}=fixture(t);const ctx=combatContext(game,store,id);
+  assert.throws(()=>game.execute(ctx,'propose_action',{actionId:'transfer',targetId:null,itemId:null,spellId:null,attackId:null,locationId:null,skillId:null,options:{toId:'hidden-npc',quantity:1000}}),/dedicated/);assert.equal(ctx.evidence.proposals.length,0);
+  assert.throws(()=>game.execute(ctx,'propose_action',{actionId:'second-wind',targetId:null,itemId:null,spellId:null,attackId:null,locationId:null,skillId:null,options:{toId:'hidden-npc'}}),/undisclosed/);
+});
+
+test('changing models after interruption preserves all completed rounds and original dice',async t=>{
+  const {game,store,provider,id}=fixture(t,{rounds:[output([call('perform_action',action('second-wind')),finished(true)]),Object.assign(new Error('Account changed'),{code:'model_unavailable'})]});
+  const requestId=randomUUID();await assert.rejects(submit(game,id,'Second Wind',{kind:'action',actionId:'second-wind'},{requestId}));const old=store.receipts(id,requestId).find(r=>r.operationId.startsWith('dice:')).result;
+  game.setModel('new-account-model');provider.rounds.push(output());await game.retry({campaignId:id,requestId});assert.deepEqual(store.receipts(id,requestId).find(r=>r.operationId.startsWith('dice:')).result,old);
+  assert.deepEqual(store.request(id,requestId).result.evidence.providerModels,[{round:0,model:'fixture-model'},{round:1,model:'new-account-model'}]);
+});
+
+test('Nessa scheme uses fictional time and delivers only a request after actual travel interval',t=>{
+  const {game,store,id}=fixture(t);const ctx=combatContext(game,store,id);ctx.state.combat=null;ctx.state.clock={day:1,minute:1080};
+  const result=game.reviewScheme(ctx,{operationId:'seek-watch',schemeId:'nessa-search',basis:'Actual day-one evening trigger, no returned apprentice.'});assert.equal(result.outcome.kind,'seeking-watch');assert.equal(game.dueSchemes(ctx.state).length,0);
+  ctx.state.clock.minute=1090;const delivered=game.reviewScheme(ctx,{operationId:'contact-watch',schemeId:'nessa-search',basis:'Ten accepted fictional minutes elapsed and the actual patrol remains present.'});assert.equal(delivered.outcome.kind,'request-delivered');assert.equal(ctx.state.world.actors.find(a=>a.id==='quay-guard').heardReports.length,1);assert.equal(ctx.state.known.facts.length,0);
+});
+
+test('Orlan cannot complete a prepared extraction before time and actual prerequisites permit it',t=>{
+  const {game,store,id}=fixture(t);const ctx=combatContext(game,store,id);ctx.state.combat=null;ctx.state.clock={day:2,minute:1080};ctx.state.world.schemes.find(s=>s.id==='nessa-search').status='resolved';
+  const start=game.reviewScheme(ctx,{operationId:'begin-hoist',schemeId:'orlan-extraction',basis:'The actual contracted workers and apparatus remain present.'});assert.equal(start.status,'in-progress');assert.equal(ctx.state.world.mechanism,undefined);
+  ctx.state.clock.minute=1092;deterministicDice(game,[12]);const result=game.reviewScheme(ctx,{operationId:'finish-hoist',schemeId:'orlan-extraction',basis:'The prepared twelve-minute interval elapsed without an intervening threat.'});assert.equal(result.roll.source,'synthetic-arithmetic-fixture');assert.equal(ctx.state.world.mechanism.prismRemoved,true);assert.equal(ctx.state.world.mechanism.custody.holderId,'orlan-voss');assert.equal(ctx.state.known.facts.length,0);
+});

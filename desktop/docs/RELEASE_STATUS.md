@@ -1,11 +1,85 @@
 # Desktop alpha — implementation and verification
 
-**Work in progress, December 11, 2026. No public release.** Repository baseline: `3935fb4e31c8550e1b51ce298a759783cd250770`. Final verification and artifact inventory will replace this interim status before delivery.
+**December 11, 2026 · 0.1.0-alpha.1 · development review build, not a public release.**
 
-Implemented in isolated `desktop/`: protected official account adapter; SQLite campaign store with exact evidence/readback, operation receipts and portable import/export; local game service; complete requested interface panels; reviewed bounded Orsaven starter and verified read-only content cache. Integration and gameplay review are still underway.
+Source: [draft PR #97](https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/97). Repository baseline: `3935fb4e31c8550e1b51ce298a759783cd250770`. Changes are confined to `desktop/`, its CI workflow, and a link in `application/README.md`. Valenthia's activation, writer, owner records, source pins, accepted history and pending decision are unchanged. No development test is accepted campaign play.
 
-Verified so far: official protocol documentation checked; isolated OAuth/stream fixtures; crash/retry/storage fixtures; content validation/download fixtures; source preservation and legacy runtime regression suites. These are automated development tests, not actual player sessions.
+## Implemented scope
 
-Not yet verified: real eligible account authorization/inference/tool exchange, OS installation, signed/notarized packages, or independent multi-session play. Current Linux development environment lacks an encrypted system keyring for a real connection. Windows/macOS credentials and sign-in must be tested on those actual systems. No website session, Work credential or API billing substitute is used.
+The Electron application includes integrated chat and seven panels: character/skills, inventory, spells/features, available actions, atlas, notes/journal, and scene map. Its privileged main process owns a separate SQLite campaign writer, an official ChatGPT account adapter, local game tools and a verified read-only GitHub content cache. No personal campaign, transcript or credential is written to GitHub.
 
-Original scene/person/creature artwork is not included because existing large assets rely on private owner files and redistribution permission has not been established. Exact vector maps are reference diagrams, not replacements for the standing scene-illustration policy. Software/setting release license, signed desktop distribution and any later commercial integration eligibility remain owner/external release decisions.
+New campaigns have independent identities, character choices, pinned content, notes, history, discoveries, relationships, resources and pending requests. The store atomically saves accepted evidence and state, independently reads it back, persists genuine dice receipts, refuses stale/duplicate changes, and exports/imports portable backups without account credentials. Unknown schemas are rejected; future migrations require a verified backup. Notes, map preferences and content maintenance do not advance play.
+
+The prepared Orsaven starter, **Glass Below the Water**, has six connected chapters, two level-three characters, eight named NPCs, finite rewards, independent fictional-time plans, threats, routes and a consequential pressure mechanism. The bounded runtime implements actions, spells, combat/reactions, rests, resource limits, player-owned or explicitly delegated dice, quest terms, transfers, escorts, relationships and causal hazards. This is preparation intended for several sessions; no real sessions are claimed.
+
+The atlas has 163 public directory entries, canonical Orsaven geometry and original exact tactical diagrams. It is a limited public subset, not the complete illustrated atlas. Valenthia's personal history and private owner records are excluded.
+
+## Phase gates
+
+| Brief phase | Implementation and evidence | Gate status |
+| --- | --- | --- |
+| A — inspect/connect | Current repository inspected; runnable shell; documented OAuth/PKCE/JWT/refresh, actual-account model discovery and Responses adapter. Cryptographic/streaming fixtures pass. | **Blocked for real-account proof.** An eligible user's consent and protected desktop credentials are required. |
+| B — persistence/turn loop | SQLite writer, genuine RNG receipts, evidence/readback, retries, manual-roll continuation, model-change recovery, import/export and crash tests. | **Pass in automated fixtures.** Actual account play unverified. |
+| C — requested panels | All panels share one accepted projection. Typed and card actions share validation/commit. Real renderer/IPC/SQLite tests cover reading, notes, map preferences, spending and restart. | **Automated desktop pass**, subject to platform evidence below. |
+| D — playable starter | Reviewed bounded scenario, causal mechanisms, finite payments and independent plans; content/mechanics tests. | **Partial.** Approved scene/person/creature art and independent multi-session playtest outstanding. |
+| E — package/test independently | Bundled Node/SQLite, platform packaging workflow and player guide. | Native build status below. Clean installation, eligible account and another player's use **unverified**. |
+| F — release readiness | Compatibility, rights, security, backup behavior and acceptance gaps documented. | **Not release-approved.** No signing, notarization, license change, billing or public release. |
+
+## Verification evidence
+
+The local Linux development suite currently passes **129 tests**, with none skipped or failed. Coverage includes actual SQLite transactions and child-process crashes, account protocol fixtures, content/update isolation, action authority, combat/reactions/concentration, hidden information, independent plans, finite rewards and actual runtime pressure-mechanism/manual-save recovery. TypeScript checks and the production renderer build pass. Production dependency audit reports zero known vulnerabilities at this run.
+
+Two Electron/Playwright harnesses use the real renderer, IPC, game service and SQLite store:
+
+- Offline first run creates a campaign, inspects all seven panels without a turn, autosaves a speculative note without changing world knowledge, persists map zoom without movement, exports/imports through real IPC with native file dialogs stubbed, and resumes the exact imported campaign after restart.
+- A clearly labeled synthetic provider processes an explicitly requested Second Wind with genuine local dice, spends once, updates all seven panels to revision 1, and preserves exact state/transcript across restart. This is not a real account or player session.
+
+The cloud Linux environment denies Unix-domain sockets. Local harness runs therefore use a **test-only** TCP/headless mode that skips Electron's native process-singleton acquisition. Renderer sandboxing stays enabled. Production code has no such bypass; harnesses/providers are excluded from packages. The environment also lacks protected OS keyring storage, so real account connection correctly fails closed.
+
+Legacy read-only suites pass: runtime 152, rulesets 14, portability 11, adventure packages 21 and geography 8; connector bundle reproducibility also passes. These checks did not write or advance Valenthia. The source diff against the baseline is empty for protected campaign/runtime/rules/world/preparation paths.
+
+### Native packages
+
+The [desktop workflow](https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/workflows/desktop-alpha.yml) tests and packages Windows, macOS and Linux. Initial native execution exposed Windows checkout line-ending changes invalidating exact content hashes, and Linux screenshot capture timing. Those integration issues are being repaired before final artifact delivery. Build success alone does not certify installation, OS trust, upgrade/uninstall preservation or real-account play. All builds remain unsigned.
+
+## Acceptance matrix
+
+**Pass (fixture)** means automated synthetic campaign/provider inputs, not an actual eligible-account session. **Partial** identifies a remaining concrete test rather than treating implementation as proof.
+
+| ID | Status | Evidence or remaining dependency |
+| --- | --- | --- |
+| A01 clean installation | Unverified | Install on a clean computer; signing unavailable. |
+| A02 eligible account/tool exchange | Blocked | Official adapter/protocol fixtures implemented; actual user consent and protected credentials required. |
+| A03 permission/expiry/usage recovery | Pass (fixture); real unverified | Grant, refresh, revocation, network, usage, incomplete streams and preserved requests; no billing fallback. |
+| A04 independent campaigns | Pass (fixture/UI) | Independent identity/state/notes/history; import creates separate copy. |
+| A05 no personal GitHub writes | Pass (fixture) | Local writer; GET-only content client; no gameplay GitHub token/upload route. |
+| A06 inspection read-only | Pass (fixture/UI) | All panels preserve revision; inspection never spends or moves. |
+| A07 UI/chat action costs | Pass (fixture/UI) | Same GameService; genuine dice and one committed Second Wind spend; exact retry. |
+| A08 stale/uncertain action | Pass (fixture) | Revision, target/range/components/equipment/resource validation before effects. |
+| A09 interrupted dice | Pass (fixture) | Original receipts reused after interruption/model change; uncertain writes held without reroll. |
+| A10 crash/storage interruption | Pass (fixture) | Real child process killed before/after commit; transaction failures and stable receipts. Hardware power loss untested. |
+| A11 accepted retry | Pass (fixture) | Returns exact committed result without duplicate effects. |
+| A12 combat resume | Pass (fixture) | Exact decision/initiative/HP/effects/reactions/positions/timers survive restart. Real combat unverified. |
+| A13 common panel revision | Pass (fixture/UI) | All seven panels share revision 1/resource state after action and restart. |
+| A14 speculative note | Pass (fixture/UI) | Separate note revisions; no world/NPC knowledge change. |
+| A15 display-only map | Pass (fixture/UI) | Separate view preferences; tested zoom produces no movement/action/time. |
+| A16 hidden information | Pass (fixture) | Allowlisted projection and separate public narrator exclude private motives, rationales, offers and offscene rolls. |
+| A17 shared content updates | Pass (fixture) | Immutable GET/digests, explicit adoption for new campaigns; old embedded versions remain. Public feed not released. |
+| A18 unavailable network | Pass (fixture/UI) | Offline references/notes work; missing/interrupted AI preserves state and pending action. |
+| A19 portable restoration | Pass (fixture/UI) | Evidence, receipts, content, full conversation, notes/preferences; validation before insertion; no credentials. Separate-install test outstanding. |
+| A20 storage/migration errors | Partial | Read-only/write-failure/damage/unknown schema tested; no real full device or prior-schema migration certified. |
+| A21 competing writers | Partial | Competing database handles reject conflicts; native single-instance behavior subject to platform tests. |
+| A22 legacy Valenthia | Pass (read-only regression) | Protected sources unchanged and legacy suites pass; no accepted play generated. |
+| A23 long history | Pass (fixture) | Exact head/transcript restart; search beyond recent 1,000 entries; bounded model context with current state. Real long campaign unverified. |
+| A24 independent several sessions | Unverified | Requires a player, eligible account, approved artwork and actual playtest. |
+
+## Remaining release dependencies and limits
+
+1. **Actual account gate:** On a desktop with protected credentials, an eligible user must authorize plan usage, discover models, complete streamed inference plus local tool return, restart, and exercise recovery. The route is officially documented; fixtures do not establish account/application eligibility. No ChatGPT website session, native history or Work credentials are imported.
+2. **Native installation/signing:** Appropriate Windows signing and macOS signing/notarization credentials are needed for trusted distribution. Independently test installation, upgrades, uninstall/save preservation and reconnection. Do not disable OS security to bypass unsigned build warnings.
+3. **Rights/artwork:** No software release license has been adopted; the package remains `UNLICENSED`. Owner confirmation is needed for software/setting distribution. SRD 5.1 attribution is included. Private atlas/portrait/scene assets and third-party catalogue material are not automatically redistributable. Approved scene/first-introduction art is missing; diagrams do not fulfill that policy.
+4. **Actual play acceptance:** The starter is reviewed and mechanically tested, but no independent player has completed it. Conversation quality, multi-session pacing and the complete experience require real play before a release claim.
+
+The alpha supports its two declared starters and bounded mechanics. Broader character creation, complete leveling, full illustrated atlases, estate/market simulation, software auto-update, additional scenarios and monetization are not implemented. Unsupported actions are disclosed rather than half-applied. Content adoption affects new campaigns, not prior accepted history. Storage failure between operation intent and durable result is held for evidence-based recovery rather than silently rerolled.
+
+See [PLAYER_GUIDE.md](PLAYER_GUIDE.md), [ARCHITECTURE.md](ARCHITECTURE.md), [LOCAL_SAVE_FORMAT.md](LOCAL_SAVE_FORMAT.md), [ACCOUNT_CONNECTION.md](ACCOUNT_CONNECTION.md), and [content/RIGHTS.md](../content/RIGHTS.md).

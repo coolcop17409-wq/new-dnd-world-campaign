@@ -4,7 +4,7 @@ import os from 'node:os';import path from 'node:path';import {fileURLToPath} fro
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const data=await mkdtemp(path.join(os.tmpdir(),'sdnd-game-ui-fixture-'));
 await writeFile(path.join(data,'preferences.json'),JSON.stringify({model:'test-fixture',saveFolder:path.join(data,'campaigns')}));
-const start=()=>electron.launch({args:[path.join(root,'scripts/electron-ui-harness.mjs'),...(process.env.SDND_CLOUD_TCP_ONLY==='1'?['--ozone-platform=headless','--disable-gpu']:[])],env:{...process.env,SDND_TEST_USER_DATA:data,SDND_TEST_PROVIDER:'second-wind'},timeout:30000});
+const start=()=>electron.launch({args:[path.join(root,'scripts/electron-ui-harness.mjs'),...(process.platform==='linux'?['--disable-gpu']:[]),...(process.env.SDND_CLOUD_TCP_ONLY==='1'?['--ozone-platform=headless']:[])],env:{...process.env,SDND_TEST_USER_DATA:data,SDND_TEST_PROVIDER:'second-wind'},timeout:30000});
 let app=await start();
 try{
  const page=await app.firstWindow();await page.setViewportSize({width:1400,height:900});await page.getByRole('button',{name:'Begin a campaign',exact:true}).click();

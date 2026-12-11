@@ -177,12 +177,12 @@ function transfer({state,command},args) {
 function relationship({state},args) {
   const npc=actor(state,args.id);
   need(npc&&npc.id!==state.character.id&&known(state,npc.id)&&here(state,npc),'A known NPC must be present for this relationship development.');
-  need(['friendly','neutral','hostile','cooperative','escort-ready','escort-ended','mechanism-ready','mechanism-ended'].includes(args.status),'Unsupported NPC relationship change.');
-  if(args.status==='escort-ready'||args.status==='mechanism-ready') need(npc.hp?.current>0&&!npc.defeated, 'An incapacitated or defeated person cannot agree to accompany you.');
+  need(['friendly','neutral','hostile','cooperative','escort-ready','escort-ended','mechanism-ready','mechanism-ended','crossing-ready','crossing-ended'].includes(args.status),'Unsupported NPC relationship change.');
+  if(args.status.endsWith('-ready')) need(npc.hp?.current>0&&!npc.defeated&&!(npc.conditions||[]).some(c=>['incapacitated','paralyzed','petrified','stunned','unconscious'].includes(typeof c==='string'?c:c.kind)), 'An incapacitated or defeated person cannot agree to accompany you.');
   state.world.relationships ||= {};
   const before=state.world.relationships[npc.id] || {disposition:'neutral',escortReady:false,history:[]};
   const next={...clone(before),history:[...(before.history || []),{status:args.status,...metadata(args,state)}]};
-  if(args.status==='escort-ready'||args.status==='escort-ended')next.escortReady=args.status==='escort-ready';else if(args.status==='mechanism-ready'||args.status==='mechanism-ended')next.mechanismHelp=args.status==='mechanism-ready';else next.disposition=args.status;
+  if(args.status==='escort-ready'||args.status==='escort-ended')next.escortReady=args.status==='escort-ready';else if(args.status==='mechanism-ready'||args.status==='mechanism-ended')next.mechanismHelp=args.status==='mechanism-ready';else if(args.status==='crossing-ready'||args.status==='crossing-ended')next.crossingReady=args.status==='crossing-ready';else next.disposition=args.status;
   state.world.relationships[npc.id]=next;
   // No public attitude meter or fabricated player affection. The narration describes observed conduct.
   return {privateToDM:true,kind:'relationship',actorId:npc.id,status:args.status,scope:'NPC disposition or actual NPC consent only; never player feelings or an automatic companion'};
@@ -195,6 +195,7 @@ function routeAccess({state,content,command},args) {
   const routes=content.adventure?.routes || content.atlas?.routes || [];
   const route=routes.find(r=>r.from===placeId(state)&&r.to===destination || r.bidirectional!==false&&r.to===placeId(state)&&r.from===destination);
   need(route,'This local route has not been prepared.');
+  need(!route.waterHatch,'A skiff journey requires an actual water-hatch travel attempt each time; a permanent access flag cannot replace it.');
   need(!state.combat,'An active encounter cannot be bypassed by changing an access flag.');
   let proof;
   if(route.unobstructed)proof={kind:'prepared-unobstructed',routeId:route.id};

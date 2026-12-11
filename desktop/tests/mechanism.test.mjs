@@ -38,7 +38,8 @@ test('mechanism intent, control prerequisites, helpers and capacity cannot be su
  const f=fixture();f.ctx.request.command={kind:'chat'};assert.throws(()=>performMechanism(f.ctx,{operationId:'x',basis:'fixture'},f.helpers),/player must choose/);
  assert.throws(()=>use(f,'vent'),/both shutters/);safe(f);assert.throws(()=>use(f,'lift'),/required worker/);
  f.ctx.state.world.relationships['tammel-vane'].mechanismHelp=false;assert.throws(()=>use(f,'lift',{helperIds:['tammel-vane']}),/agreed/);
- f.ctx.state.world.relationships['tammel-vane'].mechanismHelp=true;f.ctx.state.character.abilities.str=1;assert.throws(()=>use(f,'lift',{helperIds:['tammel-vane']}),/carrying capacity/);
+ f.ctx.state.world.relationships['tammel-vane'].mechanismHelp=true;f.ctx.state.world.actors[0].conditions=['paralyzed'];assert.throws(()=>use(f,'lift',{helperIds:['tammel-vane']}),/able to work/);
+ f.ctx.state.world.actors[0].conditions=[];f.ctx.state.character.abilities.str=1;assert.throws(()=>use(f,'lift',{helperIds:['tammel-vane']}),/carrying capacity/);
 });
 test('control coordinates convert from authored grid cells to actual 40-pixel display positions',()=>{
  const f=fixture();use(f,'cover-left');const p=f.ctx.state.scene.markers[0];assert.deepEqual({x:p.x,y:p.y},{x:120,y:80});
@@ -60,6 +61,7 @@ test('due flood uses actual shared area damage, a DEX save, half damage and 10-f
  const f=fixture();arm(f);f.ctx.state.world.combatRounds=2;const hp=f.ctx.state.character.hp.current,result=resolve(f);
  assert.equal(result.damageRoll.total,8);assert.equal(result.targets[0].save.success,true);assert.equal(result.targets[0].damage,4);assert.equal(result.targets[0].pushedFeet,10);
  assert.equal(f.ctx.state.character.hp.current,hp-4);assert.equal(f.ctx.state.scene.markers[0].x,320);assert.equal(f.drawCount(),2);
+ assert.equal(f.ctx.evidence.rolls.find(r=>r.actorId==='glass-pressure-engine').visibility,'public');
  assert.equal(mechanismHazardDue(f.ctx.state),false);assert.throws(()=>resolve(f,'new-id'),/not due/);assert.equal(f.drawCount(),2);
 });
 test('upper bridge and actual full cover prevent exposure; anchors prevent movement without negating damage',()=>{
@@ -78,6 +80,13 @@ test('retreating is allowed: elapsed travel resolves the room flood without harm
 test('off-scene NPC damage uses held actual positions and private receipts, not player disclosure',()=>{
  const f=fixture();const h=arm(f);h.snapshot.push({id:'tammel-vane',x:240,y:320});f.ctx.state.scene={id:'elsewhere',markers:[]};f.helpers.elapse(1);
  const result=resolve(f);assert.equal(result.privateToDM,true);assert.equal(result.targets[0].actorId,'tammel-vane');assert.ok(f.ctx.evidence.rolls.every(r=>r.visibility==='dm'));
+});
+test('unseen occupants keep private dice and actual off-scene anchors continue to prevent forced movement',()=>{
+ const f=fixture();f.ctx.state.known.actors=[];f.ctx.state.scene.hazardProtection={'tammel-vane':{anchored:true}};
+ const h=arm(f);h.snapshot.push({id:'tammel-vane',x:240,y:320});f.ctx.state.scene={id:'elsewhere',markers:[]};f.helpers.elapse(1);
+ const result=resolve(f);assert.equal(result.targets[0].pushedFeet,0);assert.ok(f.ctx.evidence.rolls.every(r=>r.visibility==='dm'));
+ const hidden=fixture();hidden.ctx.state.known.actors=[];arm(hidden);hidden.ctx.state.scene.markers=[{id:'tammel-vane',x:240,y:320}];hidden.ctx.state.world.combatRounds=2;
+ resolve(hidden);assert.ok(hidden.ctx.evidence.rolls.every(r=>r.visibility==='dm'));
 });
 test('zero-HP/unconscious creature automatically fails the Dexterity save without an invented d20',()=>{
  const f=fixture();arm(f);f.ctx.state.world.combatRounds=2;f.ctx.state.character.conditions=['unconscious'];const result=resolve(f);

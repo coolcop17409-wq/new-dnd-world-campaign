@@ -24,8 +24,8 @@ function machine(ctx,d){
  return ctx.state.world.mechanism;
 }
 function evidence(ctx,args,kind){return {kind,requestId:ctx.request.requestId,operationId:args.operationId,basis:args.basis,at:copy(ctx.state.clock)};}
-function markPrivate(ctx,result){
- const row=ctx.evidence?.rolls?.find(r=>r.id===result.id);if(row)row.visibility='dm';
+function visibility(ctx,result,value){
+ const row=ctx.evidence?.rolls?.find(r=>r.id===result.id);if(row)row.visibility=value;
 }
 function advanceSeconds(ctx,helpers,seconds){
  const n=(ctx.state.world.subMinuteSeconds||0)+seconds;ctx.state.world.subMinuteSeconds=n%60;
@@ -64,7 +64,7 @@ export function performMechanism(ctx,args,helpers){
   need(!s.combat,'The ten-minute lift cannot complete during combat.');
   need(m.covered.left&&m.covered.right&&!m.pressureActive&&m.ventActions>=d.ventActions,'Cover both shutters and finish venting before safe extraction.');
   const ids=command.options?.helperIds||[];need(Array.isArray(ids)&&new Set(ids).size===ids.length&&ids.length===d.requiredWorkers-1,'Choose the required worker who has actually agreed to help.');
-  for(const id of ids){const a=actor(s,id);need(a&&a.id!==s.character.id&&a.hp.current>0&&!a.defeated&&a.locationId===d.locationId&&s.known.actors.some(k=>k.id===id),'The helper must actually be present and able to work.');need(s.world.relationships?.[id]?.mechanismHelp===true,'The NPC has not actually agreed to help with the lift.');}
+  for(const id of ids){const a=actor(s,id);need(a&&a.id!==s.character.id&&a.hp.current>0&&!a.defeated&&!a.conditions.some(c=>['incapacitated','paralyzed','petrified','stunned','unconscious'].includes(condition(c)))&&a.locationId===d.locationId&&s.known.actors.some(k=>k.id===id),'The helper must actually be present and able to work.');need(s.world.relationships?.[id]?.mechanismHelp===true,'The NPC has not actually agreed to help with the lift.');}
   const item=d.prism;need(item&&Number.isFinite(item.weight)&&item.weight>0,'The prism weight is unverified.');
   need(!(s.character.inventory||[]).some(i=>i.id===item.id),'This recovered object already exists.');
   const weight=(s.character.inventory||[]).reduce((n,i)=>{need(Number.isFinite(i.weight)&&int(i.quantity),'Carried weight is uninitialized.');return n+i.weight*i.quantity;},0);
@@ -86,7 +86,7 @@ export function performMechanism(ctx,args,helpers){
   if(m.ventActions>=d.ventActions){m.pressureActive=false;m.hazard=null;}
  }
  if(step==='lift-active'){
-  m.hazard={id:args.operationId,dueRound:(s.world.combatRounds||0)+d.hazard.delayRounds,dueSeconds:moment(s)+d.hazard.delayRounds*6,armedAt:copy(s.clock),snapshot:copy(s.scene.markers||[]),resolved:false};
+  m.hazard={id:args.operationId,dueRound:(s.world.combatRounds||0)+d.hazard.delayRounds,dueSeconds:moment(s)+d.hazard.delayRounds*6,armedAt:copy(s.clock),snapshot:copy(s.scene.markers||[]),protection:copy(s.scene.hazardProtection||{}),blockedCells:copy(s.scene.blockedCells||[]),resolved:false};
   m.lastVentSequence=null;
  }
  m.history.push(evidence(ctx,args,step));
@@ -101,32 +101,34 @@ export function resolveMechanismHazard(ctx,args,helpers){
  const s=ctx.state,d=definition(ctx),m=active(s),h=m?.hazard;
  need(mechanismHazardDue(s),'The pressure release is not due; do not pre-roll it.');
  const onScene=s.scene.id===d.locationId,markers=onScene?(s.scene.markers||[]):h.snapshot;
+ const protections=onScene?(s.scene.hazardProtection||{}):(h.protection||{}),blockedCells=onScene?(s.scene.blockedCells||[]):(h.blockedCells||[]);
  const targets=markers.filter(p=>{
   const a=actor(s,p.id);if(!a||a.defeated||a.hp.current===0&&a.deathSaves?.failures>=3)return false;
   if(p.id===s.character.id&&!onScene)return false;
   if(p.id!==s.character.id&&a.locationId!==d.locationId)return false;
-  if(onScene&&s.scene.hazardProtection?.[a.id]?.fullCover===true)return false;
+  if(protections[a.id]?.fullCover===true)return false;
   return inside(p,pixelRegion(d.hazard.basin,d))&&!(d.hazard.protectedRegions||[]).some(r=>inside(p,pixelRegion(r,d)));
  });
  // Fix affected occupants before any damage or saving throw is drawn.
  const damage=targets.length?helpers.draw(args.operationId,'pressure-release-damage',{actorId:d.id,sides:6,count:2,modifier:0,dc:null}):null;
- if(damage&&!onScene)markPrivate(ctx,damage);
+ const known=id=>id===s.character.id||(s.party||[]).some(a=>a.id===id)||(s.known.actors||[]).some(a=>a.id===id);
+ if(damage)visibility(ctx,damage,onScene&&targets.some(p=>known(p.id))?'public':'dm');
  const results=[];
  for(const p of targets){
-  const a=actor(s,p.id),protection=onScene?s.scene.hazardProtection?.[a.id]:null;
+  const a=actor(s,p.id),protection=protections[a.id];
   if(protection?.fullCover===true){results.push({actorId:a.id,protected:true});continue;}
   const saveModifier=a.saves?.find(x=>x.id==='dex'||x.ability==='dex')?.modifier??Math.floor((a.abilities.dex-10)/2);
   need(int(saveModifier,-20,40),'The Dexterity save is uninitialized.');
   const automatic=a.conditions.some(c=>['paralyzed','petrified','stunned','unconscious'].includes(condition(c)));
   const save=automatic?{success:false,automatic:true}:helpers.draw(args.operationId,`pressure-release-save-${a.id}`,{actorId:a.id,sides:20,count:1,modifier:saveModifier,dc:12});
-  if(!automatic&&!onScene)markPrivate(ctx,save);
+  if(!automatic&&(!onScene||!known(a.id)))visibility(ctx,save,'dm');
   const amount=save.success?Math.floor(damage.total/2):damage.total;
   const injury=helpers.damage(`${args.operationId}-${a.id}`,a,amount,'bludgeoning',false);
   let pushed=0;
   if(protection?.anchored!==true){
    const direction=d.hazard.outletDirection;
    need(direction&&int(direction.x,-1,1)&&int(direction.y,-1,1)&&Math.abs(direction.x)+Math.abs(direction.y)===1,'The outlet direction is unverified.');
-   for(let step=0;step<2;step++){const q={x:p.x+direction.x*d.gridSize,y:p.y+direction.y*d.gridSize};if(!inside(q,pixelRegion(d.hazard.basin,d))||(onScene&&(s.scene.blockedCells||[]).some(c=>c.x===q.x&&c.y===q.y)))break;p.x=q.x;p.y=q.y;pushed+=5;}
+   for(let step=0;step<2;step++){const q={x:p.x+direction.x*d.gridSize,y:p.y+direction.y*d.gridSize};if(!inside(q,pixelRegion(d.hazard.basin,d))||blockedCells.some(c=>c.x===q.x&&c.y===q.y))break;p.x=q.x;p.y=q.y;pushed+=5;}
   }
   results.push({actorId:a.id,save,damage:injury.damage,pushedFeet:pushed,position:{x:p.x,y:p.y}});
  }

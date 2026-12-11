@@ -8,11 +8,13 @@ const until=async fn=>{for(let i=0;i<100;i++){if(await fn())return;await new Pro
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const data=await mkdtemp(path.join(os.tmpdir(),'sdnd-desktop-test-'));
 const out=path.join(root,'test-results');await mkdir(out,{recursive:true});
-let app=await electron.launch({args:[path.join(root,'scripts/electron-ui-harness.mjs'),...(process.env.SDND_CLOUD_TCP_ONLY==='1'?['--ozone-platform=headless','--disable-gpu']:[])],env:{...process.env,SDND_TEST_USER_DATA:data},timeout:30000});
+let app=await electron.launch({args:[path.join(root,'scripts/electron-ui-harness.mjs'),...(process.platform==='linux'?['--disable-gpu']:[]),...(process.env.SDND_CLOUD_TCP_ONLY==='1'?['--ozone-platform=headless']:[])],env:{...process.env,SDND_TEST_USER_DATA:data},timeout:30000});
 try {
  const page=await app.firstWindow();await page.waitForLoadState('domcontentloaded');
  await page.waitForFunction(()=>!!window.game);
  await page.setViewportSize({width:1400,height:900});
+ await until(()=>app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0]?.isVisible()));
+ await page.getByRole('button',{name:'Begin a campaign',exact:true}).waitFor({state:'visible'});
  const bootstrap=await page.evaluate(()=>window.game.invoke('bootstrap'));
  assert.equal(bootstrap.ok,true);assert.equal(bootstrap.data.campaigns.length,0);assert.equal(bootstrap.data.connection.connected,false);
  await page.screenshot({path:path.join(out,'desktop-first-run.png')});
@@ -53,7 +55,7 @@ try {
  assert.equal(imported.campaigns.length,2);assert.notEqual(imported.view.id,created.data.view.id);assert.equal(imported.view.notes.length,1);assert.equal(imported.view.revision,0);
  const resumeId=imported.view.id;
  await app.close();
- app=await electron.launch({args:[path.join(root,'scripts/electron-ui-harness.mjs'),...(process.env.SDND_CLOUD_TCP_ONLY==='1'?['--ozone-platform=headless','--disable-gpu']:[])],env:{...process.env,SDND_TEST_USER_DATA:data},timeout:30000});
+ app=await electron.launch({args:[path.join(root,'scripts/electron-ui-harness.mjs'),...(process.platform==='linux'?['--disable-gpu']:[]),...(process.env.SDND_CLOUD_TCP_ONLY==='1'?['--ozone-platform=headless']:[])],env:{...process.env,SDND_TEST_USER_DATA:data},timeout:30000});
  const resumed=await app.firstWindow();await resumed.waitForFunction(()=>!!window.game);
  const reopened=(await resumed.evaluate(()=>window.game.invoke('bootstrap'))).data;
  assert.equal(reopened.view.id,resumeId);assert.equal(reopened.view.notes[0].title,'A private suspicion');assert.equal(reopened.view.preferences.sceneMap.zoom,1.2);assert.equal(reopened.view.revision,0);

@@ -156,8 +156,8 @@
       "name": "Tammel Vane",
       "role": "hired diver and potential rival ally",
       "motive": "Leave with his wages and his injured sister; he will not drown for Orlan.",
-      "means": "Diving line, crowbar, skiff; promised 12 gp, only 4 gp paid.",
-      "knowledge": "He can find the underwater maintenance hatch. He knows the lens is unstable but not its full power.",
+      "means": "A serviceable three-person skiff and its fifty-foot hatch line at North Quay. He has brought the skiff topside to seek rope and help after leaving Iven and Sera on the dry gallery shelf. Promised 12 gp, only 4 gp paid.",
+      "knowledge": "Knows the water-level maintenance hatch and its submerged line ring. He left Iven and his sister Sera together on a dry shelf. He knows the lens is unstable but not its shutdown sequence.",
       "visible": false,
       "stats": {
         "ac": 12,
@@ -190,10 +190,42 @@
           "gp": 4,
           "sp": 0,
           "cp": 0
-        }
+        },
+        "inventory": [
+          {
+            "id": "tammel-skiff",
+            "definitionId": "river-skiff",
+            "name": "Tammel’s river skiff",
+            "quantity": 1,
+            "category": "vehicle",
+            "weight": 100,
+            "serviceable": true,
+            "capacity": 3,
+            "description": "A sound three-person river skiff moored at the landing. Tammel owns it; player use requires his actual agreement.",
+            "source": "Original Glass Below the Water preparation"
+          },
+          {
+            "id": "tammel-hatch-line",
+            "definitionId": "hatch-line",
+            "name": "Fifty-foot hatch line",
+            "quantity": 1,
+            "category": "gear",
+            "weight": 10,
+            "serviceable": true,
+            "lengthFeet": 50,
+            "description": "A sound rope kept with Tammel’s skiff, long enough to secure the maintenance approach. It is used and retained, not consumed.",
+            "source": "Original Glass Below the Water preparation"
+          }
+        ]
       },
-      "locationId": "desktop.glasshouse.silt-gallery",
-      "publicDescription": "A broad-shouldered diver with rope scars on his hands and a habit of checking knots twice."
+      "locationId": "atlas.north-quay.182513b3",
+      "publicDescription": "A broad-shouldered diver with rope scars on his hands and a habit of checking knots twice.",
+      "preparedPosition": {
+        "x": 280,
+        "y": 280
+      },
+      "initialSchedule": "At the North Quay landing at initialization, seeking help for Sera and Iven. No player encounter or agreement has occurred.",
+      "crossingConsentConditions": "Tammel can independently agree to guide a careful rescue by his skiff. He refuses active combat, overloading, damaged tackle or being told to abandon his sister. Agreement must be established in dialogue; this definition grants none."
     },
     {
       "id": "sera-vane",
@@ -477,7 +509,7 @@
       "leads": [
         "Nessa may ask for help if approached, offering Iven’s description and last destination.",
         "Hale can explain the closed kiln yard after hearing a credible concern.",
-        "At the landing, the player can hear unpaid diver Tammel arguing about missing wages if his actual schedule puts him there."
+        "Tammel is at the landing seeking help for his sister and Iven. If actually approached, he can describe the skiff route; he has made no promise to the player yet."
       ],
       "choices": [
         "Ask what happened, negotiate an offer, or leave.",
@@ -499,7 +531,7 @@
       "routes": [
         "Main gate stands unlatched; an old warning board is ordinary trade safety, not a magical prohibition.",
         "A broken wall is a ten-foot climb with clear handholds; only hurry or heavy obstruction calls for a check.",
-        "Tammel can reveal a water hatch if persuaded by a credible rescue plan or paid from an actual agreement."
+        "Return to the quay and ask Tammel about the water hatch. He owns the skiff and line; actual consent and a safe crossing can bypass this guardian."
       ],
       "encounterId": "yard-guardian",
       "clues": [
@@ -521,7 +553,7 @@
       "routes": [
         "Unbar the gate from its accessible mechanical release: ten minutes with tools, or DC 12 Strength to force it loudly.",
         "Cross the 20-foot open water with a secured rope; no roll for a competent unhurried crossing when line and anchors are verified.",
-        "Use a spell, lever, alternate tunnel or negotiated aid if its actual range and mechanics permit."
+        "Tammel may accompany the chosen skiff approach after actual consent. Alternatively, meet him again at the quay; he is not automatically present in the gallery."
       ],
       "checks": [
         {
@@ -1028,9 +1060,7 @@
       "unobstructed": false,
       "basis": "Cellar stair is guarded until actual guardian bypass/defeat or alternate approach; requires adjudicated access.",
       "requiresEncounterResolved": "yard-guardian",
-      "alternativeAccess": "A disclosed water hatch plus an actual agreed safe crossing may establish a separate route-access receipt without defeating the guardian.",
-      "alternativeAccessFactId": "water-hatch-access",
-      "alternativeAccessRequires": "Actual disclosed hatch route, explicit water-hatch approach, skiff/line availability and safe crossing evidence."
+      "alternativeAccess": "The separate water-hatch route begins at North Quay. Return there and obtain Tammel’s actual guidance/consent to use his skiff; this does not open the guarded cellar stair."
     },
     {
       "id": "gallery-lens",
@@ -1047,6 +1077,46 @@
         "onSuccess": "Gate forced open and route cleared; actual noise can be heard by nearby occupants.",
         "onFailure": "Gate remains barred; no damage or invented resource expenditure.",
         "alternatives": "Ten minutes with appropriate tools at the accessible release; an actual spell or alternative route can also qualify."
+      }
+    },
+    {
+      "id": "quay-water-hatch",
+      "from": "atlas.north-quay.182513b3",
+      "to": "desktop.glasshouse.silt-gallery",
+      "minutes": 10,
+      "bidirectional": true,
+      "unobstructed": false,
+      "alternativeAccessFactId": "water-hatch-access",
+      "basis": "An original scenario water approach within the protected North Quay frontage, independent of the guarded yard entrance. It is not a new world-scale river connection.",
+      "waterHatch": {
+        "ownerActorId": "tammel-vane",
+        "transportId": "tammel-skiff",
+        "requiredItemIds": [
+          "tammel-skiff",
+          "tammel-hatch-line"
+        ],
+        "requiredConsent": "crossing-ready",
+        "capacity": 3,
+        "minutes": 10,
+        "check": {
+          "skill": "athletics",
+          "dc": 10,
+          "ability": "str",
+          "basis": "Hold the skiff against the local current while the guide passes its fixed line through a submerged hatch ring. Difficulty is authored before play; use the chosen traveler’s actual modifier and real dice. No invented Advantage."
+        },
+        "onSuccess": "The line is secured and this actual guided crossing reaches the other landing. The skiff, guide and agreed passengers travel together.",
+        "onFailure": "Ten minutes pass. The skiff remains at the departure landing; no passenger falls, no damage is invented and the line is retained. The crossing remains incomplete.",
+        "failureRetry": "Do not reroll the interrupted request. A new attempt needs a fresh player decision and a changed approach or at least thirty minutes for the local current to ease.",
+        "retryAfterMinutes": 30,
+        "conditions": [
+          "No active combat at departure.",
+          "Tammel is actually present, able and has agreed to this guided crossing.",
+          "The serviceable skiff and line remain in his actual custody.",
+          "Passenger count, including guide and hero, does not exceed three.",
+          "The actual route fact and gallery destination have been disclosed."
+        ],
+        "equipmentConsumption": false,
+        "prerecordedOutcome": false
       }
     }
   ],
@@ -1132,12 +1202,14 @@
   "facts": [
     {
       "id": "water-hatch-access",
-      "text": "Tammel can identify a maintenance hatch reached from the quay by skiff. A secured line and actual safe crossing can bypass the yard guardian; the route does not bypass hazards inside the gallery.",
-      "publicText": "Tammel points out a water-level maintenance hatch below the glasshouse. A skiff and secured line can reach it without entering the yard.",
+      "text": "Tammel identifies an actual quay-to-gallery route by skiff. A traveler must hold the skiff steady while the line is secured to the submerged ring; the current can prevent docking. The crew can stay at the quay if it cannot secure the line.",
+      "publicText": "At the landing, Tammel points to a water-level hatch below the glasshouse and explains how his skiff and hatch line can reach the gallery without entering the guarded yard.",
       "sourceActorId": "tammel-vane",
-      "locationId": "desktop.glasshouse.silt-gallery",
-      "disclosureRequires": "Actual accessible conversation with Tammel and his willing directions. No automatic knowledge from selecting the starter.",
-      "requiresSafeCrossing": true
+      "locationId": "atlas.north-quay.182513b3",
+      "disclosureRequires": "An actual accessible conversation with Tammel at North Quay. Disclosing his directions may also disclose the gallery location, but grants no boat use, consent, crossing or arrival.",
+      "requiresSafeCrossing": true,
+      "destinationId": "desktop.glasshouse.silt-gallery",
+      "revealsLocationId": "desktop.glasshouse.silt-gallery"
     }
   ]
 }
