@@ -2,7 +2,9 @@ name: Production runtime migration validation
 on:
   push:
     branches: [main, 'runtime-v2/production-fixture-*', 'architecture/refinement-*', 'architecture/continuation-*', 'architecture/complete-roadmap-*']
-    paths: ['rulesets/**','world/setting-rules/**','campaigns/valenthia/ruleset.json','campaigns/valenthia/character-overrides.json','engine/**','campaigns/valenthia/profile.json','automation/domain_watermarks.py','automation/test_domain_watermarks.py','automation/jobs/domain-validation.json','campaigns/valenthia/live/history-index.json','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml']
+    paths: ['rulesets/**','world/setting-rules/**','campaigns/valenthia/ruleset.json','campaigns/valenthia/character-overrides.json','engine/**','prep/dm-only/quest-delivery/arcs.csv','prep/dm-only/quest-delivery/hooks.csv','prep/dm-only/quest-delivery/news-channels.csv','prep/dm-only/world-development/**','campaigns/valenthia/profile.json','automation/domain_watermarks.py','automation/test_domain_watermarks.py','automation/jobs/domain-validation.json','campaigns/valenthia/live/history-index.json','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml']
+  pull_request:
+    paths: ['engine/**','rulesets/**','world/setting-rules/**','prep/dm-only/quest-delivery/arcs.csv','prep/dm-only/quest-delivery/hooks.csv','prep/dm-only/quest-delivery/news-channels.csv','prep/dm-only/world-development/**','campaigns/valenthia/profile.json','campaigns/valenthia/ruleset.json','campaigns/valenthia/character-overrides.json','.github/workflows/production-runtime.yml']
   workflow_dispatch:
 permissions:
   contents: read
