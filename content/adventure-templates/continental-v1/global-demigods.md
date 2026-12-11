@@ -1,5 +1,7 @@
 # Heirs of the Shattered Sky
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **GL-C03 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design; bind actual starting conditions per instance before cue. No assumed party, clock, discoveries or outcomes; no compulsory chapters.
 
 **Schemer / Conqueror, possible Redeemable individual only where supported.** As powerful beings die or withdraw, people seek protectors and patrons seek exclusive rights over exceptional people. A new campaign can involve any protagonist, including no divine ancestry, no preselected companion and no lineage secret. Demigods are distinct independent persons, not automatic CR30 powers or destiny. Proposed original Seren Vaelor is a direct child of proposed Saren if both approved; Tarin Solace is a mortal champion with independent reputation, not secretly god-kin. Ilyen only if independently selected divine captivity scenario and actual freedom/choice. No inheritance of another timeline's ancestry, abilities, knowledge or relationships.

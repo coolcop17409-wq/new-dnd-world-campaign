@@ -1,0 +1,261 @@
+{
+  "schema_version": 2,
+  "template_id": "city-embercrown-v1",
+  "version": "1.1.0",
+  "status": "draft_dependency_review",
+  "root": {
+    "path": "content/adventure-templates/city-v1/embercrown.md",
+    "blob": "1bde17698c5cfdc26f9235d9e09cfd625a1b82df"
+  },
+  "shared_dependencies": [
+    {
+      "path": "content/adventure-templates/city-v1/packets/embercrown/city-life.md",
+      "blob": "ef8f6694e0e41dda8debbc568edf374e6da1fdd8",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "blob": "999d10273eb3e64c21ff014f289840316ed21501",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md",
+      "blob": "f58789279efaf317f26f07b3f7db1cd11c86fef7",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/embercrown/second-heart.md",
+      "blob": "67f05fca0035edd0afa4b27c6079825ad6b6d37d",
+      "role": "support"
+    }
+  ],
+  "package_dependencies": [],
+  "reference_reviews": [
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/city-life.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/city-life.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/embercrown/city-life.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/embercrown/execution.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/embercrown/independent-adventures.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/second-heart.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/second-heart.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/embercrown/second-heart.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    }
+  ],
+  "unresolved_operational_links": [
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L25047-L25175",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L34256-L34382",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35402-L35554",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L41715-L41831",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L53678-L53827",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9421-L9583",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/book/book-dmg.json#L20581-L20645",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/book/book-phb.json#L7960-L7995",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/embercrown.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/book/book-phb.json#L9028-L9044",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L25047-L25175",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L25769-L25903",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L26398-L26544",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L26916-L27110",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29097-L29235",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L29537-L29691",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L30082-L30201",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L34256-L34382",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35402-L35554",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L41548-L41714",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L41715-L41831",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L43314-L43462",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L52996-L53102",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L53678-L53827",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L55872-L56024",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L62921-L63081",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L66480-L66622",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L7387-L7523",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9421-L9583",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/spells/spells-phb.json#L11932-L12002",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/embercrown/execution.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-estate-economy.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    }
+  ],
+  "review_required": [
+    "Review semantic independence, non-link references, initial actors/factions, geography, rules, and funding.",
+    "Create and review explicit initial definitions and campaign eligibility before adoption.",
+    "Apply QDF and scoped readiness gates; source integrity is not an adventure quality score."
+  ],
+  "review": {
+    "status": "pending",
+    "basis": "Read-only link inventory and exact source pins; no readiness or campaign adoption approved."
+  },
+  "note": "Recursive local document inventory only. Remaining references are explicit holds. Selection does not introduce, accept, resolve or advance any adventure."
+}

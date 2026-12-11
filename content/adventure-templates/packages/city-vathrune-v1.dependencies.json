@@ -1,0 +1,229 @@
+{
+  "schema_version": 2,
+  "template_id": "city-vathrune-v1",
+  "version": "1.1.0",
+  "status": "draft_dependency_review",
+  "root": {
+    "path": "content/adventure-templates/city-v1/vathrune.md",
+    "blob": "56c6429cd24af0bf89be0d3493e81d6e1e24e688"
+  },
+  "shared_dependencies": [
+    {
+      "path": "content/adventure-templates/city-v1/packets/vathrune/adventures.md",
+      "blob": "849b6190c91137beb0fe240c4087894d8da4a6fb",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/vathrune/city.md",
+      "blob": "2fa5acc32b2a94a6593d3e388b4e0cbf30e24b0a",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "blob": "9133cc20abe90e76d1e2ab67a88c41c75e972fc1",
+      "role": "support"
+    }
+  ],
+  "package_dependencies": [],
+  "reference_reviews": [
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/adventures.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/adventures.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vathrune/adventures.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/city.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/city.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vathrune/city.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vathrune/encounters.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vathrune.md",
+      "target": "../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    }
+  ],
+  "unresolved_operational_links": [
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L24741-L24888",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L25769-L25903",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L27805-L27909",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L28775-L28897",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L32516-L32682",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L35062-L35181",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L36783-L36885",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L41548-L41714",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L42973-L43100",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L43314-L43462",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L56442-L56606",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L57192-L57342",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L57343-L57491",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L59910-L60055",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L62921-L63081",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L64055-L64195",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L7387-L7523",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9421-L9580",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-dm-procedures.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-estate-economy.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vathrune/encounters.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-quest-design.md#quest-rewards-grounded-in-the-economy",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vathrune.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L25769-L25903",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vathrune.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L28775-L28897",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vathrune.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L7387-L7523",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vathrune.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9276-L9420",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vathrune.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L9421-L9580",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vathrune.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-dm-procedures.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vathrune.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/README.md#preparing-an-encounter-for-the-attending-party",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    }
+  ],
+  "review_required": [
+    "Review semantic independence, non-link references, initial actors/factions, geography, rules, and funding.",
+    "Create and review explicit initial definitions and campaign eligibility before adoption.",
+    "Apply QDF and scoped readiness gates; source integrity is not an adventure quality score."
+  ],
+  "review": {
+    "status": "pending",
+    "basis": "Read-only link inventory and exact source pins; no readiness or campaign adoption approved."
+  },
+  "note": "Recursive local document inventory only. Remaining references are explicit holds. Selection does not introduce, accept, resolve or advance any adventure."
+}

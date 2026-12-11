@@ -1,0 +1,24 @@
+// Stage an exact preparation receipt; never publish, register or activate a campaign.
+import {readFileSync,writeFileSync,existsSync,realpathSync} from "node:fs";
+import {execFileSync} from "node:child_process";
+import {createHash} from "node:crypto";
+import {resolve,dirname,relative,isAbsolute} from "node:path";
+import {fileURLToPath} from "node:url";
+const root=fileURLToPath(new URL("../",import.meta.url));
+const git=(...args)=>execFileSync("git",args,{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024});
+const read=p=>readFileSync(resolve(root,p),"utf8"),load=p=>new Function("return "+read("engine/"+p))();
+const R=load("runtime.js")(),S=load("shards.js")(R),J=load("adventure-packages.js")(R);
+const [input,target]=process.argv.slice(2);
+if(!input||!target)throw Error("Usage: node engine/prepare-campaign.mjs <explicit-seed.json> <new-prepared-seed.json-outside-repository>");
+const out=resolve(target);if(existsSync(out))throw Error("Prepared seed must be a new file");
+const actual=resolve(realpathSync(dirname(out)),out.split(/[\\/]/).at(-1)),rel=relative(realpathSync(root),actual);
+if(rel===""||!rel.startsWith("..")&&!isAbsolute(rel))throw Error("Preparation export must remain outside the working repository");
+if(git("status","--porcelain","--","world","rulesets","content","engine").trim())throw Error("Use a clean exact source checkout");
+const baseCommit=git("rev-parse","HEAD").trim(),tree=Object.fromEntries(git("ls-tree","-r","-z",baseCommit).split("\0").filter(Boolean).map(x=>{const i=x.indexOf("\t");return [x.slice(i+1),x.slice(0,i).split(" ")[2]]}));
+const registry=JSON.parse(read("campaigns/instance-registry.json")),repository=JSON.parse(read(registry.instances[registry.default_campaign].profile_path)).repository;
+const hashBlob=s=>createHash("sha1").update("blob "+Buffer.byteLength(s)+"\0").update(s).digest("hex"),hash=x=>S.sha256(R.canon(x));
+const spec=JSON.parse(readFileSync(input,"utf8"));
+if(spec.preparation!==undefined)throw Error("Input already has a receipt; prepare a new explicitly reviewed seed");
+const preparation=J.prepare(spec,{read,tree,hashBlob,hash,baseCommit,repository});
+writeFileSync(actual,R.json({...spec,preparation}),{flag:"wx"});
+console.log(JSON.stringify({campaign_id:spec.campaign_id,packages:preparation.packages.length,pinned_sources:preparation.source_pins.length,status:"approved_staged",output:actual,actual_gameplay_advanced:false,activation:"not enabled"}));

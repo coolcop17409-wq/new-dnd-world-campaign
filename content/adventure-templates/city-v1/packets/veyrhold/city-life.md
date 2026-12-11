@@ -96,7 +96,7 @@ These follow canon witnessed oaths, winter recitations, apprenticeship feasts, c
 | Occasion | Natural scene and differing participants | Participation and independent outcome |
 |---|---|---|
 | Apprenticeship feast | Steps Bread Hall after an actual graduation; family brings finished work and inherited tool. | Help with dish, ask about a technique, attend with consent. Apprentice may decline service; no quest automatically. |
-| Witnessed service/citizenship oath | Public approved ceremony at Parade Cross only when actual oath occurs. | Observe or witness if invited; veteran and young trainee interpret service differently. No the party oath or citizenship assumed. |
+| Witnessed service/citizenship oath | Public approved ceremony at Parade Cross only when actual oath occurs. | Observe or witness if invited; veteran and young trainee interpret service differently. No oath or citizenship is assumed for any party member. |
 | Winter recitation | Coldwell tenant court or Garden Room on actual winter evening. | Share a household story only voluntarily; family controls what is public; no automatic secret or confession. |
 | Common labor day | Bridge End or actual public repair under responsible crew. | Join a specific safe task, offer expertise, or pass. Real repair/needs and wages if actual contract, not a compulsory free workday. |
 | Open engineering trial | Academy or Bridge End actual scheduled safe demonstration. | Compare practical methods, teach/observe, take Iron Game only if agreed. Success/failure judged from actual work, no forced coercion. |

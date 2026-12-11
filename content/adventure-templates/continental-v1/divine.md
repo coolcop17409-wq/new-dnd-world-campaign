@@ -1,4 +1,6 @@
 # Reusable divine and Great Wyrm design cards
+
+> Imported mechanical design references from PR #80 at `3eb2b0eb8bfd65e85879dab62542437ccdcceb9c`. Earlier source-check claims describe that draft’s evidence; this integration verifies file integrity and map structure, not a fresh mechanical audit or adoption of unique rules.
 **continental-v1 · shared scenario mechanics design · not active state.** Owner-directed major deity CR30-like scale and exact 2021 FTD chromatic Greatwyrm statblock choice. Select era, actor status and actual ruleset independently per campaign. Individual custom deity powers, original new god identities, mythic features, divine death adjudication, spark retention and unique prison restraint mechanics remain explicit proposals requiring adoption in the chosen campaign. Do not grant them by template selection alone. No current HP, captivity breach, death, actual order or private knowledge assumed. Source D&D 2014-compatible only; use full exact record for actual play.
 
 ## 1. Verified source comparison

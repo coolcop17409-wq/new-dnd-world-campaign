@@ -1,0 +1,53 @@
+{
+  "schema_version": 2,
+  "template_id": "regional-or-vy-n-b-v1",
+  "version": "1.1.0",
+  "status": "draft_dependency_review",
+  "root": {
+    "path": "content/adventure-templates/regional-v1/or-vy-n.md",
+    "blob": "b052a729c843b1c8e0eaa4a5a83f1a8680bf3003"
+  },
+  "shared_dependencies": [
+    {
+      "path": "content/adventure-templates/regional-v1/execution.md",
+      "blob": "341f17251c17b99a39f5df0709c7d1640e4c4405",
+      "role": "support"
+    }
+  ],
+  "package_dependencies": [],
+  "reference_reviews": [
+    {
+      "from": "content/adventure-templates/regional-v1/or-vy-n.md",
+      "target": "../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    }
+  ],
+  "unresolved_operational_links": [
+    {
+      "from": "content/adventure-templates/regional-v1/execution.md",
+      "target": "../../../prep/dm-only/bestiary-index/README.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/execution.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orath-regional-arcs.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/regional-v1/or-vy-n.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orath-regional-arcs.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    }
+  ],
+  "review_required": [
+    "Review semantic independence, non-link references, initial actors/factions, geography, rules, and funding.",
+    "Create and review explicit initial definitions and campaign eligibility before adoption.",
+    "Apply QDF and scoped readiness gates; source integrity is not an adventure quality score."
+  ],
+  "review": {
+    "status": "pending",
+    "basis": "Read-only link inventory and exact source pins; no readiness or campaign adoption approved."
+  },
+  "note": "Recursive local document inventory only. Remaining references are explicit holds. Selection does not introduce, accept, resolve or advance any adventure."
+}

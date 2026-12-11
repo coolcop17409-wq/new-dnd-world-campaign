@@ -1,0 +1,198 @@
+{
+  "schema_version": 2,
+  "template_id": "city-vhalzareth-v1",
+  "version": "1.1.0",
+  "status": "draft_dependency_review",
+  "root": {
+    "path": "content/adventure-templates/city-v1/vhalzareth.md",
+    "blob": "db1352772c857151a80d768c4bd28c1fcc440eba"
+  },
+  "shared_dependencies": [
+    {
+      "path": "content/adventure-templates/city-v1/packets/vhalzareth/borrowed-thoughts.md",
+      "blob": "f24683a07de361acdc65a6487c9d4e055f03023f",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/vhalzareth/capital.md",
+      "blob": "375a6eb5d456523b5e3314d9c1910452a57c5b0b",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/vhalzareth/field-packets.md",
+      "blob": "15d7b10c999b2bd734535245af3c78427e0fdd4d",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/vhalzareth/independent.md",
+      "blob": "753e74a83cdf55d888285ee6a0a1ac4ddda8f6a6",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/vhalzareth/means.md",
+      "blob": "a28eb68de07774ac83c5e7331ddbedafd39b2ab1",
+      "role": "support"
+    }
+  ],
+  "package_dependencies": [],
+  "reference_reviews": [
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/borrowed-thoughts.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/borrowed-thoughts.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vhalzareth-borrowed-thoughts.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/capital.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/capital.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vhalzareth-capital.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/field-packets.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/field-packets.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vhalzareth-field-packets.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/independent.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/independent.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vhalzareth-independent.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/means.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/means.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vhalzareth-means.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    }
+  ],
+  "unresolved_operational_links": [
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/field-packets.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/field-packets.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/items.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/field-packets.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/spells/spells-phb.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/field-packets.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-travel-communication.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/vhalzareth/field-packets.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/world/politics/languages-magic-trade.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L15501-L15662",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/5etools-mirror-3/5etools-src/blob/01b77a4f43acd1de2822250d1046f1a4d83334ec/data/bestiary/bestiary-mm.json#L33637-L33767",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/content/city-maps/vhalzareth.json",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/npcs/city-cast.csv",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/npcs/lolth.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/npcs/registry.csv",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/npcs/schemes.csv",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/world-development/faction-plans.csv",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/world/politics/elves-underdark.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/vhalzareth.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/world/politics/geography-seats.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    }
+  ],
+  "review_required": [
+    "Review semantic independence, non-link references, initial actors/factions, geography, rules, and funding.",
+    "Create and review explicit initial definitions and campaign eligibility before adoption.",
+    "Apply QDF and scoped readiness gates; source integrity is not an adventure quality score."
+  ],
+  "review": {
+    "status": "pending",
+    "basis": "Read-only link inventory and exact source pins; no readiness or campaign adoption approved."
+  },
+  "note": "Recursive local document inventory only. Remaining references are explicit holds. Selection does not introduce, accept, resolve or advance any adventure."
+}

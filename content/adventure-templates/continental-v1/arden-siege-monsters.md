@@ -1,5 +1,7 @@
 # The Walking Citadels
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **AR-C02 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design; bind actual starting conditions per instance before cue. No assumed party, clock, discoveries or outcomes; no compulsory chapters.
 
 **Creature and Conqueror, in distinct operations.** Empire planners seek engines and dangerous living organisms that overcome fortresses and terrain. Living animals have needs, fears, territory and independent behavior; mechanical constructs and siege machines require actual parts, command, construction, crews and transport. No army of automatic obedient monsters. This campaign can begin before a procurement, at an active beast holding, or at a genuinely completed engine's deployment. No other timeline's craft victory or captive animal assumed.

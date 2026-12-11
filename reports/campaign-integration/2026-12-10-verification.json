@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "review_date_pacific": "2026-12-10",
+  "tested_commit": "6d0bc8a282d0605e16835f37e86350c5f6e2b0dd",
+  "compared_main": "dd164640e751a2f256deca927e5abde6f2b89241",
+  "scope": "Local final committed-tree validation; GitHub CI and final merge readback recorded by PR checks.",
+  "commands": [
+    {
+      "command": "node engine/build-connector.mjs --check",
+      "exit_code": 0,
+      "summary": [
+        "CONNECTOR_BUILD_PARITY PASS"
+      ]
+    },
+    {
+      "command": "node engine/test-production.mjs",
+      "exit_code": 0,
+      "summary": [
+        "PRODUCTION_UNIT_TOTAL {\"passed\":22,\"failed\":0}"
+      ]
+    },
+    {
+      "command": "node engine/test-continuation.mjs",
+      "exit_code": 0,
+      "summary": [
+        "CONTINUATION_TESTS {\"passed\": 22, \"failed\": 0, \"no_gameplay\": true}"
+      ]
+    },
+    {
+      "command": "node engine/test-rulesets.mjs",
+      "exit_code": 0,
+      "summary": []
+    },
+    {
+      "command": "node engine/test-runtime.mjs",
+      "exit_code": 0,
+      "summary": [
+        "RUNTIME_TEST_TOTAL {\"passed\":152,\"failed\":0}"
+      ]
+    },
+    {
+      "command": "node engine/test-portability.mjs",
+      "exit_code": 0,
+      "summary": [
+        "PORTABILITY_TESTS {\"passed\": 11, \"synthetic_instances\": 2, \"actual_gameplay_advanced\": false}"
+      ]
+    },
+    {
+      "command": "node engine/test-adventure-packages.mjs",
+      "exit_code": 0,
+      "summary": [
+        "ADVENTURE_PACKAGE_TESTS {\"passed\": 21, \"nonempty_synthetic_packages\": 2, \"files_written\": 0, \"actual_gameplay_advanced\": false}"
+      ]
+    },
+    {
+      "command": "node engine/test-geography.mjs",
+      "exit_code": 0,
+      "summary": [
+        "GEOGRAPHY_TESTS {\"passed\": 8, \"actual_gameplay_advanced\": false}"
+      ]
+    },
+    {
+      "command": "node engine/test-roadmap.mjs",
+      "exit_code": 0,
+      "summary": [
+        "ROADMAP_TESTS {\"passed\": 7, \"mechanics_passed\": 51, \"synthetic_campaign\": \"synthetic-roadmap\", \"actual_gameplay_advanced\": false}"
+      ]
+    },
+    {
+      "command": "node engine/test-deployment-schemes.mjs",
+      "exit_code": 0,
+      "summary": [
+        "DEPLOYMENT_SCHEME_TESTS {\"passed\": 7, \"actual_gameplay_advanced\": false}"
+      ]
+    },
+    {
+      "command": "node engine/verify-deployment.mjs",
+      "exit_code": 0,
+      "summary": []
+    },
+    {
+      "command": "python3 -m unittest automation.test_shared_world automation.test_geographic_scope automation.test_continental_packages automation.test_shared_adventure_packages automation.test_dependency_inventory automation.test_campaign_preparation automation.test_instance_jobs -v",
+      "exit_code": 0,
+      "summary": [
+        "Ran 39 tests in 5.757s",
+        "OK"
+      ]
+    },
+    {
+      "command": "python3 -m unittest automation.test_recovery_batch automation.test_auto_sync_submit automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_quest_delivery automation.test_npc_scheme_review -q",
+      "exit_code": 0,
+      "summary": [
+        "Ran 111 tests in 0.869s",
+        "OK"
+      ]
+    },
+    {
+      "command": "python3 -m unittest automation.test_domain_watermarks automation.test_quest_cache automation.test_campaign_jobs automation.test_live_dm_fastpath -v",
+      "exit_code": 0,
+      "summary": [
+        "Ran 27 tests in 0.314s",
+        "OK"
+      ]
+    },
+    {
+      "command": "python3 engine/test-project-characters.py",
+      "exit_code": 0,
+      "summary": [
+        "Ran 4 tests in 0.252s",
+        "OK"
+      ]
+    },
+    {
+      "command": "python3 engine/test-production-compat.py",
+      "exit_code": 0,
+      "summary": [
+        "Ran 5 tests in 0.019s",
+        "OK (skipped=1)"
+      ]
+    },
+    {
+      "command": "node /tmp/campaign-live-readonly.mjs HEAD",
+      "exit_code": 0,
+      "summary": []
+    },
+    {
+      "command": "node engine/init-campaign.mjs campaigns/examples/fixture-seed.example.json <temporary-directory>/initialized",
+      "exit_code": 0,
+      "summary": []
+    },
+    {
+      "command": "node application/export-player-view.mjs valenthia <temporary-directory>/player-view.json",
+      "exit_code": 0,
+      "summary": []
+    }
+  ],
+  "read_only_pinned_connector": {
+    "source_commit": "6d0bc8a282d0605e16835f37e86350c5f6e2b0dd",
+    "connector_commit": "f31a667f89fadd28dfa093d9ca38e5bdc1ed35af",
+    "connector_blob": "70ad7645ecdfd095503fb60b492519811a5c01f8",
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "clock": {
+      "day": 462,
+      "minute": 660
+    },
+    "materialized_schemes": 27,
+    "owning_scheme_count": 131,
+    "due_preview_count": 7,
+    "ilvaran_faction_candidates": 7,
+    "ilvaran_news_channels": 9,
+    "pending_owner_projections": 0,
+    "writes_available": false,
+    "gameplay_advanced": false
+  },
+  "protected_paths_diff_from_initial_main": [],
+  "initial_main": "fc4233bfd9357a0434aa9cd577362e21d7c82ab9",
+  "limitations": [
+    "One local live-prior-transport API test skipped without a GitHub Actions token; the workflow supplies its token for this test.",
+    "Synthetic initialization and write fixtures are not accepted campaign play or proof of worker portability.",
+    "All 126 real adventure packages remain held pending semantic dependency/initial-definition/readiness review."
+  ],
+  "gameplay_advanced": false
+}

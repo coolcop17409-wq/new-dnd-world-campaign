@@ -161,7 +161,7 @@ QDF-1 explicitly permits internally consistent private productive-scale assumpti
 | I03 Fabian and fitting-room owner | Fabian wage1 minus costs/household/tax0.8=0.2×30=6; distinct owner trade4 gross minus costs/household/wages/tax3.4=0.6×40=24. Voluntary6+24=30. | 10 safe device,20 end fraud and account for actual marked property/subjects, total30 if both shares agreed. No additional victim. |
 | I04 actual automaton owner, two kitchens | Owner's ordinary maker free savings1×24=24 after costs/household/tax; two kitchens each net0.2×30=6 after ingredients/wage/fuel/tax/obligations; total36. | 12 street safe,24 safe stop (including necessary destruction) and actual return as appropriate, total36. No combat bonus. |
 | I05 two tilemaking shops | Each gross4/day less wages2, fuel/material0.8, household/tax0.7 =0.5×40=20 each; total40. | 15 danger secured for workers,25 lasting removal/defeat/exclusion, usable store; total40. No repair cost shifted to the party. |
-| I06 voluntary teams and stall sellers | Six willing teams1 each + twelve willing stalls0.5 each=12, 6 costs (host, venue, gear),6 prize. Actual consent, no mandatory wager. | 6 to actual winning team or agreed tie split; cancel/revise before entry if fund not formed. No the party fee without authorization. |
+| I06 voluntary teams and stall sellers | Six willing teams1 each + twelve willing stalls0.5 each=12, 6 costs (host, venue, gear),6 prize. Actual consent, no mandatory wager. | 6 to actual winning team or agreed tie split; cancel/revise before entry if fund not formed. No fee is charged to the party without authorization. |
 
 ## Live preflight
 

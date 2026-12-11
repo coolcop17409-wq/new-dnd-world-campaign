@@ -1,5 +1,7 @@
 # The Prison of the Uncrowned Gods
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **NA-C03 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design; bind actual starting conditions per instance before cue. No assumed party, clock, discoveries or outcomes; no compulsory chapters.
 
 **Conqueror / Malevolent.** Vhalzareth's hierarchy uses coercive institutions to retain labor, knowledge and service. A particular priestly commission seeks to exploit divine beings. Lolth's source-established political aims do not establish her authorization of every house operation. The proposed new minor deity Neris of the Spring and adult god-child Ilyen are independent persons, not a missing established god or a relative of the player. Choose and approve their identities, powers and actual captivity circumstances before a new campaign introduces them. Major gods retain CR30-like scale, and direct divine parentage does not imply that strength.

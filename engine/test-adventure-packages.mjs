@@ -1,0 +1,102 @@
+// Nonempty synthetic packages only. All preparation and initialization are in memory.
+import {readFileSync} from "node:fs";
+import {execFileSync} from "node:child_process";
+import {createHash} from "node:crypto";
+import assert from "node:assert/strict";
+const root=new URL("../",import.meta.url),read=p=>readFileSync(new URL(p,root),"utf8"),load=p=>new Function("return "+read("engine/"+p))();
+const R=load("runtime.js")(),S=load("shards.js")(R),K=load("ruleset-loader.js")(),H=load("storage-layout.js")(R,S),J=load("adventure-packages.js")(R),U=load("instances.js")(R,K,H,J),A=load("legacy-adapter.js")(),W=load("world-clock.js")(R,A),F=load("information-network.js")(A),N=load("world-news.js")(R,A,W,F);
+const hashBlob=s=>createHash("sha1").update("blob "+Buffer.byteLength(s)+"\0").update(s).digest("hex"),hash=x=>S.sha256(R.canon(x));
+const git=(...args)=>execFileSync("git",args,{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024}),baseCommit=git("rev-parse","HEAD").trim();
+const baseTree=Object.fromEntries(git("ls-tree","-r","-z","HEAD").split("\0").filter(Boolean).map(x=>{const i=x.indexOf("\t");return [x.slice(i+1),x.slice(0,i).split(" ")[2]]}));
+const base="content/adventure-templates/synthetic-only/",baseline="world/baselines/new-unnamed-world-v1.json",geo="atlas.orsaven.2b74c018";
+const allKinds=["actors","factions","sites","arcs","hooks","schemes","relationships"],empty=()=>Object.fromEntries(allKinds.map(k=>[k,[]]));
+function fixture(){
+  const files={},tree={...baseTree};
+  const put=(path,value)=>{files[path]=typeof value==="string"?value:R.json(value);tree[path]=hashBlob(files[path]);return {path,blob:tree[path]}};
+  const review={status:"approved",basis:"SYNTHETIC ONLY: explicit source and definition review",complete_dependency_review:true,initial_definition_review:true};
+  const childRoot=put(base+"support.md","# Synthetic supporting design\n\nThis is a fixture, never campaign lore.\n");
+  const childInitial=put(base+"support.initial.json",{schema_version:1,template_id:"fixture-support-v1",...empty()});
+  const child={schema_version:2,template_id:"fixture-support-v1",version:"1.0.0",status:"adoption_ready",root:childRoot,shared_dependencies:[],package_dependencies:[],initial_definition:childInitial,reference_reviews:[],unresolved_operational_links:[],review_required:[],review};
+  const childPin=put(base+"support.dependencies.json",child);
+  const principal=put(base+"adventure.md","# Synthetic adventure\n\n[Support](support.md)\n\nNo actual opening has occurred.\n");
+  const definition={schema_version:1,template_id:"fixture-adventure-v1",...empty(),
+    actors:[{id:"fixture-guide",name:"Synthetic guide",description:"Fixture role",motive:"Protect a ferry",means:"Own boat and local skill"},{id:"fixture-rival",name:"Synthetic rival",description:"Fixture role",motive:"Control a crossing",means:"Own tools"}],
+    factions:[{id:"fixture-ferryfolk",name:"Synthetic ferrymen",description:"Fixture group",objective:"Maintain a crossing"}],
+    sites:[{id:"fixture-landing",name:"Synthetic landing",geography_id:geo,description:"Fixture site"}],
+    arcs:[{id:"fixture-ferry",title:"Synthetic ferry problem",scale:"local",description:"Fixture initial problem",geography_ids:[geo],actor_ids:["fixture-guide","fixture-rival"]}],
+    hooks:[{id:"fixture-hook",arc_id:"fixture-ferry",actor_id:"fixture-guide",geography_id:geo,trigger:"Actual encounter with the guide",opening:"Guide may ask about a damaged boat"}],
+    schemes:[{id:"fixture-scheme",actor_id:"fixture-rival",objective:"Lease a crossing",means_and_dependencies:"Own tools and voluntary agreement",in_game_trigger:"Actual available lease",possible_consequences:"A contract may be offered or refused",wake_on:["lease-offer"]}],
+    relationships:[{id:"fixture-rivalry",from_actor:"fixture-guide",to_actor:"fixture-rival",disposition:"Professional suspicion",knowledge:"Knows the rival repairs boats",basis:"Synthetic starting definition"}]
+  };
+  const initial=put(base+"adventure.initial.json",definition);
+  const parent={schema_version:2,template_id:"fixture-adventure-v1",version:"1.0.0",status:"adoption_ready",root:principal,shared_dependencies:[],package_dependencies:[{template_id:child.template_id,...childPin}],initial_definition:initial,reference_reviews:[],unresolved_operational_links:[],review_required:[],review};
+  const parentPin=put(base+"adventure.dependencies.json",parent);
+  put("content/adventure-templates/index.json",{schema_version:1,templates:[{id:parent.template_id,source:principal},{id:child.template_id,source:childRoot}]});
+  // The test reads current source bytes as exact fixture inputs, independently of
+  // concurrently edited shared content and without adding fixtures to the library.
+  tree[baseline]=hashBlob(read(baseline));
+  const spec={campaign_id:"fixture-package-one",mode:"fixture",approval_basis:"SYNTHETIC ONLY",setting_baseline:"new-unnamed-world-v1",modules:[],clock:{day:1,minute:540},player:{id:"hero",actor:{name:"Synthetic hero",controller:"player",hp:{current:10,max:10},purse_cp:0,resources:{}}},character_basis:"Synthetic explicit actor",character_overrides:null,scene:{id:"fixture-start",location:"Orsaven",phase:"exploration",description:"Synthetic initial scene",pending:"Player has not acted",present:["hero"]},scene_basis:"Synthetic, no play",position:{x:0,y:0},supplies:{ration_days:1},starting_discoveries:[],starting_factions:[],starting_npcs:[],starting_adventures:[{id:parent.template_id,basis:"Synthetic content selection"}],preferences:JSON.parse(read("campaigns/valenthia/experience.json")).preferences,
+    preparation_request:{schema_version:1,baseline:{path:baseline,blob:tree[baseline]},era:{id:"synthetic-era",basis:"Synthetic compatible era"},geography_ids:[geo],starting_location_id:geo,packages:[{template_id:parent.template_id,...parentPin}],approval:{kind:"synthetic_fixture",scope:"staged_preparation",basis:"SYNTHETIC ONLY: approved test seed"}}};
+  const context={read:p=>Object.hasOwn(files,p)?files[p]:read(p),tree,hashBlob,hash,baseCommit,repository:"coolcop17409-wq/new-dnd-world-campaign"};
+  const refreshParent=()=>{spec.preparation_request.packages[0]={template_id:parent.template_id,...put(parentPin.path,parent)}};
+  const refreshChild=()=>{parent.package_dependencies[0]={template_id:child.template_id,...put(childPin.path,child)};refreshParent()};
+  return {files,tree,put,spec,context,parent,child,definition,refreshParent,refreshChild};
+}
+const results=[];function test(name,fn){fn();results.push(name)}
+test("nonempty recursive package -> reviewed preparation -> isolated populated instance",()=>{
+  const f=fixture();f.spec.preparation=J.prepare(f.spec,f.context);const receipt=R.clone(f.spec.preparation),one=U.init(f.spec,f.context);
+  assert.equal(receipt.packages.length,2);assert.equal(receipt.definitions.actors.length,2);assert.ok(receipt.source_pins.some(x=>x.path.endsWith("support.md")));
+  assert.equal(one.head.revision,0);assert.deepEqual(one.head.new_event_ids,[]);assert.deepEqual(one.head.turns,[]);assert.deepEqual(one.head.state.clock,f.spec.clock);
+  assert.equal(one.head.state.schemes["fixture-scheme"].next_check,"signal");assert.deepEqual(R.clone(A.parseSchemes({[one.profile.scheme_paths[0]]:one.files[one.profile.scheme_paths[0]]})),one.head.state.schemes);
+  assert.equal(A.csv(one.files[one.profile.news_catalog]).length,1);assert.equal(A.csv(one.files[one.profile.hook_catalog])[0].status,"unintroduced");
+  const quests=JSON.parse(one.files["campaigns/fixture-package-one/owners/quests.json"]);assert.equal(quests.initial_opportunities[0].status,"unintroduced");assert.deepEqual(quests.outcomes,[]);
+  const actors=JSON.parse(one.files["campaigns/fixture-package-one/owners/actors.json"]);assert.equal(actors.prepared_definitions.length,2);assert.equal(actors.initial_relationships.length,1);assert.deepEqual(actors.knowledge,[]);
+  assert.equal(Object.keys(one.head.state.actors).length,1);assert.deepEqual(one.head.state.scene.present,["hero"]);assert.deepEqual(JSON.parse(one.files[one.profile.discovery_path]).discoveries,[]);
+  assert.equal(A.due(one.head.state.schemes,"D1T09:00").length,0);assert.equal(A.due(one.head.state.schemes,"D1T09:00",["lease-offer"]).length,1);
+  const M=load("mechanics.js")(one.rules),Y=load("actions.js")(R,M,one.profile),P=load("production.js")(R,S,A,W,one.profile,N,one.rules,Y);P.validateHead(one.head);P.validateHistory(one.history,one.head);
+  f.spec.campaign_id="fixture-package-two";delete f.spec.preparation;f.spec.preparation=J.prepare(f.spec,f.context);const two=U.init(f.spec,f.context);
+  assert.ok(Object.keys(one.files).every(p=>p.startsWith("campaigns/fixture-package-one/")&&!Object.hasOwn(two.files,p)));two.head.state.schemes["fixture-scheme"].state="synthetic change";assert.equal(one.head.state.schemes["fixture-scheme"].state,"prepared");assert.deepEqual(receipt,one.files[one.profile.preparation_path]&&JSON.parse(one.files[one.profile.preparation_path]));
+});
+test("nonempty adventure selection cannot bypass preparation or verifier",()=>{const f=fixture();assert.throws(()=>U.init(f.spec,f.context),/preparation receipt/);const noVerifier=load("instances.js")(R,K,H);assert.throws(()=>noVerifier.init(f.spec,f.context),/verifier/)});
+test("draft or legacy manifest cannot be adopted",()=>{for(const change of [{status:"draft_dependency_review"},{schema_version:1}]){const f=fixture();Object.assign(f.parent,change);f.refreshParent();assert.throws(()=>J.prepare(f.spec,f.context),/held or unsupported/)}});
+test("missing package and stale body/dependency pins fail closed",()=>{const f=fixture();delete f.tree[f.parent.root.path];assert.throws(()=>J.prepare(f.spec,f.context),/stale selected source/);const g=fixture();g.files[g.child.root.path]+="changed";assert.throws(()=>J.prepare(g.spec,g.context),/Changed selected source bytes/);const h=fixture();delete h.tree[h.parent.package_dependencies[0].path];assert.throws(()=>J.prepare(h.spec,h.context),/stale selected source/)});
+test("transitive package review cannot be skipped",()=>{const f=fixture();f.child.review_required=["Unresolved source"];f.refreshChild();assert.throws(()=>J.prepare(f.spec,f.context),/Unresolved package readiness/)});
+test("recursive package cycle rejected before a repeated read",()=>{const f=fixture();f.child.package_dependencies=[{template_id:f.parent.template_id,path:f.spec.preparation_request.packages[0].path,blob:"a".repeat(40)}];f.refreshChild();assert.throws(()=>J.prepare(f.spec,f.context),/Cyclic package dependency/)});
+test("unclassified operational and external links block readiness",()=>{for(const link of ["missing.md","https://example.invalid/unreviewed"]){const f=fixture();f.parent.root=f.put(f.parent.root.path,"# Fixture\n[Unreviewed]("+link+")\n");const index=JSON.parse(f.files["content/adventure-templates/index.json"]);index.templates[0].source=f.parent.root;f.put("content/adventure-templates/index.json",index);f.refreshParent();assert.throws(()=>J.prepare(f.spec,f.context),/Unresolved operational/)}});
+test("provenance references need exact reviewed text, never imported owners",()=>{const f=fixture(),target="../../../campaign/continuity/session-log.md";f.parent.root=f.put(f.parent.root.path,"# Fixture\n[Historic evidence]("+target+")\n");const index=JSON.parse(f.files["content/adventure-templates/index.json"]);index.templates[0].source=f.parent.root;f.put("content/adventure-templates/index.json",index);f.parent.reference_reviews=[{from:f.parent.root.path,target,kind:"provenance",basis:"Fixture historical attribution only; no operational input"}];f.refreshParent();const p=J.prepare(f.spec,f.context);assert.ok(p.source_pins.every(x=>!x.path.startsWith("campaign/")));f.parent.shared_dependencies=[{path:"campaign/continuity/session-log.md",blob:f.tree["campaign/continuity/session-log.md"],role:"support"}];f.refreshParent();assert.throws(()=>J.prepare(f.spec,f.context),/campaign-owned shared dependency/)});
+test("unknown geography and unknown actor references rejected",()=>{const f=fixture();f.definition.hooks[0].actor_id="missing";f.parent.initial_definition=f.put(f.parent.initial_definition.path,f.definition);f.refreshParent();assert.throws(()=>J.prepare(f.spec,f.context),/Hook.*(?:unknown|outside declared)/);const g=fixture();g.spec.preparation_request.geography_ids=["unknown-site"];assert.throws(()=>J.prepare(g.spec,g.context),/starting geography/)});
+test("initial definitions cannot carry completed events or outcomes",()=>{const f=fixture();f.definition.arcs[0].status="closed";f.parent.initial_definition=f.put(f.parent.initial_definition.path,f.definition);f.refreshParent();assert.throws(()=>J.prepare(f.spec,f.context),/historical field/);const g=fixture();g.spec.starting_adventures[0].accepted=true;g.spec.preparation=J.prepare(g.spec,g.context);assert.throws(()=>U.init(g.spec,g.context),/unsupported starting adventure/)});
+test("duplicate template selection and definition identities rejected",()=>{const f=fixture();f.spec.preparation_request.packages.push(R.clone(f.spec.preparation_request.packages[0]));assert.throws(()=>J.prepare(f.spec,f.context),/Duplicate/);const g=fixture();g.definition.actors.push(R.clone(g.definition.actors[0]));g.parent.initial_definition=g.put(g.parent.initial_definition.path,g.definition);g.refreshParent();assert.throws(()=>J.prepare(g.spec,g.context),/Duplicate/)});
+test("receipt binds protagonist, rules, era, geography and selected sources",()=>{for(const mutate of [s=>s.player.actor.name="Different",s=>s.modules.push("weighted-resting"),s=>s.preparation_request.era.id="different-era",s=>s.clock.day++]){const f=fixture();f.spec.preparation=J.prepare(f.spec,f.context);mutate(f.spec);assert.throws(()=>J.verify(f.spec,f.context),/Stale, edited/)}});
+test("receipt cannot move to another campaign or overwrite existing instance",()=>{const f=fixture();f.spec.preparation=J.prepare(f.spec,f.context);f.spec.campaign_id="fixture-other";assert.throws(()=>J.verify(f.spec,f.context),/Stale, edited/);const g=fixture();g.tree["campaigns/fixture-package-one/profile.json"]="a".repeat(40);assert.throws(()=>J.prepare(g.spec,g.context),/overwrite/);g.spec.campaign_id="valenthia";assert.throws(()=>J.prepare(g.spec,g.context),/Isolated/)});
+test("synthetic approval never authorizes a staged production candidate",()=>{const f=fixture();f.spec.mode="staged";assert.throws(()=>J.prepare(f.spec,f.context),/Synthetic approval/);f.spec.preparation_request.approval.kind="owner";f.spec.preparation=J.prepare(f.spec,f.context);const init=U.init(f.spec,f.context);assert.equal(init.activation.mode,"staged");assert.equal(init.activation.new_event_writes_on_main,false);assert.equal(init.head.revision,0)});
+test("unrelated selected package cannot supply an undeclared dependency in either order",()=>{for(const reverse of [false,true]){const f=fixture(),child=R.clone(f.parent.package_dependencies[0]);f.parent.package_dependencies=[];f.refreshParent();f.spec.preparation_request.packages.push(child);f.spec.starting_adventures.push({id:child.template_id,basis:"Synthetic separate selection"});if(reverse)f.spec.preparation_request.packages.reverse();assert.throws(()=>J.prepare(f.spec,f.context),/Unresolved operational/)}});
+test("independent actors cannot collide with player or alias one canonical person",()=>{const f=fixture();f.definition.actors[0].id="hero";f.parent.initial_definition=f.put(f.parent.initial_definition.path,f.definition);f.refreshParent();assert.throws(()=>J.prepare(f.spec,f.context),/protagonist/);const g=fixture();g.definition.actors[0].world_actor_id="ilyra-vask";g.parent.initial_definition=g.put(g.parent.initial_definition.path,g.definition);g.refreshParent();assert.throws(()=>J.prepare(g.spec,g.context),/canonical identity/)});
+test("reference style links, HTML and autolinks cannot bypass dependency review",()=>{for(const body of ["Run [current][live].\n[live]: ../../../campaign/continuity/campaign-state.md\n",'<a href="../../../campaign/continuity/campaign-state.md">Current</a>\n',"<https://example.invalid/current>\n"]){const f=fixture();f.parent.root=f.put(f.parent.root.path,"# Fixture\n"+body);const index=JSON.parse(f.files["content/adventure-templates/index.json"]);index.templates[0].source=f.parent.root;f.put("content/adventure-templates/index.json",index);f.refreshParent();assert.throws(()=>J.prepare(f.spec,f.context),/Unresolved operational/)}});
+test("missing section anchors and mismatched starting sites fail closed",()=>{const f=fixture();f.parent.root=f.put(f.parent.root.path,"# Fixture\n[Support](support.md#nonexistent)\n");const index=JSON.parse(f.files["content/adventure-templates/index.json"]);index.templates[0].source=f.parent.root;f.put("content/adventure-templates/index.json",index);f.refreshParent();assert.throws(()=>J.prepare(f.spec,f.context),/section anchor/);const g=fixture();g.spec.scene.location="Ilarath";assert.throws(()=>J.prepare(g.spec,g.context),/Starting location/) });
+test("structured references cannot borrow identities from unrelated selected siblings",()=>{for(const reverse of [false,true]){
+  const f=fixture(),actors=f.definition.actors;f.definition.actors=[];f.parent.initial_definition=f.put(f.parent.initial_definition.path,f.definition);
+  f.child.initial_definition=f.put(f.child.initial_definition.path,{schema_version:1,template_id:f.child.template_id,...empty(),actors});
+  const childSelection={template_id:f.child.template_id,...f.put(base+"support.dependencies.json",f.child)};
+  f.parent.package_dependencies=[];f.parent.root=f.put(f.parent.root.path,"# Synthetic root with no package dependencies\n");
+  const index=JSON.parse(f.files["content/adventure-templates/index.json"]);index.templates[0].source=f.parent.root;f.put("content/adventure-templates/index.json",index);f.refreshParent();
+  f.spec.preparation_request.packages.push(childSelection);f.spec.starting_adventures.push({id:childSelection.template_id,basis:"Synthetic unrelated sibling"});if(reverse)f.spec.preparation_request.packages.reverse();
+  assert.throws(()=>J.prepare(f.spec,f.context),/outside declared package closure/);
+}});
+test("structured identities resolve through explicitly declared transitive dependencies",()=>{
+  const f=fixture(),actors=f.definition.actors;f.definition.actors=[];f.parent.initial_definition=f.put(f.parent.initial_definition.path,f.definition);
+  const grandRoot=f.put(base+"actors.md","# Synthetic actor definitions\n"),grandInitial=f.put(base+"actors.initial.json",{schema_version:1,template_id:"fixture-actors-v1",...empty(),actors});
+  const grand={...R.clone(f.child),template_id:"fixture-actors-v1",root:grandRoot,initial_definition:grandInitial};
+  f.child.package_dependencies=[{template_id:grand.template_id,...f.put(base+"actors.dependencies.json",grand)}];f.refreshChild();
+  const index=JSON.parse(f.files["content/adventure-templates/index.json"]);index.templates.push({id:grand.template_id,source:grandRoot});f.put("content/adventure-templates/index.json",index);
+  f.spec.preparation=J.prepare(f.spec,f.context);const init=U.init(f.spec,f.context);
+  assert.equal(f.spec.preparation.packages.length,3);assert.ok(f.spec.preparation.packages.find(x=>x.template_id===f.parent.template_id).definition_ids.actors.includes("fixture-rival"));
+  assert.equal(init.head.state.schemes["fixture-scheme"].actor_id,"fixture-rival");assert.equal(init.head.revision,0);assert.deepEqual(init.head.new_event_ids,[]);
+});
+test("starting locations require a specific kind and V1 kinds use pinned hierarchy",()=>{
+  const f=fixture();const p=J.prepare(f.spec,f.context);assert.equal(p.starting_location_kind,"city");assert.ok(p.source_pins.some(x=>x.path==="world/geography/hierarchy-v1.json"));
+  const g=fixture(),b=JSON.parse(g.context.read(baseline));b.geography.push({id:"fixture-continent",name:"Synthetic continent",kind:"continent"});g.spec.preparation_request.baseline=g.put(baseline,b);g.spec.preparation_request.geography_ids.push("fixture-continent");g.spec.preparation_request.starting_location_id="fixture-continent";g.spec.scene.location="Synthetic continent";
+  assert.throws(()=>J.prepare(g.spec,g.context),/specific city, district, site or place/);
+  const h=fixture();delete h.tree["world/geography/hierarchy-v1.json"];assert.throws(()=>J.prepare(h.spec,h.context),/specific city, district, site or place/);
+});
+console.log("ADVENTURE_PACKAGE_TESTS "+JSON.stringify({passed:results.length,tests:results,nonempty_synthetic_packages:2,files_written:0,actual_gameplay_advanced:false}));

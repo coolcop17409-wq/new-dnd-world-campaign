@@ -161,22 +161,28 @@
     req(eq(recovered,b.head)&&eq(P.fingerprint(published.files),b.head.recovery),"Compaction changed logical state or accepted originals");
     return {status:"verified",commit,covered_revision:p.covered_revision,compacted_revision:p.compacted_revision};
   }
+  async function geography(b){
+    const path=P.profile.geography_catalog;
+    if(!path)return {resolver:null,pin:null};
+    const source=await b.read(path);
+    return {resolver:X.geography(source.content,b.tree.files),pin:{path,blob:source.sha}};
+  }
   async function catalogue(transport,branch,kind,scope,expectedRevision,expectedCheckpoint){
     const b=await base(transport,branch,false),h=b.head;
     req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale development lookup");
     const info=X.describe(P.profile),path=info.catalogues[kind];req(typeof path==="string","Unknown catalogue");
-    const source=await b.read(path),rows=X.rows(kind,source.content,scope);
+    const [source,geo]=await Promise.all([b.read(path),geography(b)]),selection=X.select(kind,source.content,scope,geo.resolver),rows=selection.rows;
     req(rows.every(r=>Object.hasOwn(b.tree.files,r.source)),"Catalogue owner source missing");
-    return {campaign_id:P.profile.campaign_id,revision:h.revision,checkpoint:h.checkpoint,source_pin:source.sha,kind,candidates:rows,read_only:true,conditional_only:true};
+    return {campaign_id:P.profile.campaign_id,revision:h.revision,checkpoint:h.checkpoint,source_pin:source.sha,geography_pin:geo.pin,geographic_matches:selection.matches,kind,candidates:rows,read_only:true,conditional_only:true,eligibility_evaluated:false,required_checks:X.eligibilityChecks};
   }
   async function newsChannels(transport,branch,expectedRevision,expectedCheckpoint,regions=[]){
     const b=await base(transport,branch,false),h=b.head;
     req(h.revision===expectedRevision&&h.checkpoint===expectedCheckpoint,"Stale news review scene");
     req(Array.isArray(regions)&&regions.every(s=>typeof s==="string"&&s.length),"Actual regional scope required");
-    const [channels,catalog]=await Promise.all([b.read(P.profile.news_channels),b.read(P.profile.news_catalog)]);
+    const [channels,catalog,geo]=await Promise.all([b.read(P.profile.news_channels),b.read(P.profile.news_catalog),geography(b)]);
     const major=new Set(A.csv(catalog.content).filter(a=>a.scale==="major").map(a=>a.id));
-    const rows=A.csv(channels.content).filter(r=>major.has(r.arc)&&r.regions.split(/\s+/).some(x=>regions.includes(x)));
-    return {revision:h.revision,checkpoint:h.checkpoint,source_pin:channels.sha,pending:h.world_news?.pending||[],candidates:rows,read_only:true,not_actual_news:true};
+    const selection=X.regional(A.csv(channels.content).filter(r=>major.has(r.arc)),regions,geo.resolver);
+    return {revision:h.revision,checkpoint:h.checkpoint,source_pin:channels.sha,geography_pin:geo.pin,geographic_matches:selection.matches,pending:h.world_news?.pending||[],candidates:selection.rows,read_only:true,not_actual_news:true,eligibility_evaluated:false,required_checks:X.eligibilityChecks};
   }
   async function playerView(transport,branch){
     const b=await base(transport,branch,false);req(V&&P.profile.discovery_path,"Player projection is unavailable for this profile");

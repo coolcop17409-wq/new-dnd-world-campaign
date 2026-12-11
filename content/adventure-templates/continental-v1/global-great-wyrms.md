@@ -1,5 +1,7 @@
 # The Five Broken Crowns
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **GL-C01 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design; bind actual starting conditions per instance before cue. No assumed party, clock, discoveries or outcomes; no compulsory chapters.
 
 **Schemer / distinct autonomous greatwyrms.** Five sovereign dragonborn city-states maintain captivity of five intelligent dragons that once slew Tiamat. The specific historic identities and captivity premise are shared setting definitions; actual condition, access, politics and current prison safeguards are instance state. A campaign may select an intact custody starting condition in the setting-present era. No dragon controls another, no state can command its captive, no routine release threat for ordinary disputes.

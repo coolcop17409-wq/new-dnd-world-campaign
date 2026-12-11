@@ -2,9 +2,9 @@ name: Production runtime migration validation
 on:
   push:
     branches: [main, 'runtime-v2/production-fixture-*', 'architecture/refinement-*', 'architecture/continuation-*', 'architecture/complete-roadmap-*']
-    paths: ['rulesets/**','world/setting-rules/**','campaigns/valenthia/ruleset.json','campaigns/valenthia/character-overrides.json','engine/**','prep/dm-only/quest-delivery/arcs.csv','prep/dm-only/quest-delivery/hooks.csv','prep/dm-only/quest-delivery/news-channels.csv','prep/dm-only/world-development/**','campaigns/valenthia/profile.json','automation/domain_watermarks.py','automation/test_domain_watermarks.py','automation/jobs/domain-validation.json','campaigns/valenthia/live/history-index.json','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml']
+    paths: ['rulesets/**','world/setting-rules/**','world/baselines/**','world/geography/**','content/adventure-templates/**','campaigns/valenthia/ruleset.json','campaigns/valenthia/character-overrides.json','engine/**','campaigns/valenthia/profile.json','automation/domain_watermarks.py','automation/test_domain_watermarks.py','automation/jobs/domain-validation.json','campaigns/valenthia/live/history-index.json','automation/runtime_cutoff.py','automation/recovery_batch.py','automation/auto_sync_submit.py','.github/workflows/production-runtime.yml','prep/dm-only/quest-delivery/arcs.csv','prep/dm-only/quest-delivery/hooks.csv','prep/dm-only/quest-delivery/news-channels.csv','prep/dm-only/world-development/**']
   pull_request:
-    paths: ['engine/**','rulesets/**','world/setting-rules/**','prep/dm-only/quest-delivery/arcs.csv','prep/dm-only/quest-delivery/hooks.csv','prep/dm-only/quest-delivery/news-channels.csv','prep/dm-only/world-development/**','campaigns/valenthia/profile.json','campaigns/valenthia/ruleset.json','campaigns/valenthia/character-overrides.json','.github/workflows/production-runtime.yml']
+    paths: ['engine/**','campaigns/**','rulesets/**','world/baselines/**','world/geography/**','content/adventure-templates/**','automation/*shared_world*','automation/*adventure*','.github/workflows/production-runtime.yml','world/setting-rules/**','prep/dm-only/quest-delivery/arcs.csv','prep/dm-only/quest-delivery/hooks.csv','prep/dm-only/quest-delivery/news-channels.csv','prep/dm-only/world-development/**','campaigns/valenthia/profile.json','campaigns/valenthia/ruleset.json','campaigns/valenthia/character-overrides.json']
   workflow_dispatch:
 permissions:
   contents: read
@@ -34,6 +34,9 @@ jobs:
       - name: Verify instance initialization, effective receipts, action replay and player projection
         run: |
           node engine/test-portability.mjs
+          node engine/test-adventure-packages.mjs
+          node engine/test-geography.mjs
+          python3 -m unittest automation.test_shared_world automation.test_continental_packages automation.test_shared_adventure_packages automation.test_dependency_inventory -v
           python3 -m unittest automation.test_instance_jobs -v
           tmp=$(mktemp -d)
           node engine/init-campaign.mjs campaigns/examples/fixture-seed.example.json "$tmp/initialized"
@@ -55,7 +58,9 @@ jobs:
             python3 engine/test-project-characters.py
           fi
       - name: Verify gated production deployment and all five job routes
-        run: node engine/verify-deployment.mjs
+        run: |
+          node engine/test-deployment-schemes.mjs
+          node engine/verify-deployment.mjs
       - name: Verify existing legacy transport regressions
         run: python3 -m unittest automation.test_recovery_batch automation.test_auto_sync_submit automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_quest_delivery automation.test_npc_scheme_review -q
       - name: Exercise incremental watermark regressions and current planning

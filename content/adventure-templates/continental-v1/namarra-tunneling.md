@@ -1,5 +1,7 @@
 # The Earth Opens Its Mouth
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **NA-C02 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design; bind actual starting conditions per instance before cue. No assumed party, clock, discoveries or outcomes; no compulsory chapters.
 
 **Creature primary / Schemer secondary when actual industry exploits the hazard.** Burrowing creatures and disturbed water, rock and food make settlements unsafe. Ecological needs rather than all monsters controlled by a villain. Choose one independent starting locality: a surface tract near Waymeet/Prismhollow with a proposed specific excavation and displaced animal, or Sable Bloom's lower drainage branch. Do not assume those basins connect or every city's optical/magical incidents are this cause. Vhalzareth–Durnak main caravan route and distinct Sable Bloom, Latch, Bellwater and Hushvaults geography are established; deep distances and connecting branches not automatically known. 

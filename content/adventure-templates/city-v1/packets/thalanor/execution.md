@@ -6,7 +6,7 @@
 
 1. Actual city, actual season, player focus, present NPCs and independently known information; open only one relevant district/scene. Do not treat an atlas click or a prepared hook as acceptance. Offer quiet life and independent choices without forced plot delivery.
 2. Choose the actual incident from source-eligible fixed facts, then pin party members/levels/HP, resources, rest, senses, exact active roster, starting positions, objective, terrain/cover/light, approach/exit, hazard/clock start, and any reward. Give visible warnings before a committing choice, no retroactive scaling after revelation.
-3. Use the selected 2014 rules and approved homebrew; actual action/bonus/reaction economy, cover, spell targeting, movement, concentration, death saves, normal vision and conditions. Companions decide independently; no the party resource expenditure without permission. Retain all rolls, changed facts and independent consequences under normal synchronization. No rolls executed for this design.
+3. Use the selected 2014 rules and approved homebrew; actual action/bonus/reaction economy, cover, spell targeting, movement, concentration, death saves, normal vision and conditions. Companions decide independently; no expenditure of party resources without permission. Retain all rolls, changed facts and independent consequences under normal synchronization. No rolls executed for this design.
 4. Ordinary quiet scene may proceed without tactical encounter prep; a paid offer needs the QDF funding card with real terms. A specific unavailable effect or unknown cash quote holds only that branch, not all unrelated activity. No artificial compulsory encounters.
 
 ## Concrete local effects (prospective, not global mechanics)

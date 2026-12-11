@@ -150,7 +150,7 @@ Regional/world map records: Court district and Commercial exchange keep their ex
 
 ### Recurring people — six original local identities
 
-These are new private unplayed preparation, not accepted meetings or historical citizens. Distinct original roles, not established firms or political officers. R/the party contribution IDs already modeled below are assigned once to matching individuals; no second charge or inferred subscription.
+These are new private unplayed preparation, not accepted meetings or historical citizens. Distinct original roles, not established firms or political officers. R/V contribution IDs already modeled below are assigned once to matching individuals; no second charge or inferred subscription.
 
 | Stable ID / person | Scene and voice | Independent aim, limits and follow-through |
 |---|---|---|
@@ -290,4 +290,4 @@ Original means, ownership and beneficiary rationale explicit, not invented large
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/caereth.md](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/caereth.md) · blob `7794b7840f1b4fe345d7d95f6ae39fb0c677344f`. 11 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/caereth.md](caereth.md) · blob `7794b7840f1b4fe345d7d95f6ae39fb0c677344f`. 11 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

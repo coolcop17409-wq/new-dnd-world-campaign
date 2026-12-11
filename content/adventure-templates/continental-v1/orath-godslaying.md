@@ -1,5 +1,7 @@
 # The Hands That Harvest Heaven
 
+> **Adoption hold:** This reviewed-source import remains an unplayed draft. Its package manifest records unresolved actor, era, geographic, funding and mechanics checks. Selection alone cannot initialize or deliver this adventure.
+
 **OR-C03 · levels 5–15 · REUSABLE NEW-CAMPAIGN DEFINITION · continental-v1 · unplayed.** A selectable scenario, not an accepted quest or initialized actor state. [Library and ownership contract](README.md) · [Mechanics](mechanics.md) · [Shared setting scope](setting-scope.json). Fixed prospective local design, no assumed party, clock, current discoveries or outcome; select and bind actual initial conditions per instance before cue. No compulsory chapters; prior success within that same instance remains won.
 
 **Schemer / Malevolent.** The state presents divine resources as public assets; internal rivals want control of interpretation, transport and use. Historical gods' deaths remain distinct, no universal murderer; Bane died before the setting present and his hand, if chosen as a known research asset, supplies limited clues, not coordinates or extraction. Player characters need no divine lineage or personal connection. Strong gods remain CR30-like; minor gods are independent beings. New deity identities and unique effects are proposed scenario definitions requiring explicit adoption; no automatically found fragment.
