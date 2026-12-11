@@ -12,13 +12,26 @@ A verified read-only source importer preserves the exact Valenthia pause, all or
 
 The local domain adapter keeps companions, directed relationships, holder-specific knowledge, estate balances/obligations, stock and independent scheme cursors. Due reviews are tied to actual fictional time, pinned source evidence and durable RNG. Domain tools cannot spend V’s resources, manufacture standing mandates or reveal remote private results. Player panels receive explicit disclosures and current companion sheets.
 
-The integrated local suite passed **370 tests**, with none failed or skipped, plus TypeScript and the production renderer build. Additional focused checks cover the final source-reference and inventory safeguards. A real Electron import through the native file-picker interface verified the exact source pause and counters, unknown HP preservation, private-plan exclusion, all panels, the approved PNG, portable restore and exact restart. Synthetic provider fixtures separately verify manual dice, rest/recharge, revival costs and failure, local domain checks and interruption recovery. No fixture is accepted Valenthia play or evidence of a live ChatGPT account session.
+The final integrated local suite passed **381 tests**, with none failed or skipped, plus TypeScript and the production renderer build. Coverage includes 324 combinations of legacy and explicit rest settings compared across the UI and runtime, source-reference and inventory safeguards. A real Electron import through the native file-picker interface verified the exact source pause and counters, unknown HP preservation, private-plan exclusion, all panels, the approved PNG, portable restore and exact restart. Synthetic provider fixtures separately verify manual dice, rest/recharge, revival costs and failure, local domain checks and interruption recovery. No fixture is accepted Valenthia play or evidence of a live ChatGPT account session.
 
 The actual source archive contains 1,593 current source files, 681 immutable originals, seven historical baseline owner versions, 329 known atlas entries and the supplied official world map. A source-backed initialization, no-change synthetic response, export, reopen and independent restore were verified without advancing its source head. The deliverable campaign has zero new turns and no synthetic transcript. Historical 0.1 compatibility and source-object crash/corruption tests pass; see SOURCE_STORAGE_AUDIT.md. Native 0.3 executable results are recorded after the build checks; historical 0.2/0.1 results below are not proof for the new executable.
 
 **Internal remaining mechanics:** The complete MP catalogue is preserved, but Figure It Out is the supported spending resolver; other exploits remain reference-only until their exact effects are implemented. The source scene supports an actual survey and separately chosen bypass; giant-spider poison/web combat is not automated. Revival requires a source-grounded eligible opportunity and explicit costs, not a generic resurrection button. Broader prepared spell effects, all estate production/shipment/capacity/tax workflows, calendar-dawn scheduling with the rest group off and ongoing level-up remain implementation work. These are not external account blockers.
 
 **External verification:** Real ChatGPT consent/inference on a protected desktop credential store, signing/notarization, clean personal-computer installation and independent multi-session play remain unverified. Existing approved images are included only where supplied; other external artwork remains referenced.
+
+### Current 0.3 native package verification
+
+The final production build is commit `3cd5d4821840ad435d63a07fa8510b550c67e4bb`, tree `b229c158dd75aac5e07549d4d1bb153c37530734`. Native evidence comes from individual jobs in [workflow run 48886468835](https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/runs/48886468835); the queued Apple Silicon job does not count as execution. Later report-only commits do not change the build provenance.
+
+| Platform | Observed verification | Remaining platform limits |
+| --- | --- | --- |
+| Windows x64 | Job `150341478107`: 381 tests, typecheck/build, native source UI, NSIS installation, installed packaged executable, custom creator and linked homebrew settings, export/import and exact restart | Unsigned; personal-computer trust, installation/upgrade/uninstall and real-account play unverified |
+| Linux x64 | Job `150341478577`: 381 tests, typecheck/build, native source UI, Debian installation and installed packaged executable with the same creator/settings/save/restart checks | Other distributions, protected system keyring/account use and personal-computer acceptance unverified |
+| macOS Intel | Job `150341478804`: 381 tests, typecheck/build, native source UI and actual packaged app launch, creator/linked settings, save restoration and restart | App bundle execution verified; DMG installation, clean personal-computer trust, signing/notarization and real-account play unverified |
+| macOS Apple Silicon | Rebuilt archive CRC, ARM64 executable, all 14 framework links and exact 44 production source/content/UI files verified against the final build | Native runner unassigned; no native launch, UI, installation, account, signing or notarization proof |
+
+All observed native UI checks keep the Chromium sandbox enabled and verify production singleton acquisition and renderer context isolation. The native source harness separately verifies manual dice and one-time MP spending with a synthetic provider; that provider and test harness are excluded from the downloadable application. File dialogs select temporary paths through test stubs. These are disposable CI checks, not another person's independent playtest. Package reports record artifact hashes and exact production-file comparisons. The imported Valenthia archive and private campaign save are delivered separately and are never included in the application packages.
 
 ## Implemented scope
 
@@ -38,7 +51,7 @@ The atlas has 163 public directory entries, canonical Orsaven geometry and origi
 | B — persistence/turn loop | SQLite writer, genuine RNG receipts, evidence/readback, retries, manual-roll continuation, model-change recovery, import/export and crash tests. | **Pass in automated fixtures.** Actual account play unverified. |
 | C — requested panels | All panels share one accepted projection. Typed and card actions share validation/commit. Real renderer/IPC/SQLite tests cover reading, notes, map preferences, spending and restart. | **Automated desktop pass**, subject to platform evidence below. |
 | D — playable starter | Reviewed bounded scenario, causal mechanisms, finite payments and independent plans; content/mechanics tests. | **Partial.** Approved scene/person/creature art and independent multi-session playtest outstanding. |
-| E — package/test independently | Bundled Node/SQLite, Windows/Linux installers and Apple Silicon Mac archive; automated installed-app checks pass on Windows/Linux. | **Partial.** Native Mac execution, clean personal-computer installation, eligible account and independent player use remain unverified. |
+| E — package/test independently | Bundled Node/SQLite, Windows/Linux installers and both Mac archives; installed-app checks pass on Windows/Linux and native packaged-app checks pass on Intel Mac. | **Partial.** Native Apple Silicon execution, clean personal-computer installation, eligible account and independent player use remain unverified. |
 | F — release readiness | Compatibility, rights, security, backup behavior and acceptance gaps documented. | **Not release-approved.** No signing, notarization, license change, billing or public release. |
 
 ## Character creator update
@@ -49,7 +62,7 @@ The main-process compiler validates choices and derives the initial sheet. It su
 
 Catalogue breadth is not full combat automation. Many selected features and spells remain source-reference cards with explicit unsupported effects; the bounded action resolver must not silently invent them. The starter remains prepared for level three. Initial higher-level creation does not implement ongoing level-up or encounter scaling.
 
-### Current 0.2 verification
+### Previous 0.2 verification
 
 The complete local suite passes **259 tests**, with none failed or skipped. TypeScript and the production renderer build pass. This includes 65 representative class/level builds across all 13 classes, plus an actual-catalogue sweep of all 231 permitted species at levels one and five and all 113 background packages (575 fixture builds). Additional cases cover known-spell learning limits, subclass schools, spell grants and replacements, required feat choices, racial and earned-level prerequisites, custom backgrounds/origins, actual reported HP/wealth faces, and multiclass spell/Hit Die pools.
 
@@ -98,7 +111,7 @@ All builds are unsigned; the Mac build is also unnotarized. Automated installers
 
 | ID | Status | Evidence or remaining dependency |
 | --- | --- | --- |
-| A01 clean installation | Partial | Windows NSIS and Linux Debian install and installed-app checks pass in disposable native CI. Clean personal-computer trust/installation and Mac execution unverified; signing unavailable. |
+| A01 clean installation | Partial | Windows NSIS and Linux Debian install and installed-app checks pass in disposable native CI; Intel Mac packaged-app execution passes. Apple Silicon execution, Mac DMG installation and clean personal-computer trust/installation are unverified; signing unavailable. |
 | A02 eligible account/tool exchange | Blocked | Official adapter/protocol fixtures implemented; actual user consent and protected credentials required. |
 | A03 permission/expiry/usage recovery | Pass (fixture); real unverified | Grant, refresh, revocation, network, usage, incomplete streams and preserved requests; no billing fallback. |
 | A04 independent campaigns | Pass (fixture/UI) | Independent identity/state/notes/history; import creates separate copy. |
