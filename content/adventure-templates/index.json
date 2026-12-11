@@ -73,7 +73,1478 @@
         "anchor": "Reusable adventure patterns"
       },
       "status": "template_only"
+    },
+    {
+      "id": "city-allhaven-v1",
+      "title": "The Menagerie at Midnight",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/allhaven.md",
+        "blob": "56e9dab6c4b7e78194f015e4d4497702de97695b",
+        "anchor": "The Menagerie at Midnight"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-ashcrown-v1",
+      "title": "The Thief Beneath the Liberation Pillar",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/ashcrown.md",
+        "blob": "a706794203b89c61f4f32ca80bea93a9671d3420",
+        "anchor": "The Thief Beneath the Liberation Pillar"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-bellhaven-v1",
+      "title": "The Bell That Called the Wreckers",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/bellhaven.md",
+        "blob": "106bae5159f96578c1fa79c908a608c86d25f2f2",
+        "anchor": "The Bell That Called the Wreckers"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-blackweir-v1",
+      "title": "The Ship with a Hunger in Its Keel",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/blackweir.md",
+        "blob": "eb7bec92163402e694b188c594de07783c1ce241",
+        "anchor": "The Ship with a Hunger in Its Keel"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-caer-veylan-v1",
+      "title": "An Encore for the Dead",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/caer-veylan.md",
+        "blob": "a0f73ddbccf5fd9dce169db466201d0cbac85825",
+        "anchor": "An Encore for the Dead"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-caereth-v1",
+      "title": "The Riders at the Empty Funeral",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/caereth.md",
+        "blob": "9f3413654918d58bbcfaa68cd443422ffbfe770d",
+        "anchor": "The Riders at the Empty Funeral"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-dawnrest-v1",
+      "title": "The Lighthouse That Ate the Dawn",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/dawnrest.md",
+        "blob": "eca596425b551835a87eafbe8ea792a283b26d40",
+        "anchor": "The Lighthouse That Ate the Dawn"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-dunrath-v1",
+      "title": "The Heart Hunters of West Crag",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/dunrath.md",
+        "blob": "f66b496667faa4c70a90c39f3238b5790012fb67",
+        "anchor": "The Heart Hunters of West Crag"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-dunwall-v1",
+      "title": "The People Under Three Ovens Yard",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/dunwall.md",
+        "blob": "a07004231483a70041f3f6dba8a3a6ee97485fae",
+        "anchor": "The People Under Three Ovens Yard"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-embercrown-v1",
+      "title": "The Beast in the Royal Crucible",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/embercrown.md",
+        "blob": "8ef0aee4c98f9a2c6cb2330298d2f5c51e2c6a5a",
+        "anchor": "The Beast in the Royal Crucible"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-frostbound-v1",
+      "title": "The Pack That Wore Familiar Voices",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/frostbound.md",
+        "blob": "35a290c183c0947b946791279bb408d4832b9309",
+        "anchor": "The Pack That Wore Familiar Voices"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-gorvath-v1",
+      "title": "The Beast Under the War Games",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/gorvath.md",
+        "blob": "93258099eac3a05f2584295492da2b085e08e0ab",
+        "anchor": "The Beast Under the War Games"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-harrowdelve-v1",
+      "title": "The Hungry Pillar of Centerbridge",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/harrowdelve.md",
+        "blob": "b088d684159edb3964fab426f7d98809e8d64146",
+        "anchor": "The Hungry Pillar of Centerbridge"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-hearthmeet-v1",
+      "title": "The House at the Bottom of the Flood",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/hearthmeet.md",
+        "blob": "ac18ca4edbc5166fcc238b75cc32eb75677cd5df",
+        "anchor": "The House at the Bottom of the Flood"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-hearthwick-v1",
+      "title": "The Orchard Beneath the Orchard",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/hearthwick.md",
+        "blob": "33e84e87fb379bf3b5e8a7d8cd7fdb2ad4bf8b78",
+        "anchor": "The Orchard Beneath the Orchard"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-ilarath-v1",
+      "title": "The Valley That Stole a Voice",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/ilarath.md",
+        "blob": "f91180e93d0e36c648d81dd563a822c70fcfc8d5",
+        "anchor": "The Valley That Stole a Voice"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-kithring-v1",
+      "title": "The Eighth Knock",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/kithring.md",
+        "blob": "9f4ffa81a7c01d0ff2e3baab01bb86ec2228aacc",
+        "anchor": "The Eighth Knock"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-merovar-v1",
+      "title": "The Shipwright’s Leviathan",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/merovar.md",
+        "blob": "97307cb1f419da35d4dde3c811fbf930c55be794",
+        "anchor": "The Shipwright’s Leviathan"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-orsaven-v1",
+      "title": "The Firebird at the Marigold",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/orsaven.md",
+        "blob": "080c125dbdb627dfe0023e4c3340eb4434dab2e2",
+        "anchor": "The Firebird at the Marigold"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-prismhollow-v1",
+      "title": "The Burglar on the Other Side of the Glass",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/prismhollow.md",
+        "blob": "fa2a98d0bd6c3fe6f153d3a793502a795da3cc72",
+        "anchor": "The Burglar on the Other Side of the Glass"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-sarazir-v1",
+      "title": "The Crocodile with the Sun in Its Teeth",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/sarazir.md",
+        "blob": "57a18097cd78c3776a037cf82d31adaf12fde21b",
+        "anchor": "The Crocodile with the Sun in Its Teeth"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-selwick-v1",
+      "title": "The Last Dive Below Old Hook",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/selwick.md",
+        "blob": "4fc729717dac338c841b48220fd4d62a043fc4b2",
+        "anchor": "The Last Dive Below Old Hook"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-sevenarches-v1",
+      "title": "The Ferryman at the Eighth Arch",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/sevenarches.md",
+        "blob": "f9947a6bc6a521d0cebae4a2f196faf5862cfbe5",
+        "anchor": "The Ferryman at the Eighth Arch"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-southwatch-v1",
+      "title": "The Song Thief of Lastlight Landing",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/southwatch.md",
+        "blob": "cc1b2e39032ac815ab69383dad794d3439a28383",
+        "anchor": "The Song Thief of Lastlight Landing"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-stillglade-v1",
+      "title": "The Wood That Learned to Hunt",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/stillglade.md",
+        "blob": "8748db0fca14052deb2c93d7da14c2d59f134c4a",
+        "anchor": "The Wood That Learned to Hunt"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-stormhold-v1",
+      "title": "The Pirate Who Stole a Storm",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/stormhold.md",
+        "blob": "5ee7c52839efe26ddb5753a602c4c9a59ad5e9e4",
+        "anchor": "The Pirate Who Stole a Storm"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-talaris-v1",
+      "title": "The Theft of the Royal Flagship",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/talaris.md",
+        "blob": "8f5f27601fff9acf909190f514137bb8e3265daa",
+        "anchor": "The Theft of the Royal Flagship"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-thalanor-v1",
+      "title": "The Stag with a Door in Its Side",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/thalanor.md",
+        "blob": "aa3086de09ea1704f54c2762e0fc2f451833605e",
+        "anchor": "The Stag with a Door in Its Side"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-thornveil-v1",
+      "title": "The Night the Shadows Went to Sea",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/thornveil.md",
+        "blob": "c50e90c0006c07210b189b03ecead38105f6e731",
+        "anchor": "The Night the Shadows Went to Sea"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-vathrune-v1",
+      "title": "The Sixth Flame",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/vathrune.md",
+        "blob": "9a693e0610c2bd5ff4620dd2f8a3bb20dd217d7a",
+        "anchor": "The Sixth Flame"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-veyport-v1",
+      "title": "The Auction Below the Waterline",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/veyport.md",
+        "blob": "e4816d96b9c9e5516d1142884adb0ff90a184dc9",
+        "anchor": "The Auction Below the Waterline"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-veyrhold-v1",
+      "title": "The Irons That Marched at Midnight",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/veyrhold.md",
+        "blob": "97b1a77f574283a3b1e39d74d09591085f0af9d1",
+        "anchor": "The Irons That Marched at Midnight"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-vhalzareth-v1",
+      "title": "Nine Minutes on the Freight Lift",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/vhalzareth.md",
+        "blob": "9e16ef58bbdcd6b47d85fe08587a13b75cc85d66",
+        "anchor": "Nine Minutes on the Freight Lift"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "city-waymeet-v1",
+      "title": "The Road That Walked Away",
+      "entry": "A compatible local contact or independently grounded opportunity; open the selected city portfolio, not every nested story.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/city-v1/waymeet.md",
+        "blob": "95436c762abbe9fc1b8dd8fdb2d0dc60f787060c",
+        "anchor": "The Road That Walked Away"
+      },
+      "status": "template_only",
+      "scope": "city",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-w-a-v1",
+      "title": "The missing return",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-w.md",
+        "blob": "faff30b9b8b7f4bdd6d9d378d5f39a4c8ef90c75",
+        "anchor": "OR-VY-W-A — The missing return"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-w-b-v1",
+      "title": "A roof that moves",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-w.md",
+        "blob": "faff30b9b8b7f4bdd6d9d378d5f39a4c8ef90c75",
+        "anchor": "OR-VY-W-B — A roof that moves"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-n-v1",
+      "title": "Regional conflict — Northern provincial plains",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-n.md",
+        "blob": "b052a729c843b1c8e0eaa4a5a83f1a8680bf3003",
+        "anchor": "OR-VY-N — Regional conflict — Northern provincial plains"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-n-a-v1",
+      "title": "Wintering field",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-n.md",
+        "blob": "b052a729c843b1c8e0eaa4a5a83f1a8680bf3003",
+        "anchor": "OR-VY-N-A — Wintering field"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-n-b-v1",
+      "title": "The bell below",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-n.md",
+        "blob": "b052a729c843b1c8e0eaa4a5a83f1a8680bf3003",
+        "anchor": "OR-VY-N-B — The bell below"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-e-v1",
+      "title": "Regional conflict — Eastern interior and river settlements",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-e.md",
+        "blob": "90501151f873faf9ac671943a5745f36b5a79295",
+        "anchor": "OR-VY-E — Regional conflict — Eastern interior and river settlements"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-e-b-v1",
+      "title": "The last performance",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-e.md",
+        "blob": "90501151f873faf9ac671943a5745f36b5a79295",
+        "anchor": "OR-VY-E-B — The last performance"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-s-v1",
+      "title": "Regional conflict — Southern foothill approaches toward occupied Dunwall",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-s.md",
+        "blob": "de1820a68c382082f271d32ef72c445da0982f68",
+        "anchor": "OR-VY-S — Regional conflict — Southern foothill approaches toward occupied Dunwall"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-s-a-v1",
+      "title": "The burning kiln",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-s.md",
+        "blob": "de1820a68c382082f271d32ef72c445da0982f68",
+        "anchor": "OR-VY-S-A — The burning kiln"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-s-b-v1",
+      "title": "The hunter's debt",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-s.md",
+        "blob": "de1820a68c382082f271d32ef72c445da0982f68",
+        "anchor": "OR-VY-S-B — The hunter's debt"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-cv-v1",
+      "title": "Regional conflict — Caer Veylan city",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-cv.md",
+        "blob": "d93582c5115740889740c7c7432e3e1b4dc047c0",
+        "anchor": "OR-VY-CV — Regional conflict — Caer Veylan city"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-cv-a-v1",
+      "title": "The burning apprentices",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-cv.md",
+        "blob": "d93582c5115740889740c7c7432e3e1b4dc047c0",
+        "anchor": "OR-VY-CV-A — The burning apprentices"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-cv-b-v1",
+      "title": "Under the exercise ground",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-cv.md",
+        "blob": "d93582c5115740889740c7c7432e3e1b4dc047c0",
+        "anchor": "OR-VY-CV-B — Under the exercise ground"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-vh-v1",
+      "title": "Regional conflict — Veyrhold capital",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-vh.md",
+        "blob": "4031fd8ef572e30e8f069e46caae19f72cf54648",
+        "anchor": "OR-VY-VH — Regional conflict — Veyrhold capital"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-vh-a-v1",
+      "title": "The memorial vault",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-vh.md",
+        "blob": "4031fd8ef572e30e8f069e46caae19f72cf54648",
+        "anchor": "OR-VY-VH-A — The memorial vault"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-vh-b-v1",
+      "title": "The captive audience",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-vy-vh.md",
+        "blob": "4031fd8ef572e30e8f069e46caae19f72cf54648",
+        "anchor": "OR-VY-VH-B — The captive audience"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-os-w-b-v1",
+      "title": "The medicine crossing",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-os-w.md",
+        "blob": "346ffd163b2719e4d0fcf9527e35b95be092ee9e",
+        "anchor": "OR-OS-W-B — The medicine crossing"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-os-e-a-v1",
+      "title": "The false fire on the ridge",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-os-e.md",
+        "blob": "5a7c28d45510224ed32440a4515d125ea7e640ac",
+        "anchor": "OR-OS-E-A — The false fire on the ridge"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-os-or-a-v1",
+      "title": "A name on the floodmark",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-os-or.md",
+        "blob": "6f70d8e86106ac75886f5735ab404c21eee0025a",
+        "anchor": "OR-OS-OR-A — A name on the floodmark"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-os-or-b-v1",
+      "title": "The astronomer's fall",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-os-or.md",
+        "blob": "6f70d8e86106ac75886f5735ab404c21eee0025a",
+        "anchor": "OR-OS-OR-B — The astronomer's fall"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-cr-w-v1",
+      "title": "Regional conflict — Western settled country and Caereth trade hinterland",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-cr-w.md",
+        "blob": "be06a84d33e3e5ffd0849ba6ee8a09bc4bc03372",
+        "anchor": "OR-CR-W — Regional conflict — Western settled country and Caereth trade hinterland"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-cr-w-a-v1",
+      "title": "The wool road",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-cr-w.md",
+        "blob": "be06a84d33e3e5ffd0849ba6ee8a09bc4bc03372",
+        "anchor": "OR-CR-W-A — The wool road"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-cr-e-v1",
+      "title": "Regional conflict — Eastern frontier and shared Orseld country",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-cr-e.md",
+        "blob": "49679d59f0d5bc48198fc73e825f7eba8714603d",
+        "anchor": "OR-CR-E — Regional conflict — Eastern frontier and shared Orseld country"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-cr-e-b-v1",
+      "title": "The oath and the carcass",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-cr-e.md",
+        "blob": "49679d59f0d5bc48198fc73e825f7eba8714603d",
+        "anchor": "OR-CR-E-B — The oath and the carcass"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-cr-ca-v1",
+      "title": "Regional conflict — Caereth capital",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-cr-ca.md",
+        "blob": "dc7ec6b7da90c1209ba8c7a4f9638e111116527c",
+        "anchor": "OR-CR-CA — Regional conflict — Caereth capital"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-cr-ca-a-v1",
+      "title": "The heirloom on the heights",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-cr-ca.md",
+        "blob": "dc7ec6b7da90c1209ba8c7a4f9638e111116527c",
+        "anchor": "OR-CR-CA-A — The heirloom on the heights"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-cr-ca-b-v1",
+      "title": "Smoke in the menagerie",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-cr-ca.md",
+        "blob": "dc7ec6b7da90c1209ba8c7a4f9638e111116527c",
+        "anchor": "OR-CR-CA-B — Smoke in the menagerie"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-il-o-v1",
+      "title": "Regional conflict — Outer basins facing Ossent",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-il-o.md",
+        "blob": "bd27afd553205b4bf0c02458d2215293cb176cf3",
+        "anchor": "OR-IL-O — Regional conflict — Outer basins facing Ossent"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-il-o-a-v1",
+      "title": "The orchard that hunts",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-il-o.md",
+        "blob": "bd27afd553205b4bf0c02458d2215293cb176cf3",
+        "anchor": "OR-IL-O-A — The orchard that hunts"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-il-o-b-v1",
+      "title": "Three generations waiting",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-il-o.md",
+        "blob": "bd27afd553205b4bf0c02458d2215293cb176cf3",
+        "anchor": "OR-IL-O-B — Three generations waiting"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-il-i-v1",
+      "title": "Regional conflict — Interior Silareth basins and wooded ridges",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-il-i.md",
+        "blob": "c5b276f0a1d4263ab9c660bddf25eb2c94f32edb",
+        "anchor": "OR-IL-I — Regional conflict — Interior Silareth basins and wooded ridges"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-il-i-a-v1",
+      "title": "The answer in stone",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-il-i.md",
+        "blob": "c5b276f0a1d4263ab9c660bddf25eb2c94f32edb",
+        "anchor": "OR-IL-I-A — The answer in stone"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-il-ia-v1",
+      "title": "Regional conflict — Ilarath capital",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-il-ia.md",
+        "blob": "5e0ce86eb10347185f9813c9866454a66808ca70",
+        "anchor": "OR-IL-IA — Regional conflict — Ilarath capital"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-il-ia-a-v1",
+      "title": "The unfinished answer",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-il-ia.md",
+        "blob": "5e0ce86eb10347185f9813c9866454a66808ca70",
+        "anchor": "OR-IL-IA-A — The unfinished answer"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-il-ia-b-v1",
+      "title": "The creature in the conservatory",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-il-ia.md",
+        "blob": "5e0ce86eb10347185f9813c9866454a66808ca70",
+        "anchor": "OR-IL-IA-B — The creature in the conservatory"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dr-u-v1",
+      "title": "Regional conflict — Upper Cairnfold valleys and lakes",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dr-u.md",
+        "blob": "353645ca07d80170f44dd6e658564b7d0f15b94c",
+        "anchor": "OR-DR-U — Regional conflict — Upper Cairnfold valleys and lakes"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dr-u-b-v1",
+      "title": "The abandoned forge",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dr-u.md",
+        "blob": "353645ca07d80170f44dd6e658564b7d0f15b94c",
+        "anchor": "OR-DR-U-B — The abandoned forge"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dr-l-v1",
+      "title": "Regional conflict — Lower passes and Grey Steps",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dr-l.md",
+        "blob": "01e6d2883f11a72836b17d3f0b0807b44e03fa58",
+        "anchor": "OR-DR-L — Regional conflict — Lower passes and Grey Steps"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dr-l-b-v1",
+      "title": "A guest under the hearth",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dr-l.md",
+        "blob": "01e6d2883f11a72836b17d3f0b0807b44e03fa58",
+        "anchor": "OR-DR-L-B — A guest under the hearth"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dr-du-v1",
+      "title": "Regional conflict — Dunrath assembly town",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dr-du.md",
+        "blob": "79ba749adae2873a75d6f24d1ddf47f4f71b023f",
+        "anchor": "OR-DR-DU — Regional conflict — Dunrath assembly town"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dr-du-a-v1",
+      "title": "The oath-bearer's trail",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dr-du.md",
+        "blob": "79ba749adae2873a75d6f24d1ddf47f4f71b023f",
+        "anchor": "OR-DR-DU-A — The oath-bearer's trail"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dr-du-b-v1",
+      "title": "The hall beneath the hall",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dr-du.md",
+        "blob": "79ba749adae2873a75d6f24d1ddf47f4f71b023f",
+        "anchor": "OR-DR-DU-B — The hall beneath the hall"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-ah-h-v1",
+      "title": "Regional conflict — Highland-facing roads and incorporated communities",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-ah-h.md",
+        "blob": "b0fd04ad7dee6e1ff5957e5007529f69b4958aa3",
+        "anchor": "OR-AH-H — Regional conflict — Highland-facing roads and incorporated communities"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-ah-h-a-v1",
+      "title": "The last laden wagon",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-ah-h.md",
+        "blob": "b0fd04ad7dee6e1ff5957e5007529f69b4958aa3",
+        "anchor": "OR-AH-H-A — The last laden wagon"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-ah-h-b-v1",
+      "title": "The quarry choir",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-ah-h.md",
+        "blob": "b0fd04ad7dee6e1ff5957e5007529f69b4958aa3",
+        "anchor": "OR-AH-H-B — The quarry choir"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-ah-l-v1",
+      "title": "Regional conflict — Dornal lowland communities",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-ah-l.md",
+        "blob": "da9c110f25926e203a536ba73a837bee210e9f53",
+        "anchor": "OR-AH-L — Regional conflict — Dornal lowland communities"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-ah-l-b-v1",
+      "title": "The feeding bank",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-ah-l.md",
+        "blob": "da9c110f25926e203a536ba73a837bee210e9f53",
+        "anchor": "OR-AH-L-B — The feeding bank"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-ah-c-v1",
+      "title": "Regional conflict — Allhaven charter city",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-ah-c.md",
+        "blob": "a0e7f8baa924b1dac6d08de1bed5c742a757fc63",
+        "anchor": "OR-AH-C — Regional conflict — Allhaven charter city"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-ah-c-a-v1",
+      "title": "The unopened bathhouse",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-ah-c.md",
+        "blob": "a0e7f8baa924b1dac6d08de1bed5c742a757fc63",
+        "anchor": "OR-AH-C-A — The unopened bathhouse"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-ah-c-b-v1",
+      "title": "The stranger's child",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-ah-c.md",
+        "blob": "a0e7f8baa924b1dac6d08de1bed5c742a757fc63",
+        "anchor": "OR-AH-C-B — The stranger's child"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dw-u-v1",
+      "title": "Regional conflict — Upstream river approaches",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dw-u.md",
+        "blob": "97c5bcf19396e7f5a47f3b9a90562d6cdac3df5c",
+        "anchor": "OR-DW-U — Regional conflict — Upstream river approaches"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dw-u-a-v1",
+      "title": "The wreck before winter",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dw-u.md",
+        "blob": "97c5bcf19396e7f5a47f3b9a90562d6cdac3df5c",
+        "anchor": "OR-DW-U-A — The wreck before winter"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dw-u-b-v1",
+      "title": "The island orchard",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dw-u.md",
+        "blob": "97c5bcf19396e7f5a47f3b9a90562d6cdac3df5c",
+        "anchor": "OR-DW-U-B — The island orchard"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dw-l-v1",
+      "title": "Regional conflict — Downstream country toward the southern coast",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dw-l.md",
+        "blob": "100c7cbf6da564a0caeaf6a1f6d9857a37978e56",
+        "anchor": "OR-DW-L — Regional conflict — Downstream country toward the southern coast"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dw-l-a-v1",
+      "title": "The vanished lights",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dw-l.md",
+        "blob": "100c7cbf6da564a0caeaf6a1f6d9857a37978e56",
+        "anchor": "OR-DW-L-A — The vanished lights"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dw-l-b-v1",
+      "title": "The salt-cut hollow",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dw-l.md",
+        "blob": "100c7cbf6da564a0caeaf6a1f6d9857a37978e56",
+        "anchor": "OR-DW-L-B — The salt-cut hollow"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dw-c-v1",
+      "title": "Regional conflict — Dunwall occupied crossing and city",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dw-c.md",
+        "blob": "ade39b9d6e6732e5c9caeec15b2fa05ebf7be7c9",
+        "anchor": "OR-DW-C — Regional conflict — Dunwall occupied crossing and city"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dw-c-a-v1",
+      "title": "The prison below the waterline",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dw-c.md",
+        "blob": "ade39b9d6e6732e5c9caeec15b2fa05ebf7be7c9",
+        "anchor": "OR-DW-C-A — The prison below the waterline"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-dw-c-b-v1",
+      "title": "The clockmaker's siege",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-dw-c.md",
+        "blob": "ade39b9d6e6732e5c9caeec15b2fa05ebf7be7c9",
+        "anchor": "OR-DW-C-B — The clockmaker's siege"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-st-i-v1",
+      "title": "Regional conflict — Supporting island settlements and farms",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-st-i.md",
+        "blob": "922181d663acec7ffcd790f86f058450fa9a7fd4",
+        "anchor": "OR-ST-I — Regional conflict — Supporting island settlements and farms"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-st-i-a-v1",
+      "title": "The cliff nests",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-st-i.md",
+        "blob": "922181d663acec7ffcd790f86f058450fa9a7fd4",
+        "anchor": "OR-ST-I-A — The cliff nests"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-st-i-b-v1",
+      "title": "The buried cistern",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-st-i.md",
+        "blob": "922181d663acec7ffcd790f86f058450fa9a7fd4",
+        "anchor": "OR-ST-I-B — The buried cistern"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-st-s-v1",
+      "title": "Regional conflict — Offshore approaches and supporting harbors",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-st-s.md",
+        "blob": "da13bd1e76b11949b14e2234bbdca9929b92672f",
+        "anchor": "OR-ST-S — Regional conflict — Offshore approaches and supporting harbors"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-st-c-v1",
+      "title": "Regional conflict — Stormhold principal city",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-st-c.md",
+        "blob": "0ad8744c0ea9cb8219d56cc49b55fda7ca547dff",
+        "anchor": "OR-ST-C — Regional conflict — Stormhold principal city"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-st-c-a-v1",
+      "title": "The empty armor hall",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-st-c.md",
+        "blob": "0ad8744c0ea9cb8219d56cc49b55fda7ca547dff",
+        "anchor": "OR-ST-C-A — The empty armor hall"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-st-c-b-v1",
+      "title": "A feast for the missing",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-st-c.md",
+        "blob": "0ad8744c0ea9cb8219d56cc49b55fda7ca547dff",
+        "anchor": "OR-ST-C-B — A feast for the missing"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-ew-c-a-v1",
+      "title": "Veer's Hollow reserve",
+      "entry": "A compatible local opportunity from the named regional unit; verify the specific scenario's entry conditions.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/or-ew-c.md",
+        "blob": "31a6720ef61944ba29f22ba28988baa4a1267ff2",
+        "anchor": "OR-EW-C-A — Veer's Hollow reserve"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-wychstone-v1",
+      "title": "Wychstone Hold",
+      "entry": "A claimant inquiry, resident directions, or physical survey of the bypassed watchkeep.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/wychstone.md",
+        "blob": "299c22c32213de209304a5cc543f49b26e1b234f",
+        "anchor": "Wychstone Hold — independent regional adventure"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "companion-mara-convergence-v1",
+      "title": "Where the mountains met — Mara's Convergence investigation",
+      "entry": "An independently motivated person may seek a conversation or act on an actual opportunity; no recruitment or relationship assumed.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/companion-v1/mara-convergence.md",
+        "blob": "7599e5af89dcd4e51ae17711c5934da66218ed8a",
+        "anchor": "Where the mountains met — Mara's Convergence investigation"
+      },
+      "status": "template_only",
+      "scope": "companion",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "companion-fenar-refuge-v1",
+      "title": "The people who answer — Fenar and the open refuge",
+      "entry": "An independently motivated person may seek a conversation or act on an actual opportunity; no recruitment or relationship assumed.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/companion-v1/fenar-refuge.md",
+        "blob": "4b69c16ed3b191153db588327734e5e6fc10e4e6",
+        "anchor": "The people who answer — Fenar and the open refuge"
+      },
+      "status": "template_only",
+      "scope": "companion",
+      "review": "curated_draft_review_required"
+    },
+    {
+      "id": "companion-cirren-witnesses-v1",
+      "title": "The witnesses who withdrew — Cirren and the Concord of Factors",
+      "entry": "An independently motivated person may seek a conversation or act on an actual opportunity; no recruitment or relationship assumed.",
+      "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
+      "source": {
+        "path": "content/adventure-templates/companion-v1/cirren-witnesses.md",
+        "blob": "ab9c5d7ddf2204e99bbadd37b2a42d0ebf10bfd4",
+        "anchor": "The witnesses who withdrew — Cirren and the Concord of Factors"
+      },
+      "status": "template_only",
+      "scope": "companion",
+      "review": "curated_draft_review_required"
     }
   ],
-  "limits": "Reusable design patterns only. No automatically introduced/accepted quests, rewards, named targets, dates, location or opposition. Existing Valenthia arcs and outcomes stay in their owners."
+  "limits": "Design templates only; selected IDs authorize consideration, never introduction, acceptance, actor recruitment, resources, dates, knowledge, events or outcomes. Recheck scope, source pins, era and readiness. Held/reserve/conditional-option regional routes and draft continental PR #80 are excluded from this main index. Valenthia's actual history remains in its existing owners.",
+  "edition": "shared-city-regional-companion-v1"
 }

@@ -4,6 +4,10 @@
 
 This is the single browsing entry point for private adventure preparation. The current active campaign, owning prep, NPC records, political canon, quest progress, delivery/watchdog tables and live engine are unchanged. Do not use this index to infer where the party is or load every file in a live scene.
 
+## Reusable starting adventures
+
+[Shared adventure library](../../../content/adventure-templates/README.md) is the separate initial-creation edition for city, regional and companion stories, with versioned template selections and explicit held routes. Current-instance owners below remain authoritative for actual play. No selection transfers previous player history or starts an adventure.
+
 ## New continental and global preparation (draft)
 
 [Continental development library](continental-development.md) routes the twelve shared initial-creation definitions, maps, historical mixed revisions, city interfaces and Valenthia compatibility overlay from exact draft PR #80. This is the preferred **editorial** browse route for the new package, not a main publication or live activation. The 100-point sixth-pass scores apply to older mixed preparation; the clean shared definitions need their own review. Existing city and regional prep remains in its current owners.

@@ -1,5 +1,7 @@
 # Integrated campaign architecture — OOC-D462-INTEGRATED-CAMPAIGN-SYSTEMS-20261208-001
 
+**Shared adventure creation:** [Main shared initial-creation library](../../content/adventure-templates/README.md) contains city-v1, regional-v1 and companion-v1 drafts. The selection index pins definitions, not actual offers or accepted events. Instance records alone own actual changes. Existing owners, runtime and current campaign remain unchanged.
+
 **Shared adventure creation versus instance continuity:** [Staged continental development library](../../prep/dm-only/adventures/continental-development.md) routes the draft twelve-track shared initial-creation edition, historical mixed designs and Valenthia-only compatibility overlay. Keep reusable versioned definitions apart from actual mutable campaign conditions; no live engine, ruleset, initializer or owner activation by editorial navigation.
 
 **Adventure navigation:** [Scope and geography library](../../prep/dm-only/adventures/README.md) separates global, continental, regional, city, independent and personal preparation without changing owner paths or the delivery schema. It is navigation only, not an additional engine or live-state input.
