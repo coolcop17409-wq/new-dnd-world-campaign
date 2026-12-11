@@ -11,7 +11,8 @@ export type HomebrewSelection = Record<HomebrewKey, boolean> & {
   preset: "standard-2014" | "campaign-homebrew" | "custom";
 };
 export function selectionFrom(value: Record<string, unknown> = {}): HomebrewSelection {
-  const groupedRest = typeof value.restRecovery === "boolean" ? value.restRecovery : value.weightedRests === true || value.dawnToLongRest === true || value.speciesLongToShortRest === true || value.preset === "campaign-homebrew";
+  const groupedRest = typeof value.restRecovery === "boolean" ? value.restRecovery : ["weightedRests", "dawnToLongRest", "speciesLongToShortRest"]
+    .some((key) => typeof value[key] === "boolean" ? value[key] : value.preset === "campaign-homebrew");
   value = { ...value, restRecovery: groupedRest };
   const selected = Object.fromEntries(homebrewKeys.map((key) => [key,
     typeof value[key] === "boolean" ? value[key] : value.preset === "campaign-homebrew",
