@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "payload": {
-    "source_commit": "a45ce4d8bd8f5e0db058f9bf5c6e958ab709feeb",
+    "source_commit": "f566273372577a6c5bfcedbfd094422017dde462",
     "pins": {
       "automation/quest_delivery.py": "a89248036def2b87842f266d0ac7ef3a03a7c215",
       "automation/recovery_format.py": "5797e4d5c8c7d8eb6768794518ecbf5adcaa40f9",
@@ -1004,5 +1004,5 @@
       "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
     ]
   },
-  "digest": "1f3fb63921a9f6bd12fdef2564edde6ca7a69467d7eb27eb9db423ca99a706a5"
+  "digest": "8812af9be5e46312bb07459ef957bec5573e1461d1c2dbb79a78287295c24a8e"
 }
