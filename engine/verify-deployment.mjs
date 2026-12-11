@@ -33,14 +33,31 @@ for(const t of head.turns){
 }
 if(head.revision===0){
  req(owner[1]===head.checkpoint&&owner[2]===head.last_event_id&&route.pending_count===0,"Migration changed accepted pause");
- req(R.checkPins(head.baseline_sources,baselineTree).ok&&R.checkPins(head.scheme_pins,tree).ok,"Migration baseline pins or current scheme sources changed");
+ req(R.checkPins(head.baseline_sources,baselineTree).ok&&R.checkPins(head.scheme_pins,baselineTree).ok,"Migration historical baseline pins changed");
+ // The city-design expansion adds prospective schemes, not accepted outcomes.
+ // Validate the exact reviewed source revision, retain every original row
+ // unchanged, and exercise the same current-owner refresh as the live runtime.
+ const reviewedSchemeCommit = "9d998409861f32e51c95d42202b2980c16f8ba75";
+ const reviewedSchemeTree = treeAt(reviewedSchemeCommit);
+ const scheme_tables = Object.fromEntries(P.profile.scheme_paths.map(p=>[p,{sha:tree[p],content:read(p)}]));
+ for(const p of P.profile.scheme_paths) {
+   req(tree[p]===head.scheme_pins[p] || tree[p]===reviewedSchemeTree[p],"Unreviewed prospective scheme source change: "+p);
+   req(hashBlob(scheme_tables[p].content)===tree[p],"Scheme owner content mismatch: "+p);
+ }
+ const currentSchemes=P.schemeSnapshot(head,tree,{scheme_tables});
+ for(const [id,row] of Object.entries(head.state.schemes)) req(R.equal(currentSchemes.schemes[id],row),"Baseline accepted scheme row changed: "+id);
+ for(const [id,row] of Object.entries(currentSchemes.schemes)) if(!Object.hasOwn(head.state.schemes,id)){
+   req(Object.hasOwn(tree,row.source),"Prospective scheme source missing: "+id);
+   req(row.last_review==="opening"||/^CITY-CHAT-REVIEW-20261210-001-(KITHRING|EMBERCROWN)-80$/.test(row.last_review),"Prospective scheme has unreviewed history: "+id);
+ }
+ req(R.equal(currentSchemes.pins,Object.fromEntries(P.profile.scheme_paths.map(p=>[p,tree[p]]))),"Current scheme refresh pin mismatch");
  const authorizedRuleUpdates={"campaign/continuity/rules-dm-procedures.md":"OOC-WORLD-NEWS-20261208-001","campaign/continuity/rules-quest-design.md":"OOC-WORLD-NEWS-20261208-001","campaign/continuity/rules.md":"OOC-DM-INDEPENDENCE-20261208-001","campaign/continuity/rules-combat-recovery.md":"OOC-RULESET-ISOLATION-20261208-001"};
  // The regional preparation review refreshed two derived caches at the same accepted pause.
  // Pin just those reviewed bytes. Gameplay owners and later unreviewed cache edits remain guarded.
  const cacheReviewCommit = "3b5c5c568bef3a3fd3cec5d95e898dfd725427b8";
  const reviewedCaches = new Set(["runtime/SCENE_CACHE.md", "runtime/REGION_PREP.md"]);
  for (const [path, baselineBlob] of Object.entries(head.baseline_sources)) {
-   if (path === "runtime/PLAY_NOW.md" || tree[path] === baselineBlob) continue;
+   if (path === "runtime/PLAY_NOW.md" || P.profile.scheme_paths.includes(path) || tree[path] === baselineBlob) continue;
    if (reviewedCaches.has(path)) {
      const reviewedBlob = git("rev-parse", cacheReviewCommit + ":" + path).trim();
      req(tree[path] === reviewedBlob, "Unreviewed derived cache change: " + path);
