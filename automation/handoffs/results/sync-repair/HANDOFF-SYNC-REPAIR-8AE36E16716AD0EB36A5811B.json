@@ -1,0 +1,42 @@
+{
+  "request_id": "HANDOFF-SYNC-REPAIR-8AE36E16716AD0EB36A5811B",
+  "lane": "sync-repair",
+  "status": "superseded",
+  "summary": "Current main independently verifies the market owner's complete historical-journal restoration. Failure no longer exists; no repair patch or merge is needed.",
+  "claim_owner": "ADMIN-MAINT-D430-20261204-01-PR50",
+  "claim_expires_at": "2026-12-04T15:08:00Z",
+  "tested_commit": "82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37",
+  "owner_refs": [
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37/trackers/csv/magic-shops/events.csv",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37/trackers/csv/magic-shops/stock.csv"
+  ],
+  "verification_ref": "automation/handoffs/sync-repair/verifications/HANDOFF-SYNC-REPAIR-8AE36E16716AD0EB36A5811B.json",
+  "claim_commit": "f3d7bd294592ef0d773a6eb0b3856c12476c784a",
+  "blocker": null,
+  "next_trigger": "None for this signature. Retain historical failure and unmerged transport; a genuinely new recurrence requires source review.",
+  "main_writes": false,
+  "merged": false,
+  "advances_gameplay": false,
+  "source_commit": "82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37",
+  "verified_commit": "38c21e4812ac564671c1a7b04444cd5729f6463b",
+  "previous_attempt": {
+    "request_id": "HANDOFF-SYNC-REPAIR-8AE36E16716AD0EB36A5811B",
+    "lane": "sync-repair",
+    "status": "blocked",
+    "summary": "Reproduced market CSV truncation on current main; no correction published while overlapping writer active and relevant evidence changed. Exact test failures and historical recovery candidates recorded.",
+    "claim_owner": "opened-pr50-daf570b8",
+    "claim_expires_at": "2026-12-04T14:07:32Z",
+    "tested_commit": "75bced192d5201f44fb91a6472f74add99ecc2e3",
+    "owner_refs": [
+      "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/75bced192d5201f44fb91a6472f74add99ecc2e3/trackers/csv/magic-shops/events.csv",
+      "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/75bced192d5201f44fb91a6472f74add99ecc2e3/campaign/continuity/readme.md"
+    ],
+    "verification_ref": "automation/handoffs/sync-repair/verifications/HANDOFF-SYNC-REPAIR-8AE36E16716AD0EB36A5811B.json",
+    "claim_commit": "ba19523dc5d71af1854a97e403b92060ae9d7469",
+    "blocker": "Active overlapping market writer lease MARKET-D430-20261204-140450 until 2026-12-04T14:14:50Z; owner content changed after failure. Current malformed row embeds literal 83052 bytes omitted marker, versus 66894 at failure. A simple padding or quoting fix would hide lost evidence; require exact historical segment reconstruction preserving all newer events after writer completion.",
+    "next_trigger": "Existing maintenance/repair queue: after market writer release/expiry, reread latest main and owner, check whether current worker fixed truncation, otherwise reconstruct exact omitted history from immutable git blobs with stable-ID comparisons; preserve newer D406–430 rows and original RNG receipts; test branch proposal. No rerolls or automatic merge.",
+    "main_writes": false,
+    "merged": false,
+    "advances_gameplay": false
+  }
+}

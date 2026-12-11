@@ -1,0 +1,81 @@
+{
+  "request_id": "HANDOFF-SYNC-REPAIR-8AE36E16716AD0EB36A5811B",
+  "status": "verified",
+  "tested_commit": "82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37",
+  "current_base_commit": "82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37",
+  "original_failure_commit": "6215c543ddb985d377427ba3f253b0808fbf00d9",
+  "commands": [
+    {
+      "command": "python3 automation/sync_validate.py --scope shops --phase owners",
+      "exit_code": 0,
+      "result": "PASS"
+    },
+    {
+      "command": "python3 -m unittest automation.test_sync_repair automation.handoffs.test_validate -q",
+      "exit_code": 0,
+      "result": "23 tests PASS"
+    },
+    {
+      "command": "Historical/current CSV stable-ID and full-row comparison",
+      "exit_code": 0,
+      "result": "600 unique current 12-field event rows; all 520 historical IDs preserved; 517 unchanged full rows; three order/status rows carry accepted Day416 delivery; 80 added IDs. No omission marker."
+    }
+  ],
+  "changed_paths": [],
+  "owner_refs": [
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37/trackers/csv/magic-shops/events.csv",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/82cf0c0b9dd3de1b19c43bef1f6aa3749003ff37/trackers/csv/magic-shops/stock.csv"
+  ],
+  "source_evidence": {
+    "historical_commit": "66b43aedb288b2d964f94a57e80a255a7881b775",
+    "historical_events_blob": "8a6f6e3078d2e81a6f2cf1cecea961fa5f9c038e",
+    "owner_repair_commit": "38c21e4812ac564671c1a7b04444cd5729f6463b",
+    "current_sha256": "6c32fec7d7906f475e978e4a4a0f9b4293e4d8d8a2f3858dbdc9d2f4b25a526c",
+    "main_market_workflow": "47350867007"
+  },
+  "blocker": null,
+  "next_trigger": "None for this signature. Retain historical failure and unmerged transport; a genuinely new recurrence requires source review.",
+  "repair_verified": true,
+  "main_writes": false,
+  "merged": false,
+  "advances_gameplay": false,
+  "previous_attempt": {
+    "request_id": "HANDOFF-SYNC-REPAIR-8AE36E16716AD0EB36A5811B",
+    "status": "unverified",
+    "tested_commit": "75bced192d5201f44fb91a6472f74add99ecc2e3",
+    "current_base_commit": "75bced192d5201f44fb91a6472f74add99ecc2e3",
+    "original_failure_commit": "6215c543ddb985d377427ba3f253b0808fbf00d9",
+    "commands": [
+      {
+        "command": "python3 automation/sync_validate.py --scope shops --phase owners",
+        "exit_code": 1,
+        "result": "FAIL: row315 D335-ALLHAVEN-SPLICE-AND-SHUTTLE-REVIEW has9 columns; expected12"
+      },
+      {
+        "command": "python3 -m unittest automation.test_sync_repair automation.handoffs.test_validate -v",
+        "exit_code": 1,
+        "result": "23 tests executed;22 passed,1 failed: test_scopes_do_not_run_unrelated_work asserts current shops PASS, but malformed owner produces FAIL."
+      }
+    ],
+    "changed_paths": [],
+    "owner_refs": [
+      "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/75bced192d5201f44fb91a6472f74add99ecc2e3/trackers/csv/magic-shops/events.csv",
+      "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/75bced192d5201f44fb91a6472f74add99ecc2e3/campaign/continuity/readme.md"
+    ],
+    "source_evidence": {
+      "current_sha256": "3bf50730e31cf91ce4b98675793bf6e82f398f9c5f49de192200a86fc5ef6dac",
+      "failure_sha256": "ac890ae6bd4e0ac2ae95e650b76b5d03eb8a20120a1d950f08d5d5fbeee1b7b0",
+      "historical_recovery_candidate": "66b43aedb288b2d964f94a57e80a255a7881b775",
+      "candidate_observation": "521 parsed rows, all12 columns, no bytes omitted marker. Subsequent17135d7 and7af204d already contain an omission marker even though width checks pass. Candidate is recovery evidence, not permission to revert newer owner changes.",
+      "original_row_verified_at": "2b7f973d333c0e3dd5d89fdf54e716e4fb368d8c",
+      "original_row_observation": "Original complete12-field D335 row records original faces27/100 and3/3;65→62gp. No new dice executed."
+    },
+    "blocker": "Active overlapping market writer lease MARKET-D430-20261204-140450 until 2026-12-04T14:14:50Z; owner content changed after failure. Current malformed row embeds literal 83052 bytes omitted marker, versus 66894 at failure. A simple padding or quoting fix would hide lost evidence; require exact historical segment reconstruction preserving all newer events after writer completion.",
+    "next_trigger": "Existing maintenance/repair queue: after market writer release/expiry, reread latest main and owner, check whether current worker fixed truncation, otherwise reconstruct exact omitted history from immutable git blobs with stable-ID comparisons; preserve newer D406–430 rows and original RNG receipts; test branch proposal. No rerolls or automatic merge.",
+    "repair_verified": false,
+    "main_writes": false,
+    "merged": false,
+    "advances_gameplay": false
+  },
+  "verification_scope": "Already-fixed current main only; repair branch's old campaign snapshot is not a proposed owner replacement."
+}
