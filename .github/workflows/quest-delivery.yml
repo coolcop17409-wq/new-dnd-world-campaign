@@ -9,6 +9,10 @@ on:
       - "prep/dm-only/npcs/city-cast.csv"
       - "prep/dm-only/world-development/faction-plans.csv"
       - "content/city-maps/*.json"
+      - "content/adventure-templates/**"
+      - "content/adventure-patterns.md"
+      - "automation/shared_adventure_packages.py"
+      - "automation/test_shared_adventure_packages.py"
       - "automation/quest_delivery.py"
       - "automation/test_quest_delivery.py"
       - ".github/workflows/quest-delivery.yml"
@@ -28,6 +32,8 @@ jobs:
           fetch-depth: 0
       - name: Exercise synthetic delivery transitions
         run: python3 -m unittest automation.test_quest_delivery -v
+      - name: Validate shared adventure pins and draft dependencies
+        run: python3 -m unittest automation.test_shared_adventure_packages -v
       - name: Replay accepted evidence and check coverage
         run: python3 -m automation.quest_delivery --incremental --write --actions --report
       - name: Summarize the current region for the quest worker
