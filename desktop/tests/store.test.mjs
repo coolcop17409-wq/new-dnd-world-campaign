@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { randomInt, createHash } from 'node:crypto';
 import { spawnSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
 import { CampaignStore, json } from '../src/store.mjs';
 
@@ -138,15 +138,31 @@ test('state, transcript, accepted evidence and projection work commit atomically
 
 for (const crashAt of ['beforeCommit', 'afterCommit']) test(`process crash ${crashAt} recovers a whole prior or next state with stable receipts`, t => {
   const { store, dir, open } = setup(t); store.create(fixture('one')); store.close();
-  const script = `import {CampaignStore} from ${JSON.stringify('file://' + modulePath)};
+  const script = `import {CampaignStore} from ${JSON.stringify(pathToFileURL(modulePath).href)};
+    import {writeSync} from 'node:fs';
     const s = new CampaignStore(${JSON.stringify(dir)});
     s.beginRequest('one',{requestId:'crash-turn',expectedRevision:0,input:'Synthetic crash test'});
     s.receipt('one','crash-turn','dice:1',{sides:20},()=>({faces:[13],fixture:true}));
     const state=s.load('one');
-    s.failureHook=stage=>{if(stage===${JSON.stringify(crashAt)}) process.kill(process.pid,'SIGKILL')};
-    s.commit('one',{requestId:'crash-turn',expectedRevision:0,state:{...state,revision:1,pendingDecision:'next'},assistant:'Fixture crash response',evidence:{fixture:true}});`;
+    s.failureHook=stage=>{if(stage===${JSON.stringify(crashAt)}) {
+      writeSync(1,'CRASH_HOOK:'+stage+'\\n');
+      try { process.kill(process.pid,'SIGKILL'); }
+      catch { writeSync(1,'CRASH_KILL_FAILED\\n'); process.exit(98); }
+      writeSync(1,'CRASH_KILL_RETURNED\\n'); process.exit(99);
+    }};
+    s.commit('one',{requestId:'crash-turn',expectedRevision:0,state:{...state,revision:1,pendingDecision:'next'},assistant:'Fixture crash response',evidence:{fixture:true}});
+    writeSync(1,'CRASH_COMMIT_RETURNED\\n'); process.exit(97);`;
   const run = spawnSync(process.execPath, ['--input-type=module', '-e', script], { encoding: 'utf8' });
-  assert.equal(run.signal, 'SIGKILL', run.stderr);
+  assert.equal(run.error, undefined, run.error?.message);
+  // Reaching the selected transaction hook is essential: an import/startup error
+  // is not a crash-recovery test. writeSync cannot be lost in a JS stream buffer.
+  assert.equal(run.stdout, `CRASH_HOOK:${crashAt}\n`, run.stderr);
+  assert.ok(![0,97,98,99].includes(run.status), `Child did not terminate abruptly: ${run.status}\n${run.stderr}`);
+  if (process.platform === 'win32') {
+    // Windows implements SIGKILL with TerminateProcess and may report an exit
+    // status instead of a POSIX signal. Both must still show actual termination.
+    assert.ok(run.signal === 'SIGKILL' || (run.signal === null && Number.isInteger(run.status) && run.status !== 0), `Expected forced process termination: ${JSON.stringify({signal:run.signal,status:run.status})}\n${run.stderr}`);
+  } else assert.equal(run.signal, 'SIGKILL', run.stderr);
   const resumed = open();
   assert.equal(resumed.load('one').revision, crashAt === 'beforeCommit' ? 0 : 1);
   assert.equal(resumed.history('one').length, crashAt === 'beforeCommit' ? 0 : 2);

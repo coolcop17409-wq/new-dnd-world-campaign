@@ -6,6 +6,7 @@ const condition=value=>typeof value==='string'?value:value.kind;
 const able=actor=>actor&&actor.hp.current>0&&!actor.defeated&&!(actor.conditions||[]).some(c=>['incapacitated','paralyzed','petrified','stunned','unconscious'].includes(condition(c)));
 const known=(state,id)=>state.known.actors.some(a=>a.id===id)||(state.party||[]).some(a=>a.id===id);
 const actor=(state,id)=>(state.party||[]).find(a=>a.id===id)||state.world.actors.find(a=>a.id===id);
+const minute=clock=>clock.day*1440+clock.minute;
 
 export function attemptWaterCrossing(ctx,operationId,route,helpers){
  const {state,request}=ctx,command=request.command,definition=route.waterHatch;
@@ -27,6 +28,8 @@ export function attemptWaterCrossing(ctx,operationId,route,helpers){
  const challenge=definition.check,skill=state.character.skills.find(s=>s.id===challenge?.skill);
  need(skill&&Number.isSafeInteger(skill.modifier)&&Number.isSafeInteger(challenge.dc)&&challenge.dc>=0&&challenge.dc<=40,'The prepared crossing check is unavailable.');
  need(Number.isSafeInteger(definition.minutes)&&definition.minutes>0&&definition.minutes<=60,'The crossing duration is uninitialized.');
+ const prior=(state.world.crossings||[]).findLast(c=>c.routeId===route.id&&c.from===state.scene.id);
+ need(!prior||prior.completed||Number.isSafeInteger(definition.retryAfterMinutes)&&minute(state.clock)>=minute(prior.at)+definition.retryAfterMinutes,'The same tide and approach remain unsafe; wait the prepared interval before a new crossing attempt.');
  // Fix means, passenger consent, DC, and modifier before asking for or executing RNG.
  const roll=helpers.draw(operationId,`water-hatch-${route.id}`,{actorId:state.character.id,sides:20,count:1,modifier:skill.modifier,dc:challenge.dc});
  helpers.elapse(definition.minutes);

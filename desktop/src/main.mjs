@@ -7,6 +7,7 @@ import { CampaignStore } from './store.mjs';
 import { ChatGPTAuth } from './auth.mjs';
 import { ChatGPTProvider, USAGE_URL } from './provider.mjs';
 import { GameService } from './game.mjs';
+import { refreshPlayerView } from './local-maintenance.mjs';
 import * as contentModule from './content.mjs';
 import { checkIPC, safeApplicationFile, allowedExternal, requireText } from './ipc-security.mjs';
 
@@ -23,7 +24,8 @@ function persistConfig(next){
 }
 function createService(){service=new GameService({store,content,provider,model:config.model||null});}
 function publicContent(){return contentModule.publicCatalog(content);}
-async function bootstrap(){return {campaigns:store.list(),connection:auth.status(),models,model:config.model||null,content:publicContent(),saveFolder:store.directory,view:activeId?service.view(activeId):null};}
+function currentView(id){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id});return {...view,maintenance};}
+async function bootstrap(){return {campaigns:store.list(),connection:auth.status(),models,model:config.model||null,content:publicContent(),saveFolder:store.directory,view:activeId?currentView(activeId):null};}
 function selected(args){
  const id=requireText(args.campaignId,'campaign',100);
  if(id!==activeId)throw Object.assign(new Error('Open this campaign before changing it.'),{code:'CAMPAIGN_MISMATCH'});
@@ -41,18 +43,18 @@ async function dispatch(method,args){
   const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),starterId:requireText(args.starterId,'starter',100),delegateDice:args.delegateDice===true});
   activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});return view;
  }
- case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=service.view(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});return view;}
+ case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=currentView(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});return view;}
  case 'submit':{
   const id=selected(args);requireText(args.requestId,'request',160);if(!Number.isSafeInteger(args.expectedRevision)||args.expectedRevision<0)throw new Error('Invalid campaign revision');
-  const view=await service.submit({...args,campaignId:id},text=>event({type:'delta',text,campaignId:id}));event({type:'view',view,campaignId:id});return view;
+  await service.submit({...args,campaignId:id},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;
  }
- case 'retry':{const id=selected(args);const view=await service.retry({campaignId:id,requestId:requireText(args.requestId,'request',160)},text=>event({type:'delta',text,campaignId:id}));event({type:'view',view,campaignId:id});return view;}
- case 'provideRolls':{const id=selected(args);const view=await service.provideRolls({campaignId:id,requestId:requireText(args.requestId,'request',160),purpose:requireText(args.purpose,'roll purpose',160),faces:args.faces},text=>event({type:'delta',text,campaignId:id}));event({type:'view',view,campaignId:id});return view;}
+ case 'retry':{const id=selected(args);await service.retry({campaignId:id,requestId:requireText(args.requestId,'request',160)},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;}
+ case 'provideRolls':{const id=selected(args);await service.provideRolls({campaignId:id,requestId:requireText(args.requestId,'request',160),purpose:requireText(args.purpose,'roll purpose',160),faces:args.faces},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;}
  case 'searchTranscript':{const id=selected(args);return store.searchTranscript(id,requireText(args.query,'search text',500));}
  case 'saveNote':{
-  const id=requireText(args.campaignId,'campaign',100);const note=store.saveNote(id,{id:args.id||undefined,title:args.title||'',body:args.body||'',tags:args.tags||[],expectedRevision:args.expectedRevision??0});return {note,view:service.view(id)};
+  const id=requireText(args.campaignId,'campaign',100);const note=store.saveNote(id,{id:args.id||undefined,title:args.title||'',body:args.body||'',tags:args.tags||[],expectedRevision:args.expectedRevision??0});return {note,view:currentView(id)};
  }
- case 'savePreferences':{const id=requireText(args.campaignId,'campaign',100);store.savePreferences(id,args.value||{});return service.view(id);}
+ case 'savePreferences':{const id=requireText(args.campaignId,'campaign',100);store.savePreferences(id,args.value||{});return currentView(id);}
  case 'exportCampaign':{
   const id=selected(args);const result=await dialog.showSaveDialog(win,{title:'Export a complete campaign backup',defaultPath:`${store.load(id).name.replace(/[^a-z0-9-]/gi,'-')}-${Date.now()}.sdndsave`,filters:[{name:'Solo DnD World backup',extensions:['sdndsave']}]});
   if(result.canceled)return {canceled:true};store.exportCampaign(id,result.filePath);return {saved:true,path:result.filePath};

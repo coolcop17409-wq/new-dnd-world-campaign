@@ -119,6 +119,14 @@ export function validateContent(content) {
   const facts = unique(adventure.facts, 'Facts');
   for (const fact of adventure.facts) requireValue(actors.has(fact.sourceActorId) && locations.has(fact.locationId) && text(fact.publicText) && text(fact.disclosureRequires), 'Fact disclosure dependency missing');
   for (const route of adventure.routes) requireValue(locations.has(route.from) && locations.has(route.to) && Number.isInteger(route.minutes) && route.minutes > 0 && (!route.alternativeAccessFactId || facts.has(route.alternativeAccessFactId)), 'Route dependency missing');
+  for (const route of adventure.routes.filter(r => r.waterHatch)) {
+    const crossing = route.waterHatch, owner = adventure.actors.find(a => a.id === crossing.ownerActorId);
+    requireValue(owner && crossing.requiredConsent === 'crossing-ready' && crossing.capacity === 3, 'Crossing guide or consent is undefined');
+    requireValue(Array.isArray(crossing.requiredItemIds) && crossing.requiredItemIds.length === 2 && crossing.requiredItemIds.every(id => owner.stats?.inventory?.some(item => item.id === id && item.quantity === 1 && item.serviceable === true)), 'Crossing equipment is missing');
+    requireValue(crossing.check?.skill === 'athletics' && crossing.check.dc === 10 && crossing.minutes === 10 && crossing.retryAfterMinutes === 30, 'Crossing challenge is unreviewed');
+    const fact = adventure.facts.find(f => f.id === route.alternativeAccessFactId);
+    requireValue(fact?.sourceActorId === owner.id && fact.locationId === route.from && Array.isArray(fact.revealsLocationIds) && fact.revealsLocationIds.length === 1 && fact.revealsLocationIds[0] === route.to && owner.locationId === route.from, 'Crossing source is inaccessible or does not disclose its destination');
+  }
   for (const scheme of adventure.schemes) for (const id of scheme.requiresActorsPresent || []) requireValue(actors.has(id), 'Scheme worker is undefined');
   requireValue(atlas.knownAtStart.every(id => locationIds.has(id)), 'Unknown starting discovery');
   return content;

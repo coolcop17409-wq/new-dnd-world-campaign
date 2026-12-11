@@ -786,6 +786,7 @@ function App() {
                   : "Saved locally"}
             </div>
           </div>
+          {view.maintenance?.status==='pending'&&<div className="maintenance-status" role="status" title={view.maintenance.error?.message||'The accepted campaign is saved; local reference coverage will retry on refresh.'}><Icon name="refresh" size={13}/><span>Your campaign is saved. A local journal update is still pending.</span></div>}
           <main
             className="workspace"
             ref={main}
@@ -3191,6 +3192,7 @@ function IntentForm({
       command.options?.quantity ?? 0,
     ),
     [helperId, setHelperId] = useState(command.options?.helperIds?.[0] || ""),
+    [escortIds, setEscortIds] = useState<string[]>(command.options?.escortIds || []),
     [slot, setSlot] = useState(
       command.options?.slotLevel ||
         rows(view.character?.spells).find((s) => s.id === command.spellId)
@@ -3244,6 +3246,8 @@ function IntentForm({
         e.preventDefault();
         if (!review.valid) return;
         const next = { ...exactCommand };
+        if (kind === "travel")
+          next.options = { ...next.options, escortIds };
         if (kind === "mechanism" && command.options?.step === "lift")
           next.options = {
             ...next.options,
@@ -3369,6 +3373,24 @@ function IntentForm({
           <small>
             The person must actually be present, capable, and independently
             willing to help.
+          </small>
+        </label>
+      )}
+      {kind === "travel" && (
+        <label>
+          Requested companions
+          <select
+            multiple
+            value={escortIds}
+            onChange={(e) => setEscortIds(Array.from(e.target.selectedOptions, (option) => option.value).slice(0, 2))}
+          >
+            {transferTargets.filter((a) => a.id !== command.options?.guideId).map((a) => (
+              <option key={a.id} value={a.id}>{a.name}</option>
+            ))}
+          </select>
+          <small>
+            Choose people who are present and have agreed to accompany you.
+            {command.options?.approach === "water-hatch" && " The skiff has room for one additional passenger beside you and the guide."}
           </small>
         </label>
       )}

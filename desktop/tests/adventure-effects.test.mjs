@@ -53,7 +53,7 @@ test('knowing Iven and returning alone is not a rescue; actual escort arrival is
  assert.throws(()=>effect(ctx,'quest-progress',q.id,'rescued'),/actually present/);
  const iven=ctx.state.world.actors.find(a=>a.id==='iven-marr');iven.locationId=glazier;
  assert.throws(()=>effect(ctx,'quest-progress',q.id,'rescued'),/agreement/);
- effect(ctx,'relationship',iven.id,'escort-ready');effect(ctx,'quest-progress',q.id,'rescued');claim(ctx,'rescue-iven');
+ effect(ctx,'relationship',iven.id,'escort-ready');iven.hp.current=0;assert.throws(()=>effect(ctx,'quest-progress',q.id,'rescued'),/alive/);iven.hp.current=4;effect(ctx,'quest-progress',q.id,'rescued');claim(ctx,'rescue-iven');
  assert.equal(ctx.state.character.currency.gp,30);assert.equal(ctx.state.world.actors.find(a=>a.id==='nessa-reed').currency.gp,20);
 });
 test('insufficient actual payer money rejects reward without changing either purse',()=>{

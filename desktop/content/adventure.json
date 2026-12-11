@@ -1106,7 +1106,7 @@
         },
         "onSuccess": "The line is secured and this actual guided crossing reaches the other landing. The skiff, guide and agreed passengers travel together.",
         "onFailure": "Ten minutes pass. The skiff remains at the departure landing; no passenger falls, no damage is invented and the line is retained. The crossing remains incomplete.",
-        "failureRetry": "Do not reroll the interrupted request. A new attempt needs a fresh player decision and a changed approach or at least thirty minutes for the local current to ease.",
+        "failureRetry": "Do not reroll an interrupted request. The automated crossing permits a fresh player-authorized attempt only after at least thirty actual fictional minutes for the current to ease. A different proposed approach requires separate supported adjudication; merely renaming it does not bypass this wait.",
         "retryAfterMinutes": 30,
         "conditions": [
           "No active combat at departure.",
@@ -1209,7 +1209,9 @@
       "disclosureRequires": "An actual accessible conversation with Tammel at North Quay. Disclosing his directions may also disclose the gallery location, but grants no boat use, consent, crossing or arrival.",
       "requiresSafeCrossing": true,
       "destinationId": "desktop.glasshouse.silt-gallery",
-      "revealsLocationId": "desktop.glasshouse.silt-gallery"
+      "revealsLocationIds": [
+        "desktop.glasshouse.silt-gallery"
+      ]
     }
   ]
 }

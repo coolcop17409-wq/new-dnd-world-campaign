@@ -105,3 +105,14 @@ test('content load rejects symbolic package directory and symbolic ancestor', ()
     assert.throws(()=>loadContentFromDirectory(join(root,'parent-alias','nested')),/symbolic link/);
   } finally {rmSync(root,{recursive:true,force:true});}
 });
+
+test('alternate water route has an accessible source, actual guide equipment, consent and bounded failure', () => {
+  const c=loadBundledContent(),route=c.adventure.routes.find(r=>r.id==='quay-water-hatch');
+  const guide=c.adventure.actors.find(a=>a.id===route.waterHatch.ownerActorId);
+  assert.equal(guide.locationId,c.startingScene.id);
+  assert.equal(c.adventure.facts.find(f=>f.id===route.alternativeAccessFactId).revealsLocationIds[0],route.to);
+  assert.equal(route.unobstructed,false);assert.equal(route.waterHatch.prerecordedOutcome,false);
+  assert.equal(route.waterHatch.requiredConsent,'crossing-ready');
+  const broken=clone(c);broken.adventure.actors.find(a=>a.id===guide.id).stats.inventory=[];
+  assert.throws(()=>validateContent(broken),/Crossing equipment/);
+});

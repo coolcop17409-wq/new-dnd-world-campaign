@@ -81,7 +81,7 @@ function progress({state,content},args) {
   if(milestone.allowedLocationIds?.length) need(milestone.allowedLocationIds.includes(placeId(state)), 'The milestone cannot be established at this location.');
   for(const id of milestone.actorPresentIds || []) need(known(state,id)&&here(state,actor(state,id)), 'The required person is not actually present; a known identity is not a rescue.');
   if(milestone.requiresActorAtPlayerLocation) need(here(state,actor(state,milestone.requiresActorAtPlayerLocation)), 'The rescued person has not actually arrived.');
-  if(milestone.requiresEscortAgreement) { const relationship=state.world.relationships?.[milestone.requiresActorAtPlayerLocation]; need(relationship?.escortReady || relationship?.history?.some(h=>h.status==='escort-ready'), 'An actual agreement to accompany the player is required.'); }
+  if(milestone.requiresEscortAgreement) { const rescued=actor(state,milestone.requiresActorAtPlayerLocation);need(rescued?.hp?.current>0&&!rescued.defeated,'A safe-return milestone requires the rescued person to be alive and present.');const relationship=state.world.relationships?.[milestone.requiresActorAtPlayerLocation]; need(relationship?.escortReady || relationship?.history?.some(h=>h.status==='escort-ready'), 'An actual agreement to accompany the player is required.'); }
   q.milestones ||= [];
   q.milestones.push({id:milestone.id,description:milestone.description,at:clone(state.clock)});
   recordQuest(state,args,{kind:'milestone',questId:q.id,milestoneId:milestone.id});

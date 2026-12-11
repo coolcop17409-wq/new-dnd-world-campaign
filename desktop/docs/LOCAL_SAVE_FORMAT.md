@@ -35,6 +35,8 @@ An interruption after an operation's result is committed resumes with that resul
 
 The ordinary reading view may load only recent conversation entries. `searchTranscript` queries the entire local transcript with a bound campaign ID and literal search phrase against decoded JSON message text. It returns up to the most recent 200 matching entries by default, in conversation order, without changing a record. Wildcards and SQL punctuation in the phrase remain literal text; queries and result limits are bounded.
 
+`refreshPlayerView` reconstructs the accepted player view and source-linked journal before recording coverage for queued revisions. A current complete reconstruction can cover older queued revisions; previously completed receipts are retained. This maintenance changes no actor, resource, event or fictional time. If recording coverage fails, the accepted campaign and rebuilt view remain usable and the queue is reported pending for a later refresh. Import and restart can resume this local work without a server or the creator's maintenance chats.
+
 Crash tests kill a real child process immediately before the final SQLite commit and immediately after commit but before acknowledgment. Recovery observes either the whole previous state or exactly one whole next state, while earlier operation receipts survive. These are synthetic tests, not campaign play or real ChatGPT account tests.
 
 ## Portable export and import
