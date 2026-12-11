@@ -22,12 +22,12 @@ The atlas has 163 public directory entries, canonical Orsaven geometry and origi
 | B — persistence/turn loop | SQLite writer, genuine RNG receipts, evidence/readback, retries, manual-roll continuation, model-change recovery, import/export and crash tests. | **Pass in automated fixtures.** Actual account play unverified. |
 | C — requested panels | All panels share one accepted projection. Typed and card actions share validation/commit. Real renderer/IPC/SQLite tests cover reading, notes, map preferences, spending and restart. | **Automated desktop pass**, subject to platform evidence below. |
 | D — playable starter | Reviewed bounded scenario, causal mechanisms, finite payments and independent plans; content/mechanics tests. | **Partial.** Approved scene/person/creature art and independent multi-session playtest outstanding. |
-| E — package/test independently | Bundled Node/SQLite, platform packaging workflow and player guide. | Native build status below. Clean installation, eligible account and another player's use **unverified**. |
+| E — package/test independently | Bundled Node/SQLite, Windows/Linux installers and Apple Silicon Mac archive; automated installed-app checks pass on Windows/Linux. | **Partial.** Native Mac execution, clean personal-computer installation, eligible account and independent player use remain unverified. |
 | F — release readiness | Compatibility, rights, security, backup behavior and acceptance gaps documented. | **Not release-approved.** No signing, notarization, license change, billing or public release. |
 
 ## Verification evidence
 
-The local Linux development suite currently passes **144 tests**, with none skipped or failed. Coverage includes actual SQLite transactions and child-process crashes, account protocol fixtures, content/update isolation, action authority, combat/reactions/concentration, hidden information, independent plans, finite rewards and actual runtime pressure-mechanism/manual-save recovery. The alternate water route now has an accessible consenting guide, actual skiff/line/capacity checks, a durable crossing roll and a non-combat path; failed attempts consume fictional time without moving the party or rerolling. Local view/journal coverage is refreshed after accepted turns and on resume; coverage-write failures remain queued and are reported separately from accepted play. TypeScript checks and the production renderer build pass. Production dependency audit reports zero known vulnerabilities at this run.
+The development suite passes **144 tests** on Linux and Windows, with none skipped or failed. Coverage includes actual SQLite transactions and child-process crashes, account protocol fixtures, content/update isolation, action authority, combat/reactions/concentration, hidden information, independent plans, finite rewards and actual runtime pressure-mechanism/manual-save recovery. The alternate water route now has an accessible consenting guide, actual skiff/line/capacity checks, a durable crossing roll and a non-combat path; failed attempts consume fictional time without moving the party or rerolling. Local view/journal coverage is refreshed after accepted turns and on resume; coverage-write failures remain queued and are reported separately from accepted play. TypeScript checks and the production renderer build pass. Production dependency audit reports zero known vulnerabilities at this run.
 
 Two Electron/Playwright harnesses use the real renderer, IPC, game service and SQLite store:
 
@@ -40,7 +40,15 @@ Legacy read-only suites pass: runtime 152, rulesets 14, portability 11, adventur
 
 ### Native packages
 
-The [desktop workflow](https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/workflows/desktop-alpha.yml) tests and packages Windows, macOS and Linux. Initial native execution exposed Windows checkout line-ending changes invalidating exact content hashes, and Linux screenshot capture timing. Those integration issues are being repaired before final artifact delivery. Build success alone does not certify installation, OS trust, upgrade/uninstall preservation or real-account play. All builds remain unsigned.
+Native evidence: [workflow run 48861241586](https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/runs/48861241586), source commit `f9416bac44326ab3c848ec62ae93df88ac7283e3` (source tree `eb1f2289363b3fb8d51d72c8e19c9ebc5cf484a6`). Subsequent documentation-only changes do not change that build's provenance.
+
+| Platform | Built | Observed verification | Still unverified |
+| --- | --- | --- | --- |
+| Windows x64 | NSIS installer and portable ZIP | 144 tests, typecheck/build, sandbox-enabled source UI, silent installer execution, installed `app.asar` launch, all panels, local creation/notes/map preferences, export/import and exact restart | Real account; personal-computer trust prompts; signed distribution; upgrade/uninstall behavior; actual sessions |
+| Linux x64 | Debian installer and portable ZIP | 144 tests, typecheck/build, sandbox-enabled source UI, actual Debian installation, installed `/opt/Solo DnD World/solo-dnd-world` launch, same offline panel/save/restart checks | Real account/system keyring; other distributions; upgrade/uninstall behavior; actual sessions |
+| macOS Apple Silicon | App bundle ZIP cross-built on Linux | Archive CRC, expected bundle/executable, exact production source/content comparison and absence of test fixtures | Both native `macos-latest` and `macos-15-intel` jobs remain queued without execution. No native launch, DMG, sign-in, signing or notarization certified. |
+
+All builds are unsigned; the Mac build is also unnotarized. Automated installers ran in disposable CI machines. File dialogs in executable tests select temporary paths through test stubs. These results are not another person's clean-computer acceptance or real-account play. No OS security feature was disabled to make the final native checks pass. The Windows hash/line-ending and platform path/signal test issues, and Linux screenshot timing issue, were fixed before the final run.
 
 ## Acceptance matrix
 
@@ -48,7 +56,7 @@ The [desktop workflow](https://github.com/coolcop17409-wq/new-dnd-world-campaign
 
 | ID | Status | Evidence or remaining dependency |
 | --- | --- | --- |
-| A01 clean installation | Unverified | Install on a clean computer; signing unavailable. |
+| A01 clean installation | Partial | Windows NSIS and Linux Debian install and installed-app checks pass in disposable native CI. Clean personal-computer trust/installation and Mac execution unverified; signing unavailable. |
 | A02 eligible account/tool exchange | Blocked | Official adapter/protocol fixtures implemented; actual user consent and protected credentials required. |
 | A03 permission/expiry/usage recovery | Pass (fixture); real unverified | Grant, refresh, revocation, network, usage, incomplete streams and preserved requests; no billing fallback. |
 | A04 independent campaigns | Pass (fixture/UI) | Independent identity/state/notes/history; import creates separate copy. |
@@ -68,7 +76,7 @@ The [desktop workflow](https://github.com/coolcop17409-wq/new-dnd-world-campaign
 | A18 unavailable network | Pass (fixture/UI) | Offline references/notes work; missing/interrupted AI preserves state and pending action. |
 | A19 portable restoration | Pass (fixture/UI) | Evidence, receipts, content, full conversation, notes/preferences; validation before insertion; no credentials. Separate-install test outstanding. |
 | A20 storage/migration errors | Partial | Read-only/write-failure/damage/unknown schema tested; no real full device or prior-schema migration certified. |
-| A21 competing writers | Partial | Competing database handles reject conflicts; native single-instance behavior subject to platform tests. |
+| A21 competing writers | Partial | Competing database handles reject conflicts. Native app lock acquisition observed in Windows/Linux executable tests; competing live GUI windows not independently tested. |
 | A22 legacy Valenthia | Pass (read-only regression) | Protected sources unchanged and legacy suites pass; no accepted play generated. |
 | A23 long history | Pass (fixture) | Exact head/transcript restart; search beyond recent 1,000 entries; bounded model context with current state. Real long campaign unverified. |
 | A24 independent several sessions | Unverified | Requires a player, eligible account, approved artwork and actual playtest. |
