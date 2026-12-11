@@ -1,0 +1,1143 @@
+{
+  "id": "glass-below-the-water",
+  "title": "Glass Below the Water",
+  "version": "0.1.0",
+  "scope": "Independent local starter scenario in Orsaven; no Valenthia history, canon retcon, or legacy package activation.",
+  "status": "prepared_for_local_alpha",
+  "intendedSessions": "3–5, dependent on choices; unplayed and not independently playtested",
+  "era": "An independent setting-present timeline. Day 1 is a local campaign clock, not Valenthia Day 1.",
+  "startingLocationId": "atlas.north-quay.182513b3",
+  "startingKnowledge": [
+    "Broad public geography from the bundled directory.",
+    "Own starter character and possessions.",
+    "No NPC has been met, quest offered or accepted, and no hidden site discovered."
+  ],
+  "actors": [
+    {
+      "id": "nessa-reed",
+      "name": "Nessa Reed",
+      "role": "glazier and potential ally",
+      "motive": "Recover her missing apprentice alive; she values their survival above the rare glass.",
+      "means": "Workshop, a river skiff, two trusted neighbors, 35 gp savings. She can offer 10 gp to locate Iven, then another 15 gp on a safe return; no unlimited purse.",
+      "knowledge": "Iven entered the abandoned kiln yard yesterday. She saw pale moving reflections there after sunset. She knows where the yard gate is, not what lies beneath it.",
+      "visible": false,
+      "disposition": "Worried, direct, dry humor; distrusts promises made without listening.",
+      "stats": {
+        "ac": 12,
+        "hp": {
+          "current": 11,
+          "max": 11
+        },
+        "speed": 30,
+        "abilities": {
+          "str": 12,
+          "dex": 12,
+          "con": 12,
+          "int": 10,
+          "wis": 10,
+          "cha": 10
+        },
+        "attacks": [
+          {
+            "id": "club",
+            "name": "Club",
+            "attackBonus": 3,
+            "damage": "1d4+1",
+            "range": 5
+          }
+        ],
+        "conditions": [],
+        "effects": [],
+        "concentration": null,
+        "currency": {
+          "gp": 35,
+          "sp": 0,
+          "cp": 0
+        }
+      },
+      "locationId": "atlas.north-quay-glazier.a8e604f7",
+      "publicDescription": "A middle-aged glazier in a leather apron, with a quick, tired smile and white glass dust on her sleeves."
+    },
+    {
+      "id": "iven-marr",
+      "name": "Iven Marr",
+      "role": "missing apprentice",
+      "motive": "Reach safety without leaving his injured rescuer behind.",
+      "means": "Glassworker tools, one lantern with two hours of oil, rope tied to the gallery handrail.",
+      "knowledge": "A buyer called Orlan paid for a rubbing of a lens support. Iven saw a glass skeleton move in the gallery. He heard Orlan order a tide test for next evening.",
+      "visible": false,
+      "stats": {
+        "ac": 10,
+        "hp": {
+          "current": 4,
+          "max": 4
+        },
+        "speed": 30,
+        "abilities": {
+          "str": 12,
+          "dex": 12,
+          "con": 12,
+          "int": 10,
+          "wis": 10,
+          "cha": 10
+        },
+        "attacks": [
+          {
+            "id": "club",
+            "name": "Club",
+            "attackBonus": 3,
+            "damage": "1d4+1",
+            "range": 5
+          }
+        ],
+        "conditions": [],
+        "effects": [],
+        "concentration": null
+      },
+      "locationId": "desktop.glasshouse.silt-gallery",
+      "publicDescription": "A young apprentice with a chipped front tooth, a muddy coat and a careful way of holding his tools."
+    },
+    {
+      "id": "orlan-voss",
+      "name": "Orlan Voss",
+      "role": "salvage broker and antagonist",
+      "motive": "Sell a functioning prism engine to clear a dangerous debt; if cornered he protects his own escape first.",
+      "means": "Two hired hands, a stolen hoist, 40 gp in wages and 60 gp buyer deposit. He can bribe, retreat, or bargain; he cannot summon reinforcements without time and contacts.",
+      "knowledge": "The prism diverts pressure through old sluices. It also animates bone-bound glass guardians when moved. He knows the shutdown sequence but has concealed the danger from his workers.",
+      "visible": false,
+      "disposition": "Charming when in control, increasingly brittle under pressure.",
+      "stats": {
+        "ac": 12,
+        "hp": {
+          "current": 22,
+          "max": 22
+        },
+        "speed": 30,
+        "abilities": {
+          "str": 12,
+          "dex": 14,
+          "con": 12,
+          "int": 10,
+          "wis": 10,
+          "cha": 10
+        },
+        "attacks": [
+          {
+            "id": "shortsword",
+            "name": "Shortsword",
+            "attackBonus": 4,
+            "damage": "1d6+2",
+            "range": 5
+          }
+        ],
+        "conditions": [],
+        "effects": [],
+        "concentration": null,
+        "currency": {
+          "gp": 100,
+          "sp": 0,
+          "cp": 0
+        }
+      },
+      "locationId": "desktop.glasshouse.lens-chamber",
+      "publicDescription": "A neatly dressed man whose damp gloves and strained smile sit uneasily with his polished manner.",
+      "preparedPosition": {
+        "x": 680,
+        "y": 80
+      },
+      "cellPosition": {
+        "x": 17,
+        "y": 2
+      },
+      "positionBasis": "Upper service platform on first entry, unless actual accepted events move him."
+    },
+    {
+      "id": "tammel-vane",
+      "name": "Tammel Vane",
+      "role": "hired diver and potential rival ally",
+      "motive": "Leave with his wages and his injured sister; he will not drown for Orlan.",
+      "means": "Diving line, crowbar, skiff; promised 12 gp, only 4 gp paid.",
+      "knowledge": "He can find the underwater maintenance hatch. He knows the lens is unstable but not its full power.",
+      "visible": false,
+      "stats": {
+        "ac": 12,
+        "hp": {
+          "current": 11,
+          "max": 11
+        },
+        "speed": 30,
+        "abilities": {
+          "str": 12,
+          "dex": 12,
+          "con": 12,
+          "int": 10,
+          "wis": 10,
+          "cha": 10
+        },
+        "attacks": [
+          {
+            "id": "club",
+            "name": "Club",
+            "attackBonus": 3,
+            "damage": "1d4+1",
+            "range": 5
+          }
+        ],
+        "conditions": [],
+        "effects": [],
+        "concentration": null,
+        "currency": {
+          "gp": 4,
+          "sp": 0,
+          "cp": 0
+        }
+      },
+      "locationId": "desktop.glasshouse.silt-gallery",
+      "publicDescription": "A broad-shouldered diver with rope scars on his hands and a habit of checking knots twice."
+    },
+    {
+      "id": "sera-vane",
+      "name": "Sera Vane",
+      "role": "injured diver",
+      "motive": "Survive and warn Tammel.",
+      "means": "A splinted leg; a pocket knife. Can speak and crawl but cannot run.",
+      "knowledge": "She saw Orlan lock the gallery gate. She can identify the lower release wheel.",
+      "visible": false,
+      "stats": {
+        "ac": 10,
+        "hp": {
+          "current": 4,
+          "max": 4
+        },
+        "speed": 15,
+        "abilities": {
+          "str": 12,
+          "dex": 12,
+          "con": 12,
+          "int": 10,
+          "wis": 10,
+          "cha": 10
+        },
+        "attacks": [
+          {
+            "id": "dagger",
+            "name": "Dagger",
+            "attackBonus": 3,
+            "damage": "1d4+1",
+            "range": 5
+          }
+        ],
+        "conditions": [],
+        "effects": [],
+        "concentration": null
+      },
+      "locationId": "desktop.glasshouse.silt-gallery",
+      "publicDescription": "A lean river worker with an improvised leg splint and an observant, impatient expression."
+    },
+    {
+      "id": "quay-guard",
+      "name": "Hale Corbin",
+      "role": "local watch patrol leader",
+      "motive": "Prevent a spreading public hazard and bring survivors out.",
+      "means": "Two ordinary guards during patrol hours; must retain one at the quay. No jurisdiction over a nonexistent proven crime.",
+      "knowledge": "Knows public quay paths and emergency bell signals, not the buried engine.",
+      "visible": false,
+      "stats": {
+        "ac": 16,
+        "hp": {
+          "current": 11,
+          "max": 11
+        },
+        "speed": 30,
+        "abilities": {
+          "str": 12,
+          "dex": 12,
+          "con": 12,
+          "int": 10,
+          "wis": 10,
+          "cha": 10
+        },
+        "attacks": [
+          {
+            "id": "spear",
+            "name": "Spear",
+            "attackBonus": 3,
+            "damage": "1d6+1",
+            "range": 5
+          }
+        ],
+        "conditions": [],
+        "effects": [],
+        "concentration": null
+      },
+      "locationId": "atlas.north-quay.182513b3",
+      "publicDescription": "A watch patrol leader wearing a well-maintained coat over chain and carrying a service spear."
+    },
+    {
+      "id": "dellen-saye",
+      "name": "Dellen Saye",
+      "role": "hired hoist worker",
+      "motive": "Finish the agreed salvage work, collect wages and return alive. Refuses an obviously suicidal lift.",
+      "means": "Ordinary laborer strength, hoist training and the installed tackle; no magic or reinforcement authority.",
+      "knowledge": "Orlan claims the mechanism can be shut down safely. Has not been told about the injured divers.",
+      "publicDescription": "A river-yard laborer in patched work clothes, carrying a hook and thick gloves.",
+      "visible": false,
+      "locationId": "desktop.glasshouse.lens-chamber",
+      "preparedPosition": {
+        "x": 640,
+        "y": 120
+      },
+      "stats": {
+        "ac": 11,
+        "hp": {
+          "current": 9,
+          "max": 9
+        },
+        "speed": 30,
+        "abilities": {
+          "str": 12,
+          "dex": 12,
+          "con": 12,
+          "int": 10,
+          "wis": 10,
+          "cha": 10
+        },
+        "attacks": [
+          {
+            "id": "club",
+            "name": "Club",
+            "attackBonus": 3,
+            "damage": "1d4+1",
+            "range": 5
+          }
+        ],
+        "conditions": [],
+        "effects": [],
+        "concentration": null
+      },
+      "initialWorkAgreement": {
+        "employerId": "orlan-voss",
+        "scope": "Ordinary salvage after shutdown, with safe tackle and no active threat.",
+        "withdrawsIf": "Injury, credible flooding warning not addressed, unpaid agreed wages, or witnessed abandonment of coworkers."
+      }
+    },
+    {
+      "id": "rue-alken",
+      "name": "Rue Alken",
+      "role": "hired hoist worker",
+      "motive": "Finish the agreed salvage work, collect wages and return alive. Refuses an obviously suicidal lift.",
+      "means": "Ordinary laborer strength, hoist training and the installed tackle; no magic or reinforcement authority.",
+      "knowledge": "Orlan claims the mechanism can be shut down safely. Has not been told about the injured divers.",
+      "publicDescription": "A river-yard laborer in patched work clothes, carrying a hook and thick gloves.",
+      "visible": false,
+      "locationId": "desktop.glasshouse.lens-chamber",
+      "preparedPosition": {
+        "x": 600,
+        "y": 120
+      },
+      "stats": {
+        "ac": 11,
+        "hp": {
+          "current": 9,
+          "max": 9
+        },
+        "speed": 30,
+        "abilities": {
+          "str": 12,
+          "dex": 12,
+          "con": 12,
+          "int": 10,
+          "wis": 10,
+          "cha": 10
+        },
+        "attacks": [
+          {
+            "id": "club",
+            "name": "Club",
+            "attackBonus": 3,
+            "damage": "1d4+1",
+            "range": 5
+          }
+        ],
+        "conditions": [],
+        "effects": [],
+        "concentration": null
+      },
+      "initialWorkAgreement": {
+        "employerId": "orlan-voss",
+        "scope": "Ordinary salvage after shutdown, with safe tackle and no active threat.",
+        "withdrawsIf": "Injury, credible flooding warning not addressed, unpaid agreed wages, or witnessed abandonment of coworkers."
+      }
+    }
+  ],
+  "monsters": [
+    {
+      "id": "glass-guardian",
+      "name": "Glass-bound skeleton",
+      "base": "SRD 5.1 Skeleton; visual glass casing has no added resistance or mechanics",
+      "ac": 13,
+      "hp": {
+        "current": 13,
+        "max": 13
+      },
+      "speed": 30,
+      "abilities": {
+        "str": 10,
+        "dex": 14,
+        "con": 15,
+        "int": 6,
+        "wis": 8,
+        "cha": 5
+      },
+      "vulnerabilities": [
+        "bludgeoning"
+      ],
+      "immunities": [
+        "poison"
+      ],
+      "conditionImmunities": [
+        "exhaustion",
+        "poisoned"
+      ],
+      "senses": {
+        "darkvision": 60,
+        "passivePerception": 9
+      },
+      "attacks": [
+        {
+          "id": "shortsword",
+          "name": "Glass blade",
+          "attackBonus": 4,
+          "damage": "1d6+2",
+          "damageType": "piercing",
+          "range": 5
+        },
+        {
+          "id": "shortbow",
+          "name": "Splinter bow",
+          "attackBonus": 4,
+          "damage": "1d6+2",
+          "damageType": "piercing",
+          "range": 80,
+          "longRange": 320
+        }
+      ],
+      "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+    },
+    {
+      "id": "river-crab",
+      "name": "Giant river crab",
+      "base": "SRD 5.1 Giant Crab",
+      "ac": 15,
+      "hp": {
+        "current": 13,
+        "max": 13
+      },
+      "speed": 30,
+      "swim": 30,
+      "abilities": {
+        "str": 13,
+        "dex": 15,
+        "con": 11,
+        "int": 1,
+        "wis": 9,
+        "cha": 3
+      },
+      "senses": {
+        "blindsight": 30,
+        "passivePerception": 9
+      },
+      "skills": {
+        "stealth": 4
+      },
+      "attacks": [
+        {
+          "id": "claw",
+          "name": "Claw",
+          "attackBonus": 3,
+          "damage": "1d6+1",
+          "damageType": "bludgeoning",
+          "range": 5,
+          "onHit": "Grappled, escape DC 11. Two claws; each grapples one target. Cannot use that claw on another target until released."
+        }
+      ],
+      "traits": [
+        "Amphibious"
+      ],
+      "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "quay",
+      "title": "A reflection moving the wrong way",
+      "locationId": "atlas.north-quay.182513b3",
+      "purpose": "Meet a living neighborhood and choose a lead; no compulsory incident.",
+      "opening": "Light from a workshop window slips across wet quay stones. A woman pins a charcoal likeness of a young man beside a stack of new panes; she stops a passing boatman to ask whether he has seen him. The river smells of tar and cold iron.",
+      "leads": [
+        "Nessa may ask for help if approached, offering Iven’s description and last destination.",
+        "Hale can explain the closed kiln yard after hearing a credible concern.",
+        "At the landing, the player can hear unpaid diver Tammel arguing about missing wages if his actual schedule puts him there."
+      ],
+      "choices": [
+        "Ask what happened, negotiate an offer, or leave.",
+        "Visit the yard openly, seek a lawful escort, or follow the water approach.",
+        "Pursue another interest in Orsaven; the scheme remains prospective."
+      ],
+      "clues": [
+        "A retrieved glass splinter bends nearby candlelight; an Arcana check may identify residual abjuration, never the entire plot.",
+        "Nessa knows Iven packed rope and lunch rather than fleeing town."
+      ],
+      "transition": "Only accepted conversation or travel introduces an actor, offer or location."
+    },
+    {
+      "id": "yard",
+      "title": "The kiln without a fire",
+      "locationId": "desktop.glasshouse.yard",
+      "purpose": "Explore a physical site with multiple entrances and an avoidable guardian.",
+      "opening": "Rain taps a roofless store. The great kiln is cold, but its iron door trembles when the tide presses beneath the floor. A boot hangs from a rope descending through the cellar stair.",
+      "routes": [
+        "Main gate stands unlatched; an old warning board is ordinary trade safety, not a magical prohibition.",
+        "A broken wall is a ten-foot climb with clear handholds; only hurry or heavy obstruction calls for a check.",
+        "Tammel can reveal a water hatch if persuaded by a credible rescue plan or paid from an actual agreement."
+      ],
+      "encounterId": "yard-guardian",
+      "clues": [
+        "Rope fibers snagged in the stair prove someone descended.",
+        "Tracks from a two-person hoist lead toward the cellar.",
+        "A hammer-struck guardian breaks more readily than a blade-cut one; disclose observed damage, not undiscovered statistics."
+      ],
+      "consequences": [
+        "Forcing the kiln door makes a loud noise the gallery occupants can hear.",
+        "Leaving the guardian intact keeps that route dangerous; it does not pursue beyond its assigned yard."
+      ]
+    },
+    {
+      "id": "gallery",
+      "title": "Voices beneath the quay",
+      "locationId": "desktop.glasshouse.silt-gallery",
+      "purpose": "Rescue with practical choices, moving water and uneasy cooperation.",
+      "opening": "Below the stair, lantern light shakes on black water. Iven is stranded on a dry shelf beside an injured diver. He gestures urgently toward the hanging iron gate between you.",
+      "routes": [
+        "Unbar the gate from its accessible mechanical release: ten minutes with tools, or DC 12 Strength to force it loudly.",
+        "Cross the 20-foot open water with a secured rope; no roll for a competent unhurried crossing when line and anchors are verified.",
+        "Use a spell, lever, alternate tunnel or negotiated aid if its actual range and mechanics permit."
+      ],
+      "checks": [
+        {
+          "id": "loose-walkway",
+          "ability": "dex",
+          "dc": 12,
+          "trigger": "A creature runs across the visibly loose walkway without testing boards.",
+          "success": "Crosses normally.",
+          "failure": "Falls 5 feet into shallow water, lands prone, no falling damage; wet gear and position remain."
+        }
+      ],
+      "encounterId": "gallery-crab",
+      "clues": [
+        "Sera identifies the lower wheel and can explain that opening it vents water away from homes.",
+        "Iven’s rubbing shows three shutter symbols: cover, vent, lift. The physical mechanism confirms each."
+      ],
+      "choices": [
+        "Escort the injured people out before approaching Orlan.",
+        "Persuade Tammel to help shut down the mechanism; he may refuse reckless risks.",
+        "Bargain with Orlan for safe passage, trade information or retreat."
+      ]
+    },
+    {
+      "id": "bargain",
+      "title": "What the light is worth",
+      "locationId": "desktop.glasshouse.lens-chamber",
+      "purpose": "A substantive social confrontation with independent conflicting interests.",
+      "opening": "A lens as broad as a cartwheel hangs in an iron cradle. Orlan’s gloves are wet. He talks as though the alarming groan from the walls is merely machinery warming up.",
+      "negotiation": [
+        "Orlan offers 20 gp from his remaining deposit for help lifting the lens; accepting does not erase the danger or obligate the character without a choice.",
+        "Showing Sera’s injury can turn his remaining worker against him. Tammel demands his owed 8 gp before trusting another promise.",
+        "Orlan accepts a withdrawal with his portable records and remaining money if escape is credible; he will not fight to the death merely to supply a boss battle."
+      ],
+      "checks": [
+        {
+          "id": "orlan-pressure",
+          "ability": "cha",
+          "skill": "persuasion",
+          "dc": 13,
+          "trigger": "Credible safe-exit offer with evidence the engine will fail.",
+          "success": "Orlan gives the shutter sequence and agrees to withdraw if the offered terms hold.",
+          "failure": "He insists on taking the lens and tries to buy time; no forced player agreement."
+        }
+      ],
+      "choices": [
+        "Negotiate shutdown, help the risky extraction, expose the hazard to the Watch, seize the controls, or walk away.",
+        "The player may use force; surrender, flight and lethal stakes follow actual circumstances rather than moral fiat."
+      ]
+    },
+    {
+      "id": "engine",
+      "title": "The river behind the glass",
+      "locationId": "desktop.glasshouse.lens-chamber",
+      "purpose": "A site-changing finale driven by known machinery, threats and player choices.",
+      "mechanism": [
+        "Cover: close the two shutters from upper-platform handles, one action each.",
+        "Vent: turn the lower handwheel for two consecutive actions, releasing pressure into the empty cistern.",
+        "Lift: only after covering and venting, disengage the hoist to remove the inert prism. This takes ten minutes with two workers or appropriate mechanical assistance."
+      ],
+      "danger": [
+        "Removing the prism while pressure remains releases water into the chamber after two rounds of audible stress. Describe that warning before the second dependent choice.",
+        "An uncontrolled release deals 2d6 bludgeoning to creatures in the lower basin (DC 12 Dexterity for half) and pushes them 10 feet toward the outlet; anchors and full cover matter.",
+        "No automatic civilian death. Actual duration, evacuation and independent efforts determine wider consequences; the local threat is a workshop basement flood, not an invented city-destroying weapon."
+      ],
+      "encounterId": "lens-guardian",
+      "consequences": [
+        "Shutdown leaves a valuable inert prism and a safe site; its ownership and any promised share follow agreements.",
+        "Extraction while active awakens the final guardian before the flooding interval, with warning and an exit.",
+        "Retreat allows Orlan’s next attempt only at its documented fictional time; the player can return later to the resulting site."
+      ]
+    },
+    {
+      "id": "after",
+      "title": "What the quay remembers",
+      "locationId": "atlas.north-quay.182513b3",
+      "purpose": "Resolve promises, relationships and lasting consequences, then offer an independent next lead.",
+      "payoffs": [
+        "Nessa pays only the negotiated earned amount from her 35 gp savings; she remains a person, not an unlimited quest terminal.",
+        "Tammel and Sera remember actual help or abandonment. Either can later share a river lead if trust and location make that plausible.",
+        "The inert prism can be left in place, turned over with custody recorded, sold to an actual buyer, or investigated. Estimated value is not a completed sale."
+      ],
+      "future": [
+        "A patient buyer may seek the prism again, with resources and knowledge bounded by what Orlan actually reports.",
+        "A rescued Iven wants to rebuild a safe optical signal lamp. That request is distinct from an accepted new quest.",
+        "The Watch responds to observed evidence and harms; no automatic legal reward or compulsory nonlethal outcome."
+      ]
+    }
+  ],
+  "encounters": [
+    {
+      "id": "yard-guardian",
+      "mapId": "glasshouse-yard",
+      "opposition": [
+        {
+          "id": "yard-guardian-1",
+          "definitionId": "glass-guardian",
+          "x": 520,
+          "y": 240
+        }
+      ],
+      "trigger": "The cellar threshold is crossed or the kiln is forced while the guardian remains active.",
+      "telegraph": "Glass clicks against stone near the cold kiln; a moving silhouette crosses the doorway before attacking.",
+      "tactics": "Protect cellar access, use the kiln for cover if it can perceive an attacker; do not pursue beyond the yard gate.",
+      "alternatives": [
+        "Distract with a thrown object if it plausibly perceives it.",
+        "Enter by the water hatch.",
+        "Withdraw through the gate or negotiate for worker assistance."
+      ],
+      "balance": "One CR 1/4 creature; do not add enemies to make a successful plan harder.",
+      "locationId": "desktop.glasshouse.yard",
+      "positions": [
+        {
+          "id": "hero",
+          "x": 320,
+          "y": 400
+        },
+        {
+          "id": "yard-guardian-1",
+          "x": 520,
+          "y": 240
+        }
+      ],
+      "positionBasis": "Prepared entry positions for the named approach. If actual approach differs, establish actual positions before initiative; never teleport accepted actors to these defaults."
+    },
+    {
+      "id": "gallery-crab",
+      "mapId": "silt-gallery",
+      "opposition": [
+        {
+          "id": "gallery-crab-1",
+          "definitionId": "river-crab",
+          "x": 240,
+          "y": 280
+        }
+      ],
+      "trigger": "A creature enters the crab’s submerged feeding space near the stone pier.",
+      "telegraph": "Claw scratches and an animal’s shell are visible beneath clear shallow water when lit.",
+      "tactics": "Defend feeding space, grapple nearest threat; retreat from sustained fire or when reduced below half HP if escape remains.",
+      "alternatives": [
+        "Keep to the walkway.",
+        "Lure with carried food only after player authorizes its expenditure.",
+        "Use a long pole or route around its reach."
+      ],
+      "balance": "One CR 1/8 beast; no mandatory combat or treasure.",
+      "locationId": "desktop.glasshouse.silt-gallery",
+      "positions": [
+        {
+          "id": "hero",
+          "x": 80,
+          "y": 120
+        },
+        {
+          "id": "gallery-crab-1",
+          "x": 240,
+          "y": 280
+        }
+      ],
+      "positionBasis": "Prepared entry positions for the named approach. If actual approach differs, establish actual positions before initiative; never teleport accepted actors to these defaults."
+    },
+    {
+      "id": "lens-guardian",
+      "mapId": "lens-chamber",
+      "opposition": [
+        {
+          "id": "lens-guardian-1",
+          "definitionId": "glass-guardian",
+          "x": 240,
+          "y": 320
+        }
+      ],
+      "trigger": "The lens is lifted while still pressurized, or the guardian cradle is deliberately disturbed.",
+      "telegraph": "A skeleton inside the glass cradle flexes before the seal releases.",
+      "tactics": "Attacks the nearest creature disturbing the lens, obeying sight, movement and actual initiative. It cannot fly or move through walls.",
+      "alternatives": [
+        "Complete the shutdown first.",
+        "Seal the cradle with the iron maintenance barrier before lifting.",
+        "Retreat up the service ladder."
+      ],
+      "balance": "One CR 1/4 creature; Orlan is not automatically allied with it, and it may attack his workers.",
+      "locationId": "desktop.glasshouse.lens-chamber",
+      "positions": [
+        {
+          "id": "hero",
+          "x": 400,
+          "y": 80
+        },
+        {
+          "id": "lens-guardian-1",
+          "x": 240,
+          "y": 320
+        }
+      ],
+      "positionBasis": "Prepared entry positions for the named approach. If actual approach differs, establish actual positions before initiative; never teleport accepted actors to these defaults."
+    }
+  ],
+  "schemes": [
+    {
+      "id": "orlan-extraction",
+      "actorId": "orlan-voss",
+      "objective": "Remove the prism before his buyer withdraws.",
+      "trigger": "accepted fictional time reaches day 2, 18:00",
+      "nextCheck": {
+        "day": 2,
+        "minute": 1080
+      },
+      "means": "Existing hoist and surviving willing workers; requires access to lens chamber.",
+      "steps": [
+        "Verify Orlan and both surviving willing workers at the chamber, prism/tackle access, shutdown knowledge and no active threat. Lost means defer without a roll.",
+        "With verified means and enough actual elapsed time, close both shutters and vent; spend two preparation minutes and ten lifting minutes.",
+        "Roll the prepared Strength check for the damaged spindle. Success removes the inert prism into Orlan’s custody; failure stalls it safely and requires repair before retry.",
+        "Preserve private outcome and actual witnesses. No absent player knowledge or automatic civilian harm."
+      ],
+      "possibleConsequences": [
+        "A stalled hoist buys time.",
+        "An unsafe attempt floods the chamber and damages one adjacent workshop basement if no intervention occurs.",
+        "A successful safe removal leaves an empty cradle, tracks and an unpaid-worker dispute."
+      ],
+      "knowledgeBoundary": "Orlan does not know player plans unless he hears or observes them.",
+      "status": "unstarted",
+      "check": {
+        "dc": 12,
+        "modifier": 1,
+        "ability": "str",
+        "basis": "A damaged hoist spindle can bind under the 30-pound prism load despite proper shutdown. Orlan has Strength 12; no fabricated proficiency or Help advantage is assumed."
+      },
+      "reviewMode": "bounded-hoist-attempt",
+      "automaticOutcome": false,
+      "eligibility": "Review the actual world and accepted changes. If means or access are lost, hold or reschedule with cause. An administrative due check grants no success or failure.",
+      "requiresActorsPresent": [
+        "orlan-voss",
+        "dellen-saye",
+        "rue-alken"
+      ],
+      "locationId": "desktop.glasshouse.lens-chamber",
+      "prerequisites": {
+        "actorAble": true,
+        "locationAccessible": true,
+        "prismPresent": true,
+        "hoistAvailable": true,
+        "workerAgreementIds": [
+          "dellen-saye",
+          "rue-alken"
+        ],
+        "shutdownSequenceKnown": true,
+        "noActiveThreat": true
+      },
+      "preparationMinutes": 2,
+      "attemptMinutes": 10,
+      "success": {
+        "kind": "safe-extraction",
+        "description": "After covering both shutters and venting with the actual workers, the hoist frees the inert prism. Orlan takes physical custody; title remains unresolved.",
+        "mechanism": {
+          "covered": {
+            "left": true,
+            "right": true
+          },
+          "pressureActive": false,
+          "prismRemoved": true
+        },
+        "custodyHolderId": "orlan-voss"
+      },
+      "failure": {
+        "kind": "hoist-stalled",
+        "description": "The damaged spindle binds. The prism remains in its cradle, pressure safely vented. The crew needs repair before another attempt; no injury or flood is invented.",
+        "requiresRepairBeforeRetry": true
+      },
+      "resolveOnSuccess": true,
+      "intervalMinutes": 1440,
+      "blockedOutcome": {
+        "kind": "deferred",
+        "description": "Record the actual lost means or opposing circumstance and do not roll. Reassess only after a changed circumstance or the next planned day."
+      }
+    },
+    {
+      "id": "nessa-search",
+      "actorId": "nessa-reed",
+      "objective": "Find Iven without waiting forever for the player.",
+      "trigger": "accepted fictional time reaches day 1, 18:00 and Iven has not returned",
+      "nextCheck": {
+        "day": 1,
+        "minute": 1080
+      },
+      "means": "Nessa and two neighbors, a lantern, public access to the yard.",
+      "steps": [
+        "If a credible rescue is underway, she prepares blankets and asks the Watch to meet survivors.",
+        "Otherwise she asks the Watch for help; patrol availability and actual evidence control the response.",
+        "She does not independently storm a known lethal hazard without a reason or means."
+      ],
+      "possibleConsequences": [
+        "A watch patrol comes to the yard.",
+        "Neighbors witness noises and can later offer partial testimony."
+      ],
+      "knowledgeBoundary": "She knows only testimony and visible events; no automatic knowledge of Orlan’s plan.",
+      "status": "unstarted",
+      "check": null,
+      "reviewMode": "deterministic-request",
+      "automaticOutcome": false,
+      "eligibility": "Review the actual world and accepted changes. If means or access are lost, hold or reschedule with cause. An administrative due check grants no success or failure.",
+      "action": {
+        "kind": "request-watch-help",
+        "actorId": "nessa-reed",
+        "recipientId": "quay-guard",
+        "locationId": "atlas.north-quay.182513b3",
+        "minutes": 10,
+        "message": "My apprentice Iven has not returned from the abandoned kiln yard. Please investigate."
+      },
+      "prerequisites": {
+        "actorAble": true,
+        "ivenNotReturned": true,
+        "noVerifiedRescuePlan": true,
+        "recipientReachable": true
+      },
+      "success": {
+        "kind": "request-delivered",
+        "description": "Nessa asks the actual available patrol for help. This creates testimony and a request, not a guaranteed patrol expedition or rescue."
+      },
+      "resolveOnSuccess": true,
+      "blockedOutcome": {
+        "kind": "deferred",
+        "description": "If Iven has returned, close the search as no longer necessary. If a rescue is underway or the patrol cannot be reached, record why and reassess the actual situation."
+      }
+    }
+  ],
+  "quests": [
+    {
+      "id": "find-iven",
+      "name": "The missing glassworker",
+      "status": "unintroduced",
+      "offererId": "nessa-reed",
+      "terms": "Discuss actual rescue scope and payment; preparation grants no agreement.",
+      "funding": {
+        "payerId": "nessa-reed",
+        "availableGp": 35,
+        "proposedInitialGp": 10,
+        "proposedRescueGp": 15
+      },
+      "milestones": [
+        {
+          "id": "found",
+          "description": "Iven has actually been found in the silt gallery.",
+          "requiresKnownActorIds": [
+            "iven-marr"
+          ],
+          "actorPresentIds": [
+            "iven-marr"
+          ],
+          "allowedLocationIds": [
+            "desktop.glasshouse.silt-gallery"
+          ],
+          "requires": "An actual discovery and encounter; selecting the adventure is insufficient."
+        },
+        {
+          "id": "located",
+          "description": "Iven’s location has been credibly reported to Nessa.",
+          "requiresMilestones": [
+            "found"
+          ],
+          "requiresKnownActorIds": [
+            "iven-marr",
+            "nessa-reed"
+          ],
+          "actorPresentIds": [
+            "nessa-reed"
+          ],
+          "allowedLocationIds": [
+            "atlas.north-quay.182513b3",
+            "atlas.north-quay-glazier.a8e604f7"
+          ],
+          "requires": "Actual delivered report in Nessa’s presence, not unshared player knowledge."
+        },
+        {
+          "id": "rescued",
+          "description": "Iven has actually returned safely to Nessa.",
+          "requiresMilestones": [
+            "found"
+          ],
+          "requiresKnownActorIds": [
+            "iven-marr",
+            "nessa-reed"
+          ],
+          "actorPresentIds": [
+            "iven-marr",
+            "nessa-reed"
+          ],
+          "allowedLocationIds": [
+            "atlas.north-quay.182513b3",
+            "atlas.north-quay-glazier.a8e604f7"
+          ],
+          "requiresActorAtPlayerLocation": "iven-marr",
+          "requiresEscortAgreement": true,
+          "requires": "Actual rescue and reunion; the hero visiting alone does not qualify."
+        }
+      ],
+      "rewards": [
+        {
+          "id": "locate-iven",
+          "milestoneId": "located",
+          "payerId": "nessa-reed",
+          "amountCp": 1000,
+          "description": "10 gp for locating Iven under accepted standard terms.",
+          "requiresAcceptedTerms": "standard-10-plus-15",
+          "name": "Locating Iven",
+          "allowedLocationIds": [
+            "atlas.north-quay.182513b3",
+            "atlas.north-quay-glazier.a8e604f7"
+          ],
+          "requiresPayerPresence": true
+        },
+        {
+          "id": "rescue-iven",
+          "milestoneId": "rescued",
+          "payerId": "nessa-reed",
+          "amountCp": 1500,
+          "description": "15 gp for his safe return under accepted standard terms.",
+          "requiresAcceptedTerms": "standard-10-plus-15",
+          "name": "Returning Iven safely",
+          "allowedLocationIds": [
+            "atlas.north-quay.182513b3",
+            "atlas.north-quay-glazier.a8e604f7"
+          ],
+          "requiresPayerPresence": true
+        }
+      ],
+      "standardTermsId": "standard-10-plus-15",
+      "standardTerms": "10 gp for locating Iven and reporting his position; a further 15 gp on his safe return. Payment is from Nessa’s existing 35 gp.",
+      "title": "The missing glassworker",
+      "publicDescription": "A North Quay glazier is looking for her missing apprentice. The actual offer and terms must be learned in conversation."
+    }
+  ],
+  "sites": [
+    {
+      "id": "desktop.glasshouse.yard",
+      "name": "Abandoned glasshouse yard",
+      "parentId": "atlas.north-quay.182513b3",
+      "mapId": "glasshouse-yard",
+      "description": "Scenario-specific derelict kiln yard within the North Quay district; no change to the official atlas plate.",
+      "safeShortRest": false,
+      "safeLongRest": false
+    },
+    {
+      "id": "desktop.glasshouse.silt-gallery",
+      "name": "Silt gallery",
+      "parentId": "desktop.glasshouse.yard",
+      "mapId": "silt-gallery",
+      "description": "A maintenance gallery below the yard, reached by a cellar stair or water hatch.",
+      "safeShortRest": false,
+      "safeLongRest": false
+    },
+    {
+      "id": "desktop.glasshouse.lens-chamber",
+      "name": "Lens chamber",
+      "parentId": "desktop.glasshouse.silt-gallery",
+      "mapId": "lens-chamber",
+      "description": "A disused pressure-regulating chamber and glass mechanism beneath this workshop, not a conduit to another river system.",
+      "safeShortRest": false,
+      "safeLongRest": false
+    }
+  ],
+  "review": {
+    "scope": "Substantive implementation preparation review; not legacy adoption_ready and not playtest certification.",
+    "geography": "Uses canonical Orsaven/North Quay names and IDs; new interiors confined to this independent scenario. No Miregate river connection, new world pin or inherited V contact.",
+    "dependencies": "All named actors, foes, sites, objectives, funding, clues, routes and next checks are defined in this package. Ordinary SRD mechanics supplied by selected 2014 rules; unsupported interface automation must hold rather than silently guess.",
+    "agency": "Six chapters include refusal, delay, negotiation, retreat and physical alternatives; no required player speech or ancestry.",
+    "risks": [
+      "Solo wizard survival depends on reconnaissance and retreat; multiple enemies are never silently added.",
+      "Actual external-account play and multi-session usability unverified.",
+      "Approved subject artwork is absent pending permissions; tactical diagrams are not substitutes for scene/person art."
+    ]
+  },
+  "routes": [
+    {
+      "id": "quay-glazier",
+      "from": "atlas.north-quay.182513b3",
+      "to": "atlas.north-quay-glazier.a8e604f7",
+      "minutes": 5,
+      "bidirectional": true,
+      "unobstructed": true,
+      "basis": "Scenario walking allowance within the same quay district; not a survey-derived distance."
+    },
+    {
+      "id": "quay-yard",
+      "from": "atlas.north-quay.182513b3",
+      "to": "desktop.glasshouse.yard",
+      "minutes": 10,
+      "bidirectional": true,
+      "unobstructed": true,
+      "basis": "Scenario street approach, usable only after the yard entrance is disclosed."
+    },
+    {
+      "id": "glazier-yard",
+      "from": "atlas.north-quay-glazier.a8e604f7",
+      "to": "desktop.glasshouse.yard",
+      "minutes": 10,
+      "bidirectional": true,
+      "unobstructed": true,
+      "basis": "Scenario street approach after disclosure."
+    },
+    {
+      "id": "yard-gallery",
+      "from": "desktop.glasshouse.yard",
+      "to": "desktop.glasshouse.silt-gallery",
+      "minutes": 10,
+      "bidirectional": true,
+      "unobstructed": false,
+      "basis": "Cellar stair is guarded until actual guardian bypass/defeat or alternate approach; requires adjudicated access.",
+      "requiresEncounterResolved": "yard-guardian",
+      "alternativeAccess": "A disclosed water hatch plus an actual agreed safe crossing may establish a separate route-access receipt without defeating the guardian.",
+      "alternativeAccessFactId": "water-hatch-access",
+      "alternativeAccessRequires": "Actual disclosed hatch route, explicit water-hatch approach, skiff/line availability and safe crossing evidence."
+    },
+    {
+      "id": "gallery-lens",
+      "from": "desktop.glasshouse.silt-gallery",
+      "to": "desktop.glasshouse.lens-chamber",
+      "minutes": 10,
+      "bidirectional": true,
+      "unobstructed": false,
+      "basis": "Gallery gate and water hazards require an actual established crossing.",
+      "accessChallenge": {
+        "id": "gallery-gate",
+        "skill": "athletics",
+        "dc": 12,
+        "onSuccess": "Gate forced open and route cleared; actual noise can be heard by nearby occupants.",
+        "onFailure": "Gate remains barred; no damage or invented resource expenditure.",
+        "alternatives": "Ten minutes with appropriate tools at the accessible release; an actual spell or alternative route can also qualify."
+      }
+    }
+  ],
+  "publicRestSites": [
+    {
+      "locationId": "atlas.north-quay.182513b3",
+      "safeShortRest": true,
+      "safeLongRest": false,
+      "basis": "In daylight without an active threat, a public bench on the guarded landing permits a quiet hour. This is no promise of undisturbed overnight sleep or free lodgings."
+    }
+  ],
+  "mechanism": {
+    "id": "glass-pressure-engine",
+    "locationId": "desktop.glasshouse.lens-chamber",
+    "coordinateUnits": "grid-cells",
+    "gridSize": 40,
+    "scaleFeet": 5,
+    "shutters": [
+      {
+        "id": "left",
+        "position": {
+          "x": 3,
+          "y": 2
+        }
+      },
+      {
+        "id": "right",
+        "position": {
+          "x": 16,
+          "y": 2
+        }
+      }
+    ],
+    "ventPosition": {
+      "x": 15,
+      "y": 10
+    },
+    "liftPosition": {
+      "x": 6,
+      "y": 6
+    },
+    "ventActions": 2,
+    "liftMinutes": 10,
+    "requiredWorkers": 2,
+    "unopposedApproachMinutes": 1,
+    "hazard": {
+      "delayRounds": 2,
+      "damage": {
+        "count": 2,
+        "sides": 6,
+        "type": "bludgeoning"
+      },
+      "saveDC": 12,
+      "pushFeet": 10,
+      "basin": {
+        "x": 4,
+        "y": 5,
+        "width": 12,
+        "height": 6
+      },
+      "outletDirection": {
+        "x": 1,
+        "y": 0
+      },
+      "protectedRegions": [
+        {
+          "id": "upper-bridge",
+          "x": 9,
+          "y": 3,
+          "width": 2,
+          "height": 8
+        }
+      ]
+    },
+    "prism": {
+      "id": "inert-prism",
+      "name": "Inert prism",
+      "weight": 30,
+      "description": "A removable glass prism assembly with iron edge supports; 30 pounds, no independently granted magic-item power. Physical custody does not settle title."
+    },
+    "provenance": "Original scenario mechanism, authored before play. Grid-cell positions correspond to the supplied 40-pixel/5-foot diagram. Upper bridge is above the flood. The glass cradle does not confer automatic flood protection. No event, die or outcome is preplayed."
+  },
+  "facts": [
+    {
+      "id": "water-hatch-access",
+      "text": "Tammel can identify a maintenance hatch reached from the quay by skiff. A secured line and actual safe crossing can bypass the yard guardian; the route does not bypass hazards inside the gallery.",
+      "publicText": "Tammel points out a water-level maintenance hatch below the glasshouse. A skiff and secured line can reach it without entering the yard.",
+      "sourceActorId": "tammel-vane",
+      "locationId": "desktop.glasshouse.silt-gallery",
+      "disclosureRequires": "Actual accessible conversation with Tammel and his willing directions. No automatic knowledge from selecting the starter.",
+      "requiresSafeCrossing": true
+    }
+  ]
+}

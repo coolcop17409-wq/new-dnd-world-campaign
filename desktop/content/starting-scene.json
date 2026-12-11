@@ -1,0 +1,27 @@
+{
+  "id": "atlas.north-quay.182513b3",
+  "name": "North Quay, Orsaven",
+  "description": "Late morning light scatters across wet quay stones. Joiners carry planks past small boats; from an open workshop comes the clean ringing sound of glass being cut. The protected trade channel runs beside the landing. You have arrived here by your chosen starting configuration; no prior adventure is implied.",
+  "mapId": "north-quay-landing",
+  "markers": [
+    {
+      "id": "hero",
+      "name": "You",
+      "x": 360,
+      "y": 280,
+      "visible": true
+    }
+  ],
+  "positionsVerified": true,
+  "scaleFeet": 5,
+  "light": "daylight",
+  "locationId": "atlas.north-quay.182513b3",
+  "pendingDecision": "You are at North Quay. What would you like to do?",
+  "safeShortRest": true,
+  "safeLongRest": false,
+  "safeRest": false,
+  "clock": {
+    "day": 1,
+    "minute": 660
+  }
+}

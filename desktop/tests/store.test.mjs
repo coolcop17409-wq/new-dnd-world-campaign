@@ -1,0 +1,303 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, rmSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { randomInt, createHash } from 'node:crypto';
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { DatabaseSync } from 'node:sqlite';
+import { CampaignStore, json } from '../src/store.mjs';
+
+const modulePath = fileURLToPath(new URL('../src/store.mjs', import.meta.url));
+const fixture = id => ({ schemaVersion: 1, id, name: 'Synthetic storage fixture', revision: 0,
+  content: { id: 'fixture', version: '1', sha256: '0'.repeat(64) }, contentSnapshot: { assets: [{ id: 'map', data: '<svg/>', sha256: 'fixture-only' }] },
+  rules: { edition: '2014' }, clock: { day: 1, minute: 480 }, pendingDecision: 'Fixture decision',
+  character: { id: 'hero', name: 'Fixture', hp: 12, resource: 2 }, scene: { mapId: 'map', markers: [] },
+  known: { facts: [] }, world: { private: 'fixture secret' }, combat: null });
+const throwsCode = (fn, code) => assert.throws(fn, error => error?.code === code);
+function setup(t) {
+  const dir = mkdtempSync(join(tmpdir(), 'sdw-store-test-'));
+  const stores = [];
+  t.after(() => { for (const store of stores) { try { store.close(); } catch {} } rmSync(dir, { recursive: true, force: true }); });
+  const open = (options = {}) => { const s = new CampaignStore(dir, options); stores.push(s); return s; };
+  return { dir, open, store: open() };
+}
+function start(store, id = 'one', requestId = 'turn-1') { return store.beginRequest(id, { requestId, expectedRevision: store.load(id).revision, input: 'Synthetic requested action', command: { kind: 'fixture' } }); }
+function finish(store, id = 'one', requestId = 'turn-1') {
+  const state = store.load(id), expectedRevision = state.revision;
+  return store.commit(id, { requestId, expectedRevision, state: { ...state, revision: expectedRevision + 1, character: { ...state.character, resource: state.character.resource - 1 } }, evidence: { basis: 'synthetic-test-only' }, assistant: 'Synthetic fixture response.' });
+}
+
+test('independent campaigns use separate state, requests, notes and history', t => {
+  const { store } = setup(t);
+  store.create(fixture('one')); store.create(fixture('two'));
+  start(store); finish(store);
+  store.saveNote('one', { id: 'note-1', title: 'Hypothesis', body: 'I suspect the captain.', tags: ['suspect'], expectedRevision: 0 });
+  assert.equal(store.load('one').revision, 1);
+  assert.equal(store.load('two').character.resource, 2);
+  assert.equal(store.history('two').length, 0);
+  assert.equal(store.notes('two').length, 0);
+  assert.deepEqual(store.load('one').known.facts, []);
+});
+
+test('an accepted request is idempotent and cannot be replaced with another result', t => {
+  const { store } = setup(t); store.create(fixture('one')); start(store);
+  const original = finish(store), payload = { requestId: original.requestId, expectedRevision: 0, ...original };
+  assert.deepEqual(store.commit('one', payload), original);
+  assert.equal(store.events('one').length, 1); assert.equal(store.history('one').length, 2);
+  throwsCode(() => store.commit('one', { ...payload, assistant: 'Different outcome' }), 'COMMIT_COLLISION');
+  throwsCode(() => store.beginRequest('one', { requestId: 'turn-1', expectedRevision: 0, input: 'Different' }), 'REQUEST_COLLISION');
+});
+
+test('durable requests and genuine executed RNG receipts survive a failed response and restart', t => {
+  const { store, open } = setup(t); store.create(fixture('one')); start(store);
+  let executions = 0;
+  const roll = store.receipt('one', 'turn-1', 'dice:check:1', { count: 1, sides: 20, modifier: 2, dc: 14 }, () => ({ faces: [randomInt(1, 21)], executions: ++executions }));
+  store.failRequest('one', 'turn-1', { code: 'DISCONNECTED', message: 'Connection interrupted.' });
+  store.close();
+  const resumed = open();
+  assert.equal(resumed.pending('one')[0].status, 'failed');
+  assert.equal(resumed.load('one').revision, 0);
+  assert.deepEqual(resumed.receipt('one', 'turn-1', 'dice:check:1', { count: 1, sides: 20, modifier: 2, dc: 14 }, () => { executions++; return {}; }), roll);
+  assert.equal(executions, 1);
+  throwsCode(() => resumed.receipt('one', 'turn-1', 'dice:check:1', { sides: 20, dc: 9 }, () => ({})), 'RECEIPT_COLLISION');
+  throwsCode(() => resumed.abandonRequest('one', 'turn-1'), 'RECOVERY_REQUIRED');
+});
+
+test('a failed receipt write cannot silently execute or roll the operation again', t => {
+  const { store, open } = setup(t); store.create(fixture('one')); start(store);
+  let executed = 0, transactions = 0;
+  store.failureHook = stage => { if (stage === 'beforeCommit' && ++transactions === 2) throw Object.assign(new Error('database or disk is full'), { code: 'ERR_SQLITE_ERROR' }); };
+  throwsCode(() => store.receipt('one', 'turn-1', 'dice:uncertain', { sides: 20 }, () => { executed++; return { faces: [randomInt(1, 21)] }; }), 'STORAGE_UNAVAILABLE');
+  store.failureHook = null; store.close();
+  const resumed = open();
+  throwsCode(() => resumed.receipt('one', 'turn-1', 'dice:uncertain', { sides: 20 }, () => { executed++; return { faces: [1] }; }), 'OPERATION_UNCERTAIN');
+  throwsCode(() => resumed.abandonRequest('one', 'turn-1'), 'RECOVERY_REQUIRED');
+  throwsCode(() => finish(resumed), 'OPERATION_UNCERTAIN');
+  assert.equal(executed, 1); assert.equal(resumed.load('one').revision, 0);
+});
+
+test('state cannot be changed outside its accepted evidence even with a recalculated state checksum', t => {
+  const { store, dir } = setup(t); store.create(fixture('one')); start(store); finish(store); store.close();
+  const db = new DatabaseSync(join(dir, 'campaigns.sqlite'));
+  const row = db.prepare('SELECT state_json FROM campaigns').get(); const state = JSON.parse(row.state_json); state.character.resource = 99;
+  const encoded = json(state); db.prepare('UPDATE campaigns SET state_json=?,state_hash=?').run(encoded, createHash('sha256').update(encoded).digest('hex')); db.close();
+  throwsCode(() => new CampaignStore(dir), 'CORRUPT_SAVE');
+});
+
+test('pending exclusivity and expected revisions protect competing database handles', t => {
+  const { store, open } = setup(t); store.create(fixture('one'));
+  const other = open(); start(store);
+  throwsCode(() => other.beginRequest('one', { requestId: 'competing', expectedRevision: 0, input: 'other action' }), 'PENDING_REQUEST');
+  finish(store);
+  throwsCode(() => other.beginRequest('one', { requestId: 'competing', expectedRevision: 0, input: 'other action' }), 'STALE_REVISION');
+  assert.equal(other.load('one').revision, 1);
+});
+
+test('failed request keeps ownership until retry or explicit receipt-free withdrawal', t => {
+  const { store } = setup(t); store.create(fixture('one')); start(store);
+  store.failRequest('one', 'turn-1', { code: 'NO_ACCOUNT', message: 'Connect ChatGPT.' });
+  throwsCode(() => store.beginRequest('one', { requestId: 'next', expectedRevision: 0, input: 'next' }), 'PENDING_REQUEST');
+  store.abandonRequest('one', 'turn-1');
+  assert.equal(store.pending('one').length, 0);
+  start(store, 'one', 'next'); finish(store, 'one', 'next');
+  assert.equal(store.load('one').revision, 1);
+});
+
+test('manual dice continuation preserves only bounded allowlisted error details', t => {
+  const { store } = setup(t); store.create(fixture('one')); start(store);
+  const result = store.failRequest('one', 'turn-1', { code: 'PLAYER_ROLL_REQUIRED', message: 'Enter your check.', details: {
+    operationId: 'roll:check', purpose: 'Athletics check', sides: 20, count: 1, modifier: 3, dc: 12,
+    accessToken: 'never-persist', private: 'not part of the prompt', shell: 'unrelated' } });
+  assert.deepEqual(result.error.details, { operationId: 'roll:check', purpose: 'Athletics check', sides: 20, count: 1, modifier: 3, dc: 12 });
+  const ordinary = store.failRequest('one', 'turn-1', { code: 'NETWORK', message: 'Offline', details: { operationId: 'roll:check' } });
+  assert.equal(ordinary.error.details, undefined);
+});
+
+test('out-of-character exchange persists transcript without game events or revision', t => {
+  const { store } = setup(t); store.create(fixture('one')); start(store);
+  const state = store.load('one');
+  const result = store.commit('one', { requestId: 'turn-1', expectedRevision: 0, state, changed: false, assistant: 'An explanation.' });
+  assert.equal(result.revision, 0); assert.equal(store.events('one').length, 0); assert.equal(store.history('one').length, 2);
+  start(store, 'one', 'turn-2');
+  throwsCode(() => store.commit('one', { requestId: 'turn-2', expectedRevision: 0, state: { ...state, pendingDecision: 'changed' }, changed: false, assistant: 'No' }), 'OOC_STATE_CHANGE');
+});
+
+test('state, transcript, accepted evidence and projection work commit atomically', t => {
+  const { store } = setup(t); store.create(fixture('one')); start(store);
+  store.failureHook = stage => { if (stage === 'beforeCommit') throw new Error('Injected storage failure'); };
+  throwsCode(() => finish(store), 'STORE_FAILURE');
+  store.failureHook = null;
+  assert.equal(store.load('one').revision, 0); assert.equal(store.events('one').length, 0); assert.equal(store.history('one').length, 0); assert.equal(store.projections('one').length, 0);
+  finish(store);
+  assert.deepEqual(store.projections('one'), [{ revision: 1, status: 'queued', receipt: null }]);
+  store.completeProjection('one', 1, { sourceRevision: 1, derived: 'journal' });
+  assert.equal(store.load('one').revision, 1);
+});
+
+for (const crashAt of ['beforeCommit', 'afterCommit']) test(`process crash ${crashAt} recovers a whole prior or next state with stable receipts`, t => {
+  const { store, dir, open } = setup(t); store.create(fixture('one')); store.close();
+  const script = `import {CampaignStore} from ${JSON.stringify('file://' + modulePath)};
+    const s = new CampaignStore(${JSON.stringify(dir)});
+    s.beginRequest('one',{requestId:'crash-turn',expectedRevision:0,input:'Synthetic crash test'});
+    s.receipt('one','crash-turn','dice:1',{sides:20},()=>({faces:[13],fixture:true}));
+    const state=s.load('one');
+    s.failureHook=stage=>{if(stage===${JSON.stringify(crashAt)}) process.kill(process.pid,'SIGKILL')};
+    s.commit('one',{requestId:'crash-turn',expectedRevision:0,state:{...state,revision:1,pendingDecision:'next'},assistant:'Fixture crash response',evidence:{fixture:true}});`;
+  const run = spawnSync(process.execPath, ['--input-type=module', '-e', script], { encoding: 'utf8' });
+  assert.equal(run.signal, 'SIGKILL', run.stderr);
+  const resumed = open();
+  assert.equal(resumed.load('one').revision, crashAt === 'beforeCommit' ? 0 : 1);
+  assert.equal(resumed.history('one').length, crashAt === 'beforeCommit' ? 0 : 2);
+  assert.deepEqual(resumed.receipts('one','crash-turn')[0].result, { faces: [13], fixture: true });
+  if (crashAt === 'afterCommit') assert.equal(resumed.request('one', 'crash-turn').status, 'committed');
+});
+
+test('portable export restores exact state, full evidence, notes, map preferences and pending receipts with a new identity', t => {
+  const { store, dir } = setup(t); store.create(fixture('one')); start(store); finish(store);
+  store.saveNote('one', { id: 'n', title: 'Secret theory', body: 'A personal hypothesis', tags: ['map'], expectedRevision: 0 });
+  store.savePreferences('one', { map: { zoom: 2, x: 40, y: 80 }, tab: 'notes' });
+  start(store, 'one', 'turn-2'); store.receipt('one', 'turn-2', 'provider:round:0', { model: 'fixture', round: 0 }, () => ({ output: [{ type: 'function_call', id: 'call-1', name: 'inspect' }] }));
+  const target = join(dir, 'portable.sdw.json');
+  const exported = store.exportCampaign('one', target);
+  assert.equal(exported.containsCredentials, false);
+  const imported = store.importCampaign(target);
+  assert.notEqual(imported.id, 'one');
+  assert.deepEqual({ ...store.load(imported.id), id: 'one' }, store.load('one'));
+  assert.deepEqual(store.events(imported.id), store.events('one'));
+  assert.deepEqual(store.notes(imported.id), store.notes('one'));
+  assert.deepEqual(store.preferences(imported.id), store.preferences('one'));
+  assert.deepEqual(store.receipts(imported.id, 'turn-2'), store.receipts('one', 'turn-2'));
+  assert.equal(store.load(imported.id).contentSnapshot.assets[0].data, '<svg/>');
+  finish(store, imported.id, 'turn-2');
+  assert.equal(store.load(imported.id).revision, 2); assert.equal(store.load('one').revision, 1);
+  const second = join(dir, 'portable-again.json');
+  store.exportCampaign(imported.id, second);
+  assert.equal(store.importCampaign(second).revision, 2);
+});
+
+test('tampered exports and incomplete accepted chains are rejected before any import', t => {
+  const { store, dir } = setup(t); store.create(fixture('one')); start(store); finish(store);
+  const path = join(dir, 'valid.json'); store.exportCampaign('one', path);
+  const envelope = JSON.parse(readFileSync(path, 'utf8'));
+  envelope.payload.campaign.name = 'tampered';
+  const damaged = join(dir, 'damaged.json'); writeFileSync(damaged, JSON.stringify(envelope));
+  throwsCode(() => store.importCampaign(damaged), 'CORRUPT_EXPORT');
+  envelope.payload.accepted_events = [];
+  envelope.sha256 = createHash('sha256').update(json(envelope.payload)).digest('hex');
+  writeFileSync(damaged, JSON.stringify(envelope));
+  throwsCode(() => store.importCampaign(damaged), 'CORRUPT_EXPORT');
+  assert.equal(store.list().length, 1);
+});
+
+test('application-specific content validation runs before import mutates the store', t => {
+  const { store, dir } = setup(t); store.create(fixture('one'));
+  const path = join(dir, 'export.json'); store.exportCampaign('one', path);
+  assert.throws(() => store.importCampaign(path, { validateState: state => { assert.equal(state.content.id, 'fixture'); throw Object.assign(new Error('Content snapshot mismatch'), { code: 'CONTENT_INVALID' }); } }), e => e.code === 'CONTENT_INVALID');
+  assert.equal(store.list().length, 1);
+  throwsCode(() => store.importCampaign(path, { validateState: async () => true }), 'INVALID_VALIDATOR');
+  assert.equal(store.list().length, 1);
+});
+
+test('import rejects hostile columns even with recalculated outer checksum', t => {
+  const { store, dir } = setup(t); store.create(fixture('one')); start(store);
+  const path = join(dir, 'export.json'); store.exportCampaign('one', path);
+  const envelope = JSON.parse(readFileSync(path, 'utf8'));
+  envelope.payload.requests[0]['id) VALUES (1); DROP TABLE campaigns; --'] = 'x';
+  envelope.sha256 = createHash('sha256').update(json(envelope.payload)).digest('hex');
+  const hostile = join(dir, 'hostile.json'); writeFileSync(hostile, JSON.stringify(envelope));
+  throwsCode(() => store.importCampaign(hostile), 'INVALID_EXPORT');
+  assert.equal(store.list().length, 1);
+});
+
+test('credentials, prototype keys, unsupported schemas and non-JSON values cannot enter campaign data', t => {
+  const { store } = setup(t);
+  throwsCode(() => store.create({ ...fixture('one'), accessToken: 'never-store-this' }), 'CREDENTIAL_DATA');
+  throwsCode(() => store.create({ ...fixture('one'), nested: { refresh_token: 'secret' } }), 'CREDENTIAL_DATA');
+  throwsCode(() => store.create({ ...fixture('one'), schemaVersion: 999 }), 'SCHEMA_UNSUPPORTED');
+  throwsCode(() => json(JSON.parse('{"__proto__":{}}')), 'INVALID_DATA');
+  throwsCode(() => json({ missing: undefined }), 'INVALID_DATA');
+  throwsCode(() => json({ number: NaN }), 'INVALID_DATA');
+  assert.equal(store.list().length, 0);
+});
+
+test('notes have independent optimistic revisions and cannot change campaign truth', t => {
+  const { store } = setup(t); store.create(fixture('one')); const before = store.load('one');
+  const first = store.saveNote('one', { id: 'n', title: 'Theory', body: 'The duke might lie', expectedRevision: 0 });
+  assert.equal(first.revision, 1);
+  throwsCode(() => store.saveNote('one', { id: 'n', title: 'Stale', body: 'overwrite', expectedRevision: 0 }), 'STALE_NOTE');
+  store.saveNote('one', { id: 'n', title: 'Theory', body: 'Still uncertain', expectedRevision: 1 });
+  assert.deepEqual(store.load('one'), before);
+  assert.equal(store.notes('one')[0].revision, 2);
+});
+
+test('read-only storage returns honest write failure and retains state', t => {
+  const { store, open } = setup(t); store.create(fixture('one')); store.close();
+  const readonly = open({ readOnly: true });
+  assert.equal(readonly.load('one').revision, 0);
+  throwsCode(() => start(readonly), 'STORAGE_UNAVAILABLE');
+  assert.equal(readonly.pending('one').length, 0);
+});
+
+test('unknown database schema is never migrated implicitly', t => {
+  const { store, dir } = setup(t); store.create(fixture('one')); store.close();
+  const db = new DatabaseSync(join(dir, 'campaigns.sqlite')); db.exec('PRAGMA user_version=999'); db.close();
+  throwsCode(() => new CampaignStore(dir), 'SCHEMA_UNSUPPORTED');
+  const verify = new DatabaseSync(join(dir, 'campaigns.sqlite'), { readOnly: true });
+  assert.equal(verify.prepare('PRAGMA user_version').get().user_version, 999); assert.equal(verify.prepare('SELECT revision FROM campaigns').get().revision, 0); verify.close();
+});
+
+test('verified SQLite backup contains WAL commits without copying an open database file', t => {
+  const { store, dir } = setup(t); store.create(fixture('one')); start(store); finish(store);
+  const backup = join(dir, 'snapshot.sqlite');
+  assert.equal(store.backupDatabase(backup).verified, true);
+  const verify = new DatabaseSync(backup, { readOnly: true }); assert.equal(verify.prepare('SELECT revision FROM campaigns').get().revision, 1); verify.close();
+  throwsCode(() => store.backupDatabase(backup), 'FILE_EXISTS');
+});
+
+test('existing export files are never overwritten', t => {
+  const { store, dir } = setup(t); store.create(fixture('one')); const path = join(dir, 'backup.json');
+  store.exportCampaign('one', path); const original = readFileSync(path, 'utf8');
+  throwsCode(() => store.exportCampaign('one', path), 'FILE_EXISTS');
+  assert.equal(readFileSync(path, 'utf8'), original);
+});
+
+test('exact combat pause and long transcript survive restart without reconstruction from summaries', t => {
+  const { store, open } = setup(t); const state = fixture('one');
+  state.combat = { round: 3, initiative: ['hero', 'guard'], active: 'hero', reactions: { hero: true, guard: false }, effects: [{ id: 'smoke', remaining: 2 }] };
+  state.scene.markers = [{ id: 'hero', x: 10, y: 15, visible: true }];
+  store.create(state);
+  for (let n = 0; n < 40; n++) {
+    store.beginRequest('one', { requestId: `ooc:${n}`, expectedRevision: 0, input: `Fixture question ${n}` });
+    store.commit('one', { requestId: `ooc:${n}`, expectedRevision: 0, state, changed: false, assistant: `Fixture answer ${n}` });
+  }
+  store.close(); const resumed = open();
+  assert.deepEqual(resumed.load('one'), state); assert.equal(resumed.history('one', 1000).length, 80);
+  assert.equal(resumed.events('one').length, 0);
+});
+
+test('full transcript search finds decoded text older than the recent 1000-entry view without mutation', t => {
+  const { store } = setup(t), state = fixture('one'); store.create(state); store.create(fixture('two'));
+  const needle = 'An old clue\n"the glass bell" at 100%_literal';
+  for (let n = 0; n < 502; n++) {
+    const requestId = `search:${n}`;
+    store.beginRequest('one', { requestId, expectedRevision: 0, input: n === 0 ? needle : `Fixture conversation ${n}` });
+    store.commit('one', { requestId, expectedRevision: 0, state, changed: false, assistant: `Fixture answer ${n}` });
+  }
+  assert.equal(store.history('one', 1000).some(row => row.content === needle), false);
+  const changes = store.db.prepare('SELECT total_changes() AS count').get().count;
+  const results = store.searchTranscript('one', 'CLUE\n"the glass bell"');
+  assert.equal(results.length, 1); assert.equal(results[0].requestId, 'search:0'); assert.equal(results[0].content, needle);
+  assert.deepEqual(Object.keys(results[0]).sort(), ['id','requestId','role','content','revision','createdAt'].sort());
+  assert.equal(store.searchTranscript('one', '100%_literal').length, 1);
+  assert.equal(store.searchTranscript('one', "%') OR 1=1 --").length, 0);
+  assert.equal(store.searchTranscript('two', 'glass bell').length, 0);
+  assert.deepEqual(store.searchTranscript('one', '   '), []);
+  const bounded = store.searchTranscript('one', 'Fixture answer', 2);
+  assert.deepEqual(bounded.map(row => row.content), ['Fixture answer 500','Fixture answer 501']);
+  throwsCode(() => store.searchTranscript('one', 'x'.repeat(501)), 'INVALID_QUERY');
+  throwsCode(() => store.searchTranscript('one', 'anything', 1001), 'INVALID_LIMIT');
+  assert.equal(store.db.prepare('SELECT total_changes() AS count').get().count, changes);
+  assert.deepEqual(store.load('one'), state); assert.equal(store.events('one').length, 0);
+});

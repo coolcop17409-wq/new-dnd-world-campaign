@@ -1,0 +1,13 @@
+const { contextBridge, ipcRenderer } = require('electron');
+const methods = new Set(['bootstrap','createCampaign','openCampaign','submit','retry','provideRolls','saveNote','savePreferences','searchTranscript','exportCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','manageUsage','checkContent','adoptContent']);
+contextBridge.exposeInMainWorld('game', Object.freeze({
+  invoke(method,args={}) {
+    if (!methods.has(method)) return Promise.reject(new Error('Unknown command'));
+    return ipcRenderer.invoke('solo-dnd:command',method,args);
+  },
+  onEvent(callback) {
+    const listener=(_event,payload)=>callback(payload);
+    ipcRenderer.on('solo-dnd:event',listener);
+    return ()=>ipcRenderer.removeListener('solo-dnd:event',listener);
+  }
+}));
