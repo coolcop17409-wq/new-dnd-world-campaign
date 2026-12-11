@@ -1,5 +1,7 @@
 # Quest delivery · private DM and quest worker
 
+For editorial browsing, [the adventure library](../adventures/README.md) distinguishes narrative scope and geography. This is separate from the existing machine-consumed `scale` field: retain the stable ID, scale, owner, chapter, blocker and actual evidence here. Navigation never marks a route introduced or eligible.
+
 The arc register indexes the campaign spine, its personal and institutional strands, the regional throughlines, and selected substantial local work. Register a new major storyline with its owning outline before marking it available. Keep stable IDs after closure or revision. The story and fixed truths stay in the cited outline. The public QUESTS register follows accepted play. Introductory readiness describes the first playable scene, independently of expedition or combat readiness.
 
 - `arcs.csv` gives the next prepared chapter and limits. `connections.csv` gives typed links to established people, places, factions and adventures, their function, and the source. Sharing a person or institution does not establish shared culpability.

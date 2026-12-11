@@ -1,5 +1,7 @@
 # City adventures
 
+For the complete geographically grouped library of principal owners, supplements and registered delivery IDs, use [the adventure library](../adventures/README.md). This page remains the principal-premise register. For new dedicated support files prefer `city-adventures/<city>/`; existing source paths and individual reviews stay valid.
+
 **DM only.** Pick the party’s city. Each opening can stand on its own. The city page gives the cause, people worth meeting, places to fight or explore, what changes if the party leaves, and four or five unrelated adventures. Everything here is unplayed preparation.
 
 | City | Grand adventure | What the party can do |
