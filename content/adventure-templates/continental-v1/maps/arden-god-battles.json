@@ -1,0 +1,362 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "AR-C03",
+  "anchor": "atlas.harrowdelve.b70772af",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 34,
+  "height": 25,
+  "entry": "A",
+  "exit": "H",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 9,
+      "w": 7,
+      "h": 6,
+      "name": "Lower pilgrim road"
+    },
+    {
+      "id": "B",
+      "x": 10,
+      "y": 8,
+      "w": 11,
+      "h": 8,
+      "name": "Shelter court"
+    },
+    {
+      "id": "C",
+      "x": 23,
+      "y": 9,
+      "w": 9,
+      "h": 6,
+      "name": "Altar approach"
+    },
+    {
+      "id": "D",
+      "x": 10,
+      "y": 1,
+      "w": 11,
+      "h": 5,
+      "name": "Memorial hall"
+    },
+    {
+      "id": "E",
+      "x": 1,
+      "y": 1,
+      "w": 7,
+      "h": 5,
+      "name": "Caretaker archive"
+    },
+    {
+      "id": "F",
+      "x": 23,
+      "y": 1,
+      "w": 9,
+      "h": 6,
+      "name": "Command terrace"
+    },
+    {
+      "id": "G",
+      "x": 10,
+      "y": 18,
+      "w": 11,
+      "h": 5,
+      "name": "Keeper passage"
+    },
+    {
+      "id": "H",
+      "x": 23,
+      "y": 18,
+      "w": 9,
+      "h": 5,
+      "name": "Valley exit"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "feet": 15,
+      "kind": "open arch"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "path": [
+        [
+          20,
+          11
+        ],
+        [
+          21,
+          11
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          23,
+          11
+        ]
+      ],
+      "feet": 15,
+      "kind": "raised stair"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          5
+        ]
+      ],
+      "feet": 15,
+      "kind": "ordinary stair +10ft"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "path": [
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "feet": 20,
+      "kind": "side path"
+    },
+    {
+      "from": "E",
+      "to": "D",
+      "path": [
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "record doorway"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "path": [
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          23,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "high gallery"
+    },
+    {
+      "from": "F",
+      "to": "C",
+      "path": [
+        [
+          27,
+          6
+        ],
+        [
+          27,
+          7
+        ],
+        [
+          27,
+          8
+        ],
+        [
+          27,
+          9
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair down"
+    },
+    {
+      "from": "B",
+      "to": "G",
+      "path": [
+        [
+          15,
+          15
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          18
+        ]
+      ],
+      "feet": 15,
+      "kind": "refuge gate"
+    },
+    {
+      "from": "C",
+      "to": "H",
+      "path": [
+        [
+          27,
+          14
+        ],
+        [
+          27,
+          15
+        ],
+        [
+          27,
+          16
+        ],
+        [
+          27,
+          17
+        ],
+        [
+          27,
+          18
+        ]
+      ],
+      "feet": 20,
+      "kind": "ridge descent"
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "path": [
+        [
+          20,
+          20
+        ],
+        [
+          21,
+          20
+        ],
+        [
+          22,
+          20
+        ],
+        [
+          23,
+          20
+        ]
+      ],
+      "feet": 15,
+      "kind": "covered path"
+    }
+  ],
+  "grid": [
+    "##################################",
+    "#EEEEEEE##DDDDDDDDDDD##FFFFFFFFF##",
+    "#EEEEEEE##DDDDDDDDDDD##FFFFFFFFF##",
+    "#EEEEEEE..DDDDDDDDDDD..FFFFFFFFF##",
+    "#EEEEEEE##DDDDDDDDDDD##FFFFFFFFF##",
+    "#EEEEEEE##DDDDDDDDDDD##FFFFFFFFF##",
+    "####.##########.#######FFFFFFFFF##",
+    "####.##########.###########.######",
+    "####.#####BBBBBBBBBBB######.######",
+    "#AAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAA..BBBBBBBBBBB..CCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "##########BBBBBBBBBBB######.######",
+    "###############.###########.######",
+    "###############.###########.######",
+    "##########GGGGGGGGGGG##HHHHHHHHH##",
+    "##########GGGGGGGGGGG##HHHHHHHHH##",
+    "##########GGGGGGGGGGG..HHHHHHHHH##",
+    "##########GGGGGGGGGGG##HHHHHHHHH##",
+    "##########GGGGGGGGGGG##HHHHHHHHH##",
+    "##################################",
+    "##################################"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true
+  }
+}

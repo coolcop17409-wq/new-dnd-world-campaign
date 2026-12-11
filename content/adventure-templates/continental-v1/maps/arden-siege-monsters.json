@@ -1,0 +1,364 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "AR-C02",
+  "anchor": "atlas.gorvath.47743971",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 37,
+  "height": 27,
+  "entry": "A",
+  "exit": "H",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 8,
+      "w": 7,
+      "h": 7,
+      "name": "Public receiving"
+    },
+    {
+      "id": "B",
+      "x": 10,
+      "y": 6,
+      "w": 12,
+      "h": 11,
+      "name": "Assembly floor"
+    },
+    {
+      "id": "C",
+      "x": 24,
+      "y": 7,
+      "w": 11,
+      "h": 8,
+      "name": "Proof-test court"
+    },
+    {
+      "id": "D",
+      "x": 10,
+      "y": 1,
+      "w": 12,
+      "h": 3,
+      "name": "Foreman's gallery"
+    },
+    {
+      "id": "E",
+      "x": 1,
+      "y": 1,
+      "w": 7,
+      "h": 5,
+      "name": "Pattern shop"
+    },
+    {
+      "id": "F",
+      "x": 24,
+      "y": 1,
+      "w": 11,
+      "h": 4,
+      "name": "Fuel and controls"
+    },
+    {
+      "id": "G",
+      "x": 10,
+      "y": 19,
+      "w": 12,
+      "h": 6,
+      "name": "Worker shelter"
+    },
+    {
+      "id": "H",
+      "x": 24,
+      "y": 19,
+      "w": 11,
+      "h": 6,
+      "name": "Haul exit"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "feet": 15,
+      "kind": "freight arch"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "path": [
+        [
+          21,
+          11
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          24,
+          11
+        ]
+      ],
+      "feet": 15,
+      "kind": "test gate"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          15,
+          6
+        ],
+        [
+          15,
+          5
+        ],
+        [
+          15,
+          4
+        ],
+        [
+          15,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair +10ft"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "path": [
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "feet": 15,
+      "kind": "ordinary door"
+    },
+    {
+      "from": "E",
+      "to": "D",
+      "path": [
+        [
+          7,
+          2
+        ],
+        [
+          8,
+          2
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          2
+        ]
+      ],
+      "feet": 15,
+      "kind": "gallery stair"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "path": [
+        [
+          21,
+          2
+        ],
+        [
+          22,
+          2
+        ],
+        [
+          23,
+          2
+        ],
+        [
+          24,
+          2
+        ]
+      ],
+      "feet": 15,
+      "kind": "control walk"
+    },
+    {
+      "from": "F",
+      "to": "C",
+      "path": [
+        [
+          29,
+          4
+        ],
+        [
+          29,
+          5
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          29,
+          7
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair down"
+    },
+    {
+      "from": "B",
+      "to": "G",
+      "path": [
+        [
+          15,
+          16
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          15,
+          19
+        ]
+      ],
+      "feet": 15,
+      "kind": "work exit"
+    },
+    {
+      "from": "C",
+      "to": "H",
+      "path": [
+        [
+          29,
+          14
+        ],
+        [
+          29,
+          15
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          29,
+          17
+        ],
+        [
+          29,
+          18
+        ],
+        [
+          29,
+          19
+        ]
+      ],
+      "feet": 25,
+      "kind": "test ramp"
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "path": [
+        [
+          21,
+          22
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          23,
+          22
+        ],
+        [
+          24,
+          22
+        ]
+      ],
+      "feet": 15,
+      "kind": "independent road"
+    }
+  ],
+  "grid": [
+    "#####################################",
+    "#EEEEEEE##DDDDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEE..DDDDDDDDDDDD..FFFFFFFFFFF##",
+    "#EEEEEEE##DDDDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEE#######.########FFFFFFFFFFF##",
+    "#EEEEEEE#######.#############.#######",
+    "####.#####BBBBBBBBBBBB#######.#######",
+    "####.#####BBBBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAA..BBBBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBBB..CCCCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBBB##CCCCCCCCCCC##",
+    "#AAAAAAA##BBBBBBBBBBBB##CCCCCCCCCCC##",
+    "##########BBBBBBBBBBBB#######.#######",
+    "##########BBBBBBBBBBBB#######.#######",
+    "###############.#############.#######",
+    "###############.#############.#######",
+    "##########GGGGGGGGGGGG##HHHHHHHHHHH##",
+    "##########GGGGGGGGGGGG##HHHHHHHHHHH##",
+    "##########GGGGGGGGGGGG##HHHHHHHHHHH##",
+    "##########GGGGGGGGGGGG..HHHHHHHHHHH##",
+    "##########GGGGGGGGGGGG##HHHHHHHHHHH##",
+    "##########GGGGGGGGGGGG##HHHHHHHHHHH##",
+    "#####################################",
+    "#####################################"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true
+  }
+}

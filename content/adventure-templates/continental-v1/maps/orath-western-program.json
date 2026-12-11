@@ -1,0 +1,358 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "OR-C02",
+  "anchor": "atlas.caer-veylan.02936c34",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 31,
+  "height": 25,
+  "entry": "A",
+  "exit": "G",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 1,
+      "w": 6,
+      "h": 6,
+      "name": "Front gate"
+    },
+    {
+      "id": "B",
+      "x": 9,
+      "y": 1,
+      "w": 10,
+      "h": 7,
+      "name": "Dispatch court"
+    },
+    {
+      "id": "C",
+      "x": 21,
+      "y": 1,
+      "w": 7,
+      "h": 6,
+      "name": "Copy room"
+    },
+    {
+      "id": "D",
+      "x": 9,
+      "y": 10,
+      "w": 8,
+      "h": 7,
+      "name": "Instrument floor"
+    },
+    {
+      "id": "E",
+      "x": 1,
+      "y": 10,
+      "w": 6,
+      "h": 6,
+      "name": "Civil witness room"
+    },
+    {
+      "id": "F",
+      "x": 19,
+      "y": 10,
+      "w": 9,
+      "h": 7,
+      "name": "Command office"
+    },
+    {
+      "id": "G",
+      "x": 9,
+      "y": 19,
+      "w": 10,
+      "h": 5,
+      "name": "Rear loading court"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "guarded entry"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "path": [
+        [
+          18,
+          3
+        ],
+        [
+          19,
+          3
+        ],
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair +10ft"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "path": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          10
+        ]
+      ],
+      "feet": 20,
+      "kind": "public-side passage"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          12,
+          7
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          12,
+          9
+        ],
+        [
+          12,
+          10
+        ]
+      ],
+      "feet": 15,
+      "kind": "ordinary door"
+    },
+    {
+      "from": "E",
+      "to": "D",
+      "path": [
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          12
+        ]
+      ],
+      "feet": 15,
+      "kind": "locked service door"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "path": [
+        [
+          16,
+          13
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          13
+        ]
+      ],
+      "feet": 15,
+      "kind": "stone corridor"
+    },
+    {
+      "from": "C",
+      "to": "F",
+      "path": [
+        [
+          24,
+          6
+        ],
+        [
+          24,
+          7
+        ],
+        [
+          24,
+          8
+        ],
+        [
+          24,
+          9
+        ],
+        [
+          24,
+          10
+        ]
+      ],
+      "feet": 20,
+      "kind": "stair down"
+    },
+    {
+      "from": "D",
+      "to": "G",
+      "path": [
+        [
+          12,
+          16
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          12,
+          18
+        ],
+        [
+          12,
+          19
+        ]
+      ],
+      "feet": 15,
+      "kind": "loading gate"
+    },
+    {
+      "from": "F",
+      "to": "G",
+      "path": [
+        [
+          23,
+          16
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          23,
+          18
+        ],
+        [
+          23,
+          19
+        ],
+        [
+          23,
+          20
+        ],
+        [
+          23,
+          21
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          18,
+          21
+        ]
+      ],
+      "feet": 50,
+      "kind": "rear passage"
+    }
+  ],
+  "grid": [
+    "###############################",
+    "#AAAAAA##BBBBBBBBBB##CCCCCCC###",
+    "#AAAAAA##BBBBBBBBBB##CCCCCCC###",
+    "#AAAAAA..BBBBBBBBBB..CCCCCCC###",
+    "#AAAAAA##BBBBBBBBBB##CCCCCCC###",
+    "#AAAAAA##BBBBBBBBBB##CCCCCCC###",
+    "#AAAAAA##BBBBBBBBBB##CCCCCCC###",
+    "###.#####BBBBBBBBBB#####.######",
+    "###.########.###########.######",
+    "###.########.###########.######",
+    "#EEEEEE##DDDDDDDD##FFFFFFFFF###",
+    "#EEEEEE##DDDDDDDD##FFFFFFFFF###",
+    "#EEEEEE..DDDDDDDD##FFFFFFFFF###",
+    "#EEEEEE##DDDDDDDD..FFFFFFFFF###",
+    "#EEEEEE##DDDDDDDD##FFFFFFFFF###",
+    "#EEEEEE##DDDDDDDD##FFFFFFFFF###",
+    "#########DDDDDDDD##FFFFFFFFF###",
+    "############.##########.#######",
+    "############.##########.#######",
+    "#########GGGGGGGGGG####.#######",
+    "#########GGGGGGGGGG####.#######",
+    "#########GGGGGGGGGG.....#######",
+    "#########GGGGGGGGGG############",
+    "#########GGGGGGGGGG############",
+    "###############################"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true
+  }
+}

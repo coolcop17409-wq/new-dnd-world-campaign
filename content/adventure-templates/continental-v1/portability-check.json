@@ -1,0 +1,160 @@
+{
+  "version": "continental-v1",
+  "status": "draft_static_structure_verification_only",
+  "basis": "Read exact authored template blobs, inspect existing initializer selection contract, reuse exact previous structurally checked map blobs. No live instance or gameplay, no production initializer execution.",
+  "templates": [
+    {
+      "id": "OR-C01",
+      "definition": "content/adventure-templates/continental-v1/orath-expansion.md",
+      "definition_blob": "9479e53e4234264405c80441479fdca24858dadc",
+      "map": "content/adventure-templates/continental-v1/maps/orath-expansion.json",
+      "map_blob": "5b33517751c8229eb4f8b9351d8c6c195912abbe",
+      "zone_count": 8,
+      "connector_count": 10,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "OR-C02",
+      "definition": "content/adventure-templates/continental-v1/orath-western-program.md",
+      "definition_blob": "2bb1eec6de66f2661bd1f1d90b2316f65ec6e56c",
+      "map": "content/adventure-templates/continental-v1/maps/orath-western-program.json",
+      "map_blob": "00e72be2134b0cad268c47bfa7eea9fae64e1ecf",
+      "zone_count": 7,
+      "connector_count": 9,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "OR-C03",
+      "definition": "content/adventure-templates/continental-v1/orath-godslaying.md",
+      "definition_blob": "d2e6800a648f92f38a29811a344530795dc46933",
+      "map": "content/adventure-templates/continental-v1/maps/orath-godslaying.json",
+      "map_blob": "2e371d75c6e20c4ff43d8513f66fbaeb78e05f91",
+      "zone_count": 8,
+      "connector_count": 10,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "AR-C01",
+      "definition": "content/adventure-templates/continental-v1/arden-total-war.md",
+      "definition_blob": "59f31193ed677ee0dae6a9d23148e76c6ea2ee0d",
+      "map": "content/adventure-templates/continental-v1/maps/arden-total-war.json",
+      "map_blob": "fa9a0ebd35899c20a66f6ffa0f3341662a582d83",
+      "zone_count": 8,
+      "connector_count": 10,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "AR-C02",
+      "definition": "content/adventure-templates/continental-v1/arden-siege-monsters.md",
+      "definition_blob": "7ab2a9c04b7e7fee27efc7ea13fe628b1207c775",
+      "map": "content/adventure-templates/continental-v1/maps/arden-siege-monsters.json",
+      "map_blob": "e3ac3fc9ed3776f19a52ba5ede16d99d93cca22b",
+      "zone_count": 8,
+      "connector_count": 10,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "AR-C03",
+      "definition": "content/adventure-templates/continental-v1/arden-god-battles.md",
+      "definition_blob": "a4a16dbd1dadec990be9c39de0254278dffd98ff",
+      "map": "content/adventure-templates/continental-v1/maps/arden-god-battles.json",
+      "map_blob": "b3504fc43121f768fcb9dc6c38d6352d797a3d84",
+      "zone_count": 8,
+      "connector_count": 10,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "NA-C01",
+      "definition": "content/adventure-templates/continental-v1/namarra-slave-trade.md",
+      "definition_blob": "1ae35097d871a71dc71c71e565473c360141ca43",
+      "map": "content/adventure-templates/continental-v1/maps/namarra-slave-trade.json",
+      "map_blob": "704c7e5009d872565ed1e474a58588163e194637",
+      "zone_count": 8,
+      "connector_count": 10,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "NA-C02",
+      "definition": "content/adventure-templates/continental-v1/namarra-tunneling.md",
+      "definition_blob": "d217a315fed50c08a63100d91fb9631a09385f35",
+      "map": "content/adventure-templates/continental-v1/maps/namarra-tunneling.json",
+      "map_blob": "e88db6e2d4e941c63b252a531fb866e09aa71369",
+      "zone_count": 9,
+      "connector_count": 12,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "NA-C03",
+      "definition": "content/adventure-templates/continental-v1/namarra-divine-captivity.md",
+      "definition_blob": "3842518b61cfb9df940dd9b6eb03eb60066ee45f",
+      "map": "content/adventure-templates/continental-v1/maps/namarra-divine-captivity.json",
+      "map_blob": "20062209a9d68e3f5deef0a3c95893c6da4e660d",
+      "zone_count": 9,
+      "connector_count": 12,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "GL-C01",
+      "definition": "content/adventure-templates/continental-v1/global-great-wyrms.md",
+      "definition_blob": "d86292c63b7cc9f8e633a038f07b2107208325f4",
+      "map": "content/adventure-templates/continental-v1/maps/global-great-wyrms.json",
+      "map_blob": "36f3611409e644c8e47e543a4e887ca42c096eda",
+      "zone_count": 8,
+      "connector_count": 10,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "GL-C02",
+      "definition": "content/adventure-templates/continental-v1/global-dying-gods.md",
+      "definition_blob": "d782cdc3b233ddcc1a4f6567c5a39f6926efb377",
+      "map": "content/adventure-templates/continental-v1/maps/global-dying-gods.json",
+      "map_blob": "c32a1aa991b282cd1cf3f7bfce105d46c5688d03",
+      "zone_count": 8,
+      "connector_count": 10,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    },
+    {
+      "id": "GL-C03",
+      "definition": "content/adventure-templates/continental-v1/global-demigods.md",
+      "definition_blob": "ba2d2bdc6405e854cee663ccfac9d7b3c1fe8ba2",
+      "map": "content/adventure-templates/continental-v1/maps/global-demigods.json",
+      "map_blob": "7645c3376c7a660d268b5b50726430dcd2ab65e5",
+      "zone_count": 8,
+      "connector_count": 10,
+      "source_receipt_pass": true,
+      "entry_guard": true,
+      "checked_no_named_player_or_dated_event_reference": true
+    }
+  ],
+  "checks": {
+    "all_twelve_catalogue_sources_match": true,
+    "unique_catalogue_ids": true,
+    "all_prior_six_generic_entries_retained": true,
+    "empty_selection_yields_no_opportunities": true,
+    "synthetic_separate_instance_mutation_preserves_other": true,
+    "all_templates_explicit_selection": true
+  },
+  "limits": "Synthetic selection test mirrors reviewed engine list() behavior; does not execute full initializer, actual consumer, state writer, scheme simulation, gameplay or production activation. Static name/date scan is not a complete semantic portability audit. Exact old map receipts apply to unchanged map bytes only. Older optional mixed preparation and other city/companion adventures have not been fully migrated."
+}

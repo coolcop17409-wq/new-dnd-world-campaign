@@ -1585,8 +1585,236 @@
       "status": "template_only",
       "scope": "regional",
       "review": "curated_draft_review_required"
+    },
+    {
+      "id": "continental-or-c01-v1",
+      "track_id": "OR-C01",
+      "title": "The Commonwealth's Long Shadow",
+      "entry": "An actual ferry booking, territorial dispute or military allocation creates a regional pressure point.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/orath-expansion.md",
+        "blob": "9479e53e4234264405c80441479fdca24858dadc",
+        "anchor": "The Commonwealth's Long Shadow"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-or-c02-v1",
+      "track_id": "OR-C02",
+      "title": "The Price of Mortal Freedom",
+      "entry": "An actual report of missing persons, a falsified discharge or active coercive trial; the intact Kestrel station is a selectable opening.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/orath-western-program.md",
+        "blob": "d221d76bd9073785f72b6210d282de1aa33f795a",
+        "anchor": "The Price of Mortal Freedom"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-or-c03-v1",
+      "track_id": "OR-C03",
+      "title": "The Hands That Harvest Heaven",
+      "entry": "An actual sanctuary survey, contested provenance or independently approved custody claim.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/orath-godslaying.md",
+        "blob": "d2e6800a648f92f38a29811a344530795dc46933",
+        "anchor": "The Hands That Harvest Heaven"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-ar-c01-v1",
+      "track_id": "AR-C01",
+      "title": "When the Anvil Gates Fall",
+      "entry": "An actual frontier dispute, supply movement or independently caused military offensive.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/arden-total-war.md",
+        "blob": "59f31193ed677ee0dae6a9d23148e76c6ea2ee0d",
+        "anchor": "When the Anvil Gates Fall"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-ar-c02-v1",
+      "track_id": "AR-C02",
+      "title": "The Walking Citadels",
+      "entry": "An actual component request, separate creature threat or authorized siege project.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/arden-siege-monsters.md",
+        "blob": "7ab2a9c04b7e7fee27efc7ea13fe628b1207c775",
+        "anchor": "The Walking Citadels"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-ar-c03-v1",
+      "track_id": "AR-C03",
+      "title": "The War of Broken Altars",
+      "entry": "An actual sanctuary demand, threatened keeper or competing sovereign divine interest.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/arden-god-battles.md",
+        "blob": "a4a16dbd1dadec990be9c39de0254278dffd98ff",
+        "anchor": "The War of Broken Altars"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-na-c01-v1",
+      "track_id": "NA-C01",
+      "title": "The Chains Beneath the Sun",
+      "entry": "An actual missing traveler, coercive transfer or receiving contract.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/namarra-slave-trade.md",
+        "blob": "1ae35097d871a71dc71c71e565473c360141ca43",
+        "anchor": "The Chains Beneath the Sun"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-na-c02-v1",
+      "track_id": "NA-C02",
+      "title": "The Earth Opens Its Mouth",
+      "entry": "A real measured ground or drainage anomaly, endangered worker or independent creature.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/namarra-tunneling.md",
+        "blob": "d217a315fed50c08a63100d91fb9631a09385f35",
+        "anchor": "The Earth Opens Its Mouth"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-na-c03-v1",
+      "track_id": "NA-C03",
+      "title": "The Prison of the Uncrowned Gods",
+      "entry": "An actual service demand or coercion involving independently approved original characters.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/namarra-divine-captivity.md",
+        "blob": "3842518b61cfb9df940dd9b6eb03eb60066ee45f",
+        "anchor": "The Prison of the Uncrowned Gods"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-gl-c01-v1",
+      "track_id": "GL-C01",
+      "title": "The Five Broken Crowns",
+      "entry": "An actual charter, independent custody dispute or maintenance threat at one selected prison.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/global-great-wyrms.md",
+        "blob": "d86292c63b7cc9f8e633a038f07b2107208325f4",
+        "anchor": "The Five Broken Crowns"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-gl-c02-v1",
+      "track_id": "GL-C02",
+      "title": "The Last Light of Heaven",
+      "entry": "An actual endangered community, protection contract or legitimately disputed custody.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/global-dying-gods.md",
+        "blob": "d782cdc3b233ddcc1a4f6567c5a39f6926efb377",
+        "anchor": "The Last Light of Heaven"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
+    },
+    {
+      "id": "continental-gl-c03-v1",
+      "track_id": "GL-C03",
+      "title": "Heirs of the Shattered Sky",
+      "entry": "An actual employer, threatened household or dispute over voluntary service.",
+      "requirements": "Explicitly selected compatible era and instance starting conditions; real cause, informed actor, reachable geography, authority/resources, selected rules and party; actual choices/outcomes only in that instance.",
+      "source": {
+        "path": "content/adventure-templates/continental-v1/global-demigods.md",
+        "blob": "ba2d2bdc6405e854cee663ccfac9d7b3c1fe8ba2",
+        "anchor": "Heirs of the Shattered Sky"
+      },
+      "status": "template_only",
+      "scope": "shared_unplayed_definition",
+      "level_range": [
+        5,
+        15
+      ],
+      "review": "shared_draft_semantic_and_instance_review_required"
     }
   ],
-  "limits": "Design templates only; selected IDs authorize consideration, never introduction, acceptance, actor recruitment, resources, dates, knowledge, events or outcomes. Recheck scope, source pins, era and readiness. Reserve/conditional-option regional routes and individual-only adventures are excluded; no remaining regional source holds in this inventory. The wider continental PR #80 remains draft; Kestrel alone is published as a shared regional definition. Future OR-C02 selection must not duplicate its station. Valenthia's actual history remains in its existing owners.",
-  "edition": "shared-city-regional-companion-v1"
+  "limits": "Design templates only; selected IDs authorize consideration, never introduction, acceptance, actor recruitment, resources, dates, knowledge, events or outcomes. Recheck scope, source pins, era and readiness. Reserve/conditional-option regional routes and individual-only adventures are excluded; no remaining regional source holds in this inventory. The twelve continental/global definitions are selectable drafts from the reconciled shared-only PR #80 publication; original mixed material remains historical draft. OR-C02 references the single existing regional Kestrel definition and must not duplicate its station. Valenthia's actual history remains in its existing owners.",
+  "edition": "shared-city-regional-companion-continental-v1"
 }

@@ -1,0 +1,359 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "NA-C01",
+  "anchor": "atlas.durnak-hold.51621a10",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 36,
+  "height": 26,
+  "entry": "A",
+  "exit": "H",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 8,
+      "w": 8,
+      "h": 8,
+      "name": "Upper caravan approach"
+    },
+    {
+      "id": "B",
+      "x": 11,
+      "y": 7,
+      "w": 12,
+      "h": 10,
+      "name": "Transit hall"
+    },
+    {
+      "id": "C",
+      "x": 25,
+      "y": 8,
+      "w": 9,
+      "h": 8,
+      "name": "Receiving court"
+    },
+    {
+      "id": "D",
+      "x": 11,
+      "y": 1,
+      "w": 12,
+      "h": 4,
+      "name": "Independent broker loft"
+    },
+    {
+      "id": "E",
+      "x": 1,
+      "y": 1,
+      "w": 8,
+      "h": 5,
+      "name": "Public witness room"
+    },
+    {
+      "id": "F",
+      "x": 25,
+      "y": 1,
+      "w": 9,
+      "h": 5,
+      "name": "Watch terrace"
+    },
+    {
+      "id": "G",
+      "x": 11,
+      "y": 19,
+      "w": 12,
+      "h": 5,
+      "name": "Worker quarters"
+    },
+    {
+      "id": "H",
+      "x": 25,
+      "y": 19,
+      "w": 9,
+      "h": 5,
+      "name": "Lower foot exit"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "feet": 15,
+      "kind": "caravan gate"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "path": [
+        [
+          22,
+          11
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          24,
+          11
+        ],
+        [
+          25,
+          11
+        ]
+      ],
+      "feet": 15,
+      "kind": "receiving arch"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          16,
+          7
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair +10ft"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "path": [
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "feet": 15,
+      "kind": "public side stair"
+    },
+    {
+      "from": "E",
+      "to": "D",
+      "path": [
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "broker path"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "path": [
+        [
+          22,
+          3
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          25,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "watch gallery"
+    },
+    {
+      "from": "F",
+      "to": "C",
+      "path": [
+        [
+          29,
+          5
+        ],
+        [
+          29,
+          6
+        ],
+        [
+          29,
+          7
+        ],
+        [
+          29,
+          8
+        ]
+      ],
+      "feet": 15,
+      "kind": "guard stair"
+    },
+    {
+      "from": "B",
+      "to": "G",
+      "path": [
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          16,
+          19
+        ]
+      ],
+      "feet": 15,
+      "kind": "worker doorway"
+    },
+    {
+      "from": "C",
+      "to": "H",
+      "path": [
+        [
+          29,
+          15
+        ],
+        [
+          29,
+          16
+        ],
+        [
+          29,
+          17
+        ],
+        [
+          29,
+          18
+        ],
+        [
+          29,
+          19
+        ]
+      ],
+      "feet": 20,
+      "kind": "exit gate"
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "path": [
+        [
+          22,
+          21
+        ],
+        [
+          23,
+          21
+        ],
+        [
+          24,
+          21
+        ],
+        [
+          25,
+          21
+        ]
+      ],
+      "feet": 15,
+      "kind": "foot passage"
+    }
+  ],
+  "grid": [
+    "####################################",
+    "#EEEEEEEE##DDDDDDDDDDDD##FFFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDDDD##FFFFFFFFF##",
+    "#EEEEEEEE..DDDDDDDDDDDD..FFFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDDDD##FFFFFFFFF##",
+    "#EEEEEEEE#######.########FFFFFFFFF##",
+    "####.###########.############.######",
+    "####.######BBBBBBBBBBBB######.######",
+    "#AAAAAAAA##BBBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA..BBBBBBBBBBBB..CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBBB##CCCCCCCCC##",
+    "###########BBBBBBBBBBBB######.######",
+    "################.############.######",
+    "################.############.######",
+    "###########GGGGGGGGGGGG##HHHHHHHHH##",
+    "###########GGGGGGGGGGGG##HHHHHHHHH##",
+    "###########GGGGGGGGGGGG..HHHHHHHHH##",
+    "###########GGGGGGGGGGGG##HHHHHHHHH##",
+    "###########GGGGGGGGGGGG##HHHHHHHHH##",
+    "####################################",
+    "####################################"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true
+  }
+}

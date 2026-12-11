@@ -1,0 +1,446 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "OR-C01",
+  "anchor": "atlas.dunwall-crossing.db40cd03",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 29,
+  "height": 24,
+  "entry": "A",
+  "exit": "H",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 2,
+      "w": 7,
+      "h": 5,
+      "name": "Road inspection"
+    },
+    {
+      "id": "B",
+      "x": 9,
+      "y": 1,
+      "w": 10,
+      "h": 8,
+      "name": "Outer yard"
+    },
+    {
+      "id": "C",
+      "x": 20,
+      "y": 2,
+      "w": 7,
+      "h": 5,
+      "name": "Raised signal platform"
+    },
+    {
+      "id": "D",
+      "x": 10,
+      "y": 10,
+      "w": 8,
+      "h": 6,
+      "name": "Stores"
+    },
+    {
+      "id": "E",
+      "x": 1,
+      "y": 10,
+      "w": 7,
+      "h": 6,
+      "name": "Pilot's workshop"
+    },
+    {
+      "id": "F",
+      "x": 20,
+      "y": 10,
+      "w": 8,
+      "h": 6,
+      "name": "Overflow basin"
+    },
+    {
+      "id": "G",
+      "x": 10,
+      "y": 18,
+      "w": 8,
+      "h": 5,
+      "name": "Lower gate control"
+    },
+    {
+      "id": "H",
+      "x": 20,
+      "y": 18,
+      "w": 7,
+      "h": 5,
+      "name": "Bank exit"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          7,
+          4
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "feet": 10,
+      "kind": "open gate"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "path": [
+        [
+          18,
+          4
+        ],
+        [
+          19,
+          4
+        ],
+        [
+          20,
+          4
+        ]
+      ],
+      "feet": 10,
+      "kind": "stair +10ft"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          14,
+          8
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          14,
+          10
+        ]
+      ],
+      "feet": 10,
+      "kind": "wood door"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "path": [
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "feet": 20,
+      "kind": "foot passage"
+    },
+    {
+      "from": "E",
+      "to": "D",
+      "path": [
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "feet": 15,
+      "kind": "service door"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "path": [
+        [
+          17,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          20,
+          13
+        ]
+      ],
+      "feet": 15,
+      "kind": "open stone arch"
+    },
+    {
+      "from": "D",
+      "to": "G",
+      "path": [
+        [
+          14,
+          15
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          14,
+          18
+        ]
+      ],
+      "feet": 15,
+      "kind": "stair −5ft"
+    },
+    {
+      "from": "F",
+      "to": "H",
+      "path": [
+        [
+          23,
+          15
+        ],
+        [
+          23,
+          16
+        ],
+        [
+          23,
+          17
+        ],
+        [
+          23,
+          18
+        ]
+      ],
+      "feet": 15,
+      "kind": "dry bank stair"
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "path": [
+        [
+          17,
+          20
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          20,
+          20
+        ]
+      ],
+      "feet": 15,
+      "kind": "foot gate"
+    },
+    {
+      "from": "E",
+      "to": "H",
+      "path": [
+        [
+          4,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          4,
+          18
+        ],
+        [
+          4,
+          19
+        ],
+        [
+          4,
+          20
+        ],
+        [
+          4,
+          21
+        ],
+        [
+          4,
+          22
+        ],
+        [
+          4,
+          23
+        ],
+        [
+          5,
+          23
+        ],
+        [
+          6,
+          23
+        ],
+        [
+          7,
+          23
+        ],
+        [
+          8,
+          23
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          10,
+          23
+        ],
+        [
+          11,
+          23
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          14,
+          23
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          16,
+          23
+        ],
+        [
+          17,
+          23
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          20,
+          23
+        ],
+        [
+          21,
+          23
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          23,
+          22
+        ]
+      ],
+      "feet": 140,
+      "kind": "independent external dry bank footpath"
+    }
+  ],
+  "grid": [
+    "#############################",
+    "#########BBBBBBBBBB##########",
+    "#AAAAAAA#BBBBBBBBBB#CCCCCCC##",
+    "#AAAAAAA#BBBBBBBBBB#CCCCCCC##",
+    "#AAAAAAA.BBBBBBBBBB.CCCCCCC##",
+    "#AAAAAAA#BBBBBBBBBB#CCCCCCC##",
+    "#AAAAAAA#BBBBBBBBBB#CCCCCCC##",
+    "####.####BBBBBBBBBB##########",
+    "####.####BBBBBBBBBB##########",
+    "####.#########.##############",
+    "#EEEEEEE##DDDDDDDD##FFFFFFFF#",
+    "#EEEEEEE##DDDDDDDD##FFFFFFFF#",
+    "#EEEEEEE##DDDDDDDD##FFFFFFFF#",
+    "#EEEEEEE..DDDDDDDD..FFFFFFFF#",
+    "#EEEEEEE##DDDDDDDD##FFFFFFFF#",
+    "#EEEEEEE##DDDDDDDD##FFFFFFFF#",
+    "####.#########.########.#####",
+    "####.#########.########.#####",
+    "####.#####GGGGGGGG##HHHHHHH##",
+    "####.#####GGGGGGGG##HHHHHHH##",
+    "####.#####GGGGGGGG..HHHHHHH##",
+    "####.#####GGGGGGGG##HHHHHHH##",
+    "####.#####GGGGGGGG##HHHHHHH##",
+    "####....................#####"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true,
+    "alternate_exit": true
+  }
+}
