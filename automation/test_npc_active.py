@@ -39,6 +39,10 @@ class RecurringNPCPacketTests(unittest.TestCase):
                 self.assertIn("../" + row["profile"], packet)
                 self.assertNotIn("prep/dm-only", packet)
 
+    def test_registered_tier_c_may_retain_explicit_contact_evidence(self):
+        actor = {"profile": "", "tier": "C"}
+        validate_contacts({"minor": actor}, [{"npc_id": "minor", "v_contact": "unmet", "evidence": "Unintroduced fixture", "source": "README.md"}])
+
     def test_profile_without_contact_history_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "Missing contact records"):
             validate_contacts({"unseen": {"profile": "example.md"}}, [])

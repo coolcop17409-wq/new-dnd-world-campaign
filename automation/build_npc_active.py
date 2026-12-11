@@ -137,12 +137,13 @@ def validate_contacts(actors, contacts):
     for row in contacts:
         actor = row["npc_id"]
         unique(seen, actor, "contact record")
-        require(actor in actors and actors[actor]["profile"], f"Contact requires a profiled actor: {actor}")
+        require(actor in actors and (actors[actor]["profile"] or actors[actor].get("tier") == "C"),
+                f"Contact requires a registered profiled or Tier C actor: {actor}")
         require(row["v_contact"] in {"met", "indirect_only", "unmet", "uncertain"}, f"Invalid contact state: {actor}")
         require(row["evidence"].strip(), f"Missing contact evidence: {actor}")
         evidence(row["source"], True)
     expected = {actor for actor, row in actors.items() if row["profile"]}
-    require(seen == expected, f"Missing contact records: {sorted(expected - seen)}")
+    require(expected <= seen, f"Missing contact records: {sorted(expected - seen)}")
 
 
 def validate():

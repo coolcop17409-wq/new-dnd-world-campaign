@@ -323,7 +323,7 @@ class CityAdventureCoverageTests(unittest.TestCase):
                     # The delivery table owns the current exact wording. The
                     # relevant named source must exist in the registered city
                     # portfolio, not necessarily in the old principal paragraph.
-                    self.assertTrue(h["opening"] in corpus or h["channel"].casefold() in corpus.casefold()
+                    self.assertTrue(h["opening"] in corpus or h["channel"].replace("’", "'").casefold() in corpus.replace("’", "'").casefold()
                                     or h["actor"] in corpus, f"{city}: ungrounded hook {h['id']}")
                     self.assertIn(h, q.reachable(hooks, {"region": city, "access": [h["actor"]]}))
                     self.assertNotIn(h, q.reachable(hooks, {"region": city, "access": []}))
