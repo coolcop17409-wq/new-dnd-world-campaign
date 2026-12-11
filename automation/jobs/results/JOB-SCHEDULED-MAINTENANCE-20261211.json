@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-MAINTENANCE-20261211",
+  "lane": "maintenance",
+  "mode": "scheduled",
+  "pr_number": 94,
+  "request_sha": "a7e76ceed354698236f94a97699bac02d7fa6334",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr94-36eaafcc",
+  "claim_expires_at": "2026-12-11T17:58:52.733Z",
+  "started_at": "2026-12-11T17:30:52.733Z",
+  "advances_gameplay": false,
+  "summary": "Authenticated exact opened transport; bounded maintenance validation in progress."
+}
