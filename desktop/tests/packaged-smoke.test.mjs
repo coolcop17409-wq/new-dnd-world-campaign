@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { mkdtemp, mkdir, writeFile, rm } from "node:fs/promises";
+import { mkdtemp, mkdir, writeFile, rm, realpath } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import {
@@ -65,7 +65,7 @@ test("package discovery fails explicitly before a build, then resolves the actua
         architecture: "x64",
         releaseDirectory: directory,
       }),
-      file,
+      await realpath(file),
     );
   } finally {
     await rm(directory, { recursive: true, force: true });

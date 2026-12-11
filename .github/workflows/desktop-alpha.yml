@@ -10,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        os: [ubuntu-latest, windows-latest, macos-latest, macos-15-intel]
     runs-on: ${{ matrix.os }}
     defaults:
       run:
@@ -49,6 +49,18 @@ jobs:
           xvfb-run -a node scripts/packaged-smoke.mjs
         env:
           SDND_PACKAGED_EXECUTABLE: /opt/Solo DnD World/solo-dnd-world
+      - name: Install Windows review package
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $setup = Get-ChildItem release/*.exe | Select-Object -First 1
+          if (-not $setup) { throw 'Windows installer was not built.' }
+          $installRoot = Join-Path $env:RUNNER_TEMP 'SoloDnDWorld'
+          $installed = Start-Process -FilePath $setup.FullName -ArgumentList @('/S', "/D=$installRoot") -Wait -PassThru
+          if ($installed.ExitCode -ne 0) { throw "Installer failed with exit code $($installed.ExitCode)." }
+          $executable = Join-Path $installRoot 'Solo DnD World.exe'
+          if (-not (Test-Path -LiteralPath $executable)) { throw 'Installed application executable is missing.' }
+          "SDND_PACKAGED_EXECUTABLE=$executable" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Exercise packaged executable on Windows and macOS
         if: runner.os != 'Linux'
         run: node scripts/packaged-smoke.mjs
