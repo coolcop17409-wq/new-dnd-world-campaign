@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-ESTATES-20261211",
+  "lane": "estates",
+  "mode": "scheduled",
+  "pr_number": 91,
+  "request_sha": "a16342016f724402c3943a500cf8d9e6863ca364",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr91-c003f1d8",
+  "started_at": "2026-12-11T11:35:16.640Z",
+  "claim_expires_at": "2026-12-11T12:05:16.640Z",
+  "advances_gameplay": false
+}
