@@ -14,6 +14,9 @@ on:
       - "world/baselines/new-unnamed-world-v1.json"
       - "automation/geographic_scope.py"
       - "automation/test_geographic_scope.py"
+      - "automation/campaign_preparation.py"
+      - "automation/test_campaign_preparation.py"
+      - "engine/init-campaign.mjs"
       - "content/adventure-templates/**"
       - "content/adventure-patterns.md"
       - "automation/shared_adventure_packages.py"
@@ -43,6 +46,8 @@ jobs:
         run: |
           python3 -m unittest automation.test_geographic_scope -v
           python3 -m automation.geographic_scope --write --scope geo.polity.ilvaran
+      - name: Validate staged preparation and isolated initialization
+        run: python3 -m unittest automation.test_campaign_preparation -v
       - name: Replay accepted evidence and check coverage
         run: python3 -m automation.quest_delivery --incremental --write --actions --report
       - name: Summarize the current region for the quest worker
