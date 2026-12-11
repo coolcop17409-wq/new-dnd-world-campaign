@@ -6,15 +6,11 @@
 
 [Shared regional execution references](execution.md) · [Shared creation rules](../README.md).
 
-## OR-EW-C — Regional conflict — Eastwatch and its established immediate approaches
+## OR-EW-C — Nightglass — The Broken Inheritance
 
-Definition ID: `regional-or-ew-c-v1` · Editorial status: **source_hold**.
+**Individual-campaign adventure — excluded from shared selection.** Individual-campaign preparation: the personal provenance, inheritance, scholarly contract and journey belong to Valenthia's history. No other protagonist inherits this storyline, relationship, knowledge or payment.
 
-**Not selectable in this edition.** Personal Nightglass/ancestry provenance and Coris's contract depend on a different protagonist-specific investigation. A new independent scholarly provenance scenario needs its own approved facts; do not seed the historical advances or lineage.
-
-**Regional situation:** use the actual Nightglass provenance question, Hall records and reachable sources. Sovereignty stays OPEN; this is not another Veyran capital or a license to use Veyran police powers. The local arc concerns what inherited accounts can prove, the rights of living residents, and whether the party wants the optional western expedition. Existing Archive-Seven/Seventh Seat and awakening-tomb history is not rewritten.
-
-The original full scenario and tactical details remain in the pinned editorial source. No historical event or old offer is imported.
+See [individual campaign routing](../../../campaigns/valenthia/preparation/individual-adventures.md). This is a classification pointer only; the actual individual owner retains the storyline, not this shared regional portfolio. The independent local scenarios below remain separate candidate designs.
 
 ## OR-EW-C-A — Veer's Hollow reserve
 

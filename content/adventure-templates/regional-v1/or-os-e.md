@@ -2,19 +2,15 @@
 
 **Regional-v1 · shared initial-creation draft.** Source-derived candidate conditions for an independently initialized campaign, never a continuation checkpoint. Select one objective by its stable definition ID; the other two are independent or explicitly optional and do not start automatically. Check actual site, season, route, actors, finite opposition, selected ruleset and approved funding before the first committing clue. The original unit's editorial dispositions are preserved as scope/duplication constraints, not as a new campaign's played history.
 
-**Anchor/first step:** existing Pennant waystation72 road miles E/NE of Orsaven plus4-mile spur, as its owner fixes. Local source/patron below is reachable through ordinary work; see shared activation rules for knowledge, rests and independent moves.
+**Anchor/first step:** existing eastern Orseld road and waystation 72 road miles E/NE of Orsaven plus 4-mile spur; verify actual access independently. Local source/patron below is reachable through ordinary work; see shared activation rules for knowledge, rests and independent moves.
 
 [Shared regional execution references](execution.md) · [Shared creation rules](../README.md).
 
-## OR-OS-E — Regional conflict — Eastern Orseld approaches
+## OR-OS-E — Hollow Pennant
 
-Definition ID: `regional-or-os-e-v1` · Editorial status: **source_hold**.
+**Individual-campaign adventure — excluded from shared selection.** Individual-campaign preparation: its fixed force, sites, commission, surviving evidence and accepted consequences belong to Valenthia's history. No shared template or automatic reset.
 
-**Not selectable in this edition.** The false-flag Hollow Pennant network depends on the separately authored waystation, sites and exact force. Standalone source curation is still needed; do not use prior commission or add another copy of its forces.
-
-**Regional situation:** the existing Hollow Pennant is the major arc here. Protect/evacuate the waystation, expose false colors, disrupt supplies or strike command in any supported order. Preserve the 24 fighters plus quartermaster/controller and exact sites. A civilian witness, a mercenary and rival officers have different evidence and objectives.
-
-The original full scenario and tactical details remain in the pinned editorial source. No historical event or old offer is imported.
+See [individual campaign routing](../../../campaigns/valenthia/preparation/individual-adventures.md). This is a classification pointer only; the actual individual owner retains the storyline, not this shared regional portfolio. The independent local scenarios below remain separate candidate designs.
 
 ## OR-OS-E-A — The false fire on the ridge
 

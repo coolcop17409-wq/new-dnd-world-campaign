@@ -6,15 +6,11 @@
 
 [Shared regional execution references](execution.md) · [Shared creation rules](../README.md).
 
-## OR-OS-OR — Regional conflict — Orsaven capital
+## OR-OS-OR — Ashen Regency — city entry
 
-Definition ID: `regional-or-os-or-v1` · Editorial status: **source_hold**.
+**Individual-campaign adventure — excluded from shared selection.** Individual-campaign preparation: the urban entrance and OR-OS-W lead to the same Valenthia Regency story, not a second commission or shared storyline.
 
-**Not selectable in this edition.** Combined urban/rural route to OR-OS-W. Household-release scenario requires an independently curated Regency owner; neither an earlier reception nor any inherited authority is an initial condition.
-
-**Regional situation:** reuse the city's existing reception/Ophira access and Regency operations to place living households, wills and protection under pressure from predatory inherited authority. The central choice is which people and institutions to protect and what limited restitution they will accept. Household testimony, present coercion and accessible authentic instruments are independent paths. Keep closed Quenwood, Graven, griffon, theater and silk-market victories intact.
-
-The original full scenario and tactical details remain in the pinned editorial source. No historical event or old offer is imported.
+See [individual campaign routing](../../../campaigns/valenthia/preparation/individual-adventures.md). This is a classification pointer only; the actual individual owner retains the storyline, not this shared regional portfolio. The independent local scenarios below remain separate candidate designs.
 
 ## OR-OS-OR-A — A name on the floodmark
 

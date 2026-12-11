@@ -2,6 +2,10 @@
 
 **DM only · editorial navigation, not activation.** Checked 2026-12-10 against main `782f75e1d9a60953f6f652dd2e2387631eb6a73e` and exact draft `3eb2b0eb8bfd65e85879dab62542437ccdcceb9c` in [PR #80](https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/80), `design/continental-adventures-20261210`. Main still owns existing accepted campaign facts; this page makes the new draft findable without silently merging or enrolling it. The PR is draft and explicitly holds full-track acceptance. Links below are immutable snapshot links so later branch edits cannot silently change the reviewed source. Refresh this route against a newer explicitly inspected revision or adopted release; never treat a branch as the live source of truth.
 
+## Owner classification amendment
+
+[Kestrel](../../../content/adventure-templates/regional-v1/kestrel.md) is now published on main as the single shared initial station definition `regional-or-vy-w-v1`, sourced from this exact draft. The broader OR-C02 track remains in draft. On any later adoption, route its Kestrel branch to that existing ID/instance asset set rather than copy a second station. The Regency, Hollow Pennant and Nightglass are [individual-only storylines](../../../campaigns/valenthia/preparation/individual-adventures.md), not shared library conversion targets. This amendment does not merge PR #80 or change accepted play.
+
 ## Choose the intended content layer
 
 | Layer | Current owner / route | Use |

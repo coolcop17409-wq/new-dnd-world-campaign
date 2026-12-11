@@ -6,15 +6,11 @@ Candidate staffed lay-by on the established Caer Veylan–Eastwatch road. Establ
 
 [Shared regional execution references](execution.md) · [Shared creation rules](../README.md).
 
-## OR-VY-W — Regional conflict — Western approaches outside Caer Veylan
+## OR-VY-W — Kestrel: the initial Western Program station
 
-Definition ID: `regional-or-vy-w-v1` · Editorial status: **source_hold**.
+Definition ID: `regional-or-vy-w-v1` · Editorial status: **draft — shared**.
 
-**Not selectable in this edition.** The original Kestrel operation needs its own intact initial-scenario definition, not the completed rescue or its accounting. The separate continental-v1 draft includes a new-campaign Kestrel proposal; curate/adopt that exact source rather than copying a later operation into this edition.
-
-**Regional situation:** reuse the existing Program/Kestrel operation and fixed lay-by opening. A freight dispute can lead to identifiable endangered people and an actual facility; it must not become a tour of permits. Differentiate a local civilian remedy, rescue of the fixed eleven captives, stopping the facility and evidence against its leadership. Any one achieved objective holds even if the party goes to Nightglass afterward. Civilian access, a willing informed witness and physical transport observation are alternative paths, not three mandatory tasks.
-
-The original full scenario and tactical details remain in the pinned editorial source. No historical event or old offer is imported.
+[Open the reusable Kestrel initial scenario](kestrel.md). Independent family, supplier or trustee opening; finite facility and original eleven subjects. The station is shared and has a standalone resolution. It is not a mandatory chapter of Nightglass or any individual campaign adventure. The regional case ID points to the dedicated shared source; no duplicate station or second payment. The two following countryside opportunities retain their independent causes.
 
 ## OR-VY-W-A — The missing return
 

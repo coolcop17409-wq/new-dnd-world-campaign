@@ -557,7 +557,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-vy-w.md",
-        "blob": "faff30b9b8b7f4bdd6d9d378d5f39a4c8ef90c75",
+        "blob": "f86f0c96d413206bdf8cf44da61265b6681c3604",
         "anchor": "OR-VY-W-A — The missing return"
       },
       "status": "template_only",
@@ -571,7 +571,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-vy-w.md",
-        "blob": "faff30b9b8b7f4bdd6d9d378d5f39a4c8ef90c75",
+        "blob": "f86f0c96d413206bdf8cf44da61265b6681c3604",
         "anchor": "OR-VY-W-B — A roof that moves"
       },
       "status": "template_only",
@@ -781,7 +781,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-os-w.md",
-        "blob": "346ffd163b2719e4d0fcf9527e35b95be092ee9e",
+        "blob": "4ec54282cee92aac662694a0d61e7f736cbfa072",
         "anchor": "OR-OS-W-B — The medicine crossing"
       },
       "status": "template_only",
@@ -795,7 +795,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-os-e.md",
-        "blob": "5a7c28d45510224ed32440a4515d125ea7e640ac",
+        "blob": "03056324c41b4e801507ee91f3230e668d9a2d5a",
         "anchor": "OR-OS-E-A — The false fire on the ridge"
       },
       "status": "template_only",
@@ -809,7 +809,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-os-or.md",
-        "blob": "6f70d8e86106ac75886f5735ab404c21eee0025a",
+        "blob": "c78c30b90fe80c706835230fb74d5b79f7c5b7ed",
         "anchor": "OR-OS-OR-A — A name on the floodmark"
       },
       "status": "template_only",
@@ -823,7 +823,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-os-or.md",
-        "blob": "6f70d8e86106ac75886f5735ab404c21eee0025a",
+        "blob": "c78c30b90fe80c706835230fb74d5b79f7c5b7ed",
         "anchor": "OR-OS-OR-B — The astronomer's fall"
       },
       "status": "template_only",
@@ -1481,7 +1481,7 @@
       "requirements": "Explicit selection with compatible era, independently established actor knowledge and access, finite means/opposition, actual party and selected ruleset, verified funding if any, actionable alternatives and persistent outcome. G1/G2/G3 remain required at the relevant scope; no automatic offer or event.",
       "source": {
         "path": "content/adventure-templates/regional-v1/or-ew-c.md",
-        "blob": "31a6720ef61944ba29f22ba28988baa4a1267ff2",
+        "blob": "83f38ab0f0b38b2d1ded79f5f293cdf73cefb674",
         "anchor": "OR-EW-C-A — Veer's Hollow reserve"
       },
       "status": "template_only",
@@ -1543,8 +1543,22 @@
       "status": "template_only",
       "scope": "companion",
       "review": "curated_draft_review_required"
+    },
+    {
+      "id": "regional-or-vy-w-v1",
+      "title": "Kestrel — the initial Western Program station",
+      "entry": "A willing family, informed supplier, civilian trustee or legitimate inspection provides an independent opening to the intact Western Program station in western Veyr.",
+      "requirements": "Explicit compatible starting era and station selection; independently establish authority, location, actors, finite roster, route, party, selected 2014 rules, available transport/care and any independently verified funding. No prior rescue, personal investigation or paid contract; QDF G1/G2/G3 at actual scope; no automatic event or duplicate station.",
+      "source": {
+        "path": "content/adventure-templates/regional-v1/kestrel.md",
+        "blob": "c06590e8fe8f24c6efac9701c6d4719fbc094c0a",
+        "anchor": "Kestrel — the initial Western Program station"
+      },
+      "status": "template_only",
+      "scope": "regional",
+      "review": "curated_draft_review_required"
     }
   ],
-  "limits": "Design templates only; selected IDs authorize consideration, never introduction, acceptance, actor recruitment, resources, dates, knowledge, events or outcomes. Recheck scope, source pins, era and readiness. Held/reserve/conditional-option regional routes and draft continental PR #80 are excluded from this main index. Valenthia's actual history remains in its existing owners.",
+  "limits": "Design templates only; selected IDs authorize consideration, never introduction, acceptance, actor recruitment, resources, dates, knowledge, events or outcomes. Recheck scope, source pins, era and readiness. Held/reserve/conditional-option regional routes and individual-only adventures are excluded. The wider continental PR #80 remains draft; Kestrel alone is published as a shared regional definition. Future OR-C02 selection must not duplicate its station. Valenthia's actual history remains in its existing owners.",
   "edition": "shared-city-regional-companion-v1"
 }

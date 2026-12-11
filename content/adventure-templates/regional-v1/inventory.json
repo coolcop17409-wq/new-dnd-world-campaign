@@ -11,13 +11,18 @@
     {
       "id": "regional-or-vy-w-v1",
       "source_id": "OR-VY-W",
-      "title": "Regional conflict — Western approaches outside Caer Veylan",
+      "title": "Kestrel — the initial Western Program station",
       "unit": "OR-VY-W",
-      "scope": "source_hold",
-      "owner": "content/adventure-templates/regional-v1/or-vy-w.md",
-      "anchor": "OR-VY-W — Regional conflict — Western approaches outside Caer Veylan",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/kestrel.md",
+      "anchor": "Kestrel — the initial Western Program station",
       "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
-      "hold": "The original Kestrel operation needs its own intact initial-scenario definition, not the completed rescue or its accounting. The separate continental-v1 draft includes a new-campaign Kestrel proposal; curate/adopt that exact source rather than copying a later operation into this edition."
+      "shared_origin": {
+        "path": "content/adventure-templates/continental-v1/kestrel.md",
+        "commit": "3eb2b0eb8bfd65e85879dab62542437ccdcceb9c",
+        "blob": "86525965ab12045440608c9084152ae957816ab2"
+      },
+      "reason": "Owner-designated shared intact station. Select once in a compatible initial instance; prior rescue and payments remain individual."
     },
     {
       "id": "regional-or-vy-w-a-v1",
@@ -192,13 +197,16 @@
     {
       "id": "regional-or-os-w-v1",
       "source_id": "OR-OS-W",
-      "title": "Regional conflict — Western lowlands and countryside",
+      "title": "Ashen Regency — rural entry",
       "unit": "OR-OS-W",
-      "scope": "source_hold",
+      "scope": "individual_only",
       "owner": "content/adventure-templates/regional-v1/or-os-w.md",
-      "anchor": "OR-OS-W — Regional conflict — Western lowlands and countryside",
+      "anchor": "OR-OS-W — Ashen Regency — rural entry",
       "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
-      "hold": "Combined rural/city route to one coercion-remedy story (OR-OS-OR). The actual Regency force and service-house evidence are in mixed legacy owners; do not create an independent duplicate campaign, inherited rule or second fund."
+      "individual_campaign": "valenthia",
+      "individual_story": "ashen-regency",
+      "individual_owner": "prep/dm-only/ashen-regency-field-operations-dm-only.md",
+      "reason": "Individual-campaign preparation: the rural and urban Regency entrances are routes to the same Valenthia storyline. Do not clone its cast, finite operation, history or inherited claim into a shared template."
     },
     {
       "id": "regional-or-os-w-a-v1",
@@ -224,13 +232,16 @@
     {
       "id": "regional-or-os-e-v1",
       "source_id": "OR-OS-E",
-      "title": "Regional conflict — Eastern Orseld approaches",
+      "title": "Hollow Pennant",
       "unit": "OR-OS-E",
-      "scope": "source_hold",
+      "scope": "individual_only",
       "owner": "content/adventure-templates/regional-v1/or-os-e.md",
-      "anchor": "OR-OS-E — Regional conflict — Eastern Orseld approaches",
+      "anchor": "OR-OS-E — Hollow Pennant",
       "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
-      "hold": "The false-flag Hollow Pennant network depends on the separately authored waystation, sites and exact force. Standalone source curation is still needed; do not use prior commission or add another copy of its forces."
+      "individual_campaign": "valenthia",
+      "individual_story": "hollow-pennant",
+      "individual_owner": "prep/dm-only/dm-hollow-pennant.md",
+      "reason": "Individual-campaign preparation: its fixed force, sites, commission, surviving evidence and accepted consequences belong to Valenthia's history. No shared template or automatic reset."
     },
     {
       "id": "regional-or-os-e-a-v1",
@@ -255,13 +266,16 @@
     {
       "id": "regional-or-os-or-v1",
       "source_id": "OR-OS-OR",
-      "title": "Regional conflict — Orsaven capital",
+      "title": "Ashen Regency — city entry",
       "unit": "OR-OS-OR",
-      "scope": "source_hold",
+      "scope": "individual_only",
       "owner": "content/adventure-templates/regional-v1/or-os-or.md",
-      "anchor": "OR-OS-OR — Regional conflict — Orsaven capital",
+      "anchor": "OR-OS-OR — Ashen Regency — city entry",
       "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
-      "hold": "Combined urban/rural route to OR-OS-W. Household-release scenario requires an independently curated Regency owner; neither an earlier reception nor any inherited authority is an initial condition."
+      "individual_campaign": "valenthia",
+      "individual_story": "ashen-regency",
+      "individual_owner": "prep/dm-only/ashen-regency-field-operations-dm-only.md",
+      "reason": "Individual-campaign preparation: the urban entrance and OR-OS-W lead to the same Valenthia Regency story, not a second commission or shared storyline."
     },
     {
       "id": "regional-or-os-or-a-v1",
@@ -827,13 +841,16 @@
     {
       "id": "regional-or-ew-c-v1",
       "source_id": "OR-EW-C",
-      "title": "Regional conflict — Eastwatch and its established immediate approaches",
+      "title": "Nightglass — The Broken Inheritance",
       "unit": "OR-EW-C",
-      "scope": "source_hold",
+      "scope": "individual_only",
       "owner": "content/adventure-templates/regional-v1/or-ew-c.md",
-      "anchor": "OR-EW-C — Regional conflict — Eastwatch and its established immediate approaches",
+      "anchor": "OR-EW-C — Nightglass — The Broken Inheritance",
       "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
-      "hold": "Personal Nightglass/ancestry provenance and Coris's contract depend on a different protagonist-specific investigation. A new independent scholarly provenance scenario needs its own approved facts; do not seed the historical advances or lineage."
+      "individual_campaign": "valenthia",
+      "individual_story": "nightglass",
+      "individual_owner": "prep/dm-only/dm-estate-ancestry.md",
+      "reason": "Individual-campaign preparation: the personal provenance, inheritance, scholarly contract and journey belong to Valenthia's history. No other protagonist inherits this storyline, relationship, knowledge or payment."
     },
     {
       "id": "regional-or-ew-c-a-v1",

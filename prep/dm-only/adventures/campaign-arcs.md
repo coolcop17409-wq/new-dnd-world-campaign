@@ -28,6 +28,10 @@ The requested level 5–15 design tracks are separated by theater and scale. Lev
 
 Do not convert those existing IDs to new continental IDs or alter their status. They may support a wider plot when their owner establishes the connection. Veyr and the Iron Dominion are separate expansion theaters, not allies by default. Actual clues and deliveries remain governed by [quest delivery](../quest-delivery/README.md); independent faction actions use [world development](../world-development/README.md) and actual elapsed fictional time.
 
+## Explicit adventure scope
+
+[Kestrel](../../../content/adventure-templates/regional-v1/kestrel.md) is shared initial creation, not a reset of its accepted rescue and care. The Regency, Hollow Pennant and Nightglass are [individual campaign adventures](../../../campaigns/valenthia/preparation/individual-adventures.md); their fixed circumstances, actual knowledge and accepted progress do not enter other campaigns' starting definitions. Independent local adventures remain independent.
+
 ## Valenthia's personal campaign and companion epics
 
 These are parallel arcs, not required steps in the continental campaigns. Keep the decisions and ambitions of V and each companion independent. An overlap with a regional adventure is optional unless a specific supported causal connection exists.

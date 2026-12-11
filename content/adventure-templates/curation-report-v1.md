@@ -16,3 +16,7 @@ Curation preserves authored content where possible, uses scoped paragraph/table 
 ## Publication boundary
 
 Versioned shared templates and navigation only; no accepted game history, NPC live state, quests, rules, current campaign identity, resources, maps or jobs changed. If an instance adopts a definition, create its own provenance and actual records through existing approved ownership procedures. No duplicate game events, no reset of an existing timeline.
+
+## Owner classification amendment — 2026-12-10
+
+The original counts above describe the historical publication. The owner explicitly designated Kestrel shared and the Regency, Hollow Pennant and Nightglass individual. Kestrel now has a dedicated [shared definition](regional-v1/kestrel.md) retaining the intact eleven-subject baseline; no previous rescue or paid terms transfer. Four regional entry IDs (OR-OS-W, OR-OS-OR, OR-OS-E, OR-EW-C) are individual-only, representing three storylines in [the individual routing](../../campaigns/valenthia/preparation/individual-adventures.md), and are not held for generic conversion. This supersedes the corresponding earlier hold reasons and conversion recommendation. Two source holds remain (OR-OS-W-A and OR-CR-W-B). Current counts: 68 draft cases among 84 original regional routes, plus Wychstone, two linked options, eight reserve-only, two source holds and four individual entries; 112 shared catalogue IDs overall. Original city/companion scope and existing actual campaign records remain intact. No runtime/initializer/scene certification performed.

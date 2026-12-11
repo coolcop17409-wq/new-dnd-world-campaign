@@ -6,15 +6,11 @@
 
 [Shared regional execution references](execution.md) · [Shared creation rules](../README.md).
 
-## OR-OS-W — Regional conflict — Western lowlands and countryside
+## OR-OS-W — Ashen Regency — rural entry
 
-Definition ID: `regional-or-os-w-v1` · Editorial status: **source_hold**.
+**Individual-campaign adventure — excluded from shared selection.** Individual-campaign preparation: the rural and urban Regency entrances are routes to the same Valenthia storyline. Do not clone its cast, finite operation, history or inherited claim into a shared template.
 
-**Not selectable in this edition.** Combined rural/city route to one coercion-remedy story (OR-OS-OR). The actual Regency force and service-house evidence are in mixed legacy owners; do not create an independent duplicate campaign, inherited rule or second fund.
-
-**Regional situation:** expand the existing estate/ancestry and Regency territory dispute through actual resident rights and physically threatened settlements. The historical service-house expedition remains its owner's finite adventure; new local claims must be distinguishable from it. A tenant elder, independent surveyor and religious caregiver can disagree about whom a lawful-looking 'protection' arrangement serves. Shelter residents, break coercive enforcement or negotiate restitution supported by evidence.
-
-The original full scenario and tactical details remain in the pinned editorial source. No historical event or old offer is imported.
+See [individual campaign routing](../../../campaigns/valenthia/preparation/individual-adventures.md). This is a classification pointer only; the actual individual owner retains the storyline, not this shared regional portfolio. The independent local scenarios below remain separate candidate designs.
 
 ## OR-OS-W-A — The common beneath the white stones
 
