@@ -5,10 +5,138 @@
   "mode": "scheduled",
   "pr_number": 91,
   "request_sha": "a16342016f724402c3943a500cf8d9e6863ca364",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr91-c003f1d8",
   "started_at": "2026-12-11T11:35:16.640Z",
   "claim_expires_at": "2026-12-11T12:05:16.640Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-11T11:38:36.820Z",
+  "tested_sha": "36ae97ba4996b31513068f1c15e79c9c1e320e51",
+  "claim_commit": "4cdaf7304c3bea990848b34a11b74e089727acf8",
+  "phase_commits": [
+    {
+      "phase": "durable_claim",
+      "commit": "4cdaf7304c3bea990848b34a11b74e089727acf8"
+    }
+  ],
+  "delivery_id": "c003f1d8-f556-11f1-873c-89e2342305cb",
+  "summary": "Verified the bounded estates pass through full Day 461 and elapsed Day 462 at 11:00 for all seven registered accounts. No newly elapsed work or changed estate owners since the prior verified pass; no new postings, RNG, gameplay, transfers or checkpoint changes.",
+  "checks": [
+    {
+      "command": "python3 automation/blackthorn_operations.py",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS",
+        "event_count": 1716,
+        "findings": []
+      },
+      "stdout_sha256": "32649599b9fb6d2f73c93db2072371799b91587efc5d4f045431ce5353002cdc"
+    },
+    {
+      "command": "python3 automation/estate_ledger.py",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS",
+        "event_count": 8935,
+        "event_ids_unique": true,
+        "findings": []
+      },
+      "stdout_sha256": "b7762a887a158c6ea55615b98be8f7ac470d748eb16027eb150379ce72e538e3"
+    },
+    {
+      "command": "python3 automation/blackthorn_tax.py",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS",
+        "posted_count": 0
+      },
+      "stdout_sha256": "e87ee44f99f94ac8e64a91da64faefaf31252c80e1ac42df243ee30b5dedfeee"
+    },
+    {
+      "command": "python3 automation/tracker_validate.py",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS",
+        "findings": []
+      },
+      "stdout_sha256": "fad86dbee21fb0d4afb035eb48c91f3d63adc693651cbe80e34f676a6e9b4df0"
+    },
+    {
+      "command": "python3 automation/routine_accruals.py --closed-through-day 461",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS",
+        "event_count": 0,
+        "closed_through_day": 461,
+        "conflicts": []
+      },
+      "stdout_sha256": "abe8647fca307d783513c1a4acf8297aa0dfae2310a0705418710f2410caf8b6"
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks",
+      "exit_code": 0,
+      "result": {
+        "estate_status": "VALIDATION_REQUIRED",
+        "pending": [],
+        "changed_source_count": 317,
+        "note": "Existing watermark not reused; both required estate validators independently executed successfully. No new watermark published."
+      },
+      "stdout_sha256": "523861d93c3bf71302b35fd8513f032c922dbe5cd98211dfc65554a5874676fa"
+    },
+    {
+      "command": "python3 automation/estate_audit.py --campaign-day 462 --output /tmp/estate91-audit.md",
+      "exit_code": 0,
+      "result": "Historical snapshot reconciliation passed. Imported schedule still lists older due items; current owning journals and dated coverage govern. This report is not a blanket semantic completion assertion.",
+      "report_sha256": "8bbdfaa26e72b272634b43c010107aca08e1e14aebeeb232fe641fbe760cd07d"
+    }
+  ],
+  "owner_pins": {
+    "data/estate/events.csv": "6b6a304dac25711991d7fdd8ba9c58048b6ee0e7",
+    "data/estate/blackthorn-operations-events.csv": "f5971a0d605c9e7ac11ecfaaf2d3b01893a3e98a",
+    "data/estate/operational-checkpoint.csv": "3de6b8efa4ed8b5bc7912cd524ea544d58711876",
+    "data/estate/routine-accrual-meta.json": "f7d0e507c58f5b6e40fc35b6da48743d68676b1a",
+    "campaign/continuity/rules-estate-economy.md": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
+    "campaigns/valenthia/live/current.json": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "campaign/continuity/readme.md": "a68a36688b9d680195610f0c9575dc0b81af438f"
+  },
+  "owner_refs": [
+    "data/estate/operational-checkpoint.csv#D462-1100-FIELD-DESK",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Blackthorn",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Miregate",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Reedbed",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Old-Distributary-Fort",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Western-Customs-Tower",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Silverward-Crossing",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Silverward-Ancestral-Seat"
+  ],
+  "scope_evidence": {
+    "accounts": 7,
+    "current_order_references": 69,
+    "missing_order_references": [],
+    "order_end_before_current_day": [],
+    "pending_projection_count": 0,
+    "live_revision": 0,
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "full_days_closed_through": 461,
+    "elapsed_current_day": {
+      "day": 462,
+      "minute": 660
+    },
+    "prior_result": "automation/jobs/results/JOB-SCHEDULED-ESTATES-20261210.json",
+    "unchanged_scope_since_prior_verified_sha": "ef8b8972474d9c20cef68008bb1c9e79cfb49cac",
+    "writer_state": "IDLE; no owner batch required",
+    "owner_changes": []
+  },
+  "reviewed_handoffs": [
+    "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
+    "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001"
+  ],
+  "preserved_related_handoffs": [
+    "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001",
+    "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001"
+  ],
+  "blocker": null,
+  "remaining_dependencies": "Existing partial development handoffs retain their dated prerequisites; signed customer work remains subject to its actual service, release and collection windows. This no-change result does not complete those future commitments or assert a whole-campaign audit.",
+  "next_trigger": "Actual accepted campaign progress beyond Day 462 11:00, a changed estate source or a satisfied recorded dependency. Resume eligible work at its original in-world opportunity, preserving existing stable IDs and draws."
 }
