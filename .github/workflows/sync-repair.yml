@@ -18,9 +18,7 @@ on:
         required: true
         type: string
 permissions:
-  contents: write
-  pull-requests: write
-  actions: read
+  contents: read
 jobs:
   collect:
     if: >-
@@ -41,9 +39,20 @@ jobs:
           persist-credentials: false
       - name: Record trusted source SHA
         run: echo "COLLECTOR_SOURCE_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Create repository-scoped campaign App token
+        id: campaign-app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          client-id: ${{ vars.CAMPAIGN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CAMPAIGN_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+          permission-pull-requests: write
+          permission-actions: read
       - name: Deduplicate and open isolated diagnostic draft
         env:
-          GH_TOKEN: ${{ secrets.CAMPAIGN_REPAIR_TOKEN || github.token }}
+          GH_TOKEN: ${{ steps.campaign-app.outputs.token }}
           FAILURE_RUN_ID: ${{ inputs.run_id }}
         run: python3 automation/handoffs/sync-repair/collect.py
       - name: Preserve collection receipt
