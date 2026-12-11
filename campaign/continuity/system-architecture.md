@@ -1,5 +1,7 @@
 # Integrated campaign architecture — OOC-D462-INTEGRATED-CAMPAIGN-SYSTEMS-20261208-001
 
+**Shared adventure creation versus instance continuity:** [Staged continental development library](../../prep/dm-only/adventures/continental-development.md) routes the draft twelve-track shared initial-creation edition, historical mixed designs and Valenthia-only compatibility overlay. Keep reusable versioned definitions apart from actual mutable campaign conditions; no live engine, ruleset, initializer or owner activation by editorial navigation.
+
 **Adventure navigation:** [Scope and geography library](../../prep/dm-only/adventures/README.md) separates global, continental, regional, city, independent and personal preparation without changing owner paths or the delivery schema. It is navigation only, not an additional engine or live-state input.
 
 Owner-approved 2026-12-08. This is the functional map, not another source of campaign truth or a new scheduler. Existing domain owners, source priorities, 2014 mechanics, immutable originals, independent NPCs and the player's actual decisions remain binding. Implementation is shared by the active source-backed runtime, live DM and five GitHub-dispatched specialist lanes. Read engine/activation.json for actual mode; engine/LIVE_RUNTIME.md is the operative live-state interface.

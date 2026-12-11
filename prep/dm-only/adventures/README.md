@@ -4,6 +4,10 @@
 
 This is the single browsing entry point for private adventure preparation. The current active campaign, owning prep, NPC records, political canon, quest progress, delivery/watchdog tables and live engine are unchanged. Do not use this index to infer where the party is or load every file in a live scene.
 
+## New continental and global preparation (draft)
+
+[Continental development library](continental-development.md) routes the twelve shared initial-creation definitions, maps, historical mixed revisions, city interfaces and Valenthia compatibility overlay from exact draft PR #80. This is the preferred **editorial** browse route for the new package, not a main publication or live activation. The 100-point sixth-pass scores apply to older mixed preparation; the clean shared definitions need their own review. Existing city and regional prep remains in its current owners.
+
 ## Find the right story
 
 | Narrative scope | Navigation |
@@ -24,7 +28,7 @@ At the source snapshot: 34 principal city documents and 76 separately stored cit
 
 - Narrative scope is a navigation dimension, not the live delivery scale. Existing `major`, `regional`, and `local` codes are unchanged. Use [arcs.csv](../quest-delivery/arcs.csv) for stable IDs and owners, [hooks.csv](../quest-delivery/hooks.csv) for causal introductions, [connections.csv](../quest-delivery/connections.csv) for typed relationships and [quests.md](../../../campaign/continuity/quests.md) for actual progress. Do not add a second delivery register.
 - City principal owners remain `city-adventures/<city>.md`. Put **new** dedicated city supplements under `city-adventures/<city>/` using descriptive names (e.g. independent-adventures, city-life, a distinct arc ID, or execution). Keep existing flat/support/field-guide paths and their source links intact; route them from the city portfolio. Reviews remain in `city-adventures/reviews/`. No mass renames: stable references are used by live runtime, CSVs, historical evidence and automation.
-- Existing regional and personal owners stay at their current paths. New genuinely distinct continental/global works follow the layout in [campaign spines](campaign-arcs.md); keep source truth, local closures, delivery, schemes, maps and funding in their established owners. Geographic adjacency or shared cast alone is not causal evidence.
+- Existing regional and personal owners stay at their current paths. New genuinely distinct continental/global works follow the shared-first, versioned layout in [campaign spines](campaign-arcs.md); keep source truth, local closures, delivery, schemes, maps and funding in their established owners. Geographic adjacency or shared cast alone is not causal evidence.
 - When adding a city supplement or new registered storyline, update only its geographic navigation and the existing applicable owner/registry in one guarded batch. When revising a source, use current evidence, preserve accepted facts and exact stable IDs, keep old review results historical and reassess actual changes. For a physical move later, first inventory and migrate every source reference, script/manifest, historic pin and live consumer; use a verified compatibility route where necessary.
 
 ## Live use and development

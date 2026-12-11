@@ -1,5 +1,7 @@
 # City adventures
 
+For prospective city-to-continental connections and the twelve reusable draft campaign definitions, see [the continental development library](../adventures/continental-development.md). Existing local causes, principal owners, reviews and actual closures remain controlling; draft interfaces create no automatic city events.
+
 For the complete geographically grouped library of principal owners, supplements and registered delivery IDs, use [the adventure library](../adventures/README.md). This page remains the principal-premise register. For new dedicated support files prefer `city-adventures/<city>/`; existing source paths and individual reviews stay valid.
 
 **DM only.** Pick the party’s city. Each opening can stand on its own. The city page gives the cause, people worth meeting, places to fight or explore, what changes if the party leaves, and four or five unrelated adventures. Everything here is unplayed preparation.
