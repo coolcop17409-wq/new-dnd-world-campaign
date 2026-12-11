@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { customBackgroundRequirements } from './character-custom-background.mjs';
 import { characterHitPoints } from './character-hit-points.mjs';
 import { speciesSupplementRequirements } from './character-species-choices.mjs';
+import { speciesResourceCounters, speciesFeatureLevel } from './character-species-resources.mjs';
 import { classSupplementRequirements } from './character-supplements.mjs';
 import { classChoiceRequirements, restrictedCasterSpellIssues } from './character-class-choices.mjs';
 
@@ -201,7 +202,7 @@ export function previewCharacter(input,catalog){
    warn('CUSTOM_ORIGIN','Tasha’s custom origin is explicitly selected: ability increases, languages, and granted proficiencies use your selected replacements. Other species traits remain those of the selected species.');
   }
  }
- if(species){bonuses(species.abilityBonuses,'species',species.name);grants(species,'species');features.push(...array(species.traits).filter(f=>(f.level||1)<=level).map(f=>featureCard(f,level)));}
+ if(species){bonuses(species.abilityBonuses,'species',species.name);grants(species,'species');features.push(...array(species.traits).filter(f=>speciesFeatureLevel(f)<=level).map(f=>featureCard(f,level,{level:speciesFeatureLevel(f),origin:{kind:'species',speciesId:species.id,featureId:f.id}})));}
  if(background){grants(background,'background');features.push(...array(background.features).map(f=>featureCard(f,level)));}
  const first=classes[0];
  if(first){
@@ -301,7 +302,7 @@ export function previewCharacter(input,catalog){
  for(const c of classes){const count=c.id==='rogue'?(c.level>=6?4:2):c.id==='bard'?(c.level>=10?4:c.level>=3?2:0):0;if(count)group(`class.${c.id}.expertise`,`${c.name}: expertise`,'expertise',count,[...skills,...(c.id==='rogue'?[...tools].filter(t=>slug(t).replace('thieves-s','thieves')==='thieves-tools'):[])],{selected:classes.length===1?choices.expertise:undefined}).forEach(x=>expertise.add(x));}
  for(const feat of feats){if(/skill expert|prodigy/i.test(feat.name))group(`feat.${feat.id}.expertise`,`${feat.name}: expertise`,'expertise',1,[...skills].filter(s=>!expertise.has(s))).forEach(s=>expertise.add(s));}
  const profBonus=2+Math.floor((Math.max(1,level)-1)/4),hasFeat=n=>feats.some(f=>slug(f.name)===slug(n)),hasOption=n=>selectedOptional.some(f=>slug(f.name)===slug(n));
- const resources=[...supplements.resources,...array(classChoiceResult.resources),...speciesSupplements.resources.map(r=>r.id==='simicAcidSpit'?{...r,max:Math.max(1,mod(abilities.con)),current:Math.max(1,mod(abilities.con)),saveDC:8+mod(abilities.con)+profBonus}:r)],spells=[],spellRequirements=[];
+ const resources=[...supplements.resources,...array(classChoiceResult.resources),...speciesResourceCounters({species,level,proficiencyBonus:profBonus,catalog}),...speciesSupplements.resources.map(r=>({...r,...(r.id==='simicAcidSpit'?{max:Math.max(1,mod(abilities.con)),current:Math.max(1,mod(abilities.con)),saveDC:8+mod(abilities.con)+profBonus}:{}),origin:{kind:'species',speciesId:species.id,source:source(species)}}))],spells=[],spellRequirements=[];
  let totalCasterLevel=0;
  const spellBans=new Set(['goodberry','create-food-and-water','create-or-destroy-water','purify-food-and-drink',...array(catalog.policy?.bannedSpellIds)]);
  const extraSpells=[...supplements.extraSpellGrants,...array(classChoiceResult.selectedSpells).map(sp=>({spell:sp,ability:sp.castingAbility,classId:sp.classId,mode:'known',grantId:sp.grantId,ritualOnly:sp.ritualOnly,atWill:sp.atWill,ritualAllowed:sp.ritualAllowed,featureResource:sp.featureResource,featureUses:sp.featureUses,grantingFeatureId:sp.grantingFeatureId}))];
@@ -400,16 +401,17 @@ export function previewCharacter(input,catalog){
  }
  for(const extra of extraSpells.filter(e=>e.mode!=='expanded')){
   const sp=extra.spell,rid=sp.runtimeId||slug(sp.name),profile={classId:extra.classId,ability:extra.ability,spellAttackModifier:profBonus+mod(abilities[extra.ability]),spellSaveDC:8+profBonus+mod(abilities[extra.ability]),...(extra.ritualOnly?{ritualOnly:true}:{}),...(extra.resourceId?{resourceId:extra.resourceId,usesSpellSlot:false}:{}),prepared:extra.requiresPrepared?normalizeIdList(choices.spells?.[extra.classId]?.prepared).includes(sp.id):true,grantId:extra.grantId,referenceOnly:true,...(extra.featureResource?{featureResource:extra.featureResource}:{}),...(extra.featureUses?{featureUses:extra.featureUses}:{}),...(extra.atWill?{atWill:true}:{}),...(extra.ritualAllowed?{ritualAllowed:true}:{})};
+  const grantOrigin=extra.grantId==='species'?{kind:'species',speciesId:species.id,source:source(species)}:String(extra.grantId).startsWith('feat.')?{kind:'feat',featId:extra.grantId.slice(5)}:extra.grantId==='background'?{kind:'background',backgroundId:background.id}:{kind:'class',classId:extra.classId};
+  if(extra.uses)resources.push(resource(`${extra.grantId}.${rid}`,`${sp.name} (${extra.grantId})`,extra.uses,extra.recovery,{automation:'reference',classId:extra.classId,origin:grantOrigin}));
   const existing=spells.find(s=>s.id===rid);if(existing){existing.castingProfiles.push(profile);existing.sourceClasses.push(extra.classId);existing.prepared ||= profile.prepared;if(extra.alwaysPrepared)for(const p of existing.castingProfiles)if(p.classId===extra.classId)p.prepared=true;continue;}
   spells.push({...clean(sp),id:rid,catalogueId:sp.id,source:source(sp),known:true,prepared:profile.prepared,...(extra.requiresPrepared?{requiresPrepared:true}:{}),...(extra.alwaysPrepared?{alwaysPrepared:true}:{}),...(extra.resourceCost?{resourceCost:extra.resourceCost}:{}),classId:extra.classId,sourceClasses:[extra.classId],castingAbility:extra.ability,...(extra.resourceId?{resourceId:extra.resourceId,usesSpellSlot:false,castAtLevel:extra.castAtLevel}:{}),spellAttackModifier:profile.spellAttackModifier,spellSaveDC:profile.spellSaveDC,castingProfiles:[profile],supported:false,automation:'reference',grantId:extra.grantId,...(extra.requiresInscribedRune?{requiresInscribedRune:extra.requiresInscribedRune}:{}),...(extra.featureResource?{featureResource:extra.featureResource}:{}),...(extra.featureUses?{featureUses:extra.featureUses}:{}),...(extra.atWill?{atWill:true}:{}),...(extra.ritualAllowed?{ritualAllowed:true}:{}),...(extra.ritualOnly?{ritualOnly:true}:{})});
-  if(extra.uses)resources.push(resource(`${extra.grantId}.${rid}`,`${sp.name} (${extra.grantId})`,extra.uses,extra.recovery,{automation:'reference',classId:extra.classId}));
  }
  requirements.classes=spellRequirements;
  for(const [i,max]of (SLOTS[Math.min(20,totalCasterLevel)]||[]).entries())resources.push(resource(`spellSlots${i+1}`,`Level ${i+1} spell slots`,max,'long rest',{level:i+1,slotLevel:i+1}));
  for(const c of classes){
   const l=c.level,cha=Math.max(1,mod(abilities.cha));
   if(c.id==='fighter'){resources.push(resource('secondWind','Second Wind',1,'short rest'));if(l>=2)resources.push(resource('actionSurge','Action Surge',l>=17?2:1,'short rest'));if(l>=9)resources.push(resource('indomitable','Indomitable',l>=17?3:l>=13?2:1,'long rest'));}
-  if(c.id==='barbarian'&&l<20)resources.push(resource('rage','Rage',l>=17?6:l>=12?5:l>=6?4:l>=3?3:2,'long rest'));
+  if(c.id==='barbarian'&&l<20)resources.push(resource('rage','Rage',l>=17?6:l>=12?5:l>=6?4:l>=3?3:2,'long rest',{origin:{kind:'class',classId:c.id}}));
   if(c.id==='bard')resources.push(resource('bardicInspiration','Bardic Inspiration',cha,l>=5?'short rest':'long rest'));
   if(c.id==='cleric'&&l>=2)resources.push(resource('channelDivinity','Channel Divinity',l>=18?3:l>=6?2:1,'short rest'));
   if(c.id==='druid'&&l>=2&&l<20)resources.push(resource('wildShape','Wild Shape',2,'short rest'));

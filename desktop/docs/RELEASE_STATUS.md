@@ -1,8 +1,24 @@
 # Desktop alpha — implementation and verification
 
-**December 11, 2026 · 0.2.0-alpha.1 · development review build, not a public release.**
+**December 11, 2026 · 0.3.0-alpha.1 · development review build, not a public release.**
 
 Source: [draft PR #97](https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/97). Repository baseline: `3935fb4e31c8550e1b51ce298a759783cd250770`. Changes are confined to `desktop/`, its CI workflow, and a link in `application/README.md`. Valenthia's activation, writer, owner records, source pins, accepted history and pending decision are unchanged. No development test is accepted campaign play.
+
+## Homebrew and source import update
+
+This update adds three selectable settings: Martial Points, linked Homebrew rest & recovery, and revival. The linked choice combines weighted resting, dawn recharge on qualifying Long Rests and species Long Rest features on Short Rests. Individual recovery counters remain intact. Existing-campaign changes use a reviewed, backed-up administrative receipt; they do not become gameplay events.
+
+A verified read-only source importer preserves the exact Valenthia pause, all original accepted evidence, detailed owners, selected rules and character exceptions. It creates an independent SQLite campaign; no live writer or source record is edited. Imported original files are immutable, content-addressed objects stored once and included once in portable saves. Mutable state is separate, and local accepted turns remain on the existing evidence chain.
+
+The local domain adapter keeps companions, directed relationships, holder-specific knowledge, estate balances/obligations, stock and independent scheme cursors. Due reviews are tied to actual fictional time, pinned source evidence and durable RNG. Domain tools cannot spend V’s resources, manufacture standing mandates or reveal remote private results. Player panels receive explicit disclosures and current companion sheets.
+
+The integrated local suite passed **370 tests**, with none failed or skipped, plus TypeScript and the production renderer build. Additional focused checks cover the final source-reference and inventory safeguards. A real Electron import through the native file-picker interface verified the exact source pause and counters, unknown HP preservation, private-plan exclusion, all panels, the approved PNG, portable restore and exact restart. Synthetic provider fixtures separately verify manual dice, rest/recharge, revival costs and failure, local domain checks and interruption recovery. No fixture is accepted Valenthia play or evidence of a live ChatGPT account session.
+
+The actual source archive contains 1,593 current source files, 681 immutable originals, seven historical baseline owner versions, 329 known atlas entries and the supplied official world map. A source-backed initialization, no-change synthetic response, export, reopen and independent restore were verified without advancing its source head. The deliverable campaign has zero new turns and no synthetic transcript. Historical 0.1 compatibility and source-object crash/corruption tests pass; see SOURCE_STORAGE_AUDIT.md. Native 0.3 executable results are recorded after the build checks; historical 0.2/0.1 results below are not proof for the new executable.
+
+**Internal remaining mechanics:** The complete MP catalogue is preserved, but Figure It Out is the supported spending resolver; other exploits remain reference-only until their exact effects are implemented. The source scene supports an actual survey and separately chosen bypass; giant-spider poison/web combat is not automated. Revival requires a source-grounded eligible opportunity and explicit costs, not a generic resurrection button. Broader prepared spell effects, all estate production/shipment/capacity/tax workflows, calendar-dawn scheduling with the rest group off and ongoing level-up remain implementation work. These are not external account blockers.
+
+**External verification:** Real ChatGPT consent/inference on a protected desktop credential store, signing/notarization, clean personal-computer installation and independent multi-session play remain unverified. Existing approved images are included only where supplied; other external artwork remains referenced.
 
 ## Implemented scope
 

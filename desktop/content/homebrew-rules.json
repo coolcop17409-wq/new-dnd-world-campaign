@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 1,
+  "id": "solo-dnd-world-homebrew",
+  "version": "1.0.0",
+  "edition": "2014",
+  "sourceCommit": "3935fb4e31c8550e1b51ce298a759783cd250770",
+  "sources": [
+    {
+      "path": "rulesets/homebrew/weighted-resting/module.json",
+      "sha256": "1ef2c2b0e373e8515d2c1dcb58dec88421ad356c77a25056f4696cc9d2e74fb2"
+    },
+    {
+      "path": "rulesets/homebrew/martial-points/module.json",
+      "sha256": "908bab436e64b832b5d1e37faf102495efb90a6b8ebd553e20063fb5b2a18ca9"
+    },
+    {
+      "path": "rulesets/homebrew/martial-points/exploits.json",
+      "sha256": "41d0ff732af40ba41d45fe85d73d36ac4946a14ff898991331ec4d6b574bd850"
+    },
+    {
+      "path": "rulesets/homebrew/revival/module.json",
+      "sha256": "845db5a89b05867271fe356c6492aa1a55c5812ac8d33a464820253f424d628c"
+    },
+    {
+      "path": "rulesets/homebrew/item-recharge/module.json",
+      "sha256": "1130e412bcceeb6a62a8ad2d4c5c184a93718ba16bde130050f34c2dd99698dc"
+    },
+    {
+      "path": "campaign/continuity/rules-combat-recovery.md",
+      "sha256": "e1e91af89eef847117814285b2c0b9d9be9332307f9f4b65b5e088fe5e9dd514"
+    },
+    {
+      "path": "campaign/continuity/rules-travel-communication.md",
+      "sha256": "26ca03a37008134da0e72019fc4f3d2d533bfb0d1640ae258f8e71cc6561f343"
+    },
+    {
+      "path": "trackers/csv/v/v-martial.csv",
+      "sha256": "aa06d2739f1a0d97a1ac035a8d3ed5af6954a903e3c25ce15ff881a4d7879db9"
+    },
+    {
+      "path": "trackers/csv/fenar/fenar-features.csv",
+      "sha256": "292158c0576f43adbade298afc014dcd94e4c0455d2b6089958da947d2842e4a"
+    },
+    {
+      "path": "campaigns/valenthia/character-overrides.json",
+      "sha256": "bd06c0e6a08f646582349eaa4732395450c08367e5fa7559f71d73e0058fb9d3"
+    }
+  ],
+  "modules": {
+    "weighted-resting": {
+      "schema_version": 1,
+      "id": "weighted-resting",
+      "settings": {
+        "rest": {
+          "mode": "weighted_overnight",
+          "progress_limit": 6,
+          "short_minutes": {
+            "wilderness": 480,
+            "secure_town": 240
+          },
+          "reborn_short_minutes": {
+            "wilderness": 240,
+            "secure_town": 120
+          },
+          "reborn_motionless": true,
+          "wilderness_units": 1,
+          "secure_town_units": 2,
+          "wilderness_damage_resets": true,
+          "wilderness_significant_adventuring_spend_resets": true,
+          "routine_administrative_communication_exempt": true
+        }
+      },
+      "sources": [
+        {
+          "path": "campaign/continuity/rules-combat-recovery.md",
+          "anchors": [
+            "Rest and recovery",
+            "LATEST EXPLICIT PLAYER RULING DAY205",
+            "D238-241-RETHWYN-SECURE-LONGREST-001",
+            "Day180 OOC correction",
+            "Day172"
+          ]
+        }
+      ],
+      "notes": "Consecutive qualifying overnights only; 6 wild, 3 secure, or mixed to 6. Actual secure classification and qualifying rest are DM evidence; a roof alone does not qualify. Ordinary day travel without damage/significant adventuring spend can preserve wilderness progress; routine administrative communication exempt. Earlier seven-night, 30-minute and 4-minute SR rules are superseded prospectively; already accepted rests stand. Actual actor feature recovery and spending still require actual authorization and sources."
+    },
+    "martial-points": {
+      "schema_version": 1,
+      "id": "martial-points",
+      "settings": {
+        "martial": {
+          "pool_name": "Martial Points",
+          "classes": [
+            "Barbarian",
+            "Fighter",
+            "Monk",
+            "Rogue"
+          ],
+          "points_per_class_level": 1,
+          "recovery": [
+            "short",
+            "long"
+          ],
+          "catalogue_path": "rulesets/homebrew/martial-points/exploits.json"
+        }
+      },
+      "sources": [
+        {
+          "path": "campaign/continuity/rules-combat-recovery.md",
+          "anchors": [
+            "V: attacks, psionics and martial homebrew",
+            "Day281 explicit Figure It Out correction"
+          ]
+        },
+        {
+          "path": "trackers/csv/v/v-martial.csv",
+          "anchors": [
+            "MARTIAL EXPLOITS (SOURCE REFERENCE)"
+          ]
+        },
+        {
+          "path": "trackers/csv/fenar/fenar-features.csv",
+          "anchors": [
+            "MARTIAL POINTS & EXPLOITS"
+          ]
+        }
+      ],
+      "notes": "Enrollment is explicit for each actor; not every martial actor automatically gains this system. Existing V/Fenar pools remain owner values. The PDF 20-charge representation is not live resource. All adopted costs/statuses from V-Martial and latest D281 correction; Fenar's older +2 copy is superseded. No grant of Battle Master maneuvers or superiority dice by this module.",
+      "depends_on": []
+    },
+    "revival": {
+      "schema_version": 1,
+      "id": "revival",
+      "settings": {
+        "revival": {
+          "initial_dc": 10,
+          "success_increment": 2,
+          "ties_succeed": true,
+          "failure_requires": "Wish"
+        }
+      },
+      "sources": [
+        {
+          "path": "campaign/continuity/rules-combat-recovery.md",
+          "anchors": [
+            "Health and revival"
+          ]
+        }
+      ],
+      "notes": "Actual resurrection spell/conditions/expense and unresolved timing remain source-grounded. No roll unless an actual eligible revival attempt. No automatic resurrection."
+    },
+    "item-recharge": {
+      "schema_version": 1,
+      "id": "item-recharge",
+      "settings": {
+        "item_recharge": {
+          "dawn_event": "long_rest"
+        }
+      },
+      "sources": [
+        {
+          "path": "campaign/continuity/rules-combat-recovery.md",
+          "anchors": [
+            "OOC-D394-DAWN-RECHARGE-LONG-REST-001",
+            "OOC-D394-SENDING-STONES-LONG-REST-001"
+          ]
+        },
+        {
+          "path": "campaign/continuity/rules-travel-communication.md",
+          "anchors": [
+            "Current Sending Stones rule"
+          ]
+        }
+      ],
+      "notes": "Normal per-dawn game-mechanical recharge moves to a qualifying completed Long Rest, including both matched stone pairs. Preserve actual recharge die, cap, attunement/custody, use and separate pairs; do not simulate extra dawns or automatically refresh an acquired depleted item."
+    }
+  },
+  "exploits": [
+    {
+      "id": "weapon-mastery",
+      "name": "Weapon Mastery",
+      "cost": 1,
+      "status": "adopted",
+      "effect": "One mastery property for an attack; Nick never creates an extra attack."
+    },
+    {
+      "id": "human-shield",
+      "name": "Human Shield",
+      "cost": 1,
+      "status": "adopted",
+      "effect": "Reaction: redirect incoming attack toward grappled creature on failed Dex save."
+    },
+    {
+      "id": "target-on-my-back",
+      "name": "Target on My Back",
+      "cost": 2,
+      "status": "adopted",
+      "effect": "Bonus action; restrict enemy movement away on failed Charisma save."
+    },
+    {
+      "id": "outrageous-athleticism",
+      "name": "Outrageous Athleticism",
+      "cost": 2,
+      "status": "adopted",
+      "effect": "Speed +30 ft, jump distance +30 ft until end of turn; carry willing ally."
+    },
+    {
+      "id": "overwatch",
+      "name": "Overwatch",
+      "cost": 3,
+      "status": "not_final",
+      "effect": "Concept only; exact geometry/triggers/attacks unresolved. Do not use."
+    },
+    {
+      "id": "lead-by-example",
+      "name": "Lead by Example",
+      "cost": 3,
+      "status": "adopted",
+      "effect": "Share d20 result with up to 3 allies for one roll of same type within 1 minute."
+    },
+    {
+      "id": "flashback",
+      "name": "Flashback",
+      "cost": 5,
+      "status": "adopted",
+      "effect": "Retroactive preparation cannot contradict established facts."
+    },
+    {
+      "id": "no-you-dont",
+      "name": "No, You Don't",
+      "cost": 5,
+      "status": "not_final",
+      "effect": "Unfinalized interrupt concept; no use until complete trigger, save/reliability and timing approved."
+    },
+    {
+      "id": "legendary-resistance",
+      "name": "Legendary Resistance",
+      "cost": 9,
+      "status": "adopted",
+      "effect": "Spend 9 MP to succeed at failed save or end permitted condition."
+    },
+    {
+      "id": "supernatural-senses",
+      "name": "Supernatural Senses",
+      "cost": 9,
+      "status": "partially_unresolved",
+      "effect": "Past / Present / Future powers; Future may need use limit. Require exact approved sub-option and mechanics; do not infer missing details."
+    },
+    {
+      "id": "impossible-feat",
+      "name": "Impossible Feat",
+      "cost": 13,
+      "status": "partially_unresolved",
+      "effect": "Destroy, Move, Carry, Endure, Precision; some limits unsettled. Require exact approved sub-option and mechanics."
+    },
+    {
+      "id": "figure-it-out",
+      "name": "Figure It Out",
+      "cost": 1,
+      "status": "adopted",
+      "effect": "Up to 10 MP; +1 per MP on nonproficient skill check. D281 later correction supersedes +2 copy. Revoked historical 7-MP use remains revoked.",
+      "variable_cost": {
+        "min": 1,
+        "max": 10,
+        "bonus_per_point": 1,
+        "requires_nonproficient_skill": true
+      },
+      "effective": "Day281 explicit correction"
+    }
+  ],
+  "speciesRecovery": {
+    "selectionId": "speciesLongToShortRest",
+    "from": "long",
+    "to": "short",
+    "scope": "species-origin resources only",
+    "prospective": true,
+    "source": {
+      "kind": "owner-instruction",
+      "date": "2026-12-11",
+      "text": "long rest species features into short rests"
+    },
+    "notes": "Preserve existing current uses and history when selected. This latest owner instruction prospectively overrides earlier species-specific Long Rest recovery, including Longtooth Shifting. It does not change class resources or chain a dawn-to-Long-Rest conversion into Short Rest."
+  },
+  "selectionGroups": {
+    "source": {
+      "kind": "owner-instruction",
+      "date": "2026-12-11"
+    },
+    "groups": {
+      "martialPoints": [
+        "martial-points"
+      ],
+      "restRecovery": [
+        "weighted-resting",
+        "item-recharge",
+        "species-long-to-short-rest"
+      ],
+      "revival": [
+        "revival"
+      ]
+    },
+    "compatibility": "Explicit restRecovery wins over legacy expanded fields; otherwise any enabled legacy rest field selects the entire group prospectively. Counters and accepted history never change from selection."
+  }
+}

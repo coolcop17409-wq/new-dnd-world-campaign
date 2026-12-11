@@ -1,5 +1,6 @@
 import { app, BrowserWindow, ipcMain, protocol, session, safeStorage, shell, dialog } from 'electron';
-import { readFileSync, writeFileSync, mkdirSync, existsSync, renameSync, realpathSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, renameSync, realpathSync, lstatSync } from 'node:fs';
+import { randomUUID } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,6 +10,9 @@ import { ChatGPTProvider, USAGE_URL } from './provider.mjs';
 import { GameService } from './game.mjs';
 import { loadCharacterCatalog } from './character-catalog.mjs';
 import { previewCharacter } from './character-creator.mjs';
+import { HOME_BREW_DEFINITIONS, normalizeHomebrew } from './homebrew-rules.mjs';
+import { previewHomebrewChange, applyHomebrewChange, retryHomebrewChange } from './campaign-settings.mjs';
+import { previewSourceImport, prepareSourceImport } from './campaign-import.mjs';
 import { refreshPlayerView } from './local-maintenance.mjs';
 import * as contentModule from './content.mjs';
 import { checkIPC, safeApplicationFile, allowedExternal, requireText } from './ipc-security.mjs';
@@ -19,6 +23,8 @@ if(process.env.SDND_TEST_USER_DATA) app.setPath('userData',path.resolve(process.
 protocol.registerSchemesAsPrivileged([{scheme:'sdnd',privileges:{standard:true,secure:true,supportFetchAPI:true}}]);
 let win, store, auth, provider, service, content, characterCatalog, config, configPath, models=[], activeId=null;
 let busy=false, pendingContentOffer=null;
+const homebrewReviews=new Map();
+let pendingSourceImport=null;
 const CSP="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'";
 function event(payload){if(win&&!win.isDestroyed())win.webContents.send('solo-dnd:event',payload);}
 function persistConfig(next){
@@ -27,7 +33,7 @@ function persistConfig(next){
 function createService(){service=new GameService({store,content,provider,model:config.model||null,characterCatalog});}
 function publicContent(){return {...contentModule.publicCatalog(content),characterOptions:characterCatalog};}
 function currentView(id){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id});return {...view,maintenance};}
-async function bootstrap(){return {campaigns:store.list(),connection:auth.status(),models,model:config.model||null,content:publicContent(),saveFolder:store.directory,view:activeId?currentView(activeId):null};}
+async function bootstrap(){return {campaigns:store.list(),connection:auth.status(),models,model:config.model||null,content:publicContent(),homebrew:{definitions:HOME_BREW_DEFINITIONS,defaultSelection:normalizeHomebrew()},saveFolder:store.directory,view:activeId?currentView(activeId):null};}
 function selected(args){
  const id=requireText(args.campaignId,'campaign',100);
  if(id!==activeId)throw Object.assign(new Error('Open this campaign before changing it.'),{code:'CAMPAIGN_MISMATCH'});
@@ -43,7 +49,7 @@ async function dispatch(method,args){
  case 'bootstrap': return bootstrap();
  case 'previewCharacter':return previewCharacter(args.characterChoices||{},characterCatalog);
  case 'createCampaign':{
-  const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true});
+  const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
   activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});return view;
  }
  case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=currentView(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});return view;}
@@ -51,7 +57,16 @@ async function dispatch(method,args){
   const id=selected(args);requireText(args.requestId,'request',160);if(!Number.isSafeInteger(args.expectedRevision)||args.expectedRevision<0)throw new Error('Invalid campaign revision');
   await service.submit({...args,campaignId:id},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;
  }
- case 'retry':{const id=selected(args);await service.retry({campaignId:id,requestId:requireText(args.requestId,'request',160)},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;}
+ case 'retry':{const id=selected(args),requestId=requireText(args.requestId,'request',160);if(store.request(id,requestId)?.command?.kind==='configure-homebrew')retryHomebrewChange(store,id,requestId,{validateState:s=>service.validateImport(s)});else await service.retry({campaignId:id,requestId},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;}
+ case 'previewHomebrew':{
+  const id=selected(args),review=previewHomebrewChange(store,{campaignId:id,expectedRevision:args.expectedRevision,homebrewSelection:args.homebrewSelection}),token=randomUUID();
+  homebrewReviews.clear();homebrewReviews.set(token,{review,requestId:randomUUID()});return {...review,token};
+ }
+ case 'applyHomebrew':{
+  const id=selected(args),token=requireText(args.token,'review token',160),saved=homebrewReviews.get(token);
+  if(!saved||saved.review.campaignId!==id||saved.review.expectedRevision!==args.expectedRevision)throw new Error('Review the current homebrew settings before applying them.');
+  applyHomebrewChange(store,saved.review,{requestId:saved.requestId,validateState:s=>service.validateImport(s)});homebrewReviews.delete(token);return currentView(id);
+ }
  case 'provideRolls':{const id=selected(args);await service.provideRolls({campaignId:id,requestId:requireText(args.requestId,'request',160),purpose:requireText(args.purpose,'roll purpose',160),faces:args.faces},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;}
  case 'searchTranscript':{const id=selected(args);return store.searchTranscript(id,requireText(args.query,'search text',500));}
  case 'saveNote':{
@@ -65,6 +80,20 @@ async function dispatch(method,args){
  case 'importCampaign':{
   const result=await dialog.showOpenDialog(win,{title:'Import or restore as a separate campaign',properties:['openFile'],filters:[{name:'Solo DnD World backup',extensions:['sdndsave']}]});
   if(result.canceled)return {canceled:true};const imported=store.importCampaign(result.filePaths[0],{validateState:state=>service.validateImport(state)});activeId=imported.id||imported.state?.id||imported.campaignId;persistConfig({...config,lastCampaignId:activeId});return bootstrap();
+ }
+ case 'previewSourceImport':{
+  const result=await dialog.showOpenDialog(win,{title:'Review a source campaign import',properties:['openFile'],filters:[{name:'Solo DnD World source campaign',extensions:['sdndsource']}]});
+  if(result.canceled)return {canceled:true};
+  const file=result.filePaths[0],info=lstatSync(file);
+  if(!info.isFile()||info.isSymbolicLink()||info.size>64*1024*1024)throw new Error('Select a source campaign archive smaller than 64 MB.');
+  const archive=JSON.parse(readFileSync(file,'utf8')),preview=previewSourceImport(archive),token=randomUUID();
+  pendingSourceImport={archive,preview,token};return {...preview,token};
+ }
+ case 'confirmSourceImport':{
+  const token=requireText(args.token,'source review token',160),pending=pendingSourceImport;
+  if(!pending||pending.token!==token)throw new Error('Select and review the source campaign before importing it.');
+  const state=prepareSourceImport(pending.archive,{reviewedDigest:pending.preview.archiveDigest,...(args.name?{name:requireText(args.name,'campaign name',120)}:{})});
+  service.validateImport(state);store.create(state);activeId=state.id;pendingSourceImport=null;persistConfig({...config,lastCampaignId:activeId});return currentView(activeId);
  }
  case 'chooseSaveFolder':{
   const result=await dialog.showOpenDialog(win,{title:'Choose campaign save folder',properties:['openDirectory','createDirectory']});if(result.canceled)return {canceled:true};

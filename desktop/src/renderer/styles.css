@@ -3293,3 +3293,32 @@ small {
     margin: 0 0 5px;
   }
 }
+
+.homebrew-selector { margin: 0 0 22px; padding: 18px; border: 1px solid var(--border, #d8cbb5); border-radius: 12px; }
+.homebrew-selector legend { font-weight: 700; padding: 0 7px; }
+.homebrew-master { margin-bottom: 14px; }
+.homebrew-options { display: grid; grid-template-columns: 1fr 1fr; gap: 13px 22px; }
+.homebrew-options .checkbox-label { align-items: flex-start; margin: 0; }
+.homebrew-options small, .homebrew-enrollment small { display: block; line-height: 1.5; }
+.homebrew-enrollment { margin-top: 16px; }
+.homebrew-settings .homebrew-options { grid-template-columns: 1fr; }
+.source-import-button { margin-top: 12px; }
+.source-import-review { margin-top: 18px; overflow-x: auto; }
+.import-metadata { display: grid; grid-template-columns: 130px 1fr; gap: 8px 14px; font-size: .88rem; }
+.import-metadata dt { opacity: .7; }
+.import-metadata dd { margin: 0; overflow-wrap: anywhere; }
+.import-party { display: grid; gap: 8px; margin: 16px 0; }
+.import-actor { display: grid; gap: 4px; padding: 10px 12px; background: rgba(120, 102, 78, .06); border-radius: 8px; }
+.coverage-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: .85rem; }
+.coverage-table caption { text-align: left; font-weight: 700; margin-bottom: 8px; }
+.coverage-table th, .coverage-table td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--border, #d8cbb5); padding: 10px 8px; }
+.coverage-table th { min-width: 100px; }
+.homebrew-rest .rest-actor { padding: 12px; margin: 12px 0; border: 1px solid var(--border, #d8cbb5); border-radius: 8px; }
+.homebrew-rest .rest-actor > label:last-child { margin-bottom: 0; }
+@media (max-width: 700px) { .homebrew-options { grid-template-columns: 1fr; } .import-metadata { grid-template-columns: 1fr; gap: 4px; } .import-metadata dd { margin-bottom: 8px; } }
+.creation-rules { flex-shrink: 0; max-height: 38vh; overflow: auto; border-bottom: 1px solid var(--border, #d8cbb5); margin-bottom: 10px; }
+.creation-rules > summary { cursor: pointer; padding: 10px 14px; font-weight: 650; }
+.creation-rules .homebrew-selector { margin: 10px 0; }
+.companion-sheet h3 { margin-top: 20px; }
+.source-status { flex-shrink: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 14px; padding: 9px 22px; font-size: .8rem; background: #ede8d5; border-bottom: 1px solid #d5ccb6; max-height: 130px; overflow: auto; }
+.source-status p { flex-basis: 100%; margin: 0; }

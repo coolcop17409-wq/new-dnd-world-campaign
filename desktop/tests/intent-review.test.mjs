@@ -36,3 +36,11 @@ test('coin and item offers cannot authorize more than actual holdings or transfe
  const worn=structuredClone(view);worn.character.inventory[0].equipped=true;
  assert.equal(reviewIntent(command('transfer',{fromId:'hero',toId:'known-boatman',itemId:'rope-instance',quantity:1}),worn).valid,false);
 });
+
+test('reference-only and uncertain-custody source records cannot authorize an item transfer',()=>{
+ for (const flags of [{transferable:false},{custodyUncertain:true}]) {
+  const uncertain=structuredClone(view);Object.assign(uncertain.character.inventory[0],flags);
+  const result=reviewIntent(command('transfer',{fromId:'hero',toId:'known-boatman',itemId:'rope-instance',quantity:1}),uncertain);
+  assert.equal(result.valid,false);assert.match(result.error,/custody/);
+ }
+});

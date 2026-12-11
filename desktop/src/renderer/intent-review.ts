@@ -137,6 +137,8 @@ export function reviewIntent(command: Row, view: Row): IntentReview {
         return invalid(
           "An equipped or attuned item cannot be transferred through this action.",
         );
+      if (from.id === view.character.id && (item.transferable === false || item.custodyUncertain === true))
+        return invalid("This source record does not establish current transferable custody. Resolve its owning record before authorizing a transfer.");
       itemName = item.name;
       quantity = String(options.quantity);
     }

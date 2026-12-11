@@ -9,4 +9,9 @@ if(process.env.SDND_TEST_PROVIDER==='second-wind') {
  const {installUIProviderFixture}=await import('./ui-provider-fixture.mjs');
  installUIProviderFixture(ChatGPTProvider);
 }
+if(process.env.SDND_TEST_PROVIDER==='homebrew') {
+ const {ChatGPTProvider}=await import('../src/provider.mjs');
+ const {installHomebrewUIFixture}=await import('./homebrew-ui-provider-fixture.mjs');
+ installHomebrewUIFixture(ChatGPTProvider);
+}
 await import('../src/main.mjs');

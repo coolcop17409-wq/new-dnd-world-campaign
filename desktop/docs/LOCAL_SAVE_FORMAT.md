@@ -58,3 +58,9 @@ Installing a new app build does not replace the selected save folder. No uninsta
 ## Tested boundaries
 
 `node --test desktop/tests/store.test.mjs` exercises isolation, stable retries, real persisted RNG, pending exclusivity across database handles, local disk-write failure, process crashes, exact combat pause, long transcript, OOC replies, independent note history, import continuation, tampered exports, hostile columns, read-only storage, unknown schemas and verified database backups. The tests do not establish signed installer behavior, hardware power-loss guarantees beyond SQLite/filesystem semantics, or actual player acceptance of model adjudication.
+
+## Immutable imported objects (0.3)
+
+Source imports use an additive `immutable_objects` table while ordinary schema-1 save payloads retain their existing format. `sourceImport.archiveRef` and `campaignDomains.sourceRecordsRef` bind immutable original bytes by SHA-256. The store hydrates those references only for the trusted main-process service; accepted states and requests retain the compact references. Update/delete triggers prevent replacement. Ordinary turns cannot change a source identity.
+
+Portable exports include only the referenced objects, once. Validation checks each object hash and every initial/current/event/request reference before insertion; missing or modified objects fail closed. Restored campaigns receive a separate local identity and keep original evidence bytes. The prior application cannot operate a source-backed campaign it does not understand; do not downgrade an imported campaign. Existing normal campaigns remain compatible and are not recompiled.

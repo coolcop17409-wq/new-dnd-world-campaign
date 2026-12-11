@@ -1,6 +1,6 @@
 # Playing Solo DnD World
 
-This is a private alpha for new campaigns. It does not connect to, copy, or change Valenthia's existing game. Read the release status alongside your download: a package being built is different from it being signed or tested on your operating system.
+This is a private alpha for separate local campaigns. You can create a new character or import a verified source campaign as an independent local copy. Importing never changes Valenthia’s GitHub game or its writer. Read the release status alongside your download: a package being built is different from it being signed or tested on your operating system.
 
 ## First launch
 
@@ -17,6 +17,29 @@ The catalogue is broader than the automatic combat resolver. Source references a
 You may create separate campaigns with the same account. Existing saves retain their original selected definitions and accepted state when the application or catalogue changes.
 
 Your saves live outside the application installation. **Open save folder** shows the folder. **Choose save folder** switches to a different local folder; it does not move or delete existing saves. Use export/import to copy a campaign deliberately.
+
+## Homebrew choices
+
+Campaign creation and Settings offer three switches: **Martial Points**, **Homebrew rest & recovery**, and **Revival**. The full homebrew preset selects all three. Martial enrollment is explicit; the creator asks whether to enroll your eligible character.
+
+**Homebrew rest & recovery** links all of these rules as one choice:
+
+- Short Rest: eight hours in the wilderness or four hours at an actually secure location. The source-backed Reborn exception halves these times while motionless.
+- Long Rest: six qualifying overnight units. A wilderness night earns one; a secure night earns two. Mixed nights count toward six. Wilderness damage or significant adventuring resource use can interrupt progress.
+- Dawn-recharging items instead recharge on a completed qualifying Long Rest, preserving their actual recharge dice, limits and custody/attunement requirements.
+- Species features that normally recover on a Long Rest recover on a completed Short Rest. Class features keep their own rules.
+
+Changing these rules requires a review and creates a local backup and administrative receipt. It does not refill existing pools, finish a rest, erase revival history or advance time. The three rest/recharge effects cannot be selected separately. Standard recovery applies when that group is off; unimplemented calendar recharge is disclosed rather than simulated from your computer’s clock.
+
+Martial Points recover after qualifying rests and use the enrolled character’s eligible class levels. Exploits list their supported scope; unfinished or unsupported effects cannot spend points. Revival needs a genuinely eligible method and established timing, cost and returned-HP rules before an actual personal d20 against DC 10 (or that recipient’s current DC). Ties succeed, a success raises the future DC by two, and failure requires Wish. Selecting the toggle does not revive anyone.
+
+## Import an existing source campaign
+
+Choose **Import source campaign**, select a verified `.sdndsource` file and review its checkpoint, party, coverage and limitations. Confirmation creates an independent local campaign with a new identity. The source file includes exact owner bytes, accepted originals and provenance; private preparation is available to adjudication but excluded from ordinary player panels. Unknown sheet values remain unknown unless another exact owning source supplies them.
+
+The original raw pause remains preserved. The player-facing scene uses a separately reviewed projection so private instructions and distant plans do not leak. External asset references remain references unless approved image bytes were included. Importing the supplied Valenthia archive includes the attached official world map; it does not acquire new artwork or change the live campaign.
+
+A source import preserves more mechanics and history than the bounded automatic resolver can execute. Reference cards retain exact sources. Unsupported effects must pause without changing resources; the release status lists remaining implementation limits. Use ordinary **Export campaign** after import to create a `.sdndsave` backup containing the immutable source archive once and all local history.
 
 ## Connect your ChatGPT account
 

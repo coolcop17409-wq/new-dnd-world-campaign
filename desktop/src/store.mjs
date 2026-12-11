@@ -56,6 +56,28 @@ function validateState(state, expectedId) {
   return json(state);
 }
 
+// Source archives and original ledgers are immutable initialization objects.
+// They are stored once; accepted states and portable history retain hash refs.
+const OBJECT_SLOTS = [['sourceImport','archive','archiveRef'],['campaignDomains','sourceRecords','sourceRecordsRef']];
+function packState(state) {
+  const objects=[];let packed=state;
+  for(const [parent,field,reference] of OBJECT_SLOTS)if(state[parent]?.[field]) {
+    const value=json(state[parent][field]),hash=sha(value),{[field]:ignored,...rest}=state[parent];
+    requireThat(!rest[reference]||rest[reference]===hash,'SOURCE_OBJECT_CHANGED','An immutable imported source object changed.');
+    packed={...packed,[parent]:{...rest,[reference]:hash}};objects.push({hash,kind:`${parent}.${field}`,value_json:value});
+  }
+  return {state:packed,objects};
+}
+function objectRefs(state) {return OBJECT_SLOTS.flatMap(([parent,field,ref])=>state[parent]?.[ref]?[{hash:state[parent][ref],kind:`${parent}.${field}`}]:[]);}
+function inflateState(state,lookup) {
+  for(const [parent,field,reference] of OBJECT_SLOTS)if(state[parent]?.[reference]) {
+    const hash=state[parent][reference],object=lookup(hash);
+    requireThat(object&&object.kind===`${parent}.${field}`&&sha(object.value_json)===hash,'SOURCE_OBJECT_MISSING','An immutable campaign source object is missing or damaged.');
+    state[parent][field]=parse(object.value_json);
+  }
+  return state;
+}
+
 function diskError(error) {
   if (error instanceof StoreError) return error;
   const code = String(error?.code || '');
@@ -130,6 +152,10 @@ CREATE TRIGGER immutable_note_history_delete BEFORE DELETE ON note_history BEGIN
 PRAGMA user_version = 1;
 `;
 
+const OBJECT_SCHEMA = `CREATE TABLE IF NOT EXISTS immutable_objects (hash TEXT PRIMARY KEY,kind TEXT NOT NULL,value_json TEXT NOT NULL) STRICT;
+CREATE TRIGGER IF NOT EXISTS immutable_objects_update BEFORE UPDATE ON immutable_objects BEGIN SELECT RAISE(ABORT,'source objects are immutable'); END;
+CREATE TRIGGER IF NOT EXISTS immutable_objects_delete BEFORE DELETE ON immutable_objects BEGIN SELECT RAISE(ABORT,'source objects are immutable'); END;`;
+
 function eventHash(event) {
   return sha(json({ requestId: event.request_id, revision: event.revision, predecessorHash: event.predecessor_hash,
     evidence: parse(event.evidence_json), stateHash: event.state_hash, assistant: parse(event.assistant_json) }));
@@ -155,6 +181,8 @@ export class CampaignStore {
         try { this.db.exec(SCHEMA); this.db.exec('COMMIT'); } catch (e) { this.db.exec('ROLLBACK'); throw e; }
       } else requireThat(version === VERSION, 'SCHEMA_UNSUPPORTED', `Save schema ${version} is unsupported. No migration or data change was performed.`);
       if (!this.readOnly) { this.db.exec('PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL;'); chmodSync(this.path, 0o600); }
+      if(!this.readOnly)this.db.exec(OBJECT_SCHEMA);
+      this.hasObjects=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='immutable_objects'").get();
       requireThat(this.db.prepare('PRAGMA quick_check').get().quick_check === 'ok', 'CORRUPT_SAVE', 'The save failed its integrity check. Restore a verified backup.');
       for (const row of this.db.prepare('SELECT id FROM campaigns').all()) validateExport(this._exportPayload(row.id));
     } catch (e) { try { this.db?.close(); } catch {} throw diskError(e); }
@@ -196,11 +224,14 @@ export class CampaignStore {
   }
 
   create(state) {
+    const packed=packState(state);state=packed.state;
     const value = validateState(state);
     requireThat(state.revision === 0, 'INVALID_STATE', 'A new campaign must begin at revision zero.');
     const time = now();
     this._transaction(() => {
       requireThat(!this.db.prepare('SELECT id FROM campaigns WHERE id=?').get(state.id), 'CAMPAIGN_EXISTS', 'That campaign already exists.');
+      this._writeObjects(packed.objects);
+      this._checkObjects(state);
       const hash = sha(value);
       this.db.prepare('INSERT INTO campaigns VALUES (?,?,?,?,?,?,?,?,?,?,?)').run(state.id, state.name, 0, value, hash, value, hash, hash, '{}', time, time);
     });
@@ -211,13 +242,16 @@ export class CampaignStore {
     return this.db.prepare('SELECT id,name,revision,created_at,updated_at FROM campaigns ORDER BY updated_at DESC,id').all()
       .map(r => ({ id: r.id, name: r.name, revision: r.revision, createdAt: r.created_at, updatedAt: r.updated_at }));
   }
-  load(id) { return parse(this._campaign(id).state_json); }
+  _object(hash) {return this.hasObjects?this.db.prepare('SELECT * FROM immutable_objects WHERE hash=?').get(hash):null;}
+  _checkObjects(state) {for(const ref of objectRefs(state)){const object=this._object(ref.hash);requireThat(object&&object.kind===ref.kind&&sha(object.value_json)===ref.hash,'SOURCE_OBJECT_MISSING','An immutable campaign source object is missing or damaged.');}}
+  _writeObjects(objects) {for(const object of objects){requireThat(sha(object.value_json)===object.hash,'SOURCE_OBJECT_CHANGED','Source object checksum differs.');const prior=this._object(object.hash);requireThat(!prior||prior.kind===object.kind&&prior.value_json===object.value_json,'SOURCE_OBJECT_CHANGED','Source identity collision.');if(!prior)this.db.prepare('INSERT INTO immutable_objects VALUES (?,?,?)').run(object.hash,object.kind,object.value_json);}}
+  load(id) { return inflateState(parse(this._campaign(id).state_json),hash=>this._object(hash)); }
   request(id, requestId) {
     this._campaign(id);
     const r = this.db.prepare('SELECT * FROM requests WHERE campaign_id=? AND id=?').get(id, requestId);
     if (!r) return null;
     const result = r.result_json ? parse(r.result_json) : null;
-    if (result?.state) result.state.id = id; // import preserves original result bytes, but returns its local identity
+    if (result?.state) {result.state.id = id;inflateState(result.state,hash=>this._object(hash));} // import preserves original result bytes, but returns its local identity
     return { requestId: r.id, expectedRevision: r.expected_revision, input: parse(r.input_json), command: parse(r.command_json),
       status: r.status, error: r.error_json ? parse(r.error_json) : null, result, createdAt: r.created_at, updatedAt: r.updated_at };
   }
@@ -315,12 +349,16 @@ export class CampaignStore {
   }
 
   commit(id, { requestId, expectedRevision, state, evidence = {}, assistant = '', changed = true }) {
+    const packed=packState(state);state=packed.state;
     requireThat(typeof changed === 'boolean' && integer(expectedRevision), 'INVALID_COMMIT', 'Commit revision and changed flag are required.');
     const stateJson = validateState(state, id), evidenceJson = json(evidence), assistantJson = json(assistant);
     requireThat(typeof assistant === 'string' && assistant.length <= 1_000_000, 'INVALID_COMMIT', 'A complete assistant response is required.');
     const payloadHash = sha(json({ expectedRevision, state, evidence, assistant, changed }));
     this._transaction(() => {
       const previous = this._campaign(id);
+      requireThat(json(objectRefs(state))===json(objectRefs(parse(previous.state_json))),'SOURCE_OBJECT_CHANGED','Accepted turns cannot replace their imported source archive or original ledgers.');
+      this._writeObjects(packed.objects);
+      this._checkObjects(state);
       const request = this.db.prepare('SELECT * FROM requests WHERE campaign_id=? AND id=?').get(id, requestId);
       requireThat(request, 'REQUEST_MISSING', 'The submitted request is not durable.');
       if (request.status === 'committed') {
@@ -355,7 +393,7 @@ export class CampaignStore {
       const result = parse(row.result_json);
       requireThat(json(result.state) === stateJson, 'SAVE_UNVERIFIED', 'The accepted result did not match the saved state.');
       this._campaign(id, reader);
-      return result;
+      return {...result,state:inflateState(result.state,hash=>this._object(hash))};
     } finally { reader.close(); }
   }
 
@@ -423,7 +461,10 @@ export class CampaignStore {
       const order = table === 'transcript' ? 'sequence' : table === 'accepted_events' || table === 'projections' ? 'revision' : 'rowid';
       tables[table] = this.db.prepare(`SELECT * FROM ${table} WHERE campaign_id=? ORDER BY ${order}`).all(id).map(r => ({ ...r }));
     }
-    return { campaign, ...tables };
+    const references=new Map();
+    for(const encoded of [campaign.state_json,campaign.initial_json,...tables.accepted_events.map(e=>e.state_json)])for(const ref of objectRefs(parse(encoded)))references.set(ref.hash,ref);
+    const objects=[...references.keys()].sort().map(hash=>{const object=this._object(hash);requireThat(object,'SOURCE_OBJECT_MISSING','The campaign is missing an immutable source object.');return {...object};});
+    return { campaign, ...tables, ...(objects.length?{immutable_objects:objects}:{}) };
   }
   exportCampaign(id, path) {
     let payload;
@@ -451,11 +492,12 @@ export class CampaignStore {
     const stateJson = validateState(current, id);
     if (validateImportedState) {
       requireThat(typeof validateImportedState === 'function', 'INVALID_VALIDATOR', 'Import validation must be a synchronous function.');
-      const checked = validateImportedState(clone(current));
+      const checked = validateImportedState(inflateState(clone(current),hash=>(data.immutable_objects||[]).find(o=>o.hash===hash)));
       requireThat(!checked?.then, 'INVALID_VALIDATOR', 'Import validation must complete before anything is saved.');
     }
     this._transaction(() => {
       const c = data.campaign;
+      this._writeObjects(data.immutable_objects||[]);
       const origin = { importedFrom: originalId, exportSha256: envelope.sha256, importedAt: now(), previousOrigin: parse(c.origin_json) };
       this.db.prepare('INSERT INTO campaigns VALUES (?,?,?,?,?,?,?,?,?,?,?)').run(id, c.name, c.revision, stateJson, sha(stateJson), c.initial_json, c.initial_hash, c.head_hash, json(origin), c.created_at, now());
       for (const table of ['requests','receipt_intents','receipts','accepted_events','transcript','notes','note_history','preferences','projections']) {
@@ -478,7 +520,12 @@ export class CampaignStore {
       this.db.prepare('VACUUM INTO ?').run(target);
       chmodSync(target, 0o600);
       const verify = new DatabaseSync(target, { readOnly: true });
-      try { requireThat(verify.prepare('PRAGMA integrity_check').get().integrity_check === 'ok', 'BACKUP_UNVERIFIED', 'The database backup did not pass its integrity check.'); }
+      try {
+        requireThat(verify.prepare('PRAGMA integrity_check').get().integrity_check === 'ok', 'BACKUP_UNVERIFIED', 'The database backup did not pass its integrity check.');
+        const snapshot=Object.create(this);snapshot.db=verify;
+        snapshot.hasObjects=!!verify.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='immutable_objects'").get();
+        for(const row of verify.prepare('SELECT id FROM campaigns').all())validateExport(snapshot._exportPayload(row.id));
+      }
       finally { verify.close(); }
       return { path: target, schemaVersion: VERSION, verified: true };
     } catch (e) { throw diskError(e); }
@@ -503,6 +550,14 @@ function validateExport(payload) {
   requireThat(c && validId(c.id), 'INVALID_EXPORT', 'The exported campaign identity is invalid.');
   requireThat(json(Object.keys(c).sort()) === json(['id','name','revision','state_json','state_hash','initial_json','initial_hash','head_hash','origin_json','created_at','updated_at'].sort()), 'INVALID_EXPORT', 'The campaign header has unsupported fields.');
   const state = parse(c.state_json), initial = parse(c.initial_json);
+  const objects=new Map();
+  requireThat(payload.immutable_objects===undefined||Array.isArray(payload.immutable_objects),'INVALID_EXPORT','Immutable source objects must be a list.');
+  for(const object of payload.immutable_objects||[]) {
+    requireThat(object&&json(Object.keys(object).sort())===json(['hash','kind','value_json'])&&typeof object.value_json==='string'&&/^[a-f0-9]{64}$/.test(object.hash)&&!objects.has(object.hash)&&OBJECT_SLOTS.some(([parent,field])=>object.kind===`${parent}.${field}`),'INVALID_EXPORT','Invalid or repeated source object.');
+    requireThat(sha(object.value_json)===object.hash,'CORRUPT_EXPORT','Source object checksum does not match.');json(parse(object.value_json));objects.set(object.hash,object);
+  }
+  function checkReferences(value) {for(const ref of objectRefs(value))requireThat(objects.get(ref.hash)?.kind===ref.kind,'CORRUPT_EXPORT','A saved source reference is missing its original bytes.');}
+  checkReferences(state);checkReferences(initial);
   validateState(state, c.id); validateState(initial);
   requireThat(state.revision === c.revision && sha(c.state_json) === c.state_hash && sha(c.initial_json) === c.initial_hash && initial.revision === 0, 'CORRUPT_EXPORT', 'Exported state or initialization failed integrity validation.');
   let head = c.initial_hash, revision = 0, latestState = initial;
@@ -522,6 +577,7 @@ function validateExport(payload) {
     if (r.status === 'pending' || r.status === 'failed') { unresolved++; requireThat(r.expected_revision === c.revision, 'CORRUPT_EXPORT', 'Pending request does not match the accepted revision.'); }
     if (r.status === 'committed') {
       const result = parse(r.result_json);
+      checkReferences(result.state);
       const body = { expectedRevision: r.expected_revision, state: result.state, evidence: result.evidence, assistant: result.assistant, changed: result.changed };
       requireThat(sha(json(body)) === r.payload_hash && result.requestId === r.id && result.revision === r.expected_revision + (result.changed ? 1 : 0), 'CORRUPT_EXPORT', 'A committed result failed integrity validation.');
     }
@@ -536,6 +592,7 @@ function validateExport(payload) {
     const request = requestMap.get(event.request_id);
     requireThat(request?.status === 'committed' && parse(request.result_json).changed === true && json(parse(request.result_json).state) === event.state_json, 'CORRUPT_EXPORT', 'An accepted event does not match its committed request.');
     latestState = parse(event.state_json); validateState(latestState);
+    checkReferences(latestState);
     requireThat(latestState.revision === event.revision, 'CORRUPT_EXPORT', 'An accepted state has the wrong revision.');
     head = event.event_hash; revision = event.revision;
   }

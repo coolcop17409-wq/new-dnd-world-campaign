@@ -9,6 +9,8 @@ import { createRoot } from "react-dom/client";
 import "./styles.css";
 import { reviewIntent } from "./intent-review";
 import { CharacterCreator } from "./CharacterCreator";
+import { HomebrewRulesSelector, HomebrewRestChoices, SourceImportReview } from "./HomebrewControls";
+import { selectionFrom, sameSelection, restActors, restPlanOptions } from "./homebrew-ui-state";
 
 type Row = Record<string, any>;
 type Result = {
@@ -367,6 +369,7 @@ function App() {
   };
   const send = async (input = draft, command: Row = { kind: "chat" }) => {
     if (!view || busyRef.current || !input.trim()) return;
+    if (view.sourceImport?.readiness?.canPlay === false) { setError("Resolve the source import blockers before continuing local play. The imported records remain available for review."); return; }
     if (
       rows(view.pending).some(
         (p) => p.status !== "committed" && p.status !== "completed",
@@ -395,7 +398,8 @@ function App() {
       setIntent(null);
     } catch (e: any) {
       setError(e.message);
-      await refresh().catch(() => {});
+      const refreshed = await refresh().catch(() => null);
+      if (rows(refreshed?.view?.pending).some((request) => request.requiredRoll)) setIntent(null);
     } finally {
       busyRef.current = false;
       setBusy(false);
@@ -802,6 +806,7 @@ function App() {
               </span>
             </div>
           )}
+          {view.sourceImport && <div className="source-status" role="status"><strong>Independent local source copy</strong><span>Source revision {view.sourceImport.sourceRevision} · {String(view.sourceImport.sourceCommit || "").slice(0, 12)}</span>{view.sourceImport.readiness?.canPlay === false && <><b>Local play is held for source review.</b>{rows(view.sourceImport.readiness.blockers).map((blocker, index) => <p key={blocker.code || index}>{blocker.message}</p>)}</>}</div>}
           <main
             className="workspace"
             ref={main}
@@ -821,11 +826,11 @@ function App() {
               </div>
               <div className="conversation" aria-live="polite">
                 <div className="session-divider">
-                  <span>Campaign opening</span>
+                  <span>{view.sourceImport ? "Imported campaign pause" : "Campaign opening"}</span>
                 </div>
                 <article className="opening">
                   <span className="eyebrow">
-                    {view.revision === 0
+                    {view.revision === 0 && !view.sourceImport
                       ? "Starting situation"
                       : "Current scene"}
                   </span>
@@ -839,7 +844,7 @@ function App() {
                   </p>
                   {view.revision === 0 && (
                     <span className="caption">
-                      Starting configuration · no prior adventures recorded
+                      {view.sourceImport ? "Verified source pause · accepted history preserved" : "Starting configuration · no prior adventures recorded"}
                     </span>
                   )}
                 </article>
@@ -966,8 +971,8 @@ function App() {
                   <textarea
                     id="chat-input"
                     value={draft}
-                    disabled={busy}
-                    placeholder="What do you do or say?"
+                    disabled={busy || view.sourceImport?.readiness?.canPlay === false}
+                    placeholder={view.sourceImport?.readiness?.canPlay === false ? "Source review is required before local play." : "What do you do or say?"}
                     rows={3}
                     onChange={(e) => setDraft(e.target.value)}
                     onKeyDown={(e) => {
@@ -996,7 +1001,7 @@ function App() {
                     <button
                       className="send-button"
                       type="submit"
-                      disabled={busy || !draft.trim() || pending.length > 0}
+                      disabled={busy || !draft.trim() || pending.length > 0 || view.sourceImport?.readiness?.canPlay === false}
                       title="Send your action"
                     >
                       <Icon name="send" size={18} />
@@ -1171,6 +1176,7 @@ function App() {
           <CreateForm
             starters={starters}
             content={content}
+            homebrew={boot?.homebrew || {}}
             onPreview={(characterChoices) =>
               api("previewCharacter", { characterChoices })
             }
@@ -1242,6 +1248,9 @@ function App() {
               Restriction: detail.reason,
             }}
           />
+          {(detail.custodyUncertain || detail.transferable === false) && <p className="fine">This source record remains available for reference. Current custody must be established before a transfer can be authorized.</p>}
+          {rows(detail.sourceReferences).length > 0 && <div className="sheet-section"><h3>Source records</h3><ul>{rows(detail.sourceReferences).map((reference, index) => <li key={index} className="fine">{typeof reference === "string" ? reference : reference.path || reference.source || reference.id || "Owning source reference"}{reference.section ? ` · ${reference.section}` : ""}</li>)}</ul></div>}
+          {detail._panel === "companion" && <div className="companion-sheet"><DetailRows data={{ "Hit points": `${detail.hp?.current ?? "—"}/${detail.hp?.max ?? "—"}`, "Temporary HP": detail.hp?.temp, "Armor class": detail.ac, Speed: detail.speed, Class: detail.class, "Rest units": detail.homebrew?.rest?.units, "Revival DC": detail.homebrew?.revival?.dc }} /><h3>Resources</h3><Resources resources={rows(detail.resources)} /><h3>Abilities</h3><DetailRows data={Object.fromEntries(["str", "dex", "con", "int", "wis", "cha"].map((key) => [key.toUpperCase(), detail.abilities?.[key]]))} /><h3>Conditions</h3><p>{rows(detail.conditions).map((condition) => label(condition.name || condition.kind || condition)).join(", ") || "No recorded conditions"}</p><p className="fine">Companions retain independent choices. This sheet shows their disclosed current state.</p></div>}
           {detail.command && (
             <button
               className="primary full"
@@ -1301,6 +1310,7 @@ function CharacterPanel({
           {rules?.name || "D&D 5e · 2014"}
         </p>
       </div>
+      {Array.isArray(c.sourceUnknowns) && c.sourceUnknowns.length > 0 && <div className="review-box"><strong>Source details still unresolved</strong><p className="fine">{c.sourceUnknowns.map((field: string) => words(field)).join(" · ")}. These values remain unknown until an owning source or accepted ruling establishes them.</p></div>}
       <div className="stat-grid">
         <Stat
           name="Hit points"
@@ -1394,6 +1404,8 @@ function CharacterPanel({
         <h3>Resources</h3>
         <Resources resources={rows(c.resources)} />
       </div>
+      {rules?.homebrew?.weightedRests && <div className="sheet-section"><h3>Rest progress</h3><p>{c.homebrew?.rest?.units ?? 0} / 6 weighted overnight units</p><p className="fine">{c.homebrew?.rebornShortRest ? "Verified Reborn short-rest exception applies while motionless." : "This character uses the selected campaign rest duration."}</p></div>}
+      {rules?.homebrew?.revival && c.homebrew?.revival && <div className="sheet-section"><h3>Revival record</h3><p>Current DC: {c.homebrew.revival.dc ?? "Not recorded"}{c.homebrew.revival.requiresWish ? " · Requires Wish" : ""}</p></div>}
       <div className="sheet-columns">
         <div>
           <h3>Saving throws</h3>
@@ -1470,12 +1482,13 @@ function CharacterPanel({
           {party.map((p) => (
             <button
               className="list-card"
-              onClick={() => onInspect(p)}
+              onClick={() => onInspect({ ...p, _panel: "companion" })}
               key={p.id}
             >
               <div>
                 <strong>{p.name}</strong>
                 <p>{p.description || p.class}</p>
+                <small>HP {p.hp?.current ?? "—"}/{p.hp?.max ?? "—"} · AC {p.ac ?? "—"}{rules?.homebrew?.weightedRests ? ` · Rest ${p.homebrew?.rest?.units ?? 0}/6` : ""}</small>
               </div>
               <Icon name="arrow" size={16} />
             </button>
@@ -1494,7 +1507,7 @@ function Resources({ resources }: { resources: Row[] }) {
             <div>
               <strong>{r.name || words(r.id)}</strong>
               <small>
-                {r.recovery ? `Recovers: ${r.recovery}` : "Recovery unknown"}
+                {Object.hasOwn(r, "effectiveRecovery") ? r.effectiveRecovery ? `Recovers: ${r.effectiveRecovery}` : "Recovery requires adjudication" : r.recovery ? `Recovers: ${r.recovery}` : "Recovery unknown"}
               </small>
             </div>
             <div className="resource-count">
@@ -1667,6 +1680,7 @@ function InventoryPanel({
                 </small>
               </span>
               <span className="item-badges">
+                {(item.custodyUncertain || item.transferable === false) && <span className="chip warning">Custody requires review</span>}
                 {item.equipped && <span className="chip">Equipped</span>}
                 {item.attuned && <span className="chip">Attuned</span>}
                 {item.charges && (
@@ -1678,7 +1692,7 @@ function InventoryPanel({
               </span>
             </button>
             <div className="item-actions">
-              {!item.equipped &&
+              {item.transferable !== false && !item.custodyUncertain && !item.equipped &&
                 !item.attunement &&
                 !item.attuned &&
                 item.quantity > 0 && (
@@ -1711,7 +1725,7 @@ function InventoryPanel({
               </button>
               {(item.type === "weapon" ||
                 rows(c.attacks).some((a) => a.id === item.id)) &&
-                !item.equipped && (
+                !item.equipped && item.transferable !== false && !item.custodyUncertain && (
                   <button
                     className="text-button"
                     onClick={() =>
@@ -1739,7 +1753,7 @@ function InventoryPanel({
                   <button
                     key={a.id}
                     className="text-button"
-                    disabled={a.status === "unavailable"}
+                    disabled={a.status === "unavailable" || item.transferable === false || item.custodyUncertain === true}
                     onClick={() => intent(a)}
                   >
                     {a.name}
@@ -2061,7 +2075,7 @@ function MapCanvas({
       typeof initial.zoom === "number" ? initial.zoom : 1,
     ),
     [pan, setPan] = useState({ x: initial.x || 0, y: initial.y || 0 }),
-    [grid, setGrid] = useState(initial.grid !== false),
+    [grid, setGrid] = useState(typeof initial.grid === "boolean" ? initial.grid : !map.asset),
     [selected, setSelected] = useState<Row | null>(null);
   const drag = useRef<Row | null>(null),
     svg = useRef<SVGSVGElement>(null);
@@ -2134,7 +2148,7 @@ function MapCanvas({
         className="map-canvas"
         viewBox={`0 0 ${width} ${height}`}
         role="img"
-        aria-label={`${map.name || "Scene"} schematic map; drag empty space to pan`}
+        aria-label={`${map.name || "Scene"} ${map.asset ? "approved map" : "position diagram"}; drag empty space to pan`}
         onPointerDown={(e) => {
           if ((e.target as Element).closest("[data-marker]")) return;
           drag.current = { x: e.clientX, y: e.clientY, pan };
@@ -2179,6 +2193,7 @@ function MapCanvas({
         <g
           transform={`translate(${pan.x} ${pan.y}) translate(${width / 2} ${height / 2}) scale(${zoom}) translate(${-width / 2} ${-height / 2})`}
         >
+          {typeof map.asset === "string" && /^data:image\/(png|jpeg|webp);base64,/.test(map.asset) && <image href={map.asset} x="0" y="0" width={width} height={height} preserveAspectRatio="xMidYMid meet" />}
           {rows(map.areas).map((a, i) => (
             <g key={a.id || i}>
               {Array.isArray(a.polygon) ? (
@@ -2288,15 +2303,15 @@ function MapCanvas({
                   fontSize="10"
                   fontFamily="sans-serif"
                 >
-                  {String(m.name || i + 1).slice(0, 1)}
+                  {m.markerLabel || String(m.name || i + 1).slice(0, 1)}
                 </text>
-                <text y="29" textAnchor="middle" className="map-marker-label">
+                {map.showMarkerNames !== false && <text y="29" textAnchor="middle" className="map-marker-label">
                   {m.name}
-                </text>
+                </text>}
               </g>
             ))}
         </g>
-        <g className="map-north" transform={`translate(${width - 30} 30)`}>
+        {map.showNorth !== false && !map.asset && <g className="map-north" transform={`translate(${width - 30} 30)`}>
           <path
             d="M0 22V0m-5 7 5-7 5 7"
             fill="none"
@@ -2306,7 +2321,7 @@ function MapCanvas({
           <text y="-10" textAnchor="middle">
             N
           </text>
-        </g>
+        </g>}
       </svg>
       {selected && (
         <div className="map-selection">
@@ -2350,7 +2365,7 @@ function AtlasPanel({
     maps.find(
       (m) =>
         m.id === (selected?.mapId || content.atlas?.mapId || "atlas-orsaven"),
-    ) || maps.find((m) => m.overview || m.public);
+    ) || maps.find((m) => m.overview || m.public) || maps[0];
   const filtered = locations.filter((l) =>
     `${l.name} ${l.description} ${l.kind}`
       .toLowerCase()
@@ -2430,8 +2445,7 @@ function AtlasPanel({
         </div>
       )}
       <p className="fine">
-        This alpha includes its reviewed starting region. Wider atlas assets
-        require a permitted, versioned content release.
+        {view.sourceImport ? "This approved source map is a reference. Locations and discoveries remain tied to accepted records." : "This alpha includes its reviewed starting region. Wider atlas assets require a permitted, versioned content release."}
       </p>
     </div>
   );
@@ -2447,6 +2461,12 @@ function ScenePanel({
 }) {
   const maps = rows(view.atlas?.maps || view.maps || []),
     map = view.scene?.map || maps.find((m) => m.id === view.scene?.mapId);
+  const positions = rows(view.scene?.markers).filter((marker) => marker.visible !== false && Number.isFinite(marker.x) && Number.isFinite(marker.y));
+  const minX = Math.min(0, ...positions.map((marker) => marker.x)), minY = Math.min(0, ...positions.map((marker) => marker.y));
+  const spanX = Math.max(1, ...positions.map((marker) => marker.x - minX)), spanY = Math.max(1, ...positions.map((marker) => marker.y - minY));
+  const diagramScale = Math.min(620 / spanX, 340 / spanY, 8);
+  const diagram = { id: "recorded-positions", name: "Recorded tactical positions", width: Math.max(500, spanX * diagramScale + 80), height: Math.max(300, spanY * diagramScale + 80), gridSize: Number.isFinite(view.scene?.coordinateScale) && view.scene.coordinateScale > 0 ? 5 * diagramScale / view.scene.coordinateScale : 40, scaleFeet: Number.isFinite(view.scene?.coordinateScale) && view.scene.coordinateScale > 0 ? 5 : undefined, showNorth: false, showMarkerNames: false };
+  const diagramMarkers = positions.map((marker, index) => ({ ...marker, x: (marker.x - minX) * diagramScale + 40, y: (marker.y - minY) * diagramScale + 40, markerLabel: index + 1, description: `Recorded coordinates ${marker.x}, ${marker.y}${marker.description ? ` · ${marker.description}` : ""}` }));
   return (
     <div className="panel">
       <div className="panel-heading">
@@ -2466,7 +2486,7 @@ function ScenePanel({
             preferences({ ...view.preferences, sceneMap: p }).catch(() => {});
           }}
         />
-      ) : (
+      ) : positions.length > 0 ? <><MapCanvas map={diagram} markers={diagramMarkers} initial={{ grid: true }} /><p className="fine">Position reference from the recorded coordinates. Numbers match the list below. No terrain, cover or travel distances are inferred.</p></> : (
         <Empty title="No current map" icon="map">
           A map will appear when a verified scene reference is available. Your
           conversation and saved positions remain authoritative.
@@ -2497,7 +2517,7 @@ function ScenePanel({
         {rows(view.scene?.markers).length ? (
           rows(view.scene?.markers).map((m, i) => (
             <div className="position-row" key={m.id || i}>
-              <span>{m.name}</span>
+              <span>{!map && positions.length > 0 ? `${positions.findIndex((marker) => marker.id === m.id) + 1}. ` : ""}{m.name}</span>
               <small>
                 {m.description ||
                   m.positionLabel ||
@@ -2673,15 +2693,16 @@ function JournalPanel({
         >
           Campaign journal
         </button>
+        <button className={section === "world" ? "active" : ""} onClick={() => { persist(); setSection("world"); }}>World records</button>
       </div>
       <Search
         value={query}
         onChange={setQuery}
         placeholder={
-          section === "notes" ? "Find a note" : "Find an accepted event"
+          section === "notes" ? "Find a note" : section === "world" ? "Find a disclosed record" : "Find an accepted event"
         }
       />
-      {section === "notes" ? (
+      {section === "world" ? <div className="world-records"><p className="fine">Disclosed campaign records retain their accepted source references. Independent plans advance only through actual events and fictional time.</p>{[...rows(view.domains?.disclosedRecords), ...rows(view.domains?.knownFacts)].filter((record) => `${record.statement || ""} ${record.kind || ""}`.toLowerCase().includes(query.toLowerCase())).map((record, index) => <article className="journal-entry" key={record.id || record.factId || index}><span className="chip">{words(record.kind || "Known fact")}</span><p>{record.statement}</p>{record.asOf && <small>As of: {typeof record.asOf === "string" ? record.asOf : `Day ${record.asOf.day ?? "—"}`}</small>}{record.sourceEvent && <p className="fine">Source: {typeof record.sourceEvent === "string" ? record.sourceEvent : record.sourceEvent.id || record.sourceEvent.path || "Accepted event"}</p>}</article>)}{!rows(view.domains?.disclosedRecords).length && !rows(view.domains?.knownFacts).length && <Empty title="No disclosed world records" icon="book">Estates, markets, relationships and known history appear here when the accepted records disclose them.</Empty>}</div> : section === "notes" ? (
         <>
           <div className="heading-inline space">
             <span className="caption">Personal notes · autosaved</span>
@@ -3009,6 +3030,7 @@ function Modal({
   );
 }
 function CreateForm(props: {
+  homebrew: Row;
   starters: Row[];
   content: Row;
   onPreview: (choices: Row) => Promise<any>;
@@ -3017,9 +3039,13 @@ function CreateForm(props: {
   onChooseFolder: () => Promise<any>;
   saveFolder?: string;
 }) {
-  const [mode, setMode] = useState("custom");
+  const [mode, setMode] = useState("custom"),
+    [homebrewSelection, setHomebrewSelection] = useState(() => selectionFrom(props.homebrew.defaultSelection)),
+    [martialEnrollment, setMartialEnrollment] = useState(false);
+  const create = (data: Row) => props.onCreate({ ...data, homebrewSelection, martialEnrollment: homebrewSelection.martialPoints && martialEnrollment });
   return (
     <div className="creation-flow">
+      <details className="creation-rules"><summary>Campaign homebrew · {homebrewSelection.preset === "standard-2014" ? "Standard 2014" : homebrewSelection.preset === "campaign-homebrew" ? "All three homebrew options" : "Custom selection"}</summary><HomebrewRulesSelector definitions={rows(props.homebrew.definitions)} value={homebrewSelection} onChange={setHomebrewSelection} enrollment={martialEnrollment} onEnrollment={setMartialEnrollment} /></details>
       <div
         className="creation-mode"
         role="group"
@@ -3047,14 +3073,14 @@ function CreateForm(props: {
           catalog={props.content.characterOptions || {}}
           content={props.content}
           onPreview={props.onPreview}
-          onCreate={props.onCreate}
+          onCreate={create}
           onCancel={props.onCancel}
           onChooseFolder={props.onChooseFolder}
           saveFolder={props.saveFolder}
         />
       </div>
       <div hidden={mode !== "preset"} className="creation-preset">
-        <PresetCreateForm {...props} />
+        <PresetCreateForm {...props} onCreate={create} />
       </div>
     </div>
   );
@@ -3275,6 +3301,14 @@ function IntentForm({
         1,
     ),
     [hitDice, setHitDice] = useState(command.options?.hitDice ?? 0),
+    [restActorIds, setRestActorIds] = useState<string[]>(command.options?.actorIds || [view.character.id]),
+    [restAllocations, setRestAllocations] = useState<Row>(command.options?.hitDiceByActor || {}),
+    [restContext, setRestContext] = useState(command.options?.context || view.scene?.restContext || ""),
+    [motionless, setMotionless] = useState(command.options?.motionless === true),
+    [martialPoints, setMartialPoints] = useState(command.options?.points || 1),
+    [martialSkill, setMartialSkill] = useState(command.skillId || ""),
+    [acceptRevival, setAcceptRevival] = useState(false),
+    [authorizeRevivalCosts, setAuthorizeRevivalCosts] = useState(false),
     [usePact, setUsePact] = useState(
       command.options?.slotResourceId === "pactMagic",
     ),
@@ -3290,6 +3324,11 @@ function IntentForm({
     [destination, setDestination] = useState<Row>(
       command.options?.destination || { x: "", y: "" },
     );
+  const weightedRest = !!view.rules?.homebrew?.weightedRests && ["short-rest", "overnight-rest"].includes(kind);
+  const martialPool = rows(view.character?.resources).find((resource) => resource.id === "martialPoints");
+  const martialSkills = rows(view.character?.skills).filter((skill) => skill.proficient === false && !skill.expertise);
+  const revivalOpportunity = rows(view.revivalOpportunities).find((opportunity) => opportunity.id === command.options?.attemptId && opportunity.targetId === command.targetId);
+  const homebrewValid = (kind !== "revival-attempt" || (!!revivalOpportunity && acceptRevival && authorizeRevivalCosts)) && (!weightedRest || (!!restContext && restActorIds.length > 0)) && (kind !== "martial-exploit" || (!!martialSkill && Number.isInteger(martialPoints) && martialPoints >= 1 && martialPoints <= Math.min(10, martialPool?.current || 0)));
   const targets = [
     view.character,
     ...rows(view.scene?.markers),
@@ -3357,7 +3396,7 @@ function IntentForm({
       className="form"
       onSubmit={(e) => {
         e.preventDefault();
-        if (!review.valid) return;
+        if (!review.valid || !homebrewValid) return;
         const next = { ...exactCommand };
         if (kind === "travel") next.options = { ...next.options, escortIds };
         if (kind === "mechanism" && command.options?.step === "lift")
@@ -3382,11 +3421,20 @@ function IntentForm({
           if (usePact) next.options.slotResourceId = "pactMagic";
           else delete next.options.slotResourceId;
         }
-        if (kind === "short-rest")
+        if (kind === "short-rest" && !weightedRest)
           next.options =
             hitDicePools.length > 1
               ? { ...next.options, hitDiceByClass }
               : { ...next.options, hitDice };
+        if (weightedRest) {
+          next.options = { ...next.options, ...restPlanOptions(restActors(view), restActorIds, restAllocations, restContext, motionless, kind === "overnight-rest") };
+          if (kind === "overnight-rest") next.options = { ...next.options, qualifies: true, durationMinutes: 480 };
+        }
+        if (kind === "revival-attempt") next.options = { ...next.options, acceptRevival, authorizeCosts: authorizeRevivalCosts };
+        if (kind === "martial-exploit") {
+          next.skillId = martialSkill;
+          next.options = { ...next.options, exploitId: "figure-it-out", points: Number(martialPoints) };
+        }
         if (
           kind === "long-rest" &&
           hitDicePools.length > 1 &&
@@ -3416,11 +3464,13 @@ function IntentForm({
           kind === "cast" && spell?.level > 0
             ? `Use one level ${usePact ? pactPool?.slotLevel : slot} ${usePact ? "Pact Magic" : "standard spell"} slot.`
             : "",
-          kind === "short-rest"
+          kind === "short-rest" && !weightedRest
             ? hitDicePools.length > 1
               ? `Spend Hit Dice: ${hitDicePools.map((p) => `${hitDiceByClass[p.classId] || 0} ${p.classId} d${p.sides}`).join(", ")}.`
               : `Spend ${hitDice} Hit Dice.`
             : "",
+          weightedRest ? `Rest participants: ${restActors(view).filter((actor) => restActorIds.includes(actor.id)).map((actor) => actor.name).join(", ")}. Context: ${restContext}. Hit Dice choices: ${JSON.stringify(restPlanOptions(restActors(view), restActorIds, restAllocations, restContext, motionless, kind === "overnight-rest").hitDiceByActor)}.` : "",
+          kind === "martial-exploit" ? `Spend ${martialPoints} Martial Points on Figure It Out for ${martialSkill}.` : "",
           details,
         ]
           .filter(Boolean)
@@ -3680,7 +3730,14 @@ function IntentForm({
           )}
         </>
       )}
-      {kind === "short-rest" &&
+      {weightedRest && <HomebrewRestChoices actors={restActors(view)} actorIds={restActorIds} allocations={restAllocations} context={restContext} motionless={motionless} overnight={kind === "overnight-rest"} onActorIds={setRestActorIds} onAllocations={setRestAllocations} onContext={setRestContext} onMotionless={setMotionless} />}
+      {kind === "martial-exploit" && <fieldset><legend>Figure It Out</legend><label>Nonproficient skill<select aria-label="Nonproficient skill" value={martialSkill} onChange={(event) => setMartialSkill(event.target.value)}><option value="">Choose the skill for this check</option>{martialSkills.map((skill) => <option value={skill.id} key={skill.id}>{skill.name || words(skill.id)}</option>)}</select></label><label>Martial Points to spend<input aria-label="Martial Points to spend" type="number" min={1} max={Math.min(10, martialPool?.current || 0)} step={1} value={martialPoints} onChange={(event) => setMartialPoints(Number(event.target.value))} /></label><p className="fine">Available: {martialPool?.current ?? 0} Martial Points. The runtime checks enrollment, eligibility, the actual check and the exact cost before spending. The resulting dice follow your configured authority.</p></fieldset>}
+      {kind === "revival-attempt" && <div className="review-box"><h4>Recorded revival opportunity</h4><p>This uses the established method, timing and cost. The genuine roll and outcome are saved.</p><DetailRows data={{ Target: targets.find((actor) => actor.id === command.targetId)?.name, Method: revivalOpportunity?.method, Provider: targets.find((actor) => actor.id === revivalOpportunity?.providerId)?.name, "Duration (minutes)": revivalOpportunity?.durationMinutes }} />
+        <h4>Exact recorded costs</h4>{rows(revivalOpportunity?.costs).length ? <ul>{rows(revivalOpportunity?.costs).map((cost, index) => <li key={index}>{cost.count ?? cost.quantity ?? cost.amount ?? "—"} × {cost.name || cost.itemId || cost.resourceId || cost.kind || "Recorded cost"}{cost.actorId ? ` from ${targets.find((actor) => actor.id === cost.actorId)?.name || "the recorded payer"}` : ""}</li>)}</ul> : <p>No costs are recorded for this opportunity.</p>}
+        <label className="checkbox-label"><input type="checkbox" checked={acceptRevival} onChange={(event) => setAcceptRevival(event.target.checked)} /><span>I accept this revival attempt and its recorded consequences.</span></label><label className="checkbox-label"><input type="checkbox" checked={authorizeRevivalCosts} onChange={(event) => setAuthorizeRevivalCosts(event.target.checked)} /><span>I authorize the exact recorded costs shown above.</span></label>
+        {!revivalOpportunity && <p className="inline-error">The disclosed revival opportunity is no longer available.</p>}
+      </div>}
+      {kind === "short-rest" && !weightedRest &&
         (hitDicePools.length > 1 ? (
           <fieldset>
             <legend>Hit Dice to spend</legend>
@@ -3835,6 +3892,7 @@ function IntentForm({
         disabled={
           busy ||
           !review.valid ||
+          !homebrewValid ||
           action.status === "unavailable" ||
           action.status === "unknown"
         }
@@ -3866,7 +3924,11 @@ function Settings({
 }) {
   const [working, setWorking] = useState(""),
     [model, setModel] = useState(boot.model || ""),
-    [update, setUpdate] = useState<Row | null>(null);
+    [update, setUpdate] = useState<Row | null>(null),
+    [homebrewSelection, setHomebrewSelection] = useState(() => selectionFrom(view?.rules?.homebrew)),
+    [homebrewReview, setHomebrewReview] = useState<Row | null>(null),
+    [sourceReview, setSourceReview] = useState<Row | null>(null);
+  useEffect(() => { setHomebrewSelection(selectionFrom(view?.rules?.homebrew)); setHomebrewReview(null); }, [view?.id, view?.revision]);
   useEffect(() => setModel(boot.model || ""), [boot.model]);
   const connection = boot.connection || {},
     connected =
@@ -4046,6 +4108,25 @@ function Settings({
           or alternate billing is selected automatically.
         </p>
       </section>
+      {view && <section className="homebrew-settings">
+        <h3>Campaign rules</h3>
+        <p>Review house-rule changes for this campaign. They apply to future actions; current resources and accepted history stay as recorded.</p>
+        <HomebrewRulesSelector definitions={rows(boot.homebrew?.definitions)} value={homebrewSelection} disabled={!!working || busy} onChange={(value) => { setHomebrewSelection(value); setHomebrewReview(null); }} />
+        {homebrewSelection.martialPoints && !view.character?.homebrew?.martialEnrolled && <p className="fine">This character is not enrolled in Martial Points. Enabling the module alone grants no pool; existing-character enrollment requires a separately supported source ruling.</p>}
+        <button type="button" className="secondary" disabled={!!working || busy || sameSelection(homebrewSelection, view.rules?.homebrew)} onClick={() => run("review-rules", async () => {
+          setHomebrewReview(await api("previewHomebrew", { campaignId: view.id, expectedRevision: view.revision, homebrewSelection }));
+        })}>Review rule changes</button>
+        {homebrewReview && <div className="review-box" role="region" aria-label="Rule change review">
+          <h4>Prospective rule changes</h4>
+          <ul>{rows(homebrewReview.changes).map((change, index) => <li key={change.id || index}>{change.label || rows(boot.homebrew?.definitions).find((item) => item.id === change.id)?.label || change.id}: {change.after ?? change.enabled ? "Enabled" : "Disabled"}</li>)}</ul>
+          {rows(homebrewReview.warnings).map((warning, index) => <p className="fine" key={warning.code || index}>{typeof warning === "string" ? warning : warning.message || warning.detail}</p>)}
+          <p className="fine">This does not rest, heal, recharge or enroll anyone in Martial Points. Existing exceptions remain specific to their character.</p>
+          <div className="button-row"><button className="secondary" disabled={!!working || busy} onClick={() => setHomebrewReview(null)}>Cancel rule review</button><button className="primary" disabled={!!working || busy} onClick={() => run("apply-rules", async () => {
+            const result = await api("applyHomebrew", { campaignId: view.id, expectedRevision: view.revision, token: homebrewReview.token });
+            onView(result); setHomebrewReview(null); onNotice("House rules updated for future actions. Current resources are preserved.");
+          })}>Apply reviewed rules</button></div>
+        </div>}
+      </section>}
       <section>
         <h3>Saves & recovery</h3>
         <p>
@@ -4105,6 +4186,14 @@ function Settings({
             Import / restore
           </button>
         </div>
+        <button className="secondary source-import-button" disabled={!!working || busy} onClick={() => run("review-source-import", async () => {
+          const result = await api("previewSourceImport");
+          if (result && !result.canceled) setSourceReview(result);
+        })}>Import source campaign</button>
+        {sourceReview && <SourceImportReview preview={sourceReview} busy={!!working || busy} onCancel={() => setSourceReview(null)} onConfirm={() => run("source-import", async () => {
+          const result = await api("confirmSourceImport", { token: sourceReview.token });
+          onView(result); setSourceReview(null); onNotice("Source campaign imported as a separate local copy. GitHub remains unchanged.");
+        })} />}
         <p className="fine">
           Choosing another save folder opens that folder’s campaign library.
           Existing campaigns remain in their original folder.
