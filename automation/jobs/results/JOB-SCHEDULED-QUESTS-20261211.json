@@ -5,10 +5,93 @@
   "mode": "scheduled",
   "pr_number": 92,
   "request_sha": "137d6c32c7c0c0d3c677cd475a7bf14f1093d240",
-  "status": "running",
-  "verified": false,
+  "status": "complete",
+  "verified": true,
   "claim_owner": "opened-pr92-903fadb4",
   "started_at": "2026-12-11T13:35:46.230Z",
   "claim_expires_at": "2026-12-11T14:04:46.230Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-11T13:39:42.872Z",
+  "tested_sha": "13d949281696eb5cdaa69a5b3999430d61275d49",
+  "source_commit": "429a7b56cc66a86963a80293194546242989612c",
+  "phase_commits": {
+    "claim": "015cbe46380f945f614caf696363cef908fdef60",
+    "writer_lease": "00e79b7fa3853913275c85b7a1bea1fcbfbd2e7b",
+    "verified_preparation": "13d949281696eb5cdaa69a5b3999430d61275d49"
+  },
+  "summary": "Completed a bounded quest development pass: verified current resolution of the earlier watchdog findings, developed one existing private actor's conditional next decision and failure/closure branches, and advanced the retained editorial cursor. Preparation only; no fictional event or player-facing disclosure.",
+  "commands": [
+    {
+      "command": "python3 -m unittest automation.test_quest_delivery -q",
+      "exit_code": 0,
+      "output_sha256": "4089ffeb2a8f4703beaed4b4867db7df272be501d01c765cf154028f88c74ee6"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --report",
+      "exit_code": 0,
+      "output_sha256": "42f48f603df8f79d3dddb73799186b46aea67c2374278da3b2cb6e441cdcaa50"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --verify-cache",
+      "exit_code": 0,
+      "output_sha256": "b2975f4af6e9900f6811cbd76e0766a4d2df3785ec87aa8bd99d9cec2dfebfd3"
+    },
+    {
+      "command": "python3 -m automation.build_npc_active --check",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "python3 automation/shared_adventure_packages.py",
+      "exit_code": 0,
+      "output_sha256": "799809d65ddcef4381ba473943b645256971d225b03360460f6a0607aa0a1302"
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain quests --domain npcs",
+      "exit_code": 0,
+      "output_sha256": "50a1cc5561ab24581673f2991bfa9b53bd35a549cde7f417b9c7b434cb62bc5e"
+    }
+  ],
+  "validation_results": {
+    "quest_tests": "18 passed",
+    "watchdog": "No thresholds at unchanged accepted checkpoint; cached packet verifies",
+    "npc_projection": "PASS",
+    "shared_packages": "126 template pins and 110 city inventory pins verified; zero ready packages, no semantic readiness certification",
+    "incremental_validation": "Isolated current-commit NPC and quest validators passed; candidate receipts generated, not published",
+    "owner_readback": "Both changed files exact readback verified",
+    "live_revision": 0,
+    "pending_projection": 0,
+    "live_head_unchanged": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "writer": "Scoped lease released with this receipt"
+  },
+  "owner_refs": [
+    {
+      "path": "prep/dm-only/npcs/foundry-claimant.md",
+      "sha": "c84f75a79b45ccc601f9d0d4389232a558d301ae"
+    },
+    {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "sha": "7cf60a791f85144da2cf3aebe208ba16ec9ebdba"
+    }
+  ],
+  "changed_owner_paths": [
+    "prep/dm-only/npcs/foundry-claimant.md",
+    "prep/dm-only/dm-only-secret-quest-outlines.md"
+  ],
+  "scope_limits": [
+    "Individual continuation of accepted D455/D462 actor evidence; shared template and all actual scheme milestones unchanged.",
+    "Seven QDF regression branches reviewed. G1/G2 limited to prospective conversation; entry, structural safety, valuation and combat G3 require actual preflight.",
+    "No new actual-play sequence available to score; retained player-experience correction remains active.",
+    "Sole existing quest handoff is terminal and was not rerun.",
+    "LR-A custody remains the next older-adventure design gap; actor rotation advances to the existing Stormhold custodian. No whole-campaign or all-future-work completion claim."
+  ],
+  "blocker": null,
+  "next_trigger": "Next distinct authorized quest pass: continue the recorded older-adventure and actor cursors. Live use requires actual compatible contact and causal evidence; no delivery or scheme result is inferred.",
+  "safeguards": {
+    "gameplay_changed": false,
+    "originals_changed": false,
+    "other_jobs_invoked": false,
+    "transport_merged": false,
+    "automation_settings_changed": false
+  }
 }
