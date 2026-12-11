@@ -5,11 +5,147 @@
   "mode": "scheduled",
   "pr_number": 94,
   "request_sha": "a7e76ceed354698236f94a97699bac02d7fa6334",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr94-36eaafcc",
-  "claim_expires_at": "2026-12-11T17:58:52.733Z",
+  "claim_expires_at": "2026-12-11T17:34:11.213Z",
   "started_at": "2026-12-11T17:30:52.733Z",
   "advances_gameplay": false,
-  "summary": "Authenticated exact opened transport; bounded maintenance validation in progress."
+  "summary": "Bounded maintenance pass at unchanged Day462 11:00. Six automated domain scopes passed and their current source pins were rechecked. Earlier NPC schema and quest watchdog findings are resolved on current main. Accepted history, partition inventory, active state and generated packet agree. Atlas asset/hosted verification and original historical provenance remain unresolved; PR CI reports action_required. No accepted event, gameplay owner or time changed.",
+  "completed_at": "2026-12-11T17:34:11.213Z",
+  "tested_sha": "4c4d82c3f26a33c1e8652f715d2bfd4c099efc09",
+  "phase_commits": {
+    "claim": "dff3fd1e42efc7f210a329bbee77bb1fee6267f9"
+  },
+  "validation": [
+    {
+      "command": "python3 -m automation.domain_watermarks",
+      "exit_code": 0,
+      "result": "Six automated scopes required refreshed evidence; no pending accepted effects. World/atlas and rules remain source-review scopes."
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain continuity --domain characters --domain quests --domain npcs",
+      "exit_code": 0,
+      "result": "Four PASS candidates; failures empty, exact isolated current-main checkout."
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain estates --domain shops",
+      "exit_code": 0,
+      "result": "Two PASS candidates; failures empty. Validators only; no specialist job invoked or operations posted."
+    },
+    {
+      "command": "python3 -m unittest automation.test_recovery_storage_path automation.test_recovery_chunk_bridge automation.test_recovery_format automation.test_rng_gate automation.test_auto_sync_submit automation.test_shared_world automation.test_shared_adventure_packages automation.test_continental_packages automation.test_dependency_inventory -q",
+      "exit_code": 0,
+      "result": "76 tests passed."
+    },
+    {
+      "command": "python3 -m unittest automation.test_recovery_chunks automation.test_historical_dice -q",
+      "exit_code": 0,
+      "result": "21 tests passed."
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 0,
+      "result": "PASS; no findings."
+    },
+    {
+      "command": "python3 automation/build_play_packet.py",
+      "exit_code": 0,
+      "result": "Generated packet byte-identical; tracked diff empty."
+    },
+    {
+      "command": "python3 automation/quest_delivery.py --verify-cache",
+      "exit_code": 0,
+      "result": "Parity check passed; no threshold crossed."
+    },
+    {
+      "command": "python3 automation/shared_adventure_packages.py",
+      "exit_code": 0,
+      "result": "126 template pins and 110 city inventory pins verified; 271 legacy links are semantic-review findings, zero declared ready packages, no templates without package."
+    },
+    {
+      "command": "Read-only compatibility_journal build from archive/continuity/accepted-d325-d462/boundary.json with current recovery mode/RNG gate; exact Git blob and partition digest verification",
+      "exit_code": 0,
+      "result": "562 accepted records/794 indexed events; all 562 indexed original blob pins match. All 681 originals across seven partitions match exact blobs, canonical partition/inventory digests and active recovery guard."
+    },
+    {
+      "command": "Compare candidate watermark source pins against fetched origin/main dff3fd1e42efc7f210a329bbee77bb1fee6267f9",
+      "exit_code": 0,
+      "result": "All six source sets match; only intervening change is this job claim."
+    }
+  ],
+  "playable_continuity": {
+    "status": "verified_scoped",
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_projection": 0,
+    "live_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "checkpoint_characters": 3059,
+    "routing_characters": 6264,
+    "recent_log_characters": 5842,
+    "generated_packet": "byte-identical; day/checkpoint agree",
+    "scene_cache": "same accepted checkpoint",
+    "region_prep": "same accepted checkpoint"
+  },
+  "specialist_coverage": {
+    "status": "partial",
+    "estates": "Latest Dec11 receipt no_change verified; through full Day461 and elapsed Day462 11:00.",
+    "shops": "Latest Dec11 receipt no_change verified; no due work.",
+    "quests": "Latest Dec11 receipt complete verified; current NPC validation and quest cache pass.",
+    "atlas": "Latest Dec11 receipt partial: three legacy derivative identities unavailable; fresh Site source checkout failed, hosted-byte/interactive verification not claimed."
+  },
+  "historical_provenance": {
+    "status": "unverified",
+    "reason": "Original external dice execution is not authenticated by structural replay. Historical migration/TEST_REPORT.md external comparison and real close/post/retry gates remain open; no synthetic event or inferred evidence used."
+  },
+  "queue_review": {
+    "maintenance": "Both requests terminal complete/superseded; not reopened.",
+    "legacy_repair": "All eleven existing open repair branch receipts complete/superseded; no unexpired actionable claim or replay.",
+    "play_sync": "All 26 open accepted-play transports have terminal complete main receipts; existing smoke result complete on branch. Historical blocked/superseded records retained; no new suffix.",
+    "sync_marker": "Old D281 marker maps to existing completed transport; active journal empty (43 bytes), no new boundary.",
+    "history": "Revision zero; no complete 64-revision page; physical compaction remains disabled.",
+    "workflow_health": "Latest scheduler run 48836441418 succeeded; PR94 lightweight run 48836558337 concluded action_required. No workflow dispatched or rerun; local validation does not certify GitHub CI."
+  },
+  "blockers": [
+    {
+      "scope": "atlas_verification",
+      "reason": "Three legacy derivative identities and fresh hosted-byte/interactive verification remain unavailable in latest atlas result.",
+      "next_trigger": "Atlas owner obtains missing assets and actual hosted verification."
+    },
+    {
+      "scope": "historical_provenance",
+      "reason": "Original external execution attestations and historical migration comparison gates remain unverified.",
+      "next_trigger": "Original evidence becomes available for scoped verification; preserve existing accepted outcomes."
+    },
+    {
+      "scope": "transport_ci",
+      "reason": "GitHub run 48836558337 concludes action_required; this run did not approve, dispatch or rerun Actions.",
+      "next_trigger": "Repository-owned resolution and actual successful check evidence."
+    }
+  ],
+  "owner_refs": [
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/4c4d82c3f26a33c1e8652f715d2bfd4c099efc09/campaigns/valenthia/live/current.json",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/4c4d82c3f26a33c1e8652f715d2bfd4c099efc09/campaign/continuity/campaign-state.md",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/4c4d82c3f26a33c1e8652f715d2bfd4c099efc09/archive/continuity/accepted-d325-d462/index.json"
+  ],
+  "changed_owner_paths": [],
+  "administrative_paths": [
+    "automation/jobs/watermarks/continuity.json",
+    "automation/jobs/watermarks/characters.json",
+    "automation/jobs/watermarks/npcs.json",
+    "automation/jobs/watermarks/quests.json",
+    "automation/jobs/watermarks/estates.json",
+    "automation/jobs/watermarks/shops.json"
+  ],
+  "next_trigger": "Existing authorized lane passes or explicit source-backed recovery when remaining evidence changes. Do not automatically rerun this claimed request.",
+  "safeguards": {
+    "no_gameplay": true,
+    "no_rerolls": true,
+    "no_original_rewrites": true,
+    "no_auto_merge": true,
+    "no_new_automation_or_job": true,
+    "checkpoint_unchanged": true
+  },
+  "writer_lease": "Observed IDLE before and after validation, unchanged blob 1bcc234aeb28e10fa657a3cd675b371e46fb0b75. No owner-write lease acquired: publication contains administrative validation/result receipts only."
 }
