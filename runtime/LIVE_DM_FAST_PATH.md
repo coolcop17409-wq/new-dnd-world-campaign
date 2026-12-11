@@ -96,3 +96,6 @@ At an actual city arrival, return, or relevant city decision, select the matchin
 ## Distinguishing people in play
 
 For a city adventure, use the character’s name from its local owner and the spoken form in the [city cast](../prep/dm-only/npcs/city-cast.csv). If an established participant has an overlapping name, use their familiar surname, title or known role from the [established-name guide](../prep/dm-only/npcs/table-names.md). Introduce only what V can know. Consult the guide when an ambiguity actually arises.
+
+### Geographic candidate retrieval
+At material transitions use `automation/geographic_scope.py` or the derived DM-only `runtime/GEOGRAPHIC_SCOPE.json` (verify its source pins). Resolve an exact atlas ID, polity/region ID or unambiguous source label, then use the resulting candidate tags in the activation-pinned catalogue query. A country may retrieve city candidates; a city or district still requires independently established access, actor knowledge, time, travel, readiness and the actual player's focus. Do not pass a broader candidate result as `quest_delivery` access or an actual offer. No automatic eligibility, sovereign control, visited fact or live-state write. Unknown/ambiguous scope stays explicit. Offscreen due schemes remain globally reviewed independent of geographic candidate routing.

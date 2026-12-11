@@ -1,0 +1,367 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "GL-C03",
+  "anchor": "atlas.veyrhold.706f106d",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 35,
+  "height": 26,
+  "entry": "A",
+  "exit": "H",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 8,
+      "w": 8,
+      "h": 7,
+      "name": "Public approach"
+    },
+    {
+      "id": "B",
+      "x": 11,
+      "y": 7,
+      "w": 11,
+      "h": 9,
+      "name": "Training and defense court"
+    },
+    {
+      "id": "C",
+      "x": 24,
+      "y": 8,
+      "w": 9,
+      "h": 7,
+      "name": "Outer watch"
+    },
+    {
+      "id": "D",
+      "x": 11,
+      "y": 1,
+      "w": 11,
+      "h": 4,
+      "name": "Charter hall"
+    },
+    {
+      "id": "E",
+      "x": 1,
+      "y": 1,
+      "w": 8,
+      "h": 5,
+      "name": "Civil record room"
+    },
+    {
+      "id": "F",
+      "x": 24,
+      "y": 1,
+      "w": 9,
+      "h": 5,
+      "name": "Command loft"
+    },
+    {
+      "id": "G",
+      "x": 11,
+      "y": 19,
+      "w": 11,
+      "h": 5,
+      "name": "Household refuge"
+    },
+    {
+      "id": "H",
+      "x": 24,
+      "y": 19,
+      "w": 9,
+      "h": 5,
+      "name": "Independent road exit"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          8,
+          11
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "feet": 15,
+      "kind": "court gate"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "path": [
+        [
+          21,
+          11
+        ],
+        [
+          22,
+          11
+        ],
+        [
+          23,
+          11
+        ],
+        [
+          24,
+          11
+        ]
+      ],
+      "feet": 15,
+      "kind": "outer watch door"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          16,
+          7
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          16,
+          4
+        ]
+      ],
+      "feet": 15,
+      "kind": "charter stair +10ft"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "path": [
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "feet": 15,
+      "kind": "public side door"
+    },
+    {
+      "from": "E",
+      "to": "D",
+      "path": [
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ],
+        [
+          11,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "witness passage"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "path": [
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          23,
+          3
+        ],
+        [
+          24,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "loft walk"
+    },
+    {
+      "from": "F",
+      "to": "C",
+      "path": [
+        [
+          28,
+          5
+        ],
+        [
+          28,
+          6
+        ],
+        [
+          28,
+          7
+        ],
+        [
+          28,
+          8
+        ]
+      ],
+      "feet": 15,
+      "kind": "watch stair"
+    },
+    {
+      "from": "B",
+      "to": "G",
+      "path": [
+        [
+          16,
+          15
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          16,
+          19
+        ]
+      ],
+      "feet": 20,
+      "kind": "refuge gate"
+    },
+    {
+      "from": "C",
+      "to": "H",
+      "path": [
+        [
+          28,
+          14
+        ],
+        [
+          28,
+          15
+        ],
+        [
+          28,
+          16
+        ],
+        [
+          28,
+          17
+        ],
+        [
+          28,
+          18
+        ],
+        [
+          28,
+          19
+        ]
+      ],
+      "feet": 25,
+      "kind": "sally track"
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "path": [
+        [
+          21,
+          21
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          23,
+          21
+        ],
+        [
+          24,
+          21
+        ]
+      ],
+      "feet": 15,
+      "kind": "household footpath"
+    }
+  ],
+  "grid": [
+    "###################################",
+    "#EEEEEEEE##DDDDDDDDDDD##FFFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDDD##FFFFFFFFF##",
+    "#EEEEEEEE..DDDDDDDDDDD..FFFFFFFFF##",
+    "#EEEEEEEE##DDDDDDDDDDD##FFFFFFFFF##",
+    "#EEEEEEEE#######.#######FFFFFFFFF##",
+    "####.###########.###########.######",
+    "####.######BBBBBBBBBBB######.######",
+    "#AAAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA..BBBBBBBBBBB..CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "#AAAAAAAA##BBBBBBBBBBB##CCCCCCCCC##",
+    "###########BBBBBBBBBBB######.######",
+    "################.###########.######",
+    "################.###########.######",
+    "################.###########.######",
+    "###########GGGGGGGGGGG##HHHHHHHHH##",
+    "###########GGGGGGGGGGG##HHHHHHHHH##",
+    "###########GGGGGGGGGGG..HHHHHHHHH##",
+    "###########GGGGGGGGGGG##HHHHHHHHH##",
+    "###########GGGGGGGGGGG##HHHHHHHHH##",
+    "###################################",
+    "###################################"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "schema": "continental-site-plan-v6",
+  "status": "draft-not-public-atlas-not-runtime",
+  "track": "NA-C03",
+  "anchor": "atlas.vhalzareth.9d8852bb",
+  "cell_feet": 5,
+  "origin": "NW; x east, y south",
+  "width": 36,
+  "height": 30,
+  "entry": "A",
+  "exit": "H",
+  "zones": [
+    {
+      "id": "A",
+      "x": 1,
+      "y": 10,
+      "w": 7,
+      "h": 8,
+      "name": "Service stair"
+    },
+    {
+      "id": "B",
+      "x": 10,
+      "y": 9,
+      "w": 11,
+      "h": 10,
+      "name": "Provision court"
+    },
+    {
+      "id": "C",
+      "x": 23,
+      "y": 10,
+      "w": 11,
+      "h": 8,
+      "name": "Priest's watch"
+    },
+    {
+      "id": "D",
+      "x": 10,
+      "y": 1,
+      "w": 11,
+      "h": 6,
+      "name": "Mortal ward"
+    },
+    {
+      "id": "E",
+      "x": 1,
+      "y": 1,
+      "w": 7,
+      "h": 6,
+      "name": "Keeper gallery"
+    },
+    {
+      "id": "F",
+      "x": 23,
+      "y": 1,
+      "w": 11,
+      "h": 6,
+      "name": "Upper guard walk"
+    },
+    {
+      "id": "G",
+      "x": 10,
+      "y": 21,
+      "w": 11,
+      "h": 7,
+      "name": "Spring court"
+    },
+    {
+      "id": "H",
+      "x": 1,
+      "y": 21,
+      "w": 7,
+      "h": 7,
+      "name": "Keeper exit"
+    },
+    {
+      "id": "I",
+      "x": 23,
+      "y": 21,
+      "w": 11,
+      "h": 7,
+      "name": "Separate supply exit"
+    }
+  ],
+  "connectors": [
+    {
+      "from": "A",
+      "to": "B",
+      "path": [
+        [
+          7,
+          13
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ]
+      ],
+      "feet": 15,
+      "kind": "service gate"
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "path": [
+        [
+          20,
+          13
+        ],
+        [
+          21,
+          13
+        ],
+        [
+          22,
+          13
+        ],
+        [
+          23,
+          13
+        ]
+      ],
+      "feet": 15,
+      "kind": "ordinary arch"
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "path": [
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          7
+        ],
+        [
+          15,
+          6
+        ]
+      ],
+      "feet": 15,
+      "kind": "ward stair +10ft"
+    },
+    {
+      "from": "A",
+      "to": "E",
+      "path": [
+        [
+          4,
+          10
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "feet": 20,
+      "kind": "keeper stair"
+    },
+    {
+      "from": "E",
+      "to": "D",
+      "path": [
+        [
+          7,
+          3
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "ward side door"
+    },
+    {
+      "from": "D",
+      "to": "F",
+      "path": [
+        [
+          20,
+          3
+        ],
+        [
+          21,
+          3
+        ],
+        [
+          22,
+          3
+        ],
+        [
+          23,
+          3
+        ]
+      ],
+      "feet": 15,
+      "kind": "guard passage"
+    },
+    {
+      "from": "F",
+      "to": "C",
+      "path": [
+        [
+          28,
+          6
+        ],
+        [
+          28,
+          7
+        ],
+        [
+          28,
+          8
+        ],
+        [
+          28,
+          9
+        ],
+        [
+          28,
+          10
+        ]
+      ],
+      "feet": 20,
+      "kind": "upper stair"
+    },
+    {
+      "from": "B",
+      "to": "G",
+      "path": [
+        [
+          15,
+          18
+        ],
+        [
+          15,
+          19
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          15,
+          21
+        ]
+      ],
+      "feet": 15,
+      "kind": "spring arch"
+    },
+    {
+      "from": "E",
+      "to": "H",
+      "path": [
+        [
+          1,
+          6
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          10
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          14
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          17
+        ],
+        [
+          0,
+          18
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          20
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          1,
+          24
+        ]
+      ],
+      "feet": 100,
+      "kind": "surveyed protected passage"
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "path": [
+        [
+          10,
+          24
+        ],
+        [
+          9,
+          24
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          7,
+          24
+        ]
+      ],
+      "feet": 15,
+      "kind": "keeper exit"
+    },
+    {
+      "from": "C",
+      "to": "I",
+      "path": [
+        [
+          28,
+          17
+        ],
+        [
+          28,
+          18
+        ],
+        [
+          28,
+          19
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          21
+        ]
+      ],
+      "feet": 20,
+      "kind": "supply descent"
+    },
+    {
+      "from": "G",
+      "to": "I",
+      "path": [
+        [
+          20,
+          24
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          22,
+          24
+        ],
+        [
+          23,
+          24
+        ]
+      ],
+      "feet": 15,
+      "kind": "service gate"
+    }
+  ],
+  "grid": [
+    "####################################",
+    "#EEEEEEE##DDDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEE##DDDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEE..DDDDDDDDDDD..FFFFFFFFFFF##",
+    "#EEEEEEE##DDDDDDDDDDD##FFFFFFFFFFF##",
+    "#EEEEEEE##DDDDDDDDDDD##FFFFFFFFFFF##",
+    ".EEEEEEE##DDDDDDDDDDD##FFFFFFFFFFF##",
+    ".###.##########.############.#######",
+    ".###.##########.############.#######",
+    ".###.#####BBBBBBBBBBB#######.#######",
+    ".AAAAAAA##BBBBBBBBBBB##CCCCCCCCCCC##",
+    ".AAAAAAA##BBBBBBBBBBB##CCCCCCCCCCC##",
+    ".AAAAAAA##BBBBBBBBBBB##CCCCCCCCCCC##",
+    ".AAAAAAA..BBBBBBBBBBB..CCCCCCCCCCC##",
+    ".AAAAAAA##BBBBBBBBBBB##CCCCCCCCCCC##",
+    ".AAAAAAA##BBBBBBBBBBB##CCCCCCCCCCC##",
+    ".AAAAAAA##BBBBBBBBBBB##CCCCCCCCCCC##",
+    ".AAAAAAA##BBBBBBBBBBB##CCCCCCCCCCC##",
+    ".#########BBBBBBBBBBB#######.#######",
+    ".##############.############.#######",
+    ".##############.############.#######",
+    ".HHHHHHH##GGGGGGGGGGG##IIIIIIIIIII##",
+    ".HHHHHHH##GGGGGGGGGGG##IIIIIIIIIII##",
+    ".HHHHHHH##GGGGGGGGGGG##IIIIIIIIIII##",
+    ".HHHHHHH..GGGGGGGGGGG..IIIIIIIIIII##",
+    "#HHHHHHH##GGGGGGGGGGG##IIIIIIIIIII##",
+    "#HHHHHHH##GGGGGGGGGGG##IIIIIIIIIII##",
+    "#HHHHHHH##GGGGGGGGGGG##IIIIIIIIIII##",
+    "####################################",
+    "####################################"
+  ],
+  "wall_rule": "Only listed connector endpoint interfaces open; other adjoining boundaries solid/closed, elevations and cover from chapter.",
+  "validation": {
+    "rooms_nonoverlapping": true,
+    "paths_orthogonal_clear": true,
+    "graph_all_reachable": true,
+    "exit_reachable": true
+  }
+}

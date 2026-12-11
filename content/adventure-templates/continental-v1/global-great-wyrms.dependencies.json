@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "template_id": "continental-gl-c01-v1",
+  "status": "draft_dependency_review",
+  "root": {
+    "path": "content/adventure-templates/continental-v1/global-great-wyrms.md",
+    "blob": "d86292c63b7cc9f8e633a038f07b2107208325f4"
+  },
+  "shared_dependencies": [
+    {
+      "path": "content/adventure-templates/continental-v1/maps/global-great-wyrms.json",
+      "blob": "36f3611409e644c8e47e543a4e887ca42c096eda"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/README.md",
+      "blob": "ab83c440364d25c646da4b18eec34ba4a6102550"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/mechanics.md",
+      "blob": "610ff350fe652c7d6db59586efe501d92b7f0fcd"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/divine.md",
+      "blob": "8ea8765415e24671aa8bb6bb5bf338d8b06eeda8"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/setting-scope.json",
+      "blob": "c3840472fdad2bb291da0256d71682101ff3dbfb"
+    }
+  ],
+  "unresolved_operational_links": [],
+  "review_required": [
+    "review classified world-source pins against chosen era and current canon",
+    "resolve actor/faction definitions and independently starting state",
+    "verify selected rules, funding, G1/G2/G3 and all encounter prerequisites",
+    "recursive semantic dependency review and explicit instance adoption"
+  ],
+  "note": "Exact authored map and common shared support pins; not a claim that all semantic dependencies or actual scene inputs have been resolved."
+}

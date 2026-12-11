@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "source_pr": 80,
+  "source_commit": "3eb2b0eb8bfd65e85879dab62542437ccdcceb9c",
+  "base_main": "fc4233bfd9357a0434aa9cd577362e21d7c82ab9",
+  "status": "published_selectable_draft_not_adoption_ready",
+  "retained_existing_template_ids": 114,
+  "new_template_ids": [
+    "continental-or-c01-v1",
+    "continental-or-c02-v1",
+    "continental-or-c03-v1",
+    "continental-ar-c01-v1",
+    "continental-ar-c02-v1",
+    "continental-ar-c03-v1",
+    "continental-na-c01-v1",
+    "continental-na-c02-v1",
+    "continental-na-c03-v1",
+    "continental-gl-c01-v1",
+    "continental-gl-c02-v1",
+    "continental-gl-c03-v1"
+  ],
+  "files": [
+    {
+      "path": "campaign/continuity/continental-adventure-rubric.md",
+      "blob": "67700243b65038fdd10c164eab2592011d3db743",
+      "original_blob": "67700243b65038fdd10c164eab2592011d3db743"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/README.md",
+      "blob": "ab83c440364d25c646da4b18eec34ba4a6102550",
+      "original_blob": "d0828e8ae5b0765f11b92f30b7c989840d643878"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/arden-god-battles.md",
+      "blob": "a4a16dbd1dadec990be9c39de0254278dffd98ff",
+      "original_blob": "a4a16dbd1dadec990be9c39de0254278dffd98ff"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/arden-siege-monsters.md",
+      "blob": "7ab2a9c04b7e7fee27efc7ea13fe628b1207c775",
+      "original_blob": "7ab2a9c04b7e7fee27efc7ea13fe628b1207c775"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/arden-total-war.md",
+      "blob": "59f31193ed677ee0dae6a9d23148e76c6ea2ee0d",
+      "original_blob": "59f31193ed677ee0dae6a9d23148e76c6ea2ee0d"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/divine.md",
+      "blob": "8ea8765415e24671aa8bb6bb5bf338d8b06eeda8",
+      "original_blob": "8ea8765415e24671aa8bb6bb5bf338d8b06eeda8"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/global-demigods.md",
+      "blob": "ba2d2bdc6405e854cee663ccfac9d7b3c1fe8ba2",
+      "original_blob": "ba2d2bdc6405e854cee663ccfac9d7b3c1fe8ba2"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/global-dying-gods.md",
+      "blob": "d782cdc3b233ddcc1a4f6567c5a39f6926efb377",
+      "original_blob": "d782cdc3b233ddcc1a4f6567c5a39f6926efb377"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/global-great-wyrms.md",
+      "blob": "d86292c63b7cc9f8e633a038f07b2107208325f4",
+      "original_blob": "d86292c63b7cc9f8e633a038f07b2107208325f4"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/arden-god-battles.json",
+      "blob": "b3504fc43121f768fcb9dc6c38d6352d797a3d84",
+      "original_blob": "b3504fc43121f768fcb9dc6c38d6352d797a3d84"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/arden-siege-monsters.json",
+      "blob": "e3ac3fc9ed3776f19a52ba5ede16d99d93cca22b",
+      "original_blob": "e3ac3fc9ed3776f19a52ba5ede16d99d93cca22b"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/arden-total-war.json",
+      "blob": "fa9a0ebd35899c20a66f6ffa0f3341662a582d83",
+      "original_blob": "fa9a0ebd35899c20a66f6ffa0f3341662a582d83"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/global-demigods.json",
+      "blob": "7645c3376c7a660d268b5b50726430dcd2ab65e5",
+      "original_blob": "7645c3376c7a660d268b5b50726430dcd2ab65e5"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/global-dying-gods.json",
+      "blob": "c32a1aa991b282cd1cf3f7bfce105d46c5688d03",
+      "original_blob": "c32a1aa991b282cd1cf3f7bfce105d46c5688d03"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/global-great-wyrms.json",
+      "blob": "36f3611409e644c8e47e543a4e887ca42c096eda",
+      "original_blob": "36f3611409e644c8e47e543a4e887ca42c096eda"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/namarra-divine-captivity.json",
+      "blob": "20062209a9d68e3f5deef0a3c95893c6da4e660d",
+      "original_blob": "20062209a9d68e3f5deef0a3c95893c6da4e660d"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/namarra-slave-trade.json",
+      "blob": "704c7e5009d872565ed1e474a58588163e194637",
+      "original_blob": "704c7e5009d872565ed1e474a58588163e194637"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/namarra-tunneling.json",
+      "blob": "e88db6e2d4e941c63b252a531fb866e09aa71369",
+      "original_blob": "e88db6e2d4e941c63b252a531fb866e09aa71369"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/orath-expansion.json",
+      "blob": "5b33517751c8229eb4f8b9351d8c6c195912abbe",
+      "original_blob": "5b33517751c8229eb4f8b9351d8c6c195912abbe"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/orath-godslaying.json",
+      "blob": "2e371d75c6e20c4ff43d8513f66fbaeb78e05f91",
+      "original_blob": "2e371d75c6e20c4ff43d8513f66fbaeb78e05f91"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/maps/orath-western-program.json",
+      "blob": "00e72be2134b0cad268c47bfa7eea9fae64e1ecf",
+      "original_blob": "00e72be2134b0cad268c47bfa7eea9fae64e1ecf"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/mechanics.md",
+      "blob": "610ff350fe652c7d6db59586efe501d92b7f0fcd",
+      "original_blob": "fb0d17b88b6171a07a5325fef3ff2e8e31e80ac7"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/namarra-divine-captivity.md",
+      "blob": "3842518b61cfb9df940dd9b6eb03eb60066ee45f",
+      "original_blob": "3842518b61cfb9df940dd9b6eb03eb60066ee45f"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/namarra-slave-trade.md",
+      "blob": "1ae35097d871a71dc71c71e565473c360141ca43",
+      "original_blob": "1ae35097d871a71dc71c71e565473c360141ca43"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/namarra-tunneling.md",
+      "blob": "d217a315fed50c08a63100d91fb9631a09385f35",
+      "original_blob": "d217a315fed50c08a63100d91fb9631a09385f35"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/orath-expansion.md",
+      "blob": "9479e53e4234264405c80441479fdca24858dadc",
+      "original_blob": "9479e53e4234264405c80441479fdca24858dadc"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/orath-godslaying.md",
+      "blob": "d2e6800a648f92f38a29811a344530795dc46933",
+      "original_blob": "d2e6800a648f92f38a29811a344530795dc46933"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/orath-western-program.md",
+      "blob": "d221d76bd9073785f72b6210d282de1aa33f795a",
+      "original_blob": "2bb1eec6de66f2661bd1f1d90b2316f65ec6e56c"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/portability-check.json",
+      "blob": "72e66f666b395837c89ed3adbf682c8dce1fe37a",
+      "original_blob": "72e66f666b395837c89ed3adbf682c8dce1fe37a"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/review.md",
+      "blob": "40870aff6b7bfb46a653349eaceb3c64cf8b55e8",
+      "original_blob": "40870aff6b7bfb46a653349eaceb3c64cf8b55e8"
+    },
+    {
+      "path": "content/adventure-templates/continental-v1/setting-scope.json",
+      "blob": "c3840472fdad2bb291da0256d71682101ff3dbfb",
+      "original_blob": "d4978b50dfc05e6a5c70bca35fa371842f20ecce"
+    }
+  ],
+  "canonical_kestrel": {
+    "template_id": "regional-or-vy-w-v1",
+    "path": "content/adventure-templates/regional-v1/kestrel.md",
+    "blob": "c06590e8fe8f24c6efac9701c6d4719fbc094c0a"
+  },
+  "limits": [
+    "No legacy mixed prep or Valenthia overlay copied",
+    "Original portability-check.json refers to source draft bytes; prior editorial ratings remain historical",
+    "No actual campaign selection, event, readiness certification, or new mechanics approval",
+    "World/actor/era, rules, semantic and encounter reviews required"
+  ]
+}

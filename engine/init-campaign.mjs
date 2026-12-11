@@ -11,7 +11,11 @@ const out=resolve(target);if(existsSync(out))throw Error("Output must be a new d
 const parent=realpathSync(dirname(out)),actual=resolve(parent,out.split(/[\\/]/).at(-1)),rel=relative(realpathSync(root),actual);
 if(rel===""||!rel.startsWith("..")&&!isAbsolute(rel))throw Error("Export outside the working repository; no automatic activation");
 if(git("status","--porcelain","--","world","rulesets","content","engine").trim())throw Error("Use a clean exact source checkout");
-const spec=JSON.parse(readFileSync(input,"utf8")),registry=JSON.parse(read("campaigns/instance-registry.json")),repository=JSON.parse(read(registry.instances[registry.default_campaign].profile_path)).repository;
+const inputDoc=JSON.parse(readFileSync(input,"utf8")),prepared=inputDoc.kind==="campaign_preparation"?inputDoc:null,spec=prepared?prepared.seed:inputDoc;
+if(spec.mode==="staged"&&!prepared)throw Error("Staged initialization requires a verified campaign preparation record; run python3 -m automation.campaign_preparation <seed.json>");
+if(prepared){const verified=JSON.parse(execFileSync("python3",["-m","automation.campaign_preparation",resolve(input),"--verify"],{cwd:root,encoding:"utf8",maxBuffer:32*1024*1024}));if(verified.status!=="verified"||verified.campaign_id!==spec.campaign_id)throw Error("Preparation verification failed")}
+const registry=JSON.parse(read("campaigns/instance-registry.json")),repository=JSON.parse(read(registry.instances[registry.default_campaign].profile_path)).repository;
 const init=U.init(spec,{read,tree,hashBlob,hash,baseCommit:ref,repository}),M=load("mechanics.js")(init.rules),Y=load("actions.js")(R,M,init.profile),P=load("production.js")(R,S,A,W,init.profile,N,init.rules,Y);P.validateHead(init.head);P.validateHistory(init.history,init.head);
+if(prepared)init.files["campaigns/"+init.profile.campaign_id+"/prep/preparation.json"]=JSON.stringify(prepared,null,2)+"\n";
 mkdirSync(actual);for(const [p,content] of Object.entries(init.files)){const path=resolve(actual,p);mkdirSync(dirname(path),{recursive:true});writeFileSync(path,content,{flag:"wx"})}
 console.log(JSON.stringify({campaign_id:init.profile.campaign_id,files:Object.keys(init.files).length,mode:init.activation.mode,actual_gameplay_advanced:false,output:actual,activation:"not enabled on main"}));
