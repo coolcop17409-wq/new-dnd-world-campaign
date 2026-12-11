@@ -33,7 +33,7 @@ Keep this index under 8,000 characters, checkpoint under 12,000 and recent SESSI
 
 Shared RUN-PROTOCOL-v2 coordination for short owning-record batches; active gameplay uses its separate atomic original/current transaction; the legacy single-file route is disabled unless explicitly rolled back.
 
-CAMPAIGN_WRITER | state=IDLE | previous_token=ATLAS-EDITORIAL-20261210-77 | released_UTC=2026-12-10T22:09:48.000Z | recovery=content/atlas-editorial/edition-77.md
+CAMPAIGN_WRITER | state=ACTIVE | token=QUEST-PR92-20261211 | started_UTC=2026-12-11T13:38:08.598Z | expires_UTC=2026-12-11T13:48:08.598Z | scope=prep/dm-only/npcs/foundry-claimant.md,prep/dm-only/dm-only-secret-quest-outlines.md | recovery=automation/jobs/results/JOB-SCHEDULED-QUESTS-20261211.json
 
 ## Ruleset selection — OOC-RULESET-ISOLATION-20261208-001
 The active campaign profile and activation pin campaigns/valenthia/ruleset.json plus exact selected module sources. See ../../rulesets/README.md. Existing RULES remain the source-grounded detail and historical rulings for this instance; use the enabled module and scoped owner, not these campaign-specific excerpts as defaults for another campaign. Character overrides are separate from live counters. Any material approved compiled rule change requires source update, rebuild and independent validation before affected play. No automatic replay or resource change.
