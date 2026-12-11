@@ -1,0 +1,860 @@
+{
+  "schema_version": 1,
+  "edition": "regional-v1",
+  "source": {
+    "path": "prep/dm-only/dm-orath-regional-arcs.md",
+    "commit": "f3f23b129286644fb50556ce4bdd836899cb092f",
+    "blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+  },
+  "units": 28,
+  "cases": [
+    {
+      "id": "regional-or-vy-w-v1",
+      "source_id": "OR-VY-W",
+      "title": "Regional conflict — Western approaches outside Caer Veylan",
+      "unit": "OR-VY-W",
+      "scope": "source_hold",
+      "owner": "content/adventure-templates/regional-v1/or-vy-w.md",
+      "anchor": "OR-VY-W — Regional conflict — Western approaches outside Caer Veylan",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
+      "hold": "The original Kestrel operation needs its own intact initial-scenario definition, not the completed rescue or its accounting. The separate continental-v1 draft includes a new-campaign Kestrel proposal; curate/adopt that exact source rather than copying a later operation into this edition."
+    },
+    {
+      "id": "regional-or-vy-w-a-v1",
+      "source_id": "OR-VY-W-A",
+      "title": "The missing return",
+      "unit": "OR-VY-W",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-w.md",
+      "anchor": "OR-VY-W-A — The missing return",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-w-b-v1",
+      "source_id": "OR-VY-W-B",
+      "title": "A roof that moves",
+      "unit": "OR-VY-W",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-w.md",
+      "anchor": "OR-VY-W-B — A roof that moves",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-n-v1",
+      "source_id": "OR-VY-N",
+      "title": "Regional conflict — Northern provincial plains",
+      "unit": "OR-VY-N",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-n.md",
+      "anchor": "OR-VY-N — Regional conflict — Northern provincial plains",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-n-a-v1",
+      "source_id": "OR-VY-N-A",
+      "title": "Wintering field",
+      "unit": "OR-VY-N",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-n.md",
+      "anchor": "OR-VY-N-A — Wintering field",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-n-b-v1",
+      "source_id": "OR-VY-N-B",
+      "title": "The bell below",
+      "unit": "OR-VY-N",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-n.md",
+      "anchor": "OR-VY-N-B — The bell below",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-e-v1",
+      "source_id": "OR-VY-E",
+      "title": "Regional conflict — Eastern interior and river settlements",
+      "unit": "OR-VY-E",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-e.md",
+      "anchor": "OR-VY-E — Regional conflict — Eastern interior and river settlements",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-e-a-v1",
+      "source_id": "OR-VY-E-A",
+      "title": "The empty return boat",
+      "unit": "OR-VY-E",
+      "scope": "reserve_only",
+      "owner": "content/adventure-templates/regional-v1/or-vy-e.md",
+      "anchor": "OR-VY-E-A — The empty return boat",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-e-b-v1",
+      "source_id": "OR-VY-E-B",
+      "title": "The last performance",
+      "unit": "OR-VY-E",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-e.md",
+      "anchor": "OR-VY-E-B — The last performance",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-s-v1",
+      "source_id": "OR-VY-S",
+      "title": "Regional conflict — Southern foothill approaches toward occupied Dunwall",
+      "unit": "OR-VY-S",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-s.md",
+      "anchor": "OR-VY-S — Regional conflict — Southern foothill approaches toward occupied Dunwall",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-s-a-v1",
+      "source_id": "OR-VY-S-A",
+      "title": "The burning kiln",
+      "unit": "OR-VY-S",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-s.md",
+      "anchor": "OR-VY-S-A — The burning kiln",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-s-b-v1",
+      "source_id": "OR-VY-S-B",
+      "title": "The hunter's debt",
+      "unit": "OR-VY-S",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-s.md",
+      "anchor": "OR-VY-S-B — The hunter's debt",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-cv-v1",
+      "source_id": "OR-VY-CV",
+      "title": "Regional conflict — Caer Veylan city",
+      "unit": "OR-VY-CV",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-cv.md",
+      "anchor": "OR-VY-CV — Regional conflict — Caer Veylan city",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-cv-a-v1",
+      "source_id": "OR-VY-CV-A",
+      "title": "The burning apprentices",
+      "unit": "OR-VY-CV",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-cv.md",
+      "anchor": "OR-VY-CV-A — The burning apprentices",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-cv-b-v1",
+      "source_id": "OR-VY-CV-B",
+      "title": "Under the exercise ground",
+      "unit": "OR-VY-CV",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-cv.md",
+      "anchor": "OR-VY-CV-B — Under the exercise ground",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-vh-v1",
+      "source_id": "OR-VY-VH",
+      "title": "Regional conflict — Veyrhold capital",
+      "unit": "OR-VY-VH",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-vh.md",
+      "anchor": "OR-VY-VH — Regional conflict — Veyrhold capital",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-vh-a-v1",
+      "source_id": "OR-VY-VH-A",
+      "title": "The memorial vault",
+      "unit": "OR-VY-VH",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-vh.md",
+      "anchor": "OR-VY-VH-A — The memorial vault",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-vy-vh-b-v1",
+      "source_id": "OR-VY-VH-B",
+      "title": "The captive audience",
+      "unit": "OR-VY-VH",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-vy-vh.md",
+      "anchor": "OR-VY-VH-B — The captive audience",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-os-w-v1",
+      "source_id": "OR-OS-W",
+      "title": "Regional conflict — Western lowlands and countryside",
+      "unit": "OR-OS-W",
+      "scope": "source_hold",
+      "owner": "content/adventure-templates/regional-v1/or-os-w.md",
+      "anchor": "OR-OS-W — Regional conflict — Western lowlands and countryside",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
+      "hold": "Combined rural/city route to one coercion-remedy story (OR-OS-OR). The actual Regency force and service-house evidence are in mixed legacy owners; do not create an independent duplicate campaign, inherited rule or second fund."
+    },
+    {
+      "id": "regional-or-os-w-a-v1",
+      "source_id": "OR-OS-W-A",
+      "title": "The common beneath the white stones",
+      "unit": "OR-OS-W",
+      "scope": "source_hold",
+      "owner": "content/adventure-templates/regional-v1/or-os-w.md",
+      "anchor": "OR-OS-W-A — The common beneath the white stones",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
+      "hold": "The country owner has the sole fixed common/boar location and actual legacy evidence. Curate that site before selecting; no second boar story."
+    },
+    {
+      "id": "regional-or-os-w-b-v1",
+      "source_id": "OR-OS-W-B",
+      "title": "The medicine crossing",
+      "unit": "OR-OS-W",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-os-w.md",
+      "anchor": "OR-OS-W-B — The medicine crossing",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-os-e-v1",
+      "source_id": "OR-OS-E",
+      "title": "Regional conflict — Eastern Orseld approaches",
+      "unit": "OR-OS-E",
+      "scope": "source_hold",
+      "owner": "content/adventure-templates/regional-v1/or-os-e.md",
+      "anchor": "OR-OS-E — Regional conflict — Eastern Orseld approaches",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
+      "hold": "The false-flag Hollow Pennant network depends on the separately authored waystation, sites and exact force. Standalone source curation is still needed; do not use prior commission or add another copy of its forces."
+    },
+    {
+      "id": "regional-or-os-e-a-v1",
+      "source_id": "OR-OS-E-A",
+      "title": "The false fire on the ridge",
+      "unit": "OR-OS-E",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-os-e.md",
+      "anchor": "OR-OS-E-A — The false fire on the ridge",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-os-e-b-v1",
+      "source_id": "OR-OS-E-B",
+      "title": "The broken lookout",
+      "unit": "OR-OS-E",
+      "scope": "reserve_only",
+      "owner": "content/adventure-templates/regional-v1/or-os-e.md",
+      "anchor": "OR-OS-E-B — The broken lookout",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-os-or-v1",
+      "source_id": "OR-OS-OR",
+      "title": "Regional conflict — Orsaven capital",
+      "unit": "OR-OS-OR",
+      "scope": "source_hold",
+      "owner": "content/adventure-templates/regional-v1/or-os-or.md",
+      "anchor": "OR-OS-OR — Regional conflict — Orsaven capital",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
+      "hold": "Combined urban/rural route to OR-OS-W. Household-release scenario requires an independently curated Regency owner; neither an earlier reception nor any inherited authority is an initial condition."
+    },
+    {
+      "id": "regional-or-os-or-a-v1",
+      "source_id": "OR-OS-OR-A",
+      "title": "A name on the floodmark",
+      "unit": "OR-OS-OR",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-os-or.md",
+      "anchor": "OR-OS-OR-A — A name on the floodmark",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-os-or-b-v1",
+      "source_id": "OR-OS-OR-B",
+      "title": "The astronomer's fall",
+      "unit": "OR-OS-OR",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-os-or.md",
+      "anchor": "OR-OS-OR-B — The astronomer's fall",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-cr-w-v1",
+      "source_id": "OR-CR-W",
+      "title": "Regional conflict — Western settled country and Caereth trade hinterland",
+      "unit": "OR-CR-W",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-cr-w.md",
+      "anchor": "OR-CR-W — Regional conflict — Western settled country and Caereth trade hinterland",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-cr-w-a-v1",
+      "source_id": "OR-CR-W-A",
+      "title": "The wool road",
+      "unit": "OR-CR-W",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-cr-w.md",
+      "anchor": "OR-CR-W-A — The wool road",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-cr-w-b-v1",
+      "source_id": "OR-CR-W-B",
+      "title": "The old waystation spur",
+      "unit": "OR-CR-W",
+      "scope": "source_hold",
+      "owner": "content/adventure-templates/regional-v1/or-cr-w.md",
+      "anchor": "OR-CR-W-B — The old waystation spur",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
+      "hold": "The country owner has the sole fixed waystation spur, so the route needs a separate clean curation and cannot be moved to another regional hub."
+    },
+    {
+      "id": "regional-or-cr-e-v1",
+      "source_id": "OR-CR-E",
+      "title": "Regional conflict — Eastern frontier and shared Orseld country",
+      "unit": "OR-CR-E",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-cr-e.md",
+      "anchor": "OR-CR-E — Regional conflict — Eastern frontier and shared Orseld country",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-cr-e-a-v1",
+      "source_id": "OR-CR-E-A",
+      "title": "The empty hillside",
+      "unit": "OR-CR-E",
+      "scope": "reserve_only",
+      "owner": "content/adventure-templates/regional-v1/or-cr-e.md",
+      "anchor": "OR-CR-E-A — The empty hillside",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-cr-e-b-v1",
+      "source_id": "OR-CR-E-B",
+      "title": "The oath and the carcass",
+      "unit": "OR-CR-E",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-cr-e.md",
+      "anchor": "OR-CR-E-B — The oath and the carcass",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-cr-ca-v1",
+      "source_id": "OR-CR-CA",
+      "title": "Regional conflict — Caereth capital",
+      "unit": "OR-CR-CA",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-cr-ca.md",
+      "anchor": "OR-CR-CA — Regional conflict — Caereth capital",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-cr-ca-a-v1",
+      "source_id": "OR-CR-CA-A",
+      "title": "The heirloom on the heights",
+      "unit": "OR-CR-CA",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-cr-ca.md",
+      "anchor": "OR-CR-CA-A — The heirloom on the heights",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-cr-ca-b-v1",
+      "source_id": "OR-CR-CA-B",
+      "title": "Smoke in the menagerie",
+      "unit": "OR-CR-CA",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-cr-ca.md",
+      "anchor": "OR-CR-CA-B — Smoke in the menagerie",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-il-o-v1",
+      "source_id": "OR-IL-O",
+      "title": "Regional conflict — Outer basins facing Ossent",
+      "unit": "OR-IL-O",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-il-o.md",
+      "anchor": "OR-IL-O — Regional conflict — Outer basins facing Ossent",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-il-o-a-v1",
+      "source_id": "OR-IL-O-A",
+      "title": "The orchard that hunts",
+      "unit": "OR-IL-O",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-il-o.md",
+      "anchor": "OR-IL-O-A — The orchard that hunts",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-il-o-b-v1",
+      "source_id": "OR-IL-O-B",
+      "title": "Three generations waiting",
+      "unit": "OR-IL-O",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-il-o.md",
+      "anchor": "OR-IL-O-B — Three generations waiting",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-il-i-v1",
+      "source_id": "OR-IL-I",
+      "title": "Regional conflict — Interior Silareth basins and wooded ridges",
+      "unit": "OR-IL-I",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-il-i.md",
+      "anchor": "OR-IL-I — Regional conflict — Interior Silareth basins and wooded ridges",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-il-i-a-v1",
+      "source_id": "OR-IL-I-A",
+      "title": "The answer in stone",
+      "unit": "OR-IL-I",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-il-i.md",
+      "anchor": "OR-IL-I-A — The answer in stone",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-il-i-b-v1",
+      "source_id": "OR-IL-I-B",
+      "title": "The fallen sky garden",
+      "unit": "OR-IL-I",
+      "scope": "conditional_option",
+      "owner": "content/adventure-templates/regional-v1/or-il-i.md",
+      "anchor": "OR-IL-I-B — The fallen sky garden",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-il-ia-v1",
+      "source_id": "OR-IL-IA",
+      "title": "Regional conflict — Ilarath capital",
+      "unit": "OR-IL-IA",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-il-ia.md",
+      "anchor": "OR-IL-IA — Regional conflict — Ilarath capital",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-il-ia-a-v1",
+      "source_id": "OR-IL-IA-A",
+      "title": "The unfinished answer",
+      "unit": "OR-IL-IA",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-il-ia.md",
+      "anchor": "OR-IL-IA-A — The unfinished answer",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-il-ia-b-v1",
+      "source_id": "OR-IL-IA-B",
+      "title": "The creature in the conservatory",
+      "unit": "OR-IL-IA",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-il-ia.md",
+      "anchor": "OR-IL-IA-B — The creature in the conservatory",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dr-u-v1",
+      "source_id": "OR-DR-U",
+      "title": "Regional conflict — Upper Cairnfold valleys and lakes",
+      "unit": "OR-DR-U",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dr-u.md",
+      "anchor": "OR-DR-U — Regional conflict — Upper Cairnfold valleys and lakes",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dr-u-a-v1",
+      "source_id": "OR-DR-U-A",
+      "title": "The ice that answers",
+      "unit": "OR-DR-U",
+      "scope": "reserve_only",
+      "owner": "content/adventure-templates/regional-v1/or-dr-u.md",
+      "anchor": "OR-DR-U-A — The ice that answers",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dr-u-b-v1",
+      "source_id": "OR-DR-U-B",
+      "title": "The abandoned forge",
+      "unit": "OR-DR-U",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dr-u.md",
+      "anchor": "OR-DR-U-B — The abandoned forge",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dr-l-v1",
+      "source_id": "OR-DR-L",
+      "title": "Regional conflict — Lower passes and Grey Steps",
+      "unit": "OR-DR-L",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dr-l.md",
+      "anchor": "OR-DR-L — Regional conflict — Lower passes and Grey Steps",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dr-l-a-v1",
+      "source_id": "OR-DR-L-A",
+      "title": "The broken rope road",
+      "unit": "OR-DR-L",
+      "scope": "reserve_only",
+      "owner": "content/adventure-templates/regional-v1/or-dr-l.md",
+      "anchor": "OR-DR-L-A — The broken rope road",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dr-l-b-v1",
+      "source_id": "OR-DR-L-B",
+      "title": "A guest under the hearth",
+      "unit": "OR-DR-L",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dr-l.md",
+      "anchor": "OR-DR-L-B — A guest under the hearth",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dr-du-v1",
+      "source_id": "OR-DR-DU",
+      "title": "Regional conflict — Dunrath assembly town",
+      "unit": "OR-DR-DU",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dr-du.md",
+      "anchor": "OR-DR-DU — Regional conflict — Dunrath assembly town",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dr-du-a-v1",
+      "source_id": "OR-DR-DU-A",
+      "title": "The oath-bearer's trail",
+      "unit": "OR-DR-DU",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dr-du.md",
+      "anchor": "OR-DR-DU-A — The oath-bearer's trail",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dr-du-b-v1",
+      "source_id": "OR-DR-DU-B",
+      "title": "The hall beneath the hall",
+      "unit": "OR-DR-DU",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dr-du.md",
+      "anchor": "OR-DR-DU-B — The hall beneath the hall",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ah-h-v1",
+      "source_id": "OR-AH-H",
+      "title": "Regional conflict — Highland-facing roads and incorporated communities",
+      "unit": "OR-AH-H",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-ah-h.md",
+      "anchor": "OR-AH-H — Regional conflict — Highland-facing roads and incorporated communities",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ah-h-a-v1",
+      "source_id": "OR-AH-H-A",
+      "title": "The last laden wagon",
+      "unit": "OR-AH-H",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-ah-h.md",
+      "anchor": "OR-AH-H-A — The last laden wagon",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ah-h-b-v1",
+      "source_id": "OR-AH-H-B",
+      "title": "The quarry choir",
+      "unit": "OR-AH-H",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-ah-h.md",
+      "anchor": "OR-AH-H-B — The quarry choir",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ah-l-v1",
+      "source_id": "OR-AH-L",
+      "title": "Regional conflict — Dornal lowland communities",
+      "unit": "OR-AH-L",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-ah-l.md",
+      "anchor": "OR-AH-L — Regional conflict — Dornal lowland communities",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ah-l-a-v1",
+      "source_id": "OR-AH-L-A",
+      "title": "Nets of iron",
+      "unit": "OR-AH-L",
+      "scope": "conditional_option",
+      "owner": "content/adventure-templates/regional-v1/or-ah-l.md",
+      "anchor": "OR-AH-L-A — Nets of iron",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ah-l-b-v1",
+      "source_id": "OR-AH-L-B",
+      "title": "The feeding bank",
+      "unit": "OR-AH-L",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-ah-l.md",
+      "anchor": "OR-AH-L-B — The feeding bank",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ah-c-v1",
+      "source_id": "OR-AH-C",
+      "title": "Regional conflict — Allhaven charter city",
+      "unit": "OR-AH-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-ah-c.md",
+      "anchor": "OR-AH-C — Regional conflict — Allhaven charter city",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ah-c-a-v1",
+      "source_id": "OR-AH-C-A",
+      "title": "The unopened bathhouse",
+      "unit": "OR-AH-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-ah-c.md",
+      "anchor": "OR-AH-C-A — The unopened bathhouse",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ah-c-b-v1",
+      "source_id": "OR-AH-C-B",
+      "title": "The stranger's child",
+      "unit": "OR-AH-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-ah-c.md",
+      "anchor": "OR-AH-C-B — The stranger's child",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dw-u-v1",
+      "source_id": "OR-DW-U",
+      "title": "Regional conflict — Upstream river approaches",
+      "unit": "OR-DW-U",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dw-u.md",
+      "anchor": "OR-DW-U — Regional conflict — Upstream river approaches",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dw-u-a-v1",
+      "source_id": "OR-DW-U-A",
+      "title": "The wreck before winter",
+      "unit": "OR-DW-U",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dw-u.md",
+      "anchor": "OR-DW-U-A — The wreck before winter",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dw-u-b-v1",
+      "source_id": "OR-DW-U-B",
+      "title": "The island orchard",
+      "unit": "OR-DW-U",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dw-u.md",
+      "anchor": "OR-DW-U-B — The island orchard",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dw-l-v1",
+      "source_id": "OR-DW-L",
+      "title": "Regional conflict — Downstream country toward the southern coast",
+      "unit": "OR-DW-L",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dw-l.md",
+      "anchor": "OR-DW-L — Regional conflict — Downstream country toward the southern coast",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dw-l-a-v1",
+      "source_id": "OR-DW-L-A",
+      "title": "The vanished lights",
+      "unit": "OR-DW-L",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dw-l.md",
+      "anchor": "OR-DW-L-A — The vanished lights",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dw-l-b-v1",
+      "source_id": "OR-DW-L-B",
+      "title": "The salt-cut hollow",
+      "unit": "OR-DW-L",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dw-l.md",
+      "anchor": "OR-DW-L-B — The salt-cut hollow",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dw-c-v1",
+      "source_id": "OR-DW-C",
+      "title": "Regional conflict — Dunwall occupied crossing and city",
+      "unit": "OR-DW-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dw-c.md",
+      "anchor": "OR-DW-C — Regional conflict — Dunwall occupied crossing and city",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dw-c-a-v1",
+      "source_id": "OR-DW-C-A",
+      "title": "The prison below the waterline",
+      "unit": "OR-DW-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dw-c.md",
+      "anchor": "OR-DW-C-A — The prison below the waterline",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-dw-c-b-v1",
+      "source_id": "OR-DW-C-B",
+      "title": "The clockmaker's siege",
+      "unit": "OR-DW-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-dw-c.md",
+      "anchor": "OR-DW-C-B — The clockmaker's siege",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-st-i-v1",
+      "source_id": "OR-ST-I",
+      "title": "Regional conflict — Supporting island settlements and farms",
+      "unit": "OR-ST-I",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-st-i.md",
+      "anchor": "OR-ST-I — Regional conflict — Supporting island settlements and farms",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-st-i-a-v1",
+      "source_id": "OR-ST-I-A",
+      "title": "The cliff nests",
+      "unit": "OR-ST-I",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-st-i.md",
+      "anchor": "OR-ST-I-A — The cliff nests",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-st-i-b-v1",
+      "source_id": "OR-ST-I-B",
+      "title": "The buried cistern",
+      "unit": "OR-ST-I",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-st-i.md",
+      "anchor": "OR-ST-I-B — The buried cistern",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-st-s-v1",
+      "source_id": "OR-ST-S",
+      "title": "Regional conflict — Offshore approaches and supporting harbors",
+      "unit": "OR-ST-S",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-st-s.md",
+      "anchor": "OR-ST-S — Regional conflict — Offshore approaches and supporting harbors",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-st-s-a-v1",
+      "source_id": "OR-ST-S-A",
+      "title": "The wreck on the tooth",
+      "unit": "OR-ST-S",
+      "scope": "reserve_only",
+      "owner": "content/adventure-templates/regional-v1/or-st-s.md",
+      "anchor": "OR-ST-S-A — The wreck on the tooth",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-st-s-b-v1",
+      "source_id": "OR-ST-S-B",
+      "title": "The net that would not rise",
+      "unit": "OR-ST-S",
+      "scope": "reserve_only",
+      "owner": "content/adventure-templates/regional-v1/or-st-s.md",
+      "anchor": "OR-ST-S-B — The net that would not rise",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-st-c-v1",
+      "source_id": "OR-ST-C",
+      "title": "Regional conflict — Stormhold principal city",
+      "unit": "OR-ST-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-st-c.md",
+      "anchor": "OR-ST-C — Regional conflict — Stormhold principal city",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-st-c-a-v1",
+      "source_id": "OR-ST-C-A",
+      "title": "The empty armor hall",
+      "unit": "OR-ST-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-st-c.md",
+      "anchor": "OR-ST-C-A — The empty armor hall",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-st-c-b-v1",
+      "source_id": "OR-ST-C-B",
+      "title": "A feast for the missing",
+      "unit": "OR-ST-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-st-c.md",
+      "anchor": "OR-ST-C-B — A feast for the missing",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ew-c-v1",
+      "source_id": "OR-EW-C",
+      "title": "Regional conflict — Eastwatch and its established immediate approaches",
+      "unit": "OR-EW-C",
+      "scope": "source_hold",
+      "owner": "content/adventure-templates/regional-v1/or-ew-c.md",
+      "anchor": "OR-EW-C — Regional conflict — Eastwatch and its established immediate approaches",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa",
+      "hold": "Personal Nightglass/ancestry provenance and Coris's contract depend on a different protagonist-specific investigation. A new independent scholarly provenance scenario needs its own approved facts; do not seed the historical advances or lineage."
+    },
+    {
+      "id": "regional-or-ew-c-a-v1",
+      "source_id": "OR-EW-C-A",
+      "title": "Veer's Hollow reserve",
+      "unit": "OR-EW-C",
+      "scope": "draft",
+      "owner": "content/adventure-templates/regional-v1/or-ew-c.md",
+      "anchor": "OR-EW-C-A — Veer's Hollow reserve",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    },
+    {
+      "id": "regional-or-ew-c-b-v1",
+      "source_id": "OR-EW-C-B",
+      "title": "The foothill watercourse",
+      "unit": "OR-EW-C",
+      "scope": "reserve_only",
+      "owner": "content/adventure-templates/regional-v1/or-ew-c.md",
+      "anchor": "OR-EW-C-B — The foothill watercourse",
+      "original_blob": "15c6783c3640ab3f44c08090a7501f28cac8fbaa"
+    }
+  ],
+  "scope": "curated draft scenarios; reserve, combined option and held source routes distinct; not accepted events or live eligibility"
+}

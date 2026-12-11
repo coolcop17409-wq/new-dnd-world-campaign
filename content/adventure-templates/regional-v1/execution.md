@@ -1,0 +1,37 @@
+# Regional-v1 — shared candidate execution keys
+
+These are the source's authored local geometry and hazard candidates, not a new selected ruleset module. Use only when the selected adventure actually references the key and it is adopted/verified before the first committing clue. Source (immutable editorial reference): [regional execution rules](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orath-regional-arcs.md) · blob `15c6783c3640ab3f44c08090a7501f28cac8fbaa`. Standard 2014 profiles, actual terrain, party, initiative, rest, available assistance and resources come from the selected campaign, not a previous party. Do not import that campaign's prior rest settings, party level/XP, stat overrides or NPC knowledge. No pre-rolled weather, hit points, route discovery, hazard or event.
+
+S=source; P=patron; W=witness; O=opposition leader. Role identifiers are scoped by selected adventure and instance. Witnesses know their own observations, not other scenes. Reveal accessible obvious clues without a needless skill roll; uncertain actions use actual applicable rules. Preserve independent witness routes, physical evidence, alternative entry, lawful ownership, and retreat. A printed statblock is a candidate until checked against the selected ruleset and actual party. Use the [approved creature index](../../../prep/dm-only/bestiary-index/README.md) and pinned original source profiles as reference evidence, not live roster or other-party resources.
+
+## Candidate hazards
+
+- H1 unstable structure: plainly cracked20ft section; deliberate shoring with two workers/tools takes30min and makes crossing safe. Unshored rushing triggers Dex13; failure10ft fall for1d6 bludgeoning/prone, success catches safe side. Roped belay prevents fall after failed check but costs an action to recover. Once failed section collapses it stays collapsed; never respawns. No instant building-wide disaster.
+
+- H2 river/sea work: depth10ft within marked20×30ft work pool, current carries10ft at turn end only while unanchored/swimming; Athletics12 to make headway against current, failure no progress not damage. Ropes/bank travel avoid that check. Exits/ladder every30ft. Standard2014 breath:1+Con modifier minutes minimum30sec; out of breath survives Con modifier rounds minimum1, then at the start of its next turn0HP/dying and cannot stabilize/recover until breathing. Underwater melee disadvantage without swim speed except dagger/javelin/shortsword/spear/trident; ranged beyond normal range misses, other ranged underwater disadvantage except crossbow/net/thrown javelin, spear, trident or dart; fully immersed fire resistance. No invented instant drowning on grapple. Deeper/open sea is not this packet.
+
+- H3 cold slope: prepared30ft exposed traverse with10ft safe lower shelf, ropes make deliberate passage routine; rushing Dex(Acrobatics)12 or10ft fall1d6/prone, no bottomless drop. Cold-weather clothing and shelter available from patron as loans; no unspecified exhaustion/weather roll. If actual extreme cold occurs, use current travel rules, not invented packet penalties.
+
+- H4 fire/smoke: one fixed10ft burning square deals1d6 fire on first entry/turn or starting there, not both; bucket action or wet blanket puts out one square. Smoke in adjoining20ft room lightly obscures initially; after3 rounds of continuously burning fuel becomes heavy obscurement; leave room freely by two marked exits. Staying in dense smoke for1minute requires Con12 or poisoned while in smoke and1minute after; no damage/instant suffocation. Closing fuel valve extinguishes source in1round; nobody magically relights it.
+
+- H5 mechanism: two visible opposed levers with engraved open/closed indicators; simultaneous operation by two actors or one actor+secured rope sets safe bypass, no roll. Forcing live drive without disengaging brake causes Dex13/2d6 bludgeoning half on success once; inspection freely identifies load and pinch zone. GearAC15 HP15 can be broken, disabling drive with disclosed collateral loss; a successful Athletics15 under time pressure can hold it for1round, not replace permanent repair.
+
+- H6 uncertain local search: tracks distinguish entry/exit at two physical points; Survival13 reduces a4h bounded search to1h, failure still reaches the stated site after4h. No random second lair or exhaustion. Actual travel/rest remains counted if played.
+
+## Candidate tactical layout keys
+
+Coordinates are local feet; origin safe approach, x east/y north. Terrain and source-dependent conditions must be fixed before reveal. Do not assume all rooms or creatures exist.
+
+- Y yard:80×60ft, south entrance(0,0), carts at(±20,20) half cover, office(0,60)20×20ft, west10ft pedestrian exit(-40,30), raised loading platform(+30,45,z10) ladder. Hostile leader at(0,45), followers start(-20,30),(20,30),(30,45,z10), then additional followers at(−30,45),(10,50) as roster requires. Civilians shelter office unless assigned otherwise. Main road bypasses south; closing yard never blocks it.
+
+- C compound: entrance(0,0);30×30 gate court;40ft north corridor to40×30 hall at(0,70);20×20 record room east at(40,70);40×20 rear refuge at(0,110); west service door(-20,100) and accessible outside trail. Leader hall, half followers court and half hall (round odd up to court); each room's first follower at entrance and others10ft apart. Records eastern room, threatened civilians rear refuge. Stone walls/closed doors stop sight; shouting heard adjacent room, response requires hearing and actual movement/opening doors. No instant convergence.
+
+- R ridge: safe shelf(0,0)40×30; trail east80ft to40×40 working shelf at(80,0,z20), two switchbacks normal travel; straight scramble H3;60ft north of work shelf is30×30 den at(80,60,z20). Quarry/rock half cover at(60,0); upper trail exits east beyond work shelf. Threat starts den; prey/objective work shelf. Solid rock hides den from safe shelf; spoor visible beforehand.
+
+- W water: dry bank(0,0)60×20;40ft-wide water separates it from30×30 far platform(0,60); upstream dry footbridge(+90,30) adds180ft bank travel, never a locked mandatory detour. Ladder both banks; threat underwater(0,30), work objective far platform or10ft-deep pool(0,40). Bank boulders half cover; water alone not cover. Creature still obeys printed senses and bound-water limits.
+
+- U ruin: entry20×20(0,0);30ft corridor north to40×40 chamber(0,50),10ft pillars at(-10,50)/(10,50);20×30 archive(0,100) behind wooden door; outside maintenance stair enters archive via(-30,100),30ft above ground with intact rail. Threat chamber; objective archive; observer outside door can hear movement. Escape south or outside stair; H1 only on the explicitly identified corridor segment.
+
+- T performance/hall:80×50 audience floor, doors south(−25,0)/(25,0), stage(0,40,z5), side stairs;20ft rear aisle and street exit north(0,70). Opponents near side aisle(-30,25), leader(-30,40); witnesses stage/rear. Balustrade half cover; civilians flee toward unblocked doors, not into enemy fire. Ordinary activity continues before actual danger.
+
+See the original pinned profile and map source when a referenced candidate cannot be executed from this scoped key. Verify current adopted mechanics, action economy, visibility, cover, positioning, movement and environmental effects before actual adjudication. Reward and loss require actual events and independent custody; no automatic funding or recovery. All source gates remain unverified for a new party.
