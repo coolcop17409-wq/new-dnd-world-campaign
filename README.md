@@ -8,7 +8,7 @@
 
 **Functional system map:** [Integrated campaign architecture](campaign/continuity/system-architecture.md) routes world, simulation, economy, adventure, character, gameplay direction, rules and persistence through the current owners and five existing jobs. Operational live play still uses the fast path.
 
-**Runtime v2 production routing:** [Activation state](engine/activation.json) determines the sole live writer. [Operational contract](engine/LIVE_RUNTIME.md) · [migration and verification](engine/MIGRATION.md). Active mode uses the atomic accepted original/current state pair; disabled mode uses the verified legacy recovery route.
+**Active runtime routing (currently V5):** [Activation state](engine/activation.json) determines the sole live writer. [Operational contract](engine/LIVE_RUNTIME.md) · [migration and verification](engine/MIGRATION.md). Active mode uses the atomic accepted original/current state pair; disabled mode uses the verified legacy recovery route.
 
 ## Authority and game
 **DM independence and adjudication integrity — OOC-DM-INDEPENDENCE-20261208-001 (binding):** [Rules](campaign/continuity/rules-adjudication-integrity.md). Disagreement, negotiation, dissatisfaction and requests for explanation are not rule changes. Check the evidence and uphold valid favorable **or** unfavorable outcomes; correct actual errors in either direction. Explicit owner design changes retain final authority, normally prospectively, with material tradeoffs and any authorized retrospective scope stated. No outcome-shopping, retaliatory difficulty, or invented compensation.
@@ -35,7 +35,7 @@ Original full root routing preserved at `archive/continuity/root-readme-before-l
 ### Current live interface
 Use activation-pinned openHot / composeTurn / commitTurnHot in engine/LIVE_RUNTIME.md. OOC-WORLD-NEWS-20261208-001 integrates major plot developments at real quest completion and natural delivery without forcing player decisions. Maintenance discovers durable pending projection and seals only fully verified covered history pages.
 
-### Current v3 interface
+### Source-pinned runtime capabilities
 The active bundle also exposes source-pinned world-development catalogues, explicit mechanics helpers, ordinary causal news, recovery partition integrity and guarded history compaction. See engine/LIVE_RUNTIME.md; older migration/fixture instructions are historical only. The current profile and timeline manifest separate shared setting references from instance-specific state. No second live campaign or physical main compaction is implied.
 
 ### Explicit ruleset selection — OOC-RULESET-ISOLATION-20261208-001
