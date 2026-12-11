@@ -32,17 +32,24 @@ jobs:
       group: recovery-chunk-bridge-main
       cancel-in-progress: false
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
-      pull-requests: write
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           persist-credentials: false
+      - name: Create repository-scoped campaign App token
+        id: campaign-app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          client-id: ${{ vars.CAMPAIGN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CAMPAIGN_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+          permission-pull-requests: write
       - name: Assemble pinned chunks and create independent sync PR
         env:
-          GITHUB_TOKEN: ${{ secrets.CAMPAIGN_SYNC_TOKEN || github.token }}
+          GITHUB_TOKEN: ${{ steps.campaign-app.outputs.token }}
         run: python3 -m automation.recovery_chunk_bridge
       - name: Preserve blocked or submitted result
         if: always()

@@ -22,8 +22,7 @@ on:
       - 'automation/test_campaign_jobs.py'
       - '.github/workflows/campaign-job-scheduler.yml'
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 concurrency:
   group: campaign-job-dispatch-main
   cancel-in-progress: false
@@ -41,9 +40,19 @@ jobs:
         run: |
           python3 -m py_compile automation/campaign_jobs.py
           python3 -m unittest automation.test_campaign_jobs automation.test_instance_jobs -v
+      - name: Create repository-scoped campaign App token
+        id: campaign-app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          client-id: ${{ vars.CAMPAIGN_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CAMPAIGN_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: ${{ github.event.repository.name }}
+          permission-contents: write
+          permission-pull-requests: write
       - name: Dispatch at most one trusted request
         env:
-          GITHUB_TOKEN: ${{ secrets.CAMPAIGN_SYNC_TOKEN || secrets.CAMPAIGN_REPAIR_TOKEN || github.token }}
+          GITHUB_TOKEN: ${{ steps.campaign-app.outputs.token }}
         run: python3 -m automation.campaign_jobs
       - name: Preserve dispatch diagnostics
         if: always()
