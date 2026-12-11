@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, writeFileSync, copyFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, writeFileSync, copyFileSync, rmSync, realpathSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -65,7 +65,7 @@ test('bundled homebrew preserves versioned source pins and selected canonical me
 });
 
 test('standalone homebrew integrity rejects modified bytes', t => {
-  const dir = mkdtempSync(join(tmpdir(), 'homebrew-content-')); t.after(() => rmSync(dir, { recursive: true, force: true }));
+  const dir = realpathSync(mkdtempSync(join(tmpdir(), 'homebrew-content-'))); t.after(() => rmSync(dir, { recursive: true, force: true }));
   for (const file of ['homebrew-rules.json', 'homebrew-rules.manifest.json']) copyFileSync(new URL(`../content/${file}`, import.meta.url), join(dir, file));
   assert.equal(loadHomebrewRules(dir).version, '1.0.0');
   writeFileSync(join(dir, 'homebrew-rules.json'), readFileSync(join(dir, 'homebrew-rules.json'), 'utf8').replace('"progress_limit": 6', '"progress_limit": 1'));
