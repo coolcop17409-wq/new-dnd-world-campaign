@@ -39,8 +39,8 @@
     "connector_bundle_blob": "dfe2514d6547d87c6fdc601243acd1f32310f8d9",
     "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c"
   },
-  "connector_bundle_ref": "86ccbffc06152f447dbb16504aa1935ab13a113d",
-  "connector_bundle_blob": "380d38506fcab776ef7f4c6bf816029de20f29d9",
+  "connector_bundle_ref": "d546813174404196a68cf25c2969ef7da7fb0a2c",
+  "connector_bundle_blob": "70ad7645ecdfd095503fb60b492519811a5c01f8",
   "history_blob": "112394135cf3a4306fab6419189a5f4f478a600c",
   "deployment_scope": "source_backed_operational_runtime",
   "deployment_gates": {
@@ -58,9 +58,9 @@
   "legacy_exhaustive_gates_note": "Historical exhaustive-automation goals are preserved separately; false values are not claimed verified. Active source-backed deployment uses existing authoritative domain records and source-grounded DM adjudication rather than requiring exhaustive historical normalization or a calculator for every rule. No real accepted main turn has been played or tested.",
   "first_actual_main_turn": "not_played; no synthetic main event",
   "profile_path": "campaigns/valenthia/profile.json",
-  "profile_blob": "3684026169db00997d665c5ff459a34f95464afe",
+  "profile_blob": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
   "runtime_interface": "hot_v5_portability",
-  "refinement_note": "Effective rule receipt, replay-validated action handlers, explicit instance and experience contract, curated reusable setting seed, read-only player view. Existing sole active timeline remains unchanged; no new actual play or cross-instance worker parity claimed.",
+  "refinement_note": "Source-pinned hierarchical geography for catalogue/news candidate retrieval; strict reviewed adventure packages and isolated preparation receipts; expanded curated shared baseline. Candidate relevance grants no eligibility. Existing sole active timeline and accepted history remain unchanged; no actual play or cross-instance worker parity claimed.",
   "recovery_partition_index": true,
   "history_compaction_enabled": false,
   "history_compaction_gate": "Exact synthetic compact/hydrate and continuation tests plus first actual downstream owner projection and consumer parity review before enabling physical compaction on main; no eligible real pages at current revision.",

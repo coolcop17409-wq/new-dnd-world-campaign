@@ -160,5 +160,8 @@
     "Synthetic initialization and write fixtures are not accepted campaign play or proof of worker portability.",
     "All 126 real adventure packages remain held pending semantic dependency/initial-definition/readiness review."
   ],
-  "gameplay_advanced": false
+  "gameplay_advanced": false,
+  "published_source_commit": "d546813174404196a68cf25c2969ef7da7fb0a2c",
+  "published_source_tree": "c05ebcb08d902cc569921ab1da77a71bcd45c302",
+  "publication_verification": "Published source tree equals the local tested source tree with the prior main activation retained until the next pin commit. The final activation selects the identical verified connector blob at published_source_commit; PR CI verifies the published snapshot."
 }
