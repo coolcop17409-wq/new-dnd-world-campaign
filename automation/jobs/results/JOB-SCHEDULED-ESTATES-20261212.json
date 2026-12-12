@@ -5,11 +5,166 @@
   "mode": "scheduled",
   "pr_number": 99,
   "request_sha": "6f5ee6ed4482607cd233193eee37cb8c6886dbea",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr99-99bf04c0",
   "started_at": "2026-12-12T11:05:54.395Z",
   "claim_expires_at": "2026-12-12T11:35:54.395Z",
   "advances_gameplay": false,
-  "delivery_id": "99bf04c0-f61b-11f1-976e-3f3f230d2948"
+  "delivery_id": "99bf04c0-f61b-11f1-976e-3f3f230d2948",
+  "completed_at": "2026-12-12T11:07:17.793Z",
+  "tested_sha": "f03f18257fcc077c2e280fc8e40a1a6d38b89e72",
+  "claim_commit": "43b0e5d95d17005222215e89ea125692cf09290b",
+  "phase_commits": [
+    {
+      "phase": "durable_claim",
+      "commit": "43b0e5d95d17005222215e89ea125692cf09290b"
+    }
+  ],
+  "summary": "Verified estates through full Day 461 and elapsed Day 462 at 11:00 for all seven registered accounts. Current live cutoff, estate sources and handoffs are unchanged since the prior verified pass. No newly eligible operations, accruals, postings, draws, transfers or gameplay changes.",
+  "checks": [
+    {
+      "command": "python3 automation/blackthorn_operations.py",
+      "exit_code": 0,
+      "stdout_sha256": "32649599b9fb6d2f73c93db2072371799b91587efc5d4f045431ce5353002cdc",
+      "result": {
+        "status": "PASS",
+        "event_count": 1716,
+        "findings": []
+      }
+    },
+    {
+      "command": "python3 automation/estate_ledger.py",
+      "exit_code": 0,
+      "stdout_sha256": "b7762a887a158c6ea55615b98be8f7ac470d748eb16027eb150379ce72e538e3",
+      "result": {
+        "status": "PASS",
+        "event_count": 8935,
+        "event_ids_unique": true,
+        "findings": []
+      }
+    },
+    {
+      "command": "python3 automation/blackthorn_tax.py",
+      "exit_code": 0,
+      "stdout_sha256": "e87ee44f99f94ac8e64a91da64faefaf31252c80e1ac42df243ee30b5dedfeee",
+      "result": {
+        "status": "PASS",
+        "posted_count": 0
+      }
+    },
+    {
+      "command": "python3 automation/tracker_validate.py",
+      "exit_code": 0,
+      "stdout_sha256": "fad86dbee21fb0d4afb035eb48c91f3d63adc693651cbe80e34f676a6e9b4df0",
+      "result": {
+        "status": "PASS",
+        "findings": []
+      }
+    },
+    {
+      "command": "python3 automation/routine_accruals.py --closed-through-day 461",
+      "exit_code": 0,
+      "stdout_sha256": "abe8647fca307d783513c1a4acf8297aa0dfae2310a0705418710f2410caf8b6",
+      "result": {
+        "status": "PASS",
+        "event_count": 0,
+        "closed_through_day": 461,
+        "conflicts": []
+      }
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks",
+      "exit_code": 0,
+      "stdout_sha256": "e9049b0b8407216e48898619435a15153934e3544edb9c9734d45ad4aeda94d5",
+      "result": {
+        "status": "UNCHANGED_VERIFIED",
+        "covered_request": "PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001",
+        "changed_paths": [],
+        "pending": [],
+        "validators": [
+          [
+            "python3",
+            "automation/blackthorn_operations.py"
+          ],
+          [
+            "python3",
+            "automation/estate_ledger.py"
+          ]
+        ]
+      }
+    },
+    {
+      "command": "python3 automation/estate_audit.py --campaign-day 462 --output /tmp/estate99-audit.md",
+      "exit_code": 0,
+      "stdout_sha256": "edd1f56f8a0cfba3c2507480edfd074d4ff4a7f3882e5b66b35c70e9a4113ce9",
+      "result": "Historical snapshot reconciliation passed; current dated owning journals govern later coverage and due work.",
+      "report_sha256": "8bbdfaa26e72b272634b43c010107aca08e1e14aebeeb232fe641fbe760cd07d"
+    }
+  ],
+  "owner_pins": {
+    "data/estate/events.csv": "6b6a304dac25711991d7fdd8ba9c58048b6ee0e7",
+    "data/estate/blackthorn-operations-events.csv": "f5971a0d605c9e7ac11ecfaaf2d3b01893a3e98a",
+    "data/estate/operational-checkpoint.csv": "3de6b8efa4ed8b5bc7912cd524ea544d58711876",
+    "data/estate/routine-accrual-meta.json": "f7d0e507c58f5b6e40fc35b6da48743d68676b1a",
+    "campaign/continuity/rules-estate-economy.md": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
+    "campaigns/valenthia/live/current.json": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "campaign/continuity/readme.md": "1bcc234aeb28e10fa657a3cd675b371e46fb0b75"
+  },
+  "owner_refs": [
+    "data/estate/operational-checkpoint.csv#D462-1100-FIELD-DESK",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Blackthorn",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Miregate",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Reedbed",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Old-Distributary-Fort",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Western-Customs-Tower",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Silverward-Crossing",
+    "data/estate/operational-checkpoint.csv#D462-COVERAGE-Silverward-Ancestral-Seat"
+  ],
+  "scope_evidence": {
+    "accounts": 7,
+    "current_order_references": 69,
+    "missing_order_references": [],
+    "order_end_before_current_day": [],
+    "pending_projection_count": 0,
+    "live_revision": 0,
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "full_days_closed_through": 461,
+    "elapsed_current_day": {
+      "day": 462,
+      "minute": 660
+    },
+    "prior_result": "automation/jobs/results/JOB-SCHEDULED-ESTATES-20261211.json",
+    "unchanged_scope_since_prior_verified_sha": "36ae97ba4996b31513068f1c15e79c9c1e320e51",
+    "writer_state": "IDLE; no owner batch required",
+    "owner_changes": []
+  },
+  "reviewed_handoffs": [
+    "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
+    "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001"
+  ],
+  "preserved_related_handoffs": [
+    "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001",
+    "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001"
+  ],
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "expected_branch": true,
+    "marker_only_diff": true,
+    "marker_blob": "94c61f67efc0fe14b1d548663cbe3231fbb9ee9e",
+    "request_sha_matches_marker": true,
+    "definition_pin_matches": true,
+    "source_commit_ancestor": true,
+    "instance_profile_and_registry_pins_match": true,
+    "production_and_lane_enabled": true,
+    "verified_activation_smoke": true,
+    "prior_result_absent_at_guarded_head": "f03f18257fcc077c2e280fc8e40a1a6d38b89e72",
+    "executor_blob": "23e1adc8235232b550c6a42e810e2da3be7b0c2e"
+  },
+  "blocker": null,
+  "remaining_dependencies": "Existing partial development handoffs remain subject to original dated prerequisites. Seat warranty retest is D462 afternoon; Silverward correspondence is D464 earliest. Current customer orders retain actual service, release and collection windows. This result does not complete future commitments or assert a whole-campaign audit.",
+  "next_trigger": "Actual accepted campaign progress beyond Day 462 11:00, a changed estate source or a satisfied recorded dependency. Resume eligible work at its original in-world opportunity, preserving existing stable IDs and draws.",
+  "local_validation_note": "Read-only replay produced local derived preview/report changes only; no generated reports or owner changes were published."
 }
