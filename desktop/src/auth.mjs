@@ -3,6 +3,7 @@ import {createServer} from 'node:http';
 import {existsSync,readFileSync,mkdirSync,openSync,writeFileSync,fsyncSync,closeSync,renameSync,unlinkSync} from 'node:fs';
 import path from 'node:path';
 import {API_ROOT,ConnectionError,networkError,responseError} from './provider.mjs';
+import {publicModelEntry} from './model-settings.mjs';
 
 const ISSUER='https://auth.openai.com';
 const AUTHORIZE=`${ISSUER}/api/accounts/authorize`;
@@ -240,7 +241,7 @@ export class ChatGPTAuth {
       if(!response.ok)throw await responseError(response);
       const value=await response.json();
       if(!Array.isArray(value.models))throw new ConnectionError('invalid_model_catalogue','ChatGPT returned an invalid account model list.',{category:'protocol'});
-      const models=value.models.filter(row=>row.visibility==='list'&&typeof row.slug==='string'&&typeof row.display_name==='string').map(row=>({slug:row.slug,display_name:row.display_name}));
+      const models=value.models.filter(row=>row.visibility==='list'&&typeof row.slug==='string'&&typeof row.display_name==='string').map(publicModelEntry);
       this.#catalogues.set(registration.id,{at:this.now(),models});return structuredClone(models);
     }catch(error){throw networkError(error);}
   }

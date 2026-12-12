@@ -68,3 +68,11 @@ Installing a new app build does not replace the selected save folder. No uninsta
 Source imports use an additive `immutable_objects` table while ordinary schema-1 save payloads retain their existing format. `sourceImport.archiveRef` and `campaignDomains.sourceRecordsRef` bind immutable original bytes by SHA-256. The store hydrates those references only for the trusted main-process service; accepted states and requests retain the compact references. Update/delete triggers prevent replacement. Ordinary turns cannot change a source identity.
 
 Portable exports include only the referenced objects, once. Validation checks each object hash and every initial/current/event/request reference before insertion; missing or modified objects fail closed. Restored campaigns receive a separate local identity and keep original evidence bytes. The prior application cannot operate a source-backed campaign it does not understand; do not downgrade an imported campaign. Existing normal campaigns remain compatible and are not recompiled.
+
+## Open conversation requests in 0.4
+
+New production requests carry `conversationVersion: 1`, retain the exact raw player message and bypass intent extraction. Existing pending legacy requests keep their original marker and receipts. No database schema migration or actor recompilation is required.
+
+The request pins model/reasoning effort and the verified shared repository revision. Immutable provider rounds, world reads, source provenance, authority findings and genuine dice are receipts. Replayed reducers must reproduce the recorded result and canonical state/evidence digest. General local actors, locations, facts, objects and plans belong to the campaign's world state, with private/public distinctions and local-fiction provenance; they do not edit shared definitions.
+
+The accepted state records its shared source pin under conversation.world. Read-only exchanges retain their pin in request evidence without manufacturing a gameplay revision. The full transcript and imported originals remain local and retrievable beyond the recent-context window. Portable exports retain this evidence; shared source text remains an integrity-checked cache and can be reacquired at the exact pinned revision. A missing historic cache/source is an explicit retrieval error, never silent adoption of new canon.

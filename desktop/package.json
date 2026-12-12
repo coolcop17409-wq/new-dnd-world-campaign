@@ -1,6 +1,6 @@
 {
   "name": "solo-dnd-world-desktop",
-  "version": "0.3.1-alpha.1",
+  "version": "0.4.0-alpha.1",
   "private": true,
   "description": "Solo DnD World desktop alpha with local campaign saves",
   "author": "Solo DnD World",
@@ -12,7 +12,7 @@
     "start": "npm run build && electron .",
     "test": "node --test tests/*.test.mjs",
     "typecheck": "tsc --noEmit",
-    "test:desktop": "node scripts/desktop-smoke.mjs && node scripts/game-ui-smoke.mjs && node scripts/homebrew-ui-smoke.mjs && node scripts/dialogue-ui-smoke.mjs",
+    "test:desktop": "node scripts/desktop-smoke.mjs && node scripts/game-ui-smoke.mjs && node scripts/homebrew-ui-smoke.mjs && node scripts/dialogue-ui-smoke.mjs && node scripts/model-settings-ui-smoke.mjs",
     "package:linux": "npm run build && electron-builder --linux deb zip --publish never",
     "package:windows": "npm run build && electron-builder --win nsis zip --x64 --publish never",
     "package:mac": "npm run build && electron-builder --mac dmg zip --publish never"

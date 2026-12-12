@@ -16,6 +16,7 @@ import { CharacterCreator } from "./CharacterCreator";
 import { JournalReference } from "./JournalReference";
 import { HomebrewRulesSelector, SourceImportReview } from "./HomebrewControls";
 import { selectionFrom, sameSelection } from "./homebrew-ui-state";
+import { applyDraftDelta } from "./chat-stream";
 
 type Row = Record<string, any>;
 type Result = {
@@ -261,6 +262,7 @@ function App() {
     [creating, setCreating] = useState(false),
     [busy, setBusy] = useState(false),
     [stream, setStream] = useState(""),
+    [streamPhase, setStreamPhase] = useState("responding"),
     [draft, setDraft] = useState(""),
     [chatSearch, setChatSearch] = useState(""),
     [searchResults, setSearchResults] = useState<Row[] | null>(null),
@@ -271,6 +273,8 @@ function App() {
   const viewRef = useRef<Row | null>(null),
     busyRef = useRef(false),
     activeRequest = useRef<string | null>(null),
+    streamRequestIds = useRef<string[]>([]),
+    streamState = useRef({ text: "", phase: "responding" }),
     chatEnd = useRef<HTMLDivElement>(null),
     drag = useRef(false),
     main = useRef<HTMLDivElement>(null),
@@ -312,7 +316,11 @@ function App() {
     if (!window.game) return;
     return window.game.onEvent((e) => {
       if (e.campaignId && e.campaignId !== viewRef.current?.id) return;
-      if (e.type === "delta") setStream((s) => s + (e.text ?? e.delta ?? ""));
+      if (e.type === "delta") {
+        streamState.current = applyDraftDelta(streamState.current, e, streamRequestIds.current, busyRef.current);
+        setStream(streamState.current.text);
+        setStreamPhase(streamState.current.phase);
+      }
       if (e.type === "view") acceptView(e.view || e.data);
       if (e.type === "status")
         setBoot((b) =>
@@ -327,6 +335,8 @@ function App() {
       lastCampaign.current = view?.id || null;
       setDraft("");
       setStream("");
+      streamState.current = { text: "", phase: "responding" };
+      streamRequestIds.current = [];
       setChatSearch("");
       setDetail(null);
       setNotesManager(false);
@@ -388,6 +398,11 @@ function App() {
   };
   const send = async (input = draft) => {
     if (!view || busyRef.current || !input.trim()) return;
+    if (boot?.connection?.planEnabled && !boot.model) {
+      setError("Choose your DM model in Settings before sending your first message.");
+      setSettings(true);
+      return;
+    }
     if (view.sourceImport?.readiness?.canPlay === false) {
       setError(
         "Resolve the source import blockers before continuing local play. The imported records remain available for review.",
@@ -404,6 +419,9 @@ function App() {
     }
     const requestId = makeId();
     activeRequest.current = unfinished?.requestId || requestId;
+    streamRequestIds.current = [requestId, ...(unfinished?.requestId ? [unfinished.requestId] : [])];
+    streamState.current = { text: "", phase: "responding" };
+    setStreamPhase("responding");
     setError("");
     setRollFeedback("");
     setDraft("");
@@ -433,12 +451,17 @@ function App() {
       busyRef.current = false;
       setBusy(false);
       setStream("");
+      streamState.current = { text: "", phase: "responding" };
+      streamRequestIds.current = [];
       setSubmitted(null);
     }
   };
   const retry = async (request: Row) => {
     if (!view || busyRef.current) return;
     activeRequest.current = request.requestId || request.id;
+    streamRequestIds.current = [activeRequest.current!];
+    streamState.current = { text: "", phase: "responding" };
+    setStreamPhase("responding");
     setBusy(true);
     busyRef.current = true;
     setStream("");
@@ -466,6 +489,8 @@ function App() {
       setBusy(false);
       busyRef.current = false;
       setStream("");
+      streamState.current = { text: "", phase: "responding" };
+      streamRequestIds.current = [];
     }
   };
   const open = async (campaignId: string) => {
@@ -1001,7 +1026,7 @@ function App() {
                       <div className="message-body">
                         {stream || (
                           <span className="thinking">
-                            Considering your action<span>…</span>
+                            {streamPhase === "saving" ? "Saving the response" : streamPhase === "reading" || streamPhase === "searching" ? "Consulting the campaign" : "The DM is responding"}<span>…</span>
                           </span>
                         )}
                       </div>
@@ -1059,7 +1084,7 @@ function App() {
                   <div className="composer-bottom">
                     <span>
                       {connected && connection.planEnabled
-                        ? "Using your ChatGPT plan"
+                        ? boot?.model ? `Using your ChatGPT plan · ${boot.models?.find((entry: Row) => entry.slug === boot.model)?.display_name || boot.model}${boot.modelSettings?.reasoningEffort ? ` · ${words(boot.modelSettings.reasoningEffort)} thinking` : ""}` : "Choose a DM model in Settings"
                         : "Connect ChatGPT to continue the story"}{" "}
                       · Enter to send · Shift+Enter for a new line
                     </span>
@@ -3384,6 +3409,7 @@ function Settings({
             <label>
               Model
               <select
+                aria-label="DM model"
                 value={model}
                 disabled={!!working || busy}
                 onChange={(e) => {
@@ -3393,7 +3419,10 @@ function Settings({
                   );
                 }}
               >
-                <option value="">Choose an available model</option>
+                <option value="" disabled>Choose an available model</option>
+                {model && !rows(boot.models).some((entry) => entry.slug === model) && (
+                  <option value={model}>{model} · refresh catalogue to verify availability</option>
+                )}
                 {rows(boot.models).map((m) => (
                   <option key={m.slug || m.id} value={m.slug || m.id}>
                     {m.name || m.display_name || m.slug || m.id}
@@ -3401,6 +3430,24 @@ function Settings({
                 ))}
               </select>
             </label>
+            {boot.modelSettings?.error && (
+              <p className="inline-error" role="alert">{boot.modelSettings.error.message}</p>
+            )}
+            {rows(boot.models).some((entry) => entry.slug === model) && (
+              <label>
+                Thinking
+                <select
+                  aria-label="Thinking effort"
+                  value={boot.modelSettings?.reasoningEffort || ""}
+                  disabled={!!working || busy || !boot.modelSettings?.reasoningEfforts?.length}
+                  onChange={(e) => run("reasoning", () => api("setReasoning", { reasoningEffort: e.target.value || null }))}
+                >
+                  <option value="">Model default</option>
+                  {(boot.modelSettings?.reasoningEfforts || []).map((effort: string) => <option key={effort} value={effort}>{words(effort)}</option>)}
+                </select>
+                <span className="fine">High is selected when the model supports it. Higher settings may take longer. The selected model and thinking setting are preserved for interrupted replies.</span>
+              </label>
+            )}
             <div className="button-row">
               <button
                 className="secondary compact"
@@ -3712,8 +3759,27 @@ function Settings({
           Existing campaigns remain in their original folder.
         </p>
       </section>
+      <section aria-label="Shared world reference status">
+        <h3>Shared world references</h3>
+        <p>The DM can look up world lore, rules and preparation across the shared repository. Retrieved sources are cached on this computer; your campaign history and saves remain local.</p>
+        <p className="fine">
+          {boot.worldContext?.commit ? `Cached world revision ${String(boot.worldContext.commit).slice(0, 8)}.` : "The shared reference cache is prepared when the DM needs it."}
+          {boot.worldContext?.offline ? " Cached sources are available offline." : ""}
+          {Number.isSafeInteger(boot.worldContext?.documents) ? ` ${boot.worldContext.cachedDocuments || 0} of ${boot.worldContext.documents} shared source files cached.` : ""}
+          {boot.worldContext?.campaignCommit ? ` This campaign uses revision ${String(boot.worldContext.campaignCommit).slice(0,8)}.` : ""}
+        </p>
+        <button
+          type="button"
+          className="secondary compact"
+          disabled={!!working || busy}
+          onClick={() => run("world", async () => { await api("refreshWorld"); onNotice("Shared world reference cache refreshed. Accepted campaign history remains unchanged."); })}
+        >
+          {working === "world" ? "Refreshing references…" : "Refresh shared world references"}
+        </button>
+        <p className="fine">Refreshing the cache makes shared updates available. It does not advance time, rewrite accepted events, or replace an existing campaign’s pinned sources.</p>
+      </section>
       <section>
-        <h3>Shared content</h3>
+        <h3>Starting package</h3>
         <p>
           {boot.content?.name || "Solo DnD World starting package"}
           <span className="version">

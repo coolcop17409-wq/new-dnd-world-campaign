@@ -1,6 +1,7 @@
 // Synthetic provider used only by the isolated Electron UI harness. It calls
 // ordinary production game tools; it never injects or edits campaign state.
 import assert from "node:assert/strict";
+import {fixtureAuthority,fixturePacket,fixtureStream,assertFixtureResults} from './open-dm-fixture-helpers.mjs';
 export const DIALOGUE_FIXTURE = {
   firstInput: "I try to find something to do",
   secondInput: "Approach the woman and ask if there is anything to do",
@@ -47,8 +48,11 @@ const response = (calls) => ({
   })),
 });
 export function installDialogueUIFixture(Provider) {
-  const emitted = new Set();
-  Provider.prototype.respond = async function ({ instructions, input }) {
+  Provider.prototype.respond = async function (options) {
+    const {instructions,input,onDelta}=options;
+    const authority=fixtureAuthority(options,input=>input===DIALOGUE_FIXTURE.secondInput);
+    if(authority)return authority;
+    fixturePacket(input);
     const playerInputs = input
       .filter((row) => row.role === "user")
       .map((row) => row.content);
@@ -58,46 +62,10 @@ export function installDialogueUIFixture(Provider) {
       first || second,
       "Dialogue fixture only handles the literal UI reproduction inputs.",
     );
-    if (instructions.includes("You are the narrator")) {
-      const packet = JSON.parse(
-        instructions.split("Verified player-visible packet (JSON data):\n")[1],
-      );
-      assert.equal(
-        packet.turnStatus.kind,
-        "resolved",
-        "Successful dialogue must not be narrated as unresolved.",
-      );
-      assert.deepEqual(
-        packet.errors,
-        [],
-        "No obsolete tool error may contradict the accepted result.",
-      );
-      if (second) {
-        assert.equal(packet.turnStatus.decision, DIALOGUE_FIXTURE.nextDecision);
-        assert.ok(
-          packet.outcomes.some(
-            (row) => row.action === "approach-talk" && row.minutes === 5,
-          ),
-        );
-        assert.ok(
-          packet.outcomes.some((row) => row.speakerName === "Nessa Reed"),
-        );
-        assert.equal(
-          packet.known.quests.find((row) => row.id === DIALOGUE_FIXTURE.questId)
-            ?.status,
-          "offered",
-        );
-      }
-      return message(
-        second
-          ? DIALOGUE_FIXTURE.secondNarration
-          : DIALOGUE_FIXTURE.firstNarration,
-      );
+    if(input.some(row=>row.type==='function_call_output')) {
+      assertFixtureResults(input);
+      return fixtureStream(second?DIALOGUE_FIXTURE.secondNarration:DIALOGUE_FIXTURE.firstNarration,onDelta,700);
     }
-    const stage = second ? "approach" : "look";
-    if (emitted.has(stage))
-      return message("TEST FIXTURE: Adjudication completed.");
-    emitted.add(stage);
     // A bounded synthetic delay makes the working state observable in UI tests.
     await new Promise((resolve) => setTimeout(resolve, 250));
     if (!second)
@@ -122,16 +90,10 @@ export function installDialogueUIFixture(Provider) {
       ]);
     return response([
       tool(
-        "perform_action",
+        "resolve_action",
         {
           operationId: "approach-and-ask",
-          actionId: "approach-talk",
-          targetId: DIALOGUE_FIXTURE.actorId,
-          itemId: null,
-          spellId: null,
-          attackId: null,
-          locationId: null,
-          skillId: null,
+          commandJson:JSON.stringify({kind:'action',actionId:'approach-talk',targetId:DIALOGUE_FIXTURE.actorId}),
           dc: null,
           basis:
             "The player explicitly approaches the observed woman and asks if there is anything to do.",

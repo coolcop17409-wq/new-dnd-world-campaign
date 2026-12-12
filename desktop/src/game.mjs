@@ -13,6 +13,10 @@ import { inspectSourceCampaign, sourceRuntimeInstructions, finishSourceTurn, sou
 import { SOURCE_DOMAIN_TOOLS, executeSourceDomainTool, sourceDomainsDue, SOURCE_DOMAIN_INSTRUCTIONS } from './source-domain-tools.mjs';
 import { SOURCE_SCENE_TOOLS, SOURCE_SCENE_INSTRUCTIONS, executeSourceSceneTool, sourceSceneActions, performSourceSceneAction } from './source-scene-tools.mjs';
 import { randomInt, randomUUID, createHash } from 'node:crypto';
+import { isOpenDMRequest } from './open-dm.mjs';
+import { runOpenConversation } from './open-dm-bridge.mjs';
+import { authorizeDMOperation } from './dm-authority.mjs';
+import { drawOpenDice } from './open-dice.mjs';
 
 // This is a separately selected desktop writer. It never imports the live writer,
 // activation, Valenthia's state, a Git transport, or executable downloaded content.
@@ -114,7 +118,7 @@ const AS = { str: 'Strength', dex: 'Dexterity', con: 'Constitution', int: 'Intel
 const SUPPORTED_SPELLS = new Set(['magic-missile', 'fire-bolt', 'shield', 'mage-armor', 'misty-step', 'light', 'mage-hand']);
 const CONDITIONS = new Set(['blinded', 'charmed', 'deafened', 'frightened', 'grappled', 'incapacitated', 'invisible', 'paralyzed', 'petrified', 'poisoned', 'prone', 'restrained', 'stunned', 'unconscious']);
 const INCAPACITATED = new Set(['incapacitated', 'paralyzed', 'petrified', 'stunned', 'unconscious']);
-const conditionName = condition => typeof condition === 'string' ? condition : condition.kind;
+const conditionName = condition => typeof condition === 'string' ? condition : condition.kind || condition.id || condition.name;
 const isIncapacitated = actor => {
   need(actor?.hp&&integer(actor.hp.current,0,actor.hp.max),'This actor’s HP is unknown in the source; resolve that specific uncertainty before a health-dependent action.','UNSUPPORTED_ACTION');
   return actor.hp.current <= 0 || (actor.conditions || []).some(c => INCAPACITATED.has(conditionName(c)));
@@ -138,11 +142,12 @@ function publicLocation(location) {
   return Object.fromEntries(['id','name','description','publicDescription','kind','parentId','x','y','mapId','layers'].filter(k => Object.hasOwn(location, k)).map(k => [k, copy(location[k])]));
 }
 function mapView(content, state) {
-  const map = content.atlas?.maps?.find(row => row.id === state.scene.mapId);
+  const map = content.atlas?.maps?.find(row => row.id === state.scene.mapId)||(state.world.localTacticalMaps||[]).find(row=>row.id===state.scene.mapId);
   if (!map) return null;
   return Object.fromEntries(['id','name','assetId','asset','path','width','height','grid','gridSize','feetPerCell','scale','scaleFeet','schematic','areas','lines','labels','approximate','description','image','src'].filter(k => Object.hasOwn(map, k)).map(k => [k, copy(map[k])]));
 }
 function currentActor(state) { return state.combat ? state.combat.order[state.combat.index]?.id : null; }
+function opposedActors(state,fromId,toId){return state.combat?.hostileIds?state.combat.hostileIds.includes(fromId)!==state.combat.hostileIds.includes(toId):fromId!==toId;}
 function validCharacter(actor) {
   need(actor && text(actor.id, 100) && actor.hp && integer(actor.hp.max, 1, 1000) && integer(actor.hp.current, 0, actor.hp.max) && integer(actor.hp.temp ?? 0, 0, 1000), 'Character HP is invalid.');
   need(Array.isArray(actor.resources) && actor.resources.every(r => text(r.id, 100) && integer(r.max, 0, 1000) && integer(r.current, 0, r.max)), 'Character resources are invalid.');
@@ -162,7 +167,13 @@ function validateState(state) {
   need(state.known&&state.world&&state.scene&&state.authority&&typeof state.authority.delegateDice==='boolean'&&Array.isArray(state.party)&&Array.isArray(state.known.actors)&&Array.isArray(state.known.locations)&&Array.isArray(state.known.facts)&&Array.isArray(state.known.quests)&&Array.isArray(state.world.actors)&&Array.isArray(state.world.schemes)&&Array.isArray(state.world.encounters)&&Array.isArray(state.world.events), 'Incomplete campaign state.');
   need(text(state.scene.id,200)&&text(state.scene.name,200)&&Array.isArray(state.scene.markers)&&state.scene.markers.every(m=>text(m.id,200)&&finitePosition(m)), 'Invalid scene or marker state.');
   need(Array.isArray(state.character.skills)&&Array.isArray(state.character.saves)&&Array.isArray(state.character.inventory)&&Array.isArray(state.character.spells)&&Array.isArray(state.character.conditions)&&Array.isArray(state.character.effects)&&state.character.abilities&&Object.keys(AS).every(k=>integer(state.character.abilities[k],1,30)), 'Invalid character details.');
-  for(const actor of [...state.party,...state.world.actors]) validCharacter(actor);
+  for(const actor of state.party) validCharacter(actor);
+  for(const actor of state.world.actors) {
+    if(actor.hp===null){
+      need(actor.localFiction===true&&actor.statsComplete===false&&text(actor.id,100)&&text(actor.name,200)&&!state.combat?.order?.some(row=>row.id===actor.id),'Only an uninitialized local NPC outside combat may have unknown HP.');
+      need(['resources','inventory','skills','saves','attacks','spells','conditions','effects'].every(key=>Array.isArray(actor[key]))&&actor.resources.every(r=>text(r.id,100)&&integer(r.max,0,1000)&&integer(r.current,0,r.max)),'Incomplete local NPC state.');
+    }else validCharacter(actor);
+  }
   need(state.world.schemes.every(s=>text(s.id,200)&&(s.nextDue===null||integer(s.nextDue))), 'Invalid scheme cursor.');
   const ids = [state.character.id, ...state.party.map(a => a.id), ...state.world.actors.map(a => a.id)];
   need(new Set(ids).size === ids.length, 'Actor identities collide.');
@@ -212,10 +223,14 @@ export const GAME_TOOLS = [
 ];
 
 export class GameService {
-  constructor({ store, content, characterCatalog = null, provider, model = null }) {
+  constructor({ store, content, characterCatalog = null, provider, model = null, conversationMode = 'legacy', worldRepository = null, reasoningEffort = null }) {
     need(store && content, 'Store and verified content are required.', 'CONFIGURATION');
     this.store = store; this.content = content; this.characterCatalog = characterCatalog; this.provider = provider; this.model = model; this.active = new Set();
+    need(['legacy','open'].includes(conversationMode),'Unsupported conversation mode.','CONFIGURATION');
+    this.conversationMode=conversationMode;this.worldRepository=worldRepository;this.reasoningEffort=reasoningEffort;
   }
+  validateOpenState(state) { return validateState(state); }
+  authorizeDMOperation(ctx,operation) { return authorizeDMOperation(this,ctx,operation); }
   setModel(model) { need(text(model, 200), 'Choose an available model.', 'MODEL_REQUIRED'); this.model = model; }
   createCampaign({ name, characterName, starterId, characterChoices, delegateDice = false, homebrewSelection = {}, martialEnrollment = false }) {
     characterName ??= characterChoices?.name;
@@ -285,7 +300,7 @@ export class GameService {
     const latestEvidence=latestRequestId?this.store.request(id,latestRequestId)?.result?.evidence:null;
     const turnStatus=latestEvidence?.turnStatus?{...copy(latestEvidence.turnStatus),requestId:latestRequestId}:null;
     const rechargeLimitations=!normalizeHomebrew(state.rules.homebrew).dawnToLongRest&&[state.character,...state.party].some(a=>a.resources.some(r=>effectiveRecovery(r,{})==='dawn'))?['Calendar-dawn item recharge requires separate adjudication while the campaign rest and recharge option is off.']:[];
-    if(state.sourceImport){const view=sourceCampaignView(state,{actions:state.sourceImport.readiness.canPlay?this.actions(state):[],transcript:this.conversationHistory(id,1000),pending:this.store.pending(id).map(r=>({requestId:r.requestId,input:r.input,status:r.status,error:r.error||null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),preferences:this.store.preferences?.(id)||{},journal:(this.store.events?.(id)||[]).filter(e=>e.evidence?.gameplayChanged!==false).map(e=>({id:e.requestId,requestId:e.requestId,revision:e.revision,text:e.assistant||'',createdAt:e.createdAt}))});view.limitations.push(...rechargeLimitations);view.turnStatus=turnStatus;return view;}
+    if(state.sourceImport){const view=sourceCampaignView(state,{actions:state.sourceImport.readiness.canPlay?this.actions(state):[],transcript:this.conversationHistory(id,1000),pending:this.store.pending(id).map(r=>({requestId:r.requestId,input:r.input,status:r.status,error:r.error||null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),preferences:this.store.preferences?.(id)||{},journal:(this.store.events?.(id)||[]).filter(e=>e.evidence?.gameplayChanged!==false).map(e=>({id:e.requestId,requestId:e.requestId,revision:e.revision,text:e.assistant||'',createdAt:e.createdAt}))});view.limitations.push(...rechargeLimitations);view.turnStatus=turnStatus;if(state.world.localTacticalMaps?.some(map=>map.id===state.scene.mapId))view.scene.map=mapView(content,state);return view;}
     const proposals=latestEvidence?.proposals || [];
     const markers = (state.scene.markers || []).filter(m => m.visible !== false && knownActor(state, m.id)).map(m => ({ id:m.id, name:actorById(state,m.id)?.name || m.name, x:m.x, y:m.y, label:m.label || '', approximate:state.scene.approximate !== false }));
     const combat = state.combat ? { round:state.combat.round, index:state.combat.index, currentActorId:currentActor(state), order:state.combat.order.filter(a => knownActor(state,a.id)).map(a => ({id:a.id,name:actorById(state,a.id)?.name,initiative:a.initiative})), playerBudget:copy(state.combat.budgets[state.character.id]), pendingReaction:state.combat.pendingReaction ? { kind:state.combat.pendingReaction.kind, attacker:actorById(state,state.combat.pendingReaction.actorId)?.name, targetId:state.combat.pendingReaction.targetId, attackTotal:state.combat.pendingReaction.total, options:['shield','decline'] } : null } : null;
@@ -372,17 +387,19 @@ export class GameService {
     need(text(campaignId,200) && text(requestId,200) && text(input,20000), 'A campaign, request identity and message are required.');
     need(!this.active.has(campaignId), 'A turn is already running.', 'TURN_BUSY');
     const existing=this.store.request(campaignId,requestId);
-    if(existing){need(existing.expectedRevision===expectedRevision&&existing.input===input.trim(),'This request identity was already used with different input.','REQUEST_COLLISION');if(command)need(equal(command,existing.command),'This request identity was already used with a different command.','REQUEST_COLLISION');if(existing.status==='committed')return this.view(campaignId);}
+    const open=existing?isOpenDMRequest(existing):this.conversationMode==='open';
+    const originalInput=open?input:input.trim();
+    if(existing){need(existing.expectedRevision===expectedRevision&&existing.input===originalInput,'This request identity was already used with different input.','REQUEST_COLLISION');if(command)need(equal(command,existing.command),'This request identity was already used with a different command.','REQUEST_COLLISION');if(existing.status==='committed')return this.view(campaignId);}
     const priorReply=this.store.receiptByOperation(campaignId,`player-input-chat:${digest(requestId)}`);
     const pendingRoll=!existing&&this.store.pending(campaignId).find(r=>r.requestId!==requestId&&r.error?.code==='PLAYER_ROLL_REQUIRED'&&r.error.details);
     if(priorReply||pendingRoll)return this.submitRollReply({campaignId,requestId,expectedRevision,input,pending:pendingRoll,prior:priorReply},onDelta);
     const head = this.store.load(campaignId);
-    const chatContext=existing?{}:this.latestChatContext(campaignId,head);
+    const chatContext=existing||open?{}:this.latestChatContext(campaignId,head);
     const continued=!existing&&!command&&chatContext.pendingClarification?resolveIntentClarification(input,head,this.contentFor(head),chatContext.pendingClarification):null;
-    const interpretation=existing?existing.command:command?.kind==='action'?this.validateCommand(command):continued?.command||interpretPlayerIntent(input,head,this.contentFor(head),{pendingProposal:chatContext.pendingProposal});
+    const interpretation=existing?existing.command:open?{kind:'chat',conversationVersion:1}:command?.kind==='action'?this.validateCommand(command):continued?.command||interpretPlayerIntent(input,head,this.contentFor(head),{pendingProposal:chatContext.pendingProposal});
     const continuedInput=continued?.combinedInput||continued?.clarification?.originalInput;
-    const chosen=existing?existing.command:{...interpretation,intentVersion:1,...(continuedInput?{intentContext:{sourceRequestId:chatContext.pendingClarification.sourceRequestId,originalInput:chatContext.pendingClarification.originalInput,reply:input,combinedInput:continuedInput}}:{})};
-    const request = this.store.beginRequest(campaignId,{requestId,expectedRevision,input:input.trim(),command:chosen});
+    const chosen=existing?existing.command:open?interpretation:{...interpretation,intentVersion:1,...(continuedInput?{intentContext:{sourceRequestId:chatContext.pendingClarification.sourceRequestId,originalInput:chatContext.pendingClarification.originalInput,reply:input,combinedInput:continuedInput}}:{})};
+    const request = this.store.beginRequest(campaignId,{requestId,expectedRevision,input:originalInput,command:chosen});
     if (request.status === 'committed') return this.view(campaignId);
     this.active.add(campaignId);
     try { await this.run(campaignId,request,onDelta); return this.view(campaignId); }
@@ -414,6 +431,7 @@ export class GameService {
     return copy(command);
   }
   async run(id,request,onDelta) {
+    if(isOpenDMRequest(request))return runOpenConversation(this,id,request,onDelta,GAME_TOOLS);
     const base = validateState(this.store.load(id));
     need(!base.sourceImport||base.sourceImport.readiness.canPlay===true,'A verified player-facing source scene is required before local continuation.','SOURCE_SCENE_REVIEW_REQUIRED');
     need(base.revision===request.expectedRevision,'The campaign changed; reload before continuing.','STALE_REVISION');
@@ -604,7 +622,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     if(kind==='catalogue')return {privateToDM:true,candidates:preparationIndex(state,content)};
     if(kind==='scene') return {scene:copy(state.scene),combat:copy(state.combat),pendingDecision:state.pendingDecision};
     if(kind==='mechanism')return {privateToDM:true,definition:copy(content.adventure.mechanism||null),current:copy(state.world.mechanism||null),hazardDue:mechanismHazardDue(state)};
-    if(kind==='rules') return {rules:copy(state.rules),supportedSpells:[...SUPPORTED_SPELLS],limits:['No unsupported spell automation, estate/market operations or level advancement.','No arbitrary patches or invented dice.']};
+    if(kind==='rules') return {rules:copy(state.rules),supportedSpells:[...SUPPORTED_SPELLS],limits:ctx.openDM?['supportedSpells lists the optional legacy calculator only. Use source-grounded apply_effects and record_fiction for other valid mechanics or creative play.','Use imported domain tools for preserved estates/markets. Read selected rules and exact current records; no arbitrary patches, invented dice, player choices or silent level changes.']:['No unsupported spell automation, estate/market operations or level advancement.','No arbitrary patches or invented dice.']};
     if(kind==='due') return {due:this.dueSchemes(state)};
     if(kind==='history') return {entries:this.store.history(ctx.id,80).filter(h=>h.requestId!==ctx.request.requestId).map(h=>({role:h.role,content:h.content,revision:h.revision}))};
     need(collections[kind],'Unknown reference kind.');
@@ -636,7 +654,8 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     }
     return command;
   }
-  draw(ctx,operationId,purpose,{actorId,sides,count=1,modifier=0,dc=null,ability=null}) {
+  draw(ctx,operationId,purpose,{actorId,sides,count=1,modifier=0,dc=null,ability=null,mode='normal',visibility='public'}) {
+    if(ctx.openDM)return drawOpenDice(this,ctx,operationId,purpose,{actorId,sides,count,modifier,dc,ability,mode,visibility});
     const roller=actorById(ctx.state,actorId);
     const disadvantage=sides===20&&count===1&&((roller?.castingBlockedByArmor===true&&['str','dex'].includes(ability))||(purpose==='check-stealth'&&roller?.inventory?.some(i=>i.equipped&&i.stealthDisadvantage)));
     if(disadvantage)count=2;
@@ -758,7 +777,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   }
   attackRoll(ctx,id,actor,target,attack,{player=false}={}) {
     need(target.hp&&integer(target.ac,1,40),'The target defenses are uninitialized.');
-    const spec=this.attackSpec(attack);need(integer(spec.modifier,-20,30),'Attack modifier is unknown.');
+    const spec=this.attackSpec(attack);if(ctx.openDM&&attack.ranged==null&&attack.reach==null&&typeof attack.range==='number'&&attack.range<=5)spec.ranged=false;need(integer(spec.modifier,-20,30),'Attack modifier is unknown.');
     const actualDistance=this.range(ctx.state,actor.id,target.id,spec.ranged?spec.longRange:spec.range);
     need(!spec.onHit || attack.id==='claw','This attack needs an unimplemented on-hit resolver.','UNSUPPORTED_ACTION');
     need(this.clearLine(ctx.state,this.position(ctx.state,actor.id),this.position(ctx.state,target.id)),'Solid prepared cover blocks this attack.');
@@ -769,10 +788,11 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const aConditions=new Set((actor.conditions||[]).map(conditionName)),tConditions=new Set((target.conditions||[]).map(conditionName));
     let advantage=aConditions.has('invisible')||['restrained','stunned','paralyzed','unconscious'].some(c=>tConditions.has(c))||(tConditions.has('prone')&&actualDistance<=5);
     let disadvantage=['blinded','frightened','poisoned','restrained','prone'].some(c=>aConditions.has(c))||tConditions.has('invisible')||(tConditions.has('prone')&&actualDistance>5)||(spec.ranged&&actualDistance>spec.range)||(player&&actor.castingBlockedByArmor===true&&['str','dex'].includes(attack.ability));
-    if(spec.ranged&&ctx.state.combat.order.some(o=>o.id!==actor.id&&!actorById(ctx.state,o.id)?.defeated&&knownActor(ctx.state,o.id)&&distance(this.position(ctx.state,actor.id),this.position(ctx.state,o.id),ctx.state.scene.coordinateScale||5)<=5))disadvantage=true;
+    if(target.effects?.some(effect=>effect.id==='dodge')&&target.speed>0&&!tConditions.has('grappled')&&!tConditions.has('restrained')&&!isIncapacitated(target)&&!tConditions.has('blinded')&&!aConditions.has('invisible'))disadvantage=true;
+    if(spec.ranged&&ctx.state.combat.order.some(o=>o.id!==actor.id&&opposedActors(ctx.state,actor.id,o.id)&&!actorById(ctx.state,o.id)?.defeated&&knownActor(ctx.state,o.id)&&distance(this.position(ctx.state,actor.id),this.position(ctx.state,o.id),ctx.state.scene.coordinateScale||5)<=5))disadvantage=true;
     const mode=ctx.state.combat?.advantages?.[actor.id]?.[target.id] || (advantage===disadvantage?'normal':advantage?'advantage':'disadvantage');
     need(['normal','advantage','disadvantage'].includes(mode),'Attack advantage is unverified.');
-    const roll=this.draw(ctx,id,'attack',{actorId:actor.id,sides:20,count:mode==='normal'?1:2,modifier:spec.modifier});
+    const roll=this.draw(ctx,id,'attack',{actorId:actor.id,sides:20,count:mode==='normal'?1:2,modifier:spec.modifier,mode});
     const face=mode==='advantage'?Math.max(...roll.faces):mode==='disadvantage'?Math.min(...roll.faces):roll.faces[0];
     const total=face+spec.modifier,naturalCritical=face>=spec.critical;
     const hit=face!==1&&(naturalCritical||total>=target.ac+cover+shieldBonus);
@@ -790,15 +810,23 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     target.hp.temp=(target.hp.temp||0)-absorbed;target.hp.current=Math.max(0,before-loss);
     if(amount>0)this.interruptRest(ctx.state,target,'Damage during wilderness recovery');
     if(target.hp.current===0) {
-      target.concentration=null;
+      this.endConcentration(ctx.state,target);
       if(!target.conditions.some(c=>conditionName(c)==='unconscious'))target.conditions.push('unconscious');
       if(!target.conditions.some(c=>conditionName(c)==='prone'))target.conditions.push('prone');
       if(target.id===ctx.state.character.id) {
         if(loss-before>=target.hp.max) target.deathSaves.failures=3;
         else if(before===0&&loss>0)target.deathSaves.failures=Math.min(3,target.deathSaves.failures+(critical?2:1));
       } else target.defeated=true;
-    } else if(concentration&&!concentration.success)target.concentration=null;
+    } else if(concentration&&!concentration.success)this.endConcentration(ctx.state,target);
     return {damage:amount,absorbed,hp:target.hp.current,concentration};
+  }
+  endConcentration(state,actor) {
+    const id=actor.concentration?.id||actor.concentration;
+    for(const target of [state.character,...state.party,...state.world.actors]){
+      target.effects=(target.effects||[]).filter(effect=>effect.concentrationOwner!==actor.id&&(effect.concentrationOwner||!id||effect.id!==id));
+      target.conditions=(target.conditions||[]).filter(condition=>typeof condition==='string'||condition.concentrationOwner!==actor.id&&(condition.concentrationOwner||!id||condition.sourceEffectId!==id));
+    }
+    actor.concentration=null;
   }
   applyAttack(ctx,id,attack) {
     if(!attack.hit)return {hit:false,attack:attack.roll,total:attack.total,ac:attack.ac};
@@ -868,7 +896,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       need(state.combat&&finitePosition(command.options?.destination),'Choose a verified destination for Misty Step.');
       const p=this.position(state,hero.id),destination=command.options.destination;
       need(state.scene.approximate===false&&distance(p,destination,state.scene.coordinateScale || state.scene.feetPerCell || 5)<=30,'Destination must be within 30 feet.');
-      need(this.openCell(state,destination),'The destination is not an available visible map cell.');p.x=destination.x;p.y=destination.y;result={spellId:spell.id,position:{x:p.x,y:p.y}};
+      need(this.openCell(state,destination),'The destination is not an available visible map cell.');p.x=destination.x;p.y=destination.y;if(ctx.openDM)hero.position={x:p.x,y:p.y};result={spellId:spell.id,position:{x:p.x,y:p.y}};
     }else if(spell.id==='light'||spell.id==='mage-hand') {
       need(!command.targetId||command.targetId===hero.id,'This utility cast supports a held object or harmless nearby manifestation; other targets need adjudication.','UNSUPPORTED_ACTION');
       hero.effects=hero.effects.filter(e=>e.id!==spell.id);hero.effects.push({id:spell.id,name:spell.name,expiresAt:moment(state.clock)+(spell.id==='light'?60:1)});result={spellId:spell.id,effect:spell.name};
@@ -896,9 +924,9 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     need(this.openCell(state,q),'The destination is blocked or unavailable.');
     // No collision/pathfinding claim: only adjacent grid steps can be automated.
     need(Math.max(Math.abs(q.x-p.x),Math.abs(q.y-p.y))===(state.scene.gridSize||1),'Only one adjacent step is supported; longer paths require each step.','UNSUPPORTED_ACTION');
-    need(!state.world.actors.some(a=>!a.defeated&&a.visible&&state.scene.markers.some(m=>m.id===a.id)&&distance(p,this.position(state,a.id),state.scene.coordinateScale||state.scene.feetPerCell||5)<=5&&distance(q,this.position(state,a.id),state.scene.coordinateScale||state.scene.feetPerCell||5)>5),'Leaving an enemy’s reach requires a supported opportunity-reaction resolution.','UNSUPPORTED_ACTION');
+    need(!state.world.actors.some(a=>opposedActors(state,state.character.id,a.id)&&!a.defeated&&a.visible&&state.scene.markers.some(m=>m.id===a.id)&&distance(p,this.position(state,a.id),state.scene.coordinateScale||state.scene.feetPerCell||5)<=5&&distance(q,this.position(state,a.id),state.scene.coordinateScale||state.scene.feetPerCell||5)>5),'Leaving an enemy’s reach requires a supported opportunity-reaction resolution.','UNSUPPORTED_ACTION');
     const cost=(state.scene.feetPerCell||5)*(1+(state.scene.difficultCells?.some(c=>c.x===q.x&&c.y===q.y)?1:0)+(state.character.conditions.some(c=>conditionName(c)==='prone')?1:0));
-    const b=state.combat.budgets[state.character.id];need(b.movement>=cost,'Not enough movement remains.');b.movement-=cost;p.x=q.x;p.y=q.y;return {action:'move',cost,position:{x:p.x,y:p.y}};
+    const b=state.combat.budgets[state.character.id];need(b.movement>=cost,'Not enough movement remains.');b.movement-=cost;p.x=q.x;p.y=q.y;if(ctx.openDM)state.character.position={x:p.x,y:p.y};return {action:'move',cost,position:{x:p.x,y:p.y}};
   }
   rest(ctx,id,command) {
     const {state,content}=ctx,selection=normalizeHomebrew(state.rules.homebrew),options=command.options||{};
@@ -1044,7 +1072,10 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     for(const actor of [state.character,...state.party,...state.world.actors]) {
       for(const effect of actor.effects || [])if(effect.expiresAt!=null&&effect.expiresAt<=moment(state.clock)&&effect.id==='mage-armor')actor.ac=effect.baseAC;
       actor.effects=(actor.effects||[]).filter(e=>e.expiresAt==null||e.expiresAt>moment(state.clock));
+      actor.conditions=(actor.conditions||[]).filter(condition=>typeof condition==='string'||condition.expiresAt==null||condition.expiresAt>moment(state.clock));
     }
+    const actors=[state.character,...state.party,...state.world.actors];
+    for(const actor of actors)if(actor.concentration?.operationId&&!actors.some(target=>target.effects?.some(effect=>effect.concentrationOwner===actor.id)||target.conditions?.some(condition=>typeof condition!=='string'&&condition.concentrationOwner===actor.id)))this.endConcentration(state,actor);
   }
   reveal(ctx,{kind,id,basis,publicReference=null}) {
     const {state,content}=ctx;let row;
@@ -1058,13 +1089,13 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   startEncounter(ctx,{operationId,encounterId,basis}) {
     const {state,content}=ctx;need(!state.combat,'An encounter is already active.');
     need(!state.world.encounters.some(e=>e.id===encounterId),'This prepared encounter was already used; do not reset it.');
-    const encounter=content.adventure?.encounters?.find(e=>e.id===encounterId);need(encounter,'Unknown prepared encounter.');
+    const encounter=content.adventure?.encounters?.find(e=>e.id===encounterId)||(state.world.localEncounters||[]).find(e=>e.id===encounterId&&e.localFiction===true);need(encounter,'Unknown established encounter.');
     need(encounter.locationId===state.scene.id,'The encounter is not at the actual location.');
     const actorIds=encounter.actorIds || encounter.opposition?.map(a=>a.id) || encounter.actors?.map(a=>typeof a==='string'?a:a.id);
     need(Array.isArray(actorIds)&&actorIds.length>0&&actorIds.length<=8,'Encounter actors are missing.');
     const actors=actorIds.map(id=>actorById(state,id));need(actors.every(a=>a&&a.id!==state.character.id&&!a.defeated),'Encounter actor state is unavailable.');
     const positions=encounter.positions || encounter.markers || [];
-    const map=content.atlas.maps.find(m=>m.id===encounter.mapId);
+    const map=content.atlas.maps.find(m=>m.id===encounter.mapId)||(state.world.localTacticalMaps||[]).find(m=>m.id===encounter.mapId&&m.localFiction===true);
     need(map&&map.gridSize&&map.scaleFeet,'Encounter map scale is unknown.');
     const marker=actorId=>{const actual=state.scene.mapId===encounter.mapId&&state.scene.approximate===false?state.scene.markers.find(p=>p.id===actorId):null;return actual||(Array.isArray(positions)?positions.find(p=>p.id===actorId||p.actorId===actorId):positions[actorId]);};
     need([state.character,...actors].every(a=>finitePosition(marker(a.id))),'All initial tactical positions must be prepared.');
@@ -1075,9 +1106,10 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     }
     order.sort((a,b)=>b.initiative-a.initiative||b.dex-a.dex||a.id.localeCompare(b.id));
     state.scene={...state.scene,mapId:encounter.mapId||state.scene.mapId,approximate:false,feetPerCell:map.scaleFeet,coordinateScale:map.scaleFeet/map.gridSize,gridSize:map.gridSize,gridWidth:map.width,gridHeight:map.height,blockedCells:copy(encounter.blockedCells||[]),difficultCells:copy(encounter.difficultCells||[]),cover:copy(encounter.cover||{}),solidAreas:copy(map.areas.filter(r=>/solid cover|blocks sight|full cover/.test(r.label||''))),markers:[state.character,...actors].map(a=>({id:a.id,name:a.name,...marker(a.id),visible:true}))};
+    if(encounter.localFiction)for(const actor of [state.character,...actors]){const actual=state.scene.markers.find(row=>row.id===actor.id);actor.position={x:actual.x,y:actual.y};}
     for(const actor of actors){actor.visible=true;if(!state.known.actors.some(a=>a.id===actor.id))state.known.actors.push({id:actor.id,name:actor.name,description:actor.publicDescription||'',source:basis});}
-    const budgets=Object.fromEntries([state.character,...actors].map(a=>[a.id,{action:1,bonus:1,reaction:1,movement:a.speed||30,bonusSpell:false,actionSpellLevel:0}]));
-    state.combat={encounterId,order,index:0,round:1,budgets,pendingReaction:null,advantages:{}};
+    const budgets=Object.fromEntries([state.character,...actors].map(a=>[a.id,{action:1,bonus:1,reaction:1,movement:a.speed??30,bonusSpell:false,actionSpellLevel:0}]));
+    state.combat={encounterId,order,index:0,round:1,budgets,pendingReaction:null,advantages:{},...(encounter.localFiction?{hostileIds:copy(encounter.hostileIds),allyIds:copy(encounter.allyIds)}:{})};
     state.world.encounters.push({id:encounterId,startedAt:copy(state.clock),status:'active',basis});
     return {encounterId,order:order.map(a=>({id:a.id,initiative:a.initiative})),currentActorId:currentActor(state)};
   }
@@ -1087,8 +1119,8 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       c.index=(c.index+1)%c.order.length;if(c.index===0){c.round+=1;state.world.combatRounds=(state.world.combatRounds||0)+1;if(state.world.combatRounds%10===0)this.elapse(state,1);}
       const actor=actorById(state,currentActor(state));
       if(!actor.defeated) {
-        c.budgets[actor.id]={action:1,bonus:1,reaction:1,movement:actor.speed||30,bonusSpell:false,actionSpellLevel:0};
-        actor.effects=(actor.effects||[]).filter(e=>e.id!=='shield');
+        c.budgets[actor.id]={action:1,bonus:1,reaction:1,movement:actor.speed??30,bonusSpell:false,actionSpellLevel:0};
+        actor.effects=(actor.effects||[]).filter(e=>e.id!=='shield'&&e.id!=='dodge');
         if(actor.grappledBy&&actorById(state,actor.grappledBy.actorId)?.defeated){actor.conditions=actor.conditions.filter(x=>conditionName(x)!=='grappled');delete actor.grappledBy;}
         return;
       }
@@ -1099,7 +1131,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     need(c&&!c.pendingReaction&&currentActor(state)===actorId&&actorId!==state.character.id,'This is not an available NPC turn.');
     const actor=actorById(state,actorId);need(actor&&!actor.defeated&&!isIncapacitated(actor),'The NPC cannot act.');
     need(['attack','dodge','disengage','wait'].includes(action),'Unsupported NPC action.');
-    if(action!=='attack'){this.nextTurn(state);return {actorId,action,basis,nextActorId:currentActor(state)};}
+    if(action!=='attack'){if(ctx.openDM&&action==='dodge'){need(c.budgets[actor.id]?.action>0,'No action remains for Dodge.');c.budgets[actor.id].action=0;actor.effects=(actor.effects||[]).filter(effect=>effect.id!=='dodge');actor.effects.push({id:'dodge',name:'Dodge',until:'start-of-next-turn',description:'Attacks have disadvantage while the dodger can see the attacker and is able to move; Dexterity saves have advantage.'});}this.nextTurn(state);return {actorId,action,basis,nextActorId:currentActor(state)};}
     const target=actorById(state,targetId);need(target&&target.id!==actor.id,'Unknown NPC target.');
     const availableAttacks=actor.attacks || [];need(availableAttacks.length,'NPC attack mechanics are not initialized.');
     const p=this.position(state,actor.id),q=this.position(state,target.id),scale=state.scene.coordinateScale || 5;
@@ -1110,7 +1142,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       while(distance(p,q,scale)>reach&&c.budgets[actor.id].movement>=(state.scene.feetPerCell||5)){
         const next={x:p.x+Math.sign(q.x-p.x)*step,y:p.y+Math.sign(q.y-p.y)*step};
         if(!this.clearLine(state,p,next)||!this.openCell(state,next))break;
-        p.x=next.x;p.y=next.y;c.budgets[actor.id].movement-=state.scene.feetPerCell||5;
+        p.x=next.x;p.y=next.y;if(ctx.openDM)actor.position={x:p.x,y:p.y};c.budgets[actor.id].movement-=state.scene.feetPerCell||5;
       }
       if(distance(p,q,scale)>reach){this.nextTurn(state);return {actorId,action:'approach',position:{x:p.x,y:p.y},nextActorId:currentActor(state)};}
     }
@@ -1135,9 +1167,10 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   }
   maybeEndCombat(state) {
     if(!state.combat)return;
-    const enemies=state.combat.order.filter(o=>o.id!==state.character.id&&!state.party.some(a=>a.id===o.id));
+    const enemies=state.combat.order.filter(o=>state.combat.hostileIds?state.combat.hostileIds.includes(o.id):o.id!==state.character.id&&!state.party.some(a=>a.id===o.id));
     if(enemies.every(o=>actorById(state,o.id)?.defeated)) {
       const encounter=state.world.encounters.find(e=>e.id===state.combat.encounterId);if(encounter)encounter.status='resolved';
+      if(state.combat.hostileIds)for(const row of state.combat.order){const actor=actorById(state,row.id);if(actor)actor.effects=(actor.effects||[]).filter(effect=>!(effect.until==='start-of-next-turn'&&['dodge','shield'].includes(effect.id)));}
       state.combat=null;
     }
   }

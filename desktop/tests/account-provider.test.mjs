@@ -217,6 +217,20 @@ test('provider rejects undiscovered models and unsupported hosted tools before r
   await assert.rejects(provider.respond({model:'known',input:[],tools:[{type:'mcp'}]}),{code:'unsupported_tool'});
 });
 
+test('provider transmits only a selected supported reasoning effort and preserves default for legacy calls',async()=>{
+  const bodies=[];let tokens=0;
+  const auth={models:async()=>[{slug:'gpt-6.2-sol',reasoningEfforts:['low','high']}],accessToken:async()=>{tokens++;return 'fixture-token';}};
+  const provider=new ChatGPTProvider({auth,fetchImpl:async(_url,options)=>{bodies.push(JSON.parse(options.body));return stream([completed([message('Done')])]);}});
+  await provider.respond({model:'gpt-6.2-sol',input:[],reasoningEffort:'high'});
+  assert.deepEqual(bodies[0].reasoning,{effort:'high'});
+  await provider.respond({model:'gpt-6.2-sol',input:[]});
+  assert.equal(Object.hasOwn(bodies[1],'reasoning'),false);
+  await provider.respond({model:'gpt-6.2-sol',input:[],reasoningEffort:null});
+  assert.equal(Object.hasOwn(bodies[2],'reasoning'),false);
+  await assert.rejects(provider.respond({model:'gpt-6.2-sol',input:[],reasoningEffort:'max'}),{code:'unsupported_reasoning_effort'});
+  assert.equal(tokens,3);assert.equal(bodies.length,3);
+});
+
 test('error classification preserves safe diagnostics and never returns provider prose',async()=>{
   const err=await responseError(json({error:{code:'subscription_sharing_usage_limit_exceeded',message:'fixture-secret',param:'model'}},429));
   assert.equal(err.code,'usage_limit');assert.equal(err.status,429);assert.equal(err.requestId,'fixture-request');assert.equal(err.providerCode,'subscription_sharing_usage_limit_exceeded');assert.equal(err.message.includes('fixture-secret'),false);

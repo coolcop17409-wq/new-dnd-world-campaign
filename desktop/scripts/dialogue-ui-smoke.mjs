@@ -183,6 +183,8 @@ try {
         text.includes(input),
       ),
     );
+    await page.locator('.streaming .message-body').getByText(narration.slice(0,Math.floor(narration.length/2)),{exact:true}).waitFor();
+    assert.equal(savedEvidence(before.id).state.revision,input===fixture.firstInput?0:1,'Partial streamed narration is not yet an accepted save.');
     await page
       .locator(".message.dm:not(.streaming) .message-body")
       .getByText(narration, { exact: true })

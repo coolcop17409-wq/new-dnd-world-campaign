@@ -27,3 +27,11 @@ All requested panels, one persistent chat, character/skills, inventory, spells/f
 
 ## Starter/content — content/**, src/content.mjs (content agent)
 Create actual reviewed bounded starter in shared setting, choices include martial and caster so full panel meaningful. Ground setting from repository curated geography; no V history. JSON rules/adventure definitions separate private/public. Complete dependencies/operational NPC motivations/encounters/funding/clock opportunities; never autoaccept quests. No generated art. Existing approved distributable maps only where rights documented; exact vector schematic map OK as data visualization, not generated scene art. Preserve external image/art holds honestly. Content manifest SHA-256, immutable version; cache/download read-only GitHub HTTPS allowlisted manifests, verify bytes, reject executable/path traversal. No fetching creator private assets. Keep package rights pending where owner confirmation needed. Do not mark existing held packages ready.
+
+## Production open-DM interfaces (0.4)
+
+GameService({conversationMode:'open',worldRepository,reasoningEffort}) sends original chat directly to runOpenDM. WorldRepository exposes open/refresh/status; immutable snapshots expose search/read/list/status and a commit/tree/index pin. Campaign context tools search/page/read the full local conversation and imported source archive.
+
+record_fiction, apply_effects and roll_dice support source-grounded general adjudication. Their typed schemas and usage guide are in dm-adjudication.mjs. resolve_action optionally wraps older exact calculators using a typed command; it is not a whitelist of player intentions. Consequential player choices call a separate authority reviewer against actual current and preceding messages. Independent NPC choices do not authorize player actions. finish_turn validates actual changes and due reviews before one atomic local save.
+
+DM deltas are provisional and request-scoped. Reset, Stop, retry and final saved replacement cannot concatenate two attempts. Open turn status version 1 permits a null decision so ordinary conversation does not resurrect an earlier pending-choice footer. Panel projections remain read-only and exclude private state.

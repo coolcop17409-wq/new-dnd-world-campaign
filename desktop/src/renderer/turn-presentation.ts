@@ -10,7 +10,9 @@ export function turnPresentation(view: Row | null | undefined) {
       ? "awaiting-choice"
       : "unchanged");
   const waiting = kind === "unresolved" || kind === "awaiting-choice";
-  const decision = waiting
+  const decision = status?.conversationVersion === 1 && Object.hasOwn(status, "decision")
+    ? text(status.decision)
+    : waiting
     ? text(status?.decision) || "What would you like to do next?"
     : text(status?.decision) || text(view?.pendingDecision);
   return {

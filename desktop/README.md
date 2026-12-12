@@ -1,6 +1,6 @@
 # Solo DnD World desktop
 
-An integrated desktop alpha with local campaign ownership, ChatGPT account integration and versioned shared content. This is an independent application for **new** campaigns; it preserves Valenthia's existing GitHub runtime.
+An integrated desktop alpha with local campaign ownership, ChatGPT account integration and versioned shared content. New and imported campaigns remain independent local saves; Valenthia's existing GitHub campaign and writer are preserved. Version 0.4 uses an open-ended DM conversation with shared GitHub retrieval and full local-history retrieval.
 
 - [Player setup and backup guide](docs/PLAYER_GUIDE.md)
 - [Implemented behavior and actual verification status](docs/RELEASE_STATUS.md)

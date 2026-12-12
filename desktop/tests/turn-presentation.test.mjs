@@ -35,6 +35,13 @@ test("partial resolution does not claim the entire turn failed or that nothing h
   assert.equal(result.status, "Part of your request remains unresolved.");
   assert.equal(result.decision, "Which item will you use?");
 });
+test("open conversation null decision does not resurrect a stale scene question", () => {
+  for (const kind of ["unchanged", "reference", "unresolved"]) {
+    const result=turnPresentation({pendingDecision:"Approach the woman?",turnStatus:{conversationVersion:1,kind,decision:null,changed:false}});
+    assert.equal(result.decision,null);
+  }
+  assert.equal(turnPresentation({pendingDecision:"Old question",turnStatus:{conversationVersion:1,kind:"resolved",decision:"What do you offer?"}}).decision,"What do you offer?");
+});
 test("legacy proposal readback does not resurrect stale decision and never implies free travel", () => {
   const proposal = {
     title: "Travel",

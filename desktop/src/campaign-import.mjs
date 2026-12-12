@@ -268,7 +268,8 @@ export function validateSourceState(state){
   const actors=[state.character,...state.party,...state.world.actors],ids=new Set();
   for(const actor of actors){need(text(actor.id)&&!ids.has(actor.id)&&text(actor.name),'Repeated or invalid local actor identity.');ids.add(actor.id);need(actor.hp===null||actor.hp&&nn(actor.hp.current)&&nn(actor.hp.max)&&actor.hp.max>0&&actor.hp.current<=actor.hp.max,'Invalid local source actor HP.');need(Array.isArray(actor.resources)&&actor.resources.every(p=>text(p.id)&&nn(p.current)&&nn(p.max)&&p.current<=p.max),'Invalid local source resource.');need(new Set(actor.resources.map(p=>p.id)).size===actor.resources.length,'Duplicate local resource identity.');}
   for(const actor of actors){
-    need(actor.hp!==null||head.state.actors[actor.id]?.hp===null,'Known numeric HP cannot become unknown.');
+    const uninitializedLocal=actor.localFiction===true&&actor.statsComplete===false&&!head.state.actors[actor.id]&&state.world.actors.some(row=>row.id===actor.id)&&!state.combat?.order?.some(row=>row.id===actor.id);
+    need(actor.hp!==null||head.state.actors[actor.id]?.hp===null||uninitializedLocal,'Known numeric HP cannot become unknown.');
     need(Array.isArray(actor.inventory)&&actor.inventory.every(item=>text(item.id)&&text(item.name)&&(nn(item.quantity)||item.quantity===null&&item.unlimited===true)),'Invalid local inventory quantity.');
     need(Array.isArray(actor.conditions)&&Array.isArray(actor.effects)&&Array.isArray(actor.skills)&&Array.isArray(actor.saves)&&Array.isArray(actor.attacks)&&Array.isArray(actor.spells),'Incomplete local source mechanics.');
     need(Object.values(actor.abilities||{}).every(n=>Number.isSafeInteger(n)&&n>=1&&n<=30),'Invalid local ability score.');

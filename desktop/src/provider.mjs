@@ -1,5 +1,6 @@
 // Supported public Responses transport for a player's authorized ChatGPT plan.
 // This adapter never executes model tools or changes campaign state.
+import { selectedReasoningEffort } from './model-settings.mjs';
 export const API_ROOT = 'https://api.openai.com/v1';
 export const USAGE_URL = 'https://chatgpt.com/settings/usage';
 
@@ -124,7 +125,7 @@ export class ChatGPTProvider {
   cancel() { for(const controller of this.#pending)controller.abort(); this.auth.cancelSignIn?.(); return {canceled:true}; }
   disconnect() { this.cancel(); return this.auth.signOut(); }
   models(options) { return this.auth.models(options); }
-  async respond({model,input,instructions,tools=[],signal,onDelta}) {
+  async respond({model,input,instructions,tools=[],reasoningEffort,signal,onDelta}) {
     if (typeof model !== 'string' || !model || !Array.isArray(input)) throw new ConnectionError('invalid_request','Choose an available model and provide a conversation.',{category:'validation'});
     if (input.some(item=>item?.role==='system')) throw new ConnectionError('invalid_request','Use instructions or developer messages on this connection.',{category:'validation'});
     const namespaced = tools.length && tools.every(tool=>tool.type==='function')
@@ -141,7 +142,16 @@ export class ChatGPTProvider {
     try {
       const accountId=this.auth.status?.().account?.id;
       const modelList=await this.auth.models({signal:boundedSignal});
-      if (!modelList.some(entry=>entry.slug===model)) throw new ConnectionError('model_unavailable','This model is unavailable to the selected ChatGPT account. Refresh the model list.',{category:'eligibility'});
+      const selectedModel=modelList.find(entry=>entry.slug===model);
+      if (!selectedModel) throw new ConnectionError('model_unavailable','This model is unavailable to the selected ChatGPT account. Refresh the model list.',{category:'eligibility'});
+      // Legacy requests that did not select an effort retain the provider's old
+      // default. New DM requests explicitly persist their selected setting.
+      if (reasoningEffort !== undefined) {
+        let effort;
+        try { effort=selectedReasoningEffort(selectedModel,reasoningEffort); }
+        catch(error) { throw new ConnectionError(error.code,error.message,{category:'validation'}); }
+        if(effort)body.reasoning={effort};
+      }
       const token=await this.auth.accessToken({signal:boundedSignal});
       if(accountId!==this.auth.status?.().account?.id)throw new ConnectionError('account_changed','The ChatGPT connection changed while preparing this request. Retry your preserved input with the selected account.',{category:'authentication'});
       const response=await this.fetch(`${API_ROOT}/responses`,{method:'POST',redirect:'error',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify(body),signal:boundedSignal});

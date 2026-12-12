@@ -65,6 +65,19 @@ try {
     .click();
   await page.getByLabel("Your action or dialogue").fill("I use Second Wind");
   await page.getByRole("button", { name: "Send", exact: true }).click();
+  await page.locator('.streaming .message-body').getByText(/^TEST FIXTURE: You catch your breath/).waitFor();
+  const provisional=(await page.evaluate(()=>window.game.invoke('bootstrap'))).data.view;
+  assert.equal(provisional.revision,0,'A streamed draft must not commit staged resources.');
+  assert.equal(provisional.character.resources.find(r=>r.id==='secondWind').current,1);
+  await page.getByRole('button',{name:'Stop response',exact:true}).click();
+  await page.getByRole('button',{name:'Retry response',exact:true}).waitFor();
+  await page.locator('.streaming').waitFor({state:'hidden'});
+  const stopped=(await page.evaluate(()=>window.game.invoke('bootstrap'))).data.view;
+  assert.equal(stopped.revision,0);
+  assert.equal(stopped.character.resources.find(r=>r.id==='secondWind').current,1);
+  assert.equal(stopped.pending.length,1);
+  const requestId=stopped.pending[0].requestId;
+  await page.getByRole('button',{name:'Retry response',exact:true}).click();
   await page
     .getByText(
       "TEST FIXTURE: You catch your breath. Second Wind has been used. What do you do next?",
@@ -79,6 +92,7 @@ try {
     0,
   );
   assert.equal(state.transcript.length, 2);
+  assert.ok(state.transcript.every(row=>row.requestId===requestId),'Retry retains the same original request.');
   assert.equal(state.pending.length, 0);
   for (const name of [
     "Inventory",
@@ -129,6 +143,7 @@ try {
           "explicit typed action through UI IPC",
           "genuine saved dice via runtime",
           "single resource spend",
+          "real draft deltas before completion; Stop preserves pending request and accepted resources; Retry resumes once",
           "all seven panels informational only with no gameplay controls and the same revision",
           "restart exact saved action and transcript",
         ],

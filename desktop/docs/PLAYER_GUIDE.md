@@ -12,7 +12,7 @@ The catalogue uses 2014-era rules and source-specific versions. Species options 
 
 Choose standard array, 27-point buy, or your own reported ability scores. For hit points, use fixed gains or enter your actual Hit Die rolls after first level. The app does not pretend to roll dice you enter yourself. Select class levels and any multiclass order explicitly; required subclass, proficiency, feat and spell decisions appear as you build. Optional origin customization is an explicit choice. The review calculates the sheet and lists missing or ineligible choices. Character creation remains separate from accepted play: it does not spend a campaign's resources or manufacture past adventures.
 
-The catalogue is broader than the automatic combat resolver. Source references and selected options are saved with your character; features or spells marked as references do not acquire automatic effects merely because you selected them. Unsupported action effects are held for a supported implementation. The prepared starter was built around level three; choosing another level does not silently rewrite or rebalance its encounters. Ongoing level-up is separate from initial character creation.
+Source references and selected options are saved with your character. The DM can read rules and resolve actions through general local adjudication, including spells and creative approaches outside the older calculators. Selecting a reference does not manufacture an effect: actual eligibility, costs, targets, dice and results must be established. Missing rule evidence or a genuinely unspecified consequential choice is explained in chat. The prepared starter was built around level three; choosing another level does not silently rewrite or rebalance its encounters. Ongoing level-up is separate from initial character creation.
 
 You may create separate campaigns with the same account. Existing saves retain their original selected definitions and accepted state when the application or catalogue changes.
 
@@ -39,11 +39,11 @@ Choose **Import source campaign**, select a verified `.sdndsource` file and revi
 
 The original raw pause remains preserved. The player-facing scene uses a separately reviewed projection so private instructions and distant plans do not leak. External asset references remain references unless approved image bytes were included. Importing the supplied Valenthia archive includes the attached official world map; it does not acquire new artwork or change the live campaign.
 
-A source import preserves more mechanics and history than the bounded automatic resolver can execute. Reference cards retain exact sources. Unsupported effects must pause without changing resources; the release status lists remaining implementation limits. Use ordinary **Export campaign** after import to create a `.sdndsave` backup containing the immutable source archive once and all local history.
+A source import retains exact original records and makes them available through private campaign retrieval. The DM uses these records with the general adjudication tools; missing values stay unknown. The release status distinguishes tested behavior from remaining implementation limits. Use ordinary **Export campaign** after import to create a `.sdndsave` backup containing the immutable source archive once and all local history.
 
 ## Connect your ChatGPT account
 
-Choose **Continue with ChatGPT**. Your system browser opens OpenAI's official sign-in and permission flow. Authorize the application to use your eligible ChatGPT plan. Return to the app and choose a model from the account's available list. **Manage usage** opens the application's ChatGPT plan controls. This alpha has no API-key or alternative billing option.
+Choose **Continue with ChatGPT**. Your system browser opens OpenAI's official sign-in and permission flow. Authorize the application to use your eligible ChatGPT plan. Return to the app and choose a model from the account's available list. Choose a supported reasoning effort in Settings; the app does not silently substitute another model. **Manage usage** opens the application's ChatGPT plan controls. This alpha has no API-key or alternative billing option.
 
 The app does not receive your native ChatGPT conversations, memory, uploads or connectors. It stores its own conversation and campaign. Relevant game context is sent to OpenAI for a response; local saves do not make AI gameplay offline. Account and application eligibility or usage limits may prevent inference. The app requires protected OS credential storage. On Linux, a functioning system keyring is needed; credentials are never saved in plaintext as a fallback.
 
@@ -53,7 +53,7 @@ Disconnecting removes local credentials and attempts remote revocation. If remot
 
 Play through ordinary chat. Describe what your character attempts or says: approaching someone, asking about work, moving, attacking, casting, changing equipment or resting. The side panels are read-only references for your sheet, inventory, abilities, available actions, atlas and journal. They cannot cast a spell, spend a resource or perform an action. App setup, account, campaign backups and settings remain separate controls.
 
-Clear supported requests resolve through the same rules and save checks. When a target, resource choice or other necessary detail is ambiguous, the DM asks in chat. Describing a nearby person does not mean you are already close enough to speak; an explicit approach follows an established route and records its actual time. Conversation can introduce an offer without accepting it for you. Unsupported mechanics remain explicit limitations, not invented outcomes or fictional obstacles.
+Your original message goes directly to the DM. Play does not have to match a programmed command or prepared route. The same DM can retrieve shared world sources and local history, establish ordinary local people or places, resolve your approach, record its consequences and write the reply. When a target, resource choice or other necessary detail is genuinely ambiguous, the DM asks in chat. Actual locations and travel time remain consistent; an offer does not become acceptance without your choice. Dice and resource changes use checked local tools.
 
 The app keeps the last accepted state visible while a response is pending. A streamed draft is not saved play. On successful completion and verified saving, all panels update to the same accepted revision. Errors preserve the pending request. Use **Retry** for that same request; already recorded dice and accepted effects are reused, never rerolled or charged again.
 
@@ -61,7 +61,7 @@ Unless you delegate character dice, the app asks for your actual rolls in chat. 
 
 The atlas contains the geography packaged with this version. Some original atlas artwork is not included; exact schematic maps are identified as diagrams. The battle map is a display: pan, zoom, grid and annotations do not move your character or make attacks. Undisclosed NPCs and private plans do not appear in ordinary panels.
 
-The Notes & journal panel displays private notes and accepted events. Manage your own private notes in Settings; a suspicion saved there does not become a world fact. The full conversation remains on your computer, so a new session recovers the saved state rather than requiring a pasted recap. Closing the app never advances fictional time.
+The Notes & journal panel displays private notes and accepted events. Manage your own private notes in Settings; a suspicion saved there does not become a world fact. The full conversation remains on your computer. The DM receives the current state and relevant recent history, with search and exact reads across older messages and imported originals. A new session recovers the saved state rather than requiring a pasted recap. Closing the app never advances fictional time.
 
 ## Backups and recovery
 
@@ -71,4 +71,4 @@ Choose **Import / restore** to open a backup as a separate campaign. Existing sa
 
 If storage is full, read-only or damaged, the app must not report Saved. Keep the original save folder and recover from a verified export. An uncertain post-commit response should be retried with the existing request identity; do not create a replacement action to force a new result.
 
-Application upgrades do not change a campaign's content/rules version. Shared updates are checked and cached separately; adopting a different version is an explicit choice and never rewrites old accepted history.
+Application upgrades do not rewrite accepted history or selected rules. Shared world retrieval uses a verified GitHub commit, tree and file hashes; that pin is preserved with the campaign. Settings can refresh the shared cache for new campaigns. Existing campaigns keep their pin. The bundled source cache works offline for reference, while DM inference still needs a connection. Your local events, discoveries and save files are never uploaded to GitHub.

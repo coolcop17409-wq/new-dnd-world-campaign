@@ -24,4 +24,10 @@ if(process.env.SDND_TEST_PROVIDER==='dialogue') {
  const {installDialogueUIFixture}=await import('./dialogue-ui-provider-fixture.mjs');
  installDialogueUIFixture(ChatGPTProvider);
 }
+if(process.env.SDND_TEST_PROVIDER==='model-settings') {
+ const {ChatGPTAuth}=await import('../src/auth.mjs');
+ let catalogues=0;
+ ChatGPTAuth.prototype.status=function(){return {connected:true,planEnabled:true,connecting:false,error:null,account:{id:'synthetic-settings-account',label:'Synthetic settings fixture',active:true},accounts:[]};};
+ ChatGPTAuth.prototype.models=async function(){catalogues++;return catalogues===1?[{slug:'fixture-thinking',display_name:'Fixture thinking model',reasoningEfforts:['low','medium','high'],defaultReasoningEffort:'medium'}]:[{slug:'different-fixture-model',display_name:'Different fixture model'}];};
+}
 await import('../src/main.mjs');
