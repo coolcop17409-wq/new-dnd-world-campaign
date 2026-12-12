@@ -20,7 +20,13 @@ Local verification passes 473 automated tests, TypeScript and the production ren
 
 The final removed-control comparison also checks the previously available choices: receiving an actual NPC offer, explicit group/motionless resting and Hit Dice spending, multiclass Hit Dice recovery and agreed escorts remain reachable through chat. Those bindings use the existing resolvers; NPC agreement, resource eligibility and rest duration remain validated.
 
-Native 0.3.1 verification is recorded with the delivered build. Historical 0.3/0.2/0.1 evidence below does not certify the new executable. This fix does not implement every 2014 spell, feature or generic item effect, nor routes to every atlas entry; existing unsupported mechanics remain explicit internal limitations.
+### Current 0.3.1 Windows verification
+
+The frozen build is commit `f7697c20f1495b1c88079ad5d03d2592b69055a2`, tree `db55ba3ea38a3d59f4e7f828671ac1716c33f3e1`. Windows job `150412547871` in [workflow run 48907043826](https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/runs/48907043826) passed **476 tests**, with zero failures, skips or cancellations, plus TypeScript/build, all four native source UI flows, NSIS installation and installed packaged-app creation/reference-panel/export/import/restart checks. The final native count includes the last added boundary tests after the earlier local 473-test run.
+
+Both downloaded artifact digests and sizes match the GitHub API; all archive CRC checks pass. All 47 production source/content/renderer files in the portable `app.asar` match the frozen build exactly, and no campaign save, credential or test harness is packaged. Installer execution and installed launch are verified separately; the installed `app.asar` was not independently hashed. Native checks preserve Chromium sandbox, context isolation and the production singleton. These use isolated synthetic campaigns/providers, not the owner's real account or an in-place upgrade of that PC. The installer remains unsigned. Later report-only commits do not change this build's provenance.
+
+Historical 0.3/0.2/0.1 platform evidence below does not certify other 0.3.1 executables. This fix does not implement every 2014 spell, feature or generic item effect, nor routes to every atlas entry; existing unsupported mechanics remain explicit internal limitations.
 
 ## Previous 0.3 homebrew and source import update
 
