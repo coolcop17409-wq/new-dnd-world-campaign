@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "solo-dnd-world-orsaven-starter",
+  "version": "0.1.0",
+  "name": "Orsaven • Glass Below the Water",
+  "edition": "2014",
+  "channel": "local-alpha",
+  "sourceRepository": "coolcop17409-wq/new-dnd-world-campaign",
+  "sourceCommit": "3935fb4e31c8550e1b51ce298a759783cd250770",
+  "entrypoints": {
+    "rules": "rules.json",
+    "starters": "starters.json",
+    "atlas": "atlas.json",
+    "adventure": "adventure.json",
+    "startingScene": "starting-scene.json"
+  },
+  "files": [
+    {
+      "path": "adventure.json",
+      "sha256": "39f3994f3dec30c443b77ab597150df29fd6dc94dadb96e0dd94fd762c3a4cfa",
+      "bytes": 48551,
+      "mediaType": "application/json"
+    },
+    {
+      "path": "atlas.json",
+      "sha256": "96630a35b8cab4240580d7493f5790da6a6051b68d80d1e14f07874297642eee",
+      "bytes": 113738,
+      "mediaType": "application/json"
+    },
+    {
+      "path": "rules.json",
+      "sha256": "b4c6efd8b90f19f2c8156c14930c8673e7fabaf9582633d95829458c7bbb4fcf",
+      "bytes": 4798,
+      "mediaType": "application/json"
+    },
+    {
+      "path": "starters.json",
+      "sha256": "bcc6aac6e57ad5078ef243fd957603ad4b39af6022bb7fd2fedbe277005f9685",
+      "bytes": 35517,
+      "mediaType": "application/json"
+    },
+    {
+      "path": "starting-scene.json",
+      "sha256": "c1418cb6cd5de311ad73d28042c6abcbe5c93e322de6449c051bf62d822dd873",
+      "bytes": 871,
+      "mediaType": "application/json"
+    }
+  ],
+  "assets": [],
+  "distribution": {
+    "publicReleaseApproved": false,
+    "reason": "Owner software/setting license and atlas reuse decision pending. No public release performed.",
+    "artwork": "No scene/person/creature art packaged. Original tactical diagram data only."
+  }
+}

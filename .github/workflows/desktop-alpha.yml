@@ -1,0 +1,84 @@
+name: Desktop alpha verification
+on:
+  pull_request:
+    paths: ['desktop/**', '.github/workflows/desktop-alpha.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: desktop/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run typecheck
+      - run: npm run build
+      - name: Install development sandbox helper on Linux
+        if: runner.os == 'Linux'
+        run: |
+          node -e "require('electron')"
+          sudo chown root:root node_modules/electron/dist/chrome-sandbox
+          sudo chmod 4755 node_modules/electron/dist/chrome-sandbox
+      - name: Exercise desktop UI on Linux
+        if: runner.os == 'Linux'
+        run: xvfb-run -a npm run test:desktop
+      - name: Exercise desktop UI on Windows and macOS
+        if: runner.os != 'Linux'
+        run: npm run test:desktop
+      - name: Package development review build
+        run: npx electron-builder --publish never
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - name: Exercise packaged executable on Linux
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get install --yes ./release/*.deb
+          xvfb-run -a node scripts/packaged-smoke.mjs
+        env:
+          SDND_PACKAGED_EXECUTABLE: /opt/Solo DnD World/solo-dnd-world
+      - name: Install Windows review package
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $setup = Get-ChildItem release/*.exe | Select-Object -First 1
+          if (-not $setup) { throw 'Windows installer was not built.' }
+          $installRoot = Join-Path $env:RUNNER_TEMP 'SoloDnDWorld'
+          $installed = Start-Process -FilePath $setup.FullName -ArgumentList @('/S', "/D=$installRoot") -Wait -PassThru
+          if ($installed.ExitCode -ne 0) { throw "Installer failed with exit code $($installed.ExitCode)." }
+          $executable = Join-Path $installRoot 'Solo DnD World.exe'
+          if (-not (Test-Path -LiteralPath $executable)) { throw 'Installed application executable is missing.' }
+          "SDND_PACKAGED_EXECUTABLE=$executable" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+      - name: Exercise packaged executable on Windows and macOS
+        if: runner.os != 'Linux'
+        run: node scripts/packaged-smoke.mjs
+      - name: Preserve executable test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-verification-${{ matrix.os }}
+          path: desktop/test-results/
+          retention-days: 14
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-alpha-${{ matrix.os }}
+          path: |
+            desktop/release/*.exe
+            desktop/release/*.deb
+            desktop/release/*.dmg
+            desktop/release/*.zip
+          retention-days: 14
+          if-no-files-found: error

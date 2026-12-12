@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "fighter",
+    "name": "Quayside Champion",
+    "class": "Fighter",
+    "level": 3,
+    "description": "A durable swordsman: shield, long blade and a knack for keeping your feet when the river turns rough. Human Champion, 2014 rules; no assigned past adventures.",
+    "character": {
+      "id": "hero",
+      "name": "Your adventurer",
+      "class": "Fighter",
+      "level": 3,
+      "ancestry": "Human (standard, 2014)",
+      "background": "Quayside worker",
+      "abilities": {
+        "str": 16,
+        "dex": 14,
+        "con": 15,
+        "int": 9,
+        "wis": 13,
+        "cha": 11
+      },
+      "proficiencyBonus": 2,
+      "hp": {
+        "current": 28,
+        "max": 28,
+        "temp": 0
+      },
+      "ac": 18,
+      "speed": 30,
+      "initiative": 2,
+      "saves": [
+        {
+          "id": "str",
+          "name": "STR",
+          "ability": "str",
+          "modifier": 5,
+          "proficient": true
+        },
+        {
+          "id": "dex",
+          "name": "DEX",
+          "ability": "dex",
+          "modifier": 2,
+          "proficient": false
+        },
+        {
+          "id": "con",
+          "name": "CON",
+          "ability": "con",
+          "modifier": 4,
+          "proficient": true
+        },
+        {
+          "id": "int",
+          "name": "INT",
+          "ability": "int",
+          "modifier": -1,
+          "proficient": false
+        },
+        {
+          "id": "wis",
+          "name": "WIS",
+          "ability": "wis",
+          "modifier": 1,
+          "proficient": false
+        },
+        {
+          "id": "cha",
+          "name": "CHA",
+          "ability": "cha",
+          "modifier": 0,
+          "proficient": false
+        }
+      ],
+      "skills": [
+        {
+          "id": "acrobatics",
+          "name": "Acrobatics",
+          "ability": "dex",
+          "modifier": 2,
+          "proficient": false
+        },
+        {
+          "id": "animal-handling",
+          "name": "Animal Handling",
+          "ability": "wis",
+          "modifier": 1,
+          "proficient": false
+        },
+        {
+          "id": "arcana",
+          "name": "Arcana",
+          "ability": "int",
+          "modifier": -1,
+          "proficient": false
+        },
+        {
+          "id": "athletics",
+          "name": "Athletics",
+          "ability": "str",
+          "modifier": 5,
+          "proficient": true
+        },
+        {
+          "id": "deception",
+          "name": "Deception",
+          "ability": "cha",
+          "modifier": 0,
+          "proficient": false
+        },
+        {
+          "id": "history",
+          "name": "History",
+          "ability": "int",
+          "modifier": -1,
+          "proficient": false
+        },
+        {
+          "id": "insight",
+          "name": "Insight",
+          "ability": "wis",
+          "modifier": 1,
+          "proficient": false
+        },
+        {
+          "id": "intimidation",
+          "name": "Intimidation",
+          "ability": "cha",
+          "modifier": 2,
+          "proficient": true
+        },
+        {
+          "id": "investigation",
+          "name": "Investigation",
+          "ability": "int",
+          "modifier": -1,
+          "proficient": false
+        },
+        {
+          "id": "medicine",
+          "name": "Medicine",
+          "ability": "wis",
+          "modifier": 1,
+          "proficient": false
+        },
+        {
+          "id": "nature",
+          "name": "Nature",
+          "ability": "int",
+          "modifier": -1,
+          "proficient": false
+        },
+        {
+          "id": "perception",
+          "name": "Perception",
+          "ability": "wis",
+          "modifier": 3,
+          "proficient": true
+        },
+        {
+          "id": "performance",
+          "name": "Performance",
+          "ability": "cha",
+          "modifier": 0,
+          "proficient": false
+        },
+        {
+          "id": "persuasion",
+          "name": "Persuasion",
+          "ability": "cha",
+          "modifier": 0,
+          "proficient": false
+        },
+        {
+          "id": "religion",
+          "name": "Religion",
+          "ability": "int",
+          "modifier": -1,
+          "proficient": false
+        },
+        {
+          "id": "sleight-of-hand",
+          "name": "Sleight Of Hand",
+          "ability": "dex",
+          "modifier": 2,
+          "proficient": false
+        },
+        {
+          "id": "stealth",
+          "name": "Stealth",
+          "ability": "dex",
+          "modifier": 2,
+          "proficient": false
+        },
+        {
+          "id": "survival",
+          "name": "Survival",
+          "ability": "wis",
+          "modifier": 3,
+          "proficient": true
+        }
+      ],
+      "passivePerception": 13,
+      "hitDice": {
+        "current": 3,
+        "max": 3,
+        "sides": 10
+      },
+      "conditions": [],
+      "effects": [],
+      "concentration": null,
+      "deathSaves": {
+        "successes": 0,
+        "failures": 0
+      },
+      "currency": {
+        "gp": 15,
+        "sp": 0,
+        "cp": 0
+      },
+      "proficiencies": [
+        "All armor",
+        "Shields",
+        "Simple weapons",
+        "Martial weapons",
+        "Carpenter tools",
+        "Water vehicles"
+      ],
+      "languages": [
+        "Common",
+        "Dwarvish"
+      ],
+      "spells": [],
+      "features": [
+        {
+          "id": "second-wind",
+          "name": "Second Wind",
+          "actionType": "bonus action",
+          "resourceId": "secondWind",
+          "cost": 1,
+          "description": "On your turn, recover 1d10 + 3 hit points, up to your maximum. One use per short or long rest.",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0",
+          "supported": true
+        },
+        {
+          "id": "action-surge",
+          "name": "Action Surge",
+          "actionType": "special",
+          "resourceId": "actionSurge",
+          "cost": 1,
+          "description": "On your turn, gain one additional action. This does not grant another bonus action or reaction. One use per short or long rest.",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0",
+          "supported": true
+        },
+        {
+          "id": "dueling",
+          "name": "Dueling",
+          "actionType": "passive",
+          "description": "While wielding one melee weapon in one hand and no other weapon, its damage gains +2. A shield is compatible. Included in longsword damage.",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "improved-critical",
+          "name": "Improved Critical",
+          "actionType": "passive",
+          "description": "Weapon attack rolls of 19 or 20 are critical hits.",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        }
+      ],
+      "resources": [
+        {
+          "id": "secondWind",
+          "name": "Second Wind",
+          "current": 1,
+          "max": 1,
+          "recovery": "short rest"
+        },
+        {
+          "id": "actionSurge",
+          "name": "Action Surge",
+          "current": 1,
+          "max": 1,
+          "recovery": "short rest"
+        },
+        {
+          "id": "hitDice",
+          "name": "Hit Dice",
+          "current": 3,
+          "max": 3,
+          "recovery": "long rest: recover 1 spent die at level 3"
+        }
+      ],
+      "inventory": [
+        {
+          "id": "longsword",
+          "definitionId": "longsword",
+          "name": "Longsword",
+          "quantity": 1,
+          "weight": 3,
+          "equipped": true,
+          "container": null,
+          "attunement": false,
+          "charges": null,
+          "description": "Longsword",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "shield",
+          "definitionId": "shield",
+          "name": "Shield",
+          "quantity": 1,
+          "weight": 6,
+          "equipped": true,
+          "container": null,
+          "attunement": false,
+          "charges": null,
+          "description": "Shield",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "chain-mail",
+          "definitionId": "chain-mail",
+          "name": "Chain mail",
+          "quantity": 1,
+          "weight": 55,
+          "equipped": true,
+          "container": null,
+          "attunement": false,
+          "charges": null,
+          "description": "Chain mail",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "light-crossbow",
+          "definitionId": "light-crossbow",
+          "name": "Light crossbow",
+          "quantity": 1,
+          "weight": 5,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Light crossbow",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "bolts",
+          "definitionId": "bolts",
+          "name": "Crossbow bolts",
+          "quantity": 20,
+          "weight": 0.075,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Crossbow bolts",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "backpack",
+          "definitionId": "backpack",
+          "name": "Backpack",
+          "quantity": 1,
+          "weight": 5,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Backpack",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "rope",
+          "definitionId": "rope",
+          "name": "Hemp rope, 50 feet",
+          "quantity": 1,
+          "weight": 10,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Hemp rope, 50 feet",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "rations",
+          "definitionId": "rations",
+          "name": "Day of rations",
+          "quantity": 5,
+          "weight": 2,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Day of rations",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "waterskin",
+          "definitionId": "waterskin",
+          "name": "Full waterskin",
+          "quantity": 1,
+          "weight": 5,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Full waterskin",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "torch",
+          "definitionId": "torch",
+          "name": "Torch",
+          "quantity": 5,
+          "weight": 1,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Torch",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "tinderbox",
+          "definitionId": "tinderbox",
+          "name": "Tinderbox",
+          "quantity": 1,
+          "weight": 1,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Tinderbox",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "bedroll",
+          "definitionId": "bedroll",
+          "name": "Bedroll",
+          "quantity": 1,
+          "weight": 7,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Bedroll",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        }
+      ],
+      "attacks": [
+        {
+          "id": "longsword",
+          "name": "Longsword",
+          "actionType": "action",
+          "attackBonus": 5,
+          "damage": "1d8+5",
+          "damageDice": {
+            "count": 1,
+            "sides": 8,
+            "bonus": 5
+          },
+          "damageType": "slashing",
+          "range": 5,
+          "reach": 5,
+          "critical": 19,
+          "equipped": true
+        },
+        {
+          "id": "light-crossbow",
+          "name": "Light crossbow",
+          "actionType": "action",
+          "attackBonus": 4,
+          "damage": "1d8+2",
+          "damageDice": {
+            "count": 1,
+            "sides": 8,
+            "bonus": 2
+          },
+          "damageType": "piercing",
+          "range": 80,
+          "longRange": 320,
+          "critical": 19,
+          "ammunitionId": "bolts",
+          "loading": true,
+          "twoHanded": true,
+          "equipped": false,
+          "restriction": "Requires two hands; doffing the currently equipped shield takes an action."
+        }
+      ],
+      "subclass": "Champion"
+    }
+  },
+  {
+    "id": "wizard",
+    "name": "Lantern Scholar",
+    "class": "Wizard",
+    "level": 3,
+    "description": "A human evoker with a traveling spellbook, clever utility magic and limited spell slots. Fragile in a straight fight; preparation and allies matter. No assigned past adventures.",
+    "character": {
+      "id": "hero",
+      "name": "Your adventurer",
+      "class": "Wizard",
+      "level": 3,
+      "ancestry": "Human (standard, 2014)",
+      "background": "Itinerant researcher",
+      "abilities": {
+        "str": 9,
+        "dex": 14,
+        "con": 15,
+        "int": 16,
+        "wis": 13,
+        "cha": 11
+      },
+      "proficiencyBonus": 2,
+      "hp": {
+        "current": 20,
+        "max": 20,
+        "temp": 0
+      },
+      "ac": 12,
+      "speed": 30,
+      "initiative": 2,
+      "saves": [
+        {
+          "id": "str",
+          "name": "STR",
+          "ability": "str",
+          "modifier": -1,
+          "proficient": false
+        },
+        {
+          "id": "dex",
+          "name": "DEX",
+          "ability": "dex",
+          "modifier": 2,
+          "proficient": false
+        },
+        {
+          "id": "con",
+          "name": "CON",
+          "ability": "con",
+          "modifier": 2,
+          "proficient": false
+        },
+        {
+          "id": "int",
+          "name": "INT",
+          "ability": "int",
+          "modifier": 5,
+          "proficient": true
+        },
+        {
+          "id": "wis",
+          "name": "WIS",
+          "ability": "wis",
+          "modifier": 3,
+          "proficient": true
+        },
+        {
+          "id": "cha",
+          "name": "CHA",
+          "ability": "cha",
+          "modifier": 0,
+          "proficient": false
+        }
+      ],
+      "skills": [
+        {
+          "id": "acrobatics",
+          "name": "Acrobatics",
+          "ability": "dex",
+          "modifier": 2,
+          "proficient": false
+        },
+        {
+          "id": "animal-handling",
+          "name": "Animal Handling",
+          "ability": "wis",
+          "modifier": 1,
+          "proficient": false
+        },
+        {
+          "id": "arcana",
+          "name": "Arcana",
+          "ability": "int",
+          "modifier": 5,
+          "proficient": true
+        },
+        {
+          "id": "athletics",
+          "name": "Athletics",
+          "ability": "str",
+          "modifier": -1,
+          "proficient": false
+        },
+        {
+          "id": "deception",
+          "name": "Deception",
+          "ability": "cha",
+          "modifier": 0,
+          "proficient": false
+        },
+        {
+          "id": "history",
+          "name": "History",
+          "ability": "int",
+          "modifier": 5,
+          "proficient": true
+        },
+        {
+          "id": "insight",
+          "name": "Insight",
+          "ability": "wis",
+          "modifier": 3,
+          "proficient": true
+        },
+        {
+          "id": "intimidation",
+          "name": "Intimidation",
+          "ability": "cha",
+          "modifier": 0,
+          "proficient": false
+        },
+        {
+          "id": "investigation",
+          "name": "Investigation",
+          "ability": "int",
+          "modifier": 5,
+          "proficient": true
+        },
+        {
+          "id": "medicine",
+          "name": "Medicine",
+          "ability": "wis",
+          "modifier": 1,
+          "proficient": false
+        },
+        {
+          "id": "nature",
+          "name": "Nature",
+          "ability": "int",
+          "modifier": 3,
+          "proficient": false
+        },
+        {
+          "id": "perception",
+          "name": "Perception",
+          "ability": "wis",
+          "modifier": 1,
+          "proficient": false
+        },
+        {
+          "id": "performance",
+          "name": "Performance",
+          "ability": "cha",
+          "modifier": 0,
+          "proficient": false
+        },
+        {
+          "id": "persuasion",
+          "name": "Persuasion",
+          "ability": "cha",
+          "modifier": 0,
+          "proficient": false
+        },
+        {
+          "id": "religion",
+          "name": "Religion",
+          "ability": "int",
+          "modifier": 3,
+          "proficient": false
+        },
+        {
+          "id": "sleight-of-hand",
+          "name": "Sleight Of Hand",
+          "ability": "dex",
+          "modifier": 2,
+          "proficient": false
+        },
+        {
+          "id": "stealth",
+          "name": "Stealth",
+          "ability": "dex",
+          "modifier": 2,
+          "proficient": false
+        },
+        {
+          "id": "survival",
+          "name": "Survival",
+          "ability": "wis",
+          "modifier": 1,
+          "proficient": false
+        }
+      ],
+      "passivePerception": 11,
+      "hitDice": {
+        "current": 3,
+        "max": 3,
+        "sides": 6
+      },
+      "conditions": [],
+      "effects": [],
+      "concentration": null,
+      "deathSaves": {
+        "successes": 0,
+        "failures": 0
+      },
+      "currency": {
+        "gp": 15,
+        "sp": 0,
+        "cp": 0
+      },
+      "proficiencies": [
+        "Daggers",
+        "Darts",
+        "Slings",
+        "Quarterstaffs",
+        "Light crossbows",
+        "Calligrapher supplies"
+      ],
+      "languages": [
+        "Common",
+        "Dwarvish"
+      ],
+      "spells": [
+        {
+          "id": "fire-bolt",
+          "name": "Fire Bolt",
+          "level": 0,
+          "school": "Evocation",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "120 feet",
+          "components": "V, S",
+          "duration": "Instantaneous",
+          "description": "Make a ranged spell attack against a creature or object. On a hit, deal 1d10 fire damage. An unattended flammable object ignites.",
+          "prepared": true,
+          "known": true,
+          "concentration": false,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0",
+          "attackBonus": 5,
+          "damage": "1d10",
+          "supported": true
+        },
+        {
+          "id": "light",
+          "name": "Light",
+          "level": 0,
+          "school": "Evocation",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "Touch",
+          "components": "V, M (a firefly or phosphorescent moss; focus substitutes)",
+          "duration": "1 hour",
+          "description": "One object no larger than 10 feet in any dimension emits bright light for 20 feet and dim light for another 20 feet. An unwilling holder may make a Dexterity save. Only one object at a time.",
+          "prepared": true,
+          "known": true,
+          "concentration": false,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "mage-hand",
+          "name": "Mage Hand",
+          "level": 0,
+          "school": "Conjuration",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "30 feet",
+          "components": "V, S",
+          "duration": "1 minute",
+          "description": "Create a visible spectral hand. Use an action to control it within range. It can carry up to 10 pounds, manipulate an object or open an unlocked door; it cannot attack, use magic items or carry more weight.",
+          "prepared": true,
+          "known": true,
+          "concentration": false,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "magic-missile",
+          "name": "Magic Missile",
+          "level": 1,
+          "school": "Evocation",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "120 feet",
+          "components": "V, S",
+          "duration": "Instantaneous",
+          "description": "Three darts each deal 1d4 + 1 force damage to visible creatures, simultaneously. Allocate the darts before rolling. Each slot level above first adds one dart. Shield blocks the darts.",
+          "prepared": true,
+          "known": true,
+          "concentration": false,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0",
+          "damage": "3 × (1d4+1)",
+          "supported": true
+        },
+        {
+          "id": "shield",
+          "name": "Shield",
+          "level": 1,
+          "school": "Abjuration",
+          "castingTime": "reaction",
+          "actionType": "reaction",
+          "range": "Self",
+          "components": "V, S",
+          "duration": "Until start of your next turn",
+          "description": "Trigger: you are hit by an attack or targeted by magic missile. Gain +5 AC against that attack and later attacks for the duration; magic missile deals no damage. Requires your reaction and a spell slot.",
+          "prepared": true,
+          "known": true,
+          "concentration": false,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0",
+          "supported": true
+        },
+        {
+          "id": "mage-armor",
+          "name": "Mage Armor",
+          "level": 1,
+          "school": "Abjuration",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "Touch",
+          "components": "V, S, M (a piece of cured leather; focus substitutes)",
+          "duration": "8 hours",
+          "description": "A willing unarmored creature has base AC 13 + Dexterity modifier. Ends if it dons armor or you dismiss it. This starter has not cast the spell; displayed starting AC is 12.",
+          "prepared": true,
+          "known": true,
+          "concentration": false,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "burning-hands",
+          "name": "Burning Hands",
+          "level": 1,
+          "school": "Evocation",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "Self (15-foot cone)",
+          "components": "V, S",
+          "duration": "Instantaneous",
+          "description": "Creatures in the cone make Dexterity saves, taking 3d6 fire damage on failure or half on success. Each slot level above first adds 1d6. Unattended flammable objects ignite. Establish affected creatures and Sculpt Spells choices before rolling.",
+          "prepared": true,
+          "known": true,
+          "concentration": false,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "misty-step",
+          "name": "Misty Step",
+          "level": 2,
+          "school": "Conjuration",
+          "castingTime": "bonus action",
+          "actionType": "bonus action",
+          "range": "Self",
+          "components": "V",
+          "duration": "Instantaneous",
+          "description": "Teleport up to 30 feet to an unoccupied space you can see. On a turn when casting a bonus-action spell, other spells that turn must be cantrips with casting time one action.",
+          "prepared": true,
+          "known": true,
+          "concentration": false,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "web",
+          "name": "Web",
+          "level": 2,
+          "school": "Conjuration",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "60 feet",
+          "components": "V, S, M (a bit of spiderweb; focus substitutes)",
+          "duration": "Up to 1 hour",
+          "description": "Fill a 20-foot cube with webs anchored between solid masses or layered over a surface. The area is difficult terrain and lightly obscured. Dexterity saves apply on entering during a turn or starting a turn there. Failed save restrains; an action and Strength check against your spell DC can free a creature. Webs are flammable.",
+          "prepared": true,
+          "known": true,
+          "concentration": true,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "detect-magic",
+          "name": "Detect Magic",
+          "level": 1,
+          "school": "Divination",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "Self",
+          "components": "V, S",
+          "duration": "Up to 10 minutes",
+          "description": "Sense magic within 30 feet. An action reveals a visible aura and school, if any, around a visible magic-bearing creature or object. Substantial barriers can block detection.",
+          "prepared": false,
+          "known": true,
+          "concentration": true,
+          "ritual": true,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "comprehend-languages",
+          "name": "Comprehend Languages",
+          "level": 1,
+          "school": "Divination",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "Self",
+          "components": "V, S, M (soot and salt; focus substitutes)",
+          "duration": "1 hour",
+          "description": "Understand literal spoken language you hear and written language you touch; one page takes about one minute. Does not decode ciphers, secret messages or nonlanguage glyphs.",
+          "prepared": false,
+          "known": true,
+          "concentration": false,
+          "ritual": true,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "unseen-servant",
+          "name": "Unseen Servant",
+          "level": 1,
+          "school": "Conjuration",
+          "castingTime": "action",
+          "actionType": "action",
+          "range": "60 feet",
+          "components": "V, S, M (string and wood; focus substitutes)",
+          "duration": "1 hour",
+          "description": "A mindless invisible servant performs simple tasks. AC 10, 1 HP, Strength 2; it cannot attack. A bonus action directs it up to 15 feet and gives a task. It ends if commanded beyond 60 feet.",
+          "prepared": false,
+          "known": true,
+          "concentration": false,
+          "ritual": true,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "feather-fall",
+          "name": "Feather Fall",
+          "level": 1,
+          "school": "Transmutation",
+          "castingTime": "reaction",
+          "actionType": "reaction",
+          "range": "60 feet",
+          "components": "V, M (a small feather or down; focus substitutes)",
+          "duration": "1 minute",
+          "description": "When you or a creature within range falls, choose up to five falling creatures. Descent slows to 60 feet per round; landing before the spell ends causes no falling damage and permits a standing landing.",
+          "prepared": false,
+          "known": true,
+          "concentration": false,
+          "ritual": false,
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        }
+      ],
+      "features": [
+        {
+          "id": "arcane-recovery",
+          "name": "Arcane Recovery",
+          "actionType": "short rest",
+          "resourceId": "arcaneRecovery",
+          "cost": 1,
+          "description": "Once per day, after a short rest, choose expended spell slots totaling no more than 2 levels. At this level: one 2nd-level slot or two 1st-level slots. Player chooses; no automatic recovery.",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "ritual-casting",
+          "name": "Ritual Casting",
+          "actionType": "ritual",
+          "description": "A wizard ritual in this spellbook can be cast without preparation or a slot, adding 10 minutes to its casting time. Keep concentration during a longer casting.",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "sculpt-spells",
+          "name": "Sculpt Spells",
+          "actionType": "spell option",
+          "description": "For an evocation spell affecting creatures you can see, choose up to 1 + spell level of those creatures. They automatically succeed on saves and take no damage when a successful save normally halves damage.",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "evocation-savant",
+          "name": "Evocation Savant",
+          "actionType": "passive",
+          "description": "Gold and time needed to copy an evocation spell into your spellbook are halved. Copying still requires an appropriate found spell and actual time and payment.",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        }
+      ],
+      "resources": [
+        {
+          "id": "spellSlots1",
+          "name": "1st-level spell slots",
+          "current": 4,
+          "max": 4,
+          "recovery": "long rest"
+        },
+        {
+          "id": "spellSlots2",
+          "name": "2nd-level spell slots",
+          "current": 2,
+          "max": 2,
+          "recovery": "long rest"
+        },
+        {
+          "id": "arcaneRecovery",
+          "name": "Arcane Recovery",
+          "current": 1,
+          "max": 1,
+          "recovery": "next day"
+        },
+        {
+          "id": "hitDice",
+          "name": "Hit Dice",
+          "current": 3,
+          "max": 3,
+          "recovery": "long rest: recover 1 spent die at level 3"
+        }
+      ],
+      "inventory": [
+        {
+          "id": "dagger",
+          "definitionId": "dagger",
+          "name": "Dagger",
+          "quantity": 1,
+          "weight": 1,
+          "equipped": true,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Dagger",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "quarterstaff",
+          "definitionId": "quarterstaff",
+          "name": "Quarterstaff",
+          "quantity": 1,
+          "weight": 4,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Quarterstaff",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "spellbook",
+          "definitionId": "spellbook",
+          "name": "Spellbook",
+          "quantity": 1,
+          "weight": 3,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Spellbook",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "arcane-focus",
+          "definitionId": "arcane-focus",
+          "name": "Crystal arcane focus",
+          "quantity": 1,
+          "weight": 1,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Crystal arcane focus",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "backpack",
+          "definitionId": "backpack",
+          "name": "Backpack",
+          "quantity": 1,
+          "weight": 5,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Backpack",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "rope",
+          "definitionId": "rope",
+          "name": "Hemp rope, 50 feet",
+          "quantity": 1,
+          "weight": 10,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Hemp rope, 50 feet",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "rations",
+          "definitionId": "rations",
+          "name": "Day of rations",
+          "quantity": 5,
+          "weight": 2,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Day of rations",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "waterskin",
+          "definitionId": "waterskin",
+          "name": "Full waterskin",
+          "quantity": 1,
+          "weight": 5,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Full waterskin",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "bedroll",
+          "definitionId": "bedroll",
+          "name": "Bedroll",
+          "quantity": 1,
+          "weight": 7,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Bedroll",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        },
+        {
+          "id": "ink",
+          "definitionId": "ink",
+          "name": "Ink and quill",
+          "quantity": 1,
+          "weight": 0,
+          "equipped": false,
+          "container": "pack",
+          "attunement": false,
+          "charges": null,
+          "description": "Ink and quill",
+          "source": "System Reference Document 5.1 (2014), CC BY 4.0"
+        }
+      ],
+      "attacks": [
+        {
+          "id": "dagger",
+          "name": "Dagger",
+          "actionType": "action",
+          "attackBonus": 4,
+          "damage": "1d4+2",
+          "damageDice": {
+            "count": 1,
+            "sides": 4,
+            "bonus": 2
+          },
+          "damageType": "piercing",
+          "range": 5,
+          "thrownRange": 20,
+          "longRange": 60,
+          "critical": 20,
+          "equipped": true
+        }
+      ],
+      "subclass": "School of Evocation",
+      "spellAttackModifier": 5,
+      "spellSaveDC": 13,
+      "spellcastingAbility": "int",
+      "preparedSpellLimit": 6
+    }
+  }
+]

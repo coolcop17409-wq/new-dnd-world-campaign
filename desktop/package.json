@@ -1,0 +1,83 @@
+{
+  "name": "solo-dnd-world-desktop",
+  "version": "0.4.0-alpha.1",
+  "private": true,
+  "description": "Solo DnD World desktop alpha with local campaign saves",
+  "author": "Solo DnD World",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "src/main.mjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && electron .",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "test:desktop": "node scripts/desktop-smoke.mjs && node scripts/game-ui-smoke.mjs && node scripts/homebrew-ui-smoke.mjs && node scripts/dialogue-ui-smoke.mjs && node scripts/model-settings-ui-smoke.mjs",
+    "package:linux": "npm run build && electron-builder --linux deb zip --publish never",
+    "package:windows": "npm run build && electron-builder --win nsis zip --x64 --publish never",
+    "package:mac": "npm run build && electron-builder --mac dmg zip --publish never"
+  },
+  "dependencies": {
+    "jose": "6.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  },
+  "build": {
+    "appId": "world.solodnd.desktop",
+    "productName": "Solo DnD World",
+    "artifactName": "Solo-DnD-World-${version}-${os}-${arch}.${ext}",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "src/**/*.mjs",
+      "src/preload.cjs",
+      "dist/**/*",
+      "content/**/*",
+      "docs/PLAYER_GUIDE.md",
+      "docs/RELEASE_STATUS.md",
+      "package.json",
+      "!**/*.test.*"
+    ],
+    "asar": true,
+    "linux": {
+      "target": [
+        "deb",
+        "zip"
+      ],
+      "category": "Game",
+      "maintainer": "Solo DnD World",
+      "executableName": "solo-dnd-world"
+    },
+    "win": {
+      "target": [
+        "nsis",
+        "zip"
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "deleteAppDataOnUninstall": false
+    },
+    "mac": {
+      "target": [
+        "dmg",
+        "zip"
+      ],
+      "category": "public.app-category.role-playing-games",
+      "identity": null
+    }
+  },
+  "homepage": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/tree/main/desktop"
+}

@@ -1,0 +1,207 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {randomUUID} from 'node:crypto';
+import {CampaignStore} from '../src/store.mjs';
+import {GameService} from '../src/game.mjs';
+import {loadBundledContent} from '../src/content.mjs';
+import {executeDMAdjudication as execute,DM_ADJUDICATION_TOOLS} from '../src/dm-adjudication.mjs';
+
+// Isolated fixtures test real state/dice/recovery helpers; the authority callback
+// is deliberately synthetic. Live provider authority is tested separately.
+function fixture(t,{delegateDice=true}={}) {
+  const directory=mkdtempSync(join(tmpdir(),'solo-adjudication-')),store=new CampaignStore(directory),content=loadBundledContent();
+  const service=new GameService({store,content,provider:null,model:'synthetic'});
+  const id=service.createCampaign({name:'Synthetic adjudication',characterName:'Tarin',starterId:'fighter',delegateDice}).id;
+  const request=store.beginRequest(id,{requestId:randomUUID(),expectedRevision:0,input:'I attempt the stated synthetic action.',command:{kind:'chat',conversationVersion:1}}),base=store.load(id);
+  const ctx={id,request,base,state:structuredClone(base),content,evidence:{operations:[],outcomes:[],rolls:[],sources:[{path:'rules/synthetic-2014.md'}]},changed:false,performed:false,ooc:false,openDM:true};
+  const reviews=[];service.authorizeDMOperation=async(_ctx,operation)=>{reviews.push(structuredClone(operation));return{authorized:true}};
+  t.after(()=>{store.close();rmSync(directory,{recursive:true,force:true})});
+  const run=(name,operationId,data,refs=[])=>execute(service,ctx,name,{operationId,basis:'Isolated synthetic source and actual local circumstances for this test.',sourceRefs:refs,...data});
+  const fiction=(event,operationId=randomUUID(),refs=[])=>run('record_fiction',operationId,{eventJson:JSON.stringify(event)},refs);
+  const effects=(resolution,operationId=randomUUID())=>run('apply_effects',operationId,{effectsJson:JSON.stringify(resolution)},['rules/synthetic-2014.md']);
+  const roll=(actorId,operationId='actual-check',extra={})=>run('roll_dice',operationId,{actorId,purpose:'Resolve this actual test check',sides:20,count:1,modifier:0,dc:12,mode:'normal',visibility:'public',...extra});
+  return{store,service,ctx,id,request,base,reviews,run,fiction,effects,roll};
+}
+const local=ctx=>ctx.state.scene.locationId||ctx.state.scene.id;
+async function npc(f,id='inkkeeper',visible=true){await f.fiction({kind:'actor',id,name:'Nera',description:'An ink-stained archivist arranging books.',locationId:local(f.ctx),visible,localFiction:true,motive:'Privately wants the missing folio recovered.',knowledge:['The folio was taken by a trusted colleague.']},`create-${id}`);return f.ctx.state.world.actors.find(a=>a.id===id)}
+const mechanical=(actorId,effects,other={})=>({actorId,budget:'none',effects,...other});
+
+test('outer schemas are strict; arbitrary patches, forged sources and source identities cannot overwrite canon',async t=>{
+ const f=fixture(t);assert.ok(DM_ADJUDICATION_TOOLS.every(tool=>tool.strict&&tool.parameters.additionalProperties===false));const original=structuredClone(f.ctx.state);
+ await assert.rejects(f.fiction({kind:'patch',path:'character.hp',value:100}),/Unknown fiction/);
+ await assert.rejects(f.fiction({kind:'actor',id:f.ctx.state.character.id,name:'Impostor',description:'Overwrite',locationId:local(f.ctx),visible:true,localFiction:true}),/uniquely/);
+ await assert.rejects(f.fiction({kind:'discovery',subject:'fact',id:'forged',text:'Invented imported fact',certainty:'observed'},'forged',['campaign/valenthia/secret.md']),e=>e.code==='SOURCE_REQUIRED');
+ assert.deepEqual(f.ctx.state,original);assert.deepEqual(f.store.load(f.id),f.base);
+});
+
+test('new visible NPC is actionable in the same scene with genuinely unknown stats and private knowledge',async t=>{
+ const f=fixture(t),actor=await npc(f);assert.equal(actor.hp,null);assert.equal(actor.ac,null);assert.equal(actor.statsComplete,false);assert.equal(f.ctx.performed,true);
+ await f.fiction({kind:'dialogue',speakerId:actor.id,statement:'I need help tracing a missing folio.',audienceIds:[f.ctx.state.character.id]},'first-dialogue');
+ assert.equal(f.ctx.state.known.facts.at(-1).certainty,'reported');assert.equal(f.ctx.state.known.actors.at(-1).observedLocationId,local(f.ctx));
+ assert.equal(JSON.stringify(f.ctx.state.known).includes('trusted colleague'),false);assert.equal(f.ctx.state.world.actors.find(a=>a.id===actor.id).knowledge[0].includes('trusted colleague'),true);
+ await assert.rejects(f.effects(mechanical(actor.id,[{kind:'hp',actorId:actor.id,before:1,mode:'healing',amount:5}])),/known HP/);
+});
+
+test('local object introduction tolerates starter NPCs with no inventory field',async t=>{
+ const f=fixture(t);assert.ok(f.ctx.state.world.actors.some(actor=>actor.inventory===undefined));
+ await f.fiction({kind:'item',id:'wet-crate',name:'Wet crate',description:'A wet empty crate at the quay.',locationId:local(f.ctx),quantity:1,localFiction:true},'crate');
+ await f.fiction({kind:'discovery',subject:'item',id:'wet-crate'},'see-crate');
+ assert.equal(f.ctx.state.world.objects.find(row=>row.id==='wet-crate').discovered,true);
+});
+
+test('generic effects cannot spend disabled Martial Points or bypass revival with ordinary healing',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character;
+ hero.resources.push({id:'martialPoints',name:'Martial Points',current:20,max:20});hero.homebrew={...hero.homebrew,martialEnrolled:true};
+ await assert.rejects(f.effects(mechanical(hero.id,[{kind:'resource',actorId:hero.id,resourceId:'martialPoints',before:20,delta:-1}]),'disabled-points'),/must be enabled/);
+ assert.equal(f.ctx.state.character.resources.find(row=>row.id==='martialPoints').current,20);
+ f.ctx.state.character.hp.current=0;f.ctx.state.character.deathSaves={successes:0,failures:3};
+ await assert.rejects(f.effects(mechanical(hero.id,[{kind:'hp',actorId:hero.id,before:0,mode:'healing',amount:1}]),'ordinary-heal-dead'),/cannot revive/);
+ assert.equal(f.ctx.state.character.hp.current,0);
+});
+
+test('preparation alone remains distinct from played discovery; local travel needs no packaged route',async t=>{
+ const f=fixture(t),from=local(f.ctx),before=f.ctx.state.clock.minute;
+ await f.fiction({kind:'location',id:'river-archive',name:'River archive',description:'A modest archive across the lane.',parentId:from,localFiction:true},'new-place');
+ assert.equal(f.ctx.changed,true);assert.equal(f.ctx.performed,false);assert.equal(f.ctx.evidence.operations.at(-1).preparationOnly,true);assert.equal(f.ctx.state.known.locations.some(r=>r.id==='river-archive'),false);
+ await f.fiction({kind:'discovery',subject:'location',id:'river-archive'},'see-place');
+ await f.fiction({kind:'travel',fromId:from,toId:'river-archive',minutes:3,actorIds:[f.ctx.state.character.id],description:'Cross the public lane and enter the open archive.'},'walk-lane');
+ assert.equal(local(f.ctx),'river-archive');assert.equal(f.ctx.state.clock.minute,before+3);assert.equal(f.ctx.performed,true);assert.equal(f.reviews.at(-1).kind,'travel');assert.deepEqual(f.store.load(f.id),f.base);
+});
+
+test('actual offer, negotiation and acceptance are separate and do not fabricate reward or acceptance',async t=>{
+ const f=fixture(t),actor=await npc(f),hero=f.ctx.state.character,currency=structuredClone(hero.currency);
+ await f.fiction({kind:'quest',id:'lost-folio',title:'The missing folio',description:'Find the missing folio.',offererId:actor.id,status:'offered',terms:'Five gold on return.'},'offer');
+ assert.equal(f.reviews.length,0);assert.equal(f.ctx.state.known.quests.at(-1).status,'offered');
+ await f.fiction({kind:'quest',id:'lost-folio',status:'offered',expectedStatus:'offered',terms:'Eight gold on return, no advance.'},'negotiation');
+ await f.fiction({kind:'quest',id:'lost-folio',status:'accepted',expectedStatus:'offered'},'accept');
+ assert.equal(f.reviews.at(-1).kind,'quest-choice');assert.equal(f.ctx.state.known.quests.at(-1).terms,'Eight gold on return, no advance.');assert.deepEqual(hero.currency,currency);
+});
+
+test('semantic authority denial atomically rejects an entire resolution and no authority fallback exists',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character,before=structuredClone(f.ctx.state);
+ f.service.authorizeDMOperation=async()=>{throw Object.assign(new Error('The player only asked what the feature does.'),{code:'ACTION_AUTHORITY_REQUIRED'})};
+ await assert.rejects(f.effects(mechanical(hero.id,[{kind:'resource',actorId:hero.id,resourceId:'secondWind',before:1,delta:-1},{kind:'hp',actorId:hero.id,before:hero.hp.current,mode:'healing',amount:5}])),e=>e.code==='ACTION_AUTHORITY_REQUIRED');assert.deepEqual(f.ctx.state,before);
+ delete f.service.authorizeDMOperation;f.service.authorizeDMOperation=undefined;
+ await assert.rejects(f.fiction({kind:'attempt',actorId:hero.id,description:'Attempt an actual task',outcome:'uncertain'}),e=>e.code==='AUTHORITY_REVIEW_REQUIRED');
+});
+
+test('real persistent RNG fixes identity and specification; failed outcomes can be recorded without discoveries',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character;
+ const roll=await f.roll(hero.id,'hard-check',{dc:200});assert.equal(roll.source,'node_crypto_randomInt');assert.equal(roll.success,false);assert.ok(roll.faces[0]>=1&&roll.faces[0]<=20);assert.equal(roll.total,roll.faces[0]);
+ assert.deepEqual(await f.roll(hero.id,'hard-check',{dc:200}),roll);assert.equal(f.ctx.evidence.rolls.length,1);
+ await assert.rejects(f.roll(hero.id,'changed-identity',{dc:200}),e=>e.code==='ROLL_IDENTITY_CHANGED');
+ await assert.rejects(f.fiction({kind:'attempt',actorId:hero.id,description:'Pretend the check succeeded.',outcome:'succeeded',rollIds:[roll.id]}),/failed actual check/);
+ const facts=f.ctx.state.known.facts.length;
+ await f.fiction({kind:'attempt',actorId:hero.id,description:'The lock resists the attempted technique.',outcome:'failed',rollIds:[roll.id]},'failed-attempt');
+ assert.equal(f.ctx.state.known.facts.length,facts);assert.equal(f.ctx.state.world.attempts.at(-1).outcome,'failed');assert.equal(f.ctx.performed,true);
+});
+
+test('player-owned advantage pauses for exactly two actual faces and never invents or adds them',async t=>{
+ const f=fixture(t,{delegateDice:false});let required;
+ await assert.rejects(f.roll(f.ctx.state.character.id,'advantage',{count:2,mode:'advantage',modifier:3}),error=>{required=error.details;return error.code==='PLAYER_ROLL_REQUIRED'});
+ assert.equal(required.count,2);assert.equal(required.mode,'advantage');assert.equal(f.store.receipts(f.id,f.request.requestId).filter(r=>r.operationId.startsWith('dice:')).length,0);
+ f.store.receipt(f.id,f.request.requestId,`player-input:${required.operationId}:${required.purpose}`,{provided:true},()=>({faces:[4,15]}));
+ const result=await f.roll(f.ctx.state.character.id,'advantage',{count:2,mode:'advantage',modifier:3});assert.deepEqual(result.faces,[4,15]);assert.equal(result.total,18);assert.equal(result.source,'player_reported');
+});
+
+test('source-backed spell outside dedicated resolvers spends its real slot and applies actual healing dice',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character;hero.hp.current=1;hero.spells.push({id:'healing-word',name:'Healing Word',level:1,known:true,prepared:true,castingTime:'1 bonus action'});hero.resources.push({id:'spellSlots1',current:2,max:2});
+ const source=`actor:${hero.id}:spell:healing-word`,roll=await f.roll(hero.id,'healing',{purpose:'Healing Word restores actual HP',sides:4,modifier:3,dc:null});
+ const result=await f.run('apply_effects','cast-word',{effectsJson:JSON.stringify(mechanical(hero.id,[{kind:'resource',actorId:hero.id,resourceId:'spellSlots1',before:2,delta:-1},{kind:'hp',actorId:hero.id,before:1,mode:'healing',amount:roll.total,rollIds:[roll.id]}],{sourceId:source,budget:'bonus'}))},[source]);
+ assert.equal(result.ok,true);assert.equal(hero.resources.find(r=>r.id==='spellSlots1').current,1);assert.equal(hero.hp.current,1+roll.total);assert.equal(f.reviews.filter(r=>r.kind==='mechanical-resolution').length,1);
+ const before=structuredClone(f.ctx.state);await assert.rejects(f.run('apply_effects','free-word',{effectsJson:JSON.stringify(mechanical(hero.id,[{kind:'hp',actorId:hero.id,before:hero.hp.current,mode:'healing',amount:2}],{sourceId:source,budget:'bonus'}))},[source]),/casting resource cost/);assert.deepEqual(f.ctx.state,before);
+});
+
+test('multi-target concentration retains all recipients, clears old effects, and real damage breaks all recipients',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character,friend=structuredClone(hero);friend.id='friend';friend.name='Friend';friend.locationId=local(f.ctx);friend.effects=[];friend.concentration=null;f.ctx.state.party.push(friend);
+ hero.concentration={id:'old'};hero.effects=[{id:'old',concentrationOwner:hero.id}];hero.saves=[{id:'con',modifier:-50}];
+ const effects=[hero,friend].map(a=>({kind:'effect',actorId:a.id,id:`bless-${a.id}`,name:'Bless',description:'Add d4 to attacks and saves.',durationMinutes:1,concentration:true}));
+ await f.effects(mechanical(hero.id,effects),'bless');assert.equal(hero.effects.length,1);assert.equal(friend.effects.length,1);assert.equal(hero.concentration.id,`bless-${hero.id}`);
+ f.ctx.openDMOperationId='actual-injury';f.service.damage(f.ctx,'actual-injury',hero,1,'force');assert.equal(hero.concentration,null);assert.equal(hero.effects.length,0);assert.equal(friend.effects.length,0);
+});
+
+test('removing one concentration recipient preserves another and removing the last ends ownership',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character,friend=structuredClone(hero);friend.id='friend';friend.effects=[];friend.concentration=null;f.ctx.state.party.push(friend);
+ await f.effects(mechanical(hero.id,[hero,friend].map(a=>({kind:'effect',actorId:a.id,id:`bless-${a.id}`,name:'Bless',description:'Sourced concentration buff',concentration:true}))),'bless');
+ await f.effects(mechanical(hero.id,[{kind:'effect',actorId:hero.id,id:`bless-${hero.id}`,concentration:true,remove:true}]),'remove-one');assert.ok(hero.concentration);assert.equal(friend.effects.length,1);
+ await f.effects(mechanical(hero.id,[{kind:'effect',actorId:friend.id,id:`bless-${friend.id}`,concentration:true,remove:true}]),'remove-last');assert.equal(hero.concentration,null);
+});
+
+test('concentration-linked conditions end on a real failed save or zero HP while independent causes survive',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character,friend=structuredClone(hero);friend.id='held-friend';friend.effects=[];friend.concentration=null;friend.conditions=['paralyzed'];f.ctx.state.party.push(friend);
+ hero.saves=[{id:'con',modifier:-50}];
+ const hold=operation=>f.effects(mechanical(hero.id,[{kind:'condition',actorId:friend.id,name:'paralyzed',add:true,concentration:true,durationMinutes:1}]),operation);
+ await hold('hold-first');assert.equal(friend.conditions.length,2);assert.equal(friend.conditions[1].concentrationOwner,hero.id);assert.equal(friend.conditions[1].sourceOperation,'hold-first');
+ f.ctx.openDMOperationId='hold-injury';const damage=f.service.damage(f.ctx,'hold-injury',hero,1,'force');
+ assert.equal(damage.concentration.source,'node_crypto_randomInt');assert.equal(damage.concentration.success,false);assert.equal(hero.concentration,null);assert.deepEqual(friend.conditions,['paralyzed']);
+ await hold('hold-second');assert.ok(hero.concentration);f.service.damage(f.ctx,'drop-caster',hero,hero.hp.current,'force');
+ assert.equal(hero.hp.current,0);assert.equal(hero.concentration,null);assert.deepEqual(friend.conditions,['paralyzed']);
+});
+
+test('linked conditions and effects retain concentration until the final owned target is removed or expires',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character,friend=structuredClone(hero);friend.id='held-friend';friend.effects=[];friend.concentration=null;friend.conditions=[];f.ctx.state.party.push(friend);
+ await f.effects(mechanical(hero.id,[{kind:'condition',actorId:friend.id,name:'paralyzed',add:true,concentration:true,durationMinutes:2},{kind:'condition',actorId:hero.id,name:'restrained',add:true,concentration:true,durationMinutes:1},{kind:'effect',actorId:friend.id,id:'hold-marker',name:'Hold',description:'The sourced concentration effect.',concentration:true}]),'hold-many');
+ const id=hero.concentration.id;assert.equal(friend.conditions[0].sourceEffectId,id);assert.equal(hero.conditions[0].sourceEffectId,id);
+ await f.effects(mechanical(hero.id,[{kind:'effect',actorId:friend.id,id:'hold-marker',concentration:true,remove:true}]),'remove-marker');assert.ok(hero.concentration);
+ f.service.elapse(f.ctx.state,1);assert.equal(hero.conditions.length,0);assert.equal(friend.conditions.length,1);assert.ok(hero.concentration);
+ await f.effects(mechanical(hero.id,[{kind:'condition',actorId:friend.id,name:'paralyzed',add:false,concentration:true}]),'remove-last-condition');assert.equal(hero.concentration,null);
+ await f.effects(mechanical(hero.id,[{kind:'condition',actorId:friend.id,name:'paralyzed',add:true,concentration:true,durationMinutes:1}]),'hold-expiring');f.service.elapse(f.ctx.state,1);assert.equal(friend.conditions.length,0);assert.equal(hero.concentration,null);
+});
+
+test('replacing a concentration cast clears only that caster’s conditions and effects',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character,friend=structuredClone(hero),other=structuredClone(hero);friend.id='held-friend';friend.effects=[];friend.concentration=null;friend.conditions=[];other.id='other-caster';other.effects=[];other.conditions=[];other.concentration={id:'shared-hold',operationId:'other-hold'};f.ctx.state.party.push(friend,other);
+ hero.concentration={id:'shared-hold',operationId:'hero-old'};hero.effects=[{id:'shared-hold',concentrationOwner:hero.id}];friend.effects=[{id:'shared-hold',concentrationOwner:other.id}];friend.conditions=[{id:'paralyzed',name:'paralyzed',concentrationOwner:other.id,sourceEffectId:'shared-hold',sourceOperation:'other-hold'}];
+ await f.effects(mechanical(hero.id,[{kind:'condition',actorId:friend.id,name:'restrained',add:true,concentration:true}]),'hero-new-condition');
+ assert.equal(hero.effects.length,0);assert.equal(friend.effects.length,1);assert.equal(friend.conditions.length,2);assert.ok(other.concentration);
+ await f.effects(mechanical(hero.id,[{kind:'effect',actorId:hero.id,id:'new-sense',name:'Sense',description:'A different sourced concentration effect.',concentration:true}]),'hero-new-effect');
+ assert.equal(friend.conditions.length,1);assert.equal(friend.conditions[0].concentrationOwner,other.id);assert.equal(friend.effects.length,1);assert.equal(hero.effects.length,1);assert.equal(hero.concentration.id,'new-sense');assert.ok(other.concentration);
+});
+
+test('renewing an owned effect keeps one new cast and incapacitation ends its linked conditions',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character,friend=structuredClone(hero);friend.id='held-friend';friend.effects=[];friend.concentration=null;friend.conditions=[];f.ctx.state.party.push(friend);
+ const cast=operation=>f.effects(mechanical(hero.id,[{kind:'effect',actorId:hero.id,id:'hold-marker',name:'Hold',description:'The sourced concentration effect.',concentration:true},{kind:'condition',actorId:friend.id,name:'paralyzed',add:true,concentration:true}]),operation);
+ await cast('first-hold');await cast('renewed-hold');assert.equal(hero.effects.length,1);assert.equal(friend.conditions.length,1);assert.equal(friend.conditions[0].sourceOperation,'renewed-hold');
+ await f.effects(mechanical(friend.id,[{kind:'condition',actorId:hero.id,name:'stunned',add:true,durationMinutes:1}]),'actual-stun');
+ assert.equal(hero.concentration,null);assert.equal(hero.effects.length,0);assert.equal(friend.conditions.length,0);assert.equal(hero.conditions[0].id,'stunned');
+});
+
+test('NPC exchange consent is exact, finite and consumed; transfer preserves item mechanics without secrets',async t=>{
+ const f=fixture(t),actor=await npc(f),hero=f.ctx.state.character;actor.inventory.push({id:'inkwand',name:'Ink wand',quantity:1,equipped:false,charges:{current:2,max:3,recharge:'longRest'},weapon:{damage:'1d6',type:'bludgeoning'},privateDescription:'It belongs to a concealed patron.',secretCurse:'Never disclose yet'});
+ const resolution=mechanical(hero.id,[{kind:'transfer',fromId:actor.id,toId:hero.id,itemId:'inkwand',quantity:1,before:1}]);
+ await assert.rejects(f.effects(resolution,'without-consent'),/exact actual exchange/);
+ await f.fiction({kind:'relationship',fromId:actor.id,toId:hero.id,disposition:'Willing to lend this wand.',agreement:{kind:'exchange',itemId:'inkwand',quantity:1},public:true},'consent');
+ await f.effects(resolution,'receive-wand');const received=f.ctx.state.character.inventory.find(i=>i.definitionId==='inkwand');assert.deepEqual(received.charges,{current:2,max:3,recharge:'longRest'});assert.equal(received.weapon.damage,'1d6');assert.equal(received.secretCurse,undefined);assert.equal(received.privateDescription,undefined);assert.equal(f.ctx.state.world.localAgreements[`${actor.id}:exchange`],undefined);
+});
+
+test('tactical movement consumes real distance and rejects budget bypass with full rollback',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character;f.ctx.state.scene={...f.ctx.state.scene,approximate:false,coordinateScale:5,gridSize:1,markers:[{id:hero.id,x:0,y:0}],solidAreas:[]};f.ctx.state.combat={order:[{id:hero.id}],index:0,round:1,budgets:{[hero.id]:{action:1,bonus:1,reaction:1,movement:30}}};
+ await f.effects(mechanical(hero.id,[{kind:'position',actorId:hero.id,before:{x:0,y:0},after:{x:3,y:0}}]),'walk');assert.equal(f.ctx.state.combat.budgets[hero.id].movement,15);
+ const before=structuredClone(f.ctx.state);await assert.rejects(f.effects(mechanical(hero.id,[{kind:'position',actorId:hero.id,before:{x:3,y:0},after:{x:20,y:0}}]),'far-walk'),/budget/);assert.deepEqual(f.ctx.state,before);
+});
+
+test('independent plans only resolve when accepted fictional time reaches their cursor',async t=>{
+ const f=fixture(t),actor=await npc(f),now=f.ctx.state.clock.day*1440+f.ctx.state.clock.minute;
+ await f.fiction({kind:'scheme',id:'archive-closure',actorId:actor.id,description:'Nera intends to close the archive.',status:'waiting',nextDue:now+5},'prepare-plan');
+ await assert.rejects(f.fiction({kind:'scheme',id:'archive-closure',status:'resolved',nextDue:null,expectedNextDue:now+5},'early'),/future independent/);
+ await f.fiction({kind:'time',minutes:5,description:'Spend five actual minutes talking at the desk.'},'talk-time');
+ await f.fiction({kind:'scheme',id:'archive-closure',status:'resolved',nextDue:null,expectedNextDue:now+5},'due');assert.equal(f.ctx.state.world.schemes.find(s=>s.id==='archive-closure').status,'resolved');assert.equal(f.ctx.evidence.operations.at(-1).preparationOnly,false);
+});
+
+test('owned reference-only innate, at-will and ritual grants use their actual profile costs and casting time',async t=>{
+ const f=fixture(t),hero=f.ctx.state.character;hero.hp.current=1;
+ hero.resources.push({id:'species.innate-heal',current:1,max:1});
+ hero.spells.push({id:'innate-heal',level:1,known:true,prepared:true,castingTime:'action',supported:false,automation:'reference',castingProfiles:[{classId:'species',prepared:true,referenceOnly:true,resourceId:'species.innate-heal',usesSpellSlot:false}]});
+ const innate=`actor:${hero.id}:spell:innate-heal`;
+ await f.run('apply_effects','innate-cast',{effectsJson:JSON.stringify(mechanical(hero.id,[{kind:'resource',actorId:hero.id,resourceId:'species.innate-heal',before:1,delta:-1},{kind:'hp',actorId:hero.id,before:1,mode:'healing',amount:2}],{sourceId:innate,castingClassId:'species',budget:'action'}))},[innate]);
+ assert.equal(hero.resources.find(r=>r.id==='species.innate-heal').current,0);assert.equal(hero.hp.current,3);
+ hero.spells.push({id:'at-will-light',level:1,prepared:true,known:true,atWill:true,castingTime:'action',automation:'reference'});
+ const atWill=`actor:${hero.id}:spell:at-will-light`;
+ await f.run('apply_effects','at-will',{effectsJson:JSON.stringify(mechanical(hero.id,[{kind:'effect',actorId:hero.id,id:'light',name:'Light',description:'The chosen held object sheds light.',concentration:false}],{sourceId:atWill,budget:'action'}))},[atWill]);
+ hero.spells.push({id:'ritual-sense',level:1,prepared:false,known:true,ritual:true,castingTime:'1 minute',castingProfiles:[{classId:'wizard',prepared:false,referenceOnly:true}]});
+ const ritual=`actor:${hero.id}:spell:ritual-sense`,before=f.ctx.state.clock.minute;
+ await f.run('apply_effects','ritual',{effectsJson:JSON.stringify(mechanical(hero.id,[{kind:'effect',actorId:hero.id,id:'ritual-sense',name:'Ritual sense',description:'An actual source-backed sensory effect begins.',concentration:true,durationMinutes:10}],{sourceId:ritual,castingClassId:'wizard',castMode:'ritual',elapsedMinutes:11}))},[ritual]);
+ assert.equal(f.ctx.state.clock.minute,before+11);assert.equal(hero.effects.find(row=>row.id==='ritual-sense').expiresAt,f.ctx.state.clock.day*1440+f.ctx.state.clock.minute+10);
+});

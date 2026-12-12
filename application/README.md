@@ -3,3 +3,7 @@ Use the activation-pinned connector's playerView("main") to export only the play
 This is a functional local read-only companion prototype, not a hosted authenticated service. The repository is public; no DM-only label or projection hides its raw files from someone who can access GitHub. A multi-user release requires private authoritative storage, authenticated campaign membership, server-side role enforcement, and tests for access to every private endpoint. Do not publish private source bundles in a player-facing host.
 
 From a clean exact trusted checkout run node application/export-player-view.mjs valenthia <new-output.json>. It verifies the selected effective rule sources, exact current snapshot, original inventory and pinned discovery seed, then writes only the allowlisted player view. Open the included HTML locally. Initial discovery seed is immutable via activation; new discoveries require accepted player-known facts. Never export the raw runtime or internal repository source to a player client.
+
+## Desktop application development
+
+The separately selected [desktop alpha](../desktop/README.md) adds a local SQLite writer and integrated interface for new local campaigns. It does not replace this export viewer, activate another GitHub campaign, or change Valenthia's pinned writer. See its [release status](../desktop/docs/RELEASE_STATUS.md) for completed implementation, fixture tests, actual platform builds and unresolved real-account/release gates.

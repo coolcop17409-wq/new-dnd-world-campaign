@@ -1,0 +1,183 @@
+import { app, BrowserWindow, ipcMain, protocol, session, safeStorage, shell, dialog } from 'electron';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, renameSync, realpathSync, lstatSync } from 'node:fs';
+import { randomUUID } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { CampaignStore } from './store.mjs';
+import { ChatGPTAuth } from './auth.mjs';
+import { ChatGPTProvider, USAGE_URL } from './provider.mjs';
+import { modelSelectionStatus, selectedReasoningEffort } from './model-settings.mjs';
+import { WorldRepository } from './world-retrieval.mjs';
+import { GameService } from './game.mjs';
+import { loadCharacterCatalog } from './character-catalog.mjs';
+import { previewCharacter } from './character-creator.mjs';
+import { HOME_BREW_DEFINITIONS, normalizeHomebrew } from './homebrew-rules.mjs';
+import { previewHomebrewChange, applyHomebrewChange, retryHomebrewChange } from './campaign-settings.mjs';
+import { previewSourceImport, prepareSourceImport } from './campaign-import.mjs';
+import { refreshPlayerView } from './local-maintenance.mjs';
+import * as contentModule from './content.mjs';
+import { checkIPC, safeApplicationFile, allowedExternal, requireText } from './ipc-security.mjs';
+
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+// Test harnesses get a separate empty application profile. No fixture mode or fake provider.
+if(process.env.SDND_TEST_USER_DATA) app.setPath('userData',path.resolve(process.env.SDND_TEST_USER_DATA));
+protocol.registerSchemesAsPrivileged([{scheme:'sdnd',privileges:{standard:true,secure:true,supportFetchAPI:true}}]);
+let win, store, auth, provider, service, content, characterCatalog, worldRepository, config, configPath, models=[], catalogueLoaded=false, activeId=null;
+let busy=false, pendingContentOffer=null, activeConversationController=null;
+const homebrewReviews=new Map();
+let pendingSourceImport=null;
+const CSP="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'";
+function event(payload){if(win&&!win.isDestroyed())win.webContents.send('solo-dnd:event',payload);}
+function persistConfig(next){
+ const tmp=`${configPath}.tmp`;writeFileSync(tmp,JSON.stringify(next),'utf8');renameSync(tmp,configPath);config=next;
+}
+function reasoningChoice(){
+ if(config.reasoningEffort!==undefined)return config.reasoningEffort;
+ return selectedReasoningEffort(models.find(model=>model.slug===config.model)||{slug:config.model});
+}
+function createService(){service=new GameService({store,content,provider,model:config.model||null,reasoningEffort:reasoningChoice(),conversationMode:'open',worldRepository,characterCatalog});}
+async function runConversation(operation){
+ const currentService=service,controller=new AbortController();activeConversationController=controller;currentService.abortSignal=controller.signal;
+ try{return await operation(currentService);}
+ finally{if(activeConversationController===controller)activeConversationController=null;if(currentService.abortSignal===controller.signal)currentService.abortSignal=null;}
+}
+function publicContent(){return {...contentModule.publicCatalog(content),characterOptions:characterCatalog};}
+function currentView(id){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id});return {...view,maintenance};}
+function worldContextStatus(){
+ const status=worldRepository?.status()||null;if(!status||!activeId)return status;
+ let pin=store.load(activeId).conversation?.world;
+ if(!pin){const latest=store.history(activeId,1)[0];if(latest)pin=store.request(activeId,latest.requestId)?.result?.evidence?.worldPin;}
+ return {...status,campaignCommit:pin?.commit||null};
+}
+async function bootstrap(){return {campaigns:store.list(),connection:auth.status(),models,model:config.model||null,modelSettings:{...modelSelectionStatus(models,config.model,config.reasoningEffort),catalogueLoaded,...(!catalogueLoaded?{available:null,error:null,reasoningEffort:reasoningChoice()}: {})},worldContext:worldContextStatus(),content:publicContent(),homebrew:{definitions:HOME_BREW_DEFINITIONS,defaultSelection:normalizeHomebrew()},saveFolder:store.directory,view:activeId?currentView(activeId):null};}
+function selected(args){
+ const id=requireText(args.campaignId,'campaign',100);
+ if(id!==activeId)throw Object.assign(new Error('Open this campaign before changing it.'),{code:'CAMPAIGN_MISMATCH'});
+ return id;
+}
+async function modelList(){
+ models=await provider.models({refresh:true});catalogueLoaded=true;
+ // A refreshed catalogue must not silently switch the player's DM model.
+ createService();return models;
+}
+async function dispatch(method,args){
+ switch(method){
+ case 'bootstrap': return bootstrap();
+ case 'previewCharacter':return previewCharacter(args.characterChoices||{},characterCatalog);
+ case 'createCampaign':{
+  const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
+  activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});return view;
+ }
+ case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=currentView(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});return view;}
+ case 'submit':{
+  const id=selected(args);requireText(args.requestId,'request',160);if(!Number.isSafeInteger(args.expectedRevision)||args.expectedRevision<0)throw new Error('Invalid campaign revision');
+  await runConversation(current=>current.submit({campaignId:id,requestId:args.requestId,expectedRevision:args.expectedRevision,input:requireText(args.input,'chat message',20000)},(text,meta={})=>event({type:'delta',text,reset:meta.reset===true,phase:meta.phase||'responding',requestId:meta.requestId||args.requestId,campaignId:id})));const view=currentView(id);event({type:'view',view,campaignId:id});return view;
+ }
+ case 'retry':{const id=selected(args),requestId=requireText(args.requestId,'request',160);if(store.request(id,requestId)?.command?.kind==='configure-homebrew')retryHomebrewChange(store,id,requestId,{validateState:s=>service.validateImport(s)});else await runConversation(current=>current.retry({campaignId:id,requestId},(text,meta={})=>event({type:'delta',text,reset:meta.reset===true,phase:meta.phase||'responding',requestId:meta.requestId||requestId,campaignId:id})));const view=currentView(id);event({type:'view',view,campaignId:id});return view;}
+ case 'previewHomebrew':{
+  const id=selected(args),review=previewHomebrewChange(store,{campaignId:id,expectedRevision:args.expectedRevision,homebrewSelection:args.homebrewSelection}),token=randomUUID();
+  homebrewReviews.clear();homebrewReviews.set(token,{review,requestId:randomUUID()});return {...review,token};
+ }
+ case 'applyHomebrew':{
+  const id=selected(args),token=requireText(args.token,'review token',160),saved=homebrewReviews.get(token);
+  if(!saved||saved.review.campaignId!==id||saved.review.expectedRevision!==args.expectedRevision)throw new Error('Review the current homebrew settings before applying them.');
+  applyHomebrewChange(store,saved.review,{requestId:saved.requestId,validateState:s=>service.validateImport(s)});homebrewReviews.delete(token);return currentView(id);
+ }
+ case 'searchTranscript':{const id=selected(args);return store.searchTranscript(id,requireText(args.query,'search text',500));}
+ case 'saveNote':{
+  const id=requireText(args.campaignId,'campaign',100);const note=store.saveNote(id,{id:args.id||undefined,title:args.title||'',body:args.body||'',tags:args.tags||[],expectedRevision:args.expectedRevision??0});return {note,view:currentView(id)};
+ }
+ case 'savePreferences':{const id=requireText(args.campaignId,'campaign',100);store.savePreferences(id,args.value||{});return currentView(id);}
+ case 'exportCampaign':{
+  const id=selected(args);const result=await dialog.showSaveDialog(win,{title:'Export a complete campaign backup',defaultPath:`${store.load(id).name.replace(/[^a-z0-9-]/gi,'-')}-${Date.now()}.sdndsave`,filters:[{name:'Solo DnD World backup',extensions:['sdndsave']}]});
+  if(result.canceled)return {canceled:true};store.exportCampaign(id,result.filePath);return {saved:true,path:result.filePath};
+ }
+ case 'importCampaign':{
+  const result=await dialog.showOpenDialog(win,{title:'Import or restore as a separate campaign',properties:['openFile'],filters:[{name:'Solo DnD World backup',extensions:['sdndsave']}]});
+  if(result.canceled)return {canceled:true};const imported=store.importCampaign(result.filePaths[0],{validateState:state=>service.validateImport(state)});activeId=imported.id||imported.state?.id||imported.campaignId;persistConfig({...config,lastCampaignId:activeId});return bootstrap();
+ }
+ case 'previewSourceImport':{
+  const result=await dialog.showOpenDialog(win,{title:'Review a source campaign import',properties:['openFile'],filters:[{name:'Solo DnD World source campaign',extensions:['sdndsource']}]});
+  if(result.canceled)return {canceled:true};
+  const file=result.filePaths[0],info=lstatSync(file);
+  if(!info.isFile()||info.isSymbolicLink()||info.size>64*1024*1024)throw new Error('Select a source campaign archive smaller than 64 MB.');
+  const archive=JSON.parse(readFileSync(file,'utf8')),preview=previewSourceImport(archive),token=randomUUID();
+  pendingSourceImport={archive,preview,token};return {...preview,token};
+ }
+ case 'confirmSourceImport':{
+  const token=requireText(args.token,'source review token',160),pending=pendingSourceImport;
+  if(!pending||pending.token!==token)throw new Error('Select and review the source campaign before importing it.');
+  const state=prepareSourceImport(pending.archive,{reviewedDigest:pending.preview.archiveDigest,...(args.name?{name:requireText(args.name,'campaign name',120)}:{})});
+  service.validateImport(state);store.create(state);activeId=state.id;pendingSourceImport=null;persistConfig({...config,lastCampaignId:activeId});return currentView(activeId);
+ }
+ case 'chooseSaveFolder':{
+  const result=await dialog.showOpenDialog(win,{title:'Choose campaign save folder',properties:['openDirectory','createDirectory']});if(result.canceled)return {canceled:true};
+  const directory=realpathSync(path.resolve(result.filePaths[0]));const installs=[realpathSync(root),...(app.isPackaged?[path.dirname(app.getPath('exe')),process.resourcesPath]:[])];if(installs.some(install=>directory===install||directory.startsWith(install+path.sep)))throw new Error('Choose a save folder outside the application installation.');
+  const replacement=new CampaignStore(directory);try{persistConfig({...config,saveFolder:directory,lastCampaignId:null});}catch(e){replacement.close();throw e}
+  store.close();store=replacement;activeId=null;createService();return bootstrap();
+ }
+ case 'openSaveFolder': {const error=await shell.openPath(store.directory);if(error)throw new Error('Could not open the save folder.');return {opened:true};}
+ case 'connect':{
+  if(args.accountId)auth.selectAccount(requireText(args.accountId,'account',160));else await provider.connect({enablePlan:args.enablePlan===true,newAccount:args.newAccount===true});
+  try{if(auth.status().planEnabled)await modelList();else {models=[];catalogueLoaded=false;}}finally{event({type:'status',connection:auth.status()});}return bootstrap();
+ }
+ case 'cancel':activeConversationController?.abort();return provider.cancel();
+ case 'disconnect':{const result=await provider.disconnect();models=[];catalogueLoaded=false;persistConfig({...config,model:null,reasoningEffort:null});createService();event({type:'status',connection:auth.status()});return {...await bootstrap(),disconnect:result};}
+ case 'models': return modelList();
+ case 'setModel':{
+  const model=requireText(args.model,'model',160),entry=models.find(x=>x.slug===model);if(!entry)throw new Error('Choose a model available to your account.');const reasoningEffort=selectedReasoningEffort(entry,args.reasoningEffort);persistConfig({...config,model,reasoningEffort});createService();return {model,reasoningEffort};
+ }
+ case 'setReasoning':{
+  const entry=models.find(x=>x.slug===config.model);if(!entry)throw new Error('Refresh models and select an available model first.');const reasoningEffort=selectedReasoningEffort(entry,args.reasoningEffort);persistConfig({...config,reasoningEffort});createService();return {model:config.model,reasoningEffort};
+ }
+ case 'refreshWorld':{await worldRepository.refresh();return bootstrap();}
+ case 'manageUsage':await shell.openExternal(USAGE_URL);return {opened:true};
+ case 'checkContent':{const result=await contentModule.checkForContentUpdate({current:content});pendingContentOffer=result.available?result:null;return result;}
+ case 'adoptContent':{if(!pendingContentOffer)throw new Error('Check for a content update first.');const next=await contentModule.downloadContent({offer:pendingContentOffer,cacheDir:path.join(app.getPath('userData'),'content-cache')});persistConfig({...config,contentHash:next.sha256});content=next;createService();pendingContentOffer=null;return {...await bootstrap(),contentNotice:'This version is selected for new campaigns. Existing campaigns keep their original version.'};}
+ default:throw new Error('Unsupported command');
+ }
+}
+function publicError(error){return {code:typeof error?.code==='string'?error.code:'APP_ERROR',message:typeof error?.message==='string'?error.message:'The operation did not complete. Your last accepted state remains available.'};}
+const reads=new Set(['bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','savePreferences','cancel','searchTranscript']);
+async function initialize(){
+ const userData=app.getPath('userData');mkdirSync(userData,{recursive:true,mode:0o700});configPath=path.join(userData,'preferences.json');
+ const initial={saveFolder:path.join(userData,'campaigns'),model:null,lastCampaignId:null};
+ if(existsSync(configPath)){try{config={...initial,...JSON.parse(readFileSync(configPath,'utf8'))};}catch{throw new Error('Application preferences could not be read. Campaign saves have not been changed.')}}else config=initial;
+ store=new CampaignStore(config.saveFolder);
+ content=await contentModule.loadBundledContent();
+ characterCatalog=loadCharacterCatalog();
+ if(config.contentHash){if(!/^[a-f0-9]{64}$/.test(config.contentHash))throw new Error('Invalid saved content selection.');content=contentModule.loadContentFromDirectory(path.join(userData,'content-cache',config.contentHash));}
+ auth=new ChatGPTAuth({storageDir:path.join(userData,'connection'),safeStorage,openExternal:async url=>{if(!allowedExternal(url))throw new Error('Unapproved sign-in address');await shell.openExternal(url);}});
+ provider=new ChatGPTProvider({auth});worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});createService();
+ if(store.list().some(c=>c.id===config.lastCampaignId))activeId=config.lastCampaignId;
+ await protocol.handle('sdnd',async request=>{
+  const u=new URL(request.url);if(u.hostname!=='app')return new Response('Not found',{status:404});
+  const p=u.pathname==='/'?'/index.html':u.pathname;
+  // Only application UI is served. Content/private state/auth directories are never static roots.
+  const file=safeApplicationFile(path.join(root,'dist'),p);
+  if(!file||!['.html','.css','.js','.svg','.png','.woff2'].includes(path.extname(file)))return new Response('Not found',{status:404});
+  try{const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.woff2':'font/woff2'};return new Response(await readFile(file),{headers:{'Content-Type':types[path.extname(file)],'Content-Security-Policy':CSP,'X-Content-Type-Options':'nosniff'}});}catch{return new Response('Not found',{status:404});}
+ });
+ session.defaultSession.setPermissionRequestHandler((_contents,_permission,callback)=>callback(false));
+ session.defaultSession.setPermissionCheckHandler(()=>false);
+ ipcMain.handle('solo-dnd:command',async (evt,method,input)=>{
+  try{
+   if(evt.sender!==win?.webContents||evt.senderFrame!==win?.webContents.mainFrame)throw new Error('Untrusted application frame');
+   const args=checkIPC(evt.senderFrame.url,method,input);
+   if(busy&&!reads.has(method))throw Object.assign(new Error('Finish the current operation before changing campaigns or settings.'),{code:'APP_BUSY'});
+   if(reads.has(method))return {ok:true,data:await dispatch(method,args)};
+   busy=true;try{return {ok:true,data:await dispatch(method,args)}}finally{busy=false}
+  }catch(error){return {ok:false,error:publicError(error)}}
+ });
+ win=new BrowserWindow({width:1440,height:960,minWidth:880,minHeight:640,backgroundColor:'#10191b',show:false,title:'Solo DnD World',webPreferences:{preload:path.join(root,'src/preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true,webSecurity:true,allowRunningInsecureContent:false,webviewTag:false}});
+ win.removeMenu();win.webContents.setWindowOpenHandler(()=>({action:'deny'}));win.webContents.on('will-navigate',event=>event.preventDefault());win.webContents.on('will-attach-webview',event=>event.preventDefault());
+ win.once('ready-to-show',()=>win.show());await win.loadURL('sdnd://app/index.html');
+ // No inference, network content update or fictional time advance on startup.
+}
+if(!app.requestSingleInstanceLock()){app.quit();}else{
+ app.on('second-instance',()=>{if(win){if(win.isMinimized())win.restore();win.focus();}});
+ app.whenReady().then(initialize).catch(error=>{dialog.showErrorBox('Solo DnD World could not open',publicError(error).message);app.quit();});
+ app.on('window-all-closed',()=>app.quit());
+ app.on('before-quit',()=>{auth?.cancelSignIn();try{store?.close();}catch{}});
+}

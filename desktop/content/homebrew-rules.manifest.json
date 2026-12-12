@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "solo-dnd-world-homebrew",
+  "version": "1.0.0",
+  "edition": "2014",
+  "file": "homebrew-rules.json",
+  "bytes": 10557,
+  "sha256": "39d4a15067e0619f64e7d85a0591d298c6df1d1c3266fde006ec02614f1ff2cf"
+}

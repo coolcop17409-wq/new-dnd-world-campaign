@@ -1,0 +1,3593 @@
+{
+  "edition": 77,
+  "locations": [
+    {
+      "id": "world.continent.arden",
+      "name": "Arden",
+      "kind": "continent",
+      "parentId": null,
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/geography-seats.md"
+    },
+    {
+      "id": "world.continent.orath",
+      "name": "Orath",
+      "kind": "continent",
+      "parentId": null,
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/geography-seats.md"
+    },
+    {
+      "id": "world.continent.namarra",
+      "name": "Namarra",
+      "kind": "continent",
+      "parentId": null,
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/geography-seats.md"
+    },
+    {
+      "id": "world.state.ossent",
+      "name": "Ossent",
+      "kind": "state",
+      "parentId": "world.continent.orath",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/human-states.md"
+    },
+    {
+      "id": "world.state.crownsunder",
+      "name": "Crownsunder",
+      "kind": "state",
+      "parentId": "world.continent.orath",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/human-states.md"
+    },
+    {
+      "id": "world.state.zafira",
+      "name": "Zafira",
+      "kind": "state",
+      "parentId": "world.continent.arden",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/human-states.md"
+    },
+    {
+      "id": "world.state.talassar",
+      "name": "Talassar",
+      "kind": "state",
+      "parentId": null,
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/human-states.md"
+    },
+    {
+      "id": "world.state.drusk",
+      "name": "Drusk",
+      "kind": "state",
+      "parentId": "world.continent.orath",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/human-states.md"
+    },
+    {
+      "id": "world.state.veyr",
+      "name": "Veyr",
+      "kind": "state",
+      "parentId": "world.continent.orath",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/veyr-regional-security.md"
+    },
+    {
+      "id": "world.state.charter-coast",
+      "name": "Charter Coast",
+      "kind": "state",
+      "parentId": null,
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/human-states.md"
+    },
+    {
+      "id": "world.state.oathmark",
+      "name": "Oathmark",
+      "kind": "state",
+      "parentId": "world.continent.arden",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/human-states.md"
+    },
+    {
+      "id": "world.state.lastlight",
+      "name": "Lastlight",
+      "kind": "state",
+      "parentId": "world.continent.namarra",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/human-states.md"
+    },
+    {
+      "id": "world.state.kheldorn",
+      "name": "Kheldorn",
+      "kind": "state",
+      "parentId": "world.continent.arden",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/dwarves-accord.md"
+    },
+    {
+      "id": "world.state.aundar",
+      "name": "Aundar",
+      "kind": "state",
+      "parentId": "world.continent.arden",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/dwarves-accord.md"
+    },
+    {
+      "id": "world.state.talveren",
+      "name": "Talveren",
+      "kind": "state",
+      "parentId": "world.continent.arden",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/dwarves-accord.md"
+    },
+    {
+      "id": "world.state.ilvaran",
+      "name": "Ilvaran",
+      "kind": "state",
+      "parentId": "world.continent.orath",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/elves-underdark.md"
+    },
+    {
+      "id": "world.state.elderweald",
+      "name": "Elderweald",
+      "kind": "state",
+      "parentId": "world.continent.namarra",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/elves-underdark.md"
+    },
+    {
+      "id": "world.state.honeymeads",
+      "name": "Honeymeads",
+      "kind": "state",
+      "parentId": "atlas.open-table-accord.cb547ffc",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/dwarves-accord.md"
+    },
+    {
+      "id": "world.state.crooked-bridges",
+      "name": "Crooked Bridges",
+      "kind": "state",
+      "parentId": "atlas.open-table-accord.cb547ffc",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/dwarves-accord.md"
+    },
+    {
+      "id": "world.state.unbarred-march",
+      "name": "Unbarred March",
+      "kind": "state",
+      "parentId": "atlas.open-table-accord.cb547ffc",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/dwarves-accord.md"
+    },
+    {
+      "id": "world.state.bellwether-coast",
+      "name": "Bellwether Coast",
+      "kind": "state",
+      "parentId": "atlas.open-table-accord.cb547ffc",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/dwarves-accord.md"
+    },
+    {
+      "id": "world.state.glass-warrens",
+      "name": "Glass Warrens",
+      "kind": "state",
+      "parentId": "atlas.open-table-accord.cb547ffc",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/dwarves-accord.md"
+    },
+    {
+      "id": "world.state.wandering-wood",
+      "name": "Wandering Wood",
+      "kind": "state",
+      "parentId": "atlas.open-table-accord.cb547ffc",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/dwarves-accord.md"
+    },
+    {
+      "id": "world.state.iron-dominion",
+      "name": "Iron Dominion",
+      "kind": "state",
+      "parentId": "world.continent.arden",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "world/politics/iron-dominion.md"
+    },
+    {
+      "id": "atlas.bellhaven.5f71332f",
+      "name": "Bellhaven",
+      "kind": "city",
+      "parentId": "world.state.bellwether-coast",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/bellhaven.json"
+    },
+    {
+      "id": "atlas.caer-veylan.02936c34",
+      "name": "Caer Veylan",
+      "kind": "city",
+      "parentId": "world.state.veyr",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/caer-veylan.json"
+    },
+    {
+      "id": "atlas.caereth.f3c195d4",
+      "name": "Caereth",
+      "kind": "city",
+      "parentId": "world.state.crownsunder",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/caereth.json"
+    },
+    {
+      "id": "atlas.dawnrest.3bce0f54",
+      "name": "Dawnrest",
+      "kind": "city",
+      "parentId": "world.state.lastlight",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/dawnrest.json"
+    },
+    {
+      "id": "atlas.dunrath.ba771d80",
+      "name": "Dunrath",
+      "kind": "city",
+      "parentId": "world.state.drusk",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/dunrath.json"
+    },
+    {
+      "id": "atlas.dunwall-crossing.db40cd03",
+      "name": "Dunwall",
+      "kind": "city",
+      "parentId": "world.continent.orath",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/dunwall.json"
+    },
+    {
+      "id": "atlas.embercrown.0e441ee6",
+      "name": "Embercrown",
+      "kind": "city",
+      "parentId": "world.state.aundar",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/embercrown.json"
+    },
+    {
+      "id": "atlas.gorvath.47743971",
+      "name": "Gorvath",
+      "kind": "city",
+      "parentId": "world.state.iron-dominion",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/gorvath.json"
+    },
+    {
+      "id": "atlas.harrowdelve.b70772af",
+      "name": "Harrowdelve",
+      "kind": "city",
+      "parentId": "world.state.kheldorn",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/harrowdelve.json"
+    },
+    {
+      "id": "atlas.hearthmeet.2657e6e3",
+      "name": "Hearthmeet",
+      "kind": "city",
+      "parentId": "world.state.oathmark",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/hearthmeet.json"
+    },
+    {
+      "id": "atlas.hearthwick.6b5cb7aa",
+      "name": "Hearthwick",
+      "kind": "city",
+      "parentId": "world.state.honeymeads",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/hearthwick.json"
+    },
+    {
+      "id": "atlas.ilarath.41384903",
+      "name": "Ilarath",
+      "kind": "city",
+      "parentId": "world.state.ilvaran",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/ilarath.json"
+    },
+    {
+      "id": "atlas.kithring.2e36717e",
+      "name": "Kithring",
+      "kind": "city",
+      "parentId": "world.state.talveren",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/kithring.json"
+    },
+    {
+      "id": "atlas.merovar.a9f498ce",
+      "name": "Merovar",
+      "kind": "city",
+      "parentId": "world.region.talassar-namarra",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/merovar.json"
+    },
+    {
+      "id": "atlas.orsaven.2b74c018",
+      "name": "Orsaven",
+      "kind": "city",
+      "parentId": "world.state.ossent",
+      "description": "Orsaven is the old capital of Ossent in the western lowlands. Its western waterfront supports navigable river trade; the crooked old center meets wider planned northern avenues.",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "mapId": "atlas-orsaven"
+    },
+    {
+      "id": "atlas.prismhollow.714710da",
+      "name": "Prismhollow",
+      "kind": "city",
+      "parentId": "world.state.glass-warrens",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/prismhollow.json"
+    },
+    {
+      "id": "atlas.sarazir.ff89c602",
+      "name": "Sarazir",
+      "kind": "city",
+      "parentId": "world.state.zafira",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/sarazir.json"
+    },
+    {
+      "id": "atlas.selwick.527cf536",
+      "name": "Selwick",
+      "kind": "city",
+      "parentId": "world.region.charter-coast-namarra",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/selwick.json"
+    },
+    {
+      "id": "atlas.sevenarches.4810f7d9",
+      "name": "Sevenarches",
+      "kind": "city",
+      "parentId": "world.state.crooked-bridges",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/sevenarches.json"
+    },
+    {
+      "id": "atlas.southwatch.c48ecefc",
+      "name": "Southwatch",
+      "kind": "city",
+      "parentId": "world.state.oathmark",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/southwatch.json"
+    },
+    {
+      "id": "atlas.stillglade.4aa6f967",
+      "name": "Stillglade",
+      "kind": "city",
+      "parentId": "world.state.wandering-wood",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/stillglade.json"
+    },
+    {
+      "id": "atlas.talaris.7cdaab1a",
+      "name": "Talaris",
+      "kind": "city",
+      "parentId": "world.region.talassar-arden",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/talaris.json"
+    },
+    {
+      "id": "atlas.thalanor.f96c220b",
+      "name": "Thalanor",
+      "kind": "city",
+      "parentId": "world.state.elderweald",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/thalanor.json"
+    },
+    {
+      "id": "atlas.veyport.3c14166f",
+      "name": "Veyport",
+      "kind": "city",
+      "parentId": "world.region.charter-coast-arden",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/veyport.json"
+    },
+    {
+      "id": "atlas.veyrhold.706f106d",
+      "name": "Veyrhold",
+      "kind": "city",
+      "parentId": "world.state.veyr",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/veyrhold.json"
+    },
+    {
+      "id": "atlas.waymeet.9ba731f4",
+      "name": "Waymeet",
+      "kind": "city",
+      "parentId": "world.state.unbarred-march",
+      "description": "Public geographic entry. Local access and current conditions require discovery.",
+      "sourcePath": "content/city-maps/waymeet.json"
+    },
+    {
+      "id": "atlas.north-quay.182513b3",
+      "name": "North Quay",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Joiners, glassworkers and small waterfront businesses occupy the northern landing. Customers bring panes and modest craft repairs directly to workshops such as North Quay Glazier. The neighborhood’s scale is local work around the landing; larger shipping contracts and underwriting are handled farther along the waterfront at the Exchange.",
+      "mapId": "atlas-orsaven",
+      "x": 161,
+      "y": 184,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "north-quay",
+      "safeShortRest": true,
+      "safeLongRest": false
+    },
+    {
+      "id": "city.orsaven.district.northgate",
+      "name": "Northwall Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Homes and neighborhood markets line the old north road inside the wall. Northwall Green provides sheltered garden ground among the residential blocks. The ward serves households and travelers entering from the north, with the broader merchant avenues nearby.",
+      "mapId": "atlas-orsaven",
+      "x": 330,
+      "y": 105,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "northgate"
+    },
+    {
+      "id": "city.orsaven.district.green",
+      "name": "Green Court Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Townhouses, garden courts and small trades occupy the streets west of the great northern avenue. Ember Crust Bakehouse supplies both residents and inns. The Lantern Court offers a recognizable meeting point among the neighborhood’s homes.",
+      "mapId": "atlas-orsaven",
+      "x": 326,
+      "y": 257,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "green"
+    },
+    {
+      "id": "city.orsaven.district.avenue",
+      "name": "Kingsway Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Merchant houses and expensive shops line Kingsway, the broad avenue of Orsaven’s planned northern expansion. Its regular blocks are easier to follow than the old center’s crooked streets. Lark Street’s letter writer serves residents needing help with correspondence or petitions.",
+      "mapId": "atlas-orsaven",
+      "x": 522,
+      "y": 204,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "avenue"
+    },
+    {
+      "id": "city.orsaven.district.scholars",
+      "name": "Lamplight Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Lamplight College, scholarly households and workshops occupy the planned northern streets. Surveyor’s Rule undertakes practical work for builders and carriers, while Kingsway Fountain marks a meeting point among the wider avenues. Astronomers’ Fall is a separate observatory about two city miles uphill from Breakwater, not a building within the college courts.",
+      "mapId": "atlas-orsaven",
+      "x": 730,
+      "y": 201,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "scholars"
+    },
+    {
+      "id": "city.orsaven.district.eastgate",
+      "name": "Eastgate Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Coach traffic from Caereth supports yards, stables and outfitters in this eastern ward. Vossick’s sells carriages, the Spare Axle repairs and equips them, and the Copper Hart offers rooms, stabling and correspondence. The public market supplies both travelers and nearby households.",
+      "mapId": "atlas-orsaven",
+      "x": 866,
+      "y": 326,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "eastgate"
+    },
+    {
+      "id": "city.orsaven.district.east-terrace",
+      "name": "Gardenwall Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Estates and walled garden compounds occupy the ground between Orsaven’s inner and outer walls. Gardenwall Court marks this quieter residential belt beyond the denser center. The enclosing walls divide separate household gardens; a visit to one does not open the others.",
+      "mapId": "atlas-orsaven",
+      "x": 922,
+      "y": 535,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "east-terrace"
+    },
+    {
+      "id": "city.orsaven.district.east-square",
+      "name": "East Market Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "A broad plaza lies just inside the eastern wall gate, where Caereth-road arrivals gather before the streets divide toward the markets. Coach passengers and nearby households share the surrounding shops. The open arrival space gives way to narrower market streets farther in.",
+      "mapId": "atlas-orsaven",
+      "x": 960,
+      "y": 796,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "east-square"
+    },
+    {
+      "id": "city.orsaven.district.south-garden",
+      "name": "Southgarden Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Public gardens, smaller estates and residential avenues fill this southern expansion. Southgarden Fountain marks a convenient meeting place, and the park offers a public garden walk. Last Turn Boot Repair serves the riders and couriers passing through the ward.",
+      "mapId": "atlas-orsaven",
+      "x": 861,
+      "y": 1086,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "south-garden"
+    },
+    {
+      "id": "city.orsaven.district.southgate",
+      "name": "Southgate Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Southgate Ward is a public residential district of Orsaven. Its current occupants and local events must be learned in play.",
+      "mapId": "atlas-orsaven",
+      "x": 635,
+      "y": 1200,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "southgate"
+    },
+    {
+      "id": "city.orsaven.district.bridgeward",
+      "name": "Bridgeward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Cooperages and carters’ courts serve the southwestern fortified crossing and western road. Cask work and road freight share this approach to the city’s exit. The western gate infirmary is also a dispatch point associated with the hospice-road correspondence relay.",
+      "mapId": "atlas-orsaven",
+      "x": 378,
+      "y": 1143,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "bridgeward"
+    },
+    {
+      "id": "city.orsaven.district.south-works",
+      "name": "Tanners’ Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Crowded craft yards and workers’ homes follow Orsaven’s older southern defenses. The old wall remains a landmark among the close lanes. Nearby Hammer Court supplies more specialized building support through Old Arch Scaffold Yard, whose frames and lifting tackle serve work beyond the household yards.",
+      "mapId": "atlas-orsaven",
+      "x": 626,
+      "y": 1052,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "south-works"
+    },
+    {
+      "id": "atlas.old-crown-ward.d2a47696",
+      "name": "Old Crown Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Aristocratic households occupy this old quarter, with separate rooms for formal receptions and private business. Introductions, witnessed accounts and household reputation carry weight among families whose claims reach back across the division of Ossent and Crownsunder.",
+      "mapId": "atlas-orsaven",
+      "x": 590,
+      "y": 368,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "old-crown"
+    },
+    {
+      "id": "city.orsaven.district.palace",
+      "name": "Royal Palace Precinct",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Receiving courts, the treasury, formal grounds and griffon mews stand inside a controlled royal enclosure. Invited callers enter through the receiving complex. The Crown’s inbound circle reaches a guarded chamber, with permission for passengers and onward access controlled by the palace.",
+      "mapId": "atlas-orsaven",
+      "x": 604,
+      "y": 555,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "palace"
+    },
+    {
+      "id": "city.orsaven.district.bell",
+      "name": "Three Bells Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Inns, shops and household trades surround Three Bells Square. Petronel Clove teaches fencing and makes masks nearby, while a working carters’ yard lies behind the public frontage, recognizable by blue shutters.",
+      "mapId": "atlas-orsaven",
+      "x": 333,
+      "y": 501,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "bell"
+    },
+    {
+      "id": "atlas.western-silk-market.4cfb467b",
+      "name": "Western silk market",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Silk workshops, workers’ lodgings and drying galleries occupy the western silk market. The Folded Stage supplies a formal performance venue among them. A Watch-governed public stair and a separately owned covered arcade offer different routes through the neighborhood.",
+      "mapId": "atlas-orsaven",
+      "x": 303,
+      "y": 698,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "silk"
+    },
+    {
+      "id": "atlas.crownward.5fda9cb7",
+      "name": "Crownward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "The courthouse, Arsenal pay hall and royal land-records office occupy Orsaven’s old civic quarter. Dining rooms and manuscript shops sit among the offices, including Wren’s Table and The Ninth Shelf. Osprey Lane preserves the address of Tavian Brune’s former apothecary, a separate household-scale setting amid the public institutions.",
+      "mapId": "atlas-orsaven",
+      "x": 587,
+      "y": 760,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "crownward"
+    },
+    {
+      "id": "city.orsaven.district.temple",
+      "name": "Cloister Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Religious, scholarly and residential compounds follow the inner city’s eastern arc. Walled gardens shape the streets between them. Separate institutions and households occupy the compounds and set their own access arrangements.",
+      "mapId": "atlas-orsaven",
+      "x": 847,
+      "y": 731,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "temple"
+    },
+    {
+      "id": "city.orsaven.district.market",
+      "name": "Old Market Ward",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Stalls, cloth sellers, inns and craft shops crowd the compact old center. Old Crown Market’s tailoring and the Marigold Playhouse’s evening performances serve different parts of the neighborhood’s day. Commissions and alterations are collected later, while ordinary shopping continues in the surrounding lanes.",
+      "mapId": "atlas-orsaven",
+      "x": 403,
+      "y": 870,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "market"
+    },
+    {
+      "id": "city.orsaven.district.artisans",
+      "name": "Hammer Court",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Craft shops and working households share courts beside the older southern wall. The workshops undertake repairs, while Old Arch Scaffold Yard rents frames, trestles and lifting equipment. Builders can arrange both skilled work and the apparatus needed to reach it.",
+      "mapId": "atlas-orsaven",
+      "x": 608,
+      "y": 964,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "artisans"
+    },
+    {
+      "id": "atlas.west-quay.801830b7",
+      "name": "West Quay",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Bonded stores, the passenger ferry and Orsaven Exchange occupy the central waterfront. Exchange Hall connects carriers, buyers and underwriters, while the ferry keeps its own counting office. The public Riverwalk follows this working bank, giving the quay a place for an evening stroll as well as business.",
+      "mapId": "atlas-orsaven",
+      "x": 180,
+      "y": 521,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "west-quay"
+    },
+    {
+      "id": "atlas.south-quay.71628619",
+      "name": "South Quay",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Bonded stores and heavy repair yards line the southern waterfront. A red wheel painted on a gate identifies the wool warehouse; Breakwater Smithy repairs boat fittings, gaffs and fishing spears, while Southbank Repairs handles salvage work. The Lower Waterworks stands among this river infrastructure.",
+      "mapId": "atlas-orsaven",
+      "x": 222,
+      "y": 995,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "south-quay"
+    },
+    {
+      "id": "atlas.western-freight-district.967d4193",
+      "name": "Western freight district",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Orsaven’s western quays receive goods through its protected commercial channel. North Quay’s smaller craft trades give way to West Quay’s Exchange and ferry, then South Quay’s bonded cargo and heavier repairs. Crews, traders, underwriters and Watch officers share the waterfront without sharing the same authority over a shipment or investigation.",
+      "mapId": "atlas-orsaven",
+      "x": 130,
+      "y": 445,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "freight"
+    },
+    {
+      "id": "city.orsaven.district.island",
+      "name": "Riverfort",
+      "kind": "district",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "A fortified compound stands on the island beside the southwestern crossing. It is visible from Bridgeward and helps mark the western exit. The island’s ownership and access arrangements remain unrecorded; travelers bound for West Common should follow the western trade road.",
+      "mapId": "atlas-orsaven",
+      "x": 106,
+      "y": 1312,
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "island"
+    },
+    {
+      "id": "atlas.three-bells-square.6341ad6b",
+      "name": "Three Bells Square",
+      "kind": "site",
+      "parentId": "city.orsaven.district.bell",
+      "description": "Inns, shops and household trades surround this public meeting square in Three Bells Ward. Petronel Clove’s fencing and maskmaking establishment lies nearby.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-002",
+      "x": 338,
+      "y": 539
+    },
+    {
+      "id": "atlas.harrowgate-yard.1d016f10",
+      "name": "Harrowgate Yard",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "A bonded freight yard on West Quay, where merchants’ goods pass into yard storage. It belongs to the central waterfront’s network of warehouses, ferry business and Exchange contacts.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-004",
+      "x": 179,
+      "y": 558
+    },
+    {
+      "id": "atlas.copper-hart.9cad1e7c",
+      "name": "Copper Hart",
+      "kind": "site",
+      "parentId": "city.orsaven.district.eastgate",
+      "description": "The Copper Hart is an Eastgate inn with rooms, horse stabling and correspondence services, among the coach yards serving the Caereth road.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-006",
+      "x": 882,
+      "y": 361
+    },
+    {
+      "id": "atlas.bluewater-warehouse.7c70cd86",
+      "name": "Bluewater warehouse",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "Bluewater is a warehouse on West Quay, among the central waterfront’s stores and shipping businesses.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-008",
+      "x": 170,
+      "y": 605
+    },
+    {
+      "id": "atlas.southbank-repairs.5464ce23",
+      "name": "Southbank Repairs",
+      "kind": "site",
+      "parentId": "atlas.south-quay.71628619",
+      "description": "Southbank Repairs is a salvage contractor’s yard among South Quay’s storage and repair premises. Recovered material and salvage work belong to its ordinary business.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-009",
+      "x": 198,
+      "y": 1148
+    },
+    {
+      "id": "atlas.lower-waterworks.7febb7fe",
+      "name": "Lower Waterworks",
+      "kind": "site",
+      "parentId": "atlas.south-quay.71628619",
+      "description": "A water-control gate on South Quay, with a ledge above the flow through the works. Its last recorded condition followed a failure, with repair still pending; safe operation has not subsequently been established in the atlas.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-010",
+      "x": 225,
+      "y": 1190
+    },
+    {
+      "id": "atlas.saint-orlan-s.4e95f4f7",
+      "name": "Saint Orlan’s",
+      "kind": "site",
+      "parentId": "atlas.western-silk-market.4cfb467b",
+      "description": "Saint Orlan’s is a religious institution in the western silk market with a restricted records area. Custodians control access to that material.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-011",
+      "x": 394,
+      "y": 674
+    },
+    {
+      "id": "atlas.gilded-heron.8c0a80c5",
+      "name": "Gilded Heron",
+      "kind": "site",
+      "parentId": "atlas.old-crown-ward.d2a47696",
+      "description": "The Gilded Heron is an Old Crown Ward venue with a private rooftop available by arrangement.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-012",
+      "x": 688,
+      "y": 388
+    },
+    {
+      "id": "atlas.osprey-lane.6088b5ea",
+      "name": "Osprey Lane",
+      "kind": "site",
+      "parentId": "atlas.crownward.5fda9cb7",
+      "description": "Osprey Lane is a Crownward address associated with Tavian Brune’s former apothecary, among the old civic quarter’s households and offices.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-014",
+      "x": 650,
+      "y": 704
+    },
+    {
+      "id": "atlas.sedgewick-courtyard.5aed1c0b",
+      "name": "Sedgewick courtyard",
+      "kind": "site",
+      "parentId": "atlas.crownward.5fda9cb7",
+      "description": "Sedgewick courtyard is a named residence in Orsaven. This directory grants no prior contact or knowledge of events there.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-015",
+      "x": 702,
+      "y": 755
+    },
+    {
+      "id": "atlas.the-ninth-shelf.4cf33500",
+      "name": "The Ninth Shelf",
+      "kind": "site",
+      "parentId": "atlas.crownward.5fda9cb7",
+      "description": "The Ninth Shelf sells maps and manuscripts among Crownward’s civic offices and dining rooms. Its stock is separate from the original royal surveys held in the Crown’s supervised collection.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-016",
+      "x": 553,
+      "y": 701
+    },
+    {
+      "id": "atlas.the-folded-stage.e2afea1b",
+      "name": "The Folded Stage",
+      "kind": "site",
+      "parentId": "atlas.western-silk-market.4cfb467b",
+      "description": "A performance venue among the western silk market’s workshops and lodgings. It offers an evening destination within the neighborhood, separate from the Marigold Playhouse in Old Market.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-017",
+      "x": 383,
+      "y": 780
+    },
+    {
+      "id": "atlas.left-hand-glove.02ab7d96",
+      "name": "Left-Hand Glove",
+      "kind": "site",
+      "parentId": "city.orsaven.district.bell",
+      "description": "Petronel Clove teaches fencing and makes masks at this establishment near Three Bells.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-018",
+      "x": 356,
+      "y": 553
+    },
+    {
+      "id": "atlas.wren-s-table.29139768",
+      "name": "Wren’s Table",
+      "kind": "site",
+      "parentId": "atlas.crownward.5fda9cb7",
+      "description": "Wren’s Table is a dining room among Crownward’s civic offices, a place for a meal or a meeting within the old quarter.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-019",
+      "x": 471,
+      "y": 700
+    },
+    {
+      "id": "atlas.workers-drying-gallery.1de2d185",
+      "name": "Workers’ drying gallery",
+      "kind": "site",
+      "parentId": "atlas.western-silk-market.4cfb467b",
+      "description": "A working drying gallery among the western silk market’s workshops and lodgings. It belongs to the neighborhood’s cloth work rather than a separately established public performance service.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-020",
+      "x": 285,
+      "y": 670
+    },
+    {
+      "id": "atlas.riverwalk.42d488a9",
+      "name": "Riverwalk",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "A public riverside promenade follows West Quay beside its stores, ferry and Exchange business. It provides a walk along the working waterfront.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-021",
+      "x": 196,
+      "y": 463
+    },
+    {
+      "id": "atlas.marigold-playhouse.c72201b1",
+      "name": "Marigold Playhouse",
+      "kind": "site",
+      "parentId": "city.orsaven.district.market",
+      "description": "The Marigold is an Old Market theater with its own troupe, wardrobe staff and box office, among the compact center’s inns and craft shops.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-022",
+      "x": 409,
+      "y": 851
+    },
+    {
+      "id": "atlas.cooper-s-yard.3aec4af4",
+      "name": "Cooper’s Yard",
+      "kind": "site",
+      "parentId": "city.orsaven.district.bridgeward",
+      "description": "A working cooper’s yard in Bridgeward, among the cask makers and road trades serving the western crossing.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-023",
+      "x": 376,
+      "y": 1126
+    },
+    {
+      "id": "atlas.red-wheel-warehouse.ed2a8ba9",
+      "name": "Red Wheel warehouse",
+      "kind": "site",
+      "parentId": "atlas.south-quay.71628619",
+      "description": "A South Quay wool warehouse recognizable by the red wheel painted on its gate. The marker distinguishes it from nearby salvage and repair yards.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-024",
+      "x": 233,
+      "y": 913
+    },
+    {
+      "id": "atlas.royal-mews.26887333",
+      "name": "Royal mews",
+      "kind": "site",
+      "parentId": "city.orsaven.district.palace",
+      "description": "The Crown’s griffons are housed and tended in the royal mews within the controlled palace precinct. Keepers use a hawking shed and reinforced enclosure to feed and handle the animals; a visit requires arranged access.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-025",
+      "x": 656,
+      "y": 469
+    },
+    {
+      "id": "atlas.arsenal-pay-hall.2afa2c61",
+      "name": "Arsenal pay hall",
+      "kind": "site",
+      "parentId": "atlas.crownward.5fda9cb7",
+      "description": "The Arsenal pay hall is a public Crownward office handling military pay, separate from the guarded Royal Treasury. Pensioners and their dependents have practical reasons to deal with this part of the capital’s civic quarter.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-026",
+      "x": 672,
+      "y": 839
+    },
+    {
+      "id": "atlas.orsaven-exchange.115e9775",
+      "name": "Orsaven Exchange",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "Orsaven Exchange connects carriers, underwriters and buyers on West Quay. Its hall provides commercial introductions and hosts the Lowland Contracts Reception, bringing prospective partners into the same room. Each contract depends on its parties’ agreement.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-027",
+      "x": 215,
+      "y": 502
+    },
+    {
+      "id": "atlas.royal-treasury.b4356bc6",
+      "name": "Royal Treasury",
+      "kind": "site",
+      "parentId": "city.orsaven.district.palace",
+      "description": "Ossent’s royal treasury remains in the palace precinct, retained by Orsaven after the kingdom divided. Public military-pay inquiries belong at the Arsenal pay hall in Crownward.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-028",
+      "x": 555,
+      "y": 502
+    },
+    {
+      "id": "atlas.old-crown-market.2af116bc",
+      "name": "Old Crown Market",
+      "kind": "site",
+      "parentId": "city.orsaven.district.market",
+      "description": "Old Crown Market is a trading place within Old Market Ward, including a tailor who undertakes fitted formal clothing among the neighborhood’s shops.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-029",
+      "x": 425,
+      "y": 875
+    },
+    {
+      "id": "atlas.western-gate-infirmary.13477eb8",
+      "name": "Western gate infirmary",
+      "kind": "site",
+      "parentId": "city.orsaven.district.bridgeward",
+      "description": "The western gate infirmary is Orsaven’s city dispatch point for the hospice-road relay, distinct from Nalia Sedgewick’s household. The route’s first scheduled destination is Morncombe, about forty-five road miles west; smaller hospices lie on branches beyond.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-030",
+      "x": 324,
+      "y": 1261
+    },
+    {
+      "id": "atlas.western-district-watch-annex.f11e94b3",
+      "name": "Western District Watch Annex",
+      "kind": "site",
+      "parentId": "atlas.western-silk-market.4cfb467b",
+      "description": "The local Watch annex covers public routes including the silk market stair. The neighboring covered arcade belongs to a separate private owner, so the two passages have different authorities.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-031",
+      "x": 247,
+      "y": 746
+    },
+    {
+      "id": "atlas.burial-hillside.ecea04b5",
+      "name": "Burial hillside",
+      "kind": "site",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Burial hillside is a named unplaced in Orsaven. This directory grants no prior contact or knowledge of events there.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-032"
+    },
+    {
+      "id": "atlas.vossick-s-coach-yard.ab0abfae",
+      "name": "Vossick’s coach yard",
+      "kind": "site",
+      "parentId": "city.orsaven.district.eastgate",
+      "description": "Vossick’s sells coaches in Eastgate, among the yards and stables serving the Caereth road. Nearby Spare Axle undertakes outfitting and repairs, keeping vehicle purchase and workshop service distinct.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-035",
+      "x": 904,
+      "y": 384
+    },
+    {
+      "id": "atlas.orsaven-courthouse.384659d5",
+      "name": "Orsaven courthouse",
+      "kind": "site",
+      "parentId": "atlas.crownward.5fda9cb7",
+      "description": "Orsaven’s courthouse is one of Crownward’s public civic institutions, among the pay hall, records offices and dining rooms.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-036",
+      "x": 678,
+      "y": 776
+    },
+    {
+      "id": "atlas.the-bent-sounding-line.86da5425",
+      "name": "The Bent Sounding Line",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "A West Quay chandlery offering rigging services. Its rope caster is a working tool, so availability for purchase or another use must be discussed with the shop.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-037",
+      "x": 171,
+      "y": 518
+    },
+    {
+      "id": "atlas.the-spare-axle.27a68cd8",
+      "name": "The Spare Axle",
+      "kind": "site",
+      "parentId": "city.orsaven.district.eastgate",
+      "description": "An Eastgate wainwright and caravan outfitter. Drivers bring vehicles here for repairs and preparation before a journey; Vossick’s nearby yard is the established coach dealer.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-038",
+      "x": 912,
+      "y": 334
+    },
+    {
+      "id": "atlas.margin-seal.337a18f3",
+      "name": "Margin & Seal",
+      "kind": "site",
+      "parentId": "atlas.old-crown-ward.d2a47696",
+      "description": "An Old Crown Ward business offering estate appraisals and copying. Staff may assess an object or arrange an authorized introduction; an appraisal does not itself authorize a sale.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-039",
+      "x": 575,
+      "y": 363
+    },
+    {
+      "id": "atlas.north-quay-glazier.a8e604f7",
+      "name": "North Quay Glazier",
+      "kind": "site",
+      "parentId": "atlas.north-quay.182513b3",
+      "description": "A northern waterfront glassworker who fits and repairs panes. The shop serves local craft and household jobs alongside the North Quay joiners.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-040",
+      "x": 164,
+      "y": 237
+    },
+    {
+      "id": "atlas.reedbank-sail-loft.fcff15e4",
+      "name": "Reedbank Sail Loft",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "A West Quay workshop repairing canvas and splicing rope for boat crews. Damaged lines and coverings are assessed here for repair.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-041",
+      "x": 198,
+      "y": 421
+    },
+    {
+      "id": "atlas.gatehouse-instrument-repair.7b08e2ed",
+      "name": "Gatehouse Instrument Repair",
+      "kind": "site",
+      "parentId": "city.orsaven.district.eastgate",
+      "description": "An Eastgate workshop repairing surveying instruments and assessing custom alterations. Route surveys themselves are commissioned separately at Surveyor’s Rule in Lamplight Ward.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-042",
+      "x": 855,
+      "y": 307
+    },
+    {
+      "id": "atlas.ember-crust-bakehouse.c3f51ec5",
+      "name": "Ember Crust Bakehouse",
+      "kind": "site",
+      "parentId": "city.orsaven.district.green",
+      "description": "Bread from this Green Court bakery supplies local households and inns. Orders for a traveling group need an agreed quantity and timing.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-043",
+      "x": 322,
+      "y": 243
+    },
+    {
+      "id": "atlas.surveyor-s-rule.936b69f9",
+      "name": "Surveyor’s Rule",
+      "kind": "site",
+      "parentId": "city.orsaven.district.scholars",
+      "description": "A Lamplight Ward business undertaking route surveys for builders and carriers. Instrument repairs are handled separately by the Eastgate specialist.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-044",
+      "x": 756,
+      "y": 229
+    },
+    {
+      "id": "atlas.two-spindles-clothiers.5efa00ed",
+      "name": "Two Spindles Clothiers",
+      "kind": "site",
+      "parentId": "atlas.western-silk-market.4cfb467b",
+      "description": "Coat repairs and weatherproof drovers’ clothing are the specialty of this silk-market clothier.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-045",
+      "x": 320,
+      "y": 728
+    },
+    {
+      "id": "atlas.lark-street-letter-writer.ab065f6e",
+      "name": "Lark Street Letter Writer",
+      "kind": "site",
+      "parentId": "city.orsaven.district.avenue",
+      "description": "A Kingsway writing business for household letters and petitions, serving residents who need help putting their news or requests into words.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-046",
+      "x": 487,
+      "y": 253
+    },
+    {
+      "id": "atlas.breakwater-smithy.c234f13e",
+      "name": "Breakwater Smithy",
+      "kind": "site",
+      "parentId": "atlas.south-quay.71628619",
+      "description": "Fishing spears, gaffs and metal boat fittings are repaired at this South Quay smithy. Work on a whole hull belongs to a shipwright’s yard.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-047",
+      "x": 164,
+      "y": 790
+    },
+    {
+      "id": "atlas.last-turn-boot-repair.daaee700",
+      "name": "Last Turn Boot Repair",
+      "kind": "site",
+      "parentId": "city.orsaven.district.south-garden",
+      "description": "A Southgarden boot-repair shop serving dispatch riders, foot couriers and other travelers. Its specialty is resoling footwear for the next stretch of road.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-048",
+      "x": 852,
+      "y": 1122
+    },
+    {
+      "id": "atlas.copper-nose-kennels.5bc69770",
+      "name": "Copper Nose Kennels",
+      "kind": "site",
+      "parentId": "city.orsaven.district.eastgate",
+      "description": "An Eastgate kennel boarding working dogs and training tracking teams. Boarding and instruction require separate arrangements suited to the animal and handler.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-049",
+      "x": 920,
+      "y": 404
+    },
+    {
+      "id": "atlas.switchback-saddlery.614c70c9",
+      "name": "Switchback Saddlery",
+      "kind": "site",
+      "parentId": "city.orsaven.district.southgate",
+      "description": "Switchback Saddlery is a named commerce in Orsaven. This directory grants no prior contact or knowledge of events there.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-050",
+      "x": 702,
+      "y": 1230
+    },
+    {
+      "id": "atlas.old-arch-scaffold-yard.22ab082f",
+      "name": "Old Arch Scaffold Yard",
+      "kind": "site",
+      "parentId": "city.orsaven.district.artisans",
+      "description": "Scaffold frames, trestles and lifting tackle are hired from this Hammer Court yard. Its equipment serves repairs and heavy building work; transport and use are settled for each job.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-051",
+      "x": 577,
+      "y": 1000
+    },
+    {
+      "id": "atlas.bellmont-trading-house.dc3cf638",
+      "name": "Bellmont Trading House",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "A West Quay trading house whose commercial inventory provided a reference for identifying recovered cargo.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-052",
+      "x": 224,
+      "y": 532
+    },
+    {
+      "id": "atlas.exchange-hall.7d145c92",
+      "name": "Exchange Hall",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "The Exchange hall hosts the Lowland Contracts Reception, bringing buyers, carriers and underwriters together for introductions. It also provides a public commercial-records area.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-053",
+      "x": 222,
+      "y": 507
+    },
+    {
+      "id": "atlas.three-bells-carters-yard.8a83e86b",
+      "name": "Three Bells carters’ yard",
+      "kind": "site",
+      "parentId": "city.orsaven.district.bell",
+      "description": "A blue-shuttered carters’ yard near Three Bells, separate from the carters’ court at Bridgeward.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-054",
+      "x": 316,
+      "y": 555
+    },
+    {
+      "id": "atlas.orsaven-s-principal-trade-channel.0331d7cf",
+      "name": "Orsaven’s principal trade channel",
+      "kind": "site",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Orsaven’s principal trade channel is a named water in Orsaven. This directory grants no prior contact or knowledge of events there.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-055",
+      "x": 62,
+      "y": 543
+    },
+    {
+      "id": "atlas.orsaven-map-room.b9c4f839",
+      "name": "Orsaven map room",
+      "kind": "site",
+      "parentId": "atlas.crownward.5fda9cb7",
+      "description": "The royal map collection preserves the original post-Convergence survey of the collapsed western crossing. The map room’s street address is unrecorded.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-056",
+      "x": 592,
+      "y": 717
+    },
+    {
+      "id": "atlas.orsaven-royal-land-records-office.804df959",
+      "name": "Orsaven royal land-records office",
+      "kind": "site",
+      "parentId": "atlas.crownward.5fda9cb7",
+      "description": "The Crown keeps parcel registers and conditional land instruments here, including the western service-house record.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-057",
+      "x": 525,
+      "y": 732
+    },
+    {
+      "id": "atlas.royal-palace-of-orsaven.e28e55fa",
+      "name": "Royal Palace of Orsaven",
+      "kind": "site",
+      "parentId": "city.orsaven.district.palace",
+      "description": "The Crown receives invited visitors at this palace in Crownward, within the royal enclosure shared with the Crown Gardens. The outer receiving court handles callers presenting their business.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-058",
+      "x": 603,
+      "y": 550
+    },
+    {
+      "id": "atlas.orsaven-shipwright-s-yard.02e94a41",
+      "name": "Orsaven shipwright’s yard",
+      "kind": "site",
+      "parentId": "atlas.south-quay.71628619",
+      "description": "A working shipwright’s yard on Orsaven’s principal commercial river, with a quay stair reaching the skiff-pen service chamber.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-059",
+      "x": 154,
+      "y": 1138
+    },
+    {
+      "id": "atlas.orsaven-passenger-ferry-landing.2bf0bd97",
+      "name": "Orsaven passenger ferry landing",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "The passenger ferry’s landing includes a counting office used by its paymaster. The separate assessment landing steps provide a public view of transfers at the lower landing.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-060",
+      "x": 137,
+      "y": 638
+    },
+    {
+      "id": "atlas.assessment-landing.9830b5a7",
+      "name": "Assessment landing",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "Public steps overlook the lower ferry landing and fenders from about twenty-five feet above. A public towpath continues toward Riverside Storehouse No. 1.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-061",
+      "x": 177,
+      "y": 666
+    },
+    {
+      "id": "atlas.riverside-storehouse-no-1.dd2d87c6",
+      "name": "Riverside Storehouse No. 1",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "The first of two privately leased stores along the public towpath from the assessment landing. Its loading entrance faces the river; a rear service door opens onto the uphill street.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-062",
+      "x": 174,
+      "y": 680
+    },
+    {
+      "id": "atlas.riverside-storehouse-no-2.dc2d8633",
+      "name": "Riverside Storehouse No. 2",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "The second privately leased riverside store stands 150 feet beyond No. 1 along the public towpath. Its loading bay can be viewed from that route without entering the warehouse.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-063",
+      "x": 177,
+      "y": 692
+    },
+    {
+      "id": "atlas.uphill-counting-shop.9015d11f",
+      "name": "Uphill counting shop",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "A public counting counter stands about 200 feet uphill from Riverside Storehouse No. 1. Route broker Orren Vaskel rents an upstairs office.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-064",
+      "x": 202,
+      "y": 679
+    },
+    {
+      "id": "atlas.house-veldrake-townhouse.b0895cda",
+      "name": "House Veldrake townhouse",
+      "kind": "site",
+      "parentId": "atlas.old-crown-ward.d2a47696",
+      "description": "An Old Crown Ward townhouse with separate rooms for receptions and private business.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-065",
+      "x": 476,
+      "y": 378
+    },
+    {
+      "id": "atlas.tavosk-s-public-petition-office.3d56b9d3",
+      "name": "Tavosk’s public petition office",
+      "kind": "site",
+      "parentId": "atlas.west-quay.801830b7",
+      "description": "Noldren Tavosk receives commercial approaches at this public petition office in the Exchange district. The room has tall windows, a dark wooden desk and orderly folded petitions.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-066",
+      "x": 231,
+      "y": 522
+    },
+    {
+      "id": "atlas.sabine-okoro-s-concord-office.99eceb0c",
+      "name": "Sabine Okoro's Concord office",
+      "kind": "site",
+      "parentId": "atlas.old-crown-ward.d2a47696",
+      "description": "Sabine Okoro’s Concord office handles confidential correspondence and provides neutral space for private meetings. Its precise street remains unrecorded.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-067",
+      "x": 546,
+      "y": 377
+    },
+    {
+      "id": "atlas.west-common.6bad20f6",
+      "name": "West Common",
+      "kind": "site",
+      "parentId": "atlas.orsaven.2b74c018",
+      "description": "Grazing ground eight road miles beyond Orsaven’s western gate: six along the trade road, then two on the grass drove to the west wool-gate. Inside, a northern ramp reaches a stone lookout about fifteen feet high; the sheep road follows a sunken cut on the south.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-068"
+    },
+    {
+      "id": "atlas.astronomers-fall-observatory.7bbd8ad3",
+      "name": "Astronomers’ Fall observatory",
+      "kind": "site",
+      "parentId": "city.orsaven.district.scholars",
+      "description": "An observatory about two city miles uphill from Breakwater. An intact exterior maintenance stair begins at the safe public entrance and reaches the archive floor without passing through the guardian chamber.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-069",
+      "x": 751,
+      "y": 142
+    },
+    {
+      "id": "atlas.orsaven-crown-arrival-chamber.353d93fc",
+      "name": "Orsaven Crown arrival chamber",
+      "kind": "site",
+      "parentId": "city.orsaven.district.palace",
+      "description": "Orsaven’s permanent inbound teleportation circle occupies a guarded room off the palace receiving complex. The Crown controls passenger permission and access beyond the chamber.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "existing-070",
+      "x": 611,
+      "y": 473
+    },
+    {
+      "id": "city.orsaven.site.design-001",
+      "name": "Northgate",
+      "kind": "site",
+      "parentId": "city.orsaven.district.scholars",
+      "description": "The northern road passes through this outer-wall gate. From here, travelers enter the older residential streets or continue toward the broad avenues of the planned wards.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-001",
+      "x": 627,
+      "y": 91
+    },
+    {
+      "id": "city.orsaven.site.design-002",
+      "name": "East Gate",
+      "kind": "site",
+      "parentId": "city.orsaven.district.east-square",
+      "description": "The main Caereth road enters Orsaven through this gate. East Gate Parade opens immediately inside, with coach yards and market streets beyond.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-002",
+      "x": 1010,
+      "y": 701
+    },
+    {
+      "id": "city.orsaven.site.design-003",
+      "name": "South Gate",
+      "kind": "site",
+      "parentId": "city.orsaven.district.south-garden",
+      "description": "South Gate is a named transport in Orsaven. This directory grants no prior contact or knowledge of events there.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-003",
+      "x": 822,
+      "y": 1207
+    },
+    {
+      "id": "city.orsaven.site.design-004",
+      "name": "Western gate",
+      "kind": "site",
+      "parentId": "city.orsaven.district.bridgeward",
+      "description": "The western gate opens onto the trade road; the grass drove to West Common branches off six road miles beyond it. The west wool-gate is a further two miles along that drove. The city plan shows the crossing approach schematically.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-004",
+      "x": 336,
+      "y": 1297
+    },
+    {
+      "id": "city.orsaven.site.design-005",
+      "name": "Riverfort Keep",
+      "kind": "site",
+      "parentId": "city.orsaven.district.island",
+      "description": "A fortified island compound beside the southwestern crossing. Its walls are visible from the city approach, but its commander, ownership and access arrangements remain unrecorded.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-005",
+      "x": 106,
+      "y": 1300
+    },
+    {
+      "id": "city.orsaven.site.design-006",
+      "name": "Kingsway",
+      "kind": "site",
+      "parentId": "city.orsaven.district.avenue",
+      "description": "Merchant houses and shops line this broad avenue through Orsaven’s northern planned expansion. Kingsway Fountain marks a circular junction along its length.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-006",
+      "x": 447,
+      "y": 178
+    },
+    {
+      "id": "city.orsaven.site.design-007",
+      "name": "Kingsway Fountain",
+      "kind": "site",
+      "parentId": "city.orsaven.district.scholars",
+      "description": "A fountain marks a circular intersection in the northern planned wards. It is a recognizable meeting point for visitors to Lamplight College and nearby survey workshops.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-007",
+      "x": 616,
+      "y": 177
+    },
+    {
+      "id": "city.orsaven.site.design-008",
+      "name": "Northwall Green",
+      "kind": "site",
+      "parentId": "city.orsaven.district.northgate",
+      "description": "An enclosed garden lies beside the old northern wall, among Northwall’s homes and markets. The garden wall forms a recognizable landmark from the adjoining street.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-008",
+      "x": 319,
+      "y": 88
+    },
+    {
+      "id": "city.orsaven.site.design-009",
+      "name": "Lamplight College",
+      "kind": "site",
+      "parentId": "city.orsaven.district.scholars",
+      "description": "A scholarly courtyard complex in the planned northern wards. Nearby workshops undertake practical surveying work, giving visitors separate places to approach for study or a professional commission.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-009",
+      "x": 752,
+      "y": 202
+    },
+    {
+      "id": "city.orsaven.site.design-010",
+      "name": "Eastgate Market",
+      "kind": "site",
+      "parentId": "city.orsaven.district.eastgate",
+      "description": "A trading square on the eastern approach serves local households and travelers from the Caereth road. Coach yards, outfitters and specialist repair shops occupy the surrounding ward.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-010",
+      "x": 882,
+      "y": 282
+    },
+    {
+      "id": "city.orsaven.site.design-011",
+      "name": "East Gate Parade",
+      "kind": "site",
+      "parentId": "city.orsaven.district.east-square",
+      "description": "A broad plaza immediately inside East Gate. Coach parties can unload, meet companions and get their bearings before taking the narrower market streets.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-011",
+      "x": 963,
+      "y": 700
+    },
+    {
+      "id": "city.orsaven.site.design-012",
+      "name": "Gardenwall Court",
+      "kind": "site",
+      "parentId": "city.orsaven.district.east-terrace",
+      "description": "An enclosed garden court among the eastern estates, marking the neighboring household compounds. Visits to those compounds depend on the receiving house.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-012",
+      "x": 859,
+      "y": 516
+    },
+    {
+      "id": "city.orsaven.site.design-013",
+      "name": "Southgarden Fountain",
+      "kind": "site",
+      "parentId": "city.orsaven.district.south-garden",
+      "description": "A fountain plaza at the meeting of several southern avenues. It provides a clear rendezvous before continuing toward Southgarden Park or the residential streets.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-013",
+      "x": 776,
+      "y": 1038
+    },
+    {
+      "id": "city.orsaven.site.design-014",
+      "name": "Southgarden Park",
+      "kind": "site",
+      "parentId": "city.orsaven.district.south-garden",
+      "description": "A formal public garden in the southern expansion. Residents and visitors can come for a walk; the nearby fountain provides a convenient meeting point outside the grounds.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-014",
+      "x": 757,
+      "y": 1146
+    },
+    {
+      "id": "city.orsaven.site.design-015",
+      "name": "Old Crown Gate",
+      "kind": "site",
+      "parentId": "atlas.old-crown-ward.d2a47696",
+      "description": "A passage through an older inner wall near the aristocratic quarter. This is an interior city landmark, separate from the outer gates used to leave Orsaven.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-015",
+      "x": 448,
+      "y": 332
+    },
+    {
+      "id": "city.orsaven.site.design-016",
+      "name": "Palace Receiving Court",
+      "kind": "site",
+      "parentId": "city.orsaven.district.palace",
+      "description": "The outer palace court receives invited arrivals and callers presenting their business. Audiences and access farther into the royal precinct require the receiving authority’s permission.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-016",
+      "x": 608,
+      "y": 445
+    },
+    {
+      "id": "city.orsaven.site.design-017",
+      "name": "Crown Gardens",
+      "kind": "site",
+      "parentId": "city.orsaven.district.palace",
+      "description": "Formal gardens within the controlled royal enclosure. Admission must be arranged with the palace; public garden walks are available separately at Southgarden Park.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-017",
+      "x": 628,
+      "y": 618
+    },
+    {
+      "id": "city.orsaven.site.design-018",
+      "name": "Crownward Grand Square",
+      "kind": "site",
+      "parentId": "atlas.crownward.5fda9cb7",
+      "description": "A broad civic plaza between Crownward’s major institutions. Petitioners and companions can meet here before continuing to a particular office or hearing.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-018",
+      "x": 600,
+      "y": 847
+    },
+    {
+      "id": "city.orsaven.site.design-019",
+      "name": "Cloister Gardens",
+      "kind": "site",
+      "parentId": "city.orsaven.district.temple",
+      "description": "Walled garden grounds among the eastern inner city’s religious, scholarly and residential compounds. Their owner and general access rights remain unrecorded; the enclosing walls are visible from the adjoining streets.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-019",
+      "x": 798,
+      "y": 861
+    },
+    {
+      "id": "city.orsaven.site.design-020",
+      "name": "The Lantern Court",
+      "kind": "site",
+      "parentId": "city.orsaven.district.green",
+      "description": "A residential court among townhouses west of Kingsway. It offers a more precise neighborhood meeting point than the length of the main avenue.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-020",
+      "x": 386,
+      "y": 260
+    },
+    {
+      "id": "city.orsaven.site.design-021",
+      "name": "South Quay Customs Yard",
+      "kind": "site",
+      "parentId": "atlas.south-quay.71628619",
+      "description": "A broad South Quay yard where bonded consignments can be laid out for inspection. Current staffing, inspection arrangements and dues remain unconfirmed.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-021",
+      "x": 223,
+      "y": 957
+    },
+    {
+      "id": "city.orsaven.site.design-022",
+      "name": "Silk Market Public Stair",
+      "kind": "site",
+      "parentId": "atlas.western-silk-market.4cfb467b",
+      "description": "A public stair carrying residents and workshop traffic through the silk market. It is under Watch authority; the separately owned covered arcade is an alternative route.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-022",
+      "x": 256,
+      "y": 722
+    },
+    {
+      "id": "city.orsaven.site.design-023",
+      "name": "Silk Market Covered Arcade",
+      "kind": "site",
+      "parentId": "atlas.western-silk-market.4cfb467b",
+      "description": "A privately owned covered passage through the silk market. It offers a detour around the public stair, but access questions belong to a different owner.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-023",
+      "x": 289,
+      "y": 743
+    },
+    {
+      "id": "city.orsaven.site.design-024",
+      "name": "Hammer Court Workshops",
+      "kind": "site",
+      "parentId": "city.orsaven.district.artisans",
+      "description": "Craft workshops share courts beside the older southern wall. Visitors can seek repairs here and arrange scaffold or lifting-equipment hire at the nearby Old Arch yard.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-024",
+      "x": 589,
+      "y": 946
+    },
+    {
+      "id": "city.orsaven.site.design-025",
+      "name": "Bridgeward Carters’ Court",
+      "kind": "site",
+      "parentId": "city.orsaven.district.bridgeward",
+      "description": "A court serving carters and road trades near the southwestern crossing. It is a useful contact for moving a load toward the western gate, and is distinct from the blue-shuttered Three Bells yard.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-025",
+      "x": 364,
+      "y": 1202
+    },
+    {
+      "id": "city.orsaven.site.design-026",
+      "name": "Southern River Yard",
+      "kind": "site",
+      "parentId": "atlas.south-quay.71628619",
+      "description": "Repair and storage buildings stand along this South Quay yard. Loads can be set ashore while work is arranged; Breakwater Smithy is the specific nearby destination for metal fittings.",
+      "mapId": "atlas-orsaven",
+      "sourcePath": "content/city-maps/orsaven.json",
+      "sourceLocalId": "design-026",
+      "x": 204,
+      "y": 1101
+    }
+  ],
+  "maps": [
+    {
+      "id": "atlas-orsaven",
+      "name": "Orsaven public city plan",
+      "width": 1056,
+      "height": 1408,
+      "scaleFeet": null,
+      "gridSize": null,
+      "schematic": true,
+      "description": "Canonical city boundaries and pins, without the private base artwork. Layout is illustrative and has no verified feet or miles conversion.",
+      "areas": [
+        {
+          "id": "atlas.north-quay.182513b3",
+          "label": "North Quay",
+          "polygon": [
+            [
+              151,
+              106
+            ],
+            [
+              172,
+              75
+            ],
+            [
+              193,
+              87
+            ],
+            [
+              236,
+              109
+            ],
+            [
+              249,
+              174
+            ],
+            [
+              215,
+              210
+            ],
+            [
+              185,
+              252
+            ],
+            [
+              156,
+              290
+            ],
+            [
+              112,
+              280
+            ],
+            [
+              92,
+              252
+            ],
+            [
+              107,
+              198
+            ],
+            [
+              125,
+              155
+            ]
+          ],
+          "x": 92,
+          "y": 75,
+          "width": 157,
+          "height": 215,
+          "fill": "#2f8390"
+        },
+        {
+          "id": "city.orsaven.district.northgate",
+          "label": "Northwall Ward",
+          "polygon": [
+            [
+              193,
+              87
+            ],
+            [
+              219,
+              56
+            ],
+            [
+              273,
+              32
+            ],
+            [
+              329,
+              35
+            ],
+            [
+              405,
+              61
+            ],
+            [
+              440,
+              67
+            ],
+            [
+              441,
+              175
+            ],
+            [
+              249,
+              174
+            ],
+            [
+              236,
+              109
+            ]
+          ],
+          "x": 193,
+          "y": 32,
+          "width": 248,
+          "height": 143,
+          "fill": "#748a54"
+        },
+        {
+          "id": "city.orsaven.district.green",
+          "label": "Green Court Ward",
+          "polygon": [
+            [
+              249,
+              174
+            ],
+            [
+              441,
+              175
+            ],
+            [
+              450,
+              306
+            ],
+            [
+              401,
+              355
+            ],
+            [
+              315,
+              388
+            ],
+            [
+              239,
+              399
+            ],
+            [
+              207,
+              363
+            ],
+            [
+              156,
+              290
+            ],
+            [
+              185,
+              252
+            ],
+            [
+              215,
+              210
+            ]
+          ],
+          "x": 156,
+          "y": 174,
+          "width": 294,
+          "height": 225,
+          "fill": "#6d915a"
+        },
+        {
+          "id": "city.orsaven.district.avenue",
+          "label": "Kingsway Ward",
+          "polygon": [
+            [
+              441,
+              67
+            ],
+            [
+              598,
+              90
+            ],
+            [
+              621,
+              90
+            ],
+            [
+              610,
+              175
+            ],
+            [
+              603,
+              315
+            ],
+            [
+              450,
+              306
+            ],
+            [
+              441,
+              175
+            ]
+          ],
+          "x": 441,
+          "y": 67,
+          "width": 180,
+          "height": 248,
+          "fill": "#b98a42"
+        },
+        {
+          "id": "city.orsaven.district.scholars",
+          "label": "Lamplight Ward",
+          "polygon": [
+            [
+              621,
+              90
+            ],
+            [
+              698,
+              102
+            ],
+            [
+              765,
+              123
+            ],
+            [
+              838,
+              159
+            ],
+            [
+              900,
+              195
+            ],
+            [
+              854,
+              244
+            ],
+            [
+              744,
+              277
+            ],
+            [
+              729,
+              349
+            ],
+            [
+              671,
+              327
+            ],
+            [
+              603,
+              315
+            ],
+            [
+              610,
+              175
+            ]
+          ],
+          "x": 603,
+          "y": 90,
+          "width": 297,
+          "height": 259,
+          "fill": "#736a9c"
+        },
+        {
+          "id": "city.orsaven.district.eastgate",
+          "label": "Eastgate Ward",
+          "polygon": [
+            [
+              900,
+              195
+            ],
+            [
+              922,
+              235
+            ],
+            [
+              935,
+              309
+            ],
+            [
+              962,
+              397
+            ],
+            [
+              975,
+              434
+            ],
+            [
+              918,
+              452
+            ],
+            [
+              822,
+              433
+            ],
+            [
+              778,
+              379
+            ],
+            [
+              729,
+              349
+            ],
+            [
+              744,
+              277
+            ],
+            [
+              854,
+              244
+            ]
+          ],
+          "x": 729,
+          "y": 195,
+          "width": 246,
+          "height": 257,
+          "fill": "#b59152"
+        },
+        {
+          "id": "city.orsaven.district.east-terrace",
+          "label": "Gardenwall Ward",
+          "polygon": [
+            [
+              822,
+              433
+            ],
+            [
+              918,
+              452
+            ],
+            [
+              975,
+              434
+            ],
+            [
+              986,
+              531
+            ],
+            [
+              1000,
+              627
+            ],
+            [
+              1014,
+              694
+            ],
+            [
+              922,
+              704
+            ],
+            [
+              920,
+              634
+            ],
+            [
+              883,
+              585
+            ],
+            [
+              818,
+              559
+            ]
+          ],
+          "x": 818,
+          "y": 433,
+          "width": 196,
+          "height": 271,
+          "fill": "#54866c"
+        },
+        {
+          "id": "city.orsaven.district.east-square",
+          "label": "East Market Ward",
+          "polygon": [
+            [
+              922,
+              704
+            ],
+            [
+              1014,
+              694
+            ],
+            [
+              1004,
+              804
+            ],
+            [
+              1005,
+              880
+            ],
+            [
+              984,
+              955
+            ],
+            [
+              907,
+              929
+            ],
+            [
+              900,
+              854
+            ],
+            [
+              920,
+              794
+            ]
+          ],
+          "x": 900,
+          "y": 694,
+          "width": 114,
+          "height": 261,
+          "fill": "#b98e4e"
+        },
+        {
+          "id": "city.orsaven.district.south-garden",
+          "label": "Southgarden Ward",
+          "polygon": [
+            [
+              907,
+              929
+            ],
+            [
+              984,
+              955
+            ],
+            [
+              966,
+              1041
+            ],
+            [
+              947,
+              1108
+            ],
+            [
+              917,
+              1158
+            ],
+            [
+              861,
+              1191
+            ],
+            [
+              811,
+              1200
+            ],
+            [
+              749,
+              1249
+            ],
+            [
+              718,
+              1200
+            ],
+            [
+              706,
+              1140
+            ],
+            [
+              717,
+              1097
+            ],
+            [
+              733,
+              1033
+            ],
+            [
+              788,
+              1007
+            ],
+            [
+              830,
+              970
+            ]
+          ],
+          "x": 706,
+          "y": 929,
+          "width": 278,
+          "height": 320,
+          "fill": "#62916d"
+        },
+        {
+          "id": "city.orsaven.district.southgate",
+          "label": "Southgate Ward",
+          "polygon": [
+            [
+              717,
+              1097
+            ],
+            [
+              706,
+              1140
+            ],
+            [
+              718,
+              1200
+            ],
+            [
+              749,
+              1249
+            ],
+            [
+              739,
+              1256
+            ],
+            [
+              657,
+              1291
+            ],
+            [
+              579,
+              1316
+            ],
+            [
+              525,
+              1344
+            ],
+            [
+              462,
+              1357
+            ],
+            [
+              415,
+              1352
+            ],
+            [
+              408,
+              1238
+            ],
+            [
+              493,
+              1187
+            ],
+            [
+              567,
+              1108
+            ],
+            [
+              641,
+              1083
+            ]
+          ],
+          "x": 408,
+          "y": 1083,
+          "width": 341,
+          "height": 274,
+          "fill": "#a47a51"
+        },
+        {
+          "id": "city.orsaven.district.bridgeward",
+          "label": "Bridgeward",
+          "polygon": [
+            [
+              330,
+              961
+            ],
+            [
+              407,
+              945
+            ],
+            [
+              451,
+              996
+            ],
+            [
+              511,
+              1034
+            ],
+            [
+              567,
+              1108
+            ],
+            [
+              493,
+              1187
+            ],
+            [
+              408,
+              1238
+            ],
+            [
+              415,
+              1352
+            ],
+            [
+              373,
+              1331
+            ],
+            [
+              340,
+              1301
+            ],
+            [
+              296,
+              1261
+            ],
+            [
+              257,
+              1210
+            ],
+            [
+              270,
+              1130
+            ],
+            [
+              301,
+              1050
+            ]
+          ],
+          "x": 257,
+          "y": 945,
+          "width": 310,
+          "height": 407,
+          "fill": "#ac785a"
+        },
+        {
+          "id": "city.orsaven.district.south-works",
+          "label": "Tanners’ Ward",
+          "polygon": [
+            [
+              451,
+              996
+            ],
+            [
+              520,
+              987
+            ],
+            [
+              575,
+              1044
+            ],
+            [
+              632,
+              1024
+            ],
+            [
+              701,
+              978
+            ],
+            [
+              733,
+              1033
+            ],
+            [
+              717,
+              1097
+            ],
+            [
+              641,
+              1083
+            ],
+            [
+              567,
+              1108
+            ],
+            [
+              511,
+              1034
+            ]
+          ],
+          "x": 451,
+          "y": 978,
+          "width": 282,
+          "height": 130,
+          "fill": "#a15c4d"
+        },
+        {
+          "id": "atlas.old-crown-ward.d2a47696",
+          "label": "Old Crown Ward",
+          "polygon": [
+            [
+              401,
+              355
+            ],
+            [
+              450,
+              306
+            ],
+            [
+              603,
+              315
+            ],
+            [
+              671,
+              327
+            ],
+            [
+              729,
+              349
+            ],
+            [
+              778,
+              379
+            ],
+            [
+              795,
+              432
+            ],
+            [
+              763,
+              473
+            ],
+            [
+              704,
+              447
+            ],
+            [
+              633,
+              430
+            ],
+            [
+              544,
+              428
+            ],
+            [
+              493,
+              463
+            ],
+            [
+              446,
+              483
+            ],
+            [
+              425,
+              429
+            ],
+            [
+              374,
+              401
+            ]
+          ],
+          "x": 374,
+          "y": 306,
+          "width": 421,
+          "height": 177,
+          "fill": "#906a9f"
+        },
+        {
+          "id": "city.orsaven.district.palace",
+          "label": "Royal Palace Precinct",
+          "polygon": [
+            [
+              446,
+              483
+            ],
+            [
+              493,
+              463
+            ],
+            [
+              544,
+              428
+            ],
+            [
+              633,
+              430
+            ],
+            [
+              704,
+              447
+            ],
+            [
+              763,
+              473
+            ],
+            [
+              777,
+              536
+            ],
+            [
+              766,
+              603
+            ],
+            [
+              739,
+              636
+            ],
+            [
+              682,
+              665
+            ],
+            [
+              603,
+              677
+            ],
+            [
+              525,
+              657
+            ],
+            [
+              473,
+              633
+            ],
+            [
+              423,
+              600
+            ],
+            [
+              414,
+              558
+            ]
+          ],
+          "x": 414,
+          "y": 428,
+          "width": 363,
+          "height": 249,
+          "fill": "#bf8c3a"
+        },
+        {
+          "id": "city.orsaven.district.bell",
+          "label": "Three Bells Ward",
+          "polygon": [
+            [
+              315,
+              388
+            ],
+            [
+              374,
+              401
+            ],
+            [
+              425,
+              429
+            ],
+            [
+              446,
+              483
+            ],
+            [
+              414,
+              558
+            ],
+            [
+              423,
+              600
+            ],
+            [
+              381,
+              648
+            ],
+            [
+              302,
+              616
+            ],
+            [
+              235,
+              581
+            ],
+            [
+              249,
+              515
+            ],
+            [
+              274,
+              460
+            ]
+          ],
+          "x": 235,
+          "y": 388,
+          "width": 211,
+          "height": 260,
+          "fill": "#b58652"
+        },
+        {
+          "id": "atlas.western-silk-market.4cfb467b",
+          "label": "Western silk market",
+          "polygon": [
+            [
+              235,
+              581
+            ],
+            [
+              302,
+              616
+            ],
+            [
+              381,
+              648
+            ],
+            [
+              420,
+              707
+            ],
+            [
+              427,
+              771
+            ],
+            [
+              369,
+              818
+            ],
+            [
+              300,
+              797
+            ],
+            [
+              242,
+              752
+            ],
+            [
+              219,
+              689
+            ],
+            [
+              222,
+              636
+            ]
+          ],
+          "x": 219,
+          "y": 581,
+          "width": 208,
+          "height": 237,
+          "fill": "#af6378"
+        },
+        {
+          "id": "atlas.crownward.5fda9cb7",
+          "label": "Crownward",
+          "polygon": [
+            [
+              423,
+              600
+            ],
+            [
+              473,
+              633
+            ],
+            [
+              525,
+              657
+            ],
+            [
+              603,
+              677
+            ],
+            [
+              682,
+              665
+            ],
+            [
+              739,
+              636
+            ],
+            [
+              772,
+              690
+            ],
+            [
+              795,
+              752
+            ],
+            [
+              773,
+              816
+            ],
+            [
+              724,
+              870
+            ],
+            [
+              637,
+              899
+            ],
+            [
+              599,
+              908
+            ],
+            [
+              541,
+              882
+            ],
+            [
+              479,
+              843
+            ],
+            [
+              427,
+              771
+            ],
+            [
+              420,
+              707
+            ],
+            [
+              381,
+              648
+            ]
+          ],
+          "x": 381,
+          "y": 600,
+          "width": 414,
+          "height": 308,
+          "fill": "#877599"
+        },
+        {
+          "id": "city.orsaven.district.temple",
+          "label": "Cloister Ward",
+          "polygon": [
+            [
+              763,
+              473
+            ],
+            [
+              795,
+              432
+            ],
+            [
+              822,
+              433
+            ],
+            [
+              818,
+              559
+            ],
+            [
+              883,
+              585
+            ],
+            [
+              920,
+              634
+            ],
+            [
+              922,
+              704
+            ],
+            [
+              920,
+              794
+            ],
+            [
+              900,
+              854
+            ],
+            [
+              907,
+              929
+            ],
+            [
+              830,
+              970
+            ],
+            [
+              788,
+              1007
+            ],
+            [
+              733,
+              1033
+            ],
+            [
+              701,
+              978
+            ],
+            [
+              680,
+              914
+            ],
+            [
+              637,
+              899
+            ],
+            [
+              724,
+              870
+            ],
+            [
+              773,
+              816
+            ],
+            [
+              795,
+              752
+            ],
+            [
+              772,
+              690
+            ],
+            [
+              739,
+              636
+            ],
+            [
+              766,
+              603
+            ],
+            [
+              777,
+              536
+            ]
+          ],
+          "x": 637,
+          "y": 432,
+          "width": 285,
+          "height": 601,
+          "fill": "#638f8a"
+        },
+        {
+          "id": "city.orsaven.district.market",
+          "label": "Old Market Ward",
+          "polygon": [
+            [
+              242,
+              752
+            ],
+            [
+              300,
+              797
+            ],
+            [
+              369,
+              818
+            ],
+            [
+              427,
+              771
+            ],
+            [
+              479,
+              843
+            ],
+            [
+              541,
+              882
+            ],
+            [
+              520,
+              987
+            ],
+            [
+              451,
+              996
+            ],
+            [
+              407,
+              945
+            ],
+            [
+              330,
+              961
+            ],
+            [
+              302,
+              870
+            ],
+            [
+              265,
+              818
+            ]
+          ],
+          "x": 242,
+          "y": 752,
+          "width": 299,
+          "height": 244,
+          "fill": "#c49d55"
+        },
+        {
+          "id": "city.orsaven.district.artisans",
+          "label": "Hammer Court",
+          "polygon": [
+            [
+              541,
+              882
+            ],
+            [
+              599,
+              908
+            ],
+            [
+              637,
+              899
+            ],
+            [
+              680,
+              914
+            ],
+            [
+              701,
+              978
+            ],
+            [
+              632,
+              1024
+            ],
+            [
+              575,
+              1044
+            ],
+            [
+              520,
+              987
+            ]
+          ],
+          "x": 520,
+          "y": 882,
+          "width": 181,
+          "height": 162,
+          "fill": "#a66854"
+        },
+        {
+          "id": "atlas.west-quay.801830b7",
+          "label": "West Quay",
+          "polygon": [
+            [
+              156,
+              290
+            ],
+            [
+              207,
+              363
+            ],
+            [
+              239,
+              399
+            ],
+            [
+              274,
+              460
+            ],
+            [
+              249,
+              515
+            ],
+            [
+              235,
+              581
+            ],
+            [
+              222,
+              636
+            ],
+            [
+              219,
+              689
+            ],
+            [
+              202,
+              703
+            ],
+            [
+              160,
+              697
+            ],
+            [
+              137,
+              651
+            ],
+            [
+              135,
+              605
+            ],
+            [
+              149,
+              570
+            ],
+            [
+              167,
+              502
+            ],
+            [
+              181,
+              457
+            ],
+            [
+              187,
+              416
+            ],
+            [
+              172,
+              375
+            ],
+            [
+              128,
+              342
+            ],
+            [
+              112,
+              307
+            ]
+          ],
+          "x": 112,
+          "y": 290,
+          "width": 162,
+          "height": 413,
+          "fill": "#387e8b"
+        },
+        {
+          "id": "atlas.south-quay.71628619",
+          "label": "South Quay",
+          "polygon": [
+            [
+              219,
+              689
+            ],
+            [
+              242,
+              752
+            ],
+            [
+              265,
+              818
+            ],
+            [
+              302,
+              870
+            ],
+            [
+              330,
+              961
+            ],
+            [
+              301,
+              1050
+            ],
+            [
+              270,
+              1130
+            ],
+            [
+              257,
+              1210
+            ],
+            [
+              204,
+              1228
+            ],
+            [
+              161,
+              1202
+            ],
+            [
+              126,
+              1169
+            ],
+            [
+              150,
+              1113
+            ],
+            [
+              160,
+              1064
+            ],
+            [
+              177,
+              1018
+            ],
+            [
+              190,
+              973
+            ],
+            [
+              195,
+              921
+            ],
+            [
+              177,
+              865
+            ],
+            [
+              170,
+              817
+            ],
+            [
+              166,
+              765
+            ],
+            [
+              160,
+              697
+            ],
+            [
+              202,
+              703
+            ]
+          ],
+          "x": 126,
+          "y": 689,
+          "width": 204,
+          "height": 539,
+          "fill": "#43868d"
+        },
+        {
+          "id": "city.orsaven.district.island",
+          "label": "Riverfort",
+          "polygon": [
+            [
+              57,
+              1279
+            ],
+            [
+              89,
+              1254
+            ],
+            [
+              136,
+              1268
+            ],
+            [
+              166,
+              1303
+            ],
+            [
+              160,
+              1336
+            ],
+            [
+              127,
+              1371
+            ],
+            [
+              89,
+              1363
+            ],
+            [
+              54,
+              1338
+            ]
+          ],
+          "x": 54,
+          "y": 1254,
+          "width": 112,
+          "height": 117,
+          "fill": "#667d92"
+        }
+      ],
+      "lines": [],
+      "labels": [],
+      "artworkStatus": "Base artwork not packaged: outside-player reuse and public distribution have not been verified."
+    },
+    {
+      "id": "north-quay-landing",
+      "name": "North Quay landing",
+      "width": 800,
+      "height": 520,
+      "scaleFeet": 5,
+      "gridSize": 40,
+      "schematic": true,
+      "description": "Original starter scene diagram: each square is 5 feet. Water surface lies 5 feet below the jetty; banks elsewhere are out of this diagram. No actors have yet been encountered.",
+      "areas": [
+        {
+          "id": "water",
+          "label": "Trade channel",
+          "x": 0,
+          "y": 0,
+          "width": 240,
+          "height": 520,
+          "fill": "#244c5c"
+        },
+        {
+          "id": "jetty",
+          "label": "Timber jetty",
+          "x": 160,
+          "y": 220,
+          "width": 320,
+          "height": 80,
+          "fill": "#80674c"
+        },
+        {
+          "id": "quay",
+          "label": "Stone quay",
+          "x": 240,
+          "y": 0,
+          "width": 160,
+          "height": 520,
+          "fill": "#65706b"
+        },
+        {
+          "id": "workshop",
+          "label": "Glazier workshop frontage",
+          "x": 480,
+          "y": 40,
+          "width": 280,
+          "height": 120,
+          "fill": "#7c735f"
+        },
+        {
+          "id": "stairs",
+          "label": "Quay steps",
+          "x": 280,
+          "y": 360,
+          "width": 160,
+          "height": 80,
+          "fill": "#8c8067"
+        }
+      ],
+      "lines": [],
+      "labels": []
+    },
+    {
+      "id": "glasshouse-yard",
+      "name": "The abandoned glasshouse",
+      "width": 800,
+      "height": 520,
+      "scaleFeet": 5,
+      "gridSize": 40,
+      "schematic": true,
+      "description": "5-foot grid; yard has daylight. Kiln blocks sight. Rubble at the east wall is difficult terrain. The gate remains an open escape unless someone actually closes it.",
+      "areas": [
+        {
+          "id": "yard",
+          "label": "Open yard",
+          "x": 80,
+          "y": 80,
+          "width": 560,
+          "height": 360,
+          "fill": "#6d7564"
+        },
+        {
+          "id": "kiln",
+          "label": "Cold kiln, solid cover",
+          "x": 400,
+          "y": 120,
+          "width": 160,
+          "height": 120,
+          "fill": "#7e5544"
+        },
+        {
+          "id": "store",
+          "label": "Roofless store",
+          "x": 80,
+          "y": 80,
+          "width": 200,
+          "height": 160,
+          "fill": "#847b64"
+        },
+        {
+          "id": "cellar",
+          "label": "Cellar stair",
+          "x": 560,
+          "y": 320,
+          "width": 80,
+          "height": 80,
+          "fill": "#4a504b"
+        },
+        {
+          "id": "gate",
+          "label": "Yard gate",
+          "x": 280,
+          "y": 400,
+          "width": 120,
+          "height": 40,
+          "fill": "#b8a677"
+        }
+      ],
+      "lines": [],
+      "labels": []
+    },
+    {
+      "id": "silt-gallery",
+      "name": "The silt gallery",
+      "width": 800,
+      "height": 520,
+      "scaleFeet": 5,
+      "gridSize": 40,
+      "schematic": true,
+      "description": "5-foot grid. Water is difficult terrain for walking Medium creatures and grants no automatic concealment. A stone pier blocks sight; dry walkway is 5 feet above water. Depth and light must be reported, not inferred from color.",
+      "areas": [
+        {
+          "id": "water",
+          "label": "Waist-deep water",
+          "x": 80,
+          "y": 120,
+          "width": 560,
+          "height": 240,
+          "fill": "#345865"
+        },
+        {
+          "id": "walk",
+          "label": "Raised walkway",
+          "x": 80,
+          "y": 80,
+          "width": 560,
+          "height": 40,
+          "fill": "#8b8069"
+        },
+        {
+          "id": "shelf",
+          "label": "Dry maintenance shelf",
+          "x": 480,
+          "y": 360,
+          "width": 160,
+          "height": 80,
+          "fill": "#8b8069"
+        },
+        {
+          "id": "pillar",
+          "label": "Stone pier",
+          "x": 320,
+          "y": 200,
+          "width": 80,
+          "height": 80,
+          "fill": "#585e5b"
+        },
+        {
+          "id": "stair",
+          "label": "Exit stair",
+          "x": 40,
+          "y": 80,
+          "width": 80,
+          "height": 80,
+          "fill": "#a28f6d"
+        }
+      ],
+      "lines": [],
+      "labels": []
+    },
+    {
+      "id": "lens-chamber",
+      "name": "The lens chamber",
+      "width": 800,
+      "height": 520,
+      "scaleFeet": 5,
+      "gridSize": 40,
+      "schematic": true,
+      "description": "5-foot grid; upper platform overlooks the basin 10 feet below. Two ordinary ladders connect platform and basin at its ends. The bridge is 10 feet wide. This diagram never moves a creature or resolves line of sight by itself.",
+      "areas": [
+        {
+          "id": "platform",
+          "label": "Upper service platform",
+          "x": 80,
+          "y": 40,
+          "width": 640,
+          "height": 120,
+          "fill": "#8a806a"
+        },
+        {
+          "id": "basin",
+          "label": "Lower basin, 10 feet down",
+          "x": 160,
+          "y": 200,
+          "width": 480,
+          "height": 240,
+          "fill": "#345865"
+        },
+        {
+          "id": "bridge",
+          "label": "Iron footbridge",
+          "x": 360,
+          "y": 120,
+          "width": 80,
+          "height": 320,
+          "fill": "#8b8b77"
+        },
+        {
+          "id": "wheel",
+          "label": "Handwheel dais",
+          "x": 560,
+          "y": 360,
+          "width": 160,
+          "height": 120,
+          "fill": "#84775b"
+        },
+        {
+          "id": "lens",
+          "label": "Lens cradle, full cover",
+          "x": 200,
+          "y": 240,
+          "width": 80,
+          "height": 120,
+          "fill": "#556f70"
+        }
+      ],
+      "lines": [],
+      "labels": []
+    }
+  ],
+  "knownAtStart": [
+    "world.continent.arden",
+    "world.continent.orath",
+    "world.continent.namarra",
+    "world.state.ossent",
+    "world.state.crownsunder",
+    "world.state.zafira",
+    "world.state.talassar",
+    "world.state.drusk",
+    "world.state.veyr",
+    "world.state.charter-coast",
+    "world.state.oathmark",
+    "world.state.lastlight",
+    "world.state.kheldorn",
+    "world.state.aundar",
+    "world.state.talveren",
+    "world.state.ilvaran",
+    "world.state.elderweald",
+    "world.state.honeymeads",
+    "world.state.crooked-bridges",
+    "world.state.unbarred-march",
+    "world.state.bellwether-coast",
+    "world.state.glass-warrens",
+    "world.state.wandering-wood",
+    "world.state.iron-dominion",
+    "atlas.bellhaven.5f71332f",
+    "atlas.caer-veylan.02936c34",
+    "atlas.caereth.f3c195d4",
+    "atlas.dawnrest.3bce0f54",
+    "atlas.dunrath.ba771d80",
+    "atlas.dunwall-crossing.db40cd03",
+    "atlas.embercrown.0e441ee6",
+    "atlas.gorvath.47743971",
+    "atlas.harrowdelve.b70772af",
+    "atlas.hearthmeet.2657e6e3",
+    "atlas.hearthwick.6b5cb7aa",
+    "atlas.ilarath.41384903",
+    "atlas.kithring.2e36717e",
+    "atlas.merovar.a9f498ce",
+    "atlas.orsaven.2b74c018",
+    "atlas.prismhollow.714710da",
+    "atlas.sarazir.ff89c602",
+    "atlas.selwick.527cf536",
+    "atlas.sevenarches.4810f7d9",
+    "atlas.southwatch.c48ecefc",
+    "atlas.stillglade.4aa6f967",
+    "atlas.talaris.7cdaab1a",
+    "atlas.thalanor.f96c220b",
+    "atlas.veyport.3c14166f",
+    "atlas.veyrhold.706f106d",
+    "atlas.waymeet.9ba731f4",
+    "atlas.north-quay.182513b3",
+    "city.orsaven.district.northgate",
+    "city.orsaven.district.green",
+    "city.orsaven.district.avenue",
+    "city.orsaven.district.scholars",
+    "city.orsaven.district.eastgate",
+    "city.orsaven.district.east-terrace",
+    "city.orsaven.district.east-square",
+    "city.orsaven.district.south-garden",
+    "city.orsaven.district.southgate",
+    "city.orsaven.district.bridgeward",
+    "city.orsaven.district.south-works",
+    "atlas.old-crown-ward.d2a47696",
+    "city.orsaven.district.palace",
+    "city.orsaven.district.bell",
+    "atlas.western-silk-market.4cfb467b",
+    "atlas.crownward.5fda9cb7",
+    "city.orsaven.district.temple",
+    "city.orsaven.district.market",
+    "city.orsaven.district.artisans",
+    "atlas.west-quay.801830b7",
+    "atlas.south-quay.71628619",
+    "atlas.western-freight-district.967d4193",
+    "city.orsaven.district.island",
+    "atlas.three-bells-square.6341ad6b",
+    "atlas.harrowgate-yard.1d016f10",
+    "atlas.copper-hart.9cad1e7c",
+    "atlas.bluewater-warehouse.7c70cd86",
+    "atlas.southbank-repairs.5464ce23",
+    "atlas.lower-waterworks.7febb7fe",
+    "atlas.saint-orlan-s.4e95f4f7",
+    "atlas.gilded-heron.8c0a80c5",
+    "atlas.osprey-lane.6088b5ea",
+    "atlas.sedgewick-courtyard.5aed1c0b",
+    "atlas.the-ninth-shelf.4cf33500",
+    "atlas.the-folded-stage.e2afea1b",
+    "atlas.left-hand-glove.02ab7d96",
+    "atlas.wren-s-table.29139768",
+    "atlas.workers-drying-gallery.1de2d185",
+    "atlas.riverwalk.42d488a9",
+    "atlas.marigold-playhouse.c72201b1",
+    "atlas.cooper-s-yard.3aec4af4",
+    "atlas.red-wheel-warehouse.ed2a8ba9",
+    "atlas.royal-mews.26887333",
+    "atlas.arsenal-pay-hall.2afa2c61",
+    "atlas.orsaven-exchange.115e9775",
+    "atlas.royal-treasury.b4356bc6",
+    "atlas.old-crown-market.2af116bc",
+    "atlas.western-gate-infirmary.13477eb8",
+    "atlas.western-district-watch-annex.f11e94b3",
+    "atlas.burial-hillside.ecea04b5",
+    "atlas.vossick-s-coach-yard.ab0abfae",
+    "atlas.orsaven-courthouse.384659d5",
+    "atlas.the-bent-sounding-line.86da5425",
+    "atlas.the-spare-axle.27a68cd8",
+    "atlas.margin-seal.337a18f3",
+    "atlas.north-quay-glazier.a8e604f7",
+    "atlas.reedbank-sail-loft.fcff15e4",
+    "atlas.gatehouse-instrument-repair.7b08e2ed",
+    "atlas.ember-crust-bakehouse.c3f51ec5",
+    "atlas.surveyor-s-rule.936b69f9",
+    "atlas.two-spindles-clothiers.5efa00ed",
+    "atlas.lark-street-letter-writer.ab065f6e",
+    "atlas.breakwater-smithy.c234f13e",
+    "atlas.last-turn-boot-repair.daaee700",
+    "atlas.copper-nose-kennels.5bc69770",
+    "atlas.switchback-saddlery.614c70c9",
+    "atlas.old-arch-scaffold-yard.22ab082f",
+    "atlas.bellmont-trading-house.dc3cf638",
+    "atlas.exchange-hall.7d145c92",
+    "atlas.three-bells-carters-yard.8a83e86b",
+    "atlas.orsaven-s-principal-trade-channel.0331d7cf",
+    "atlas.orsaven-map-room.b9c4f839",
+    "atlas.orsaven-royal-land-records-office.804df959",
+    "atlas.royal-palace-of-orsaven.e28e55fa",
+    "atlas.orsaven-shipwright-s-yard.02e94a41",
+    "atlas.orsaven-passenger-ferry-landing.2bf0bd97",
+    "atlas.assessment-landing.9830b5a7",
+    "atlas.riverside-storehouse-no-1.dd2d87c6",
+    "atlas.riverside-storehouse-no-2.dc2d8633",
+    "atlas.uphill-counting-shop.9015d11f",
+    "atlas.house-veldrake-townhouse.b0895cda",
+    "atlas.tavosk-s-public-petition-office.3d56b9d3",
+    "atlas.sabine-okoro-s-concord-office.99eceb0c",
+    "atlas.west-common.6bad20f6",
+    "atlas.astronomers-fall-observatory.7bbd8ad3",
+    "atlas.orsaven-crown-arrival-chamber.353d93fc",
+    "city.orsaven.site.design-001",
+    "city.orsaven.site.design-002",
+    "city.orsaven.site.design-003",
+    "city.orsaven.site.design-004",
+    "city.orsaven.site.design-005",
+    "city.orsaven.site.design-006",
+    "city.orsaven.site.design-007",
+    "city.orsaven.site.design-008",
+    "city.orsaven.site.design-009",
+    "city.orsaven.site.design-010",
+    "city.orsaven.site.design-011",
+    "city.orsaven.site.design-012",
+    "city.orsaven.site.design-013",
+    "city.orsaven.site.design-014",
+    "city.orsaven.site.design-015",
+    "city.orsaven.site.design-016",
+    "city.orsaven.site.design-017",
+    "city.orsaven.site.design-018",
+    "city.orsaven.site.design-019",
+    "city.orsaven.site.design-020",
+    "city.orsaven.site.design-021",
+    "city.orsaven.site.design-022",
+    "city.orsaven.site.design-023",
+    "city.orsaven.site.design-024",
+    "city.orsaven.site.design-025",
+    "city.orsaven.site.design-026"
+  ],
+  "limits": [
+    "Public directory knowledge is an explicit character-creation choice, not prior travel.",
+    "Orsaven preserves canonical district polygons and location pins. Other cities currently have directory entries only.",
+    "World raster, other city artwork and private campaign histories are not included.",
+    "No new canonical city streets or locations are claimed by the scenario diagrams."
+  ]
+}
