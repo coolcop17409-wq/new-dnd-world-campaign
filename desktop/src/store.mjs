@@ -311,6 +311,16 @@ export class CampaignStore {
       return parse(result);
     });
   }
+  receiptByOperation(id, operationId) {
+    this._campaign(id);
+    requireThat(validId(operationId), 'INVALID_RECEIPT', 'A stable operation identity is required.');
+    const rows = this.db.prepare('SELECT * FROM receipts WHERE campaign_id=? AND operation_id=?').all(id, operationId);
+    requireThat(rows.length <= 1, 'RECEIPT_COLLISION', 'This operation identity belongs to more than one campaign request.');
+    if (!rows.length) return null;
+    const row = rows[0];
+    requireThat(sha(row.result_json) === row.result_hash, 'CORRUPT_SAVE', 'An operation receipt failed its checksum.');
+    return { requestId: row.request_id, operationId: row.operation_id, spec: parse(row.spec_json), result: parse(row.result_json), createdAt: row.created_at };
+  }
   receipts(id, requestId) {
     this._campaign(id);
     return this.db.prepare('SELECT * FROM receipts WHERE campaign_id=? AND request_id=? ORDER BY created_at,operation_id').all(id, requestId).map(r => {

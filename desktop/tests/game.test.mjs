@@ -182,7 +182,7 @@ test('independent melee NPC can approach and act with bounded actual movement',t
 test('secret disclosure rationale cannot reach player projection or narrator',async t=>{
   const sentinel='SECRET-MOTIVE-SENTINEL';
   const {game,store,provider,id:seed}=fixture(t,{rounds:[output([call('reveal',{operationId:'meet',kind:'actor',id:'nessa-reed',basis:sentinel}),finished(true)]),output()]});
-  const id=cloneCampaign(store,seed,s=>s.scene.id='atlas.north-quay-glazier.a8e604f7');await submit(game,id,'I greet the glazier.');
+  const id=cloneCampaign(store,seed,s=>{s.scene.id='atlas.north-quay-glazier.a8e604f7';s.scene.locationId=s.scene.id;});await submit(game,id,'I greet the glazier.');
   assert.ok(!JSON.stringify(game.view(id)).includes(sentinel));assert.ok(!JSON.stringify(provider.narration[0]).includes(sentinel));assert.ok(JSON.stringify(store.events(id)).includes(sentinel));
 });
 

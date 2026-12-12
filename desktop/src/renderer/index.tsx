@@ -7,10 +7,15 @@ import React, {
 } from "react";
 import { createRoot } from "react-dom/client";
 import "./styles.css";
-import { reviewIntent } from "./intent-review";
+import {
+  turnPresentation,
+  messageStatusLabel,
+  pendingRollText,
+} from "./turn-presentation";
 import { CharacterCreator } from "./CharacterCreator";
-import { HomebrewRulesSelector, HomebrewRestChoices, SourceImportReview } from "./HomebrewControls";
-import { selectionFrom, sameSelection, restActors, restPlanOptions } from "./homebrew-ui-state";
+import { JournalReference } from "./JournalReference";
+import { HomebrewRulesSelector, SourceImportReview } from "./HomebrewControls";
+import { selectionFrom, sameSelection } from "./homebrew-ui-state";
 
 type Row = Record<string, any>;
 type Result = {
@@ -249,6 +254,8 @@ function App() {
     [tab, setTab] = useState("character"),
     [loading, setLoading] = useState(true),
     [error, setError] = useState(""),
+    [rollFeedback, setRollFeedback] = useState(""),
+    [submitted, setSubmitted] = useState<Row | null>(null),
     [notice, setNotice] = useState(""),
     [settings, setSettings] = useState(false),
     [creating, setCreating] = useState(false),
@@ -259,10 +266,11 @@ function App() {
     [searchResults, setSearchResults] = useState<Row[] | null>(null),
     [searching, setSearching] = useState(false),
     [detail, setDetail] = useState<Row | null>(null),
-    [intent, setIntent] = useState<Row | null>(null),
+    [notesManager, setNotesManager] = useState(false),
     [split, setSplit] = useState(53);
   const viewRef = useRef<Row | null>(null),
     busyRef = useRef(false),
+    activeRequest = useRef<string | null>(null),
     chatEnd = useRef<HTMLDivElement>(null),
     drag = useRef(false),
     main = useRef<HTMLDivElement>(null),
@@ -274,7 +282,10 @@ function App() {
       );
     const r = await window.game.invoke(method, args);
     if (!r?.ok)
-      throw Error(r?.error?.message || "The operation could not be completed.");
+      throw Object.assign(
+        new Error(r?.error?.message || "The operation could not be completed."),
+        { code: r?.error?.code },
+      );
     return r.data;
   }, []);
   const acceptView = useCallback((data: Row) => {
@@ -318,12 +329,20 @@ function App() {
       setStream("");
       setChatSearch("");
       setDetail(null);
-      setIntent(null);
+      setNotesManager(false);
+      setRollFeedback("");
+      setSubmitted(null);
     }
   }, [view?.id]);
   useEffect(() => {
     chatEnd.current?.scrollIntoView({ block: "end", behavior: "smooth" });
-  }, [view?.transcript?.length, stream]);
+  }, [
+    view?.transcript?.length,
+    view?.pending,
+    stream,
+    submitted,
+    rollFeedback,
+  ]);
   useEffect(() => {
     function move(e: PointerEvent) {
       if (drag.current && main.current) {
@@ -348,8 +367,8 @@ function App() {
     function key(e: KeyboardEvent) {
       if (e.key === "Escape") {
         setDetail(null);
-        setIntent(null);
         setSettings(false);
+        setNotesManager(false);
         setCreating(false);
       }
     }
@@ -367,47 +386,59 @@ function App() {
       return null;
     }
   };
-  const send = async (input = draft, command: Row = { kind: "chat" }) => {
+  const send = async (input = draft) => {
     if (!view || busyRef.current || !input.trim()) return;
-    if (view.sourceImport?.readiness?.canPlay === false) { setError("Resolve the source import blockers before continuing local play. The imported records remain available for review."); return; }
-    if (
-      rows(view.pending).some(
-        (p) => p.status !== "committed" && p.status !== "completed",
-      )
-    ) {
+    if (view.sourceImport?.readiness?.canPlay === false) {
       setError(
-        "Resume the unfinished turn before submitting a new action. Its original dice and choices are preserved.",
+        "Resolve the source import blockers before continuing local play. The imported records remain available for review.",
       );
       return;
     }
+    const unfinished = rows(view.pending).find(
+      (request) =>
+        request.status !== "committed" && request.status !== "completed",
+    );
+    if (unfinished && !unfinished.requiredRoll) {
+      setError("Retry the interrupted response before sending a new message.");
+      return;
+    }
+    const requestId = makeId();
+    activeRequest.current = unfinished?.requestId || requestId;
     setError("");
+    setRollFeedback("");
+    setDraft("");
+    setSubmitted({ requestId, input: input.trim() });
     busyRef.current = true;
     setBusy(true);
     setStream("");
-    const current = view;
     try {
       const data = await api("submit", {
-        campaignId: current.id,
-        requestId: makeId(),
-        expectedRevision: current.revision,
+        campaignId: view.id,
+        requestId,
+        expectedRevision: view.revision,
         input: input.trim(),
-        command,
       });
       acceptView(data);
-      setDraft("");
-      setIntent(null);
     } catch (e: any) {
-      setError(e.message);
       const refreshed = await refresh().catch(() => null);
-      if (rows(refreshed?.view?.pending).some((request) => request.requiredRoll)) setIntent(null);
+      const waiting = rows(refreshed?.view?.pending).some(
+        (request) => request.requiredRoll,
+      );
+      if (waiting || e.code === "PLAYER_ROLL_REQUIRED") {
+        setError("");
+        setRollFeedback(unfinished?.requiredRoll ? e.message : "");
+        if (unfinished?.requiredRoll) setDraft(input);
+      } else setError(e.message);
     } finally {
       busyRef.current = false;
       setBusy(false);
       setStream("");
+      setSubmitted(null);
     }
   };
   const retry = async (request: Row) => {
     if (!view || busyRef.current) return;
+    activeRequest.current = request.requestId || request.id;
     setBusy(true);
     busyRef.current = true;
     setStream("");
@@ -421,33 +452,16 @@ function App() {
       setError("");
       setDraft("");
     } catch (e: any) {
-      setError(e.message);
-      await refresh().catch(() => {});
-    } finally {
-      setBusy(false);
-      busyRef.current = false;
-      setStream("");
-    }
-  };
-  const provideRolls = async (request: Row, faces: number[]) => {
-    if (!view || busyRef.current) return;
-    setBusy(true);
-    busyRef.current = true;
-    setStream("");
-    try {
-      acceptView(
-        await api("provideRolls", {
-          campaignId: view.id,
-          requestId: request.requestId,
-          purpose: request.requiredRoll.purpose,
-          faces,
-        }),
-      );
-      setError("");
-      setDraft("");
-    } catch (e: any) {
-      setError(e.message);
-      await refresh().catch(() => {});
+      const refreshed = await refresh().catch(() => null);
+      if (
+        rows(refreshed?.view?.pending).some(
+          (request) => request.requiredRoll,
+        ) ||
+        e.code === "PLAYER_ROLL_REQUIRED"
+      ) {
+        setError("");
+        setRollFeedback("");
+      } else setError(e.message);
     } finally {
       setBusy(false);
       busyRef.current = false;
@@ -465,21 +479,11 @@ function App() {
       connection.status === "connected" ||
       connection.status === "ready" ||
       connection.signedIn === true;
-  const selectAction = (a: Row) => {
-    setDetail(null);
-    setIntent(a);
-  };
   const actions = rows(view?.actions).map((a) => ({
       ...a,
       status: String(a.status || "unknown").toLowerCase(),
     })),
-    proposals = rows(view?.proposals).map((p, i): Row => ({
-      ...p,
-      id: p.id || `proposal-${i}`,
-      name: p.title || p.name || "Proposed action",
-      status: "conditional",
-      reason: p.description || "Review this intention before submitting it.",
-    })),
+    turn = turnPresentation(view),
     c = view?.character || {},
     pending = rows(view?.pending).filter(
       (p) => p.status !== "committed" && p.status !== "completed",
@@ -806,7 +810,25 @@ function App() {
               </span>
             </div>
           )}
-          {view.sourceImport && <div className="source-status" role="status"><strong>Independent local source copy</strong><span>Source revision {view.sourceImport.sourceRevision} · {String(view.sourceImport.sourceCommit || "").slice(0, 12)}</span>{view.sourceImport.readiness?.canPlay === false && <><b>Local play is held for source review.</b>{rows(view.sourceImport.readiness.blockers).map((blocker, index) => <p key={blocker.code || index}>{blocker.message}</p>)}</>}</div>}
+          {view.sourceImport && (
+            <div className="source-status" role="status">
+              <strong>Independent local source copy</strong>
+              <span>
+                Source revision {view.sourceImport.sourceRevision} ·{" "}
+                {String(view.sourceImport.sourceCommit || "").slice(0, 12)}
+              </span>
+              {view.sourceImport.readiness?.canPlay === false && (
+                <>
+                  <b>Local play is held for source review.</b>
+                  {rows(view.sourceImport.readiness.blockers).map(
+                    (blocker, index) => (
+                      <p key={blocker.code || index}>{blocker.message}</p>
+                    ),
+                  )}
+                </>
+              )}
+            </div>
+          )}
           <main
             className="workspace"
             ref={main}
@@ -826,7 +848,11 @@ function App() {
               </div>
               <div className="conversation" aria-live="polite">
                 <div className="session-divider">
-                  <span>{view.sourceImport ? "Imported campaign pause" : "Campaign opening"}</span>
+                  <span>
+                    {view.sourceImport
+                      ? "Imported campaign pause"
+                      : "Campaign opening"}
+                  </span>
                 </div>
                 <article className="opening">
                   <span className="eyebrow">
@@ -838,13 +864,15 @@ function App() {
                   <p>
                     <Text>
                       {view.scene?.description ||
-                        view.pendingDecision ||
+                        turn.decision ||
                         "Your campaign is ready."}
                     </Text>
                   </p>
                   {view.revision === 0 && (
                     <span className="caption">
-                      {view.sourceImport ? "Verified source pause · accepted history preserved" : "Starting configuration · no prior adventures recorded"}
+                      {view.sourceImport
+                        ? "Verified source pause · accepted history preserved"
+                        : "Starting configuration · no prior adventures recorded"}
                     </span>
                   )}
                 </article>
@@ -860,9 +888,9 @@ function App() {
                           ? label(c.name, "You")
                           : "Dungeon Master"}
                       </span>
-                      {r.kind === "ooc" || r.changed === false ? (
-                        <small>Out of character</small>
-                      ) : null}
+                      {messageStatusLabel(r, view.turnStatus) && (
+                        <small>{messageStatusLabel(r, view.turnStatus)}</small>
+                      )}
                     </div>
                     <div className="message-body">
                       <Text>{r.body}</Text>
@@ -889,73 +917,107 @@ function App() {
                 {chatSearch && !searching && !filteredChat.length && (
                   <p className="muted">No matching conversation entries.</p>
                 )}
-                {busy && (
-                  <article className="message dm streaming">
-                    <div className="message-label">
-                      <span>Dungeon Master</span>
-                      <small>Pending · not saved yet</small>
-                    </div>
-                    <div className="message-body">
-                      {stream || (
-                        <span className="thinking">
-                          Considering your action<span>…</span>
-                        </span>
-                      )}
-                    </div>
-                  </article>
+                {!busy && pending.length > 0 && (
+                  <>
+                    {!rows(view.transcript).some(
+                      (row) =>
+                        row.role === "user" &&
+                        row.requestId === pending[0].requestId,
+                    ) && (
+                      <article className="message player">
+                        <div className="message-label">
+                          <span>{label(c.name, "You")}</span>
+                        </div>
+                        <div className="message-body">
+                          <Text>
+                            {pending[0].input?.text || pending[0].input}
+                          </Text>
+                        </div>
+                      </article>
+                    )}
+                    <article
+                      className="message dm"
+                      data-testid="pending-response"
+                    >
+                      <div className="message-label">
+                        <span>Dungeon Master</span>
+                        <small>
+                          {pending[0].requiredRoll
+                            ? "Awaiting your roll"
+                            : "Response interrupted"}
+                        </small>
+                      </div>
+                      <div className="message-body">
+                        {pending[0].requiredRoll ? (
+                          <>
+                            <Text>{pendingRollText(pending[0])}</Text>
+                            {rollFeedback && <p>{rollFeedback}</p>}
+                          </>
+                        ) : (
+                          <>
+                            <p>
+                              {pending[0].error?.message ||
+                                "Your unfinished response is preserved. Retry when you are ready."}
+                            </p>
+                            <button
+                              className="secondary compact"
+                              onClick={() => retry(pending[0])}
+                            >
+                              Retry response
+                            </button>
+                          </>
+                        )}
+                      </div>
+                    </article>
+                  </>
                 )}
+                {busy &&
+                  submitted &&
+                  !rows(view.transcript).some(
+                    (row) =>
+                      row.role === "user" &&
+                      row.requestId === submitted.requestId,
+                  ) && (
+                    <article className="message player">
+                      <div className="message-label">
+                        <span>{label(c.name, "You")}</span>
+                      </div>
+                      <div className="message-body">
+                        <Text>{submitted.input}</Text>
+                      </div>
+                    </article>
+                  )}
+                {busy &&
+                  !rows(view.transcript).some(
+                    (row) =>
+                      row.role === "assistant" &&
+                      row.requestId === activeRequest.current,
+                  ) && (
+                    <article className="message dm streaming">
+                      <div className="message-label">
+                        <span>Dungeon Master</span>
+                        <small>Pending · not saved yet</small>
+                      </div>
+                      <div className="message-body">
+                        {stream || (
+                          <span className="thinking">
+                            Considering your action<span>…</span>
+                          </span>
+                        )}
+                      </div>
+                    </article>
+                  )}
                 <div ref={chatEnd} />
               </div>
               <div className="composer-area">
-                {!busy && !pending.length && proposals.length > 0 && (
-                  <div className="proposed-actions">
-                    <span className="caption">
-                      Proposed from your request · review before acting
-                    </span>
-                    <div>
-                      {proposals.map((p) => (
-                        <button key={p.id} onClick={() => selectAction(p)}>
-                          <strong>{p.name}</strong>
-                          <span>
-                            {p.cost || "Requirements checked on submission"}
-                          </span>
-                          <Icon name="arrow" size={15} />
-                        </button>
-                      ))}
-                    </div>
-                  </div>
+                {!busy && !pending.length && turn.status && (
+                  <p className="turn-status" role="status">
+                    {turn.status}
+                  </p>
                 )}
-                {!busy && pending.length > 0 && (
-                  <div className="pending-request">
-                    <div>
-                      <strong>Your unfinished turn is safe</strong>
-                      <p>
-                        {label(
-                          pending[0].input?.text || pending[0].input,
-                          "A submitted action is waiting to resume.",
-                        )}
-                      </p>
-                    </div>
-                    {pending[0].requiredRoll?.purpose ? (
-                      <RollInput
-                        request={pending[0]}
-                        onSubmit={(faces) => provideRolls(pending[0], faces)}
-                      />
-                    ) : (
-                      <button
-                        className="secondary compact"
-                        onClick={() => retry(pending[0])}
-                      >
-                        <Icon name="refresh" size={16} />
-                        Resume
-                      </button>
-                    )}
-                  </div>
-                )}
-                {!busy && view.pendingDecision && (
+                {!busy && !pending.length && turn.decision && (
                   <p className="decision">
-                    <span>Your next decision</span>{" "}
-                    <Text>{view.pendingDecision}</Text>
+                    <span>{turn.label}</span> <Text>{turn.decision}</Text>
                   </p>
                 )}
                 <form
@@ -971,12 +1033,24 @@ function App() {
                   <textarea
                     id="chat-input"
                     value={draft}
-                    disabled={busy || view.sourceImport?.readiness?.canPlay === false}
-                    placeholder={view.sourceImport?.readiness?.canPlay === false ? "Source review is required before local play." : "What do you do or say?"}
+                    disabled={
+                      busy || view.sourceImport?.readiness?.canPlay === false
+                    }
+                    placeholder={
+                      view.sourceImport?.readiness?.canPlay === false
+                        ? "Source review is required before local play."
+                        : pending[0]?.requiredRoll
+                          ? "Tell the DM what you rolled…"
+                          : "What do you do or say?"
+                    }
                     rows={3}
                     onChange={(e) => setDraft(e.target.value)}
                     onKeyDown={(e) => {
-                      if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) {
+                      if (
+                        e.key === "Enter" &&
+                        !e.shiftKey &&
+                        !e.nativeEvent.isComposing
+                      ) {
                         e.preventDefault();
                         send();
                       }
@@ -987,7 +1061,7 @@ function App() {
                       {connected && connection.planEnabled
                         ? "Using your ChatGPT plan"
                         : "Connect ChatGPT to continue the story"}{" "}
-                      · Ctrl + Enter
+                      · Enter to send · Shift+Enter for a new line
                     </span>
                     {busy && (
                       <button
@@ -995,13 +1069,18 @@ function App() {
                         className="text-button"
                         onClick={() => act(() => api("cancel"))}
                       >
-                        Cancel response
+                        Stop response
                       </button>
                     )}
                     <button
                       className="send-button"
                       type="submit"
-                      disabled={busy || !draft.trim() || pending.length > 0 || view.sourceImport?.readiness?.canPlay === false}
+                      disabled={
+                        busy ||
+                        !draft.trim() ||
+                        pending.some((request) => !request.requiredRoll) ||
+                        view.sourceImport?.readiness?.canPlay === false
+                      }
                       title="Send your action"
                     >
                       <Icon name="send" size={18} />
@@ -1059,23 +1138,6 @@ function App() {
                     party={rows(view.party)}
                     rules={view.rules}
                     onInspect={setDetail}
-                    onCheck={(skill) =>
-                      selectAction({
-                        id: skill.id,
-                        name: `${skill.name || words(skill.id)} check`,
-                        description:
-                          "The DM decides whether a check is needed and establishes its stakes. Your dice authority is preserved.",
-                        command: skill.save
-                          ? { kind: "chat" }
-                          : {
-                              kind: "action",
-                              actionId: "check",
-                              skillId: skill.id,
-                            },
-                        input: `I want to attempt a ${skill.name || skill.id} check.`,
-                        status: "conditional",
-                      })
-                    }
                   />
                 )}
                 {tab === "inventory" && (
@@ -1084,7 +1146,6 @@ function App() {
                     character={c}
                     actions={actions}
                     inspect={setDetail}
-                    intent={selectAction}
                   />
                 )}
                 {tab === "magic" && (
@@ -1092,18 +1153,14 @@ function App() {
                     character={c}
                     actions={actions}
                     inspect={setDetail}
-                    intent={selectAction}
                   />
                 )}
                 {tab === "actions" && (
                   <ActionsPanel
-                    actions={[...proposals, ...actions]}
+                    actions={actions}
                     inspect={setDetail}
-                    intent={selectAction}
+
                     busy={busy || pending.length > 0}
-                    onFreeform={() =>
-                      document.getElementById("chat-input")?.focus()
-                    }
                   />
                 )}
                 {tab === "atlas" && (
@@ -1145,23 +1202,7 @@ function App() {
                     }}
                   />
                 )}
-                {tab === "journal" && (
-                  <JournalPanel
-                    view={view}
-                    api={api}
-                    onError={setError}
-                    intent={selectAction}
-                    onInclude={(text) => {
-                      setDraft((d) => [d, text].filter(Boolean).join("\n\n"));
-                      document.getElementById("chat-input")?.focus();
-                    }}
-                    onRefresh={async () =>
-                      acceptView(
-                        await api("openCampaign", { campaignId: view.id }),
-                      )
-                    }
-                  />
-                )}
+                {tab === "journal" && <JournalReference view={view} />}
               </div>
             </section>
           </main>
@@ -1208,6 +1249,31 @@ function App() {
             onNotice={setNotice}
             onError={setError}
             onView={acceptView}
+            onManageNotes={() => {
+              setSettings(false);
+              setNotesManager(true);
+            }}
+          />
+        </Modal>
+      )}
+      {notesManager && view && (
+        <Modal
+          title="Private notes"
+          subtitle="Your personal notes are separate from world facts."
+          onClose={() => setNotesManager(false)}
+        >
+          <PrivateNotesManager
+            view={view}
+            api={api}
+            onError={setError}
+            onInclude={(text) => {
+              setDraft(text);
+              setNotesManager(false);
+              document.getElementById("chat-input")?.focus();
+            }}
+            onRefresh={async () =>
+              acceptView(await api("openCampaign", { campaignId: view.id }))
+            }
           />
         </Modal>
       )}
@@ -1248,35 +1314,68 @@ function App() {
               Restriction: detail.reason,
             }}
           />
-          {(detail.custodyUncertain || detail.transferable === false) && <p className="fine">This source record remains available for reference. Current custody must be established before a transfer can be authorized.</p>}
-          {rows(detail.sourceReferences).length > 0 && <div className="sheet-section"><h3>Source records</h3><ul>{rows(detail.sourceReferences).map((reference, index) => <li key={index} className="fine">{typeof reference === "string" ? reference : reference.path || reference.source || reference.id || "Owning source reference"}{reference.section ? ` · ${reference.section}` : ""}</li>)}</ul></div>}
-          {detail._panel === "companion" && <div className="companion-sheet"><DetailRows data={{ "Hit points": `${detail.hp?.current ?? "—"}/${detail.hp?.max ?? "—"}`, "Temporary HP": detail.hp?.temp, "Armor class": detail.ac, Speed: detail.speed, Class: detail.class, "Rest units": detail.homebrew?.rest?.units, "Revival DC": detail.homebrew?.revival?.dc }} /><h3>Resources</h3><Resources resources={rows(detail.resources)} /><h3>Abilities</h3><DetailRows data={Object.fromEntries(["str", "dex", "con", "int", "wis", "cha"].map((key) => [key.toUpperCase(), detail.abilities?.[key]]))} /><h3>Conditions</h3><p>{rows(detail.conditions).map((condition) => label(condition.name || condition.kind || condition)).join(", ") || "No recorded conditions"}</p><p className="fine">Companions retain independent choices. This sheet shows their disclosed current state.</p></div>}
-          {detail.command && (
-            <button
-              className="primary full"
-              disabled={
-                detail.status === "unavailable" || detail.status === "unknown"
-              }
-              onClick={() => selectAction(detail)}
-            >
-              Choose an action
-              <Icon name="arrow" size={16} />
-            </button>
+          {(detail.custodyUncertain || detail.transferable === false) && (
+            <p className="fine">
+              This source record remains available for reference. Current
+              custody must be established before a transfer can be authorized.
+            </p>
           )}
-        </Modal>
-      )}
-      {intent && view && (
-        <Modal
-          title={label(intent.name, "Your intended action")}
-          subtitle="Submit an intention for adjudication."
-          onClose={() => setIntent(null)}
-        >
-          <IntentForm
-            action={intent}
-            view={view}
-            busy={busy}
-            onSubmit={(input, command) => send(input, command)}
-          />
+          {rows(detail.sourceReferences).length > 0 && (
+            <div className="sheet-section">
+              <h3>Source records</h3>
+              <ul>
+                {rows(detail.sourceReferences).map((reference, index) => (
+                  <li key={index} className="fine">
+                    {typeof reference === "string"
+                      ? reference
+                      : reference.path ||
+                        reference.source ||
+                        reference.id ||
+                        "Owning source reference"}
+                    {reference.section ? ` · ${reference.section}` : ""}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {detail._panel === "companion" && (
+            <div className="companion-sheet">
+              <DetailRows
+                data={{
+                  "Hit points": `${detail.hp?.current ?? "—"}/${detail.hp?.max ?? "—"}`,
+                  "Temporary HP": detail.hp?.temp,
+                  "Armor class": detail.ac,
+                  Speed: detail.speed,
+                  Class: detail.class,
+                  "Rest units": detail.homebrew?.rest?.units,
+                  "Revival DC": detail.homebrew?.revival?.dc,
+                }}
+              />
+              <h3>Resources</h3>
+              <Resources resources={rows(detail.resources)} />
+              <h3>Abilities</h3>
+              <DetailRows
+                data={Object.fromEntries(
+                  ["str", "dex", "con", "int", "wis", "cha"].map((key) => [
+                    key.toUpperCase(),
+                    detail.abilities?.[key],
+                  ]),
+                )}
+              />
+              <h3>Conditions</h3>
+              <p>
+                {rows(detail.conditions)
+                  .map((condition) =>
+                    label(condition.name || condition.kind || condition),
+                  )
+                  .join(", ") || "No recorded conditions"}
+              </p>
+              <p className="fine">
+                Companions retain independent choices. This sheet shows their
+                disclosed current state.
+              </p>
+            </div>
+          )}
         </Modal>
       )}
     </div>
@@ -1287,13 +1386,11 @@ function CharacterPanel({
   party,
   rules,
   onInspect,
-  onCheck,
 }: {
   character: Row;
   party: Row[];
   rules: Row;
   onInspect: (r: Row) => void;
-  onCheck: (r: Row) => void;
 }) {
   const abilityEntries = ["str", "dex", "con", "int", "wis", "cha"]
       .filter((id) => Object.hasOwn(c.abilities || {}, id))
@@ -1310,7 +1407,16 @@ function CharacterPanel({
           {rules?.name || "D&D 5e · 2014"}
         </p>
       </div>
-      {Array.isArray(c.sourceUnknowns) && c.sourceUnknowns.length > 0 && <div className="review-box"><strong>Source details still unresolved</strong><p className="fine">{c.sourceUnknowns.map((field: string) => words(field)).join(" · ")}. These values remain unknown until an owning source or accepted ruling establishes them.</p></div>}
+      {Array.isArray(c.sourceUnknowns) && c.sourceUnknowns.length > 0 && (
+        <div className="review-box">
+          <strong>Source details still unresolved</strong>
+          <p className="fine">
+            {c.sourceUnknowns.map((field: string) => words(field)).join(" · ")}.
+            These values remain unknown until an owning source or accepted
+            ruling establishes them.
+          </p>
+        </div>
+      )}
       <div className="stat-grid">
         <Stat
           name="Hit points"
@@ -1404,30 +1510,38 @@ function CharacterPanel({
         <h3>Resources</h3>
         <Resources resources={rows(c.resources)} />
       </div>
-      {rules?.homebrew?.weightedRests && <div className="sheet-section"><h3>Rest progress</h3><p>{c.homebrew?.rest?.units ?? 0} / 6 weighted overnight units</p><p className="fine">{c.homebrew?.rebornShortRest ? "Verified Reborn short-rest exception applies while motionless." : "This character uses the selected campaign rest duration."}</p></div>}
-      {rules?.homebrew?.revival && c.homebrew?.revival && <div className="sheet-section"><h3>Revival record</h3><p>Current DC: {c.homebrew.revival.dc ?? "Not recorded"}{c.homebrew.revival.requiresWish ? " · Requires Wish" : ""}</p></div>}
+      {rules?.homebrew?.weightedRests && (
+        <div className="sheet-section">
+          <h3>Rest progress</h3>
+          <p>{c.homebrew?.rest?.units ?? 0} / 6 weighted overnight units</p>
+          <p className="fine">
+            {c.homebrew?.rebornShortRest
+              ? "Verified Reborn short-rest exception applies while motionless."
+              : "This character uses the selected campaign rest duration."}
+          </p>
+        </div>
+      )}
+      {rules?.homebrew?.revival && c.homebrew?.revival && (
+        <div className="sheet-section">
+          <h3>Revival record</h3>
+          <p>
+            Current DC: {c.homebrew.revival.dc ?? "Not recorded"}
+            {c.homebrew.revival.requiresWish ? " · Requires Wish" : ""}
+          </p>
+        </div>
+      )}
       <div className="sheet-columns">
         <div>
           <h3>Saving throws</h3>
           <div className="skill-list">
             {saves.map((s) => (
-              <button
-                key={s.id}
-                className="skill-row"
-                onClick={() =>
-                  onCheck({
-                    ...s,
-                    save: true,
-                    name: `${s.name || words(s.id)} saving throw`,
-                  })
-                }
-              >
+              <div key={s.id} className="skill-row">
                 <span
                   className={`proficiency-dot ${s.proficient ? "trained" : ""}`}
                 />
                 <span>{s.name || words(s.id)}</span>
                 <b>{signed(s.modifier ?? s.value)}</b>
-              </button>
+              </div>
             ))}
           </div>
         </div>
@@ -1446,11 +1560,11 @@ function CharacterPanel({
       <div className="sheet-section">
         <div className="heading-inline">
           <h3>Skills</h3>
-          <span className="caption">Select to propose a check</span>
+          <span className="caption">Your recorded proficiencies</span>
         </div>
         <div className="skill-list skills">
           {skills.map((s) => (
-            <button key={s.id} className="skill-row" onClick={() => onCheck(s)}>
+            <div key={s.id} className="skill-row">
               <span
                 className={`proficiency-dot ${s.proficient ? "trained" : ""}`}
               />
@@ -1459,7 +1573,7 @@ function CharacterPanel({
                 <small>{s.ability?.toUpperCase()}</small>
               </span>
               <b>{signed(s.modifier)}</b>
-            </button>
+            </div>
           ))}
         </div>
       </div>
@@ -1488,7 +1602,13 @@ function CharacterPanel({
               <div>
                 <strong>{p.name}</strong>
                 <p>{p.description || p.class}</p>
-                <small>HP {p.hp?.current ?? "—"}/{p.hp?.max ?? "—"} · AC {p.ac ?? "—"}{rules?.homebrew?.weightedRests ? ` · Rest ${p.homebrew?.rest?.units ?? 0}/6` : ""}</small>
+                <small>
+                  HP {p.hp?.current ?? "—"}/{p.hp?.max ?? "—"} · AC{" "}
+                  {p.ac ?? "—"}
+                  {rules?.homebrew?.weightedRests
+                    ? ` · Rest ${p.homebrew?.rest?.units ?? 0}/6`
+                    : ""}
+                </small>
               </div>
               <Icon name="arrow" size={16} />
             </button>
@@ -1507,7 +1627,13 @@ function Resources({ resources }: { resources: Row[] }) {
             <div>
               <strong>{r.name || words(r.id)}</strong>
               <small>
-                {Object.hasOwn(r, "effectiveRecovery") ? r.effectiveRecovery ? `Recovers: ${r.effectiveRecovery}` : "Recovery requires adjudication" : r.recovery ? `Recovers: ${r.recovery}` : "Recovery unknown"}
+                {Object.hasOwn(r, "effectiveRecovery")
+                  ? r.effectiveRecovery
+                    ? `Recovers: ${r.effectiveRecovery}`
+                    : "Recovery requires adjudication"
+                  : r.recovery
+                    ? `Recovers: ${r.recovery}`
+                    : "Recovery unknown"}
               </small>
             </div>
             <div className="resource-count">
@@ -1534,13 +1660,11 @@ function InventoryPanel({
   character: c,
   actions,
   inspect,
-  intent,
 }: {
   view: Row;
   character: Row;
   actions: Row[];
   inspect: (r: Row) => void;
-  intent: (r: Row) => void;
 }) {
   const [query, setQuery] = useState(""),
     [filter, setFilter] = useState("all");
@@ -1570,29 +1694,6 @@ function InventoryPanel({
         <span className="caption">
           Transfers require a known person actually present.
         </span>
-        <button
-          className="text-button"
-          onClick={() =>
-            intent({
-              name: "Give coin",
-              status: "conditional",
-              description:
-                "Choose the recipient and exact amount. The saved purse must cover it.",
-              command: {
-                kind: "action",
-                actionId: "transfer",
-                options: {
-                  fromId: c.id,
-                  toId: "",
-                  itemId: "currency:cp",
-                  quantity: 0,
-                },
-              },
-            })
-          }
-        >
-          Give coin
-        </button>
       </div>
       {rows(view.known?.offers)
         .filter((o) => o.status === "offered" && o.toId === c.id)
@@ -1609,29 +1710,6 @@ function InventoryPanel({
               {o.itemId === "currency:cp" ? "copper pieces" : o.name || "items"}
               .
             </p>
-            <button
-              className="secondary compact"
-              onClick={() =>
-                intent({
-                  name: `Receive ${o.name || "offered item"}`,
-                  status: "conditional",
-                  description:
-                    "Review the exact disclosed offer before accepting it.",
-                  command: {
-                    kind: "action",
-                    actionId: "transfer",
-                    options: {
-                      fromId: o.fromId,
-                      toId: o.toId,
-                      itemId: o.itemId,
-                      quantity: o.quantity,
-                    },
-                  },
-                })
-              }
-            >
-              Review and receive
-            </button>
           </div>
         ))}
       <Search value={query} onChange={setQuery} placeholder="Find an item" />
@@ -1680,7 +1758,9 @@ function InventoryPanel({
                 </small>
               </span>
               <span className="item-badges">
-                {(item.custodyUncertain || item.transferable === false) && <span className="chip warning">Custody requires review</span>}
+                {(item.custodyUncertain || item.transferable === false) && (
+                  <span className="chip warning">Custody requires review</span>
+                )}
                 {item.equipped && <span className="chip">Equipped</span>}
                 {item.attuned && <span className="chip">Attuned</span>}
                 {item.charges && (
@@ -1692,73 +1772,9 @@ function InventoryPanel({
               </span>
             </button>
             <div className="item-actions">
-              {item.transferable !== false && !item.custodyUncertain && !item.equipped &&
-                !item.attunement &&
-                !item.attuned &&
-                item.quantity > 0 && (
-                  <button
-                    className="text-button"
-                    onClick={() =>
-                      intent({
-                        name: `Give ${item.name}`,
-                        status: "conditional",
-                        description:
-                          "Choose the known recipient and exact number to transfer.",
-                        command: {
-                          kind: "action",
-                          actionId: "transfer",
-                          options: {
-                            fromId: c.id,
-                            toId: "",
-                            itemId: item.id,
-                            quantity: 1,
-                          },
-                        },
-                      })
-                    }
-                  >
-                    Give
-                  </button>
-                )}
               <button className="text-button" onClick={() => inspect(item)}>
                 Details
               </button>
-              {(item.type === "weapon" ||
-                rows(c.attacks).some((a) => a.id === item.id)) &&
-                !item.equipped && item.transferable !== false && !item.custodyUncertain && (
-                  <button
-                    className="text-button"
-                    onClick={() =>
-                      intent({
-                        name: `${item.equipped ? "Unequip" : "Equip"} ${item.name}`,
-                        status: "conditional",
-                        description:
-                          "Equipment changes are adjudicated against your current action, hand, and armor constraints.",
-                        command: {
-                          kind: "action",
-                          actionId: "equip",
-                          itemId: item.id,
-                          options: { equipped: !item.equipped },
-                        },
-                        input: `I ${item.equipped ? "unequip" : "equip"} my ${item.name}.`,
-                      })
-                    }
-                  >
-                    {item.equipped ? "Unequip" : "Equip"}
-                  </button>
-                )}
-              {actions
-                .filter((a) => a.command?.itemId === item.id)
-                .map((a) => (
-                  <button
-                    key={a.id}
-                    className="text-button"
-                    disabled={a.status === "unavailable" || item.transferable === false || item.custodyUncertain === true}
-                    onClick={() => intent(a)}
-                  >
-                    {a.name}
-                  </button>
-                ))}
             </div>
           </div>
         ))}
@@ -1769,8 +1785,8 @@ function InventoryPanel({
         </Empty>
       )}
       <p className="fine">
-        Purchases, transfers, use, and equipment changes follow the same turn
-        process as your conversation.
+        Describe purchases, transfers, item use, and equipment changes in the
+        conversation.
       </p>
     </div>
   );
@@ -1779,12 +1795,10 @@ function MagicPanel({
   character: c,
   actions,
   inspect,
-  intent,
 }: {
   character: Row;
   actions: Row[];
   inspect: (r: Row) => void;
-  intent: (r: Row) => void;
 }) {
   const [section, setSection] = useState("spells"),
     [query, setQuery] = useState("");
@@ -1879,34 +1893,6 @@ function MagicPanel({
                       {s.concentration ? " · Concentration" : ""}
                       {s.ritual ? " · Ritual" : ""}
                     </span>
-                    <button
-                      className="secondary compact"
-                      disabled={
-                        action?.status === "unavailable" ||
-                        action?.status === "unknown"
-                      }
-                      onClick={() =>
-                        intent(
-                          action || {
-                            name: `Cast ${s.name}`,
-                            description: s.description,
-                            status: "conditional",
-                            cost: s.level
-                              ? `One level ${s.level} spell slot, if eligible`
-                              : "No spell slot",
-                            actionType: s.castingTime,
-                            command: {
-                              kind: "action",
-                              actionId: "cast",
-                              spellId: s.id,
-                            },
-                            input: `I want to cast ${s.name}.`,
-                          },
-                        )
-                      }
-                    >
-                      Cast
-                    </button>
                   </div>
                 </div>
               );
@@ -1927,9 +1913,6 @@ function MagicPanel({
           />
           {features.length ? (
             features.map((f) => {
-              const action = actions.find(
-                (a) => a.id === f.id || a.command?.actionId === f.id,
-              );
               return (
                 <div className="feature-card" key={f.id}>
                   <div className="heading-inline">
@@ -1941,15 +1924,6 @@ function MagicPanel({
                     <button className="text-button" onClick={() => inspect(f)}>
                       Read details
                     </button>
-                    {action && (
-                      <button
-                        className="secondary compact"
-                        disabled={action.status === "unavailable"}
-                        onClick={() => intent(action)}
-                      >
-                        Use feature
-                      </button>
-                    )}
                   </div>
                 </div>
               );
@@ -1967,15 +1941,11 @@ function MagicPanel({
 function ActionsPanel({
   actions,
   inspect,
-  intent,
   busy,
-  onFreeform,
 }: {
   actions: Row[];
   inspect: (r: Row) => void;
-  intent: (r: Row) => void;
   busy: boolean;
-  onFreeform: () => void;
 }) {
   const [filter, setFilter] = useState("all");
   const show = actions.filter(
@@ -1988,8 +1958,8 @@ function ActionsPanel({
         <span className="eyebrow">AT YOUR DISPOSAL</span>
         <h2>Actions</h2>
         <p>
-          Useful options for this moment. Your imagination is not limited to
-          these cards.
+          A reference to your abilities and their requirements. Describe what
+          you do in the conversation.
         </p>
       </div>
       <div className="filter-bar wrap">
@@ -2029,16 +1999,6 @@ function ActionsPanel({
               <button className="text-button" onClick={() => inspect(a)}>
                 Inspect
               </button>
-              <button
-                className="secondary compact"
-                disabled={
-                  busy || a.status === "unavailable" || a.status === "unknown"
-                }
-                onClick={() => intent(a)}
-              >
-                Choose action
-                <Icon name="arrow" size={14} />
-              </button>
             </div>
           </div>
         ))
@@ -2047,14 +2007,14 @@ function ActionsPanel({
           Describe what you want to try in the conversation.
         </Empty>
       )}
-      <button className="creative-action" onClick={onFreeform}>
+      <div className="creative-action">
         <Icon name="spark" />
         <div>
           <strong>Try something else</strong>
           <span>Describe any creative action in the conversation.</span>
         </div>
         <Icon name="arrow" size={18} />
-      </button>
+      </div>
     </div>
   );
 }
@@ -2075,7 +2035,9 @@ function MapCanvas({
       typeof initial.zoom === "number" ? initial.zoom : 1,
     ),
     [pan, setPan] = useState({ x: initial.x || 0, y: initial.y || 0 }),
-    [grid, setGrid] = useState(typeof initial.grid === "boolean" ? initial.grid : !map.asset),
+    [grid, setGrid] = useState(
+      typeof initial.grid === "boolean" ? initial.grid : !map.asset,
+    ),
     [selected, setSelected] = useState<Row | null>(null);
   const drag = useRef<Row | null>(null),
     svg = useRef<SVGSVGElement>(null);
@@ -2193,7 +2155,17 @@ function MapCanvas({
         <g
           transform={`translate(${pan.x} ${pan.y}) translate(${width / 2} ${height / 2}) scale(${zoom}) translate(${-width / 2} ${-height / 2})`}
         >
-          {typeof map.asset === "string" && /^data:image\/(png|jpeg|webp);base64,/.test(map.asset) && <image href={map.asset} x="0" y="0" width={width} height={height} preserveAspectRatio="xMidYMid meet" />}
+          {typeof map.asset === "string" &&
+            /^data:image\/(png|jpeg|webp);base64,/.test(map.asset) && (
+              <image
+                href={map.asset}
+                x="0"
+                y="0"
+                width={width}
+                height={height}
+                preserveAspectRatio="xMidYMid meet"
+              />
+            )}
           {rows(map.areas).map((a, i) => (
             <g key={a.id || i}>
               {Array.isArray(a.polygon) ? (
@@ -2305,23 +2277,27 @@ function MapCanvas({
                 >
                   {m.markerLabel || String(m.name || i + 1).slice(0, 1)}
                 </text>
-                {map.showMarkerNames !== false && <text y="29" textAnchor="middle" className="map-marker-label">
-                  {m.name}
-                </text>}
+                {map.showMarkerNames !== false && (
+                  <text y="29" textAnchor="middle" className="map-marker-label">
+                    {m.name}
+                  </text>
+                )}
               </g>
             ))}
         </g>
-        {map.showNorth !== false && !map.asset && <g className="map-north" transform={`translate(${width - 30} 30)`}>
-          <path
-            d="M0 22V0m-5 7 5-7 5 7"
-            fill="none"
-            stroke="#4d594c"
-            strokeWidth="2"
-          />
-          <text y="-10" textAnchor="middle">
-            N
-          </text>
-        </g>}
+        {map.showNorth !== false && !map.asset && (
+          <g className="map-north" transform={`translate(${width - 30} 30)`}>
+            <path
+              d="M0 22V0m-5 7 5-7 5 7"
+              fill="none"
+              stroke="#4d594c"
+              strokeWidth="2"
+            />
+            <text y="-10" textAnchor="middle">
+              N
+            </text>
+          </g>
+        )}
       </svg>
       {selected && (
         <div className="map-selection">
@@ -2365,7 +2341,9 @@ function AtlasPanel({
     maps.find(
       (m) =>
         m.id === (selected?.mapId || content.atlas?.mapId || "atlas-orsaven"),
-    ) || maps.find((m) => m.overview || m.public) || maps[0];
+    ) ||
+    maps.find((m) => m.overview || m.public) ||
+    maps[0];
   const filtered = locations.filter((l) =>
     `${l.name} ${l.description} ${l.kind}`
       .toLowerCase()
@@ -2445,7 +2423,9 @@ function AtlasPanel({
         </div>
       )}
       <p className="fine">
-        {view.sourceImport ? "This approved source map is a reference. Locations and discoveries remain tied to accepted records." : "This alpha includes its reviewed starting region. Wider atlas assets require a permitted, versioned content release."}
+        {view.sourceImport
+          ? "This approved source map is a reference. Locations and discoveries remain tied to accepted records."
+          : "This alpha includes its reviewed starting region. Wider atlas assets require a permitted, versioned content release."}
       </p>
     </div>
   );
@@ -2461,12 +2441,42 @@ function ScenePanel({
 }) {
   const maps = rows(view.atlas?.maps || view.maps || []),
     map = view.scene?.map || maps.find((m) => m.id === view.scene?.mapId);
-  const positions = rows(view.scene?.markers).filter((marker) => marker.visible !== false && Number.isFinite(marker.x) && Number.isFinite(marker.y));
-  const minX = Math.min(0, ...positions.map((marker) => marker.x)), minY = Math.min(0, ...positions.map((marker) => marker.y));
-  const spanX = Math.max(1, ...positions.map((marker) => marker.x - minX)), spanY = Math.max(1, ...positions.map((marker) => marker.y - minY));
+  const positions = rows(view.scene?.markers).filter(
+    (marker) =>
+      marker.visible !== false &&
+      Number.isFinite(marker.x) &&
+      Number.isFinite(marker.y),
+  );
+  const minX = Math.min(0, ...positions.map((marker) => marker.x)),
+    minY = Math.min(0, ...positions.map((marker) => marker.y));
+  const spanX = Math.max(1, ...positions.map((marker) => marker.x - minX)),
+    spanY = Math.max(1, ...positions.map((marker) => marker.y - minY));
   const diagramScale = Math.min(620 / spanX, 340 / spanY, 8);
-  const diagram = { id: "recorded-positions", name: "Recorded tactical positions", width: Math.max(500, spanX * diagramScale + 80), height: Math.max(300, spanY * diagramScale + 80), gridSize: Number.isFinite(view.scene?.coordinateScale) && view.scene.coordinateScale > 0 ? 5 * diagramScale / view.scene.coordinateScale : 40, scaleFeet: Number.isFinite(view.scene?.coordinateScale) && view.scene.coordinateScale > 0 ? 5 : undefined, showNorth: false, showMarkerNames: false };
-  const diagramMarkers = positions.map((marker, index) => ({ ...marker, x: (marker.x - minX) * diagramScale + 40, y: (marker.y - minY) * diagramScale + 40, markerLabel: index + 1, description: `Recorded coordinates ${marker.x}, ${marker.y}${marker.description ? ` · ${marker.description}` : ""}` }));
+  const diagram = {
+    id: "recorded-positions",
+    name: "Recorded tactical positions",
+    width: Math.max(500, spanX * diagramScale + 80),
+    height: Math.max(300, spanY * diagramScale + 80),
+    gridSize:
+      Number.isFinite(view.scene?.coordinateScale) &&
+      view.scene.coordinateScale > 0
+        ? (5 * diagramScale) / view.scene.coordinateScale
+        : 40,
+    scaleFeet:
+      Number.isFinite(view.scene?.coordinateScale) &&
+      view.scene.coordinateScale > 0
+        ? 5
+        : undefined,
+    showNorth: false,
+    showMarkerNames: false,
+  };
+  const diagramMarkers = positions.map((marker, index) => ({
+    ...marker,
+    x: (marker.x - minX) * diagramScale + 40,
+    y: (marker.y - minY) * diagramScale + 40,
+    markerLabel: index + 1,
+    description: `Recorded coordinates ${marker.x}, ${marker.y}${marker.description ? ` · ${marker.description}` : ""}`,
+  }));
   return (
     <div className="panel">
       <div className="panel-heading">
@@ -2486,7 +2496,19 @@ function ScenePanel({
             preferences({ ...view.preferences, sceneMap: p }).catch(() => {});
           }}
         />
-      ) : positions.length > 0 ? <><MapCanvas map={diagram} markers={diagramMarkers} initial={{ grid: true }} /><p className="fine">Position reference from the recorded coordinates. Numbers match the list below. No terrain, cover or travel distances are inferred.</p></> : (
+      ) : positions.length > 0 ? (
+        <>
+          <MapCanvas
+            map={diagram}
+            markers={diagramMarkers}
+            initial={{ grid: true }}
+          />
+          <p className="fine">
+            Position reference from the recorded coordinates. Numbers match the
+            list below. No terrain, cover or travel distances are inferred.
+          </p>
+        </>
+      ) : (
         <Empty title="No current map" icon="map">
           A map will appear when a verified scene reference is available. Your
           conversation and saved positions remain authoritative.
@@ -2517,7 +2539,12 @@ function ScenePanel({
         {rows(view.scene?.markers).length ? (
           rows(view.scene?.markers).map((m, i) => (
             <div className="position-row" key={m.id || i}>
-              <span>{!map && positions.length > 0 ? `${positions.findIndex((marker) => marker.id === m.id) + 1}. ` : ""}{m.name}</span>
+              <span>
+                {!map && positions.length > 0
+                  ? `${positions.findIndex((marker) => marker.id === m.id) + 1}. `
+                  : ""}
+                {m.name}
+              </span>
               <small>
                 {m.description ||
                   m.positionLabel ||
@@ -2538,20 +2565,18 @@ function ScenePanel({
     </div>
   );
 }
-function JournalPanel({
+function PrivateNotesManager({
   view,
   api,
   onError,
   onInclude,
   onRefresh,
-  intent,
 }: {
   view: Row;
   api: (m: string, a?: Row) => Promise<any>;
   onError: (m: string) => void;
   onInclude: (s: string) => void;
   onRefresh: () => Promise<any>;
-  intent: (r: Row) => void;
 }) {
   const recovered = unsavedNoteDrafts.get(view.id) || null;
   const [section, setSection] = useState("notes"),
@@ -2609,6 +2634,7 @@ function JournalPanel({
           setStatus(dirtyRef.current ? "Unsaved changes" : "Saved locally");
           setDirty(dirtyRef.current);
         }
+        await onRefresh();
       } catch (e: any) {
         dirtyRef.current = true;
         if (mounted.current) {
@@ -2693,16 +2719,81 @@ function JournalPanel({
         >
           Campaign journal
         </button>
-        <button className={section === "world" ? "active" : ""} onClick={() => { persist(); setSection("world"); }}>World records</button>
+        <button
+          className={section === "world" ? "active" : ""}
+          onClick={() => {
+            persist();
+            setSection("world");
+          }}
+        >
+          World records
+        </button>
       </div>
       <Search
         value={query}
         onChange={setQuery}
         placeholder={
-          section === "notes" ? "Find a note" : section === "world" ? "Find a disclosed record" : "Find an accepted event"
+          section === "notes"
+            ? "Find a note"
+            : section === "world"
+              ? "Find a disclosed record"
+              : "Find an accepted event"
         }
       />
-      {section === "world" ? <div className="world-records"><p className="fine">Disclosed campaign records retain their accepted source references. Independent plans advance only through actual events and fictional time.</p>{[...rows(view.domains?.disclosedRecords), ...rows(view.domains?.knownFacts)].filter((record) => `${record.statement || ""} ${record.kind || ""}`.toLowerCase().includes(query.toLowerCase())).map((record, index) => <article className="journal-entry" key={record.id || record.factId || index}><span className="chip">{words(record.kind || "Known fact")}</span><p>{record.statement}</p>{record.asOf && <small>As of: {typeof record.asOf === "string" ? record.asOf : `Day ${record.asOf.day ?? "—"}`}</small>}{record.sourceEvent && <p className="fine">Source: {typeof record.sourceEvent === "string" ? record.sourceEvent : record.sourceEvent.id || record.sourceEvent.path || "Accepted event"}</p>}</article>)}{!rows(view.domains?.disclosedRecords).length && !rows(view.domains?.knownFacts).length && <Empty title="No disclosed world records" icon="book">Estates, markets, relationships and known history appear here when the accepted records disclose them.</Empty>}</div> : section === "notes" ? (
+      {section === "world" ? (
+        <div className="world-records">
+          <p className="fine">
+            Disclosed campaign records retain their accepted source references.
+            Independent plans advance only through actual events and fictional
+            time.
+          </p>
+          {[
+            ...rows(view.domains?.disclosedRecords),
+            ...rows(view.domains?.knownFacts),
+          ]
+            .filter((record) =>
+              `${record.statement || ""} ${record.kind || ""}`
+                .toLowerCase()
+                .includes(query.toLowerCase()),
+            )
+            .map((record, index) => (
+              <article
+                className="journal-entry"
+                key={record.id || record.factId || index}
+              >
+                <span className="chip">
+                  {words(record.kind || "Known fact")}
+                </span>
+                <p>{record.statement}</p>
+                {record.asOf && (
+                  <small>
+                    As of:{" "}
+                    {typeof record.asOf === "string"
+                      ? record.asOf
+                      : `Day ${record.asOf.day ?? "—"}`}
+                  </small>
+                )}
+                {record.sourceEvent && (
+                  <p className="fine">
+                    Source:{" "}
+                    {typeof record.sourceEvent === "string"
+                      ? record.sourceEvent
+                      : record.sourceEvent.id ||
+                        record.sourceEvent.path ||
+                        "Accepted event"}
+                  </p>
+                )}
+              </article>
+            ))}
+          {!rows(view.domains?.disclosedRecords).length &&
+            !rows(view.domains?.knownFacts).length && (
+              <Empty title="No disclosed world records" icon="book">
+                Estates, markets, relationships and known history appear here
+                when the accepted records disclose them.
+              </Empty>
+            )}
+        </div>
+      ) : section === "notes" ? (
         <>
           <div className="heading-inline space">
             <span className="caption">Personal notes · autosaved</span>
@@ -2847,63 +2938,6 @@ function JournalPanel({
                       <p>{q.terms || q.offeredTerms}</p>
                     </div>
                   )}
-                  {["offered", "deferred", "declined"].includes(q.status) && (
-                    <div className="button-row">
-                      {["accepted", "declined", "deferred"].map((status) => (
-                        <button
-                          key={status}
-                          className="secondary compact"
-                          onClick={() =>
-                            intent({
-                              name: `${status === "accepted" ? "Accept" : status === "declined" ? "Decline" : "Defer"} ${q.title || q.name}`,
-                              status: "conditional",
-                              description:
-                                "This records your explicit choice about the offered quest.",
-                              command: {
-                                kind: "action",
-                                actionId: "quest-choice",
-                                options: { questId: q.id, status },
-                              },
-                              input: `I ${status === "accepted" ? "accept" : status === "declined" ? "decline" : "defer"} the offered quest ${q.title || q.name}.`,
-                            })
-                          }
-                        >
-                          {status === "accepted"
-                            ? "Accept"
-                            : status === "declined"
-                              ? "Decline"
-                              : "Defer"}
-                        </button>
-                      ))}
-                    </div>
-                  )}
-                  {rows(q.rewards)
-                    .filter(
-                      (r) => r.available === true || r.status === "available",
-                    )
-                    .map((r) => (
-                      <button
-                        key={r.id}
-                        className="secondary compact"
-                        onClick={() =>
-                          intent({
-                            name: `Claim ${r.name || "reward"}`,
-                            status: "conditional",
-                            description:
-                              r.description ||
-                              "The recorded completion and payer conditions must be verified before payment.",
-                            command: {
-                              kind: "action",
-                              actionId: "claim-reward",
-                              options: { questId: q.id, rewardId: r.id },
-                            },
-                            input: `I claim the offered reward for ${q.title || q.name}.`,
-                          })
-                        }
-                      >
-                        Claim {r.name || "reward"}
-                      </button>
-                    ))}
                 </div>
               ))}
             </div>
@@ -2913,50 +2947,7 @@ function JournalPanel({
     </div>
   );
 }
-function RollInput({
-  request,
-  onSubmit,
-}: {
-  request: Row;
-  onSubmit: (faces: number[]) => Promise<any>;
-}) {
-  const [raw, setRaw] = useState("");
-  const roll = request.requiredRoll,
-    faces = raw.split(/[ ,]+/).filter(Boolean).map(Number);
-  const valid =
-    faces.length === roll.count &&
-    faces.every((n) => Number.isInteger(n) && n >= 1 && n <= roll.sides);
-  return (
-    <form
-      className="roll-input"
-      onSubmit={(e) => {
-        e.preventDefault();
-        if (valid) onSubmit(faces);
-      }}
-    >
-      <label>
-        {words(roll.purpose)} · {roll.count}d{roll.sides}
-        {roll.modifier ? ` ${signed(roll.modifier)}` : ""}
-        {roll.dc != null ? ` · DC ${roll.dc}` : ""}
-        <input
-          aria-label="Your actual die faces"
-          value={raw}
-          onChange={(e) => setRaw(e.target.value)}
-          placeholder={
-            roll.count === 1
-              ? "Die face"
-              : `${roll.count} faces, separated by commas`
-          }
-          inputMode="numeric"
-          autoComplete="off"
-        />
-      </label>
-      <button className="secondary compact" disabled={!valid}>
-        Record & resume
-      </button>
-    </form>
-  );
-}
+
 function Modal({
   title,
   subtitle,
@@ -3040,12 +3031,35 @@ function CreateForm(props: {
   saveFolder?: string;
 }) {
   const [mode, setMode] = useState("custom"),
-    [homebrewSelection, setHomebrewSelection] = useState(() => selectionFrom(props.homebrew.defaultSelection)),
+    [homebrewSelection, setHomebrewSelection] = useState(() =>
+      selectionFrom(props.homebrew.defaultSelection),
+    ),
     [martialEnrollment, setMartialEnrollment] = useState(false);
-  const create = (data: Row) => props.onCreate({ ...data, homebrewSelection, martialEnrollment: homebrewSelection.martialPoints && martialEnrollment });
+  const create = (data: Row) =>
+    props.onCreate({
+      ...data,
+      homebrewSelection,
+      martialEnrollment: homebrewSelection.martialPoints && martialEnrollment,
+    });
   return (
     <div className="creation-flow">
-      <details className="creation-rules"><summary>Campaign homebrew · {homebrewSelection.preset === "standard-2014" ? "Standard 2014" : homebrewSelection.preset === "campaign-homebrew" ? "All three homebrew options" : "Custom selection"}</summary><HomebrewRulesSelector definitions={rows(props.homebrew.definitions)} value={homebrewSelection} onChange={setHomebrewSelection} enrollment={martialEnrollment} onEnrollment={setMartialEnrollment} /></details>
+      <details className="creation-rules">
+        <summary>
+          Campaign homebrew ·{" "}
+          {homebrewSelection.preset === "standard-2014"
+            ? "Standard 2014"
+            : homebrewSelection.preset === "campaign-homebrew"
+              ? "All three homebrew options"
+              : "Custom selection"}
+        </summary>
+        <HomebrewRulesSelector
+          definitions={rows(props.homebrew.definitions)}
+          value={homebrewSelection}
+          onChange={setHomebrewSelection}
+          enrollment={martialEnrollment}
+          onEnrollment={setMartialEnrollment}
+        />
+      </details>
       <div
         className="creation-mode"
         role="group"
@@ -3268,641 +3282,7 @@ function PresetCreateForm({
     </form>
   );
 }
-function IntentForm({
-  action,
-  view,
-  busy,
-  onSubmit,
-}: {
-  action: Row;
-  view: Row;
-  busy: boolean;
-  onSubmit: (input: string, command: Row) => Promise<any>;
-}) {
-  const command = action.command || { kind: "chat" },
-    kind = command.actionId || action.id;
-  const [target, setTarget] = useState(command.targetId || ""),
-    [location, setLocation] = useState(command.locationId || ""),
-    [spellId, setSpellId] = useState(command.spellId || ""),
-    [attackId, setAttackId] = useState(command.attackId || ""),
-    [details, setDetails] = useState(""),
-    [transferTo, setTransferTo] = useState(command.options?.toId || ""),
-    [transferQuantity, setTransferQuantity] = useState(
-      command.options?.quantity ?? 0,
-    ),
-    [helperId, setHelperId] = useState(command.options?.helperIds?.[0] || ""),
-    [escortIds, setEscortIds] = useState<string[]>(
-      command.options?.escortIds || [],
-    ),
-    [slot, setSlot] = useState(
-      command.options?.slotLevel ||
-        rows(view.character?.spells).find((s) => s.id === command.spellId)
-          ?.level ||
-        1,
-    ),
-    [hitDice, setHitDice] = useState(command.options?.hitDice ?? 0),
-    [restActorIds, setRestActorIds] = useState<string[]>(command.options?.actorIds || [view.character.id]),
-    [restAllocations, setRestAllocations] = useState<Row>(command.options?.hitDiceByActor || {}),
-    [restContext, setRestContext] = useState(command.options?.context || view.scene?.restContext || ""),
-    [motionless, setMotionless] = useState(command.options?.motionless === true),
-    [martialPoints, setMartialPoints] = useState(command.options?.points || 1),
-    [martialSkill, setMartialSkill] = useState(command.skillId || ""),
-    [acceptRevival, setAcceptRevival] = useState(false),
-    [authorizeRevivalCosts, setAuthorizeRevivalCosts] = useState(false),
-    [usePact, setUsePact] = useState(
-      command.options?.slotResourceId === "pactMagic",
-    ),
-    [castingClassId, setCastingClassId] = useState(
-      command.options?.castingClassId || "",
-    ),
-    [hitDiceByClass, setHitDiceByClass] = useState<Row>(
-      command.options?.hitDiceByClass || {},
-    ),
-    [recoverHitDiceByClass, setRecoverHitDiceByClass] = useState<Row>(
-      command.options?.recoverHitDiceByClass || {},
-    ),
-    [destination, setDestination] = useState<Row>(
-      command.options?.destination || { x: "", y: "" },
-    );
-  const weightedRest = !!view.rules?.homebrew?.weightedRests && ["short-rest", "overnight-rest"].includes(kind);
-  const martialPool = rows(view.character?.resources).find((resource) => resource.id === "martialPoints");
-  const martialSkills = rows(view.character?.skills).filter((skill) => skill.proficient === false && !skill.expertise);
-  const revivalOpportunity = rows(view.revivalOpportunities).find((opportunity) => opportunity.id === command.options?.attemptId && opportunity.targetId === command.targetId);
-  const homebrewValid = (kind !== "revival-attempt" || (!!revivalOpportunity && acceptRevival && authorizeRevivalCosts)) && (!weightedRest || (!!restContext && restActorIds.length > 0)) && (kind !== "martial-exploit" || (!!martialSkill && Number.isInteger(martialPoints) && martialPoints >= 1 && martialPoints <= Math.min(10, martialPool?.current || 0)));
-  const targets = [
-    view.character,
-    ...rows(view.scene?.markers),
-    ...rows(view.party),
-    ...rows(view.known?.actors),
-  ].filter(
-    (x, i, all) =>
-      x &&
-      x.name &&
-      x.visible !== false &&
-      all.findIndex((a) => a?.id === x.id) === i,
-  );
-  const spell = rows(view.character?.spells).find((s) => s.id === spellId);
-  const castingProfiles = rows(spell?.castingProfiles).filter(
-    (profile) => profile.prepared !== false,
-  );
-  const hitDicePools = rows(view.character?.hitDice?.pools);
-  const pactPool = rows(view.character?.resources).find(
-    (r) => r.id === "pactMagic",
-  );
-  const missingHitDice = hitDicePools.reduce(
-    (n, p) => n + Math.max(0, p.max - p.current),
-    0,
-  );
-  const recoverCount = Math.min(
-    missingHitDice,
-    Math.max(1, Math.floor((view.character?.level || 1) / 2)),
-  );
-  const exactCommand =
-    kind === "transfer"
-      ? {
-          ...command,
-          options: {
-            ...command.options,
-            toId: transferTo,
-            quantity: Number(transferQuantity),
-          },
-        }
-      : command;
-  const review = reviewIntent(exactCommand, view);
-  const transferIsOutgoing =
-    kind === "transfer" && command.options?.fromId === view.character.id;
-  const transferTargets = [
-    ...rows(view.party),
-    ...rows(view.known?.actors),
-  ].filter(
-    (a, i, all) =>
-      a.id !== view.character.id && all.findIndex((x) => x.id === a.id) === i,
-  );
-  const moneyKnown = ["gp", "sp", "cp"].every((k) =>
-    Number.isSafeInteger(view.character.currency?.[k]),
-  );
-  const transferMaximum =
-    command.options?.itemId === "currency:cp"
-      ? moneyKnown
-        ? view.character.currency.gp * 100 +
-          view.character.currency.sp * 10 +
-          view.character.currency.cp
-        : undefined
-      : rows(view.character.inventory).find(
-          (i) => i.id === command.options?.itemId,
-        )?.quantity;
-  return (
-    <form
-      className="form"
-      onSubmit={(e) => {
-        e.preventDefault();
-        if (!review.valid || !homebrewValid) return;
-        const next = { ...exactCommand };
-        if (kind === "travel") next.options = { ...next.options, escortIds };
-        if (kind === "mechanism" && command.options?.step === "lift")
-          next.options = {
-            ...next.options,
-            helperIds: helperId ? [helperId] : [],
-          };
-        if (target) next.targetId = target;
-        if (location) next.locationId = location;
-        if (spellId) next.spellId = spellId;
-        if (attackId) next.attackId = attackId;
-        if (kind === "cast" && castingProfiles.length > 1)
-          next.options = {
-            ...next.options,
-            castingClassId: castingClassId || castingProfiles[0].classId,
-          };
-        if (kind === "cast" && spell?.level > 0) {
-          next.options = {
-            ...next.options,
-            slotLevel: Number(usePact ? pactPool?.slotLevel : slot),
-          };
-          if (usePact) next.options.slotResourceId = "pactMagic";
-          else delete next.options.slotResourceId;
-        }
-        if (kind === "short-rest" && !weightedRest)
-          next.options =
-            hitDicePools.length > 1
-              ? { ...next.options, hitDiceByClass }
-              : { ...next.options, hitDice };
-        if (weightedRest) {
-          next.options = { ...next.options, ...restPlanOptions(restActors(view), restActorIds, restAllocations, restContext, motionless, kind === "overnight-rest") };
-          if (kind === "overnight-rest") next.options = { ...next.options, qualifies: true, durationMinutes: 480 };
-        }
-        if (kind === "revival-attempt") next.options = { ...next.options, acceptRevival, authorizeCosts: authorizeRevivalCosts };
-        if (kind === "martial-exploit") {
-          next.skillId = martialSkill;
-          next.options = { ...next.options, exploitId: "figure-it-out", points: Number(martialPoints) };
-        }
-        if (
-          kind === "long-rest" &&
-          hitDicePools.length > 1 &&
-          missingHitDice > 0
-        )
-          next.options = { ...next.options, recoverHitDiceByClass };
-        if (
-          (kind === "move" || spellId === "misty-step") &&
-          destination.x !== "" &&
-          destination.y !== ""
-        )
-          next.options = {
-            ...next.options,
-            destination: { x: Number(destination.x), y: Number(destination.y) },
-          };
-        const targetName = targets.find((t) => t.id === target)?.name || target;
-        const locationName =
-          rows(view.known?.locations).find((l) => l.id === location)?.name ||
-          location;
-        const input = [
-          review.summary ||
-            action.input ||
-            `I want to ${String(action.name || kind).toLowerCase()}.`,
-          target ? `Target: ${targetName}.` : "",
-          location ? `Destination: ${locationName}.` : "",
-          spellId ? `Spell: ${spell?.name || spellId}.` : "",
-          kind === "cast" && spell?.level > 0
-            ? `Use one level ${usePact ? pactPool?.slotLevel : slot} ${usePact ? "Pact Magic" : "standard spell"} slot.`
-            : "",
-          kind === "short-rest" && !weightedRest
-            ? hitDicePools.length > 1
-              ? `Spend Hit Dice: ${hitDicePools.map((p) => `${hitDiceByClass[p.classId] || 0} ${p.classId} d${p.sides}`).join(", ")}.`
-              : `Spend ${hitDice} Hit Dice.`
-            : "",
-          weightedRest ? `Rest participants: ${restActors(view).filter((actor) => restActorIds.includes(actor.id)).map((actor) => actor.name).join(", ")}. Context: ${restContext}. Hit Dice choices: ${JSON.stringify(restPlanOptions(restActors(view), restActorIds, restAllocations, restContext, motionless, kind === "overnight-rest").hitDiceByActor)}.` : "",
-          kind === "martial-exploit" ? `Spend ${martialPoints} Martial Points on Figure It Out for ${martialSkill}.` : "",
-          details,
-        ]
-          .filter(Boolean)
-          .join(" ");
-        onSubmit(input, next);
-      }}
-    >
-      <p className="prose">
-        {action.description ||
-          action.reason ||
-          "Your intention will be resolved against the current scene and selected rules."}
-      </p>
-      {transferIsOutgoing && (
-        <div className="form-columns">
-          <label>
-            Recipient
-            <select
-              value={transferTo}
-              onChange={(e) => setTransferTo(e.target.value)}
-            >
-              <option value="">Choose a known person</option>
-              {transferTargets.map((a) => (
-                <option key={a.id} value={a.id}>
-                  {a.name}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label>
-            {command.options?.itemId === "currency:cp"
-              ? "Amount in copper pieces"
-              : "Quantity"}
-            <input
-              type="number"
-              min="1"
-              max={transferMaximum}
-              step="1"
-              value={transferQuantity || ""}
-              onChange={(e) => setTransferQuantity(Number(e.target.value))}
-            />
-            <small>
-              Available: {transferMaximum ?? "not recorded"}
-              {command.options?.itemId === "currency:cp"
-                ? " cp; 100 cp = 1 gp"
-                : ""}
-            </small>
-          </label>
-        </div>
-      )}
-      {review.required && (
-        <section className="review-box" aria-label="Exact action confirmation">
-          <h3>{review.title}</h3>
-          {review.valid ? (
-            <>
-              <DetailRows data={review.fields} />
-              {review.terms && (
-                <div className="quest-terms">
-                  <strong>Exact offered or accepted terms</strong>
-                  <p>{review.terms}</p>
-                </div>
-              )}
-            </>
-          ) : (
-            <p role="alert" className="danger-text">
-              {review.error}
-            </p>
-          )}
-        </section>
-      )}
-      <div className="intent-cost">
-        <span>{action.actionType || "Timing requires adjudication"}</span>
-        <strong>
-          {action.cost ||
-            "No cost is applied until the action is valid and accepted."}
-        </strong>
-      </div>
-      {kind === "mechanism" && command.options?.step === "lift" && (
-        <label>
-          Requested helper
-          <select
-            value={helperId}
-            onChange={(e) => setHelperId(e.target.value)}
-          >
-            <option value="">Choose a known person</option>
-            {transferTargets.map((a) => (
-              <option key={a.id} value={a.id}>
-                {a.name}
-              </option>
-            ))}
-          </select>
-          <small>
-            The person must actually be present, capable, and independently
-            willing to help.
-          </small>
-        </label>
-      )}
-      {kind === "travel" && (
-        <label>
-          Requested companions
-          <select
-            multiple
-            value={escortIds}
-            onChange={(e) =>
-              setEscortIds(
-                Array.from(
-                  e.target.selectedOptions,
-                  (option) => option.value,
-                ).slice(0, 2),
-              )
-            }
-          >
-            {transferTargets
-              .filter((a) => a.id !== command.options?.guideId)
-              .map((a) => (
-                <option key={a.id} value={a.id}>
-                  {a.name}
-                </option>
-              ))}
-          </select>
-          <small>
-            Choose people who are present and have agreed to accompany you.
-            {command.options?.approach === "water-hatch" &&
-              " The skiff has room for one additional passenger beside you and the guide."}
-          </small>
-        </label>
-      )}
-      {["attack", "cast"].includes(kind) && (
-        <label>
-          Target
-          <select value={target} onChange={(e) => setTarget(e.target.value)}>
-            <option value="">Describe a target below</option>
-            {targets.map((t) => (
-              <option key={t.id} value={t.id}>
-                {t.name}
-              </option>
-            ))}
-          </select>
-        </label>
-      )}
-      {kind === "attack" && rows(view.character?.attacks).length > 0 && (
-        <label>
-          Attack
-          <select
-            value={attackId}
-            onChange={(e) => setAttackId(e.target.value)}
-          >
-            <option value="">Choose an attack</option>
-            {rows(view.character.attacks).map((a) => (
-              <option key={a.id} value={a.id}>
-                {a.name}
-              </option>
-            ))}
-          </select>
-        </label>
-      )}
-      {kind === "travel" && (
-        <label>
-          Destination
-          <select
-            value={location}
-            onChange={(e) => setLocation(e.target.value)}
-          >
-            <option value="">Describe your destination below</option>
-            {rows(view.known?.locations).map((l) => (
-              <option key={l.id} value={l.id}>
-                {l.name}
-              </option>
-            ))}
-          </select>
-        </label>
-      )}
-      {kind === "cast" && !command.spellId && (
-        <label>
-          Spell
-          <select
-            value={spellId}
-            onChange={(e) => {
-              setSpellId(e.target.value);
-              const s = rows(view.character?.spells).find(
-                (s) => s.id === e.target.value,
-              );
-              setSlot(s?.level || 1);
-              setCastingClassId("");
-            }}
-          >
-            <option value="">Choose a spell</option>
-            {rows(view.character?.spells).map((s) => (
-              <option key={s.id} value={s.id}>
-                {s.name}
-              </option>
-            ))}
-          </select>
-        </label>
-      )}
-      {kind === "cast" && castingProfiles.length > 1 && (
-        <label>
-          Casting class
-          <select
-            value={castingClassId || castingProfiles[0].classId}
-            onChange={(e) => setCastingClassId(e.target.value)}
-          >
-            {castingProfiles.map((profile) => (
-              <option key={profile.classId} value={profile.classId}>
-                {words(profile.classId)} ·{" "}
-                {String(profile.ability).toUpperCase()} · attack{" "}
-                {signed(profile.spellAttackModifier)} · save DC{" "}
-                {profile.spellSaveDC}
-              </option>
-            ))}
-          </select>
-        </label>
-      )}
-      {kind === "cast" && spell?.level > 0 && (
-        <>
-          {pactPool && (
-            <label>
-              Spell slot pool
-              <select
-                value={usePact ? "pactMagic" : "standard"}
-                onChange={(e) => setUsePact(e.target.value === "pactMagic")}
-              >
-                <option value="standard">Standard spell slots</option>
-                <option value="pactMagic">
-                  Pact Magic · level {pactPool.slotLevel} · {pactPool.current}/
-                  {pactPool.max} remaining
-                </option>
-              </select>
-            </label>
-          )}
-          {usePact ? (
-            <p className="fine">
-              Use one level {pactPool?.slotLevel} Pact Magic slot. Range, spell
-              eligibility and the remaining pool are rechecked before spending.
-            </p>
-          ) : (
-            <label>
-              Spell slot level
-              <select
-                value={slot}
-                onChange={(e) => setSlot(Number(e.target.value))}
-              >
-                {Array.from(
-                  { length: 10 - (spell?.level || 1) },
-                  (_, i) => (spell?.level || 1) + i,
-                ).map((level) => {
-                  const pool = rows(view.character?.resources).find(
-                    (r) => r.id === `spellSlots${level}`,
-                  );
-                  return (
-                    <option key={level} value={level}>
-                      Level {level} · {pool?.current ?? 0} remaining
-                    </option>
-                  );
-                })}
-              </select>
-            </label>
-          )}
-        </>
-      )}
-      {weightedRest && <HomebrewRestChoices actors={restActors(view)} actorIds={restActorIds} allocations={restAllocations} context={restContext} motionless={motionless} overnight={kind === "overnight-rest"} onActorIds={setRestActorIds} onAllocations={setRestAllocations} onContext={setRestContext} onMotionless={setMotionless} />}
-      {kind === "martial-exploit" && <fieldset><legend>Figure It Out</legend><label>Nonproficient skill<select aria-label="Nonproficient skill" value={martialSkill} onChange={(event) => setMartialSkill(event.target.value)}><option value="">Choose the skill for this check</option>{martialSkills.map((skill) => <option value={skill.id} key={skill.id}>{skill.name || words(skill.id)}</option>)}</select></label><label>Martial Points to spend<input aria-label="Martial Points to spend" type="number" min={1} max={Math.min(10, martialPool?.current || 0)} step={1} value={martialPoints} onChange={(event) => setMartialPoints(Number(event.target.value))} /></label><p className="fine">Available: {martialPool?.current ?? 0} Martial Points. The runtime checks enrollment, eligibility, the actual check and the exact cost before spending. The resulting dice follow your configured authority.</p></fieldset>}
-      {kind === "revival-attempt" && <div className="review-box"><h4>Recorded revival opportunity</h4><p>This uses the established method, timing and cost. The genuine roll and outcome are saved.</p><DetailRows data={{ Target: targets.find((actor) => actor.id === command.targetId)?.name, Method: revivalOpportunity?.method, Provider: targets.find((actor) => actor.id === revivalOpportunity?.providerId)?.name, "Duration (minutes)": revivalOpportunity?.durationMinutes }} />
-        <h4>Exact recorded costs</h4>{rows(revivalOpportunity?.costs).length ? <ul>{rows(revivalOpportunity?.costs).map((cost, index) => <li key={index}>{cost.count ?? cost.quantity ?? cost.amount ?? "—"} × {cost.name || cost.itemId || cost.resourceId || cost.kind || "Recorded cost"}{cost.actorId ? ` from ${targets.find((actor) => actor.id === cost.actorId)?.name || "the recorded payer"}` : ""}</li>)}</ul> : <p>No costs are recorded for this opportunity.</p>}
-        <label className="checkbox-label"><input type="checkbox" checked={acceptRevival} onChange={(event) => setAcceptRevival(event.target.checked)} /><span>I accept this revival attempt and its recorded consequences.</span></label><label className="checkbox-label"><input type="checkbox" checked={authorizeRevivalCosts} onChange={(event) => setAuthorizeRevivalCosts(event.target.checked)} /><span>I authorize the exact recorded costs shown above.</span></label>
-        {!revivalOpportunity && <p className="inline-error">The disclosed revival opportunity is no longer available.</p>}
-      </div>}
-      {kind === "short-rest" && !weightedRest &&
-        (hitDicePools.length > 1 ? (
-          <fieldset>
-            <legend>Hit Dice to spend</legend>
-            <p className="fine">
-              Choose the actual dice by class. Zero spends nothing from that
-              pool.
-            </p>
-            {hitDicePools.map((pool) => (
-              <label key={pool.classId}>
-                {words(pool.classId)} Hit Dice · d{pool.sides}
-                <select
-                  value={hitDiceByClass[pool.classId] || 0}
-                  onChange={(e) =>
-                    setHitDiceByClass((old) => ({
-                      ...old,
-                      [pool.classId]: Number(e.target.value),
-                    }))
-                  }
-                >
-                  {Array.from({ length: pool.current + 1 }, (_, i) => (
-                    <option key={i} value={i}>
-                      {i === 0 ? "None" : `${i}d${pool.sides}`}
-                    </option>
-                  ))}
-                </select>
-              </label>
-            ))}
-          </fieldset>
-        ) : (
-          <label>
-            Hit Dice to spend
-            <select
-              value={hitDice}
-              onChange={(e) => setHitDice(Number(e.target.value))}
-            >
-              {Array.from(
-                {
-                  length:
-                    (rows(view.character?.resources).find(
-                      (r) => r.id === "hitDice",
-                    )?.current ??
-                      view.character?.hitDice?.current ??
-                      0) + 1,
-                },
-                (_, i) => (
-                  <option key={i} value={i}>
-                    {i === 0
-                      ? "None — do not spend Hit Dice"
-                      : `${i} Hit ${i === 1 ? "Die" : "Dice"}`}
-                  </option>
-                ),
-              )}
-            </select>
-          </label>
-        ))}
-      {kind === "long-rest" &&
-        hitDicePools.length > 1 &&
-        missingHitDice > 0 && (
-          <fieldset>
-            <legend>Recover Hit Dice by class</legend>
-            <p className="fine">
-              Allocate {recoverCount} recovered Hit{" "}
-              {recoverCount === 1 ? "Die" : "Dice"}. A long rest does not
-              restore every spent Hit Die.
-            </p>
-            {hitDicePools
-              .filter((p) => p.current < p.max)
-              .map((pool) => (
-                <label key={pool.classId}>
-                  Recover {words(pool.classId)} d{pool.sides}
-                  <select
-                    value={recoverHitDiceByClass[pool.classId] || 0}
-                    onChange={(e) =>
-                      setRecoverHitDiceByClass((old) => ({
-                        ...old,
-                        [pool.classId]: Number(e.target.value),
-                      }))
-                    }
-                  >
-                    {Array.from(
-                      {
-                        length:
-                          Math.min(pool.max - pool.current, recoverCount) + 1,
-                      },
-                      (_, i) => (
-                        <option key={i} value={i}>
-                          {i}
-                        </option>
-                      ),
-                    )}
-                  </select>
-                </label>
-              ))}
-            <p className="fine">
-              Selected:{" "}
-              {Object.values(recoverHitDiceByClass).reduce(
-                (n: number, v: any) => n + Number(v),
-                0,
-              )}{" "}
-              / {recoverCount}
-            </p>
-          </fieldset>
-        )}
-      {(kind === "move" || spellId === "misty-step") && (
-        <div className="form-columns">
-          <label>
-            Destination X · map coordinates
-            <input
-              type="number"
-              min="0"
-              value={destination.x}
-              onChange={(e) =>
-                setDestination((v) => ({ ...v, x: e.target.value }))
-              }
-            />
-          </label>
-          <label>
-            Destination Y · map coordinates
-            <input
-              type="number"
-              min="0"
-              value={destination.y}
-              onChange={(e) =>
-                setDestination((v) => ({ ...v, y: e.target.value }))
-              }
-            />
-          </label>
-        </div>
-      )}
-      <label>
-        Any other choices
-        <textarea
-          rows={3}
-          value={details}
-          onChange={(e) => setDetails(e.target.value)}
-          placeholder="Describe your approach, target, or other relevant choices."
-        />
-      </label>
-      {action.status === "conditional" && (
-        <p className="fine">
-          {action.reason ||
-            "Range, targets, timing, or other fictional requirements still need resolution."}
-        </p>
-      )}
-      <p className="fine">
-        This submits your chosen action to the same process as a chat message. A
-        valid use may spend the displayed resources. Required dice follow your
-        configured authority.
-      </p>
-      <button
-        className="primary full"
-        disabled={
-          busy ||
-          !review.valid ||
-          !homebrewValid ||
-          action.status === "unavailable" ||
-          action.status === "unknown"
-        }
-      >
-        {busy ? "Resolving…" : "Submit this intention"}
-        <Icon name="send" size={17} />
-      </button>
-    </form>
-  );
-}
+
 function Settings({
   boot,
   view,
@@ -3912,6 +3292,7 @@ function Settings({
   onNotice,
   onError,
   onView,
+  onManageNotes,
 }: {
   boot: Row;
   view: Row | null;
@@ -3921,14 +3302,20 @@ function Settings({
   onNotice: (m: string) => void;
   onError: (m: string) => void;
   onView: (v: Row) => void;
+  onManageNotes: () => void;
 }) {
   const [working, setWorking] = useState(""),
     [model, setModel] = useState(boot.model || ""),
     [update, setUpdate] = useState<Row | null>(null),
-    [homebrewSelection, setHomebrewSelection] = useState(() => selectionFrom(view?.rules?.homebrew)),
+    [homebrewSelection, setHomebrewSelection] = useState(() =>
+      selectionFrom(view?.rules?.homebrew),
+    ),
     [homebrewReview, setHomebrewReview] = useState<Row | null>(null),
     [sourceReview, setSourceReview] = useState<Row | null>(null);
-  useEffect(() => { setHomebrewSelection(selectionFrom(view?.rules?.homebrew)); setHomebrewReview(null); }, [view?.id, view?.revision]);
+  useEffect(() => {
+    setHomebrewSelection(selectionFrom(view?.rules?.homebrew));
+    setHomebrewReview(null);
+  }, [view?.id, view?.revision]);
   useEffect(() => setModel(boot.model || ""), [boot.model]);
   const connection = boot.connection || {},
     connected =
@@ -4108,25 +3495,128 @@ function Settings({
           or alternate billing is selected automatically.
         </p>
       </section>
-      {view && <section className="homebrew-settings">
-        <h3>Campaign rules</h3>
-        <p>Review house-rule changes for this campaign. They apply to future actions; current resources and accepted history stay as recorded.</p>
-        <HomebrewRulesSelector definitions={rows(boot.homebrew?.definitions)} value={homebrewSelection} disabled={!!working || busy} onChange={(value) => { setHomebrewSelection(value); setHomebrewReview(null); }} />
-        {homebrewSelection.martialPoints && !view.character?.homebrew?.martialEnrolled && <p className="fine">This character is not enrolled in Martial Points. Enabling the module alone grants no pool; existing-character enrollment requires a separately supported source ruling.</p>}
-        <button type="button" className="secondary" disabled={!!working || busy || sameSelection(homebrewSelection, view.rules?.homebrew)} onClick={() => run("review-rules", async () => {
-          setHomebrewReview(await api("previewHomebrew", { campaignId: view.id, expectedRevision: view.revision, homebrewSelection }));
-        })}>Review rule changes</button>
-        {homebrewReview && <div className="review-box" role="region" aria-label="Rule change review">
-          <h4>Prospective rule changes</h4>
-          <ul>{rows(homebrewReview.changes).map((change, index) => <li key={change.id || index}>{change.label || rows(boot.homebrew?.definitions).find((item) => item.id === change.id)?.label || change.id}: {change.after ?? change.enabled ? "Enabled" : "Disabled"}</li>)}</ul>
-          {rows(homebrewReview.warnings).map((warning, index) => <p className="fine" key={warning.code || index}>{typeof warning === "string" ? warning : warning.message || warning.detail}</p>)}
-          <p className="fine">This does not rest, heal, recharge or enroll anyone in Martial Points. Existing exceptions remain specific to their character.</p>
-          <div className="button-row"><button className="secondary" disabled={!!working || busy} onClick={() => setHomebrewReview(null)}>Cancel rule review</button><button className="primary" disabled={!!working || busy} onClick={() => run("apply-rules", async () => {
-            const result = await api("applyHomebrew", { campaignId: view.id, expectedRevision: view.revision, token: homebrewReview.token });
-            onView(result); setHomebrewReview(null); onNotice("House rules updated for future actions. Current resources are preserved.");
-          })}>Apply reviewed rules</button></div>
-        </div>}
-      </section>}
+      {view && (
+        <section className="homebrew-settings">
+          <h3>Campaign rules</h3>
+          <p>
+            Review house-rule changes for this campaign. They apply to future
+            actions; current resources and accepted history stay as recorded.
+          </p>
+          <HomebrewRulesSelector
+            definitions={rows(boot.homebrew?.definitions)}
+            value={homebrewSelection}
+            disabled={!!working || busy}
+            onChange={(value) => {
+              setHomebrewSelection(value);
+              setHomebrewReview(null);
+            }}
+          />
+          {homebrewSelection.martialPoints &&
+            !view.character?.homebrew?.martialEnrolled && (
+              <p className="fine">
+                This character is not enrolled in Martial Points. Enabling the
+                module alone grants no pool; existing-character enrollment
+                requires a separately supported source ruling.
+              </p>
+            )}
+          <button
+            type="button"
+            className="secondary"
+            disabled={
+              !!working ||
+              busy ||
+              sameSelection(homebrewSelection, view.rules?.homebrew)
+            }
+            onClick={() =>
+              run("review-rules", async () => {
+                setHomebrewReview(
+                  await api("previewHomebrew", {
+                    campaignId: view.id,
+                    expectedRevision: view.revision,
+                    homebrewSelection,
+                  }),
+                );
+              })
+            }
+          >
+            Review rule changes
+          </button>
+          {homebrewReview && (
+            <div
+              className="review-box"
+              role="region"
+              aria-label="Rule change review"
+            >
+              <h4>Prospective rule changes</h4>
+              <ul>
+                {rows(homebrewReview.changes).map((change, index) => (
+                  <li key={change.id || index}>
+                    {change.label ||
+                      rows(boot.homebrew?.definitions).find(
+                        (item) => item.id === change.id,
+                      )?.label ||
+                      change.id}
+                    :{" "}
+                    {(change.after ?? change.enabled) ? "Enabled" : "Disabled"}
+                  </li>
+                ))}
+              </ul>
+              {rows(homebrewReview.warnings).map((warning, index) => (
+                <p className="fine" key={warning.code || index}>
+                  {typeof warning === "string"
+                    ? warning
+                    : warning.message || warning.detail}
+                </p>
+              ))}
+              <p className="fine">
+                This does not rest, heal, recharge or enroll anyone in Martial
+                Points. Existing exceptions remain specific to their character.
+              </p>
+              <div className="button-row">
+                <button
+                  className="secondary"
+                  disabled={!!working || busy}
+                  onClick={() => setHomebrewReview(null)}
+                >
+                  Cancel rule review
+                </button>
+                <button
+                  className="primary"
+                  disabled={!!working || busy}
+                  onClick={() =>
+                    run("apply-rules", async () => {
+                      const result = await api("applyHomebrew", {
+                        campaignId: view.id,
+                        expectedRevision: view.revision,
+                        token: homebrewReview.token,
+                      });
+                      onView(result);
+                      setHomebrewReview(null);
+                      onNotice(
+                        "House rules updated for future actions. Current resources are preserved.",
+                      );
+                    })
+                  }
+                >
+                  Apply reviewed rules
+                </button>
+              </div>
+            </div>
+          )}
+        </section>
+      )}
+      {view && (
+        <section>
+          <h3>Personal notes</h3>
+          <p>
+            Manage private notes without changing campaign events or character
+            resources.
+          </p>
+          <button className="secondary" onClick={onManageNotes}>
+            Manage private notes
+          </button>
+        </section>
+      )}
       <section>
         <h3>Saves & recovery</h3>
         <p>
@@ -4186,14 +3676,37 @@ function Settings({
             Import / restore
           </button>
         </div>
-        <button className="secondary source-import-button" disabled={!!working || busy} onClick={() => run("review-source-import", async () => {
-          const result = await api("previewSourceImport");
-          if (result && !result.canceled) setSourceReview(result);
-        })}>Import source campaign</button>
-        {sourceReview && <SourceImportReview preview={sourceReview} busy={!!working || busy} onCancel={() => setSourceReview(null)} onConfirm={() => run("source-import", async () => {
-          const result = await api("confirmSourceImport", { token: sourceReview.token });
-          onView(result); setSourceReview(null); onNotice("Source campaign imported as a separate local copy. GitHub remains unchanged.");
-        })} />}
+        <button
+          className="secondary source-import-button"
+          disabled={!!working || busy}
+          onClick={() =>
+            run("review-source-import", async () => {
+              const result = await api("previewSourceImport");
+              if (result && !result.canceled) setSourceReview(result);
+            })
+          }
+        >
+          Import source campaign
+        </button>
+        {sourceReview && (
+          <SourceImportReview
+            preview={sourceReview}
+            busy={!!working || busy}
+            onCancel={() => setSourceReview(null)}
+            onConfirm={() =>
+              run("source-import", async () => {
+                const result = await api("confirmSourceImport", {
+                  token: sourceReview.token,
+                });
+                onView(result);
+                setSourceReview(null);
+                onNotice(
+                  "Source campaign imported as a separate local copy. GitHub remains unchanged.",
+                );
+              })
+            }
+          />
+        )}
         <p className="fine">
           Choosing another save folder opens that folder’s campaign library.
           Existing campaigns remain in their original folder.

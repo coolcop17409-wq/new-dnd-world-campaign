@@ -3322,3 +3322,10 @@ small {
 .companion-sheet h3 { margin-top: 20px; }
 .source-status { flex-shrink: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 14px; padding: 9px 22px; font-size: .8rem; background: #ede8d5; border-bottom: 1px solid #d5ccb6; max-height: 130px; overflow: auto; }
 .source-status p { flex-basis: 100%; margin: 0; }
+
+.turn-status { margin: 8px 0; color: #8b704c; font-size: 11px; line-height: 1.5; }
+
+.skill-row { cursor: default; }
+.note-reference p { white-space: pre-wrap; }
+.reference-search { display:block; margin:14px 0; }
+.reference-search input { width:100%; }

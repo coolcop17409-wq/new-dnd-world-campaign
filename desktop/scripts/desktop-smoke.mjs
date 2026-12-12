@@ -1,5 +1,9 @@
 import { _electron as electron } from "playwright";
 import { runCreatorSmoke } from "./creator-ui-smoke.mjs";
+import {
+  assertReferencePanelReadOnly,
+  inspectReadOnlyWizard,
+} from "./reference-panel-assertions.mjs";
 import { mkdtemp, mkdir, writeFile } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -155,6 +159,7 @@ export async function runDesktopSmoke({
       "Character",
     ]) {
       await page.getByRole("button", { name, exact: true }).click();
+      await assertReferencePanelReadOnly(page, name);
       assert.equal(
         (await page.evaluate(() => window.game.invoke("bootstrap"))).data.view
           .revision,
@@ -165,8 +170,14 @@ export async function runDesktopSmoke({
       path: path.join(out, `${outputPrefix}-character.png`),
     });
     await page
-      .getByRole("button", { name: "Notes & journal", exact: true })
+      .getByRole("button", { name: "Settings and backups", exact: true })
       .click();
+    await page
+      .getByRole("button", { name: "Manage private notes", exact: true })
+      .click();
+    await page
+      .getByRole("dialog", { name: "Private notes", exact: true })
+      .waitFor();
     await page.getByRole("button", { name: "New note", exact: true }).click();
     await page.getByLabel("Title", { exact: true }).fill("A private suspicion");
     await page
@@ -182,6 +193,13 @@ export async function runDesktopSmoke({
     assert.equal(current.revision, 0);
     assert.equal(current.known.facts.length, 0);
     assert.equal(current.notes.length, 1);
+    await page
+      .getByRole("button", { name: "Close dialog", exact: true })
+      .click();
+    await page
+      .getByRole("button", { name: "Notes & journal", exact: true })
+      .click();
+    await assertReferencePanelReadOnly(page, "Notes & journal");
     await page.getByRole("button", { name: "Scene map", exact: true }).click();
     await page.getByRole("button", { name: "Zoom in", exact: true }).click();
     await until(async () => {
@@ -242,6 +260,7 @@ export async function runDesktopSmoke({
     assert.equal(reopened.view.notes[0].title, "A private suspicion");
     assert.equal(reopened.view.preferences.sceneMap.zoom, 1.2);
     assert.equal(reopened.view.revision, 0);
+    await inspectReadOnlyWizard(resumed);
     console.log(
       "Created, inspected seven panels, saved private note/map preferences, exported, imported and resumed through the real UI bridge.",
     );
@@ -264,8 +283,8 @@ export async function runDesktopSmoke({
         "empty campaign directory",
         "real disconnected account status",
         "UI campaign creation with bundled content and SQLite",
-        "seven reference panels read only",
-        "note autosave without world changes",
+        "seven reference panels read only, including a wizard’s populated spell list and reference dialog",
+        "private note management outside the read-only reference panels",
         "map zoom without movement",
         "export/import via real IPC with native dialogs stubbed",
         "restart exact local campaign",

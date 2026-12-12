@@ -1,6 +1,6 @@
 # Local saves and recovery
 
-The desktop app owns a separate SQLite database named `campaigns.sqlite` in the chosen save folder. It does not import Valenthia's live packet, write a Git commit, or use the GitHub campaign writer. SQLite ships with Electron's Node runtime; players do not install a database server.
+The desktop app owns a separate SQLite database named `campaigns.sqlite` in the chosen save folder. An explicit verified source import creates a separate local copy; the app does not write a Git commit or use the live GitHub campaign writer. SQLite ships with Electron's Node runtime; players do not install a database server.
 
 ## Version 1
 
@@ -32,6 +32,10 @@ Custom character initialization stores the exact submitted choices, verified cha
 6. Open an independent read-only connection and compare the exact committed result before reporting success.
 
 A repeated request with different input fails. A repeated operation with different specifications fails. An accepted request cannot be regenerated or replaced. A reply with `changed:false` must retain the byte-equivalent accepted state and revision; it adds a conversation exchange but no gameplay event.
+
+In 0.3.1, new chat requests carry an interpretation-version marker. The original request stays immutable; a validated effective command, any separate intent-extraction result and actual binding evidence are recorded in receipts. Exact player text and disclosed identities constrain interpretation. Legacy pending requests retain their previous execution semantics, so an upgrade cannot change an already recorded tool result or die. Fresh chat turns in an older campaign use the new interpreter without changing the campaign's original content or history.
+
+Conversation guidance is stored in the request's turn-status evidence, separately from the accepted fictional pause. A blocked action or a missing choice can therefore produce a fresh chat question without rewriting the prior scene or creating a gameplay event. Player-reported dice supplied in chat remain attached to the original pending request. Their reply identity and exact text are recorded; resending a reply cannot create another turn, spend twice or draw new dice.
 
 An interruption after an operation's result is committed resumes with that result. If local storage or the process fails **between the durable operation intent and its result**, the operation is explicitly uncertain. The app does not execute it again or accept a turn that ignores it. Preserve that save for evidence-based recovery. This deliberately prefers an honest held operation over a hidden reroll. A stored intent alone is not proof that an event happened in the world.
 

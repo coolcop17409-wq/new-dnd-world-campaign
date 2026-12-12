@@ -55,7 +55,7 @@ async function dispatch(method,args){
  case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=currentView(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});return view;}
  case 'submit':{
   const id=selected(args);requireText(args.requestId,'request',160);if(!Number.isSafeInteger(args.expectedRevision)||args.expectedRevision<0)throw new Error('Invalid campaign revision');
-  await service.submit({...args,campaignId:id},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;
+  await service.submit({campaignId:id,requestId:args.requestId,expectedRevision:args.expectedRevision,input:requireText(args.input,'chat message',20000)},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;
  }
  case 'retry':{const id=selected(args),requestId=requireText(args.requestId,'request',160);if(store.request(id,requestId)?.command?.kind==='configure-homebrew')retryHomebrewChange(store,id,requestId,{validateState:s=>service.validateImport(s)});else await service.retry({campaignId:id,requestId},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;}
  case 'previewHomebrew':{
@@ -67,7 +67,6 @@ async function dispatch(method,args){
   if(!saved||saved.review.campaignId!==id||saved.review.expectedRevision!==args.expectedRevision)throw new Error('Review the current homebrew settings before applying them.');
   applyHomebrewChange(store,saved.review,{requestId:saved.requestId,validateState:s=>service.validateImport(s)});homebrewReviews.delete(token);return currentView(id);
  }
- case 'provideRolls':{const id=selected(args);await service.provideRolls({campaignId:id,requestId:requireText(args.requestId,'request',160),purpose:requireText(args.purpose,'roll purpose',160),faces:args.faces},text=>event({type:'delta',text,campaignId:id}));const view=currentView(id);event({type:'view',view,campaignId:id});return view;}
  case 'searchTranscript':{const id=selected(args);return store.searchTranscript(id,requireText(args.query,'search text',500));}
  case 'saveNote':{
   const id=requireText(args.campaignId,'campaign',100);const note=store.saveNote(id,{id:args.id||undefined,title:args.title||'',body:args.body||'',tags:args.tags||[],expectedRevision:args.expectedRevision??0});return {note,view:currentView(id)};

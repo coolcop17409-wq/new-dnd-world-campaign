@@ -1,4 +1,5 @@
 import { _electron as electron } from "playwright";
+import { assertReferencePanelReadOnly } from "./reference-panel-assertions.mjs";
 import { mkdtemp, writeFile, mkdir } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
@@ -89,6 +90,7 @@ try {
     "Character",
   ]) {
     await page.getByRole("button", { name, exact: true }).click();
+    await assertReferencePanelReadOnly(page, name);
     const v = (await page.evaluate(() => window.game.invoke("bootstrap"))).data
       .view;
     assert.equal(v.revision, 1);
@@ -127,7 +129,7 @@ try {
           "explicit typed action through UI IPC",
           "genuine saved dice via runtime",
           "single resource spend",
-          "all seven panels same revision",
+          "all seven panels informational only with no gameplay controls and the same revision",
           "restart exact saved action and transcript",
         ],
       },

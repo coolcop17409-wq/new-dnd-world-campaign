@@ -51,15 +51,17 @@ Disconnecting removes local credentials and attempts remote revocation. If remot
 
 ## During play
 
-Keep the conversation open beside the companion panels. Type what your character attempts or says. You can also submit a clearly labeled action from a card. Reading a spell, item, location or skill does not use it. Action availability may depend on targets, distance, timing or information the DM still needs.
+Play through ordinary chat. Describe what your character attempts or says: approaching someone, asking about work, moving, attacking, casting, changing equipment or resting. The side panels are read-only references for your sheet, inventory, abilities, available actions, atlas and journal. They cannot cast a spell, spend a resource or perform an action. App setup, account, campaign backups and settings remain separate controls.
+
+Clear supported requests resolve through the same rules and save checks. When a target, resource choice or other necessary detail is ambiguous, the DM asks in chat. Describing a nearby person does not mean you are already close enough to speak; an explicit approach follows an established route and records its actual time. Conversation can introduce an offer without accepting it for you. Unsupported mechanics remain explicit limitations, not invented outcomes or fictional obstacles.
 
 The app keeps the last accepted state visible while a response is pending. A streamed draft is not saved play. On successful completion and verified saving, all panels update to the same accepted revision. Errors preserve the pending request. Use **Retry** for that same request; already recorded dice and accepted effects are reused, never rerolled or charged again.
 
-Unless you delegate character dice, the app must ask for your actual rolls when needed. Delegating dice does not let the DM choose your speech, spending or actions. Unsupported mechanics are disclosed and held rather than guessed.
+Unless you delegate character dice, the app asks for your actual rolls in chat. Reply with the requested faces, for example “I rolled 14.” For several dice, give each face rather than only the total. That reply continues the same pending action; retrying cannot spend or roll twice. Delegating dice does not let the DM choose your speech, spending or actions.
 
 The atlas contains the geography packaged with this version. Some original atlas artwork is not included; exact schematic maps are identified as diagrams. The battle map is a display: pan, zoom, grid and annotations do not move your character or make attacks. Undisclosed NPCs and private plans do not appear in ordinary panels.
 
-Notes are your own writing. A suspicion saved in a note does not become a world fact. The journal records accepted events. The full conversation remains on your computer, so a new session recovers the saved state rather than requiring a pasted recap. Closing the app never advances fictional time.
+The Notes & journal panel displays private notes and accepted events. Manage your own private notes in Settings; a suspicion saved there does not become a world fact. The full conversation remains on your computer, so a new session recovers the saved state rather than requiring a pasted recap. Closing the app never advances fictional time.
 
 ## Backups and recovery
 

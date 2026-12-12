@@ -7,6 +7,14 @@ test('IPC admits only application origin and narrow commands',()=>{
  for(const source of ['https://evil.test/','file:///tmp/index.html','sdnd://app.evil/index.html']) assert.throws(()=>checkIPC(source,'bootstrap',{}));
  assert.throws(()=>checkIPC('sdnd://app/index.html','exec',{cmd:'anything'}));
 });
+test('gameplay IPC accepts chat and rejects panel commands or separate dice submissions',()=>{
+ const chat={campaignId:'local',requestId:'message',expectedRevision:2,input:'Approach the woman and ask about work.'};
+ assert.deepEqual(checkIPC('sdnd://app/index.html','submit',chat),chat);
+ assert.deepEqual(checkIPC('sdnd://app/index.html','submit',{...chat,input:'I rolled 14.'}),{...chat,input:'I rolled 14.'});
+ for(const extra of [{command:{kind:'action',actionId:'cast',spellId:'magic-missile'}},{command:null},{targetId:'someone'},{faces:[20]},{rolls:[{faces:[20]}]}])assert.throws(()=>checkIPC('sdnd://app/index.html','submit',{...chat,...extra}),{code:'CHAT_INPUT_REQUIRED'});
+ assert.throws(()=>checkIPC('sdnd://app/index.html','provideRolls',{requestId:'message',faces:[20]}),{code:'INVALID_COMMAND'});
+ assert.throws(()=>checkIPC('sdnd://app/index.html','submit',{...chat,input:''}),/chat message/);
+});
 test('local asset routing rejects escape and encoded traversal',()=>{
  assert.equal(safeApplicationFile('/app/dist','/app.js'),path.resolve('/app/dist/app.js'));
  for(const p of ['/../secret','/%2e%2e/secret','/a\\..\\secret','/%00x']) assert.equal(safeApplicationFile('/app/dist',p),null);

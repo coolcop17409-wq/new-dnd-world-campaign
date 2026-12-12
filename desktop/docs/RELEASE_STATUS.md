@@ -1,10 +1,28 @@
 # Desktop alpha — implementation and verification
 
-**December 11, 2026 · 0.3.0-alpha.1 · development review build, not a public release.**
+**December 11, 2026 · 0.3.1-alpha.1 · development review build, not a public release.**
 
 Source: [draft PR #97](https://github.com/coolcop17409-wq/new-dnd-world-campaign/pull/97). Repository baseline: `3935fb4e31c8550e1b51ce298a759783cd250770`. Changes are confined to `desktop/`, its CI workflow, and a link in `application/README.md`. Valenthia's activation, writer, owner records, source pins, accepted history and pending decision are unchanged. No development test is accepted campaign play.
 
-## Homebrew and source import update
+## Chat-only interaction and scene continuity update
+
+Gameplay now uses ordinary chat exclusively. The seven side panels are informational: no cast, attack, equip, rest, quest, spending or separate dice controls. Clarifications and actual player roll faces stay in the conversation. Enter sends; Shift+Enter inserts a newline. Campaign creation, account settings, backups and private-note management remain app controls. The renderer bridge rejects structured gameplay commands and dice submissions, independently of the visible controls.
+
+This fixes the reported North Quay failure. The prepared opening can disclose the woman at the nearby workshop frontage without moving her. An explicit approach follows the existing five-minute route before conversation; testimony and an offer require actual presence. An offer is not automatically accepted. A blocked attempt displays the current clarification rather than repeating a stale scene question.
+
+New requests bind actual player wording to public identities and supported mechanics. A separate bounded interpretation pass can extract intent, but cannot choose hidden targets, spend unrequested resources, invent rolls or waive the rules. Missing choices are asked in chat. Legacy pending requests preserve their original tool receipts; new turns in old saves use the new interpretation without rewriting content, history or character data.
+
+The compatibility check uses the actual 0.3 production source tree to reproduce the failed approach, then reopens and continues its save with 0.3.1. It verifies the complete original payload unchanged on reopen, exact old events/content/transcript, five-minute travel, no NPC relocation, no automatic quest acceptance or resource spend, stable retries and exact portable restore. This is synthetic save compatibility, not an in-place installer upgrade on the owner's PC.
+
+The owner has reported successful PC installation, character creation and live DM responses on 0.3.0. The reported action failure is evidence of a real defect, not a failed sign-in. The corrected 0.3.1 flow still needs confirmation with that actual account and save. Automated dialogue tests use labeled synthetic providers; they do not establish live model behavior. The app offers a chat-style interface, not ChatGPT website history, memory or connector parity.
+
+Local verification passes 473 automated tests, TypeScript and the production renderer build. The affected intent/runtime regressions were rerun after the final rest-context correction. All four real Electron source UI flows pass, including the exact reported dialogue, read-only panels, chat dice, custom creation, backups and restart. The restricted cloud harness explicitly records its test-only singleton override and keeps the Chromium sandbox enabled; native builds verify production singleton behavior separately. An intermittent pre-window cloud harness timeout was not reproduced by the final successful runs or startup diagnostic and is not evidence of a production failure.
+
+The final removed-control comparison also checks the previously available choices: receiving an actual NPC offer, explicit group/motionless resting and Hit Dice spending, multiclass Hit Dice recovery and agreed escorts remain reachable through chat. Those bindings use the existing resolvers; NPC agreement, resource eligibility and rest duration remain validated.
+
+Native 0.3.1 verification is recorded with the delivered build. Historical 0.3/0.2/0.1 evidence below does not certify the new executable. This fix does not implement every 2014 spell, feature or generic item effect, nor routes to every atlas entry; existing unsupported mechanics remain explicit internal limitations.
+
+## Previous 0.3 homebrew and source import update
 
 This update adds three selectable settings: Martial Points, linked Homebrew rest & recovery, and revival. The linked choice combines weighted resting, dawn recharge on qualifying Long Rests and species Long Rest features on Short Rests. Individual recovery counters remain intact. Existing-campaign changes use a reviewed, backed-up administrative receipt; they do not become gameplay events.
 
@@ -18,9 +36,9 @@ The actual source archive contains 1,593 current source files, 681 immutable ori
 
 **Internal remaining mechanics:** The complete MP catalogue is preserved, but Figure It Out is the supported spending resolver; other exploits remain reference-only until their exact effects are implemented. The source scene supports an actual survey and separately chosen bypass; giant-spider poison/web combat is not automated. Revival requires a source-grounded eligible opportunity and explicit costs, not a generic resurrection button. Broader prepared spell effects, all estate production/shipment/capacity/tax workflows, calendar-dawn scheduling with the rest group off and ongoing level-up remain implementation work. These are not external account blockers.
 
-**External verification:** Real ChatGPT consent/inference on a protected desktop credential store, signing/notarization, clean personal-computer installation and independent multi-session play remain unverified. Existing approved images are included only where supplied; other external artwork remains referenced.
+**Verification at the original 0.3 build:** Automated account fixtures did not prove a personal account session. The owner subsequently reported PC installation, character creation and live DM replies, as noted above. Signing/notarization, corrected live action resolution, installer upgrade preservation and independent multi-session play remain unverified. Existing approved images are included only where supplied; other external artwork remains referenced.
 
-### Current 0.3 native package verification
+### Previous 0.3 native package verification
 
 The final production build is commit `3cd5d4821840ad435d63a07fa8510b550c67e4bb`, tree `b229c158dd75aac5e07549d4d1bb153c37530734`. Native evidence comes from individual jobs in [workflow run 48886468835](https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/runs/48886468835); the queued Apple Silicon job does not count as execution. Later report-only commits do not change the build provenance.
 
@@ -47,11 +65,11 @@ The atlas has 163 public directory entries, canonical Orsaven geometry and origi
 
 | Brief phase | Implementation and evidence | Gate status |
 | --- | --- | --- |
-| A — inspect/connect | Current repository inspected; runnable shell; documented OAuth/PKCE/JWT/refresh, actual-account model discovery and Responses adapter. Cryptographic/streaming fixtures pass. | **Blocked for real-account proof.** An eligible user's consent and protected desktop credentials are required. |
-| B — persistence/turn loop | SQLite writer, genuine RNG receipts, evidence/readback, retries, manual-roll continuation, model-change recovery, import/export and crash tests. | **Pass in automated fixtures.** Actual account play unverified. |
-| C — requested panels | All panels share one accepted projection. Typed and card actions share validation/commit. Real renderer/IPC/SQLite tests cover reading, notes, map preferences, spending and restart. | **Automated desktop pass**, subject to platform evidence below. |
+| A — inspect/connect | Current repository inspected; runnable shell; documented OAuth/PKCE/JWT/refresh, actual-account model discovery and Responses adapter. Cryptographic/streaming fixtures pass. | **Partial.** Owner reports live DM replies; corrected action flow and account recovery need real-session verification. |
+| B — persistence/turn loop | SQLite writer, genuine RNG receipts, evidence/readback, retries, chat roll continuation, model-change recovery, import/export and crash tests. | **Pass in automated fixtures.** Corrected actual-account gameplay remains unverified. |
+| C — requested panels | All panels share one accepted projection and are informational. Chat alone submits gameplay through validation/commit. Real renderer/IPC/SQLite tests cover reading, notes, map preferences, chat spending and restart. | **Automated desktop pass**, subject to platform evidence for each build. |
 | D — playable starter | Reviewed bounded scenario, causal mechanisms, finite payments and independent plans; content/mechanics tests. | **Partial.** Approved scene/person/creature art and independent multi-session playtest outstanding. |
-| E — package/test independently | Bundled Node/SQLite, Windows/Linux installers and both Mac archives; installed-app checks pass on Windows/Linux and native packaged-app checks pass on Intel Mac. | **Partial.** Native Apple Silicon execution, clean personal-computer installation, eligible account and independent player use remain unverified. |
+| E — package/test independently | Bundled Node/SQLite, Windows/Linux installers and both Mac archives; installed-app checks pass on Windows/Linux and native packaged-app checks pass on Intel Mac for the recorded builds. | **Partial.** Owner reports PC installation/use of 0.3.0; native Apple Silicon execution, corrected live play and installer upgrade remain unverified. |
 | F — release readiness | Compatibility, rights, security, backup behavior and acceptance gaps documented. | **Not release-approved.** No signing, notarization, license change, billing or public release. |
 
 ## Character creator update
@@ -112,12 +130,12 @@ All builds are unsigned; the Mac build is also unnotarized. Automated installers
 | ID | Status | Evidence or remaining dependency |
 | --- | --- | --- |
 | A01 clean installation | Partial | Windows NSIS and Linux Debian install and installed-app checks pass in disposable native CI; Intel Mac packaged-app execution passes. Apple Silicon execution, Mac DMG installation and clean personal-computer trust/installation are unverified; signing unavailable. |
-| A02 eligible account/tool exchange | Blocked | Official adapter/protocol fixtures implemented; actual user consent and protected credentials required. |
+| A02 eligible account/tool exchange | Partial | Official adapter/protocol fixtures pass; owner reports live DM replies on PC. Corrected 0.3.1 local tool resolution and recovery need actual-account confirmation. |
 | A03 permission/expiry/usage recovery | Pass (fixture); real unverified | Grant, refresh, revocation, network, usage, incomplete streams and preserved requests; no billing fallback. |
 | A04 independent campaigns | Pass (fixture/UI) | Independent identity/state/notes/history; import creates separate copy. |
 | A05 no personal GitHub writes | Pass (fixture) | Local writer; GET-only content client; no gameplay GitHub token/upload route. |
 | A06 inspection read-only | Pass (fixture/UI) | All panels preserve revision; inspection never spends or moves. |
-| A07 UI/chat action costs | Pass (fixture/UI) | Same GameService; genuine dice and one committed Second Wind spend; exact retry. |
+| A07 chat action costs | Pass (fixture/UI) | Chat-only public bridge; genuine dice, one committed resource spend and exact retry. Panels cannot submit actions. |
 | A08 stale/uncertain action | Pass (fixture) | Revision, target/range/components/equipment/resource validation before effects. |
 | A09 interrupted dice | Pass (fixture) | Original receipts reused after interruption/model change; uncertain writes held without reroll. |
 | A10 crash/storage interruption | Pass (fixture) | Real child process killed before/after commit; transaction failures and stable receipts. Hardware power loss untested. |
@@ -138,7 +156,7 @@ All builds are unsigned; the Mac build is also unnotarized. Automated installers
 
 ## Remaining release dependencies and limits
 
-1. **Actual account gate:** On a desktop with protected credentials, an eligible user must authorize plan usage, discover models, complete streamed inference plus local tool return, restart, and exercise recovery. The route is officially documented; fixtures do not establish account/application eligibility. No ChatGPT website session, native history or Work credentials are imported.
+1. **Actual account verification:** The owner has reported live DM replies on PC. Verify the corrected 0.3.1 action/tool exchange, restart and recovery with that account; synthetic fixtures do not prove those behaviors. No ChatGPT website session, native history or Work credentials are imported.
 2. **Native installation/signing:** Appropriate Windows signing and macOS signing/notarization credentials are needed for trusted distribution. Independently test installation, upgrades, uninstall/save preservation and reconnection. Do not disable OS security to bypass unsigned build warnings.
 3. **Rights/artwork:** No software release license has been adopted; the package remains `UNLICENSED`. Owner confirmation is needed for software/setting distribution. SRD 5.1 attribution is included. Private atlas/portrait/scene assets and third-party catalogue material are not automatically redistributable. Approved scene/first-introduction art is missing; diagrams do not fulfill that policy.
 4. **Actual play acceptance:** The starter is reviewed and mechanically tested, but no independent player has completed it. Conversation quality, multi-session pacing and the complete experience require real play before a release claim.
