@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-MAINTENANCE-20261212",
+  "lane": "maintenance",
+  "mode": "scheduled",
+  "pr_number": 102,
+  "request_sha": "5bbd59941fe8adfdded0aec4bff4a86ad50adb7f",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr102-c19c1abc",
+  "started_at": "2026-12-12T16:06:26.962Z",
+  "claim_expires_at": "2026-12-12T16:36:26.962Z",
+  "advances_gameplay": false
+}
