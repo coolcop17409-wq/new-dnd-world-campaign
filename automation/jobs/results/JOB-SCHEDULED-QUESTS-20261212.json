@@ -5,10 +5,89 @@
   "mode": "scheduled",
   "pr_number": 100,
   "request_sha": "6bc7ccb4609f2b87fe2f277633aa62b5c149b1bc",
-  "status": "running",
-  "verified": false,
+  "status": "complete",
+  "verified": true,
   "claim_owner": "opened-pr100-9988e4b8",
   "started_at": "2026-12-12T12:08:56.641Z",
   "claim_expires_at": "2026-12-12T12:38:56.641Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-12T12:12:37.098Z",
+  "tested_sha": "c04d609701ae886c5209efeeb427f27102afb7ed",
+  "source_commit": "bac8753b4c6bda4ae7fd9269470335085055b675",
+  "phase_commits": {
+    "claim": "e23245bd68e5317bd94e04d4f6d2b2cbe39d5fcb",
+    "writer_lease": "91cfe5e628d0f1101953f299027eb99b5e1c040c",
+    "preparation": "f7f08a87c3cdc28db7cd4975c6907ab179dd1729",
+    "exact_index_correction": "c04d609701ae886c5209efeeb427f27102afb7ed"
+  },
+  "summary": "Completed one bounded private actor aftermath review, preserving the resolved conflict, causal knowledge, voluntary alternatives and local closure. Preparation only; no gameplay or disclosure.",
+  "commands": [
+    {
+      "command": "python3 -m unittest automation.test_quest_delivery -q",
+      "exit_code": 0,
+      "output_sha256": "b736ede1e973e9fbe2066e0eacebd4d09035524a1fcdbd78b4ecad686d0972f3"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --report",
+      "exit_code": 0,
+      "output_sha256": "42f48f603df8f79d3dddb73799186b46aea67c2374278da3b2cb6e441cdcaa50"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --verify-cache",
+      "exit_code": 0,
+      "output_sha256": "b2975f4af6e9900f6811cbd76e0766a4d2df3785ec87aa8bd99d9cec2dfebfd3"
+    },
+    {
+      "command": "python3 -m automation.build_npc_active --check",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": "python3 automation/shared_adventure_packages.py",
+      "exit_code": 0,
+      "output_sha256": "799809d65ddcef4381ba473943b645256971d225b03360460f6a0607aa0a1302"
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain quests --domain npcs",
+      "exit_code": 0,
+      "output_sha256": "affcbe2ab041e58a181b80abfa5714b84a099ff8845ca17b136b7b3c8b7f5742"
+    }
+  ],
+  "validation_results": {
+    "quest_tests": "18 passed",
+    "watchdog": "No threshold crossed; accepted replay and cache verified",
+    "npc_projection": "PASS",
+    "shared_packages": "126 template pins and 110 city inventory pins verified; zero ready packages; no semantic readiness certification",
+    "incremental_validation": "Quest and NPC validators executed successfully at final corrected commit; candidates not published",
+    "owner_readback": "Both complete file bodies verified; local Git object hashes matched remote",
+    "live_revision": 0,
+    "pending_projection": 0,
+    "live_head_unchanged": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+  },
+  "owner_refs": [
+    {
+      "path": "prep/dm-only/npcs/stormhold-junior-custodian.md",
+      "sha": "fa4b726e620828f7054cac4e306309d676567d80"
+    },
+    {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "sha": "dd2033b6eb3ab25f182bde398beae5486b6759cc"
+    }
+  ],
+  "scope_limits": [
+    "Individual continuation only; reusable templates and actual scheme clocks unchanged.",
+    "Seven regressions reviewed for voluntary conversation; G1/G2 scoped pass, G3 ordinary reading only with real access.",
+    "No new actual-play sequence to score; retained quality correction remains active.",
+    "Terminal quest handoff skipped; older-adventure preparation cursor retained."
+  ],
+  "publication_recovery": "Initial index transfer was truncated. Full Git-hash comparison detected it; exact complete source was restored in the recorded correction commit and all scoped validators rerun there. No original or live gameplay state changed.",
+  "blocker": null,
+  "next_trigger": "Actual compatible local contact or changed evidence for this preparation. Continue the recorded editorial rotation on the next authorized pass.",
+  "safeguards": {
+    "gameplay_changed": false,
+    "originals_changed": false,
+    "other_jobs_invoked": false,
+    "transport_merged": false,
+    "automation_settings_changed": false
+  }
 }
