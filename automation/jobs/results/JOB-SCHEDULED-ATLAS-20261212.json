@@ -5,10 +5,118 @@
   "mode": "scheduled",
   "pr_number": 98,
   "request_sha": "740b9b19220da40ce40543c7c45fce6ab3bf0080",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr98-aba5171e",
   "started_at": "2026-12-12T09:25:05.191Z",
-  "claim_expires_at": "2026-12-12T09:50:05.191Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-12T09:27:22.373Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-12T09:27:22.373Z",
+  "tested_sha": "cc9eb46adbb48567fcd406a59b8cacec02751015",
+  "phase_commits": {
+    "claim": "2891f3006f4173eec2bc252f7223d00b96d5208b"
+  },
+  "summary": "Edition77 remains unchanged. Fresh Site source access and live navigation verification now pass; all36 deployed-source assets and34 city records match the saved master. All1564 description review records pass. No new accepted geographic effects or eligible atlas queue work. Three legacy standalone derivative identities still return NOT_FOUND. No publication, owner edits or gameplay advancement.",
+  "validation": {
+    "same_repository": true,
+    "draft_main_marker_only": true,
+    "request_marker_sha": "740b9b19220da40ce40543c7c45fce6ab3bf0080",
+    "definition_pin": "4c44acfd7e0313abb68417bd8ead320f11f034d2",
+    "profile_pin": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry_pin": "1278635727c1e00435f34113e5cda0891798ca47",
+    "production_and_smoke_verified": true,
+    "source_ancestor": true,
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "pending_effects": 0,
+    "revision": 0,
+    "cooperative_writer": "IDLE; receipt-only writes, no owner lease required"
+  },
+  "release": {
+    "edition": 77,
+    "master_library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "master_version": 77,
+    "master_sha256": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+    "site_project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+    "site_version": 8,
+    "source_commit": "ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3",
+    "deployment_id": "appgdep_6b1b2307d0a88191a750a4e48a89d826",
+    "deployment_status": "succeeded",
+    "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
+    "original_map_dimensions": [
+      1774,
+      887
+    ],
+    "original_map_sha256": "5e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767"
+  },
+  "commands": [
+    {
+      "command": "python3 automation/check_atlas_descriptions.py",
+      "exit_code": 0,
+      "result": "1564 review records; coverage, fingerprints, declared gates and arithmetic pass; not a new prose review."
+    },
+    {
+      "command": "Sites site-workflow.mjs open existing project using fresh scoped credential",
+      "exit_code": 0,
+      "result": "Fetched existing source commit ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3; no push."
+    },
+    {
+      "command": "python3 automation/build_atlas_site.py <verified master> <fresh Site checkout> --check --records-dir content/city-maps",
+      "exit_code": 0,
+      "result": "36 assets and34 city records match. Original world map hash and dimensions verified."
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks",
+      "exit_code": 0,
+      "result": "world_atlas SOURCE_REVIEW_REQUIRED; pending effects0. No automated world PASS invented."
+    }
+  ],
+  "browser_verification": {
+    "status": "passed_scoped",
+    "checks": [
+      "World map renders with329 entries",
+      "City directory lists34 maps",
+      "States and polities lists29 major/150 minor",
+      "Journeys directory opens",
+      "Cross-atlas Copper Hart search yields world and city matches",
+      "City match opens Orsaven Copper Hart detail and selected pin"
+    ],
+    "limits": "Read-only representative navigation; no changed edition, no exhaustive new interaction or prose audit."
+  },
+  "queue_review": {
+    "atlas": "HANDOFF-D320-ATLAS-MINOR-JURISDICTION-TEXT-001 complete; no pending request.",
+    "pending_tables": "Existing source/consumer/effect holds preserved. Day462 temporary route observation remains reviewed without new permanent geometry or inferred arrival. No source changes in relevant owners since preceding request source; no new knowledge release."
+  },
+  "blockers": [
+    {
+      "scope": "legacy_derivatives",
+      "ids": [
+        "libfile_9b506d61a5208191aaa86f32100ecfe0",
+        "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+        "libfile_58d6beffe2c481918bffb5c188806a48"
+      ],
+      "evidence": "Each exact identity independently returned NOT_FOUND on this pass.",
+      "next_trigger": "Restore original identities/access, or explicit owner authorization for replacement identities."
+    }
+  ],
+  "resolved_prior_blockers": [
+    "Fresh Site source checkout and representative live browser checks now verified."
+  ],
+  "owner_refs": [
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/cc9eb46adbb48567fcd406a59b8cacec02751015/content/atlas-index.json",
+    "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/cc9eb46adbb48567fcd406a59b8cacec02751015/assets/README.md"
+  ],
+  "changed_owner_paths": [],
+  "next_trigger": "Existing atlas pass or explicit source-backed retry when derivative access changes; do not automatically rerun this claimed request.",
+  "safeguards": {
+    "original_map_unchanged": true,
+    "gameplay_unchanged": true,
+    "no_auto_merge": true,
+    "no_new_jobs": true,
+    "no_automation_changes": true
+  },
+  "execution_notes": [
+    "An initial combined asset lookup failed before invocation; each derivative was then checked independently. Master materialized separately and verified.",
+    "An initial extraction check against an uninitialized temporary directory failed for absent hosting manifest; final read-only comparison used the actual fresh Site checkout and passed."
+  ]
 }
