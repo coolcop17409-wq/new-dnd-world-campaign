@@ -1,0 +1,1493 @@
+{
+  "schema_version": 2,
+  "city_id": "dawnrest",
+  "city_name": "Dawnrest",
+  "state": "Lastlight",
+  "region": "Namarra",
+  "parent_world_name": "Dawnrest",
+  "summary": "Dawnrest is Lastlight’s harbor city, rising from working quays toward the terraced courts of Lathander’s final sanctuary. Pilgrims gather on the broad approach at daybreak; households seeking quieter remembrance take the planted walks above the sanctuary roofs. Below, inns and scribes line Dawnway, and hospices enclose sheltered gardens near the east road.\n\nLathander died in battle about three centuries ago. Soldiers, displaced families and former clergy took refuge where his light had last shone, forming the community from which Lastlight grew. His ordinary clergy no longer receive spells from him. Teaching, care and rebuilding continue the refuge’s traditions, while First Meal Hall offers emergency food before questions of work, payment or permanent residence.\n\nThe harbor sustains that promise. Shallow boats use the rocky Old Harbor; deeper freight berths supply grain buyers, kitchens and bakehouses uphill. Talassar is the nearest major mainland trading partner, with Charter Coast shipping providing another connection. New arrivals also make homes among older households in New Hearths, sharing oven space and neighborhood news. Residents, defenders and sanctuary custodians share responsibility for government, and the Common Hall hears the continuing arguments over contributions, supplies and hospitality.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "ba2403738b38248f751415343e644fed25c1eece989b30697f021a45e5ca92a1",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "final-sanctuary",
+      "name": "Final Sanctuary",
+      "description": "Terraced courts surround Lathander’s final sanctuary above Dawnrest. Pilgrims gather on the broad approach at daybreak, and memorial visitors continue through the day. The Garden of First Light offers quieter seating beside the ceremonial courts after a gathering disperses.",
+      "polygon": [
+        [
+          602,
+          190
+        ],
+        [
+          634,
+          158
+        ],
+        [
+          692,
+          128
+        ],
+        [
+          744,
+          106
+        ],
+        [
+          792,
+          106
+        ],
+        [
+          820,
+          128
+        ],
+        [
+          868,
+          132
+        ],
+        [
+          904,
+          168
+        ],
+        [
+          946,
+          190
+        ],
+        [
+          946,
+          248
+        ],
+        [
+          912,
+          290
+        ],
+        [
+          856,
+          324
+        ],
+        [
+          786,
+          350
+        ],
+        [
+          716,
+          336
+        ],
+        [
+          658,
+          306
+        ],
+        [
+          612,
+          264
+        ]
+      ],
+      "status": "Established name · mapped boundary",
+      "anchor": [
+        782,
+        234
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "established"
+    },
+    {
+      "id": "memorial-terraces",
+      "name": "Memorial Terraces",
+      "description": "Garden plots and stone markers climb toward the northern wall above the sanctuary. Families walk the lanes together or stop for private remembrance away from the main processional approach. East Remembrance Walk provides space for a household to gather without joining the daybreak crowd.",
+      "polygon": [
+        [
+          836,
+          82
+        ],
+        [
+          912,
+          76
+        ],
+        [
+          974,
+          84
+        ],
+        [
+          1032,
+          108
+        ],
+        [
+          1092,
+          136
+        ],
+        [
+          1112,
+          174
+        ],
+        [
+          1068,
+          208
+        ],
+        [
+          1008,
+          228
+        ],
+        [
+          958,
+          232
+        ],
+        [
+          940,
+          180
+        ],
+        [
+          902,
+          156
+        ],
+        [
+          858,
+          136
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1007,
+        165
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-hospices",
+      "name": "The Hospices",
+      "description": "Long golden-roofed buildings enclose sheltered gardens near the east road. Kitchens, sleeping ranges and receiving courts serve residents and new arrivals who need care or rest. First Meal Hall provides food nearby, while supplies reach the district from the harbor below.",
+      "polygon": [
+        [
+          1014,
+          314
+        ],
+        [
+          1052,
+          274
+        ],
+        [
+          1096,
+          254
+        ],
+        [
+          1132,
+          222
+        ],
+        [
+          1180,
+          210
+        ],
+        [
+          1242,
+          218
+        ],
+        [
+          1276,
+          250
+        ],
+        [
+          1320,
+          276
+        ],
+        [
+          1350,
+          314
+        ],
+        [
+          1360,
+          358
+        ],
+        [
+          1398,
+          408
+        ],
+        [
+          1408,
+          470
+        ],
+        [
+          1376,
+          492
+        ],
+        [
+          1298,
+          494
+        ],
+        [
+          1254,
+          472
+        ],
+        [
+          1206,
+          478
+        ],
+        [
+          1160,
+          504
+        ],
+        [
+          1090,
+          494
+        ],
+        [
+          1040,
+          466
+        ],
+        [
+          996,
+          444
+        ],
+        [
+          990,
+          412
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1189,
+        350
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "dawnway",
+      "name": "Dawnway",
+      "description": "The straight sanctuary approach descends to a fountain square, then branches into streets of inns, scribes and provision sellers. Pilgrims and ships’ crews meet at the fountain before heading to separate lodgings. Innkeepers here serve many guests preparing for the early sanctuary observances.",
+      "polygon": [
+        [
+          646,
+          354
+        ],
+        [
+          706,
+          362
+        ],
+        [
+          762,
+          356
+        ],
+        [
+          808,
+          354
+        ],
+        [
+          874,
+          348
+        ],
+        [
+          914,
+          362
+        ],
+        [
+          874,
+          406
+        ],
+        [
+          830,
+          430
+        ],
+        [
+          836,
+          458
+        ],
+        [
+          878,
+          476
+        ],
+        [
+          844,
+          508
+        ],
+        [
+          788,
+          526
+        ],
+        [
+          744,
+          526
+        ],
+        [
+          698,
+          504
+        ],
+        [
+          692,
+          472
+        ],
+        [
+          636,
+          442
+        ],
+        [
+          614,
+          414
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        757,
+        433
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-orchard-ward",
+      "name": "West Orchard Ward",
+      "description": "Fruit trees, household gardens and larger estates share the gentler slope between the rocks and the upper sanctuary road. Winding lanes connect the homes with the older harbor neighborhoods. Orchard Steps, marked by a ring of trees, provides a recognizable meeting point among the garden entrances.",
+      "polygon": [
+        [
+          198,
+          166
+        ],
+        [
+          280,
+          130
+        ],
+        [
+          344,
+          104
+        ],
+        [
+          430,
+          80
+        ],
+        [
+          496,
+          70
+        ],
+        [
+          550,
+          76
+        ],
+        [
+          602,
+          92
+        ],
+        [
+          640,
+          110
+        ],
+        [
+          610,
+          150
+        ],
+        [
+          568,
+          184
+        ],
+        [
+          540,
+          224
+        ],
+        [
+          514,
+          276
+        ],
+        [
+          470,
+          298
+        ],
+        [
+          420,
+          272
+        ],
+        [
+          376,
+          258
+        ],
+        [
+          310,
+          270
+        ],
+        [
+          266,
+          256
+        ],
+        [
+          224,
+          218
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        451,
+        179
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "old-harbor",
+      "name": "Old Harbor",
+      "description": "Small quays fit between the western rocks below Dawnrest’s oldest streets. Pilots, chandlers and shallow-boat crews share the cramped waterfront. Pilot Steps connects sheltered landings to a short outfitting street; larger freight vessels use the deeper berths farther along the shore.",
+      "polygon": [
+        [
+          46,
+          302
+        ],
+        [
+          80,
+          264
+        ],
+        [
+          130,
+          244
+        ],
+        [
+          164,
+          226
+        ],
+        [
+          216,
+          226
+        ],
+        [
+          248,
+          258
+        ],
+        [
+          310,
+          284
+        ],
+        [
+          344,
+          314
+        ],
+        [
+          336,
+          354
+        ],
+        [
+          308,
+          386
+        ],
+        [
+          242,
+          394
+        ],
+        [
+          192,
+          370
+        ],
+        [
+          128,
+          356
+        ],
+        [
+          92,
+          330
+        ],
+        [
+          68,
+          384
+        ],
+        [
+          38,
+          378
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        184,
+        298
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "long-quays",
+      "name": "Long Quays",
+      "description": "Broad freight wharves reach into deep water along the western waterfront. Porters move cargo into nearby covered sheds while carters wait on the landward edge for space to load. Goods are sorted here before beginning the climb toward the markets and upper neighborhoods.",
+      "polygon": [
+        [
+          106,
+          484
+        ],
+        [
+          240,
+          466
+        ],
+        [
+          258,
+          438
+        ],
+        [
+          328,
+          418
+        ],
+        [
+          368,
+          418
+        ],
+        [
+          378,
+          458
+        ],
+        [
+          406,
+          492
+        ],
+        [
+          406,
+          544
+        ],
+        [
+          378,
+          586
+        ],
+        [
+          388,
+          624
+        ],
+        [
+          358,
+          654
+        ],
+        [
+          320,
+          658
+        ],
+        [
+          326,
+          624
+        ],
+        [
+          242,
+          638
+        ],
+        [
+          210,
+          626
+        ],
+        [
+          280,
+          606
+        ],
+        [
+          280,
+          576
+        ],
+        [
+          224,
+          576
+        ],
+        [
+          158,
+          606
+        ],
+        [
+          112,
+          604
+        ],
+        [
+          190,
+          570
+        ],
+        [
+          238,
+          548
+        ],
+        [
+          254,
+          506
+        ],
+        [
+          110,
+          506
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        335,
+        521
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-exchanges",
+      "name": "The Exchanges",
+      "description": "Agents, weighers and suppliers work in the commercial streets above the freight wharves. Buyers for hospices, bakeries and merchant stores inspect grain and arrange carriage uphill. Municipal halls nearby hear questions about public purchases and spending.",
+      "polygon": [
+        [
+          356,
+          352
+        ],
+        [
+          432,
+          340
+        ],
+        [
+          494,
+          356
+        ],
+        [
+          546,
+          372
+        ],
+        [
+          604,
+          386
+        ],
+        [
+          620,
+          422
+        ],
+        [
+          656,
+          450
+        ],
+        [
+          700,
+          480
+        ],
+        [
+          648,
+          498
+        ],
+        [
+          598,
+          518
+        ],
+        [
+          536,
+          548
+        ],
+        [
+          474,
+          552
+        ],
+        [
+          422,
+          530
+        ],
+        [
+          416,
+          480
+        ],
+        [
+          384,
+          446
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        503,
+        461
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "common-hall-ward",
+      "name": "Common Hall Ward",
+      "description": "Dawnrest’s civic hall stands among busy streets below the processional square. Harbor workers, residents and newcomers gather here over questions of public hospitality and how to pay for it. The green outside offers a meeting place for people coming from different wards.",
+      "polygon": [
+        [
+          574,
+          534
+        ],
+        [
+          644,
+          508
+        ],
+        [
+          698,
+          508
+        ],
+        [
+          734,
+          532
+        ],
+        [
+          766,
+          548
+        ],
+        [
+          756,
+          586
+        ],
+        [
+          722,
+          614
+        ],
+        [
+          686,
+          642
+        ],
+        [
+          648,
+          674
+        ],
+        [
+          596,
+          658
+        ],
+        [
+          546,
+          628
+        ],
+        [
+          526,
+          584
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        640,
+        587
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "millstream",
+      "name": "Millstream",
+      "description": "A small channel winds between houses and storeyards before reaching the harbor. Footbridges connect neighbors living and working on opposite banks. Red Roof Crossing lies above the tidal reach; bulky deliveries go to the narrow Streamfoot Storeyard farther down.",
+      "polygon": [
+        [
+          494,
+          682
+        ],
+        [
+          542,
+          638
+        ],
+        [
+          594,
+          668
+        ],
+        [
+          642,
+          688
+        ],
+        [
+          682,
+          652
+        ],
+        [
+          726,
+          624
+        ],
+        [
+          772,
+          618
+        ],
+        [
+          812,
+          642
+        ],
+        [
+          774,
+          684
+        ],
+        [
+          756,
+          714
+        ],
+        [
+          724,
+          754
+        ],
+        [
+          684,
+          780
+        ],
+        [
+          646,
+          810
+        ],
+        [
+          624,
+          854
+        ],
+        [
+          576,
+          856
+        ],
+        [
+          602,
+          798
+        ],
+        [
+          560,
+          766
+        ],
+        [
+          522,
+          736
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        630,
+        743
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "breakwater-ward",
+      "name": "Breakwater Ward",
+      "description": "Quays and a rocky fortified breakwater shelter the southern basin. Fishing crews land beside covered sheds while larger coastal vessels take on supplies along the waterfront. Harbor Light marks the entrance from seaward.",
+      "polygon": [
+        [
+          90,
+          772
+        ],
+        [
+          132,
+          780
+        ],
+        [
+          188,
+          818
+        ],
+        [
+          236,
+          854
+        ],
+        [
+          298,
+          870
+        ],
+        [
+          354,
+          890
+        ],
+        [
+          372,
+          844
+        ],
+        [
+          406,
+          798
+        ],
+        [
+          444,
+          794
+        ],
+        [
+          476,
+          764
+        ],
+        [
+          516,
+          760
+        ],
+        [
+          550,
+          780
+        ],
+        [
+          582,
+          810
+        ],
+        [
+          574,
+          840
+        ],
+        [
+          540,
+          858
+        ],
+        [
+          576,
+          880
+        ],
+        [
+          566,
+          916
+        ],
+        [
+          498,
+          912
+        ],
+        [
+          442,
+          890
+        ],
+        [
+          418,
+          886
+        ],
+        [
+          392,
+          914
+        ],
+        [
+          368,
+          946
+        ],
+        [
+          324,
+          930
+        ],
+        [
+          276,
+          904
+        ],
+        [
+          220,
+          908
+        ],
+        [
+          170,
+          866
+        ],
+        [
+          108,
+          834
+        ],
+        [
+          64,
+          818
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        483,
+        840
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "new-hearths",
+      "name": "New Hearths",
+      "description": "New arrivals from overseas settle among older households in the tightly packed southern streets. The neighborhood is close to casual quay work and eastern workshops. At the shared Courtyard Bakehouse, residents bring dough from homes too small for their own ovens and exchange local news while it bakes.",
+      "polygon": [
+        [
+          736,
+          750
+        ],
+        [
+          774,
+          706
+        ],
+        [
+          810,
+          680
+        ],
+        [
+          854,
+          656
+        ],
+        [
+          898,
+          662
+        ],
+        [
+          948,
+          680
+        ],
+        [
+          984,
+          712
+        ],
+        [
+          1010,
+          756
+        ],
+        [
+          1020,
+          814
+        ],
+        [
+          1010,
+          874
+        ],
+        [
+          974,
+          896
+        ],
+        [
+          918,
+          900
+        ],
+        [
+          872,
+          914
+        ],
+        [
+          822,
+          908
+        ],
+        [
+          766,
+          892
+        ],
+        [
+          704,
+          898
+        ],
+        [
+          636,
+          912
+        ],
+        [
+          628,
+          878
+        ],
+        [
+          662,
+          810
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        871,
+        791
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "kiln-road",
+      "name": "Kiln Road",
+      "description": "Workshops, sheds and smoke-darkened yards line the southeastern slope near the wall. Suppliers deliver fuel and collect packed wares through the southern road, clear of the sanctuary’s processional streets. Buyers can inspect work at the Glaziers’ Yards before arranging transport.",
+      "polygon": [
+        [
+          1012,
+          750
+        ],
+        [
+          1044,
+          700
+        ],
+        [
+          1088,
+          668
+        ],
+        [
+          1144,
+          632
+        ],
+        [
+          1204,
+          600
+        ],
+        [
+          1260,
+          578
+        ],
+        [
+          1338,
+          558
+        ],
+        [
+          1370,
+          570
+        ],
+        [
+          1370,
+          634
+        ],
+        [
+          1350,
+          698
+        ],
+        [
+          1356,
+          734
+        ],
+        [
+          1324,
+          768
+        ],
+        [
+          1268,
+          798
+        ],
+        [
+          1218,
+          820
+        ],
+        [
+          1162,
+          852
+        ],
+        [
+          1096,
+          904
+        ],
+        [
+          1058,
+          904
+        ],
+        [
+          1048,
+          862
+        ],
+        [
+          1052,
+          816
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1217,
+        706
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "lathander-s-final-sanctuary",
+      "name": "Lathander’s Final Sanctuary",
+      "category": "Sacred site",
+      "district": "final-sanctuary",
+      "xy": [
+        776,
+        196
+      ],
+      "description": "Lathander’s final sanctuary stands within terraced courts above Dawnrest, marking the place where his light last shone. Pilgrims gather on its broad approach at daybreak. The Garden of First Light offers quiet seats nearby, while household remembrance continues on planted terraces above the roofs.\n\nAfter the god died in battle about three centuries ago, soldiers, displaced households and former clergy found refuge here. Their community became Lastlight. His ordinary clergy lost their spells, but remembrance, teaching and practical care survived. The founding-anniversary Names at Dawn readings name the dead and places rebuilt; what a community chooses to remember matters alongside the shelter it offers now. Dawnrest’s hospices and First Meal Hall carry that founding obligation into ordinary life below the sanctuary.",
+      "status": "established",
+      "zone": "final-sanctuary",
+      "origin": "existing",
+      "color": "#438573",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": "Lathander’s final sanctuary",
+      "regional_note": "The sanctuary around which the harbor city developed."
+    },
+    {
+      "id": "garden-of-first-light",
+      "name": "Garden of First Light",
+      "category": "Memorial garden",
+      "district": "final-sanctuary",
+      "xy": [
+        706,
+        280
+      ],
+      "description": "Small planted courts beside the sanctuary provide quiet seats after the daybreak gathering. Families can wait or remember their dead here away from the crowded approach.",
+      "status": "design",
+      "zone": "final-sanctuary",
+      "origin": "design",
+      "color": "#438573",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-remembrance-walk",
+      "name": "East Remembrance Walk",
+      "category": "Memorial garden",
+      "district": "memorial-terraces",
+      "xy": [
+        974,
+        130
+      ],
+      "description": "Families gather along this planted terrace above the sanctuary roofs. It offers room to stop together outside the broad avenue used for public observances.",
+      "status": "design",
+      "zone": "memorial-terraces",
+      "origin": "design",
+      "color": "#438573",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-hospice-court",
+      "name": "East Hospice Court",
+      "category": "Hospice",
+      "district": "the-hospices",
+      "xy": [
+        1166,
+        332
+      ],
+      "description": "This sheltered court connects hospice kitchens, benches and sleeping ranges near the east road. Guests can move between meals, receiving areas and rest without returning through the harbor crowds.",
+      "status": "design",
+      "zone": "the-hospices",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "first-meal-hall",
+      "name": "First Meal Hall",
+      "category": "Public kitchen",
+      "district": "the-hospices",
+      "xy": [
+        1132,
+        444
+      ],
+      "description": "Hungry arrivals receive a first meal in this hall beside the hospice gardens. Kitchen workers rely on grain and supplies brought up from the waterfront. Lastlight’s emergency welcome comes before questions of payment, work or permanent residence; it does not require compulsory labor. The neighboring hospice court leads to receiving areas and places to rest.",
+      "status": "design",
+      "zone": "the-hospices",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "meeting-fountain",
+      "name": "Meeting Fountain",
+      "category": "Public square",
+      "district": "dawnway",
+      "xy": [
+        774,
+        480
+      ],
+      "description": "Ships’ crews and pilgrims use this fountain as a meeting point where Dawnway branches into the lower streets. The straight avenue from the basin leads uphill toward the sanctuary gate.",
+      "status": "design",
+      "zone": "dawnway",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "orchard-steps",
+      "name": "Orchard Steps",
+      "category": "Garden",
+      "district": "west-orchard-ward",
+      "xy": [
+        362,
+        224
+      ],
+      "description": "A stepped road and garden walks meet at this ring of trees above the old harbor. Residents use it as a landmark among the winding approaches to houses and estates.",
+      "status": "design",
+      "zone": "west-orchard-ward",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pilot-steps",
+      "name": "Pilot Steps",
+      "category": "Harbor",
+      "district": "old-harbor",
+      "xy": [
+        150,
+        316
+      ],
+      "description": "Pilots climb from sheltered small-boat landings to a short street of outfitters here. Shallow craft can come ashore near both harbor expertise and ship’s stores.",
+      "status": "design",
+      "zone": "old-harbor",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "covered-freight-sheds",
+      "name": "Covered Freight Sheds",
+      "category": "Warehouse",
+      "district": "long-quays",
+      "xy": [
+        314,
+        528
+      ],
+      "description": "Porters bring cargo straight from the freight quays into these long sheds. Carters wait on the landward side to collect it; an unloaded consignment may remain here after its vessel departs.",
+      "status": "design",
+      "zone": "long-quays",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "grain-exchange",
+      "name": "Grain Exchange",
+      "category": "Trading hall",
+      "district": "the-exchanges",
+      "xy": [
+        512,
+        502
+      ],
+      "description": "Agents inspect grain samples beneath these arcades before buying for hospices, bakeries or merchant stores. Buyers can compare a cargo’s quality and arrange its onward delivery.",
+      "status": "design",
+      "zone": "the-exchanges",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "quay-weighhouse",
+      "name": "Quay Weighhouse",
+      "category": "Market",
+      "district": "the-exchanges",
+      "xy": [
+        424,
+        510
+      ],
+      "description": "Freight from the western berths is weighed here before being carted inland. The weighhouse marks the transfer from waterfront handling to city delivery.",
+      "status": "design",
+      "zone": "the-exchanges",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "common-hall",
+      "name": "Common Hall",
+      "category": "Civic hall",
+      "district": "common-hall-ward",
+      "xy": [
+        712,
+        558
+      ],
+      "description": "Public business is heard in this civic hall below the processional square. Residents bring questions about harbor contributions, supplies and hospitality for arrivals; the green outside serves as a gathering place.",
+      "status": "design",
+      "zone": "common-hall-ward",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "streamfoot-storeyard",
+      "name": "Streamfoot Storeyard",
+      "category": "Warehouse",
+      "district": "millstream",
+      "xy": [
+        610,
+        800
+      ],
+      "description": "Narrow stores crowd the channel’s tidal lower reach. Carts deliver here with little room for a loaded team to turn. Above the tidal reach, pedestrians use Red Roof Crossing, separate from this confined loading ground.",
+      "status": "design",
+      "zone": "millstream",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "red-roof-crossing",
+      "name": "Red Roof Crossing",
+      "category": "Bridge",
+      "district": "millstream",
+      "xy": [
+        712,
+        760
+      ],
+      "description": "This short bridge joins working streets on opposite banks above the tidal reach. It is a convenient pedestrian crossing and meeting point away from the loading yard below.",
+      "status": "design",
+      "zone": "millstream",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "harbor-light",
+      "name": "Harbor Light",
+      "category": "Navigation",
+      "district": "breakwater-ward",
+      "xy": [
+        104,
+        786
+      ],
+      "description": "A seaward light stands on the rock at the entrance to Dawnrest’s southern basin. It guides approaching crews toward the sheltered quays and marks the way back to open water.",
+      "status": "design",
+      "zone": "breakwater-ward",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "southern-fish-sheds",
+      "name": "Southern Fish Sheds",
+      "category": "Fish market",
+      "district": "breakwater-ward",
+      "xy": [
+        462,
+        854
+      ],
+      "description": "Fishing boats land at this sheltered quay, where the catch can be sorted under cover. The sheds serve fish dealers and kitchen suppliers beside the boat landings.",
+      "status": "design",
+      "zone": "breakwater-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "courtyard-bakehouse",
+      "name": "Courtyard Bakehouse",
+      "category": "Bakery",
+      "district": "new-hearths",
+      "xy": [
+        840,
+        828
+      ],
+      "description": "A shared oven opens onto several lanes in New Hearths. Neighbors bring dough from houses with little space for a private hearth and wait together for the firing.",
+      "status": "design",
+      "zone": "new-hearths",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "glaziers-yards",
+      "name": "Glaziers’ Yards",
+      "category": "Workshop",
+      "district": "kiln-road",
+      "xy": [
+        1256,
+        704
+      ],
+      "description": "Kiln sheds surround an open court used for fuel stacks, packing glazed wares and meeting suppliers. Loads enter and leave by the southern road, avoiding the sanctuary crowds.",
+      "status": "design",
+      "zone": "kiln-road",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

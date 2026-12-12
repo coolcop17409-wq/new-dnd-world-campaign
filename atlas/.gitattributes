@@ -1,0 +1,7 @@
+# All release assets are checksum-pinned bytes, including HTML and JSON on Windows.
+* -text
+*.html -diff
+*.webp binary
+*.jpg binary
+*.png binary
+*.zip binary

@@ -1,0 +1,954 @@
+{
+  "schema_version": 2,
+  "city_id": "harrowdelve",
+  "city_name": "Harrowdelve",
+  "state": "Kheldorn",
+  "region": "Arden",
+  "parent_world_name": "Harrowdelve",
+  "summary": "Harrowdelve is the royal capital of the shield dwarven kingdom of Kheldorn, built on opposing shelves of a chasm in the Ironspine. Immense stone bridges connect the crown’s western halls with fortified clan holdings on the east. Stairs link homes, workshops and markets along the ledges; heavy freight follows the cart road through the Ore Steps.\n\nBridge maintenance shapes daily life. Rescue lines wait at the eastern landing, market porters keep the main crossing clear, and neighbors prepare meals for returning crews. Masons sell and repair inspection tools at Levelmakers’ Court. These are working institutions on which both banks depend.\n\nLocalized fighting with the Iron Dominion threatens the frontier passes, surface farms and mines. Displaced relatives seek rooms in Southroad Houses, while households bring petitions to the Royal Shelf. Moradin’s Terrace is a gathering place for families seeking news from the frontier. Travelers can find trade at Centerbridge Exchange, arrange heavy hauling at Stone Haulers’ Yard, or provision for the road at the southern stores.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fc31e57e04a91fe572e51193a80160d79912ec2d9315f7bd2c97bfd0087aa736",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "royal-shelf",
+      "name": "Royal Shelf",
+      "description": "The royal hall stands high above the older western settlement. Frontier households climb its broad stair to seek protection, shelter for displaced kin or a hearing on an exposed holding. Delegations approach together, though family members may disagree about whether to return home or remain in the capital.",
+      "polygon": [
+        [
+          176,
+          170
+        ],
+        [
+          248,
+          106
+        ],
+        [
+          330,
+          78
+        ],
+        [
+          381,
+          47
+        ],
+        [
+          481,
+          53
+        ],
+        [
+          500,
+          96
+        ],
+        [
+          492,
+          205
+        ],
+        [
+          453,
+          272
+        ],
+        [
+          373,
+          307
+        ],
+        [
+          236,
+          299
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        377,
+        183
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-upper-watch",
+      "name": "The Upper Watch",
+      "description": "Fortified houses and watch posts guard the upper approach to Harrowdelve’s chasm. High Watch Gate is cut into the rock above the descending road; its guards overlook the two upper approaches and advise travelers bringing laden animals toward the crossing below.",
+      "polygon": [
+        [
+          526,
+          78
+        ],
+        [
+          594,
+          82
+        ],
+        [
+          655,
+          100
+        ],
+        [
+          717,
+          96
+        ],
+        [
+          707,
+          166
+        ],
+        [
+          674,
+          215
+        ],
+        [
+          610,
+          248
+        ],
+        [
+          522,
+          231
+        ],
+        [
+          530,
+          172
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        606,
+        167
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-hearths",
+      "name": "West Hearths",
+      "description": "Families live in tight streets and sheltered courts below the high halls. Neighbors use the Return Hall to cook for bridge crews coming back from inspections or rescues. Meals can spread into the lanes, bringing workers together with the relatives who waited for them.",
+      "polygon": [
+        [
+          90,
+          326
+        ],
+        [
+          207,
+          313
+        ],
+        [
+          289,
+          322
+        ],
+        [
+          371,
+          346
+        ],
+        [
+          418,
+          397
+        ],
+        [
+          414,
+          463
+        ],
+        [
+          367,
+          510
+        ],
+        [
+          281,
+          498
+        ],
+        [
+          231,
+          469
+        ],
+        [
+          104,
+          438
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        309,
+        416
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "bridge-market",
+      "name": "Bridge Market",
+      "description": "A sunken market surrounds the western end of the main bridge. Traders meet around Centerbridge Exchange’s open center, while porters leave the passages to the crossing clear for rescue crews. Buyers and carriers share this compact ground; bulky ore and timber are handled in the separate freight yards.",
+      "polygon": [
+        [
+          430,
+          393
+        ],
+        [
+          510,
+          393
+        ],
+        [
+          561,
+          408
+        ],
+        [
+          604,
+          440
+        ],
+        [
+          612,
+          479
+        ],
+        [
+          557,
+          512
+        ],
+        [
+          514,
+          520
+        ],
+        [
+          432,
+          504
+        ],
+        [
+          412,
+          459
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        498,
+        453
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "masons-stair",
+      "name": "Masons' Stair",
+      "description": "Cut-stone shops line a stair down the western shelf. Some occupied houses stand above old stone-storage cellars. At Levelmakers’ Court, masons buy and repair tools for checking bridges, retaining walls and settling piers.",
+      "polygon": [
+        [
+          317,
+          528
+        ],
+        [
+          432,
+          528
+        ],
+        [
+          508,
+          541
+        ],
+        [
+          578,
+          520
+        ],
+        [
+          614,
+          524
+        ],
+        [
+          608,
+          578
+        ],
+        [
+          557,
+          627
+        ],
+        [
+          475,
+          662
+        ],
+        [
+          379,
+          651
+        ],
+        [
+          322,
+          602
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        444,
+        594
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-lower-beck",
+      "name": "The Lower Beck",
+      "description": "Wells and drains run through this low western neighborhood. At a broad turn in the stair, residents collect clean water from Blue Basin and meet clear of the descent. The channels below the basin carry drainage; they are not the drinking-water source.",
+      "polygon": [
+        [
+          162,
+          666
+        ],
+        [
+          219,
+          627
+        ],
+        [
+          305,
+          625
+        ],
+        [
+          360,
+          666
+        ],
+        [
+          406,
+          684
+        ],
+        [
+          496,
+          680
+        ],
+        [
+          539,
+          707
+        ],
+        [
+          514,
+          764
+        ],
+        [
+          442,
+          799
+        ],
+        [
+          354,
+          817
+        ],
+        [
+          240,
+          799
+        ],
+        [
+          184,
+          750
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        288,
+        716
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "southroad-houses",
+      "name": "Southroad Houses",
+      "description": "Inns and family homes share the streets inside the southern wall. Traders take rooms here; displaced frontier households come to Roadkin Hall seeking relatives and sworn neighbors. Tables in the long hall bring travelers into the same quarter as families deciding where they can find temporary shelter.",
+      "polygon": [
+        [
+          252,
+          827
+        ],
+        [
+          350,
+          829
+        ],
+        [
+          434,
+          811
+        ],
+        [
+          504,
+          799
+        ],
+        [
+          559,
+          817
+        ],
+        [
+          606,
+          858
+        ],
+        [
+          610,
+          920
+        ],
+        [
+          504,
+          909
+        ],
+        [
+          414,
+          889
+        ],
+        [
+          309,
+          866
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        508,
+        857
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "upper-clan-court",
+      "name": "Upper Clan Court",
+      "description": "Fortified clan halls occupy the upper eastern bank, with their own watches and work crews. Visitors pass through household courts to seek a hearing. Bridge inspections and urgent rescue work are organized nearer the crossing below.",
+      "polygon": [
+        [
+          834,
+          98
+        ],
+        [
+          930,
+          57
+        ],
+        [
+          1030,
+          51
+        ],
+        [
+          1108,
+          84
+        ],
+        [
+          1128,
+          141
+        ],
+        [
+          1083,
+          201
+        ],
+        [
+          1024,
+          229
+        ],
+        [
+          956,
+          215
+        ],
+        [
+          887,
+          184
+        ],
+        [
+          834,
+          156
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1016,
+        136
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "moradin-s-terrace",
+      "name": "Moradin's Terrace",
+      "description": "A green-roofed temple serves the eastern shelves. Moradin actively fights in defense of Kheldorn’s frontier, while families here await news from the exposed holdings. They gather to give thanks for safe returns, remember those lost in the passes and ask after relatives. Travelers carrying firsthand news may find people waiting for it here.",
+      "polygon": [
+        [
+          1067,
+          262
+        ],
+        [
+          1141,
+          221
+        ],
+        [
+          1229,
+          223
+        ],
+        [
+          1282,
+          256
+        ],
+        [
+          1292,
+          319
+        ],
+        [
+          1264,
+          387
+        ],
+        [
+          1200,
+          416
+        ],
+        [
+          1102,
+          393
+        ],
+        [
+          1077,
+          358
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1174,
+        314
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "bridgeward",
+      "name": "Bridgeward",
+      "description": "Compact lanes converge on the eastern landing of the main bridge. Local households inspect the approaches, and rope crews keep their gear at East Rescue House beside the crossing. The short route from its doors to the bridge must stay clear of carts when a rescue is needed.",
+      "polygon": [
+        [
+          860,
+          410
+        ],
+        [
+          918,
+          375
+        ],
+        [
+          1004,
+          371
+        ],
+        [
+          1065,
+          395
+        ],
+        [
+          1143,
+          420
+        ],
+        [
+          1130,
+          485
+        ],
+        [
+          1071,
+          528
+        ],
+        [
+          1012,
+          559
+        ],
+        [
+          934,
+          541
+        ],
+        [
+          877,
+          502
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        981,
+        461
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "granary-ledge",
+      "name": "Granary Ledge",
+      "description": "Round grain stores stand above a secondary bridge. Supplies arrive in smaller lots, spreading deliveries across crossings and allowing individual buildings to be opened and inspected. This ledge helps feed the eastern households without sending every load through the main market.",
+      "polygon": [
+        [
+          829,
+          641
+        ],
+        [
+          881,
+          616
+        ],
+        [
+          963,
+          614
+        ],
+        [
+          999,
+          649
+        ],
+        [
+          981,
+          705
+        ],
+        [
+          913,
+          713
+        ],
+        [
+          844,
+          694
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        942,
+        661
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "ore-steps",
+      "name": "Ore Steps",
+      "description": "Workyards surround the main cart road beside the cliff. Ore, timber and stone are sorted and transferred here before the climb to the workshops. Stone Haulers’ Yard is the place to arrange a suitable cart or crew for a heavy load.",
+      "polygon": [
+        [
+          1288,
+          434
+        ],
+        [
+          1374,
+          406
+        ],
+        [
+          1460,
+          414
+        ],
+        [
+          1489,
+          467
+        ],
+        [
+          1470,
+          547
+        ],
+        [
+          1415,
+          592
+        ],
+        [
+          1315,
+          623
+        ],
+        [
+          1276,
+          578
+        ],
+        [
+          1309,
+          520
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1398,
+        499
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "gateward-reserve",
+      "name": "Gateward Reserve",
+      "description": "Stores just inside the southern wall supply nearby valleys and the road. Couriers, workers and relief wagons load at the guarded South Bins without climbing through the eastern streets. Outbound provisions leave directly from this lower reserve for the country beyond Harrowdelve’s sheltered shelves.",
+      "polygon": [
+        [
+          940,
+          831
+        ],
+        [
+          1034,
+          817
+        ],
+        [
+          1126,
+          817
+        ],
+        [
+          1212,
+          831
+        ],
+        [
+          1243,
+          870
+        ],
+        [
+          1186,
+          911
+        ],
+        [
+          1053,
+          922
+        ],
+        [
+          956,
+          909
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1041,
+        867
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "hall-of-the-stone-crown",
+      "name": "Hall of the Stone Crown",
+      "district": "royal-shelf",
+      "xy": [
+        379,
+        180
+      ],
+      "category": "Government",
+      "description": "Kheldorn’s crown receives household delegations in this great hall above a broad stair on the Royal Shelf. Its position over the older western settlement sets it apart from the fortified clan halls across the chasm, whose households retain their own watches and work crews.\n\nFrontier petitions concern exposed farms, mines and holdings, their defense, and shelter for displaced kin. Delegates may arrive together yet disagree about returning home: protecting an ancestral holding and protecting its inhabitants can pull in different directions. The current fighting remains localized incursions and defensive skirmishes, not a siege of Harrowdelve.",
+      "status": "design",
+      "zone": "royal-shelf",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "high-watch-gate",
+      "name": "High Watch Gate",
+      "district": "the-upper-watch",
+      "xy": [
+        633,
+        152
+      ],
+      "category": "Gate",
+      "description": "A gatehouse cut into the rock overlooks both upper approaches. Guards can advise arriving travelers about the descent toward the nearest crossing.",
+      "status": "design",
+      "zone": "the-upper-watch",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-return-hall",
+      "name": "The Return Hall",
+      "district": "west-hearths",
+      "xy": [
+        266,
+        352
+      ],
+      "category": "Community",
+      "description": "Neighborhood cooks use this shared hall for meals after bridge inspections and rescues. Families gather here to welcome returning crews and ask after people who worked with them.",
+      "status": "design",
+      "zone": "west-hearths",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "centerbridge-exchange",
+      "name": "Centerbridge Exchange",
+      "district": "bridge-market",
+      "xy": [
+        512,
+        459
+      ],
+      "category": "Market",
+      "description": "Traders meet around the open center of this circular market at the main crossing’s western end. The sunken square gives buyers and carriers a common landmark, while passages around it remain clear for rescue crews moving onto the bridge.",
+      "status": "design",
+      "zone": "bridge-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "levelmakers-court",
+      "name": "Levelmakers' Court",
+      "district": "masons-stair",
+      "xy": [
+        436,
+        586
+      ],
+      "category": "Craft",
+      "description": "Masons sell and repair instruments for measuring bridge levels, pier settlement and retaining walls. Working crews bring their tools here for comparison and maintenance.",
+      "status": "design",
+      "zone": "masons-stair",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "blue-basin",
+      "name": "Blue Basin",
+      "district": "the-lower-beck",
+      "xy": [
+        424,
+        762
+      ],
+      "category": "Waterworks",
+      "description": "A stone basin at a broad stair landing collects clean water for Lower Beck households. Residents can stop and meet clear of the descent; the channels farther down carry drainage separately from the basin’s drinking water.",
+      "status": "design",
+      "zone": "the-lower-beck",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "roadkin-hall",
+      "name": "Roadkin Hall",
+      "district": "southroad-houses",
+      "xy": [
+        487,
+        866
+      ],
+      "category": "Lodging",
+      "description": "Kin and sworn neighbors share tables in this long hall near the southern gate. Displaced households come here to look for relatives and temporary shelter; nearby inns also take travelers.",
+      "status": "design",
+      "zone": "southroad-houses",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upper-hold-hall",
+      "name": "Upper Hold Hall",
+      "district": "upper-clan-court",
+      "xy": [
+        1026,
+        104
+      ],
+      "category": "Clan hall",
+      "description": "A fortified clan household receives visitors through several small courts. It maintains its own watch and work crews; urgent bridge rescue is organized at East Rescue House below.",
+      "status": "design",
+      "zone": "upper-clan-court",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "temple-of-the-bridgewardens",
+      "name": "Temple of the Bridgewardens",
+      "district": "moradin-s-terrace",
+      "xy": [
+        1174,
+        340
+      ],
+      "category": "Temple",
+      "description": "The green-roofed Temple of the Bridgewardens serves Harrowdelve’s eastern shelves. It honors Moradin, who is alive and actively defending Kheldorn against the Iron Dominion, and remembers those lost in the frontier passes. Families give thanks here for safe returns and ask after relatives on exposed holdings.\n\nThe temple is a public gathering place for people waiting for news as well as worshippers. Firsthand accounts from the frontier matter to households uncertain whether kin can return; the god’s participation does not remove the dangers to farms, mines and outlying communities. No siege of the great holds is established.",
+      "status": "design",
+      "zone": "moradin-s-terrace",
+      "origin": "design",
+      "color": "#438573",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-rescue-house",
+      "name": "East Rescue House",
+      "district": "bridgeward",
+      "xy": [
+        989,
+        469
+      ],
+      "category": "Civic",
+      "description": "Rope crews store their gear beside the main bridge’s eastern landing. The short route to the crossing must remain clear when carts enter Bridgeward.",
+      "status": "design",
+      "zone": "bridgeward",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-round-stores",
+      "name": "The Round Stores",
+      "district": "granary-ledge",
+      "xy": [
+        922,
+        674
+      ],
+      "category": "Warehouse",
+      "description": "Separate, squat buildings hold the eastern shelves’ grain. Deliveries use the secondary bridge, and each store can be inspected without opening the others.",
+      "status": "design",
+      "zone": "granary-ledge",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "stone-haulers-yard",
+      "name": "Stone Haulers' Yard",
+      "district": "ore-steps",
+      "xy": [
+        1403,
+        514
+      ],
+      "category": "Industry",
+      "description": "Crews sort ore, timber and block stone between sheds beside the cart road. Heavy purchases can be transferred here to a wagon suited to the climb toward the workshops.",
+      "status": "design",
+      "zone": "ore-steps",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-bins",
+      "name": "South Bins",
+      "district": "gateward-reserve",
+      "xy": [
+        1020,
+        874
+      ],
+      "category": "Warehouse",
+      "description": "Guarded storehouses by the southern road provision travelers, valley workers and relief wagons. Loads can leave directly without a trip through the upper city.",
+      "status": "design",
+      "zone": "gateward-reserve",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

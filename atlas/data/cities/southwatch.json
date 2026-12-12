@@ -1,0 +1,884 @@
+{
+  "schema_version": 2,
+  "city_id": "southwatch",
+  "city_name": "Southwatch",
+  "state": "Oathmark",
+  "region": "Arden",
+  "parent_world_name": "Southwatch",
+  "summary": "Southwatch is Oathmark’s seaport on the Serean Sea, where a sheltered inlet gives the inland federation its own route to Lastlight and other overseas partners. Wagons from the headwaters arrive through cart courts and stables. Overseas ships use the Serean Quays, while fishing families beach their boats in shallow Fishhook Cove beside homes and smokehouses. Two creeks carry skiffs almost to the market.\n\nAbove this waterfront, merchant orchards and household gardens climb the slopes. Water carriers fill carts at the High Well beyond the tidal reach; sea-borne letters travel uphill to the Letter House before continuing along the headwater roads. Shipwrights work large hull frames under the broad rafters on the eastern shore.\n\nThe Hill Meeting Hall receives representatives of recognized households. Harbor merchants favor spending on piers and shipping, while inland communities press for roads and frontier protection. Yet the shared water and roads bring both into the same town. At Returning Banks Kitchen, waterfront workers eat after night shifts, and neighbors from lower lanes find shelter when high water drives them out.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "fa637b37166476667d1073753ecb0eeb4f0f7e0d768e11896959f6ff363ad32d",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "caravan-ward",
+      "name": "Caravan Ward",
+      "description": "The inland road widens into cart courts, stables and long storage sheds. Teamsters rest their animals and divide cargo between ships or warehouses. Harness Court brings together handlers and drivers familiar with the road to Hearthmeet, where inland company and recent road news pass between journeys.",
+      "polygon": [
+        [
+          123,
+          212
+        ],
+        [
+          223,
+          151
+        ],
+        [
+          343,
+          120
+        ],
+        [
+          364,
+          159
+        ],
+        [
+          340,
+          256
+        ],
+        [
+          333,
+          312
+        ],
+        [
+          271,
+          335
+        ],
+        [
+          159,
+          348
+        ],
+        [
+          95,
+          328
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        249,
+        239
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-headland-commons",
+      "name": "The Headland Commons",
+      "description": "Homes and working gardens climb the high ground behind the assembly buildings. The High Well supplies drinking water above the reach of the tide, and carts carry it down to the lower streets. Footpaths descend between the gardens to sheltered shoreline pools.",
+      "polygon": [
+        [
+          371,
+          125
+        ],
+        [
+          532,
+          87
+        ],
+        [
+          622,
+          90
+        ],
+        [
+          632,
+          184
+        ],
+        [
+          584,
+          241
+        ],
+        [
+          520,
+          289
+        ],
+        [
+          443,
+          251
+        ],
+        [
+          384,
+          251
+        ],
+        [
+          369,
+          212
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        507,
+        183
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "household-close",
+      "name": "Household Close",
+      "description": "Oathmark’s recognized households send representatives to the assembly buildings above the market. Broad paths hold the people who gather outside crowded meetings. Coastal merchants and inland carriers both come to speak with delegates about the roads and harbor they use.",
+      "polygon": [
+        [
+          632,
+          113
+        ],
+        [
+          722,
+          82
+        ],
+        [
+          827,
+          82
+        ],
+        [
+          896,
+          146
+        ],
+        [
+          891,
+          215
+        ],
+        [
+          852,
+          264
+        ],
+        [
+          771,
+          246
+        ],
+        [
+          691,
+          230
+        ],
+        [
+          627,
+          184
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        794,
+        169
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-twin-inlets",
+      "name": "The Twin Inlets",
+      "description": "Two narrow creeks run beneath bridges nearly to the market. Boat repairers and suppliers work beside their sheltered water. At the Watermarket, skiffs unload baskets close to yards accessible by carts and pack animals, making this a busy place for smaller deliveries.",
+      "polygon": [
+        [
+          635,
+          261
+        ],
+        [
+          691,
+          251
+        ],
+        [
+          765,
+          276
+        ],
+        [
+          840,
+          271
+        ],
+        [
+          919,
+          289
+        ],
+        [
+          952,
+          358
+        ],
+        [
+          916,
+          422
+        ],
+        [
+          842,
+          458
+        ],
+        [
+          776,
+          463
+        ],
+        [
+          691,
+          438
+        ],
+        [
+          645,
+          392
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        831,
+        362
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "garden-steps",
+      "name": "Garden Steps",
+      "description": "Merchant homes, orchards and shared gardens occupy stepped lanes above the overseas quays. Couriers carry sea-borne packets up to the Inland Letter House, which sends correspondence onward to households along the headwater roads.",
+      "polygon": [
+        [
+          940,
+          113
+        ],
+        [
+          1037,
+          115
+        ],
+        [
+          1175,
+          151
+        ],
+        [
+          1267,
+          210
+        ],
+        [
+          1293,
+          282
+        ],
+        [
+          1234,
+          323
+        ],
+        [
+          1144,
+          305
+        ],
+        [
+          1073,
+          325
+        ],
+        [
+          1044,
+          248
+        ],
+        [
+          973,
+          233
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1125,
+        224
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "haulers-market",
+      "name": "Haulers’ Market",
+      "description": "Inland gate roads converge around covered market buildings before narrowing toward the wharves. Carriers arrange loads ranging from individual chests to whole wagon consignments. Their firms link the headwater roads with the overseas berths below.",
+      "polygon": [
+        [
+          266,
+          410
+        ],
+        [
+          376,
+          407
+        ],
+        [
+          458,
+          453
+        ],
+        [
+          515,
+          451
+        ],
+        [
+          556,
+          499
+        ],
+        [
+          530,
+          550
+        ],
+        [
+          471,
+          568
+        ],
+        [
+          335,
+          591
+        ],
+        [
+          253,
+          561
+        ],
+        [
+          241,
+          494
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        346,
+        495
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-basin-stores",
+      "name": "West Basin Stores",
+      "description": "Warehouses above small piers hold goods between an inland wagon’s arrival and an overseas ship’s departure. Steep lanes descend to the shore. Split Beam Warehouse separates damp sailcloth from dry freight, keeping the port’s different storage needs within this compact basin quarter.",
+      "polygon": [
+        [
+          517,
+          522
+        ],
+        [
+          558,
+          512
+        ],
+        [
+          607,
+          530
+        ],
+        [
+          622,
+          579
+        ],
+        [
+          612,
+          648
+        ],
+        [
+          614,
+          722
+        ],
+        [
+          586,
+          781
+        ],
+        [
+          532,
+          755
+        ],
+        [
+          502,
+          686
+        ],
+        [
+          479,
+          648
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        547,
+        640
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "fishhook-cove",
+      "name": "Fishhook Cove",
+      "description": "Fishing families beach their boats in this shallow pocket harbor close to their homes. Fresh catches go to the Basket Auction above the beach, while smokehouses line the lanes behind it. The working beach and household streets form a smaller, shallower waterfront than the overseas quays.",
+      "polygon": [
+        [
+          136,
+          694
+        ],
+        [
+          238,
+          655
+        ],
+        [
+          358,
+          650
+        ],
+        [
+          448,
+          678
+        ],
+        [
+          512,
+          753
+        ],
+        [
+          497,
+          806
+        ],
+        [
+          425,
+          809
+        ],
+        [
+          394,
+          755
+        ],
+        [
+          328,
+          730
+        ],
+        [
+          259,
+          737
+        ],
+        [
+          218,
+          783
+        ],
+        [
+          215,
+          835
+        ],
+        [
+          156,
+          832
+        ],
+        [
+          110,
+          791
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        187,
+        738
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "serean-quays",
+      "name": "Serean Quays",
+      "description": "Southwatch’s deeper berths receive overseas ships. Pilots and crew bosses gather at the pier heads as vessels approach from Lastlight. Passengers and lighter loads use Lastlight Landing within this working waterfront; departures depend on the ships actually preparing to sail.",
+      "polygon": [
+        [
+          837,
+          527
+        ],
+        [
+          893,
+          492
+        ],
+        [
+          947,
+          481
+        ],
+        [
+          993,
+          517
+        ],
+        [
+          960,
+          579
+        ],
+        [
+          945,
+          643
+        ],
+        [
+          942,
+          727
+        ],
+        [
+          919,
+          788
+        ],
+        [
+          829,
+          829
+        ],
+        [
+          827,
+          760
+        ],
+        [
+          842,
+          689
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        898,
+        564
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-frame-yards",
+      "name": "The Frame Yards",
+      "description": "Long sheds and open slips occupy the eastern shore. Shipwrights haul damaged vessels out of the inlet and rebuild hulls without occupying the deep cargo berths. The Open Frame Hall provides covered space for raising large timber frames.",
+      "polygon": [
+        [
+          965,
+          556
+        ],
+        [
+          1027,
+          540
+        ],
+        [
+          1132,
+          517
+        ],
+        [
+          1252,
+          558
+        ],
+        [
+          1290,
+          609
+        ],
+        [
+          1288,
+          663
+        ],
+        [
+          1341,
+          701
+        ],
+        [
+          1285,
+          763
+        ],
+        [
+          1242,
+          837
+        ],
+        [
+          1175,
+          855
+        ],
+        [
+          1142,
+          812
+        ],
+        [
+          1085,
+          809
+        ],
+        [
+          1103,
+          750
+        ],
+        [
+          1011,
+          750
+        ],
+        [
+          957,
+          776
+        ],
+        [
+          957,
+          719
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1158,
+        646
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "ridgeward",
+      "name": "Ridgeward",
+      "description": "Repair crews, fishers and sailors live in crowded streets above the shipyards. Returning Banks Kitchen serves hot meals after night shifts. When high water forces people out of the lower lanes, neighbors also use its public room for shelter.",
+      "polygon": [
+        [
+          1183,
+          376
+        ],
+        [
+          1290,
+          353
+        ],
+        [
+          1388,
+          343
+        ],
+        [
+          1413,
+          402
+        ],
+        [
+          1382,
+          481
+        ],
+        [
+          1403,
+          543
+        ],
+        [
+          1357,
+          609
+        ],
+        [
+          1306,
+          637
+        ],
+        [
+          1285,
+          571
+        ],
+        [
+          1236,
+          532
+        ],
+        [
+          1126,
+          499
+        ],
+        [
+          1068,
+          474
+        ],
+        [
+          1091,
+          425
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1282,
+        455
+      ],
+      "kind": "Culture",
+      "color": "#9c6177",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "the-harness-court",
+      "name": "The Harness Court",
+      "district": "caravan-ward",
+      "xy": [
+        236,
+        228
+      ],
+      "category": "Caravanserai",
+      "description": "Carters stable teams, mend collars and seek handlers familiar with the road to Hearthmeet. Drivers arriving from inland can also provide recent road news and introductions to traveling company.",
+      "status": "design",
+      "zone": "caravan-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-high-well",
+      "name": "The High Well",
+      "district": "the-headland-commons",
+      "xy": [
+        486,
+        169
+      ],
+      "category": "Public works",
+      "description": "This shared stone well stands above the tidal reach. Water carriers fill carts here for the lower streets, so the approach is part of the town’s daily working traffic.",
+      "status": "design",
+      "zone": "the-headland-commons",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-hill-meeting-hall",
+      "name": "The Hill Meeting Hall",
+      "district": "household-close",
+      "xy": [
+        742,
+        151
+      ],
+      "category": "Government",
+      "description": "Recognized households send representatives to this hall above the market. Debates about piers, shipping and inland roads bring coastal merchants and headwater carriers into the same room, each pressing needs carried here by the routes they use.",
+      "status": "design",
+      "zone": "household-close",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-watermarket",
+      "name": "The Watermarket",
+      "district": "the-twin-inlets",
+      "xy": [
+        773,
+        330
+      ],
+      "category": "Market",
+      "description": "Skiffs unload baskets beside market yards reached by carts and pack animals. Small deliveries can change hands here without passing through the deep-water quays.",
+      "status": "design",
+      "zone": "the-twin-inlets",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-inland-letter-house",
+      "name": "The Inland Letter House",
+      "district": "garden-steps",
+      "xy": [
+        1091,
+        207
+      ],
+      "category": "Commerce",
+      "description": "Sea-borne packets come uphill from the overseas quays to this house in Garden Steps. Couriers exchange them with letters for households along the headwater roads, linking Southwatch’s shipping to Oathmark’s inland communities.",
+      "status": "design",
+      "zone": "garden-steps",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "coast-carriers-market",
+      "name": "Coast Carriers’ Market",
+      "district": "haulers-market",
+      "xy": [
+        384,
+        502
+      ],
+      "category": "Market",
+      "description": "Under this covered roof, freighters arrange transport for whole cartloads or individual chests. The market sits before the narrow approach to the wharves.",
+      "status": "design",
+      "zone": "haulers-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "split-beam-warehouse",
+      "name": "Split Beam Warehouse",
+      "district": "west-basin-stores",
+      "xy": [
+        571,
+        640
+      ],
+      "category": "Warehouse",
+      "description": "Dry freight and damp sailcloth occupy opposite sides of this warehouse yard, each with its own entrance. Goods arriving from the wagon road can be placed with the appropriate stores before they continue down the steep lanes to the small piers.",
+      "status": "design",
+      "zone": "west-basin-stores",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-basket-auction",
+      "name": "The Basket Auction",
+      "district": "fishhook-cove",
+      "xy": [
+        287,
+        696
+      ],
+      "category": "Fish market",
+      "description": "Fishers sell their catches by the basket in a narrow court above the beach. Fresh fish can be carried straight from the boats to the buyers and nearby smokehouses.",
+      "status": "design",
+      "zone": "fishhook-cove",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lastlight-landing",
+      "name": "Lastlight Landing",
+      "district": "serean-quays",
+      "xy": [
+        888,
+        643
+      ],
+      "category": "Landing",
+      "description": "Passengers and lighter cargo use this wharf for the crossing to Lastlight. Nearby pilots and crew bosses can identify ships currently preparing to sail.",
+      "status": "design",
+      "zone": "serean-quays",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-open-frame-hall",
+      "name": "The Open Frame Hall",
+      "district": "the-frame-yards",
+      "xy": [
+        1073,
+        635
+      ],
+      "category": "Shipyard",
+      "description": "Carpenters raise hull frames beneath broad rafters, then haul them toward the inlet. Owners bring damaged vessels here for repairs that need room beyond an ordinary berth.",
+      "status": "design",
+      "zone": "the-frame-yards",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-returning-banks-kitchen",
+      "name": "The Returning Banks Kitchen",
+      "district": "ridgeward",
+      "xy": [
+        1257,
+        468
+      ],
+      "category": "Social",
+      "description": "This public room serves hot meals to night workers from the waterfront. It also makes space for displaced neighbors when high water floods the lower streets.",
+      "status": "design",
+      "zone": "ridgeward",
+      "origin": "design",
+      "color": "#9c6177",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

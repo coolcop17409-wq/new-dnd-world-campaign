@@ -1,0 +1,677 @@
+{
+  "schema_version": 2,
+  "city_id": "waymeet",
+  "city_name": "Waymeet",
+  "state": "Unbarred March",
+  "region": "Namarra",
+  "parent_world_name": "Waymeet",
+  "summary": "Waymeet is the assembly town of the Unbarred March, a frontier republic whose charter protects open roads and common land. Farm stalls and traveling merchants line the market approaches while leaving wagon tracks through the middle. At the town’s edges, public paths pass kitchen plots, hedges and drainage ditches where travelers’ needs can conflict with residents’ use of the land.\n\nOpen grievance hearings take place in the March Assembly Hall. Road inspections begin at Boundary Walk Fork, and watch suppers bring travelers’ reports to neighbors who know the routes. These practices put the founding charter into ordinary use; claims to common land still have consequences for the people already using it.\n\nCommunal raising days start beneath the trees by the green. Residents prepare building frames in the shared yard, number the pieces and carry them to the chosen site. Nearby households can contribute without closing their own shops and kitchens. Caravan teams rest in the broad Wagon Ground, while feed sellers, stables and carters work beside the stream crossing.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "944912c5004c9b9aaea8d49b76e2d8c7e895c8aa92f0b03c7658bf668ecc2451",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "common-green",
+      "name": "Common Green",
+      "description": "Market stalls stand around this planted green, leaving worn cart tracks through the middle. The Green Oak gathering place sits beside the market, where neighbors meet before communal raising days. Trade and shared work begin on the same open ground.",
+      "polygon": [
+        [
+          584,
+          338
+        ],
+        [
+          676,
+          317
+        ],
+        [
+          722,
+          297
+        ],
+        [
+          799,
+          317
+        ],
+        [
+          845,
+          348
+        ],
+        [
+          860,
+          410
+        ],
+        [
+          829,
+          461
+        ],
+        [
+          768,
+          502
+        ],
+        [
+          691,
+          502
+        ],
+        [
+          614,
+          471
+        ],
+        [
+          584,
+          420
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        729,
+        404
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "assembly-yard",
+      "name": "Assembly Yard",
+      "description": "The March Assembly’s long hall and forecourt stand just off the main roads. Residents and visitors can attend open grievance hearings about roads, enclosures and common ground. The court is accessible from both the market and caravan area.",
+      "polygon": [
+        [
+          876,
+          317
+        ],
+        [
+          1014,
+          297
+        ],
+        [
+          1152,
+          297
+        ],
+        [
+          1198,
+          338
+        ],
+        [
+          1198,
+          420
+        ],
+        [
+          1167,
+          471
+        ],
+        [
+          1075,
+          502
+        ],
+        [
+          952,
+          481
+        ],
+        [
+          876,
+          451
+        ],
+        [
+          845,
+          410
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1030,
+        395
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "eastward-beds",
+      "name": "Eastward Beds",
+      "description": "Kitchen gardens and orchard plots supply the nearby market and assembly kitchens. Public footpaths follow the plot ends, allowing walkers through without using the cart road or crossing planted beds.",
+      "polygon": [
+        [
+          1213,
+          266
+        ],
+        [
+          1290,
+          236
+        ],
+        [
+          1352,
+          256
+        ],
+        [
+          1382,
+          307
+        ],
+        [
+          1398,
+          379
+        ],
+        [
+          1367,
+          440
+        ],
+        [
+          1336,
+          492
+        ],
+        [
+          1290,
+          522
+        ],
+        [
+          1213,
+          492
+        ],
+        [
+          1198,
+          451
+        ],
+        [
+          1229,
+          399
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1303,
+        331
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "wagon-ground",
+      "name": "Wagon Ground",
+      "description": "A broad dirt court gives caravans room to unhitch, turn rigs and rest spare teams. Wheelwrights work under long sheds around its edges. Travelers can arrange repairs before attempting the tighter turns of the market.",
+      "polygon": [
+        [
+          937,
+          512
+        ],
+        [
+          1075,
+          512
+        ],
+        [
+          1183,
+          502
+        ],
+        [
+          1275,
+          532
+        ],
+        [
+          1306,
+          604
+        ],
+        [
+          1260,
+          655
+        ],
+        [
+          1152,
+          676
+        ],
+        [
+          983,
+          676
+        ],
+        [
+          937,
+          635
+        ],
+        [
+          922,
+          563
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1105,
+        593
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "watch-common",
+      "name": "Watch Common",
+      "description": "An open field and low sheds serve the local watches for practice, gear storage and repairs. Practice-night suppers let residents and travelers share road news with the people who patrol and use the routes.",
+      "polygon": [
+        [
+          845,
+          717
+        ],
+        [
+          968,
+          686
+        ],
+        [
+          1106,
+          686
+        ],
+        [
+          1183,
+          707
+        ],
+        [
+          1198,
+          778
+        ],
+        [
+          1167,
+          819
+        ],
+        [
+          1029,
+          829
+        ],
+        [
+          891,
+          840
+        ],
+        [
+          829,
+          809
+        ],
+        [
+          814,
+          758
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        979,
+        759
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "raising-yard",
+      "name": "Raising Yard",
+      "description": "Neighbors dress posts and lay out full-size building frames in this common work yard. Pieces are numbered before being carried to a raising site. Nearby households can contribute part of the labor while keeping their own shops and kitchens open.",
+      "polygon": [
+        [
+          353,
+          553
+        ],
+        [
+          507,
+          522
+        ],
+        [
+          645,
+          512
+        ],
+        [
+          707,
+          532
+        ],
+        [
+          707,
+          625
+        ],
+        [
+          660,
+          676
+        ],
+        [
+          538,
+          696
+        ],
+        [
+          384,
+          686
+        ],
+        [
+          323,
+          635
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        524,
+        608
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "brookside-road",
+      "name": "Brookside Road",
+      "description": "Feed sellers, carters and stables cluster near the stream crossing. House lanes branch away from the wet ground, while travelers stop with their stock before reaching the market’s tighter turns. Brook Road Stables belongs to this working approach.",
+      "polygon": [
+        [
+          169,
+          369
+        ],
+        [
+          276,
+          369
+        ],
+        [
+          415,
+          399
+        ],
+        [
+          553,
+          410
+        ],
+        [
+          599,
+          481
+        ],
+        [
+          538,
+          512
+        ],
+        [
+          384,
+          532
+        ],
+        [
+          292,
+          584
+        ],
+        [
+          200,
+          614
+        ],
+        [
+          138,
+          594
+        ],
+        [
+          108,
+          532
+        ],
+        [
+          92,
+          471
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        237,
+        486
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "northbound",
+      "name": "Northbound",
+      "description": "Homes and small businesses line the northern approach. Public paths pass garden gates, hedges and drainage ditches. Walkers gather at Boundary Walk Fork to inspect whether the routes protected by the founding charter remain open.",
+      "polygon": [
+        [
+          369,
+          154
+        ],
+        [
+          476,
+          123
+        ],
+        [
+          614,
+          102
+        ],
+        [
+          737,
+          72
+        ],
+        [
+          707,
+          164
+        ],
+        [
+          691,
+          246
+        ],
+        [
+          691,
+          297
+        ],
+        [
+          599,
+          317
+        ],
+        [
+          538,
+          379
+        ],
+        [
+          461,
+          379
+        ],
+        [
+          338,
+          338
+        ],
+        [
+          292,
+          287
+        ],
+        [
+          307,
+          215
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        483,
+        247
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "waymeet-market",
+      "name": "Waymeet Market",
+      "district": "common-green",
+      "xy": [
+        707,
+        389
+      ],
+      "category": "Market",
+      "description": "Farm families and traveling merchants set stalls along the approaches, leaving a clear route through the center for wagons. Buyers stop at the green’s edges to bargain.",
+      "status": "design",
+      "zone": "common-green",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "green-oak",
+      "name": "Green Oak",
+      "district": "common-green",
+      "xy": [
+        737,
+        440
+      ],
+      "category": "Meeting place",
+      "description": "This small stand of trees is a meeting point beside the market. Neighbors gather here before raising days, and travelers use it to find companions among the wagons.",
+      "status": "design",
+      "zone": "common-green",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "march-assembly-hall",
+      "name": "March Assembly Hall",
+      "district": "assembly-yard",
+      "xy": [
+        1014,
+        358
+      ],
+      "category": "Government",
+      "description": "Open grievance hearings take place in this timber hall near the through roads. Disputes over paths, common land and enclosures bring the affected residents and travelers together.",
+      "status": "established",
+      "zone": "assembly-yard",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-kitchen-plots",
+      "name": "East Kitchen Plots",
+      "district": "eastward-beds",
+      "xy": [
+        1321,
+        328
+      ],
+      "category": "Agriculture",
+      "description": "These rectangular beds supply greens to the houses and kitchens beside the Assembly. Public paths run along their ends, keeping foot traffic out of the crops.",
+      "status": "design",
+      "zone": "eastward-beds",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "caravan-yard",
+      "name": "Caravan Yard",
+      "district": "wagon-ground",
+      "xy": [
+        1137,
+        594
+      ],
+      "category": "Transport",
+      "description": "Wagons unhitch around a broad court where teams are watered and harness checked. There is room to inspect gear or change teams without blocking the approach.",
+      "status": "design",
+      "zone": "wagon-ground",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "practice-field",
+      "name": "Practice Field",
+      "district": "watch-common",
+      "xy": [
+        922,
+        778
+      ],
+      "category": "Militia",
+      "description": "Local watch companies drill on this open strip beside their sheds. Road news can be brought to the watch here or shared at the supper after practice.",
+      "status": "design",
+      "zone": "watch-common",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "watch-yard",
+      "name": "Watch Yard",
+      "district": "watch-common",
+      "xy": [
+        1044,
+        737
+      ],
+      "category": "Public hall",
+      "description": "Benches, shelter and repair space adjoin the practice field. Watch members maintain gear here and meet people bringing reports from the roads.",
+      "status": "design",
+      "zone": "watch-common",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "communal-framing-floor",
+      "name": "Communal Framing Floor",
+      "district": "raising-yard",
+      "xy": [
+        614,
+        594
+      ],
+      "category": "Workshop",
+      "description": "Neighbors lay out a building frame at full size in this shared yard. They number the prepared pieces before carrying them to the raising site.",
+      "status": "design",
+      "zone": "raising-yard",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "brook-road-stables",
+      "name": "Brook Road Stables",
+      "district": "brookside-road",
+      "xy": [
+        276,
+        492
+      ],
+      "category": "Transport",
+      "description": "Travelers arrange stabling, water and feed near the stream junction. Drivers can seek a fresh animal or hire a carter before entering the market’s tighter turns.",
+      "status": "design",
+      "zone": "brookside-road",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "boundary-walk-fork",
+      "name": "Boundary Walk Fork",
+      "district": "northbound",
+      "xy": [
+        522,
+        297
+      ],
+      "category": "Crossroads",
+      "description": "Residents meet at this junction for inspections of public roads and paths. They check encroaching hedges and drainage as well as whether the route remains passable.",
+      "status": "design",
+      "zone": "northbound",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

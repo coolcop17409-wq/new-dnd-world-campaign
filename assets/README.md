@@ -1,6 +1,9 @@
 # Maps and image sources
 
-The owner chose to keep maps, portraits, and other large image assets in Drive/ChatGPT Library. This repository stores campaign text and tracker records; use the existing authoritative asset links below and do not create duplicate image copies here.
+The [offline atlas](../atlas/) contains the approved world map, all 34 city plans, their overlays and the interactive reader. The existing hosted edition and editable sources keep their identities. Portraits and unrelated artwork stay in their existing galleries.
+
+- [Standalone HTML](https://github.com/coolcop17409-wq/new-dnd-world-campaign/raw/refs/heads/main/atlas/standalone.html) · [City pack](https://github.com/coolcop17409-wq/new-dnd-world-campaign/raw/refs/heads/main/atlas/city-maps.zip) · [Checksums and app paths](../atlas/manifest.json)
+- [World map](../atlas/world.png) · [Orsaven](../atlas/orsaven.png) · [Other city maps](../atlas/cities/) · [SVG and transparent PNG overlays](../atlas/overlays/)
 
 - [Open the official campaign atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/). Use the world map, city directory, political directory or journeys from the atlas navigation. The header search covers all four sections and city-level places.
 - Editable atlas master: https://chatgpt.com/library?file_id=libfile_70639e30a8e88191893e8c0afca5ed4b&account_id=personal
@@ -10,6 +13,8 @@ The owner chose to keep maps, portraits, and other large image assets in Drive/C
 When the GitHub migration is activated, retain the same image cadence, tone rules, and visual source ownership. Do not treat a GitHub link or generated image as canon without the owner's established process.
 
 ## Atlas review
+
+**December 12, 2026 · Offline copy of Edition 77.** The repository includes both original downloads, the 36 split runtime files, city map data, and the world marker, state and coastline exports. [Verification and maintenance](../atlas/README.md#source-and-verification) cover the original file hashes and all 1,564 descriptions. The atlas retains its Day 454 geographic coverage. This packaging change preserves the hosted release and leaves the older derivative recovery issue below separate.
 
 **Edition 77 · Full ADS-1 atlas review · December 10, 2026.** Applied the adopted [atlas-description rubric](../content/atlas-editorial/rubric.md) to all 1,564 descriptions: 756 revised and 808 retained after full independent reading. Each final entry has ten criterion scores, literal evidence, source and collection checks, and an exact text fingerprint. All meet the 85-point publication threshold and integrity gates. Revisions strengthen place identity, everyday activity, physical relationships and readable history while removing repetitive or unsupported claims. Existing artwork, names, IDs, coordinates, map relationships and Day 454 geographic coverage are preserved. The existing master and city pack are updated, and the same owner-private Site is published. [Release evidence and verification](../content/atlas-editorial/edition-77.md).
 

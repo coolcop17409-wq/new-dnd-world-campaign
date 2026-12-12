@@ -1,0 +1,82 @@
+{
+  "City-index.json": [
+    2026,
+    12,
+    9,
+    11,
+    7,
+    56
+  ],
+  "Illustrated-city-index.jpg": [
+    2026,
+    12,
+    9,
+    11,
+    8,
+    0
+  ],
+  "Orsaven/Overlay.svg": [
+    2026,
+    12,
+    9,
+    11,
+    8,
+    2
+  ],
+  "Bellhaven/Base.webp": [
+    2026,
+    12,
+    9,
+    11,
+    8,
+    4
+  ],
+  "Caereth/Base.webp": [
+    2026,
+    12,
+    9,
+    11,
+    8,
+    6
+  ],
+  "Frostbound/Base.webp": [
+    2026,
+    12,
+    9,
+    11,
+    8,
+    8
+  ],
+  "Ilarath/Base.webp": [
+    2026,
+    12,
+    9,
+    11,
+    8,
+    10
+  ],
+  "Selwick/Base.webp": [
+    2026,
+    12,
+    9,
+    11,
+    8,
+    12
+  ],
+  "Talaris/Base.webp": [
+    2026,
+    12,
+    9,
+    11,
+    8,
+    14
+  ],
+  "Veyport/Base.webp": [
+    2026,
+    12,
+    9,
+    11,
+    8,
+    16
+  ]
+}

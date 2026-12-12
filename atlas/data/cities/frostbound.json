@@ -1,0 +1,1078 @@
+{
+  "schema_version": 2,
+  "city_id": "frostbound",
+  "city_name": "Frostbound",
+  "state": "Frostbound",
+  "region": "Arden",
+  "parent_world_name": "Frostbound",
+  "summary": "Frostbound occupies a steep valley in northwestern Arden, with barley terraces below its walls and Hunt Hall high on a spur above the streets. Grain, timber and fodder come through the lower Road Gate into long stores. Smiths fit steel sledge runners in Ironfold; uphill, households share courts and clear the lanes of snow together. Old walls and bends in the steps shelter doorways from drifting snow.\n\nMarket life gathers in Trade Hollow, where grain can be compared by the measure or traded under the Winter Exchange’s timber-fronted roof. A short stone bridge links homes and merchant kitchens across the meltwater channel. Winter conditions differ sharply between these lower approaches and the high tracks; an open valley road gives no assurance about the mountains beyond.\n\nThe city-state’s custodial houses depend on one another. Skarven claims descent from the organizers of the hunt that captured Iskora, the white Great Wyrm; Ivrak supplies experienced keepers; Theskar handles valley stores and transport. Hunt Hall preserves the hunt’s public memory, though several houses took part. Iskora is confined in remote mountain country outside town. Relief parties assemble on Watch Terrace, but neither this hall nor the ceremonial precinct is an entrance to the prison, whose route and distance remain unconfirmed.",
+  "edition": "WYRM-PRISONS-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "3dc7c6d5cf5471dc6a076e9cece634b92e6d064c81762f203c36bbd9120b07a1",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09.",
+    "custody_source": "world/politics/dragonborn-vathrune.md"
+  },
+  "districts": [
+    {
+      "id": "high-hall",
+      "name": "High Hall",
+      "description": "The ceremonial precinct stands on a spur above Frostbound, with a sheltered forecourt before Hunt Hall. House Skarven emphasizes its descent from the organizers of Iskora’s capture during public remembrance. The hall gathers city households; the captive Great Wyrm is held separately in the remote mountains.",
+      "polygon": [
+        [
+          699,
+          62
+        ],
+        [
+          840,
+          42
+        ],
+        [
+          862,
+          16
+        ],
+        [
+          958,
+          15
+        ],
+        [
+          1000,
+          36
+        ],
+        [
+          1038,
+          143
+        ],
+        [
+          1001,
+          214
+        ],
+        [
+          932,
+          262
+        ],
+        [
+          820,
+          285
+        ],
+        [
+          713,
+          233
+        ],
+        [
+          682,
+          172
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Skarven",
+      "anchor": [
+        868,
+        156
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "westfold",
+      "name": "Westfold",
+      "description": "Homes, narrow roofed stores and shared courts follow the western ridge. Neighbors keep the common lanes clear of snow so households can reach the local hall and lower streets. Westfold Court provides the neighborhood’s open meeting space among the sheltered buildings.",
+      "polygon": [
+        [
+          217,
+          244
+        ],
+        [
+          289,
+          174
+        ],
+        [
+          450,
+          111
+        ],
+        [
+          488,
+          151
+        ],
+        [
+          475,
+          208
+        ],
+        [
+          554,
+          271
+        ],
+        [
+          602,
+          334
+        ],
+        [
+          508,
+          374
+        ],
+        [
+          433,
+          380
+        ],
+        [
+          332,
+          360
+        ],
+        [
+          227,
+          360
+        ],
+        [
+          198,
+          316
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        371,
+        252
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-east-eyrie",
+      "name": "The East Eyrie",
+      "description": "Households occupy an enclosed terrace high above town, sharing a yard on a narrow rock shelf. Guarded doors face Eyrie Close, where callers wait to be received. A crowded path descends from the terrace to the streets below.",
+      "polygon": [
+        [
+          1095,
+          153
+        ],
+        [
+          1215,
+          183
+        ],
+        [
+          1303,
+          251
+        ],
+        [
+          1322,
+          298
+        ],
+        [
+          1286,
+          334
+        ],
+        [
+          1195,
+          348
+        ],
+        [
+          1095,
+          330
+        ],
+        [
+          1038,
+          279
+        ],
+        [
+          1043,
+          216
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1160,
+        255
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "watch-terrace",
+      "name": "Watch Terrace",
+      "description": "Frostbound’s keepers gather at a public hall against the rock below High Hall. House Ivrak’s custodians use it when assembling relief parties or returning from duty. Visitors seeking a keeper in town can ask here without attempting the restricted mountain approach to the prison.",
+      "polygon": [
+        [
+          624,
+          327
+        ],
+        [
+          713,
+          302
+        ],
+        [
+          770,
+          292
+        ],
+        [
+          843,
+          307
+        ],
+        [
+          928,
+          322
+        ],
+        [
+          969,
+          365
+        ],
+        [
+          949,
+          426
+        ],
+        [
+          865,
+          460
+        ],
+        [
+          796,
+          441
+        ],
+        [
+          748,
+          413
+        ],
+        [
+          679,
+          411
+        ],
+        [
+          624,
+          381
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Ivrak",
+      "anchor": [
+        854,
+        380
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "windbreak-ward",
+      "name": "Windbreak Ward",
+      "description": "Short rows of houses and old walls shelter this residential strip above the western workshops. Turns in the steps protect doorways from drifting snow. Shelter Stairs marks one of these sheltered approaches between the exposed lanes and household entrances.",
+      "polygon": [
+        [
+          127,
+          373
+        ],
+        [
+          210,
+          354
+        ],
+        [
+          304,
+          376
+        ],
+        [
+          393,
+          380
+        ],
+        [
+          479,
+          400
+        ],
+        [
+          554,
+          387
+        ],
+        [
+          619,
+          378
+        ],
+        [
+          667,
+          424
+        ],
+        [
+          630,
+          454
+        ],
+        [
+          539,
+          473
+        ],
+        [
+          442,
+          494
+        ],
+        [
+          352,
+          479
+        ],
+        [
+          263,
+          459
+        ],
+        [
+          164,
+          431
+        ],
+        [
+          101,
+          440
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        397,
+        434
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "ironfold",
+      "name": "Ironfold",
+      "description": "Craft halls, sheds and quarriers’ homes line the town wall. Smiths in Sledge-Iron Yard fit steel runners and repair hauling gear used on valley supply journeys. Teamsters bring damaged equipment here before taking another load onto the winter roads.",
+      "polygon": [
+        [
+          57,
+          487
+        ],
+        [
+          152,
+          441
+        ],
+        [
+          247,
+          471
+        ],
+        [
+          332,
+          482
+        ],
+        [
+          352,
+          511
+        ],
+        [
+          303,
+          550
+        ],
+        [
+          214,
+          572
+        ],
+        [
+          111,
+          556
+        ],
+        [
+          54,
+          529
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        153,
+        503
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-trade-hollow",
+      "name": "The Trade Hollow",
+      "description": "The broad market square lies between the freight gate and High Hall. Sellers bring grain from the lower stores, and households descend the slopes to buy it by the measure. The Winter Exchange provides covered trading space beside the open Valley Measure.",
+      "polygon": [
+        [
+          682,
+          426
+        ],
+        [
+          743,
+          423
+        ],
+        [
+          808,
+          461
+        ],
+        [
+          879,
+          487
+        ],
+        [
+          865,
+          541
+        ],
+        [
+          919,
+          565
+        ],
+        [
+          866,
+          613
+        ],
+        [
+          766,
+          630
+        ],
+        [
+          696,
+          612
+        ],
+        [
+          650,
+          568
+        ],
+        [
+          641,
+          511
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        747,
+        531
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "stream-ward",
+      "name": "Stream Ward",
+      "description": "Homes and merchant kitchens line both banks of the meltwater channel. Coldwater Bridge carries the neighborhood street across it, a short stone span joining the two sides of everyday household traffic. The channel divides addresses as well as the slope: deliveries reach kitchens and homes on either bank.",
+      "polygon": [
+        [
+          974,
+          498
+        ],
+        [
+          1072,
+          469
+        ],
+        [
+          1175,
+          455
+        ],
+        [
+          1276,
+          473
+        ],
+        [
+          1366,
+          515
+        ],
+        [
+          1441,
+          509
+        ],
+        [
+          1485,
+          564
+        ],
+        [
+          1470,
+          627
+        ],
+        [
+          1385,
+          667
+        ],
+        [
+          1267,
+          701
+        ],
+        [
+          1163,
+          671
+        ],
+        [
+          1104,
+          634
+        ],
+        [
+          1008,
+          621
+        ],
+        [
+          954,
+          566
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1257,
+        584
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "lower-stores",
+      "name": "Lower Stores",
+      "description": "House Theskar handles valley provisions among sheltered freight yards and long store roofs. Mixed loads are sorted at East Load Houses before grain moves into the Covered Granary. Teamsters working here know the practical costs and hazards of keeping the valley supplied through winter.",
+      "polygon": [
+        [
+          166,
+          689
+        ],
+        [
+          278,
+          645
+        ],
+        [
+          432,
+          634
+        ],
+        [
+          544,
+          629
+        ],
+        [
+          691,
+          643
+        ],
+        [
+          723,
+          673
+        ],
+        [
+          703,
+          759
+        ],
+        [
+          599,
+          793
+        ],
+        [
+          511,
+          808
+        ],
+        [
+          356,
+          792
+        ],
+        [
+          230,
+          768
+        ],
+        [
+          169,
+          732
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Theskar",
+      "anchor": [
+        537,
+        714
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "freightgate",
+      "name": "Freightgate",
+      "description": "Teamsters, lodgers and the gate watch share the sheltered lower entrance to Frostbound. Grain, timber and fodder enter by the valley road through Road Gate. This route may remain usable when snow closes higher tracks; conditions above the city need separate advice.",
+      "polygon": [
+        [
+          719,
+          683
+        ],
+        [
+          805,
+          648
+        ],
+        [
+          926,
+          653
+        ],
+        [
+          997,
+          695
+        ],
+        [
+          1048,
+          759
+        ],
+        [
+          986,
+          809
+        ],
+        [
+          872,
+          820
+        ],
+        [
+          814,
+          846
+        ],
+        [
+          700,
+          854
+        ],
+        [
+          682,
+          829
+        ],
+        [
+          688,
+          781
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        804,
+        746
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "barley-terraces",
+      "name": "Barley Terraces",
+      "description": "Cultivated shelves below the walls provide some of Frostbound’s food. Stone divisions mark the narrow strips, with sheds for tools and timber nearby. After snow covers the paths, the field boundaries may remain visible even where a walking route is difficult to follow.",
+      "polygon": [
+        [
+          126,
+          858
+        ],
+        [
+          214,
+          826
+        ],
+        [
+          321,
+          830
+        ],
+        [
+          395,
+          850
+        ],
+        [
+          444,
+          839
+        ],
+        [
+          473,
+          868
+        ],
+        [
+          439,
+          931
+        ],
+        [
+          349,
+          948
+        ],
+        [
+          244,
+          929
+        ],
+        [
+          121,
+          909
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        305,
+        884
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "outlying-mountains",
+      "name": "Outlying Mountains",
+      "description": "Remote high terrain helps the custodians confine Iskora outside Frostbound. Supplies are carried from the valley, and winter makes the journeys hazardous. Prison access is restricted; its direction, route and distance from town remain unspecified. The town-side contact point is Keepers’ Muster Hall on Watch Terrace.",
+      "kind": "Outlying precinct",
+      "polygon": null,
+      "anchor": null,
+      "map_origin": "design",
+      "status": "Regional inset",
+      "color": "#3f6167"
+    }
+  ],
+  "locations": [
+    {
+      "id": "hunt-hall",
+      "name": "Hunt Hall",
+      "district": "high-hall",
+      "xy": [
+        883,
+        136
+      ],
+      "category": "Civic hall",
+      "description": "Frostbound’s assembly hall stands high above the town and hosts remembrance of Iskora’s capture. House Skarven claims descent from the hunt’s organizers, though several houses took part in it.",
+      "status": "design",
+      "zone": "high-hall",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "westfold-court",
+      "name": "Westfold Court",
+      "district": "westfold",
+      "xy": [
+        303,
+        305
+      ],
+      "category": "Courtyard",
+      "description": "A common lane passes the neighborhood hall through this shared residential court. Households clear and stack snow together to keep the route open along the western ridge.",
+      "status": "design",
+      "zone": "westfold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "eyrie-close",
+      "name": "Eyrie Close",
+      "district": "the-east-eyrie",
+      "xy": [
+        1201,
+        263
+      ],
+      "category": "Courtyard",
+      "description": "Guarded household doors face this communal yard on the East Eyrie’s rock shelf. Callers wait here after the narrow climb until their hosts receive them.",
+      "status": "design",
+      "zone": "the-east-eyrie",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "keepers-muster-hall",
+      "name": "Keepers’ Muster Hall",
+      "district": "watch-terrace",
+      "xy": [
+        774,
+        349
+      ],
+      "category": "Public hall",
+      "description": "Relief parties and off-duty keepers meet at this town-side hall on Watch Terrace. It offers a place to seek a custodian in Frostbound, separate from Iskora’s remote prison.",
+      "status": "design",
+      "zone": "watch-terrace",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "shelter-stairs",
+      "name": "Shelter Stairs",
+      "district": "windbreak-ward",
+      "xy": [
+        410,
+        449
+      ],
+      "category": "Neighborhood",
+      "description": "A bend in these neighborhood steps and the surrounding walls protect several doorways from drifting snow. The sheltered turn connects homes with the more exposed lane.",
+      "status": "design",
+      "zone": "windbreak-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "sledge-iron-yard",
+      "name": "Sledge-Iron Yard",
+      "district": "ironfold",
+      "xy": [
+        200,
+        501
+      ],
+      "category": "Workshop",
+      "description": "Smiths fit steel runners and repair hauling equipment in this working yard. Teamsters bring damaged sledges here before returning to the valley supply routes.",
+      "status": "design",
+      "zone": "ironfold",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "valley-measure",
+      "name": "Valley Measure",
+      "district": "the-trade-hollow",
+      "xy": [
+        762,
+        554
+      ],
+      "category": "Market",
+      "description": "Grain sellers compare measures on this open ground in Trade Hollow. Buyers can inspect quantities side by side before purchasing from the lower-valley supplies.",
+      "status": "design",
+      "zone": "the-trade-hollow",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "coldwater-bridge",
+      "name": "Coldwater Bridge",
+      "district": "stream-ward",
+      "xy": [
+        1218,
+        556
+      ],
+      "category": "Bridge",
+      "description": "A short stone bridge carries the street across the meltwater channel. It connects the homes and merchant kitchens on Stream Ward’s two banks.",
+      "status": "design",
+      "zone": "stream-ward",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-covered-granary",
+      "name": "The Covered Granary",
+      "district": "lower-stores",
+      "xy": [
+        501,
+        732
+      ],
+      "category": "Warehouse",
+      "description": "Packers unload grain along the sheltered face of this long storehouse. It receives supplies sorted in the lower-valley yards, keeping much of the handling under cover.",
+      "status": "design",
+      "zone": "lower-stores",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "road-gate",
+      "name": "Road Gate",
+      "district": "freightgate",
+      "xy": [
+        756,
+        823
+      ],
+      "category": "Gate",
+      "description": "Twin stone towers flank the lower-valley freight road at Frostbound’s entrance. Incoming teams pass from here into Freightgate’s sheltered yards and stores.",
+      "status": "design",
+      "zone": "freightgate",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "winter-furrows",
+      "name": "Winter Furrows",
+      "district": "barley-terraces",
+      "xy": [
+        214,
+        880
+      ],
+      "category": "Farmland",
+      "description": "Narrow farm strips below Frostbound’s walls provide some of the town’s food. Stone boundaries divide the terraces and remain visible after snow covers the paths; the marked edges of a field can still be recognized when the walking route is difficult to follow.",
+      "status": "design",
+      "zone": "barley-terraces",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hunt-forecourt",
+      "name": "Hunt Forecourt",
+      "district": "high-hall",
+      "xy": [
+        877,
+        200
+      ],
+      "category": "Courtyard",
+      "description": "This small walled court shelters households waiting to enter Hunt Hall. It provides a meeting place after the climb through the steep streets.",
+      "status": "design",
+      "zone": "high-hall",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-winter-exchange",
+      "name": "The Winter Exchange",
+      "district": "the-trade-hollow",
+      "xy": [
+        857,
+        534
+      ],
+      "category": "Commerce",
+      "description": "Buyers and sellers move into this timber-fronted trading hall when weather makes the open market uncomfortable. It stands beside Valley Measure in Trade Hollow.",
+      "status": "design",
+      "zone": "the-trade-hollow",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-load-houses",
+      "name": "East Load Houses",
+      "district": "lower-stores",
+      "xy": [
+        608,
+        665
+      ],
+      "category": "Warehouse",
+      "description": "Teamsters separate mixed incoming loads in this higher freight yard before assigning them to the Lower Stores. A consignment’s first destination within Frostbound is decided here, before its grain or other provisions pass into the sheltered storehouses.",
+      "status": "design",
+      "zone": "lower-stores",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-field-shed",
+      "name": "The Field Shed",
+      "district": "barley-terraces",
+      "xy": [
+        281,
+        862
+      ],
+      "category": "Farmland",
+      "description": "Barley workers keep tools and scarce timber in this dry shed among the narrow terraces below Frostbound. Equipment remains beside the fields, on the outer side of Road Gate, ready for work on the city’s limited cultivated shelves.",
+      "status": "design",
+      "zone": "barley-terraces",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "iskora-prison",
+      "name": "Iskora’s Prison",
+      "district": "outlying-mountains",
+      "zone": "outlying-mountains",
+      "xy": [
+        86,
+        92
+      ],
+      "category": "Great Wyrm prison",
+      "description": "Iskora, the Winter Fang, is confined in remote mountain terrain outside Frostbound. Several houses tracked and captured the white Great Wyrm after Tiamat’s fall, before it recovered from its wounds. The mountains remain part of the confinement, supported by experienced keepers and valley provisions carried over hazardous winter routes.\n\nThat landscape makes supply and security inseparable. House Theskar seeks a shorter supply route; Ivrak objects that it would expose an approach deliberately left inaccessible. No new route or resolution is established. Some of Iskora’s attacks can freeze water in separated works, but harvested ice has limited local uses and the dangerous process is often uneconomical. Custody has never made the Great Wyrm obedient.\n\nHunt Hall commemorates the capture, and Keepers’ Muster Hall on Watch Terrace provides a town-side contact with the custodians. Neither is a prison entrance. Access to the actual site is restricted; its bearing, route and distance from Frostbound remain unconfirmed.",
+      "aliases": [
+        "Elder Wyrm prison",
+        "Great Wyrm prison",
+        "Iskora, The Winter Fang",
+        "the white wyrm"
+      ],
+      "origin": "existing",
+      "status": "established",
+      "color": "#3f6167",
+      "public_institution": false,
+      "placement": "Regional locator inset. The prison is off the city plan. Its bearing and distance from the city are unspecified.",
+      "world_name": null
+    }
+  ],
+  "wyrm_prison": {
+    "location": "iskora-prison",
+    "zone": "outlying-mountains",
+    "captive": "Iskora",
+    "epithet": "The Winter Fang",
+    "chromatic": "White",
+    "display": "regional-inset",
+    "ward_label": "Mountain prison · inset",
+    "exterior": [
+      [
+        48,
+        89
+      ],
+      [
+        60,
+        73
+      ],
+      [
+        67,
+        53
+      ],
+      [
+        83,
+        61
+      ],
+      [
+        96,
+        46
+      ],
+      [
+        116,
+        70
+      ],
+      [
+        126,
+        84
+      ],
+      [
+        122,
+        104
+      ],
+      [
+        98,
+        114
+      ],
+      [
+        75,
+        111
+      ],
+      [
+        55,
+        115
+      ],
+      [
+        44,
+        104
+      ]
+    ],
+    "card": [
+      18,
+      17,
+      470,
+      123
+    ],
+    "ink": "#3f6167",
+    "source": "world/politics/dragonborn-vathrune.md"
+  }
+}

@@ -26,6 +26,10 @@ Apply the [player-facing atlas standard](../../../content/atlas-editorial/README
 
 ## Publish the interactive atlas
 
+Keep the [offline atlas](../../../atlas/README.md) synchronized with each changed edition. The approved atlas files are a scoped exception to the general external-art storage rule. Preserve the official base image byte for byte. The checked-in standalone HTML and city pack are also usable as recovery sources when their digests match the owning release. Keep the original editable identities and hosted address intact.
+
+For a changed release, stage the verified HTML, ZIP, split assets, data copies and manifest together with the corresponding release records. Run `python3 -B automation/atlas_package.py --import-release <master.html> <city-pack.zip>` against the candidate records. If world layers or register metadata change, refresh the world exports from the candidate standalone HTML using `automation/atlas_browser.py --export-world` and rebuild the package. Validate with `python3 -B automation/atlas_package.py --check` and the offline browser checks. Read back the published Git tree and digests. Track an incomplete offline publication separately if necessary. Keep private preparation and campaign saves out of this directory.
+
 For scheduled, manual and resumed atlas work, publish changed player-facing editions to the existing **Solo DnD World Atlas** Site. Use the project ID and browser URL in `content/atlas-index.json` → `master.site`. The same target applies to world-map and city-map edits. Keep its owner-private audience and the existing Library master ID. Use the active GitHub-dispatched Work executor with its Library and Sites connections.
 
 1. Read the current master revision and SHA-256, the last verified release in the index, and the current live Site version, deployment and source commit. Check for a Library revision or previously saved Site version awaiting publication even if no new geographic change is due. If all three agree and no new edition is due, leave the release as is.

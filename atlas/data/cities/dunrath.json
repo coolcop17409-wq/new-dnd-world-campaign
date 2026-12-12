@@ -1,0 +1,771 @@
+{
+  "schema_version": 2,
+  "city_id": "dunrath",
+  "city_name": "Dunrath",
+  "state": "Drusk Confederacy",
+  "region": "Orath",
+  "parent_world_name": "Dunrath",
+  "summary": "Dunrath is Drusk’s highland assembly town at a junction of inhabited valleys in the Cairnfold Highlands. Roads from lordships, chartered towns and valley communities meet below the common hall. Delegates share the green with shepherds, carters and families waiting to hear what their representatives have promised. Fortified households occupy the rocky spurs above, each with its own guests, steward and reception court.\n\nHousehold responsibility shapes a stay here. At Guest Table House, visiting families share a meal with residents who may agree to answer for them. Garden Gate’s sheltered plots help provision those guests, while Spinners’ Slope supplies cloth, warm blankets and pack pads for the journey home. Livestock pens and a level wagon yard prepare animals and divided loads for the narrow valley roads.\n\nDrusk’s delegations elect the First Speaker for seven years to arbitrate and coordinate agreed defenses. New levies, offensive war, extraordinary taxes and permanent foreign garrisons require member consent. The same divided authority reaches into Road Peace Market: witnesses and tokens carry the terms of a bargain across passes with different tolls and rulers.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "29c56403d2f00f589caaf950f53bf9072211352d3073215c59582487def9c8ed",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "assembly-green",
+      "name": "Assembly Green",
+      "description": "Roads from Drusk’s member territories meet on the green below the common assembly hall. Delegates mingle with shepherds, carters and families awaiting news. Witnesses repeat agreements in the open, where households can hear what their representatives have promised in guides, money or supplies.",
+      "polygon": [
+        [
+          636,
+          329
+        ],
+        [
+          711,
+          312
+        ],
+        [
+          828,
+          316
+        ],
+        [
+          862,
+          336
+        ],
+        [
+          859,
+          383
+        ],
+        [
+          894,
+          418
+        ],
+        [
+          906,
+          480
+        ],
+        [
+          865,
+          514
+        ],
+        [
+          783,
+          534
+        ],
+        [
+          694,
+          523
+        ],
+        [
+          630,
+          505
+        ],
+        [
+          599,
+          461
+        ],
+        [
+          614,
+          408
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        731,
+        418
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "three-high-courts",
+      "name": "Three High Courts",
+      "description": "Three separate household residences occupy rocky spurs north of Assembly Green. Each maintains its own steward, guest lodgings and rules of reception. At Middle Spur Court the steward asks who is expecting a caller after the steep climb; an invitation to that household gives no admission to its neighbors.",
+      "polygon": [
+        [
+          707,
+          76
+        ],
+        [
+          754,
+          50
+        ],
+        [
+          837,
+          37
+        ],
+        [
+          888,
+          67
+        ],
+        [
+          899,
+          114
+        ],
+        [
+          869,
+          170
+        ],
+        [
+          833,
+          213
+        ],
+        [
+          751,
+          197
+        ],
+        [
+          708,
+          158
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        808,
+        121
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-crag",
+      "name": "West Crag",
+      "description": "A fortified hall overlooks the bend in Dunrath’s stock road, with smaller homes sheltered beneath the ridge. Visiting kin stable their animals below before climbing to the household. Livestock traffic continues around the bend toward the market.",
+      "polygon": [
+        [
+          244,
+          177
+        ],
+        [
+          273,
+          130
+        ],
+        [
+          324,
+          112
+        ],
+        [
+          398,
+          155
+        ],
+        [
+          419,
+          208
+        ],
+        [
+          402,
+          242
+        ],
+        [
+          329,
+          264
+        ],
+        [
+          257,
+          244
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        327,
+        192
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "upper-mill-road",
+      "name": "Upper Mill Road",
+      "description": "This local road climbs between the stream and the house terraces. Pedestrians use shorter paths, while wagons need the full width of the bends. Turnwheel Yard provides space and lifting equipment for heavy deliveries that cannot be handled safely on the narrow slope.",
+      "polygon": [
+        [
+          948,
+          229
+        ],
+        [
+          1026,
+          202
+        ],
+        [
+          1083,
+          199
+        ],
+        [
+          1055,
+          255
+        ],
+        [
+          1028,
+          308
+        ],
+        [
+          995,
+          357
+        ],
+        [
+          925,
+          373
+        ],
+        [
+          888,
+          354
+        ],
+        [
+          892,
+          302
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        972,
+        290
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "road-peace-market",
+      "name": "Road Peace Market",
+      "description": "Open stalls and stone storehouses serve trade between Drusk’s separate authorities. Buyers exchange money, road news and witness tokens before returning to different valleys. Guest Table House also offers visiting families a place to meet residents who may agree to host them.",
+      "polygon": [
+        [
+          462,
+          538
+        ],
+        [
+          558,
+          513
+        ],
+        [
+          633,
+          536
+        ],
+        [
+          754,
+          561
+        ],
+        [
+          770,
+          601
+        ],
+        [
+          750,
+          650
+        ],
+        [
+          653,
+          657
+        ],
+        [
+          564,
+          629
+        ],
+        [
+          476,
+          617
+        ],
+        [
+          442,
+          593
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        645,
+        595
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "spinners-slope",
+      "name": "Spinners' Slope",
+      "description": "Households wash and sort wool, weave cloth and mend worn material on the sheltered western slope. Hillcloth Hall provides covered space to inspect finished lengths. Coarser wool supplies pack pads and warm blankets for the journey home.",
+      "polygon": [
+        [
+          141,
+          464
+        ],
+        [
+          224,
+          437
+        ],
+        [
+          361,
+          452
+        ],
+        [
+          436,
+          487
+        ],
+        [
+          447,
+          560
+        ],
+        [
+          396,
+          623
+        ],
+        [
+          307,
+          641
+        ],
+        [
+          195,
+          617
+        ],
+        [
+          123,
+          581
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        308,
+        544
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "foldmarket",
+      "name": "Foldmarket",
+      "description": "Walled livestock pens and sheltered sheds stand above the wagon yards. Drovers keep flocks apart while buyers inspect breeding animals and negotiate winter supplies. The Upper Sheep Folds let handlers separate stock for the steep roads leading back to their valleys.",
+      "polygon": [
+        [
+          407,
+          669
+        ],
+        [
+          515,
+          654
+        ],
+        [
+          605,
+          667
+        ],
+        [
+          653,
+          702
+        ],
+        [
+          631,
+          768
+        ],
+        [
+          558,
+          798
+        ],
+        [
+          445,
+          795
+        ],
+        [
+          369,
+          767
+        ],
+        [
+          359,
+          716
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        541,
+        729
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "carters-close",
+      "name": "Carters' Close",
+      "description": "Stables, wheel shops and a level wagon yard occupy the inside of Dunrath’s southern gate. Heavy loads arriving from the main roads are divided among lighter carts or pack animals for narrow valley routes. Teams can stand side by side here while freight is transferred.",
+      "polygon": [
+        [
+          381,
+          792
+        ],
+        [
+          476,
+          801
+        ],
+        [
+          594,
+          785
+        ],
+        [
+          687,
+          791
+        ],
+        [
+          720,
+          835
+        ],
+        [
+          699,
+          889
+        ],
+        [
+          588,
+          900
+        ],
+        [
+          484,
+          878
+        ],
+        [
+          392,
+          851
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        591,
+        845
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "hammerbank",
+      "name": "Hammerbank",
+      "description": "Smiths work in sooty yards along the lower eastern road, sharing charcoal deliveries. They repair tools for herders, carts and stoneworkers as well as taking military orders. Seven Hearths accepts worn fittings as patterns for replacements.",
+      "polygon": [
+        [
+          1060,
+          579
+        ],
+        [
+          1190,
+          548
+        ],
+        [
+          1318,
+          559
+        ],
+        [
+          1362,
+          624
+        ],
+        [
+          1349,
+          697
+        ],
+        [
+          1269,
+          741
+        ],
+        [
+          1154,
+          734
+        ],
+        [
+          1078,
+          694
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1247,
+        649
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "garden-gate",
+      "name": "Garden Gate",
+      "description": "Hedged kitchen gardens and homes occupy terraces inside the northeastern enclosure. Hardy vegetables and herbs supply households receiving guests and delegations. Stewards can arrange a share of the crop before autumn, with service lanes connecting the gardens to the assembly road.",
+      "polygon": [
+        [
+          1236,
+          325
+        ],
+        [
+          1293,
+          294
+        ],
+        [
+          1364,
+          291
+        ],
+        [
+          1395,
+          312
+        ],
+        [
+          1390,
+          364
+        ],
+        [
+          1359,
+          416
+        ],
+        [
+          1284,
+          433
+        ],
+        [
+          1227,
+          410
+        ],
+        [
+          1218,
+          367
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1311,
+        359
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "confederate-assembly",
+      "name": "Confederate Assembly",
+      "district": "assembly-green",
+      "xy": [
+        768,
+        347
+      ],
+      "category": "Assembly hall",
+      "description": "Drusk’s valley, lordship and chartered-town delegations meet in the common hall above Assembly Green. Families wait below to hear agreements repeated by witnesses, including promises of guides, troops, money or supplies.\n\nThe assembly elects the First Speaker for seven years. The office arbitrates and coordinates agreed defenses; new levies, offensive war, extraordinary taxes and permanent foreign garrisons need the members’ consent. That division of authority preserves Drusk’s local rulers and their separately controlled approaches even when representatives reach agreement here.",
+      "status": "established",
+      "zone": "assembly-green",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "delegates-green",
+      "name": "Delegates’ Green",
+      "district": "assembly-green",
+      "xy": [
+        763,
+        466
+      ],
+      "category": "Public green",
+      "description": "Families wait below the assembly hall to meet their delegation and hear agreements repeated by witnesses. The valley roads branch from this shared gathering ground.",
+      "status": "design",
+      "zone": "assembly-green",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "middle-spur-court",
+      "name": "Middle Spur Court",
+      "district": "three-high-courts",
+      "xy": [
+        788,
+        102
+      ],
+      "category": "Clan house",
+      "description": "One of the households above Assembly Green receives visitors at this court. Its steward asks who is expecting the caller at the top of the steep approach.",
+      "status": "design",
+      "zone": "three-high-courts",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "west-crag-hall",
+      "name": "West Crag Hall",
+      "district": "west-crag",
+      "xy": [
+        336,
+        187
+      ],
+      "category": "Clan house",
+      "description": "This fortified household stands above the stock-road bend. Visiting kin can leave animals in its stable court before approaching the hall; the hosts decide whom they receive.",
+      "status": "design",
+      "zone": "west-crag",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "turnwheel-yard",
+      "name": "Turnwheel Yard",
+      "district": "upper-mill-road",
+      "xy": [
+        948,
+        322
+      ],
+      "category": "Workshop",
+      "description": "Lifting wheels can be hired in this shared yard to raise or turn heavy household loads. The working space keeps difficult deliveries clear of the narrow upper road.",
+      "status": "design",
+      "zone": "upper-mill-road",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "valley-witness-market",
+      "name": "Valley Witness Market",
+      "district": "road-peace-market",
+      "xy": [
+        690,
+        606
+      ],
+      "category": "Trading square",
+      "description": "Traders have their bargains witnessed here before returning through Drusk’s different valley jurisdictions. Witnesses and tokens help establish the agreed terms after the parties separate.",
+      "status": "design",
+      "zone": "road-peace-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "guest-table-house",
+      "name": "Guest Table House",
+      "district": "road-peace-market",
+      "xy": [
+        576,
+        582
+      ],
+      "category": "Meeting hall",
+      "description": "Visiting families share a meal with residents who may agree to host them. Because a Drusk household takes responsibility for its guests, both sides discuss the arrangement before giving their word.",
+      "status": "design",
+      "zone": "road-peace-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hillcloth-hall",
+      "name": "Hillcloth Hall",
+      "district": "spinners-slope",
+      "xy": [
+        275,
+        494
+      ],
+      "category": "Craft hall",
+      "description": "Finished cloth is measured and inspected beneath this dry roof on Spinners’ Slope. Nearby households also sort coarser wool for blankets and pack pads.",
+      "status": "design",
+      "zone": "spinners-slope",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upper-sheep-folds",
+      "name": "Upper Sheep Folds",
+      "district": "foldmarket",
+      "xy": [
+        510,
+        714
+      ],
+      "category": "Livestock market",
+      "description": "Stone dividers keep visiting flocks separate at the upper edge of Foldmarket. Drovers sort animals into manageable groups before taking the steep valley roads home.",
+      "status": "design",
+      "zone": "foldmarket",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-gate-wagon-yard",
+      "name": "South Gate Wagon Yard",
+      "district": "carters-close",
+      "xy": [
+        553,
+        838
+      ],
+      "category": "Transport",
+      "description": "Freight is transferred here from heavy carts to lighter wagons or pack animals. The level yard has room for teams side by side while mixed loads are divided among valley destinations.",
+      "status": "design",
+      "zone": "carters-close",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "seven-hearths-smithy",
+      "name": "Seven Hearths Smithy",
+      "district": "hammerbank",
+      "xy": [
+        1235,
+        670
+      ],
+      "category": "Smithy",
+      "description": "Several smiths share this Hammerbank work yard. Customers bring worn tools and fittings to serve as patterns when a replacement must match familiar equipment.",
+      "status": "design",
+      "zone": "hammerbank",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-terrace-kitchen-gardens",
+      "name": "East Terrace Kitchen Gardens",
+      "district": "garden-gate",
+      "xy": [
+        1301,
+        380
+      ],
+      "category": "Gardens",
+      "description": "Hardy vegetables and herbs grow in sheltered plots behind the Garden Gate hedges. Household stewards can buy a share of the crop before autumn to help provision their guests.",
+      "status": "design",
+      "zone": "garden-gate",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

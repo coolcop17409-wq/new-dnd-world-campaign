@@ -1,0 +1,983 @@
+{
+  "schema_version": 1,
+  "edition": 77,
+  "city_pack_version": 4,
+  "regional_coverage_day": 454,
+  "descriptions": 1564,
+  "entrypoint": "index.html",
+  "runtime": [
+    "cities/allhaven.webp",
+    "cities/ashcrown.webp",
+    "cities/bellhaven.webp",
+    "cities/blackweir.webp",
+    "cities/caer-veylan.webp",
+    "cities/caereth.webp",
+    "cities/dawnrest.webp",
+    "cities/dunrath.webp",
+    "cities/dunwall.webp",
+    "cities/embercrown.webp",
+    "cities/frostbound.webp",
+    "cities/gorvath.webp",
+    "cities/harrowdelve.webp",
+    "cities/hearthmeet.webp",
+    "cities/hearthwick.webp",
+    "cities/ilarath.webp",
+    "cities/kithring.webp",
+    "cities/merovar.webp",
+    "cities/prismhollow.webp",
+    "cities/sarazir.webp",
+    "cities/selwick.webp",
+    "cities/sevenarches.webp",
+    "cities/southwatch.webp",
+    "cities/stillglade.webp",
+    "cities/stormhold.webp",
+    "cities/talaris.webp",
+    "cities/thalanor.webp",
+    "cities/thornveil.webp",
+    "cities/vathrune.webp",
+    "cities/veyport.webp",
+    "cities/veyrhold.webp",
+    "cities/vhalzareth.webp",
+    "cities/waymeet.webp",
+    "index.html",
+    "orsaven.png",
+    "world.png"
+  ],
+  "standalone": "standalone.html",
+  "city_pack": "city-maps.zip",
+  "world": {
+    "base": "world.png",
+    "overlays": {
+      "world": {
+        "svg": "overlays/world.svg",
+        "png": "overlays/world.png"
+      },
+      "states": {
+        "svg": "overlays/states.svg",
+        "png": "overlays/states.png"
+      },
+      "coastlines": {
+        "svg": "overlays/coastlines.svg",
+        "png": "overlays/coastlines.png"
+      }
+    }
+  },
+  "cities": {
+    "orsaven": {
+      "name": "Orsaven",
+      "base": "orsaven.png",
+      "data": "data/cities/orsaven.json",
+      "overlay": {
+        "svg": "overlays/orsaven.svg",
+        "png": "overlays/orsaven.png"
+      }
+    },
+    "allhaven": {
+      "name": "Allhaven",
+      "base": "cities/allhaven.webp",
+      "data": "data/cities/allhaven.json",
+      "overlay": {
+        "svg": "overlays/allhaven.svg",
+        "png": "overlays/allhaven.png"
+      }
+    },
+    "ashcrown": {
+      "name": "Ashcrown",
+      "base": "cities/ashcrown.webp",
+      "data": "data/cities/ashcrown.json",
+      "overlay": {
+        "svg": "overlays/ashcrown.svg",
+        "png": "overlays/ashcrown.png"
+      }
+    },
+    "bellhaven": {
+      "name": "Bellhaven",
+      "base": "cities/bellhaven.webp",
+      "data": "data/cities/bellhaven.json",
+      "overlay": {
+        "svg": "overlays/bellhaven.svg",
+        "png": "overlays/bellhaven.png"
+      }
+    },
+    "blackweir": {
+      "name": "Blackweir",
+      "base": "cities/blackweir.webp",
+      "data": "data/cities/blackweir.json",
+      "overlay": {
+        "svg": "overlays/blackweir.svg",
+        "png": "overlays/blackweir.png"
+      }
+    },
+    "caer-veylan": {
+      "name": "Caer Veylan",
+      "base": "cities/caer-veylan.webp",
+      "data": "data/cities/caer-veylan.json",
+      "overlay": {
+        "svg": "overlays/caer-veylan.svg",
+        "png": "overlays/caer-veylan.png"
+      }
+    },
+    "caereth": {
+      "name": "Caereth",
+      "base": "cities/caereth.webp",
+      "data": "data/cities/caereth.json",
+      "overlay": {
+        "svg": "overlays/caereth.svg",
+        "png": "overlays/caereth.png"
+      }
+    },
+    "dawnrest": {
+      "name": "Dawnrest",
+      "base": "cities/dawnrest.webp",
+      "data": "data/cities/dawnrest.json",
+      "overlay": {
+        "svg": "overlays/dawnrest.svg",
+        "png": "overlays/dawnrest.png"
+      }
+    },
+    "dunrath": {
+      "name": "Dunrath",
+      "base": "cities/dunrath.webp",
+      "data": "data/cities/dunrath.json",
+      "overlay": {
+        "svg": "overlays/dunrath.svg",
+        "png": "overlays/dunrath.png"
+      }
+    },
+    "dunwall": {
+      "name": "Dunwall",
+      "base": "cities/dunwall.webp",
+      "data": "data/cities/dunwall.json",
+      "overlay": {
+        "svg": "overlays/dunwall.svg",
+        "png": "overlays/dunwall.png"
+      }
+    },
+    "embercrown": {
+      "name": "Embercrown",
+      "base": "cities/embercrown.webp",
+      "data": "data/cities/embercrown.json",
+      "overlay": {
+        "svg": "overlays/embercrown.svg",
+        "png": "overlays/embercrown.png"
+      }
+    },
+    "frostbound": {
+      "name": "Frostbound",
+      "base": "cities/frostbound.webp",
+      "data": "data/cities/frostbound.json",
+      "overlay": {
+        "svg": "overlays/frostbound.svg",
+        "png": "overlays/frostbound.png"
+      }
+    },
+    "gorvath": {
+      "name": "Gorvath",
+      "base": "cities/gorvath.webp",
+      "data": "data/cities/gorvath.json",
+      "overlay": {
+        "svg": "overlays/gorvath.svg",
+        "png": "overlays/gorvath.png"
+      }
+    },
+    "harrowdelve": {
+      "name": "Harrowdelve",
+      "base": "cities/harrowdelve.webp",
+      "data": "data/cities/harrowdelve.json",
+      "overlay": {
+        "svg": "overlays/harrowdelve.svg",
+        "png": "overlays/harrowdelve.png"
+      }
+    },
+    "hearthmeet": {
+      "name": "Hearthmeet",
+      "base": "cities/hearthmeet.webp",
+      "data": "data/cities/hearthmeet.json",
+      "overlay": {
+        "svg": "overlays/hearthmeet.svg",
+        "png": "overlays/hearthmeet.png"
+      }
+    },
+    "hearthwick": {
+      "name": "Hearthwick",
+      "base": "cities/hearthwick.webp",
+      "data": "data/cities/hearthwick.json",
+      "overlay": {
+        "svg": "overlays/hearthwick.svg",
+        "png": "overlays/hearthwick.png"
+      }
+    },
+    "ilarath": {
+      "name": "Ilarath",
+      "base": "cities/ilarath.webp",
+      "data": "data/cities/ilarath.json",
+      "overlay": {
+        "svg": "overlays/ilarath.svg",
+        "png": "overlays/ilarath.png"
+      }
+    },
+    "kithring": {
+      "name": "Kithring",
+      "base": "cities/kithring.webp",
+      "data": "data/cities/kithring.json",
+      "overlay": {
+        "svg": "overlays/kithring.svg",
+        "png": "overlays/kithring.png"
+      }
+    },
+    "merovar": {
+      "name": "Merovar",
+      "base": "cities/merovar.webp",
+      "data": "data/cities/merovar.json",
+      "overlay": {
+        "svg": "overlays/merovar.svg",
+        "png": "overlays/merovar.png"
+      }
+    },
+    "prismhollow": {
+      "name": "Prismhollow",
+      "base": "cities/prismhollow.webp",
+      "data": "data/cities/prismhollow.json",
+      "overlay": {
+        "svg": "overlays/prismhollow.svg",
+        "png": "overlays/prismhollow.png"
+      }
+    },
+    "sarazir": {
+      "name": "Sarazir",
+      "base": "cities/sarazir.webp",
+      "data": "data/cities/sarazir.json",
+      "overlay": {
+        "svg": "overlays/sarazir.svg",
+        "png": "overlays/sarazir.png"
+      }
+    },
+    "selwick": {
+      "name": "Selwick",
+      "base": "cities/selwick.webp",
+      "data": "data/cities/selwick.json",
+      "overlay": {
+        "svg": "overlays/selwick.svg",
+        "png": "overlays/selwick.png"
+      }
+    },
+    "sevenarches": {
+      "name": "Sevenarches",
+      "base": "cities/sevenarches.webp",
+      "data": "data/cities/sevenarches.json",
+      "overlay": {
+        "svg": "overlays/sevenarches.svg",
+        "png": "overlays/sevenarches.png"
+      }
+    },
+    "southwatch": {
+      "name": "Southwatch",
+      "base": "cities/southwatch.webp",
+      "data": "data/cities/southwatch.json",
+      "overlay": {
+        "svg": "overlays/southwatch.svg",
+        "png": "overlays/southwatch.png"
+      }
+    },
+    "stillglade": {
+      "name": "Stillglade",
+      "base": "cities/stillglade.webp",
+      "data": "data/cities/stillglade.json",
+      "overlay": {
+        "svg": "overlays/stillglade.svg",
+        "png": "overlays/stillglade.png"
+      }
+    },
+    "stormhold": {
+      "name": "Stormhold",
+      "base": "cities/stormhold.webp",
+      "data": "data/cities/stormhold.json",
+      "overlay": {
+        "svg": "overlays/stormhold.svg",
+        "png": "overlays/stormhold.png"
+      }
+    },
+    "talaris": {
+      "name": "Talaris",
+      "base": "cities/talaris.webp",
+      "data": "data/cities/talaris.json",
+      "overlay": {
+        "svg": "overlays/talaris.svg",
+        "png": "overlays/talaris.png"
+      }
+    },
+    "thalanor": {
+      "name": "Thalanor",
+      "base": "cities/thalanor.webp",
+      "data": "data/cities/thalanor.json",
+      "overlay": {
+        "svg": "overlays/thalanor.svg",
+        "png": "overlays/thalanor.png"
+      }
+    },
+    "thornveil": {
+      "name": "Thornveil",
+      "base": "cities/thornveil.webp",
+      "data": "data/cities/thornveil.json",
+      "overlay": {
+        "svg": "overlays/thornveil.svg",
+        "png": "overlays/thornveil.png"
+      }
+    },
+    "vathrune": {
+      "name": "Vathrune",
+      "base": "cities/vathrune.webp",
+      "data": "data/cities/vathrune.json",
+      "overlay": {
+        "svg": "overlays/vathrune.svg",
+        "png": "overlays/vathrune.png"
+      }
+    },
+    "veyport": {
+      "name": "Veyport",
+      "base": "cities/veyport.webp",
+      "data": "data/cities/veyport.json",
+      "overlay": {
+        "svg": "overlays/veyport.svg",
+        "png": "overlays/veyport.png"
+      }
+    },
+    "veyrhold": {
+      "name": "Veyrhold",
+      "base": "cities/veyrhold.webp",
+      "data": "data/cities/veyrhold.json",
+      "overlay": {
+        "svg": "overlays/veyrhold.svg",
+        "png": "overlays/veyrhold.png"
+      }
+    },
+    "vhalzareth": {
+      "name": "Vhalzareth",
+      "base": "cities/vhalzareth.webp",
+      "data": "data/cities/vhalzareth.json",
+      "overlay": {
+        "svg": "overlays/vhalzareth.svg",
+        "png": "overlays/vhalzareth.png"
+      }
+    },
+    "waymeet": {
+      "name": "Waymeet",
+      "base": "cities/waymeet.webp",
+      "data": "data/cities/waymeet.json",
+      "overlay": {
+        "svg": "overlays/waymeet.svg",
+        "png": "overlays/waymeet.png"
+      }
+    }
+  },
+  "files": {
+    "cities/allhaven.webp": {
+      "bytes": 937908,
+      "sha256": "643406c3a8171bb306673c64e57c3a9373876be8343c4905c05d6355878b469a"
+    },
+    "cities/ashcrown.webp": {
+      "bytes": 966552,
+      "sha256": "dffde1b91c8d30c4201d701722881111e19afe157aac2c9323f193af7b5eed04"
+    },
+    "cities/bellhaven.webp": {
+      "bytes": 804470,
+      "sha256": "70ed19b1b8912d0b5aee18d8904f91312fccc8aba71807fe1871037a7cea2bf2"
+    },
+    "cities/blackweir.webp": {
+      "bytes": 847914,
+      "sha256": "444448ee5f4db56ca6b2b4d4ac56181074980047eeff5ecc018b1015f37252d1"
+    },
+    "cities/caer-veylan.webp": {
+      "bytes": 847858,
+      "sha256": "f6255c6a4c3673164279eae047f1808843b20873c2199f634aa1992bc08a5bdc"
+    },
+    "cities/caereth.webp": {
+      "bytes": 906984,
+      "sha256": "4b604f59e3275475fa857eaeb366dbc51b0c6900c09d24e933919862acea8ff3"
+    },
+    "cities/dawnrest.webp": {
+      "bytes": 961150,
+      "sha256": "ba2403738b38248f751415343e644fed25c1eece989b30697f021a45e5ca92a1"
+    },
+    "cities/dunrath.webp": {
+      "bytes": 830698,
+      "sha256": "29c56403d2f00f589caaf950f53bf9072211352d3073215c59582487def9c8ed"
+    },
+    "cities/dunwall.webp": {
+      "bytes": 691704,
+      "sha256": "a260ddd6e9284284626ca9c82c6d3153506b73e15aac010352f16f79bbba0888"
+    },
+    "cities/embercrown.webp": {
+      "bytes": 868488,
+      "sha256": "070fa849150bc7018de32a0f6138f85141e25c3ee5d26788841cccdab675ce6a"
+    },
+    "cities/frostbound.webp": {
+      "bytes": 891878,
+      "sha256": "3dc7c6d5cf5471dc6a076e9cece634b92e6d064c81762f203c36bbd9120b07a1"
+    },
+    "cities/gorvath.webp": {
+      "bytes": 894374,
+      "sha256": "a01462503bc5467fd378d280c1a971e1b210393675678ab936b2d934145e5095"
+    },
+    "cities/harrowdelve.webp": {
+      "bytes": 841692,
+      "sha256": "fc31e57e04a91fe572e51193a80160d79912ec2d9315f7bd2c97bfd0087aa736"
+    },
+    "cities/hearthmeet.webp": {
+      "bytes": 1002846,
+      "sha256": "ae20b8d5bc52621f639c99571c14134ba8ddba943283e1cd9be1a14b83febd8f"
+    },
+    "cities/hearthwick.webp": {
+      "bytes": 823262,
+      "sha256": "858d989f3ecb7f223670fa0d051024298cbc9f5e654446ec86aa0adedce53fce"
+    },
+    "cities/ilarath.webp": {
+      "bytes": 926024,
+      "sha256": "ebac0f89ff057d903e221f22610d1f1427d87a179169017a9dcb441a42c45644"
+    },
+    "cities/index.jpg": {
+      "bytes": 1679935,
+      "sha256": "fa77a94f33573a470fe81102eb03703d91bd8e707e379ed170f4d5f0a669dd85"
+    },
+    "cities/kithring.webp": {
+      "bytes": 851762,
+      "sha256": "87690ddb3b7ffad3507c48a40855ccdd2138fca7f7b55250e3cc1669669cb09b"
+    },
+    "cities/merovar.webp": {
+      "bytes": 922848,
+      "sha256": "d8e9ee8356f88658dd151af261739d0cd85b9a63e551cc937e5885cd9483a988"
+    },
+    "cities/prismhollow.webp": {
+      "bytes": 787186,
+      "sha256": "1adc1a42620cfb2f02c8448b2d2837f00f66a2cbc755e2053c40bb1b2a6ca43c"
+    },
+    "cities/sarazir.webp": {
+      "bytes": 953180,
+      "sha256": "3b6a263fa8cf76e3d2e2f9c205fa2e760b45c917ab7507c86c46beda27eabb52"
+    },
+    "cities/selwick.webp": {
+      "bytes": 997238,
+      "sha256": "28c8a5d60007a31f30172b6767c28946f2d27d84a931d39696196e4d9e9e8ca2"
+    },
+    "cities/sevenarches.webp": {
+      "bytes": 817272,
+      "sha256": "4e2117923b1b77dfcb170a2839943bfb5ececc5616e38069031babfccbde2bcd"
+    },
+    "cities/southwatch.webp": {
+      "bytes": 953746,
+      "sha256": "fa637b37166476667d1073753ecb0eeb4f0f7e0d768e11896959f6ff363ad32d"
+    },
+    "cities/stillglade.webp": {
+      "bytes": 825672,
+      "sha256": "d263e0b659a419b456195109996d25889af84099485755aaabcecbf9305b205f"
+    },
+    "cities/stormhold.webp": {
+      "bytes": 803948,
+      "sha256": "13882905d2b4988f686c1d075f663e75236b6f76751742d7eb713a4ebc52c7b6"
+    },
+    "cities/talaris.webp": {
+      "bytes": 858744,
+      "sha256": "7c00e735453243afff8e167e949325d4c29f1e4142d2dee51d56ac40e938924b"
+    },
+    "cities/thalanor.webp": {
+      "bytes": 889364,
+      "sha256": "dbc4b79321c9a9da5e38d4b89b397485200fddb17f8fb670cf83876851973fd6"
+    },
+    "cities/thornveil.webp": {
+      "bytes": 933812,
+      "sha256": "d4834ff51f692591fac92be6b3026794e93a79cb7d55a3a41a7647c67f11f565"
+    },
+    "cities/vathrune.webp": {
+      "bytes": 941000,
+      "sha256": "f65f3134745ea5790a6ca465562bb32ee4588cd5f797c4898f384f86fe1ab31c"
+    },
+    "cities/veyport.webp": {
+      "bytes": 925738,
+      "sha256": "084e25805612c75982867b0ee1b230781d6c150ac0d3bdf0d57e1f442bb6f12d"
+    },
+    "cities/veyrhold.webp": {
+      "bytes": 922106,
+      "sha256": "9b4e92e1d90207406d6421995eb893a80f687e24250314a4b33baf95609dea64"
+    },
+    "cities/vhalzareth.webp": {
+      "bytes": 876492,
+      "sha256": "bb9d51d7c23da0b90c3b7a95efaaec60ced5bc03c150070c3cfad79c05634112"
+    },
+    "cities/waymeet.webp": {
+      "bytes": 785410,
+      "sha256": "944912c5004c9b9aaea8d49b76e2d8c7e895c8aa92f0b03c7658bf668ecc2451"
+    },
+    "city-maps.zip": {
+      "bytes": 41107843,
+      "sha256": "25b577cdb1765e1b5ad87c6a4b6a22bd2391c0d5d75fd1569b8faa3a82ce7cfe"
+    },
+    "data/cities/allhaven.json": {
+      "bytes": 29992,
+      "sha256": "f1ed9798d04cff8d791dbe28a46acb902e832d5a0b9033bbdc8d589928f951b1"
+    },
+    "data/cities/ashcrown.json": {
+      "bytes": 33145,
+      "sha256": "faadff5b0c8f5cf7dddf6e7d424edb972062492cbc9451d060174a9ff7e39c5b"
+    },
+    "data/cities/bellhaven.json": {
+      "bytes": 20998,
+      "sha256": "bc2b24f63f89818cbe5a3a32bbb4192dc27adb7be3da09e1e901dc172fd3f0e8"
+    },
+    "data/cities/blackweir.json": {
+      "bytes": 33270,
+      "sha256": "1ca7f21a2888b1fe13be400767be3f01f59c6b2787d174545a96e5815e3214be"
+    },
+    "data/cities/caer-veylan.json": {
+      "bytes": 32471,
+      "sha256": "60f3f7b380f594a002e91fce410f9699a90a420b5dcdca259831b8873bbd0c20"
+    },
+    "data/cities/caereth.json": {
+      "bytes": 47784,
+      "sha256": "13c1af503e01292bc82b97bac65d2073829affb96c9e3145ebc302f94ab1b11d"
+    },
+    "data/cities/dawnrest.json": {
+      "bytes": 33722,
+      "sha256": "44ac3f9b38f8ce9c0b3abe2b1f67e3918cd660d6cf2935fb43b822e9c495a65d"
+    },
+    "data/cities/dunrath.json": {
+      "bytes": 20401,
+      "sha256": "6e2e3ee1d932c3df6bbf01d429ece5ddc1145faeddf4853f48c96229510a64ea"
+    },
+    "data/cities/dunwall.json": {
+      "bytes": 28301,
+      "sha256": "3fbf57993197440227dfb6ffb4559b62970ebf95c2f572d8a8b0d4da7b7747d3"
+    },
+    "data/cities/embercrown.json": {
+      "bytes": 24604,
+      "sha256": "07bd5964f8689028b5e77514af9901a0ad5428cc42f5eac5ec551148008135f5"
+    },
+    "data/cities/frostbound.json": {
+      "bytes": 27573,
+      "sha256": "96826c229f832e3e02d0af4edd942e2e2f52dfcb8538676f4aa235ed7ebae870"
+    },
+    "data/cities/gorvath.json": {
+      "bytes": 25486,
+      "sha256": "ae9b91a710dc19a44e7a88951cced84a15f34d9244a68b98c80821759f4249b1"
+    },
+    "data/cities/harrowdelve.json": {
+      "bytes": 24770,
+      "sha256": "69fa77d56dae907d2b6fe126b51f526c10da016cae7b9deaa7c233fdc86e7d20"
+    },
+    "data/cities/hearthmeet.json": {
+      "bytes": 20170,
+      "sha256": "a94fe2f9d6511622acbd2b24140c27e966a4385b6a9b7b8fa54edb0732c96f85"
+    },
+    "data/cities/hearthwick.json": {
+      "bytes": 17171,
+      "sha256": "bec9f5c035951c3f2f6fe2167c5f5d61ed8b442a272a2ea702cc19eb47e5a5d5"
+    },
+    "data/cities/ilarath.json": {
+      "bytes": 29274,
+      "sha256": "8aa1d6cf3339c64594ed171a36b0bd7062f47facdad0b253173e5263616471ea"
+    },
+    "data/cities/kithring.json": {
+      "bytes": 24131,
+      "sha256": "36f1219d329693c25d8640fcd88d2dab9e50883a0e0c83c17d2e9271f8ad1df4"
+    },
+    "data/cities/merovar.json": {
+      "bytes": 22494,
+      "sha256": "b01f99a13e6def21b9092e7c92d74df71e74cad9b5db8bc0f6178c367d32ea21"
+    },
+    "data/cities/orsaven.json": {
+      "bytes": 88889,
+      "sha256": "43694fee7e1c17a9c9deed0537469fc2e5153cbf7360c152d74fa953f2c64b6e"
+    },
+    "data/cities/prismhollow.json": {
+      "bytes": 20494,
+      "sha256": "a8de9afd53c21842e3e73f7de8889c89e314d816b30147f917846b75a8b9816a"
+    },
+    "data/cities/sarazir.json": {
+      "bytes": 23495,
+      "sha256": "052887e227e6dd23011db651aa12dc8fa380b4220c592fba90a2651190d42717"
+    },
+    "data/cities/selwick.json": {
+      "bytes": 22222,
+      "sha256": "378f6c37490d4e18d61f50c07f758ec10d82992f8a25977bcd9e4451e150fe25"
+    },
+    "data/cities/sevenarches.json": {
+      "bytes": 19748,
+      "sha256": "57b70007db245943b005e437ad29fae246b413ae8b0d6799bc34d8d591a91783"
+    },
+    "data/cities/southwatch.json": {
+      "bytes": 21470,
+      "sha256": "b704b0034b1d8bd7f35d66e1eeb7146b04b9db05310344fa8771b501ae96e460"
+    },
+    "data/cities/stillglade.json": {
+      "bytes": 12345,
+      "sha256": "f97ecffb01b467fac12568b55eb88e4eef032b0d2ce3c5b1368ab671dc6a464b"
+    },
+    "data/cities/stormhold.json": {
+      "bytes": 25888,
+      "sha256": "50e359b79c18cf3e5cb088dbb72e199e9b690a1c6648f338fb84c0e501baf530"
+    },
+    "data/cities/talaris.json": {
+      "bytes": 24637,
+      "sha256": "4a32c12af6c62dd4d32c6cf12aba4d8d475a1560917ffeb142df46f5a2500f79"
+    },
+    "data/cities/thalanor.json": {
+      "bytes": 25405,
+      "sha256": "8515dc1c3237b46cccf5f7d87a083b68e788afae9cefda50c8ed573a6877ca92"
+    },
+    "data/cities/thornveil.json": {
+      "bytes": 25533,
+      "sha256": "ddf12416e29be60c6af94560f81f41e824d014b0c0d85d32345f2312168fdf2a"
+    },
+    "data/cities/vathrune.json": {
+      "bytes": 29623,
+      "sha256": "bb884ba802025223ead9d63ba0b73433b92fd81b597b375a524c64d44ec2f21b"
+    },
+    "data/cities/veyport.json": {
+      "bytes": 23173,
+      "sha256": "06e65b5bd9b99fd16252be3c132af07c4fa56c01364ceadf423a024b5500fc5e"
+    },
+    "data/cities/veyrhold.json": {
+      "bytes": 33534,
+      "sha256": "3fd5cece4530e75c569fd14547918b786edcfeece75dfe5cdbb244147b269ab7"
+    },
+    "data/cities/vhalzareth.json": {
+      "bytes": 27372,
+      "sha256": "2a337c315c27bcbe92c31dca6ff3ea01bf6548f466d9d94e9deb6c9b00f9fb85"
+    },
+    "data/cities/waymeet.json": {
+      "bytes": 16616,
+      "sha256": "0e0b5953e363792d727f7265dc48e711718da528f5ed11a0763c15ddbe5270e6"
+    },
+    "data/city-index.json": {
+      "bytes": 8711,
+      "sha256": "5c4e8651446cc54bab997eba805da0f98780b168cd14d6d49be1540fecedda15"
+    },
+    "data/pack-readme.txt": {
+      "bytes": 1273,
+      "sha256": "79738efbfe1f9323aa30ebb556a620b7297bd5496c915948b1aae7adb59bc3fd"
+    },
+    "data/pack-times.json": {
+      "bytes": 782,
+      "sha256": "7bfe18b2afaf84c3a9cf3789d3c8e6c9c76f1a8bcfc0a7e8f9b856a9ee4822b4"
+    },
+    "data/polities.json": {
+      "bytes": 100722,
+      "sha256": "b9b5a8dde6965bfccf4b59111730e5b577640553af41bfc70bd8af437ecf5d58"
+    },
+    "data/world.json": {
+      "bytes": 125004,
+      "sha256": "78b6a5b44f7d89616740dd301aa96fdd232a41a16b6de5a2b1b2b69c11a57bc2"
+    },
+    "index.html": {
+      "bytes": 2377443,
+      "sha256": "4371f0d5cc1ab3658f47caa7241af088a11cd13c51bebad7dd9b125cbbca80fa"
+    },
+    "orsaven.png": {
+      "bytes": 4730314,
+      "sha256": "5489e713305e36daffb2afbf64c3bcc644669dea51ce062ebe47beb57fa5c494"
+    },
+    "overlays/allhaven.png": {
+      "bytes": 206550,
+      "sha256": "c402fca219de461594eb3dadd1ba489d05399df2720132d6b667a8bef72600a0"
+    },
+    "overlays/allhaven.svg": {
+      "bytes": 20173,
+      "sha256": "792e76e1c3723f37c5d8600453e38e19e0d2d18a5ec78e9c76777b882585b3e0"
+    },
+    "overlays/ashcrown.png": {
+      "bytes": 201069,
+      "sha256": "113cdea3937f2167509054e63751fb98a684eb61580b9bdf3c24a56fac52e297"
+    },
+    "overlays/ashcrown.svg": {
+      "bytes": 20628,
+      "sha256": "c4515068b3395f1643deca3b29af70f7ea9c992457756a918b16b254cffa59ce"
+    },
+    "overlays/bellhaven.png": {
+      "bytes": 142795,
+      "sha256": "f73cd1233dc0122db4095cf01114af47302c528a8ee7960627cc6cbe157fe851"
+    },
+    "overlays/bellhaven.svg": {
+      "bytes": 12805,
+      "sha256": "aae7a2fae95445f58dab371da2070ca46deb347a99b068b89586e86a85f3d3d6"
+    },
+    "overlays/blackweir.png": {
+      "bytes": 208218,
+      "sha256": "3a780894367e6a4b1ba63773950124b0ea422510524be534b2d0ed767e90999b"
+    },
+    "overlays/blackweir.svg": {
+      "bytes": 20031,
+      "sha256": "99c94b1b162e3cdbec36a3c643188f267c4643584d05632ee5f4e2c37aed4e42"
+    },
+    "overlays/caer-veylan.png": {
+      "bytes": 151829,
+      "sha256": "1ffd60ac35e2d653d704c86920ec320d4f76d39691382bafa7e225a4a5dcafb0"
+    },
+    "overlays/caer-veylan.svg": {
+      "bytes": 17953,
+      "sha256": "c2188c5d539a6331e902863aabaf725b24f564cab3787a3f05309ef9ba1c5263"
+    },
+    "overlays/caereth.png": {
+      "bytes": 187166,
+      "sha256": "af0e9e37db870322056be5c58ac075e682ddd5ea92b3c67528793ad53fa2e8ab"
+    },
+    "overlays/caereth.svg": {
+      "bytes": 26927,
+      "sha256": "4a8c9b743de38da9b6f099a0ec3af2d961882aaf80a95992b49db6e713dd0a0a"
+    },
+    "overlays/coastlines.png": {
+      "bytes": 149035,
+      "sha256": "d6646ee112dcd8f651a9181069040210162b00a900dced033c2cb0bb6db9117b"
+    },
+    "overlays/coastlines.svg": {
+      "bytes": 39425,
+      "sha256": "c7a21e768c015299879b4c14d2c9e0ffbec8f045fc3ac45a4100c842998ef1e7"
+    },
+    "overlays/dawnrest.png": {
+      "bytes": 192552,
+      "sha256": "05f625a7339e98aff9fab0074032e76dca2904e7aca3d42ec1530971e1dff507"
+    },
+    "overlays/dawnrest.svg": {
+      "bytes": 19448,
+      "sha256": "ae0bf06e0e28b12a3cba5a79dd59ad09529da3002884e6d045b66655a790742b"
+    },
+    "overlays/dunrath.png": {
+      "bytes": 126150,
+      "sha256": "b9ea14f292bb8f470d5bb87509bd1cacc61bff4f644066ec63cc885343b2e274"
+    },
+    "overlays/dunrath.svg": {
+      "bytes": 13405,
+      "sha256": "4ff3028a595aa31c1b47e4754d28c84ef14da6333c04f6a68945f6f0f6e338ce"
+    },
+    "overlays/dunwall.png": {
+      "bytes": 180936,
+      "sha256": "ead223de2d1e1e4807d2b67bbaab5cd56ea6e685bd236438b7cbadcae927480f"
+    },
+    "overlays/dunwall.svg": {
+      "bytes": 18842,
+      "sha256": "353fdc7b5705b778ca37591c60f76d9cbcc23d6c4ebbff8a0c0b6c3f50ba045c"
+    },
+    "overlays/embercrown.png": {
+      "bytes": 154640,
+      "sha256": "7a5e55adff9ece4a97b7d8c8d0ae36c2ca101d8247203dc1c7117e123811d2ee"
+    },
+    "overlays/embercrown.svg": {
+      "bytes": 15706,
+      "sha256": "61fc5c9b2bec339b7d6178806407f537f9e4eb94e33c065a4209869eacbc1e7a"
+    },
+    "overlays/frostbound.png": {
+      "bytes": 183243,
+      "sha256": "e0d85014dacd0b3e273c23176e309657c27d990e91ec6b74b93074ac498f5788"
+    },
+    "overlays/frostbound.svg": {
+      "bytes": 17891,
+      "sha256": "9108966e0ffbb3a01e11b21814ba14329585dd4d4478000877a5911a1e5362a9"
+    },
+    "overlays/gorvath.png": {
+      "bytes": 157973,
+      "sha256": "224b774f84f0fed1bcb43a809bd2eeb03cbbb39d822db7694ed9fc8f2139be4e"
+    },
+    "overlays/gorvath.svg": {
+      "bytes": 16973,
+      "sha256": "347f76c9e6da3f877fb213a3fe28597984df6e69257d523743bba5b290cc2a24"
+    },
+    "overlays/harrowdelve.png": {
+      "bytes": 161475,
+      "sha256": "f6f6b67b446de56d71c9cab4bc34ffb385878123674c6de242f8fb7f3e89a0dc"
+    },
+    "overlays/harrowdelve.svg": {
+      "bytes": 16104,
+      "sha256": "72b3256fed8925cf1b9fb471d88fbbdda65b0cc3d23febfb3e69e885662c1b0e"
+    },
+    "overlays/hearthmeet.png": {
+      "bytes": 148921,
+      "sha256": "201127f985cb0affee936e72c3c6959215976efd60b0686c2e13993b16d989ff"
+    },
+    "overlays/hearthmeet.svg": {
+      "bytes": 13092,
+      "sha256": "2e478046ba4ef53c25c03b5ccf50c4c601e657d4dff4fc5412ac8385c636966d"
+    },
+    "overlays/hearthwick.png": {
+      "bytes": 122722,
+      "sha256": "1f9c8881a42c781e116df3d523bb3b26d67a7591901fe24a896fbbc2e1c5ee66"
+    },
+    "overlays/hearthwick.svg": {
+      "bytes": 11138,
+      "sha256": "55796997aff4263f47e0a9e1c6978655ad9a31d46bc99c0ae5fe00b2afeb76c7"
+    },
+    "overlays/ilarath.png": {
+      "bytes": 188338,
+      "sha256": "cfb38a4ecbeba37432c93289ea7b69088381a167c53f6853fecef604410d126d"
+    },
+    "overlays/ilarath.svg": {
+      "bytes": 19293,
+      "sha256": "d727924de17bd7e6f4fc4dbaf78eb3d75b4e74c809a817db1d8f93ab43c5b9ae"
+    },
+    "overlays/kithring.png": {
+      "bytes": 142912,
+      "sha256": "2923d6e7aed833d8b773602bafda478b81c45ab5dd585d3b08b54df4609dc27b"
+    },
+    "overlays/kithring.svg": {
+      "bytes": 14695,
+      "sha256": "713d0b81ed06c723ba9c5d12ac5a4707b1ecf1448d393b783cc893d4e1e1e64c"
+    },
+    "overlays/merovar.png": {
+      "bytes": 182803,
+      "sha256": "45f9084873aca16f6f3e4436f863191611af6b6a633725c69757fa460a46e18f"
+    },
+    "overlays/merovar.svg": {
+      "bytes": 14878,
+      "sha256": "5b51824314c5111a99b050574f37d562a3fcdc6020572b86aedcd5e3158ec1a2"
+    },
+    "overlays/orsaven.png": {
+      "bytes": 252623,
+      "sha256": "ab1c6d2941cbd0c3ad7693ce4069108e94ce839f4722ed4c7edb2d3eb9d8ab22"
+    },
+    "overlays/orsaven.svg": {
+      "bytes": 65132,
+      "sha256": "a3f84275903dc8159818b32a2192a82c4fafaac840ab5eef55473e16f955fc8f"
+    },
+    "overlays/prismhollow.png": {
+      "bytes": 142442,
+      "sha256": "6ee3ea7ec37e401990e6a79b904a077bc5f36f6c848239a5a6c18edb37aac554"
+    },
+    "overlays/prismhollow.svg": {
+      "bytes": 13185,
+      "sha256": "e1b8006e4581aec8b7787d7c6f33dd95d08bdcbec1af31ccbf06fa8ff1bf5a3f"
+    },
+    "overlays/sarazir.png": {
+      "bytes": 169180,
+      "sha256": "185ac11210b3a2ef8dffa61495198ad7fa301e96f427f82a677e802041ce4d31"
+    },
+    "overlays/sarazir.svg": {
+      "bytes": 15767,
+      "sha256": "822d6fdbbfe3712208046b64ddeb3de2ecef05f04fe9ff66a575027e50f39b09"
+    },
+    "overlays/selwick.png": {
+      "bytes": 161327,
+      "sha256": "c9f49b4cddda1b3a80cfe41125e98542e0ff49cf8e2229f005c2de6fe167d569"
+    },
+    "overlays/selwick.svg": {
+      "bytes": 14627,
+      "sha256": "f3aaeab428a920463b18ae02dcfaa1fb7aacf56664ecec5b02ea7f40aa416120"
+    },
+    "overlays/sevenarches.png": {
+      "bytes": 129505,
+      "sha256": "9541da75ee1d196760bfd53bd02003ec60893a86ea70c4d9a23a57e7b6df9a1f"
+    },
+    "overlays/sevenarches.svg": {
+      "bytes": 12817,
+      "sha256": "a420e507950b5d5c7e8bfa9c4246f480b86ff8394f1d7673409c012e150c29c9"
+    },
+    "overlays/southwatch.png": {
+      "bytes": 165131,
+      "sha256": "e86542e3386464009e93f47c61666d32b38c3e9ecd1b30d6fabe2129ddad18ae"
+    },
+    "overlays/southwatch.svg": {
+      "bytes": 13738,
+      "sha256": "7f3e321ea21efd18360a05d0dd3f22be5c7582528b4602704d53cad93f862ebb"
+    },
+    "overlays/states.png": {
+      "bytes": 334190,
+      "sha256": "b22fff06264b8b9d03667e859de99a706a4817d2df48e41ad37b2c0a3874a946"
+    },
+    "overlays/states.svg": {
+      "bytes": 418271,
+      "sha256": "0d0fc3a7df00234f51955525d296acd2d2a8e3fb6d18e6e46199733460ecb78f"
+    },
+    "overlays/stillglade.png": {
+      "bytes": 80348,
+      "sha256": "e47c2066de04a791ffa54cdf0117a9e907160d748eb3d14f11836a68a5831736"
+    },
+    "overlays/stillglade.svg": {
+      "bytes": 7954,
+      "sha256": "ee056d8150e3706dfe86ecc95da19f87abf53a67360845d0262b4ce2b7f3ef06"
+    },
+    "overlays/stormhold.png": {
+      "bytes": 190364,
+      "sha256": "35d15af15db7935c9d23459fdfad3cf0c077cb6f6298ef44fea885a352fdc4e4"
+    },
+    "overlays/stormhold.svg": {
+      "bytes": 17509,
+      "sha256": "daac5a3d328d7daf6f5d0eeec30245a8dc7a715f1e2170a43520d94c8134c1c4"
+    },
+    "overlays/talaris.png": {
+      "bytes": 185328,
+      "sha256": "7dec4118665470f15ea78da3622e78a950f6ac12f5688da07d015fe8af80218a"
+    },
+    "overlays/talaris.svg": {
+      "bytes": 16270,
+      "sha256": "a69500a869ef1d56479b7b14a95c9447be8b574447dbde5962d4ee935cfa6f24"
+    },
+    "overlays/thalanor.png": {
+      "bytes": 152522,
+      "sha256": "f48ee085138bcfb6a274a148900c3077004d453a45e12b16113a0cfc4909d032"
+    },
+    "overlays/thalanor.svg": {
+      "bytes": 15392,
+      "sha256": "c7e18faf33ed05621b2202565894015de36de9de8340ed7e09e11fc0a6e8d231"
+    },
+    "overlays/thornveil.png": {
+      "bytes": 180861,
+      "sha256": "29e6c5314b1019c5d0f1568c490b201dcee60a53c2bac9a9b634d44b63ab02fd"
+    },
+    "overlays/thornveil.svg": {
+      "bytes": 17512,
+      "sha256": "bf3e325cdca44f7664e0d325dcc31eb0445e26a28edeee547a1987e6088b5938"
+    },
+    "overlays/vathrune.png": {
+      "bytes": 182364,
+      "sha256": "1600208562501bb8f8891748cde61f8f2ab72d52b53aa16ef85c64fa982b704a"
+    },
+    "overlays/vathrune.svg": {
+      "bytes": 17390,
+      "sha256": "8ec99059ed2b08276cdf6f4c6150378d6eacaead8f063be6e6cb9b7f2148d51a"
+    },
+    "overlays/veyport.png": {
+      "bytes": 195115,
+      "sha256": "7bb1bbc9b7c9786e01298280d3871fb780f6b5667b600c2ea80e0e5db00694da"
+    },
+    "overlays/veyport.svg": {
+      "bytes": 15529,
+      "sha256": "50b376d1ccb5ad39e5322e9408f3909c826f734e13062f101fbff46f2792635e"
+    },
+    "overlays/veyrhold.png": {
+      "bytes": 202348,
+      "sha256": "8dd4afa449d8a7fef091335f1922110ba9ace42ca2d81d7410bf4ed9b9c52e4e"
+    },
+    "overlays/veyrhold.svg": {
+      "bytes": 22570,
+      "sha256": "85c03567386bd4c8bddf889f58d797b2a478d0ba1ab0537eb02df8c4157e7134"
+    },
+    "overlays/vhalzareth.png": {
+      "bytes": 139875,
+      "sha256": "335325611d8611626c1543e96ce2d23a28dfb945fc6858c9df52977e7df78cce"
+    },
+    "overlays/vhalzareth.svg": {
+      "bytes": 13137,
+      "sha256": "d92ce7467a752490db09a36861aad80af322a23b8762b4fe51a7d7e0a76e6054"
+    },
+    "overlays/waymeet.png": {
+      "bytes": 113617,
+      "sha256": "9134d2c44176efbf1e3faf1bb0d83d08c895279404c18d30eb3155a4acf1d48c"
+    },
+    "overlays/waymeet.svg": {
+      "bytes": 11088,
+      "sha256": "2cb1b8d81b28a32980b08db16a7b12ec1de306d6192f683a1bc0c75f3a07414b"
+    },
+    "overlays/world.png": {
+      "bytes": 189251,
+      "sha256": "bc8c9d474d2dd735c62f271c87079c5afbb456cbd318c115300ba6d466c9aa47"
+    },
+    "overlays/world.svg": {
+      "bytes": 332108,
+      "sha256": "f027588888fd460d32e333f025c39809ed2b8c3072712a4a93822cf5de5fb18f"
+    },
+    "standalone.html": {
+      "bytes": 51462031,
+      "sha256": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa"
+    },
+    "world.png": {
+      "bytes": 2993698,
+      "sha256": "5e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767"
+    }
+  }
+}

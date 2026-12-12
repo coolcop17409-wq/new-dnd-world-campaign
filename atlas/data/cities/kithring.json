@@ -1,0 +1,977 @@
+{
+  "schema_version": 2,
+  "city_id": "kithring",
+  "city_name": "Kithring",
+  "state": "Talveren",
+  "region": "Arden",
+  "parent_world_name": "Kithring",
+  "summary": "Kithring, Talveren’s capital near Lake Orun, joins seven founding holds around a common meeting cavern. Each keeps its own halls, gates and neighborhoods: northern Green Garth has gardens and a market beneath old court trees; yellow-stone Ochre Gate grew around a caravan refuge; Blue Slate’s southern chamber holds kitchens, schools and household streets beneath its blue roofs.\n\nGold and shield dwarf settlers founded refuges along the long corridor between Aundar and Kheldorn, then joined their holds into an independent state. Their descendants retain council seats and elect a high ruler. Roads and bridges bring delegates to the Meeting Cavern, while local concerns receive hearings within individual holds. Public readings at Compact Square keep their founding obligations in use.\n\nWork also connects the neighborhoods. Stonewright’s masons lay out full-sized patterns for shared construction, Pannier’s porters divide lakeward loads, and apprentices present cooled castings at Kilnroof. Qualifications are recognized across hold boundaries, and public service contributes to standing, though inherited seats favor old households. Along Orchard Stair, meals and gatherings spread onto the Planted Hall’s tree-lined avenue; quieter gardens connect homes and workshops farther uphill. Kithring’s shared life extends beyond the council that names it.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "87690ddb3b7ffad3507c48a40855ccdd2138fca7f7b55250e3cc1669669cb09b",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "green-garth-hold",
+      "name": "Green Garth Hold",
+      "description": "Gardens and storehouses break up the old lanes of this northern hold. Beneath the court trees, an open market receives wagons from the uplands with room to turn and buy provisions. The road continues toward the common cavern, leaving travelers a choice between this local stop and the wider exchange.",
+      "polygon": [
+        [
+          236,
+          117
+        ],
+        [
+          281,
+          70
+        ],
+        [
+          369,
+          43
+        ],
+        [
+          475,
+          37
+        ],
+        [
+          549,
+          27
+        ],
+        [
+          651,
+          37
+        ],
+        [
+          717,
+          74
+        ],
+        [
+          731,
+          141
+        ],
+        [
+          702,
+          188
+        ],
+        [
+          623,
+          211
+        ],
+        [
+          580,
+          240
+        ],
+        [
+          504,
+          272
+        ],
+        [
+          430,
+          272
+        ],
+        [
+          375,
+          246
+        ],
+        [
+          289,
+          229
+        ],
+        [
+          246,
+          188
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        472,
+        155
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "kilnroof-hold",
+      "name": "Kilnroof Hold",
+      "description": "Family homes and foundries share streets around warm roofs and chimney courts. Heavy wagons use the hold gate, leaving smaller lanes for household traffic. Apprentices bring cooled work to Red Furnace Court, and independent masters inspect fittings at the Casting Bench.",
+      "polygon": [
+        [
+          817,
+          90
+        ],
+        [
+          848,
+          51
+        ],
+        [
+          934,
+          37
+        ],
+        [
+          1055,
+          29
+        ],
+        [
+          1114,
+          55
+        ],
+        [
+          1210,
+          39
+        ],
+        [
+          1286,
+          72
+        ],
+        [
+          1339,
+          109
+        ],
+        [
+          1335,
+          172
+        ],
+        [
+          1268,
+          213
+        ],
+        [
+          1169,
+          233
+        ],
+        [
+          1100,
+          266
+        ],
+        [
+          1018,
+          264
+        ],
+        [
+          958,
+          242
+        ],
+        [
+          895,
+          223
+        ],
+        [
+          836,
+          201
+        ],
+        [
+          809,
+          150
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1061,
+        153
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "ochre-gate-hold",
+      "name": "Ochre Gate Hold",
+      "description": "This yellow-stone western hold grew around a caravan refuge. Wagon courts still leave a route open toward the Meeting Cavern. Along Tanners’ Walk, leatherworkers repair packs and harness for teams stopped at Caravan Hearth, where the through lane remains clear beside the resting wagons.",
+      "polygon": [
+        [
+          51,
+          322
+        ],
+        [
+          121,
+          285
+        ],
+        [
+          190,
+          260
+        ],
+        [
+          248,
+          246
+        ],
+        [
+          295,
+          262
+        ],
+        [
+          354,
+          299
+        ],
+        [
+          406,
+          309
+        ],
+        [
+          430,
+          375
+        ],
+        [
+          422,
+          432
+        ],
+        [
+          367,
+          471
+        ],
+        [
+          262,
+          496
+        ],
+        [
+          172,
+          500
+        ],
+        [
+          98,
+          481
+        ],
+        [
+          53,
+          446
+        ],
+        [
+          35,
+          379
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        223,
+        379
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "orchard-stair-hold",
+      "name": "Orchard Stair Hold",
+      "description": "Orchards and planted courts occupy the eastern terraces. Stairs connect the shared bridge to a green avenue beside the Planted Hall, where public gatherings and meals take place. Quieter gardens farther uphill link workshops and homes.",
+      "polygon": [
+        [
+          1061,
+          324
+        ],
+        [
+          1116,
+          287
+        ],
+        [
+          1182,
+          266
+        ],
+        [
+          1262,
+          260
+        ],
+        [
+          1362,
+          254
+        ],
+        [
+          1440,
+          279
+        ],
+        [
+          1493,
+          311
+        ],
+        [
+          1507,
+          371
+        ],
+        [
+          1495,
+          422
+        ],
+        [
+          1456,
+          475
+        ],
+        [
+          1384,
+          500
+        ],
+        [
+          1276,
+          485
+        ],
+        [
+          1192,
+          467
+        ],
+        [
+          1126,
+          467
+        ],
+        [
+          1077,
+          428
+        ],
+        [
+          1061,
+          379
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1337,
+        371
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "stonewright-hold",
+      "name": "Stonewright Hold",
+      "description": "Stonecutters and bridge crews live beside a fork leading to the freight tunnel and central bridge. Masons lay out full-sized patterns at Piermakers’ Yard before cutting pieces. Carriers hire extra hands at Loadstone Court for stone too heavy to move through ordinary market traffic.",
+      "polygon": [
+        [
+          106,
+          584
+        ],
+        [
+          174,
+          543
+        ],
+        [
+          264,
+          522
+        ],
+        [
+          371,
+          518
+        ],
+        [
+          434,
+          526
+        ],
+        [
+          487,
+          559
+        ],
+        [
+          518,
+          608
+        ],
+        [
+          504,
+          666
+        ],
+        [
+          459,
+          705
+        ],
+        [
+          387,
+          748
+        ],
+        [
+          309,
+          784
+        ],
+        [
+          217,
+          758
+        ],
+        [
+          145,
+          721
+        ],
+        [
+          104,
+          676
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        301,
+        645
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "pannier-hold",
+      "name": "Pannier Hold",
+      "description": "Freight courts connect this lakeward hold with farms and Lake Orun transport. Factors and growers trade beside yards where wagonloads are divided among smaller carriers. Porters live around the market, with covered warehouses holding goods awaiting the next leg.",
+      "polygon": [
+        [
+          938,
+          606
+        ],
+        [
+          991,
+          571
+        ],
+        [
+          1053,
+          528
+        ],
+        [
+          1137,
+          508
+        ],
+        [
+          1225,
+          508
+        ],
+        [
+          1311,
+          526
+        ],
+        [
+          1368,
+          557
+        ],
+        [
+          1395,
+          606
+        ],
+        [
+          1389,
+          670
+        ],
+        [
+          1341,
+          715
+        ],
+        [
+          1257,
+          741
+        ],
+        [
+          1194,
+          774
+        ],
+        [
+          1102,
+          776
+        ],
+        [
+          1047,
+          727
+        ],
+        [
+          969,
+          702
+        ],
+        [
+          930,
+          664
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1174,
+        636
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "blue-slate-hold",
+      "name": "Blue Slate Hold",
+      "description": "Blue-roofed streets, common kitchens and schools fill the large southern chamber. Household roads meet at South Commons for local hearings. Broad stairs descend to the shared cavern when a matter concerns the other holds as well.",
+      "polygon": [
+        [
+          465,
+          791
+        ],
+        [
+          526,
+          739
+        ],
+        [
+          561,
+          694
+        ],
+        [
+          631,
+          659
+        ],
+        [
+          702,
+          655
+        ],
+        [
+          758,
+          670
+        ],
+        [
+          825,
+          657
+        ],
+        [
+          887,
+          678
+        ],
+        [
+          932,
+          711
+        ],
+        [
+          983,
+          739
+        ],
+        [
+          1028,
+          784
+        ],
+        [
+          1030,
+          842
+        ],
+        [
+          973,
+          907
+        ],
+        [
+          901,
+          936
+        ],
+        [
+          817,
+          948
+        ],
+        [
+          750,
+          938
+        ],
+        [
+          670,
+          958
+        ],
+        [
+          592,
+          934
+        ],
+        [
+          518,
+          915
+        ],
+        [
+          471,
+          877
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        680,
+        799
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "meeting-cavern",
+      "name": "Meeting Cavern",
+      "description": "The seven holds conduct common business in a sequence of courts between the bridges. Delegates and the elected high ruler meet here, while nearby markets bring together traders from different holds. Public compact readings at the main stair explain obligations for shared roads, bridges and other works.",
+      "polygon": [
+        [
+          510,
+          379
+        ],
+        [
+          553,
+          334
+        ],
+        [
+          627,
+          301
+        ],
+        [
+          696,
+          281
+        ],
+        [
+          754,
+          252
+        ],
+        [
+          829,
+          264
+        ],
+        [
+          889,
+          295
+        ],
+        [
+          944,
+          319
+        ],
+        [
+          991,
+          362
+        ],
+        [
+          1014,
+          401
+        ],
+        [
+          985,
+          440
+        ],
+        [
+          944,
+          489
+        ],
+        [
+          930,
+          532
+        ],
+        [
+          881,
+          565
+        ],
+        [
+          797,
+          575
+        ],
+        [
+          721,
+          575
+        ],
+        [
+          647,
+          561
+        ],
+        [
+          586,
+          530
+        ],
+        [
+          561,
+          481
+        ],
+        [
+          516,
+          444
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        774,
+        421
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "the-trees-exchange",
+      "name": "The Trees' Exchange",
+      "district": "green-garth-hold",
+      "xy": [
+        444,
+        162
+      ],
+      "category": "Market",
+      "description": "An open market beneath old court trees serves the upland approach. There is room to turn a cart, buy provisions and decide whether to continue to the common cavern.",
+      "status": "design",
+      "zone": "green-garth-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "red-furnace-court",
+      "name": "Red Furnace Court",
+      "district": "kilnroof-hold",
+      "xy": [
+        1120,
+        150
+      ],
+      "category": "Foundry",
+      "description": "Workshops share fuel deliveries around this clearing. Apprentices bring cooled pieces out for inspection, and prospective customers can examine work before commissioning a replacement.",
+      "status": "design",
+      "zone": "kilnroof-hold",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "caravan-hearth",
+      "name": "Caravan Hearth",
+      "district": "ochre-gate-hold",
+      "xy": [
+        209,
+        371
+      ],
+      "category": "Lodging",
+      "description": "A longstanding wagon court provides a stopping place in the western hold. A clear lane lets drovers continue toward the Meeting Cavern while others seek repairs nearby.",
+      "status": "design",
+      "zone": "ochre-gate-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "planted-hall",
+      "name": "Planted Hall",
+      "district": "orchard-stair-hold",
+      "xy": [
+        1339,
+        317
+      ],
+      "category": "Clan hall",
+      "description": "A timber-and-stone hall faces an avenue of trees used for public gatherings and outdoor meals. It offers a place to meet residents of Orchard Stair without entering a private household.",
+      "status": "design",
+      "zone": "orchard-stair-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "piermakers-yard",
+      "name": "Piermakers' Yard",
+      "district": "stonewright-hold",
+      "xy": [
+        295,
+        651
+      ],
+      "category": "Workshop",
+      "description": "Masons lay full-sized patterns on the yard floor before cutting stone for shared works. Bridge crews and cutters can inspect a joint together before its pieces leave for the crossing.",
+      "status": "design",
+      "zone": "stonewright-hold",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pannier-market",
+      "name": "Pannier Market",
+      "district": "pannier-hold",
+      "xy": [
+        1120,
+        623
+      ],
+      "category": "Market",
+      "description": "Farmers and freight factors trade beside a yard where road loads are divided for smaller carriers. Customers can arrange onward porterage while the goods remain in view.",
+      "status": "design",
+      "zone": "pannier-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-commons",
+      "name": "South Commons",
+      "district": "blue-slate-hold",
+      "xy": [
+        774,
+        799
+      ],
+      "category": "Community",
+      "description": "Household roads converge on this paved public space in Blue Slate Hold. Local concerns receive a hearing here; matters shared with other holds go to the wider council.",
+      "status": "design",
+      "zone": "blue-slate-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "meeting-cavern",
+      "name": "Meeting Cavern",
+      "district": "meeting-cavern",
+      "xy": [
+        760,
+        432
+      ],
+      "category": "Assembly",
+      "description": "Courts between Kithring’s bridges form the common meeting place of Talveren’s seven founding holds. Their delegates sit with the elected high ruler to hear matters shared across the holds, including the roads, bridges and other works that connect otherwise distinct neighborhoods. Local affairs still receive hearings in the individual holds.\n\nNearby markets bring their traders together, and public readings beside the main stair recall the founding compact. Settler refuges on the dwarven corridor became a state through these shared obligations. Public service can earn standing within it, but the founding seats remain inherited advantages that later arrivals do not automatically share.",
+      "status": "established",
+      "zone": "meeting-cavern",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upland-gate",
+      "name": "Upland Gate",
+      "district": "green-garth-hold",
+      "xy": [
+        270,
+        121
+      ],
+      "category": "Gate",
+      "description": "Wagons enter Green Garth from the uplands through this gate. Drivers can stop at the local market or follow the road toward Kithring’s common exchange.",
+      "status": "design",
+      "zone": "green-garth-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "casting-bench",
+      "name": "Casting Bench",
+      "district": "kilnroof-hold",
+      "xy": [
+        1038,
+        129
+      ],
+      "category": "Craft",
+      "description": "Independent masters inspect small castings in this court off Kilnroof’s furnace lanes. Talveren recognizes craft qualifications across the holds, so the identity of the maker or examiner can carry standing beyond the workshop where a piece was cast.",
+      "status": "design",
+      "zone": "kilnroof-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "tanners-walk",
+      "name": "Tanners’ Walk",
+      "district": "ochre-gate-hold",
+      "xy": [
+        299,
+        446
+      ],
+      "category": "Craft",
+      "description": "Leatherworkers sell belts and harness and repair traveling packs along this road. Drivers stopped at Caravan Hearth can bring damaged straps to the working shops.",
+      "status": "design",
+      "zone": "ochre-gate-hold",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upper-bridge-gardens",
+      "name": "Upper Bridge Gardens",
+      "district": "orchard-stair-hold",
+      "xy": [
+        1184,
+        371
+      ],
+      "category": "Garden",
+      "description": "Planted courts connect workshops and homes on Orchard Stair’s sheltered upper terrace. The paths offer a quieter walk above the larger gatherings beside the Planted Hall.",
+      "status": "design",
+      "zone": "orchard-stair-hold",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "loadstone-court",
+      "name": "Loadstone Court",
+      "district": "stonewright-hold",
+      "xy": [
+        362,
+        717
+      ],
+      "category": "Craft",
+      "description": "Carriers wait beside the cut-stone stalls to help move heavy pieces. Buyers arrange extra hands here before taking a load toward the bridge or freight tunnel.",
+      "status": "design",
+      "zone": "stonewright-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lakeward-stores",
+      "name": "Lakeward Stores",
+      "district": "pannier-hold",
+      "xy": [
+        1268,
+        657
+      ],
+      "category": "Warehouse",
+      "description": "Goods from Lake Orun routes wait under cover while porters sort them into onward loads. The warehouses hold freight traded at nearby Pannier Market between its purchase and collection by smaller carriers.",
+      "status": "design",
+      "zone": "pannier-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "southern-road-gate",
+      "name": "Southern Road Gate",
+      "district": "blue-slate-hold",
+      "xy": [
+        745,
+        924
+      ],
+      "category": "Gate",
+      "description": "Slow carts and pack trains enter Blue Slate Hold through this gate. The broad approach leads toward household roads, South Commons and the stairs to the shared cavern.",
+      "status": "design",
+      "zone": "blue-slate-hold",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "compact-square",
+      "name": "Compact Square",
+      "district": "meeting-cavern",
+      "xy": [
+        762,
+        502
+      ],
+      "category": "Civic",
+      "description": "Residents gather beside the main stair for public readings of Talveren’s founding agreement. The readings explain obligations shared across the seven holds, including common roads and works.",
+      "status": "design",
+      "zone": "meeting-cavern",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

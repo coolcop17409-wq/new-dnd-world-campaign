@@ -1,0 +1,1368 @@
+{
+  "schema_version": 2,
+  "city_id": "ashcrown",
+  "city_name": "Ashcrown",
+  "state": "Ashcrown",
+  "region": "Arden",
+  "parent_world_name": "Ashcrown",
+  "summary": "Ashcrown climbs from valley farms and a river crossing toward the fortress of its former ruler: Varkhaz, the red Great Wyrm, still imprisoned above the city. This independent dragonborn state occupies Arden’s southern peninsula. Bronze Market circles a stepped water basin; Crownway winds uphill through shops to the Liberation Courts, where a pillar remembers the uprising that took the fortress. The public ceremonial approach ends below the prison’s Closed Portal.\n\nBuilders at Engineers’ Rise compare full-size timber joints and prepare replacement stone. Farther downhill, potters work among crowded homes, valley families lodge near the Small Moot, and grain enters the round towers by the outer wall. The captive’s continued confinement draws on those skills and supplies without replacing the ordinary life they sustain.\n\nFour major houses divide responsibility and influence. Rhazek claims leadership through the uprising’s principal commander; Drazhun supplies experienced keepers and engineers; Sarveth finances valley supplies; Kethran speaks for smaller lineages and outlying communities. Successors need the houses’ recognition. Their current disagreement over replacing an aging defense pits repairs against the timing of a major observance, spending scrutiny and disclosure to affected communities. Shared pride in liberation does not settle who bears its continuing cost.",
+  "edition": "WYRM-PRISONS-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "dffde1b91c8d30c4201d701722881111e19afe157aac2c9323f193af7b5eed04",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09.",
+    "custody_source": "world/politics/dragonborn-vathrune.md"
+  },
+  "districts": [
+    {
+      "id": "crown-wall",
+      "name": "Crown Wall",
+      "description": "Immense masonry rises above the northern streets along the city-facing edge of Varkhaz’s old stronghold. The Closed Portal can be seen from the paved public approach. The fortress houses the captive Great Wyrm and remains closed to ordinary visitors; the Liberation Courts below provide the public places to learn about the uprising.",
+      "polygon": [
+        [
+          332,
+          87
+        ],
+        [
+          464,
+          70
+        ],
+        [
+          482,
+          22
+        ],
+        [
+          565,
+          31
+        ],
+        [
+          641,
+          17
+        ],
+        [
+          710,
+          25
+        ],
+        [
+          722,
+          7
+        ],
+        [
+          928,
+          4
+        ],
+        [
+          983,
+          34
+        ],
+        [
+          1084,
+          28
+        ],
+        [
+          1095,
+          77
+        ],
+        [
+          1207,
+          83
+        ],
+        [
+          1289,
+          55
+        ],
+        [
+          1322,
+          75
+        ],
+        [
+          1336,
+          114
+        ],
+        [
+          1138,
+          101
+        ],
+        [
+          1034,
+          108
+        ],
+        [
+          866,
+          109
+        ],
+        [
+          737,
+          101
+        ],
+        [
+          576,
+          106
+        ],
+        [
+          441,
+          106
+        ],
+        [
+          330,
+          122
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        905,
+        55
+      ],
+      "kind": "Prison precinct",
+      "color": "#762f26",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-liberation-courts",
+      "name": "The Liberation Courts",
+      "description": "Halls and planted walks surround the square where Ashcrown commemorates its liberation. House Rhazek’s claim to leadership rests partly on descent from the uprising’s principal commander, so the ceremonies also affirm its standing. Visitors can join public observances around the Liberation Pillar or meet along the shaded garden walk.",
+      "polygon": [
+        [
+          467,
+          163
+        ],
+        [
+          490,
+          132
+        ],
+        [
+          565,
+          124
+        ],
+        [
+          665,
+          116
+        ],
+        [
+          754,
+          123
+        ],
+        [
+          791,
+          126
+        ],
+        [
+          817,
+          112
+        ],
+        [
+          892,
+          121
+        ],
+        [
+          986,
+          122
+        ],
+        [
+          1074,
+          138
+        ],
+        [
+          1075,
+          265
+        ],
+        [
+          1060,
+          292
+        ],
+        [
+          937,
+          302
+        ],
+        [
+          848,
+          296
+        ],
+        [
+          823,
+          319
+        ],
+        [
+          777,
+          315
+        ],
+        [
+          750,
+          294
+        ],
+        [
+          647,
+          296
+        ],
+        [
+          553,
+          273
+        ],
+        [
+          470,
+          269
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Rhazek",
+      "anchor": [
+        930,
+        211
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "engineers-rise",
+      "name": "Engineers’ Rise",
+      "description": "House Drazhun’s builders and keepers work among stone yards, lifting frames and model halls. Replacement blocks wait beside the Stone Derrick, and the Hall of Patterns holds full-size examples of timber joints. Craftspeople come to compare designs and discuss repairs before crews raise the heavy pieces into place.",
+      "polygon": [
+        [
+          95,
+          227
+        ],
+        [
+          138,
+          170
+        ],
+        [
+          237,
+          145
+        ],
+        [
+          375,
+          135
+        ],
+        [
+          459,
+          155
+        ],
+        [
+          441,
+          209
+        ],
+        [
+          442,
+          260
+        ],
+        [
+          366,
+          289
+        ],
+        [
+          249,
+          306
+        ],
+        [
+          135,
+          305
+        ],
+        [
+          95,
+          282
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Drazhun",
+      "anchor": [
+        251,
+        225
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-copper-yard",
+      "name": "The Copper Yard",
+      "description": "Red-roofed barracks and covered drill ranges surround the garrison’s muster ground below the eastern ridge. Troops gather in Copper Muster Court, while smaller groups train under the East Range roof. The public frontage overlooks the assembly ground; the barracks and working yards remain garrison premises.",
+      "polygon": [
+        [
+          1091,
+          161
+        ],
+        [
+          1177,
+          133
+        ],
+        [
+          1283,
+          132
+        ],
+        [
+          1372,
+          154
+        ],
+        [
+          1405,
+          229
+        ],
+        [
+          1396,
+          272
+        ],
+        [
+          1266,
+          283
+        ],
+        [
+          1193,
+          284
+        ],
+        [
+          1117,
+          260
+        ],
+        [
+          1078,
+          242
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1265,
+        204
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "old-red-ward",
+      "name": "Old Red Ward",
+      "description": "Close-set houses fill this older neighborhood west of the city center. The narrow residential lanes open into Fig Court, a shaded paved square where households gather. Its open ground provides a recognizable meeting place among the densely packed homes.",
+      "polygon": [
+        [
+          190,
+          331
+        ],
+        [
+          333,
+          298
+        ],
+        [
+          442,
+          287
+        ],
+        [
+          488,
+          302
+        ],
+        [
+          482,
+          361
+        ],
+        [
+          429,
+          400
+        ],
+        [
+          393,
+          430
+        ],
+        [
+          284,
+          422
+        ],
+        [
+          189,
+          389
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        360,
+        362
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "crownway",
+      "name": "Crownway",
+      "description": "Crownway winds uphill from Bronze Market’s stepped basin through streets of shops to Observance Gate. Ordinary shopping and the approach to public ceremonies share the same route. Beyond the gate lie the Liberation Courts; the fortress entrance remains separate and restricted.",
+      "polygon": [
+        [
+          495,
+          309
+        ],
+        [
+          582,
+          295
+        ],
+        [
+          687,
+          312
+        ],
+        [
+          782,
+          321
+        ],
+        [
+          859,
+          321
+        ],
+        [
+          975,
+          309
+        ],
+        [
+          971,
+          360
+        ],
+        [
+          914,
+          390
+        ],
+        [
+          842,
+          401
+        ],
+        [
+          780,
+          419
+        ],
+        [
+          723,
+          441
+        ],
+        [
+          608,
+          460
+        ],
+        [
+          511,
+          450
+        ],
+        [
+          455,
+          424
+        ],
+        [
+          485,
+          374
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        604,
+        381
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "east-bench",
+      "name": "East Bench",
+      "description": "House fronts crowd the climb beside the eastern wall, giving way to terraced gardens higher up. Residents carry water from Bench Fountain through the narrow lanes. Around the fountain, an open court gives them room to turn and set down their loads on the rise.",
+      "polygon": [
+        [
+          994,
+          305
+        ],
+        [
+          1089,
+          289
+        ],
+        [
+          1201,
+          300
+        ],
+        [
+          1307,
+          309
+        ],
+        [
+          1301,
+          368
+        ],
+        [
+          1250,
+          398
+        ],
+        [
+          1270,
+          440
+        ],
+        [
+          1193,
+          477
+        ],
+        [
+          1091,
+          475
+        ],
+        [
+          1038,
+          428
+        ],
+        [
+          969,
+          400
+        ],
+        [
+          954,
+          361
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1156,
+        387
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "bronze-market",
+      "name": "Bronze Market",
+      "description": "Ashcrown’s main market forms a crooked ring around a stepped water basin. Permanent shops and roofed stalls stand beside the pitches of traveling sellers, with buyers moving among them around the water. Crownway climbs from this trading square toward the public ceremonial hill.",
+      "polygon": [
+        [
+          551,
+          467
+        ],
+        [
+          648,
+          450
+        ],
+        [
+          733,
+          444
+        ],
+        [
+          797,
+          417
+        ],
+        [
+          831,
+          417
+        ],
+        [
+          856,
+          464
+        ],
+        [
+          908,
+          465
+        ],
+        [
+          897,
+          522
+        ],
+        [
+          822,
+          556
+        ],
+        [
+          750,
+          573
+        ],
+        [
+          647,
+          562
+        ],
+        [
+          567,
+          542
+        ],
+        [
+          499,
+          493
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        791,
+        491
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "petitioners-ward",
+      "name": "Petitioners’ Ward",
+      "description": "Valley families lodge west of the market while visiting the capital. House Kethran’s smaller lineages and outlying communities meet here to discuss levies, repairs and representation. The Small Moot offers space for neighbors to speak together before bringing their concerns to the city’s leading houses.",
+      "polygon": [
+        [
+          155,
+          403
+        ],
+        [
+          257,
+          433
+        ],
+        [
+          355,
+          444
+        ],
+        [
+          413,
+          433
+        ],
+        [
+          485,
+          460
+        ],
+        [
+          518,
+          504
+        ],
+        [
+          505,
+          565
+        ],
+        [
+          438,
+          589
+        ],
+        [
+          350,
+          589
+        ],
+        [
+          261,
+          571
+        ],
+        [
+          180,
+          589
+        ],
+        [
+          147,
+          561
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Kethran",
+      "anchor": [
+        412,
+        509
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "kiln-hollow",
+      "name": "Kiln Hollow",
+      "description": "Potters, other craftspeople and the merchants carrying their wares share short streets with crowded living quarters. Workshops cluster near Potters’ Well, between the makers’ doors and a walled garden. Household ceramics can be ordered directly from the potters; nearby merchants handle larger consignments.",
+      "polygon": [
+        [
+          937,
+          489
+        ],
+        [
+          1003,
+          461
+        ],
+        [
+          1044,
+          454
+        ],
+        [
+          1086,
+          494
+        ],
+        [
+          1180,
+          489
+        ],
+        [
+          1177,
+          538
+        ],
+        [
+          1147,
+          579
+        ],
+        [
+          1072,
+          588
+        ],
+        [
+          965,
+          590
+        ],
+        [
+          909,
+          579
+        ],
+        [
+          912,
+          542
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1025,
+        525
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-valley-stores",
+      "name": "The Valley Stores",
+      "description": "Cart sheds and round granary towers receive produce just inside the outer wall. Carriers adjust their loads under cover before entering the unloading yard. House Sarveth’s valley estates and supply finance support much of this traffic, giving those households a strong interest in how the capital spends its resources.",
+      "polygon": [
+        [
+          780,
+          633
+        ],
+        [
+          958,
+          612
+        ],
+        [
+          1026,
+          613
+        ],
+        [
+          1097,
+          601
+        ],
+        [
+          1184,
+          585
+        ],
+        [
+          1186,
+          640
+        ],
+        [
+          1138,
+          694
+        ],
+        [
+          1072,
+          715
+        ],
+        [
+          935,
+          737
+        ],
+        [
+          836,
+          754
+        ],
+        [
+          759,
+          744
+        ],
+        [
+          748,
+          695
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Sarveth",
+      "anchor": [
+        831,
+        690
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "bridgegate",
+      "name": "Bridgegate",
+      "description": "The river bridge brings the valley road into Ashcrown through this southern gate quarter. Stables, lodgings and food sellers serve carters and gate crews. Travelers with a wagon or animal can stop here before continuing into the tighter bends of the market streets.",
+      "polygon": [
+        [
+          564,
+          598
+        ],
+        [
+          639,
+          590
+        ],
+        [
+          714,
+          592
+        ],
+        [
+          753,
+          607
+        ],
+        [
+          756,
+          658
+        ],
+        [
+          734,
+          702
+        ],
+        [
+          754,
+          734
+        ],
+        [
+          739,
+          780
+        ],
+        [
+          687,
+          784
+        ],
+        [
+          637,
+          770
+        ],
+        [
+          630,
+          716
+        ],
+        [
+          559,
+          707
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        672,
+        664
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "rosebank-terraces",
+      "name": "Rosebank Terraces",
+      "description": "Strip fields and walled farm compounds cover the slopes along the valley road outside Ashcrown. Produce gathers at Rosebank Grange before crossing the river toward the city stores. The Terrace Steps connect working fields with the higher farm gardens.",
+      "polygon": [
+        [
+          1094,
+          851
+        ],
+        [
+          1204,
+          827
+        ],
+        [
+          1309,
+          776
+        ],
+        [
+          1409,
+          726
+        ],
+        [
+          1510,
+          689
+        ],
+        [
+          1511,
+          843
+        ],
+        [
+          1459,
+          904
+        ],
+        [
+          1364,
+          940
+        ],
+        [
+          1247,
+          937
+        ],
+        [
+          1167,
+          913
+        ],
+        [
+          1075,
+          894
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1366,
+        844
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "the-closed-portal",
+      "name": "The Closed Portal",
+      "district": "crown-wall",
+      "xy": [
+        848,
+        63
+      ],
+      "category": "Gate",
+      "description": "Great doors mark the public limit of the approach to Varkhaz’s former stronghold, now his prison. The paving below offers a view of the immense northern wall. Liberation observances take place in the courts farther down the hill; they do not open these doors to ordinary visitors.",
+      "status": "design",
+      "zone": "crown-wall",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "liberation-pillar",
+      "name": "Liberation Pillar",
+      "district": "the-liberation-courts",
+      "xy": [
+        843,
+        228
+      ],
+      "category": "Monument",
+      "description": "At the head of the long public stair, the Liberation Pillar commemorates rebels imprisoning Varkhaz in his own fortress. The courts around it overlook the city that grew below the stronghold and host Ashcrown’s liberation observances. House Rhazek’s claim to descend from the uprising’s principal commander gives these ceremonies continuing political weight.",
+      "status": "design",
+      "zone": "the-liberation-courts",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-stone-derrick",
+      "name": "The Stone Derrick",
+      "district": "engineers-rise",
+      "xy": [
+        249,
+        262
+      ],
+      "category": "Workshop",
+      "description": "A timber lifting frame stands over the replacement blocks in the western works yard. Masons use it to move heavy stone while fitting and preparing repairs.",
+      "status": "design",
+      "zone": "engineers-rise",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "copper-muster-court",
+      "name": "Copper Muster Court",
+      "district": "the-copper-yard",
+      "xy": [
+        1247,
+        218
+      ],
+      "category": "Military",
+      "description": "The garrison forms up in this open court in front of the barracks. Covered ranges border the ground, and people on the public frontage can watch a muster without entering the troops’ working space.",
+      "status": "design",
+      "zone": "the-copper-yard",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "fig-court",
+      "name": "Fig Court",
+      "district": "old-red-ward",
+      "xy": [
+        378,
+        364
+      ],
+      "category": "Neighborhood",
+      "description": "Households of Old Red Ward gather in this shaded paved square. Its open space makes it a convenient meeting place amid the narrow residential lanes.",
+      "status": "design",
+      "zone": "old-red-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "observance-gate",
+      "name": "Observance Gate",
+      "district": "crownway",
+      "xy": [
+        836,
+        338
+      ],
+      "category": "Gate",
+      "description": "Observance Gate marks the climb from Crownway’s shops to the Liberation Courts and their public monument. It belongs to the ceremonial approach below the fortress; the separate Closed Portal marks the limit of ordinary access to Varkhaz’s prison.",
+      "status": "design",
+      "zone": "crownway",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bench-fountain",
+      "name": "Bench Fountain",
+      "district": "east-bench",
+      "xy": [
+        1095,
+        398
+      ],
+      "category": "Waterworks",
+      "description": "Residents draw water at this fountain on the East Bench climb. The surrounding court gives carriers room to turn and rest their loads before returning to the crowded lanes.",
+      "status": "design",
+      "zone": "east-bench",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-market-basin",
+      "name": "The Market Basin",
+      "district": "bronze-market",
+      "xy": [
+        742,
+        494
+      ],
+      "category": "Market",
+      "description": "Stepped paving surrounds the watering basin at the center of Bronze Market. Shops and traveling stalls gather around it, making the basin a clear meeting point for buyers.",
+      "status": "design",
+      "zone": "bronze-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-small-moot",
+      "name": "The Small Moot",
+      "district": "petitioners-ward",
+      "xy": [
+        384,
+        515
+      ],
+      "category": "Public hall",
+      "description": "Valley households meet in this sheltered paved space within Petitioners’ Ward. Families staying in the lodging quarter use it to discuss common concerns away from the market traffic.",
+      "status": "design",
+      "zone": "petitioners-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "potters-well",
+      "name": "Potters’ Well",
+      "district": "kiln-hollow",
+      "xy": [
+        1044,
+        551
+      ],
+      "category": "Waterworks",
+      "description": "This square well stands between Kiln Hollow’s workshops and a walled garden. Workers draw water close to their doors; it also marks the cluster of potters’ premises.",
+      "status": "design",
+      "zone": "kiln-hollow",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-round-granaries",
+      "name": "The Round Granaries",
+      "district": "the-valley-stores",
+      "xy": [
+        1008,
+        647
+      ],
+      "category": "Warehouse",
+      "description": "These towers store grain brought from Ashcrown’s valley farms. Carriers unload in the open yard after adjusting their loads at the nearby cart sheds.",
+      "status": "design",
+      "zone": "the-valley-stores",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bridgegate-arch",
+      "name": "Bridgegate Arch",
+      "district": "bridgegate",
+      "xy": [
+        711,
+        741
+      ],
+      "category": "Gate",
+      "description": "Twin towers flank the gate at the city end of the river bridge. The valley road passes through it, with stabling and lodgings nearby for teams arriving from the Rosebank farms.",
+      "status": "design",
+      "zone": "bridgegate",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "rosebank-grange",
+      "name": "Rosebank Grange",
+      "district": "rosebank-terraces",
+      "xy": [
+        1336,
+        842
+      ],
+      "category": "Farmland",
+      "description": "This walled farmstead gathers produce from the surrounding strip fields. Loads bound for Ashcrown leave from the grange for the river crossing and city granaries.",
+      "status": "design",
+      "zone": "rosebank-terraces",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "red-court-gardens",
+      "name": "Red Court Gardens",
+      "district": "the-liberation-courts",
+      "xy": [
+        627,
+        222
+      ],
+      "category": "Garden",
+      "description": "Shaded planted walks run beside the ceremonial square. They offer a place to meet or rest near the Liberation Pillar without blocking the public stair during an observance.",
+      "status": "design",
+      "zone": "the-liberation-courts",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hall-of-patterns",
+      "name": "Hall of Patterns",
+      "district": "engineers-rise",
+      "xy": [
+        350,
+        211
+      ],
+      "category": "Guildhall",
+      "description": "Builders and inspectors compare full-size timber joints in this long hall. Craftspeople can examine a disputed fit here before the pieces are used in a working frame.",
+      "status": "design",
+      "zone": "engineers-rise",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-range",
+      "name": "East Range",
+      "district": "the-copper-yard",
+      "xy": [
+        1330,
+        215
+      ],
+      "category": "Military",
+      "description": "Long covered bays shelter garrison drill and instruction. Small groups can train here in poor weather while the adjoining Copper Muster Court remains clear for a larger assembly.",
+      "status": "design",
+      "zone": "the-copper-yard",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "valley-cart-shed",
+      "name": "Valley Cart Shed",
+      "district": "the-valley-stores",
+      "xy": [
+        865,
+        669
+      ],
+      "category": "Transport",
+      "description": "Long roofs cover a staging yard beside the gate approach. Drovers secure shifted loads here before entering the granary yard, leaving the main road clear for other teams.",
+      "status": "design",
+      "zone": "the-valley-stores",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "terrace-steps",
+      "name": "Terrace Steps",
+      "district": "rosebank-terraces",
+      "xy": [
+        1439,
+        812
+      ],
+      "category": "Road",
+      "description": "These steps connect Rosebank’s working fields with the walled farm gardens above. They provide a foot approach to the higher household compounds.",
+      "status": "design",
+      "zone": "rosebank-terraces",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "varkhaz-prison",
+      "name": "Varkhaz’s Prison",
+      "district": "crown-wall",
+      "zone": "crown-wall",
+      "xy": [
+        790,
+        52
+      ],
+      "category": "Great Wyrm prison",
+      "description": "Varkhaz, the Crownfire, remains imprisoned in the fortress from which the red Great Wyrm once ruled. Immense masonry rises above Ashcrown’s northern streets, with great doors facing the paved public approach. Beyond the Closed Portal lie restricted works whose barriers, guards and maintained restraints keep an intelligent ancient sovereign captive.\n\nAfter the five Great Wyrms killed Tiamat, rebels seized their wounded ruler in his own stronghold. Ashcrown’s liberation ceremonies remember that victory; its engineers, guards and supplying households sustain the confinement today. Varkhaz’s old wounds do not explain his continued imprisonment, and custody gives the city no reliable command over him. His release would expose his captors as well as their enemies to catastrophic danger. The public courts and fortress view convey the scale of Ashcrown’s victory without granting entry to the prison.",
+      "aliases": [
+        "Elder Wyrm prison",
+        "Great Wyrm prison",
+        "Varkhaz, The Crownfire",
+        "the red wyrm"
+      ],
+      "origin": "existing",
+      "status": "established",
+      "color": "#762f26",
+      "public_institution": false,
+      "placement": "The seal marks the prison compound. The hatched outline follows its mapped exterior.",
+      "world_name": null
+    }
+  ],
+  "wyrm_prison": {
+    "location": "varkhaz-prison",
+    "zone": "crown-wall",
+    "captive": "Varkhaz",
+    "epithet": "The Crownfire",
+    "chromatic": "Red",
+    "display": "city-precinct",
+    "ward_label": "Crown Wall",
+    "exterior": [
+      [
+        332,
+        87
+      ],
+      [
+        464,
+        70
+      ],
+      [
+        482,
+        22
+      ],
+      [
+        565,
+        31
+      ],
+      [
+        641,
+        17
+      ],
+      [
+        710,
+        25
+      ],
+      [
+        722,
+        7
+      ],
+      [
+        928,
+        4
+      ],
+      [
+        983,
+        34
+      ],
+      [
+        1084,
+        28
+      ],
+      [
+        1095,
+        77
+      ],
+      [
+        1207,
+        83
+      ],
+      [
+        1289,
+        55
+      ],
+      [
+        1322,
+        75
+      ],
+      [
+        1336,
+        114
+      ],
+      [
+        1138,
+        101
+      ],
+      [
+        1034,
+        108
+      ],
+      [
+        866,
+        109
+      ],
+      [
+        737,
+        101
+      ],
+      [
+        576,
+        106
+      ],
+      [
+        441,
+        106
+      ],
+      [
+        330,
+        122
+      ]
+    ],
+    "card": [
+      413,
+      13,
+      306,
+      99
+    ],
+    "ink": "#762f26",
+    "source": "world/politics/dragonborn-vathrune.md"
+  }
+}

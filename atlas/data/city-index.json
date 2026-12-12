@@ -1,0 +1,347 @@
+[
+  {
+    "id": "orsaven",
+    "name": "Orsaven",
+    "region": "Orath",
+    "districts": 24,
+    "locations": 96,
+    "pins": 87,
+    "sha256": "5489e713305e36daffb2afbf64c3bcc644669dea51ce062ebe47beb57fa5c494",
+    "world_entry": "Orsaven"
+  },
+  {
+    "id": "allhaven",
+    "name": "Allhaven",
+    "region": "Orath",
+    "districts": 15,
+    "locations": 18,
+    "pins": 18,
+    "sha256": "643406c3a8171bb306673c64e57c3a9373876be8343c4905c05d6355878b469a",
+    "world_entry": "Allhaven"
+  },
+  {
+    "id": "ashcrown",
+    "name": "Ashcrown",
+    "region": "Arden",
+    "districts": 13,
+    "locations": 19,
+    "pins": 19,
+    "sha256": "dffde1b91c8d30c4201d701722881111e19afe157aac2c9323f193af7b5eed04",
+    "world_entry": "Ashcrown",
+    "wyrm_prison": "varkhaz-prison"
+  },
+  {
+    "id": "bellhaven",
+    "name": "Bellhaven",
+    "region": "Namarra",
+    "districts": 10,
+    "locations": 11,
+    "pins": 11,
+    "sha256": "70ed19b1b8912d0b5aee18d8904f91312fccc8aba71807fe1871037a7cea2bf2",
+    "world_entry": "Bellhaven"
+  },
+  {
+    "id": "blackweir",
+    "name": "Blackweir",
+    "region": "Broken Isles",
+    "districts": 13,
+    "locations": 19,
+    "pins": 18,
+    "sha256": "444448ee5f4db56ca6b2b4d4ac56181074980047eeff5ecc018b1015f37252d1",
+    "world_entry": "Blackweir",
+    "wyrm_prison": "mordrath-prison"
+  },
+  {
+    "id": "caer-veylan",
+    "name": "Caer Veylan",
+    "region": "Orath",
+    "districts": 11,
+    "locations": 22,
+    "pins": 19,
+    "sha256": "f6255c6a4c3673164279eae047f1808843b20873c2199f634aa1992bc08a5bdc",
+    "world_entry": "Caer Veylan"
+  },
+  {
+    "id": "caereth",
+    "name": "Caereth",
+    "region": "Orath",
+    "districts": 16,
+    "locations": 36,
+    "pins": 30,
+    "sha256": "4b604f59e3275475fa857eaeb366dbc51b0c6900c09d24e933919862acea8ff3",
+    "world_entry": "Caereth"
+  },
+  {
+    "id": "dawnrest",
+    "name": "Dawnrest",
+    "region": "Namarra",
+    "districts": 13,
+    "locations": 18,
+    "pins": 18,
+    "sha256": "ba2403738b38248f751415343e644fed25c1eece989b30697f021a45e5ca92a1",
+    "world_entry": "Dawnrest"
+  },
+  {
+    "id": "dunrath",
+    "name": "Dunrath",
+    "region": "Orath",
+    "districts": 10,
+    "locations": 12,
+    "pins": 12,
+    "sha256": "29c56403d2f00f589caaf950f53bf9072211352d3073215c59582487def9c8ed",
+    "world_entry": "Dunrath"
+  },
+  {
+    "id": "dunwall",
+    "name": "Dunwall",
+    "region": "Orath",
+    "districts": 12,
+    "locations": 20,
+    "pins": 20,
+    "sha256": "a260ddd6e9284284626ca9c82c6d3153506b73e15aac010352f16f79bbba0888",
+    "world_entry": "Dunwall Crossing"
+  },
+  {
+    "id": "embercrown",
+    "name": "Embercrown",
+    "region": "Arden",
+    "districts": 13,
+    "locations": 13,
+    "pins": 13,
+    "sha256": "070fa849150bc7018de32a0f6138f85141e25c3ee5d26788841cccdab675ce6a",
+    "world_entry": "Embercrown"
+  },
+  {
+    "id": "frostbound",
+    "name": "Frostbound",
+    "region": "Arden",
+    "districts": 12,
+    "locations": 16,
+    "pins": 16,
+    "sha256": "3dc7c6d5cf5471dc6a076e9cece634b92e6d064c81762f203c36bbd9120b07a1",
+    "world_entry": "Frostbound",
+    "wyrm_prison": "iskora-prison"
+  },
+  {
+    "id": "gorvath",
+    "name": "Gorvath",
+    "region": "Arden",
+    "districts": 14,
+    "locations": 14,
+    "pins": 14,
+    "sha256": "a01462503bc5467fd378d280c1a971e1b210393675678ab936b2d934145e5095",
+    "world_entry": "Gorvath"
+  },
+  {
+    "id": "harrowdelve",
+    "name": "Harrowdelve",
+    "region": "Arden",
+    "districts": 13,
+    "locations": 13,
+    "pins": 13,
+    "sha256": "fc31e57e04a91fe572e51193a80160d79912ec2d9315f7bd2c97bfd0087aa736",
+    "world_entry": "Harrowdelve"
+  },
+  {
+    "id": "hearthmeet",
+    "name": "Hearthmeet",
+    "region": "Arden",
+    "districts": 10,
+    "locations": 11,
+    "pins": 11,
+    "sha256": "ae20b8d5bc52621f639c99571c14134ba8ddba943283e1cd9be1a14b83febd8f",
+    "world_entry": "Hearthmeet"
+  },
+  {
+    "id": "hearthwick",
+    "name": "Hearthwick",
+    "region": "Namarra",
+    "districts": 8,
+    "locations": 10,
+    "pins": 10,
+    "sha256": "858d989f3ecb7f223670fa0d051024298cbc9f5e654446ec86aa0adedce53fce",
+    "world_entry": "Hearthwick"
+  },
+  {
+    "id": "ilarath",
+    "name": "Ilarath",
+    "region": "Orath",
+    "districts": 15,
+    "locations": 17,
+    "pins": 17,
+    "sha256": "ebac0f89ff057d903e221f22610d1f1427d87a179169017a9dcb441a42c45644",
+    "world_entry": "Ilarath"
+  },
+  {
+    "id": "kithring",
+    "name": "Kithring",
+    "region": "Arden",
+    "districts": 8,
+    "locations": 16,
+    "pins": 16,
+    "sha256": "87690ddb3b7ffad3507c48a40855ccdd2138fca7f7b55250e3cc1669669cb09b",
+    "world_entry": "Kithring"
+  },
+  {
+    "id": "merovar",
+    "name": "Merovar",
+    "region": "Namarra",
+    "districts": 12,
+    "locations": 12,
+    "pins": 12,
+    "sha256": "d8e9ee8356f88658dd151af261739d0cd85b9a63e551cc937e5885cd9483a988",
+    "world_entry": "Merovar"
+  },
+  {
+    "id": "prismhollow",
+    "name": "Prismhollow",
+    "region": "Namarra",
+    "districts": 10,
+    "locations": 11,
+    "pins": 11,
+    "sha256": "1adc1a42620cfb2f02c8448b2d2837f00f66a2cbc755e2053c40bb1b2a6ca43c",
+    "world_entry": "Prismhollow"
+  },
+  {
+    "id": "sarazir",
+    "name": "Sarazir",
+    "region": "Arden",
+    "districts": 13,
+    "locations": 13,
+    "pins": 13,
+    "sha256": "3b6a263fa8cf76e3d2e2f9c205fa2e760b45c917ab7507c86c46beda27eabb52",
+    "world_entry": "Sarazir"
+  },
+  {
+    "id": "selwick",
+    "name": "Selwick",
+    "region": "Namarra",
+    "districts": 11,
+    "locations": 12,
+    "pins": 12,
+    "sha256": "28c8a5d60007a31f30172b6767c28946f2d27d84a931d39696196e4d9e9e8ca2",
+    "world_entry": "Selwick"
+  },
+  {
+    "id": "sevenarches",
+    "name": "Sevenarches",
+    "region": "Namarra",
+    "districts": 9,
+    "locations": 12,
+    "pins": 12,
+    "sha256": "4e2117923b1b77dfcb170a2839943bfb5ececc5616e38069031babfccbde2bcd",
+    "world_entry": "Sevenarches"
+  },
+  {
+    "id": "southwatch",
+    "name": "Southwatch",
+    "region": "Arden",
+    "districts": 11,
+    "locations": 11,
+    "pins": 11,
+    "sha256": "fa637b37166476667d1073753ecb0eeb4f0f7e0d768e11896959f6ff363ad32d",
+    "world_entry": "Southwatch"
+  },
+  {
+    "id": "stillglade",
+    "name": "Stillglade",
+    "region": "Namarra",
+    "districts": 6,
+    "locations": 7,
+    "pins": 7,
+    "sha256": "d263e0b659a419b456195109996d25889af84099485755aaabcecbf9305b205f",
+    "world_entry": "Stillglade"
+  },
+  {
+    "id": "stormhold",
+    "name": "Stormhold",
+    "region": "Orath",
+    "districts": 11,
+    "locations": 16,
+    "pins": 16,
+    "sha256": "13882905d2b4988f686c1d075f663e75236b6f76751742d7eb713a4ebc52c7b6",
+    "world_entry": "Stormhold",
+    "wyrm_prison": "azrakan-prison"
+  },
+  {
+    "id": "talaris",
+    "name": "Talaris",
+    "region": "Arden",
+    "districts": 12,
+    "locations": 14,
+    "pins": 14,
+    "sha256": "7c00e735453243afff8e167e949325d4c29f1e4142d2dee51d56ac40e938924b",
+    "world_entry": "Talaris"
+  },
+  {
+    "id": "thalanor",
+    "name": "Thalanor",
+    "region": "Namarra",
+    "districts": 11,
+    "locations": 14,
+    "pins": 14,
+    "sha256": "dbc4b79321c9a9da5e38d4b89b397485200fddb17f8fb670cf83876851973fd6",
+    "world_entry": "Thalanor"
+  },
+  {
+    "id": "thornveil",
+    "name": "Thornveil",
+    "region": "Namarra",
+    "districts": 11,
+    "locations": 16,
+    "pins": 16,
+    "sha256": "d4834ff51f692591fac92be6b3026794e93a79cb7d55a3a41a7647c67f11f565",
+    "world_entry": "Thornveil",
+    "wyrm_prison": "sythrava-prison"
+  },
+  {
+    "id": "vathrune",
+    "name": "Vathrune",
+    "region": "Namarra",
+    "districts": 12,
+    "locations": 16,
+    "pins": 15,
+    "sha256": "f65f3134745ea5790a6ca465562bb32ee4588cd5f797c4898f384f86fe1ab31c",
+    "world_entry": "Vathrune"
+  },
+  {
+    "id": "veyport",
+    "name": "Veyport",
+    "region": "Arden",
+    "districts": 12,
+    "locations": 13,
+    "pins": 13,
+    "sha256": "084e25805612c75982867b0ee1b230781d6c150ac0d3bdf0d57e1f442bb6f12d",
+    "world_entry": "Veyport"
+  },
+  {
+    "id": "veyrhold",
+    "name": "Veyrhold",
+    "region": "Orath",
+    "districts": 16,
+    "locations": 21,
+    "pins": 21,
+    "sha256": "9b4e92e1d90207406d6421995eb893a80f687e24250314a4b33baf95609dea64",
+    "world_entry": "Veyrhold"
+  },
+  {
+    "id": "vhalzareth",
+    "name": "Vhalzareth",
+    "region": "Underdark",
+    "districts": 7,
+    "locations": 21,
+    "pins": 14,
+    "sha256": "bb9d51d7c23da0b90c3b7a95efaaec60ced5bc03c150070c3cfad79c05634112",
+    "world_entry": "Vhalzareth"
+  },
+  {
+    "id": "waymeet",
+    "name": "Waymeet",
+    "region": "Namarra",
+    "districts": 8,
+    "locations": 10,
+    "pins": 10,
+    "sha256": "944912c5004c9b9aaea8d49b76e2d8c7e895c8aa92f0b03c7658bf668ecc2451",
+    "world_entry": "Waymeet"
+  }
+]

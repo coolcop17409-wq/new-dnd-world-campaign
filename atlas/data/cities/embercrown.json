@@ -1,0 +1,926 @@
+{
+  "schema_version": 2,
+  "city_id": "embercrown",
+  "city_name": "Embercrown",
+  "state": "Aundar",
+  "region": "Arden",
+  "parent_world_name": "Embercrown",
+  "summary": "Embercrown, Aundar’s royal capital deep in the Ambercrags, gathers its high halls around an immense ceremonial forge. Apprentice presentations occupy the grand stair above the hearth. Behind the formal approaches, separate service galleries carry fuel, iron and cast pieces; heavy foundry work has wide doors and cooling courts of its own.\n\nGold dwarven craft households show inherited pieces beside current work. Long Table Hall offers public displays and introductions, while private rooms and apprentices’ quarters lie farther inside the old clan compounds. Prestige rests on ancestry as well as skill, leaving newcomers to seek a place among collections already generations old. At Pattern Court, even earlier mistakes have a use: corrected patterns remain for makers and students to compare.\n\nThe city’s comfort is shared unevenly. Copper-roofed homes surround planted courts above; ordinary households live near workshops on narrow stair landings, using communal baking and eating rooms where their homes lack space. Productive valleys supply the food moving through the vaulted wagon stores and covered Long Exchange. Between public showings, engravers’ courts, shared ovens and the great royal hearth, Embercrown gives both inherited work and present labor places in its daily life.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "070fa849150bc7018de32a0f6138f85141e25c3ee5d26788841cccdab675ce6a",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "the-forge-crown",
+      "name": "The Forge Crown",
+      "description": "High royal halls surround Embercrown’s great ceremonial forge. The grand stair brings apprentice presentations into the public approaches, while separate working passages carry materials and cast pieces to the hearth. The audience route comes through High Halls; it gives no general access to the forge’s working areas.",
+      "polygon": [
+        [
+          659,
+          238
+        ],
+        [
+          719,
+          215
+        ],
+        [
+          770,
+          205
+        ],
+        [
+          825,
+          227
+        ],
+        [
+          881,
+          252
+        ],
+        [
+          909,
+          309
+        ],
+        [
+          899,
+          369
+        ],
+        [
+          850,
+          418
+        ],
+        [
+          795,
+          444
+        ],
+        [
+          737,
+          436
+        ],
+        [
+          676,
+          410
+        ],
+        [
+          643,
+          358
+        ],
+        [
+          639,
+          289
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        780,
+        330
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "high-halls",
+      "name": "High Halls",
+      "description": "The hereditary crown receives craft masters, household elders and petitioners above the forge. Apprentices present their work on the grand stair, often before families with generations of inherited examples. Formal hearings and stewardship accounts are brought to the Hall of Stewardship.",
+      "polygon": [
+        [
+          698,
+          29
+        ],
+        [
+          770,
+          18
+        ],
+        [
+          844,
+          39
+        ],
+        [
+          860,
+          119
+        ],
+        [
+          831,
+          182
+        ],
+        [
+          772,
+          211
+        ],
+        [
+          707,
+          182
+        ],
+        [
+          686,
+          121
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        769,
+        110
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "east-copper-gardens",
+      "name": "East Copper Gardens",
+      "description": "Prosperous households keep planted courts around the warm galleries beneath copper roofs. Families host showings of inherited work and current commissions, sometimes giving a newcomer’s piece a place beside their own collection. Guests can meet at the Green Well before entering a private court.",
+      "polygon": [
+        [
+          991,
+          104
+        ],
+        [
+          1087,
+          80
+        ],
+        [
+          1174,
+          102
+        ],
+        [
+          1233,
+          143
+        ],
+        [
+          1204,
+          197
+        ],
+        [
+          1139,
+          225
+        ],
+        [
+          1042,
+          227
+        ],
+        [
+          993,
+          203
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1072,
+        157
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-hearth-estates",
+      "name": "West Hearth Estates",
+      "description": "Old clan compounds line the winding upper road, combining family homes, display rooms and apprentices’ quarters. Long Table Hall offers a public place for showings and introductions. The workshops and living rooms farther inside remain household spaces, reached by invitation.",
+      "polygon": [
+        [
+          489,
+          66
+        ],
+        [
+          559,
+          39
+        ],
+        [
+          623,
+          49
+        ],
+        [
+          670,
+          92
+        ],
+        [
+          676,
+          143
+        ],
+        [
+          627,
+          184
+        ],
+        [
+          549,
+          203
+        ],
+        [
+          496,
+          193
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        569,
+        117
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "slatewater",
+      "name": "Slatewater",
+      "description": "A reservoir and stone service galleries occupy a sheltered pocket of the mountain. Water from the High Cistern is carried toward homes and workshops below. The basin and its masonry supply several levels of the city, making their upkeep a concern shared by households and makers.",
+      "polygon": [
+        [
+          133,
+          72
+        ],
+        [
+          190,
+          41
+        ],
+        [
+          283,
+          37
+        ],
+        [
+          309,
+          72
+        ],
+        [
+          293,
+          125
+        ],
+        [
+          252,
+          150
+        ],
+        [
+          164,
+          139
+        ],
+        [
+          127,
+          113
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        248,
+        91
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "hall-of-measures",
+      "name": "Hall of Measures",
+      "description": "Masters and apprentices share instruments and work halls west of the forge. Earlier patterns retain visible corrections for students and makers to compare. At Pattern Court, clients can discuss matching parts and examine the fit before new material is committed.",
+      "polygon": [
+        [
+          444,
+          236
+        ],
+        [
+          528,
+          209
+        ],
+        [
+          606,
+          225
+        ],
+        [
+          635,
+          276
+        ],
+        [
+          631,
+          346
+        ],
+        [
+          598,
+          391
+        ],
+        [
+          496,
+          408
+        ],
+        [
+          440,
+          377
+        ],
+        [
+          424,
+          315
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        535,
+        304
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-inlay-courts",
+      "name": "The Inlay Courts",
+      "description": "Mosaic setters, engravers and small foundries occupy bright niches along the eastern approaches. Their workshop streets meet at the Gilders’ Rotunda, where clients can compare samples and discuss finish or fit with several makers. Private workrooms lie beyond the public receiving court.",
+      "polygon": [
+        [
+          985,
+          258
+        ],
+        [
+          1077,
+          225
+        ],
+        [
+          1176,
+          238
+        ],
+        [
+          1214,
+          274
+        ],
+        [
+          1186,
+          332
+        ],
+        [
+          1128,
+          369
+        ],
+        [
+          1049,
+          385
+        ],
+        [
+          985,
+          348
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1083,
+        301
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-gate-rows",
+      "name": "West Gate Rows",
+      "description": "Carters from Aundar’s sheltered valleys enter among fodder stores, repair shops and lodgings. Produce wagons wait for unloading space near the Valley Gate. Behind these busy lanes, families rent smaller courts, with rooms and repairs serving the people who carry the city’s food as well as other travelers.",
+      "polygon": [
+        [
+          143,
+          410
+        ],
+        [
+          233,
+          412
+        ],
+        [
+          326,
+          406
+        ],
+        [
+          395,
+          414
+        ],
+        [
+          461,
+          455
+        ],
+        [
+          434,
+          502
+        ],
+        [
+          336,
+          518
+        ],
+        [
+          240,
+          512
+        ],
+        [
+          203,
+          498
+        ],
+        [
+          135,
+          504
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        321,
+        459
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-coal-galleries",
+      "name": "The Coal Galleries",
+      "description": "Heavy furnaces operate away from the formal royal halls. Low service passages carry fuel, iron and cast pieces toward the central workshops. South Casting House has wide doors, wagon tracks and an open cooling court for work too large or hot to move through the ceremonial approaches.",
+      "polygon": [
+        [
+          950,
+          408
+        ],
+        [
+          1028,
+          387
+        ],
+        [
+          1110,
+          408
+        ],
+        [
+          1137,
+          463
+        ],
+        [
+          1108,
+          518
+        ],
+        [
+          1049,
+          563
+        ],
+        [
+          979,
+          553
+        ],
+        [
+          944,
+          510
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1027,
+        471
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-long-exchange",
+      "name": "The Long Exchange",
+      "description": "Covered merchant aisles follow the road carrying valley produce toward the forge. Farmers and grocers sell provisions among tool dealers and household-goods stalls. The Provision Galleries serve both families buying by the basket and clients arranging larger deliveries.",
+      "polygon": [
+        [
+          627,
+          553
+        ],
+        [
+          700,
+          551
+        ],
+        [
+          762,
+          567
+        ],
+        [
+          823,
+          551
+        ],
+        [
+          872,
+          561
+        ],
+        [
+          860,
+          645
+        ],
+        [
+          829,
+          698
+        ],
+        [
+          766,
+          717
+        ],
+        [
+          707,
+          700
+        ],
+        [
+          627,
+          678
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        779,
+        638
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "lower-hearths",
+      "name": "Lower Hearths",
+      "description": "Ordinary households occupy narrow stair landings near the craft galleries. Shared kitchens provide oven space that small homes cannot accommodate. At the Shared Oven, returning apprentices and neighbors can bake and eat together close to their rooms.",
+      "polygon": [
+        [
+          182,
+          551
+        ],
+        [
+          268,
+          539
+        ],
+        [
+          406,
+          524
+        ],
+        [
+          485,
+          545
+        ],
+        [
+          520,
+          606
+        ],
+        [
+          432,
+          664
+        ],
+        [
+          348,
+          690
+        ],
+        [
+          272,
+          655
+        ],
+        [
+          203,
+          629
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        375,
+        603
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "tonnage-vaults",
+      "name": "Tonnage Vaults",
+      "description": "Vaulted storage halls receive valley freight before it is divided for the uphill markets. Turnouts accommodate wagons, draft animals and bulky loads off the south approach. In the Vault of Valley Wagons, drivers break up incoming loads for the climb, a change from valley cart traffic to the tighter market roads above.",
+      "polygon": [
+        [
+          971,
+          739
+        ],
+        [
+          1049,
+          709
+        ],
+        [
+          1122,
+          678
+        ],
+        [
+          1212,
+          680
+        ],
+        [
+          1251,
+          721
+        ],
+        [
+          1214,
+          774
+        ],
+        [
+          1145,
+          823
+        ],
+        [
+          1071,
+          834
+        ],
+        [
+          997,
+          799
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1104,
+        760
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "south-approach",
+      "name": "South Approach",
+      "description": "The southern road connects Embercrown with the productive Ambercrag valleys. Inns, stores and turnouts cluster inside the outer portal, allowing teams to stop before the final climb. Travelers can find lodging here and continue on foot along the market road toward the Royal Forge.",
+      "polygon": [
+        [
+          694,
+          739
+        ],
+        [
+          745,
+          717
+        ],
+        [
+          791,
+          719
+        ],
+        [
+          831,
+          756
+        ],
+        [
+          834,
+          805
+        ],
+        [
+          788,
+          840
+        ],
+        [
+          748,
+          848
+        ],
+        [
+          698,
+          813
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        761,
+        779
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "royal-forge",
+      "name": "Royal Forge",
+      "district": "the-forge-crown",
+      "xy": [
+        770,
+        322
+      ],
+      "category": "Forge",
+      "description": "An immense ceremonial hearth stands at the center of Aundar’s royal halls. On the grand stair above it, apprentices present their work before masters, elders and families whose own examples may be generations old. Making has a visible place in the hereditary court, where craftsmanship and inherited prestige meet.\n\nPublic approaches lead through High Halls; the forge’s working passages have separate access. Nearby, the Hall of Stewardship hears accounts of entrusted materials and responsibilities. Heavy industrial casting belongs to the Coal Galleries, where wagon tracks and cooling courts accommodate pieces unsuited to these formal approaches. The Royal Forge remains a ceremonial heart within a much larger working city.",
+      "status": "established",
+      "zone": "the-forge-crown",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hall-of-stewardship",
+      "name": "Hall of Stewardship",
+      "district": "high-halls",
+      "xy": [
+        768,
+        113
+      ],
+      "category": "Government",
+      "description": "Craft households present stewardship accounts in this hall above the ceremonial forge. The crown hears how entrusted materials and responsibilities have been managed, alongside formal petitions from masters and elders.",
+      "status": "design",
+      "zone": "high-halls",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-green-well",
+      "name": "The Green Well",
+      "district": "east-copper-gardens",
+      "xy": [
+        1079,
+        160
+      ],
+      "category": "Garden",
+      "description": "This fountain stands among planted courts and copper-roofed homes in East Copper Gardens. Guests use the cool, open space as a meeting point before household showings.",
+      "status": "design",
+      "zone": "east-copper-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "long-table-hall",
+      "name": "Long Table Hall",
+      "district": "west-hearth-estates",
+      "xy": [
+        588,
+        104
+      ],
+      "category": "Household",
+      "description": "The public chamber hosts displays of household work and introductions to makers or patrons. Families show inherited pieces alongside newer work, while their private workshops remain deeper in the compounds.",
+      "status": "design",
+      "zone": "west-hearth-estates",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-high-cistern",
+      "name": "The High Cistern",
+      "district": "slatewater",
+      "xy": [
+        248,
+        78
+      ],
+      "category": "Waterworks",
+      "description": "A masonry-protected rock basin stores cool water above the artisan galleries. Slatewater’s service paths carry it toward the homes and workshops on the lower levels.",
+      "status": "design",
+      "zone": "slatewater",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pattern-court",
+      "name": "Pattern Court",
+      "district": "hall-of-measures",
+      "xy": [
+        526,
+        322
+      ],
+      "category": "Craft",
+      "description": "Makers and apprentices compare patterns and sample pieces in this broad hall. Earlier corrections are kept for reference, helping clients and craftspeople settle dimensions before matching parts are made.",
+      "status": "design",
+      "zone": "hall-of-measures",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "gilders-rotunda",
+      "name": "Gilders' Rotunda",
+      "district": "the-inlay-courts",
+      "xy": [
+        1001,
+        317
+      ],
+      "category": "Craft",
+      "description": "Metalworkers receive patrons in this round public court between the workshop streets. Clients can carry a sample between makers to discuss engraving, setting and finish without entering private workrooms.",
+      "status": "design",
+      "zone": "the-inlay-courts",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-valley-gate",
+      "name": "The Valley Gate",
+      "district": "west-gate-rows",
+      "xy": [
+        147,
+        477
+      ],
+      "category": "Gate",
+      "description": "Produce carts wait beneath this arch while drivers arrange unloading space in the nearby yards. Returning teams gather among the same traffic on their way back to Aundar’s sheltered farms, linking the gate’s rooms and repair shops to the valley road.",
+      "status": "design",
+      "zone": "west-gate-rows",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-casting-house",
+      "name": "South Casting House",
+      "district": "the-coal-galleries",
+      "xy": [
+        1047,
+        512
+      ],
+      "category": "Foundry",
+      "description": "The foundry opens onto wagon tracks and a court where heavy castings cool before collection. Its wide doors serve pieces that cannot easily pass through the upper ceremonial galleries.",
+      "status": "design",
+      "zone": "the-coal-galleries",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-provision-galleries",
+      "name": "The Provision Galleries",
+      "district": "the-long-exchange",
+      "xy": [
+        750,
+        637
+      ],
+      "category": "Market",
+      "description": "Farmers and grocers sell food from permanent covered stalls along the Long Exchange. Households buy smaller quantities while suppliers arrange larger deliveries from valley growers.",
+      "status": "design",
+      "zone": "the-long-exchange",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-shared-oven",
+      "name": "The Shared Oven",
+      "district": "lower-hearths",
+      "xy": [
+        358,
+        580
+      ],
+      "category": "Community",
+      "description": "Neighboring families share a baking room and sheltered eating space here in the Lower Hearths. It serves homes with little kitchen space on the surrounding stair landings.",
+      "status": "design",
+      "zone": "lower-hearths",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "vault-of-valley-wagons",
+      "name": "Vault of Valley Wagons",
+      "district": "tonnage-vaults",
+      "xy": [
+        1118,
+        776
+      ],
+      "category": "Warehouse",
+      "description": "These vaulted rooms provide turnouts for wagons, animals and bulky freight. Drivers divide loads for the climb to market while keeping the south approach clear.",
+      "status": "design",
+      "zone": "tonnage-vaults",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-gate-arch",
+      "name": "South Gate Arch",
+      "district": "south-approach",
+      "xy": [
+        768,
+        823
+      ],
+      "category": "Gate",
+      "description": "The market road is visible through this outer arch before its final climb. Inns, stores and turnouts just inside let arriving drivers rest their teams or unload before proceeding uphill.",
+      "status": "design",
+      "zone": "south-approach",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

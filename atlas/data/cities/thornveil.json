@@ -1,0 +1,987 @@
+{
+  "schema_version": 2,
+  "city_id": "thornveil",
+  "city_name": "Thornveil",
+  "state": "Thornveil",
+  "region": "Namarra",
+  "parent_world_name": "Thornveil",
+  "summary": "Thornveil is an independent dragonborn city-state in the watered foothills of southwestern Namarra. Terraced catchments bring hill runoff through falls and settling basins to steep neighborhoods below. Houses bend around surviving orchard trees; basket carriers pause on broad stair landings before continuing the climb. The small harbor at Tidegate receives sea imports, carried uphill and divided for sale at Landed Market.\n\nAbove the northeastern treeline stands the prison of Sythrava, the green Great Wyrm called the Whispering Queen. She sought shelter after Tiamat’s fall and was confined during negotiations she expected to manipulate. Her knowledge of old powers, people and places remains valuable, but even an accurate disclosure may serve her interests. House Velkhar supervises confinement and access; the public approach ends at Ridge Gate.\n\nIn the inhabited city, House Sareth receives formal visitors and correspondence at Petition Court. House Namaris maintains scholarly and overseas contacts for checking accounts against independent testimony. Copyists work in the domed library and scholars meet in Readers’ Garden. Around these institutions, families cultivate garden courts, water sellers climb from the sunken public basin, and inns receive drivers from the southern terraces.",
+  "edition": "WYRM-PRISONS-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d4834ff51f692591fac92be6b3026794e93a79cb7d55a3a41a7647c67f11f565",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09.",
+    "custody_source": "world/politics/dragonborn-vathrune.md"
+  },
+  "districts": [
+    {
+      "id": "upper-catchments",
+      "name": "Upper Catchments",
+      "description": "Masonry terraces carry runoff from the wooded hills toward town through a series of falls and settling basins. Maintenance paths follow the water. Headwater Arcade traps gravel before it reaches the lower supply, keeping the catchments usable by the neighborhoods below.",
+      "polygon": [
+        [
+          588,
+          58
+        ],
+        [
+          691,
+          45
+        ],
+        [
+          754,
+          100
+        ],
+        [
+          782,
+          207
+        ],
+        [
+          819,
+          262
+        ],
+        [
+          783,
+          284
+        ],
+        [
+          717,
+          271
+        ],
+        [
+          700,
+          225
+        ],
+        [
+          647,
+          168
+        ],
+        [
+          614,
+          143
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        676,
+        113
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "petition-court",
+      "name": "Petition Court",
+      "description": "House Sareth receives formal visitors and correspondence in this hillside precinct. Couriers, petitioners and delegations gather in the broad square before climbing the shaded Audience Steps. Companions can wait below while a caller enters the reception hall.",
+      "polygon": [
+        [
+          617,
+          297
+        ],
+        [
+          699,
+          276
+        ],
+        [
+          813,
+          291
+        ],
+        [
+          879,
+          322
+        ],
+        [
+          894,
+          384
+        ],
+        [
+          854,
+          454
+        ],
+        [
+          777,
+          482
+        ],
+        [
+          665,
+          492
+        ],
+        [
+          607,
+          467
+        ],
+        [
+          588,
+          381
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Sareth",
+      "anchor": [
+        705,
+        379
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "scholars-close",
+      "name": "Scholars’ Close",
+      "description": "Copyists, scholars and visiting envoys work in sheltered courts around the domed library. House Namaris maintains outside contacts who can help check accounts against other testimony. Readers’ Garden provides a quieter place for conversation beside the hall.",
+      "polygon": [
+        [
+          955,
+          380
+        ],
+        [
+          1078,
+          343
+        ],
+        [
+          1149,
+          356
+        ],
+        [
+          1193,
+          438
+        ],
+        [
+          1215,
+          497
+        ],
+        [
+          1170,
+          549
+        ],
+        [
+          1086,
+          580
+        ],
+        [
+          985,
+          537
+        ],
+        [
+          942,
+          462
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Namaris",
+      "anchor": [
+        1072,
+        456
+      ],
+      "kind": "Learning",
+      "color": "#736399",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-enclosed-gardens",
+      "name": "The Enclosed Gardens",
+      "description": "Family compounds cluster beneath the eastern ramparts. A shared outer road passes their walls, while smaller garden alleys lead to individual courts. The fountain at Pear Court marks one of these household approaches.",
+      "polygon": [
+        [
+          1218,
+          331
+        ],
+        [
+          1281,
+          366
+        ],
+        [
+          1385,
+          369
+        ],
+        [
+          1418,
+          425
+        ],
+        [
+          1425,
+          578
+        ],
+        [
+          1382,
+          640
+        ],
+        [
+          1303,
+          659
+        ],
+        [
+          1244,
+          638
+        ],
+        [
+          1204,
+          564
+        ],
+        [
+          1235,
+          502
+        ],
+        [
+          1204,
+          419
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1320,
+        550
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "upper-rooks",
+      "name": "Upper Rooks",
+      "description": "Old hillside homes curve around surviving trees and small planted courts. Old Orchard Lane follows fruit trees still growing among the roofs, linking upper households along the orchard’s bends. Cultivation remains part of this densely built slope.",
+      "polygon": [
+        [
+          235,
+          180
+        ],
+        [
+          364,
+          121
+        ],
+        [
+          493,
+          105
+        ],
+        [
+          588,
+          148
+        ],
+        [
+          617,
+          233
+        ],
+        [
+          596,
+          285
+        ],
+        [
+          530,
+          318
+        ],
+        [
+          449,
+          346
+        ],
+        [
+          364,
+          342
+        ],
+        [
+          321,
+          294
+        ],
+        [
+          241,
+          250
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        417,
+        231
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "willow-stairs",
+      "name": "Willow Stairs",
+      "description": "Residents and laden traders share the narrow climbing streets of this densely settled western slope. At Willow Landing, a wider bend gives carriers room to rest baskets or adjust a load before continuing uphill.",
+      "polygon": [
+        [
+          134,
+          333
+        ],
+        [
+          209,
+          248
+        ],
+        [
+          284,
+          276
+        ],
+        [
+          361,
+          353
+        ],
+        [
+          441,
+          359
+        ],
+        [
+          475,
+          420
+        ],
+        [
+          427,
+          486
+        ],
+        [
+          370,
+          537
+        ],
+        [
+          229,
+          542
+        ],
+        [
+          144,
+          486
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        264,
+        416
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-bowl",
+      "name": "The Bowl",
+      "description": "Water sellers and small craft workshops occupy lanes around a sunken public basin. Steps lead down to the Round Cistern. Residents can collect water themselves or buy it from carriers who shoulder the climb back to street level.",
+      "polygon": [
+        [
+          476,
+          462
+        ],
+        [
+          567,
+          428
+        ],
+        [
+          594,
+          480
+        ],
+        [
+          682,
+          507
+        ],
+        [
+          697,
+          559
+        ],
+        [
+          650,
+          596
+        ],
+        [
+          541,
+          586
+        ],
+        [
+          470,
+          565
+        ],
+        [
+          439,
+          515
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        537,
+        516
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "landed-market",
+      "name": "Landed Market",
+      "description": "Stalls and permanent shops surround the Market Well above Tidegate. Sea imports arrive by carrier from the small harbor and are divided into lots for local households and shops. The market links the waterfront stores to the neighborhoods climbing beyond it.",
+      "polygon": [
+        [
+          316,
+          568
+        ],
+        [
+          415,
+          531
+        ],
+        [
+          475,
+          581
+        ],
+        [
+          588,
+          613
+        ],
+        [
+          651,
+          622
+        ],
+        [
+          619,
+          701
+        ],
+        [
+          528,
+          719
+        ],
+        [
+          421,
+          716
+        ],
+        [
+          329,
+          649
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        412,
+        621
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "tidegate",
+      "name": "Tidegate",
+      "description": "Narrow slips and covered storehouses form Thornveil’s small import harbor. The Harbor Weighhouse keeps goods dry during weighing. Small craft can unload at the Upper Landing close to the uphill lanes leading to Landed Market.",
+      "polygon": [
+        [
+          151,
+          623
+        ],
+        [
+          230,
+          608
+        ],
+        [
+          290,
+          638
+        ],
+        [
+          364,
+          683
+        ],
+        [
+          427,
+          714
+        ],
+        [
+          406,
+          755
+        ],
+        [
+          355,
+          779
+        ],
+        [
+          293,
+          762
+        ],
+        [
+          238,
+          732
+        ],
+        [
+          174,
+          712
+        ],
+        [
+          127,
+          682
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        256,
+        681
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-lower-gate",
+      "name": "The Lower Gate",
+      "description": "Inns, stables and family homes line the road from the southern terraces. Porters gather inside the double gateway to meet incoming carts. Travelers arriving overland can find lodging and help with loads before entering the steeper market streets.",
+      "polygon": [
+        [
+          541,
+          742
+        ],
+        [
+          630,
+          701
+        ],
+        [
+          713,
+          664
+        ],
+        [
+          817,
+          671
+        ],
+        [
+          842,
+          736
+        ],
+        [
+          839,
+          829
+        ],
+        [
+          868,
+          881
+        ],
+        [
+          793,
+          916
+        ],
+        [
+          688,
+          927
+        ],
+        [
+          604,
+          905
+        ],
+        [
+          522,
+          861
+        ],
+        [
+          496,
+          812
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        709,
+        802
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "ridge-enclosure",
+      "name": "Ridge Enclosure",
+      "description": "House Velkhar oversees Sythrava’s prison in a wooded precinct above Thornveil’s northeastern treeline. The masonry compound controls the ridge approach; a closed outer gate marks the limit for the public. The enclosure belongs to confinement and supervised access, while the city’s formal reception takes place below at Petition Court.",
+      "polygon": [
+        [
+          1342,
+          44
+        ],
+        [
+          1395,
+          23
+        ],
+        [
+          1484,
+          42
+        ],
+        [
+          1507,
+          76
+        ],
+        [
+          1475,
+          132
+        ],
+        [
+          1413,
+          142
+        ],
+        [
+          1353,
+          114
+        ],
+        [
+          1324,
+          79
+        ]
+      ],
+      "status": "New map designation",
+      "institution": "House Velkhar",
+      "anchor": [
+        1420,
+        85
+      ],
+      "kind": "Prison precinct",
+      "color": "#285737",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "cascade-steps",
+      "name": "Cascade Steps",
+      "district": "upper-catchments",
+      "xy": [
+        720,
+        188
+      ],
+      "category": "Waterworks",
+      "description": "Stone weirs slow the runoff descending from the wooded hills. Maintenance paths follow the series of basins as water continues toward town.",
+      "status": "design",
+      "zone": "upper-catchments",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-audience-steps",
+      "name": "The Audience Steps",
+      "district": "petition-court",
+      "xy": [
+        727,
+        366
+      ],
+      "category": "Civic hall",
+      "description": "Couriers and petitioners climb this shaded approach to House Sareth’s reception hall. Delegations can assemble in the open square at its foot.",
+      "status": "design",
+      "zone": "petition-court",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "cloister-library",
+      "name": "Cloister Library",
+      "district": "scholars-close",
+      "xy": [
+        1071,
+        437
+      ],
+      "category": "Scholarship",
+      "description": "Copyists and readers work in this domed hall in House Namaris’s scholarly quarter. The adjoining enclosed garden offers space to discuss an account away from the copying desks.",
+      "status": "design",
+      "zone": "scholars-close",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "pear-court",
+      "name": "Pear Court",
+      "district": "the-enclosed-gardens",
+      "xy": [
+        1355,
+        555
+      ],
+      "category": "Garden",
+      "description": "A small fountain marks the turn from garden alleys into this tiled household courtyard beneath the eastern ramparts. It belongs to the enclosed family compounds reached from the shared outer road; the fountain identifies a household approach within that residential network.",
+      "status": "design",
+      "zone": "the-enclosed-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "old-orchard-lane",
+      "name": "Old Orchard Lane",
+      "district": "upper-rooks",
+      "xy": [
+        433,
+        261
+      ],
+      "category": "Neighborhood",
+      "description": "This sloping residential street bends around an orchard that survives among the hill houses. The trees make its curve a useful landmark in Upper Rooks.",
+      "status": "design",
+      "zone": "upper-rooks",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-willow-landing",
+      "name": "The Willow Landing",
+      "district": "willow-stairs",
+      "xy": [
+        264,
+        414
+      ],
+      "category": "Courtyard",
+      "description": "Carriers and basket traders rest at this wider bend in the western climb. There is room to put a load down and adjust it before continuing past the closely spaced houses.",
+      "status": "design",
+      "zone": "willow-stairs",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-round-cistern",
+      "name": "The Round Cistern",
+      "district": "the-bowl",
+      "xy": [
+        627,
+        528
+      ],
+      "category": "Waterworks",
+      "description": "Broad steps descend from the Bowl’s streets to this sunken public water basin. Carriers return up the same steps with filled vessels for sale above, while residents collecting their own water make the climb themselves.",
+      "status": "design",
+      "zone": "the-bowl",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-market-well",
+      "name": "The Market Well",
+      "district": "landed-market",
+      "xy": [
+        553,
+        675
+      ],
+      "category": "Market",
+      "description": "This round well stands in the square where imported cargo is split into lots for local shops. Buyers use it as a meeting point among the stalls.",
+      "status": "design",
+      "zone": "landed-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "harbor-weighhouse",
+      "name": "Harbor Weighhouse",
+      "district": "tidegate",
+      "xy": [
+        238,
+        682
+      ],
+      "category": "Commerce",
+      "description": "Cargo is weighed under cover beside Tidegate’s slips. Baskets and bolts of cloth stay dry here before porters carry them uphill to Landed Market.",
+      "status": "design",
+      "zone": "tidegate",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "landward-gate",
+      "name": "Landward Gate",
+      "district": "the-lower-gate",
+      "xy": [
+        779,
+        884
+      ],
+      "category": "Gate",
+      "description": "A double gateway admits traffic from the southern terraces. Porters wait inside, with inns and stables close by for arriving drivers and their teams.",
+      "status": "design",
+      "zone": "the-lower-gate",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "ridge-gate",
+      "name": "Ridge Gate",
+      "district": "ridge-enclosure",
+      "xy": [
+        1433,
+        73
+      ],
+      "category": "Gate",
+      "description": "This closed outer portal marks the public limit on the road to Sythrava’s prison. The approach turns before the masonry enclosure.",
+      "status": "design",
+      "zone": "ridge-enclosure",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "headwater-arcade",
+      "name": "Headwater Arcade",
+      "district": "upper-catchments",
+      "xy": [
+        684,
+        123
+      ],
+      "category": "Waterworks",
+      "description": "Small settling basins catch gravel before hill water descends to the city. Workers must clear the accumulated material to keep the supply flowing.",
+      "status": "design",
+      "zone": "upper-catchments",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "readers-garden",
+      "name": "Readers’ Garden",
+      "district": "scholars-close",
+      "xy": [
+        1130,
+        503
+      ],
+      "category": "Garden",
+      "description": "Paths circle a planted center in this walled garden adjoining the library. Scholars and envoys can meet here without interrupting the readers and copyists inside.",
+      "status": "design",
+      "zone": "scholars-close",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "petitioners-square",
+      "name": "Petitioners’ Square",
+      "district": "petition-court",
+      "xy": [
+        750,
+        442
+      ],
+      "category": "Square",
+      "description": "Delegations gather in this paved square below the Audience Steps. Companions also wait here while individual callers attend the hillside reception halls.",
+      "status": "design",
+      "zone": "petition-court",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-upper-landing",
+      "name": "The Upper Landing",
+      "district": "tidegate",
+      "xy": [
+        187,
+        658
+      ],
+      "category": "Harbor",
+      "description": "Small craft unload at this part of Tidegate close to the uphill lanes. Carriers have a shorter route from the boat to Landed Market.",
+      "status": "design",
+      "zone": "tidegate",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "sythrava-prison",
+      "name": "Sythrava’s Prison",
+      "district": "ridge-enclosure",
+      "zone": "ridge-enclosure",
+      "xy": [
+        1397,
+        91
+      ],
+      "category": "Great Wyrm prison",
+      "description": "Sythrava, the green Great Wyrm called the Whispering Queen, is confined in the masonry compound above Thornveil’s northeastern treeline. The wooded ridge approach turns before the enclosure; public access ends at the closed Ridge Gate. House Velkhar supervises both confinement and authorized visits.\n\nAfter Tiamat’s fall, Sythrava sought shelter and was imprisoned during negotiations she expected to manipulate. Her capture predates the Convergence. Layered containment and restricted information now help sustain custody of a dragon whose memory of encountered people, old powers and artifacts remains valuable. That knowledge is selective, not omniscient.\n\nHer disclosures require caution even when true: accurate information can serve her interests. House Namaris checks accounts through outside contacts, while House Sareth controls formal audiences and correspondence in town. The prisoner’s usefulness provides no assurance of obedience, friendship or safe release.",
+      "aliases": [
+        "Elder Wyrm prison",
+        "Great Wyrm prison",
+        "Sythrava, The Whispering Queen",
+        "the green wyrm"
+      ],
+      "origin": "existing",
+      "status": "established",
+      "color": "#285737",
+      "public_institution": false,
+      "placement": "The seal marks the prison compound. The hatched outline follows its mapped exterior.",
+      "world_name": null
+    }
+  ],
+  "wyrm_prison": {
+    "location": "sythrava-prison",
+    "zone": "ridge-enclosure",
+    "captive": "Sythrava",
+    "epithet": "The Whispering Queen",
+    "chromatic": "Green",
+    "display": "city-precinct",
+    "ward_label": "Ridge Enclosure",
+    "exterior": [
+      [
+        1342,
+        44
+      ],
+      [
+        1395,
+        23
+      ],
+      [
+        1484,
+        42
+      ],
+      [
+        1507,
+        76
+      ],
+      [
+        1475,
+        132
+      ],
+      [
+        1413,
+        142
+      ],
+      [
+        1353,
+        114
+      ],
+      [
+        1324,
+        79
+      ]
+    ],
+    "card": [
+      965,
+      16,
+      387,
+      99
+    ],
+    "ink": "#285737",
+    "source": "world/politics/dragonborn-vathrune.md"
+  }
+}

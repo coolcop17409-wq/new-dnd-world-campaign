@@ -1,0 +1,1219 @@
+{
+  "schema_version": 2,
+  "city_id": "veyrhold",
+  "city_name": "Veyrhold",
+  "state": "Veyran Commonwealth",
+  "region": "Orath",
+  "parent_world_name": "Veyrhold",
+  "summary": "Veyrhold is the inland capital of the Veyran Commonwealth, built on both banks of the Veyr River. Barges bring grain, timber and heavy materials to the quays. Older streets bend around household plots; broad parade avenues cross them near the bridges. Troops change formation at Parade Cross, on a route used between public movements by carts, sellers and pedestrians.\n\nCentral Command, the Service Directorate and a fortified sacred precinct dominate the government quarter. Within the precinct, mortal custodians preserve Bane’s stationary hand. The Commonwealth celebrates his overthrow by civilians, soldiers and defectors, while military rulers claim exclusive authority to guard that inheritance. Service and education offer real routes to advancement, but political assessments reach into employment, schooling and household security. Public conformity does not reveal every resident’s convictions.\n\nAcross the river lie cloth markets, public baths, schools and crowded tenant courts. Neighbors bring covered pots to the bread ovens after morning baking; households rent upper windows to audiences watching a courtyard stage. Shallow boats use Upper Landing’s narrow stairways, while bulk cargo, fuel and heavy workshop blanks move through the larger quays and Furnace Bank.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "9b4e92e1d90207406d6421995eb893a80f687e24250314a4b33baf95609dea64",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "command-heights",
+      "name": "Command Heights",
+      "description": "Veyr’s military government occupies this hilltop compound above the central avenue. Officers, supply clerks and petitioners use separate courts. Couriers present dispatches at buildings along the stone ramp; delivering a message does not grant access to the upper command court.",
+      "polygon": [
+        [
+          770,
+          67
+        ],
+        [
+          868,
+          40
+        ],
+        [
+          1003,
+          43
+        ],
+        [
+          1021,
+          98
+        ],
+        [
+          1000,
+          146
+        ],
+        [
+          1014,
+          223
+        ],
+        [
+          971,
+          248
+        ],
+        [
+          834,
+          241
+        ],
+        [
+          765,
+          191
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        887,
+        139
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "directorate-enclosure",
+      "name": "Directorate Enclosure",
+      "description": "The Service Directorate occupies an enclosure separate from Central Command. Its public-facing entrance lies below the inner courts, where inquiries reach into civilian appointments, military careers and household security. The Directorate’s political authority overlaps the city’s ordinary workplaces and institutions, even where its own walls remain closed.",
+      "polygon": [
+        [
+          1026,
+          110
+        ],
+        [
+          1103,
+          99
+        ],
+        [
+          1195,
+          102
+        ],
+        [
+          1233,
+          130
+        ],
+        [
+          1235,
+          203
+        ],
+        [
+          1203,
+          243
+        ],
+        [
+          1048,
+          246
+        ],
+        [
+          1012,
+          226
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1108,
+        169
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "upper-temple-ward",
+      "name": "Upper Temple Ward",
+      "description": "A fortified sacred precinct stands above the administrative street. Veyr commemorates Bane’s mortal overthrow here and preserves his stationary hand within the enclosure. Ceremonial and working approaches are separate; the gates mark the boundary of the protected grounds.",
+      "polygon": [
+        [
+          1307,
+          189
+        ],
+        [
+          1358,
+          150
+        ],
+        [
+          1412,
+          156
+        ],
+        [
+          1450,
+          203
+        ],
+        [
+          1470,
+          240
+        ],
+        [
+          1465,
+          281
+        ],
+        [
+          1399,
+          317
+        ],
+        [
+          1336,
+          302
+        ],
+        [
+          1298,
+          257
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1380,
+        237
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "ministries-row",
+      "name": "Ministries Row",
+      "description": "Civil offices face the parade boulevard in long chambers with room for waiting carts outside. River Works receives reports about water levels and bridges. Provision Accounts compares deliveries against granary tallies, serving the everyday administration of the capital.",
+      "polygon": [
+        [
+          969,
+          303
+        ],
+        [
+          1109,
+          295
+        ],
+        [
+          1226,
+          300
+        ],
+        [
+          1255,
+          329
+        ],
+        [
+          1278,
+          373
+        ],
+        [
+          1170,
+          380
+        ],
+        [
+          1023,
+          375
+        ],
+        [
+          965,
+          366
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1114,
+        335
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "parade-avenue",
+      "name": "Parade Avenue",
+      "description": "The capital’s broad planned avenue crosses an older eastbound road near the bridges. Troops can turn and change formation at Parade Cross. Spectators and sellers gather for public movements, while ordinary carts and pedestrians use the same route between them.",
+      "polygon": [
+        [
+          627,
+          387
+        ],
+        [
+          877,
+          385
+        ],
+        [
+          917,
+          366
+        ],
+        [
+          949,
+          385
+        ],
+        [
+          1362,
+          384
+        ],
+        [
+          1367,
+          428
+        ],
+        [
+          958,
+          430
+        ],
+        [
+          922,
+          456
+        ],
+        [
+          880,
+          428
+        ],
+        [
+          627,
+          425
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        909,
+        409
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "academy-courts",
+      "name": "Academy Courts",
+      "description": "The Commonwealth trains officers and engineers in classrooms opening onto barrack and drill yards. Students practice under instructors’ observation. Roof repairers, bedding suppliers and harness workers also enter the courts to keep the academy functioning.",
+      "polygon": [
+        [
+          948,
+          437
+        ],
+        [
+          1068,
+          434
+        ],
+        [
+          1240,
+          430
+        ],
+        [
+          1339,
+          434
+        ],
+        [
+          1344,
+          512
+        ],
+        [
+          1241,
+          523
+        ],
+        [
+          1161,
+          543
+        ],
+        [
+          1031,
+          538
+        ],
+        [
+          948,
+          517
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1155,
+        489
+      ],
+      "kind": "Learning",
+      "color": "#736399",
+      "map_origin": "design"
+    },
+    {
+      "id": "officers-gardens",
+      "name": "Officers' Gardens",
+      "description": "Military households occupy hedged plots above the east bank. Domestic workers use back lanes to reach the market. Eastbank Garden Room can be hired for family meals, music lessons or association dinners among the larger homes.",
+      "polygon": [
+        [
+          1261,
+          560
+        ],
+        [
+          1370,
+          542
+        ],
+        [
+          1465,
+          549
+        ],
+        [
+          1461,
+          627
+        ],
+        [
+          1399,
+          692
+        ],
+        [
+          1347,
+          730
+        ],
+        [
+          1220,
+          737
+        ],
+        [
+          1174,
+          693
+        ],
+        [
+          1203,
+          616
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1313,
+        644
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "bricklayers-steps",
+      "name": "Bricklayers' Steps",
+      "description": "Working families live in uneven rows below the academy, within walking distance of the arsenal, river sheds and ministry kitchens. At Steps Bread Hall, neighbors bring covered pots to use the ovens’ heat after the morning loaves come out.",
+      "polygon": [
+        [
+          908,
+          555
+        ],
+        [
+          1015,
+          547
+        ],
+        [
+          1146,
+          555
+        ],
+        [
+          1192,
+          551
+        ],
+        [
+          1170,
+          633
+        ],
+        [
+          1109,
+          679
+        ],
+        [
+          992,
+          658
+        ],
+        [
+          919,
+          629
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1070,
+        610
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "furnace-bank",
+      "name": "Furnace Bank",
+      "description": "Barges deliver fuel and heavy blanks to manufacturing yards on the inside river bend. Finished fittings wait under cover at State Arsenal Yard for collection. Foundry workers eat between shifts at the covered tables of Furnace Workers’ Kitchen.",
+      "polygon": [
+        [
+          819,
+          679
+        ],
+        [
+          888,
+          648
+        ],
+        [
+          995,
+          664
+        ],
+        [
+          1081,
+          699
+        ],
+        [
+          1115,
+          776
+        ],
+        [
+          1057,
+          846
+        ],
+        [
+          929,
+          855
+        ],
+        [
+          814,
+          820
+        ],
+        [
+          783,
+          763
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        941,
+        756
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "lower-freight-quays",
+      "name": "Lower Freight Quays",
+      "description": "Bulk cargo moves between river stairs, long warehouses and the road through the lower gate. Buildings can receive boats at one end and wagons at the other. Public scales at the Freight Weighhouse determine the weight used for handling charges.",
+      "polygon": [
+        [
+          768,
+          676
+        ],
+        [
+          805,
+          670
+        ],
+        [
+          803,
+          756
+        ],
+        [
+          834,
+          822
+        ],
+        [
+          935,
+          859
+        ],
+        [
+          971,
+          891
+        ],
+        [
+          785,
+          908
+        ],
+        [
+          733,
+          900
+        ],
+        [
+          751,
+          838
+        ],
+        [
+          754,
+          766
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        801,
+        851
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "upper-wharf-street",
+      "name": "Upper Wharf Street",
+      "description": "Older west-bank quays receive mixed cargo and passengers from shallow-draft boats. Steps at Upper Landing lead between storehouses to weavers’ and instrument makers’ workshops. Small valuable consignments often move through these narrower routes by hand.",
+      "polygon": [
+        [
+          461,
+          232
+        ],
+        [
+          525,
+          226
+        ],
+        [
+          507,
+          281
+        ],
+        [
+          498,
+          328
+        ],
+        [
+          499,
+          402
+        ],
+        [
+          461,
+          394
+        ],
+        [
+          438,
+          344
+        ],
+        [
+          425,
+          290
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        468,
+        293
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "old-market-wards",
+      "name": "Old Market Wards",
+      "description": "Established shops and guild frontages line streets bending around older house plots near the bridge. Cloth factors rent covered tables at Old Cloth Hall, where they can display full lengths without blocking the lanes.",
+      "polygon": [
+        [
+          157,
+          289
+        ],
+        [
+          270,
+          230
+        ],
+        [
+          369,
+          230
+        ],
+        [
+          419,
+          263
+        ],
+        [
+          449,
+          356
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          292,
+          377
+        ],
+        [
+          221,
+          389
+        ],
+        [
+          158,
+          350
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        352,
+        310
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "coldwell-ward",
+      "name": "Coldwell Ward",
+      "description": "Tenants occupy small courts on the crowded western terraces. Water sellers make rounds through the narrow streets, and residents draw from Upper Coldwell. Stone paving around the well keeps mud out of buckets filled for the uphill homes.",
+      "polygon": [
+        [
+          132,
+          140
+        ],
+        [
+          206,
+          86
+        ],
+        [
+          339,
+          73
+        ],
+        [
+          418,
+          85
+        ],
+        [
+          453,
+          138
+        ],
+        [
+          441,
+          211
+        ],
+        [
+          362,
+          224
+        ],
+        [
+          257,
+          218
+        ],
+        [
+          157,
+          258
+        ],
+        [
+          94,
+          251
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        350,
+        152
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "lantern-playhouses",
+      "name": "Lantern Playhouses",
+      "description": "Performance companies rent rooms and courtyards among schools and copyists on the west bank. Stages move between venues. At Lantern Players’ Yard, neighbors rent upper windows to spectators when a popular company appears.",
+      "polygon": [
+        [
+          108,
+          451
+        ],
+        [
+          232,
+          435
+        ],
+        [
+          347,
+          423
+        ],
+        [
+          416,
+          414
+        ],
+        [
+          436,
+          477
+        ],
+        [
+          369,
+          531
+        ],
+        [
+          263,
+          564
+        ],
+        [
+          147,
+          561
+        ],
+        [
+          84,
+          516
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        252,
+        500
+      ],
+      "kind": "Learning",
+      "color": "#736399",
+      "map_origin": "design"
+    },
+    {
+      "id": "old-baths-quarter",
+      "name": "Old Baths Quarter",
+      "description": "Baths, schools and shaded working courts serve this densely housed west-bank neighborhood. Residents buy bath tokens at Cistern Court or use its separate hand basin. Nearby, Westbank School teaches letters and the commercial writing used by local merchants.",
+      "polygon": [
+        [
+          195,
+          620
+        ],
+        [
+          295,
+          579
+        ],
+        [
+          406,
+          581
+        ],
+        [
+          479,
+          603
+        ],
+        [
+          479,
+          691
+        ],
+        [
+          398,
+          725
+        ],
+        [
+          276,
+          743
+        ],
+        [
+          167,
+          687
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        316,
+        657
+      ],
+      "kind": "Culture",
+      "color": "#9c6177",
+      "map_origin": "design"
+    },
+    {
+      "id": "bridge-end",
+      "name": "Bridge End",
+      "description": "Bridge carpenters and warehouse hands live above the lower crossing. Water-facing sheds keep long timbers, spare railings and lifting tackle above river level, close to crews’ berths. Homes and repair stores occupy the approach to a crossing on which the neighboring freight traffic depends.",
+      "polygon": [
+        [
+          442,
+          765
+        ],
+        [
+          535,
+          712
+        ],
+        [
+          616,
+          678
+        ],
+        [
+          656,
+          762
+        ],
+        [
+          668,
+          804
+        ],
+        [
+          617,
+          857
+        ],
+        [
+          574,
+          902
+        ],
+        [
+          481,
+          891
+        ],
+        [
+          415,
+          851
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        548,
+        806
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "central-command",
+      "name": "Central Command",
+      "district": "command-heights",
+      "xy": [
+        919,
+        162
+      ],
+      "category": "Military headquarters",
+      "description": "The Commonwealth’s military government occupies a hilltop compound above Parade Avenue. Officers, supply officials and petitioners arrive up a stone ramp and enter separate courts. The upper command court has its own admission, distinct from the buildings receiving dispatches.\n\nFirst Marshal Ilyra Vask directs national policy, campaigns and senior appointments. The Council of Commanders approves major commitments and can remove a leader who loses its support. Their authority depends on field commands, provincial officers and the capital’s supplies as well as on the Commonwealth’s claim to safeguard mortal freedom after Bane’s overthrow. Civil offices work beneath this military government; the separate Service Directorate adds political scrutiny to both civilian and military life.",
+      "status": "established",
+      "zone": "command-heights",
+      "origin": "existing",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "command-ramp",
+      "name": "Command Ramp",
+      "district": "command-heights",
+      "xy": [
+        928,
+        224
+      ],
+      "category": "Public approach",
+      "description": "Couriers climb this working approach from Parade Avenue to present dispatches at designated buildings. The upper command court requires separate admission.",
+      "status": "design",
+      "zone": "command-heights",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "service-directorate-headquarters",
+      "name": "Service Directorate Headquarters",
+      "district": "directorate-enclosure",
+      "xy": [
+        1129,
+        173
+      ],
+      "category": "Government",
+      "description": "The Commonwealth Service Directorate governs political appointments, approved associations, ideological instruction and loyalty assessments from this enclosed headquarters. Public business begins at the lower entrance, below its inner courts.\n\nIts branches reach into military units, schools and major workplaces. Assessments can change a person’s employment, education or household security; political police enforce investigations through surveillance, denunciations, interrogation and disappearances. This authority remains distinct from ordinary military command, though the two overlap. The institution is powerful without being infallible: its inquiries can uncover wrongdoing or turn personal and political accusations into punishment.",
+      "status": "established",
+      "zone": "directorate-enclosure",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "fortified-sacred-precinct",
+      "name": "Fortified Sacred Precinct",
+      "district": "upper-temple-ward",
+      "xy": [
+        1389,
+        222
+      ],
+      "category": "Religious precinct",
+      "description": "Bane’s stationary hand is preserved in a ritual chamber within this fortified precinct above the administrative street. Separate ceremonial and working approaches reach the protected grounds; preservation of the hand does not establish Bane’s burial site.\n\nRoughly 950 years ago, another god catastrophically wounded Bane. When he retreated expecting his people’s aid, civilians, soldiers and defectors killed him. The Commonwealth commemorates their revolt as the First Mortal Godslaying, while military leaders claim authority to guard its legacy.\n\nSworn mortal ritualists preserve the hand and interpret the clues sought through authorized rites. Its supernatural portents can lead toward divine power, but require investigation and may be misread; they supply neither exact coordinates nor a means of binding a discovery. Bane remains dead, and the ritualists receive no ordinary clerical spells from him.",
+      "status": "established",
+      "zone": "upper-temple-ward",
+      "origin": "existing",
+      "color": "#438573",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "river-works-office",
+      "name": "River Works Office",
+      "district": "ministries-row",
+      "xy": [
+        1098,
+        342
+      ],
+      "category": "Public works",
+      "description": "A public window receives water-level observations and bridge-repair requests from both banks. The office sits among Ministries Row’s civil chambers beside the parade boulevard, linking reports from the working river to the capital’s maintenance administration.",
+      "status": "design",
+      "zone": "ministries-row",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "provision-accounts-hall",
+      "name": "Provision Accounts Hall",
+      "district": "ministries-row",
+      "xy": [
+        1190,
+        336
+      ],
+      "category": "Government",
+      "description": "Clerks compare incoming wagon loads with signed granary tallies here. Drivers and warehouse staff can bring discrepancies in a delivery to the same office.",
+      "status": "design",
+      "zone": "ministries-row",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "parade-cross",
+      "name": "Parade Cross",
+      "district": "parade-avenue",
+      "xy": [
+        926,
+        408
+      ],
+      "category": "Public square",
+      "description": "This wide junction gives troops room to turn between Parade Avenue and the bridge road. Carts and pedestrians use the crossing when formations are absent.",
+      "status": "design",
+      "zone": "parade-avenue",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "service-academy",
+      "name": "Service Academy",
+      "district": "academy-courts",
+      "xy": [
+        1038,
+        469
+      ],
+      "category": "Academy",
+      "description": "Officers and engineers train in classrooms opening onto a drill yard. Instructors observe practical exercises as well as lessons, and performance can shape a student’s service career.",
+      "status": "design",
+      "zone": "academy-courts",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "remount-court",
+      "name": "Remount Court",
+      "district": "academy-courts",
+      "xy": [
+        1289,
+        480
+      ],
+      "category": "Military yard",
+      "description": "Grooms walk horses around the packed court while quartermasters inspect riders’ equipment. Animals and tack are examined together before duty.",
+      "status": "design",
+      "zone": "academy-courts",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "eastbank-garden-room",
+      "name": "Eastbank Garden Room",
+      "district": "officers-gardens",
+      "xy": [
+        1324,
+        624
+      ],
+      "category": "Meeting house",
+      "description": "This room among the officers’ houses is available for hire. Families, associations and teachers use it for suppers, dinners and music lessons.",
+      "status": "design",
+      "zone": "officers-gardens",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "steps-bread-hall",
+      "name": "Steps Bread Hall",
+      "district": "bricklayers-steps",
+      "xy": [
+        1049,
+        601
+      ],
+      "category": "Food market",
+      "description": "Morning bread is baked for the households below the academy. Once the loaves are out, neighbors bring covered pots through the loading door to use the ovens’ remaining heat.",
+      "status": "design",
+      "zone": "bricklayers-steps",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "state-arsenal-yard",
+      "name": "State Arsenal Yard",
+      "district": "furnace-bank",
+      "xy": [
+        882,
+        755
+      ],
+      "category": "Arsenal",
+      "description": "Finished fittings from Furnace Bank’s workshops wait under cover in this collection yard on the inside river bend. Carts take completed orders away from the manufacturing yards where barges deliver fuel and heavy blanks.",
+      "status": "design",
+      "zone": "furnace-bank",
+      "origin": "design",
+      "color": "#985954",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "furnace-workers-kitchen",
+      "name": "Furnace Workers' Kitchen",
+      "district": "furnace-bank",
+      "xy": [
+        1003,
+        804
+      ],
+      "category": "Eating house",
+      "description": "Foundry workers eat between shifts at deep covered tables away from Furnace Bank’s dusty yards. The meal space sits within the working neighborhood of fuel landings, workshops and covered stores, giving crews a place apart from the manufacturing floor during a break.",
+      "status": "design",
+      "zone": "furnace-bank",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "freight-weighhouse",
+      "name": "Freight Weighhouse",
+      "district": "lower-freight-quays",
+      "xy": [
+        822,
+        873
+      ],
+      "category": "Warehouses",
+      "description": "Public scales weigh bales moved between the river stairs and lower-gate road. The recorded weight determines freight-handling charges.",
+      "status": "design",
+      "zone": "lower-freight-quays",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upper-landing",
+      "name": "Upper Landing",
+      "district": "upper-wharf-street",
+      "xy": [
+        493,
+        263
+      ],
+      "category": "River landing",
+      "description": "Shallow-draft boats land near the upper bridge, carrying passengers and small market bundles. Stairs lead between the storehouses to the workshops above.",
+      "status": "design",
+      "zone": "upper-wharf-street",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "old-cloth-hall",
+      "name": "Old Cloth Hall",
+      "district": "old-market-wards",
+      "xy": [
+        327,
+        326
+      ],
+      "category": "Trade hall",
+      "description": "Cloth factors rent covered tables to unroll lengths and compare colors. Buyers can inspect full bolts away from the crowded old-market streets.",
+      "status": "design",
+      "zone": "old-market-wards",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "upper-coldwell",
+      "name": "Upper Coldwell",
+      "district": "coldwell-ward",
+      "xy": [
+        353,
+        181
+      ],
+      "category": "Public water",
+      "description": "Residents draw water at this well on the western terraces. Paving keeps mud away from the buckets, and travelers can refill after the climb.",
+      "status": "design",
+      "zone": "coldwell-ward",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "lantern-players-yard",
+      "name": "Lantern Players' Yard",
+      "district": "lantern-playhouses",
+      "xy": [
+        315,
+        500
+      ],
+      "category": "Playhouse",
+      "description": "A portable stage fills this deep residential courtyard during performances. Neighbors rent upper windows as viewing places when popular companies appear.",
+      "status": "design",
+      "zone": "lantern-playhouses",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "cistern-court",
+      "name": "Cistern Court",
+      "district": "old-baths-quarter",
+      "xy": [
+        278,
+        641
+      ],
+      "category": "Public bath",
+      "description": "Bath entrance tokens are sold in this open court. A separate basin lets visitors wash their hands without entering the baths.",
+      "status": "design",
+      "zone": "old-baths-quarter",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "westbank-school",
+      "name": "Westbank School",
+      "district": "old-baths-quarter",
+      "xy": [
+        359,
+        684
+      ],
+      "category": "School",
+      "description": "Children learn letters and practical commercial writing here. Older pupils practice copying accounts used in the city’s shops and countinghouses.",
+      "status": "design",
+      "zone": "old-baths-quarter",
+      "origin": "design",
+      "color": "#736399",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bridge-carpenters-shed",
+      "name": "Bridge Carpenters' Shed",
+      "district": "bridge-end",
+      "xy": [
+        611,
+        762
+      ],
+      "category": "Workshop",
+      "description": "Long timbers, spare railings and lifting tackle for the lower crossing are stored above the waterline beside the crews’ berths. Bridge damage can be reported to the workers here and to River Works.",
+      "status": "design",
+      "zone": "bridge-end",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

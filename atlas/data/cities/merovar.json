@@ -1,0 +1,885 @@
+{
+  "schema_version": 2,
+  "city_id": "merovar",
+  "city_name": "Merovar",
+  "state": "Talassar",
+  "region": "Namarra",
+  "parent_world_name": "Merovar",
+  "summary": "Merovar is Talassar’s leading Namarra port, facing the sea crossing to Lastlight. Two basins divide its waterfront: deep-loaded trading vessels berth in the western harbor, while shipwrights build and repair hulls beneath the eastern cliff. Timber arrives by water and seasons above the spray. The point between the basins carries signals to both.\n\nThe royal court lies across the sea in Arden. Appointed officers receive petitions at Crown Terrace, but the crown depends on Merovar’s merchants to finance cargoes, fit out ships and hire crews. Those merchants seek influence at court to match the wealth they generate. Maritime custom also places obligations on owners and crews: rescuing lives comes before recovering cargo, and agreed shares support the dependents of sailors lost in service.\n\nClose-set homes climb the western wall above bakeries supplying ships and households. Chandlers’ Rise has rope and sailcloth below rooms for crews between voyages; the High Road receives inland carriers before the descent to either basin. Passages to Lastlight are arranged at the Convoy Berth Exchange. At the Open Mess, shipwrights and mariners from several ports share stew and news at long tables.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "d8e9ee8356f88658dd151af261739d0cd85b9a63e551cc937e5885cd9483a988",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "saltwind-steps",
+      "name": "Saltwind Steps",
+      "description": "Shipwrights and sailmakers live in close rows of houses climbing the western wall. Steep lanes lead down to the waterfront. Joined bakeries send fresh loaves and sea biscuit downhill in handcarts, supplying crews ashore and ships preparing to leave.",
+      "polygon": [
+        [
+          138,
+          164
+        ],
+        [
+          261,
+          146
+        ],
+        [
+          292,
+          259
+        ],
+        [
+          292,
+          340
+        ],
+        [
+          220,
+          402
+        ],
+        [
+          115,
+          417
+        ],
+        [
+          100,
+          361
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        201,
+        301
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-enclosed-court",
+      "name": "The Enclosed Court",
+      "description": "A prosperous trading household occupies the walled court above the western basin. Nearby storage rooms are rented to visiting factors, who conduct business through the Cypress Countinghouse. The household’s private enclosure sits within a working cluster of stores and brokers’ rooms, above the public waterfront.",
+      "polygon": [
+        [
+          271,
+          143
+        ],
+        [
+          425,
+          110
+        ],
+        [
+          461,
+          197
+        ],
+        [
+          433,
+          261
+        ],
+        [
+          302,
+          266
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        380,
+        192
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-high-road",
+      "name": "The High Road",
+      "description": "Shops and lodging houses line the northern gate road before it divides toward the two basins. Inland carriers stop here with their goods, above the steep waterfront lanes. The Inland Factors’ Rooms combine lodging and delivery business at this meeting of land and sea traffic.",
+      "polygon": [
+        [
+          448,
+          115
+        ],
+        [
+          663,
+          77
+        ],
+        [
+          742,
+          82
+        ],
+        [
+          732,
+          187
+        ],
+        [
+          650,
+          261
+        ],
+        [
+          486,
+          264
+        ],
+        [
+          458,
+          215
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        616,
+        175
+      ],
+      "kind": "Residential",
+      "color": "#69814f",
+      "map_origin": "design"
+    },
+    {
+      "id": "crown-terrace",
+      "name": "Crown Terrace",
+      "description": "Terraced gardens above the harbor surround the offices of the Talassari crown’s appointed officers. Merchants and carriers bring petitions and reports here for reception on the Namarra shore. Matters requiring the royal court continue across the sea to Arden; local reception promises neither an overseas audience nor a decision.",
+      "polygon": [
+        [
+          788,
+          92
+        ],
+        [
+          998,
+          74
+        ],
+        [
+          1039,
+          151
+        ],
+        [
+          1011,
+          236
+        ],
+        [
+          937,
+          287
+        ],
+        [
+          845,
+          276
+        ],
+        [
+          781,
+          225
+        ],
+        [
+          758,
+          172
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        905,
+        186
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "east-garden-houses",
+      "name": "East Garden Houses",
+      "description": "Merchant families occupy elevated compounds overlooking the harbor. Shaded courts receive captains and overseas guests, and rooms accommodate families waiting to sail. These household receptions bring the port’s passage business into gardens above the crowded quays.",
+      "polygon": [
+        [
+          1055,
+          95
+        ],
+        [
+          1254,
+          90
+        ],
+        [
+          1380,
+          123
+        ],
+        [
+          1441,
+          218
+        ],
+        [
+          1449,
+          259
+        ],
+        [
+          1352,
+          315
+        ],
+        [
+          1206,
+          317
+        ],
+        [
+          1062,
+          276
+        ],
+        [
+          1037,
+          210
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1233,
+        209
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-scale-streets",
+      "name": "The Scale Streets",
+      "description": "Brokers, weighers and public notaries occupy short commercial blocks between the northern road and the quays. Shop doors open directly onto the freight streets; bargains and ownership records are handled close to the goods. The covered Stamped Weights yard provides a public check on the measures used here.",
+      "polygon": [
+        [
+          471,
+          276
+        ],
+        [
+          650,
+          269
+        ],
+        [
+          732,
+          210
+        ],
+        [
+          817,
+          276
+        ],
+        [
+          835,
+          366
+        ],
+        [
+          763,
+          399
+        ],
+        [
+          673,
+          376
+        ],
+        [
+          530,
+          402
+        ],
+        [
+          420,
+          374
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        736,
+        311
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-lastlight-quays",
+      "name": "The Lastlight Quays",
+      "description": "Deep-loaded trading vessels use the western basin for the crossing to Lastlight. Pilots and factors arrange cargo, provisions and passenger space at the Convoy Berth Exchange. Carriers keep the quay approaches open for loads being taken aboard.",
+      "polygon": [
+        [
+          351,
+          417
+        ],
+        [
+          451,
+          392
+        ],
+        [
+          532,
+          402
+        ],
+        [
+          684,
+          392
+        ],
+        [
+          768,
+          412
+        ],
+        [
+          806,
+          466
+        ],
+        [
+          786,
+          499
+        ],
+        [
+          696,
+          486
+        ],
+        [
+          612,
+          476
+        ],
+        [
+          492,
+          497
+        ],
+        [
+          402,
+          543
+        ],
+        [
+          353,
+          561
+        ],
+        [
+          287,
+          558
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        411,
+        464
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "chandlers-rise",
+      "name": "Chandlers’ Rise",
+      "description": "Shops between the western wall and the water sell rope, sailcloth, baskets and hot food. Rooms above house crews between voyages. Riggers at the Spliced Eye dry and repair lines, keeping supplies close to the boats that need them.",
+      "polygon": [
+        [
+          67,
+          440
+        ],
+        [
+          202,
+          412
+        ],
+        [
+          333,
+          371
+        ],
+        [
+          389,
+          394
+        ],
+        [
+          323,
+          476
+        ],
+        [
+          271,
+          553
+        ],
+        [
+          264,
+          653
+        ],
+        [
+          225,
+          704
+        ],
+        [
+          136,
+          712
+        ],
+        [
+          59,
+          637
+        ],
+        [
+          36,
+          553
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        154,
+        550
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "west-breakwater-ward",
+      "name": "West Breakwater Ward",
+      "description": "An inhabited spur shelters the western basin. Warehouses face the inner quay, while the outer wall takes the swell. Whitecap Stores occupies this protected working side of a neighborhood whose seaward edge is also the harbor’s breakwater.",
+      "polygon": [
+        [
+          138,
+          714
+        ],
+        [
+          248,
+          704
+        ],
+        [
+          271,
+          637
+        ],
+        [
+          287,
+          563
+        ],
+        [
+          335,
+          561
+        ],
+        [
+          353,
+          686
+        ],
+        [
+          394,
+          812
+        ],
+        [
+          479,
+          832
+        ],
+        [
+          484,
+          868
+        ],
+        [
+          346,
+          893
+        ],
+        [
+          236,
+          858
+        ],
+        [
+          154,
+          809
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        286,
+        782
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "two-harbor-point",
+      "name": "Two-Harbor Point",
+      "description": "A stone headland separates the trading harbor from the eastern shipyards. Its lookouts and signal house serve both basins, linking quays and yards that lie on opposite sides of the point. Boats bound for the western trading berths and the eastern slips share this central landmark.",
+      "polygon": [
+        [
+          822,
+          410
+        ],
+        [
+          891,
+          399
+        ],
+        [
+          975,
+          422
+        ],
+        [
+          957,
+          492
+        ],
+        [
+          965,
+          571
+        ],
+        [
+          1006,
+          663
+        ],
+        [
+          980,
+          732
+        ],
+        [
+          891,
+          791
+        ],
+        [
+          817,
+          763
+        ],
+        [
+          829,
+          668
+        ],
+        [
+          796,
+          612
+        ],
+        [
+          812,
+          535
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        886,
+        604
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "cliffship-yards",
+      "name": "Cliffship Yards",
+      "description": "Boat sheds and stone-backed building yards descend the eastern cliff. Shipwrights season timber above the spray, with dry work floors overlooking the slips. The Great Mould Loft occupies the upper part of this descending sequence of timber, workshops and water.",
+      "polygon": [
+        [
+          1260,
+          428
+        ],
+        [
+          1364,
+          364
+        ],
+        [
+          1464,
+          379
+        ],
+        [
+          1505,
+          520
+        ],
+        [
+          1472,
+          640
+        ],
+        [
+          1380,
+          704
+        ],
+        [
+          1267,
+          740
+        ],
+        [
+          1242,
+          681
+        ],
+        [
+          1303,
+          635
+        ],
+        [
+          1331,
+          584
+        ],
+        [
+          1270,
+          563
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1380,
+        489
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "pierward",
+      "name": "Pierward",
+      "description": "Bakers, coopers and traders occupy the last level ground between the gardens and eastern basin. Their goods go directly to working boats. Shipwrights and visiting mariners also meet here at the Open Mess, bringing the yard neighborhood into contact with crews from other ports.",
+      "polygon": [
+        [
+          1006,
+          292
+        ],
+        [
+          1101,
+          305
+        ],
+        [
+          1201,
+          328
+        ],
+        [
+          1336,
+          325
+        ],
+        [
+          1331,
+          371
+        ],
+        [
+          1242,
+          412
+        ],
+        [
+          1183,
+          484
+        ],
+        [
+          1052,
+          527
+        ],
+        [
+          988,
+          568
+        ],
+        [
+          960,
+          502
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1085,
+        410
+      ],
+      "kind": "Culture",
+      "color": "#9c6177",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "the-saltwind-ovens",
+      "name": "The Saltwind Ovens",
+      "district": "saltwind-steps",
+      "xy": [
+        195,
+        282
+      ],
+      "category": "Public kitchen",
+      "description": "Three joined bakeries supply fresh loaves for crews ashore and biscuit for sea voyages. Slatted handcarts carry the bread down the steep lanes to the waterfront.",
+      "status": "design",
+      "zone": "saltwind-steps",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-cypress-countinghouse",
+      "name": "The Cypress Countinghouse",
+      "district": "the-enclosed-court",
+      "xy": [
+        364,
+        187
+      ],
+      "category": "Commerce",
+      "description": "Brokers meet in a shaded counting room while porters bring sealed samples from nearby stores. Buyers can inspect a cargo sample without moving the whole consignment into the private court.",
+      "status": "design",
+      "zone": "the-enclosed-court",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "inland-factors-rooms",
+      "name": "Inland Factors’ Rooms",
+      "district": "the-high-road",
+      "xy": [
+        596,
+        166
+      ],
+      "category": "Hospitality",
+      "description": "Carriers can book a bed, rent a locked stall and arrange onward delivery near the northern gate. The rooms serve travelers before their loads descend to either harbor.",
+      "status": "design",
+      "zone": "the-high-road",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-crown-receiver-s-terrace",
+      "name": "The Crown Receiver’s Terrace",
+      "district": "crown-terrace",
+      "xy": [
+        904,
+        164
+      ],
+      "category": "Government",
+      "description": "Talassari officers receive merchants and carriers in this shaded outer court above the harbor. Petitions and reports pass through their hands on the Namarra shore; business requiring the royal court must continue to Arden by sea.",
+      "status": "design",
+      "zone": "crown-terrace",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "windward-hospitality-court",
+      "name": "Windward Hospitality Court",
+      "district": "east-garden-houses",
+      "xy": [
+        1270,
+        220
+      ],
+      "category": "Estate",
+      "description": "Overseas guests are received in a garden court with shaded rooms for families awaiting passage. Captains can meet travelers here before they bring their baggage to the quays.",
+      "status": "design",
+      "zone": "east-garden-houses",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-stamped-weights",
+      "name": "The Stamped Weights",
+      "district": "the-scale-streets",
+      "xy": [
+        645,
+        330
+      ],
+      "category": "Commerce",
+      "description": "Public test weights stand beside traders’ scales in this covered yard in the Scale Streets. A buyer can check a doubtful measure here before agreeing to a cargo purchase, with the brokers’ and notaries’ rooms close by.",
+      "status": "design",
+      "zone": "the-scale-streets",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "convoy-berth-exchange",
+      "name": "Convoy Berth Exchange",
+      "district": "the-lastlight-quays",
+      "xy": [
+        451,
+        461
+      ],
+      "category": "Navigation",
+      "description": "Pilots and factors arrange the Merovar–Lastlight crossing beside the deep berths of the western basin. Passenger inquiries join the cargo and provision bookings here; a place aboard depends on the passage being arranged.",
+      "status": "design",
+      "zone": "the-lastlight-quays",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-spliced-eye",
+      "name": "The Spliced Eye",
+      "district": "chandlers-rise",
+      "xy": [
+        174,
+        538
+      ],
+      "category": "Workshop",
+      "description": "Riggers repair and splice rope beneath an open-sided loft. Long lines are laid out to dry, allowing crews to inspect worn or doubtful sections before taking them back aboard.",
+      "status": "design",
+      "zone": "chandlers-rise",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "whitecap-stores",
+      "name": "Whitecap Stores",
+      "district": "west-breakwater-ward",
+      "xy": [
+        323,
+        748
+      ],
+      "category": "Warehouse",
+      "description": "Raised thresholds protect stores of grain and hemp from water thrown over the breakwater. Carriers collect goods from the sheltered, landward side of the warehouses.",
+      "status": "design",
+      "zone": "west-breakwater-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-two-harbor-signal-house",
+      "name": "The Two-Harbor Signal House",
+      "district": "two-harbor-point",
+      "xy": [
+        893,
+        655
+      ],
+      "category": "Navigation",
+      "description": "Lookouts relay messages to boats in both basins from the central headland. The position lets them direct pilots toward the trading quays or the eastern yards.",
+      "status": "design",
+      "zone": "two-harbor-point",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-great-mould-loft",
+      "name": "The Great Mould Loft",
+      "district": "cliffship-yards",
+      "xy": [
+        1408,
+        550
+      ],
+      "category": "Shipyard",
+      "description": "Shipwrights draw full-sized hull curves on a long floor above the tide. Timber is fitted to those patterns before planks are lowered to the slips below.",
+      "status": "design",
+      "zone": "cliffship-yards",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-open-mess",
+      "name": "The Open Mess",
+      "district": "pierward",
+      "xy": [
+        1114,
+        407
+      ],
+      "category": "Social",
+      "description": "An inn yard serves stew at long tables shared by shipwrights and mariners from several ports. Travelers come for a meal and news of ships, crews and passages.",
+      "status": "design",
+      "zone": "pierward",
+      "origin": "design",
+      "color": "#9c6177",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

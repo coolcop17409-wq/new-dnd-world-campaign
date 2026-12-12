@@ -1,0 +1,953 @@
+{
+  "schema_version": 2,
+  "city_id": "talaris",
+  "city_name": "Talaris",
+  "state": "Talassar",
+  "region": "Arden",
+  "parent_world_name": "Talaris",
+  "summary": "Talaris is Talassar’s royal capital on Arden and the principal harbor for equipping its fleet. Commercial wharves curve around a natural harbor below the limestone royal compound. Shipowners post freight offers and masters sign crews near the waterfront; the crown equips naval vessels in a separate guarded basin. Timber roads, sailcloth workshops and shipwrights’ yards converge on those ships.\n\nThe court and treasury overlook a port whose powerful families supply the monarchy with ships, crews and revenue. The settlement recognizing Charter Coast independence still requires compensation and naval concessions, while Merovar’s merchants across the sea seek influence proportionate to their wealth. The crown appoints officers on both shores but depends on these maritime interests to make its authority effective.\n\nBelow the gardens and royal walls, copyists rent desks on the stair and teamsters unyoke their animals in Northgate’s inn yards. Sailors rent inexpensive rooms along Lantern Steps, where lamps mark the climb from the outlying piers. At the annual Unanswered Bell remembrance, families name ships and crews that never returned, even when their fate remains unknown. Blue Slate Exchange handles offers of passage and work for voyages that are still to come.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "7c00e735453243afff8e167e949325d4c29f1e4142d2dee51d56ac40e938924b",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "crown-heights",
+      "name": "Crown Heights",
+      "description": "The royal court, treasury and naval patrons occupy the heights above the port. Petitioners approach through planted courts before reaching the guarded inner buildings. Shipowners and port families come here over royal service, revenue and the fleet; the harbor’s masts remain visible below.",
+      "polygon": [
+        [
+          131,
+          131
+        ],
+        [
+          241,
+          82
+        ],
+        [
+          376,
+          90
+        ],
+        [
+          402,
+          187
+        ],
+        [
+          389,
+          259
+        ],
+        [
+          312,
+          317
+        ],
+        [
+          212,
+          264
+        ],
+        [
+          123,
+          223
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        296,
+        194
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "laurel-terrace",
+      "name": "Laurel Terrace",
+      "description": "Aristocratic homes and formal gardens cover the slope below the royal walls, giving way to narrow tenant lanes farther down. Petitioners wait on Laurel Walk before audiences. Introductions made among the influential households can help someone seeking a hearing at court.",
+      "polygon": [
+        [
+          123,
+          236
+        ],
+        [
+          215,
+          276
+        ],
+        [
+          282,
+          317
+        ],
+        [
+          353,
+          289
+        ],
+        [
+          364,
+          340
+        ],
+        [
+          307,
+          440
+        ],
+        [
+          215,
+          420
+        ],
+        [
+          120,
+          428
+        ],
+        [
+          64,
+          387
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        164,
+        343
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "northgate-lanes",
+      "name": "Northgate Lanes",
+      "description": "Lodgings, stables and suppliers crowd the old gate approaches beneath the high city wall. Road merchants divide their loads for deliveries toward the commercial quays or naval stores. The Four Mules’ large team yard belongs to this inland arrival quarter, before the freight disperses through town.",
+      "polygon": [
+        [
+          397,
+          92
+        ],
+        [
+          535,
+          61
+        ],
+        [
+          732,
+          79
+        ],
+        [
+          719,
+          184
+        ],
+        [
+          614,
+          233
+        ],
+        [
+          479,
+          248
+        ],
+        [
+          402,
+          218
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        541,
+        150
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "scribes-ridges",
+      "name": "Scribes’ Ridges",
+      "description": "Money changers, scriveners and clerks rent rooms on stepped lanes between waterfront and palace. Copyists work at sheltered desks along the stair. Letters and financial business pass through this inhabited climb between the ships below and the royal offices above.",
+      "polygon": [
+        [
+          410,
+          253
+        ],
+        [
+          486,
+          261
+        ],
+        [
+          630,
+          248
+        ],
+        [
+          707,
+          215
+        ],
+        [
+          707,
+          323
+        ],
+        [
+          637,
+          366
+        ],
+        [
+          515,
+          369
+        ],
+        [
+          412,
+          397
+        ],
+        [
+          346,
+          438
+        ],
+        [
+          366,
+          346
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        449,
+        321
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "shipowners-walk",
+      "name": "Shipowners’ Walk",
+      "description": "Shipowners and naval factors occupy stone courts behind the waterfront. At Blue Slate Exchange, freight offers stand beside an inn where masters sign crews. Private shipping and the crown’s demand for local ships and labor meet here; the service and term of any particular voyage remain matters for its own agreement.",
+      "polygon": [
+        [
+          740,
+          84
+        ],
+        [
+          896,
+          90
+        ],
+        [
+          957,
+          143
+        ],
+        [
+          940,
+          238
+        ],
+        [
+          886,
+          348
+        ],
+        [
+          765,
+          366
+        ],
+        [
+          727,
+          320
+        ],
+        [
+          730,
+          200
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        837,
+        205
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-crescent-quays",
+      "name": "The Crescent Quays",
+      "description": "Commercial wharves curve around the natural harbor. Customs sheds and public scales occupy the strip between carriage road and water. The Royal Customs House faces both, with clerks receiving merchants from land and an arcade sheltering waiting crews on the seaward side.",
+      "polygon": [
+        [
+          481,
+          407
+        ],
+        [
+          584,
+          381
+        ],
+        [
+          689,
+          369
+        ],
+        [
+          806,
+          374
+        ],
+        [
+          901,
+          356
+        ],
+        [
+          947,
+          376
+        ],
+        [
+          909,
+          440
+        ],
+        [
+          806,
+          428
+        ],
+        [
+          704,
+          425
+        ],
+        [
+          614,
+          438
+        ],
+        [
+          515,
+          486
+        ],
+        [
+          463,
+          525
+        ],
+        [
+          425,
+          517
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        524,
+        436
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "shipwrights-bank",
+      "name": "Shipwrights’ Bank",
+      "description": "Timber yards and shipwrights’ homes share the bank below the palace. Vessels under repair fill the ends of streets, and riggers stretch heavy rope through long work spaces at Hawser Court. Household lanes end in working hulls, joining the repair trade closely to the neighborhood around it.",
+      "polygon": [
+        [
+          177,
+          443
+        ],
+        [
+          307,
+          451
+        ],
+        [
+          397,
+          404
+        ],
+        [
+          461,
+          394
+        ],
+        [
+          420,
+          507
+        ],
+        [
+          443,
+          553
+        ],
+        [
+          369,
+          596
+        ],
+        [
+          251,
+          609
+        ],
+        [
+          161,
+          556
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        275,
+        527
+      ],
+      "kind": "Industry",
+      "color": "#a05e45",
+      "map_origin": "design"
+    },
+    {
+      "id": "lantern-steps",
+      "name": "Lantern Steps",
+      "description": "Inexpensive boarding rooms and sailors’ homes crowd the southwest wall. Lamps mark the turns uphill from the outlying piers at dusk. Families gather at the Unanswered Bell Steps to remember missing crews, whether or not a lost relative has been declared dead.",
+      "polygon": [
+        [
+          143,
+          563
+        ],
+        [
+          251,
+          620
+        ],
+        [
+          356,
+          607
+        ],
+        [
+          420,
+          579
+        ],
+        [
+          453,
+          620
+        ],
+        [
+          433,
+          673
+        ],
+        [
+          374,
+          745
+        ],
+        [
+          394,
+          806
+        ],
+        [
+          243,
+          827
+        ],
+        [
+          138,
+          755
+        ],
+        [
+          102,
+          668
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        269,
+        726
+      ],
+      "kind": "Religion",
+      "color": "#438573",
+      "map_origin": "design"
+    },
+    {
+      "id": "sailcloth-ward",
+      "name": "Sailcloth Ward",
+      "description": "Weavers, suppliers and households in naval service fill the eastern neighborhoods. Buyers inspect unfolded sailcloth at Clothbuyers’ Court before sealed lots are carried down to fleet stores. The work supports both local households and the royal ships waiting in the guarded basin.",
+      "polygon": [
+        [
+          970,
+          154
+        ],
+        [
+          1088,
+          146
+        ],
+        [
+          1175,
+          128
+        ],
+        [
+          1254,
+          164
+        ],
+        [
+          1213,
+          269
+        ],
+        [
+          1101,
+          317
+        ],
+        [
+          1011,
+          374
+        ],
+        [
+          947,
+          353
+        ],
+        [
+          914,
+          305
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1044,
+        245
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-naval-basin",
+      "name": "The Naval Basin",
+      "description": "The crown equips its fleet at restricted quays and broad sheds behind a narrow guarded entrance. West Basin Stores receives carts from land and issues supplies toward the ships. Ordinary commercial passage is arranged at the open waterfront outside this naval establishment.",
+      "polygon": [
+        [
+          1144,
+          389
+        ],
+        [
+          1213,
+          325
+        ],
+        [
+          1331,
+          320
+        ],
+        [
+          1418,
+          328
+        ],
+        [
+          1464,
+          371
+        ],
+        [
+          1467,
+          530
+        ],
+        [
+          1408,
+          571
+        ],
+        [
+          1390,
+          548
+        ],
+        [
+          1403,
+          509
+        ],
+        [
+          1403,
+          407
+        ],
+        [
+          1229,
+          404
+        ],
+        [
+          1190,
+          453
+        ],
+        [
+          1188,
+          556
+        ],
+        [
+          1129,
+          556
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1403,
+        368
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-outer-arsenal",
+      "name": "The Outer Arsenal",
+      "description": "Heavy stores and support workshops occupy the eastern seaward headland. Mechanics at Capstan Yard build and repair the hauling gear used to move naval hulls and cargo. Access roads run inland of the exposed breakwater.",
+      "polygon": [
+        [
+          1126,
+          576
+        ],
+        [
+          1208,
+          579
+        ],
+        [
+          1203,
+          635
+        ],
+        [
+          1298,
+          653
+        ],
+        [
+          1377,
+          635
+        ],
+        [
+          1408,
+          573
+        ],
+        [
+          1434,
+          568
+        ],
+        [
+          1454,
+          689
+        ],
+        [
+          1403,
+          788
+        ],
+        [
+          1295,
+          824
+        ],
+        [
+          1211,
+          781
+        ],
+        [
+          1103,
+          753
+        ],
+        [
+          1068,
+          727
+        ],
+        [
+          1085,
+          689
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1325,
+        726
+      ],
+      "kind": "Defense",
+      "color": "#985954",
+      "map_origin": "design"
+    },
+    {
+      "id": "the-windward-road",
+      "name": "The Windward Road",
+      "description": "Walled streets link the inland farms to the royal basin. Carriers stage their loads here before inspection. Drovers move animals through the Provisioners’ Paddock early, leaving room for the long timber loads that follow toward the dockyards.",
+      "polygon": [
+        [
+          1254,
+          143
+        ],
+        [
+          1341,
+          187
+        ],
+        [
+          1423,
+          236
+        ],
+        [
+          1449,
+          300
+        ],
+        [
+          1334,
+          284
+        ],
+        [
+          1234,
+          302
+        ],
+        [
+          1147,
+          340
+        ],
+        [
+          1114,
+          338
+        ],
+        [
+          1172,
+          287
+        ],
+        [
+          1234,
+          261
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1305,
+        227
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "royal-court-of-talassar",
+      "name": "Royal Court of Talassar",
+      "district": "crown-heights",
+      "xy": [
+        259,
+        172
+      ],
+      "category": "Government",
+      "description": "The sovereign receives audiences in a limestone compound above the harbor, approached through the planted courts of Crown Heights. The treasury occupies a guarded inner range beside it. Port families seek royal favor here while supplying ships, crews and revenue on which the monarchy depends.\n\nThe court governs a maritime kingdom with territory on Arden and Namarra. Its appointed officers across the sea contend with influential port interests, including Merovar’s merchants. The independent Charter Coast remains bound by a settlement concerning compensation and naval concessions; its ports seek revisions the crown resists. Those relationships make the harbor below the royal walls a source of power as well as income.",
+      "status": "established",
+      "zone": "crown-heights",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "royal-treasury",
+      "name": "Royal Treasury",
+      "district": "crown-heights",
+      "xy": [
+        325,
+        148
+      ],
+      "category": "Government",
+      "description": "The royal treasury occupies a guarded inner range beside the court. Port revenues and the cost of maintaining Talassar’s fleet bring financial business here; an audience at court does not itself authorize a payment.",
+      "status": "established",
+      "zone": "crown-heights",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "laurel-walk",
+      "name": "Laurel Walk",
+      "district": "laurel-terrace",
+      "xy": [
+        236,
+        361
+      ],
+      "category": "Garden",
+      "description": "Petitioners wait for audiences along this broad path through the gardens below the royal walls. It passes the homes of influential households who may provide an introduction.",
+      "status": "design",
+      "zone": "laurel-terrace",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-four-mules",
+      "name": "The Four Mules",
+      "district": "northgate-lanes",
+      "xy": [
+        538,
+        151
+      ],
+      "category": "Inn",
+      "description": "This inn’s large yard lets road travelers water and unyoke whole teams clear of Northgate’s traffic. Drivers rest the animals while merchants arrange deliveries into town.",
+      "status": "design",
+      "zone": "northgate-lanes",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-copyists-stair",
+      "name": "The Copyists’ Stair",
+      "district": "scribes-ridges",
+      "xy": [
+        530,
+        305
+      ],
+      "category": "Commerce",
+      "description": "Copyists rent sheltered desks along this stair between port and palace. They prepare letters for customers and carry finished dispatches downhill for an additional fee.",
+      "status": "design",
+      "zone": "scribes-ridges",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "blue-slate-exchange",
+      "name": "Blue Slate Exchange",
+      "district": "shipowners-walk",
+      "xy": [
+        804,
+        233
+      ],
+      "category": "Commerce",
+      "description": "Shipowners post offers of freight space beside an inn where masters sign crews. Travelers can ask about passage, cargo space or work on a specific voyage.",
+      "status": "design",
+      "zone": "shipowners-walk",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "royal-customs-house",
+      "name": "Royal Customs House",
+      "district": "the-crescent-quays",
+      "xy": [
+        724,
+        402
+      ],
+      "category": "Customs",
+      "description": "Clerks take cargo declarations on the landward side of this waterfront building. Crews wait beneath the seaward arcade, close to the goods and public scales.",
+      "status": "design",
+      "zone": "the-crescent-quays",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "hawser-court",
+      "name": "Hawser Court",
+      "district": "shipwrights-bank",
+      "xy": [
+        315,
+        520
+      ],
+      "category": "Workshop",
+      "description": "Riggers stretch, twist and inspect heavy ship’s rope in this long yard. Owners arranging major repairs come here for the warps used to haul and secure their vessels.",
+      "status": "design",
+      "zone": "shipwrights-bank",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-unanswered-bell-steps",
+      "name": "The Unanswered Bell Steps",
+      "district": "lantern-steps",
+      "xy": [
+        251,
+        701
+      ],
+      "category": "Memorial",
+      "description": "Among Lantern Steps’ sailors’ homes and boarding rooms, families gather on these steps for the annual remembrance of missing ships and crews. The Unanswered Bell custom allows a name to be spoken even when the person has never been declared dead.",
+      "status": "design",
+      "zone": "lantern-steps",
+      "origin": "design",
+      "color": "#438573",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "clothbuyers-court",
+      "name": "Clothbuyers’ Court",
+      "district": "sailcloth-ward",
+      "xy": [
+        1062,
+        223
+      ],
+      "category": "Commerce",
+      "description": "Sailcloth is unfolded here for inspection in daylight before sealed lots are sent to fleet stores. Weavers and buyers can examine flaws while the full panels remain visible.",
+      "status": "design",
+      "zone": "sailcloth-ward",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "royal-dockyards",
+      "name": "Royal Dockyards",
+      "district": "the-naval-basin",
+      "xy": [
+        1300,
+        361
+      ],
+      "category": "Naval",
+      "description": "The crown outfits naval vessels in long sheds at the head of the guarded basin. Private shipowners seeking commercial hull repairs use Shipwrights’ Bank.",
+      "status": "design",
+      "zone": "the-naval-basin",
+      "origin": "design",
+      "color": "#98733d",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "west-basin-stores",
+      "name": "West Basin Stores",
+      "district": "the-naval-basin",
+      "xy": [
+        1155,
+        492
+      ],
+      "category": "Warehouse",
+      "description": "These naval stores have a landward entrance for carts and a separate door facing the water. Supplies pass through to ships being fitted out in the restricted basin.",
+      "status": "design",
+      "zone": "the-naval-basin",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "capstan-yard",
+      "name": "Capstan Yard",
+      "district": "the-outer-arsenal",
+      "xy": [
+        1306,
+        704
+      ],
+      "category": "Workshop",
+      "description": "Mechanics build and repair wooden hauling gear in the workshops of the eastern seaward headland. Hawser Court supplies the long lines used with these capstans to move naval hulls and heavy cargo.",
+      "status": "design",
+      "zone": "the-outer-arsenal",
+      "origin": "design",
+      "color": "#a05e45",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "the-provisioners-paddock",
+      "name": "The Provisioners’ Paddock",
+      "district": "the-windward-road",
+      "xy": [
+        1316,
+        241
+      ],
+      "category": "Market",
+      "description": "Drovers bring meat animals through this staging yard at first light. Clearing them early leaves the approach free for long loads of ship timber.",
+      "status": "design",
+      "zone": "the-windward-road",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}

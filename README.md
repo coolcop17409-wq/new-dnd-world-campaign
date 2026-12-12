@@ -2,7 +2,7 @@
 
 **Adventure library:** [Geographic and scope-based DM preparation index](prep/dm-only/adventures/README.md). This routes existing owners; live eligibility and accepted state remain separate.
 
-[Open the official interactive world and city atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/) · [Atlas releases](assets/README.md#atlas-review)
+[Open the official interactive world and city atlas](https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/) · [Offline atlas and downloads](atlas/) · [Atlas releases](assets/README.md#atlas-review)
 
 **Single operational fast-play contract:** [runtime/LIVE_DM_FAST_PATH.md](runtime/LIVE_DM_FAST_PATH.md). Read this after the mandatory repository startup chain. This supersedes contradictory older *procedural* advice; no accepted gameplay, RPG ruling, NPC relationship, DM secret, or owned record is overwritten by a fast-play routing guide.
 
@@ -13,7 +13,7 @@
 ## Authority and game
 **DM independence and adjudication integrity — OOC-DM-INDEPENDENCE-20261208-001 (binding):** [Rules](campaign/continuity/rules-adjudication-integrity.md). Disagreement, negotiation, dissatisfaction and requests for explanation are not rule changes. Check the evidence and uphold valid favorable **or** unfavorable outcomes; correct actual errors in either direction. Explicit owner design changes retain final authority, normally prospectively, with material tradeoffs and any authorized retrospective scope stated. No outcome-shopping, retaliatory difficulty, or invented compensation.
 
-Owner-directed cutover 2026-11-20: GitHub owns live text/structured records, Drive Docs/workbooks are historical, art/maps remain Drive/Library. Public DM-only prep is private **in-game**, not access-controlled. Authority: latest explicit player corrections/accepted play → owning GitHub sources → adopted homebrew → 2014 D&D where silent. Check RULES before other 2014 references. Open `migration/TEST_REPORT.md` items remain unverified, never infer a pass.
+Since the owner-directed cutover on 2026-11-20, GitHub owns live text and structured records. Drive Docs and workbooks are historical. The [offline atlas](atlas/) includes the approved map assets. Other art stays in Drive/Library. Public DM-only prep is private **in-game**, not access-controlled. Authority: latest explicit player corrections/accepted play → owning GitHub sources → adopted homebrew → 2014 D&D where silent. Check RULES before other 2014 references. Open `migration/TEST_REPORT.md` items remain unverified, never infer a pass.
 
 V controls speech, actions, choices, money and limited features except explicit existing delegation. DM controls NPC/companion motives/actions and genuinely executed dice. Maintain tactical mechanics, appropriate Help, consequential agency and distinct NPC knowledge. Never pre-roll unplayed events, invent resource spend, reset time, reveal DM secrets or turn OOC planning into play.
 

@@ -1,0 +1,804 @@
+{
+  "schema_version": 2,
+  "city_id": "sevenarches",
+  "city_name": "Sevenarches",
+  "state": "Crooked Bridges",
+  "region": "Namarra",
+  "parent_world_name": "Sevenarches",
+  "summary": "Sevenarches is the seat of the Crooked Bridges, a league of halfling market towns along the Tarrow. Inns, trading halls and boatyards crowd the crossings. Barges unload at Long Quay on the inside bend, while passengers use separate steps and the smaller western landings. Above them, the League Halls overlook the river traffic that brings the towns together.\n\nIntroductions matter here as much as a place at the quay. Innkeepers, carriers and bridge sponsors help newcomers find work and passage, but established firms are easier to approach with someone to vouch for you. Apprentices face the same reliance on trusted connections. Performers gather an audience in the sheltered Bridgegarden while travelers wait for boats; orchard plots supply kitchens on both banks.\n\nRiver life also depends on the high ground. Eastbank residents warn one another door to door when the water rises, then carry bedding and belongings toward Terrace Rise. Its gardens and courts receive families and livestock from the lowest streets. Downstream of the south crossing, boatwrights lift damaged hulls onto timber cradles for replanking and caulking.",
+  "edition": "CITY-PLATES-20261209-001",
+  "base_image": {
+    "width": 1536,
+    "height": 1024,
+    "sha256": "4e2117923b1b77dfcb170a2839943bfb5ececc5616e38069031babfccbde2bcd",
+    "format": "webp"
+  },
+  "coordinate_plane": {
+    "width": 1536,
+    "height": 1024,
+    "units": "artwork pixels",
+    "origin": "top left",
+    "north": "up",
+    "scale": "No surveyed distance scale"
+  },
+  "provenance": {
+    "geography_source": "world/politics/geography-seats.md",
+    "scope": "City cartography and public landmarks. Named places marked established use campaign records. New place names and all street-level positions are atlas design.",
+    "design_source": "Owner’s major-settlement city briefs and living-city notes, 2026-12-09."
+  },
+  "districts": [
+    {
+      "id": "bridgehead-market",
+      "name": "Bridgehead Market",
+      "description": "Stalls, inns and trading houses gather around the old crossing. Inland carts meet porters climbing from the quay, while bridge sponsors and traders work among the inns. The crossing ties the road market to the river rather than separating the two kinds of trade.",
+      "polygon": [
+        [
+          384,
+          399
+        ],
+        [
+          476,
+          389
+        ],
+        [
+          584,
+          399
+        ],
+        [
+          645,
+          420
+        ],
+        [
+          645,
+          471
+        ],
+        [
+          614,
+          512
+        ],
+        [
+          553,
+          532
+        ],
+        [
+          476,
+          522
+        ],
+        [
+          445,
+          492
+        ],
+        [
+          399,
+          471
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        546,
+        464
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "league-close",
+      "name": "League Close",
+      "description": "League Close contains the halls where delegates from the river towns settle shared business. Landings at the bend keep the halls within reach of visiting representatives. The adjoining Measure Court lets merchants compare disputed weights or samples without blocking the bridge.",
+      "polygon": [
+        [
+          660,
+          348
+        ],
+        [
+          783,
+          328
+        ],
+        [
+          860,
+          317
+        ],
+        [
+          906,
+          328
+        ],
+        [
+          891,
+          399
+        ],
+        [
+          891,
+          451
+        ],
+        [
+          814,
+          471
+        ],
+        [
+          722,
+          451
+        ],
+        [
+          691,
+          410
+        ],
+        [
+          645,
+          410
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        807,
+        398
+      ],
+      "kind": "Government",
+      "color": "#98733d",
+      "map_origin": "design"
+    },
+    {
+      "id": "long-quay",
+      "name": "Long Quay",
+      "description": "Long sheds and loading yards line the inside of the river bend. Barge masters can visit several trading houses on foot to arrange storage or onward carriage. Passengers use the Common Boat Steps, leaving the working wharves to freight crews.",
+      "polygon": [
+        [
+          660,
+          440
+        ],
+        [
+          737,
+          471
+        ],
+        [
+          829,
+          481
+        ],
+        [
+          922,
+          471
+        ],
+        [
+          922,
+          543
+        ],
+        [
+          860,
+          614
+        ],
+        [
+          783,
+          645
+        ],
+        [
+          707,
+          635
+        ],
+        [
+          630,
+          604
+        ],
+        [
+          630,
+          532
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        755,
+        557
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "eastbank",
+      "name": "Eastbank",
+      "description": "Eastbank is a crowded neighborhood of homes and small businesses on the outer bend. Residents warn one another door to door when the river rises. The lowest households then move toward the High Refuge Terraces; bargemen waiting for safer water gather at the East Bridge Inn.",
+      "polygon": [
+        [
+          1091,
+          369
+        ],
+        [
+          1198,
+          317
+        ],
+        [
+          1306,
+          307
+        ],
+        [
+          1398,
+          328
+        ],
+        [
+          1398,
+          410
+        ],
+        [
+          1321,
+          502
+        ],
+        [
+          1306,
+          553
+        ],
+        [
+          1213,
+          594
+        ],
+        [
+          1091,
+          573
+        ],
+        [
+          1060,
+          522
+        ],
+        [
+          1060,
+          430
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        1205,
+        457
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "terrace-rise",
+      "name": "Terrace Rise",
+      "description": "Gardens, stone houses and open courts occupy the high ground above the river. In flood season, families and livestock from the lower streets shelter here. Bedding and belongings brought up from Eastbank fill courts that ordinarily belong to the hill neighborhood.",
+      "polygon": [
+        [
+          891,
+          143
+        ],
+        [
+          983,
+          102
+        ],
+        [
+          1106,
+          92
+        ],
+        [
+          1244,
+          82
+        ],
+        [
+          1321,
+          113
+        ],
+        [
+          1367,
+          164
+        ],
+        [
+          1367,
+          205
+        ],
+        [
+          1306,
+          225
+        ],
+        [
+          1213,
+          205
+        ],
+        [
+          1137,
+          225
+        ],
+        [
+          1029,
+          266
+        ],
+        [
+          952,
+          307
+        ],
+        [
+          860,
+          317
+        ],
+        [
+          876,
+          246
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        981,
+        194
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    },
+    {
+      "id": "north-market-streets",
+      "name": "North Market Streets",
+      "description": "Established trades occupy the streets curving north along the river. Carriers’ Court handles deliveries before they reach the bridges. Trusted introductions help apprentices find work and newcomers approach firms that already have long-standing partners.",
+      "polygon": [
+        [
+          184,
+          174
+        ],
+        [
+          276,
+          123
+        ],
+        [
+          445,
+          102
+        ],
+        [
+          553,
+          123
+        ],
+        [
+          630,
+          164
+        ],
+        [
+          691,
+          164
+        ],
+        [
+          737,
+          215
+        ],
+        [
+          707,
+          297
+        ],
+        [
+          599,
+          338
+        ],
+        [
+          538,
+          379
+        ],
+        [
+          445,
+          379
+        ],
+        [
+          369,
+          358
+        ],
+        [
+          384,
+          328
+        ],
+        [
+          307,
+          297
+        ],
+        [
+          246,
+          266
+        ],
+        [
+          184,
+          256
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        500,
+        247
+      ],
+      "kind": "Commerce",
+      "color": "#ac7940",
+      "map_origin": "design"
+    },
+    {
+      "id": "westbridge",
+      "name": "Westbridge",
+      "description": "Westbridge is a neighborhood of inns, cooks and bridge sponsors beside the western landings. Small boats can put passengers ashore without rounding the busiest river bend. The sheltered Bridgegarden offers a place to meet someone or listen to performers while waiting for a boat.",
+      "polygon": [
+        [
+          61,
+          379
+        ],
+        [
+          169,
+          369
+        ],
+        [
+          230,
+          379
+        ],
+        [
+          276,
+          451
+        ],
+        [
+          323,
+          502
+        ],
+        [
+          307,
+          573
+        ],
+        [
+          261,
+          625
+        ],
+        [
+          138,
+          635
+        ],
+        [
+          61,
+          604
+        ],
+        [
+          46,
+          543
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        165,
+        508
+      ],
+      "kind": "Infrastructure",
+      "color": "#607d91",
+      "map_origin": "design"
+    },
+    {
+      "id": "south-slips",
+      "name": "South Slips",
+      "description": "Low boatwrights’ sheds line the bank below the south crossing. Timber arrives along the riverside for replanking and caulking, while damaged hulls are lifted clear of the water on inclined cradles. South Slips is the repair quarter below the town’s busy crossings.",
+      "polygon": [
+        [
+          753,
+          737
+        ],
+        [
+          845,
+          717
+        ],
+        [
+          922,
+          707
+        ],
+        [
+          983,
+          727
+        ],
+        [
+          983,
+          788
+        ],
+        [
+          952,
+          850
+        ],
+        [
+          891,
+          891
+        ],
+        [
+          829,
+          860
+        ],
+        [
+          814,
+          840
+        ],
+        [
+          783,
+          809
+        ],
+        [
+          753,
+          850
+        ],
+        [
+          722,
+          850
+        ],
+        [
+          722,
+          788
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        884,
+        795
+      ],
+      "kind": "Harbor",
+      "color": "#36778a",
+      "map_origin": "design"
+    },
+    {
+      "id": "southbank-orchards",
+      "name": "Southbank Orchards",
+      "description": "Garden plots and boatmen’s houses flank the raised southern approach. Their produce supplies kitchens on both banks. Open ground above the low foreshore also provides space for temporary shelters when river households have to move out.",
+      "polygon": [
+        [
+          123,
+          666
+        ],
+        [
+          230,
+          625
+        ],
+        [
+          323,
+          625
+        ],
+        [
+          399,
+          666
+        ],
+        [
+          476,
+          707
+        ],
+        [
+          522,
+          768
+        ],
+        [
+          445,
+          809
+        ],
+        [
+          338,
+          840
+        ],
+        [
+          230,
+          860
+        ],
+        [
+          184,
+          819
+        ],
+        [
+          169,
+          748
+        ]
+      ],
+      "status": "New map designation",
+      "anchor": [
+        294,
+        737
+      ],
+      "kind": "Gardens",
+      "color": "#568462",
+      "map_origin": "design"
+    }
+  ],
+  "locations": [
+    {
+      "id": "bridgehead-market",
+      "name": "Bridgehead Market",
+      "district": "bridgehead-market",
+      "xy": [
+        568,
+        481
+      ],
+      "category": "Market",
+      "description": "The main market stands where inland carts meet porters from the quay. Its stalls sell goods arriving by both road and river; the surrounding inns serve traders waiting to cross.",
+      "status": "design",
+      "zone": "bridgehead-market",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "league-halls",
+      "name": "League Halls",
+      "district": "league-close",
+      "xy": [
+        768,
+        389
+      ],
+      "category": "Government",
+      "description": "Delegates from the Crooked Bridges meet in these halls overlooking the river crossings. Shared market and bridge disputes come here, with the Measure Court nearby for comparing goods and weights.",
+      "status": "established",
+      "zone": "league-close",
+      "origin": "existing",
+      "color": "#98733d",
+      "public_institution": true,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "measure-court",
+      "name": "Measure Court",
+      "district": "league-close",
+      "xy": [
+        860,
+        410
+      ],
+      "category": "Trade",
+      "description": "Merchants use this enclosed court to compare scales, weights and samples away from the bridge traffic. There is room to inspect a purchase before moving a laden cart.",
+      "status": "design",
+      "zone": "league-close",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "river-exchange",
+      "name": "River Exchange",
+      "district": "long-quay",
+      "xy": [
+        691,
+        502
+      ],
+      "category": "Trade",
+      "description": "Boat owners and trading houses arrange shipments in this hall between the road and Long Quay’s working wharves. Storage and onward carriage can be discussed together, close to the barges unloading on the inside bend.",
+      "status": "design",
+      "zone": "long-quay",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "common-boat-steps",
+      "name": "Common Boat Steps",
+      "district": "long-quay",
+      "xy": [
+        753,
+        625
+      ],
+      "category": "Passenger landing",
+      "description": "Passenger boats land at these steps, separate from the wharves used for bulk freight. Travelers can gather with their baggage without obstructing the loading crews.",
+      "status": "design",
+      "zone": "long-quay",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "east-bridge-inn",
+      "name": "East Bridge Inn",
+      "district": "eastbank",
+      "xy": [
+        1137,
+        461
+      ],
+      "category": "Inn",
+      "description": "This inn on the east approach serves bargemen waiting for safer currents and traders seeking company for the next leg. Crews can watch the river from the bank outside.",
+      "status": "design",
+      "zone": "eastbank",
+      "origin": "design",
+      "color": "#607d91",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "high-refuge-terraces",
+      "name": "High Refuge Terraces",
+      "district": "terrace-rise",
+      "xy": [
+        1183,
+        154
+      ],
+      "category": "Public refuge",
+      "description": "These high terraces shelter Eastbank families when the lowest streets flood. Their open courts have room for bedding, belongings and livestock as well as people.",
+      "status": "design",
+      "zone": "terrace-rise",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "carriers-court",
+      "name": "Carriers’ Court",
+      "district": "north-market-streets",
+      "xy": [
+        476,
+        276
+      ],
+      "category": "Transport",
+      "description": "Delivery lanes meet in this court before reaching the bridges. Drivers transfer loads between carts here, clear of crossing traffic.",
+      "status": "design",
+      "zone": "north-market-streets",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "west-landing",
+      "name": "West Landing",
+      "district": "westbridge",
+      "xy": [
+        123,
+        389
+      ],
+      "category": "Ferry",
+      "description": "Small craft use this landing on the lesser river branch beside the old crossing. It gives passengers direct access to Westbridge’s inns and garden.",
+      "status": "design",
+      "zone": "westbridge",
+      "origin": "design",
+      "color": "#ac7940",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "bridgegarden",
+      "name": "Bridgegarden",
+      "district": "westbridge",
+      "xy": [
+        207,
+        553
+      ],
+      "category": "Garden",
+      "description": "Performers gather an audience in this sheltered public garden near the western landings. Companions meet here while waiting for small boats, away from the bridge’s cart lanes.",
+      "status": "design",
+      "zone": "westbridge",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-boat-cradle",
+      "name": "South Boat Cradle",
+      "district": "south-slips",
+      "xy": [
+        829,
+        788
+      ],
+      "category": "Shipyard",
+      "description": "Inclined timber frames draw boats out of the water for replanking and caulking. Owners can inspect damaged seams with the boatwrights beside the workshops.",
+      "status": "design",
+      "zone": "south-slips",
+      "origin": "design",
+      "color": "#36778a",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    },
+    {
+      "id": "south-road-garden",
+      "name": "South Road Garden",
+      "district": "southbank-orchards",
+      "xy": [
+        384,
+        758
+      ],
+      "category": "Agriculture",
+      "description": "These plots beneath the southern approach supply produce to inns and kitchens on both riverbanks. Flooding can interrupt the crossings used to carry their harvest.",
+      "status": "design",
+      "zone": "southbank-orchards",
+      "origin": "design",
+      "color": "#568462",
+      "public_institution": false,
+      "placement": "Illustrative position on this plan.",
+      "world_name": null
+    }
+  ]
+}
