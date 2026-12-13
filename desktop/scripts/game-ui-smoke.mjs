@@ -5,6 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
+import { DatabaseSync } from "node:sqlite";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const data = await realpath(await mkdtemp(path.join(os.tmpdir(), "sdnd-game-ui-fixture-")));
 await writeFile(
@@ -40,6 +41,13 @@ const assertSandbox = async (application) =>
     "Chromium sandbox must not be disabled in the UI fixture",
   );
 let app = await start();
+function savedGuardKnowledge(id) {
+  const db = new DatabaseSync(path.join(data, "campaigns", "campaigns.sqlite"), {readOnly:true});
+  try {
+    const row = db.prepare("SELECT state_json FROM campaigns WHERE id=?").get(id);
+    return JSON.parse(row.state_json).world.actors.find(a=>a.id==="quay-guard").knowledge;
+  } finally { db.close(); }
+}
 try {
   await assertSandbox(app);
   const page = await app.firstWindow();
@@ -77,6 +85,8 @@ try {
   assert.equal(stopped.character.resources.find(r=>r.id==='secondWind').current,1);
   assert.equal(stopped.pending.length,1);
   const requestId=stopped.pending[0].requestId;
+  const priorKnowledge=savedGuardKnowledge(stopped.id);
+  assert.equal(typeof priorKnowledge,'string');
   await page.getByRole('button',{name:'Retry response',exact:true}).click();
   await page
     .getByText(
@@ -94,6 +104,7 @@ try {
   assert.equal(state.transcript.length, 2);
   assert.ok(state.transcript.every(row=>row.requestId===requestId),'Retry retains the same original request.');
   assert.equal(state.pending.length, 0);
+  assert.ok(!JSON.stringify(state).includes('The brass latch needs replacing.'));
   for (const name of [
     "Inventory",
     "Spells & features",
@@ -131,6 +142,12 @@ try {
     0,
   );
   assert.equal(recovered.transcript.length, 2);
+  const knowledge=savedGuardKnowledge(recovered.id);
+  assert.equal(knowledge.length,2);
+  assert.equal(knowledge[0],priorKnowledge);
+  assert.equal(knowledge[1].text,'The brass latch needs replacing.');
+  assert.equal(knowledge[1].provenance.requestId,requestId);
+  assert.ok(!JSON.stringify(recovered).includes(knowledge[1].text));
   await writeFile(
     path.join(root, "test-results", "game-ui-smoke.json"),
     JSON.stringify(
@@ -143,6 +160,7 @@ try {
           "explicit typed action through UI IPC",
           "genuine saved dice via runtime",
           "single resource spend",
+          "Retry preserves the prepared NPC's original knowledge and appends one private dialogue record across restart",
           "real draft deltas before completion; Stop preserves pending request and accepted resources; Retry resumes once",
           "all seven panels informational only with no gameplay controls and the same revision",
           "restart exact saved action and transcript",

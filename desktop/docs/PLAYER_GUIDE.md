@@ -69,6 +69,8 @@ The Notes & journal panel displays private notes and accepted events. Manage you
 
 ## Backups and recovery
 
+If an older version stopped a reply with `listener.knowledge.push is not a function` or `actor.knowledge.push is not a function`, install 0.5.1 or later, reopen that same campaign and select **Retry response** on the interrupted message. The app uses the pending request and its saved dice. Keep the original message in place.
+
 Choose **Export campaign** to create a complete portable `.sdndsave` backup. Exports include conversation, accepted evidence, pending work, notes, view preferences, pinned campaign content and saved image bytes. They exclude ChatGPT credentials. Keep a separate copy on a drive you control.
 
 Choose **Import / restore** to open a backup as a separate campaign. Existing saves and original evidence are preserved. If a backup fails integrity checks, it is rejected without changing your campaigns. Unknown future schemas are also rejected rather than guessed. Future migrations must create a verified backup first.

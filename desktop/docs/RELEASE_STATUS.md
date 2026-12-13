@@ -1,6 +1,8 @@
 # Desktop 0.5 verification status
 
-December 12, 2026 · 0.5.0-alpha.1 · development review build.
+December 12, 2026 · 0.5.1-alpha.1 · development review build.
+
+This patch fixes interrupted dialogue and knowledge effects for NPCs whose initial knowledge is stored as text. It keeps the original text as the first entry when that NPC learns something. Opening a campaign leaves accepted history and pending request checkpoints intact. Reopen the affected campaign and choose **Retry response** to continue the original turn.
 
 The app now displays approved GitHub atlas images and persistent inline chat imagery. Project operating guidance is loaded from separately verified GitHub sources and adapted to the current player character. Local saves remain authoritative; no live Valenthia record or writer was changed.
 

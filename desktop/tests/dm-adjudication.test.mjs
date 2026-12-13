@@ -45,6 +45,62 @@ test('new visible NPC is actionable in the same scene with genuinely unknown sta
  await assert.rejects(f.effects(mechanical(actor.id,[{kind:'hp',actorId:actor.id,before:1,mode:'healing',amount:5}])),/known HP/);
 });
 
+test('group dialogue preserves a prepared listener’s private text and appends reported speech only to the audience',async t=>{
+ const f=fixture(t),speaker=await npc(f),state=f.ctx.state;
+ const [listener,bystander]=state.world.actors.filter(a=>a.locationId===local(f.ctx)&&typeof a.knowledge==='string');
+ const original=listener.knowledge,unheard=bystander.knowledge;
+ const line='The boat left before the second bell.';
+ await f.fiction({kind:'dialogue',speakerId:speaker.id,statement:line,audienceIds:[state.character.id,listener.id]},'departure');
+ assert.equal(listener.knowledge.length,2);
+ assert.equal(listener.knowledge[0],original);
+ const heard=listener.knowledge[1];
+ assert.equal(heard.text,line);
+ assert.equal(heard.certainty,'reported');
+ assert.equal(heard.speakerId,speaker.id);
+ assert.equal(heard.provenance.requestId,f.request.requestId);
+ assert.equal(state.known.facts.at(-1).text,line);
+ assert.equal(bystander.knowledge,unheard);
+ assert.equal(JSON.stringify(state.known).includes(original),false);
+ assert.equal(state.contentSnapshot.adventure.actors.find(a=>a.id===listener.id).knowledge,original);
+ const privateLine='A signal for the guard alone.';
+ await f.fiction({kind:'dialogue',speakerId:speaker.id,statement:privateLine,audienceIds:[listener.id]},'second-line');
+ assert.deepEqual(listener.knowledge.slice(0,2),[original,heard]);
+ assert.equal(listener.knowledge[2].text,privateLine);
+ assert.equal(JSON.stringify(state.known).includes(privateLine),false);
+});
+
+test('knowledge effects keep prepared text, local NPC memories and previously absent companion notes separate',async t=>{
+ const f=fixture(t),created=await npc(f),state=f.ctx.state;
+ const prepared=state.world.actors.find(a=>a.locationId===local(f.ctx)&&typeof a.knowledge==='string');
+ const companion={...structuredClone(state.character),id:'observer',locationId:local(f.ctx)};
+ delete companion.knowledge;
+ state.party.push(companion);
+ const preparedText=prepared.knowledge,localNotes=structuredClone(created.knowledge),before=structuredClone(state.known);
+ const effects=[prepared,created,companion].map((actor,i)=>({kind:'knowledge',actorId:actor.id,text:'Private observation '+i,certainty:'inferred'}));
+ await f.effects(mechanical(created.id,effects),'observations');
+ assert.deepEqual(prepared.knowledge.slice(0,-1),[preparedText]);
+ assert.deepEqual(created.knowledge.slice(0,-1),localNotes);
+ assert.equal(companion.knowledge.length,1);
+ for(const [i,actor] of [prepared,created,companion].entries()){
+  assert.equal(actor.knowledge.at(-1).text,effects[i].text);
+  assert.equal(actor.knowledge.at(-1).certainty,'inferred');
+  assert.equal(actor.knowledge.at(-1).provenance.operationId,'observations');
+ }
+ assert.deepEqual(state.known,before);
+});
+
+test('invalid listener data rolls back all disclosures without erasing the original knowledge',async t=>{
+ const f=fixture(t),speaker=await npc(f),state=f.ctx.state;
+ const [first,last]=state.world.actors.filter(a=>a.locationId===local(f.ctx)&&typeof a.knowledge==='string');
+ last.knowledge={unsupported:'retain the original data'};
+ const before=structuredClone(state),evidence=structuredClone(f.ctx.evidence);
+ await assert.rejects(f.fiction({kind:'dialogue',speakerId:speaker.id,statement:'An unfinished conversation.',audienceIds:[state.character.id,first.id,last.id]}),{code:'INVALID_ADJUDICATION'});
+ assert.deepEqual(f.ctx.state,before);
+ assert.deepEqual(f.ctx.evidence,evidence);
+ await assert.rejects(f.effects(mechanical(speaker.id,[{kind:'knowledge',actorId:'',text:'Invalid recipient',certainty:'observed'}])),{code:'INVALID_ADJUDICATION'});
+ assert.deepEqual(f.ctx.state,before);
+});
+
 test('local object introduction tolerates starter NPCs with no inventory field',async t=>{
  const f=fixture(t);assert.ok(f.ctx.state.world.actors.some(actor=>actor.inventory===undefined));
  await f.fiction({kind:'item',id:'wet-crate',name:'Wet crate',description:'A wet empty crate at the quay.',locationId:local(f.ctx),quantity:1,localFiction:true},'crate');
