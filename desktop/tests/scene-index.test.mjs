@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtempSync,rmSync,readFileSync,existsSync} from 'node:fs';
+import {mkdtempSync,realpathSync,rmSync,readFileSync,existsSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -11,7 +11,7 @@ import {VisualRepository} from '../src/visual-repository.mjs';
 import {sharedText,digestText} from '../src/shared-projection.mjs';
 const dir=fileURLToPath(new URL('../release-content/',import.meta.url));
 const state={world:{actors:[],schemes:[],locations:[]},known:{quests:[]},scene:{locationId:'atlas.north-quay.182513b3'},clock:{day:1,minute:10}};
-const temp=t=>{const p=mkdtempSync(join(tmpdir(),'scene-index-'));t.after(()=>rmSync(p,{force:true,recursive:true}));return p;};
+const temp=t=>{const p=realpathSync(mkdtempSync(join(tmpdir(),'scene-index-')));t.after(()=>rmSync(p,{force:true,recursive:true}));return p;};
 const fail=()=>{throw Error('Offline only');};
 async function exercise(t,release=false){
  const create=(T,n)=>new T({cacheDir:temp(t),fetchImpl:fail,...(release?{seedPath:join(dir,n+'.seed.json')}:{})});
@@ -42,6 +42,8 @@ async function exercise(t,release=false){
  assert.deepEqual(state,before);
  const read=await snap.read('content/city-maps/orsaven.json',{sharedOnly:true,startLine:1617,endLine:1700});
  assert.ok(read.source.projection);
+ assert.equal(read.source.offsetBasis,'scoped edition');
+ assert.equal(new URL(read.source.url).hash,'','Scoped line numbers cannot be used as links into the longer original owner.');
  assert.doesNotMatch(read.text,/Known history|Valenthia|Day\s*\d+/i);
  await assert.rejects(snap.read('prep/dm-only/adventures/campaign-arcs.md',{sharedOnly:true}),{code:'WORLD_SCOPE_DENIED'});
  const exact=await snap.read('content/adventure-templates/city-v1/orsaven.md',{sharedOnly:true});
@@ -52,6 +54,7 @@ async function exercise(t,release=false){
    const rank=match.results.findIndex(r=>r.path===owner)+1;
    results.push([q,rank]);assert.ok(rank&&rank<=3,JSON.stringify([q,match.results.map(r=>r.path)]));
    const hit=match.results[rank-1];const doc=await snap.document(snap.index.entries.find(e=>e.path===owner),true);
+   assert.equal(new URL(hit.source.url).hash,doc.projection?'':'#L'+hit.source.startLine);
    assert.equal(digestText(doc.text),hit.source.sha256);
    assert.equal(doc.text.slice(hit.source.startChar,hit.source.endChar),hit.excerpt);
    assert.equal(snap.index.entries.find(e=>e.path===owner).gitBlob,hit.source.gitBlob);

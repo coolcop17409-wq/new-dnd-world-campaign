@@ -87,6 +87,13 @@ function validateReferences(ctx, refs) {
   for (const ref of refs) need(names.has(ref) || intrinsicSource(ctx.state, ref), `Read the actual source before citing ${ref}.`, 'SOURCE_REQUIRED');
   return [...new Set(refs)];
 }
+// Operation names can recur in different requests. Only expose the event identity,
+// never the adjudicator's private basis, in player-facing facts.
+function factKey(ctx,args,slot){
+  const event=ctx.request.requestId+':'+args.operationId;
+  const unique=createHash('sha256').update(JSON.stringify([ctx.request.requestId,args.operationId,slot])).digest('hex');
+  return {id:'fact-'+unique,sourceEventId:event};
+}
 function provenance(ctx, args, localFiction = false) { return { requestId: ctx.request.requestId, operationId: args.operationId, at: copy(ctx.state.clock), basis: args.basis, sourceReferences: copy(args.sourceRefs), localFiction }; }
 function existingLocation(ctx, id) { return [...list(ctx.state.world.locations), ...list(ctx.state.known.locations), ...list(ctx.content?.atlas?.locations), ...list(ctx.content?.adventure?.sites)].find(location => location.id === id); }
 function present(state, actor) {
@@ -223,10 +230,10 @@ async function fiction(service, ctx, args) {
     need(text(event.statement, 8000) && Array.isArray(event.audienceIds) && event.audienceIds.length > 0 && event.audienceIds.length <= 30 && new Set(event.audienceIds).size === event.audienceIds.length, 'Record bounded actual speech and listeners.');
     for (const id of event.audienceIds) need(actorById(state, id) && present(state, actorById(state, id)), 'An absent actor cannot hear this conversation.');
     const heardByPlayer = event.audienceIds.includes(state.character.id);
-    if (heardByPlayer) { addKnownActor(state, speaker); state.known.facts.push({ id: args.operationId, text: event.statement, certainty: 'reported', speakerId: speaker.id, speakerName: speaker.name, sourceReferences: copy(args.sourceRefs) }); }
+    if (heardByPlayer) { addKnownActor(state, speaker); state.known.facts.push({ ...factKey(ctx,args,'dialogue'), text: event.statement, certainty: 'reported', speakerId: speaker.id, speakerName: speaker.name, sourceReferences: copy(args.sourceRefs) }); }
     for (const id of event.audienceIds) {
       if (id !== state.character.id) remember(actorById(state, id), {
-        id: args.operationId, text: event.statement, certainty: 'reported',
+        ...factKey(ctx,args,'dialogue'), text: event.statement, certainty: 'reported',
         speakerId: speaker.id, provenance: provenance(ctx, args)
       });
     }
@@ -589,7 +596,7 @@ async function effects(service, ctx, args) {
     } else if (effect.kind === 'knowledge') {
       keys(effect, ['kind', 'actorId', 'text', 'certainty'], ['actorId', 'text', 'certainty']); need(text(effect.text, 6000) && ['observed', 'reported', 'inferred'].includes(effect.certainty), 'Record actual scoped knowledge, not omniscience.');
       need(actor, 'Choose an actual present recipient for this knowledge.');
-      if (actor.id === state.character.id) state.known.facts.push({ id: `${args.operationId}-${results.length}`, text: effect.text, certainty: effect.certainty, sourceReferences: copy(args.sourceRefs) });
+      if (actor.id === state.character.id) state.known.facts.push({ ...factKey(ctx,args,results.length), text: effect.text, certainty: effect.certainty, sourceReferences: copy(args.sourceRefs) });
       else remember(actor, { text: effect.text, certainty: effect.certainty, provenance: provenance(ctx, args) });
       results.push({ kind: 'knowledge', actorId: actor.id, certainty: effect.certainty, ...(actor.id === state.character.id ? { description: effect.text } : { privateToDM: true }) });
     } else fail('Unknown mechanical effect kind. Use typed sourced effects, never an arbitrary patch.');

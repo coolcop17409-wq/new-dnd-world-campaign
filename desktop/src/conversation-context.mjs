@@ -337,7 +337,15 @@ function currentCollection(store,state,collection,id) {
   if(collection==='player-note'){const rows=store.notes(state.id);return id===null?rows:rows.find(row=>row?.id===id);}
   const collections={'known-actors':state.known?.actors,location:state.known?.locations,fact:state.known?.facts,quest:state.known?.quests,offer:state.known?.offers,'world-location':state.world?.locations,'world-object':state.world?.objects,'world-quest':state.world?.quests,'world-fact':state.world?.facts,scheme:state.world?.schemes,encounter:state.world?.encounters,'world-event':state.world?.events};
   need(Object.hasOwn(collections,collection),'Unknown current campaign collection.');
-  const rows=list(collections[collection]);return id===null?rows:rows.find(row=>row?.id===id);
+  const rows=list(collections[collection]);
+  if(id===null)return rows;
+  if(collection==='fact'){
+    const matching=rows.filter(row=>row?.id===id);
+    if(matching.length>1)return {ambiguous:true,legacyId:id,matches:matching,
+      instruction:'Earlier saves reused this identifier. Disambiguate by speaker, exact words and accepted evidence. Do not infer which statement was meant.'};
+    return matching[0];
+  }
+  return rows.find(row=>row?.id===id);
 }
 
 export function readCampaignContextTool({store,state,name,args={}}={}) {

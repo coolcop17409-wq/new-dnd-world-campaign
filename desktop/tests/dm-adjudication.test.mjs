@@ -308,3 +308,26 @@ test('chat moves an authorized stack once and validates custody, nesting, stale 
  await pack('stone',null,'sack');
  assert.equal(f.ctx.state.character.inventory.find(i=>i.id==='stone').container,null);
 });
+
+test('repeated dialogue operation names identify different accepted statements and preserve ambiguous legacy facts',async t=>{
+ const {readCampaignContextTool}=await import('../src/conversation-context.mjs');
+ const f=fixture(t),speaker=await npc(f);
+ const say=statement=>f.fiction({kind:'dialogue',speakerId:speaker.id,statement,audienceIds:[f.ctx.state.character.id]},'reply');
+ await say('I can spare a minute.');
+ const first=structuredClone(f.ctx.state.known.facts.at(-1));
+ f.ctx.request={...f.ctx.request,requestId:randomUUID()};
+ await say('The ferry has arrived.');
+ const last=f.ctx.state.known.facts.at(-1);
+ assert.notEqual(first.id,last.id);
+ assert.notEqual(first.sourceEventId,last.sourceEventId);
+ assert.equal(last.sourceEventId,f.ctx.state.world.events.at(-1).id);
+ assert.ok(!JSON.stringify(last).includes('synthetic source'));
+ const lookup=id=>JSON.parse(readCampaignContextTool({state:f.ctx.state,store:f.store,name:'campaign_record_read',args:{collection:'fact',id}}).text);
+ assert.deepEqual(lookup(first.id),first);assert.deepEqual(lookup(last.id),last);
+ const old=[{id:'reply',text:'First.'},{id:'reply',text:'Second.'}];
+ f.ctx.state.known.facts.push(...old);
+ const original=structuredClone(f.ctx.state);
+ assert.equal(lookup('reply').ambiguous,true);
+ assert.deepEqual(lookup('reply').matches,old);
+ assert.deepEqual(f.ctx.state,original);
+});

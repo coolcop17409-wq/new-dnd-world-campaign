@@ -270,7 +270,7 @@ export class WorldSnapshot {
     const rows = this.index.entries.filter(e => (!sharedOnly||sharedPath(e.path)) && e.path.startsWith(prefix) && (!scope || e.scope === scope));
     return { privateToDM: true, pin: this.pin, total: rows.length, offset, nextOffset: offset + limit < rows.length ? offset + limit : null, entries: copy(rows.slice(offset, offset + limit)) };
   }
-  source(entry, digest, startLine, endLine, range = {}) { return { repository: WORLD_REPOSITORY, commit: this.index.commit, tree: this.index.tree, indexSha256: this.index.indexSha256, path: entry.path, gitBlob: entry.gitBlob, sha256: digest, startLine, endLine, ...range, url: `https://github.com/${WORLD_REPOSITORY}/blob/${this.index.commit}/${entry.path}#L${startLine}` }; }
+  source(entry, digest, startLine, endLine, range = {}) { return { repository: WORLD_REPOSITORY, commit: this.index.commit, tree: this.index.tree, indexSha256: this.index.indexSha256, path: entry.path, gitBlob: entry.gitBlob, sha256: digest, startLine, endLine, ...range, url: `https://github.com/${WORLD_REPOSITORY}/blob/${this.index.commit}/${entry.path}`+(range.projection?'':'#L'+startLine) }; }
   async document(entry,sharedOnly=false) {
     if (!this.documents.has(entry.path)) this.documents.set(entry.path, await this.repository.object(this.index, entry, { offline: this.offline }));
     const original=this.documents.get(entry.path);

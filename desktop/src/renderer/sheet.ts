@@ -47,7 +47,7 @@ export function inventoryGroups(c:Row){
   const label=(id:string)=>bags.get(id)?.name||title(id);
   const add=(key:string,name:string,entries:Row[],bag?:Row)=>{
     const outer=bag&&parent(bag);
-    result.push({key,name,entries:[...entries].sort((a,b)=>compare(a.name,b.name)),
+    result.push({key,name,entries:[...entries].sort((a,b)=>Number(!!b.equipped)-Number(!!a.equipped)||compare(a.name,b.name)),
       weight:weight(entries,!!bag),capacity:limitOf(bag),inside:outer?label(outer):""});
   };
   const uncontained=goods.filter(i=>!parent(i));

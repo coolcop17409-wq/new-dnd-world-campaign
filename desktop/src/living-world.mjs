@@ -53,7 +53,9 @@ function witnessed(state,actor,id) {
   const origin=rows(state.world.events).find(e=>e.id===id&&!e.preparationOnly&&minute(e.at)<=minute(state.clock));
   if(!origin)return false;
   const matches=row=>row?.provenance&&row.provenance.requestId===origin.provenance?.requestId&&row.provenance.operationId===origin.provenance?.operationId;
-  return rows(actor.knowledge).some(matches)||rows(state.known.facts).some(f=>f.speakerId===actor.id&&f.id===origin.provenance?.operationId&&origin.kind==='dialogue')||
+  return rows(actor.knowledge).some(matches)||rows(state.known.facts).some(f=>f.speakerId===actor.id&&origin.kind==='dialogue'&&(
+      f.sourceEventId===origin.id||(!f.sourceEventId&&f.id===origin.provenance?.operationId&&
+        rows(state.world.events).filter(row=>row.kind==='dialogue'&&row.provenance?.operationId===f.id).length===1)))||
     rows(state.world.attempts).some(a=>a.actorId===actor.id&&matches(a))||
     rows(state.world.schemes).some(s=>s.actorId===actor.id&&matches(s))||
     rows(state.world.living?.ledger).some(l=>l.eventId===id&&l.actorId===actor.id);
@@ -153,7 +155,7 @@ export async function resolveLiving(service,ctx,args,e,h) {
       delete world.localAgreements[actor.id+':trade'];
       b.ownerId=player.id;
       const summary='Acquired '+owner.name+' for '+e.priceCp+' cp with its current account and obligations.';
-      state.known.facts.push({id:args.operationId,text:summary,certainty:'observed',provenance:provenance(ctx,args)});
+      state.known.facts.push({id:eventId,sourceEventId:eventId,text:summary,certainty:'observed'});
       return save(owner,{ownerId:player.id,priceCp:e.priceCp,summary},false,false);
     }
     const fields=['kind','id','account','beforeCashCp','beforeDueCp','amountCp','recipientBeforeCp'];keys(e,fields,fields);
