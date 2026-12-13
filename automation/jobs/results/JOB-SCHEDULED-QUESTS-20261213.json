@@ -5,10 +5,155 @@
   "mode": "scheduled",
   "pr_number": 105,
   "request_sha": "ef00dce20532c945a47ee33db24273b70d053d78",
-  "status": "running",
-  "verified": false,
+  "status": "complete",
+  "verified": true,
   "claim_owner": "opened-pr105-af07310e",
   "started_at": "2026-12-13T13:19:51.829Z",
-  "claim_expires_at": "2026-12-13T13:49:51.829Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-13T13:23:38.846Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-13T13:23:38.846Z",
+  "tested_sha": "34e5a333a8febd222e2006f9eec8eb7f5a7f06b2",
+  "source_commit": "eba0f5c6e9ca428fdb12201f7211969d2657651c",
+  "phase_commits": {
+    "claim": "4f8884f6434a348bd272df6746d973d036829b4f",
+    "writer_lease": "9240f9cba774e57145f52beef6d70832301e4343",
+    "preparation": "34e5a333a8febd222e2006f9eec8eb7f5a7f06b2"
+  },
+  "summary": "Completed one bounded private actor-choice review. Added usable alternatives, independent interests, finite funding and ordinary closure within the existing characterization owner. Preparation only; no disclosure or gameplay.",
+  "commands": [
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "unittest",
+        "automation.test_quest_delivery",
+        "-q"
+      ],
+      "exit_code": 0,
+      "output_sha256": "9081ef75605ee734beae0134e58784b095e20f3c2159811b44abd0ba877a8712"
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "automation.quest_delivery",
+        "--report"
+      ],
+      "exit_code": 0,
+      "output_sha256": "b5934f530d290fee644eee4f4f0ef37fb54476b198eea2964889cc7be87103a9"
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "automation.quest_delivery",
+        "--verify-cache"
+      ],
+      "exit_code": 0,
+      "output_sha256": "1269fff092735d1265d20c3f63f2c938c8ecbaf159417bd199884b57b247fd1c"
+    },
+    {
+      "argv": [
+        "python3",
+        "automation/shared_adventure_packages.py"
+      ],
+      "exit_code": 0,
+      "output_sha256": "7c419382fc9fdd6c562df18a533ea04e36debb5fca30bb5849937503f2ca0434"
+    },
+    {
+      "argv": [
+        "python3",
+        "-m",
+        "automation.domain_watermarks",
+        "--validate",
+        "--domain",
+        "quests",
+        "--domain",
+        "npcs"
+      ],
+      "exit_code": 0,
+      "output_sha256": "666c3f1fdd2ec827a5015207c938260c4a2f1dff2bac35f000b07da7201156a0",
+      "tested_sha": "34e5a333a8febd222e2006f9eec8eb7f5a7f06b2",
+      "failures": {},
+      "receipts": {
+        "npcs": {
+          "status": "PASS",
+          "checks": [
+            {
+              "argv": [
+                "python3",
+                "-m",
+                "automation.build_npc_active",
+                "--check"
+              ],
+              "exit_code": 0,
+              "output_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+            }
+          ]
+        },
+        "quests": {
+          "status": "PASS",
+          "checks": [
+            {
+              "argv": [
+                "python3",
+                "-m",
+                "automation.quest_delivery"
+              ],
+              "exit_code": 0,
+              "output_sha256": "1269fff092735d1265d20c3f63f2c938c8ecbaf159417bd199884b57b247fd1c"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "validation_results": {
+    "watchdog": "Executed report and cache verification passed; no new accepted sequence to rescore.",
+    "incremental": "Quest and NPC validators passed on exact saved preparation commit; candidate watermarks not published.",
+    "owner_readback": "Full file bodies independently matched.",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "live_revision": 0,
+    "pending_projection": 0,
+    "live_head_unchanged": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+  },
+  "owner_refs": [
+    {
+      "path": "prep/dm-only/npcs/dunrath-cast.md",
+      "sha": "b8beb08532b1fa17ba7a3568f5876a3d176aa48f"
+    },
+    {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "sha": "911880c03755dfd9dd7b7e1c6b668cf88c04c078"
+    }
+  ],
+  "scope_limits": [
+    "Conditional characterization of an existing actor; no new scenario, shared package revision or readiness certification.",
+    "Seven regressions reviewed for bounded voluntary conversation; site-entry mechanics and actual access remain separately gated.",
+    "Existing sole quest handoff is complete and was not rerun; no new actual-play evidence to score.",
+    "Current regional packet and accepted pending decision remain unchanged; older-adventure cursor retained."
+  ],
+  "authentication": {
+    "request_blob": "ef00dce20532c945a47ee33db24273b70d053d78",
+    "marker_blob": "9d4f4b6554f052e75abacd56c47d432b0e204adc",
+    "definition_blob": "298c2cdc039730feb9e18d2e19279f31ac3265e8",
+    "executor_blob": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "instance_route": {
+      "campaign_id": "valenthia",
+      "profile_blob": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+      "profile_path": "campaigns/valenthia/profile.json",
+      "registry_blob": "1278635727c1e00435f34113e5cda0891798ca47",
+      "worker_scope": "legacy_valenthia"
+    },
+    "smoke_blob": "fc3b3ea7cbaabc00166a58fbdb0aa5d940764369"
+  },
+  "blocker": null,
+  "next_trigger": "Actual compatible contact or changed evidence for the reviewed actor; continue the recorded older-adventure review cursor on a later authenticated pass.",
+  "safeguards": {
+    "gameplay_changed": false,
+    "originals_changed": false,
+    "other_jobs_invoked": false,
+    "transport_merged": false,
+    "automation_settings_changed": false
+  }
 }
