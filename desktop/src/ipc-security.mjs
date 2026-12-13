@@ -1,12 +1,12 @@
 import {MAX_WAV,ENGINES} from './dictation.mjs';
 import path from 'node:path';
 export const UI_ORIGIN = 'sdnd://app';
-export const METHODS = new Set(['audioStatus','setSpeech','installSpeech','cancelSpeechInstall','permitAudioInput','startDictation','finishDictation','cancelDictation','bootstrap','previewCharacter','previewHomebrew','applyHomebrew','previewSourceImport','confirmSourceImport','createCampaign','openCampaign','submit','retry','saveNote','removeNote','journalPage','savePreferences','searchTranscript','addPortrait','exportDiagnostics','exportCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','setReasoning','refreshWorld','adoptWorld','refreshVisuals','loadAtlasImage','atlasLayers','openVisualSource','manageUsage','checkContent','adoptContent']);
+export const METHODS = new Set(['audioStatus','setSpeech','installSpeech','cancelSpeechInstall','permitAudioInput','startDictation','finishDictation','retryDictation','cancelDictation','bootstrap','previewCharacter','previewHomebrew','applyHomebrew','previewSourceImport','confirmSourceImport','createCampaign','openCampaign','submit','retry','saveNote','removeNote','journalPage','savePreferences','searchTranscript','addPortrait','exportDiagnostics','exportCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','setReasoning','refreshWorld','adoptWorld','refreshVisuals','loadAtlasImage','atlasLayers','openVisualSource','manageUsage','checkContent','adoptContent']);
 export function checkIPC(senderURL,method,args){
   if (!String(senderURL).startsWith(`${UI_ORIGIN}/`)) throw Object.assign(new Error('Untrusted application frame'),{code:'UNTRUSTED_FRAME'});
   if (!METHODS.has(method)) throw Object.assign(new Error('Unknown application command'),{code:'INVALID_COMMAND'});
   if (args !== undefined && (!args || typeof args !== 'object' || Array.isArray(args))) throw new Error('Expected command arguments');
-  if(method==='finishDictation'){
+  if(method==='finishDictation'||method==='retryDictation'){
     if(!(args?.wav instanceof Uint8Array)||args.wav.byteLength<44||args.wav.byteLength>MAX_WAV||args.wav.buffer.byteLength!==args.wav.byteLength)
       throw Error('Invalid microphone recording.');
     const {wav,...key}=args;

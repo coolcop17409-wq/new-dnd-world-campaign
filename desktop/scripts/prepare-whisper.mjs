@@ -4,13 +4,13 @@ import { createHash } from 'node:crypto';
 import { mkdirSync, mkdtempSync, readFileSync, renameSync, rmSync, writeFileSync, copyFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { RELEASE, verifyRuntime } from '../src/local-whisper.mjs';
+import { RELEASE, verifyRuntime, LocalWhisper, verifyBundledEnglish } from '../src/local-whisper.mjs';
 
 const dest=resolve(dirname(fileURLToPath(import.meta.url)), '../node_modules/.cache/sdnd-whisper');
 const notice=`OpenAI Whisper and whisper.cpp
 https://github.com/openai/whisper
 https://github.com/ggml-org/whisper.cpp/releases/tag/b5907
-Quantized models https://huggingface.co/ggerganov/whisper.cpp
+Bundled Whisper Small English (ggml-small.en-q5_1.bin)\nhttps://huggingface.co/ggerganov/whisper.cpp/tree/5359861c739e955e79d9a303bcbc70fb988958b1
 Includes ggml CPU plugins. Miniaudio used under its public domain option.
 
 MIT license text for whisper.cpp and OpenAI Whisper
@@ -81,4 +81,14 @@ async function prepare(){
   }finally{rmSync(temp,{recursive:true,force:true});}
 }
 
-if(process.platform==='win32'&&process.arch==='x64')await prepare();
+if(process.platform==='win32'&&process.arch==='x64'){
+  await prepare();
+  const userData=join(dirname(dest),'sdnd-voice');
+  const local=new LocalWhisper({userData,runtimeDir:dest});
+  for(let i=0;i<3;i++){
+    try{await local.install('small.en',{signal:AbortSignal.timeout(180000)});break;}
+    catch(e){if(i===2)throw e;await new Promise(done=>setTimeout(done,2000*(i+1)));}
+  }
+  if(!await verifyBundledEnglish(join(userData,'speech-models')))throw Error('Missing the verified English speech model.');
+  console.log('Windows offline English model verified for packaging.');
+}

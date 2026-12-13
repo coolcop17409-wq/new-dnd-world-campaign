@@ -29,14 +29,13 @@ const invoke=async (method:string,args:any={})=>{
   if(!r.ok)throw Error(r.error?.message||"Unable to access speech recognition.");
   return r.data;
 };
-const labels:Record<string,string>={cloud:"ChatGPT · online","small.en":"Whisper Small · English",turbo:"Whisper Turbo · multilingual",windows:"Windows Speech · basic"};
+const labels:Record<string,string>={"small.en":"Whisper Small · English",turbo:"Whisper Turbo · multilingual",windows:"Windows Speech · basic"};
 type Progress={model:string;received:number;total:number};
 type Status={
   available:boolean;
   windows:boolean;
-  plan:boolean;
   settings:{engine?:string;vocabulary?:string};
-  models:{id:string;installed:boolean;bytes:number}[];
+  models:{id:string;installed:boolean;bundled?:boolean;bytes:number}[];
   downloading:Progress|null;
 };
 export function SpeechSettings(){
@@ -55,7 +54,7 @@ export function SpeechSettings(){
         setStatus(s);
         setProgress(s.downloading);
         if(initial){
-          select(s.settings.engine||s.downloading?.model||(s.available?"turbo":s.plan?"cloud":s.windows?"windows":"cloud"));
+          select(s.downloading?.model||(s.available?s.settings.engine||"small.en":s.windows?"windows":""));
           write(s.settings.vocabulary||"");
         }
       }).catch(e=>{if(live)fail(e.message);});
@@ -81,16 +80,17 @@ export function SpeechSettings(){
   return <>
     <section className="speech-settings">
       <h3>Dictation</h3>
-      {status&&<>
+      {status&&!status.available&&!status.windows&&<p>Use your system’s voice typing in the chat box. Built-in transcription requires Windows x64. You can still test the devices below.</p>}
+      {status&&(status.available||status.windows)&&<>
+        <p>Audio stays on this computer. ChatGPT receives the edited text only when you send it to the DM.</p>
         <label>Transcription engine
           <select id="speech-engine" disabled={busy} value={engine} onChange={e=>{select(e.target.value);say("");fail("");}}>
-            {["turbo","small.en","cloud",...(status.windows?["windows"]:[])].map(id=>
+            {[...(status.available?status.models.map(m=>m.id):[]),...(status.windows?["windows"]:[])].map(id=>
               <option key={id} value={id}>{labels[id]}{status.settings.engine===id?" · current":""}</option>)}
           </select>
         </label>
-        {model&&<p>Runs on your PC. Audio stays on this device. {engine==="turbo"?"Detects the spoken language. Try Small for faster English transcription.":"A smaller download for English speech."} {model.installed?"Installed.":!status.available?"The local speech runtime is unavailable on this device.":"One-time download from Hugging Face."}</p>}
+        {model&&<p>{engine==="turbo"?"Detects the spoken language. Try Small for faster English transcription.":"Optimized for English dictation."} {model.bundled?"Included with the app.":model.installed?"Installed.":!status.available?"The local speech runtime is unavailable on this device.":"One-time download from Hugging Face."}</p>}
         {engine==="windows"&&<p>Uses the built-in Windows recognizer offline. Accuracy depends on the installed speech language. Spelling hints are unavailable.</p>}
-        {engine==="cloud"&&<p>When you click Done, the recording, spelling hints and visible character, party and scene names go to OpenAI for transcription. Uses your ChatGPT plan. Audio support depends on your account. {status.plan?"":"Connect ChatGPT and enable plan usage first."}</p>}
         {engine!=="windows"&&<label>Spelling hints · optional, shared across your local campaigns
           <input id="speech-vocabulary" maxLength={280} disabled={busy} value={vocabulary}
             placeholder="Names or places, separated by commas" onChange={e=>{write(e.target.value);say("");}}/>
@@ -101,7 +101,7 @@ export function SpeechSettings(){
           <button type="button" onClick={()=>invoke("cancelSpeechInstall").catch(e=>fail(e.message))}>Cancel</button>
         </div>:model&&!model.installed?
           <button type="button" className="secondary" id="install-speech" disabled={busy||!status.available} onClick={()=>update(true)}>Download · {Math.round(model.bytes/1000000)} MB</button>:
-          <button type="button" className="secondary" id="save-speech" disabled={busy||(engine==="cloud"&&!status.plan)||(!model&&!["cloud","windows"].includes(engine))} onClick={()=>update()}>Save dictation settings</button>}
+          <button type="button" className="secondary" id="save-speech" disabled={busy||(!model&&engine!=="windows")} onClick={()=>update()}>Save dictation settings</button>}
         <p role="status">{message||"Dictation adds editable text to the draft. Only Send submits a turn."}</p>
       </>}
       {error&&<p className="inline-error" role="alert">{error}</p>}
@@ -116,7 +116,7 @@ export function Dictation({campaignId,draft,disabled,onActive,setDraft,onConfigu
   const [level,setLevel]=useState(0);
   const [error,setError]=useState("");
   const [seconds,setSeconds]=useState(0);
-  const [preview,savePreview]=useState<{wav:Uint8Array;value:string}|null>(null);
+  const [preview,savePreview]=useState<{wav:Uint8Array;value:string;retry?:Pick<Session,"start"|"end">}|null>(null);
   const player=useRef<AbortController|null>(null);
   const [playing,setPlaying]=useState(false);
   function stopPlayback(){
@@ -208,16 +208,24 @@ export function Dictation({campaignId,draft,disabled,onActive,setDraft,onConfigu
       setStage("listening");
     }catch(e){fail(session,audioError(e));}
   }
-  async function finish(){
-    const s=current.current;
-    if(!s||!["listening","review"].includes(stage||""))return;
+  function retryRecording(){
+    if(!preview?.retry||current.current||disabled||preview.value!==draft)return;
+    const session:Session={key:{campaignId,token:crypto.randomUUID()},controller:new AbortController(),
+      before:draft,...preview.retry,wav:preview.wav.slice()};
+    discard();setError("");onActive(true);current.current=session;
+    void transcribe(session,true);
+  }
+  function finish(){
+    if(current.current&&(stage==="listening"||stage==="review"))void transcribe(current.current,false);
+  }
+  async function transcribe(s:Session,retry:boolean){
     setStage("finishing");
     try{
       const wav=s.wav??s.capture?.stop();
       s.capture=undefined;
       if(!wav)throw Error("The microphone is no longer active.");
       s.wav=wav;
-      const result=await invoke("finishDictation",{...s.key,wav});
+      const result=await invoke(retry?"retryDictation":"finishDictation",{...s.key,wav});
       if(current.current!==s)return;
       const el=input();
       if(!el){clear();return;}
@@ -234,11 +242,22 @@ export function Dictation({campaignId,draft,disabled,onActive,setDraft,onConfigu
           el.setSelectionRange(next.caret,next.caret);
         }
       });
-    }catch(e:any){fail(s,e.message);}
+    }catch(e:any){
+      // Preserve a failed clip only for the same unedited draft and campaign.
+      if(current.current===s&&s.wav&&input()?.value===s.before){
+        savePreview({wav:s.wav,value:s.before,retry:{start:s.start,end:s.end}});
+        s.wav=undefined;
+      }
+      fail(s,e.message);
+    }
   }
   if(!stage)return <>
     {error&&<div className="mic-error" role="status">{error}
       <button type="button" aria-label="Dismiss dictation message" onClick={()=>setError("")}>×</button></div>}
+    {preview?.retry&&<>
+      <button type="button" id="retry-dictation" className="mic-replay" disabled={disabled} onClick={retryRecording}>Retry recording</button>
+      <button type="button" className="mic-replay" onClick={()=>{discard();setError("");}}>Discard recording</button>
+    </>}
     {preview&&<button type="button" className="mic-replay" disabled={disabled} onClick={replay}>{playing?"Stop playback":"Play recording"}</button>}
     <button type="button" id="audio-settings" disabled={disabled} aria-label="Audio settings" title="Audio & dictation" onClick={onConfigure}>
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
@@ -256,7 +275,7 @@ export function Dictation({campaignId,draft,disabled,onActive,setDraft,onConfigu
   </>;
   const engine=current.current?.engine;
   return <div className="mic-active">
-    {engine&&<small>{labels[engine]}{engine==="cloud"?" · Done sends audio to OpenAI":" · on this device"}</small>}
+    {engine&&<small>{labels[engine]} · on this device</small>}
     <span role="status">{stage==="listening"&&<i aria-hidden/>}{stage==="starting"?"Starting microphone…":stage==="finishing"?"Transcribing…":stage==="review"?"Two-minute limit · ready to transcribe":
       "Listening · "+Math.floor(seconds/60)+":"+String(seconds%60).padStart(2,"0")}
       {stage==="listening"&&<meter aria-label="Microphone level" min={0} max={1} value={level}/>}</span>

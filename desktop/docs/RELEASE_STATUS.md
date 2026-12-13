@@ -1,6 +1,14 @@
+# Desktop 0.6.5-alpha.1 local dictation fix
+
+Windows x64 includes the Whisper Small English model. The former online preference moves to an installed Whisper Turbo model when available and to Small otherwise. The app preserves local engine choices, spelling hints, device preferences, DM connection and campaign saves. After a transcription failure, retry or discard the unsent recording in chat. No audio goes to the ChatGPT connection.
+
+These Windows packages are unsigned review builds. See DICTATION and LOCAL_WHISPER for device setup and verification limits.
+
+## Previous milestone
+
 # Desktop 0.6.4-alpha.1 audio update
 
-Choose the recording input and playback output, test the signal, and use an explicitly selected transcription engine. The local Windows x64 Whisper runtime ships with the app. Verified model weights download separately. Online transcription uses the connected ChatGPT plan when the account can access recorded audio. See DICTATION and LOCAL_WHISPER for the privacy boundary and tests.
+Choose the recording input and playback output, test the signal, and use an explicitly selected transcription engine. The local Windows x64 Whisper runtime ships with the app. Verified model weights download separately. The online option introduced here was incompatible with the sign-in route and was removed in 0.6.5. See DICTATION and LOCAL_WHISPER for the privacy boundary and tests.
 
 The installer and portable build are unsigned review packages. No campaign migration or change to the live writer is included. Account access, accuracy on the player's microphone and parity with native ChatGPT require direct testing.
 

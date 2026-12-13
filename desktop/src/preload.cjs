@@ -1,5 +1,5 @@
 const { contextBridge, ipcRenderer } = require('electron');
-const methods = new Set(['audioStatus','setSpeech','installSpeech','cancelSpeechInstall','permitAudioInput','startDictation','finishDictation','cancelDictation','bootstrap','previewCharacter','previewHomebrew','applyHomebrew','previewSourceImport','confirmSourceImport','createCampaign','openCampaign','submit','retry','saveNote','removeNote','journalPage','savePreferences','searchTranscript','addPortrait','exportDiagnostics','exportCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','setReasoning','refreshWorld','adoptWorld','refreshVisuals','loadAtlasImage','atlasLayers','openVisualSource','manageUsage','checkContent','adoptContent']);
+const methods = new Set(['audioStatus','setSpeech','installSpeech','cancelSpeechInstall','permitAudioInput','startDictation','finishDictation','retryDictation','cancelDictation','bootstrap','previewCharacter','previewHomebrew','applyHomebrew','previewSourceImport','confirmSourceImport','createCampaign','openCampaign','submit','retry','saveNote','removeNote','journalPage','savePreferences','searchTranscript','addPortrait','exportDiagnostics','exportCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','setReasoning','refreshWorld','adoptWorld','refreshVisuals','loadAtlasImage','atlasLayers','openVisualSource','manageUsage','checkContent','adoptContent']);
 // Renderer script alone cannot turn the microphone on. A physical click or
 // keyboard activation of the microphone must be in progress in the trusted UI.
 let clicked='';
@@ -8,7 +8,7 @@ window.addEventListener('click', event=>{
   if(clicked)setTimeout(()=>{clicked=''},0);
 },true);
 const gestures=new Map([
-  ['startDictation',['dictate-draft']],['finishDictation',['finish-dictation']],
+  ['startDictation',['dictate-draft']],['finishDictation',['finish-dictation']],['retryDictation',['retry-dictation']],
   ['permitAudioInput',['audio-enable-devices','audio-test-input']],
   ['installSpeech',['install-speech']],['setSpeech',['save-speech']]
 ]);

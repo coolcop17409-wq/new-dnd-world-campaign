@@ -1,6 +1,6 @@
 {
   "name": "solo-dnd-world-desktop",
-  "version": "0.6.4-alpha.1",
+  "version": "0.6.5-alpha.1",
   "private": true,
   "description": "Solo DnD World desktop alpha with local campaign saves",
   "author": "Solo DnD World",
@@ -61,7 +61,10 @@
       "executableName": "solo-dnd-world"
     },
     "win": {
-      "extraResources": [{"from":"node_modules/.cache/sdnd-whisper","to":"whisper","filter":["**/*"]}],
+      "extraResources": [
+        {"from":"node_modules/.cache/sdnd-whisper","to":"whisper","filter":["**/*"]},
+        {"from":"node_modules/.cache/sdnd-voice/speech-models","to":"speech-models","filter":["ggml-small.en-q5_1.bin"]}
+      ],
       "target": [
         "nsis",
         "zip"

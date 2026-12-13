@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import {
-  LocalWhisper, RELEASE, installModelBytes, verifyRuntime, whisperArguments
+  LocalWhisper, RELEASE, installModelBytes, verifyRuntime, verifyBundledEnglish, whisperArguments
 } from '../src/local-whisper.mjs';
 import { validateWav } from '../src/dictation.mjs';
 
@@ -93,6 +93,13 @@ test('Whisper fails closed without an authenticated runtime and never accepts ar
   assert.equal(verifyRuntime(dir),false);
 });
 
+test('bundled integrity verification rejects missing or truncated model files',async t=>{
+  const dir=folder(t);
+  assert.equal(await verifyBundledEnglish(dir),false);
+  writeFileSync(join(dir,'ggml-small.en-q5_1.bin'),'incomplete');
+  assert.equal(await verifyBundledEnglish(dir),false);
+});
+
 if(process.platform==='win32'&&process.arch==='x64'){
   const runtimeDir=fileURLToPath(new URL('../node_modules/.cache/sdnd-whisper',import.meta.url));
   test('Windows x64 starts the pinned CLI with the bundled CPU libraries',async t=>{
@@ -113,13 +120,16 @@ if(process.platform==='win32'&&process.arch==='x64'){
   if(process.env.SDND_TEST_WHISPER_MODEL||process.env.GITHUB_ACTIONS==='true'){
     test('Windows Whisper transcribes actual offline speech from a local English system voice',async t=>{
       const dir=folder(t);
-      const local=new LocalWhisper({runtimeDir,userData:dir});
+      const bundledDir=process.env.SDND_TEST_WHISPER_MODEL?undefined:
+        fileURLToPath(new URL('../node_modules/.cache/sdnd-voice/speech-models',import.meta.url));
+      const local=new LocalWhisper({runtimeDir,userData:dir,bundledDir});
       if(process.env.SDND_TEST_WHISPER_MODEL){
         mkdirSync(join(dir,'speech-models'));
         copyFileSync(process.env.SDND_TEST_WHISPER_MODEL,join(dir,'speech-models','ggml-small.en-q5_1.bin'));
       }else{
-        // Exercise the same verified download used by the app on a clean Windows runner.
-        await local.install('small.en',{signal:AbortSignal.timeout(180000)});
+        assert.equal(await verifyBundledEnglish(bundledDir),true);
+        const model=local.status().models.find(row=>row.id==='small.en');
+        assert.ok(model.installed&&model.bundled);
       }
       const speech=spawnSync(join(process.env.SystemRoot,'System32','WindowsPowerShell','v1.0','powershell.exe'),
         ['-NoProfile','-NonInteractive','-Command',`
@@ -138,7 +148,7 @@ if(process.platform==='win32'&&process.arch==='x64'){
       const transcript=await local.transcribe('small.en',audio(Buffer.from(speech.stdout,'base64')));
       assert.match(transcript,/speak.*woman.*market/i);
       t.diagnostic('Windows Whisper synthetic speech transcript: '+transcript);
-      assert.deepEqual(readdirSync(dir),['speech-models']);
+      assert.deepEqual(readdirSync(dir),bundledDir?[]:['speech-models']);
     });
   }
 }

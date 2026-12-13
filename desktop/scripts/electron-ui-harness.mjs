@@ -15,8 +15,11 @@ if(process.env.SDND_TEST_PROVIDER==='second-wind') {
  app.commandLine.appendSwitch('use-fake-device-for-media-stream');
  const {LocalWhisper}=await import('../src/local-whisper.mjs');
  LocalWhisper.prototype.status=()=>({available:true,models:[{id:'small.en',bytes:190098681,installed:true}]});
+ let firstClip;
  LocalWhisper.prototype.transcribe=async function(model,wav){
    if(model!=='small.en'||wav.readUInt32LE(24)!==16000||wav.length<3200)throw Error('Unexpected recording');
+   if(!firstClip){firstClip=Buffer.from(wav);throw Error('Synthetic local engine failure');}
+   if(!firstClip.equals(wav))throw Error('The retry lost the recording');
    return 'ask the clerk';
  };
  const {ChatGPTProvider}=await import('../src/provider.mjs');

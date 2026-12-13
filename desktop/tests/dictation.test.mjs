@@ -4,7 +4,7 @@ import {randomUUID} from 'node:crypto';
 import {spawnSync} from 'node:child_process';
 import {join} from 'node:path';
 import {checkIPC} from '../src/ipc-security.mjs';
-import {DraftDictation, validateWav, MAX_WAV, spellingHints, basicTranscript} from '../src/dictation.mjs';
+import {DraftDictation, validateWav, MAX_WAV, speechPreferences, spellingHints, basicTranscript} from '../src/dictation.mjs';
 import {ChatGPTProvider} from '../src/provider.mjs';
 import {insertDictation} from '../src/renderer/draft-text.ts';
 import {microphoneWav} from '../src/renderer/audio-devices.ts';
@@ -14,15 +14,15 @@ const wav=()=>microphoneWav(Float32Array.from({length:16000},(_,i)=>Math.sin(i*.
 function fixture(t,engine='turbo'){
   const events=[],calls=[],settings={engine,vocabulary:'Théa, Elyr'},account={planEnabled:true,account:{id:'user'}};
   const provider={status:()=>account,respond:async()=>{throw Error('unexpected');}};
-  const local={status:()=>({models:[{id:settings.engine,installed:true}]}),transcribe:async(...args)=>{calls.push(args);return '  ask the clerk  ';}};
+  const local={status:()=>({available:true,models:[{id:'small.en',installed:true},{id:'turbo',installed:true}]}),transcribe:async(...args)=>{calls.push(args);return '  ask the clerk  ';}};
   const view=()=>({character:{name:'Arno'},party:[{name:'Théa',goals:'private'}],scene:{name:'Hill Market',dmNotes:'private'},history:['private']});
   const session=new DraftDictation({provider,local,settings:()=>settings,view,notify:event=>events.push(event)});
   t.after(()=>session.cancel());
   return {session,events,settings,local,account,provider,calls};
 }
 test('microphone bridge accepts only application frame, campaign, session and bounded audio',()=>{
-  for(const name of ['startDictation','finishDictation','cancelDictation']){
-    const valid=name==='finishDictation'?{...key,wav:wav()}:key;
+  for(const name of ['startDictation','finishDictation','retryDictation','cancelDictation']){
+    const valid=['finishDictation','retryDictation'].includes(name)?{...key,wav:wav()}:key;
     assert.deepEqual(checkIPC(origin,name,valid),valid);
     assert.throws(()=>checkIPC('file:///other',name,valid));
     for(const input of [{raw:'text'},{token:42},{token:''},{campaignId:''},{path:'local.wav'},{command:'anything'}])
@@ -31,7 +31,8 @@ test('microphone bridge accepts only application frame, campaign, session and bo
   for(const bytes of ['file',{},new Uint8Array(MAX_WAV+1),new Uint8Array(1),wav().subarray(2)])
     assert.throws(()=>checkIPC(origin,'finishDictation',{...key,wav:bytes}));
   assert.throws(()=>checkIPC(origin,'installSpeech',{model:'../../model'}));
-  assert.throws(()=>checkIPC(origin,'setSpeech',{engine:'cloud',vocabulary:'a'.repeat(281)}));
+  assert.throws(()=>checkIPC(origin,'setSpeech',{engine:'cloud',vocabulary:''}));
+  assert.throws(()=>checkIPC(origin,'setSpeech',{engine:'turbo',vocabulary:'a'.repeat(281)}));
   assert.throws(()=>checkIPC(origin,'setSpeech',{engine:'cloud',vocabulary:'',url:'x'}));
   for(const method of ['permitAudioInput','audioStatus','cancelSpeechInstall'])assert.throws(()=>checkIPC(origin,method,{url:'x'}));
 });
@@ -49,13 +50,27 @@ test('silence, forged or oversized WAV never reach the transcriber',async t=>{
   }
   assert.deepEqual(calls,[]);
 });
-test('first use requires setup, missing models and accounts fail before listening',t=>{
-  const {session,settings,account,local}=fixture(t,'');
-  assert.deepEqual(session.start(key),{setup:true});assert.equal(session.active,false);
-  settings.engine='cloud';account.planEnabled=false;
-  assert.throws(()=>session.start(key),/Connect/);
-  settings.engine='turbo';local.status=()=>({models:[]});
-  assert.throws(()=>session.start(key),/Download/);
+test('fresh and legacy preferences pick a verified local option while explicit choices stay put',()=>{
+  const status={available:true,models:[{id:'small.en',installed:true,bundled:true},{id:'turbo',installed:true}]};
+  const saved={engine:'cloud',vocabulary:'Orsaven'};
+  assert.equal(speechPreferences({},status).engine,'small.en');
+  assert.equal(spellingHints({scene:{name:'North Quay, Orsaven'}},'Orsaven'),'Orsaven, North Quay');
+  assert.deepEqual(speechPreferences(saved,status),{engine:'turbo',vocabulary:'Orsaven'});
+  for(const engine of ['windows','small.en','turbo'])assert.equal(speechPreferences({engine},status).engine,engine);
+  status.models[1].installed=false;
+  assert.equal(speechPreferences(undefined,status).engine,'small.en');
+  assert.equal(speechPreferences(saved,status).engine,'small.en');
+  assert.equal(saved.engine,'cloud');
+  status.available=false;
+  assert.deepEqual(speechPreferences(saved,status),{vocabulary:'Orsaven'});
+});
+test('missing speech model or missing runtime opens setup before listening',t=>{
+  const {session,settings,local}=fixture(t,'');
+  local.status=()=>({available:true,models:[]});
+  for(const engine of ['','cloud','turbo','small.en']){
+    settings.engine=engine;
+    assert.deepEqual(session.start(key),{setup:true});assert.equal(session.active,false);
+  }
 });
 test('local dictation uses only selected model, spoken language and public names, with no cloud fallback',async t=>{
   for(const engine of ['small.en','turbo']){
@@ -72,41 +87,31 @@ test('local dictation uses only selected model, spoken language and public names
   }
   assert.equal(spellingHints({party:[null],dmNotes:'secret'},'A,B,C'),'A, B, C');
 });
-test('opt-in audio uses a standalone streamed Responses call with no gameplay tools or history',async t=>{
-  const {session,account,calls}=fixture(t,'cloud');
-  const requests=[];
-  const auth={status:()=>account,accessToken:async()=>'fixture',models:async()=>[{slug:'gpt-6.3-astra'}]};
-  session.provider=new ChatGPTProvider({auth,fetchImpl:async(url,opts)=>{
-    requests.push({url,opts});
-    const output=[{type:'message',role:'assistant',content:[{type:'output_text',text:'Do not spend gold.'}]}];
-    const event={type:'response.completed',response:{id:'fake',status:'completed',output}};
-    return new Response('data: '+JSON.stringify(event)+'\n\n',{headers:{'Content-Type':'text/event-stream'}});
-  }});
-  session.start(key);assert.deepEqual(requests,[]);
-  const b=wav();
-  assert.deepEqual(await session.finish(key,b),{text:'Do not spend gold.'});
-  assert.equal(requests.length,1);assert.deepEqual(calls,[]);
-  const {url,opts}=requests[0], body=JSON.parse(opts.body);
-  assert.equal(url,'https://api.openai.com/v1/responses');assert.equal(opts.redirect,'error');
-  assert.equal(body.store,false);assert.equal(body.stream,true);assert.equal(body.tools,undefined);
-  assert.equal(body.model,'gpt-6.3-astra');assert.match(body.instructions,/Théa, Elyr, Arno, Hill Market/);
-  assert.doesNotMatch(body.instructions,/private/);
-  assert.deepEqual(body.input,[{role:'user',content:[{type:'input_audio',audio_url:'data:audio/wav;base64,'+Buffer.from(b).toString('base64')}]}]);
-});
-test('account changes, refusals and no speech never insert text or silently switch engines',async t=>{
+test('an old online preference transcribes offline without consulting the account',async t=>{
   const {session,account,provider,calls}=fixture(t,'cloud');
-  session.start(key);account.account.id='other';
-  await assert.rejects(session.finish(key,wav()),/account changed/);
-  for(const code of ['usage_limit','model_unavailable','unexpected']){
-    provider.respond=async()=>{throw Object.assign(Error('private'),{code});};
-    session.start(key);
-    await assert.rejects(session.finish(key,wav()),/local dictation/);
+  account.planEnabled=false;
+  provider.status=provider.respond=()=>assert.fail('Account transport touched by dictation');
+  assert.equal('provider' in session,false);
+  assert.equal(session.start(key).engine,'turbo');
+  assert.deepEqual(await session.finish(key,wav()),{text:'ask the clerk'});
+  assert.equal(calls.length,1);
+});
+test('ChatGPT transport blocks audio before catalog, authentication or network access',async()=>{
+  let touched=0;
+  const trap=()=>{touched++;throw Error('unexpected access');};
+  const p=new ChatGPTProvider({auth:{status:trap,models:trap,accessToken:trap},fetchImpl:trap});
+  const part={type:'input_audio',audio_url:'data:audio/wav;base64,AAA'};
+  for(const input of [[part],[{role:'user',content:[part]}],[{role:'user',content:part}]]){
+    await assert.rejects(p.respond({model:'gpt-6.3-astra',input}),{code:'unsupported_request'});
   }
+  assert.equal(touched,0);
+});
+test('empty and oversized local results do not become draft text',async t=>{
+  const {session,local}=fixture(t);
   for(const text of ['','[NO_SPEECH]','a'.repeat(20001)]){
-    provider.respond=async()=>({text});session.start(key);
+    local.transcribe=async()=>text;session.start(key);
     await assert.rejects(session.finish(key,wav()),/speech|limit/);
   }
-  assert.deepEqual(calls,[]);
 });
 test('cancellation stops a pending call, late results cannot overwrite a new session',async t=>{
   const {session,local,events}=fixture(t);

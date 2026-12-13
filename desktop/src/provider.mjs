@@ -127,6 +127,9 @@ export class ChatGPTProvider {
   models(options) { return this.auth.models(options); }
   async respond({model,input,instructions,tools=[],reasoningEffort,signal,onDelta}) {
     if (typeof model !== 'string' || !model || !Array.isArray(input)) throw new ConnectionError('invalid_request','Choose an available model and provide a conversation.',{category:'validation'});
+    // Account sign-in disallows audio even when the underlying model can accept it.
+    if(input.some(item=>item?.type==='input_audio'||[item?.content].flat().some(part=>part?.type==='input_audio')))
+      throw new ConnectionError('unsupported_request','Use local dictation for recorded speech. ChatGPT sign-in accepts chat text only for this feature.',{category:'compatibility'});
     if (input.some(item=>item?.role==='system')) throw new ConnectionError('invalid_request','Use instructions or developer messages on this connection.',{category:'validation'});
     const namespaced = tools.length && tools.every(tool=>tool.type==='function')
       ? [{type:'namespace',name:'game',description:'Bounded local campaign tools. All state changes require local validation.',tools}]

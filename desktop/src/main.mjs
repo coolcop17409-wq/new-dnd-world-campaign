@@ -1,7 +1,7 @@
 import {ReferenceReleases,currentWorldPin,releaseSelection} from './shared-release.mjs';
 import { LocalWhisper } from './local-whisper.mjs';
 import { audioPermissions } from './audio-permission.mjs';
-import { DraftDictation } from './dictation.mjs';
+import { DraftDictation, speechPreferences } from './dictation.mjs';
 import { portraitAsset } from './portrait.mjs';
 import { nativeImage, app, BrowserWindow, ipcMain, protocol, session, safeStorage, shell, dialog } from 'electron';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, renameSync, realpathSync, lstatSync } from 'node:fs';
@@ -47,7 +47,8 @@ function cancelSpeech(){
  dictation?.cancel();
 }
 function audioStatus(){
- return {...localSpeech.status(),windows:process.platform==='win32',settings:config.speech||{},plan:!!provider.status().planEnabled,
+ const status=localSpeech.status();
+ return {...status,windows:process.platform==='win32',settings:speechPreferences(config.speech,status),
   downloading:download?{model:download.model,received:download.received,total:download.total}:null};
 }
 function persistConfig(next){
@@ -104,9 +105,9 @@ async function dispatch(method,args){
  case 'audioStatus':return audioStatus();
  case 'setSpeech':{
   if(dictation.active)throw Error('Finish or cancel dictation first.');
-  if(args.engine==='cloud'&&!provider.status().planEnabled)throw Error('Connect ChatGPT with plan usage first.');
   if(args.engine==='windows'&&process.platform!=='win32')throw Error('Windows Speech requires Windows.');
-  if(['small.en','turbo'].includes(args.engine)&&!localSpeech.status().models.some(row=>row.id===args.engine&&row.installed))throw Error('Download this model before selecting it.');
+  const status=localSpeech.status();
+  if(['small.en','turbo'].includes(args.engine)&&(!status.available||!status.models.some(row=>row.id===args.engine&&row.installed)))throw Error('Download this model before selecting it.');
   persistConfig({...config,speech:{engine:args.engine,vocabulary:args.vocabulary.trim()}});
   event({type:'audioSettings',engine:args.engine});
   return audioStatus();
@@ -137,6 +138,14 @@ async function dispatch(method,args){
   return state;
  }
  case 'finishDictation':selected(args);grant.clear();return dictation.finish(args,args.wav);
+ case 'retryDictation':{
+  selected(args);
+  if(!win.isVisible()||win.isMinimized())throw Error('Open the chat window before retrying.');
+  grant.clear();
+  const {wav,...key}=args;
+  if(!dictation.start(key).started)throw Error('Choose a working local engine in Audio settings and retry this recording.');
+  return dictation.finish(key,wav);
+ }
  case 'cancelDictation':grant.clear();return dictation.cancel(args);
  case 'previewCharacter':return previewCharacter(args.characterChoices||{},characterCatalog);
  case 'createCampaign':{
@@ -287,8 +296,17 @@ async function initialize(){
  characterCatalog=loadCharacterCatalog();
  auth=new ChatGPTAuth({storageDir:path.join(userData,'connection'),safeStorage,openExternal:async url=>{if(!allowedExternal(url))throw new Error('Unapproved sign-in address');await shell.openExternal(url);}});
  provider=new ChatGPTProvider({auth});
- localSpeech=new LocalWhisper({userData,runtimeDir:app.isPackaged?path.join(process.resourcesPath,'whisper'):path.join(root,'node_modules/.cache/sdnd-whisper')});
- dictation=new DraftDictation({provider,local:localSpeech,view:id=>service.view(id),settings:()=>config.speech||{},notify:event});
+ localSpeech=new LocalWhisper({
+   userData,
+   runtimeDir:app.isPackaged?path.join(process.resourcesPath,'whisper'):path.join(root,'node_modules/.cache/sdnd-whisper'),
+   bundledDir:app.isPackaged?path.join(process.resourcesPath,'speech-models'):path.join(root,'node_modules/.cache/sdnd-voice/speech-models')
+ });
+ if(config.speech?.engine==='cloud'){
+   const upgraded=speechPreferences(config.speech,localSpeech.status());
+   // Avoid preventing launch if preferences are temporarily read-only.
+   try{persistConfig({...config,speech:upgraded});}catch{config.speech=upgraded;}
+ }
+ dictation=new DraftDictation({local:localSpeech,view:id=>service.view(id),settings:()=>config.speech||{},notify:event});
  worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});
  visualRepository=new VisualRepository({cacheDir:path.join(userData,'visual-cache')});visualSnapshot=await visualRepository.snapshot();
  projectGuidance=new ProjectGuidance({cacheDir:path.join(userData,'project-guidance')});guidanceSnapshot=await projectGuidance.snapshot();

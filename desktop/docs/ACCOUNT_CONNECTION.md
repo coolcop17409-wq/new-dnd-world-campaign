@@ -67,8 +67,8 @@ For the later live gate, use a fresh local campaign, connect an eligible account
 - [OIDC signature validation](https://developers.openai.com/siwc/website)
 - [Local desktop walkthrough and distribution conditions](https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt)
 
-## Opt-in online dictation
+## Local dictation and plan support
 
-The selected online engine checks the account catalogue for gpt-6.3-astra. It sends an isolated recorded-audio request using the existing streamed Responses adapter. No DM tools, history, hidden notes or external transcription key are used. The request includes the user's spelling hints and names from the player-facing projection. The app never switches a local recording to online processing. A failed request leaves the draft unchanged.
+[OpenAI's restrictions for Sign in with ChatGPT](https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations) exclude audio input and the transcription endpoint for this authorization flow. A model's general audio capabilities do not enable either feature. The app transcribes locally. Its account transport rejects audio items before looking up models, requesting credentials or contacting OpenAI.
 
-The [recorded audio documentation](https://developers.openai.com/api/docs/guides/audio-understanding) and [account inference guide](https://developers.openai.com/siwc/token-sharing-open-source/models-and-inference) describe the two capabilities separately. A successful sign-in or text reply alone does not establish account-specific audio eligibility. The [ChatGPT dictation workflow](https://help.openai.com/en/articles/12168547-voice-dictation-faq) also uses an editable draft. No claim is made that its internal recognizer or quality is identical.
+Version 0.6.4 incorrectly offered online dictation. Its error mentioning an account did not establish a problem with the player's subscription. Version 0.6.5 removes that option and migrates the preference locally without a new sign-in or a change to the DM's model.

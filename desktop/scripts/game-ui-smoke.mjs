@@ -12,6 +12,7 @@ await writeFile(
   path.join(data, "preferences.json"),
   JSON.stringify({
     model: "test-fixture",
+    speech:{engine:"cloud",vocabulary:"Orsaven"},
     saveFolder: path.join(data, "campaigns"),
   }),
 );
@@ -79,8 +80,15 @@ try {
     catch(e){return /microphone/.test(e.message);}
   }),"A script cannot start listening without a trusted gesture.");
   const mic=page.getByRole("button",{name:"Dictate message",exact:true});
-  await mic.click();
-  await page.locator("#speech-engine").selectOption("small.en");
+  const migrated=(await page.evaluate(()=>window.game.invoke("audioStatus"))).data;
+  assert.deepEqual(migrated.settings,{engine:"small.en",vocabulary:"Orsaven"});
+  assert.equal(JSON.parse(await readFile(path.join(data,"preferences.json"),"utf8")).speech.engine,"small.en");
+  await page.locator("#audio-settings").click();
+  await page.locator("#speech-engine").waitFor();
+  assert.equal(await page.locator("#speech-engine").inputValue(),"small.en");
+  assert.equal(await page.locator('#speech-engine option[value="cloud"]').count(),0);
+  assert.equal(await page.locator("#speech-vocabulary").inputValue(),"Orsaven");
+  console.log("PASS: migrated the former account dictation preference to Whisper with spelling hints intact.");
   await page.locator("#save-speech").click();
   await page.getByText(/Saved. Use the microphone/).waitFor();
   await page.locator("#audio-enable-devices").click();
@@ -105,7 +113,11 @@ try {
   await page.waitForTimeout(1500);
   await page.getByRole("button",{name:"Finish dictation"}).click();
   await mic.waitFor({timeout:15000});
+  assert.equal(await editor.inputValue(),"I wait here");
+  await page.getByRole("button",{name:"Retry recording"}).click();
+  await mic.waitFor({timeout:15000});
   assert.equal(await editor.inputValue(),"I ask the clerk here");
+  console.log("PASS: local retry reused the same audio without another microphone capture.");
   await page.getByRole("button",{name:"Play recording"}).waitFor();
   assert.equal((await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view.revision,0,"Dictation must not submit gameplay.");
   console.log("PASS: synthetic dictation requires a user click, cancels cleanly and inserts editable draft text only.");
@@ -231,6 +243,7 @@ try {
         productionSingletonObserved: process.env.SDND_CLOUD_TCP_ONLY !== "1",
         checks: [
           "redacted local diagnostics and approved raster portrait import without gameplay changes",
+          "former account dictation setting migrated to Whisper, failed transcription retried with identical bytes and no new microphone access",
           "synthetic dictation through real preload and IPC, trusted gesture required, Escape discards, Done inserts into editable draft without a gameplay event",
           "explicit typed action through UI IPC",
           "genuine saved dice via runtime",

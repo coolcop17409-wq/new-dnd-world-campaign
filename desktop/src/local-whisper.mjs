@@ -34,6 +34,9 @@ const models=[
   {id:'small.en',label:'Whisper Small · English',file:'ggml-small.en-q5_1.bin',bytes:190098681,sha256:'bfdff4894dcb76bbf647d56263ea2a96645423f1669176f4844a1bf8e478ad30'},
   {id:'turbo',label:'Whisper Large v3 Turbo · Multilingual',file:'ggml-large-v3-turbo-q5_0.bin',bytes:574041195,sha256:'394221709cd5ad1f40c46e6031ca61bce88931e6e088c188294c6d5a55ffa7e2'}
 ];
+export async function verifyBundledEnglish(directory,signal){
+  return valid(directory,select('small.en'),signal);
+}
 const select=id=>{
   const model=models.find(row=>row.id===id);
   if(!model)throw Error('Choose an available speech model.');
@@ -153,18 +156,25 @@ function recognize(directory,args,wav,signal){
 
 export class LocalWhisper {
   #folder;
+  #bundled;
+  #invalidBundle=false;
   #runtime;
   #available;
   #installing=false;
   #bad=new Set();
-  constructor({userData,runtimeDir}){
+  constructor({userData,runtimeDir,bundledDir}){
     this.#folder=join(userData,'speech-models');
     this.#runtime=runtimeDir;
+    this.#bundled=bundledDir;
     this.#available=process.platform==='win32' && process.arch==='x64' && verifyRuntime(runtimeDir);
+  }
+  #included(model){
+    return model.id==='small.en' && !this.#invalidBundle && !!this.#bundled && exists(this.#bundled,model);
   }
   status(){
     return {available:this.#available,models:models.map(m=>({
-      id:m.id,label:m.label,bytes:m.bytes,installed:!this.#bad.has(m.id)&&exists(this.#folder,m)
+      id:m.id,label:m.label,bytes:m.bytes,bundled:this.#included(m),
+      installed:this.#available&&(this.#included(m)||(!this.#bad.has(m.id)&&exists(this.#folder,m)))
     }))};
   }
   async install(id,{signal,onProgress}={}){
@@ -193,11 +203,16 @@ export class LocalWhisper {
     if(!this.#available||!verifyRuntime(this.#runtime))throw Error('Local speech files are missing or damaged. Reinstall the Windows x64 app.');
     const bounded=AbortSignal.any([AbortSignal.timeout(5*60*1000),...(signal?[signal]:[])]);
     try{
-      if(!await valid(this.#folder,model,bounded)){
+      let directory=this.#folder;
+      if(this.#included(model)){
+        if(await valid(this.#bundled,model,bounded))directory=this.#bundled;
+        else this.#invalidBundle=true;
+      }
+      if(directory===this.#folder&&!await valid(directory,model,bounded)){
         this.#bad.add(id);
         throw Error('Download or repair the speech model in Audio settings.');
       }
-      const args=whisperArguments(join(this.#folder,model.file),id,{prompt,language});
+      const args=whisperArguments(join(directory,model.file),id,{prompt,language});
       return await recognize(this.#runtime,args,wav,bounded);
     }catch(error){
       signal?.throwIfAborted();
