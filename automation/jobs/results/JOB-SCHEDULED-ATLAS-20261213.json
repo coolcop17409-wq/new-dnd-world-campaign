@@ -5,10 +5,146 @@
   "mode": "scheduled",
   "pr_number": 103,
   "request_sha": "8821673b2230e0a60fb14cadbb591c8e980400dd",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr103-113caf48",
   "started_at": "2026-12-13T09:47:43.639Z",
-  "claim_expires_at": "2026-12-13T10:17:43.639Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-13T09:50:07.637Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-13T09:50:07.637Z",
+  "delivery_id": "113caf48-f6da-11f1-83b8-8e6f2688ebff",
+  "tested_sha": null,
+  "inspected_sha": "a421bbf15de4059478a5002259aa1161040a169b",
+  "phase_commits": {
+    "claim": "a421bbf15de4059478a5002259aa1161040a169b"
+  },
+  "summary": "Edition77 remains the latest Library master and successful Site release. Fresh representative browser navigation and cross-atlas search passed. No new accepted geographic effects or eligible atlas handoff. New offline package manifest has all152 declared files in GitHub. Historical derivative identities remain unavailable; fresh checkout-based source/byte/description/package validation could not execute. No publication, owner changes or gameplay advancement.",
+  "validation": {
+    "same_repository": true,
+    "draft_main_marker_only": true,
+    "request_marker_sha": "8821673b2230e0a60fb14cadbb591c8e980400dd",
+    "definition_pin": "8b5e313836d33a90a10978e80853f8400ec3ae7c",
+    "profile_pin": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry_pin": "1278635727c1e00435f34113e5cda0891798ca47",
+    "production_and_smoke_verified": true,
+    "source_commit_is_queue_parent": true,
+    "cooperative_writer": "IDLE; receipt-only writes",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_effects": 0
+  },
+  "release": {
+    "edition": 77,
+    "master_library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "master_version": 77,
+    "master_bytes_from_library_metadata": 51462031,
+    "master_sha256_from_prior_verified_release": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+    "fresh_master_byte_hash_verified": false,
+    "site_project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+    "site_version": 8,
+    "source_commit": "ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3",
+    "deployment_id": "appgdep_6b1b2307d0a88191a750a4e48a89d826",
+    "deployment_status": "succeeded",
+    "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
+    "unpublished_newer_site_version": false
+  },
+  "commands": [],
+  "executed_checks": [
+    {
+      "operation": "Activation-pinned connector openHot(main), repeated before publication",
+      "result": "Exact live and owner pause agree; revision0 pending0. Bundle blob70ad7645ecdfd095503fb60b492519811a5c01f8 at d546813174404196a68cf25c2969ef7da7fb0a2c verified before execution."
+    },
+    {
+      "operation": "GitHub tree comparison with prior atlas tested commit cc9eb46adbb48567fcd406a59b8cacec02751015",
+      "result": "No changed or deleted world, tracker or content owners; live state unchanged. Relevant changes are offline package155 files, packaging/browser scripts, assets README, routing and atlas job definition. Prior edition is not recertified by this comparison."
+    },
+    {
+      "operation": "Library current master metadata plus independent historical identity reads and title rediscovery",
+      "result": "Master version77. Each specified legacy identity not visible in current surface; title search returned master and two editorial documents, not those derivatives."
+    },
+    {
+      "operation": "Sites metadata, latest saved versions and deployment status",
+      "result": "Latest version8 matches exact index source commit and successful deployment. No newer saved version awaiting publication."
+    },
+    {
+      "operation": "Offline manifest file existence against untruncated Git tree",
+      "file_count": 152,
+      "city_count": 34,
+      "runtime_count": 36,
+      "missing_paths": [],
+      "result": "152 declared file paths present;34 cities,36 runtime assets. Byte hashes, reconstructed downloads and offline browser checks not executed."
+    }
+  ],
+  "browser_verification": {
+    "status": "passed_scoped",
+    "checks": [
+      "World map opens with329 gazetteer entries",
+      "City maps directory opens with34 cities",
+      "States and polities opens with29 major and150 minor",
+      "Journeys opens with13 notes and14 mapped routes",
+      "Copper Hart search returns world and city matches",
+      "City match opens Orsaven and Copper Hart detail in Eastgate Ward"
+    ],
+    "limits": "Representative live navigation only; no fresh source-byte equality, exhaustive layers/export/prison check or offline browser suite."
+  },
+  "queue_review": {
+    "atlas": "Only HANDOFF-D320-ATLAS-MINOR-JURISDICTION-TEXT-001; current result complete, blobf3f323e9b4771548f9be5c5489ca71f33aa5a94d. Not reopened.",
+    "pending_tables": "Relevant world/tracker/content source blobs unchanged since prior verified review; existing undelivered holds retained. Same Day462 temporary approach does not establish new geometry or arrival."
+  },
+  "blockers": [
+    {
+      "scope": "validation_runtime",
+      "reason": "No attached computer or environment-management attach/list capability available. Required fresh checkout and Python validations unavailable.",
+      "unexecuted": [
+        "python3 -m automation.domain_watermarks",
+        "python3 -B automation/check_atlas_descriptions.py",
+        "python3 -B automation/atlas_package.py --check",
+        "python3 automation/atlas_browser.py",
+        "Fresh Site source checkout and python3 automation/build_atlas_site.py <verified-master> <site-checkout> --check --records-dir content/city-maps; full master/base-map byte hash and registration verification"
+      ],
+      "next_trigger": "Evidence-preserving authorized retry/resume with an attached execution environment."
+    },
+    {
+      "scope": "legacy_derivatives",
+      "ids": [
+        "libfile_9b506d61a5208191aaa86f32100ecfe0",
+        "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+        "libfile_58d6beffe2c481918bffb5c188806a48"
+      ],
+      "evidence": "Each exact identity was not visible; scoped title rediscovery did not locate originals. New GitHub world exports are separate assets, not restoration of historical identities.",
+      "next_trigger": "Original access restored or explicit replacement identity authorization."
+    }
+  ],
+  "owner_refs": [
+    {
+      "path": "content/atlas-index.json",
+      "blob": "cb49910a0f4c6d15fcc0e1f6f5503450e86e1ed3"
+    },
+    {
+      "path": "assets/README.md",
+      "blob": "af4b01fa59659706b66c202780fcf3703b6bff22"
+    },
+    {
+      "path": "atlas/manifest.json",
+      "blob": "69d1ddbe80beb972426f57c8282ecd9c6ace5160"
+    },
+    {
+      "path": "atlas/README.md",
+      "blob": "ff351e2ab3bdc5cd49d0cb778d7e40a89215ed31"
+    },
+    {
+      "path": "campaign/continuity/campaign-state.md",
+      "blob": "bddb93c886db96d708dceddb158ad719598b07c7"
+    }
+  ],
+  "changed_owner_paths": [],
+  "next_trigger": "Existing separately authorized lane pass, or explicit retry/resume preserving this partial evidence when missing runtime/access is available. Do not automatically rerun this claimed request.",
+  "safeguards": {
+    "original_map_unchanged": true,
+    "gameplay_unchanged": true,
+    "no_auto_merge": true,
+    "no_other_jobs_invoked": true,
+    "no_automation_changes": true
+  }
 }
