@@ -65,10 +65,10 @@ async function runConversation(operation){
  finally{if(activeConversationController===controller)activeConversationController=null;if(currentService.abortSignal===controller.signal)currentService.abortSignal=null;}
 }
 function publicContent(){return {...contentModule.publicCatalog(content),characterOptions:characterCatalog};}
-function currentView(id){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id});return {...projectAtlasImages(store,id,view,visualSnapshot),maintenance};}
-async function warmAtlas(id){
+function currentView(id,completedView){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id,completedView});return {...projectAtlasImages(store,id,view,visualSnapshot),maintenance};}
+async function warmAtlas(id,existingView){
  if(!visualSnapshot)return;
- const view=service.view(id),assets=knownAtlasAssets(view,visualSnapshot);
+ const view=existingView??service.view(id),assets=knownAtlasAssets(view,visualSnapshot);
  const selected=[assets.find(asset=>asset.kind==='city-map'),assets.find(asset=>asset.kind==='world-map')].filter(Boolean);
  for(const asset of selected){
   if(store.hasMedia(id,asset.sha256))continue;
@@ -150,14 +150,28 @@ async function dispatch(method,args){
  case 'previewCharacter':return previewCharacter(args.characterChoices||{},characterCatalog);
  case 'createCampaign':{
   const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
-  activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId);return currentView(activeId);
+  activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId,view);return currentView(activeId);
  }
- case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);currentView(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(id);return currentView(id);}
- case 'submit':{
-  const id=selected(args);requireText(args.requestId,'request',160);if(!Number.isSafeInteger(args.expectedRevision)||args.expectedRevision<0)throw new Error('Invalid campaign revision');
-  await runConversation(current=>current.submit({campaignId:id,requestId:args.requestId,expectedRevision:args.expectedRevision,input:requireText(args.input,'chat message',20000)},(text,meta={})=>event({type:'delta',text,reset:meta.reset===true,phase:meta.phase||'responding',requestId:meta.requestId||args.requestId,campaignId:id})));const view=currentView(id);event({type:'view',view,campaignId:id});return view;
+ case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=service.view(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(id,view);return currentView(id);}
+ case 'submit':
+ case 'retry':{
+  const id=selected(args),requestId=requireText(args.requestId,'request',160);
+  if(method==='retry'&&store.request(id,requestId)?.command?.kind==='configure-homebrew'){
+   retryHomebrewChange(store,id,requestId,{validateState:s=>service.validateImport(s)});
+   return currentView(id);
+  }
+  const delta=(text,meta={})=>event({type:'delta',text,reset:meta.reset===true,phase:meta.phase||'responding',requestId:meta.requestId||requestId,campaignId:id});
+  const request={campaignId:id,requestId};
+  if(method==='submit'){
+   if(!Number.isSafeInteger(args.expectedRevision)||args.expectedRevision<0)throw new Error('Invalid campaign revision');
+   request.expectedRevision=args.expectedRevision;
+   request.input=requireText(args.input,'chat message',20000);
+  }
+  // The invoking chat accepts this return value. Sending a second IPC copy
+  // would clone and render the entire transcript twice for the same turn.
+  const view=await runConversation(current=>method==='submit'?current.submit(request,delta):current.retry(request,delta));
+  return currentView(id,view);
  }
- case 'retry':{const id=selected(args),requestId=requireText(args.requestId,'request',160);if(store.request(id,requestId)?.command?.kind==='configure-homebrew')retryHomebrewChange(store,id,requestId,{validateState:s=>service.validateImport(s)});else await runConversation(current=>current.retry({campaignId:id,requestId},(text,meta={})=>event({type:'delta',text,reset:meta.reset===true,phase:meta.phase||'responding',requestId:meta.requestId||requestId,campaignId:id})));const view=currentView(id);event({type:'view',view,campaignId:id});return view;}
  case 'previewHomebrew':{
   const id=selected(args),review=previewHomebrewChange(store,{campaignId:id,expectedRevision:args.expectedRevision,homebrewSelection:args.homebrewSelection}),token=randomUUID();
   homebrewReviews.clear();homebrewReviews.set(token,{review,requestId:randomUUID()});return {...review,token};
@@ -306,7 +320,7 @@ async function initialize(){
    // Avoid preventing launch if preferences are temporarily read-only.
    try{persistConfig({...config,speech:upgraded});}catch{config.speech=upgraded;}
  }
- dictation=new DraftDictation({local:localSpeech,view:id=>service.view(id),settings:()=>config.speech||{},notify:event});
+ dictation=new DraftDictation({local:localSpeech,view:id=>store.speechContext(id),settings:()=>config.speech||{},notify:event});
  worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});
  visualRepository=new VisualRepository({cacheDir:path.join(userData,'visual-cache')});visualSnapshot=await visualRepository.snapshot();
  projectGuidance=new ProjectGuidance({cacheDir:path.join(userData,'project-guidance')});guidanceSnapshot=await projectGuidance.snapshot();

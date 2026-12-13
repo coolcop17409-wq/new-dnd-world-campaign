@@ -136,3 +136,37 @@ test('the tone and recording use the selected output, with no default playback w
   await assert.rejects(playRecording(wav),/selected speakers are unavailable/);
   assert.deepEqual(f.calls.slice(7),['closed']);
 });
+
+test('incremental WAV capture preserves PCM across partial blocks and the exact recording cap',async t=>{
+  const f=setup(t);
+  let captured;
+  const limitSeconds=2.125, count=16000*limitSeconds;
+  const session=await startCapture({limitSeconds,onLimit:()=>{captured=session.stop();},onError:assert.fail});
+  const frames=Float32Array.from({length:count+100},(_,i)=>1.3*Math.sin(i*0.019));
+  for(let first=0;first<count;first+=127)f.port.onmessage({data:frames.subarray(first,first+127)});
+  assert.equal(captured.length,44+count*2);
+  assert.equal(captured.buffer.resizable,false);
+  const read=new DataView(captured.buffer);
+  assert.equal(read.getUint32(4,true),captured.length-8);
+  assert.equal(read.getUint32(40,true),count*2);
+  for(let i=0;i<count;i++){
+    const sample=Math.max(-1,Math.min(1,frames[i]));
+    assert.equal(read.getInt16(44+i*2,true),Math.round(sample*(sample<0?32768:32767))||0);
+  }
+  session.cancel();
+  assert.deepEqual(captured,microphoneWav(frames.subarray(0,count)));
+});
+
+test('short clips drop unused buffer capacity and stop releases silent recordings',async t=>{
+  const f=setup(t);
+  const session=await startCapture({onLimit:assert.fail,onError:assert.fail});
+  f.port.onmessage({data:new Float32Array(3001).fill(0.2)});
+  const clip=session.stop();
+  assert.equal(clip.buffer.byteLength,44+3001*2);
+  assert.equal(clip.buffer.maxByteLength,clip.buffer.byteLength);
+  f.track.readyState='live';
+  const silent=await startCapture({onLimit:assert.fail,onError:assert.fail});
+  f.port.onmessage({data:new Float32Array(3001)});
+  assert.throws(()=>silent.stop(),/No sound/);
+  assert.equal(f.track.readyState,'ended');
+});

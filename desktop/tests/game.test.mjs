@@ -375,3 +375,21 @@ test('Artificer Tools Required applies to supported spells even without a printe
   ctx.state.scene.markers.find(m=>m.id==='yard-guardian-1').x=400;deterministicDice(game,[17,5]);
   const result=game.cast(ctx,'with-tools',{spellId:'fire-bolt',targetId:'yard-guardian-1'});assert.equal(result.damage,5);assert.equal(ctx.state.combat.budgets.hero.action,0);
 });
+
+test('transcript expansion uses one scoped batch for many parents and preserves reply placement',t=>{
+  const {game,store,id}=fixture(t);
+  for(let i=0;i<5;i++){
+    const requestId='parent-'+i;
+    store.beginRequest(id,{requestId,expectedRevision:i,input:'input '+i});
+    store.receipt(id,requestId,'player-input-chat:1',{},()=>({replyRequestId:'r-'+i,input:'reply '+i}));
+    store.commit(id,{requestId,expectedRevision:i,state:{...store.load(id),revision:i+1},assistant:'result '+i});
+  }
+  const batch=store.chatReplies.bind(store);
+  let batches=0;
+  store.chatReplies=(...args)=>{batches++;return batch(...args);};
+  store.receipts=()=>assert.fail('Read one parent at a time');
+  const view=game.view(id);
+  assert.equal(batches,1);
+  assert.deepEqual(view.transcript.map(row=>row.content),[0,1,2,3,4].flatMap(i=>['input '+i,'reply '+i,'result '+i]));
+  assert.deepEqual(game.conversationHistory(id,3).map(row=>row.content),['result 3','input 4','reply 4','result 4']);
+});

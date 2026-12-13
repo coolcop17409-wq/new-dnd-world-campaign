@@ -16,16 +16,18 @@ function viewDigest(view) {
  * This performs no simulation, provider request, clock advance or gameplay write.
  * Projection write failures are separate from an already accepted turn.
  */
-export function refreshPlayerView({ store, service, campaignId }) {
-  if (!store?.load || !store?.projections || !store?.completeProjection || !service?.view) fail('MAINTENANCE_CONFIGURATION', 'A local store and player-view service are required.');
-  const view = service.view(campaignId);
+export function refreshPlayerView({ store, service, campaignId, completedView }) {
+  if (!store?.load || !store?.queuedRevisions || !store?.completeProjection || !service?.view) fail('MAINTENANCE_CONFIGURATION', 'A local store and player-view service are required.');
+  // submit/retry have just produced the same projection. Still check its
+  // identity, current revision and coverage before acknowledging it.
+  const view = completedView ?? service.view(campaignId);
   if (view?.then) fail('MAINTENANCE_CONFIGURATION', 'Player-view reconstruction must complete synchronously.');
   const head = store.load(campaignId);
   if (!view || view.id !== campaignId || view.revision !== head.revision) fail('VIEW_STALE', 'The player view does not match the accepted campaign revision. Refresh it before continuing.');
   if (!Array.isArray(view.journal)) fail('VIEW_INCOMPLETE', 'The accepted campaign journal was not reconstructed.');
 
   const digest = viewDigest(view);
-  const queued = store.projections(campaignId).filter(row => row.status === 'queued' && row.revision <= head.revision);
+  const queued = store.queuedRevisions(campaignId).filter(row => row.revision <= head.revision);
   let completed = 0;
   let failure = null;
   for (const row of queued) {
@@ -49,7 +51,7 @@ export function refreshPlayerView({ store, service, campaignId }) {
   const latest = store.load(campaignId);
   if (latest.revision !== head.revision) fail('VIEW_STALE', 'The campaign advanced while its view was refreshed. Reload the current accepted revision.');
   let pendingCount;
-  try { pendingCount = store.projections(campaignId).filter(row => row.status === 'queued').length; }
+  try { pendingCount = store.queuedRevisions(campaignId).length; }
   catch { pendingCount = queued.length - completed; failure ||= { code: 'PROJECTION_READBACK_FAILED', message: 'The accepted campaign is preserved, but local projection coverage could not be verified.' }; }
   return {
     view,

@@ -159,6 +159,13 @@ try {
     0,
   );
   assert.equal(state.transcript.length, 2);
+  // Typing should leave accepted message text mounted, preserving selection.
+  const savedText = await page.locator('.message.dm:not(.streaming) .message-body').first()
+    .evaluateHandle(body => body.firstChild);
+  await editor.fill('An unsent edit');
+  assert.equal(await savedText.evaluate(node => node?.isConnected),true,'Draft edits must not remount chat history');
+  await editor.fill('');
+  await savedText.dispose();
   assert.ok(state.transcript.every(row=>row.requestId===requestId),'Retry retains the same original request.');
   assert.equal(state.pending.length, 0);
   assert.ok(!JSON.stringify(state).includes('The brass latch needs replacing.'));

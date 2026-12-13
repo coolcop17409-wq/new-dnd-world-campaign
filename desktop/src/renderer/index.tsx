@@ -255,6 +255,67 @@ function DetailRows({ data }: { data: Row }) {
     </dl>
   );
 }
+function Text({ children, onLink }: { children: any; onLink: (id: string) => void }) {
+  if (typeof children !== "string") return <>{label(children, "")}</>;
+  return (
+    <>
+      {children.split(/(\[\[[^\]]+\]\])/g).map((s, i) =>
+        s.startsWith("[[") ? (
+          <button
+            key={i}
+            className="inline-link"
+            onClick={() => onLink(s.slice(2, -2).split("|")[0])}
+          >
+            {s.slice(2, -2).split("|").pop()}
+          </button>
+        ) : (
+          <React.Fragment key={i}>{s}</React.Fragment>
+        ),
+      )}
+    </>
+  );
+}
+
+// Draft edits, audio levels and streamed tokens do not change accepted messages.
+// A fresh player view, search result or campaign switch still replaces the list.
+const SavedMessages = React.memo(function SavedMessages({ messages, view, onLink, openSource }: {
+  messages: Row[];
+  view: Row;
+  onLink: (id: string) => void;
+  openSource: (sha256: string) => Promise<void>;
+}) {
+  return <>{messages.map((r, i) => {
+    const status = messageStatusLabel(r, view.turnStatus);
+    return (
+      <article
+        className={`message ${r.role === "user" ? "player" : "dm"}`}
+        key={r.key || i}
+        data-request={r.requestId}
+        id={`turn-${r.turn || r.revision || i}`}
+      >
+        <div className="message-label">
+          <span>
+            {r.role === "user"
+              ? label(view.character?.name, "You")
+              : "Dungeon Master"}
+          </span>
+          {status && (
+            <small>{status}</small>
+          )}
+        </div>
+        <div className="message-body">
+          <Text onLink={onLink}>{r.body}</Text>
+        </div>
+        {r.role === "assistant" && <MessageVisuals
+          visuals={r.visuals}
+          notices={r.visualNotices}
+          openSource={openSource}
+        />}
+      </article>
+    );
+  })}</>;
+});
+
 function App() {
   const [theme,setTheme]=useState(()=>localStorage.getItem("sdnd-theme")==="light"?"light":"dark");
   const [follow,setFollow]=useState(()=>localStorage.getItem("sdnd-follow")==="yes");
@@ -619,42 +680,25 @@ function App() {
       }),
     [view?.transcript, searchResults, chatSearch],
   );
-  const filteredChat = transcript.filter(
-    (r) =>
-      !chatSearch ||
-      String(r.body).toLowerCase().includes(chatSearch.toLowerCase()),
-  );
-  function knownLink(id: string) {
+  const filteredChat = useMemo(() => {
+    if (!chatSearch) return transcript;
+    const query = chatSearch.toLowerCase();
+    return transcript.filter(r => String(r.body).toLowerCase().includes(query));
+  }, [transcript, chatSearch]);
+  const openSource = useCallback(async (sha256: string) => {
+    if (view?.id) await api("openVisualSource", { campaignId: view.id, sha256 });
+  }, [api, view?.id]);
+  const knownLink = useCallback((id: string) => {
     const all = [
       ...rows(view?.known?.locations),
       ...rows(view?.known?.actors),
       ...rows(view?.known?.quests),
-      ...rows(c.inventory),
-      ...rows(c.spells),
+      ...rows(view?.character?.inventory),
+      ...rows(view?.character?.spells),
     ];
     const item = all.find((x) => x.id === id || x.name === id);
     if (item) setDetail(item);
-  }
-  function Text({ children }: { children: any }) {
-    if (typeof children !== "string") return <>{label(children, "")}</>;
-    return (
-      <>
-        {children.split(/(\[\[[^\]]+\]\])/g).map((s, i) =>
-          s.startsWith("[[") ? (
-            <button
-              key={i}
-              className="inline-link"
-              onClick={() => knownLink(s.slice(2, -2).split("|")[0])}
-            >
-              {s.slice(2, -2).split("|").pop()}
-            </button>
-          ) : (
-            <React.Fragment key={i}>{s}</React.Fragment>
-          ),
-        )}
-      </>
-    );
-  }
+  }, [view]);
   if (loading)
     return (
       <div className="launch">
@@ -935,7 +979,7 @@ function App() {
                   </span>
                   <h2>{label(view.scene?.name, "Your next decision")}</h2>
                   <p>
-                    <Text>
+                    <Text onLink={knownLink}>
                       {view.scene?.description ||
                         turn.decision ||
                         "Your campaign is ready."}
@@ -949,33 +993,7 @@ function App() {
                     </span>
                   )}
                 </article>
-                {filteredChat.map((r, i) => (
-                  <article
-                    className={`message ${r.role === "user" ? "player" : "dm"}`}
-                    key={r.key || i}
-                    data-request={r.requestId}
-                    id={`turn-${r.turn || r.revision || i}`}
-                  >
-                    <div className="message-label">
-                      <span>
-                        {r.role === "user"
-                          ? label(c.name, "You")
-                          : "Dungeon Master"}
-                      </span>
-                      {messageStatusLabel(r, view.turnStatus) && (
-                        <small>{messageStatusLabel(r, view.turnStatus)}</small>
-                      )}
-                    </div>
-                    <div className="message-body">
-                      <Text>{r.body}</Text>
-                    </div>
-                    {r.role === "assistant" && <MessageVisuals
-                      visuals={r.visuals}
-                      notices={r.visualNotices}
-                      openSource={async sha256 => { await api("openVisualSource", { campaignId: view.id, sha256 }); }}
-                    />}
-                  </article>
-                ))}
+                <SavedMessages messages={filteredChat} view={view} onLink={knownLink} openSource={openSource} />
                 {searching && (
                   <p className="muted" role="status">
                     Searching the saved conversation…
@@ -1001,7 +1019,7 @@ function App() {
                           <span>{label(c.name, "You")}</span>
                         </div>
                         <div className="message-body">
-                          <Text>
+                          <Text onLink={knownLink}>
                             {pending[0].input?.text || pending[0].input}
                           </Text>
                         </div>
@@ -1022,7 +1040,7 @@ function App() {
                       <div className="message-body">
                         {pending[0].requiredRoll ? (
                           <>
-                            <Text>{pendingRollText(pending[0])}</Text>
+                            <Text onLink={knownLink}>{pendingRollText(pending[0])}</Text>
                             {rollFeedback && <p>{rollFeedback}</p>}
                           </>
                         ) : (
@@ -1055,7 +1073,7 @@ function App() {
                         <span>{label(c.name, "You")}</span>
                       </div>
                       <div className="message-body">
-                        <Text>{submitted.input}</Text>
+                        <Text onLink={knownLink}>{submitted.input}</Text>
                       </div>
                     </article>
                   )}
@@ -1090,7 +1108,7 @@ function App() {
                 )}
                 {!busy && !pending.length && turn.decision && (
                   <p className="decision">
-                    <span>{turn.label}</span> <Text>{turn.decision}</Text>
+                    <span>{turn.label}</span> <Text onLink={knownLink}>{turn.decision}</Text>
                   </p>
                 )}
                 <form

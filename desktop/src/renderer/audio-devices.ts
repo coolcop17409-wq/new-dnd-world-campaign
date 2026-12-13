@@ -102,30 +102,60 @@ export async function revealDevices(signal: AbortSignal) {
   }
 }
 
-// Explicitly encode little-endian PCM. Bound length before allocation.
-// Quiet speech is kept. Silence is rejected before handing anything to ASR.
+// Encode each input block once. Keep only 16-bit PCM, grow by a second at a
+// time and hand off an exact-size, fixed buffer for playback, IPC and retry.
+function wavWriter(limit: number) {
+  const maxByteLength = 44 + 2 * limit;
+  const buffer = new ArrayBuffer(44, { maxByteLength });
+  const view = new DataView(buffer);
+  let count = 0, audible = 0;
+  function clear() {
+    if (buffer.byteLength) new Uint8Array(buffer).fill(0);
+  }
+  function append(samples: Float32Array) {
+    const length = Math.min(samples.length, limit - count);
+    const end = 44 + (count + length) * 2;
+    if (end > buffer.byteLength) {
+      const seconds = Math.ceil((count + length) / RATE);
+      buffer.resize(Math.min(maxByteLength, 44 + seconds * RATE * 2));
+    }
+    let peak = 0;
+    for (let i = 0; i < length; i++) {
+      const sample = Math.min(1, Math.max(-1, samples[i]));
+      peak = Math.max(peak, Math.abs(sample));
+      if (Math.abs(sample) > 0.001) audible++;
+      view.setInt16(44 + count++ * 2, Math.round(sample * (sample < 0 ? 32768 : 32767)), true);
+    }
+    return peak;
+  }
+  function finish() {
+    try {
+      if (count < RATE / 8) throw new Error("Recording was too short. Speak after Listening appears.");
+      if (audible < 160) throw new Error("No sound detected. Check the selected microphone and its volume.");
+      const bytes = 44 + count * 2;
+      const marker = (offset: number, text: string) => {
+        for (let i = 0; i < text.length; i++) view.setUint8(offset + i, text.charCodeAt(i));
+      };
+      marker(0, "RIFF"); view.setUint32(4, bytes - 8, true);
+      marker(8, "WAVEfmt "); view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true); view.setUint16(22, 1, true);
+      view.setUint32(24, RATE, true); view.setUint32(28, RATE * 2, true);
+      view.setUint16(32, 2, true); view.setUint16(34, 16, true);
+      marker(36, "data"); view.setUint32(40, count * 2, true);
+      return new Uint8Array(buffer.transferToFixedLength(bytes));
+    } finally {
+      // On success the consumer owns the detached bytes. Wipe rejected clips.
+      clear();
+    }
+  }
+  return { append, clear, finish, get count() { return count; } };
+}
+
 export function microphoneWav(samples: Float32Array): Uint8Array<ArrayBuffer> {
   if (samples.length > RATE * MAX_SECONDS) throw new Error("Recording exceeded two minutes.");
-  if (samples.length < RATE / 8) throw new Error("Recording was too short. Speak after Listening appears.");
-  const buffer = new ArrayBuffer(44 + samples.length * 2);
-  const view = new DataView(buffer);
-  const marker = (offset: number, text: string) => {
-    for (let i = 0; i < text.length; i++) view.setUint8(offset + i, text.charCodeAt(i));
-  };
-  marker(0, "RIFF"); view.setUint32(4, buffer.byteLength - 8, true);
-  marker(8, "WAVEfmt "); view.setUint32(16, 16, true);
-  view.setUint16(20, 1, true); view.setUint16(22, 1, true);
-  view.setUint32(24, RATE, true); view.setUint32(28, RATE * 2, true);
-  view.setUint16(32, 2, true); view.setUint16(34, 16, true);
-  marker(36, "data"); view.setUint32(40, samples.length * 2, true);
-  let audible = 0;
-  for (let i = 0; i < samples.length; i++) {
-    const sample = Math.min(1, Math.max(-1, samples[i]));
-    if (Math.abs(sample) > 0.001) audible++;
-    view.setInt16(44 + i * 2, Math.round(sample * (sample < 0 ? 32768 : 32767)), true);
-  }
-  if (audible < 160) throw new Error("No sound detected. Check the selected microphone and its volume.");
-  return new Uint8Array(buffer);
+  const writer = wavWriter(samples.length);
+  writer.append(samples);
+  return writer.finish();
 }
 
 export type Capture = { stop: () => Uint8Array<ArrayBuffer>; cancel: () => void };
@@ -142,12 +172,13 @@ export async function startCapture(options: CaptureOptions): Promise<Capture> {
   if (!Number.isFinite(limitSeconds) || limitSeconds < 1 || limitSeconds > MAX_SECONDS)
     throw new Error("Recording limit must be between one second and two minutes.");
   const id = selectedDevice("audioinput").id;
-  const samples = new Float32Array(Math.floor(limitSeconds * RATE));
+  const limitSamples = Math.floor(limitSeconds * RATE);
+  const writer = wavWriter(limitSamples);
   const stream = await openInput(id, signal);
   const track = stream.getAudioTracks()[0];
   let context: AudioContext | undefined, source: MediaStreamAudioSourceNode | undefined;
   let processor: AudioWorkletNode | undefined, timeout: ReturnType<typeof setTimeout> | undefined;
-  let count = 0, active = true, ready = false, reachedLimit = false, meterStart = 0, peak = 0;
+  let active = true, ready = false, reachedLimit = false, meterStart = 0, peak = 0;
   function cleanup() {
     if (!active) return;
     active = false;
@@ -163,7 +194,7 @@ export async function startCapture(options: CaptureOptions): Promise<Capture> {
     source?.disconnect();
     void context?.close().catch(() => {});
   }
-  function cancel() { cleanup(); samples.fill(0); }
+  function cancel() { cleanup(); writer.clear(); }
   function ended() {
     if (!active) return;
     cancel();
@@ -198,17 +229,12 @@ export async function startCapture(options: CaptureOptions): Promise<Capture> {
     processor.onprocessorerror = ended;
     processor.port.onmessage = ({ data }: MessageEvent<Float32Array>) => {
       if (!active || reachedLimit) return;
-      const next = data.subarray(0, samples.length - count);
-      samples.set(next, count);
-      count += next.length;
-      if (onLevel) {
-        for (const value of next) peak = Math.max(peak, Math.abs(value));
-        if (count - meterStart >= RATE / 20) {
-          onLevel(Math.min(1, Math.max(0, 1 + 20 * Math.log10(peak || 1e-6) / 60)));
-          peak = 0; meterStart = count;
-        }
+      peak = Math.max(peak, writer.append(data));
+      if (onLevel && writer.count - meterStart >= RATE / 20) {
+        onLevel(Math.min(1, Math.max(0, 1 + 20 * Math.log10(peak || 1e-6) / 60)));
+        peak = 0; meterStart = writer.count;
       }
-      if (count === samples.length) limit();
+      if (writer.count === limitSamples) limit();
     };
     source.connect(processor);
     processor.connect(context.destination);
@@ -219,8 +245,7 @@ export async function startCapture(options: CaptureOptions): Promise<Capture> {
       stop() {
         if (!active) throw new Error("The recording has stopped.");
         cleanup();
-        try { return microphoneWav(samples.subarray(0, count)); }
-        finally { samples.fill(0); }
+        return writer.finish();
       }
     };
   } catch (error) {

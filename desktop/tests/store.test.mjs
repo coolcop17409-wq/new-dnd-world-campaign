@@ -417,3 +417,42 @@ test('legacy inline starter stays byte-exact across OOC, next change, old retry 
   assert.deepEqual(newer.load(copy.id).contentSnapshot,contentSnapshot);
   assert.equal(newer.events(copy.id)[0].predecessorHash,hash);
 });
+
+test('speech context returns only public names without loading source objects or chat, and checks the accepted head', t=>{
+  const {store}=setup(t);
+  const state=fixture('one');
+  state.party=Array.from({length:10},(_,i)=>({name:'Ally '+i,knowledge:'private'}));
+  state.scene={name:'North Quay',notes:'private'};
+  state.sourceImport={archive:{files:['private']}};
+  store.create(state);
+  store._object=store.history=store.request=()=>assert.fail('Speech must not load historical content');
+  assert.deepEqual(store.speechContext('one'),{
+    character:{name:'Fixture'},scene:{name:'North Quay'},
+    party:state.party.slice(0,8).map(({name})=>({name}))
+  });
+  throwsCode(()=>store.speechContext('missing'),'CAMPAIGN_MISSING');
+  store.db.exec("UPDATE campaigns SET state_hash='damaged' WHERE id='one'");
+  throwsCode(()=>store.speechContext('one'),'CORRUPT_SAVE');
+});
+
+test('paged reply lookups match individual checks, isolate campaigns and reject corrupted results',t=>{
+  const {store}=setup(t);
+  for(const id of ['one','two']){
+    store.create(fixture(id)); start(store,id);
+    for(const n of [2,1])store.receipt(id,'turn-1','player-input-chat:'+n,{n},()=>({input:id+' '+n}));
+    store.receipt(id,'turn-1','provider:private',{},()=>({input:'private'}));
+    finish(store,id);
+  }
+  const ids=Array.from({length:830},(_,i)=>'absent-'+i).concat('turn-1','turn-1');
+  const batch=store.chatReplies('one',ids);
+  assert.equal(batch.size,1);
+  assert.deepEqual(batch.get('turn-1'),store.receipts('one','turn-1',{chatRepliesOnly:true}));
+  assert.equal(batch.get('turn-1').length,2);
+  assert.ok(batch.get('turn-1').every(row=>row.result.input.startsWith('one ')));
+  assert.equal(store.chatReplies('one',[]).size,0);
+  throwsCode(()=>store.chatReplies('one',["invalid'"]),'INVALID_ID');
+  throwsCode(()=>store.chatReplies('one',Array(2001).fill('turn-1')),'INVALID_LIMIT');
+  store.db.exec("DROP TRIGGER immutable_receipts_update; UPDATE receipts SET result_hash='broken' WHERE campaign_id='one' AND operation_id='player-input-chat:1'");
+  throwsCode(()=>store.chatReplies('one',ids),'CORRUPT_SAVE');
+  assert.equal(store.chatReplies('two',ids).get('turn-1').length,2);
+});

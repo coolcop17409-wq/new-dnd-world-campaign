@@ -300,12 +300,13 @@ export class GameService {
   view(id) {
     const state = validateState(this.store.load(id));
     const content = this.contentFor(state);
-    const latestRequestId=this.store.history(id,2).at(-1)?.requestId;
+    const rows=this.store.history(id,1000);
+    const latestRequestId=rows.at(-1)?.requestId;
     const latestEvidence=latestRequestId?this.store.request(id,latestRequestId)?.result?.evidence:null;
     const turnStatus=latestEvidence?.turnStatus?{...copy(latestEvidence.turnStatus),requestId:latestRequestId}:null;
     const rechargeLimitations=!normalizeHomebrew(state.rules.homebrew).dawnToLongRest&&[state.character,...state.party].some(a=>a.resources.some(r=>effectiveRecovery(r,{})==='dawn'))?['Calendar-dawn item recharge requires separate adjudication while the campaign rest and recharge option is off.']:[];
     const firstPage=this.store.journalPage?.(id)??{entries:[],nextBefore:null};
-    if(state.sourceImport){const view=sourceCampaignView(state,{actions:state.sourceImport.readiness.canPlay?this.actions(state):[],transcript:this.conversationHistory(id,1000),pending:this.store.pending(id).map(r=>({requestId:r.requestId,input:r.input,status:r.status,error:r.error||null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),preferences:this.store.preferences?.(id)||{},journal:firstPage.entries});view.journalNext=firstPage.nextBefore;view.limitations.push(...rechargeLimitations);view.turnStatus=turnStatus;if(state.world.localTacticalMaps?.some(map=>map.id===state.scene.mapId))view.scene.map=mapView(content,state);return view;}
+    if(state.sourceImport){const view=sourceCampaignView(state,{actions:state.sourceImport.readiness.canPlay?this.actions(state):[],transcript:this.expandConversation(id,rows),pending:this.store.pending(id).map(r=>({requestId:r.requestId,input:r.input,status:r.status,error:r.error||null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),preferences:this.store.preferences?.(id)||{},journal:firstPage.entries});view.journalNext=firstPage.nextBefore;view.limitations.push(...rechargeLimitations);view.turnStatus=turnStatus;if(state.world.localTacticalMaps?.some(map=>map.id===state.scene.mapId))view.scene.map=mapView(content,state);return view;}
     const proposals=latestEvidence?.proposals || [];
     const markers = (state.scene.markers || []).filter(m => m.visible !== false && knownActor(state, m.id)).map(m => ({ id:m.id, name:actorById(state,m.id)?.name || m.name, x:m.x, y:m.y, label:m.label || '', approximate:state.scene.approximate !== false }));
     const combat = state.combat ? { round:state.combat.round, index:state.combat.index, currentActorId:currentActor(state), order:state.combat.order.filter(a => knownActor(state,a.id)).map(a => ({id:a.id,name:actorById(state,a.id)?.name,initiative:a.initiative})), playerBudget:copy(state.combat.budgets[state.character.id]), pendingReaction:state.combat.pendingReaction ? { kind:state.combat.pendingReaction.kind, attacker:actorById(state,state.combat.pendingReaction.actorId)?.name, targetId:state.combat.pendingReaction.targetId, attackTotal:state.combat.pendingReaction.total, options:['shield','decline'] } : null } : null;
@@ -314,7 +315,7 @@ export class GameService {
       character:publicCharacter(state.character,state.rules.homebrew||{}),party:state.party.map(actor=>publicCharacter(actor,state.rules.homebrew||{})),known:publicKnown(state.known),
       scene:{id:state.scene.id,name:state.scene.name,description:state.scene.description,mapId:state.scene.mapId,restContext:state.scene.restContext||findLocations(content).find(l=>l.id===state.scene.id)?.restContext||null,markers,approximate:state.scene.approximate !== false,map:mapView(content,state),mechanism:state.scene.id==='desktop.glasshouse.lens-chamber'&&state.world.mechanism?{covered:copy(state.world.mechanism.covered),ventActions:state.world.mechanism.ventActions,pressureActive:state.world.mechanism.pressureActive,prismRemoved:state.world.mechanism.prismRemoved,flooded:state.world.mechanism.flooded}:null},
       atlas:{locations:copy(state.known.locations),maps:(content.atlas?.maps || []).filter(m => state.known.locations.some(l => l.mapId === m.id) || m.public === true || m.id==='atlas-orsaven' || m.id===state.scene.mapId).map(m => Object.fromEntries(['id','name','assetId','path','asset','width','height','approximate','areas','lines','labels','gridSize','scaleFeet','schematic','description'].filter(k=>Object.hasOwn(m,k)).map(k=>[k,copy(m[k])])))},
-      combat,actions:this.actions(state),proposals:copy(proposals),transcript:this.conversationHistory(id,1000),pending:this.store.pending(id).map(r => ({requestId:r.requestId,input:r.input,status:r.status,error:r.error || null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),
+      combat,actions:this.actions(state),proposals:copy(proposals),transcript:this.expandConversation(id,rows),pending:this.store.pending(id).map(r => ({requestId:r.requestId,input:r.input,status:r.status,error:r.error || null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),
       preferences:this.store.preferences?.(id) || {}, rules:{edition:'2014',name:state.rules.name || '2014 rules with selected world setting',homebrew:normalizeHomebrew(state.rules.homebrew)},revivalOpportunities:(state.world.revivalOpportunities||[]).filter(o=>o.eligible===true&&!o.used&&knownActor(state,o.targetId)).map(o=>({id:o.id,targetId:o.targetId,method:o.method,providerId:o.providerId,costs:copy(o.costs||[]),durationMinutes:o.durationMinutes,interactionsResolved:o.interactionsResolved===true})),delegateDice:state.authority.delegateDice,
       journal:firstPage.entries,journalNext:firstPage.nextBefore,
       content:{...state.content},limitations:['Only the listed bounded mechanics are automated. Other actions pause for supported adjudication; resources are never guessed.',...(this.visualRepository?[]:['Scene artwork is pending asset permission; maps are reference diagrams.']),...rechargeLimitations]
@@ -362,13 +363,17 @@ export class GameService {
     return {pendingProposal:verified(evidence?.chatClarification)?copy(evidence.chatClarification):null,pendingClarification:verified(evidence?.intentClarification)?copy(evidence.intentClarification):null};
   }
   conversationHistory(id,limit=1000) {
-    const rows=this.store.history(id,limit),visuals=this.store.visualEvidence(id,rows.filter(row=>row.role==='assistant').map(row=>row.requestId));
+    return this.expandConversation(id,this.store.history(id,limit));
+  }
+  expandConversation(id,rows) {
+    const visuals=this.store.visualEvidence(id,rows.filter(row=>row.role==='assistant').map(row=>row.requestId));
+    const byParent=this.store.chatReplies(id,rows.filter(row=>row.role==='user').map(row=>row.requestId));
     return rows.flatMap(row=>{
       if(row.role!=='user'){
         const evidence=visuals.get(row.requestId);
         return [{...row,visuals:publicVisualAttachments(evidence),visualNotices:visualNotes(evidence)}];
       }
-      const replies=this.store.receipts(id,row.requestId,{chatRepliesOnly:true}).filter(r=>r.operationId.startsWith('player-input-chat:')).map(r=>({id:`reply-${r.result.replyRequestId}`,requestId:r.result.replyRequestId,parentRequestId:row.requestId,role:'user',content:r.result.input,revision:row.revision,createdAt:r.createdAt}));
+      const replies=(byParent.get(row.requestId)||[]).map(r=>({id:`reply-${r.result.replyRequestId}`,requestId:r.result.replyRequestId,parentRequestId:row.requestId,role:'user',content:r.result.input,revision:row.revision,createdAt:r.createdAt}));
       return [row,...replies];
     });
   }

@@ -85,3 +85,20 @@ test('initialization has no fabricated projection event or game-time advance', t
   assert.equal(result.maintenance.status, 'complete'); assert.equal(result.maintenance.completedCount, 0);
   assert.deepEqual(store.events('fixture'), []); assert.deepEqual(store.projections('fixture'), []); assert.deepEqual(store.load('fixture'), before);
 });
+
+test('the completed turn view can be used once without skipping current revision and journal validation',t=>{
+  const {store,service}=setup(t);
+  const old=service.view('fixture');
+  turn(store);
+  const completedView=service.view('fixture');
+  service.view=()=>assert.fail('Rebuilt the just-completed view');
+  store.projections=()=>assert.fail('Loaded the entire completed projection history');
+  const run=view=>refreshPlayerView({store,service,campaignId:'fixture',completedView:view});
+  assert.throws(()=>run(old),{code:'VIEW_STALE'});
+  assert.throws(()=>run({...completedView,id:'different'}),{code:'VIEW_STALE'});
+  assert.throws(()=>run({...completedView,journal:null}),{code:'VIEW_INCOMPLETE'});
+  assert.equal(store.queuedRevisions('fixture').length,1);
+  assert.equal(run(completedView).view,completedView);
+  assert.equal(store.queuedRevisions('fixture').length,0);
+  assert.equal(run(completedView).maintenance.completedCount,0);
+});

@@ -1,3 +1,21 @@
+# Desktop 0.6.6-alpha.1 performance update
+
+Typing and streamed replies leave saved messages mounted. Dictation reads only public names from the verified local head for spelling hints. Microphone input is encoded in small blocks as it arrives. No model, rules, save schema or gameplay writer changed. Keep the same save folder when updating.
+
+For repeatable measurements run `npm run prepare` and `node scripts/benchmark-campaign.mjs` from the desktop directory with dependencies installed. This creates and removes a temporary SQLite campaign. Each timing is the median of nine calls after warmup. To compare with 0.6.5, run the same script there with `store.speechContext(id)` replaced by the former `service.view(id)` lookup.
+
+| Synthetic turns | Transcript rows including roll replies | Hint lookup, 0.6.5 → 0.6.6 | Local refresh, 0.6.5 → 0.6.6 |
+| ---: | ---: | ---: | ---: |
+| 0 | 0 | 35.40 → 5.87 ms | 50.85 → 56.41 ms |
+| 50 | 105 | 196.73 → 3.22 ms | 235.20 → 63.20 ms |
+| 500 | 1,050 | 1,731.16 → 3.16 ms | 1,761.07 → 69.60 ms |
+
+Recorded on a Linux development machine with Node 24.24.0. Refresh includes the local player view, maintenance checks and media projection with no remote atlas. An empty campaign was slightly slower to refresh in this run. These timings exclude UI rendering, audio recognition, network traffic and model generation. Actual results depend on CPU, save complexity and storage.
+
+The chat reader now groups player replies by request, keeps the original time and operation ordering and verifies each receipt checksum. Accepted events supply their own image records. Unchanged replies still use their committed evidence. The desktop uses one returned player view per submitted or retried turn and verifies the current revision before acknowledging projection coverage.
+
+## Previous milestone
+
 # Desktop 0.6.5-alpha.1 local dictation fix
 
 Windows x64 includes the Whisper Small English model. The former online preference moves to an installed Whisper Turbo model when available and to Small otherwise. The app preserves local engine choices, spelling hints, device preferences, DM connection and campaign saves. After a transcription failure, retry or discard the unsent recording in chat. No audio goes to the ChatGPT connection.

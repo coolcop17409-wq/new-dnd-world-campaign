@@ -20,10 +20,13 @@ export function knownAtlasAssets(view,snapshot){
   )).sort((a,b)=>priority(a)-priority(b));
 }
 
-export function projectVisualRows(store,id,rows){
+function cachedImages(store,id){
+  return new Set(store.listMedia(id).map(asset=>asset.sha256));
+}
+
+export function projectVisualRows(store,id,rows,cached=cachedImages(store,id)){
   const missing=rows.filter(row=>row.role==='assistant'&&!Array.isArray(row.visuals));
-  const records=store.visualEvidence(id,missing.map(row=>row.requestId));
-  const cached=new Set(store.listMedia(id).map(asset=>asset.sha256));
+  const records=missing.length?store.visualEvidence(id,missing.map(row=>row.requestId)):new Map();
   return rows.map(row=>{
     if(row.role!=='assistant')return row;
     const evidence=records.get(row.requestId);
@@ -38,7 +41,7 @@ export function projectVisualRows(store,id,rows){
 
 export function projectAtlasImages(store,id,view,snapshot){
   const available=knownAtlasAssets(view,snapshot);
-  const cached=new Set(store.listMedia(id).map(asset=>asset.sha256));
+  const cached=cachedImages(store,id);
   const images=available.map(asset=>({
     id:`github-${asset.id.replace(/:/g,'-')}`,assetId:asset.id,name:asset.name,
     width:asset.width,height:asset.height,asset:cached.has(asset.sha256)?mediaURL(asset.sha256):null,
@@ -50,7 +53,7 @@ export function projectAtlasImages(store,id,view,snapshot){
   }));
   // Prefer a known city reference, keeping old diagrams available separately.
   images.sort((a,b)=>Number(a.overview)-Number(b.overview));
-  return {...view,transcript:projectVisualRows(store,id,view.transcript||[]),atlas:{...view.atlas,maps:[...images,...(view.atlas?.maps||[])],imageRevision:snapshot?.pin?.commit||null}};
+  return {...view,transcript:projectVisualRows(store,id,view.transcript||[],cached),atlas:{...view.atlas,maps:[...images,...(view.atlas?.maps||[])],imageRevision:snapshot?.pin?.commit||null}};
 }
 
 export function safeVisualSource(asset){

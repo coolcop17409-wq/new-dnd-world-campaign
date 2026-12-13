@@ -281,6 +281,11 @@ function checkMediaEvidence(evidence,lookup) {
   }
 }
 
+function receiptValue(row) {
+  requireThat(sha(row.result_json) === row.result_hash, 'CORRUPT_SAVE', 'An operation receipt failed its checksum.');
+  return { operationId: row.operation_id, spec: parse(row.spec_json), result: parse(row.result_json), createdAt: row.created_at };
+}
+
 function eventHash(event) {
   return sha(json({ requestId: event.request_id, revision: event.revision, predecessorHash: event.predecessor_hash,
     evidence: parse(event.evidence_json), stateHash: event.state_hash, assistant: parse(event.assistant_json) }));
@@ -372,6 +377,13 @@ export class CampaignStore {
   _checkObjects(state) {for(const ref of objectRefs(state)){const object=this._object(ref.hash);requireThat(object&&object.kind===ref.kind&&sha(object.value_json)===ref.hash,'SOURCE_OBJECT_MISSING','An immutable campaign source object is missing or damaged.');}}
   _writeObjects(objects) {for(const object of objects){requireThat(sha(object.value_json)===object.hash,'SOURCE_OBJECT_CHANGED','Source object checksum differs.');const prior=this._object(object.hash);requireThat(!prior||prior.kind===object.kind&&prior.value_json===object.value_json,'SOURCE_OBJECT_CHANGED','Source identity collision.');if(!prior)this.db.prepare('INSERT INTO immutable_objects VALUES (?,?,?)').run(object.hash,object.kind,object.value_json);}}
   load(id) { return inflateState(parse(this._campaign(id).state_json),hash=>this._object(hash)); }
+  // These are the same public name fields in both standard and imported
+  // player views. Check the accepted head without unpacking its source archives.
+  speechContext(id) {
+    const {character,scene,party}=parse(this._campaign(id).state_json);
+    const nameOnly=actor=>({name:actor?.name});
+    return {character:nameOnly(character),scene:nameOnly(scene),party:(party||[]).slice(0,8).map(nameOnly)};
+  }
   request(id, requestId) {
     this._campaign(id);
     const r = this.db.prepare('SELECT * FROM requests WHERE campaign_id=? AND id=?').get(id, requestId);
@@ -444,15 +456,30 @@ export class CampaignStore {
     requireThat(rows.length <= 1, 'RECEIPT_COLLISION', 'This operation identity belongs to more than one campaign request.');
     if (!rows.length) return null;
     const row = rows[0];
-    requireThat(sha(row.result_json) === row.result_hash, 'CORRUPT_SAVE', 'An operation receipt failed its checksum.');
-    return { requestId: row.request_id, operationId: row.operation_id, spec: parse(row.spec_json), result: parse(row.result_json), createdAt: row.created_at };
+    return { requestId: row.request_id, ...receiptValue(row) };
   }
   receipts(id, requestId, {chatRepliesOnly=false}={}) {
     this._campaign(id);
-    return this.db.prepare(`SELECT * FROM receipts WHERE campaign_id=? AND request_id=? ${chatRepliesOnly?"AND operation_id GLOB 'player-input-chat:*'":""} ORDER BY created_at,operation_id`).all(id, requestId).map(r => {
-      requireThat(sha(r.result_json) === r.result_hash, 'CORRUPT_SAVE', 'An operation receipt failed its checksum.');
-      return { operationId: r.operation_id, spec: parse(r.spec_json), result: parse(r.result_json), createdAt: r.created_at };
-    });
+    return this.db.prepare(`SELECT * FROM receipts WHERE campaign_id=? AND request_id=? ${chatRepliesOnly?"AND operation_id GLOB 'player-input-chat:*'":""} ORDER BY created_at,operation_id`).all(id, requestId).map(receiptValue);
+  }
+  // Read only player replies for the visible parents. Keep the same receipt
+  // checks and tie-break order as individual reads, including across restarts.
+  chatReplies(id, requestIds) {
+    requireThat(Array.isArray(requestIds)&&requestIds.length<=2000,'INVALID_LIMIT','Read replies for at most 2000 requests.');
+    requireThat(requestIds.every(validId),'INVALID_ID','Invalid request identity.');
+    this._campaign(id);
+    const ids=[...new Set(requestIds)], replies=new Map();
+    for(let start=0;start<ids.length;start+=800){
+      const page=ids.slice(start,start+800);
+      const rows=this.db.prepare(`SELECT request_id,operation_id,spec_json,result_json,result_hash,created_at
+        FROM receipts WHERE campaign_id=? AND request_id IN (${page.map(()=>'?').join(',')})
+        AND operation_id GLOB 'player-input-chat:*' ORDER BY request_id,created_at,operation_id`).all(id,...page);
+      for(const row of rows){
+        if(!replies.has(row.request_id))replies.set(row.request_id,[]);
+        replies.get(row.request_id).push(receiptValue(row));
+      }
+    }
+    return replies;
   }
   failRequest(id, requestId, error) {
     const safeError = { code: String(error?.code || 'REQUEST_FAILED').slice(0,100), message: String(error?.message || 'The request could not finish.').slice(0,2000) };
@@ -620,6 +647,10 @@ export class CampaignStore {
     return parse(encoded);
   }
   projections(id) { this._campaign(id); return this.db.prepare('SELECT revision,status,receipt_json FROM projections WHERE campaign_id=? ORDER BY revision').all(id).map(r => ({ revision: r.revision, status: r.status, receipt: r.receipt_json ? parse(r.receipt_json) : null })); }
+  queuedRevisions(id) {
+    this._campaign(id);
+    return this.db.prepare("SELECT revision FROM projections WHERE campaign_id=? AND status='queued' ORDER BY revision").all(id);
+  }
   completeProjection(id, revision, receipt) {
     this._transaction(() => {
       this._campaign(id);
@@ -641,7 +672,14 @@ export class CampaignStore {
     const ids=[...new Set(requestIds)],result=new Map();
     for(let offset=0;offset<ids.length;offset+=800){
       const chunk=ids.slice(offset,offset+800);
-      const rows=this.db.prepare(`SELECT id,json_extract(result_json,'$.evidence.outcomes') AS outcomes FROM requests WHERE campaign_id=? AND status='committed' AND id IN (${chunk.map(()=>'?').join(',')})`).all(id,...chunk);
+      // Changed turns already have a separate, compact evidence record. Only
+      // OOC / unchanged replies need extraction from the full saved result.
+      const rows=this.db.prepare(`SELECT r.id,
+        CASE WHEN e.request_id IS NULL THEN json_extract(r.result_json,'$.evidence.outcomes')
+             ELSE json_extract(e.evidence_json,'$.outcomes') END AS outcomes
+        FROM requests r LEFT JOIN accepted_events e
+          ON e.campaign_id=r.campaign_id AND e.request_id=r.id
+        WHERE r.campaign_id=? AND r.status='committed' AND r.id IN (${chunk.map(()=>'?').join(',')})`).all(id,...chunk);
       for(const row of rows){const values=row.outcomes?parse(row.outcomes):[];result.set(row.id,{outcomes:Array.isArray(values)?values.filter(item=>['visual','visual-unavailable'].includes(item?.kind)&&item.schemaVersion===1):[]});}
     }
     return result;

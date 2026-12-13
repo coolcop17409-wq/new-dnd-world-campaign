@@ -226,3 +226,17 @@ test('in-play searches return exact disclosed subject IDs for notices without of
  assert.match(visualNotes(f.ctx.evidence)[0].text,/Coiled line/);
  assert.deepEqual(f.store.load('one'),f.ctx.base);
 });
+
+test('mixed history keeps artwork from accepted events and no-change replies in the same page',async t=>{
+ const {service,ctx,store}=setup(t);
+ await show(service,ctx);
+ commit(store,ctx,'no-change');
+ store.beginRequest('one',{requestId:'played',expectedRevision:0,input:'A synthetic observation'});
+ const state=store.load('one');
+ store.commit('one',{requestId:'played',expectedRevision:0,state:{...state,revision:1},
+   evidence:{outcomes:[{kind:'private-fact',value:'hidden'},{kind:'visual-unavailable',schemaVersion:1,subjects:[scene],reason:'Fixture notice'}]},
+   assistant:'Synthetic change'});
+ const rows=store.visualEvidence('one',['played','no-change']);
+ assert.deepEqual(rows.get('played').outcomes.map(row=>row.kind),['visual-unavailable']);
+ assert.equal(rows.get('no-change').outcomes[0].kind,'visual');
+});
