@@ -1,5 +1,6 @@
 import React, {
   useEffect,
+  useLayoutEffect,
   useRef,
   useState,
   useMemo,
@@ -13,6 +14,7 @@ import {
   pendingRollText,
 } from "./turn-presentation";
 import { CharacterCreator } from "./CharacterCreator";
+import { AtlasLayers } from "./AtlasLayers";
 import { JournalReference } from "./JournalReference";
 import { HomebrewRulesSelector, SourceImportReview } from "./HomebrewControls";
 import { selectionFrom, sameSelection } from "./homebrew-ui-state";
@@ -252,6 +254,13 @@ function DetailRows({ data }: { data: Row }) {
   );
 }
 function App() {
+  const [theme,setTheme]=useState(()=>localStorage.getItem("sdnd-theme")==="light"?"light":"dark");
+  const [follow,setFollow]=useState(()=>localStorage.getItem("sdnd-follow")==="yes");
+  useLayoutEffect(()=>{
+    document.documentElement.dataset.theme=theme;
+    localStorage.setItem("sdnd-theme",theme);
+  },[theme]);
+  useEffect(()=>{localStorage.setItem("sdnd-follow",follow?"yes":"no");},[follow]);
   const [boot, setBoot] = useState<Row | null>(null),
     [view, setView] = useState<Row | null>(null),
     [tab, setTab] = useState("character"),
@@ -270,14 +279,17 @@ function App() {
     [searchResults, setSearchResults] = useState<Row[] | null>(null),
     [searching, setSearching] = useState(false),
     [detail, setDetail] = useState<Row | null>(null),
-    [notesManager, setNotesManager] = useState(false),
+    [notesKey, setNotesKey] = useState(0),
     [split, setSplit] = useState(53);
   const viewRef = useRef<Row | null>(null),
     busyRef = useRef(false),
     activeRequest = useRef<string | null>(null),
     streamRequestIds = useRef<string[]>([]),
     streamState = useRef({ text: "", phase: "responding" }),
+    chatBox = useRef<HTMLDivElement>(null),
+    chatFlow = useRef<HTMLDivElement>(null),
     chatEnd = useRef<HTMLDivElement>(null),
+    anchored = useRef(""),
     drag = useRef(false),
     main = useRef<HTMLDivElement>(null),
     lastCampaign = useRef<string | null>(null);
@@ -341,20 +353,39 @@ function App() {
       streamRequestIds.current = [];
       setChatSearch("");
       setDetail(null);
-      setNotesManager(false);
+
       setRollFeedback("");
       setSubmitted(null);
     }
   }, [view?.id]);
-  useEffect(() => {
-    chatEnd.current?.scrollIntoView({ block: "end", behavior: "smooth" });
-  }, [
-    view?.transcript?.length,
-    view?.pending,
-    stream,
-    submitted,
-    rollFeedback,
-  ]);
+  // Reserve only the room needed to position the last player message at
+  // the top. As the response grows it replaces this space without moving it.
+  useLayoutEffect(()=>{
+    const box=chatBox.current, flow=chatFlow.current, tail=chatEnd.current;
+    if(!box||!flow||!tail)return;
+    if(chatSearch.trim()){tail.style.height="0px";anchored.current="";return;}
+    const align=()=>{
+      const players=flow.querySelectorAll<HTMLElement>(".message.player");
+      const player=players[players.length-1];
+      if(!player||follow){
+        tail.style.height="0px";
+        if(follow)box.scrollTop=box.scrollHeight;
+        anchored.current="";
+        return;
+      }
+      const start=player.getBoundingClientRect().top;
+      tail.style.height=Math.max(0,Math.ceil(box.clientHeight-(tail.getBoundingClientRect().top-start)))+"px";
+      const key=view?.id+":"+(player.dataset.request||player.textContent);
+      if(anchored.current!==key){
+        box.scrollTop+=start-box.getBoundingClientRect().top-14;
+        anchored.current=key;
+      }
+    };
+    align();
+    const observer=new ResizeObserver(align);
+    observer.observe(box); observer.observe(flow);
+    return ()=>observer.disconnect();
+  },[follow,chatSearch,view?.id,view?.transcript,view?.pending,submitted,busy,loading]);
   useEffect(() => {
     function move(e: PointerEvent) {
       if (drag.current && main.current) {
@@ -380,7 +411,7 @@ function App() {
       if (e.key === "Escape") {
         setDetail(null);
         setSettings(false);
-        setNotesManager(false);
+
         setCreating(false);
       }
     }
@@ -427,6 +458,7 @@ function App() {
     setError("");
     setRollFeedback("");
     setDraft("");
+    setChatSearch("");
     setSubmitted({ requestId, input: input.trim() });
     busyRef.current = true;
     setBusy(true);
@@ -460,6 +492,9 @@ function App() {
   };
   const retry = async (request: Row) => {
     if (!view || busyRef.current) return;
+    setChatSearch("");
+    anchored.current="";
+    setSubmitted({requestId:request.requestId||request.id,input:request.input?.text||request.input});
     activeRequest.current = request.requestId || request.id;
     streamRequestIds.current = [activeRequest.current!];
     streamState.current = { text: "", phase: "responding" };
@@ -489,6 +524,7 @@ function App() {
       } else setError(e.message);
     } finally {
       setBusy(false);
+      setSubmitted(null);
       busyRef.current = false;
       setStream("");
       streamState.current = { text: "", phase: "responding" };
@@ -873,7 +909,12 @@ function App() {
                   placeholder="Find in conversation"
                 />
               </div>
-              <div className="conversation" aria-live="polite">
+              <div className="reading-controls">
+                <label><input type="checkbox" checked={follow} onChange={e=>setFollow(e.target.checked)}/> Auto-scroll replies</label>
+                <button className="text-button" onClick={()=>{const el=chatBox.current; if(el&&chatFlow.current)el.scrollTop+=Math.max(0,chatFlow.current.getBoundingClientRect().bottom-el.getBoundingClientRect().bottom+15);}}>Jump to latest ↓</button>
+              </div>
+              <div className="conversation" ref={chatBox} aria-live="polite">
+                <div className="chat-flow" ref={chatFlow}>
                 <div className="session-divider">
                   <span>
                     {view.sourceImport
@@ -907,6 +948,7 @@ function App() {
                   <article
                     className={`message ${r.role === "user" ? "player" : "dm"}`}
                     key={r.key || i}
+                    data-request={r.requestId}
                     id={`turn-${r.turn || r.revision || i}`}
                   >
                     <div className="message-label">
@@ -949,7 +991,7 @@ function App() {
                         row.role === "user" &&
                         row.requestId === pending[0].requestId,
                     ) && (
-                      <article className="message player">
+                      <article className="message player" data-request={pending[0].requestId}>
                         <div className="message-label">
                           <span>{label(c.name, "You")}</span>
                         </div>
@@ -1003,7 +1045,7 @@ function App() {
                       row.role === "user" &&
                       row.requestId === submitted.requestId,
                   ) && (
-                    <article className="message player">
+                    <article className="message player" data-request={submitted.requestId}>
                       <div className="message-label">
                         <span>{label(c.name, "You")}</span>
                       </div>
@@ -1032,7 +1074,8 @@ function App() {
                       </div>
                     </article>
                   )}
-                <div ref={chatEnd} />
+                </div>
+                <div ref={chatEnd} aria-hidden="true" />
               </div>
               <div className="composer-area">
                 {!busy && !pending.length && turn.status && (
@@ -1190,6 +1233,7 @@ function App() {
                 )}
                 {tab === "atlas" && (
                   <AtlasPanel
+                    key={view.id} api={api}
                     view={view}
                     content={content}
                     inspect={setDetail}
@@ -1237,7 +1281,13 @@ function App() {
                     }}
                   />
                 )}
-                {tab === "journal" && <JournalReference view={view} />}
+                {tab === "journal" && <JournalReference key={view.id+":"+notesKey} view={view} api={api}>
+                    <PrivateNotesManager view={view} api={api} onError={setError}
+                      onInclude={text=>{setDraft(d=>d?d+"\n"+text:text);document.getElementById("chat-input")?.focus();}}
+                      onRefresh={(notes:Row[])=>{
+                        if(viewRef.current?.id===view.id)acceptView({...viewRef.current,notes});
+                      }}/>
+                </JournalReference>}
               </div>
             </section>
           </main>
@@ -1276,6 +1326,7 @@ function App() {
           onClose={() => setSettings(false)}
         >
           <Settings
+            theme={theme} setTheme={setTheme}
             boot={boot || {}}
             view={view}
             busy={busy}
@@ -1286,29 +1337,8 @@ function App() {
             onView={acceptView}
             onManageNotes={() => {
               setSettings(false);
-              setNotesManager(true);
+              setTab("journal"); setNotesKey(n=>n+1);
             }}
-          />
-        </Modal>
-      )}
-      {notesManager && view && (
-        <Modal
-          title="Private notes"
-          subtitle="Your personal notes are separate from world facts."
-          onClose={() => setNotesManager(false)}
-        >
-          <PrivateNotesManager
-            view={view}
-            api={api}
-            onError={setError}
-            onInclude={(text) => {
-              setDraft(text);
-              setNotesManager(false);
-              document.getElementById("chat-input")?.focus();
-            }}
-            onRefresh={async () =>
-              acceptView(await api("openCampaign", { campaignId: view.id }))
-            }
           />
         </Modal>
       )}
@@ -2054,6 +2084,7 @@ function ActionsPanel({
   );
 }
 function MapCanvas({
+  overlay, layers, focus,
   map,
   markers = [],
   initial = {},
@@ -2062,6 +2093,7 @@ function MapCanvas({
 }: {
   map: Row;
   markers?: Row[];
+  overlay?:Row|null;layers?:Row;focus?:Row|null;
   initial?: Row;
   onViewChange?: (v: Row) => void;
   onSelect?: (m: Row) => void;
@@ -2105,6 +2137,11 @@ function MapCanvas({
     }, 500);
     return () => clearTimeout(timer);
   }, [zoom, pan, grid]);
+  useEffect(()=>{
+    if(!focus?.center||!Number.isFinite(focus.x)||!Number.isFinite(focus.y))return;
+    const next=Math.max(zoom,map.overview?3:2.25);
+    setZoom(next);setPan({x:(width/2-focus.x)*next,y:(height/2-focus.y)*next});
+  },[focus,width,height]);
   const colors = (v: string) => (/^#[0-9a-f]{3,8}$/i.test(v) ? v : "#d5c7a7");
   return (
     <div className="map-display">
@@ -2156,13 +2193,14 @@ function MapCanvas({
         onPointerMove={(e) => {
           if (!drag.current || !svg.current) return;
           const r = svg.current.getBoundingClientRect();
+          const scale=Math.min(r.width / width,r.height / height);
           setPan({
             x:
               drag.current.pan.x +
-              ((e.clientX - drag.current.x) * width) / r.width,
+              (e.clientX - drag.current.x) / scale,
             y:
               drag.current.pan.y +
-              ((e.clientY - drag.current.y) * height) / r.height,
+              (e.clientY - drag.current.y) / scale,
           });
         }}
         onPointerUp={() => {
@@ -2192,7 +2230,7 @@ function MapCanvas({
         <g
           transform={`translate(${pan.x} ${pan.y}) translate(${width / 2} ${height / 2}) scale(${zoom}) translate(${-width / 2} ${-height / 2})`}
         >
-          {isMapImageURL(map.asset) && !imageFailed && (
+          {layers?.art!==false && isMapImageURL(map.asset) && !imageFailed && (
               <image
                 href={map.asset}
                 x="0"
@@ -2203,6 +2241,7 @@ function MapCanvas({
                 onError={() => setImageFailed(true)}
               />
             )}
+          {overlay&&layers&&!imageFailed&&<AtlasLayers geometry={overlay} visible={layers} selected={focus} zoom={zoom} choose={p=>onSelect?.(p)}/>}
           {rows(map.referenceOnly ? [] : map.areas).map((a, i) => (
             <g key={a.id || i}>
               {Array.isArray(a.polygon) ? (
@@ -2337,7 +2376,7 @@ function MapCanvas({
         )}
       </svg>
       {imageFailed && <p className="visual-notice" role="status">The approved map image could not be loaded. Your campaign and known places are unchanged.</p>}
-      {selected && (
+      {selected && !onSelect && (
         <div className="map-selection">
           <strong>{selected.name}</strong>
           <span>
@@ -2361,6 +2400,7 @@ function MapCanvas({
   );
 }
 function AtlasPanel({
+  api,
   view,
   content,
   inspect,
@@ -2376,24 +2416,70 @@ function AtlasPanel({
   loadImage: (assetId: string) => Promise<void>;
   refreshImages: () => Promise<void>;
   visualStatus?: Row;
+  api:(method:string,args:Row)=>Promise<any>;
 }) {
-  const [query, setQuery] = useState(""),
-    [selected, setSelected] = useState<Row | null>(null),
-    [mapChoice, setMapChoice] = useState<string | null>(null),
-    [loadingImage, setLoadingImage] = useState(false),
-    [imageError, setImageError] = useState("");
-  const attemptedImage = useRef<string | null>(null);
-  const locations = rows(view.known?.locations);
-  const maps = rows(view.atlas?.maps || view.maps || []);
-  const map =
-    maps.find(m => m.id === mapChoice) ||
-    maps.find(m => m.referenceOnly && String(m.assetId || "").startsWith("atlas:city:") && locations.some(l => String(l.name || "").toLocaleLowerCase() === String(m.locationName || m.name || "").toLocaleLowerCase())) ||
-    maps.find(
-      (m) =>
-        m.id === (selected?.mapId || content.atlas?.mapId || "atlas-orsaven"),
-    ) ||
-    maps.find((m) => m.overview || m.public) ||
-    maps[0];
+  const [query,setQuery]=useState(""),[selected,setSelected]=useState<Row|null>(null),
+    [mapChoice,setMapChoice]=useState<string|null>(view.preferences?.atlas?.mapId||null),
+    [loadingImage,setLoadingImage]=useState(false),[imageError,setImageError]=useState(""),
+    [geometry,setGeometry]=useState<Row|null>(null),[layerError,setLayerError]=useState(""),
+    [directory,setDirectory]=useState(false),[page,setPage]=useState(0),
+    [layers,setLayers]=useState<Row>(()=>{
+      const defaults={art:true,zones:true,districtNames:true,pins:true,names:false,states:true,coasts:false};
+      try{return {...defaults,...JSON.parse(localStorage.getItem("sdnd-layers")||"{}")};}catch{return defaults;}
+    });
+  const attemptedImage=useRef<string|null>(null);
+  const locations=rows(view.known?.locations);
+  const maps=rows(view.atlas?.maps||view.maps||[]);
+  const map=maps.find(m=>m.id===mapChoice)||maps.find(m=>m.assetId?.startsWith("atlas:city:"))||maps[0];
+  const [expanded,setExpanded]=useState(false);
+  const card=useRef<HTMLElement>(null);
+  useEffect(()=>{
+    if(!expanded)return;
+    const close=(e:KeyboardEvent)=>{if(e.key==="Escape")setExpanded(false);};
+    window.addEventListener("keydown",close);
+    return ()=>window.removeEventListener("keydown",close);
+  },[expanded]);
+  useLayoutEffect(()=>{
+    if(selected&&card.current)card.current.scrollIntoView({block:"nearest"});
+  },[selected,map?.asset,geometry,expanded]);
+  const byId=new Map(locations.map(p=>[p.id,p]));
+  const findMap=(p:Row)=>{
+    let row:Row|undefined=p;
+    const seen=new Set();
+    while(row&&!seen.has(row.id)){
+      seen.add(row.id);
+      const match=maps.find(m=>m.assetId?.startsWith("atlas:city:")&&(m.locationName===row?.name||"atlas-"+m.assetId.slice(11)===row?.mapId));
+      if(match)return match;
+      row=byId.get(row.parentId);
+    }
+    return maps.find(m=>m.id===p.mapId)||maps.find(m=>m.assetId==="atlas:world");
+  };
+  useEffect(()=>{
+    setGeometry(null);setLayerError("");
+    if(!map?.assetId)return;
+    let live=true;
+    api("atlasLayers",{campaignId:view.id,assetId:map.assetId,sha256:map.sha256})
+      .then(result=>{if(live)setGeometry(result);})
+      .catch(e=>{if(live)setLayerError(e.message);});
+    return ()=>{live=false;};
+  },[map?.assetId,map?.sha256,view.id,view.revision,api]);
+  const bind=(g:Row)=>({...byId.get(g.id),...g});
+  const overlay=geometry&&geometry.assetId===map?.assetId?{...geometry,markers:rows(geometry.markers).map(bind),districts:rows(geometry.districts).map(bind)}:null;
+  const projected=overlay?[...overlay.markers,...overlay.districts.filter(p=>p.id)]:[];
+  const focused=useMemo(()=>{
+    if(!selected)return null;
+    const hit=projected.find(p=>p.id===selected.id);
+    if(hit)return {...hit,center:selected.center};
+    return map?.referenceOnly?{...selected,x:null,y:null}:selected;
+  },[geometry,selected,map?.id]);
+  const changeMap=(id:string)=>{
+    setMapChoice(id);setSelected(null);setImageError("");setPage(0);setQuery("");setDirectory(false);
+    attemptedImage.current=null;
+  };
+  const toggle=(id:string)=>{
+    const next={...layers,[id]:!layers[id]};
+    setLayers(next);localStorage.setItem("sdnd-layers",JSON.stringify(next));
+  };
   const loadSelectedImage = useCallback(async () => {
     if (!map?.assetId) return;
     attemptedImage.current = map.assetId;
@@ -2405,93 +2491,64 @@ function AtlasPanel({
   useEffect(() => {
     if (map?.assetId && !map.asset && attemptedImage.current !== map.assetId) loadSelectedImage();
   }, [map?.assetId, map?.asset, loadSelectedImage]);
-  const filtered = locations.filter((l) =>
-    `${l.name} ${l.description} ${l.kind}`
-      .toLowerCase()
-      .includes(query.toLowerCase()),
-  );
+  const filtered=locations.filter(p=>[p.name,p.description,p.kind,byId.get(p.parentId)?.name].join(" ").toLowerCase().includes(query.trim().toLowerCase()))
+    .sort((a,b)=>Number(findMap(b)?.id===map?.id)-Number(findMap(a)?.id===map?.id)||a.name.localeCompare(b.name));
+  const target=focused&&findMap(focused);
+  const select=(p:Row)=>{
+    const dest=findMap(p);
+    if(!projected.some(m=>m.id===p.id)&&dest&&map?.id!==dest.id)changeMap(dest.id);
+    setSelected({...p,center:true});setDirectory(false);setQuery("");setPage(0);
+
+  };
+  const layerOptions=map?.overview?[["art","Artwork"],["states","Borders"],["coasts","Coasts"],["pins","Pins"],["names","Place names"]]:
+    [["art","Artwork"],["zones","Districts"],["districtNames","District names"],["pins","Pins"],["names","Place names"]];
   return (
-    <div className="panel">
+    <div className={"panel atlas-panel"+(expanded?" atlas-wide":"")}>
       <div className="panel-heading">
+        <button className="secondary compact atlas-size" onClick={()=>setExpanded(!expanded)}>{expanded?"Close expanded atlas":"Expand atlas"}</button>
         <span className="eyebrow">THE WORLD AROUND YOU</span>
         <h2>Atlas</h2>
-        <p>Shared geography and the places your character knows.</p>
       </div>
-      <Search
-        value={query}
-        onChange={setQuery}
-        placeholder="Find a known place"
-      />
-      {maps.length > 1 && <label className="atlas-map-select">Reference map
-        <select aria-label="Reference map" value={map?.id || ""} onChange={event => { setMapChoice(event.target.value); setSelected(null); setImageError(""); }}>
-          {maps.map(m => <option key={m.id} value={m.id}>{m.name || m.id}{m.referenceOnly ? " · approved artwork" : " · diagram"}</option>)}
+      {maps.length>1&&<label className="atlas-map-select">Reference map
+        <select aria-label="Reference map" value={map?.id||""} onChange={e=>changeMap(e.target.value)}>
+          {maps.map(m=><option key={m.id} value={m.id}>{m.name||m.id}{m.referenceOnly?" · approved artwork":" · diagram"}</option>)}
         </select>
       </label>}
-      {loadingImage && <p className="visual-notice" role="status">Loading approved map…</p>}
-      {imageError && <div className="visual-notice" role="status"><p>{imageError}</p><button className="text-button" onClick={loadSelectedImage} disabled={loadingImage}>Retry image download</button></div>}
-      {map && (!map.referenceOnly || map.asset) && (
-        <MapCanvas
-          key={map.id}
-          map={map}
-          markers={referenceMapMarkers(map, locations)}
-          initial={view.preferences?.atlas?.mapId === map.id || !view.preferences?.atlas?.mapId ? view.preferences?.atlas : {}}
-          onViewChange={(p) => {
-            preferences({ ...view.preferences, atlas: { ...p, mapId: map.id } }).catch(() => {});
-          }}
-          onSelect={setSelected}
-        />
-      )}
-      <div className="location-list">
-        {filtered.map((l) => (
-          <button
-            key={l.id}
-            className={`location-row ${selected?.id === l.id ? "selected" : ""}`}
-            onClick={() => { setSelected(l); if (l.mapId && maps.some(m => m.id === l.mapId)) setMapChoice(l.mapId); }}
-          >
-            <span className="location-pin">
-              <Icon name="compass" size={18} />
-            </span>
-            <div>
-              <strong>{l.name}</strong>
-              <small>{words(l.kind || "Known location")}</small>
-            </div>
-            <Icon name="arrow" size={16} />
-          </button>
-        ))}
+      <div className="atlas-find">
+        <Search value={query} onChange={q=>{setQuery(q);setPage(0);setDirectory(true);}} placeholder="Search known places"/>
+        <button className="secondary compact" aria-expanded={directory} onClick={()=>setDirectory(!directory)}>{directory?"Close index":"Places ("+locations.length+")"}</button>
       </div>
-      {!filtered.length && (
-        <Empty title="No matching known places" icon="compass">
-          Undiscovered places stay outside this player view.
-        </Empty>
-      )}
-      {selected && (
-        <div className="location-detail">
-          <span className="eyebrow">{words(selected.kind || "Location")}</span>
-          <h3>{selected.name}</h3>
-          <p>{selected.description || "No further description is known."}</p>
-          <button className="text-button" onClick={() => inspect(selected)}>
-            Open location details
-          </button>
-          {rows(view.known?.quests)
-            .filter((q) => q.locationId === selected.id)
-            .map((q) => (
-              <button
-                className="list-card"
-                key={q.id}
-                onClick={() => inspect(q)}
-              >
-                <div>
-                  <strong>{q.title || q.name}</strong>
-                  <small>{q.status}</small>
-                </div>
-                <Icon name="arrow" size={14} />
-              </button>
-            ))}
-        </div>
-      )}
-      <p className="fine">
-        Approved maps are visual references. Viewing a map never moves your character or adds discoveries. The list above contains only places known in this campaign.
-      </p>
+      {directory&&<div className="location-list">
+        {filtered.slice(page*8,page*8+8).map(p=><button key={p.id} className="location-row" onClick={()=>select(p)}>
+          <div><strong>{p.name}</strong><small>{[words(p.kind||"Known location"),byId.get(p.parentId)?.name].filter(Boolean).join(" · ")}</small></div>
+          <Icon name="arrow" size={14}/></button>)}
+        {!filtered.length&&<p>No matching known places.</p>}
+        {filtered.length>8&&<div className="journal-nav">
+          <button className="text-button" disabled={!page} onClick={()=>setPage(page-1)}>Previous</button>
+          <span>{page+1} / {Math.ceil(filtered.length/8)}</span>
+          <button className="text-button" disabled={(page+1)*8>=filtered.length} onClick={()=>setPage(page+1)}>Next</button>
+        </div>}
+      </div>}
+      {overlay&&<div className="atlas-layers" role="group" aria-label="Map layers">
+        {layerOptions.map(([id,label])=><label key={id}><input type="checkbox" checked={!!layers[id]} onChange={()=>toggle(id)}/>{label}</label>)}
+      </div>}
+      {layerError&&<p role="status">Layers unavailable. {layerError}</p>}
+      {loadingImage&&<p role="status">Loading approved map…</p>}
+      {imageError&&<div role="alert"><p>{imageError}</p><button className="text-button" onClick={loadSelectedImage} disabled={loadingImage}>Retry image download</button></div>}
+      {map&&(!map.referenceOnly||map.asset)&&<MapCanvas key={map.id} map={map}
+        markers={referenceMapMarkers(map,locations)} overlay={overlay} layers={overlay?layers:undefined} focus={focused}
+        initial={view.preferences?.atlas?.mapId===map.id?view.preferences.atlas:{}}
+        onViewChange={p=>{preferences({...view.preferences,atlas:{...p,mapId:map.id}}).catch(()=>{});}}
+        onSelect={p=>setSelected({...p,center:false})}/>}
+      {focused?<article className="place-card" ref={card}>
+        <button className="icon-button" aria-label="Close location" onClick={()=>setSelected(null)}><Icon name="close"/></button>
+        <span className="eyebrow">{[words(focused.kind||"Location"),byId.get(focused.parentId)?.name].filter(Boolean).join(" · ")}</span>
+        <h3>{focused.name}</h3>
+        <p>{focused.description||focused.publicDescription||"No description recorded."}</p>
+        {!Number.isFinite(focused.x)&&<p className="fine">No verified pin on this map.</p>}
+        {target?.assetId?.startsWith("atlas:city:")&&target.id!==map?.id&&<button className="text-button" onClick={()=>changeMap(target.id)}>Open {target.locationName} map</button>}
+        {rows(view.known?.quests).filter(q=>q.locationId===focused.id).map(q=><button key={q.id} className="text-button" onClick={()=>inspect(q)}>{q.title||q.name}</button>)}
+      </article>:<p className="fine">Select a pin, district or known place to read its entry. Zoom in to separate nearby names. Browsing never moves your character.</p>}
       <div className="atlas-source-status">
         <span className="fine">{visualStatus?.commit ? `Image collection ${String(visualStatus.commit).slice(0, 8)}.` : "Approved images are downloaded from the shared atlas and kept locally."}</span>
         <button type="button" className="text-button" disabled={loadingImage} onClick={async () => {
@@ -2650,10 +2707,11 @@ function PrivateNotesManager({
   api: (m: string, a?: Row) => Promise<any>;
   onError: (m: string) => void;
   onInclude: (s: string) => void;
-  onRefresh: () => Promise<any>;
+  onRefresh: (notes:Row[]) => void;
 }) {
   const recovered = unsavedNoteDrafts.get(view.id) || null;
-  const [section, setSection] = useState("notes"),
+  const [confirm, setConfirm] = useState(false),
+    [removing,setRemoving]=useState(false),
     [query, setQuery] = useState(""),
     [notes, setNotes] = useState<Row[]>(rows(view.notes)),
     [selected, setSelected] = useState<string | null>(recovered?.id || null),
@@ -2664,7 +2722,8 @@ function PrivateNotesManager({
     dirtyRef = useRef(!!recovered),
     queue = useRef(Promise.resolve()),
     saving = useRef(false),
-    mounted = useRef(true);
+    mounted = useRef(true),
+    latestNotes=useRef(notes);
   const persist = useCallback(() => {
     if (!dirtyRef.current || !current.current) return queue.current;
     const snapshot = { ...current.current };
@@ -2703,12 +2762,13 @@ function PrivateNotesManager({
           unsavedNoteDrafts.get(view.id)?.title === snapshot.title
         )
           unsavedNoteDrafts.delete(view.id);
+        latestNotes.current=[merged,...latestNotes.current.filter(x=>x.id!==merged.id)];
         if (mounted.current) {
-          setNotes((n) => [...n.filter((x) => x.id !== merged.id), merged]);
+          setNotes(latestNotes.current);
           setStatus(dirtyRef.current ? "Unsaved changes" : "Saved locally");
           setDirty(dirtyRef.current);
         }
-        await onRefresh();
+        onRefresh(latestNotes.current);
       } catch (e: any) {
         dirtyRef.current = true;
         if (mounted.current) {
@@ -2738,6 +2798,7 @@ function PrivateNotesManager({
     if (note.id === current.current?.id) return;
     await persist();
     if (dirtyRef.current) return;
+    setConfirm(false);
     setSelected(note.id);
     setEditor(note);
     current.current = note;
@@ -2762,116 +2823,31 @@ function PrivateNotesManager({
       tags: [],
       revision: 0,
     });
-  const journal = rows(view.journal || view.history).filter((j) =>
-    `${j.title || ""} ${j.summary || j.text || j.assistant || ""}`
-      .toLowerCase()
-      .includes(query.toLowerCase()),
-  );
+  const remove=async()=>{
+    if(removing)return;
+    setRemoving(true);
+    try {
+      await persist();
+      if(dirtyRef.current)return;
+      const target=current.current;
+      if(!target)return;
+      if(target.revision) await api("removeNote",{campaignId:view.id,id:target.id,expectedRevision:target.revision});
+      latestNotes.current=latestNotes.current.filter(x=>x.id!==target.id);
+      unsavedNoteDrafts.delete(view.id);
+      current.current=null;
+      setSelected(null);setEditor(null);setNotes(latestNotes.current);
+      setDirty(false);setConfirm(false);setStatus("");
+      onRefresh(latestNotes.current);
+    } catch(e:any){onError(e.message);}
+    finally{setRemoving(false);}
+  };
   return (
-    <div className="panel">
-      <div className="panel-heading">
-        <span className="eyebrow">WORDS TO RETURN TO</span>
-        <h2>Notes & journal</h2>
-        <p>Your thoughts beside the record of what actually happened.</p>
-      </div>
-      <div className="segmented">
-        <button
-          className={section === "notes" ? "active" : ""}
-          onClick={() => {
-            persist();
-            setSection("notes");
-          }}
-        >
-          My notes
-        </button>
-        <button
-          className={section === "journal" ? "active" : ""}
-          onClick={() => {
-            persist();
-            setSection("journal");
-          }}
-        >
-          Campaign journal
-        </button>
-        <button
-          className={section === "world" ? "active" : ""}
-          onClick={() => {
-            persist();
-            setSection("world");
-          }}
-        >
-          World records
-        </button>
-      </div>
-      <Search
-        value={query}
-        onChange={setQuery}
-        placeholder={
-          section === "notes"
-            ? "Find a note"
-            : section === "world"
-              ? "Find a disclosed record"
-              : "Find an accepted event"
-        }
-      />
-      {section === "world" ? (
-        <div className="world-records">
-          <p className="fine">
-            Disclosed campaign records retain their accepted source references.
-            Independent plans advance only through actual events and fictional
-            time.
-          </p>
-          {[
-            ...rows(view.domains?.disclosedRecords),
-            ...rows(view.domains?.knownFacts),
-          ]
-            .filter((record) =>
-              `${record.statement || ""} ${record.kind || ""}`
-                .toLowerCase()
-                .includes(query.toLowerCase()),
-            )
-            .map((record, index) => (
-              <article
-                className="journal-entry"
-                key={record.id || record.factId || index}
-              >
-                <span className="chip">
-                  {words(record.kind || "Known fact")}
-                </span>
-                <p>{record.statement}</p>
-                {record.asOf && (
-                  <small>
-                    As of:{" "}
-                    {typeof record.asOf === "string"
-                      ? record.asOf
-                      : `Day ${record.asOf.day ?? "—"}`}
-                  </small>
-                )}
-                {record.sourceEvent && (
-                  <p className="fine">
-                    Source:{" "}
-                    {typeof record.sourceEvent === "string"
-                      ? record.sourceEvent
-                      : record.sourceEvent.id ||
-                        record.sourceEvent.path ||
-                        "Accepted event"}
-                  </p>
-                )}
-              </article>
-            ))}
-          {!rows(view.domains?.disclosedRecords).length &&
-            !rows(view.domains?.knownFacts).length && (
-              <Empty title="No disclosed world records" icon="book">
-                Estates, markets, relationships and known history appear here
-                when the accepted records disclose them.
-              </Empty>
-            )}
-        </div>
-      ) : section === "notes" ? (
-        <>
+    <div className="private-notes">
+      <p className="fine">Personal notes are separate from established facts. Including one in chat puts it in your draft.</p>
+      <Search placeholder="Find a note" value={query} onChange={setQuery}/>
           <div className="heading-inline space">
             <span className="caption">Personal notes · autosaved</span>
-            <button className="text-button" onClick={add}>
+            <button className="text-button" disabled={removing} onClick={add}>
               <Icon name="plus" size={15} />
               New note
             </button>
@@ -2887,7 +2863,7 @@ function PrivateNotesManager({
                 <button
                   key={n.id}
                   className={`note-tile ${n.id === selected ? "selected" : ""}`}
-                  onClick={() => choose(n)}
+                  disabled={removing} onClick={() => choose(n)}
                 >
                   <strong>{n.title || "Untitled note"}</strong>
                   <small>{String(n.body || "Empty note").slice(0, 95)}</small>
@@ -2896,6 +2872,7 @@ function PrivateNotesManager({
           </div>
           {editor ? (
             <div className="note-editor">
+              <fieldset disabled={removing}>
               <label>
                 Title
                 <input
@@ -2908,6 +2885,7 @@ function PrivateNotesManager({
               <label className="note-body-label">
                 Your notes
                 <textarea
+                  aria-label="Your notes"
                   value={editor.body}
                   onChange={(e) => update({ body: e.target.value })}
                   onBlur={() => persist()}
@@ -2931,6 +2909,7 @@ function PrivateNotesManager({
                   placeholder="Orsaven, people, questions"
                 />
               </label>
+              </fieldset>
               <div className="card-footer">
                 <span
                   className={`caption ${status === "Not saved" ? "danger-text" : ""}`}
@@ -2950,7 +2929,13 @@ function PrivateNotesManager({
                   <Icon name="link" size={15} />
                   Include in next message
                 </button>
+                <button className="text-button danger-text" disabled={removing} onClick={()=>setConfirm(true)}>Delete note</button>
               </div>
+              {confirm&&<div className="note-confirm" role="group" aria-label="Confirm note removal">
+                <p>Remove this note from My notes? Saved revisions remain in local history and backups.</p>
+                <button className="secondary compact" disabled={removing} onClick={()=>setConfirm(false)}>Cancel</button>
+                <button className="secondary compact danger-text" disabled={removing} onClick={remove}>Confirm removal</button>
+              </div>}
             </div>
           ) : (
             <Empty
@@ -2958,66 +2943,11 @@ function PrivateNotesManager({
               icon="book"
             >
               Your hypotheses stay separate from world truth and NPC knowledge.
-              <button className="secondary compact" onClick={add}>
+              <button className="secondary compact" disabled={removing} onClick={add}>
                 Write a note
               </button>
             </Empty>
           )}
-        </>
-      ) : (
-        <>
-          <p className="fine">
-            Accepted events only. Personal notes never change this record.
-          </p>
-          {journal.length ? (
-            journal.map((j, i) => (
-              <article className="journal-entry" key={j.id || j.requestId || i}>
-                <span className="journal-turn">
-                  Turn {j.revision ?? j.turn ?? i + 1}
-                </span>
-                <h3>{j.title || j.summary || "Recorded event"}</h3>
-                <p>{j.text || j.assistant || j.description || j.input}</p>
-                <button
-                  className="text-button"
-                  onClick={() =>
-                    document
-                      .getElementById(`turn-${j.revision ?? j.turn ?? i}`)
-                      ?.scrollIntoView({ behavior: "smooth", block: "center" })
-                  }
-                >
-                  View conversation
-                  <Icon name="arrow" size={14} />
-                </button>
-              </article>
-            ))
-          ) : (
-            <Empty title="A story waiting to be written" icon="book">
-              Accepted events will appear after play. Your starting
-              configuration is not a past adventure.
-            </Empty>
-          )}
-          {rows(view.known?.quests).length > 0 && (
-            <div className="sheet-section">
-              <h3>Known quests</h3>
-              {rows(view.known.quests).map((q) => (
-                <div className="quest-card" key={q.id}>
-                  <span className="chip">{words(q.status || "Known")}</span>
-                  <h3>{q.title || q.name}</h3>
-                  <p>{q.description || q.summary}</p>
-                  {(q.terms || q.offeredTerms) && (
-                    <div className="quest-terms">
-                      <strong>
-                        {q.terms ? "Accepted terms" : "Offered terms"}
-                      </strong>
-                      <p>{q.terms || q.offeredTerms}</p>
-                    </div>
-                  )}
-                </div>
-              ))}
-            </div>
-          )}
-        </>
-      )}
     </div>
   );
 }
@@ -3358,6 +3288,7 @@ function PresetCreateForm({
 }
 
 function Settings({
+  theme,setTheme,
   boot,
   view,
   busy,
@@ -3377,6 +3308,7 @@ function Settings({
   onError: (m: string) => void;
   onView: (v: Row) => void;
   onManageNotes: () => void;
+  theme: string; setTheme: (value:string)=>void;
 }) {
   const [working, setWorking] = useState(""),
     [model, setModel] = useState(boot.model || ""),
@@ -3410,6 +3342,12 @@ function Settings({
   };
   return (
     <div className="settings">
+      <section className="appearance">
+        <h3>Appearance</h3>
+        <div className="segmented" aria-label="Color theme">
+          {["dark","light"].map(mode=><button key={mode} className={theme===mode?"active":""} aria-pressed={theme===mode} onClick={()=>setTheme(mode)}>{mode==="dark"?"Dark mode":"Light mode"}</button>)}
+        </div>
+      </section>
       <section>
         <div className="heading-inline">
           <h3>ChatGPT connection</h3>

@@ -74,6 +74,12 @@ try {
   await page.getByLabel("Your action or dialogue").fill("I use Second Wind");
   await page.getByRole("button", { name: "Send", exact: true }).click();
   await page.locator('.streaming .message-body').getByText(/^TEST FIXTURE: You catch your breath/).waitFor();
+  const promptGap=()=>page.evaluate(()=>document.querySelector('.message.player').getBoundingClientRect().top-document.querySelector('.conversation').getBoundingClientRect().top);
+  assert.ok(Math.abs(await promptGap()-14)<3,'Begin at the submitted player message');
+  await page.locator('.streaming').evaluate(el=>{el.style.minHeight='1500px';});
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  assert.ok(Math.abs(await promptGap()-14)<3,'Growth must not pull the reader to the bottom');
+  await page.locator('.streaming').evaluate(el=>el.style.minHeight='');
   const provisional=(await page.evaluate(()=>window.game.invoke('bootstrap'))).data.view;
   assert.equal(provisional.revision,0,'A streamed draft must not commit staged resources.');
   assert.equal(provisional.character.resources.find(r=>r.id==='secondWind').current,1);
@@ -124,6 +130,11 @@ try {
       0,
     );
   }
+  await page.getByRole('button',{name:'Notes & journal',exact:true}).click();
+  await page.getByRole('button',{name:'Campaign journal',exact:true}).click();
+  await page.locator('.journal-turn-card summary').click();
+  assert.match(await page.locator('.journal-turn-card').innerText(),/Second Wind/);
+  await page.getByRole('button',{name:'Character',exact:true}).click();
   const diagnostics = path.join(data, 'dm-diagnostics.json');
   const photo=path.join(data,'synthetic-private.png');
   await writeFile(photo,Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=","base64"));

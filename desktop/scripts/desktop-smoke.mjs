@@ -184,16 +184,22 @@ export async function runDesktopSmoke({
     await page.screenshot({
       path: path.join(out, `${outputPrefix}-character.png`),
     });
-    mark("private note persistence");
-    await page
-      .getByRole("button", { name: "Settings and backups", exact: true })
-      .click();
-    await page
-      .getByRole("button", { name: "Manage private notes", exact: true })
-      .click();
-    await page
-      .getByRole("dialog", { name: "Private notes", exact: true })
-      .waitFor();
+    mark("reading preferences and sidebar notes");
+    assert.equal(await page.locator("html").getAttribute("data-theme"),"dark");
+    assert.equal(await page.getByLabel("Auto-scroll replies").isChecked(),false);
+    await page.getByRole("button",{name:"Settings and backups",exact:true}).click();
+    await page.getByRole("button",{name:"Light mode",exact:true}).click();
+    assert.equal(await page.locator("html").getAttribute("data-theme"),"light");
+    await page.getByRole("button",{name:"Close dialog",exact:true}).click();
+    await page.getByLabel("Auto-scroll replies").check();
+    await page.getByRole("button",{name:"Notes & journal",exact:true}).click();
+    await page.getByRole("button",{name:"New note",exact:true}).click();
+    await page.getByLabel("Title",{exact:true}).fill("Temporary");
+    await page.getByLabel("Your notes",{exact:true}).fill("For removal");
+    await page.getByRole("button",{name:"Delete note",exact:true}).click();
+    await page.getByRole("button",{name:"Confirm removal",exact:true}).click();
+    await page.getByLabel("Your notes",{exact:true}).waitFor({state:"hidden"});
+    assert.equal((await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view.notes.length,0);
     await page.getByRole("button", { name: "New note", exact: true }).click();
     await page.getByLabel("Title", { exact: true }).fill("A private suspicion");
     await page
@@ -209,12 +215,10 @@ export async function runDesktopSmoke({
     assert.equal(current.revision, 0);
     assert.equal(current.known.facts.length, 0);
     assert.equal(current.notes.length, 1);
-    await page
-      .getByRole("button", { name: "Close dialog", exact: true })
-      .click();
-    await page
-      .getByRole("button", { name: "Notes & journal", exact: true })
-      .click();
+    await page.getByLabel("Your notes",{exact:true}).fill("A revised thought about the boatman.");
+    await page.getByLabel("Title",{exact:true}).click();
+    await until(async()=> (await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view.notes[0]?.body==="A revised thought about the boatman.");
+    await page.getByRole("button",{name:"Campaign journal",exact:true}).click();
     await assertReferencePanelReadOnly(page, "Notes & journal");
     mark("scene map view preference");
     await page.getByRole("button", { name: "Scene map", exact: true }).click();
@@ -279,6 +283,9 @@ export async function runDesktopSmoke({
       await resumed.evaluate(() => window.game.invoke("bootstrap"))
     ).data;
     assert.equal(reopened.view.id, resumeId);
+    assert.equal(await page.locator("html").getAttribute("data-theme"),"light");
+    assert.equal(await page.getByLabel("Auto-scroll replies").isChecked(),true);
+    assert.equal(reopened.view.notes[0].body,"A revised thought about the boatman.");
     assert.equal(reopened.view.notes[0].title, "A private suspicion");
     assert.equal(reopened.view.preferences.sceneMap.zoom, 1.2);
     assert.equal(reopened.view.revision, 0);
@@ -307,7 +314,7 @@ export async function runDesktopSmoke({
         "real disconnected account status",
         "UI campaign creation with bundled content and SQLite",
         "seven reference panels read only, including a wizard’s populated spell list and reference dialog",
-        "private note management outside the read-only reference panels",
+        "sidebar note create, edit, remove and restart with dark default and persisted reading preferences",
         "map zoom without movement",
         "export/import via real IPC with native dialogs stubbed",
         "restart exact local campaign",

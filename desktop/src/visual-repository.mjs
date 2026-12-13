@@ -1,3 +1,4 @@
+import {publicLayers} from './atlas-layers.mjs';
 import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, lstatSync, mkdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join, parse, resolve } from 'node:path';
@@ -211,5 +212,6 @@ export class VisualSnapshot {
   catalogue() { return freeze(copy(this.#index.catalogue)); }
   get(id) { need(typeof id === 'string' && id.length <= 100, 'Visual asset ID is invalid.'); const asset = this.#index.catalogue.find(row => row.id === id); need(asset, 'This image is not in the approved atlas catalogue.', 'VISUAL_ASSET_NOT_FOUND'); return freeze(copy(asset)); }
   search(query, { kind = null, limit = 20 } = {}) { need(typeof query === 'string' && query.length <= 300 && (kind === null || ['world-map', 'city-map'].includes(kind)) && Number.isSafeInteger(limit) && limit > 0 && limit <= 50, 'Visual search options are invalid.'); const words = query.normalize('NFKD').toLowerCase().match(/[\p{L}\p{N}]+/gu) || []; need(words.length <= 30, 'Visual search has too many terms.'); return freeze(copy(this.#index.catalogue.filter(row => (!kind || row.kind === kind) && words.every(word => `${row.name} ${row.subject} ${row.kind}`.normalize('NFKD').toLowerCase().includes(word))).slice(0, limit))); }
+  layers(id,places) { return publicLayers(this.#index,this.get(id),places); }
   async load(id) { return this.#repository.load(this.#index, this.get(id)); }
 }

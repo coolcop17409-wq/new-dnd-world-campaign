@@ -1,3 +1,11 @@
+# Desktop 0.6.1-alpha.1 review build
+
+Reading controls, dark and light themes, sidebar note editing, bounded journal pages and approved atlas overlays. This is an unsigned development build. The signed-in account gate from 0.6.0 remains open. Verification for each build is recorded separately.
+
+The city layers use the verified per-city JSON from the selected GitHub atlas snapshot and its own coordinate plane. Only known places receive interactive labels. The world overlay is a bounded geometry extract from edition 77 at a3ecf294c487dd04325e5564085457a7174059a5. It uses 115 positions before knowledge filtering, 31 major state outlines and three coastline paths. Source hashes from atlas/manifest.json must match the bundle before display. This omits private routes, prose and finer local claims. The app never runs remote SVG or HTML. Saved campaigns retain their original rules and maps.
+
+## Previous milestone
+
 # Desktop 0.6.0-alpha.1 review build
 
 This unsigned development candidate continues the open DM application. It adds typed local memory, scoped tools, source-linked geographic leads, licensed 2014 reference lookup, dice details, private reports from due plans, local portraits and opt-in redacted diagnostics. See DM_PARITY.md for scope, sources, recovery and open gates. Automated tests and independently model-driven checks are separate. The current signed-in installed Responses path and matched native ChatGPT evaluation remain release gates. Use the build-specific verification report for exact results and hashes. No personal campaign archive or credentials ship with this app.

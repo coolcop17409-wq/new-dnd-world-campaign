@@ -317,3 +317,38 @@ test('full transcript search finds decoded text older than the recent 1000-entry
   assert.equal(store.db.prepare('SELECT total_changes() AS count').get().count, changes);
   assert.deepEqual(store.load('one'), state); assert.equal(store.events('one').length, 0);
 });
+
+test('journal pages are bounded, searchable across all turns and exclude other campaigns and administration', t=>{
+ const {store}=setup(t);
+ for(const id of ['one','two'])store.create(fixture(id));
+ for(let i=1;i<=66;i++){
+   const requestId='entry-'+i, expectedRevision=i-1;
+   store.beginRequest('one',{requestId,expectedRevision,input:i===2?'old personal question':'I wait',command:{kind:'fixture'}});
+   store.commit('one',{requestId,expectedRevision,state:{...store.load('one'),revision:i},evidence:{gameplayChanged:i!==4,secret:'DM-only'},assistant:'reply '+i});
+ }
+ start(store,'two');finish(store,'two');
+ const first=store.journalPage('one');
+ assert.equal(first.entries.length,20);assert.equal(first.nextBefore,47);
+ assert.equal(store.journalPage('one',{query:'personal question'}).entries[0].revision,2);
+ assert.equal(store.journalPage('one',{query:'reply 12'}).entries.length,1);
+ assert.equal(store.journalPage('two',{query:'reply'}).entries.length,0);
+ assert(!JSON.stringify(first).includes('DM-only'));
+ start(store,'one','newer');finish(store,'one','newer');
+ let page=first, turns=[];
+ do{turns.push(...page.entries.map(e=>e.revision));page=page.nextBefore?store.journalPage('one',{before:page.nextBefore}):null;}while(page);
+ assert.deepEqual(turns,Array.from({length:66},(_,i)=>66-i).filter(i=>i!==4));
+ assert.equal(store.events('one').length,67);
+});
+test('remove personal notes only at their exact local revision and retain history on restore', t=>{
+ const {store,dir}=setup(t);store.create(fixture('one'));store.create(fixture('two'));
+ const n=store.saveNote('one',{title:'test',body:'old'});
+ store.saveNote('one',{id:n.id,body:'current',expectedRevision:1});
+ const del=(id,expectedRevision)=>store.removeNote(id,{id:n.id,expectedRevision});
+ throwsCode(()=>del('two',2),'STALE_NOTE');throwsCode(()=>del('one',1),'STALE_NOTE');
+ del('one',2);assert.deepEqual(store.notes('one'),[]);
+ throwsCode(()=>store.saveNote('one',{id:n.id,body:'late'}),'STALE_NOTE');
+ assert.equal(store.load('one').revision,0);
+ const file=join(dir,'notes.sdndsave');store.exportCampaign('one',file);
+ const restored=store.importCampaign(file);
+ assert.deepEqual(store.notes(restored.id),[]);
+});

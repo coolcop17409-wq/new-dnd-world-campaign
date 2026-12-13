@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 
 const gameplayControl =
-  /^(?:choose action|submit this intention|record\s*&\s*resume|cast(?:\s|$)|give(?:\s|$)|pay(?:\s|$)|equip(?:\s|$)|unequip(?:\s|$)|attack(?:\s|$)|roll(?:\s|$)|travel(?:\s|$)|go there(?:\s|$)|take (?:a )?(?:short|long|overnight) rest|use(?: item| feature| action| this|$)|accept(?:\s|$)|decline(?:\s|$)|claim(?:\s|$)|prepare(?:\s|$)|unprepare(?:\s|$)|new note|save note|delete note|archive note|include (?:note )?in chat)/i;
+  /^(?:choose action|submit this intention|record\s*&\s*resume|cast(?:\s|$)|give(?:\s|$)|pay(?:\s|$)|equip(?:\s|$)|unequip(?:\s|$)|attack(?:\s|$)|roll(?:\s|$)|travel(?:\s|$)|go there(?:\s|$)|take (?:a )?(?:short|long|overnight) rest|use(?: item| feature| action| this|$)|accept(?:\s|$)|decline(?:\s|$)|claim(?:\s|$)|prepare(?:\s|$)|unprepare(?:\s|$))/i;
 export async function assertInformationalControls(container, context) {
   const labels = await container
     .getByRole("button")
@@ -17,16 +17,16 @@ export async function assertInformationalControls(container, context) {
   assert.deepEqual(
     labels.filter((label) => gameplayControl.test(label)),
     [],
-    `${context} must contain reference controls, not gameplay or note-editing controls`,
+    `${context} must contain reference controls, not gameplay controls`,
   );
   assert.equal(
     await container
       .locator(
-        'textarea:not([readonly]):visible, input[type="number"]:visible, [contenteditable="true"]:visible',
+        'textarea:not([readonly]):not(.private-notes textarea):visible, input[type="number"]:visible, [contenteditable="true"]:visible',
       )
       .count(),
     0,
-    `${context} must not expose editable gameplay or note fields`,
+    `${context} must not expose editable gameplay fields`,
   );
 }
 export async function assertReferencePanelReadOnly(page, name) {

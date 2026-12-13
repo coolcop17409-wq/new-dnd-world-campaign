@@ -427,9 +427,9 @@ export class CampaignStore {
     requireThat(sha(row.result_json) === row.result_hash, 'CORRUPT_SAVE', 'An operation receipt failed its checksum.');
     return { requestId: row.request_id, operationId: row.operation_id, spec: parse(row.spec_json), result: parse(row.result_json), createdAt: row.created_at };
   }
-  receipts(id, requestId) {
+  receipts(id, requestId, {chatRepliesOnly=false}={}) {
     this._campaign(id);
-    return this.db.prepare('SELECT * FROM receipts WHERE campaign_id=? AND request_id=? ORDER BY created_at,operation_id').all(id, requestId).map(r => {
+    return this.db.prepare(`SELECT * FROM receipts WHERE campaign_id=? AND request_id=? ${chatRepliesOnly?"AND operation_id GLOB 'player-input-chat:*'":""} ORDER BY created_at,operation_id`).all(id, requestId).map(r => {
       requireThat(sha(r.result_json) === r.result_hash, 'CORRUPT_SAVE', 'An operation receipt failed its checksum.');
       return { operationId: r.operation_id, spec: parse(r.spec_json), result: parse(r.result_json), createdAt: r.created_at };
     });
@@ -531,6 +531,24 @@ export class CampaignStore {
     return this.db.prepare("SELECT * FROM (SELECT * FROM transcript WHERE campaign_id=? AND instr(lower(json_extract(content_json, '$')),lower(?))>0 ORDER BY sequence DESC LIMIT ?) ORDER BY sequence").all(id, phrase, limit)
       .map(r => ({ id: String(r.sequence), requestId: r.request_id, role: r.role, content: parse(r.content_json), revision: r.revision, createdAt: r.created_at }));
   }
+  // Keyset pagination over the event index. Never deserialize a saved world or
+  // pass private operation receipts to the journal just to show an entry.
+  journalPage(id, {before=null,query=''}={}) {
+    this._campaign(id);
+    requireThat(before===null || Number.isSafeInteger(before)&&before>0,'INVALID_QUERY','Invalid journal cursor.');
+    requireThat(typeof query==='string' && query.length<=500 && !query.includes('\0'),'INVALID_QUERY','Invalid journal search.');
+    const phrase=query.trim();
+    const rows=this.db.prepare(`SELECT a.revision,a.request_id,a.created_at,
+      json_extract(a.assistant_json,'$') AS reply, json_extract(t.content_json,'$') AS prompt
+      FROM accepted_events a LEFT JOIN transcript t
+        ON t.campaign_id=a.campaign_id AND t.request_id=a.request_id AND t.role='user'
+      WHERE a.campaign_id=? AND a.revision<? AND json_extract(a.evidence_json,'$.gameplayChanged') IS NOT 0
+        ${phrase?"AND (instr(lower(json_extract(a.assistant_json,'$')),lower(?)) OR instr(lower(json_extract(t.content_json,'$')),lower(?)))":''}
+      ORDER BY a.revision DESC LIMIT 21`).all(id,before??Number.MAX_SAFE_INTEGER,...(phrase?[phrase,phrase]:[]));
+    const entries=rows.slice(0,20).map(r=>({id:r.request_id,requestId:r.request_id,revision:r.revision,createdAt:r.created_at,
+      title:typeof r.prompt==='string'?r.prompt:'', text:typeof r.reply==='string'?r.reply:''}));
+    return {entries,nextBefore:rows.length>20?entries.at(-1).revision:null};
+  }
   events(id) {
     this._campaign(id);
     return this.db.prepare('SELECT * FROM accepted_events WHERE campaign_id=? ORDER BY revision').all(id).map(r => ({ requestId: r.request_id, revision: r.revision, predecessorHash: r.predecessor_hash, hash: r.event_hash, evidence: parse(r.evidence_json), state: parse(r.state_json), assistant: parse(r.assistant_json), createdAt: r.created_at }));
@@ -546,11 +564,23 @@ export class CampaignStore {
     this._transaction(() => {
       this._campaign(id);
       const old = this.db.prepare('SELECT revision FROM notes WHERE campaign_id=? AND id=?').get(id, noteId);
-      requireThat((old?.revision || 0) === expectedRevision, 'STALE_NOTE', 'This note was edited elsewhere. Reload it before saving.');
+      requireThat((old?.revision || 0) === expectedRevision && (old || !this.db.prepare('SELECT 1 FROM note_history WHERE campaign_id=? AND id=? LIMIT 1').get(id,noteId)), 'STALE_NOTE', 'This note was edited elsewhere. Reload it before saving.');
       this.db.prepare('INSERT INTO notes VALUES (?,?,?,?,?) ON CONFLICT(campaign_id,id) DO UPDATE SET revision=excluded.revision,value_json=excluded.value_json,updated_at=excluded.updated_at').run(id, noteId, expectedRevision + 1, value, time);
       this.db.prepare('INSERT INTO note_history VALUES (?,?,?,?,?)').run(id, noteId, expectedRevision + 1, value, time);
     });
     return { ...parse(value), revision: expectedRevision + 1, updatedAt: time };
+  }
+  removeNote(id,{id:noteId,expectedRevision}) {
+    requireThat(typeof noteId==='string'&&noteId.length>0&&Number.isSafeInteger(expectedRevision)&&expectedRevision>0,'INVALID_NOTE','A saved note and revision are required.');
+    this._transaction(()=>{
+      this._campaign(id);
+      const result=this.db.prepare('DELETE FROM notes WHERE campaign_id=? AND id=? AND revision=?').run(id,noteId,expectedRevision);
+      requireThat(result.changes===1,'STALE_NOTE','This note has changed. Reopen it before removing it.');
+      // note_history is immutable. A deletion marker prevents obsolete drafts
+      // from becoming a new note with an old identity.
+      this.db.prepare('INSERT INTO note_history VALUES (?,?,?,?,?)').run(id,noteId,expectedRevision+1,json({id:noteId,removed:true}),now());
+    });
+    return {removed:noteId};
   }
   preferences(id) { this._campaign(id); const r = this.db.prepare('SELECT * FROM preferences WHERE campaign_id=?').get(id); return r ? parse(r.value_json) : {}; }
   savePreferences(id, value) {

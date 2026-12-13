@@ -1,18 +1,32 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 type Row = Record<string, any>;
 const rows = (value: any): Row[] => (Array.isArray(value) ? value : []);
 const words = (value: any) => String(value || "").replaceAll("-", " ");
-export function JournalReference({ view }: { view: Row }) {
+export function JournalReference({ view, api, children }: { view: Row; api: (method:string,args:Row)=>Promise<any>; children:React.ReactNode }) {
   const [section, setSection] = useState("notes"),
     [query, setQuery] = useState("");
   const matches = (...values: any[]) =>
     values.join(" ").toLowerCase().includes(query.toLowerCase());
-  const notes = rows(view.notes).filter((note) =>
-    matches(note.title, note.body, ...(note.tags || [])),
-  );
-  const journal = rows(view.journal || view.history).filter((entry) =>
-    matches(entry.title, entry.summary, entry.text, entry.assistant),
-  );
+  const [page, setPage] = useState<Row>({entries:view.journal,nextBefore:view.journalNext});
+  const [cursors,setCursors] = useState<(number|null)[]>([null]);
+  const [loading,setLoading]=useState(false);
+  const [error,setError]=useState("");
+  const cursor=cursors.at(-1);
+  useEffect(()=>{
+    if(section!=="journal")return;
+    let live=true;
+    setError("");
+    if(!query.trim()&&!cursor){
+      setPage({entries:view.journal,nextBefore:view.journalNext}); setLoading(false); return;
+    }
+    setLoading(true);
+    const timer=setTimeout(()=>api("journalPage",{campaignId:view.id,before:cursor,query:query.trim()})
+      .then(result=>{if(live)setPage(result);})
+      .catch(e=>{if(live)setError(e.message);})
+      .finally(()=>{if(live)setLoading(false);}),query?180:0);
+    return ()=>{live=false;clearTimeout(timer);};
+  },[section,query,view.id,view.revision,view.journal,view.journalNext,cursor,api]);
+  const journal=rows(page.entries);
   const records = [
     ...rows(view.domains?.disclosedRecords),
     ...rows(view.domains?.knownFacts),
@@ -37,74 +51,40 @@ export function JournalReference({ view }: { view: Row }) {
           <button
             key={id}
             className={section === id ? "active" : ""}
-            onClick={() => setSection(id)}
+            onClick={() => {setSection(id);setQuery("");setCursors([null]);}}
           >
             {name}
           </button>
         ))}
       </div>
-      <label className="reference-search">
+      {section!=="notes" && <label className="reference-search">
         <span className="sr-only">Search notes and journal</span>
         <input
           type="search"
           value={query}
-          onChange={(event) => setQuery(event.target.value)}
-          placeholder="Find a note or record"
+          maxLength={500} onChange={(event) => {setQuery(event.target.value);setCursors([null]);}}
+          placeholder={section==="journal"?"Search all journal turns":"Find a record"}
         />
-      </label>
-      {section === "notes" && (
-        <>
-          <p className="fine">
-            Personal notes are separate from world facts. Manage them in
-            Settings → Manage private notes.
-          </p>
-          {notes.map((note) => (
-            <article className="journal-entry note-reference" key={note.id}>
-              <h3>{note.title || "Untitled note"}</h3>
-              <p>{note.body || "Empty note"}</p>
-              {note.tags?.length > 0 && <small>{note.tags.join(" · ")}</small>}
-            </article>
-          ))}
-          {!notes.length && (
-            <p className="muted">No matching personal notes.</p>
-          )}
-        </>
-      )}
-      {section === "journal" && (
-        <>
-          <p className="fine">
-            Accepted events only. Reading this record does not advance your
-            story.
-          </p>
-          {journal.map((entry, index) => (
-            <article
-              className="journal-entry"
-              key={entry.id || entry.requestId || index}
-            >
-              <span className="journal-turn">
-                Turn {entry.revision ?? entry.turn ?? index + 1}
-              </span>
-              <h3>{entry.title || entry.summary || "Recorded event"}</h3>
-              <p>{entry.text || entry.assistant || entry.description}</p>
-              <button
-                className="text-button"
-                onClick={() =>
-                  document
-                    .getElementById(
-                      `turn-${entry.revision ?? entry.turn ?? index}`,
-                    )
-                    ?.scrollIntoView({ behavior: "smooth", block: "center" })
-                }
-              >
-                View conversation
-              </button>
-            </article>
-          ))}
-          {!journal.length && (
-            <p className="muted">Your accepted adventures will appear here.</p>
-          )}
-        </>
-      )}
+      </label>}
+      {section==="notes" && children}
+      {section==="journal" && <>
+        <p className="fine">Accepted turns, newest first. Search the full journal or open a turn to read both messages.</p>
+        <div className="journal-nav">
+          <button className="secondary compact" disabled={loading||cursors.length===1} onClick={()=>setCursors(c=>c.slice(0,-1))}>Newer</button>
+          <span>Page {cursors.length}</span>
+          <button className="secondary compact" disabled={loading||!page.nextBefore||!!error} onClick={()=>setCursors(c=>[...c,page.nextBefore])}>Older</button>
+        </div>
+        {loading?<p role="status">Searching…</p>:error?<p role="alert">{error}</p>:journal.length?journal.map(entry=>(
+          <details className="journal-turn-card" key={entry.requestId}>
+            <summary>
+              <span className="journal-turn">Turn {entry.revision}</span>
+              <strong>{(entry.title||entry.text||"Recorded event").slice(0,105)}{(entry.title||entry.text||"").length>105?"…":""}</strong>
+            </summary>
+            {entry.title&&<><small>You</small><p>{entry.title}</p></>}
+            <small>Dungeon Master</small><p>{entry.text}</p>
+          </details>
+        )):<p className="muted">{query?"No matching turns.":"Your accepted adventures will appear here."}</p>}
+      </>}
       {section === "world" && (
         <>
           {records.map((record, index) => (

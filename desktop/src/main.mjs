@@ -108,6 +108,12 @@ async function dispatch(method,args){
   applyHomebrewChange(store,saved.review,{requestId:saved.requestId,validateState:s=>service.validateImport(s)});homebrewReviews.delete(token);return currentView(id);
  }
  case 'searchTranscript':{const id=selected(args);return projectVisualRows(store,id,store.searchTranscript(id,requireText(args.query,'search text',500)));}
+ case 'atlasLayers':{
+  const id=selected(args),assetId=requireText(args.assetId,'map',200),view=service.view(id);
+  const asset=knownAtlasAssets(view,visualSnapshot).find(a=>a.id===assetId);
+  if(!asset || asset.sha256!==args.sha256)throw Error('Reopen the verified map before displaying its layers.');
+  return visualSnapshot.layers(assetId,view.known?.locations||[]);
+ }
  case 'loadAtlasImage':{
   const id=selected(args),assetId=requireText(args.assetId,'map',200);
   if(!knownAtlasAssets(service.view(id),visualSnapshot).some(asset=>asset.id===assetId))throw new Error('This map is outside the current campaign’s known locations.');
@@ -119,8 +125,10 @@ async function dispatch(method,args){
   await shell.openExternal(url);return {opened:true};
  }
  case 'refreshVisuals':await refreshVisualSources();return bootstrap();
+ case 'journalPage':return store.journalPage(selected(args),{before:args.before,query:args.query});
+ case 'removeNote':return store.removeNote(selected(args),{id:args.id,expectedRevision:args.expectedRevision});
  case 'saveNote':{
-  const id=requireText(args.campaignId,'campaign',100);const note=store.saveNote(id,{id:args.id||undefined,title:args.title||'',body:args.body||'',tags:args.tags||[],expectedRevision:args.expectedRevision??0});return {note,view:currentView(id)};
+  const id=requireText(args.campaignId,'campaign',100);const note=store.saveNote(id,{id:args.id||undefined,title:args.title||'',body:args.body||'',tags:args.tags||[],expectedRevision:args.expectedRevision??0});return {note};
  }
  case 'savePreferences':{const id=requireText(args.campaignId,'campaign',100);store.savePreferences(id,args.value||{});return currentView(id);}
  case 'addPortrait':{
@@ -194,7 +202,7 @@ async function dispatch(method,args){
  }
 }
 function publicError(error){return {code:typeof error?.code==='string'?error.code:'APP_ERROR',message:typeof error?.message==='string'?error.message:'The operation did not complete. Your last accepted state remains available.'};}
-const reads=new Set(['bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','savePreferences','cancel','searchTranscript','loadAtlasImage','openVisualSource']);
+const reads=new Set(['bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','removeNote','journalPage','savePreferences','cancel','searchTranscript','loadAtlasImage','atlasLayers','openVisualSource']);
 async function initialize(){
  const userData=app.getPath('userData');mkdirSync(userData,{recursive:true,mode:0o700});configPath=path.join(userData,'preferences.json');
  const initial={saveFolder:path.join(userData,'campaigns'),model:null,lastCampaignId:null};
