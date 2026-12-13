@@ -2563,7 +2563,11 @@ function PrivateNotesManager({
                   <Icon name="link" size={15} />
                   Include in next message
                 </button>
-                <button className="text-button danger-text" disabled={removing} onClick={()=>setConfirm(true)}>Delete note</button>
+                {/* A blur can save the note and move the footer between pointer down
+                    and click. Keep focus stable until the confirmation opens. */}
+                <button className="text-button danger-text" disabled={removing}
+                  onMouseDown={event=>event.preventDefault()}
+                  onClick={()=>{setConfirm(true);void persist();}}>Delete note</button>
               </div>
               {confirm&&<div className="note-confirm" role="group" aria-label="Confirm note removal">
                 <p>Remove this note from My notes? Saved revisions remain in local history and backups.</p>
