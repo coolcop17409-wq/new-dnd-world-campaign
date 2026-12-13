@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-QUESTS-20261213",
+  "lane": "quests",
+  "mode": "scheduled",
+  "pr_number": 105,
+  "request_sha": "ef00dce20532c945a47ee33db24273b70d053d78",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr105-af07310e",
+  "started_at": "2026-12-13T13:19:51.829Z",
+  "claim_expires_at": "2026-12-13T13:49:51.829Z",
+  "advances_gameplay": false
+}
