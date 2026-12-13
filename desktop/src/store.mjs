@@ -57,24 +57,44 @@ function validateState(state, expectedId) {
   return json(state);
 }
 
-// Source archives and original ledgers are immutable initialization objects.
-// They are stored once; accepted states and portable history retain hash refs.
-const OBJECT_SLOTS = [['sourceImport','archive','archiveRef'],['campaignDomains','sourceRecords','sourceRecordsRef']];
-function packState(state) {
-  const objects=[];let packed=state;
-  for(const [parent,field,reference] of OBJECT_SLOTS)if(state[parent]?.[field]) {
-    const value=json(state[parent][field]),hash=sha(value),{[field]:ignored,...rest}=state[parent];
-    requireThat(!rest[reference]||rest[reference]===hash,'SOURCE_OBJECT_CHANGED','An immutable imported source object changed.');
-    packed={...packed,[parent]:{...rest,[reference]:hash}};objects.push({hash,kind:`${parent}.${field}`,value_json:value});
+// The starter content is part of the campaign, but its bytes never change.
+// A null parent denotes a top-level field. Only the storage adapter sees the
+// compact representation. Existing inline originals are never rewritten.
+const OBJECT_SLOTS = [
+  ['sourceImport','archive','archiveRef'],
+  ['campaignDomains','sourceRecords','sourceRecordsRef'],
+  [null,'contentSnapshot','contentSnapshotRef']
+];
+const kindFor = (parent,field) => parent ? `${parent}.${field}` : field;
+function packState(state, inlineContent = false) {
+  const objects=[];
+  let packed=state;
+  for(const [parent,field,reference] of OBJECT_SLOTS) {
+    if(!parent && inlineContent)continue;
+    const owner=parent ? state[parent] : state;
+    if(!owner?.[field])continue;
+    const value=json(owner[field]),hash=sha(value),{[field]:ignored,...rest}=owner;
+    requireThat(!rest[reference]||rest[reference]===hash,'SOURCE_OBJECT_CHANGED','An immutable campaign source object changed.');
+    if(parent)packed={...packed,[parent]:{...rest,[reference]:hash}};
+    else {packed={...packed,[reference]:hash};delete packed[field];}
+    objects.push({hash,kind:kindFor(parent,field),value_json:value});
   }
   return {state:packed,objects};
 }
-function objectRefs(state) {return OBJECT_SLOTS.flatMap(([parent,field,ref])=>state[parent]?.[ref]?[{hash:state[parent][ref],kind:`${parent}.${field}`}]:[]);}
+function objectRefs(state) {
+  return OBJECT_SLOTS.flatMap(([parent,field,ref])=>{
+    const hash=(parent ? state[parent] : state)?.[ref];
+    return hash?[{hash,kind:kindFor(parent,field)}]:[];
+  });
+}
 function inflateState(state,lookup) {
-  for(const [parent,field,reference] of OBJECT_SLOTS)if(state[parent]?.[reference]) {
-    const hash=state[parent][reference],object=lookup(hash);
-    requireThat(object&&object.kind===`${parent}.${field}`&&sha(object.value_json)===hash,'SOURCE_OBJECT_MISSING','An immutable campaign source object is missing or damaged.');
-    state[parent][field]=parse(object.value_json);
+  for(const [parent,field,reference] of OBJECT_SLOTS) {
+    const owner=parent ? state[parent] : state;
+    if(!owner?.[reference])continue;
+    const hash=owner[reference],object=lookup(hash);
+    requireThat(object&&object.kind===kindFor(parent,field)&&sha(object.value_json)===hash,'SOURCE_OBJECT_MISSING','An immutable campaign source object is missing or damaged.');
+    owner[field]=parse(object.value_json);
+    if(!parent)delete owner[reference];
   }
   return state;
 }
@@ -465,16 +485,21 @@ export class CampaignStore {
   }
 
   commit(id, { requestId, expectedRevision, state, evidence = {}, assistant = '', changed = true }) {
-    const packed=packState(state);state=packed.state;
+    // Exact retries and OOC answers still use the representation that owned
+    // that request. A legacy save adopts deduplication on its next real change.
+    const inlineContent=!!state.contentSnapshot && !!this.db.prepare(`
+      SELECT CASE WHEN r.status='committed'
+        THEN json_type(r.result_json,'$.state.contentSnapshot') IS NOT NULL
+        ELSE ? AND json_type(c.state_json,'$.contentSnapshot') IS NOT NULL END AS inlineContent
+      FROM campaigns c JOIN requests r ON c.id=r.campaign_id WHERE c.id=? AND r.id=?`
+    ).get(changed?0:1,id,requestId)?.inlineContent;
+    const packed=packState(state,inlineContent);state=packed.state;
     requireThat(typeof changed === 'boolean' && integer(expectedRevision), 'INVALID_COMMIT', 'Commit revision and changed flag are required.');
     const stateJson = validateState(state, id), evidenceJson = json(evidence), assistantJson = json(assistant);
     requireThat(typeof assistant === 'string' && assistant.length <= 1_000_000, 'INVALID_COMMIT', 'A complete assistant response is required.');
     const payloadHash = sha(json({ expectedRevision, state, evidence, assistant, changed }));
     this._transaction(() => {
       const previous = this._campaign(id);
-      requireThat(json(objectRefs(state))===json(objectRefs(parse(previous.state_json))),'SOURCE_OBJECT_CHANGED','Accepted turns cannot replace their imported source archive or original ledgers.');
-      this._writeObjects(packed.objects);
-      this._checkObjects(state);
       checkMediaEvidence(evidence,hash=>{if(!this.hasMediaTable||typeof hash!=='string')return null;const row=this.db.prepare('SELECT asset_json FROM media_assets WHERE campaign_id=? AND sha256=?').get(id,hash);return row?{asset:parse(row.asset_json)}:null;});
       const request = this.db.prepare('SELECT * FROM requests WHERE campaign_id=? AND id=?').get(id, requestId);
       requireThat(request, 'REQUEST_MISSING', 'The submitted request is not durable.');
@@ -487,6 +512,11 @@ export class CampaignStore {
       requireThat(!unfinished, 'OPERATION_UNCERTAIN', 'A started operation has no durable result. This turn cannot be accepted until the original evidence is recovered.');
       requireThat(previous.revision === expectedRevision && request.expected_revision === expectedRevision, 'STALE_REVISION', 'The accepted state changed before this turn could be saved.');
       requireThat(state.revision === expectedRevision + (changed ? 1 : 0), 'INVALID_REVISION', 'The next revision must advance exactly once for a changed turn.');
+      const priorState=parse(previous.state_json);
+      const comparable=priorState.contentSnapshot && !inlineContent ? packState(priorState).state : priorState;
+      requireThat(json(objectRefs(state))===json(objectRefs(comparable)),'SOURCE_OBJECT_CHANGED','Accepted turns cannot replace their starter content, imported source archive or original ledgers.');
+      this._writeObjects(packed.objects);
+      this._checkObjects(state);
       requireThat(changed || stateJson === previous.state_json, 'OOC_STATE_CHANGE', 'An out-of-character response cannot change accepted campaign state.');
       const time = now(), stateHash = sha(stateJson);
       let headHash = previous.head_hash;
@@ -759,10 +789,17 @@ function validateExport(payload) {
   const objects=new Map();
   requireThat(payload.immutable_objects===undefined||Array.isArray(payload.immutable_objects),'INVALID_EXPORT','Immutable source objects must be a list.');
   for(const object of payload.immutable_objects||[]) {
-    requireThat(object&&json(Object.keys(object).sort())===json(['hash','kind','value_json'])&&typeof object.value_json==='string'&&/^[a-f0-9]{64}$/.test(object.hash)&&!objects.has(object.hash)&&OBJECT_SLOTS.some(([parent,field])=>object.kind===`${parent}.${field}`),'INVALID_EXPORT','Invalid or repeated source object.');
+    requireThat(object&&json(Object.keys(object).sort())===json(['hash','kind','value_json'])&&typeof object.value_json==='string'&&/^[a-f0-9]{64}$/.test(object.hash)&&!objects.has(object.hash)&&OBJECT_SLOTS.some(([parent,field])=>object.kind===kindFor(parent,field)),'INVALID_EXPORT','Invalid or repeated source object.');
     requireThat(sha(object.value_json)===object.hash,'CORRUPT_EXPORT','Source object checksum does not match.');json(parse(object.value_json));objects.set(object.hash,object);
   }
-  function checkReferences(value) {for(const ref of objectRefs(value))requireThat(objects.get(ref.hash)?.kind===ref.kind,'CORRUPT_EXPORT','A saved source reference is missing its original bytes.');}
+  const starterHash=initial.contentSnapshotRef || (initial.contentSnapshot && sha(json(initial.contentSnapshot)));
+  function checkReferences(value) {
+    if('contentSnapshotRef' in value) {
+      requireThat(!('contentSnapshot' in value) && typeof value.contentSnapshotRef==='string' &&
+        /^[a-f0-9]{64}$/.test(value.contentSnapshotRef) && value.contentSnapshotRef===starterHash,
+        'CORRUPT_EXPORT','Invalid or conflicting starter content.');
+    }
+    for(const ref of objectRefs(value))requireThat(objects.get(ref.hash)?.kind===ref.kind,'CORRUPT_EXPORT','A saved source reference is missing its original bytes.');}
   checkReferences(state);checkReferences(initial);
   validateState(state, c.id); validateState(initial);
   requireThat(state.revision === c.revision && sha(c.state_json) === c.state_hash && sha(c.initial_json) === c.initial_hash && initial.revision === 0, 'CORRUPT_EXPORT', 'Exported state or initialization failed integrity validation.');

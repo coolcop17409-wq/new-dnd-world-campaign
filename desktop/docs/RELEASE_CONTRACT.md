@@ -28,3 +28,11 @@ The desktop application reads GitHub over HTTPS. The local SQLite save owns ever
 Run `node --test tests/shared-release.test.mjs tests/content.test.mjs tests/visual-integration.test.mjs`. The tests use disposable campaign directories, local package bytes and simulated GitHub responses. The retry case uses a synthetic model provider and the real SQLite store.
 
 The GitHub read at commit `a3ecf294c487dd04325e5564085457a7174059a5` returned 404 for `desktop/release-content/shared-release.json`. The development build can run from its bundled release. Download from an actual promoted release remains unverified. No owner permission for production cutover, public distribution or historical migration was assumed.
+
+## Portable campaign history
+
+Large starter snapshots previously recurred in every accepted state and request result. New local saves store one immutable starter object under a SHA-256 reference alongside the existing original source archive and ledgers. The SQLite adapter resolves it before game logic, retry or import validation. Portable exports carry the original bytes. Missing, conflicting or corrupt references block recovery.
+
+Existing inline originals remain unchanged. An old save begins using the reference on its next accepted change. Out-of-character replies and retries retain their original representation. Export before upgrading. To return to an earlier application, use that private pre-upgrade copy in a separate profile. Older releases do not understand the new object kind. Do not alternate versions on the same profile.
+
+Active states, replies, evidence and attachments still take space. Portable files remain limited to 512 MiB. Storage growth depends on the campaign. The compact starter does not guarantee any specific number of turns.

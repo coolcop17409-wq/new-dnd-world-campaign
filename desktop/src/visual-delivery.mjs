@@ -83,7 +83,13 @@ export async function executeVisualTool(service,ctx,name,args) {
   for(const asset of unique)appendSource(ctx,{kind:'visual-candidate',asset});
   const reference={kind:'reference',id:'visual-search:'+createHash('sha256').update(json({query,kind})).digest('hex').slice(0,24),label:query};
   appendSource(ctx,{kind:'visual-search',query,subjectKind:kind,reference,resultIds:unique.map(a=>a.id),notice});
-  return {privateToDM:true,results:unique.map(metadataOnly),reference,notice,delivered:false,instruction:'Call show_visual to actually attach the chosen reference. A candidate is not a known fact or a canonical likeness.'};
+  // During play a search query is never a public subject. Return the exact
+  // staged identities, including objects, so the DM can attach or explain
+  // missing artwork without inventing a discovery or exposing a private name.
+  const subjects=ctx.ooc ? {reference} : {requiredSubjects:visualRequirements(service,ctx).slice(0,12)};
+  return {privateToDM:true,results:unique.map(metadataOnly),...subjects,notice,delivered:false,
+   instruction:ctx.ooc ? 'Use show_visual for an appropriate image or the returned reference for a failed OOC search.'
+    : 'Use the exact matching requiredSubjects entry with show_visual or visual_unavailable. A newly seen local item needs its actual item and discovery records first. Never reveal, move or grant an object just to illustrate a mention.'};
  }
  if(name==='show_visual') {
   need(text(args.assetId,180)&&text(args.caption,600),'Choose a retrieved image identity and concise caption.');

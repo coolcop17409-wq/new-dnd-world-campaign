@@ -209,3 +209,20 @@ test('batched visual evidence reads no state or imported originals and excludes 
  assert.throws(()=>f.store.visualEvidence('one',["bad');DROP TABLE requests;--"]),e=>e.code==='INVALID_ID');
  assert.throws(()=>f.store.visualEvidence('absent',[]),e=>e.code==='CAMPAIGN_MISSING');
 });
+
+test('in-play searches return exact disclosed subject IDs for notices without offering an OOC identity',async t=>{
+ const f=setup(t);
+ f.ctx.ooc=false;
+ f.ctx.state.world={...f.ctx.state.world,objects:[
+  {id:'rope',name:'Coiled line',discovered:true},
+  {id:'sealed',name:'Sealed orders',discovered:false}
+ ]};
+ const found=await executeVisualTool(f.service,f.ctx,'search_visuals',{query:'coiled rope',kind:'object'});
+ assert.equal(found.reference,undefined);
+ const item=found.requiredSubjects.find(s=>s.kind==='object');
+ assert.deepEqual(item,{kind:'object',id:'rope',label:'Coiled line'});
+ assert.ok(!JSON.stringify(found).includes('Sealed orders'));
+ await executeVisualTool(f.service,f.ctx,'visual_unavailable',{subjects:[item],reason:'No suitable existing image was available.'});
+ assert.match(visualNotes(f.ctx.evidence)[0].text,/Coiled line/);
+ assert.deepEqual(f.store.load('one'),f.ctx.base);
+});

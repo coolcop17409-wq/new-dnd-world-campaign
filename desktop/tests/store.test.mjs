@@ -352,3 +352,68 @@ test('remove personal notes only at their exact local revision and retain histor
  const restored=store.importCampaign(file);
  assert.deepEqual(store.notes(restored.id),[]);
 });
+
+test('large starter snapshot has one verified copy across turns, restart, export and import', t => {
+  const { store, dir, open } = setup(t);
+  const initial = fixture('one');
+  initial.contentSnapshot.text = 'starter material • '.repeat(20000);
+  store.create(initial);
+  for (let i=0;i<6;i++) {
+    start(store,'one','saved-'+i);
+    assert.deepEqual(finish(store,'one','saved-'+i).state.contentSnapshot, initial.contentSnapshot);
+  }
+  const hash = createHash('sha256').update(json(initial.contentSnapshot)).digest('hex');
+  const file=join(dir,'portable.sdndsave');
+  store.exportCampaign('one',file);
+  const raw=readFileSync(file);
+  assert.ok(raw.length < Buffer.byteLength(json(initial.contentSnapshot)) * 1.3);
+  const { payload }=JSON.parse(raw);
+  assert.equal(payload.immutable_objects.length,1);
+  for (const event of payload.accepted_events) {
+    const packed=JSON.parse(event.state_json);
+    assert.equal(packed.contentSnapshotRef,hash);
+    assert.ok(!('contentSnapshot' in packed));
+  }
+  store.close();
+  const restored=open();
+  const second=restored.importCampaign(file).id;
+  assert.deepEqual(restored.load(second).contentSnapshot,initial.contentSnapshot);
+  assert.equal(restored.request(second,'saved-3').result.state.contentSnapshot.text,initial.contentSnapshot.text);
+  start(restored,second,'mutate');
+  const forged=restored.load(second);
+  forged.contentSnapshot.text='replacement';
+  forged.revision++;
+  throwsCode(()=>restored.commit(second,{requestId:'mutate',state:forged,expectedRevision:6}), 'SOURCE_OBJECT_CHANGED');
+  assert.equal(restored.load(second).revision,6);
+  assert.equal(restored.db.prepare('SELECT count(*) AS n FROM immutable_objects').get().n,1);
+});
+
+test('legacy inline starter stays byte-exact across OOC, next change, old retry and portable recovery', t => {
+  const { store, dir, open }=setup(t);
+  const original=fixture('one'), bytes=json(original);
+  const hash=createHash('sha256').update(bytes).digest('hex');
+  // Reproduce the previous adapter’s inline initialization, without altering an accepted event.
+  const {contentSnapshot,...without}=original;
+  store.create(without);
+  store.db.prepare('UPDATE campaigns SET initial_json=?,state_json=?,initial_hash=?,state_hash=?,head_hash=? WHERE id=?')
+    .run(bytes,bytes,hash,hash,hash,'one');
+  const ooc={requestId:'note',expectedRevision:0,changed:false,state:original,assistant:'Checking a rule.'};
+  start(store,'one','note');
+  store.commit('one',ooc);
+  const before=store.db.prepare("SELECT result_json FROM requests WHERE id='note'").get().result_json;
+  assert.deepEqual(JSON.parse(before).state,original);
+  start(store);
+  finish(store);
+  assert.deepEqual(store.commit('one',ooc).state,original);
+  assert.equal(store.db.prepare("SELECT result_json FROM requests WHERE id='note'").get().result_json,before);
+  const after=store.db.prepare('SELECT initial_json,state_json FROM campaigns').get();
+  assert.equal(after.initial_json,bytes);
+  assert.ok(JSON.parse(after.state_json).contentSnapshotRef);
+  const file=join(dir,'adopted.sdndsave');
+  store.exportCampaign('one',file);
+  store.close();
+  const newer=open();
+  const copy=newer.importCampaign(file);
+  assert.deepEqual(newer.load(copy.id).contentSnapshot,contentSnapshot);
+  assert.equal(newer.events(copy.id)[0].predecessorHash,hash);
+});
