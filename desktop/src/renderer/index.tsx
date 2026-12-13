@@ -8,7 +8,7 @@ import React, {
 } from "react";
 import { createRoot } from "react-dom/client";
 import "./styles.css";
-import { Dictation } from "./Dictation";
+import { Dictation, SpeechSettings } from "./Dictation";
 import { SheetReference } from "./SheetReference";
 import {
   turnPresentation,
@@ -272,6 +272,7 @@ function App() {
     [submitted, setSubmitted] = useState<Row | null>(null),
     [notice, setNotice] = useState(""),
     [settings, setSettings] = useState(false),
+    [audioOpen,setAudioOpen]=useState(false),
     [creating, setCreating] = useState(false),
     [busy, setBusy] = useState(false),
     [stream, setStream] = useState(""),
@@ -417,6 +418,7 @@ function App() {
       if (e.key === "Escape") {
         setDetail(null);
         setSettings(false);
+        setAudioOpen(false);
 
         setCreating(false);
       }
@@ -1144,8 +1146,8 @@ function App() {
                         Stop response
                       </button>
                     )}
-                    <Dictation key={view.id} campaignId={view.id} setDraft={setDraft} onActive={setDictating}
-                      disabled={busy||settings||creating||historyOpen||!!detail||view.sourceImport?.readiness?.canPlay===false}/>
+                    <Dictation key={view.id} campaignId={view.id} setDraft={setDraft} draft={draft} onActive={setDictating} onConfigure={()=>setAudioOpen(true)}
+                      disabled={busy||settings||audioOpen||creating||historyOpen||!!detail||view.sourceImport?.readiness?.canPlay===false}/>
                     <button
                       className="send-button"
                       type="submit"
@@ -1314,6 +1316,9 @@ function App() {
       )}
       {historyOpen&&view&&<Modal title="Past play" onClose={()=>setHistoryOpen(false)}>
         <PlayedHistory key={view.id} view={view} api={api} initial={chatSearch}/>
+      </Modal>}
+      {audioOpen&&<Modal title="Audio & dictation" onClose={()=>setAudioOpen(false)}>
+        <div className="settings"><SpeechSettings/></div>
       </Modal>}
       {settings && (
         <Modal
@@ -3028,6 +3033,10 @@ function Settings({
           {["dark","light"].map(mode=><button key={mode} className={theme===mode?"active":""} aria-pressed={theme===mode} onClick={()=>setTheme(mode)}>{mode==="dark"?"Dark mode":"Light mode"}</button>)}
         </div>
       </section>
+      <details className="audio-options">
+        <summary>Audio &amp; dictation</summary>
+        <SpeechSettings/>
+      </details>
       <section>
         <div className="heading-inline">
           <h3>ChatGPT connection</h3>

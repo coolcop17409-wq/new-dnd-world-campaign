@@ -1,5 +1,5 @@
 .composer-bottom #dictate-draft {
- display:grid;place-items:center;width:34px;height:34px;border-radius:50%;flex:none;margin-left:auto;
+ display:grid;place-items:center;width:34px;height:34px;border-radius:50%;flex:none;
  color:var(--ink);border:1px solid var(--line);background:var(--warm);
 }
 .composer-bottom #dictate-draft:hover:not(:disabled) {border-color:var(--ink)}
@@ -14,3 +14,17 @@
 .mic-active i {display:block;background:light-dark(#ae433b,#fd8a7f);height:9px;width:9px;border-radius:50%}
 .mic-active button {font-size:13px;padding:7px 10px;border-radius:6px}
 .mic-active .mic-done {background:var(--ink);color:var(--paper)}
+
+.composer-bottom #audio-settings {display:grid;place-items:center;flex:none;margin-left:auto;width:30px;height:34px;border-radius:8px;color:var(--ink)}
+.composer-bottom #audio-settings:hover {background:var(--warm)}
+.composer-bottom:has(.mic-replay) {flex-wrap:wrap}
+.mic-active small {width:100%;font-size:12px}
+.mic-active meter {width:64px}
+.mic-replay {font-size:12px;text-decoration:underline}
+.audio-options summary {cursor:pointer;font-size:16px;font-weight:600;padding:10px 0}
+.audio-options section {margin-top:16px}
+.speech-settings :is(input,select) {display:block;margin-top:6px;width:100%;min-width:0}
+.speech-settings label {display:block;margin:12px 0}
+.speech-settings p {line-height:1.5;font-size:13px}
+.speech-progress {display:flex;align-items:center;gap:10px}
+.speech-progress progress {min-width:0;flex:1}

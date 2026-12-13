@@ -1,21 +1,26 @@
-# Dictating a draft in Solo DnD World
+# Voice input and playback
 
-On Windows, put the cursor in chat, then select the microphone beside **Send**. Wait for **Listening** before you speak. Phrases appear in a temporary preview as the installed recognizer identifies them. Select **Done** to insert the transcript at the cursor or replace a selection. Review names, numbers and dialogue before sending. **Cancel** or **Escape** discards the preview and preserves the original draft.
+## Set up your devices
 
-- Dictation finishes automatically after two minutes. It never sends a message, confirms a roll or spends a resource.
-- The default Windows microphone, a compatible installed speech language, desktop microphone access and Windows PowerShell with System.Speech are required. On computers where this is unavailable, place the cursor in chat and use Windows + H. The operating system controls its own voice typing service and privacy settings.
-- The built-in recognizer is Windows only. On macOS or Linux, use the operating system's own dictation shortcut in the chat field if available.
+Use the sliders beside the microphone or open Settings and backups → Audio & dictation. Refresh devices briefly requests the default microphone to reveal device names. Choose Audio input and Audio output independently. Each selection saves on this computer and applies to subsequent recordings or playback. Selecting System default follows the operating system. Reconnect or select another device if a specific device disappears.
 
-## Implementation and privacy
+Test speakers plays a short tone. Test microphone records for up to four seconds, plays the sound through the chosen output, then discards it. Confirm that you can hear your voice clearly before assessing recognition. Output selection affects the app’s playback, including Play recording. DM replies remain text.
 
-The application uses a fixed helper to run local Windows recognition. It does not send audio to an AI service, write a recording to disk, or include the preview in a campaign save. ChatGPT receives only the text the player submits through the normal chat flow. An installed language pack determines recognition accuracy. No subscription or additional API key is needed for local dictation.
+## Choose a transcription engine
 
-The preload requires trusted activation of the microphone control. The main process checks the window, frame, campaign and recording token. A single session can run at a time. The renderer gains no process access, file access or general media permission. The helper receives no player text or user-selected commands. Its input pipe accepts only a stop signal. The main process discards stale and cross-campaign responses.
+- **Whisper Turbo** is the suggested local option for Windows x64. Download the multilingual model once, then choose Save dictation settings. It uses a CPU and works offline after the download.
+- **Whisper Small** uses a smaller English model. Try it when Turbo is slow. See [local model setup](LOCAL_WHISPER.md) for sizes and troubleshooting.
+- **ChatGPT online** uses your connected ChatGPT plan for a separate recorded-audio request. Confirm the disclosure before saving. Clicking Done sends the recording, spelling hints and visible character, party and scene names to OpenAI. This can consume plan usage. It requires an eligible account and model. No audio is sent to a different engine after an error. See [account verification](ACCOUNT_CONNECTION.md).
+- **Windows Speech** uses the legacy recognizer and the selected input. It requires a compatible installed speech language and ignores spelling hints.
 
-Closing or hiding the window, switching campaigns, leaving the app in the background, opening another modal or closing the renderer discards a pending recording. Launch and shutdown have timeouts. An error or a silent recording leaves the original draft intact.
+Use Spelling hints for frequently misheard names. Separate them with commas. Hints apply across campaigns on this computer. Keep sensitive details out of hints. Device selection is immediate. Changes to the engine and hints take effect after Save.
 
-## Verification boundaries
+## Dictate a turn
 
-- `tests/dictation.test.mjs` covers session ownership, completion, late results, errors, no speech, insertion and allowed IPC arguments. Its Windows-only capability probe compiles the helper when System.Speech is installed and uses an in-memory synthesized sentence if the runner has a compatible speech engine and voice. Check the diagnostic line in the Windows log for the actual audio result.
-- `scripts/game-ui-smoke.mjs` uses the real Electron editor, bridge and session controller with a simulated microphone process provided solely by the test harness. It tests rejection of programmatic starts, preview, Escape, editing, Done and zero gameplay events before Send.
-- A synthetic phrase cannot verify the physical microphone, language availability, user-specific recognition quality or ChatGPT account access. Signed-in play and microphone tests on a player's PC are separate checks.
+Place the cursor in chat or select text to replace. Click the microphone and wait for Listening and a moving input meter. Speak, then click Done. At two minutes recording stops and waits for your confirmation. Cancel or Escape discards the recording. Switching away from the app during capture or processing cancels the session. Cancellation cannot recall an online request that has already left the computer.
+
+Check the transcript, particularly names, numbers, spending and negation. Play recording replays the clip until you change or send the draft. The app keeps this clip in memory and does not include it in save files, backups, diagnostics or the DM conversation. Only sending the resulting text submits a turn. No speech engine can edit campaign records.
+
+## Verification limits
+
+The Electron test uses a simulated microphone and a fixture recognizer with real permission checks, capture, WAV transport and editor interaction. Protocol tests use a simulated account. The Windows runner separately checks the native recognizer with synthetic speech. See the build report for actual outcomes. Physical device performance, live account eligibility and a comparison with native ChatGPT using the same recordings require separate evidence.

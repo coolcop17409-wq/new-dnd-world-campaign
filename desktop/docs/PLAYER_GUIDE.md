@@ -79,9 +79,13 @@ The app does not receive your native ChatGPT conversations, memory, uploads or c
 
 Disconnecting removes local credentials and attempts remote revocation. If remote revocation cannot be confirmed, the app says so. It does not delete your campaigns. Connecting another account keeps the selected campaign separate.
 
-## Dictate in Windows
+## Dictate a message
 
-Place the cursor in the chat box and select the microphone. Wait for Listening. Speak, select Done, then review your draft before pressing Send. Escape or Cancel discards the preview. A compatible Windows speech language and microphone access are required. If Windows cannot start local recognition, focus the chat box and press Windows + H to use system voice typing. The app does not save your audio. On other systems, use system dictation if available.
+Click the sliders beside the chat microphone or open Audio & dictation under Settings. Choose Refresh devices to reveal device names. Pick Audio input and Audio output, then use Test microphone to play a short sample back through your chosen speakers or headset. Test speakers plays a tone. Device choices save immediately on this computer.
+
+On Windows x64, try Whisper Turbo for local transcription or Whisper Small for English on slower computers. Download once and save the selection. ChatGPT online is optional. Clicking Done with this engine sends audio, spelling hints and visible character, party and scene names to OpenAI. Your account needs plan usage and support for recorded audio. Windows Speech remains a basic offline choice. Spelling hints are shared across local campaigns. Add unusual names separated by commas.
+
+Place the cursor in chat or select words to replace. Click the microphone and wait for Listening. Click Done, review the text and edit before pressing Send. The recording limit is two minutes. At the limit, click Done to transcribe or Cancel to discard. Escape cancels. Play recording is available until you edit or send the resulting draft. Output selection controls playback and test sounds. The DM still replies in text.
 
 ## Shared world references
 

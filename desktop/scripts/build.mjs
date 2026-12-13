@@ -1,4 +1,5 @@
 import './compile-shared.mjs';
+import './prepare-whisper.mjs';
 import { build } from 'esbuild';
 import { mkdir, readFile, writeFile, cp } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -13,5 +14,6 @@ html = html.replace(/href=["']\.\/?styles\.css["']/g,'href="./app.css"');
 if (!html.includes('./app.css')) html = html.replace('</head>','<link rel="stylesheet" href="./app.css"></head>');
 // Main serves an HTTP-equivalent response CSP as well; renderer cannot fetch remote scripts.
 await writeFile(path.join(root,'dist/index.html'), html);
+await cp(path.join(root,'src/renderer/audio-capture.js'),path.join(root,'dist/audio-capture.js'));
 await import('./pack-references.mjs');
 console.log('Built local renderer');

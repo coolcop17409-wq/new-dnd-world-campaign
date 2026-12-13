@@ -79,24 +79,38 @@ try {
     catch(e){return /microphone/.test(e.message);}
   }),"A script cannot start listening without a trusted gesture.");
   const mic=page.getByRole("button",{name:"Dictate message",exact:true});
-  const live=page.locator(".mic-preview");
   await mic.click();
-  await live.waitFor();
-  assert.equal(await live.innerText(),"ask the clerk");
+  await page.locator("#speech-engine").selectOption("small.en");
+  await page.locator("#save-speech").click();
+  await page.getByText(/Saved. Use the microphone/).waitFor();
+  await page.locator("#audio-enable-devices").click();
+  await page.locator('.audio-devices select[aria-label="Audio input"] option').nth(1).waitFor({state:"attached",timeout:15000});
+  await page.getByLabel("Audio input",{exact:true}).selectOption({index:1});
+  const output=page.getByLabel("Audio output",{exact:true});
+  if(await output.isEnabled()&&await output.locator("option").count()>1)await output.selectOption({index:1});
+  await page.keyboard.press("Escape");
+  await mic.waitFor({timeout:15000});
+  const live=page.locator(".mic-active meter");
+  await mic.click();
+  await live.waitFor({timeout:15000});
+
   assert.equal(await editor.inputValue(),"I reach the desk");
   assert.ok(await page.locator(".composer .send-button").isDisabled());
   await page.keyboard.press("Escape");
-  await mic.waitFor();
+  await mic.waitFor({timeout:15000});
   assert.equal(await editor.inputValue(),"I reach the desk");
   await editor.fill("I wait here");
   await editor.evaluate(el=>el.setSelectionRange(2,6));
-  await mic.click();await live.waitFor();
+  await mic.click();await live.waitFor({timeout:15000});
+  await page.waitForTimeout(1500);
   await page.getByRole("button",{name:"Finish dictation"}).click();
-  await mic.waitFor();
+  await mic.waitFor({timeout:15000});
   assert.equal(await editor.inputValue(),"I ask the clerk here");
+  await page.getByRole("button",{name:"Play recording"}).waitFor();
   assert.equal((await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view.revision,0,"Dictation must not submit gameplay.");
   console.log("PASS: synthetic dictation requires a user click, cancels cleanly and inserts editable draft text only.");
   await editor.fill("I use Second Wind");
+  assert.equal(await page.getByRole("button",{name:"Play recording"}).count(),0);
   await page.getByRole("button", { name: "Send", exact: true }).click();
   await page.locator('.streaming .message-body').getByText(/^TEST FIXTURE: You catch your breath/).waitFor();
   const promptGap=()=>page.evaluate(()=>document.querySelector('.message.player').getBoundingClientRect().top-document.querySelector('.conversation').getBoundingClientRect().top);
@@ -194,6 +208,8 @@ try {
     await resumed.evaluate(() => window.game.invoke("bootstrap"))
   ).data.view;
   assert.equal(recovered.revision, 1);
+  const audio=(await resumed.evaluate(()=>window.game.invoke("audioStatus"))).data;
+  assert.equal(audio.settings.engine,"small.en");
   assert.equal(
     recovered.character.resources.find((r) => r.id === "secondWind").current,
     0,

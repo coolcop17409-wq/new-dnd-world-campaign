@@ -66,3 +66,9 @@ For the later live gate, use a fresh local campaign, connect an eligible account
 - [Service errors and recovery](https://developers.openai.com/siwc/token-sharing-open-source/errors-and-recovery)
 - [OIDC signature validation](https://developers.openai.com/siwc/website)
 - [Local desktop walkthrough and distribution conditions](https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt)
+
+## Opt-in online dictation
+
+The selected online engine checks the account catalogue for gpt-6.3-astra. It sends an isolated recorded-audio request using the existing streamed Responses adapter. No DM tools, history, hidden notes or external transcription key are used. The request includes the user's spelling hints and names from the player-facing projection. The app never switches a local recording to online processing. A failed request leaves the draft unchanged.
+
+The [recorded audio documentation](https://developers.openai.com/api/docs/guides/audio-understanding) and [account inference guide](https://developers.openai.com/siwc/token-sharing-open-source/models-and-inference) describe the two capabilities separately. A successful sign-in or text reply alone does not establish account-specific audio eligibility. The [ChatGPT dictation workflow](https://help.openai.com/en/articles/12168547-voice-dictation-faq) also uses an editable draft. No claim is made that its internal recognizer or quality is identical.

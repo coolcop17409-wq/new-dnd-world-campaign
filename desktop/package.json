@@ -1,6 +1,6 @@
 {
   "name": "solo-dnd-world-desktop",
-  "version": "0.6.3-alpha.1",
+  "version": "0.6.4-alpha.1",
   "private": true,
   "description": "Solo DnD World desktop alpha with local campaign saves",
   "author": "Solo DnD World",
@@ -10,7 +10,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "prepare": "node scripts/compile-shared.mjs",
-    "pretest": "node scripts/compile-shared.mjs",
+    "pretest": "node scripts/compile-shared.mjs && node scripts/prepare-whisper.mjs",
     "start": "npm run build && electron .",
     "test": "node --test tests/*.test.mjs",
     "typecheck": "tsc --noEmit",
@@ -61,6 +61,7 @@
       "executableName": "solo-dnd-world"
     },
     "win": {
+      "extraResources": [{"from":"node_modules/.cache/sdnd-whisper","to":"whisper","filter":["**/*"]}],
       "target": [
         "nsis",
         "zip"
@@ -73,6 +74,7 @@
       "deleteAppDataOnUninstall": false
     },
     "mac": {
+      "extendInfo": {"NSMicrophoneUsageDescription":"Record speech for an editable chat draft or a microphone test."},
       "target": [
         "dmg",
         "zip"

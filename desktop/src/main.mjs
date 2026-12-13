@@ -1,4 +1,6 @@
 import {ReferenceReleases,currentWorldPin,releaseSelection} from './shared-release.mjs';
+import { LocalWhisper } from './local-whisper.mjs';
+import { audioPermissions } from './audio-permission.mjs';
 import { DraftDictation } from './dictation.mjs';
 import { portraitAsset } from './portrait.mjs';
 import { nativeImage, app, BrowserWindow, ipcMain, protocol, session, safeStorage, shell, dialog } from 'electron';
@@ -38,9 +40,16 @@ const homebrewReviews=new Map();
 let pendingSourceImport=null;
 const CSP="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'";
 function event(payload){if(win&&!win.isDestroyed())win.webContents.send('solo-dnd:event',payload);}
-const dictation=new DraftDictation(payload=>{
- if(win&&!win.isDestroyed()&&!win.webContents.isDestroyed()&&!win.webContents.isCrashed())event(payload);
-});
+const grant=audioPermissions(()=>win);
+let dictation,localSpeech,download=null;
+function cancelSpeech(){
+ grant.clear();
+ dictation?.cancel();
+}
+function audioStatus(){
+ return {...localSpeech.status(),windows:process.platform==='win32',settings:config.speech||{},plan:!!provider.status().planEnabled,
+  downloading:download?{model:download.model,received:download.received,total:download.total}:null};
+}
 function persistConfig(next){
  const tmp=`${configPath}.tmp`;writeFileSync(tmp,JSON.stringify(next),'utf8');renameSync(tmp,configPath);config=next;
 }
@@ -88,17 +97,47 @@ async function modelList(){
  createService();return models;
 }
 async function dispatch(method,args){
- if(['openCampaign','createCampaign','importCampaign','confirmSourceImport','chooseSaveFolder'].includes(method))dictation.cancel();
+ if(['openCampaign','createCampaign','importCampaign','confirmSourceImport','chooseSaveFolder','disconnect','connect'].includes(method))cancelSpeech();
  if(dictation.active&&['submit','retry'].includes(method))throw new Error('Finish or cancel dictation first.');
  switch(method){
  case 'bootstrap': return bootstrap();
+ case 'audioStatus':return audioStatus();
+ case 'setSpeech':{
+  if(dictation.active)throw Error('Finish or cancel dictation first.');
+  if(args.engine==='cloud'&&!provider.status().planEnabled)throw Error('Connect ChatGPT with plan usage first.');
+  if(args.engine==='windows'&&process.platform!=='win32')throw Error('Windows Speech requires Windows.');
+  if(['small.en','turbo'].includes(args.engine)&&!localSpeech.status().models.some(row=>row.id===args.engine&&row.installed))throw Error('Download this model before selecting it.');
+  persistConfig({...config,speech:{engine:args.engine,vocabulary:args.vocabulary.trim()}});
+  event({type:'audioSettings',engine:args.engine});
+  return audioStatus();
+ }
+ case 'installSpeech':{
+  if(download)throw Error('A speech model is already downloading.');
+  const controller=new AbortController();
+  const job=download={model:args.model,controller,received:0,total:0};
+  let last=0;
+  try{
+   await localSpeech.install(args.model,{signal:controller.signal,onProgress:(received,total)=>{
+     job.received=received;job.total=total;
+     if(download===job&&(Date.now()-last>160||received===total)){last=Date.now();event({type:'audioDownload',model:args.model,received,total});}
+   }});
+  }catch(error){throw Error(controller.signal.aborted?'Speech download cancelled.':'Could not install the speech model. Check your network and free space, then retry.');}
+  finally{download=null;event({type:'audioDownloadEnd'});}
+  return audioStatus();
+ }
+ case 'cancelSpeechInstall':download?.controller.abort();return true;
+ case 'permitAudioInput':
+  if(!win.isVisible()||win.isMinimized()||dictation.active)throw Error('Finish recording before testing a microphone.');
+  grant.open();return true;
  case 'startDictation': {
   selected(args);
-  if(!win.isVisible()||win.isMinimized())throw new Error('Open the chat window before dictating.');
-  return dictation.start(args);
+  if(!win.isVisible()||win.isMinimized())throw Error('Open the chat window before dictating.');
+  const state=dictation.start(args);
+  if(state.started)grant.open();
+  return state;
  }
- case 'finishDictation': return dictation.finish(args);
- case 'cancelDictation': return dictation.cancel(args);
+ case 'finishDictation':selected(args);grant.clear();return dictation.finish(args,args.wav);
+ case 'cancelDictation':grant.clear();return dictation.cancel(args);
  case 'previewCharacter':return previewCharacter(args.characterChoices||{},characterCatalog);
  case 'createCampaign':{
   const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
@@ -238,7 +277,7 @@ async function dispatch(method,args){
  }
 }
 function publicError(error){return {code:typeof error?.code==='string'?error.code:'APP_ERROR',message:typeof error?.message==='string'?error.message:'The operation did not complete. Your last accepted state remains available.'};}
-const reads=new Set(['finishDictation','cancelDictation','bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','removeNote','journalPage','savePreferences','cancel','searchTranscript','loadAtlasImage','atlasLayers','openVisualSource']);
+const reads=new Set(['audioStatus','installSpeech','cancelSpeechInstall','permitAudioInput','finishDictation','cancelDictation','bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','removeNote','journalPage','savePreferences','cancel','searchTranscript','loadAtlasImage','atlasLayers','openVisualSource']);
 async function initialize(){
  const userData=app.getPath('userData');mkdirSync(userData,{recursive:true,mode:0o700});configPath=path.join(userData,'preferences.json');
  const initial={saveFolder:path.join(userData,'campaigns'),model:null,lastCampaignId:null};
@@ -247,7 +286,10 @@ async function initialize(){
  ({content,notice:starterNotice}=contentModule.starterAtStartup(path.join(userData,'content-cache'),config.contentHash));
  characterCatalog=loadCharacterCatalog();
  auth=new ChatGPTAuth({storageDir:path.join(userData,'connection'),safeStorage,openExternal:async url=>{if(!allowedExternal(url))throw new Error('Unapproved sign-in address');await shell.openExternal(url);}});
- provider=new ChatGPTProvider({auth});worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});
+ provider=new ChatGPTProvider({auth});
+ localSpeech=new LocalWhisper({userData,runtimeDir:app.isPackaged?path.join(process.resourcesPath,'whisper'):path.join(root,'node_modules/.cache/sdnd-whisper')});
+ dictation=new DraftDictation({provider,local:localSpeech,view:id=>service.view(id),settings:()=>config.speech||{},notify:event});
+ worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});
  visualRepository=new VisualRepository({cacheDir:path.join(userData,'visual-cache')});visualSnapshot=await visualRepository.snapshot();
  projectGuidance=new ProjectGuidance({cacheDir:path.join(userData,'project-guidance')});guidanceSnapshot=await projectGuidance.snapshot();
  referenceReleases=new ReferenceReleases(worldRepository,projectGuidance);
@@ -263,8 +305,8 @@ async function initialize(){
   if(!file||!['.html','.css','.js','.svg','.png','.woff2'].includes(path.extname(file)))return new Response('Not found',{status:404});
   try{const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.woff2':'font/woff2'};return new Response(await readFile(file),{headers:{'Content-Type':types[path.extname(file)],'Content-Security-Policy':CSP,'X-Content-Type-Options':'nosniff'}});}catch{return new Response('Not found',{status:404});}
  });
- session.defaultSession.setPermissionRequestHandler((_contents,_permission,callback)=>callback(false));
- session.defaultSession.setPermissionCheckHandler(()=>false);
+ session.defaultSession.setPermissionRequestHandler(grant.request);
+ session.defaultSession.setPermissionCheckHandler(grant.check);
  ipcMain.handle('solo-dnd:command',async (evt,method,input)=>{
   try{
    if(evt.sender!==win?.webContents||evt.senderFrame!==win?.webContents.mainFrame)throw new Error('Untrusted application frame');
@@ -276,8 +318,8 @@ async function initialize(){
  });
  win=new BrowserWindow({width:1440,height:960,minWidth:880,minHeight:640,backgroundColor:'#10191b',show:false,title:'Solo DnD World',webPreferences:{preload:path.join(root,'src/preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true,webSecurity:true,allowRunningInsecureContent:false,webviewTag:false}});
  win.removeMenu();win.webContents.setWindowOpenHandler(()=>({action:'deny'}));win.webContents.on('will-navigate',event=>event.preventDefault());win.webContents.on('will-attach-webview',event=>event.preventDefault());
- for(const signal of ['blur','hide','minimize','close'])win.on(signal,()=>dictation.cancel());
- for(const signal of ['did-start-navigation','render-process-gone','destroyed'])win.webContents.on(signal,()=>dictation.cancel());
+ for(const signal of ['blur','hide','minimize','close'])win.on(signal,cancelSpeech);
+ for(const signal of ['did-start-navigation','render-process-gone','destroyed'])win.webContents.on(signal,cancelSpeech);
  win.once('ready-to-show',()=>win.show());await win.loadURL('sdnd://app/index.html');
  // No inference, network content update or fictional time advance on startup.
 }
@@ -285,5 +327,5 @@ if(!app.requestSingleInstanceLock()){app.quit();}else{
  app.on('second-instance',()=>{if(win){if(win.isMinimized())win.restore();win.focus();}});
  app.whenReady().then(initialize).catch(error=>{dialog.showErrorBox('Solo DnD World could not open',publicError(error).message);app.quit();});
  app.on('window-all-closed',()=>app.quit());
- app.on('before-quit',()=>{dictation.cancel();auth?.cancelSignIn();try{store?.close();}catch{}});
+ app.on('before-quit',()=>{cancelSpeech();download?.controller.abort();auth?.cancelSignIn();try{store?.close();}catch{}});
 }
