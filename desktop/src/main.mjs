@@ -130,7 +130,25 @@ async function dispatch(method,args){
  case 'saveNote':{
   const id=requireText(args.campaignId,'campaign',100);const note=store.saveNote(id,{id:args.id||undefined,title:args.title||'',body:args.body||'',tags:args.tags||[],expectedRevision:args.expectedRevision??0});return {note};
  }
- case 'savePreferences':{const id=requireText(args.campaignId,'campaign',100);store.savePreferences(id,args.value||{});return currentView(id);}
+ case 'savePreferences':{
+  const id=selected(args),preferences=store.preferences(id);
+  // Merge at the SQLite boundary so a delayed map save cannot undo a sheet toggle.
+  if(args.actionPin){
+   const {kind,id:key,enabled}=args.actionPin;
+   if(!['items','spells'].includes(kind)||typeof enabled!=='boolean')throw Error('Invalid sheet preference.');
+   requireText(key,'entry',500);
+   const c=store.load(id).character,entries=kind==='items'?c.inventory:c.spells;
+   if(!entries.some(r=>r.id===key))throw Error('This entry is no longer on the sheet.');
+   const list=preferences.actionList||{};
+   const ids=new Set(Array.isArray(list[kind])?list[kind]:[]);
+   if(enabled)ids.add(key);else ids.delete(key);
+   preferences.actionList={...list,[kind]:[...ids]};
+   store.savePreferences(id,preferences);
+   return {preferences};
+  }
+  store.savePreferences(id,{...args.value,...(preferences.actionList?{actionList:preferences.actionList}:{})});
+  return currentView(id);
+ }
  case 'addPortrait':{
   const id=selected(args), subject=requireText(args.actorId,'character',180), view=service.view(id);
   if(view.pending?.length)throw Error('Finish the pending response before adding portraits.');

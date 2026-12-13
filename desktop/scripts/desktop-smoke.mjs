@@ -168,7 +168,7 @@ export async function runDesktopSmoke({
       "Spells & features",
       "Actions",
       "Atlas",
-      "Notes & journal",
+      "Notes & quests",
       "Scene map",
       "Character",
     ]) {
@@ -192,7 +192,7 @@ export async function runDesktopSmoke({
     assert.equal(await page.locator("html").getAttribute("data-theme"),"light");
     await page.getByRole("button",{name:"Close dialog",exact:true}).click();
     await page.getByLabel("Auto-scroll replies").check();
-    await page.getByRole("button",{name:"Notes & journal",exact:true}).click();
+    await page.getByRole("button",{name:"Notes & quests",exact:true}).click();
     await page.getByRole("button",{name:"New note",exact:true}).click();
     await page.getByLabel("Title",{exact:true}).fill("Temporary");
     await page.getByLabel("Your notes",{exact:true}).fill("For removal");
@@ -218,8 +218,12 @@ export async function runDesktopSmoke({
     await page.getByLabel("Your notes",{exact:true}).fill("A revised thought about the boatman.");
     await page.getByLabel("Title",{exact:true}).click();
     await until(async()=> (await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view.notes[0]?.body==="A revised thought about the boatman.");
-    await page.getByRole("button",{name:"Campaign journal",exact:true}).click();
-    await assertReferencePanelReadOnly(page, "Notes & journal");
+    await page.getByRole("button",{name:"Known quests",exact:true}).click();
+    await assertReferencePanelReadOnly(page, "Notes & quests");
+    mark("save a sheet reference");
+    await page.getByRole("button",{name:"Inventory",exact:true}).click();
+    await page.getByRole("checkbox",{name:"Show Longsword in Actions",exact:true}).click();
+    await until(async()=> (await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view.preferences.actionList?.items.includes("longsword"));
     mark("scene map view preference");
     await page.getByRole("button", { name: "Scene map", exact: true }).click();
     await page.getByRole("button", { name: "Zoom in", exact: true }).click();
@@ -288,6 +292,7 @@ export async function runDesktopSmoke({
     assert.equal(reopened.view.notes[0].body,"A revised thought about the boatman.");
     assert.equal(reopened.view.notes[0].title, "A private suspicion");
     assert.equal(reopened.view.preferences.sceneMap.zoom, 1.2);
+    assert.deepEqual(reopened.view.preferences.actionList.items,["longsword"]);
     assert.equal(reopened.view.revision, 0);
     mark("read-only wizard references");
     await inspectReadOnlyWizard(resumed);
@@ -316,6 +321,7 @@ export async function runDesktopSmoke({
         "seven reference panels read only, including a wizard’s populated spell list and reference dialog",
         "sidebar note create, edit, remove and restart with dark default and persisted reading preferences",
         "map zoom without movement",
+        "grouped spells, features and equipment, opt-in Actions, exact reaction filter and campaign-specific preferences across export and restart",
         "export/import via real IPC with native dialogs stubbed",
         "restart exact local campaign",
       ],

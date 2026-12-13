@@ -121,6 +121,14 @@ function record(ctx, args, result, kind, { changed = true, privateToDM = false, 
   return { ok: true, ...(ctx.modern?{requestId:ctx.request.requestId,operationId:args.operationId}:{}), ...result, preparationOnly, ...(privateToDM ? { privateToDM: true } : {}) };
 }
 
+// Reject explicit message tariffs before requesting authority or touching the clock.
+// The DM still judges the duration of actual activities, including conversations.
+function checkSceneDuration(ctx,args,description) {
+  if(!ctx.modern || ctx.state.combat) return;
+  const basis=[args.basis,description].join(' ');
+  const automatic=/\b(per|each|every)\s+(?:chat |player |dm |gameplay )?(?:message|reply|input|response|exchange|combat round|six[- ]second round|round of dialogue)\b|\b(?:\d+|one|two|three|several)\s+(?:combat |six[- ]second )?rounds?\s*(?:of\s+(?:talking|conversation|dialogue|exploration|movement)|pass(?:es|ed)?|elapse[ds]?|=|at six seconds)\b/i;
+  need(!automatic.test(basis),'Outside combat, use only time spent on actual activity. A brief exchange can leave the clock unchanged. Do not bill messages or rounds.');
+}
 async function fiction(service, ctx, args) {
   const event = jsonData(args.eventJson), state = ctx.state;
   need(text(event.kind, 80), 'A typed event kind is required.');
@@ -252,8 +260,9 @@ async function fiction(service, ctx, args) {
     need(Array.isArray(event.actorIds) && event.actorIds.includes(state.character.id) && event.actorIds.length <= 30 && new Set(event.actorIds).size === event.actorIds.length, 'Choose actual travelers without duplicates.');
     const travelers = event.actorIds.map(id => actorById(state, id));
     for (const actor of travelers) { need(actor && present(state, actor), 'An absent actor cannot accompany this journey.'); if (actor.id !== state.character.id && !state.party.some(row => row.id === actor.id)) { const agreement = state.world.localAgreements?.[`${actor.id}:travel`]; const legacy = state.world.relationships?.[actor.id]; need(agreement?.withId === state.character.id && (!agreement.destinationId || agreement.destinationId === event.toId) || legacy?.disposition === 'escort-ready' || legacy?.status === 'escort-ready', 'The NPC has not actually agreed to travel.'); } }
+    if(event.minutes)checkSceneDuration(ctx,args,event.description);
     await authorize(service, ctx, args, 'travel', 'Move the selected travelers along the described route for the actual elapsed time.', event);
-    advanceTime(service, state, event.minutes);
+    if(event.minutes) advanceTime(service, state, event.minutes);
     for (const actor of travelers) { actor.locationId = event.toId; delete actor.position; }
     state.scene = { id: destination.id, locationId: destination.id, name: destination.name, description: destination.publicDescription || destination.description || event.description, mapId: destination.mapId || null, markers: [], approximate: true, ...(destination.restContext ? { restContext: destination.restContext } : {}) };
     return record(ctx, args, { kind: 'travel', action: 'travel', fromId: event.fromId, destination: destination.name, locationId: destination.id, minutes: event.minutes, actorIds: copy(event.actorIds), description: event.description }, 'travel');
@@ -261,6 +270,7 @@ async function fiction(service, ctx, args) {
   if (event.kind === 'time') {
     keys(event, [...common, 'minutes', 'description'], ['minutes', 'description']);
     need(integer(event.minutes, 1, 525600) && text(event.description, 6000) && !state.combat, 'Record actual noncombat elapsed time with its basis.');
+    checkSceneDuration(ctx,args,event.description);
     await authorize(service, ctx, args, 'time', 'Advance actual fictional time through the described activity.', event);
     if(ctx.modern){
       const stop=state.world.schemes.filter(s=>s.resolver==='open-dm'&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue>=clockValue(state.clock)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
@@ -415,7 +425,10 @@ async function effects(service, ctx, args) {
       if (resolution.budget === 'bonus') need(!(budget.actionSpellLevel > 0) && !budget.reactionSpell, 'A leveled action/reaction spell already prevents a bonus-action spell on this turn.');
     }
   }
-  if (resolution.elapsedMinutes) advanceTime(service, state, resolution.elapsedMinutes);
+  if (resolution.elapsedMinutes) {
+    checkSceneDuration(ctx,args,'');
+    advanceTime(service, state, resolution.elapsedMinutes);
+  }
   const results = [];
   let concentrationStarted = false;
   const startConcentration = id => {

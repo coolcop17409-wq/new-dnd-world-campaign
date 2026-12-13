@@ -51,7 +51,7 @@ try {
   assert.equal(imported.sourceImport.mode, "independent-local");
   assert.equal(imported.rules.homebrew.restRecovery, true);
   const expected = sourceCounters(imported);
-  for (const panel of ["Character", "Inventory", "Spells & features", "Actions", "Notes & journal", "Scene map", "Atlas"]) {
+  for (const panel of ["Character", "Inventory", "Spells & features", "Actions", "Notes & quests", "Scene map", "Atlas"]) {
     await page.getByRole("button", { name: panel, exact: true }).click();
     assert.ok(!/PRIVATE\s*[—-]|secret plan|no[- ]arrival|private trigger/i.test(await page.locator("body").innerText()), "Player panels do not expose hidden source plan markers");
     assert.equal((await state(page)).view.revision, 0, "Reading source panels never advances campaign state");

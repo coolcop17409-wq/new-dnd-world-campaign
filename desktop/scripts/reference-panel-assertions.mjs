@@ -71,16 +71,54 @@ export async function inspectReadOnlyWizard(page) {
     baseline.character.spells.length > 0,
     "Read-only spell controls are checked on a character who actually knows spells",
   );
+  const sheet=page.locator(".reference-column .panel-content");
+  const open=async name=>page.locator(".panel-tabs").getByRole("button",{name,exact:true}).click();
+  async function setReference(name,enabled){
+    const box=sheet.getByRole("checkbox",{name:"Show "+name+" in Actions",exact:true});
+    await box.click();
+    await page.waitForFunction(({name,enabled})=>{
+      const control=[...document.querySelectorAll(".sheet-pin input")].find(c=>c.getAttribute("aria-label")==="Show "+name+" in Actions");
+      return control&&!control.disabled&&control.checked===enabled;
+    },{name,enabled});
+  }
+  await open("Actions");
+  assert.equal(await sheet.locator('[data-reference]:not([data-reference="inherent"])').count(),0);
+  assert.ok(await sheet.getByText("Dash",{exact:true}).isVisible());
+  assert.doesNotMatch(await sheet.innerText(),/short rest|long rest|overnight|Dagger|Fire Bolt/i);
+  await open("Inventory");
+  assert.deepEqual(await sheet.locator(".sheet-section-name").evaluateAll(els=>els.map(e=>e.firstChild.textContent.trim())),["Equipment","Pack"]);
+  assert.equal(await sheet.locator(".sheet-group").first().locator("strong").first().innerText(),"Dagger");
+  await setReference("Dagger",true);
+  await open("Spells & features");
+  const headings=await sheet.locator(".sheet-section-name").evaluateAll(els=>els.map(e=>e.firstChild.textContent.trim()));
+  assert.deepEqual(headings,["Cantrips","1st level","2nd level"]);
+  for(const group of await sheet.locator(".sheet-group").all()){
+    const names=await group.locator(".spell-heading strong").allTextContents();
+    assert.deepEqual(names,names.slice().sort((a,b)=>a.localeCompare(b)));
+  }
+  await setReference("Shield",true);
+  await sheet.getByRole("button",{name:"Features",exact:true}).click();
+  assert.match(await sheet.innerText(),/School of Evocation/);
+  await open("Actions");
+  assert.deepEqual((await sheet.locator('[data-reference]:not([data-reference="inherent"]) strong').allTextContents()).sort(),["Dagger","Shield"]);
+  await sheet.locator(".sheet-filters").getByText("Reactions",{exact:true}).click();
+  assert.deepEqual(await sheet.locator('[data-reference] strong').allTextContents(),["Opportunity attack","Shield"]);
+  await open("Inventory");
+  await setReference("Dagger",false);
+  await open("Spells & features");
+  await setReference("Shield",false);
+  await open("Actions");
+  assert.equal(await sheet.locator('[data-reference]:not([data-reference="inherent"])').count(),0);
   for (const panel of [
     "Inventory",
     "Spells & features",
     "Actions",
     "Atlas",
-    "Notes & journal",
+    "Notes & quests",
     "Scene map",
     "Character",
   ]) {
-    await page.getByRole("button", { name: panel, exact: true }).click();
+    await open(panel);
     await assertReferencePanelReadOnly(page, panel);
     if (panel === "Spells & features") {
       assert.ok((await page.locator(".spell-card").count()) > 0);

@@ -8,6 +8,7 @@ import React, {
 } from "react";
 import { createRoot } from "react-dom/client";
 import "./styles.css";
+import { SheetReference } from "./SheetReference";
 import {
   turnPresentation,
   messageStatusLabel,
@@ -15,7 +16,7 @@ import {
 } from "./turn-presentation";
 import { CharacterCreator } from "./CharacterCreator";
 import { AtlasLayers } from "./AtlasLayers";
-import { JournalReference } from "./JournalReference";
+import { JournalReference, PlayedHistory, RelatedFacts } from "./JournalReference";
 import { HomebrewRulesSelector, SourceImportReview } from "./HomebrewControls";
 import { selectionFrom, sameSelection } from "./homebrew-ui-state";
 import { applyDraftDelta } from "./chat-stream";
@@ -42,7 +43,7 @@ const tabs = [
   ["magic", "Spells & features", "spark"],
   ["actions", "Actions", "sword"],
   ["atlas", "Atlas", "compass"],
-  ["journal", "Notes & journal", "book"],
+  ["journal", "Notes & quests", "book"],
   ["scene", "Scene map", "map"],
 ] as const;
 const rows = (value: any): Row[] =>
@@ -275,6 +276,7 @@ function App() {
     [stream, setStream] = useState(""),
     [streamPhase, setStreamPhase] = useState("responding"),
     [draft, setDraft] = useState(""),
+    [historyOpen,setHistoryOpen]=useState(false),
     [chatSearch, setChatSearch] = useState(""),
     [searchResults, setSearchResults] = useState<Row[] | null>(null),
     [searching, setSearching] = useState(false),
@@ -352,6 +354,7 @@ function App() {
       streamState.current = { text: "", phase: "responding" };
       streamRequestIds.current = [];
       setChatSearch("");
+      setHistoryOpen(false);
       setDetail(null);
 
       setRollFeedback("");
@@ -542,11 +545,7 @@ function App() {
       connection.status === "connected" ||
       connection.status === "ready" ||
       connection.signedIn === true;
-  const actions = rows(view?.actions).map((a) => ({
-      ...a,
-      status: String(a.status || "unknown").toLowerCase(),
-    })),
-    turn = turnPresentation(view),
+  const turn = turnPresentation(view),
     c = view?.character || {},
     pending = rows(view?.pending).filter(
       (p) => p.status !== "committed" && p.status !== "completed",
@@ -910,6 +909,7 @@ function App() {
                 />
               </div>
               <div className="reading-controls">
+                <button className="text-button" onClick={()=>setHistoryOpen(true)}>Past play</button>
                 <label><input type="checkbox" checked={follow} onChange={e=>setFollow(e.target.checked)}/> Auto-scroll replies</label>
                 <button className="text-button" onClick={()=>{const el=chatBox.current; if(el&&chatFlow.current)el.scrollTop+=Math.max(0,chatFlow.current.getBoundingClientRect().bottom-el.getBoundingClientRect().bottom+15);}}>Jump to latest ↓</button>
               </div>
@@ -1208,29 +1208,15 @@ function App() {
                     onInspect={setDetail}
                   />
                 )}
-                {tab === "inventory" && (
-                  <InventoryPanel
-                    view={view}
-                    character={c}
-                    actions={actions}
-                    inspect={setDetail}
-                  />
-                )}
-                {tab === "magic" && (
-                  <MagicPanel
-                    character={c}
-                    actions={actions}
-                    inspect={setDetail}
-                  />
-                )}
-                {tab === "actions" && (
-                  <ActionsPanel
-                    actions={actions}
-                    inspect={setDetail}
-
-                    busy={busy || pending.length > 0}
-                  />
-                )}
+                {["inventory","magic","actions"].includes(tab) &&
+                  <SheetReference tab={tab} view={view} catalog={content.characterOptions}
+                    inspect={setDetail} toggle={async(kind,id,enabled)=>{
+                      try {
+                        const updated=await api("savePreferences",{campaignId:view.id,actionPin:{kind,id,enabled}});
+                        if(viewRef.current?.id===view.id)
+                          acceptView({...viewRef.current,preferences:updated.preferences});
+                      } catch(e:any){setError("Could not save the Actions list. "+e.message);}
+                    }} />}
                 {tab === "atlas" && (
                   <AtlasPanel
                     key={view.id} api={api}
@@ -1281,7 +1267,7 @@ function App() {
                     }}
                   />
                 )}
-                {tab === "journal" && <JournalReference key={view.id+":"+notesKey} view={view} api={api}>
+                {tab === "journal" && <JournalReference key={view.id+":"+notesKey} view={view}>
                     <PrivateNotesManager view={view} api={api} onError={setError}
                       onInclude={text=>{setDraft(d=>d?d+"\n"+text:text);document.getElementById("chat-input")?.focus();}}
                       onRefresh={(notes:Row[])=>{
@@ -1319,6 +1305,9 @@ function App() {
           />
         </Modal>
       )}
+      {historyOpen&&view&&<Modal title="Past play" onClose={()=>setHistoryOpen(false)}>
+        <PlayedHistory key={view.id} view={view} api={api} initial={chatSearch}/>
+      </Modal>}
       {settings && (
         <Modal
           title="Your table"
@@ -1359,6 +1348,13 @@ function App() {
           <DetailRows
             data={{
               Type: detail.kind || detail.type,
+              "Attack / damage": detail.actionStats,
+              Cost: detail.cost,
+              Origin: detail.from,
+              School: detail.school,
+              Prepared: detail.prepared,
+              Equipped: detail.equipped,
+              Container: detail.container?.name??detail.container,
               Quantity: detail.quantity,
               Weight:
                 detail.weight !== undefined ? `${detail.weight} lb` : null,
@@ -1717,369 +1713,6 @@ function Resources({ resources }: { resources: Row[] }) {
       ) : (
         <p className="muted">No resource pools are recorded.</p>
       )}
-    </div>
-  );
-}
-function InventoryPanel({
-  view,
-  character: c,
-  actions,
-  inspect,
-}: {
-  view: Row;
-  character: Row;
-  actions: Row[];
-  inspect: (r: Row) => void;
-}) {
-  const [query, setQuery] = useState(""),
-    [filter, setFilter] = useState("all");
-  const items = rows(c.inventory).filter(
-    (x) =>
-      (filter === "all" || x.equipped) &&
-      `${x.name} ${x.description}`.toLowerCase().includes(query.toLowerCase()),
-  );
-  const money = c.currency || c.money || {};
-  return (
-    <div className="panel">
-      <div className="panel-heading">
-        <span className="eyebrow">YOUR BELONGINGS</span>
-        <h2>Inventory</h2>
-        <p>Everything you carry, and where it came from.</p>
-      </div>
-      <div className="currency-strip">
-        {["pp", "gp", "ep", "sp", "cp"].map((id) => (
-          <div key={id}>
-            <span className={`coin ${id}`} />
-            <strong>{number(money[id])}</strong>
-            <small>{id.toUpperCase()}</small>
-          </div>
-        ))}
-      </div>
-      <div className="heading-inline">
-        <span className="caption">
-          Transfers require a known person actually present.
-        </span>
-      </div>
-      {rows(view.known?.offers)
-        .filter((o) => o.status === "offered" && o.toId === c.id)
-        .map((o) => (
-          <div className="feature-card" key={o.id}>
-            <div className="heading-inline">
-              <h3>{o.name || "Offered item"}</h3>
-              <span className="chip">Actual offer</span>
-            </div>
-            <p>
-              {rows(view.known?.actors).find((a) => a.id === o.fromId)?.name ||
-                "Known offerer"}{" "}
-              offers {o.quantity}{" "}
-              {o.itemId === "currency:cp" ? "copper pieces" : o.name || "items"}
-              .
-            </p>
-          </div>
-        ))}
-      <Search value={query} onChange={setQuery} placeholder="Find an item" />
-      <div className="filter-bar">
-        <button
-          className={filter === "all" ? "selected" : ""}
-          onClick={() => setFilter("all")}
-        >
-          All items
-        </button>
-        <button
-          className={filter === "equipped" ? "selected" : ""}
-          onClick={() => setFilter("equipped")}
-        >
-          Equipped
-        </button>
-        <span>
-          {c.carriedWeight != null
-            ? `${c.carriedWeight} lb${c.carryingCapacity != null ? ` / ${c.carryingCapacity} lb` : ""}`
-            : "Weight shown per item"}
-        </span>
-      </div>
-      <div className="inventory-list">
-        {items.map((item) => (
-          <div className="inventory-card" key={item.id}>
-            <button className="item-main" onClick={() => inspect(item)}>
-              <span className="item-icon">
-                <Icon
-                  name={
-                    item.type === "weapon"
-                      ? "sword"
-                      : item.type === "armor"
-                        ? "shield"
-                        : "bag"
-                  }
-                />
-              </span>
-              <span>
-                <strong>{item.name}</strong>
-                <small>
-                  {item.quantity != null
-                    ? `×${item.quantity}`
-                    : "Quantity unknown"}
-                  {item.weight != null ? ` · ${item.weight} lb` : ""}
-                  {item.container ? ` · ${item.container}` : ""}
-                </small>
-              </span>
-              <span className="item-badges">
-                {(item.custodyUncertain || item.transferable === false) && (
-                  <span className="chip warning">Custody requires review</span>
-                )}
-                {item.equipped && <span className="chip">Equipped</span>}
-                {item.attuned && <span className="chip">Attuned</span>}
-                {item.charges && (
-                  <span className="chip">
-                    {number(item.charges.current)}/{number(item.charges.max)}{" "}
-                    charges
-                  </span>
-                )}
-              </span>
-            </button>
-            <div className="item-actions">
-              <button className="text-button" onClick={() => inspect(item)}>
-                Details
-              </button>
-            </div>
-          </div>
-        ))}
-      </div>
-      {!items.length && (
-        <Empty title="No matching items" icon="bag">
-          Items appear here when they are part of your saved campaign.
-        </Empty>
-      )}
-      <p className="fine">
-        Describe purchases, transfers, item use, and equipment changes in the
-        conversation.
-      </p>
-    </div>
-  );
-}
-function MagicPanel({
-  character: c,
-  actions,
-  inspect,
-}: {
-  character: Row;
-  actions: Row[];
-  inspect: (r: Row) => void;
-}) {
-  const [section, setSection] = useState("spells"),
-    [query, setQuery] = useState("");
-  const spells = rows(c.spells).filter((s) =>
-      `${s.name} ${s.description}`.toLowerCase().includes(query.toLowerCase()),
-    ),
-    features = rows(c.features);
-  return (
-    <div className="panel">
-      <div className="panel-heading">
-        <span className="eyebrow">MAGIC & CAPABILITY</span>
-        <h2>Spells & features</h2>
-        <p>Your prepared magic, practiced talents, and limited uses.</p>
-      </div>
-      <div className="segmented">
-        <button
-          className={section === "spells" ? "active" : ""}
-          onClick={() => setSection("spells")}
-        >
-          Spells
-        </button>
-        <button
-          className={section === "features" ? "active" : ""}
-          onClick={() => setSection("features")}
-        >
-          Features
-        </button>
-      </div>
-      {section === "spells" ? (
-        <>
-          <div className="stat-grid magic-stats">
-            <Stat
-              name="Spell attack"
-              value={signed(c.spellAttack ?? c.spellcasting?.attackModifier)}
-            />
-            <Stat
-              name="Save DC"
-              value={c.spellSaveDC ?? c.spellSaveDc ?? c.spellcasting?.saveDC}
-            />
-            <Stat
-              name="Ability"
-              value={
-                words(c.spellcastingAbility ?? c.spellcasting?.ability) || "—"
-              }
-            />
-          </div>
-          <Resources
-            resources={rows(c.resources).filter((r) =>
-              /slot/i.test(r.id + " " + r.name),
-            )}
-          />
-          <Search
-            value={query}
-            onChange={setQuery}
-            placeholder="Find a spell"
-          />
-          {spells.length ? (
-            spells.map((s) => {
-              const action = actions.find((a) => a.command?.spellId === s.id);
-              return (
-                <div className="spell-card" key={s.id}>
-                  <button className="spell-heading" onClick={() => inspect(s)}>
-                    <span className="spell-level">
-                      {s.level === 0 ? "✧" : (s.level ?? "?")}
-                    </span>
-                    <span>
-                      <strong>{s.name}</strong>
-                      <small>
-                        {s.level === 0 ? "Cantrip" : `Level ${s.level ?? "?"}`}{" "}
-                        · {s.school || "School unrecorded"}
-                      </small>
-                    </span>
-                    {s.prepared && <span className="chip">Prepared</span>}
-                    <Icon name="arrow" size={16} />
-                  </button>
-                  <div className="spell-spec">
-                    <span>{s.castingTime || "Time unknown"}</span>
-                    <span>{s.range || "Range unknown"}</span>
-                    <span>
-                      {Array.isArray(s.components)
-                        ? s.components.join(", ")
-                        : s.components || "Components unknown"}
-                    </span>
-                  </div>
-                  <p>{s.description}</p>
-                  {action?.status === "unknown" && (
-                    <p className="fine">{action.reason}</p>
-                  )}
-                  <div className="card-footer">
-                    <span>
-                      {s.duration || "Duration unknown"}
-                      {s.concentration ? " · Concentration" : ""}
-                      {s.ritual ? " · Ritual" : ""}
-                    </span>
-                  </div>
-                </div>
-              );
-            })
-          ) : (
-            <Empty title="No spells recorded" icon="spark">
-              This character may use martial features instead. Select Features
-              to review their abilities.
-            </Empty>
-          )}
-        </>
-      ) : (
-        <>
-          <Resources
-            resources={rows(c.resources).filter(
-              (r) => !/slot/i.test(r.id + " " + r.name),
-            )}
-          />
-          {features.length ? (
-            features.map((f) => {
-              return (
-                <div className="feature-card" key={f.id}>
-                  <div className="heading-inline">
-                    <h3>{f.name}</h3>
-                    <span className="chip">{f.actionType || "Feature"}</span>
-                  </div>
-                  <p>{f.description || f.effect}</p>
-                  <div className="card-footer">
-                    <button className="text-button" onClick={() => inspect(f)}>
-                      Read details
-                    </button>
-                  </div>
-                </div>
-              );
-            })
-          ) : (
-            <Empty title="No features recorded" icon="spark">
-              Supported class and ancestry features appear here.
-            </Empty>
-          )}
-        </>
-      )}
-    </div>
-  );
-}
-function ActionsPanel({
-  actions,
-  inspect,
-  busy,
-}: {
-  actions: Row[];
-  inspect: (r: Row) => void;
-  busy: boolean;
-}) {
-  const [filter, setFilter] = useState("all");
-  const show = actions.filter(
-    (a) =>
-      filter === "all" || String(a.actionType).toLowerCase().includes(filter),
-  );
-  return (
-    <div className="panel">
-      <div className="panel-heading">
-        <span className="eyebrow">AT YOUR DISPOSAL</span>
-        <h2>Actions</h2>
-        <p>
-          A reference to your abilities and their requirements. Describe what
-          you do in the conversation.
-        </p>
-      </div>
-      <div className="filter-bar wrap">
-        {["all", "action", "bonus", "reaction"].map((f) => (
-          <button
-            key={f}
-            className={filter === f ? "selected" : ""}
-            onClick={() => setFilter(f)}
-          >
-            {words(f)}
-          </button>
-        ))}
-      </div>
-      {show.length ? (
-        show.map((a) => (
-          <div
-            className={`action-card ${a.status === "unavailable" ? "unavailable" : ""}`}
-            key={a.id}
-          >
-            <div className="heading-inline">
-              <h3>{a.name}</h3>
-              <span className={`availability ${a.status || "unknown"}`}>
-                <span className="dot" />
-                {words(a.status || "unknown")}
-              </span>
-            </div>
-            <div className="action-cost">
-              <span>{a.actionType || "Timing unknown"}</span>
-              <span>{a.cost || "Cost requires adjudication"}</span>
-            </div>
-            <p>
-              {a.reason ||
-                a.description ||
-                "Resolve the fictional requirements before acting."}
-            </p>
-            <div className="card-footer">
-              <button className="text-button" onClick={() => inspect(a)}>
-                Inspect
-              </button>
-            </div>
-          </div>
-        ))
-      ) : (
-        <Empty title="No listed actions" icon="sword">
-          Describe what you want to try in the conversation.
-        </Empty>
-      )}
-      <div className="creative-action">
-        <Icon name="spark" />
-        <div>
-          <strong>Try something else</strong>
-          <span>Describe any creative action in the conversation.</span>
-        </div>
-        <Icon name="arrow" size={18} />
-      </div>
     </div>
   );
 }
@@ -2545,6 +2178,7 @@ function AtlasPanel({
         <span className="eyebrow">{[words(focused.kind||"Location"),byId.get(focused.parentId)?.name].filter(Boolean).join(" · ")}</span>
         <h3>{focused.name}</h3>
         <p>{focused.description||focused.publicDescription||"No description recorded."}</p>
+        <RelatedFacts view={view} entity={focused}/>
         {!Number.isFinite(focused.x)&&<p className="fine">No verified pin on this map.</p>}
         {target?.assetId?.startsWith("atlas:city:")&&target.id!==map?.id&&<button className="text-button" onClick={()=>changeMap(target.id)}>Open {target.locationName} map</button>}
         {rows(view.known?.quests).filter(q=>q.locationId===focused.id).map(q=><button key={q.id} className="text-button" onClick={()=>inspect(q)}>{q.title||q.name}</button>)}

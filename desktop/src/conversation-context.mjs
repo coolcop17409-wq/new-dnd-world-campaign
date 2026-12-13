@@ -241,6 +241,9 @@ export function buildConversationContext({store,state,input,requestId=null,world
     packet.memory.linked={...linked,results:[]};
     packet.memory.retrieval='Exact full history and local concept, alias, relationship, place and evidence retrieval';
     packet.behaviorVersion=DM_REVISION;
+    packet.pacing=state.combat
+      ? {mode:'combat',round:state.combat.round,rule:'Follow initiative. A reply never automatically ends a turn.'}
+      : {mode:'scene',rule:'No round counter or message cost. Use the duration of the actual activity. Omit a time operation for a momentary exchange.'};
     packet.calculators={tool:'resolve_action',actionIds:ACTION_IDS,scope:'Optional calculators only. Check applicability, ownership and player intent. A short rest uses {"kind":"action","actionId":"short-rest"}. Never assume spending a hit die.'};
     if(Object.hasOwn(packet.current.scene,'clock'))packet.current.scene.clock=packet.current.clock;
     if(Object.hasOwn(packet.current.scene,'pendingDecision'))packet.current.scene.pendingDecision=packet.current.pendingDecision;

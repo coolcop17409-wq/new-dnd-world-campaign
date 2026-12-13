@@ -281,3 +281,15 @@ test('owned reference-only innate, at-will and ritual grants use their actual pr
  await f.run('apply_effects','ritual',{effectsJson:JSON.stringify(mechanical(hero.id,[{kind:'effect',actorId:hero.id,id:'ritual-sense',name:'Ritual sense',description:'An actual source-backed sensory effect begins.',concentration:true,durationMinutes:10}],{sourceId:ritual,castingClassId:'wizard',castMode:'ritual',elapsedMinutes:11}))},[ritual]);
  assert.equal(f.ctx.state.clock.minute,before+11);assert.equal(hero.effects.find(row=>row.id==='ritual-sense').expiresAt,f.ctx.state.clock.day*1440+f.ctx.state.clock.minute+10);
 });
+
+test('scene time follows actual activity and rejects per-reply or initiative accounting outside combat',async t=>{
+ const f=fixture(t);f.ctx.modern=true;
+ const before=structuredClone(f.ctx.state.clock);
+ for(const description of ['One minute per message.','Six seconds each player reply.','Ten minutes per exchange.','3 rounds of dialogue.']){
+   await assert.rejects(f.fiction({kind:'time',minutes:1,description}),/Outside combat/);
+ }
+ assert.deepEqual(f.ctx.state.clock,before);
+ assert.equal(f.reviews.length,0);
+ await f.fiction({kind:'time',minutes:12,description:'Twelve minutes spent interviewing the dockworkers.'});
+ assert.equal(f.ctx.state.clock.minute,before.minute+12);
+});

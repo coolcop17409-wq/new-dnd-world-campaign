@@ -1,3 +1,11 @@
+# Desktop 0.6.2-alpha.1 review build
+
+This unsigned desktop update reorganizes sheet references, saves per-campaign Actions preferences and moves the played-exchange archive into chat. Related discoveries appear with known people, places and quests. Optional diagnostic exports use schema 2 with modelCalls, fictionalMinutes and completedCombatRounds. Previous exports remain unchanged. Natural pacing applies to new DM requests. An interrupted response retains its original context and evidence.
+
+Recovered source labels depend on the sheet and the 2014 catalogue. Unknown locations and unavailable feature metadata remain unassigned. Automated provider tests use synthetic conversations. A previous installed version’s diagnostics do not verify a live account exchange in this build.
+
+## Previous milestone
+
 # Desktop 0.6.1-alpha.1 review build
 
 Reading controls, dark and light themes, sidebar note editing, bounded journal pages and approved atlas overlays. This is an unsigned development build. The signed-in account gate from 0.6.0 remains open. Verification for each build is recorded separately.

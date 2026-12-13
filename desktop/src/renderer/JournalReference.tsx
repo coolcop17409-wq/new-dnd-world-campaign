@@ -1,19 +1,17 @@
+import { discoveries, related } from "./discoveries";
 import React, { useState, useEffect } from "react";
 type Row = Record<string, any>;
 const rows = (value: any): Row[] => (Array.isArray(value) ? value : []);
 const words = (value: any) => String(value || "").replaceAll("-", " ");
-export function JournalReference({ view, api, children }: { view: Row; api: (method:string,args:Row)=>Promise<any>; children:React.ReactNode }) {
-  const [section, setSection] = useState("notes"),
-    [query, setQuery] = useState("");
-  const matches = (...values: any[]) =>
-    values.join(" ").toLowerCase().includes(query.toLowerCase());
+export function PlayedHistory({view,api,initial}:{view:Row;api:(method:string,args:Row)=>Promise<any>;initial:string}){
+  const [query,setQuery]=useState(initial.slice(0,500));
   const [page, setPage] = useState<Row>({entries:view.journal,nextBefore:view.journalNext});
   const [cursors,setCursors] = useState<(number|null)[]>([null]);
   const [loading,setLoading]=useState(false);
   const [error,setError]=useState("");
   const cursor=cursors.at(-1);
   useEffect(()=>{
-    if(section!=="journal")return;
+
     let live=true;
     setError("");
     if(!query.trim()&&!cursor){
@@ -25,50 +23,11 @@ export function JournalReference({ view, api, children }: { view: Row; api: (met
       .catch(e=>{if(live)setError(e.message);})
       .finally(()=>{if(live)setLoading(false);}),query?180:0);
     return ()=>{live=false;clearTimeout(timer);};
-  },[section,query,view.id,view.revision,view.journal,view.journalNext,cursor,api]);
+  },[query,view.id,view.revision,view.journal,view.journalNext,cursor,api]);
   const journal=rows(page.entries);
-  const records = [
-    ...rows(view.domains?.disclosedRecords),
-    ...rows(view.domains?.knownFacts),
-  ].filter((record) => matches(record.statement, record.kind));
-  const quests = rows(view.known?.quests).filter((quest) =>
-    matches(quest.title, quest.name, quest.description, quest.status),
-  );
-  return (
-    <div className="panel">
-      <div className="panel-heading">
-        <span className="eyebrow">WORDS TO RETURN TO</span>
-        <h2>Notes & journal</h2>
-        <p>Your notes and the record of what has happened.</p>
-      </div>
-      <div className="segmented">
-        {[
-          ["notes", "My notes"],
-          ["journal", "Campaign journal"],
-          ["world", "World records"],
-          ["quests", "Known quests"],
-        ].map(([id, name]) => (
-          <button
-            key={id}
-            className={section === id ? "active" : ""}
-            onClick={() => {setSection(id);setQuery("");setCursors([null]);}}
-          >
-            {name}
-          </button>
-        ))}
-      </div>
-      {section!=="notes" && <label className="reference-search">
-        <span className="sr-only">Search notes and journal</span>
-        <input
-          type="search"
-          value={query}
-          maxLength={500} onChange={(event) => {setQuery(event.target.value);setCursors([null]);}}
-          placeholder={section==="journal"?"Search all journal turns":"Find a record"}
-        />
-      </label>}
-      {section==="notes" && children}
-      {section==="journal" && <>
-        <p className="fine">Accepted turns, newest first. Search the full journal or open a turn to read both messages.</p>
+  return <>
+        <input type="search" className="sheet-search" aria-label="Find a played exchange" placeholder="Search past play" maxLength={500} value={query} onChange={e=>{setQuery(e.target.value);setCursors([null]);}}/>
+        <p className="fine">Search both sides of played exchanges, newest first. Out-of-character chat stays in the conversation.</p>
         <div className="journal-nav">
           <button className="secondary compact" disabled={loading||cursors.length===1} onClick={()=>setCursors(c=>c.slice(0,-1))}>Newer</button>
           <span>Page {cursors.length}</span>
@@ -77,48 +36,60 @@ export function JournalReference({ view, api, children }: { view: Row; api: (met
         {loading?<p role="status">Searching…</p>:error?<p role="alert">{error}</p>:journal.length?journal.map(entry=>(
           <details className="journal-turn-card" key={entry.requestId}>
             <summary>
-              <span className="journal-turn">Turn {entry.revision}</span>
+              <span className="journal-turn">#{entry.revision}</span>
               <strong>{(entry.title||entry.text||"Recorded event").slice(0,105)}{(entry.title||entry.text||"").length>105?"…":""}</strong>
             </summary>
             {entry.title&&<><small>You</small><p>{entry.title}</p></>}
             <small>Dungeon Master</small><p>{entry.text}</p>
           </details>
-        )):<p className="muted">{query?"No matching turns.":"Your accepted adventures will appear here."}</p>}
+        )):<p className="muted">{query?"No matching turns.":"No played exchanges yet."}</p>}
+  </>;
+}
+
+function Fact({fact}:{fact:Row}){
+  const asOf=typeof fact.asOf==="string"?fact.asOf:fact.asOf?.day!=null?"Day "+fact.asOf.day:null;
+  const source=typeof fact.sourceEvent==="string"?fact.sourceEvent:fact.sourceEvent?.path||fact.sourceEvent?.id;
+  return <div className="discovery">
+    <small>{[fact.speaker,words(fact.certainty||fact.kind),asOf].filter(Boolean).join(" · ")}</small>
+    <p>{fact.text}</p>
+    {source&&<details><summary>Source</summary><small>{source}</small></details>}
+  </div>;
+}
+export function RelatedFacts({view,entity}:{view:Row;entity:Row}){
+  const facts=discoveries(view).filter(f=>related(f,entity));
+  return facts.length?<details className="discoveries"><summary>What you learned ({facts.length})</summary>
+    {facts.map((fact,i)=><Fact fact={fact} key={i}/>)}</details>:null;
+}
+export function JournalReference({ view, children }: { view: Row; children:React.ReactNode }) {
+  const [section,setSection]=useState("notes"),[query,setQuery]=useState("");
+  const matches=(...values:any[])=>values.join(" ").toLowerCase().includes(query.trim().toLowerCase());
+  const quests=rows(view.known?.quests).filter(q=>matches(q.title,q.name,q.description,q.status)||discoveries(view).some(f=>related(f,q)&&matches(f.text)));
+  const facts=discoveries(view);
+  const all=rows(view.known?.actors);
+  const people:Row[]=all.map<Row>(person=>({...person,facts:facts.filter(f=>related(f,person))}))
+    .filter(p=>matches(p.name,p.description,...p.facts.map((f:Row)=>f.text)))
+    .sort((a,b)=>String(a.name).localeCompare(b.name));
+  const other=facts.filter(f=>!all.some(p=>related(f,p))&&matches(f.text,f.speaker,f.kind));
+  return <div className="panel">
+      <div className="panel-heading"><h2>Notes & quests</h2></div>
+      <div className="segmented">
+        {[["notes","My notes"],["quests","Known quests"],["people","People"]].map(([id,name])=>
+          <button key={id} className={section===id?"active":""} onClick={()=>{setSection(id);setQuery("");}}>{name}</button>)}
+      </div>
+      {section!=="notes"&&<input className="sheet-search" type="search" aria-label="Search known information" value={query}
+        onChange={e=>setQuery(e.target.value)} placeholder={section==="people"?"Find a person or discovery":"Find a quest"}/>}
+      {section==="notes"&&children}
+      {section==="people"&&<>
+        {people.map(p=><details key={p.id} className="discoveries">
+          <summary>{p.name}</summary>
+          {p.description&&<p>{p.description}</p>}
+          {p.facts.map((f:Row,i:number)=><Fact fact={f} key={i}/>)}
+          {!p.description&&!p.facts.length&&<p className="muted">Only their name is recorded.</p>}
+        </details>)}
+        {other.length>0&&<details className="discoveries" open={!!query}><summary>Other discoveries ({other.length})</summary>
+          {other.map((f,i)=><Fact fact={f} key={i}/>)}</details>}
+        {!people.length&&!other.length&&<p className="muted">No matching people or discoveries.</p>}
       </>}
-      {section === "world" && (
-        <>
-          {records.map((record, index) => (
-            <article
-              className="journal-entry"
-              key={record.id || record.factId || index}
-            >
-              <span className="chip">{words(record.kind || "Known fact")}</span>
-              <p>{record.statement}</p>
-              {record.asOf && (
-                <small>
-                  As of:{" "}
-                  {typeof record.asOf === "string"
-                    ? record.asOf
-                    : `Day ${record.asOf.day ?? "—"}`}
-                </small>
-              )}
-              {record.sourceEvent && (
-                <p className="fine">
-                  Source:{" "}
-                  {typeof record.sourceEvent === "string"
-                    ? record.sourceEvent
-                    : record.sourceEvent.id ||
-                      record.sourceEvent.path ||
-                      "Accepted event"}
-                </p>
-              )}
-            </article>
-          ))}
-          {!records.length && (
-            <p className="muted">No disclosed world records.</p>
-          )}
-        </>
-      )}
       {section === "quests" && (
         <>
           {quests.map((quest) => (
@@ -126,6 +97,7 @@ export function JournalReference({ view, api, children }: { view: Row; api: (met
               <span className="chip">{words(quest.status || "Known")}</span>
               <h3>{quest.title || quest.name}</h3>
               <p>{quest.description || quest.summary}</p>
+              <RelatedFacts view={view} entity={quest}/>
               {(quest.terms || quest.offeredTerms) && (
                 <div className="quest-terms">
                   <strong>
@@ -153,5 +125,5 @@ export function JournalReference({ view, api, children }: { view: Row; api: (met
         </>
       )}
     </div>
-  );
+  ;
 }

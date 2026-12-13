@@ -73,7 +73,7 @@ test('diagnostics retain counts, duration and usage, dropping personal data, sec
  store.receipt(state.id,requestId,'tool:open-dm:0:a',{arguments:'PRIVATE'},()=>({failed:true,result:{code:'HIDDEN_POWER',message:'PRIVATE'}}));
  const report=redactedDiagnostics(store,state.id,'0.6');
  assert.doesNotMatch(JSON.stringify(report),/private|hidden_power|secret/i);
- assert.equal(report.turns[0].rounds[0].inputTokens,700);assert.equal(report.turns[0].effort,'high');
+ assert.equal(report.turns[0].modelCalls[0].inputTokens,700);assert.equal(report.turns[0].effort,'high');
  assert.deepEqual(report.turns[0].errors,['other']);assert.equal(report.turns[0].gameplayEvent,false);
 });
 test('scoping omits import-only functions, preserves ordinary tools and does not use player intent',()=>{
@@ -144,4 +144,19 @@ test('V5 differential corpus for attack, cover, check, movement, recovery, reviv
    const v=v5.restUnits({progress:units,setting:context==='secure'?'secure_town':context,completed_overnight:true});
    assert.deepEqual([d.progress.units,d.completedLongRest,d.unitsEarned],[v.progress,v.complete,v.earned]);
  }
+});
+
+test('diagnostics distinguish completed combat cycles, model calls and actual elapsed minutes across midnight',t=>{
+ const {store,state,say}=memory(t);
+ say('talk','Hello','Hello back',[]);
+ state.clock.minute=1438;
+ say('work','Spend the day working','It is late',[]);
+ state.clock={day:2,minute:11};
+ say('walk','Walk to the pier','The tide turns',[]);
+ state.world.combatRounds=1;
+ say('battle','Finish my turn','A combat cycle ends',[]);
+ say('ooc','OOC, why?','Explanation');
+ const report=redactedDiagnostics(store,state.id,'0.6.2');
+ assert.deepEqual(report.turns.map(r=>[r.fictionalMinutes,r.completedCombatRounds]),[[0,0],[0,1],[13,0],[1408,0],[0,0]]);
+ assert.ok(report.turns.every(r=>r.modelCalls.length===0));
 });

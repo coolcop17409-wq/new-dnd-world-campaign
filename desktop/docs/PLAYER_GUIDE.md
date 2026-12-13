@@ -1,12 +1,22 @@
 # Playing Solo DnD World
 
-## Reading and navigating in 0.6.1
+## Reading and navigating in 0.6.2
 
 Dark mode is the default. In Settings and backups → Appearance choose Light mode to switch back. The app remembers the choice on this device. New answers start at your most recent input. Turn on Auto-scroll replies to follow the end, or use Jump to latest once. Neither control sends a message.
 
-**Notes & journal → My notes** lets you write, edit, tag and remove notes in the sidebar. Changes save automatically. Confirm deletion to remove a note from the list. Immutable earlier revisions stay in the local database and backups. A note can inform the DM as a player hypothesis. Including one in a draft lets you review it before sending. Notes never spend resources or change in-game events.
+**Notes & quests → My notes** lets you write, edit, tag and remove notes in the sidebar. Changes save automatically. Confirm deletion to remove a note from the list. Immutable earlier revisions stay in the local database and backups. A note can inform the DM as a player hypothesis. Including one in a draft lets you review it before sending. Notes never spend resources or change in-game events.
 
-**Campaign journal** shows 20 accepted turns per page, newest first. Search all pages by your words or the DM’s reply, or open a turn to read both. Personal notes and OOC-only chat stay separate. The full history stays on disk and backups grow with it. Export periodically and keep adequate free space.
+**Past play** in the chat toolbar opens a searchable archive of played exchanges. Search there to see both sides of a conversation together. The ordinary chat search also includes OOC messages. Local saves and backups keep the full history.
+
+**Notes & quests** groups learned information by person and quest. The atlas location card also shows related discoveries. Matching a name in a report helps locate it and does not confirm the report. Speaker, uncertainty and source are retained where recorded. Unmatched disclosures remain available under People → Other discoveries.
+
+**Inventory** lists equipment first, followed by named containers. Equipped gear stays at the top even when an older packing label remains. Loose items without a recorded container stay under Equipment. The app never assigns new locations to your gear.
+
+**Spells & features** lists cantrips first, then spells by level and name. The boxes beside slot counts show remaining uses. The Time column uses A for action, BA for bonus action and R for reaction. Choose Features to browse by source, such as class, subclass, species, background or feat.
+
+**Actions** includes basic and recorded character actions. Check an item or spell in its own list to include it, or uncheck it to remove it. These choices travel with each campaign in backups. A reference can still require equipment, preparation, a trigger or a resource. Only chat performs actions, including rests.
+
+**Time** follows the activity. A brief exchange can leave the minute unchanged. Travel and sustained work take their actual duration. Combat rounds follow initiative. Diagnostics separate model calls, elapsed fictional minutes and completed combat rounds.
 
 **Atlas** lets you switch artwork and map layers independently. Select a marker or district to read the campaign’s entry. Use Places to search the full known directory, including entries without an exact pin. Choose Expand atlas for a larger view. Names thin out at low zoom. Orsaven has 24 district anchors and 23 supplied boundaries. The Western freight district has no separately surveyed polygon. World outlines are an overview. Unrevealed names, private journeys and campaign-specific histories from other games remain excluded.
 
@@ -85,7 +95,7 @@ The DM can attach existing images directly beside its chat replies. Approved map
 
 Project instructions apply to your current character. They preserve player control, genuine dice, selected 2014 rules, knowledge boundaries and independent NPC behavior. V’s history, relationships, exceptions and remote writer are never defaults for another character. The local save remains the sole owner of your campaign. Settings can refresh approved images and project guidance without changing accepted play; an interrupted request retains the versions it originally used.
 
-The Notes & journal panel displays private notes and accepted events. Edit notes directly in the sidebar. A suspicion saved there remains a hypothesis. The full conversation remains on your computer. The DM receives the current state and relevant recent history, with search and exact reads across older messages and imported originals. A new session recovers the saved state rather than requiring a pasted recap. Closing the app never advances fictional time.
+The Notes & quests panel holds private notes, known quests and people. Edit notes directly in the sidebar. A suspicion saved there remains a hypothesis. The full conversation remains on your computer. The DM receives the current state and relevant recent history, with search and exact reads across older messages and imported originals. A new session recovers the saved state rather than requiring a pasted recap. Closing the app never advances fictional time.
 
 ## Backups and recovery
 

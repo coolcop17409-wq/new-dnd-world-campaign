@@ -245,13 +245,13 @@ try {
     "Spells & features",
     "Actions",
     "Atlas",
-    "Notes & journal",
+    "Notes & quests",
     "Scene map",
     "Character",
   ]) {
     await page.getByRole("button", { name: panel, exact: true }).click();
     await assertReferencePanelReadOnly(page, panel);
-    if (panel === "Notes & journal") {
+    if (panel === "Notes & quests") {
       await page
         .getByRole("button", { name: "Known quests", exact: true })
         .click();

@@ -38,7 +38,7 @@ function approach(ctx,d,control,helpers){
   helpers.checkBudget('action');const p=position(s,hero.id);
   need(p&&s.scene.approximate===false&&distance(p,control,d.gridSize)<=5,'Reach the actual control before operating it.');
  }else{
-  need(!active(s)?.hazard,'Resolve the current pressure danger in actual rounds before approaching another control.');
+  need(!active(s)?.hazard,'Resolve the active pressure hazard before approaching another control.');
   need(!(s.world.actors||[]).some(a=>a.locationId===s.scene.id&&a.visible&&!a.defeated&&s.world.relationships?.[a.id]?.disposition==='hostile'),'A hostile actor prevents an unopposed approach.');
   // The selected operation authorizes approaching its named control over the
   // prepared platform/ladders. No such movement is inferred during combat.
@@ -91,7 +91,7 @@ export function performMechanism(ctx,args,helpers){
  }
  m.history.push(evidence(ctx,args,step));
  return {action:'mechanism',step,covered:copy(m.covered),ventActions:m.ventActions,pressureActive:m.pressureActive,
-  ...(step==='lift-active'?{warning:'Two rounds of audible strain precede a basin flood. The prism is still in its cradle; the guardian is triggered.',triggerEncounterId:'lens-guardian',delayRounds:2}:{})};
+  ...(step==='lift-active'?{warning:(s.combat?'Two rounds':'Twelve seconds')+' of audible strain precede a basin flood. The prism is still in its cradle. The guardian is triggered.',triggerEncounterId:'lens-guardian',delayRounds:2}:{})};
 }
 export function mechanismHazardDue(state){
  const m=active(state),h=m?.hazard;

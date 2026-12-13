@@ -116,7 +116,7 @@ try {
     "Spells & features",
     "Actions",
     "Atlas",
-    "Notes & journal",
+    "Notes & quests",
     "Scene map",
     "Character",
   ]) {
@@ -130,10 +130,11 @@ try {
       0,
     );
   }
-  await page.getByRole('button',{name:'Notes & journal',exact:true}).click();
-  await page.getByRole('button',{name:'Campaign journal',exact:true}).click();
+  await page.getByRole('button',{name:'Notes & quests',exact:true}).click();
+  await page.getByRole('button',{name:'Past play',exact:true}).click();
   await page.locator('.journal-turn-card summary').click();
   assert.match(await page.locator('.journal-turn-card').innerText(),/Second Wind/);
+  await page.getByRole('button',{name:'Close dialog',exact:true}).click();
   await page.getByRole('button',{name:'Character',exact:true}).click();
   const diagnostics = path.join(data, 'dm-diagnostics.json');
   const photo=path.join(data,'synthetic-private.png');
@@ -149,8 +150,8 @@ try {
   assert.equal(report.turns.length,1);
   assert.equal(report.turns[0].gameplayEvent,true);
   assert.equal(report.turns[0].transcriptMessages,2);
-  assert.equal(report.turns[0].rounds.length,4,'Tools, initial draft, missing visual correction, final draft');
-  assert.ok(report.turns[0].rounds.every(r=>r.bytes>0&&r.ms>=0));
+  assert.equal(report.turns[0].modelCalls.length,4,'Tools, initial draft, missing visual correction, final draft');
+  assert.ok(report.turns[0].modelCalls.every(r=>r.bytes>0&&r.ms>=0));
   assert.ok(!raw.includes('brass latch')&&!raw.includes('TEST FIXTURE')&&!raw.includes(requestId));
   await page.getByRole('button',{name:'Add portrait',exact:true}).click();
   await page.getByText('Approved portrait saved with this campaign.',{exact:true}).waitFor();

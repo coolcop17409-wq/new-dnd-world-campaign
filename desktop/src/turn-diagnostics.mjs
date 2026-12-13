@@ -15,10 +15,24 @@ export function roundMetrics(sent, start, response) {
 function safeRound(m) {
   return Object.fromEntries(['bytes','estimatedTokens','toolCount','ms','inputTokens','outputTokens','cachedTokens','reasoningTokens'].map(k=>[k,count(m?.[k])]));
 }
+// Export differences only. No timestamps, source IDs or scene contents.
+function elapsed(db,id,key,status){
+  const row=db.prepare(`WITH pair AS (
+    SELECT a.state_json AS after,coalesce(b.state_json,c.initial_json) AS prior
+    FROM accepted_events a JOIN campaigns c ON c.id=a.campaign_id
+    LEFT JOIN accepted_events b ON b.campaign_id=a.campaign_id AND b.revision=a.revision-1
+    WHERE a.campaign_id=? AND a.request_id=?
+  ) SELECT (json_extract(after,'$.clock.day')-json_extract(prior,'$.clock.day'))*1440
+    + json_extract(after,'$.clock.minute')-json_extract(prior,'$.clock.minute') AS minutes,
+    coalesce(json_extract(after,'$.world.combatRounds'),0)-coalesce(json_extract(prior,'$.world.combatRounds'),0) AS cycles
+    FROM pair`).get(id,key);
+  if(!row)return {gameplayEvent:false,fictionalMinutes:status==='committed'?0:null,completedCombatRounds:status==='committed'?0:null};
+  return {gameplayEvent:true,fictionalMinutes:count(row.minutes),completedCombatRounds:count(row.cycles)};
+}
 export function redactedDiagnostics(store,id,version) {
   store.load(id);
   const rows=store.db.prepare("SELECT id FROM requests WHERE campaign_id=? AND json_extract(command_json,'$.conversationVersion')=1 ORDER BY rowid DESC LIMIT 12").all(id);
-  return {schema:1,version,platform:process.platform,arch:process.arch,scope:'Latest 12 open conversations in the selected local save. No conversation, identifiers, sources or tool arguments. Timings include only completed model calls.',turns:rows.map(({id:key})=>{
+  return {schema:2,version,platform:process.platform,arch:process.arch,scope:'Latest 12 open conversations in the selected local save. No conversation, identifiers, sources or tool arguments. Model call timings are processing time. Fictional minutes measure the change in the saved minute clock. Completed combat rounds count initiative cycles.',turns:rows.map(({id:key})=>{
     const r=store.request(id,key), receipts=store.receipts(id,key);
     const single=name=>receipts.find(x=>x.operationId===name)?.result;
     const config=single('provider:open-dm:configuration'), c=single('provider:open-dm:context')?.coverage;
@@ -27,9 +41,9 @@ export function redactedDiagnostics(store,id,version) {
     const m=config?.model;
     return {status:r.status,error:r.error?code(r.error.code):null,model:typeof m==='string'&&/^gpt-[0-9][a-z0-9.-]{0,60}$/.test(m)?m:null,effort:efforts.has(config?.reasoningEffort)?config.reasoningEffort:null,
       context:{recent:count(c?.recentMessagesIncluded),history:count(c?.totalTranscriptMessages),memory:count(c?.retrievedMemoryMessages),linked:count(c?.linkedMemories),clipped:c?.currentStateClipped===false?false:null},
-      rounds:rounds.map(x=>safeRound(x.result?.metrics)), authorityChecks:receipts.filter(x=>x.operationId.startsWith('authority:')).length,
+      modelCalls:rounds.map(x=>safeRound(x.result?.metrics)), authorityChecks:receipts.filter(x=>x.operationId.startsWith('authority:')).length,
       toolCalls:tools.length, retrievalCalls:tools.filter(x=>x.result.readOnly).length,errors:tools.filter(x=>x.result.failed).map(x=>code(x.result.result?.code)),
-      gameplayEvent:!!store.db.prepare('SELECT 1 FROM accepted_events WHERE campaign_id=? AND request_id=?').get(id,key),
+      ...elapsed(store.db,id,key,r.status),
       transcriptMessages:store.db.prepare('SELECT count(*) AS n FROM transcript WHERE campaign_id=? AND request_id=?').get(id,key).n};
   })};
 }
