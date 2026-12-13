@@ -5,10 +5,151 @@
   "mode": "scheduled",
   "pr_number": 104,
   "request_sha": "fe7842a1fe775ba2ffaa617a858711f14e1ded0b",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr104-1fd51d94",
   "started_at": "2026-12-13T11:21:20.651Z",
-  "claim_expires_at": "2026-12-13T11:51:20.651Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-13T11:25:20.456Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-13T11:25:20.456Z",
+  "tested_sha": "2001ff4ec6a479e10ae0a69236ef6eea4f26b3d6",
+  "source_commit": "cea18db0c5d4e24c75aff399ce3ed6106947d704",
+  "phase_commits": [
+    {
+      "phase": "central_claim",
+      "commit": "2001ff4ec6a479e10ae0a69236ef6eea4f26b3d6"
+    }
+  ],
+  "summary": "Verified bounded estates pass through full Day461 and elapsed Day462 11:00 across all seven accounts. Current sources and accepted time remain unchanged; no additional accruals or elapsed order releases were found. Existing partial handoffs retain their actual future-time and authority prerequisites.",
+  "verification": {
+    "executor_sha": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition_sha": "74c626582e42d5dfb572686223e6e417adf11893",
+    "request_sha": "fe7842a1fe775ba2ffaa617a858711f14e1ded0b",
+    "marker_sha": "fcb6cfc82382ff13ca568cfc6ce1e4356ca31926",
+    "instance_route": {
+      "campaign_id": "valenthia",
+      "profile_blob": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+      "profile_path": "campaigns/valenthia/profile.json",
+      "registry_blob": "1278635727c1e00435f34113e5cda0891798ca47",
+      "worker_scope": "legacy_valenthia"
+    },
+    "checkout_tree": "a3b7d83f98e64931ba0a41b2345e5d686b2d7a63",
+    "checks": [
+      {
+        "argv": [
+          "python3",
+          "-m",
+          "automation.domain_watermarks",
+          "--domain",
+          "estates"
+        ],
+        "exit_code": 0,
+        "output_sha256": "bb6f7c89341be71a50b0cbecb657cd2ca22d6574bb67dd6195e8b6207e4a2415",
+        "tested_sha": "2001ff4ec6a479e10ae0a69236ef6eea4f26b3d6",
+        "status": "UNCHANGED_VERIFIED",
+        "source_pin_count": 420,
+        "changed_paths": [],
+        "pending": [],
+        "failures": {},
+        "reused_watermark_validated_commit": "4c4d82c3f26a33c1e8652f715d2bfd4c099efc09",
+        "reused_checks": [
+          {
+            "argv": [
+              "python3",
+              "automation/blackthorn_operations.py"
+            ],
+            "exit_code": 0,
+            "output_sha256": "4b99a335efbeaae87d6919453c2b7de0d90905063b9c436195bb85383ca3103c"
+          },
+          {
+            "argv": [
+              "python3",
+              "automation/estate_ledger.py"
+            ],
+            "exit_code": 0,
+            "output_sha256": "4e64a7da6d7fd437ec51ed307717575f9aeb51292acbccf7a5a3f6aa2e3a6d39"
+          }
+        ],
+        "execution_scope": "Actual current-checkout planner, repeated at end; verifies prior watermark ancestry, exact source pins and accepted-chain coverage. Reused checks were not re-executed in this run."
+      },
+      {
+        "argv": [
+          "python3",
+          "automation/routine_accruals.py",
+          "--closed-through-day",
+          "461"
+        ],
+        "exit_code": 0,
+        "output_sha256": "037c2c5cb6b841af06b35210937c878710ad0b7bd43affd1f8c26b6979ff227d",
+        "status": "PASS",
+        "event_count": 0,
+        "conflicts": [],
+        "preview_only": true
+      }
+    ],
+    "prior_run_comparison": {
+      "prior_tested_sha": "f03f18257fcc077c2e280fc8e40a1a6d38b89e72",
+      "current_ref": "cea18db0c5d4e24c75aff399ce3ed6106947d704",
+      "paths": 92,
+      "changes": []
+    },
+    "operational_review": {
+      "coverage_accounts": 7,
+      "full_closed_day": 461,
+      "partial_day": 462,
+      "partial_time": "11:00",
+      "open_order_refs": 69,
+      "missing_order_refs": [],
+      "order_end_before_cutoff_day": [],
+      "day462_releases": "Two orders end Day462; both explicitly require performance/release after 11:00. Other ongoing services retain their saved elapsed coverage."
+    },
+    "runtime": {
+      "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "revision": 0,
+      "pending_count": 0,
+      "head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+    },
+    "writer": {
+      "state": "IDLE",
+      "source_blob": "2ab16a9032048f071cd0f0d5f3c8f5f01684d0bf",
+      "owner_lease_taken": false,
+      "reason": "Administrative result only; no owning-record mutation."
+    }
+  },
+  "owner_refs": [
+    "data/estate/events.csv",
+    "data/estate/blackthorn-operations-events.csv",
+    "data/estate/operational-checkpoint.csv",
+    "data/estate/routine-accrual-meta.json",
+    "campaign/continuity/rules-estate-economy.md",
+    "campaigns/valenthia/live/current.json"
+  ],
+  "owner_pins": {
+    "data/estate/events.csv": "6b6a304dac25711991d7fdd8ba9c58048b6ee0e7",
+    "data/estate/blackthorn-operations-events.csv": "f5971a0d605c9e7ac11ecfaaf2d3b01893a3e98a",
+    "data/estate/operational-checkpoint.csv": "3de6b8efa4ed8b5bc7912cd524ea544d58711876",
+    "data/estate/routine-accrual-meta.json": "f7d0e507c58f5b6e40fc35b6da48743d68676b1a",
+    "campaign/continuity/rules-estate-economy.md": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
+    "campaigns/valenthia/live/current.json": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+  },
+  "handoffs": {
+    "reviewed": [
+      "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
+      "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001"
+    ],
+    "preserved": [
+      "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001",
+      "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001"
+    ],
+    "changes": [],
+    "reason": "No newer accepted time, source changes or changed prerequisites. Preserve partial and complete statuses; do not repeat prior effects."
+  },
+  "changed_owner_paths": [],
+  "blocker": null,
+  "remaining_dependencies": [
+    "Existing handoff prerequisites remain as recorded; no request or receipt is promoted to an in-world outcome."
+  ],
+  "next_trigger": "A later authenticated estates request after accepted play advances beyond Day462 11:00 or relevant owning evidence changes. Existing next actions remain in D462-COVERAGE-* and D462-EST-PORTFOLIO.",
+  "scope_limits": "Scoped no-change verification using exact reusable automated receipts, plus executed accrual preview and bounded owner/order review. No fresh full ledger replay, broad migration completion, new dice, financial events, NPC knowledge, player decisions or time advance. Worker and GitHub schedules unchanged."
 }
