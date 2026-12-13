@@ -80,6 +80,29 @@ test('Whisper rejects bad length, corrupt content, cancellation and unsafe names
   assert.equal(readFileSync(join(dir,spec.file),'utf8'),'old');
 });
 
+test('first-chunk cancellation and oversized responses cannot race temporary file creation',async t=>{
+  const dir=folder(t);
+  const attempts=Array.from({length:32},async(_,index)=>{
+    const abort=new AbortController();
+    if(index%2===0){
+      await assert.rejects(installModelBytes(dir,spec,new Response(sample),{
+        signal:abort.signal,onProgress:()=>abort.abort()
+      }),{name:'AbortError'});
+    }else{
+      await assert.rejects(installModelBytes(dir,spec,new Response(Buffer.alloc(sample.length+1))),/size/);
+    }
+  });
+  await Promise.all(attempts);
+  assert.deepEqual(readdirSync(dir),[]);
+  const body=new ReadableStream({start(control){
+    for(const byte of sample)control.enqueue(Uint8Array.of(byte));
+    control.close();
+  }});
+  await installModelBytes(dir,spec,new Response(body));
+  assert.deepEqual(readdirSync(dir),[spec.file]);
+  assert.deepEqual(readFileSync(join(dir,spec.file)),sample);
+});
+
 test('Whisper fails closed without an authenticated runtime and never accepts arbitrary model paths',async t=>{
   const dir=folder(t);
   const local=new LocalWhisper({runtimeDir:dir,userData:dir});

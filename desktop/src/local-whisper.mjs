@@ -3,8 +3,8 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { join } from 'node:path';
 import { availableParallelism } from 'node:os';
-import { createReadStream, createWriteStream, lstatSync, readdirSync, readFileSync } from 'node:fs';
-import { mkdir, rename, rm } from 'node:fs/promises';
+import { createReadStream, lstatSync, readdirSync, readFileSync } from 'node:fs';
+import { mkdir, open, rename, rm } from 'node:fs/promises';
 import { pipeline } from 'node:stream/promises';
 import { spawn } from 'node:child_process';
 import { validateWav } from './dictation.mjs';
@@ -87,16 +87,23 @@ export async function installModelBytes(directory,model,response,{signal,onProgr
   const part=join(directory,randomUUID()+'.part');
   const hash=createHash('sha256');
   let bytes=0,last=0;
+  // Opening a write stream inside pipeline can race rejection on the first
+  // chunk. Own the file before reading and await closure before cleanup or rename.
+  signal?.throwIfAborted();
+  const file=await open(part,'wx',0o600);
   try{
-    await pipeline(response.body,async function* check(stream){
-      for await(const block of stream){
-        bytes+=block.byteLength;
-        if(bytes>model.bytes)throw Error('Speech model exceeds size limit.');
-        hash.update(block);
-        if(Date.now()-last>=150){onProgress?.(bytes,model.bytes);last=Date.now();}
-        yield block;
-      }
-    },createWriteStream(part,{mode:0o600,flags:'wx'}),{signal});
+    try{
+      await pipeline(response.body,async stream=>{
+        for await(const block of stream){
+          signal?.throwIfAborted();
+          bytes+=block.byteLength;
+          if(bytes>model.bytes)throw Error('Speech model exceeds size limit.');
+          hash.update(block);
+          await file.writeFile(block);
+          if(Date.now()-last>=150){onProgress?.(bytes,model.bytes);last=Date.now();}
+        }
+      },{signal});
+    }finally{await file.close();}
     if(bytes!==model.bytes||hash.digest('hex')!==model.sha256)throw Error('Speech model failed integrity verification.');
     signal?.throwIfAborted();
     await rename(part,join(directory,model.file));
