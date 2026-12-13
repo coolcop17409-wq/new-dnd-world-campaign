@@ -1,3 +1,4 @@
+import {assertScopedSeed,projectionCheck} from './shared-projection.mjs';
 import {publicLayers} from './atlas-layers.mjs';
 import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, lstatSync, mkdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
@@ -82,7 +83,8 @@ function proof(path, bytes, treeRow) {
   const text = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
   return { path, gitBlob: treeRow.sha, bytes: bytes.length, sha256: sha256(bytes), text };
 }
-function checkProof(value, path) {
+function checkProof(value, path, projected = false) {
+  if(projected&&value?.path===path&&projectionCheck(value))return Buffer.from(value.text);
   need(value?.path === path && typeof value.text === 'string', 'Visual source proof is missing.');
   const bytes = Buffer.from(value.text); need(bytes.length <= MAX_TEXT && bytes.length === value.bytes && HEX40.test(value.gitBlob) && visualGitBlobHash(bytes) === value.gitBlob && HEX64.test(value.sha256) && sha256(bytes) === value.sha256, 'Visual source proof changed.'); return bytes;
 }
@@ -96,7 +98,7 @@ function validateManifest(manifest) {
 function buildCatalogue(index) {
   const manifest = validateManifest(json(checkProof(index.manifest, VISUAL_MANIFEST_PATH), MAX_TEXT));
   need(Array.isArray(index.approvals) && index.approvals.length === APPROVAL_PATHS.length, 'Visual approval references are missing.');
-  for (let i = 0; i < APPROVAL_PATHS.length; i++) checkProof(index.approvals[i], APPROVAL_PATHS[i]);
+  for (let i = 0; i < APPROVAL_PATHS.length; i++) checkProof(index.approvals[i], APPROVAL_PATHS[i],index.projected);
   const approvalSource = index.approvals.map(p => ({ path: p.path, gitBlob: p.gitBlob, sha256: p.sha256, sourceUrl: `https://github.com/${VISUAL_REPOSITORY}/blob/${index.commit}/${p.path}` }));
   const cities = Object.entries(manifest.cities), bases = ['world.png', ...cities.map(([, c]) => c.base)];
   need(Array.isArray(index.assetBlobs) && index.assetBlobs.length === bases.length && Array.isArray(index.citySources) && index.citySources.length === cities.length, 'Visual catalogue source count is invalid.');
@@ -109,8 +111,8 @@ function buildCatalogue(index) {
   };
   const output = [metadata('atlas:world', 'Official world map', 'world-map', 'World', 'world.png', 1774, 887)];
   for (const [id, city] of cities) {
-    const source = citySources.get(`atlas/${city.data}`), bytes = checkProof(source, `atlas/${city.data}`), file = manifest.files[city.data];
-    need(bytes.length === file.bytes && sha256(bytes) === file.sha256, 'City metadata differs from the manifest.');
+    const source = citySources.get(`atlas/${city.data}`), bytes = checkProof(source, `atlas/${city.data}`,index.projected), file = manifest.files[city.data];
+    need(index.projected ? source.bytes===file.bytes && source.sha256===file.sha256 : bytes.length === file.bytes && sha256(bytes) === file.sha256, 'City metadata differs from the manifest.');
     const value = json(bytes, MAX_TEXT); need(value.city_id === id && value.city_name === city.name && value.base_image?.sha256 === manifest.files[city.base].sha256, 'City map identity differs from its source.');
     output.push(metadata(`atlas:city:${id}`, `${city.name} city map`, 'city-map', city.name, city.base, value.base_image.width, value.base_image.height));
   }
@@ -126,7 +128,9 @@ export function makeVisualIndex({ commit, tree, entries, sources }) {
   const body = { schemaVersion: 1, policyVersion: VISUAL_POLICY_VERSION, repository: VISUAL_REPOSITORY, commit, tree, manifest, approvals: APPROVAL_PATHS.map(source), citySources: Object.values(parsed.cities).map(c => source(`atlas/${c.data}`)), assetBlobs: ['world.png', ...Object.values(parsed.cities).map(c => c.base)].map(p => { const row = rows.get(`atlas/${p}`); need(row, 'An atlas base image is missing from the tree.'); return { path: row.path, mode: row.mode, type: row.type, sha: row.sha, size: row.size }; }) };
   body.catalogue = buildCatalogue(body); return { ...body, catalogueSha256: digest(body) };
 }
+export function validateVisualSource(index){return validateIndex(index);}
 function validateIndex(index) {
+  need(!index?.projected,'Projected metadata is allowed only in the verified release.');
   need(index?.schemaVersion === 1 && index.policyVersion === VISUAL_POLICY_VERSION && index.repository === VISUAL_REPOSITORY && HEX40.test(index.commit) && HEX40.test(index.tree) && HEX64.test(index.catalogueSha256), 'Visual catalogue is invalid.');
   const { catalogueSha256, ...body } = index; need(digest(body) === catalogueSha256 && digest(buildCatalogue(index)) === digest(index.catalogue), 'Visual catalogue checksum or policy changed.', 'VISUAL_CACHE_CORRUPT'); return index;
 }
@@ -150,16 +154,17 @@ export class VisualRepository {
     this.cacheDir = resolve(cacheDir); safeDir(this.cacheDir, true); for (const folder of ['indexes', 'objects']) safeDir(join(this.cacheDir, folder), true);
     this.fetch = fetchImpl; this.timeoutMs = timeoutMs; this.seedIndex = null; this.seedObjects = new Map(); this.pending = new Map(); this.lastSnapshot = null;
     const bytes = seedPath && safeRead(seedPath, MAX_INDEX, false);
-    if (bytes) { const seed = json(bytes); need(seed.schemaVersion === 1 && Array.isArray(seed.objects) && seed.objects.length <= 35, 'Visual seed is invalid.'); this.seedIndex = validateIndex(seed.index);
+    if (bytes) { const seed = json(bytes); need(seed.schemaVersion === 1 && Array.isArray(seed.objects) && seed.objects.length <= 35, 'Visual seed is invalid.'); this.seedIndex = seed.index.projected ? assertScopedSeed('visual-repository.seed.json',bytes,seed.index) : validateIndex(seed.index);
+      if(this.seedIndex.projected)need(digest(buildCatalogue(this.seedIndex))===digest(this.seedIndex.catalogue),'Visual release catalogue differs from its approved identities.');
       for (const row of seed.objects) { const asset = this.seedIndex.catalogue.find(a => a.id === row.assetId); need(asset && /^visual-repository\.[a-f0-9]{64}\.(png|webp)$/.test(row.file) && row.file === `visual-repository.${asset.sha256}.${asset.mediaType === 'image/png' ? 'png' : 'webp'}` && !this.seedObjects.has(asset.gitBlob), 'Visual seed object is invalid.'); this.seedObjects.set(asset.gitBlob, join(dirname(seedPath), row.file)); }
-      this.cacheIndex(this.seedIndex);
+      if(!this.seedIndex.projected)this.cacheIndex(this.seedIndex);
     }
   }
   cacheIndex(index) {
     validateIndex(index); const path = join(this.cacheDir, 'indexes', `${index.commit}.json`), existing = safeRead(path, MAX_INDEX);
     if (existing) need(validateIndex(json(existing)).catalogueSha256 === index.catalogueSha256, 'A pinned visual revision changed.', 'VISUAL_SOURCE_CONFLICT'); else atomicWrite(path, Buffer.from(JSON.stringify(index)));
   }
-  cachedIndex(commit) { need(HEX40.test(commit), 'Visual revision must be an exact commit.'); const bytes = safeRead(join(this.cacheDir, 'indexes', `${commit}.json`), MAX_INDEX); return bytes ? validateIndex(json(bytes)) : null; }
+  cachedIndex(commit) { need(HEX40.test(commit), 'Visual revision must be an exact commit.'); const bytes = safeRead(join(this.cacheDir, 'indexes', `${commit}.json`), MAX_INDEX); return bytes ? validateIndex(json(bytes)) : this.seedIndex?.commit===commit?this.seedIndex:null; }
   localIndex() { const latest = safeRead(join(this.cacheDir, 'latest.json'), 1000); if (latest) { const pin = json(latest, 1000); need(HEX40.test(pin.commit), 'Visual cache pointer is invalid.', 'VISUAL_CACHE_CORRUPT'); const index = this.cachedIndex(pin.commit); need(index, 'Visual cache pointer has no catalogue.', 'VISUAL_CACHE_CORRUPT'); return index; } return this.seedIndex; }
   async fetchBytes(url, maximum, mediaType = null) {
     const target = new URL(url); need(target.protocol === 'https:' && !target.username && !target.password && !target.port && !target.hash && (target.hostname === 'api.github.com' && target.pathname.startsWith(`/repos/${VISUAL_REPOSITORY}/`) || target.hostname === 'raw.githubusercontent.com' && target.pathname.startsWith(`/${VISUAL_REPOSITORY}/`) && !target.search), 'Unapproved visual source URL.');
@@ -192,7 +197,7 @@ export class VisualRepository {
     const check = index => { need((!catalogueSha256 || index.catalogueSha256 === catalogueSha256) && (!manifestSha256 || index.manifest.sha256 === manifestSha256) && (!manifestGitBlob || index.manifest.gitBlob === manifestGitBlob) && (!tree || index.tree === tree), 'Pinned visual metadata changed.', 'VISUAL_SOURCE_CONFLICT'); return index; };
     if (commit) { const prior = this.cachedIndex(commit); if (prior) return new VisualSnapshot(this, check(prior)); }
     const prior = commit ? null : this.localIndex(); if (prior && !refresh) return this.lastSnapshot = new VisualSnapshot(this, prior);
-    try { const index = check(await this.fetchIndex(commit)); this.cacheIndex(index); if (!commit) atomicWrite(join(this.cacheDir, 'latest.json'), Buffer.from(JSON.stringify({ commit: index.commit }))); const result = new VisualSnapshot(this, index); if (!commit) this.lastSnapshot = result; return result; }
+    try { const index = check(await this.fetchIndex(commit)); if(!index.projected)this.cacheIndex(index); if (!commit) atomicWrite(join(this.cacheDir, 'latest.json'), Buffer.from(JSON.stringify({ commit: index.commit }))); const result = new VisualSnapshot(this, index); if (!commit) this.lastSnapshot = result; return result; }
     catch (error) { if (!prior || commit || error.code === 'VISUAL_CACHE_UNSAFE') throw error; return this.lastSnapshot = new VisualSnapshot(this, prior, { offline: true, notice: 'The artwork update could not be verified; the previous verified catalogue is retained.', refreshError: error.code || 'VISUAL_SOURCE_INVALID' }); }
   }
   async load(index, asset) {
@@ -206,7 +211,7 @@ export class VisualRepository {
 
 export class VisualSnapshot {
   #repository; #index; #status;
-  constructor(repository, index, status = {}) { this.#repository = repository; this.#index = freeze(copy(validateIndex(index))); this.#status = freeze({ offline: false, notice: '', ...status }); Object.freeze(this); }
+  constructor(repository, index, status = {}) { this.#repository = repository; this.#index = freeze(copy(index.projected&&index===repository.seedIndex?index:validateIndex(index))); this.#status = freeze({ offline: false, notice: '', ...status }); Object.freeze(this); }
   get pin() { const index = this.#index; return freeze({ repository: VISUAL_REPOSITORY, commit: index.commit, tree: index.tree, manifestSha256: index.manifest.sha256, manifestGitBlob: index.manifest.gitBlob, catalogueSha256: index.catalogueSha256, policyVersion: VISUAL_POLICY_VERSION }); }
   status() { return freeze({ available: true, ...this.pin, assets: this.#index.catalogue.length, ...this.#status }); }
   catalogue() { return freeze(copy(this.#index.catalogue)); }

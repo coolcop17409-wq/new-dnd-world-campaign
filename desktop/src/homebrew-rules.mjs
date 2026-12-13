@@ -1,3 +1,4 @@
+import {mechanicsFor} from './mechanics-v5.mjs';
 import { createHash } from 'node:crypto';
 import { readFileSync, lstatSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
@@ -8,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 export const HOME_BREW_VERSION = 1;
 const KEYS = ['martialPoints', 'weightedRests', 'revival', 'dawnToLongRest', 'speciesLongToShortRest'];
 const REST_KEYS = ['weightedRests', 'dawnToLongRest', 'speciesLongToShortRest'];
-const CLASSES = ['barbarian', 'fighter', 'monk', 'rogue'];
+
 const integer = (n, min = 0, max = Number.MAX_SAFE_INTEGER) => Number.isSafeInteger(n) && n >= min && n <= max;
 const need = (condition, message, code = 'INVALID_HOMEBREW') => {
   if (!condition) throw Object.assign(new Error(message), { code });
@@ -106,7 +107,9 @@ export function martialPointMaximum(actor) {
   const normalized = rows.map(c => ({ ...c, id: c.id.toLowerCase() }));
   need(new Set(normalized.map(c => c.id)).size === normalized.length, 'Class levels cannot be counted twice.');
   need(normalized.reduce((n, c) => n + c.level, 0) <= 20, 'Class levels exceed the supported character level.');
-  return normalized.filter(c => CLASSES.includes(c.id)).reduce((n, c) => n + c.level, 0);
+  const {martial}=HOME_BREW_RULESET.modules['martial-points'].settings;
+  const class_levels=Object.fromEntries(normalized.map(({id,level})=>[id.charAt(0).toUpperCase()+id.slice(1),level]));
+  return mechanicsFor({martial},{actor:{martial_enrolled:true}}).martialMaximum({actor_id:'actor',class_levels});
 }
 
 export function martialExploitPlan({ selection = {}, actor, enrolled = false, exploitId, points, nonproficient, approvedSubOption } = {}) {
@@ -150,24 +153,25 @@ export function advanceRestProgress({ selection = {}, progress = {}, context, ov
   const counted = [...(progress.countedOvernightIds || [])];
   need(Array.isArray(progress.countedOvernightIds ?? []) && counted.length <= 100000 && counted.every(id => typeof id === 'string' && id.length > 0 && id.length <= 200) && new Set(counted).size === counted.length, 'Invalid counted overnight evidence.');
   if (progress.lastOvernightId && !counted.includes(progress.lastOvernightId)) counted.push(progress.lastOvernightId);
-  const requirement = shortRestRequirement({ selection, context, reborn });
-  const shortRestEligible = !interrupted && durationMinutes >= requirement.minutes && (!requirement.motionless || motionless);
+  need(typeof reborn==='boolean','The Reborn Short Rest exception must be explicit.');
+  const engine=mechanicsFor({rest:rule},{actor:{reborn_short_rest:reborn}});
+  const shortRestEligible=engine.shortRestEligible({setting:category,reborn,actor_id:'actor',minutes:durationMinutes,motionless,qualifying:!interrupted});
   // significantAdventuringSpend excludes administrative communication by type.
   // A routine call never excuses separate combat damage/adventuring spending.
   const reset = !overnightContinuous || (category === 'wilderness' && (damage || significantAdventuringSpend));
-  let units = reset ? 0 : progress.units ?? 0, unitsEarned = 0;
+  const units = reset ? 0 : progress.units ?? 0;
   const next = { ...structuredClone(progress), units, countedOvernightIds: counted };
   if (qualifyingOvernight) {
     need(!interrupted && shortRestEligible, 'An interrupted or incomplete rest cannot count as a qualifying overnight.');
     need(durationMinutes >= 480, 'A brief Short Rest is not a completed overnight; record the full overnight interval.');
     need(typeof overnightId === 'string' && overnightId.length > 0 && overnightId.length <= 200, 'A qualifying overnight needs an immutable period identity.');
     need(!counted.includes(overnightId), 'This overnight has already been counted.');
-    unitsEarned = category === 'wilderness' ? rule.wilderness_units : rule.secure_town_units;
-    units += unitsEarned; counted.push(overnightId); next.lastOvernightId = overnightId;
+    counted.push(overnightId); next.lastOvernightId = overnightId;
   }
-  const completedLongRest = units >= rule.progress_limit;
+  const result=engine.restUnits({progress:units,setting:category,completed_overnight:qualifyingOvernight});
+  const {complete:completedLongRest,earned:unitsEarned}=result;
   // The final overnight belongs to the completed cycle only, even at 5 + 2.
-  next.units = completedLongRest ? 0 : units;
+  next.units = result.progress;
   return { progress: next, completedLongRest, shortRestEligible, unitsEarned, reset, requiredUnits: rule.progress_limit };
 }
 
@@ -198,6 +202,6 @@ export function revivalOutcome({ selection = {}, dc = 10, die, eligible = false,
   need(integer(dc, 10, Number.MAX_SAFE_INTEGER - 2) && (dc - 10) % 2 === 0, 'The recipient needs their initialized personal revival DC.');
   need(integer(die, 1, 20), 'Revival requires an actual unmodified d20 face.');
   const rule = HOME_BREW_RULESET.modules.revival.settings.revival;
-  const success = die >= dc;
-  return { success, dc, die, nextDC: success ? dc + rule.success_increment : dc, requiresWish: !success };
+  const result=mechanicsFor({revival:rule}).revival({personal_dc:dc,face:die});
+  return {success:result.success,dc,die,nextDC:result.next_dc,requiresWish:result.wish_required};
 }

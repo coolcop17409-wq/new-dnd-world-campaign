@@ -20,6 +20,10 @@ const classes={
  scene:'scene pause waiting decision next interrupted position',
  person:'person people woman man stranger npc contact',
  debt:'debt debts borrowing borrowed lent loan money paid payment owes owe owed repay repayment',
+ ledger:'payment currency cost copper coins receipt payment paid transaction purchase sale sold bought wages payroll tax taxes stock revenue profit',
+ estate:'estate mill workshop property holding enterprise',
+ custody:'storage stored pack packed unpack transferred transfer holder custody equipment equipped inventory container',
+ plan:'scheme dispatch dispatches courier rumor faction undertaking plan milestone settlement',
 };
 const clusters=[...Object.values(classes),'scarf neckcloth muffler shawl','golden amber honey yellow gold','blue azure cobalt navy','ferryman ferry boatman boatwoman boatmen boatworker boat boatwright sailor','smith blacksmith armorer armourer forge metalworker','inn tavern publican barkeep innkeeper innkeep landlord','healer doctor physician medic apothecary','guard watch watchman sentry patrol','child kid youngster boy girl','stolen stole thief theft missing vanished disappeared lost','ring band signet seal stamp','letter note message missive correspondence','horse mount steed mare stallion','bridge crossing ford','fare price charge fee cost','shop merchant trader seller vendor','enemy hostile foe adversary','sailor seaman mariner deckhand','sister sibling brother siblings','library librarian archive archivist','shut sealed barred locked closed','road path route way trail'];
 const concepts=new Map();
@@ -57,6 +61,21 @@ function loadIndex(store,id) {
    const out=op.result||{}, body=[out.statement,out.description,out.summary,out.disposition,out.terms,out.title,out.text,out.status].filter(v=>typeof v==='string').join(' ');
    const people=[out.actorId,out.speakerId,out.offererId,out.fromId,out.toId,...(Array.isArray(out.audienceIds)?out.audienceIds:[])].filter(x=>typeof x==='string');
    insert(index,{...anchor,id:r.request_id+':op:'+n,kind:op.kind||out.kind||'event',visibility:op.privateToDM||out.privateToDM?'dm-only':'event-check-disclosure',participants:people,certainty:out.certainty||(out.statement?'reported':'recorded-effect'),sourceReference:{...ref,kind:'accepted-operation',eventHash:r.event_hash,operationIndex:n,operationId:op.id??null}},body);
+   // A generic narration such as "Settled." must not hide the actual transaction.
+   // Include only typed scalar evidence and a pointer into the immutable operation.
+   // No text from private notes, unexecuted proposals, quoted sources or full actor objects.
+   const effects=Array.isArray(out.effects)?out.effects:[out];
+   for(const [k,e] of effects.entries()){
+     const kind=e?.kind||op.kind;
+     if(!['currency','transfer','storage','equipment','pickup','sale','dispatch','review','resource','quest','undertaking'].includes(kind))continue;
+     const parties=[e.actorId,e.fromId,e.toId,e.buyerId,e.recipientId].filter(id=>typeof id==='string');
+     const ids=['id','itemId','containerId','resourceId','questId','newsId','locationId','objectId','ownerId'].map(key=>e[key]).filter(x=>typeof x==='string');
+     const amounts=['amountCp','costCp','priceCp','taxCp','payrollCp','profitCp','quantity','before','after','delta','progress'].filter(key=>Number.isSafeInteger(e[key])).map(key=>key+' '+e[key]+(key.endsWith('Cp')?' copper':''));
+     if(!parties.length&&!ids.length&&!amounts.length)continue;
+     const row=[kind,...parties,...ids,...amounts].join(' ');
+     insert(index,{...anchor,id:r.request_id+':op:'+n+':effect:'+k,kind,visibility:'dm-only',participants:parties,entityKeys:ids,
+       certainty:'recorded-effect',sourceReference:{...ref,kind:'accepted-operation',eventHash:r.event_hash,operationIndex:n,operationId:op.id??null,...(Array.isArray(out.effects)?{effectIndex:k}:{})}},row);
+   }
   }
   index.last=r.sequence;
  }
@@ -66,13 +85,13 @@ export function clearMemoryIndex(store){stores.delete(store);}
 export function recall(store,state,query,{limit=8,offset=0,actorId=null,exclude=new Set()}={}) {
  const idx=loadIndex(store,state.id), q=terms(query), topics=vector(q), phrases=' '+normalize(query)+' ';
  const actors=[state.character,...(state.party||[]),...(state.world?.actors||[])].filter(Boolean);
- const entities=[...actors,...(state.known?.locations||[]),...(state.known?.quests||[]),...(state.world?.objects||[])];
+ const entities=[...actors,...(state.known?.locations||[]),...(state.known?.quests||[]),...(state.world?.objects||[]),...(state.world?.living?.owners||[]),...actors.flatMap(a=>Array.isArray(a.inventory)?a.inventory:[])];
  const identity=entities.map(e=>({id:e.id,names:[e.name,e.title,e.id,...(Array.isArray(e.aliases)?e.aliases:[])].filter(v=>typeof v==='string'&&v.length>=3).map(normalize).filter(Boolean)}));
  const focus=identity.filter(e=>actorId?e.id===actorId:e.names.some(n=>phrases.includes(' '+n+' ')||n.split(' ').some(t=>t.length>=4&&q.has(t))));
  const place=state.scene?.locationId||state.scene?.id;
  const links=Object.values(state.world?.directedRelationships||{}).filter(r=>focus.some(f=>[r.fromId,r.toId].includes(f.id))).flatMap(r=>[r.fromId,r.toId]);
  const related=identity.filter(f=>links.includes(f.id));
- const hit=(e,row)=>row.record.participants?.includes(e.id)||e.names.some(n=>row.normalized.includes(' '+n+' '));
+ const hit=(e,row)=>row.record.participants?.includes(e.id)||row.record.entityKeys?.includes(e.id)||e.names.some(n=>row.normalized.includes(' '+n+' '));
  const rows=[];
  for(const row of idx.rows){
   const {record,words,normalized}=row;

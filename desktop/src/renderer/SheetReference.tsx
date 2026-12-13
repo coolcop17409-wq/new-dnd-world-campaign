@@ -1,5 +1,5 @@
 import React,{useState} from "react";
-import {list,match,spellGroups,inventoryGroups,featureGroups,actionGroups,selection,slotLevel,title,amount,signed,type Row} from "./sheet";
+import {list,match,spellGroups,inventoryGroups,featureGroups,actionGroups,actionSections,selection,slotLevel,title,amount,signed,type Row} from "./sheet";
 import "./sheet.css";
 
 type Props={view:Row;catalog:Row;tab:string;inspect:(entry:Row)=>void;
@@ -13,11 +13,12 @@ function Pool({p,compact=false}:{p:Row;compact?:boolean}){
     {p.max<=10&&p.max>0&&p.current!=null&&<span aria-hidden="true">{Array.from({length:p.max},(_,i)=><i key={i} className={i<p.current?"ready":""}/>)}</span>}
   </span>;
 }
-function Group({name,count,pools=[],children}:{name:string;count:number;pools?:Row[];children:React.ReactNode}){
+function Group({name,count,pools=[],children,summary}:{name:string;count:number;pools?:Row[];children:React.ReactNode;summary?:string}){
   const [closed,setClosed]=useState(false);
   return <section className="sheet-group">
     <h3><button className="sheet-bar" aria-expanded={!closed} onClick={()=>setClosed(!closed)}>
       <span className="sheet-section-name">{name} <small>{count}</small></span>
+      {summary&&<small className="storage-load">{summary}</small>}
       {pools.map(p=><Pool p={p} key={p.id}/>)}<span className="sheet-chevron" aria-hidden="true">{closed?"＋":"−"}</span>
     </button></h3>
     {!closed&&children}
@@ -39,7 +40,8 @@ export function SheetReference({tab,view,inspect,catalog,toggle}:Props){
   const spells=spellGroups(c),isMagic=tab==="magic";
   const kind=isMagic?section:tab;
   const change=(id:string)=>{setSection(id);setFilter("All");setQuery("");};
-  const filters=kind==="inventory"?["All","Equipped","Attuned","In Actions"]:
+  const storage=kind==="inventory"?inventoryGroups(c):[];
+  const filters=kind==="inventory"?["All",...storage.map(g=>g.name),"Attuned","In Actions"]:
     kind==="spells"?["All","Prepared","Ritual","Concentration","In Actions"]:
     kind==="actions"?["All","Actions","Bonus actions","Reactions","Other"]:["All","Limited uses"];
   const uses=(f:Row)=>pools.filter(p=>p.id===f.resourceId||p.origin?.featureId===f.id&&f.id||p.name&&p.name===f.name);
@@ -53,20 +55,25 @@ export function SheetReference({tab,view,inspect,catalog,toggle}:Props){
   }
   function body(){
     if(kind==="inventory"){
-      const groups=inventoryGroups(c).map(g=>({...g,entries:g.entries.filter(i=>match(query,i.name,i.kind,i.description,g.name)&&
-        (filter==="All"||filter==="Equipped"&&i.equipped||filter==="Attuned"&&(i.attuned||i.attunement===true)||filter==="In Actions"&&pinned.items.includes(i.id)))})).filter(g=>g.entries.length);
-      return groups.map(g=><Group key={g.name+query+filter} name={g.name} count={g.entries.length}>
-        <div className="reference-row gear legend"><span>Name</span><span>Wt. each</span><span>Qty</span><span>Actions</span></div>
+      const shown=storage.map(g=>({...g,entries:g.entries.filter(i=>match(query,i.name,i.kind,i.description,g.name,i.notes,i.tags)&&
+        (filter==="All"||filter===g.name||filter==="Attuned"&&(i.attuned||i.attunement===true)||filter==="In Actions"&&pinned.items.includes(i.id)))}))
+        .filter(g=>g.entries.length||(!query&&(filter==="All"||filter===g.name)&&!storage.find(b=>b.key===g.key)?.entries.length));
+      return shown.map(g=><Group key={g.key+query+filter} name={g.name} count={g.entries.length}
+        summary={[g.inside?"In "+g.inside:null,g.weight!=null||g.capacity!=null?
+          (g.weight==null?"?":Number(g.weight.toFixed(3)))+(g.capacity!=null?" / "+g.capacity:"")+" lb":null].filter(Boolean).join(" · ")}>
+        {!g.entries.length?<p className="empty-storage">No contents recorded</p>:
+        <div className="reference-row gear legend"><span>Name</span><span>Weight</span><span>Qty</span><span>GP ea.</span><span>Actions</span></div>}
         {g.entries.map(i=>{
           const attack=list(c.attacks).find(a=>(a.itemId||a.id)===i.id);
           const charge=i.charges||pools.find(p=>p.origin?.itemId===i.id);
           const caption=[i.equipped?"Equipped":null,i.attuned||i.attunement===true?"Attuned":null,attack?details(attack):title(i.kind||i.type),
-            charge?.current!=null?charge.current+"/"+(charge.max??"—")+" charges":null].filter(Boolean).join(" · ");
+            typeof i.notes==="string"?i.notes:null,charge?.current!=null?charge.current+"/"+(charge.max??"—")+" charges":null].filter(Boolean).join(" · ");
           return <div className="reference-row gear inventory-card" key={i.id}>
             <button className="sheet-summary" aria-label={"Details for "+i.name} onClick={()=>inspect({...i,actionStats:attack&&details(attack)})}>
               <span className="sheet-title"><strong>{i.name}</strong>{caption&&<small>{caption}</small>}
               {(i.custodyUncertain||i.transferable===false)&&<small className="sheet-caution">Check custody</small>}</span>
-              <span>{i.weight!=null?i.weight+" lb":"—"}</span><span>{i.quantity??"—"}</span>
+              <span title="Stack weight">{Number.isFinite(i.weight)&&i.quantity!==null?Number((i.weight*(i.quantity??1)).toFixed(3))+" lb":"—"}</span><span>{i.quantity??"—"}</span>
+              <span title="Unit value in gold pieces">{Number.isFinite(i.costCp)?i.costCp/100:i.costGp??"—"}</span>
             </button>{pin("items",i)}
           </div>;
         })}
@@ -107,10 +114,19 @@ export function SheetReference({tab,view,inspect,catalog,toggle}:Props){
     }
     return actionGroups(view).filter(g=>filter==="All"||filter===g.name).map(g=>({...g,entries:g.entries.filter(a=>match(query,a.name,a.from,a.description,a.reason))})).filter(g=>g.entries.length).map(g=>
       <Group key={g.name+query+filter} name={g.name} count={g.entries.length}>
-        {g.entries.map((a,i)=><button key={i} className="sheet-entry" data-reference={a.from||"inherent"} aria-label={"Details for "+a.name} onClick={()=>inspect({...a,actionStats:details(a)})}>
-          <span className="sheet-title"><strong>{a.name}</strong><small>{[a.from==="Item · "+a.name?"Item":a.from||a.actionType,details(a),a.cost].filter(Boolean).join(" · ")}</small></span>
-          <span className={"sheet-status "+(a.status==="unavailable"?"sheet-caution":"")}>{title(a.status||"Reference")}</span><span aria-hidden="true">›</span>
-        </button>)}
+        {actionSections(g.entries).map(section=><div className="action-section" key={section.name}>
+          <h4>{section.name}</h4>
+          {section.name==="Actions in combat"?<div className="combat-basics">
+            {section.entries.map((a,i)=><React.Fragment key={a.name}>{i>0&&", "}
+              <button type="button" aria-label={"Details for "+a.name} onClick={()=>inspect(a)}>{a.name}</button>
+            </React.Fragment>)}
+          </div>:section.entries.map((a,i)=><button key={i} className="sheet-entry" data-reference={a.from||"inherent"} aria-label={"Details for "+a.name} onClick={()=>inspect({...a,actionStats:details(a)})}>
+            <span className="sheet-title"><strong>{a.name}</strong>
+            {(details(a)||a.from?.startsWith("Spell")||a.cost)&&<small>{[a.from?.startsWith("Spell")?a.from.slice(8):null,details(a),a.cost].filter(Boolean).join(" · ")}</small>}</span>
+            {a.status&&!["Reference","Conditional"].includes(a.status)&&<span className={"sheet-status "+(a.status==="Unavailable"?"sheet-caution":"")}>{title(a.status)}</span>}
+            <span aria-hidden="true">›</span>
+          </button>)}
+        </div>)}
       </Group>);
   }
   const results=body(),money=c.currency||c.money||{};
@@ -129,7 +145,7 @@ export function SheetReference({tab,view,inspect,catalog,toggle}:Props){
     </div>}
     <input className="sheet-search" type="search" placeholder={"Find "+(label==="item"||label==="action"?"an ":"a ")+label} aria-label={"Search "+kind} value={query} onChange={e=>setQuery(e.target.value)}/>
     <div className="sheet-filters">{filters.map(f=><button key={f} aria-label={f==="Actions"?"Filter standard actions":undefined} aria-pressed={filter===f} onClick={()=>setFilter(f)}>{f}</button>)}</div>
-    {(kind==="inventory"||kind==="spells")&&<p className="sheet-helper">Check a box to show that {label} in Actions.</p>}
+    {(kind==="inventory"||kind==="spells")&&<p className="sheet-helper">Check a box to show that {label} in Actions.{kind==="inventory"?" Describe packing changes in chat.":""}</p>}
     {kind==="actions"&&<p className="sheet-helper">Choose extra entries in Inventory or Spells. Describe your action in chat.</p>}
     {results.length?results:<p className="muted">{query||filter!=="All"?"No matches.":"No "+kind+" recorded."}</p>}
     {kind==="features"&&pools.some(p=>!slotLevel(p))&&<details className="sheet-resources"><summary>Resource pools</summary>{pools.filter(p=>!slotLevel(p)).map(p=><Pool key={p.id} p={p}/>)}</details>}

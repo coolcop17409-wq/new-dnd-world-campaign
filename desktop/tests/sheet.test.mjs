@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {inventoryGroups,spellGroups,featureGroups,actionGroups} from '../src/renderer/sheet.ts';
+import {inventoryGroups,spellGroups,featureGroups,actionGroups,actionSections} from '../src/renderer/sheet.ts';
 import {discoveries,related} from '../src/renderer/discoveries.ts';
 
 test('equipment precedes named containers and each physical stack occurs once',()=>{
@@ -43,4 +43,20 @@ test('player-visible discoveries preserve attribution and uncertainty, excluding
  assert.ok(related(facts[0],{id:'speaker'}));assert.ok(related(facts[0],{name:'Port Azul'}));
  assert.ok(related(facts[1],{title:'The Missing Sail'}));assert.equal(related(facts[0],{name:'Rum'}),false);
  assert.doesNotMatch(JSON.stringify(facts),/secret|hidden/);
+});
+
+test('inventory filters use physical storage identities, exact loads, empty bags, legacy backpacks and loose possessions',()=>{
+ const c={inventory:[{id:'s1',name:'Sack',capacityLb:12,weight:1},{id:'s2',name:'Sack',weight:1},{id:'horse',name:'Riding horse',kind:'mount',weight:0},
+ {id:'b',name:'Saddle',containerId:'horse',weight:25},{id:'gem',name:'Gem',container:'s1',quantity:3,weight:.2},{id:'f',name:'Letter'},
+ {id:'backpack',name:'Backpack',container:'pack',weight:5},{id:'rope',name:'Rope',weight:10,container:'pack'},{id:'old',name:'Sold',quantity:0}]};
+ const copy=structuredClone(c),groups=inventoryGroups(c);
+ assert.deepEqual(groups.map(g=>[g.name,g.weight,g.capacity]),[['Equipment',7,null],['Backpack',10,null],['Riding horse',25,null],['Sack',.6,12],['Sack · 2',0,null],['Other possessions',null,null]]);
+ assert.equal(groups.flatMap(g=>g.entries).length,8);assert.deepEqual(c,copy);
+});
+test('shared combat options render once, apart from item, feature and spell entries',()=>{
+ const view={character:{inventory:[{id:'i',name:'Gem',actionType:'Action'}],spells:[{id:'s',name:'Light',castingTime:'1 action'}],features:[{name:'Divine Sense'}]},preferences:{actionList:{items:['i'],spells:['s']}}};
+ const sections=actionSections(actionGroups(view)[0].entries);
+ assert.deepEqual(sections.map(s=>s.name),['Actions in combat','Attacks','Class & character','Items','Spells']);
+ assert.equal(sections[0].entries.filter(r=>r.name==='Attack').length,1);
+ assert.ok(sections[0].entries.some(r=>r.name==='Use an Object'));
 });

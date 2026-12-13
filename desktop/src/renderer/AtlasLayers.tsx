@@ -33,12 +33,12 @@ export function AtlasLayers({geometry,visible,zoom,selected,choose}:{
       points={p.points.map((xy:number[])=>xy.join(",")).join(" ")}
       fill={p.color} fillOpacity={p.id&&selected?.id===p.id ? 0.56 : 0.26} stroke={p.color} strokeWidth={2.3}>
       {p.name&&<title>{p.name}</title>}</polygon>)}
+    {labels}
     {geometry.markers.filter((p:Row)=>visible.pins||p.id===selected?.id).map((p:Row)=>
       <g key={p.id} {...target(p)} transform={`translate(${p.x} ${p.y})`}>
-        <title>{p.name}</title><circle r={radius*1.4} fill="transparent"/>
+        <title>{p.name}</title><circle r={radius*1.95} fill="transparent"/>
         <circle r={radius} fill={selected?.id===p.id?"#ec9f31":"#702a22"} stroke="#fff6d9" strokeWidth={radius*.28}/>
         <circle r={radius*.24} fill="#fff6d9"/>
       </g>)}
-    {labels}
   </g>;
 }

@@ -1,5 +1,5 @@
 import { ACTION_IDS } from './dm-contract.mjs';
-import {attack as resolveV5Attack,movementCost} from './mechanics-v5.mjs';
+import {attack as resolveV5Attack,movementCost,rollTotal,adjustDamage,resourceDelta,freshBudget,spendBudget,nextTurn as nextCombatTurn} from './mechanics-v5.mjs';
 import { performMechanism, mechanismHazardDue, resolveMechanismHazard } from './mechanism.mjs';
 import { attemptWaterCrossing } from './crossing.mjs';
 import { isDeepStrictEqual } from 'node:util';
@@ -683,7 +683,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     }
     const result=this.store.receipt(ctx.id,ctx.request.requestId,`dice:${operationId}:${purpose}`,spec,()=>{
       const faces=supplied?copy(supplied):Array.from({length:count},()=>randomInt(1,sides+1));
-      const total=(disadvantage?Math.min(...faces):faces.reduce((a,b)=>a+b,0))+modifier;
+      const total=rollTotal(faces,sides,disadvantage?'disadvantage':'normal',modifier);
       return {id:`${operationId}:${purpose}`,...spec,faces,total,source:supplied?'player_reported':'node_crypto_randomInt',...(dc===null?{}:{success:total>=dc})};
     });
     ctx.evidence.rolls.push(copy(result));return result;
@@ -699,7 +699,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     if(context!=='wilderness')return;
     actor.homebrew.rest={...actor.homebrew.rest,units:0,lastInterruption:{reason,at:copy(state.clock)}};
   }
-  spend(actor,id,count,state=null) {const pool=resource(actor,id);need(pool&&integer(count,1)&&pool.current>=count,`No ${id} remaining.`);pool.current-=count;if(pool.significantAdventuringSpend!==false)this.interruptRest(state,actor,`Limited adventuring resource: ${id}`);}
+  spend(actor,id,count,state=null) {const pool=resource(actor,id);need(pool&&integer(count,1)&&pool.current>=count,`No ${id} remaining.`);pool.current=resourceDelta(pool,-count).current;if(pool.significantAdventuringSpend!==false)this.interruptRest(state,actor,`Limited adventuring resource: ${id}`);}
   checkBudget(state,kind) {
     if(!state.combat)return;
     need(currentActor(state)===state.character.id,'Wait for your combat turn.');
@@ -709,7 +709,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     if(!state.combat) return;
     need(currentActor(state)===state.character.id,'Wait for your combat turn.');
     const budget=state.combat.budgets[state.character.id];
-    need(budget&&budget[kind]>0,`No ${kind} remaining this turn.`);budget[kind]-=1;
+    need(budget&&budget[kind]>0,`No ${kind} remaining this turn.`);budget[kind]=spendBudget(budget,kind)[kind];
   }
   position(state,id) {const p=state.scene.markers.find(m=>m.id===id);need(finitePosition(p),'Verified tactical positions are required.');return p;}
   range(state,from,to,feet) {
@@ -810,7 +810,9 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   damage(ctx,id,target,amount,type,critical=false) {
     need(target.hp&&integer(target.hp.current,0,target.hp.max),'Damage requires the actor’s known source HP; an unknown value cannot be invented.','UNSUPPORTED_ACTION');
     need(integer(amount,0,500),'Invalid damage.');
-    if(target.immunities?.includes(type))amount=0;
+    if(/^(acid|bludgeoning|cold|fire|force|lightning|necrotic|piercing|poison|psychic|radiant|slashing|thunder)$/.test(type)){
+      amount=adjustDamage({amount,type,immune:!!target.immunities?.includes(type),resistant:!!target.resistances?.includes(type),vulnerable:!!target.vulnerabilities?.includes(type)});
+    } else if(target.immunities?.includes(type))amount=0;
     else {if(target.resistances?.includes(type))amount=Math.floor(amount/2);if(target.vulnerabilities?.includes(type))amount*=2;}
     const absorbed=Math.min(target.hp.temp||0,amount),loss=amount-absorbed,before=target.hp.current;
     let concentration=null;
@@ -1116,7 +1118,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     state.scene={...state.scene,mapId:encounter.mapId||state.scene.mapId,approximate:false,feetPerCell:map.scaleFeet,coordinateScale:map.scaleFeet/map.gridSize,gridSize:map.gridSize,gridWidth:map.width,gridHeight:map.height,blockedCells:copy(encounter.blockedCells||[]),difficultCells:copy(encounter.difficultCells||[]),cover:copy(encounter.cover||{}),solidAreas:copy(map.areas.filter(r=>/solid cover|blocks sight|full cover/.test(r.label||''))),markers:[state.character,...actors].map(a=>({id:a.id,name:a.name,...marker(a.id),visible:true}))};
     if(encounter.localFiction)for(const actor of [state.character,...actors]){const actual=state.scene.markers.find(row=>row.id===actor.id);actor.position={x:actual.x,y:actual.y};}
     for(const actor of actors){actor.visible=true;if(!state.known.actors.some(a=>a.id===actor.id))state.known.actors.push({id:actor.id,name:actor.name,description:actor.publicDescription||'',source:basis});}
-    const budgets=Object.fromEntries([state.character,...actors].map(a=>[a.id,{action:1,bonus:1,reaction:1,movement:a.speed??30,bonusSpell:false,actionSpellLevel:0}]));
+    const budgets=Object.fromEntries([state.character,...actors].map(a=>[a.id,freshBudget(a.speed??30)]));
     state.combat={encounterId,order,index:0,round:1,budgets,pendingReaction:null,advantages:{},...(encounter.localFiction?{hostileIds:copy(encounter.hostileIds),allyIds:copy(encounter.allyIds)}:{})};
     state.world.encounters.push({id:encounterId,startedAt:copy(state.clock),status:'active',basis});
     return {encounterId,order:order.map(a=>({id:a.id,initiative:a.initiative})),currentActorId:currentActor(state)};
@@ -1124,10 +1126,11 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   nextTurn(state) {
     const c=state.combat;need(c,'No active combat.');
     for(let i=0;i<c.order.length;i++) {
-      c.index=(c.index+1)%c.order.length;if(c.index===0){c.round+=1;state.world.combatRounds=(state.world.combatRounds||0)+1;if(state.world.combatRounds%10===0)this.elapse(state,1);}
+      const next=nextCombatTurn({index:c.index,round:c.round,order:c.order});c.index=next.index;c.round=next.round;
+      if(c.index===0){state.world.combatRounds=(state.world.combatRounds||0)+1;if(state.world.combatRounds%10===0)this.elapse(state,1);}
       const actor=actorById(state,currentActor(state));
       if(!actor.defeated) {
-        c.budgets[actor.id]={action:1,bonus:1,reaction:1,movement:actor.speed??30,bonusSpell:false,actionSpellLevel:0};
+        c.budgets[actor.id]=freshBudget(actor.speed??30);
         actor.effects=(actor.effects||[]).filter(e=>e.id!=='shield'&&e.id!=='dodge');
         if(actor.grappledBy&&actorById(state,actor.grappledBy.actorId)?.defeated){actor.conditions=actor.conditions.filter(x=>conditionName(x)!=='grappled');delete actor.grappledBy;}
         return;

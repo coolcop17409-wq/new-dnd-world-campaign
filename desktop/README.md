@@ -7,9 +7,14 @@ An integrated desktop alpha with local campaign ownership, ChatGPT account integ
 - [Architecture](docs/ARCHITECTURE.md)
 - [Account integration and protocol evidence](docs/ACCOUNT_CONNECTION.md)
 
+- [Shared engine and implementation matrix](docs/INTEGRATION_AUDIT.md)
+- [Living world](docs/LIVING_WORLD.md)
+- [Retrieval evidence](docs/RETRIEVAL_INTEGRATION.md)
+- [Release contract](docs/RELEASE_CONTRACT.md)
+
 ## Development
 
-Requires Node 24 and npm only for development. Install dependencies with `npm ci`, then run `npm test`, `npm run typecheck`, `npm run build`, or `npm start`. Ordinary players use a packaged application and do not install development tools.
+Build from the repository root checkout with the tracked engine directory available. Run the following commands inside desktop. Requires Node 24 and npm only for development. Install dependencies with `npm ci`, then run `npm test`, `npm run typecheck`, `npm run build`, or `npm start`. Ordinary players use a packaged application and do not install development tools.
 
 `npm run package:windows`, `npm run package:linux`, and `npm run package:mac` prepare unsigned private artifacts; macOS packaging requires macOS. Packaging never publishes. See release status for which targets were actually built and launched.
 

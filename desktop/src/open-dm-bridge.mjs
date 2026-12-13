@@ -1,3 +1,4 @@
+import {releaseSelection,currentWorldPin} from './shared-release.mjs';
 import {selectTools} from './dm-contract.mjs';
 import {RESEARCH_TOOLS,sceneLeads,research} from './local-research.mjs';
 import {isDeepStrictEqual} from 'node:util';
@@ -50,8 +51,9 @@ async function preparePresentation(service,ctx,profile){
     if(!enabled)continue;
     need(repository,'The pinned presentation sources are unavailable. Preserve this pending request.','VISUAL_UNAVAILABLE');
     const prior=service.store.receipts(ctx.id,ctx.request.requestId).find(row=>row.operationId===receiptId)?.result;
-    const snapshot=await repository.snapshot(prior?{commit:prior.commit}:{});
-    if(prior)need(isDeepStrictEqual(prior,snapshot.pin),'The presentation source revision changed during a pending request.','REPLAY_MISMATCH');
+    const expected=prior||(contextKey==='projectGuidance'?releaseSelection(service.store,ctx.id)?.active.guidance:null);
+    const snapshot=await repository.snapshot(expected?{commit:expected.commit}:{});
+    if(expected)need(isDeepStrictEqual(expected,snapshot.pin),'The pinned presentation revision is unavailable.','REPLAY_MISMATCH');
     const pin=service.store.receipt(ctx.id,ctx.request.requestId,receiptId,{kind:receiptId,version:1},()=>copy(snapshot.pin));
     ctx[contextKey]=snapshot;ctx.evidence[evidenceKey]=copy(pin);
   }
@@ -65,11 +67,7 @@ function references(ctx,result){
 async function prepare(service,ctx){
   need(!ctx.base.sourceImport||ctx.base.sourceImport.readiness.canPlay===true,'The source needs a verified player-facing scene before continuation.','SOURCE_SCENE_REVIEW_REQUIRED');
   const old=service.store.receipts(ctx.id,ctx.request.requestId).find(row=>row.operationId==='world:pin');
-  let pin=old?.result||ctx.base.conversation?.world||null;
-  if(!pin){
-    const latest=service.store.history(ctx.id,1)[0];
-    if(latest)pin=service.store.request(ctx.id,latest.requestId)?.result?.evidence?.worldPin||null;
-  }
+  let pin=old?.result||currentWorldPin(service.store,ctx.id,ctx.base);
   need(service.worldRepository,'The shared world repository is not configured.','WORLD_SOURCE_MISSING');
   const snapshot=await service.worldRepository.open(pin?{commit:pin.commit,indexSha256:pin.indexSha256}:{});
   const selected=copy(snapshot.pin);
@@ -117,7 +115,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
     buildContext:async ctx=>{
       let localScene=null;
       if(modern) {
-        try{localScene=await sceneLeads(ctx.worldSnapshot,ctx.state);}
+        try{localScene=await sceneLeads(ctx.worldSnapshot,ctx.state,null,'city',request.input);}
         catch(e){
           if(!/^WORLD_|^INVALID_CONTEXT_REQUEST/.test(e.code||'')&&!(e instanceof SyntaxError))throw e;
           localScene={available:false,instruction:'Geographic source unavailable. Use verified local facts only. Never assume a route.'};
@@ -135,12 +133,12 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
     executeTool:async(ctx,name,args)=>{
       if(modern&&RESEARCH_TOOLS.some(t=>t.name===name)){const result=await research(service,ctx,name,args);references(ctx,result);return result;}
       if(profile?.visuals&&VISUAL_NAMES.has(name))return executeVisualTool(service,ctx,name,args);
-      if(name==='project_guidance_read'&&profile?.guidance){const result=ctx.projectGuidance.read(args.path,{start:args.start??0,maxChars:args.maxChars??12000});references(ctx,result);return result;}
+      if(name==='project_guidance_read'&&profile?.guidance){const result=ctx.projectGuidance.read(args.path,{sharedOnly:!ctx.state.sourceImport,start:args.start??0,maxChars:args.maxChars??12000});references(ctx,result);return result;}
       if(WORLD_NAMES.has(name)){
         let result;
-        if(name==='world_search')result=await ctx.worldSnapshot.search(args.query,{scope:args.scope??null,limit:args.limit??8});
-        else if(name==='world_read')result=await ctx.worldSnapshot.read(args.path,{startLine:args.startLine??1,endLine:args.endLine??null,startChar:args.startChar??0,maxChars:args.maxChars??24000});
-        else result=ctx.worldSnapshot.list({prefix:args.prefix??'',scope:args.scope??null,offset:args.offset??0,limit:args.limit??80});
+        if(name==='world_search')result=await ctx.worldSnapshot.search(args.query,{sharedOnly:!ctx.state.sourceImport,state:ctx.state,scope:args.scope??null,limit:args.limit??8});
+        else if(name==='world_read')result=await ctx.worldSnapshot.read(args.path,{sharedOnly:!ctx.state.sourceImport,startLine:args.startLine??1,endLine:args.endLine??null,startChar:args.startChar??0,maxChars:args.maxChars??24000});
+        else result=ctx.worldSnapshot.list({sharedOnly:!ctx.state.sourceImport,prefix:args.prefix??'',scope:args.scope??null,offset:args.offset??0,limit:args.limit??80});
         references(ctx,result);return result;
       }
       if(CONTEXT_NAMES.has(name)){const result=readCampaignContextTool({store:service.store,state:ctx.state,name,args});references(ctx,result);return result;}

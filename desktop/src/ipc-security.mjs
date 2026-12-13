@@ -1,11 +1,17 @@
 import path from 'node:path';
 export const UI_ORIGIN = 'sdnd://app';
-export const METHODS = new Set(['bootstrap','previewCharacter','previewHomebrew','applyHomebrew','previewSourceImport','confirmSourceImport','createCampaign','openCampaign','submit','retry','saveNote','removeNote','journalPage','savePreferences','searchTranscript','addPortrait','exportDiagnostics','exportCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','setReasoning','refreshWorld','refreshVisuals','loadAtlasImage','atlasLayers','openVisualSource','manageUsage','checkContent','adoptContent']);
+export const METHODS = new Set(['startDictation','finishDictation','cancelDictation','bootstrap','previewCharacter','previewHomebrew','applyHomebrew','previewSourceImport','confirmSourceImport','createCampaign','openCampaign','submit','retry','saveNote','removeNote','journalPage','savePreferences','searchTranscript','addPortrait','exportDiagnostics','exportCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','setReasoning','refreshWorld','adoptWorld','refreshVisuals','loadAtlasImage','atlasLayers','openVisualSource','manageUsage','checkContent','adoptContent']);
 export function checkIPC(senderURL,method,args){
   if (!String(senderURL).startsWith(`${UI_ORIGIN}/`)) throw Object.assign(new Error('Untrusted application frame'),{code:'UNTRUSTED_FRAME'});
   if (!METHODS.has(method)) throw Object.assign(new Error('Unknown application command'),{code:'INVALID_COMMAND'});
   if (args !== undefined && (!args || typeof args !== 'object' || Array.isArray(args))) throw new Error('Expected command arguments');
   if (JSON.stringify(args ?? {}).length > 1000000) throw new Error('Command is too large');
+  if(['startDictation','finishDictation','cancelDictation'].includes(method)){
+    requireText(args?.campaignId,'campaign',100);
+    if(Object.keys(args).some(k=>!['campaignId','token'].includes(k))||typeof args.token!=='string'||
+       !/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(args.token))
+      throw new Error('Invalid microphone session.');
+  }
   if(method==='submit') {
     const allowed=new Set(['campaignId','requestId','expectedRevision','input']);
     if(Object.keys(args??{}).some(key=>!allowed.has(key)))throw Object.assign(new Error('Gameplay is submitted through chat text. Reference panels cannot submit actions, targets, spending or dice.'),{code:'CHAT_INPUT_REQUIRED'});

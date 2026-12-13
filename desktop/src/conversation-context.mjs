@@ -1,3 +1,4 @@
+import {livingContext} from './living-world.mjs';
 import { ACTION_IDS } from './dm-contract.mjs';
 import { recall } from './campaign-memory.mjs';
 import { DM_REVISION,DEFAULT_EXPERIENCE,DM_DIRECTION } from './dm-contract.mjs';
@@ -251,7 +252,13 @@ export function buildConversationContext({store,state,input,requestId=null,world
     const lastChanges=store.db.prepare("SELECT request_id,revision,json_extract(evidence_json,'$.operations') ops FROM accepted_events WHERE campaign_id=? ORDER BY revision DESC LIMIT 4").all(state.id);
     packet.sceneContinuity.changes=lastChanges.map(row=>({requestId:row.request_id,revision:row.revision,effects:list(JSON.parse(row.ops||'[]')).filter(op=>op&&!op.preparationOnly).flatMap(op=>list(op.result?.effects||op.result?.results)).filter(effect=>['transfer','currency','pickup'].includes(effect?.kind)).slice(-8).map(effect=>pick(effect,['kind','itemId','quantity','amountCp','fromId','toId','privateToDM']))})).filter(row=>row.effects.length);
     if(!state.sourceImport&&!packet.experience)packet.localStyle={preferences:DEFAULT_EXPERIENCE,source:'local defaults',instruction:'Delivery style only. No authority, history or module is inherited.'};
-    if(localScene)packet.sceneReferences=localScene;
+    if(state.world?.living)packet.living=livingContext(state);
+    if(localScene){
+      // Preserve full provenance in the operation evidence without repeating
+      // the same hashes and URLs for every supporting definition in the prompt.
+      const {sourceReferences,...route}=localScene;
+      packet.sceneReferences=route;
+    }
     instructions+='\n\n'+DM_DIRECTION;
   }
   const essential=encode(packet),overhead=instructions.length+input.length+300+reservedInstructionChars+toolChars;
@@ -287,7 +294,7 @@ export const CAMPAIGN_CONTEXT_TOOLS = [
   {type:'function',name:'campaign_history_search',description:'Search the entire accepted local conversation by literal phrase, including old exchanges outside current context. Returns exact DM-private excerpts and read handles; never writes or summarizes play.',strict:true,parameters:object({query:field('string','Literal phrase, 1–500 characters.'),beforeSequence:sequence,afterSequence:sequence,limit:field(['integer','null'],'1–100 matches; null means 20.')})},
   {type:'function',name:'campaign_history_page',description:'Read a page of accepted conversation in sequence order, including older pages. Results preserve original message identities, roles and revision.',strict:true,parameters:object({beforeSequence:sequence,afterSequence:sequence,direction:field(['string','null'],'newest or oldest; null means newest.'),limit:field(['integer','null'],'1–100 messages; null means 20.')})},
   {type:'function',name:'campaign_history_read',description:'Read exact original message text by a campaign-local sequence and character range. Follow nextStart to read a long message without silently discarding its remainder.',strict:true,parameters:object({sequence:field('string','Exact saved transcript sequence.'),start:field(['integer','null'],'Zero-based character start; null means zero.'),maxChars:field(['integer','null'],'Up to 24000 characters; null means 12000.')})},
-  {type:'function',name:'campaign_record_read',description:'Read current local records, private NPC context, selected mechanical definitions, known facts, story additions, accepted evidence or domain state. This is the current local head, not archived baseline; no mutation.',strict:true,parameters:object({collection:field('string','actor, actor-inventory, actor-spells, actor-features, actor-attacks, actor-traits, actor-feats, actor-resources, scene, combat, rules, known-actors, location, fact, quest, offer, world, world-location, world-object, world-quest, world-fact, scheme, encounter, world-event, conversation, domain, accepted-evidence, or player-note.'),id:field(['string','null'],'Exact record id; actor subrecord uses actorId/recordId. Null lists the collection. World/conversation/domain may select an exact top-level key. Accepted-evidence requires an exact committed requestId.'),start:field(['integer','null'],'Zero-based character start; null means zero.'),maxChars:field(['integer','null'],'Up to 24000 characters; null means 12000.')})},
+  {type:'function',name:'campaign_record_read',description:'Read current local records, private NPC context, selected mechanical definitions, known facts, story additions, accepted evidence or domain state. This is the current local head, not archived baseline; no mutation.',strict:true,parameters:object({collection:field('string','actor, actor-inventory, actor-spells, actor-features, actor-attacks, actor-traits, actor-feats, actor-resources, living, scene, combat, rules, known-actors, location, fact, quest, offer, world, world-location, world-object, world-quest, world-fact, scheme, encounter, world-event, conversation, domain, accepted-evidence, or player-note.'),id:field(['string','null'],'Exact record id; actor subrecord uses actorId/recordId. Null lists the collection. World/conversation/domain may select an exact top-level key. Accepted-evidence requires an exact committed requestId.'),start:field(['integer','null'],'Zero-based character start; null means zero.'),maxChars:field(['integer','null'],'Up to 24000 characters; null means 12000.')})},
   {type:'function',name:'campaign_source_search',description:'Search all text in this campaign’s immutable imported source archive. This includes accepted source history and DM-only prep; each result retains provenance and is not automatically player knowledge. New campaigns without an import have no such archive.',strict:true,parameters:object({query:field('string','Literal phrase, 1–500 characters.'),pathPrefix:field(['string','null'],'Optional exact path prefix to narrow source scope.'),afterPath:field(['string','null'],'Continue after this exact source path; null begins.'),limit:field(['integer','null'],'1–40 matching files; null means 12.')})},
   {type:'function',name:'campaign_source_read',description:'Read original imported UTF-8 source lines with verified source references. Follow nextStartChar for long lines or nextStartLine for the next range. Archived owners are an import baseline and cannot overwrite newer accepted local state.',strict:true,parameters:object({path:field('string','Exact imported source path from source search or source references.'),startLine:field(['integer','null'],'One-based line, null means 1.'),lineCount:field(['integer','null'],'Up to 200 lines; null means 80.'),startChar:field(['integer','null'],'Zero-based character start within the selected line range, null means zero.'),maxChars:field(['integer','null'],'Up to 24000 characters; null means 12000.')})}
 ];
@@ -308,6 +315,10 @@ function currentCollection(store,state,collection,id) {
     const split=id.indexOf('/'),actorId=split<0?id:id.slice(0,split),recordId=split<0?null:id.slice(split+1),actor=actorById(state,actorId);
     need(actor,'That actor is not part of this campaign.');const rows=list(actor[fieldName]);
     return recordId===null?rows:rows.find(row=>row?.id===recordId);
+  }
+  if(collection==='living'){
+    const owners=state.world?.living?.owners||{};
+    return id===null?owners:Array.isArray(owners)?owners.find(r=>r.id===id):Object.hasOwn(owners,id)?owners[id]:undefined;
   }
   if(collection==='scene')return state.scene;
   if(collection==='combat')return state.combat;

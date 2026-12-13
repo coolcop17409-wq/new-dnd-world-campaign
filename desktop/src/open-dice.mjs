@@ -1,3 +1,4 @@
+import {rollTotal} from './mechanics-v5.mjs';
 import {randomInt,createHash} from 'node:crypto';
 const copy=value=>structuredClone(value);
 const integer=(value,min,max)=>Number.isSafeInteger(value)&&value>=min&&value<=max;
@@ -30,7 +31,7 @@ export function drawOpenDice(service,ctx,operationId,purpose,{actorId,sides,coun
   }
   const result=service.store.receipt(ctx.id,ctx.request.requestId,`dice:${operationId}:${purpose}`,spec,()=>{
     const faces=supplied?copy(supplied):Array.from({length:count},()=>randomInt(1,sides+1));
-    const total=(mode==='advantage'?Math.max(...faces):mode==='disadvantage'?Math.min(...faces):faces.reduce((sum,face)=>sum+face,0))+modifier;
+    const total=rollTotal(faces,sides,mode,modifier);
     return{id:`${operationId}:${purpose}`,...spec,faces,total,source:supplied?'player_reported':'node_crypto_randomInt',...(dc===null?{}:{success:total>=dc}),...(visibility==='dm'?{privateToDM:true}:{})};
   });
   if(!ctx.evidence.rolls.some(row=>row.id===result.id))ctx.evidence.rolls.push(copy(result));

@@ -1,3 +1,9 @@
+# Desktop 0.6.3-alpha.1 review build
+
+The runtime now compiles reviewed GitHub mechanics and information routing, separates reference projections from upstream originals and checks shared releases per campaign. Reference navigation, storage groups and Windows dictation are described in PLAYER_GUIDE. Refer to INTEGRATION_AUDIT for the implementation matrix and to the separate checks report for actual results. This is an unsigned private review candidate. Public promotion, a full mixed-source rights review, signed-in account testing and a matched native campaign assessment remain open. No production migration or merge is authorized by this build.
+
+## Previous milestone
+
 # Desktop 0.6.2-alpha.1 review build
 
 This unsigned desktop update reorganizes sheet references, saves per-campaign Actions preferences and moves the played-exchange archive into chat. Related discoveries appear with known people, places and quests. Optional diagnostic exports use schema 2 with modelCalls, fictionalMinutes and completedCombatRounds. Previous exports remain unchanged. Natural pacing applies to new DM requests. An interrupted response retains its original context and evidence.

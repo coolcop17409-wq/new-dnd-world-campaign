@@ -204,6 +204,8 @@ async function boundedFetch(url, fetchImpl) {
   const u = new URL(url);
   requireValue(u.protocol === 'https:' && ['api.github.com', 'raw.githubusercontent.com'].includes(u.hostname) && !u.username && !u.password && !u.port, 'Unapproved content origin');
   const response = await fetchImpl(url, { method: 'GET', redirect: 'error', headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(15000) });
+  requireValue(!response.redirected && (!response.url || response.url === u.href), 'A content request redirected');
+  if (response.status === 403 || response.status === 429) fail('CONTENT_RATE_LIMITED', 'GitHub is limiting requests. Your cached content remains available. Try again later.');
   if (!response.ok) fail('CONTENT_NETWORK', `Shared content is unavailable (${response.status}). Your cached campaign is unchanged.`);
   const length = Number(response.headers?.get?.('content-length') || 0);
   requireValue(length <= MAX_FILE, 'Remote content is too large');
@@ -216,20 +218,33 @@ async function boundedFetch(url, fetchImpl) {
 }
 
 /** Discovery reads GitHub only. Resolving the branch first pins every package byte to one immutable commit. */
-export async function checkForContentUpdate({ current, fetchImpl = fetch, branch = 'main' } = {}) {
+export async function checkForContentUpdate({ current, fetchImpl = fetch, branch = 'main', curated = false } = {}) {
   requireValue(branch === 'main', 'Only the official content channel can be checked');
   const commit = parseJSON(await boundedFetch(`https://api.github.com/repos/${REPOSITORY}/commits/main`, fetchImpl), 'GitHub content revision');
   requireValue(/^[a-f0-9]{40}$/.test(commit.sha), 'GitHub did not provide a content revision');
-  const baseUrl = `https://raw.githubusercontent.com/${REPOSITORY}/${commit.sha}/desktop/content/`;
+  const baseUrl = `https://raw.githubusercontent.com/${REPOSITORY}/${commit.sha}/desktop/${curated?'release-content':'content'}/`;
   const bytes = await boundedFetch(`${baseUrl}manifest.json`, fetchImpl);
   const manifest = validateManifest(parseJSON(bytes, 'manifest.json'));
-  return { available: manifest.id === current?.id && hash(bytes) !== current?.sha256, revision: commit.sha, manifest, manifestSha256: hash(bytes), baseUrl, currentVersion: current?.version ?? null, version: manifest.version };
+  requireValue(manifest.id===current?.id,'Unknown starter package.');
+  const available=hash(bytes)!==current.sha256;
+  if(available){
+    const stable=/^(0|[1-9]\d{0,7})\.(0|[1-9]\d{0,7})\.(0|[1-9]\d{0,7})$/;
+    const parts=v=>{requireValue(stable.test(v),'Only stable numbered starter releases can be adopted.');return v.split('.').map(Number);};
+    const a=parts(current.version),b=parts(manifest.version);
+    requireValue(b.map((n,i)=>n-a[i]).find(delta=>delta!==0)>0,'Only a newer package can replace the selected starter.');
+    if(current.manifest){
+      const ruleDigest=m=>m.files.find(row=>row.path===m.entrypoints.rules)?.sha256;
+      requireValue(ruleDigest(current.manifest)===ruleDigest(manifest),'A mechanical change requires a reviewed desktop upgrade.');
+    }
+  }
+  return { available, curated, revision: commit.sha, manifest, manifestSha256: hash(bytes), baseUrl, currentVersion: current?.version ?? null, version: manifest.version,
+    message:available?'Starter '+manifest.version+' is available for new campaigns. Existing campaigns keep their original package.':'The selected starter package is current.' };
 }
 
 /** Download goes to an immutable cache. Adoption is a separate explicit game command; no history is touched here. */
 export async function downloadContent({ offer, cacheDir, fetchImpl = fetch }) {
   requireValue(offer && /^[a-f0-9]{40}$/.test(offer.revision) && /^[a-f0-9]{64}$/.test(offer.manifestSha256), 'Invalid content offer');
-  const expectedBase = `https://raw.githubusercontent.com/${REPOSITORY}/${offer.revision}/desktop/content/`;
+  const expectedBase = `https://raw.githubusercontent.com/${REPOSITORY}/${offer.revision}/desktop/${offer.curated?'release-content':'content'}/`;
   requireValue(offer.baseUrl === expectedBase, 'Content origin or pinned revision changed');
   const manifestBytes = await boundedFetch(`${expectedBase}manifest.json`, fetchImpl);
   requireValue(hash(manifestBytes) === offer.manifestSha256, 'Content manifest changed after review');
@@ -254,3 +269,18 @@ export async function downloadContent({ offer, cacheDir, fetchImpl = fetch }) {
   } finally { rmSync(staging, { recursive: true, force: true }); }
 }
 function existsDirectory(path) { try { const stat = lstatSync(path); requireValue(stat.isDirectory() && !stat.isSymbolicLink(), 'Unsafe cache entry'); return true; } catch (error) { if (error.code === 'ENOENT') return false; throw error; } }
+
+// Selection is for new campaigns. Existing ones are independently checked
+// against their embedded original bytes by GameService.contentFor.
+export function starterAtStartup(cacheDir,pin){
+  const bundled=loadBundledContent();
+  if(!pin)return {content:bundled,notice:null};
+  try{
+    requireValue(/^[a-f0-9]{64}$/.test(pin),'Invalid starter digest.');
+    const candidate=loadContentFromDirectory(join(cacheDir,pin));
+    requireValue(candidate.sha256===pin,'The cached starter changed.');
+    return {content:candidate,notice:null};
+  }catch{
+    return {content:bundled,notice:'The selected starter could not be verified. New campaigns will use bundled version '+bundled.version+'. Existing saves retain their own original content.'};
+  }
+}

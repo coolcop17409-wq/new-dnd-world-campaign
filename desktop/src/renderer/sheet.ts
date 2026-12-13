@@ -1,3 +1,4 @@
+import {storageIndex,limitOf} from "../storage.mjs";
 // Derived, player-visible references only. No commands are submitted from the sheet.
 export type Row = Record<string, any>;
 export function list(value:any): Row[] {
@@ -41,15 +42,30 @@ export function spellGroups(c:Row){
   }));
 }
 export function inventoryGroups(c:Row){
-  const inventory=list(c.inventory),containers=new Map(inventory.map(i=>[i.id,i.name]));
-  for(const bag of list(c.containers))containers.set(bag.id,bag.name);
-  return groups(inventory,i=>{
-    const raw=i.containerId??i.container;
-    const id=raw?.id??raw;
-    if(i.equipped||!id||id===i.id)return "Equipment";
-    const name=containers.get(id)||raw?.name||(typeof id==="string"?title(id):"Other container");
-    return name==="Equipment"?"Equipment (container)":name;
-  },["Equipment"]);
+  const {goods,bags,parent,weight,children}=storageIndex(c);
+  const result:{key:string;name:string;entries:Row[];weight:number|null;capacity:number|null;inside:string}[]=[];
+  const label=(id:string)=>bags.get(id)?.name||title(id);
+  const add=(key:string,name:string,entries:Row[],bag?:Row)=>{
+    const outer=bag&&parent(bag);
+    result.push({key,name,entries:[...entries].sort((a,b)=>compare(a.name,b.name)),
+      weight:weight(entries,!!bag),capacity:limitOf(bag),inside:outer?label(outer):""});
+  };
+  const uncontained=goods.filter(i=>!parent(i));
+  const gear=(i:Row)=>i.equipped||bags.has(i.id)||i.kind==="weapon"||i.kind==="armor"||i.weaponCategory||i.armorCategory;
+  const equipment=uncontained.filter(gear);
+  if(equipment.length)add("@equipped","Equipment",equipment);
+  const assigned=[...bags].sort(([a],[b])=>compare(label(a),label(b)));
+  const serial=new Map<string,number>();
+  for(const [key,bag] of assigned){
+    const base=label(key),n=(serial.get(base)||0)+1;
+    serial.set(base,n);
+    let name=["Equipment","Other possessions","All","Attuned","In Actions"].includes(base)?base+" (storage)":base;
+    if(n>1)name+=" · "+n;
+    add("bag:"+key,name,children.get(key)||[],bag);
+  }
+  const loose=uncontained.filter(i=>!gear(i));
+  if(loose.length)add("@loose","Other possessions",loose);
+  return result;
 }
 export function featureGroups(c:Row,catalog:Row={}){
   const classes=list(c.classes);
@@ -113,6 +129,8 @@ const core=[
   ["Grapple","Replace an attack to attempt to grab a creature within reach."],
   ["Help","Assist an eligible ability check or distract a nearby enemy for an ally’s attack."],
   ["Hide","Attempt to become hidden when circumstances permit."],
+  ["Improvise","Describe an action outside the usual options. The DM determines what is possible and whether a roll is needed."],
+  ["Use an Object","Use an object that requires an action, or interact with a second object on your turn."],
   ["Ready","Specify a perceivable trigger and a response. Responding uses your reaction."],
   ["Search","Look for something in the scene."],
   ["Shove","Replace an attack to try to push a creature away or knock it prone."],
@@ -132,7 +150,7 @@ export function actionGroups(view:Row){
     linked.add(item.id);
     if(!selected.items.includes(item.id))return;
     const blocked=item.custodyUncertain||item.quantity===0||attack&&item.equipped===false;
-    add({...item,...action,...attack,actionType:attack?.actionType||action.actionType||item.actionType||"Unspecified",
+    add({...item,...action,...attack,actionType:attack?.actionType||action.actionType||item.actionType||(attack?"Action":"Unspecified"),
       ...(blocked?{status:"Check requirements",reason:attack&&item.equipped===false?"Not equipped.": "Check quantity and custody in Inventory."}:{})},"Item · "+item.name);
   }
   for(const a of list(view.actions)){
@@ -163,6 +181,18 @@ export function actionGroups(view:Row){
     const actionType=f.actionType||activeTiming.get(String(f.name).toLowerCase());
     if(timing(actionType)!=="Other"||["free","special"].includes(String(actionType).toLowerCase()))add({...f,actionType},"");
   }
-  for(const [name,description,actionType="Action"] of core)add({name,description,actionType,status:"Reference"},"");
+  for(const [name,description,actionType="Action"] of core){
+    const standard=actionType==="Action"&&name!=="Unarmed strike";
+    add({name,description,actionType,standard,status:"Reference"},"");
+  }
   return groups(result,r=>r.bucket,["Actions","Bonus actions","Reactions","Other"]);
+}
+
+
+export function actionSections(entries:Row[]){
+  const order=["Actions in combat","Attacks","Class & character","Items","Spells"];
+  return groups(entries,a=>a.standard?order[0]:
+    a.from?.startsWith("Spell ·")?order[4]:
+    a.command?.attackId||a.unarmed||a.name==="Unarmed strike"||a.attackBonus!=null&&a.from?.startsWith("Item ·")?order[1]:
+    a.from?.startsWith("Item ·")?order[3]:order[2],order);
 }

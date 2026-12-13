@@ -34,7 +34,7 @@
 .sheet-pool i.ready {background:var(--ink)}
 .reference-row {display:grid;text-align:center;align-items:stretch;font-size:12px;overflow-wrap:anywhere}
 .reference-row.magic {grid-template-columns:minmax(0,1fr) 12% 18% 14% 65px}
-.reference-row.gear {grid-template-columns:minmax(0,1fr) 19% 12% 65px}
+.reference-row.gear {grid-template-columns:minmax(0,1fr) 15% 9% 13% 58px}
 .reference-row.legend {padding:8px 0 6px}
 .reference-row.legend span:first-child {text-align:left;padding-left:12px}
 .reference-row:not(.legend),.sheet-entry {border-top:1px solid var(--line)}
@@ -58,7 +58,7 @@
 .sheet-resources .sheet-pool {padding:7px 0;border-top:1px solid var(--line)}
 @container (max-width:445px) {
   .reference-row.magic {grid-template-columns:minmax(0,1fr) 14% 19% 14% 48px}
-  .reference-row.gear {grid-template-columns:minmax(0,1fr) 19% 12% 48px}
+  .reference-row.gear {grid-template-columns:minmax(0,1fr) 16% 10% 13% 49px}
   .reference-row.legend {font-size:9px;letter-spacing:0}
   .sheet-summary>span:first-child,.reference-row.legend span:first-child {padding-left:7px}
   .sheet-title strong {font-size:13px}
@@ -76,3 +76,16 @@
 .sheet-summary:focus-visible,.sheet-entry:focus-visible,.sheet-bar:focus-visible {outline-offset:-3px}
 .sheet-summary .sheet-title small {font-weight:400}
 .sheet-group .sheet-title strong {letter-spacing:.005em}
+
+.sheet-group .storage-load {font-size:12px;font-weight:500}
+.empty-storage {margin:10px 14px;color:var(--sheet-dim);font-size:12px}
+.action-section h4 {margin:0;padding:11px 12px 8px;font:650 12px system-ui;color:var(--sheet-dim)}
+.action-section+.action-section {border-top:1px solid var(--line)}
+.action-section .sheet-entry {padding-block:7px}
+.combat-basics {margin:0 12px 12px;padding:0 10px;border-left:3px solid var(--line);font-size:13px;line-height:1.85}
+.combat-basics button {display:inline;color:var(--ink);font:inherit;padding:0}
+.combat-basics button:hover,.combat-basics button:focus-visible {text-decoration:underline;text-underline-offset:3px}
+@container (max-width:360px) {
+  .reference-row.gear {grid-template-columns:minmax(0,1fr) 19% 11% 47px}
+  .reference-row.gear.legend>span:nth-child(4),.reference-row.gear .sheet-summary>span:nth-child(4) {display:none}
+}

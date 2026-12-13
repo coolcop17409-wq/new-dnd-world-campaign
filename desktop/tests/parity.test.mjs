@@ -160,3 +160,18 @@ test('diagnostics distinguish completed combat cycles, model calls and actual el
  assert.deepEqual(report.turns.map(r=>[r.fictionalMinutes,r.completedCombatRounds]),[[0,0],[0,1],[13,0],[1408,0],[0,0]]);
  assert.ok(report.turns.every(r=>r.modelCalls.length===0));
 });
+
+test('terse prose still retrieves exact local payments and packing evidence through names and aliases, never as overheard speech',t=>{
+ const {store,state,say}=memory(t);
+ state.character.inventory=[{id:'st-402',name:'Salt crystal'}];
+ say('transfer','Do it.','Settled.',[{id:'money',kind:'mechanical-resolution',result:{effects:[
+   {kind:'currency',fromId:'hero',toId:'vera',amountCp:204,privateDescription:'hidden invoice'},
+   {kind:'storage',actorId:'hero',itemId:'st-402',containerId:'backpack'}
+ ]}}]);
+ say('proposal','Maybe.','Perhaps.',[{id:'no',kind:'sale',preparationOnly:true,result:{kind:'sale',buyerId:'vera',priceCp:908}}]);
+ const ledger=recall(store,state,'What did I pay Sunfish in copper?').results;
+ assert.equal(ledger[0].sourceReference.effectIndex,0);assert.equal(ledger[0].sourceReference.operationId,'money');
+ assert.match(ledger[0].text,/204 copper/);assert.doesNotMatch(JSON.stringify(ledger),/hidden invoice|908/);
+ assert.equal(recall(store,state,'Where is my salt crystal?').results[0].sourceReference.effectIndex,1);
+ assert.deepEqual(recall(store,state,'payment',{actorId:'vera'}).results,[]);
+});

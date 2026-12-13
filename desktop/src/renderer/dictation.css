@@ -1,0 +1,16 @@
+.composer-bottom #dictate-draft {
+ display:grid;place-items:center;width:34px;height:34px;border-radius:50%;flex:none;margin-left:auto;
+ color:var(--ink);border:1px solid var(--line);background:var(--warm);
+}
+.composer-bottom #dictate-draft:hover:not(:disabled) {border-color:var(--ink)}
+.composer-bottom:has(.mic-active)>:is(span,.send-button) {display:none}
+.composer-bottom:has(.mic-error){flex-wrap:wrap}
+.mic-active,.mic-error {width:100%;display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.45;color:var(--ink)}
+.mic-error {order:-1;color:var(--danger);font-size:12px}
+.mic-error button {margin-left:auto;font-size:19px;line-height:1}
+.mic-active {flex-wrap:wrap}
+.mic-preview {width:100%;overflow:auto;max-height:64px;overflow-wrap:anywhere;line-height:1.5}
+.mic-active span {display:flex;align-items:center;gap:8px;margin-right:auto}
+.mic-active i {display:block;background:light-dark(#ae433b,#fd8a7f);height:9px;width:9px;border-radius:50%}
+.mic-active button {font-size:13px;padding:7px 10px;border-radius:6px}
+.mic-active .mic-done {background:var(--ink);color:var(--paper)}

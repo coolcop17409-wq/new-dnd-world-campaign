@@ -71,7 +71,32 @@ try {
   await page
     .getByRole("button", { name: "Create campaign", exact: true })
     .click();
-  await page.getByLabel("Your action or dialogue").fill("I use Second Wind");
+  const editor=page.getByLabel("Your action or dialogue");
+  await editor.fill("I reach the desk");
+  assert.ok(await page.evaluate(async()=>{
+    const view=(await window.game.invoke("bootstrap")).data.view;
+    try {await window.game.invoke("startDictation",{token:crypto.randomUUID(),campaignId:view.id});return false;}
+    catch(e){return /microphone/.test(e.message);}
+  }),"A script cannot start listening without a trusted gesture.");
+  const mic=page.getByRole("button",{name:"Dictate message",exact:true});
+  const live=page.locator(".mic-preview");
+  await mic.click();
+  await live.waitFor();
+  assert.equal(await live.innerText(),"ask the clerk");
+  assert.equal(await editor.inputValue(),"I reach the desk");
+  assert.ok(await page.locator(".composer .send-button").isDisabled());
+  await page.keyboard.press("Escape");
+  await mic.waitFor();
+  assert.equal(await editor.inputValue(),"I reach the desk");
+  await editor.fill("I wait here");
+  await editor.evaluate(el=>el.setSelectionRange(2,6));
+  await mic.click();await live.waitFor();
+  await page.getByRole("button",{name:"Finish dictation"}).click();
+  await mic.waitFor();
+  assert.equal(await editor.inputValue(),"I ask the clerk here");
+  assert.equal((await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view.revision,0,"Dictation must not submit gameplay.");
+  console.log("PASS: synthetic dictation requires a user click, cancels cleanly and inserts editable draft text only.");
+  await editor.fill("I use Second Wind");
   await page.getByRole("button", { name: "Send", exact: true }).click();
   await page.locator('.streaming .message-body').getByText(/^TEST FIXTURE: You catch your breath/).waitFor();
   const promptGap=()=>page.evaluate(()=>document.querySelector('.message.player').getBoundingClientRect().top-document.querySelector('.conversation').getBoundingClientRect().top);
@@ -190,6 +215,7 @@ try {
         productionSingletonObserved: process.env.SDND_CLOUD_TCP_ONLY !== "1",
         checks: [
           "redacted local diagnostics and approved raster portrait import without gameplay changes",
+          "synthetic dictation through real preload and IPC, trusted gesture required, Escape discards, Done inserts into editable draft without a gameplay event",
           "explicit typed action through UI IPC",
           "genuine saved dice via runtime",
           "single resource spend",

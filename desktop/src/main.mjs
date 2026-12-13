@@ -1,3 +1,5 @@
+import {ReferenceReleases,currentWorldPin,releaseSelection} from './shared-release.mjs';
+import { DraftDictation } from './dictation.mjs';
 import { portraitAsset } from './portrait.mjs';
 import { nativeImage, app, BrowserWindow, ipcMain, protocol, session, safeStorage, shell, dialog } from 'electron';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, renameSync, realpathSync, lstatSync } from 'node:fs';
@@ -30,12 +32,15 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 if(process.env.SDND_TEST_USER_DATA) app.setPath('userData',path.resolve(process.env.SDND_TEST_USER_DATA));
 protocol.registerSchemesAsPrivileged([{scheme:'sdnd',privileges:{standard:true,secure:true,supportFetchAPI:true}}]);
 let win, store, auth, provider, service, content, characterCatalog, worldRepository, visualRepository, visualSnapshot, referenceImages, projectGuidance, guidanceSnapshot, config, configPath, models=[], catalogueLoaded=false, activeId=null;
-let visualNotice=null;
+let visualNotice=null,starterNotice=null,referenceReleases;
 let busy=false, pendingContentOffer=null, activeConversationController=null;
 const homebrewReviews=new Map();
 let pendingSourceImport=null;
 const CSP="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'";
 function event(payload){if(win&&!win.isDestroyed())win.webContents.send('solo-dnd:event',payload);}
+const dictation=new DraftDictation(payload=>{
+ if(win&&!win.isDestroyed()&&!win.webContents.isDestroyed()&&!win.webContents.isCrashed())event(payload);
+});
 function persistConfig(next){
  const tmp=`${configPath}.tmp`;writeFileSync(tmp,JSON.stringify(next),'utf8');renameSync(tmp,configPath);config=next;
 }
@@ -63,17 +68,15 @@ async function warmAtlas(id){
 }
 async function refreshVisualSources(){
  const next=await visualRepository.snapshot({refresh:true});
- const guidance=await projectGuidance.snapshot({commit:next.pin.commit,refresh:true});
- visualSnapshot=next;guidanceSnapshot=guidance;visualNotice=next.status().notice||null;
+ visualSnapshot=next;visualNotice=next.status().notice||null;
  if(activeId)await warmAtlas(activeId);
 }
 function worldContextStatus(){
  const status=worldRepository?.status()||null;if(!status||!activeId)return status;
- let pin=store.load(activeId).conversation?.world;
- if(!pin){const latest=store.history(activeId,1)[0];if(latest)pin=store.request(activeId,latest.requestId)?.result?.evidence?.worldPin;}
- return {...status,campaignCommit:pin?.commit||null};
+ const pin=currentWorldPin(store,activeId),selection=releaseSelection(store,activeId);
+ return {...status,campaignCommit:pin?.commit||null,sequence:selection?.active.sequence,canRollback:!!selection?.previous};
 }
-async function bootstrap(){return {campaigns:store.list(),connection:auth.status(),models,model:config.model||null,modelSettings:{...modelSelectionStatus(models,config.model,config.reasoningEffort),catalogueLoaded,...(!catalogueLoaded?{available:null,error:null,reasoningEffort:reasoningChoice()}: {})},worldContext:worldContextStatus(),worldVisuals:{...visualSnapshot?.status?.(),commit:visualSnapshot?.pin?.commit||null,notice:visualNotice||visualSnapshot?.status?.().notice||null,available:!!visualSnapshot},projectGuidance:{...guidanceSnapshot?.status,commit:guidanceSnapshot?.pin?.commit||null,available:!!guidanceSnapshot},content:publicContent(),homebrew:{definitions:HOME_BREW_DEFINITIONS,defaultSelection:normalizeHomebrew()},saveFolder:store.directory,view:activeId?currentView(activeId):null};}
+async function bootstrap(){return {starterNotice,campaigns:store.list(),connection:auth.status(),models,model:config.model||null,modelSettings:{...modelSelectionStatus(models,config.model,config.reasoningEffort),catalogueLoaded,...(!catalogueLoaded?{available:null,error:null,reasoningEffort:reasoningChoice()}: {})},worldContext:worldContextStatus(),worldVisuals:{...visualSnapshot?.status?.(),commit:visualSnapshot?.pin?.commit||null,notice:visualNotice||visualSnapshot?.status?.().notice||null,available:!!visualSnapshot},projectGuidance:{...guidanceSnapshot?.status,commit:(activeId&&releaseSelection(store,activeId)?.active.guidance.commit)||guidanceSnapshot?.pin?.commit||null,available:!!guidanceSnapshot},content:publicContent(),homebrew:{definitions:HOME_BREW_DEFINITIONS,defaultSelection:normalizeHomebrew()},saveFolder:store.directory,view:activeId?currentView(activeId):null};}
 function selected(args){
  const id=requireText(args.campaignId,'campaign',100);
  if(id!==activeId)throw Object.assign(new Error('Open this campaign before changing it.'),{code:'CAMPAIGN_MISMATCH'});
@@ -85,8 +88,17 @@ async function modelList(){
  createService();return models;
 }
 async function dispatch(method,args){
+ if(['openCampaign','createCampaign','importCampaign','confirmSourceImport','chooseSaveFolder'].includes(method))dictation.cancel();
+ if(dictation.active&&['submit','retry'].includes(method))throw new Error('Finish or cancel dictation first.');
  switch(method){
  case 'bootstrap': return bootstrap();
+ case 'startDictation': {
+  selected(args);
+  if(!win.isVisible()||win.isMinimized())throw new Error('Open the chat window before dictating.');
+  return dictation.start(args);
+ }
+ case 'finishDictation': return dictation.finish(args);
+ case 'cancelDictation': return dictation.cancel(args);
  case 'previewCharacter':return previewCharacter(args.characterChoices||{},characterCatalog);
  case 'createCampaign':{
   const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
@@ -146,7 +158,12 @@ async function dispatch(method,args){
    store.savePreferences(id,preferences);
    return {preferences};
   }
-  store.savePreferences(id,{...args.value,...(preferences.actionList?{actionList:preferences.actionList}:{})});
+  // Only the verified release review can set a selection. An old map save
+  // cannot override it, even when the renderer sends an earlier preferences object.
+  const value={...args.value};
+  delete value.referenceRelease;
+  if(preferences.referenceRelease)value.referenceRelease=preferences.referenceRelease;
+  store.savePreferences(id,{...value,...(preferences.actionList?{actionList:preferences.actionList}:{})});
   return currentView(id);
  }
  case 'addPortrait':{
@@ -212,27 +229,28 @@ async function dispatch(method,args){
  case 'setReasoning':{
   const entry=models.find(x=>x.slug===config.model);if(!entry)throw new Error('Refresh models and select an available model first.');const reasoningEffort=selectedReasoningEffort(entry,args.reasoningEffort);persistConfig({...config,reasoningEffort});createService();return {model:config.model,reasoningEffort};
  }
- case 'refreshWorld':{await worldRepository.refresh();return bootstrap();}
+ case 'refreshWorld':return referenceReleases.preview(store,selected(args),{rollback:args.rollback===true});
+ case 'adoptWorld':return referenceReleases.adopt(store,selected(args),args.token);
  case 'manageUsage':await shell.openExternal(USAGE_URL);return {opened:true};
- case 'checkContent':{const result=await contentModule.checkForContentUpdate({current:content});pendingContentOffer=result.available?result:null;return result;}
- case 'adoptContent':{if(!pendingContentOffer)throw new Error('Check for a content update first.');const next=await contentModule.downloadContent({offer:pendingContentOffer,cacheDir:path.join(app.getPath('userData'),'content-cache')});persistConfig({...config,contentHash:next.sha256});content=next;createService();pendingContentOffer=null;return {...await bootstrap(),contentNotice:'This version is selected for new campaigns. Existing campaigns keep their original version.'};}
+ case 'checkContent':{pendingContentOffer=null;const result=await contentModule.checkForContentUpdate({current:content,curated:true});pendingContentOffer=result.available?result:null;return result;}
+ case 'adoptContent':{if(!pendingContentOffer||pendingContentOffer.manifestSha256!==args.manifestSha256||args.version!==pendingContentOffer.version)throw new Error('Check for a content update first.');const next=await contentModule.downloadContent({offer:pendingContentOffer,cacheDir:path.join(app.getPath('userData'),'content-cache')});persistConfig({...config,contentHash:next.sha256});content=next;starterNotice=null;createService();pendingContentOffer=null;return {...await bootstrap(),contentNotice:'This version is selected for new campaigns. Existing campaigns keep their original version.'};}
  default:throw new Error('Unsupported command');
  }
 }
 function publicError(error){return {code:typeof error?.code==='string'?error.code:'APP_ERROR',message:typeof error?.message==='string'?error.message:'The operation did not complete. Your last accepted state remains available.'};}
-const reads=new Set(['bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','removeNote','journalPage','savePreferences','cancel','searchTranscript','loadAtlasImage','atlasLayers','openVisualSource']);
+const reads=new Set(['finishDictation','cancelDictation','bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','removeNote','journalPage','savePreferences','cancel','searchTranscript','loadAtlasImage','atlasLayers','openVisualSource']);
 async function initialize(){
  const userData=app.getPath('userData');mkdirSync(userData,{recursive:true,mode:0o700});configPath=path.join(userData,'preferences.json');
  const initial={saveFolder:path.join(userData,'campaigns'),model:null,lastCampaignId:null};
  if(existsSync(configPath)){try{config={...initial,...JSON.parse(readFileSync(configPath,'utf8'))};}catch{throw new Error('Application preferences could not be read. Campaign saves have not been changed.')}}else config=initial;
  store=new CampaignStore(config.saveFolder);
- content=await contentModule.loadBundledContent();
+ ({content,notice:starterNotice}=contentModule.starterAtStartup(path.join(userData,'content-cache'),config.contentHash));
  characterCatalog=loadCharacterCatalog();
- if(config.contentHash){if(!/^[a-f0-9]{64}$/.test(config.contentHash))throw new Error('Invalid saved content selection.');content=contentModule.loadContentFromDirectory(path.join(userData,'content-cache',config.contentHash));}
  auth=new ChatGPTAuth({storageDir:path.join(userData,'connection'),safeStorage,openExternal:async url=>{if(!allowedExternal(url))throw new Error('Unapproved sign-in address');await shell.openExternal(url);}});
  provider=new ChatGPTProvider({auth});worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});
  visualRepository=new VisualRepository({cacheDir:path.join(userData,'visual-cache')});visualSnapshot=await visualRepository.snapshot();
  projectGuidance=new ProjectGuidance({cacheDir:path.join(userData,'project-guidance')});guidanceSnapshot=await projectGuidance.snapshot();
+ referenceReleases=new ReferenceReleases(worldRepository,projectGuidance);
  referenceImages=new ReferenceImages({cacheDir:path.join(userData,'reference-images')});createService();
  if(store.list().some(c=>c.id===config.lastCampaignId))activeId=config.lastCampaignId;
  if(activeId)await warmAtlas(activeId);
@@ -258,6 +276,8 @@ async function initialize(){
  });
  win=new BrowserWindow({width:1440,height:960,minWidth:880,minHeight:640,backgroundColor:'#10191b',show:false,title:'Solo DnD World',webPreferences:{preload:path.join(root,'src/preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true,webSecurity:true,allowRunningInsecureContent:false,webviewTag:false}});
  win.removeMenu();win.webContents.setWindowOpenHandler(()=>({action:'deny'}));win.webContents.on('will-navigate',event=>event.preventDefault());win.webContents.on('will-attach-webview',event=>event.preventDefault());
+ for(const signal of ['blur','hide','minimize','close'])win.on(signal,()=>dictation.cancel());
+ for(const signal of ['did-start-navigation','render-process-gone','destroyed'])win.webContents.on(signal,()=>dictation.cancel());
  win.once('ready-to-show',()=>win.show());await win.loadURL('sdnd://app/index.html');
  // No inference, network content update or fictional time advance on startup.
 }
@@ -265,5 +285,5 @@ if(!app.requestSingleInstanceLock()){app.quit();}else{
  app.on('second-instance',()=>{if(win){if(win.isMinimized())win.restore();win.focus();}});
  app.whenReady().then(initialize).catch(error=>{dialog.showErrorBox('Solo DnD World could not open',publicError(error).message);app.quit();});
  app.on('window-all-closed',()=>app.quit());
- app.on('before-quit',()=>{auth?.cancelSignIn();try{store?.close();}catch{}});
+ app.on('before-quit',()=>{dictation.cancel();auth?.cancelSignIn();try{store?.close();}catch{}});
 }

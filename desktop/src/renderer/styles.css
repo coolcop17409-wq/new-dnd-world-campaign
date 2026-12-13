@@ -3235,3 +3235,10 @@ small {
 .discoveries p {font-size:13px;line-height:1.6;margin:5px 0}
 .discovery {padding-left:12px;border-left:2px solid var(--gold);margin:14px 0}
 .discovery small,.discovery summary {color:var(--muted);font-size:11px}
+
+.map-canvas {overscroll-behavior:contain}
+.map-canvas.is-panning,.map-canvas.is-panning [data-marker] {cursor:grabbing}
+.map-canvas image {-webkit-user-drag:none}
+.atlas-overlay g[data-marker]:is(:hover,:focus-visible) circle:nth-of-type(2) {fill:#ca7217;stroke:white}
+.atlas-panel .place-card {max-height:clamp(180px,32vh,400px);overflow:auto}
+.atlas-wide .place-card {max-height:none}

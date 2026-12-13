@@ -1,3 +1,4 @@
+import {sourceRoutes} from './scene-index.mjs';
 import {SRD_TOOL,lookup2014} from './srd-2014.mjs';
 import {recall} from './campaign-memory.mjs';
 
@@ -23,7 +24,7 @@ async function geography(snap){
  const key=snap.repository||snap;
  const prior=maps.get(key);
  if(prior?.pin===snap.pin.indexSha256)return prior;
- const doc=await snap.document(entry), data=JSON.parse(doc.text);
+ const doc=await snap.document(entry,true), data=JSON.parse(doc.text);
  need(Array.isArray(data.nodes)&&data.nodes.length<=20000,'The geographic source is missing its bounded node list.');
  const names=new Map(),ids=new Map();
  for(const node of data.nodes){
@@ -35,14 +36,23 @@ async function geography(snap){
    names.get(name).add(node.id);
   }
  }
- const value={pin:snap.pin.indexSha256,ids,names,source:snap.source(entry,doc.sha256,1,doc.text.split('\n').length)};
+ const value={pin:snap.pin.indexSha256,ids,names,source:snap.source(entry,doc.sha256,1,doc.text.split('\n').length,doc.projection?{projection:doc.projection,offsetBasis:'scoped edition'}:{})};
  maps.set(key,value);return value;
 }
-export async function sceneLeads(snap,state,placeId=null,topic='city'){
+export async function sceneLeads(snap,state,placeId=null,topic='city',input=''){
  const current=state.scene.locationId||state.scene.id;
  const mode=placeId||current;
  const g=await geography(snap);
  const ids=g?.ids.has(mode)?[mode]:[...(g?.names.get(norm(mode))||[])];
+ // Locally introduced sites may be children of an established district.
+ const parents=new Map([...(state.known?.locations||[]),...(state.world?.locations||[])].map(p=>[p.id,p]));
+ let parent=parents.get(mode),hops=0;
+ while(!ids.length&&parent&&hops++<8){
+   const link=parent.parentId;
+   if(g?.ids.has(link))ids.push(link);
+   else if(g?.names.has(norm(link)))ids.push(...g.names.get(norm(link)));
+   parent=parents.get(link);
+ }
  const nodes=[],pending=ids.length===1?[ids[0]]:[];
  const seen=new Set();
  while(pending.length&&nodes.length<12){
@@ -54,13 +64,8 @@ export async function sceneLeads(snap,state,placeId=null,topic='city'){
  const city=nodes.find(n=>n.kind==='city'||n.source?.startsWith('content/city-maps/'));
  const cityKey=city?.source?.match(/city-maps\/([a-z0-9-]+)\.json$/)?.[1]||slug(city?.name?.split(' / ')[0]);
  const continent=slug(nodes.find(n=>n.kind==='continent')?.name);
- const paths=(snap?.index?.entries||[]).filter(({path:p})=>
-   (cityKey&&(p==='content/city-maps/'+cityKey+'.json'||p==='content/adventure-templates/city-v1/'+cityKey+'.md'||p.startsWith('content/adventure-templates/city-v1/packets/'+cityKey+'/')))||
-   (continent&&p.startsWith('content/adventure-templates/continental-v1/'+continent+'-')&&p.endsWith('.md'))||
-   (topic==='politics'&&p.startsWith('world/politics/'))||
-   (topic==='rules'&&p==='rulesets/dnd5e-2014/base.json')||
-   (topic==='creature'&&p.startsWith('prep/dm-only/bestiary-index/')&&p.endsWith('manifest.json'))
- ).slice(0,20).map(e=>({path:e.path,gitBlob:e.gitBlob,scope:e.scope}));
+ const routes=await sourceRoutes(snap,state,{nodes,cityKey,continent,topic,input});
+ const {sources,...routing}=routes||{sources:[],leads:[]};
  const here=state.world.actors.filter(a=>a.locationId===current);
  const quests=(state.known?.quests||[]).filter(q=>!['completed','failed','declined'].includes(q.status));
  const now=state.clock.day*1440+state.clock.minute;
@@ -69,7 +74,7 @@ export async function sceneLeads(snap,state,placeId=null,topic='city'){
    currentContacts:here.map(a=>({id:a.id,visible:a.visible===true,known:state.known?.actors?.some(k=>k.id===a.id)||false})),
    activeTerms:quests.map(q=>({id:q.id,offerer:q.offererId??null,present:here.some(a=>a.id===q.offererId),status:q.status})).slice(-20),
    dueOrNext:(state.world.schemes||[]).filter(s=>s.status!=='resolved'&&Number.isSafeInteger(s.nextDue)).sort((a,b)=>a.nextDue-b.nextDue).slice(0,6).map(s=>({id:s.id,at:s.nextDue,due:s.nextDue<=now,resolver:s.resolver||'review_scheme'})),
-   leads:paths,sourceReferences:g?[g.source]:[],instruction:'Use world_read to check the exact source before relying on it. Geographic membership, preparation and presence confer no knowledge, permission, offer, distance, visibility or passable route. Verify obstacles, reach, actors and the current local quest status.'};
+   ...routing,sourceReferences:[...(g?[g.source]:[]),...sources],instruction:'Use world_read to check the exact source before relying on it. Geographic membership, preparation and presence confer no knowledge, permission, offer, distance, visibility or passable route. Verify obstacles, reach, actors and the current local quest status.'};
 }
 export async function research(service,ctx,name,args){
  if(name==='reference_2014')return lookup2014(args);
@@ -88,7 +93,7 @@ export async function research(service,ctx,name,args){
   return recall(service.store,ctx.state,args.query,{actorId:args.actorId,offset});
  }
  need(['city','rules','politics','creature','opportunity','general'].includes(args.topic)&&(!args.placeId||args.placeId.length<=200),'Choose a documented topic and place.');
- const leads=await sceneLeads(ctx.worldSnapshot,ctx.state,args.placeId,args.topic);
- const search=await ctx.worldSnapshot.search(args.query,{scope:args.topic==='rules'?'rules-reference':null,limit:5});
+ const leads=await sceneLeads(ctx.worldSnapshot,ctx.state,args.placeId,args.topic,args.query);
+ const search=await ctx.worldSnapshot.search(args.query,{sharedOnly:!ctx.state.sourceImport,state:ctx.state,scope:args.topic==='rules'?'rules-reference':null,limit:5});
  return {...leads,results:search.results,warning:'A creature index is not a stat block. Use only verified 2014 mechanics. No arbitrary network or execution access.'};
 }

@@ -8,6 +8,7 @@ import React, {
 } from "react";
 import { createRoot } from "react-dom/client";
 import "./styles.css";
+import { Dictation } from "./Dictation";
 import { SheetReference } from "./SheetReference";
 import {
   turnPresentation,
@@ -276,6 +277,7 @@ function App() {
     [stream, setStream] = useState(""),
     [streamPhase, setStreamPhase] = useState("responding"),
     [draft, setDraft] = useState(""),
+    [dictating,setDictating]=useState(false),
     [historyOpen,setHistoryOpen]=useState(false),
     [chatSearch, setChatSearch] = useState(""),
     [searchResults, setSearchResults] = useState<Row[] | null>(null),
@@ -327,6 +329,7 @@ function App() {
   }, [api, acceptView]);
   useEffect(() => {
     refresh()
+      .then(data=>{if(data.starterNotice)setNotice(data.starterNotice);})
       .catch((e) => setError(e.message))
       .finally(() => setLoading(false));
     if (!window.game) return;
@@ -433,7 +436,7 @@ function App() {
     }
   };
   const send = async (input = draft) => {
-    if (!view || busyRef.current || !input.trim()) return;
+    if (!view || dictating || busyRef.current || !input.trim()) return;
     if (boot?.connection?.planEnabled && !boot.model) {
       setError("Choose your DM model in Settings before sending your first message.");
       setSettings(true);
@@ -1100,6 +1103,7 @@ function App() {
                   </label>
                   <textarea
                     id="chat-input"
+                    readOnly={dictating}
                     value={draft}
                     disabled={
                       busy || view.sourceImport?.readiness?.canPlay === false
@@ -1140,11 +1144,14 @@ function App() {
                         Stop response
                       </button>
                     )}
+                    <Dictation key={view.id} campaignId={view.id} setDraft={setDraft} onActive={setDictating}
+                      disabled={busy||settings||creating||historyOpen||!!detail||view.sourceImport?.readiness?.canPlay===false}/>
                     <button
                       className="send-button"
                       type="submit"
                       disabled={
                         busy ||
+                        dictating ||
                         !draft.trim() ||
                         pending.some((request) => !request.requiredRoll) ||
                         view.sourceImport?.readiness?.canPlay === false
@@ -1731,10 +1738,12 @@ function MapCanvas({
   onViewChange?: (v: Row) => void;
   onSelect?: (m: Row) => void;
 }) {
-  const [zoom, setZoom] = useState(
-      typeof initial.zoom === "number" ? initial.zoom : 1,
-    ),
-    [pan, setPan] = useState({ x: initial.x || 0, y: initial.y || 0 }),
+  const [camera,setCamera]=useState({
+    zoom:typeof initial.zoom==="number"?initial.zoom:1,x:initial.x||0,y:initial.y||0,
+  });
+  const {zoom}=camera,pan=camera;
+  const stopClick=useRef(false);
+  const
     [grid, setGrid] = useState(
       typeof initial.grid === "boolean" ? initial.grid : !map.asset,
     ),
@@ -1773,8 +1782,33 @@ function MapCanvas({
   useEffect(()=>{
     if(!focus?.center||!Number.isFinite(focus.x)||!Number.isFinite(focus.y))return;
     const next=Math.max(zoom,map.overview?3:2.25);
-    setZoom(next);setPan({x:(width/2-focus.x)*next,y:(height/2-focus.y)*next});
+    setCamera({zoom:next,x:(width/2-focus.x)*next,y:(height/2-focus.y)*next});
   },[focus,width,height]);
+  // The viewBox may be letterboxed. Work in SVG units to preserve the point
+  // under the cursor, even after a drag or a resize in the expanded atlas.
+  const scaleAt=useCallback((factor:number,x=0,y=0)=>{
+    setCamera(old=>{
+      const zoom=Math.min(12,Math.max(.6,old.zoom*factor));
+      const ratio=zoom/old.zoom;
+      return zoom===old.zoom?old:{zoom,x:x+(old.x-x)*ratio,y:y+(old.y-y)*ratio};
+    });
+  },[]);
+  useEffect(()=>{
+    const el=svg.current;
+    if(!el)return;
+    const wheel=(e:WheelEvent)=>{
+      if(!e.deltaY)return;
+      e.preventDefault();
+      if(drag.current?.moving)return;
+      const matrix=el.getScreenCTM();
+      if(!matrix)return;
+      const point=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());
+      const delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?el.clientHeight:1);
+      scaleAt(Math.exp(-Math.max(-280,Math.min(280,delta))*.002),point.x-width/2,point.y-height/2);
+    };
+    el.addEventListener("wheel",wheel,{passive:false});
+    return ()=>el.removeEventListener("wheel",wheel);
+  },[width,height,scaleAt]);
   const colors = (v: string) => (/^#[0-9a-f]{3,8}$/i.test(v) ? v : "#d5c7a7");
   return (
     <div className="map-display">
@@ -1782,7 +1816,7 @@ function MapCanvas({
         <button
           title="Zoom out"
           aria-label="Zoom out"
-          onClick={() => setZoom((z) => Math.max(0.6, z - 0.2))}
+          onClick={() => scaleAt(1/1.2)}
         >
           −
         </button>
@@ -1790,15 +1824,14 @@ function MapCanvas({
         <button
           title="Zoom in"
           aria-label="Zoom in"
-          onClick={() => setZoom((z) => Math.min(4, z + 0.2))}
+          onClick={() => scaleAt(1.2)}
         >
           +
         </button>
         <button
           className="fit"
           onClick={() => {
-            setZoom(1);
-            setPan({ x: 0, y: 0 });
+            setCamera({ zoom:1,x:0,y:0 });
           }}
         >
           Fit map
@@ -1816,32 +1849,39 @@ function MapCanvas({
         ref={svg}
         className="map-canvas"
         viewBox={`0 0 ${width} ${height}`}
-        role="img"
-        aria-label={`${map.name || "Scene"} ${map.asset ? "approved map" : "position diagram"}; drag empty space to pan`}
-        onPointerDown={(e) => {
-          if ((e.target as Element).closest("[data-marker]")) return;
-          drag.current = { x: e.clientX, y: e.clientY, pan };
-          e.currentTarget.setPointerCapture(e.pointerId);
+        role="group"
+        aria-label={`${map.name || "Scene"} ${map.asset ? "approved map" : "position diagram"}. Scroll to zoom, drag to pan, click to inspect.`}
+        onPointerDown={(e)=>{
+          if(!e.isPrimary||e.button!==0)return;
+          stopClick.current=false;
+          const matrix=e.currentTarget.getScreenCTM();
+          if(!matrix)return;
+          drag.current={id:e.pointerId,x:e.clientX,y:e.clientY,initial:camera,scale:matrix.a,moving:false};
+          // Do not capture an ordinary press. The pin must receive its click.
+          if(e.pointerType==="mouse")e.preventDefault();
         }}
-        onPointerMove={(e) => {
-          if (!drag.current || !svg.current) return;
-          const r = svg.current.getBoundingClientRect();
-          const scale=Math.min(r.width / width,r.height / height);
-          setPan({
-            x:
-              drag.current.pan.x +
-              (e.clientX - drag.current.x) / scale,
-            y:
-              drag.current.pan.y +
-              (e.clientY - drag.current.y) / scale,
-          });
+        onPointerMove={(e)=>{
+          const d=drag.current;
+          if(!d||e.pointerId!==d.id)return;
+          if(!e.buttons){drag.current=null;return;}
+          const dx=e.clientX-d.x,dy=e.clientY-d.y;
+          if(!d.moving){
+            if(Math.hypot(dx,dy)<5)return;
+            d.moving=true;
+            stopClick.current=true;
+            e.currentTarget.setPointerCapture(e.pointerId);
+            e.currentTarget.classList.add("is-panning");
+          }
+          setCamera({...d.initial,x:d.initial.x+dx/d.scale,y:d.initial.y+dy/d.scale});
         }}
-        onPointerUp={() => {
-          drag.current = null;
+        onClickCapture={e=>{
+          if(stopClick.current&&e.detail!==0){e.preventDefault();e.stopPropagation();}
+          stopClick.current=false;
         }}
-        onPointerCancel={() => {
-          drag.current = null;
-        }}
+        onPointerUp={e=>{if(drag.current?.id===e.pointerId){drag.current=null;e.currentTarget.classList.remove("is-panning");}}}
+        onLostPointerCapture={e=>{if(drag.current?.id===e.pointerId&&e.target===e.currentTarget){drag.current=null;e.currentTarget.classList.remove("is-panning");}}}
+        onPointerCancel={e=>{if(drag.current?.id===e.pointerId){drag.current=null;e.currentTarget.classList.remove("is-panning");}}}
+        onPointerLeave={e=>{if(!drag.current?.moving&&drag.current?.id===e.pointerId)drag.current=null;}}
       >
         <defs>
           <pattern
@@ -2182,7 +2222,7 @@ function AtlasPanel({
         {!Number.isFinite(focused.x)&&<p className="fine">No verified pin on this map.</p>}
         {target?.assetId?.startsWith("atlas:city:")&&target.id!==map?.id&&<button className="text-button" onClick={()=>changeMap(target.id)}>Open {target.locationName} map</button>}
         {rows(view.known?.quests).filter(q=>q.locationId===focused.id).map(q=><button key={q.id} className="text-button" onClick={()=>inspect(q)}>{q.title||q.name}</button>)}
-      </article>:<p className="fine">Select a pin, district or known place to read its entry. Zoom in to separate nearby names. Browsing never moves your character.</p>}
+      </article>:<p className="fine">Scroll to zoom · Drag to pan · Click a pin, label or district for details. Browsing never moves your character.</p>}
       <div className="atlas-source-status">
         <span className="fine">{visualStatus?.commit ? `Image collection ${String(visualStatus.commit).slice(0, 8)}.` : "Approved images are downloaded from the shared atlas and kept locally."}</span>
         <button type="button" className="text-button" disabled={loadingImage} onClick={async () => {
@@ -2951,6 +2991,7 @@ function Settings({
   const [working, setWorking] = useState(""),
     [model, setModel] = useState(boot.model || ""),
     [update, setUpdate] = useState<Row | null>(null),
+    [worldReview,setWorldReview] = useState<Row|null>(null),
     [homebrewSelection, setHomebrewSelection] = useState(() =>
       selectionFrom(view?.rules?.homebrew),
     ),
@@ -2959,6 +3000,7 @@ function Settings({
   useEffect(() => {
     setHomebrewSelection(selectionFrom(view?.rules?.homebrew));
     setHomebrewReview(null);
+    setWorldReview(null);
   }, [view?.id, view?.revision]);
   useEffect(() => setModel(boot.model || ""), [boot.model]);
   const connection = boot.connection || {},
@@ -3422,15 +3464,31 @@ function Settings({
           {Number.isSafeInteger(boot.worldContext?.documents) ? ` ${boot.worldContext.cachedDocuments || 0} of ${boot.worldContext.documents} shared source files cached.` : ""}
           {boot.worldContext?.campaignCommit ? ` This campaign uses revision ${String(boot.worldContext.campaignCommit).slice(0,8)}.` : ""}
         </p>
-        <button
-          type="button"
-          className="secondary compact"
-          disabled={!!working || busy}
-          onClick={() => run("world", async () => { await api("refreshWorld"); onNotice("Shared world reference cache refreshed. Accepted campaign history remains unchanged."); })}
-        >
-          {working === "world" ? "Refreshing references…" : "Refresh shared world references"}
-        </button>
-        <p className="fine">Refreshing the cache makes shared updates available. It does not advance time, rewrite accepted events, or replace an existing campaign’s pinned sources.</p>
+        {view ? <>
+          <button type="button" className="secondary compact" disabled={!!working||busy}
+            onClick={()=>run("world",async()=>{
+              setWorldReview(null);
+              setWorldReview(await api("refreshWorld",{campaignId:view.id}));
+            })}>{working==="world"?"Checking release…":"Check world release"}</button>
+          {boot.worldContext?.canRollback&&<button type="button" className="text-button" disabled={!!working||busy}
+            onClick={()=>run("rollback",async()=>{
+              setWorldReview(null);
+              setWorldReview(await api("refreshWorld",{campaignId:view.id,rollback:true}));
+            })}>Review previous release</button>}
+          {worldReview&&(worldReview.available?<div className="review-box">
+            <p>{worldReview.rollback?"Restore":"Use"} {worldReview.sequence?"release "+worldReview.sequence:"earlier references"} for {view.name||"this campaign"}?</p>
+            <p>Revision {String(worldReview.from).slice(0,8)} → {String(worldReview.to).slice(0,8)}</p>
+            <p>{worldReview.changes.added} new, {worldReview.changes.changed} revised, {worldReview.changes.removed} removed.
+              {worldReview.guidanceChanged?" The DM instructions will also change.":""}</p>
+            <button className="secondary compact" disabled={!!working||busy} type="button"
+              onClick={()=>run("adopt-world",async()=>{
+                await api("adoptWorld",{campaignId:view.id,token:worldReview.token});
+                setWorldReview(null);onNotice("Updated references for future replies. Your accepted history is unchanged.");
+              })}>{worldReview.rollback?"Restore previous references":"Use this release"}</button>
+            <button type="button" className="text-button" disabled={!!working||busy} onClick={()=>setWorldReview(null)}>Keep current</button>
+          </div>:<p role="status">{worldReview.message}</p>)}
+        </>:<p className="fine">Open a campaign to review its reference updates.</p>}
+        <p className="fine">Checking downloads verified references for review. Only an approved change affects future replies in this campaign. Rules, past events and the game clock stay unchanged.</p>
       </section>
       <section>
         <h3>Starting package</h3>
@@ -3462,15 +3520,16 @@ function Settings({
               <button
                 className="secondary compact"
                 onClick={() =>
-                  run("adopt", () =>
-                    api("adoptContent", {
+                  run("adopt", async () => {
+                    const result=await api("adoptContent", {
                       campaignId: view?.id,
                       version: update.version,
-                    }),
-                  )
+                      manifestSha256:update.manifestSha256,
+                    });setUpdate(null);onNotice(result.contentNotice);
+                  })
                 }
               >
-                Review / adopt update
+                Use for new campaigns
               </button>
             )}
           </div>

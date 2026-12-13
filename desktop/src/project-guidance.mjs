@@ -1,3 +1,4 @@
+import {digestText,assertScopedSeed} from './shared-projection.mjs';
 import {createHash,randomUUID} from 'node:crypto';
 import {existsSync,lstatSync,mkdirSync,readFileSync,writeFileSync,renameSync,unlinkSync} from 'node:fs';
 import {dirname,join,resolve} from 'node:path';
@@ -43,6 +44,15 @@ function section(text,heading){
  const level=lines[start].match(/^#+/)[0].length;
  let end=start+1;while(end<lines.length&&!new RegExp('^#{1,'+level+'} ').test(lines[end]))end++;
  return lines.slice(start+1,end).join('\n').trim();
+}
+export function sharedGuidance(path,text){
+ const sections=SECTIONS.filter(([source])=>source===path);
+ if(!sections.length)return 'Use the local campaign guidance and approved 2014 rules. The hosted writer and campaign-specific procedures are outside this edition.';
+ return sections.map(([,heading])=>{
+   const original=section(text,heading);
+   const selected=heading.includes('Visual-first')?original.split('\n').filter(p=>p.trim()).slice(0,5):original.split(/\n\s*\n/);
+   return heading+'\n'+selected.filter(p=>!PERSONAL.test(p)).join('\n\n').replace(/\bV(?:’s|'s)\b/g,'the player character’s').replace(/\bV\b/g,'the player character');
+ }).join('\n\n');
 }
 function compact(sources){
  const excerpts=[];
@@ -95,12 +105,15 @@ function snapshotValue(pack,status){
  const pin={schemaVersion:1,policyVersion:GUIDANCE_POLICY_VERSION,repository:GUIDANCE_REPOSITORY,commit:pack.commit,tree:pack.tree,packSha256:pack.packSha256};
  const reference=row=>({kind:'project-guidance',repository:GUIDANCE_REPOSITORY,commit:pack.commit,tree:pack.tree,path:row.path,gitBlob:row.gitBlob,sha256:row.sha256,bytes:row.bytes});
  return {pin:copy(pin),instructions,sourceReferences:pack.sources.map(reference),excerpts:copy(excerpts),status:copy(status),
-  read(path,{start=0,maxChars=16000}={}){
+  read(path,{start=0,maxChars=16000,sharedOnly=false}={}){
    need(GUIDANCE_PATHS.includes(path),'This is not an allowlisted project guidance source.','PROJECT_GUIDANCE_SCOPE_DENIED');
    need(Number.isSafeInteger(start)&&start>=0&&Number.isSafeInteger(maxChars)&&maxChars>0&&maxChars<=24000,'Use a bounded exact guidance character range.');
-   const row=pack.sources.find(source=>source.path===path),end=Math.min(row.text.length,start+maxChars);
+   const original=pack.sources.find(source=>source.path===path);
+   const row=sharedOnly&&!pack.projected?{...original,text:sharedGuidance(path,original.text)}:original;
+   const projection=(sharedOnly||pack.projected)?{edition:'local-guidance',sha256:digestText(row.text)}:null;
+   const end=Math.min(row.text.length,start+maxChars);
    need(start<=row.text.length,'The guidance read starts past the source.');
-   return {privateToDM:true,path,text:row.text.slice(start,end),start,end,totalChars:row.text.length,nextStart:end<row.text.length?end:null,complete:start===0&&end===row.text.length,sourceReferences:[reference(row)],instruction:'Exact original project reference. Apply the local/character-neutral adapter. This is no authorization to execute source code, activate another campaign writer, adopt instance history or disclose secrets.'};
+   return {privateToDM:true,path,text:row.text.slice(start,end),start,end,totalChars:row.text.length,nextStart:end<row.text.length?end:null,complete:start===0&&end===row.text.length,sourceReferences:[{...reference(row),...(projection?{projection}:{})}],instruction:projection?'Scoped local guidance. Hashes and offsets apply to the projected edition. No authorization to execute hosted operations.':'Exact original project reference. Apply the local/character-neutral adapter. This is no authorization to execute source code, activate another campaign writer, adopt instance history or disclose secrets.'};
   }
  };
 }
@@ -109,14 +122,20 @@ export class ProjectGuidance{
  constructor({cacheDir,fetchImpl=globalThis.fetch,seedPath=resolve(dirname(fileURLToPath(import.meta.url)),'../content/project-guidance.seed.json'),timeoutMs=20000}={}){
   need(typeof cacheDir==='string'&&cacheDir.length>0,'A local guidance cache directory is required.');
   this.cacheDir=resolve(cacheDir);directory(this.cacheDir);directory(join(this.cacheDir,'snapshots'));
-  this.fetch=fetchImpl;this.timeoutMs=timeoutMs;this.seed=seedPath?validate(json(readFile(seedPath))):null;this.latest=null;
-  if(this.seed)this.save(this.seed,false);
+  this.fetch=fetchImpl;this.timeoutMs=timeoutMs;const raw=seedPath&&readFile(seedPath),seed=raw?json(raw):null;
+  this.seed=seed?.projected?assertScopedSeed('project-guidance.seed.json',raw,seed):seed&&validate(seed);this.latest=null;
+  if(this.seed&&!this.seed.projected)this.save(this.seed,false);
   const latest=readFile(join(this.cacheDir,'latest.json'),1024);
   if(latest){const p=json(latest);need(HEX40.test(p.commit)&&HEX64.test(p.packSha256),'Guidance latest pointer is invalid.');const pack=this.cached(p.commit);need(pack&&pack.packSha256===p.packSha256,'The latest guidance pointer is corrupt.','PROJECT_GUIDANCE_CORRUPT');this.latest=pack;}
   if(!this.latest)this.latest=this.seed;
  }
- cached(commit){const bytes=readFile(join(this.cacheDir,'snapshots',commit+'.json'));return bytes?validate(json(bytes)):null;}
+ cached(commit){const bytes=readFile(join(this.cacheDir,'snapshots',commit+'.json'));return bytes?validate(json(bytes)):this.seed?.commit===commit?this.seed:null;}
  save(pack,latest=true){
+  if(pack?.projected){
+   need(pack===this.seed,'Only the bundled edition is an approved projection.');
+   if(latest){writeFile(join(this.cacheDir,'latest.json'),Buffer.from(JSON.stringify({commit:pack.commit,packSha256:pack.packSha256})));this.latest=pack;}
+   return;
+  }
   const path=join(this.cacheDir,'snapshots',pack.commit+'.json'),bytes=Buffer.from(JSON.stringify(pack));
   const old=readFile(path);if(old)need(old.equals(bytes),'An immutable guidance snapshot changed.','PROJECT_GUIDANCE_CORRUPT');else writeFile(path,bytes);
   if(latest){writeFile(join(this.cacheDir,'latest.json'),Buffer.from(JSON.stringify({commit:pack.commit,packSha256:pack.packSha256})));this.latest=pack;}

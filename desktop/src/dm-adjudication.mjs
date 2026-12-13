@@ -1,3 +1,6 @@
+import {rollTotal,resourceDelta} from './mechanics-v5.mjs';
+import {LIVING_GUIDE,resolveLiving,questOwner} from './living-world.mjs';
+import {storageIndex,clearStorage,limitOf} from "./storage.mjs";
 import { createHash, randomInt } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
 import {normalizeHomebrew} from './homebrew-rules.mjs';
@@ -38,6 +41,7 @@ const field = (type, description, extra = {}) => ({ type, description, ...extra 
 const sourceField = field('array', 'Exact verified source IDs/paths returned by retrieval, or intrinsic actor:<actorId>:spell|feature|resource:<id>. New local fiction may use an empty list, explicitly labeled localFiction.', { items: { type: 'string' }, maxItems: 12 });
 
 export const DM_ADJUDICATION_GUIDE = `Open-ended local adjudication records what actually happens; it is not a menu of allowable player actions. Use the player's original wording and resolve reasonable creative approaches with the selected 2014 rules. Do not invent old campaign history, player speech/choices/spending, die faces, knowledge, or source facts. A candidate preparation is not a played event. New ordinary people, places and objects may be established as local fiction where canon is silent; preserve that provenance. Read relevant world/rule/history sources when material, rather than requiring an authored route or encounter for every action.
+${LIVING_GUIDE}
 record_fiction eventJson kinds:
 location {kind,id,name,description,parentId?,mapId?,localFiction:true}; creates a local place, never moves anyone.
 actor {kind,id,name,description,locationId,motive?,knowledge?:string[],visible:boolean,localFiction:true}; establishes a new NPC with unknown HP/stats. Existing actors cannot be overwritten.
@@ -51,7 +55,7 @@ relationship {kind,fromId,toId,disposition,agreement?:{kind:'travel'|'help'|'tra
 travel {kind,fromId,toId,minutes,actorIds:string[],description}; an actually authorized journey/approach with real time and consenting present travelers, not restricted to packaged routes. Destination must be known, accessible and established; hazards and interruption points must be resolved rather than bypassed.
 time {kind,minutes,description}; actual authorized waiting or independent scene activity, no wall-clock catch-up.
 scheme {kind,id,actorId?,description?,nextDue:number|null,status:'waiting'|'resolved',expectedNextDue?:number|null}; local independent plans only, advance through real fictional time; never replace imported or prepared source schemes.
-apply_effects effectsJson {actorId,sourceId?:string,castingClassId?:string,castMode?:'standard'|'ritual',elapsedMinutes?:number,budget:'action'|'bonus'|'reaction'|'none',effects:[...]}. A spell/feature source may be actor:<id>:spell|feature:<id>. An owned reference-only spell is eligible for grounded general adjudication; select its actual casting profile. Innate resource grants spend their actual pool, at-will grants need no slot, and eligible rituals explicitly add their actual casting minutes; no silent free casting. Each effect has kind and actorId or holder IDs. Resource {kind:'resource',actorId,resourceId,before,delta}; HP {kind:'hp',actorId,before,mode:'damage'|'healing'|'temporary',amount,damageType?,rollIds?:string[],multiplier?:0|0.5|1|2,add?:number}; condition {kind:'condition',actorId,name,add:boolean,durationMinutes?,concentration?:boolean}; concentration:true links that condition to this acting caster and cast, so loss/replacement of concentration removes only its own cause; on removal it removes this caster’s linked cause only. Independent preexisting conditions remain. ongoing effect {kind:'effect',actorId,id,name,description,durationMinutes?,concentration:boolean,remove?:boolean}; position {kind:'position',actorId,before:{x,y},after:{x,y},mode?:'walk'|'forced'|'teleport'}; inventory transfer {kind:'transfer',fromId,toId,itemId,quantity,before,attemptId?:string}; physical pickup {kind:'pickup',objectId,toId,quantity,before,attemptId?:string}; currency transfer {kind:'currency',fromId,toId,amountCp,beforeCp,attemptId?:string}; equipment {kind:'equipment',actorId,itemId,equipped:boolean,before:boolean}; knowledge {kind:'knowledge',actorId,text,certainty:'observed'|'reported'|'inferred'}. Outgoing NPC property requires an exact relationship exchange agreement (consumed once) or an actual succeeded opposed attempt naming that holder/object and its real roll IDs, passed as attemptId. No effect changes maximum HP/resources, arbitrary fields, immutable imports, or past evidence. Resource recovery uses the rest resolver; generic effects may spend or apply a sourced recovery feature, never fabricate an unearned rest. Dice-derived amounts must cite actual current roll IDs and bounded arithmetic. Fixed effects need an actual rule/source.
+apply_effects effectsJson {actorId,sourceId?:string,castingClassId?:string,castMode?:'standard'|'ritual',elapsedMinutes?:number,budget:'action'|'bonus'|'reaction'|'none',effects:[...]}. A spell/feature source may be actor:<id>:spell|feature:<id>. An owned reference-only spell is eligible for grounded general adjudication; select its actual casting profile. Innate resource grants spend their actual pool, at-will grants need no slot, and eligible rituals explicitly add their actual casting minutes; no silent free casting. Each effect has kind and actorId or holder IDs. Resource {kind:'resource',actorId,resourceId,before,delta}; HP {kind:'hp',actorId,before,mode:'damage'|'healing'|'temporary',amount,damageType?,rollIds?:string[],multiplier?:0|0.5|1|2,add?:number}; condition {kind:'condition',actorId,name,add:boolean,durationMinutes?,concentration?:boolean}; concentration:true links that condition to this acting caster and cast, so loss/replacement of concentration removes only its own cause; on removal it removes this caster’s linked cause only. Independent preexisting conditions remain. ongoing effect {kind:'effect',actorId,id,name,description,durationMinutes?,concentration:boolean,remove?:boolean}; position {kind:'position',actorId,before:{x,y},after:{x,y},mode?:'walk'|'forced'|'teleport'}; inventory transfer {kind:'transfer',fromId,toId,itemId,quantity,before,attemptId?:string}; physical pickup {kind:'pickup',objectId,toId,quantity,before,attemptId?:string}; currency transfer {kind:'currency',fromId,toId,amountCp,beforeCp,attemptId?:string}; storage {kind:'storage',actorId,itemId,before:string|null,containerId:string|null} moves one entire unequipped stack between the same actor's accessible physical bags or loose possessions. Match before to the current container ID (starter 'pack' means 'backpack'); null means loose. Check fit and access. Only on explicit instruction for the player. Do not infer packing from a question. equipment {kind:'equipment',actorId,itemId,equipped:boolean,before:boolean}; knowledge {kind:'knowledge',actorId,text,certainty:'observed'|'reported'|'inferred'}. Outgoing NPC property requires an exact relationship exchange agreement (consumed once) or an actual succeeded opposed attempt naming that holder/object and its real roll IDs, passed as attemptId. No effect changes maximum HP/resources, arbitrary fields, immutable imports, or past evidence. Resource recovery uses the rest resolver; generic effects may spend or apply a sourced recovery feature, never fabricate an unearned rest. Dice-derived amounts must cite actual current roll IDs and bounded arithmetic. Fixed effects need an actual rule/source.
 roll_dice fixes actor, purpose, sides, count, modifier and DC before drawing genuine durable dice. Use mode advantage/disadvantage only for 2d20, normal otherwise. Player-owned rolls pause for actual chat faces unless delegated. A roll does not itself invent an outcome, spending or a second attempted action. Do not change a roll identity to reroll the same question. Finish the turn with the next meaningful player decision and keep private tool results out of the visible reply.`;
 
 export const DM_ADJUDICATION_TOOLS = [
@@ -132,6 +136,9 @@ function checkSceneDuration(ctx,args,description) {
 async function fiction(service, ctx, args) {
   const event = jsonData(args.eventJson), state = ctx.state;
   need(text(event.kind, 80), 'A typed event kind is required.');
+  if(['undertaking','dispatch','review','sale','deed','settle'].includes(event.kind)) {
+    return resolveLiving(service,ctx,args,event,{need,keys,text,safeId,integer,actorById,awake,remember,record,provenance,authorize,money,setMoney});
+  }
   const common = ['kind'];
   if (event.kind === 'location') {
     keys(event, [...common, 'id', 'name', 'description', 'parentId', 'mapId', 'localFiction'], ['id', 'name', 'description', 'localFiction']);
@@ -226,12 +233,21 @@ async function fiction(service, ctx, args) {
     return record(ctx, args, { kind: 'dialogue', speakerId: speaker.id, speakerName: speaker.name, statement: event.statement, certainty: 'reported', audienceIds: copy(event.audienceIds) }, 'dialogue', { privateToDM: !heardByPlayer });
   }
   if (event.kind === 'quest') {
-    keys(event, [...common, 'id', 'title', 'description', 'offererId', 'status', 'terms', 'expectedStatus'], ['id', 'status']);
+    keys(event, [...common, 'id', 'title', 'description', 'offererId', 'status', 'terms', 'expectedStatus', 'undertakingId'], ['id', 'status']);
     need(safeId(event.id) && ['offered', 'accepted', 'declined', 'active', 'completed', 'failed'].includes(event.status), 'Invalid local opportunity status.');
+    questOwner(state,event,need);
     let quest = state.known.quests.find(row => row.id === event.id);
     if (quest) { need(event.expectedStatus === quest.status, 'Quest disposition changed; reload the current terms.', 'STALE_STATE'); if (event.title != null) need(event.title === quest.title, 'An established quest identity cannot be renamed.'); }
     else { need(event.status === 'offered' && text(event.title, 300) && text(event.description, 6000) && text(event.terms, 8000), 'A new opportunity must be an actual disclosed offer with concrete terms.'); const offerer = actorById(state, event.offererId); need(offerer && offerer.id !== state.character.id && present(state, offerer) && awake(offerer), 'The offerer must actually be present.'); addKnownActor(state, offerer); }
     if (event.terms != null) need(text(event.terms, 8000), 'Invalid negotiated terms.');
+    if(ctx.modern&&quest?.localFiction){
+      const allowed={offered:['offered','accepted','declined'],accepted:['accepted','active','completed','failed'],active:['active','completed','failed'],declined:['offered'],completed:[],failed:[]};
+      need(allowed[quest.status]?.includes(event.status),'An established quest cannot be silently reopened, unaccepted or rewarded twice.');
+      if(event.status==='offered'){
+        const speaker=actorById(state,quest.offererId);
+        need(speaker&&present(state,speaker)&&awake(speaker),'An updated offer requires its actual offerer.');
+      }
+    }
     if (['accepted', 'declined'].includes(event.status) || quest && ['accepted', 'active'].includes(quest.status) && event.terms && event.terms !== quest.terms) await authorize(service, ctx, args, 'quest-choice', 'Agree to or decline the actual disclosed quest terms.', event);
     if (['active', 'completed', 'failed'].includes(event.status)) need(quest && ['accepted', 'active'].includes(quest.status), 'An unaccepted offer cannot be progressed or completed.');
     if (!quest) { quest = { id: event.id, title: event.title, description: event.description, offererId: event.offererId, status: 'offered', terms: event.terms, localFiction: true, sourceReferences: copy(args.sourceRefs) }; state.known.quests.push(quest); }
@@ -261,6 +277,10 @@ async function fiction(service, ctx, args) {
     const travelers = event.actorIds.map(id => actorById(state, id));
     for (const actor of travelers) { need(actor && present(state, actor), 'An absent actor cannot accompany this journey.'); if (actor.id !== state.character.id && !state.party.some(row => row.id === actor.id)) { const agreement = state.world.localAgreements?.[`${actor.id}:travel`]; const legacy = state.world.relationships?.[actor.id]; need(agreement?.withId === state.character.id && (!agreement.destinationId || agreement.destinationId === event.toId) || legacy?.disposition === 'escort-ready' || legacy?.status === 'escort-ready', 'The NPC has not actually agreed to travel.'); } }
     if(event.minutes)checkSceneDuration(ctx,args,event.description);
+    if(ctx.modern&&event.minutes){
+      const stop=state.world.schemes.filter(s=>s.resolver==='living-world'&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
+      if(stop)fail('An independent review is due in '+Math.max(0,stop.nextDue-clockValue(state.clock))+' minutes. Advance to its cursor, review, then use only the remaining journey time.','SCHEME_REVIEW_REQUIRED');
+    }
     await authorize(service, ctx, args, 'travel', 'Move the selected travelers along the described route for the actual elapsed time.', event);
     if(event.minutes) advanceTime(service, state, event.minutes);
     for (const actor of travelers) { actor.locationId = event.toId; delete actor.position; }
@@ -273,7 +293,7 @@ async function fiction(service, ctx, args) {
     checkSceneDuration(ctx,args,event.description);
     await authorize(service, ctx, args, 'time', 'Advance actual fictional time through the described activity.', event);
     if(ctx.modern){
-      const stop=state.world.schemes.filter(s=>s.resolver==='open-dm'&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue>=clockValue(state.clock)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
+      const stop=state.world.schemes.filter(s=>['open-dm','living-world'].includes(s.resolver)&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue>=clockValue(state.clock)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
       if(stop)fail('A local plan falls due in '+(stop.nextDue-clockValue(state.clock))+' minutes. Advance only to that point, resolve it, then stop if a choice is reachable.','SCHEME_REVIEW_REQUIRED');
     }
     advanceTime(service, state, event.minutes);
@@ -344,7 +364,7 @@ function publicItem(item) {
   // Custody preserves mechanics; private preparation remains in its owning record.
   const excluded = /^(private|secret|hidden|dmOnly|unrevealed|motive|knowledge|provenance)/i;
   const project = value => Array.isArray(value) ? value.map(project) : value && typeof value === 'object' ? Object.fromEntries(Object.entries(value).filter(([key]) => !excluded.test(key)).map(([key, child]) => [key, project(child)])) : value;
-  const result = project(item);
+  const result = clearStorage(project(item));
   delete result.locationId; delete result.ownerId; delete result.discovered;
   return result;
 }
@@ -379,7 +399,7 @@ async function effects(service, ctx, args) {
   need(resolution.castMode == null || ['standard', 'ritual'].includes(resolution.castMode), 'Invalid casting mode.');
   checkBudget(state, cause.id, resolution.budget);
   if (resolution.budget !== 'none') need(awake(cause) && !cause.conditions.some(row => ['incapacitated', 'stunned'].includes(typeof row === 'string' ? row : row.id || row.name)), 'The actor is unable to perform an action or reaction.');
-  const playerChoice = cause.id === state.character.id || resolution.effects.some(effect => effect.fromId === state.character.id || effect.actorId === state.character.id && (effect.kind === 'equipment' || effect.kind === 'position' && (effect.mode || 'walk') === 'walk' || effect.kind === 'resource' && effect.delta < 0));
+  const playerChoice = cause.id === state.character.id || resolution.effects.some(effect => effect.fromId === state.character.id || effect.actorId === state.character.id && (effect.kind === 'equipment' || effect.kind === 'storage' || effect.kind === 'position' && (effect.mode || 'walk') === 'walk' || effect.kind === 'resource' && effect.delta < 0));
   if (playerChoice) await authorize(service, ctx, args, 'mechanical-resolution', 'Resolve the player’s explicitly chosen action or spending and its complete costs/effects using these rules. Independent NPC outcomes are not additional player choices.', resolution, state.character.id);
   const isSpell = Boolean(source && resolution.sourceId.includes(':spell:'));
   if (isSpell) {
@@ -450,7 +470,7 @@ async function effects(service, ctx, args) {
       need(pool && integer(effect.before, 0, pool.max) && pool.current === effect.before && integer(effect.delta, -1000, 1000) && effect.delta !== 0 && integer(pool.current + effect.delta, 0, pool.max), 'Resource before-value, amount or capacity is invalid.', 'STALE_RESOURCE');
       need(effect.resourceId !== 'hitDice' && !/^hitDice:/.test(effect.resourceId), 'Use the verified rest/Hit Die resolver to preserve class pools.');
       if(effect.resourceId==='martialPoints')need(normalizeHomebrew(state.rules.homebrew).martialPoints&&actor.homebrew?.martialEnrolled===true,'Martial Points must be enabled and this actor enrolled before changing that pool.');
-      if (effect.delta < 0 && typeof service.spend === 'function') service.spend(actor, pool.id, -effect.delta, state); else pool.current += effect.delta;
+      if (effect.delta < 0 && typeof service.spend === 'function') service.spend(actor, pool.id, -effect.delta, state); else pool.current=resourceDelta(pool,effect.delta).current;
       results.push({ kind: 'resource', actorId: actor.id, resourceId: pool.id, before: effect.before, after: pool.current });
     } else if (effect.kind === 'hp') {
       keys(effect, ['kind', 'actorId', 'before', 'mode', 'amount', 'damageType', 'rollIds', 'multiplier', 'add'], ['actorId', 'before', 'mode', 'amount']);
@@ -510,9 +530,11 @@ async function effects(service, ctx, args) {
       need(from && to && from.id !== to.id && present(state, from) && present(state, to), 'Transfer requires actual present holders.');
       const item = list(from.inventory).find(row => row.id === effect.itemId);
       need(item && item.quantity === effect.before && integer(effect.quantity, 1, item.quantity) && item.custodyUncertain !== true && item.available !== false, 'Actual owned item quantity is unavailable.', 'STALE_RESOURCE');
+      need(!storageIndex(from).children.get(item.id)?.length,'Unpack the contents before transferring a container.');
       custodyAuthority(ctx, args, from, to, effect);
       item.quantity -= effect.quantity;
-      let received = list(to.inventory).find(row => (row.definitionId || row.id) === (item.definitionId || item.id) && row.name === item.name && !row.equipped);
+      const destination=storageIndex(to);
+      let received = list(to.inventory).find(row => !destination.parent(row) && (row.definitionId || row.id) === (item.definitionId || item.id) && row.name === item.name && !row.equipped);
       if (received) received.quantity += effect.quantity; else { received = { ...publicItem(item), id: `${item.id}-received-${createHash('sha256').update(args.operationId).digest('hex').slice(0, 8)}`, definitionId: item.definitionId || item.id, name: item.name, description: item.publicDescription || item.description || '', quantity: effect.quantity, equipped: false, custody: 'carried', holder: to.name, sourceReferences: copy(item.sourceReferences || args.sourceRefs) }; (to.inventory ||= []).push(received); }
       results.push({ kind: 'transfer', fromId: from.id, toId: to.id, itemId: received.id, quantity: effect.quantity });
     } else if (effect.kind === 'pickup') {
@@ -521,7 +543,8 @@ async function effects(service, ctx, args) {
       need(object && object.discovered === true && object.locationId === currentLocation(state) && to && present(state, to) && object.quantity === effect.before && integer(effect.quantity, 1, object.quantity), 'An actually discovered available object and holder are required.', 'STALE_RESOURCE');
       if (object.ownerId && object.ownerId !== to.id) custodyAuthority(ctx, args, actorById(state, object.ownerId), to, { ...effect, itemId: object.id });
       object.quantity -= effect.quantity;
-      let item = list(to.inventory).find(row => row.definitionId === object.id); if (item) item.quantity += effect.quantity; else { item = { ...publicItem(object), id: `${object.id}-carried`, definitionId: object.id, name: object.name, description: object.description, quantity: effect.quantity, equipped: false, custody: 'carried', holder: to.name, sourceReferences: copy(object.sourceReferences) }; (to.inventory ||= []).push(item); }
+      const receiving=storageIndex(to);
+      let item = list(to.inventory).find(row => !row.equipped && !receiving.parent(row) && row.definitionId === object.id); if (item) item.quantity += effect.quantity; else { item = { ...publicItem(object), id: `${object.id}-carried`, definitionId: object.id, name: object.name, description: object.description, quantity: effect.quantity, equipped: false, custody: 'carried', holder: to.name, sourceReferences: copy(object.sourceReferences) }; (to.inventory ||= []).push(item); }
       results.push({ kind: 'pickup', objectId: object.id, itemId: item.id, quantity: effect.quantity, toId: to.id });
     } else if (effect.kind === 'currency') {
       keys(effect, ['kind', 'fromId', 'toId', 'amountCp', 'beforeCp', 'attemptId'], ['fromId', 'toId', 'amountCp', 'beforeCp']);
@@ -529,10 +552,39 @@ async function effects(service, ctx, args) {
       const available = money(from), received = money(to); need(available === effect.beforeCp && integer(effect.amountCp, 1, available), 'Payment must use the exact finite current purse.', 'STALE_RESOURCE');
       custodyAuthority(ctx, args, from, to, effect);
       setMoney(from, available - effect.amountCp); setMoney(to, received + effect.amountCp); results.push({ kind: 'currency', fromId: from.id, toId: to.id, amountCp: effect.amountCp });
+    } else if (effect.kind === 'storage') {
+      const fields=['kind','actorId','itemId','before','containerId'];
+      keys(effect,fields,fields);
+      need(actor===cause && awake(actor) && !state.combat,'Organize your own storage while able and outside combat.');
+      const {goods,parent,children,bags,weight}=storageIndex(actor);
+      const item=goods.find(i=>i.id===effect.itemId);
+      const accessible=i=>i&&i.quantity>0&&i.available!==false&&!i.custodyUncertain&&!i.referenceOnly;
+      need(accessible(item)&&!item.equipped&&parent(item)===effect.before,'Verify current storage, custody and equipment before packing.');
+      need(effect.containerId!==effect.before,'The stack is already there.');
+      const ancestry=id=>{
+        const seen=new Set([item.id]),path=[];
+        while(id!==null){
+          const bag=bags.get(id);
+          need(!seen.has(id)&&accessible(bag)&&bag.quantity===1,'Choose a single accessible owned container without a storage cycle.');
+          seen.add(id);path.push(bag);id=parent(bag);
+        }
+        return path;
+      };
+      const old=ancestry(effect.before);
+      for(const bag of ancestry(effect.containerId)){
+        const limit=limitOf(bag);
+        if(limit===null||old.includes(bag))continue;
+        const load=weight([...(children.get(bag.id)||[]),item]);
+        need(load!==null&&load<=limit,'Storage capacity would be exceeded or cannot be verified.');
+      }
+      clearStorage(item);
+      item.container=effect.containerId;
+      results.push(copy(effect));
     } else if (effect.kind === 'equipment') {
       keys(effect, ['kind', 'actorId', 'itemId', 'equipped', 'before'], ['actorId', 'itemId', 'equipped', 'before']);
       const item = list(actor.inventory).find(row => row.id === effect.itemId); need(item && item.quantity > 0 && Boolean(item.equipped) === effect.before && typeof effect.equipped === 'boolean', 'The actual equipment state changed.', 'STALE_STATE');
       need(!['armor', 'shield'].includes(item.kind) && !['armor', 'shield'].includes(item.category), 'Armor/shield donning needs its actual time and defense calculation through the equipment resolver.');
+      if(effect.equipped)clearStorage(item);
       item.equipped = effect.equipped; results.push({ kind: 'equipment', actorId: actor.id, itemId: item.id, equipped: item.equipped });
     } else if (effect.kind === 'knowledge') {
       keys(effect, ['kind', 'actorId', 'text', 'certainty'], ['actorId', 'text', 'certainty']); need(text(effect.text, 6000) && ['observed', 'reported', 'inferred'].includes(effect.certainty), 'Record actual scoped knowledge, not omniscience.');
@@ -569,7 +621,7 @@ async function roll(service, ctx, args) {
     if (!supplied) throw Object.assign(new Error(`Player roll required: ${args.purpose}, ${args.count}d${args.sides}${args.modifier >= 0 ? '+' : ''}${args.modifier}${args.dc === null ? '' : `, DC ${args.dc}`}${args.mode === 'normal' ? '' : ` with ${args.mode}`}. Reply with your actual die faces in chat.`), { code: 'PLAYER_ROLL_REQUIRED', details: { operationId, purpose, sides: args.sides, count: args.count, modifier: args.modifier, dc: args.dc, ...(args.mode === 'normal' ? {} : { mode: args.mode }) } });
     need(supplied.length === args.count && supplied.every(face => integer(face, 1, args.sides)), 'Player dice do not match the actual pending roll.');
   }
-  const result = service.store.receipt(ctx.id, ctx.request.requestId, `dice:${operationId}:${purpose}`, spec, () => { const faces = supplied ? copy(supplied) : Array.from({ length: args.count }, () => randomInt(1, args.sides + 1)); const base = args.mode === 'advantage' ? Math.max(...faces) : args.mode === 'disadvantage' ? Math.min(...faces) : faces.reduce((sum, face) => sum + face, 0); return { id: `${operationId}:${purpose}`, ...spec, faces, total: base + args.modifier, source: supplied ? 'player_reported' : 'node_crypto_randomInt', ...(args.dc === null ? {} : { success: base + args.modifier >= args.dc }) }; });
+  const result = service.store.receipt(ctx.id, ctx.request.requestId, `dice:${operationId}:${purpose}`, spec, () => { const faces = supplied ? copy(supplied) : Array.from({ length: args.count }, () => randomInt(1, args.sides + 1)); const total=rollTotal(faces,args.sides,args.mode,args.modifier); return { id: `${operationId}:${purpose}`, ...spec, faces, total, source: supplied ? 'player_reported' : 'node_crypto_randomInt', ...(args.dc === null ? {} : { success: total >= args.dc }) }; });
   if (!ctx.evidence.rolls.some(row => row.id === result.id)) ctx.evidence.rolls.push(copy(result));
   return { ok: true, ...copy(result), privateToDM: args.visibility === 'dm' };
 }

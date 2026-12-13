@@ -293,3 +293,18 @@ test('scene time follows actual activity and rejects per-reply or initiative acc
  await f.fiction({kind:'time',minutes:12,description:'Twelve minutes spent interviewing the dockworkers.'});
  assert.equal(f.ctx.state.clock.minute,before.minute+12);
 });
+
+test('chat moves an authorized stack once and validates custody, nesting, stale state and load',async t=>{
+ const f=fixture(t), hero=f.ctx.state.character;
+ hero.inventory.push({id:'stone',name:'Gem',weight:1,quantity:2},{id:'sack',name:'Sack',capacityLb:2,quantity:1,weight:1},{id:'pouch',name:'Pouch',weight:1,quantity:1});
+ const pack=(itemId,containerId,before=null)=>f.effects(mechanical(hero.id,[{kind:'storage',actorId:hero.id,itemId,containerId,before}]));
+ await pack('stone','sack');
+ assert.ok(f.reviews.length);assert.equal(f.ctx.state.character.inventory.find(i=>i.id==='stone').container,'sack');
+ await assert.rejects(pack('stone','pouch'),/current storage/);
+ await assert.rejects(pack('pouch','sack'),/capacity/);
+ await assert.rejects(pack('stone','elsewhere','sack'),/accessible/);
+ await pack('sack','pouch');
+ await assert.rejects(pack('pouch','sack'),/cycle/);
+ await pack('stone',null,'sack');
+ assert.equal(f.ctx.state.character.inventory.find(i=>i.id==='stone').container,null);
+});

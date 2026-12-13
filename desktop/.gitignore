@@ -7,3 +7,6 @@ playwright-report/
 *.sqlite-shm
 *.sqlite-wal
 *.sdndsave
+
+/src/compiled/
+/release-content/

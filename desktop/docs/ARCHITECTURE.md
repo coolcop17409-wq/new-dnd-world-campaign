@@ -1,3 +1,11 @@
+# Shared runtime boundary in 0.6.3
+
+The shared engine owns calculation. The application build checks Git blobs for engine/mechanics.js and engine/information-network.js, then wraps those exact tracked sources in static modules. The desktop adapter supplies selected rules, authenticated player authority, local receipts and actor state. The production writer continues under its separately pinned activation. Each runtime accepts only its own campaign transactions. Neither adapter loads remote executable code through content updates.
+
+Desktop reads go through the current campaign selection, accepted event and transcript indexes, and the projected, hash-checked reference catalogue. The packaged edition contains a scoped subset. Search returns leads. No definition assigns local knowledge, ownership or outcomes. The DM supplies concrete choices and consequences. Local SQLite transactions persist the original evidence and updated state. Derived views, maps and dictation never accept play. INTEGRATION_AUDIT, RELEASE_CONTRACT, RETRIEVAL_INTEGRATION and LIVING_WORLD give module ownership, recovery boundaries and outstanding gaps.
+
+## Historical architecture
+
 # Desktop architecture — 0.4
 
 Production selects `conversationMode: open`. The original player message goes directly to one DM model with current state, selected rules, relevant conversation and retrieval tools. It does not pass through the legacy action interpreter, and no second narrator replaces the DM's answer. Optional exact mechanical calculators remain alongside general adjudication. Legacy pending requests retain their recorded execution contract on upgrade.

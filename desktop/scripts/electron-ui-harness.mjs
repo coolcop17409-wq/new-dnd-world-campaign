@@ -11,6 +11,23 @@ if(process.env.SDND_CLOUD_TCP_ONLY==='1') {
  dialog.showErrorBox=(title,message)=>process.stderr.write(`[SDND test startup error] ${title}: ${message}\n`);
 }
 if(process.env.SDND_TEST_PROVIDER==='second-wind') {
+ // Replace the audio device only in this unshipped test harness. Exercise the
+ // production session controller, preload gesture check, IPC and chat editor.
+ const {DraftDictation}=await import('../src/dictation.mjs');
+ const {EventEmitter}=await import('node:events');
+ const {PassThrough}=await import('node:stream');
+ DraftDictation.prototype.openMicrophone=function(){
+   const child=Object.assign(new EventEmitter(),{stdin:new PassThrough(),stdout:new PassThrough(),exitCode:null});
+   child.kill=()=>{child.killed=true;child.stdout.end();};
+   child.stdin.on('data',line=>{
+     if(String(line).trim()==='done')child.stdout.write('finished\r\n');
+   });
+   setImmediate(()=>{
+     if(!child.killed)child.stdout.write('listening\r\nwords '+Buffer.from('ask the clerk').toString('base64')+'\r\n');
+   });
+   return child;
+ };
+
  const {ChatGPTProvider}=await import('../src/provider.mjs');
  const {installUIProviderFixture}=await import('./ui-provider-fixture.mjs');
  installUIProviderFixture(ChatGPTProvider);

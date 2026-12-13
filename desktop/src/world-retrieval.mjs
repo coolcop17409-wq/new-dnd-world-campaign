@@ -1,3 +1,4 @@
+import {assertScopedSeed,sharedText,sharedPath,digestText} from './shared-projection.mjs';
 import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, lstatSync, mkdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -113,10 +114,11 @@ export class WorldRepository {
     need(typeof cacheDir === 'string' && cacheDir.length > 0, 'A local shared-content cache directory is required.');
     this.cacheDir = resolve(cacheDir); safeDir(this.cacheDir);
     for (const sub of ['indexes', 'objects']) safeDir(join(this.cacheDir, sub));
-    this.fetch = fetchImpl; this.timeoutMs = timeoutMs; this.lastSnapshot = null; this.seedChunks = new Map(); this.seedObjects = new Map(); this.seedIndex = null; this.loads = new Map();
+    this.fetch = fetchImpl; this.timeoutMs = timeoutMs; this.lastSnapshot = null; this.seedChunks = new Map(); this.seedObjects = new Map(); this.seedIndex = null; this.loads = new Map(); this.projections={}; this.searchIndexes=new Map();
     const seedBytes = seedPath && safeRead(seedPath, MAX_INDEX);
     if (seedBytes) {
       const seed = readJSON(seedBytes);
+      if(seed.projections)this.projections=assertScopedSeed('world-repository.seed.json',seedBytes,seed.projections);
       this.seedIndex = validateIndex(seed.index);
       need(seed.schemaVersion === 1 && Array.isArray(seed.chunks) && seed.chunks.length <= 100, 'The bundled shared-source seed is invalid.');
       const known = new Set(this.seedIndex.entries.map(e => e.gitBlob));
@@ -199,6 +201,7 @@ export class WorldRepository {
     }
   }
   async refresh() { const snapshot = await this.open({ refresh: true }); await snapshot.warm(); return snapshot.status(); }
+  isProjected(blob){return Object.hasOwn(this.projections,blob);}
   seedObject(blob) {
     if (this.seedObjects.has(blob)) return this.seedObjects.get(blob);
     const chunk = this.seedChunks.get(blob); if (!chunk) return null;
@@ -208,7 +211,7 @@ export class WorldRepository {
     try { decodedChunk = readJSON(gunzipSync(bytes, { maxOutputLength: 4 * MAX_TEXT }), 4 * MAX_TEXT); }
     catch (error) { if (error.code === 'WORLD_CACHE_CORRUPT') throw error; fail('WORLD_CACHE_CORRUPT', 'A bundled shared-reference chunk is invalid.'); }
     need(Array.isArray(decodedChunk) && decodedChunk.length === chunk.blobs.length, 'A bundled shared-reference chunk has the wrong object count.', 'WORLD_CACHE_CORRUPT');
-    for (const row of decodedChunk) { const data = Buffer.from(row.text || '', 'utf8'); need(chunk.blobs.includes(row.gitBlob) && !this.seedObjects.has(row.gitBlob) && data.length <= MAX_TEXT && gitBlobHash(data) === row.gitBlob, 'A bundled source object failed its Git checksum.', 'WORLD_CACHE_CORRUPT'); this.seedObjects.set(row.gitBlob, data); }
+    for (const row of decodedChunk) { const data = Buffer.from(row.text || '', 'utf8'); need(chunk.blobs.includes(row.gitBlob) && !this.seedObjects.has(row.gitBlob) && data.length <= MAX_TEXT && (this.isProjected(row.gitBlob)?sha256(data)===this.projections[row.gitBlob].sha256:gitBlobHash(data)===row.gitBlob), 'A bundled source object failed its Git checksum.', 'WORLD_CACHE_CORRUPT'); this.seedObjects.set(row.gitBlob, data); }
     return this.seedObjects.get(blob) || null;
   }
   async object(index, entry, { offline = false } = {}) {
@@ -217,7 +220,10 @@ export class WorldRepository {
     const pending = (async () => {
       const path = join(this.cacheDir, 'objects', `${key}.txt`);
       let bytes = safeRead(path, MAX_TEXT);
-      if (!bytes) bytes = this.seedObject(key);
+      if (!bytes) {
+        bytes = this.seedObject(key);
+        if(bytes&&this.isProjected(key))return {text:decoded(bytes),sha256:sha256(bytes),projection:this.projections[key]};
+      }
       if (!bytes) {
         need(!offline, 'This pinned source has not been cached for offline reading.', 'WORLD_SOURCE_UNAVAILABLE');
         bytes = await this.fetchBytes(`https://raw.githubusercontent.com/${WORLD_REPOSITORY}/${index.commit}/${entry.path.split('/').map(encodeURIComponent).join('/')}`, MAX_TEXT);
@@ -257,29 +263,67 @@ export class WorldSnapshot {
     const cached = this.index.entries.filter(e => existsSync(join(this.repository.cacheDir, 'objects', `${e.gitBlob}.txt`)) || this.repository.seedChunks.has(e.gitBlob)).length;
     return { available: true, ...this.pin, documents: this.index.entries.length, cachedDocuments: cached, complete: cached === this.index.entries.length, offline: this.offline, notice: this.notice, bytes: this.index.totalBytes };
   }
-  list({ prefix = '', scope = null, offset = 0, limit = 80 } = {}) {
+  list({ prefix = '', scope = null, offset = 0, limit = 80, sharedOnly=false } = {}) {
     need(scope===null||['rules-reference','mixed-world-reference','world','shared-preparation','editorial-reference','shared-reference','mixed-preparation','mixed-npc-reference'].includes(scope),'Unknown source scope. Use null to search all, or a scope returned by world_list.');
     need(typeof prefix === 'string' && prefix.length <= 700 && (!prefix || safePath(prefix.replace(/\/$/, ''))), 'Choose a safe shared-reference prefix.');
     need(Number.isInteger(offset) && offset >= 0 && Number.isInteger(limit) && limit >= 1 && limit <= 100 && (scope === null || typeof scope === 'string'), 'Invalid reference listing range.');
-    const rows = this.index.entries.filter(e => e.path.startsWith(prefix) && (!scope || e.scope === scope));
+    const rows = this.index.entries.filter(e => (!sharedOnly||sharedPath(e.path)) && e.path.startsWith(prefix) && (!scope || e.scope === scope));
     return { privateToDM: true, pin: this.pin, total: rows.length, offset, nextOffset: offset + limit < rows.length ? offset + limit : null, entries: copy(rows.slice(offset, offset + limit)) };
   }
   source(entry, digest, startLine, endLine, range = {}) { return { repository: WORLD_REPOSITORY, commit: this.index.commit, tree: this.index.tree, indexSha256: this.index.indexSha256, path: entry.path, gitBlob: entry.gitBlob, sha256: digest, startLine, endLine, ...range, url: `https://github.com/${WORLD_REPOSITORY}/blob/${this.index.commit}/${entry.path}#L${startLine}` }; }
-  async document(entry) {
+  async document(entry,sharedOnly=false) {
     if (!this.documents.has(entry.path)) this.documents.set(entry.path, await this.repository.object(this.index, entry, { offline: this.offline }));
-    return this.documents.get(entry.path);
+    const original=this.documents.get(entry.path);
+    if(!sharedOnly||original.projection)return original;
+    const text=sharedText(entry.path,original.text);
+    return text===original.text?original:{text,sha256:digestText(text),projection:{version:1,originalSha256:original.sha256,sha256:digestText(text)}};
+  }
+  async searchIndex(sharedOnly){
+    const key=this.index.indexSha256+':'+sharedOnly;
+    if(!this.repository.searchIndexes.has(key)){
+      const build=async()=>{
+        await this.warm();
+        const rows=[],postings=new Map(),aliases=new Map();
+        for(const entry of this.index.entries){
+          if(sharedOnly&&!sharedPath(entry.path))continue;
+          const doc=await this.document(entry,sharedOnly);
+          if(!doc.text&&doc.projection)continue;
+          const body=normal(doc.text),path=normal(entry.path),index=rows.length;
+          rows.push({doc,entry,path,body});
+          for(const word of new Set((path+' '+body).match(/[\p{L}\p{N}]{2,80}/gu)||[])){
+            if(SEARCH_STOP.has(word))continue;
+            if(!postings.has(word))postings.set(word,[]);
+            postings.get(word).push(index);
+          }
+          if(entry.path==='world/geography/hierarchy-v1.json'){
+            const {nodes=[]}=JSON.parse(doc.text);
+            for(const n of nodes)for(const name of [n.id,n.name,n.display_name,...(n.aliases||[])]){
+              if(!name)continue;
+              const key=normal(name);
+              if(!aliases.has(key))aliases.set(key,new Set());
+              if(n.source?.path)aliases.get(key).add(n.source.path);
+            }
+          }
+        }
+        return {rows,postings,aliases};
+      };
+      if(this.repository.searchIndexes.size>=2)this.repository.searchIndexes.delete(this.repository.searchIndexes.keys().next().value);
+      this.repository.searchIndexes.set(key,build().catch(error=>{this.repository.searchIndexes.delete(key);throw error;}));
+    }
+    return this.repository.searchIndexes.get(key);
   }
   async warm() {
     if (!this.warming) this.warming = mapConcurrent(this.index.entries, 8, e => this.document(e)).catch(error => { this.warming = null; throw error; });
     await this.warming; return this.status();
   }
-  async read(path, { startLine = 1, endLine = null, startChar = 0, maxChars = DEFAULT_READ_CHARS } = {}) {
+  async read(path, { startLine = 1, endLine = null, startChar = 0, maxChars = DEFAULT_READ_CHARS, sharedOnly=false } = {}) {
     need(safePath(path), 'Choose an exact safe repository source path.');
-    const policy = classifyWorldPath(path); need(policy.eligible, 'This path belongs to an instance, execution system or unclassified private preparation. Use the local campaign/source-import tools for its own records.', 'WORLD_SCOPE_DENIED');
+    const policy = classifyWorldPath(path); need(policy.eligible&&(!sharedOnly||sharedPath(path)), 'This path belongs to an instance, execution system or unclassified private preparation. Use the local campaign/source-import tools for its own records.', 'WORLD_SCOPE_DENIED');
     const entry = this.index.entries.find(e => e.path === path); need(entry, 'This source is not in the campaign’s pinned shared revision.', 'WORLD_SOURCE_MISSING');
     need(Number.isInteger(startLine) && startLine >= 1 && (endLine === null || Number.isInteger(endLine) && endLine >= startLine && endLine - startLine < 250), 'Read at most 250 source lines at a time.');
     need(Number.isSafeInteger(startChar) && startChar >= 0 && Number.isInteger(maxChars) && maxChars >= 1 && maxChars <= MAX_READ_CHARS, `Use a nonnegative character offset and at most ${MAX_READ_CHARS} characters.`);
-    const doc = await this.document(entry), lines = doc.text.split('\n');
+    const doc = await this.document(entry,sharedOnly), lines=doc.text.split('\n');
+    need(!doc.projection||doc.text.length,'No shared edition is available for this source.','WORLD_SCOPE_DENIED');
     const end = Math.min(endLine ?? startLine + 149, lines.length);
     need(Number.isInteger(startLine) && startLine >= 1 && Number.isInteger(end) && end >= startLine && end - startLine < 250, 'Read at most 250 existing source lines at a time.');
     const selected = lines.slice(startLine - 1, end).join('\n');
@@ -289,24 +333,43 @@ export class WorldSnapshot {
     const nextChar = stopChar < selected.length ? stopChar : null;
     const nextLine = nextChar === null && end < lines.length ? end + 1 : null;
     const nextRead = nextChar !== null ? { path, startLine, endLine: end, startChar: nextChar, maxChars } : nextLine !== null ? { path, startLine: nextLine, endLine: null, startChar: 0, maxChars } : null;
-    return { privateToDM: true, source: this.source(entry, doc.sha256, lineAt(doc.text, absoluteStart), lineAt(doc.text, absoluteEnd > absoluteStart ? absoluteEnd - 1 : absoluteEnd), { startChar: absoluteStart, endChar: absoluteEnd, charEncoding: 'utf16-code-units' }), scope: entry.scope, authority: entry.authority, warning: entry.warning, totalLines: lines.length, documentChars: doc.text.length, selection: { startLine, endLine: end }, totalChars: selected.length, startChar, endChar: stopChar, charEncoding: 'utf16-code-units', truncated: startChar > 0 || stopChar < selected.length, nextChar, nextLine, nextRead, separatorAfter: nextLine === null ? '' : '\n', text };
+    return { privateToDM: true, source: this.source(entry, doc.sha256, lineAt(doc.text, absoluteStart), lineAt(doc.text, absoluteEnd > absoluteStart ? absoluteEnd - 1 : absoluteEnd), { ...(doc.projection?{projection:doc.projection,offsetBasis:'scoped edition'}:{}), startChar: absoluteStart, endChar: absoluteEnd, charEncoding: 'utf16-code-units' }), scope: entry.scope, authority: entry.authority, warning: entry.warning, totalLines: lines.length, documentChars: doc.text.length, selection: { startLine, endLine: end }, totalChars: selected.length, startChar, endChar: stopChar, charEncoding: 'utf16-code-units', truncated: startChar > 0 || stopChar < selected.length, nextChar, nextLine, nextRead, separatorAfter: nextLine === null ? '' : '\n', text };
   }
-  async search(query, { limit = 8, scope = null } = {}) {
+  async search(query, { limit = 8, scope = null, sharedOnly=false, state=null } = {}) {
     need(scope===null||['rules-reference','mixed-world-reference','world','shared-preparation','editorial-reference','shared-reference','mixed-preparation','mixed-npc-reference'].includes(scope),'Unknown source scope. Use null to search all, or a scope returned by world_list.');
     need(typeof query === 'string' && query.trim() && query.length <= 500 && Number.isInteger(limit) && limit >= 1 && limit <= 20 && (scope === null || typeof scope === 'string'), 'Use a short literal search and at most 20 results.');
     const terms = tokens(query); need(terms.length > 0, 'Use words or a source identity in the search.');
-    await this.warm();
-    const phrase = normal(query.trim()), results = [];
-    for (const entry of this.index.entries) {
-      if (scope && entry.scope !== scope) continue;
-      const doc = this.documents.get(entry.path), body = normal(doc.text), path = normal(entry.path);
-      const matched = terms.filter(term => path.includes(term) || body.includes(term));
-      if (!matched.length) continue;
-      let score = matched.length * 10 + (path.includes(phrase) ? 24 : 0) + (body.includes(phrase) ? 16 : 0) + matched.filter(term => path.includes(term)).length * 5;
-      // A precise place-name query should reach its owner before adventure pitches.
-      const city=/^content\/city-maps\/([a-z0-9-]+)\.json$/.exec(entry.path);
-      if(city&&normal(city[1].replaceAll('-',' '))===phrase)score+=100;
-      if (entry.scope === 'editorial-reference') score *= 0.3;
+    const index=await this.searchIndex(sharedOnly),phrase=normal(query.trim()),ranked=[],results=[];
+    const cityId=state?.scene?.locationId||state?.scene?.id;
+    const places=index.aliases.get(normal(String(cityId||'')))||new Set();
+    const exact=index.aliases.get(phrase)||new Set();
+    const ids=new Set();
+    for(const term of terms){
+      const parts=term.match(/[\p{L}\p{N}]{2,80}/gu)||[];
+      for(const part of parts)for(const i of index.postings.get(part)||[])ids.add(i);
+    }
+    // Preserve substring retrieval for names embedded in IDs or long lines.
+    for(const [i,row] of index.rows.entries()){
+      if(!ids.has(i)&&!exact.has(row.entry.path)&&!terms.some(w=>row.body.includes(w)||row.path.includes(w)))continue;
+      const {entry,path,body}=row;
+      if(scope&&entry.scope!==scope)continue;
+      const matched=terms.filter(w=>body.includes(w)||path.includes(w));
+      if(!matched.length&&!exact.has(entry.path))continue;
+      let score=matched.reduce((s,w)=>s+10+Math.log2((index.rows.length+1)/((index.postings.get(w)?.length||0)+1))+(path.includes(w)?8:0),0);
+      if(path.includes(phrase))score+=26;
+      if(body.includes(phrase))score+=23;
+      if(exact.has(entry.path))score+=110;
+      if(places.has(entry.path))score+=10;
+      const city=/^content\/city-maps\/([a-z0-9-]+)\.json$/.exec(path);
+      if(city&&city[1].replaceAll('-',' ')===phrase)score+=100;
+      if(entry.scope==='editorial-reference')score*=.3;
+      if(entry.scope==='mixed-preparation')score*=.6;
+      if(entry.scope==='shared-preparation'&&/adventure|quest|opportunity|threat/.test(phrase))score+=16;
+      if(entry.scope==='mixed-world-reference'&&/law|politic|religion|faith|government|faction/.test(phrase))score+=18;
+      ranked.push({...row,matched,score:Math.round(score*100)/100});
+    }
+    ranked.sort((a,b)=>b.score-a.score||a.path.localeCompare(b.path,'en'));
+    for(const {entry,body,doc,matched,score} of ranked.slice(0,limit)){
       const candidates = matched.filter(term => body.includes(term)).sort((a, b) => b.length - a.length || body.indexOf(a) - body.indexOf(b));
       const normalizedAt = body.indexOf(phrase) >= 0 ? body.indexOf(phrase) : candidates.length ? body.indexOf(candidates[0]) : 0;
       const hit = originalOffset(doc.text, body, normalizedAt), lines = doc.text.split('\n'), at = lineAt(doc.text, hit) - 1;
@@ -314,9 +377,9 @@ export class WorldSnapshot {
       const excerptStart = Math.max(0, Math.min(within - 350, span.length - 1400)), excerpt = span.slice(excerptStart, excerptStart + 1400);
       const absoluteStart = base + excerptStart, absoluteEnd = absoluteStart + excerpt.length;
       const readHint = { path: entry.path, startLine: start + 1, endLine: end, startChar: Math.max(0, within - 4000), maxChars: DEFAULT_READ_CHARS };
-      results.push({ path: entry.path, scope: entry.scope, authority: entry.authority, warning: entry.warning, score, matchedTerms: matched, source: this.source(entry, doc.sha256, lineAt(doc.text, absoluteStart), lineAt(doc.text, absoluteEnd > absoluteStart ? absoluteEnd - 1 : absoluteEnd), { startChar: absoluteStart, endChar: absoluteEnd, charEncoding: 'utf16-code-units' }), readHint, excerpt, excerptTruncated: span.length > excerpt.length });
+      results.push({ path: entry.path, scope: entry.scope, authority: entry.authority, warning: entry.warning, score, matchedTerms: matched, source: this.source(entry, doc.sha256, lineAt(doc.text, absoluteStart), lineAt(doc.text, absoluteEnd > absoluteStart ? absoluteEnd - 1 : absoluteEnd), { ...(doc.projection?{projection:doc.projection,offsetBasis:'scoped edition'}:{}), startChar: absoluteStart, endChar: absoluteEnd, charEncoding: 'utf16-code-units' }), readHint, excerpt, excerptTruncated: span.length > excerpt.length });
     }
     results.sort((a, b) => b.score - a.score || a.path.localeCompare(b.path, 'en'));
-    return { privateToDM: true, pin: this.pin, query, searchedDocuments: this.index.entries.length, complete: true, totalMatches: results.length, results: results.slice(0, limit), warning: 'Search finds source references, not established events or automatic player discoveries. Read the relevant source section and apply its scope before adjudication.' };
+    return { privateToDM: true, pin: this.pin, query, searchedDocuments:index.rows.length, complete:true, totalMatches:ranked.length, results: results.slice(0, limit), warning: 'Search finds source references, not established events or automatic player discoveries. Read the relevant source section and apply its scope before adjudication.' };
   }
 }

@@ -42,6 +42,43 @@ try {
   assert.equal(await page.locator('.atlas-overlay polygon').count(),23,'The freight district has an anchor but no supplied boundary.');
   assert.equal(await page.locator('.atlas-overlay g[data-marker]').count(),87);
   assert.equal(await page.locator('svg.map-canvas .map-marker').count(),0,'No schematic markers on artwork.');
+  // Use a real hit-tested location, not a synthetic dispatch on the SVG.
+  const canvas=page.locator('.atlas-panel .map-canvas');
+  await canvas.scrollIntoViewIfNeeded();
+  const locatePin=()=>canvas.evaluate(el=>{
+    const r=el.getBoundingClientRect();
+    for(const pin of el.querySelectorAll('.atlas-overlay g[data-marker]')){
+      const rect=pin.getBoundingClientRect(),x=Math.round(rect.x+rect.width/2),y=Math.round(rect.y+rect.height/2);
+      if(x<r.left+45||x>r.right-55||y<r.top+40||y>r.bottom-40)continue;
+      if(document.elementFromPoint(x,y)?.closest('[data-marker]')===pin)
+        return {x,y,name:pin.getAttribute('aria-label').slice(8)};
+    }
+  });
+  const hit=await locatePin();assert.ok(hit);
+  const pose=()=>canvas.evaluate((el,name)=>{
+    const pin=[...el.querySelectorAll('.atlas-overlay g[data-marker]')].find(e=>e.getAttribute('aria-label')==='Inspect '+name);
+    const matrix=pin.getScreenCTM();
+    return {x:matrix.e,y:matrix.f,scale:matrix.a,scroll:el.closest('.panel-content').scrollTop};
+  },hit.name);
+  const origin=await pose();
+  await page.mouse.move(hit.x,hit.y);
+  await page.mouse.wheel(0,-165);
+  await page.waitForFunction(()=>document.querySelector('.atlas-panel .map-controls span').textContent!=='100%');
+  const zoomed=await pose();
+  assert.ok(zoomed.scale>origin.scale);
+  assert.equal(zoomed.scroll,origin.scroll);
+  assert.ok(Math.hypot(zoomed.x-origin.x,zoomed.y-origin.y)<2,'Cursor stays anchored.');
+  await page.mouse.down();await page.mouse.move(hit.x+34,hit.y+16,{steps:5});await page.mouse.up();
+  const moved=await pose();
+  assert.ok(Math.abs(moved.x-zoomed.x-34)<2&&Math.abs(moved.y-zoomed.y-16)<2);
+  assert.equal(await page.locator('.place-card').count(),0);
+  const chosen=await locatePin();assert.ok(chosen);
+  await page.mouse.click(chosen.x,chosen.y);
+  await page.locator('.place-card h3').getByText(chosen.name,{exact:true}).or(page.locator('.place-card').getByRole('heading',{name:chosen.name,exact:true})).first().waitFor();
+  await page.getByRole('button',{name:'Close location'}).click();
+  await page.getByRole('button',{name:'Fit map',exact:true}).click();
+  assert.equal(await page.locator('.map-controls span').first().textContent(),'100%');
+  console.log('PASS: wheel at cursor, drag from a pin, no false selection, click location, fit map.');
   await page.getByLabel('Districts',{exact:true}).uncheck();
   assert.equal(await page.locator('.atlas-overlay polygon').count(),0);
   await page.getByLabel('Districts',{exact:true}).check();
@@ -95,7 +132,7 @@ try {
   assert.equal((await current(page)).id,importedId);
   assert.deepEqual(await decode(page.locator('.message-visuals img')),chat);
   assert.deepEqual(state(await current(page)),state(before));
-  await writeFile(path.join(output,'visual-ui-smoke.json'),JSON.stringify({status:'passed',syntheticProvider:true,realAccount:false,realGameplay:false,productionSingletonObserved:process.env.SDND_CLOUD_TCP_ONLY!=='1',metadata:security,image:chat,checks:['approved GitHub city raster decoded in atlas and chat','opaque verified local image URL; unknown hashes and path queries rejected','source button opens only the verified source through privileged IPC','no unrelated diagram pins on map raster','click-to-enlarge and Escape restore focus','explicit missing-image notice with no fabricated link','new non-V character retains all state during OOC image viewing','deduplicated image survives portable export/import and application restart','native preload and IPC; renderer sandbox and context isolation enabled']},null,2));
+  await writeFile(path.join(output,'visual-ui-smoke.json'),JSON.stringify({status:'passed',syntheticProvider:true,realAccount:false,realGameplay:false,productionSingletonObserved:process.env.SDND_CLOUD_TCP_ONLY!=='1',metadata:security,image:chat,checks:['wheel anchor, no parent scroll, drag from pin, click to inspect and fit map','approved GitHub city raster decoded in atlas and chat','opaque verified local image URL; unknown hashes and path queries rejected','source button opens only the verified source through privileged IPC','no unrelated diagram pins on map raster','click-to-enlarge and Escape restore focus','explicit missing-image notice with no fabricated link','new non-V character retains all state during OOC image viewing','deduplicated image survives portable export/import and application restart','native preload and IPC; renderer sandbox and context isolation enabled']},null,2));
   console.log('PASS: approved raster displays in atlas/chat, enlarges, and survives export/import/restart without gameplay changes.');
 } catch(error) {
   if(page&&!page.isClosed())await page.screenshot({path:path.join(output,'visual-ui-failure.png')}).catch(()=>{});
