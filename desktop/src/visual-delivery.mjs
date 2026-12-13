@@ -146,7 +146,7 @@ export function visualRequirements(service,ctx) {
  if(ctx.ooc)return [];
  const previous=service.store.visualHistory?.(ctx.id,400)||[];
  const handled=new Set(previous.flatMap(item=>list(item.subjects).map(subjectKey)));
- const required=[],state=ctx.state,base=ctx.base;
+ const required=[],state=ctx.state,base=ctx.base ?? state;
  const currentScene=sceneId(state),moved=currentScene!==sceneId(base);
  if(currentScene&&text(state.scene?.name,300)&&(moved||!handled.has(`scene:${currentScene}`)))required.push({kind:'scene',id:currentScene,label:state.scene.name});
  const before=knownActors(base);
