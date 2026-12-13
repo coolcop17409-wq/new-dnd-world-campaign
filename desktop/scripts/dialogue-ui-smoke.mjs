@@ -1,5 +1,5 @@
 import { _electron as electron } from "playwright";
-import { mkdtemp, mkdir, writeFile } from "node:fs/promises";
+import { mkdtemp, mkdir, writeFile, realpath } from "node:fs/promises";
 import { DatabaseSync } from "node:sqlite";
 import os from "node:os";
 import path from "node:path";
@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { DIALOGUE_FIXTURE as fixture } from "./dialogue-ui-provider-fixture.mjs";
 import { assertReferencePanelReadOnly } from "./reference-panel-assertions.mjs";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const data = await mkdtemp(path.join(os.tmpdir(), "sdnd-dialogue-ui-fixture-"));
+const data = await realpath(await mkdtemp(path.join(os.tmpdir(), "sdnd-dialogue-ui-fixture-")));
 const output = path.join(root, "test-results");
 await mkdir(output, { recursive: true });
 await writeFile(

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtempSync,rmSync} from 'node:fs';
+import {mkdtempSync,realpathSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
@@ -15,7 +15,7 @@ import {projectAtlasImages,projectVisualRows,mediaResponse,safeVisualSource} fro
 const call=(name,args)=>({id:randomUUID(),name,namespace:'game',arguments:args});
 const response=(calls=[],text='')=>({id:randomUUID(),text,toolCalls:calls,output:[...calls.map(c=>({type:'function_call',call_id:c.id,name:c.name,namespace:'game',arguments:JSON.stringify(c.arguments)})),...(text?[{type:'message',role:'assistant',content:[{type:'output_text',text}]}]:[])]});
 function fixture(t,enhanced=true){
- const dir=mkdtempSync(join(tmpdir(),'visual-integrated-')),store=new CampaignStore(join(dir,'saves')),content=loadBundledContent();
+ const dir=realpathSync(mkdtempSync(join(tmpdir(),'visual-integrated-'))),store=new CampaignStore(join(dir,'saves')),content=loadBundledContent();
  const rounds=[],requests=[],offline=async()=>{throw new Error('Offline isolated fixture');};
  const provider={async respond(request){requests.push(request);if(request.tools?.[0]?.name==='review_player_authority'&&request.tools.length===1)return response([call('review_player_authority',{decision:'authorized',playerQuote:JSON.parse(request.input[0].content).currentPlayerMessage,previousQuestionQuote:null,finding:'The fixture explicitly requests the owned feature.',clarification:null})]);const next=rounds.shift();assert.ok(next,'Missing synthetic response');if(next instanceof Error)throw next;return typeof next==='function'?next(request):next;}};
  const worldRepository=new WorldRepository({cacheDir:join(dir,'world'),fetchImpl:offline});

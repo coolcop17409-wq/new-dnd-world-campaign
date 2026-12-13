@@ -1,5 +1,5 @@
 import { _electron as electron } from "playwright";
-import { mkdtemp, writeFile, mkdir, readFile } from "node:fs/promises";
+import { mkdtemp, writeFile, mkdir, readFile, realpath } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import os from "node:os";
 import path from "node:path";
@@ -9,7 +9,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const archive = process.env.SDND_SOURCE_ARCHIVE;
 if (!archive) throw new Error("SDND_SOURCE_ARCHIVE must identify the independently verified private source archive. This test never downloads or bundles it.");
 const archiveDigest = createHash("sha256").update(await readFile(archive)).digest("hex");
-const data = await mkdtemp(path.join(os.tmpdir(), "sdnd-source-import-ui-"));
+const data = await realpath(await mkdtemp(path.join(os.tmpdir(), "sdnd-source-import-ui-")));
 const backup = path.join(data, "source-campaign.sdndsave");
 const env = { ...process.env, SDND_TEST_USER_DATA: data };
 delete env.SDND_TEST_PROVIDER;

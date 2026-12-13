@@ -1,12 +1,12 @@
 import { _electron as electron } from "playwright";
 import { assertReferencePanelReadOnly } from "./reference-panel-assertions.mjs";
-import { mkdtemp, writeFile, mkdir } from "node:fs/promises";
+import { mkdtemp, writeFile, mkdir, realpath } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const data = await mkdtemp(path.join(os.tmpdir(), "sdnd-homebrew-ui-"));
+const data = await realpath(await mkdtemp(path.join(os.tmpdir(), "sdnd-homebrew-ui-")));
 await writeFile(
   path.join(data, "preferences.json"),
   JSON.stringify({

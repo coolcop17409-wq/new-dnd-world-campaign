@@ -1,11 +1,11 @@
 import {_electron as electron} from 'playwright';
-import {mkdtemp,mkdir,writeFile,readFile} from 'node:fs/promises';
+import {mkdtemp,mkdir,writeFile,readFile,realpath} from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import assert from 'node:assert/strict';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const data=await mkdtemp(path.join(os.tmpdir(),'sdnd-model-settings-'));
+const data=await realpath(await mkdtemp(path.join(os.tmpdir(),'sdnd-model-settings-')));
 await writeFile(path.join(data,'preferences.json'),JSON.stringify({model:'fixture-thinking',reasoningEffort:'high',saveFolder:path.join(data,'campaigns')}));
 const app=await electron.launch({chromiumSandbox:true,args:[path.join(root,'scripts/electron-ui-harness.mjs'),...(process.platform==='linux'?['--disable-gpu']:[]),...(process.env.SDND_CLOUD_TCP_ONLY==='1'?['--ozone-platform=headless']:[])],env:{...process.env,SDND_TEST_USER_DATA:data,SDND_TEST_PROVIDER:'model-settings'},timeout:30000});
 try {

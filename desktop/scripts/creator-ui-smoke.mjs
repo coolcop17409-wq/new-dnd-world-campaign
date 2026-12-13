@@ -1,5 +1,5 @@
 import { _electron as electron } from "playwright";
-import { mkdtemp, mkdir, writeFile } from "node:fs/promises";
+import { mkdtemp, mkdir, writeFile, realpath } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -17,7 +17,7 @@ export async function runCreatorSmoke({
       "Packaged creator verification requires a native executable and production singleton support.",
     );
   const out = path.join(root, "test-results");
-  const data = await mkdtemp(path.join(os.tmpdir(), "sdnd-creator-ui-"));
+  const data = await realpath(await mkdtemp(path.join(os.tmpdir(), "sdnd-creator-ui-")));
   await mkdir(out, { recursive: true });
   const groupStep = (group) =>
     /ability/.test(group.type)

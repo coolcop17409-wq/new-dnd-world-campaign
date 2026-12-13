@@ -1,5 +1,5 @@
 import { _electron as electron } from 'playwright';
-import { mkdtemp, mkdir, writeFile, readFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, writeFile, readFile, realpath } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import { VISUAL_FIXTURE as fixture } from './visual-ui-provider-fixture.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'), output=path.join(root,'test-results');
-const data=await mkdtemp(path.join(os.tmpdir(),'sdnd-visual-ui-')), backup=path.join(data,'visual-roundtrip.sdndsave');
+const data=await realpath(await mkdtemp(path.join(os.tmpdir(),'sdnd-visual-ui-'))), backup=path.join(data,'visual-roundtrip.sdndsave');
 await mkdir(output,{recursive:true});
 await writeFile(path.join(data,'preferences.json'),JSON.stringify({model:'synthetic-visual-fixture',saveFolder:path.join(data,'campaigns')}));
 const start=()=>electron.launch({chromiumSandbox:true,args:[path.join(root,'scripts/electron-ui-harness.mjs'),...(process.platform==='linux'?['--disable-gpu']:[]),...(process.env.SDND_CLOUD_TCP_ONLY==='1'?['--ozone-platform=headless']:[])],env:{...process.env,SDND_TEST_USER_DATA:data,SDND_TEST_PROVIDER:'visuals'},timeout:30000});

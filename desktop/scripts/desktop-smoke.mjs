@@ -4,7 +4,7 @@ import {
   assertReferencePanelReadOnly,
   inspectReadOnlyWizard,
 } from "./reference-panel-assertions.mjs";
-import { mkdtemp, mkdir, writeFile } from "node:fs/promises";
+import { mkdtemp, mkdir, writeFile, realpath } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -28,12 +28,12 @@ export async function runDesktopSmoke({
     throw new Error(
       "Packaged verification requires native process-singleton support; the cloud harness override is not permitted. Run this check on a native runner.",
     );
-  const data = await mkdtemp(
+  const data = await realpath(await mkdtemp(
     path.join(
       os.tmpdir(),
       packaged ? "sdnd-packaged-test-" : "sdnd-desktop-test-",
     ),
-  );
+  ));
   const out = path.join(root, "test-results");
   await mkdir(out, { recursive: true });
   const env = { ...process.env, SDND_TEST_USER_DATA: data };
