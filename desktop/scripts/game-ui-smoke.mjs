@@ -1,6 +1,6 @@
 import { _electron as electron } from "playwright";
 import { assertReferencePanelReadOnly } from "./reference-panel-assertions.mjs";
-import { mkdtemp, writeFile, mkdir, realpath } from "node:fs/promises";
+import { mkdtemp, writeFile, readFile, mkdir, realpath } from "node:fs/promises";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -124,6 +124,26 @@ try {
       0,
     );
   }
+  const diagnostics = path.join(data, 'dm-diagnostics.json');
+  const photo=path.join(data,'synthetic-private.png');
+  await writeFile(photo,Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=","base64"));
+  await app.evaluate(({dialog},paths)=>{
+    dialog.showSaveDialog=async()=>({canceled:false,filePath:paths.diagnostics});
+    dialog.showOpenDialog=async()=>({canceled:false,filePaths:[paths.photo]});
+  },{diagnostics,photo});
+  await page.getByRole('button',{name:'Settings and backups',exact:true}).click();
+  await page.getByRole('button',{name:'Export DM diagnostics',exact:true}).click();
+  await page.getByText('Redacted DM diagnostics saved.',{exact:true}).waitFor();
+  const raw=await readFile(diagnostics,'utf8'), report=JSON.parse(raw);
+  assert.equal(report.turns.length,1);
+  assert.equal(report.turns[0].gameplayEvent,true);
+  assert.equal(report.turns[0].transcriptMessages,2);
+  assert.equal(report.turns[0].rounds.length,4,'Tools, initial draft, missing visual correction, final draft');
+  assert.ok(report.turns[0].rounds.every(r=>r.bytes>0&&r.ms>=0));
+  assert.ok(!raw.includes('brass latch')&&!raw.includes('TEST FIXTURE')&&!raw.includes(requestId));
+  await page.getByRole('button',{name:'Add portrait',exact:true}).click();
+  await page.getByText('Approved portrait saved with this campaign.',{exact:true}).waitFor();
+  await page.getByRole("button",{ name:"Close dialog",exact:true }).click();
   await mkdir(path.join(root, "test-results"), { recursive: true });
   await page.screenshot({
     path: path.join(root, "test-results", "desktop-game-fixture.png"),
@@ -157,6 +177,7 @@ try {
         realGameplay: false,
         productionSingletonObserved: process.env.SDND_CLOUD_TCP_ONLY !== "1",
         checks: [
+          "redacted local diagnostics and approved raster portrait import without gameplay changes",
           "explicit typed action through UI IPC",
           "genuine saved dice via runtime",
           "single resource spend",

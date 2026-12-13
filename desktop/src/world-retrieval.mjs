@@ -303,6 +303,9 @@ export class WorldSnapshot {
       const matched = terms.filter(term => path.includes(term) || body.includes(term));
       if (!matched.length) continue;
       let score = matched.length * 10 + (path.includes(phrase) ? 24 : 0) + (body.includes(phrase) ? 16 : 0) + matched.filter(term => path.includes(term)).length * 5;
+      // A precise place-name query should reach its owner before adventure pitches.
+      const city=/^content\/city-maps\/([a-z0-9-]+)\.json$/.exec(entry.path);
+      if(city&&normal(city[1].replaceAll('-',' '))===phrase)score+=100;
       if (entry.scope === 'editorial-reference') score *= 0.3;
       const candidates = matched.filter(term => body.includes(term)).sort((a, b) => b.length - a.length || body.indexOf(a) - body.indexOf(b));
       const normalizedAt = body.indexOf(phrase) >= 0 ? body.indexOf(phrase) : candidates.length ? body.indexOf(candidates[0]) : 0;

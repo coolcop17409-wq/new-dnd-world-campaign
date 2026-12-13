@@ -1,4 +1,8 @@
-# Desktop 0.5 verification status
+# Desktop 0.6.0-alpha.1 review build
+
+This unsigned development candidate continues the open DM application. It adds typed local memory, scoped tools, source-linked geographic leads, licensed 2014 reference lookup, dice details, private reports from due plans, local portraits and opt-in redacted diagnostics. See DM_PARITY.md for scope, sources, recovery and open gates. Automated tests and independently model-driven checks are separate. The current signed-in installed Responses path and matched native ChatGPT evaluation remain release gates. Use the build-specific verification report for exact results and hashes. No personal campaign archive or credentials ship with this app.
+
+## Prior 0.5 verification status
 
 December 12, 2026 · 0.5.1-alpha.1 · development review build.
 

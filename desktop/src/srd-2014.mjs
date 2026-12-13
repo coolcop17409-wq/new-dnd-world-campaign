@@ -1,0 +1,37 @@
+import {readFileSync} from 'node:fs';
+import {gunzipSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
+
+const hash=data=>createHash('sha256').update(data).digest('hex');
+export const SRD_DIGEST='658bea9549d66cfafe91142f7a6b8fa68a4f6448998beffc70ddeb04fb5e7f3b';
+let catalogue;
+function data(){
+ if(catalogue)return catalogue;
+ const compressed=readFileSync(new URL('../content/2014-reference.json.gz',import.meta.url));
+ if(hash(compressed)!==SRD_DIGEST)throw Object.assign(Error('2014 reference failed verification.'),{code:'SOURCE_NOT_FOUND'});
+ catalogue=JSON.parse(gunzipSync(compressed,{maxOutputLength:6_000_000}));
+ return catalogue;
+}
+const norm=t=>String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+export const SRD_TOOL={type:'function',name:'reference_2014',description:'After consulting local selected rules and repository RULES, search licensed SRD 5.1 by creature, spell, feature, item, condition, skill or rule name. Supply an exact returned key and next start to page. A reference never adds a creature, capability or permission.',strict:true,parameters:{type:'object',additionalProperties:false,required:['query','key','start'],properties:{query:{type:'string'},key:{type:['string','null']},start:{type:['integer','null']}}}};
+export function lookup2014({query,key,start}){
+ const db=data(),q=norm(query),offset=start??0;
+ const invalid=()=>{throw Object.assign(Error('Provide a valid 2014 reference or page offset.'),{code:'INVALID_CONTEXT_REQUEST'});};
+ if(!q||q.length>200||!Number.isSafeInteger(offset)||offset<0)invalid();
+ const candidates=[];
+ for(const [table,source] of Object.entries(db.tables))for(const row of source.rows){
+  const id=table+'/'+row.index, name=norm(row.name);
+  if(key&&key!==id)continue;
+  const score=name===q||norm(row.index)===q?100:name.startsWith(q)?35:name.includes(q)?25:table==='rule-sections'&&norm(row.desc).includes(q)?5:0;
+  if(score||key)candidates.push({name:row.name,key:id,score,source,row});
+ }
+ candidates.sort((a,b)=>b.score-a.score||a.key.localeCompare(b.key));
+ const result={privateToDM:true,matches:candidates.slice(0,12).map(({name,key})=>({name,key})),sourceReferences:[],instruction:'2014 SRD 5.1, Wizards of the Coast, via 5e-bits. Local approved rulings and selected modules prevail. Do not guess when missing. No access to linked paths or images.'};
+ if(!candidates.length){if(key)invalid();return result;}
+ if(!key&&candidates[1]?.score===candidates[0].score)return result;
+ const best=candidates[0],body=JSON.stringify(best.row,(k,v)=>k==='url'||k==='image'?undefined:v);
+ if(offset>=body.length)invalid();
+ const end=Math.min(body.length,offset+12000);
+ const source={kind:'srd-2014',repository:db.repo,commit:db.commit,path:best.source.path,gitBlob:best.source.blob,key:best.key,sha256:hash(body),start:offset,end};
+ return {...result,key:best.key,text:body.slice(offset,end),nextStart:end<body.length?end:null,complete:!offset&&end===body.length,sourceReferences:[source]};
+}

@@ -1,9 +1,11 @@
-import { app, BrowserWindow, ipcMain, protocol, session, safeStorage, shell, dialog } from 'electron';
+import { portraitAsset } from './portrait.mjs';
+import { nativeImage, app, BrowserWindow, ipcMain, protocol, session, safeStorage, shell, dialog } from 'electron';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, renameSync, realpathSync, lstatSync } from 'node:fs';
 import { randomUUID } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { redactedDiagnostics } from './turn-diagnostics.mjs';
 import { CampaignStore } from './store.mjs';
 import { ChatGPTAuth } from './auth.mjs';
 import { ChatGPTProvider, USAGE_URL } from './provider.mjs';
@@ -121,6 +123,27 @@ async function dispatch(method,args){
   const id=requireText(args.campaignId,'campaign',100);const note=store.saveNote(id,{id:args.id||undefined,title:args.title||'',body:args.body||'',tags:args.tags||[],expectedRevision:args.expectedRevision??0});return {note,view:currentView(id)};
  }
  case 'savePreferences':{const id=requireText(args.campaignId,'campaign',100);store.savePreferences(id,args.value||{});return currentView(id);}
+ case 'addPortrait':{
+  const id=selected(args), subject=requireText(args.actorId,'character',180), view=service.view(id);
+  if(view.pending?.length)throw Error('Finish the pending response before adding portraits.');
+  const result=await dialog.showOpenDialog(win,{title:'Choose an approved character portrait',properties:['openFile'],filters:[{name:'PNG or JPEG',extensions:['png','jpg','jpeg']}]});
+  if(result.canceled)return {canceled:true};
+  const file=result.filePaths[0],info=lstatSync(file);
+  if(!info.isFile()||info.isSymbolicLink()||info.size>12*1024*1024)throw Error('Choose a local PNG or JPEG up to 12 MB.');
+  const data=readFileSync(file),image=portraitAsset(view,subject,data,/\.png$/i.test(file)?'image/png':'image/jpeg');
+  if(nativeImage.createFromBuffer(data).isEmpty())throw Error('The selected portrait could not be decoded.');
+  const existing=store.getMedia(id,image.asset.sha256);
+  if(existing&&existing.asset.canonicalSubjectId!==subject)throw Error('This image already has a different identity.');
+  store.putMedia(id,image);return {saved:true};
+ }
+ case 'exportDiagnostics':{
+  const id=selected(args);
+  const result=await dialog.showSaveDialog(win,{title:'Save redacted DM diagnostics',defaultPath:`DM-check-${Date.now()}.json`,filters:[{name:'Redacted diagnostics',extensions:['json']}]});
+  if(result.canceled)return {canceled:true};
+  const report=redactedDiagnostics(store,id,app.getVersion());
+  writeFileSync(result.filePath,JSON.stringify(report,null,2)+'\n',{flag:'wx',mode:0o600});
+  return {saved:true};
+ }
  case 'exportCampaign':{
   const id=selected(args);const result=await dialog.showSaveDialog(win,{title:'Export a complete campaign backup',defaultPath:`${store.load(id).name.replace(/[^a-z0-9-]/gi,'-')}-${Date.now()}.sdndsave`,filters:[{name:'Solo DnD World backup',extensions:['sdndsave']}]});
   if(result.canceled)return {canceled:true};store.exportCampaign(id,result.filePath);return {saved:true,path:result.filePath};

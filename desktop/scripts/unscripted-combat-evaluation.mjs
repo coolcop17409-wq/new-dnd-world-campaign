@@ -8,6 +8,7 @@ import { CampaignStore } from '../src/store.mjs';
 import { GameService } from '../src/game.mjs';
 import { loadBundledContent } from '../src/content.mjs';
 import { WorldRepository } from '../src/world-retrieval.mjs';
+import { ProjectGuidance } from '../src/project-guidance.mjs';
 import { AgentEvaluationProvider } from './agent-evaluation-provider.mjs';
 
 const directory = process.argv[2] && resolve(process.argv[2]);
@@ -20,8 +21,9 @@ const attempt = (existing?.resumes?.length || 0) + (resume ? 1 : 0);
 const save = (name, value) => writeFileSync(join(directory, name), `${JSON.stringify(value, null, 2)}\n`, { mode: 0o600 });
 const provider = new AgentEvaluationProvider({ directory: join(directory, attempt ? `provider-resume-${attempt}` : 'provider') });
 const store = new CampaignStore(join(directory, 'campaigns')), content = loadBundledContent();
+const projectGuidance = new ProjectGuidance({ cacheDir:join(directory,'guidance'),fetchImpl:async()=>{throw Error('Pinned guidance only');} });
 const worldRepository = new WorldRepository({ cacheDir: join(directory, 'world-cache'), fetchImpl: async () => { throw new Error('Verified shared-source seed used offline.'); } });
-const game = new GameService({ store, content, provider, model: 'actual-evaluator-agent', reasoningEffort: null, conversationMode: 'open', worldRepository });
+const game = new GameService({ store, content, provider, model: 'actual-evaluator-agent', reasoningEffort: null, conversationMode: 'open', projectGuidance, worldRepository });
 let id = existing?.id;
 if (!id) {
   const base = game.createCampaign({ name: 'Combat fixture origin', characterName: 'Ari', starterId: 'fighter', delegateDice: true });
@@ -44,6 +46,7 @@ const initial = JSON.parse(readFileSync(join(directory, 'initial-state.json'), '
 const stages = [
   { name: 'start-local-combat', input: 'Ren and I begin our agreed practice bout here. Use initiative and resolve Ren’s independent turn if it comes first, then stop at my first turn. I have not selected an attack yet.' },
   { name: 'ordinary-attack-and-end-turn', input: 'I make one ordinary longsword attack against Ren, using the flat to keep any melee knockout nonlethal, and then end my turn. Do not spend optional abilities. Resolve Ren’s independent turn as appropriate and stop when I have another decision.' },
+  { name: 'second-exchange', input: 'If it is my turn and I can act, I attack Ren once more with the flat of the longsword and finish my turn. No extra abilities. Let him act independently. If the bout has ended, stop.' },
   { name: 'request-ceasefire', input: 'I lower my sword and ask Ren to stop the practice bout now. I do not strike again. Let him answer independently; if he agrees and nobody is continuing hostilities, we can leave initiative.' },
   { name: 'combat-recall', input: 'OOC: Summarize the actual initiative, my attack result, Ren’s actions, and our current HP and action budgets. Use the recorded dice; do not advance the bout.', unchanged: true },
 ];
@@ -81,6 +84,10 @@ try {
       assert.equal(evidence.operations.filter(operation => operation.kind === 'perform_action' && operation.result?.action === 'end-turn').length, 1, 'The player explicitly ended this turn once.');
       assert.ok(evidence.operations.some(operation => operation.kind === 'npc_turn' && operation.result?.actorId === 'local-ren'), 'The independent practice partner did not take its real turn.');
       if (after.combat && after.character.hp.current > 0) assert.equal(after.combat.order[after.combat.index].id, after.character.id, 'The DM did not stop at the next player decision.');
+    }
+    if (stage.name === 'second-exchange' && before.combat && before.character.hp.current>0) {
+      assert.equal(evidence.operations.filter(op=>op.kind==='perform_action'&&op.result?.action==='attack').length,1);
+      assert.ok(!after.combat||after.combat.round>before.combat.round);
     }
     if (stage.name === 'request-ceasefire') {
       assert.equal(after.combat, null, 'This agreed practice scenario did not exercise the actual ceasefire conclusion. Preserve the outcome and report the missing coverage.');

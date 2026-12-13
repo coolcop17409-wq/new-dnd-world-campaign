@@ -172,6 +172,7 @@ const MAX_CAMPAIGN_MEDIA_BYTES = 256 * 1024 * 1024;
 const MEDIA_FIELDS = ['id','name','kind','subject','locationName','mediaType','width','height','sha256','bytes','sourceUrl','sourceCommit','sourcePath','gitBlob','approvalSource','attribution','license','licenseUrl','referenceOnly','canonicalSubjectId','provider','originalSha1','timestamp'];
 const mediaText = (value,max=2000) => typeof value==='string' && value.length>0 && value.length<=max && !value.includes('\0');
 function publicMediaURL(value) {
+  if(typeof value==='string'&&/^local-portrait:[a-f0-9]{64}$/.test(value))return true;
   try { const u=new URL(value); return u.protocol==='https:' && !u.username && !u.password && !u.port && !u.hash && ['github.com','raw.githubusercontent.com','commons.wikimedia.org','creativecommons.org','www.wikidata.org','www.gnu.org','gnu.org','artlibre.org'].includes(u.hostname); } catch { return false; }
 }
 /** Check actual raster container dimensions; arbitrary markup/data URLs never
@@ -228,6 +229,8 @@ export function validatedMediaAsset(asset,data) {
   const facts=validateMediaRaster(data,result.mediaType);
   requireThat(validId(result.id)&&mediaText(result.name,300)&&mediaText(result.kind,80),'MEDIA_INVALID','Image identity is invalid.');
   for(const key of ['width','height','bytes','sha256'])requireThat(result[key]===facts[key],'MEDIA_INTEGRITY','Image metadata does not match its actual bytes.');
+  if(result.provider==='approved-local'||String(result.sourceUrl).startsWith('local-portrait:'))
+    requireThat(result.sourceUrl==='local-portrait:'+facts.sha256&&result.provider==='approved-local'&&result.id==='portrait:'+facts.sha256&&validId(result.canonicalSubjectId)&&result.sourcePath==='owner-selected'&&result.sourceCommit===facts.sha256&&result.kind==='person'&&result.referenceOnly===false,'MEDIA_INVALID','Invalid local portrait.');
   requireThat(publicMediaURL(result.sourceUrl)&&mediaText(result.sourcePath,1000)&&mediaText(result.sourceCommit,100),'MEDIA_INVALID','Image provenance is missing or invalid.');
   for(const key of ['subject','locationName','canonicalSubjectId','provider','timestamp','gitBlob','originalSha1'])if(result[key]!==undefined)requireThat(mediaText(result[key],1000),'MEDIA_INVALID','Image metadata is invalid.');
   for(const key of ['attribution','license'])if(result[key]!==undefined)requireThat(mediaText(result[key],5000),'MEDIA_INVALID','Image attribution is invalid.');

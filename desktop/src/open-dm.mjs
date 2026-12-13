@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
+import { measureRequest, roundMetrics } from './turn-diagnostics.mjs';
 import { json } from './store.mjs';
 
 export const OPEN_DM_VERSION = 1;
@@ -183,6 +184,7 @@ export async function runOpenDM({
   evidence.context = { hash: hash(context), coverage: clone(context.coverage || {}), worldPin: clone(ctx.worldPin ?? null) };
   for (const source of [...(context.sources || []), ...(context.sourceReferences || [])]) evidence.sources.push(clone(source));
   const initialEvidence = clone(evidence);
+  const readCache = new Map();
   const semanticOperations = new Map(), callIds = new Set();
   let input = clone(context.input), finalText = null, newRounds = 0, callCount = 0;
   const stream = (value, meta = {}) => onDelta(value, { requestId: request.requestId, phase: 'responding', ...meta });
@@ -196,17 +198,30 @@ export async function runOpenDM({
       if (!response) {
         need(newRounds++ < maxNewRounds, 'TURN_TOOL_LIMIT', 'The DM reached this attempt’s processing limit. Your accepted save is unchanged; Retry continues the same request and its existing rolls.');
         let draft = '';
+        // Preserve exact receipts on disk. Only evict old read outputs, leaving
+        // the call and a refetch handle. Never trim the authoritative packet.
+        const measure=()=>measureRequest({input,instructions:context.instructions,tools});
+        let size=measure();
+        if(ctx.modern&&size.bytes>480000){
+          const reads=new Set(input.filter(x=>x.type==='function_call'&&readNames.has(x.name)).map(x=>x.call_id));
+          const latest=input.findLast(x=>x.type==='function_call_output');
+          input=input.map(x=>x!==latest&&x.type==='function_call_output'&&reads.has(x.call_id)&&x.output.length>1000?
+            {...x,output:JSON.stringify({paged:true,callId:x.call_id,instruction:'Older read result is still receipted. Repeat the same read or use a narrower range if needed.'})}:x);
+          size=measure();
+        }
+        const started=performance.now();
+        need(size.bytes<=720000,'CONTEXT_TOOL_LIMIT','This request reached the local context limit. The original pending request and dice are preserved.');
         const received = await service.provider.respond({ model: configuration.model, reasoningEffort: configuration.reasoningEffort,
-          input, instructions: context.instructions, tools, onDelta: chunk => { if (typeof chunk === 'string') { draft += chunk; stream(chunk); } } });
+          input, instructions: context.instructions, tools, signal, onDelta: chunk => { if (typeof chunk === 'string') { draft += chunk; if(!ctx.modern||ctx.finished||ctx.ooc)stream(chunk); } } });
         need(received && typeof received.text === 'string' && Array.isArray(received.output) && Array.isArray(received.toolCalls), 'INCOMPLETE_RESPONSE', 'The DM response did not complete. Your accepted save is unchanged.');
-        response = receipt(operationId, { kind: 'open-dm-provider-round', round, ...configuration }, () => ({ id: received.id ?? null, text: received.text, output: clone(received.output), toolCalls: clone(received.toolCalls) }));
+        response = receipt(operationId, { kind: 'open-dm-provider-round', round, ...configuration }, () => ({ id: received.id ?? null, metrics:roundMetrics(size,started,received), text: received.text, output: clone(received.output), toolCalls: clone(received.toolCalls) }));
         assertRunning();
-        if (response.text !== draft) stream(response.text, { reset: true });
+        if ((response.text !== draft || ctx.modern&&!ctx.finished&&!ctx.ooc) && !response.toolCalls.length) stream(response.text, { reset: true });
       } else {
         // Recheck the durable specification rather than silently accepting a
         // response generated with another model or effort configuration.
         response = receipt(operationId, { kind: 'open-dm-provider-round', round, ...configuration }, () => response);
-        stream(response.text || '', { reset: true });
+        if(!response.toolCalls.length)stream(response.text || '', { reset: true });
       }
       need(response.toolCalls.length <= 40 && (callCount += response.toolCalls.length) <= maxToolCalls, 'TURN_TOOL_LIMIT', 'The DM requested too many local operations. The original pending request and receipts are preserved.');
       if (!response.toolCalls.length) {
@@ -241,6 +256,7 @@ export async function runOpenDM({
         let result, saved;
         try {
           validateOpenToolArguments(args, definition.parameters);
+          if(ctx.modern&&ctx.ooc&&!readNames.has(call.name)&&call.name!=='finish_turn')fail('ACTION_AUTHORITY_REQUIRED','This reference question cannot change the scene or roll dice. Answer it without a played event.');
           const prior = semanticId && semanticOperations.get(semanticId);
           if (prior) {
             need(prior.key === semanticKey, 'OPERATION_COLLISION', 'An already completed operation cannot be changed or repeated under the same identity.');
@@ -252,7 +268,14 @@ export async function runOpenDM({
             for (const key of EVIDENCE_ARRAYS) ctx.evidence[key].push(...clone(recorded.readEvidence?.[key] || []));
             saved = clone(recorded);
           } else {
-            result = await executeTool(ctx, call.name, args);
+            // Only immutable, pinned reads can share a result across staged changes.
+            const cacheKey=['world_read','world_search','world_list','project_guidance_read','campaign_source_read','campaign_source_search'].includes(call.name) && hash([call.name,args]);
+            const hit=cacheKey&&readCache.get(cacheKey);
+            if(hit) result=clone(hit);
+            else {
+              result = await executeTool(ctx, call.name, args);
+              if(cacheKey && result?.ok!==false && readCache.size<32) readCache.set(cacheKey,clone(result));
+            }
             need(result !== undefined, 'INCOMPLETE_TOOL', 'The local operation returned no result.');
             if (readNames.has(call.name)) {
               need(sameState(ctx.state, beforeState) && FLAGS.every(key => isDeepStrictEqual(ctx[key], beforeFlags[key])), 'READ_TOOL_MUTATION', 'A retrieval operation attempted to change the campaign.');
@@ -265,7 +288,7 @@ export async function runOpenDM({
             }
             if (result?.ok !== false && semanticId) semanticOperations.set(semanticId, { key: semanticKey, result: clone(result) });
           }
-          if (result?.ok !== false) ctx.actionErrors = ctx.actionErrors.filter(error => error.operationId !== semanticId || !semanticId);
+          if (result?.ok !== false && semanticId) ctx.actionErrors = ctx.actionErrors.filter(error => error.operationId !== semanticId);
         } catch (error) {
           ctx.state = beforeState; ctx.evidence = beforeEvidence; Object.assign(ctx, beforeFlags); ctx.actionErrors = beforeErrors;
           if (!isRecoverableToolError(error)) throw error;
@@ -280,7 +303,10 @@ export async function runOpenDM({
         const durable = receipt(toolReceiptId, spec, () => clone(saved));
         need(isDeepStrictEqual(saved, durable), 'REPLAY_MISMATCH', 'A replayed campaign operation changed. Preserve the pending request and its original evidence.');
         assertRunning();
-        input.push({ type: 'function_call_output', call_id: call.id, output: JSON.stringify(result) });
+        const output=ctx.modern&&result?.ok===false?{...result,applied:false,instruction:'This failed. Do not imply that the action occurred. Address the exact missing prerequisite, ask for clarification or explain the real limitation. Preserve prior successes and dice.'}:result;
+        const publicRolls=ctx.modern&&ctx.evidence.rolls.slice(beforeEvidence.rolls.length).filter(r=>r.visibility==='public'&&!r.purpose?.startsWith('scheme-'));
+        const delivered=publicRolls?.length&&output?.ok!==false&&!Array.isArray(output)&&typeof output==='object'?{...output,publicRolls}:output;
+        input.push({ type: 'function_call_output', call_id: call.id, output: JSON.stringify(delivered) });
       }
     }
     need(finalText !== null, 'TURN_TOOL_LIMIT', 'The DM reached the maximum operation history for one request. Your last accepted campaign remains unchanged.');

@@ -59,7 +59,7 @@ export class AgentEvaluationProvider {
     const output = calls.map(call => ({ type: 'function_call', call_id: call.id, namespace: call.namespace, name: call.name, arguments: JSON.stringify(call.arguments) }));
     if (answer.text) output.push({ type: 'message', role: 'assistant', status: 'completed', content: [{ type: 'output_text', text: answer.text, annotations: [] }] });
     const result = { id: `agent-eval-${this.runId}-${key}`, text: answer.text, toolCalls: calls, output };
-    this.calls.push({ sequence, requestHash: hash(request), responseHash: hash(answer), toolNames: calls.map(call => call.name), textLength: answer.text.length, model });
+    this.calls.push({ sequence, requestHash: hash(request), responseHash: hash(answer), toolNames: calls.map(call => call.name), textLength: answer.text.length, model, elapsedMs: Date.now()-start, requestBytes:Buffer.byteLength(JSON.stringify({input,instructions,tools})), exposedTools:tools.length, tokenUsage:null });
     // The evaluator supplies a completed answer through a file. This callback
     // exercises provisional UI handling, not actual network token timing.
     if (answer.text) onDelta(answer.text);

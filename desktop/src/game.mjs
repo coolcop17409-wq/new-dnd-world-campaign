@@ -1,3 +1,5 @@
+import { ACTION_IDS } from './dm-contract.mjs';
+import {attack as resolveV5Attack,movementCost} from './mechanics-v5.mjs';
 import { performMechanism, mechanismHazardDue, resolveMechanismHazard } from './mechanism.mjs';
 import { attemptWaterCrossing } from './crossing.mjs';
 import { isDeepStrictEqual } from 'node:util';
@@ -426,7 +428,7 @@ export class GameService {
   }
   validateCommand(command) {
     need(command && command.kind==='action' && text(command.actionId,80), 'Malformed action intent.');
-    const allowed = new Set(['attack','cast','second-wind','action-surge','equip','travel','short-rest','long-rest','check','end-turn','decline-reaction','death-save','move','use-item','escape-grapple','quest-choice','claim-reward','transfer','relationship','mechanism','stand-up','overnight-rest','martial-exploit','revival-attempt','source-scout-route','source-travel-route','approach-talk']);
+    const allowed = new Set(ACTION_IDS);
     need(allowed.has(command.actionId),'This action is not implemented.','UNSUPPORTED_ACTION');
     const keys = new Set(['kind','actionId','targetId','itemId','spellId','attackId','locationId','skillId','options','rolls','intentVersion']);
     need(Object.keys(command).every(k=>keys.has(k)),'Unknown action fields.');
@@ -798,10 +800,9 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     if(spec.ranged&&ctx.state.combat.order.some(o=>o.id!==actor.id&&opposedActors(ctx.state,actor.id,o.id)&&!actorById(ctx.state,o.id)?.defeated&&knownActor(ctx.state,o.id)&&distance(this.position(ctx.state,actor.id),this.position(ctx.state,o.id),ctx.state.scene.coordinateScale||5)<=5))disadvantage=true;
     const mode=ctx.state.combat?.advantages?.[actor.id]?.[target.id] || (advantage===disadvantage?'normal':advantage?'advantage':'disadvantage');
     need(['normal','advantage','disadvantage'].includes(mode),'Attack advantage is unverified.');
+    need([19,20].includes(spec.critical),'This critical threshold needs a source-backed ruling.','UNSUPPORTED_ACTION');
     const roll=this.draw(ctx,id,'attack',{actorId:actor.id,sides:20,count:mode==='normal'?1:2,modifier:spec.modifier,mode});
-    const face=mode==='advantage'?Math.max(...roll.faces):mode==='disadvantage'?Math.min(...roll.faces):roll.faces[0];
-    const total=face+spec.modifier,naturalCritical=face>=spec.critical;
-    const hit=face!==1&&(naturalCritical||total>=target.ac+cover+shieldBonus);
+    const {face,total,hit,critical:naturalCritical}=resolveV5Attack({faces:roll.faces,mode,modifier:spec.modifier,ac:target.ac+shieldBonus,cover,crit:spec.critical});
     const critical=hit&&(naturalCritical || actualDistance<=5&&(tConditions.has('paralyzed')||tConditions.has('unconscious')));
     return {roll,face,total,critical,hit,ac:target.ac+cover+shieldBonus,spec,actorId:actor.id,targetId:target.id};
   }
@@ -931,7 +932,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     // No collision/pathfinding claim: only adjacent grid steps can be automated.
     need(Math.max(Math.abs(q.x-p.x),Math.abs(q.y-p.y))===(state.scene.gridSize||1),'Only one adjacent step is supported; longer paths require each step.','UNSUPPORTED_ACTION');
     need(!state.world.actors.some(a=>opposedActors(state,state.character.id,a.id)&&!a.defeated&&a.visible&&state.scene.markers.some(m=>m.id===a.id)&&distance(p,this.position(state,a.id),state.scene.coordinateScale||state.scene.feetPerCell||5)<=5&&distance(q,this.position(state,a.id),state.scene.coordinateScale||state.scene.feetPerCell||5)>5),'Leaving an enemy’s reach requires a supported opportunity-reaction resolution.','UNSUPPORTED_ACTION');
-    const cost=(state.scene.feetPerCell||5)*(1+(state.scene.difficultCells?.some(c=>c.x===q.x&&c.y===q.y)?1:0)+(state.character.conditions.some(c=>conditionName(c)==='prone')?1:0));
+    const cost=movementCost({feet:state.scene.feetPerCell||5,difficult:!!state.scene.difficultCells?.some(c=>c.x===q.x&&c.y===q.y),crawl:state.character.conditions.some(c=>conditionName(c)==='prone')});
     const b=state.combat.budgets[state.character.id];need(b.movement>=cost,'Not enough movement remains.');b.movement-=cost;p.x=q.x;p.y=q.y;if(ctx.openDM)state.character.position={x:p.x,y:p.y};return {action:'move',cost,position:{x:p.x,y:p.y}};
   }
   rest(ctx,id,command) {

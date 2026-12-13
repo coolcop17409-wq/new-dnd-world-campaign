@@ -74,7 +74,8 @@ export async function executeVisualTool(service,ctx,name,args) {
   const words=query.toLocaleLowerCase().split(/\s+/).filter(Boolean);
   const cached=service.store.listMedia(ctx.id).filter(asset=>words.every(word=>`${asset.name} ${asset.subject||''} ${asset.locationName||''}`.toLocaleLowerCase().includes(word)));
   const results=copy([...cached,...(Array.isArray(local)?local:local?.results||[])]);let notice=null;
-  if(service.referenceImages&&!['world-map','city-map'].includes(kind)){
+  const approved=cached.some(a=>a.provider==='approved-local');
+  if(!approved&&service.referenceImages&&!['world-map','city-map'].includes(kind)){
    try{const found=await service.referenceImages.search(query,{limit:8,kind:kind||'reference'});results.push(...list(found?.results));notice=found?.notice||null;}
    catch(error){notice='Internet image search is unavailable; verified local images remain available.';}
   }
@@ -90,7 +91,8 @@ export async function executeVisualTool(service,ctx,name,args) {
   need(pinned,'Search for this exact image before displaying it.','VISUAL_SOURCE_UNAVAILABLE');
   const subjects=checkedSubjects(ctx,args.subjects,pinned);
   for(const subject of subjects){
-   if(canonicalSubject(ctx.state,subject))need(pinned.canonicalSubjectId===subject.id&&pinned.referenceOnly!==true,'This character needs its approved likeness; an internet lookalike cannot replace it. Use an honest unavailable notice while the approved gallery is unavailable.','VISUAL_CANONICAL_REQUIRED');
+   if(pinned.provider==='approved-local')need(['person','creature'].includes(subject.kind)&&subject.id===pinned.canonicalSubjectId,'A local portrait belongs only to its approved character.','VISUAL_CANONICAL_REQUIRED');
+   if(canonicalSubject(ctx.state,subject)||service.store.listMedia(ctx.id).some(a=>a.provider==='approved-local'&&a.canonicalSubjectId===subject.id))need(pinned.canonicalSubjectId===subject.id&&pinned.referenceOnly!==true,'This character needs its approved likeness; an internet lookalike cannot replace it. Use an honest unavailable notice while the approved gallery is unavailable.','VISUAL_CANONICAL_REQUIRED');
    if(pinned.kind==='world-map')need(subject.kind==='reference','The world map is an informational reference, not a picture of this scene.');
    if(pinned.kind==='city-map')need(subject.kind==='reference'||subject.kind==='scene'&&knownCityMatches(ctx.state,pinned),'A city map may illustrate its actual known city scene, not another place or a person.');
   }
@@ -125,10 +127,10 @@ export async function executeVisualTool(service,ctx,name,args) {
 
 function safeSourceURL(value){try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&['github.com','raw.githubusercontent.com','commons.wikimedia.org','creativecommons.org','www.gnu.org','gnu.org','artlibre.org','www.wikidata.org'].includes(u.hostname);}catch{return false;}}
 function publicSubjects(value){return Array.isArray(value)&&value.length>0&&value.length<=12&&value.every(s=>s&&['scene','person','creature','object','reference'].includes(s.kind)&&text(s.id,180)&&text(s.label,300));}
-function publicImage(item){const a=item?.asset;return item?.kind==='visual'&&item.schemaVersion===1&&publicSubjects(item.subjects)&&text(item.caption,600)&&/^[a-f0-9]{64}$/.test(a?.sha256||'')&&text(a.id,180)&&['image/png','image/jpeg','image/webp'].includes(a.mediaType)&&Number.isSafeInteger(a.width)&&a.width>0&&Number.isSafeInteger(a.height)&&a.height>0&&safeSourceURL(a.sourceUrl);}
+function publicImage(item){const a=item?.asset;return item?.kind==='visual'&&item.schemaVersion===1&&publicSubjects(item.subjects)&&text(item.caption,600)&&/^[a-f0-9]{64}$/.test(a?.sha256||'')&&text(a.id,180)&&['image/png','image/jpeg','image/webp'].includes(a.mediaType)&&Number.isSafeInteger(a.width)&&a.width>0&&Number.isSafeInteger(a.height)&&a.height>0&&(safeSourceURL(a.sourceUrl)||(a.provider==='approved-local'&&a.sourceUrl==='local-portrait:'+a.sha256&&item.subjects.every(s=>s.id===a.canonicalSubjectId)));}
 
 export function publicVisualAttachments(evidence) {
- return list(evidence?.outcomes).filter(publicImage).map(item=>({assetId:item.asset.id,sha256:item.asset.sha256,caption:item.caption,alt:item.subjects.map(s=>s.label).join(', '),subjects:copy(item.subjects),mediaType:item.asset.mediaType,width:item.asset.width,height:item.asset.height,sourceUrl:item.asset.sourceUrl,...(text(item.asset.attribution,5000)?{attribution:item.asset.attribution}:{}),...(text(item.asset.license,5000)?{license:item.asset.license}:{}),...(safeSourceURL(item.asset.licenseUrl)?{licenseUrl:item.asset.licenseUrl}:{}),referenceOnly:item.referenceOnly===true}));
+ return list(evidence?.outcomes).filter(publicImage).map(item=>({assetId:item.asset.id,sha256:item.asset.sha256,caption:item.caption,alt:item.subjects.map(s=>s.label).join(', '),subjects:copy(item.subjects),mediaType:item.asset.mediaType,width:item.asset.width,height:item.asset.height,...(item.asset.provider==='approved-local'?{localPortrait:true}:{sourceUrl:item.asset.sourceUrl}),...(text(item.asset.attribution,5000)?{attribution:item.asset.attribution}:{}),...(text(item.asset.license,5000)?{license:item.asset.license}:{}),...(safeSourceURL(item.asset.licenseUrl)?{licenseUrl:item.asset.licenseUrl}:{}),referenceOnly:item.referenceOnly===true}));
 }
 export function visualNotes(evidence) {
  return list(evidence?.outcomes).filter(item=>item?.kind==='visual-unavailable'&&item.schemaVersion===1&&publicSubjects(item.subjects)&&text(item.reason,600)).map(item=>({subjects:copy(item.subjects),reason:item.reason,text:`Image unavailable for ${item.subjects.map(s=>s.label).join(', ')}: ${item.reason}`}));

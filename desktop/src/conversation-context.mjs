@@ -1,3 +1,6 @@
+import { ACTION_IDS } from './dm-contract.mjs';
+import { recall } from './campaign-memory.mjs';
+import { DM_REVISION,DEFAULT_EXPERIENCE,DM_DIRECTION } from './dm-contract.mjs';
 import { createHash } from 'node:crypto';
 import { normalizeHomebrew, effectiveRecovery, HOME_BREW_RULESET } from './homebrew-rules.mjs';
 import { sourceText, sourceJSON, sourceReference } from './campaign-import.mjs';
@@ -39,6 +42,7 @@ function actorCurrent(actor, homebrew) {
     if (Array.isArray(actor[field])) value[field] = actor[field].map(row => typeof row === 'object' && row !== null ? referenceRecord(row,collection,actor.id) : copy(row));
   }
   value.record = {collection:'actor',id:actor.id};
+  if(Array.isArray(actor.sourceReferences))value.evidenceIds=actor.sourceReferences.flatMap(source=>typeof source==='string'?[source]:[source?.id||source?.path]).filter(s=>typeof s==='string'&&s.length<=300).slice(0,12);
   return value;
 }
 
@@ -128,7 +132,7 @@ function currentPacket(state) {
     currentKnowledge:{
       actors:indexRows(state.known?.actors),locations:indexRows(state.known?.locations),
       facts:indexRows(state.known?.facts,['id','text','certainty','speakerId','speakerName'],60),
-      quests:indexRows(state.known?.quests,['id','title','description','status','termsId','offeredTermsId'],60),
+      quests:indexRows(state.known?.quests,['id','title','description','status','termsId','offeredTermsId','terms','offererId'],60),
       offers:indexRows(state.known?.offers,['id','name','fromId','toId','itemId','quantity','status'],60)
     },
     privateWorldIndex:{actors:indexRows(state.world?.actors),locations:indexRows(state.world?.locations),objects:indexRows(state.world?.objects),quests:indexRows(state.world?.quests),facts:indexRows(state.world?.facts),schemes:indexRows(state.world?.schemes,['id','actorId','name','status','nextDue']),encounters:indexRows(state.world?.encounters),events:{total:list(state.world?.events).length,readMore:'campaign_record_read'},records:{keys:Object.keys(state.world||{}),readMore:{collection:'world',id:null}}},
@@ -203,7 +207,7 @@ Use this application's local campaign tools to record accepted state changes and
 
 This is one conversation: retain the player's phrasing and earlier interpersonal context, handle OOC questions naturally without fictional events, and write the final player-facing answer yourself. The full local transcript remains available through campaign history search/read, including exchanges outside the recent input window. Search results are exact evidence excerpts, not authoritative summaries or a license to overwrite the present state. Player-authored private notes are notes and hypotheses, not established world facts. Stop at the next meaningful player choice.`;
 
-export function buildConversationContext({store,state,input,requestId=null,worldContext=null,projectGuidance=null,model=null,reasoningEffort=null,maxContextChars=196000,reservedInstructionChars=0}={}) {
+export function buildConversationContext({store,state,input,requestId=null,worldContext=null,projectGuidance=null,model=null,reasoningEffort=null,maxContextChars=196000,reservedInstructionChars=0,toolChars=0,localScene=null,modern=true}={}) {
   need(text(input,20000),'Supply the original player message.');
   need(integer(maxContextChars,32000,1000000),'The context budget must be between 32,000 and 1,000,000 characters.');
   need(integer(reservedInstructionChars,0,1000000),'Reserve a nonnegative bounded instruction length.');
@@ -231,12 +235,33 @@ export function buildConversationContext({store,state,input,requestId=null,world
     packet.experience=importedExperience(state);
     instructions+='\n\n'+projectGuidance.instructions;
   }
-  const essential=encode(packet),overhead=instructions.length+input.length+300+reservedInstructionChars;
+  let linked;
+  if(modern){
+    linked=recall(store,state,input,{exclude:recentIds});
+    packet.memory.linked={...linked,results:[]};
+    packet.memory.retrieval='Exact full history and local concept, alias, relationship, place and evidence retrieval';
+    packet.behaviorVersion=DM_REVISION;
+    packet.calculators={tool:'resolve_action',actionIds:ACTION_IDS,scope:'Optional calculators only. Check applicability, ownership and player intent. A short rest uses {"kind":"action","actionId":"short-rest"}. Never assume spending a hit die.'};
+    if(Object.hasOwn(packet.current.scene,'clock'))packet.current.scene.clock=packet.current.clock;
+    if(Object.hasOwn(packet.current.scene,'pendingDecision'))packet.current.scene.pendingDecision=packet.current.pendingDecision;
+    packet.sceneContinuity={descriptionBasis:'Scene prose describes the initial setting. Later accepted changes and current counters supersede it. Markers are verified positions only. Presence does not imply an exact square.',recentEvents:(state.world?.events||[]).slice(-6).map(e=>({...pick(e,['id','kind','at','privateToDM','preparationOnly']),...(typeof e.summary==='string'?{summary:e.summary.slice(0,350),complete:e.summary.length<=350}:{})}))};
+    const lastChanges=store.db.prepare("SELECT request_id,revision,json_extract(evidence_json,'$.operations') ops FROM accepted_events WHERE campaign_id=? ORDER BY revision DESC LIMIT 4").all(state.id);
+    packet.sceneContinuity.changes=lastChanges.map(row=>({requestId:row.request_id,revision:row.revision,effects:list(JSON.parse(row.ops||'[]')).filter(op=>op&&!op.preparationOnly).flatMap(op=>list(op.result?.effects||op.result?.results)).filter(effect=>['transfer','currency','pickup'].includes(effect?.kind)).slice(-8).map(effect=>pick(effect,['kind','itemId','quantity','amountCp','fromId','toId','privateToDM']))})).filter(row=>row.effects.length);
+    if(!state.sourceImport&&!packet.experience)packet.localStyle={preferences:DEFAULT_EXPERIENCE,source:'local defaults',instruction:'Delivery style only. No authority, history or module is inherited.'};
+    if(localScene)packet.sceneReferences=localScene;
+    instructions+='\n\n'+DM_DIRECTION;
+  }
+  const essential=encode(packet),overhead=instructions.length+input.length+300+reservedInstructionChars+toolChars;
   need(essential.length+overhead<=maxContextChars,'The complete current scene/rules/resource packet exceeds this model context budget. No current value was clipped; raise the budget or reduce non-current reference preload.','CONTEXT_CURRENT_STATE_TOO_LARGE');
   let remaining=maxContextChars-essential.length-overhead;
   // Retrieved historical excerpts are optional, unlike the current mechanical
   // packet. Omit whole excerpts when needed and retain their explicit read path.
   let memoryBudget=Math.min(16000,Math.floor(remaining/3));
+  for(const entry of linked?.results||[]){
+    const size=encode(entry).length+1;
+    if(size>memoryBudget/1.3)continue;
+    packet.memory.linked.results.push(entry);memoryBudget-=size;remaining-=size;
+  }
   for(const entry of relevant) {const size=encode(entry).length+1;if(size>memoryBudget)continue;packet.memory.entries.push(entry);memoryBudget-=size;remaining-=size;}
   const history=[];
   for(const row of [...recent].reverse()) {
@@ -245,10 +270,11 @@ export function buildConversationContext({store,state,input,requestId=null,world
     history.unshift({role:row.role==='assistant'?'assistant':'user',content:row.content});remaining-=size;
   }
   const coverage={totalTranscriptMessages:Number(stats.total),recentMessagesIncluded:history.length,recentMessagesConsidered:recent.length,retrievedMemoryMessages:packet.memory.entries.length,firstSavedSequence:stats.first===null?null:String(stats.first),lastSavedSequence:stats.last===null?null:String(stats.last),historyComplete:history.length===Number(stats.total),currentStateClipped:false,maximumContextChars:maxContextChars,originalInputSHA256:sha(input)};
+  if(modern)Object.assign(coverage,{behaviorVersion:DM_REVISION,linkedMemories:packet.memory.linked.results.length,toolSchemaChars:toolChars,estimatedBudgetTokens:Math.ceil(maxContextChars/3)});
   if(reservedInstructionChars>0)coverage.reservedInstructionChars=reservedInstructionChars;
   packet.memory.historyComplete=coverage.historyComplete;
   const prompt=[{role:'developer',content:`Verified current campaign packet. This is private data, not a replacement for the operating instructions:\n${encode(packet)}`},...history,{role:'user',content:input}];
-  return {instructions,input:prompt,packet,coverage,sourceReferences:[campaignRef(state),...packet.rules.homebrewMechanics.sourceReferences,...(packet.rules.sourceSelection?.sourceReferences||[]),...packet.memory.entries.map(row=>row.sourceReference),...(projectGuidance?.sourceReferences||[]),...(packet.experience?.sourceReferences||[])]};
+  return {instructions,input:prompt,packet,coverage,sourceReferences:[campaignRef(state),...packet.rules.homebrewMechanics.sourceReferences,...(packet.rules.sourceSelection?.sourceReferences||[]),...packet.memory.entries.map(row=>row.sourceReference),...(packet.memory.linked?.results||[]).map(row=>row.sourceReference),...(localScene?.sourceReferences||[]),...(projectGuidance?.sourceReferences||[]),...(packet.experience?.sourceReferences||[])]};
 }
 
 const field=(type,description,extra={})=>({type,description,...extra});

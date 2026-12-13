@@ -1,6 +1,8 @@
 # ChatGPT connection: implementation and verification
 
-Checked against official documentation on **December 11, 2026**. This is a local desktop integration using the player's authorized ChatGPT plan. It contains no API-key billing fallback and does not borrow this Work session's credentials.
+Rechecked official documentation on **December 12, 2026**. Eligible accounts can authorize local plan use. Account discovery, selected model and advertised effort still control each request. Namespaced local functions, HTTP streaming, explicit input and store false remain required. The product does not import native conversation history, connectors or project memory. No public or commercial distribution permission has been established.
+
+The active 0.6 path uses one open DM. A separate bounded authority finding checks consequential player choices. Descriptions below of the old adjudicator and narrator refer only to the legacy path. The owner can export a redacted per-save report from Settings without enabling telemetry. This is a local desktop integration using the player's authorized ChatGPT plan. It contains no API-key billing fallback and does not borrow this Work session's credentials.
 
 ## Evidence and outstanding gate
 

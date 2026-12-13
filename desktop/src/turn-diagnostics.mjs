@@ -1,0 +1,35 @@
+// No file is produced unless the owner chooses Export. Do not serialize a
+// provider object, campaign record, error detail, argument, id or quoted text.
+const count = value => Number.isSafeInteger(value) && value >= 0 ? value : null;
+const efforts = new Set(['minimal','none','low','medium','high','xhigh','max']);
+const failures = new Set(['account_ineligible','usage_limit','model_unavailable','unsupported_reasoning_effort','unsupported_tool','response_incomplete','invalid_stream','TURN_CANCELLED','TURN_TOOL_LIMIT','REPLAY_MISMATCH','SAVE_UNVERIFIED','INVALID_ACTION','INVALID_ADJUDICATION','ACTION_AUTHORITY_REQUIRED','CONTEXT_CURRENT_STATE_TOO_LARGE','CONTEXT_TOOL_LIMIT','VISUAL_REVIEW_REQUIRED','SCHEME_REVIEW_REQUIRED','INVALID_TOOL_ARGUMENTS','AUTHORITY_REVIEW_REQUIRED','WORLD_OFFLINE']);
+const code = raw => failures.has(raw) ? raw : 'other';
+export function measureRequest({input, instructions, tools}) {
+  const bytes = Buffer.byteLength(JSON.stringify({input,instructions,tools}));
+  return {bytes, estimatedTokens:Math.ceil(bytes/3), toolCount:tools.length};
+}
+export function roundMetrics(sent, start, response) {
+  const u=response.usage;
+  return {...sent, ms:Math.round(performance.now()-start), inputTokens:count(u?.input_tokens),outputTokens:count(u?.output_tokens),cachedTokens:count(u?.input_tokens_details?.cached_tokens),reasoningTokens:count(u?.output_tokens_details?.reasoning_tokens)};
+}
+function safeRound(m) {
+  return Object.fromEntries(['bytes','estimatedTokens','toolCount','ms','inputTokens','outputTokens','cachedTokens','reasoningTokens'].map(k=>[k,count(m?.[k])]));
+}
+export function redactedDiagnostics(store,id,version) {
+  store.load(id);
+  const rows=store.db.prepare("SELECT id FROM requests WHERE campaign_id=? AND json_extract(command_json,'$.conversationVersion')=1 ORDER BY rowid DESC LIMIT 12").all(id);
+  return {schema:1,version,platform:process.platform,arch:process.arch,scope:'Latest 12 open conversations in the selected local save. No conversation, identifiers, sources or tool arguments. Timings include only completed model calls.',turns:rows.map(({id:key})=>{
+    const r=store.request(id,key), receipts=store.receipts(id,key);
+    const single=name=>receipts.find(x=>x.operationId===name)?.result;
+    const config=single('provider:open-dm:configuration'), c=single('provider:open-dm:context')?.coverage;
+    const tools=receipts.filter(x=>x.operationId.startsWith('tool:open-dm:'));
+    const rounds=receipts.filter(x=>x.operationId.startsWith('provider:open-dm:round:')).sort((a,b)=>Number(a.operationId.split(':').at(-1))-Number(b.operationId.split(':').at(-1)));
+    const m=config?.model;
+    return {status:r.status,error:r.error?code(r.error.code):null,model:typeof m==='string'&&/^gpt-[0-9][a-z0-9.-]{0,60}$/.test(m)?m:null,effort:efforts.has(config?.reasoningEffort)?config.reasoningEffort:null,
+      context:{recent:count(c?.recentMessagesIncluded),history:count(c?.totalTranscriptMessages),memory:count(c?.retrievedMemoryMessages),linked:count(c?.linkedMemories),clipped:c?.currentStateClipped===false?false:null},
+      rounds:rounds.map(x=>safeRound(x.result?.metrics)), authorityChecks:receipts.filter(x=>x.operationId.startsWith('authority:')).length,
+      toolCalls:tools.length, retrievalCalls:tools.filter(x=>x.result.readOnly).length,errors:tools.filter(x=>x.result.failed).map(x=>code(x.result.result?.code)),
+      gameplayEvent:!!store.db.prepare('SELECT 1 FROM accepted_events WHERE campaign_id=? AND request_id=?').get(id,key),
+      transcriptMessages:store.db.prepare('SELECT count(*) AS n FROM transcript WHERE campaign_id=? AND request_id=?').get(id,key).n};
+  })};
+}

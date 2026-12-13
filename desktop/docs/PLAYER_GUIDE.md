@@ -1,5 +1,13 @@
 # Playing Solo DnD World
 
+## 0.6 development build
+
+Close the app, extract the Windows ZIP and run the installer over the existing installation. The portable folder must be extracted in full. Use only one copy at a time. Keep the same save folder. When resuming an interrupted response choose **Retry response** once without sending the action again. Existing requests retain their original tools and model. New behavior starts with the next request. Back up privately with **Settings and backups → Export campaign** before changing versions. Opening a save does not create a turn.
+
+Speak naturally in chat. Use “OOC” at the start for explicit reference questions. Ask about an old promise using a name or a description. Distinguish a rumor from a witnessed fact. Ask the DM to check the original exchange if needed. All other gameplay panels are informational. The DM can use exact SRD 5.1 references after local rules. The source credit is in **2014-CREDITS.md**.
+
+Under **Settings and backups**, choose an introduced person and **Add portrait** to select an existing approved local PNG or JPEG up to 12 MB. Ask in chat to show that character by name. Portrait bytes stay in the save and its exports. No image is generated. **Export DM diagnostics** saves a local JSON report for the most recent twelve chat requests including interrupted replies. Inspect it before sharing. Save backups contain private campaign information and must never be sent as diagnostic reports.
+
 This is a private alpha for separate local campaigns. You can create a new character or import a verified source campaign as an independent local copy. Importing never changes Valenthia’s GitHub game or its writer. Read the release status alongside your download: a package being built is different from it being signed or tested on your operating system.
 
 ## First launch

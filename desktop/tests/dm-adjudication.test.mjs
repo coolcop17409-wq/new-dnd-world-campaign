@@ -26,6 +26,26 @@ function fixture(t,{delegateDice=true}={}) {
   return{store,service,ctx,id,request,base,reviews,run,fiction,effects,roll};
 }
 const local=ctx=>ctx.state.scene.locationId||ctx.state.scene.id;
+test('local independent plans stop time at a due meeting and cannot broadcast a private vote to other actors',async t=>{
+ const f=fixture(t),{ctx}=f;
+ ctx.modern=true;
+ const person=await npc(f),now=ctx.state.clock.day*1440+ctx.state.clock.minute;
+ ctx.state.world.schemes=[];
+ const event={kind:'scheme',actorId:person.id,id:'guild',status:'waiting',description:'Request a guild hearing.',nextDue:now+5};
+ await f.fiction(event,'plan');
+ await assert.rejects(f.fiction({kind:'time',minutes:6,description:'Wait here.'},'skip'),{code:'SCHEME_REVIEW_REQUIRED'});
+ assert.equal(ctx.state.clock.minute,f.base.clock.minute);
+ const report={kind:'news',id:'request',speakerId:person.id,channel:'witness',locationId:local(ctx),statement:'I requested a hearing.',sourceEventId:f.request.requestId+':plan'};
+ await assert.rejects(f.fiction(report,'future'),/past event/);
+ await f.fiction({kind:'time',minutes:5,description:'Wait here for five minutes.'},'wait');
+ await f.fiction({...event,status:'resolved',description:'The request is delivered, with no vote.',expectedNextDue:now+5,nextDue:null},'deliver');
+ report.sourceEventId=f.request.requestId+':deliver';
+ await f.fiction(report,'news');
+ assert.equal(ctx.state.world.news[0].certainty,'reported');
+ assert.ok(!JSON.stringify(ctx.state.known).includes(report.statement));
+ await assert.rejects(f.fiction({...report,id:'copy'},'duplicate'),/already recorded/);
+ assert.equal(ctx.state.world.news.length,1);
+});
 async function npc(f,id='inkkeeper',visible=true){await f.fiction({kind:'actor',id,name:'Nera',description:'An ink-stained archivist arranging books.',locationId:local(f.ctx),visible,localFiction:true,motive:'Privately wants the missing folio recovered.',knowledge:['The folio was taken by a trusted colleague.']},`create-${id}`);return f.ctx.state.world.actors.find(a=>a.id===id)}
 const mechanical=(actorId,effects,other={})=>({actorId,budget:'none',effects,...other});
 

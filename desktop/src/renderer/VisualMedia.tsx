@@ -16,7 +16,7 @@ function VisualCard({ visual, enlarge, openSource }: {
     </button> : <div className="visual-missing" role="status">Image unavailable for {title}. The conversation and saved campaign remain available.</div>}
     <figcaption>
       <span>{visual.caption || title}</span>
-      {openSource && /^[a-f0-9]{64}$/.test(visual.sha256 || "") && <button type="button" className="text-button visual-source" onClick={() => {
+      {openSource && !visual.localPortrait && /^[a-f0-9]{64}$/.test(visual.sha256 || "") && <button type="button" className="text-button visual-source" onClick={() => {
         setSourceError("");
         openSource(visual.sha256).catch(error => setSourceError(error?.message || "The image source could not be opened."));
       }}>Image source</button>}

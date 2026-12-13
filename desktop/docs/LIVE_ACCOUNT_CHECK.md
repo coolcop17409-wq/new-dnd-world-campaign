@@ -1,5 +1,11 @@
 # Live account diagnostic
 
+## Installed app check
+
+Use a disposable new campaign. Connect ChatGPT using your own account. Select an offered model and High if offered. This uses your plan allowance. Send “I look around. Who can I approach here?” Then address someone the DM actually placed nearby. Ask “OOC, what did they say and what remains undecided?” Close and reopen. Confirm one copy of each exchange, no new gameplay event from the OOC question, no extra expenditure, and the same pending choice. In Settings and backups, choose **Export DM diagnostics**. Inspect the local JSON for committed turns, selected model and effort, actual receipt counts, errors, context coverage and usage if returned. It excludes dialogue. Check the prose and scene separately. A connection badge alone is insufficient.
+
+## Optional developer check
+
 Connect ChatGPT in the installed app and explicitly select an available model first. Close the app before running this opt-in source diagnostic from `desktop`:
 
 ```text

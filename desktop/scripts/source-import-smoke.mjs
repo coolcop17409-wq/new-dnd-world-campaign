@@ -22,6 +22,7 @@ let app = await start();
 try {
   await assertSandbox(app);
   let page = await app.firstWindow();
+  page.setDefaultTimeout(150000);
   await page.setViewportSize({ width: 1400, height: 1000 });
   await page.waitForFunction(() => !!window.game);
   await app.evaluate(({ dialog }, archive) => { dialog.showOpenDialog = async () => ({ canceled: false, filePaths: [archive] }); }, path.resolve(archive));
@@ -57,6 +58,9 @@ try {
     if (panel === "Scene map") assert.equal(await page.locator(".map-marker").count(), imported.scene.markers.filter((marker) => marker.visible !== false && Number.isFinite(marker.x) && Number.isFinite(marker.y)).length, "All recorded visible positions render in the reference diagram");
     if (panel === "Inventory") for (const item of imported.character.inventory.filter((item) => item.transferable === false || item.custodyUncertain)) assert.equal(await page.locator(".inventory-card").filter({ has: page.locator("strong").filter({ hasText: item.name }) }).getByRole("button", { name: /^(Give|Equip|Use)$/ }).count(), 0, "Uncertain custody is a reference, not a transfer, equipment or use action");
   }
+  const selectedMap = imported.atlas.maps.find((map) => map.asset?.startsWith("data:image/png;base64,"));
+  assert.ok(selectedMap,'The source attachment must be present alongside shared maps.');
+  if(imported.atlas.maps.length>1) await page.getByRole("combobox",{name:"Reference map"}).selectOption(selectedMap.id);
   await page.locator('svg image[href^="data:image/png;base64,"]').waitFor();
   const decoded = await page.evaluate(async () => { const element = document.querySelector('svg image[href^="data:image/png;base64,"]'); const image = new Image(); image.src = element.getAttribute("href"); await image.decode(); return { width: image.naturalWidth, height: image.naturalHeight }; });
   const approvedMap = imported.atlas.maps.find((map) => map.asset?.startsWith("data:image/png;base64,"));
@@ -77,6 +81,7 @@ try {
   app = await start();
   await assertSandbox(app);
   page = await app.firstWindow();
+  page.setDefaultTimeout(150000);
   await page.waitForFunction(() => !!window.game);
   const reopened = (await state(page)).view;
   assert.equal(reopened.id, restoredId);

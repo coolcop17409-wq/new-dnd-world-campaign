@@ -118,7 +118,7 @@ function record(ctx, args, result, kind, { changed = true, privateToDM = false, 
   ctx.evidence.operations.push(row);
   ctx.evidence.outcomes.push({ ...copy(result), preparationOnly, ...(privateToDM ? { privateToDM: true } : {}) });
   if (changed) { ctx.changed = true; if (!preparationOnly) ctx.performed = true; ctx.state.world.events ||= []; ctx.state.world.events.push({ id: `${ctx.request.requestId}:${args.operationId}`, kind, at: copy(ctx.state.clock), provenance: provenance(ctx, args, result.localFiction === true), privateToDM, preparationOnly, summary: result.summary || result.description || result.statement || kind }); }
-  return { ok: true, ...result, preparationOnly, ...(privateToDM ? { privateToDM: true } : {}) };
+  return { ok: true, ...(ctx.modern?{requestId:ctx.request.requestId,operationId:args.operationId}:{}), ...result, preparationOnly, ...(privateToDM ? { privateToDM: true } : {}) };
 }
 
 async function fiction(service, ctx, args) {
@@ -262,8 +262,28 @@ async function fiction(service, ctx, args) {
     keys(event, [...common, 'minutes', 'description'], ['minutes', 'description']);
     need(integer(event.minutes, 1, 525600) && text(event.description, 6000) && !state.combat, 'Record actual noncombat elapsed time with its basis.');
     await authorize(service, ctx, args, 'time', 'Advance actual fictional time through the described activity.', event);
+    if(ctx.modern){
+      const stop=state.world.schemes.filter(s=>s.resolver==='open-dm'&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue>=clockValue(state.clock)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
+      if(stop)fail('A local plan falls due in '+(stop.nextDue-clockValue(state.clock))+' minutes. Advance only to that point, resolve it, then stop if a choice is reachable.','SCHEME_REVIEW_REQUIRED');
+    }
     advanceTime(service, state, event.minutes);
     return record(ctx, args, { kind: 'time', minutes: event.minutes, description: event.description }, 'time');
+  }
+  if (event.kind === 'news') {
+    keys(event,['kind','id','sourceEventId','speakerId','statement','channel','factionId','locationId'],['id','sourceEventId','speakerId','statement','channel','locationId']);
+    const actor=actorById(state,event.speakerId),origin=state.world.events.find(e=>e.id===event.sourceEventId);
+    need(safeId(event.id)&&actor&&actor.id!==state.character.id&&awake(actor)&&actor.locationId===event.locationId,'News requires an actual independent local speaker at its origin.');
+    need(origin&&!origin.preparationOnly&&origin.kind!=='news'&&origin.at&&clockValue(origin.at)<=clockValue(state.clock),'News must derive from an actual past event. Never circulate a proposal, future plan or a chain of rumors.');
+    need(!list(state.world.news).some(r=>r.id===event.id||r.sourceEventId===event.sourceEventId&&r.speakerId===event.speakerId),'This report is already recorded.');
+    need(text(event.statement,2000)&&['witness','dispatch','public-notice'].includes(event.channel),'Specify the report and how it reached the speaker.');
+    const learned=actor.knowledge;
+    const knows=list(learned).some(f=>f?.provenance?.requestId===origin.provenance?.requestId&&f?.provenance?.operationId===origin.provenance?.operationId);
+    const owns=state.world.schemes.some(s=>s.actorId===actor.id&&s.provenance?.requestId===origin.provenance?.requestId&&s.provenance?.operationId===origin.provenance?.operationId);
+    need(knows||owns,'This speaker needs personal evidence of the originating event.');
+    if(event.factionId!=null)need(safeId(event.factionId)&&actor.factionId===event.factionId,'A faction report needs established membership.');
+    const news={...copy(event),at:copy(state.clock),certainty:'reported',provenance:provenance(ctx,args)};
+    (state.world.news||=[]).push(news);
+    return record(ctx,args,news,'news',{privateToDM:true});
   }
   if (event.kind === 'scheme') {
     keys(event, [...common, 'id', 'actorId', 'description', 'nextDue', 'status', 'expectedNextDue'], ['id', 'nextDue', 'status']);
@@ -272,7 +292,16 @@ async function fiction(service, ctx, args) {
     if (scheme) { need(scheme.localFiction === true && scheme.resolver === 'open-dm', 'A source-owned plan must use its owning resolver.'); need(event.expectedNextDue === scheme.nextDue, 'The plan cursor changed.', 'STALE_STATE'); need(scheme.nextDue !== null && scheme.nextDue <= clockValue(state.clock), 'Cannot resolve a future independent event before fictional time reaches it.'); }
     else need(event.status === 'waiting' && actorById(state, event.actorId) && text(event.description, 6000), 'A new plan needs an actual independent actor and intention.');
     need(event.status !== 'waiting' || event.nextDue !== null && event.nextDue > clockValue(state.clock), 'The next independent review must follow current fictional time.');
+    if(ctx.modern){
+      need(scheme?(!event.actorId||event.actorId===scheme.actorId):event.actorId!==state.character.id,'The player cannot be assigned an independent scheme.');
+      if(scheme){
+        need(service.dueSchemes(state)[0]?.id===scheme.id,'Review the earliest due event first.','SCHEME_REVIEW_REQUIRED');
+        need(text(event.description,6000),'Record what actually changed or why the independent plan was held.');
+        need(event.status!=='resolved'||event.nextDue===null,'A resolved plan has no next review.');
+      }
+    }
     const recordData = { id: event.id, actorId: scheme?.actorId || event.actorId, description: event.description || scheme.description, status: event.status, nextDue: event.nextDue, localFiction: true, resolver: 'open-dm', provenance: provenance(ctx, args, true) };
+    if (scheme&&ctx.modern)recordData.lastOutcome={at:copy(state.clock),due:scheme.nextDue,description:event.description,basis:args.basis};
     if (scheme) Object.assign(scheme, recordData); else state.world.schemes.push(recordData);
     return record(ctx, args, { kind: 'scheme', schemeId: event.id, status: event.status, nextDue: event.nextDue, summary: scheme ? 'A due independent plan was adjudicated at actual fictional time.' : 'An independent local intention was recorded, without preplaying its outcome.' }, 'scheme', { privateToDM: true, preparationOnly: !scheme });
   }

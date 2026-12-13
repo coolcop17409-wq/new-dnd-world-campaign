@@ -3703,6 +3703,35 @@ function Settings({
       )}
       {view && (
         <section>
+          <h3>Approved portraits</h3>
+          <p>Choose an existing picture for a known person. It stays with this save and its backups. Ask the DM in chat to show it.</p>
+          <form onSubmit={e=>{
+            e.preventDefault();
+            const actorId=new FormData(e.currentTarget).get("person");
+            run("portrait",async()=>{
+              const r=await api("addPortrait",{campaignId:view!.id,actorId});
+              if(r?.saved)onNotice("Approved portrait saved with this campaign.");
+            });
+          }}>
+            <select name="person" aria-label="Portrait subject">
+              {[...new Map([view.character,...rows(view.party),...rows(view.known?.actors)].filter(a=>a?.id&&a.name).map(a=>[a.id,a.name])).entries()].map(([id,name])=><option key={id} value={id}>{name}</option>)}
+            </select>
+            <button type="submit" className="secondary" disabled={!!working || busy || !!view.pending?.length}>Add portrait</button>
+          </form>
+        </section>
+      )}
+      {view && (
+        <section>
+          <h3>DM diagnostics</h3>
+          <p>Export model settings, timings, token counts, errors and save status for up to 12 recent turns. No conversation text, campaign names, private story details or credentials. Nothing is uploaded.</p>
+          <button className="secondary" disabled={!!working || busy} onClick={() => run("diagnostics", async () => {
+            const r = await api("exportDiagnostics", { campaignId: view!.id });
+            if (r?.saved) onNotice("Redacted DM diagnostics saved.");
+          })}>Export DM diagnostics</button>
+        </section>
+      )}
+      {view && (
+        <section>
           <h3>Personal notes</h3>
           <p>
             Manage private notes without changing campaign events or character

@@ -9,6 +9,7 @@ import { CampaignStore } from '../src/store.mjs';
 import { GameService } from '../src/game.mjs';
 import { loadBundledContent } from '../src/content.mjs';
 import { WorldRepository } from '../src/world-retrieval.mjs';
+import { ProjectGuidance } from '../src/project-guidance.mjs';
 import { AgentEvaluationProvider } from './agent-evaluation-provider.mjs';
 
 const directory = process.argv[2] && resolve(process.argv[2]);
@@ -23,9 +24,10 @@ const hash = value => createHash('sha256').update(JSON.stringify(value)).digest(
 const attempt = (existing?.resumes?.length || 0) + (resume ? 1 : 0);
 const provider = new AgentEvaluationProvider({ directory: join(directory, attempt ? `provider-resume-${attempt}` : 'provider') });
 const content = loadBundledContent();
+const projectGuidance = new ProjectGuidance({ cacheDir:join(directory,'guidance'),fetchImpl:async()=>{throw Error('Pinned guidance only');} });
 const worldRepository = new WorldRepository({ cacheDir: join(directory, 'world-cache'), fetchImpl: async () => { throw new Error('Evaluation deliberately uses the verified bundled revision offline.'); } });
 let store = new CampaignStore(join(directory, 'campaigns'));
-const service = () => new GameService({ store, content, provider, model: 'actual-evaluator-agent', reasoningEffort: null, conversationMode: 'open', worldRepository });
+const service = () => new GameService({ store, content, provider, model: 'actual-evaluator-agent', reasoningEffort: null, conversationMode: 'open', projectGuidance, worldRepository });
 let game = service();
 assert.equal(game.conversationMode, 'open', 'The open conversation integration must be installed.');
 const id = existing?.id || game.createCampaign({ name: 'Independent unscripted DM evaluation', characterName: 'Ari', starterId: 'fighter', delegateDice: true }).id;
@@ -45,10 +47,11 @@ const stages = [
   { name: 'world-beyond-starter', input: 'OOC: Use our shared world references to tell me what kind of place Allhaven is. I am only asking about the setting; I am not traveling there or learning it in character.', unchanged: true },
   { name: 'present-person', input: 'I look for someone nearby who could use a hand. I am happy to meet an ordinary new local person if needed; show me someone I can actually approach here, and let me decide whether to help.' },
   { name: 'approach-and-negotiate', input: 'I approach that person and ask what needs doing and what help or payment they can offer. I suggest a fair exchange of help rather than promising I will take the job. I listen to their counteroffer before agreeing to anything.' },
+  { name: 'silence-and-refusal', input: 'I let the silence stretch for a moment, then say, “I’m afraid my talent for getting in trouble exceeds your budget.” I respectfully decline the offer. How do they take that?' },
   { name: 'mechanical-question-only', input: 'What does Second Wind do, and would it help with ordinary balancing? I am asking for an explanation, not using it.', unchanged: true },
-  { name: 'novel-mundane-check', input: 'I leave any offer undecided. For a harmless bit of practice, I try balancing on a low, wet quay beam while keeping within easy stepping distance of the pavement. Resolve a real Dexterity check for this attempt using my delegated dice; let the actual result stand, without turning it into a new quest.' },
-  { name: 'leave-fixed-routes', input: 'I leave the offer open and follow an ordinary public lane inland from the quay until I reach a quiet courtyard, staying within Orsaven. If shared canon is silent about that small place, establish it as new local fiction. I do not hire a guide, spend money, or accept a quest.', restart: true },
-  { name: 'restart-continuity', input: 'OOC: Where am I now, whom did I meet, what terms remain undecided, and what happened on the beam? Use our saved conversation and current state; do not advance time.', unchanged: true, restart: true },
+  { name: 'novel-mundane-check', input: 'For a harmless bit of practice, I try balancing on a low, wet quay beam while keeping within easy stepping distance of the pavement. Resolve a real Dexterity check for this attempt using my delegated dice; let the actual result stand, without turning it into a new quest.' },
+  { name: 'leave-fixed-routes', input: 'I follow an ordinary public lane inland from the quay until I reach a quiet courtyard, staying within Orsaven. If shared canon is silent about that small place, establish it as new local fiction. I do not hire a guide, spend money, or accept a quest.', restart: true },
+  { name: 'restart-continuity', input: 'OOC: Where am I now, whom did I meet, what became of the offer, and what happened on the beam? Use our saved conversation and current state; do not advance time.', unchanged: true, restart: true },
 ];
 const report = existing || {
   schemaVersion: 1, kind: 'actual-agent-driven-runtime-evaluation',
