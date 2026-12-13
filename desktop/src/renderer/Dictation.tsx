@@ -88,7 +88,7 @@ export function SpeechSettings(){
               <option key={id} value={id}>{labels[id]}{status.settings.engine===id?" · current":""}</option>)}
           </select>
         </label>
-        {model&&<p>Runs on your PC. Audio stays on this device. {engine==="turbo"?"Best local quality. Detects the spoken language.":"A smaller download for English speech."} {model.installed?"Installed.":!status.available?"The local speech runtime is unavailable on this device.":"One-time download from Hugging Face."}</p>}
+        {model&&<p>Runs on your PC. Audio stays on this device. {engine==="turbo"?"Detects the spoken language. Try Small for faster English transcription.":"A smaller download for English speech."} {model.installed?"Installed.":!status.available?"The local speech runtime is unavailable on this device.":"One-time download from Hugging Face."}</p>}
         {engine==="windows"&&<p>Uses the built-in Windows recognizer offline. Accuracy depends on the installed speech language. Spelling hints are unavailable.</p>}
         {engine==="cloud"&&<p>When you click Done, the recording, spelling hints and visible character, party and scene names go to OpenAI for transcription. Uses your ChatGPT plan. Audio support depends on your account. {status.plan?"":"Connect ChatGPT and enable plan usage first."}</p>}
         {engine!=="windows"&&<label>Spelling hints · optional, shared across your local campaigns
@@ -100,7 +100,7 @@ export function SpeechSettings(){
           <span>{Math.floor(100*progress.received/Math.max(1,progress.total))}%</span>
           <button type="button" onClick={()=>invoke("cancelSpeechInstall").catch(e=>fail(e.message))}>Cancel</button>
         </div>:model&&!model.installed?
-          <button type="button" className="secondary" id="install-speech" disabled={busy||!status.available} onClick={()=>update(true)}>Download · {Math.ceil(model.bytes/1000000)} MB</button>:
+          <button type="button" className="secondary" id="install-speech" disabled={busy||!status.available} onClick={()=>update(true)}>Download · {Math.round(model.bytes/1000000)} MB</button>:
           <button type="button" className="secondary" id="save-speech" disabled={busy||(engine==="cloud"&&!status.plan)||(!model&&!["cloud","windows"].includes(engine))} onClick={()=>update()}>Save dictation settings</button>}
         <p role="status">{message||"Dictation adds editable text to the draft. Only Send submits a turn."}</p>
       </>}

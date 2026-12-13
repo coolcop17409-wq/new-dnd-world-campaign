@@ -59,18 +59,42 @@ export async function cloudTranscript(provider,wav,prompt,signal) {
 export const speechProgram=String.raw`
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Speech
-$engine=New-Object System.Speech.Recognition.SpeechRecognitionEngine
-$stream=New-Object System.IO.MemoryStream
-try {
-  [Console]::OpenStandardInput().CopyTo($stream)
-  $stream.Position=0
-  $engine.SetInputToWaveStream($stream)
-  $engine.LoadGrammar((New-Object System.Speech.Recognition.DictationGrammar))
-  $engine.InitialSilenceTimeout=[TimeSpan]::FromSeconds(120)
-  $words=New-Object 'System.Collections.Generic.List[string]'
-  while ($null -ne ($result=$engine.Recognize())) { $words.Add($result.Text) }
-  [Console]::WriteLine([Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes(($words -join ' '))))
-} finally { $engine.Dispose(); $stream.Dispose() }
+$lib = [System.Speech.Recognition.SpeechRecognitionEngine].Assembly.Location
+Add-Type -ReferencedAssemblies @('System.dll', $lib) -TypeDefinition @'
+using System;
+using System.IO;
+using System.Text;
+using System.Threading;
+using System.Speech.Recognition;
+public static class DraftSpeech {
+    public static void Transcribe() {
+        var recognizers = SpeechRecognitionEngine.InstalledRecognizers();
+        if (recognizers.Count == 0) throw new InvalidOperationException("No recognizer.");
+        var selected = recognizers[0];
+        foreach (var entry in recognizers)
+            if (entry.Culture.Equals(System.Globalization.CultureInfo.CurrentUICulture)) { selected=entry; break; }
+        using (var stream = new MemoryStream(Convert.FromBase64String(Console.ReadLine())))
+        using (var engine = new SpeechRecognitionEngine(selected))
+        using (var finished = new ManualResetEvent(false)) {
+            Exception fault = null;
+            var words = new StringBuilder();
+            engine.LoadGrammar(new DictationGrammar());
+            engine.SpeechRecognized += delegate(object sender, SpeechRecognizedEventArgs args) {
+                words.Append(args.Result.Text).Append(' ');
+            };
+            engine.RecognizeCompleted += delegate(object sender, RecognizeCompletedEventArgs args) {
+                fault = args.Error;
+                finished.Set();
+            };
+            engine.SetInputToWaveStream(stream);
+            engine.RecognizeAsync(RecognizeMode.Multiple);
+            if (!finished.WaitOne(80000) || fault != null) throw new Exception("Speech unavailable.");
+            Console.WriteLine(Convert.ToBase64String(Encoding.UTF8.GetBytes(words.ToString())));
+        }
+    }
+}
+'@
+[DraftSpeech]::Transcribe()
 `;
 export function basicTranscript(wav,signal) {
   return new Promise((resolve,reject)=>{
@@ -83,7 +107,7 @@ export function basicTranscript(wav,signal) {
     child.once('error',fail);child.stdin.on('error',fail);child.stdout.on('error',fail);
     child.stdout.setEncoding('utf8').on('data',v=>{data+=v;if(data.length>120000)child.kill()});
     child.once('close',code=>code===0?resolve(Buffer.from(data.trim(),'base64').toString('utf8')):fail());
-    child.stdin.end(wav);
+    child.stdin.end(wav.toString('base64')+'\n','ascii');
   });
 }
 

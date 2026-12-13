@@ -28,3 +28,5 @@
 .speech-settings p {line-height:1.5;font-size:13px}
 .speech-progress {display:flex;align-items:center;gap:10px}
 .speech-progress progress {min-width:0;flex:1}
+.speech-settings #speech-vocabulary {background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:5px;padding:10px 12px;font:inherit;font-size:14px;line-height:1.4}
+.speech-settings #speech-vocabulary::placeholder {color:var(--muted);opacity:1}

@@ -3,6 +3,7 @@
 import { access, realpath, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { verifyRuntime } from "../src/local-whisper.mjs";
 import { runDesktopSmoke } from "./desktop-smoke.mjs";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export function packagedExecutableCandidates(
@@ -70,6 +71,11 @@ export async function findPackagedExecutable({
 }
 export async function runPackagedSmoke() {
   const executablePath = await findPackagedExecutable();
+  if(process.platform==="win32"&&process.arch==="x64"){
+    if(!verifyRuntime(path.join(path.dirname(executablePath),"resources","whisper")))
+      throw Error("The installed speech engine failed integrity verification.");
+    console.log("Installed Whisper executable and CPU libraries verified.");
+  }
   return runDesktopSmoke({
     packaged: true,
     executablePath,
