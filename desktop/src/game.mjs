@@ -15,6 +15,7 @@ import { SOURCE_SCENE_TOOLS, SOURCE_SCENE_INSTRUCTIONS, executeSourceSceneTool, 
 import { randomInt, randomUUID, createHash } from 'node:crypto';
 import { isOpenDMRequest } from './open-dm.mjs';
 import { runOpenConversation } from './open-dm-bridge.mjs';
+import { publicVisualAttachments, visualNotes } from './visual-delivery.mjs';
 import { authorizeDMOperation } from './dm-authority.mjs';
 import { drawOpenDice } from './open-dice.mjs';
 
@@ -223,11 +224,12 @@ export const GAME_TOOLS = [
 ];
 
 export class GameService {
-  constructor({ store, content, characterCatalog = null, provider, model = null, conversationMode = 'legacy', worldRepository = null, reasoningEffort = null }) {
+  constructor({ store, content, characterCatalog = null, provider, model = null, conversationMode = 'legacy', worldRepository = null, reasoningEffort = null, visualRepository = null, referenceImages = null, projectGuidance = null }) {
     need(store && content, 'Store and verified content are required.', 'CONFIGURATION');
     this.store = store; this.content = content; this.characterCatalog = characterCatalog; this.provider = provider; this.model = model; this.active = new Set();
     need(['legacy','open'].includes(conversationMode),'Unsupported conversation mode.','CONFIGURATION');
     this.conversationMode=conversationMode;this.worldRepository=worldRepository;this.reasoningEffort=reasoningEffort;
+    this.visualRepository=visualRepository;this.referenceImages=referenceImages;this.projectGuidance=projectGuidance;
   }
   validateOpenState(state) { return validateState(state); }
   authorizeDMOperation(ctx,operation) { return authorizeDMOperation(this,ctx,operation); }
@@ -312,7 +314,7 @@ export class GameService {
       combat,actions:this.actions(state),proposals:copy(proposals),transcript:this.conversationHistory(id,1000),pending:this.store.pending(id).map(r => ({requestId:r.requestId,input:r.input,status:r.status,error:r.error || null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),
       preferences:this.store.preferences?.(id) || {}, rules:{edition:'2014',name:state.rules.name || '2014 rules with selected world setting',homebrew:normalizeHomebrew(state.rules.homebrew)},revivalOpportunities:(state.world.revivalOpportunities||[]).filter(o=>o.eligible===true&&!o.used&&knownActor(state,o.targetId)).map(o=>({id:o.id,targetId:o.targetId,method:o.method,providerId:o.providerId,costs:copy(o.costs||[]),durationMinutes:o.durationMinutes,interactionsResolved:o.interactionsResolved===true})),delegateDice:state.authority.delegateDice,
       journal:(this.store.events?.(id) || []).filter(e => e.changed !== false && e.evidence?.gameplayChanged !== false).map(e => ({id:e.requestId || e.id,requestId:e.requestId,revision:e.revision,text:e.assistant || '',createdAt:e.createdAt})),
-      content:{...state.content},limitations:['Only the listed bounded mechanics are automated. Other actions pause for supported adjudication; resources are never guessed.','Scene artwork is pending asset permission; maps are reference diagrams.',...rechargeLimitations]
+      content:{...state.content},limitations:['Only the listed bounded mechanics are automated. Other actions pause for supported adjudication; resources are never guessed.',...(this.visualRepository?[]:['Scene artwork is pending asset permission; maps are reference diagrams.']),...rechargeLimitations]
     };
   }
   actions(state) {
@@ -357,8 +359,12 @@ export class GameService {
     return {pendingProposal:verified(evidence?.chatClarification)?copy(evidence.chatClarification):null,pendingClarification:verified(evidence?.intentClarification)?copy(evidence.intentClarification):null};
   }
   conversationHistory(id,limit=1000) {
-    return this.store.history(id,limit).flatMap(row=>{
-      if(row.role!=='user')return [row];
+    const rows=this.store.history(id,limit),visuals=this.store.visualEvidence(id,rows.filter(row=>row.role==='assistant').map(row=>row.requestId));
+    return rows.flatMap(row=>{
+      if(row.role!=='user'){
+        const evidence=visuals.get(row.requestId);
+        return [{...row,visuals:publicVisualAttachments(evidence),visualNotices:visualNotes(evidence)}];
+      }
       const replies=this.store.receipts(id,row.requestId).filter(r=>r.operationId.startsWith('player-input-chat:')).map(r=>({id:`reply-${r.result.replyRequestId}`,requestId:r.result.replyRequestId,parentRequestId:row.requestId,role:'user',content:r.result.input,revision:row.revision,createdAt:r.createdAt}));
       return [row,...replies];
     });
@@ -590,7 +596,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     if(name==='perform_action') result=this.perform(ctx,args);
     else if(name==='reveal') result=this.reveal(ctx,args);
     else if(name==='start_encounter') result=this.startEncounter(ctx,args);
-    else if(name==='testimony') {const speaker=actorById(ctx.state,args.speakerId);need(speaker&&speaker.id!==ctx.state.character.id&&knownActor(ctx.state,speaker.id)&&(ctx.intentEnabled?actorIsPresent(ctx.state,speaker)&&canSpeak(speaker):(speaker.locationId===ctx.state.scene.id||ctx.state.scene.markers.some(m=>m.id===speaker.id))),'The speaking NPC must actually be present and disclosed.');need(text(args.statement,4000),'Record a bounded actual statement.');const fact={id:args.operationId,text:args.statement,certainty:'reported',speakerId:speaker.id,speakerName:speaker.name};ctx.state.known.facts.push(fact);if(ctx.intentEnabled)ctx.state.scene.interlocutorId=speaker.id;result={speakerName:speaker.name,statement:args.statement,certainty:'reported'};ctx.evidence.outcomes.push(result);}
+    else if(name==='testimony') {const speaker=actorById(ctx.state,args.speakerId);need(speaker&&speaker.id!==ctx.state.character.id&&knownActor(ctx.state,speaker.id)&&(ctx.intentEnabled?actorIsPresent(ctx.state,speaker)&&canSpeak(speaker):(speaker.locationId===ctx.state.scene.id||ctx.state.scene.markers.some(m=>m.id===speaker.id))),'The speaking NPC must actually be present and disclosed.');need(text(args.statement,4000),'Record a bounded actual statement.');const publicSpeaker=ctx.visualSnapshot?(ctx.state.known.actors.find(actor=>actor.id===speaker.id)?.name||speaker.publicName||speaker.publicReference||'The speaker'):speaker.name;const fact={id:args.operationId,text:args.statement,certainty:'reported',speakerId:speaker.id,speakerName:publicSpeaker};ctx.state.known.facts.push(fact);if(ctx.intentEnabled)ctx.state.scene.interlocutorId=speaker.id;result={speakerName:publicSpeaker,statement:args.statement,certainty:'reported'};ctx.evidence.outcomes.push(result);}
     else if(name==='npc_turn') result=this.npcTurn(ctx,args);
     else if(name==='review_scheme') result=this.reviewScheme(ctx,args);
     else if(name==='resolve_hazard') {result=resolveMechanismHazard(ctx,args,this.mechanismHelpers(ctx));ctx.evidence.outcomes.push(copy(result));}
@@ -1079,7 +1085,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   }
   reveal(ctx,{kind,id,basis,publicReference=null}) {
     const {state,content}=ctx;let row;
-    if(kind==='actor') {row=state.world.actors.find(a=>a.id===id);need(row,'Unknown actor.');if(!ctx.intentEnabled){need(!row.locationId||row.locationId===state.scene.id,'The actor is not at this location.');if(!state.known.actors.some(a=>a.id===id))state.known.actors.push({id:row.id,name:row.name,description:row.publicDescription||''});row.visible=true;return {disclosed:{kind,id},basis};}const observation=localObservation(state,content,row);need(publicReference===null||text(publicReference,200),'Use a bounded public reference for this person.');need(observation.present||text(publicReference,200),'Describe the actual visible local person before recording an observation across the local area.');let known=state.known.actors.find(a=>a.id===id);if(!known){known={id:row.id,name:row.name,description:row.publicDescription||''};state.known.actors.push(known);}known.observedLocationId=observation.locationId;known.observedFromLocationId=observation.fromLocationId;if(publicReference){known.publicReference=publicReference.trim();known.aliases=[...new Set([...(known.aliases||[]),publicReference.trim()])].slice(-12);}if(observation.destination&&!state.known.locations.some(l=>l.id===observation.locationId))state.known.locations.push(publicLocation(observation.destination));row.visible=true;}
+    if(kind==='actor') {row=state.world.actors.find(a=>a.id===id);need(row,'Unknown actor.');if(!ctx.intentEnabled){need(!row.locationId||row.locationId===state.scene.id,'The actor is not at this location.');if(!state.known.actors.some(a=>a.id===id))state.known.actors.push({id:row.id,name:row.name,description:row.publicDescription||''});row.visible=true;return {disclosed:{kind,id},basis};}const observation=localObservation(state,content,row);need(publicReference===null||text(publicReference,200),'Use a bounded public reference for this person.');need(observation.present||text(publicReference,200),'Describe the actual visible local person before recording an observation across the local area.');let known=state.known.actors.find(a=>a.id===id);need(!ctx.visualSnapshot||known||text(publicReference,200),'Describe this newly observed person with the actual public reference from the scene; their private name is not yet disclosed.');if(!known){known={id:row.id,name:ctx.visualSnapshot?publicReference.trim():row.name,description:row.publicDescription||''};state.known.actors.push(known);}else if(ctx.visualSnapshot&&publicReference&&publicReference.trim()===row.name){known.name=row.name;}known.observedLocationId=observation.locationId;known.observedFromLocationId=observation.fromLocationId;if(publicReference){known.publicReference=publicReference.trim();known.aliases=[...new Set([...(known.aliases||[]),publicReference.trim()])].slice(-12);}if(observation.destination&&!state.known.locations.some(l=>l.id===observation.locationId))state.known.locations.push(publicLocation(observation.destination));row.visible=true;}
     else if(kind==='location') {row=findLocations(content).find(l=>l.id===id);need(row,'Unknown location.');if(!state.known.locations.some(l=>l.id===id))state.known.locations.push(publicLocation(row));}
     else if(kind==='quest') {row=content.adventure?.quests?.find(q=>q.id===id);need(row,'Unknown opportunity.');const offerer=actorById(state,row.offererId);need(offerer&&knownActor(state,offerer.id)&&(ctx.intentEnabled?actorIsPresent(state,offerer):offerer.locationId===state.scene.id),'An actual present disclosed offerer is required.');if(!state.known.quests.some(q=>q.id===id))state.known.quests.push({id:row.id,title:row.title||row.name,description:row.publicDescription||row.offer||row.description,status:'offered',...(row.standardTermsId?{offeredTermsId:row.standardTermsId,offeredTerms:copy(row.standardTerms)}:{})});}
     else if(kind==='fact') {row=content.adventure?.facts?.find(f=>f.id===id);need(row,'Unknown fact.');if(row.sourceActorId){const source=actorById(state,row.sourceActorId);need(source&&knownActor(state,source.id)&&(ctx.intentEnabled?actorIsPresent(state,source):source.locationId===state.scene.id),'The known source must actually be present to disclose this fact.');}if(!state.known.facts.some(f=>f.id===id))state.known.facts.push({id:row.id,text:row.publicText||row.text});for(const locationId of row.revealsLocationIds||[]){const location=findLocations(content).find(l=>l.id===locationId);need(location,'The disclosed location is not prepared.');if(!state.known.locations.some(l=>l.id===locationId))state.known.locations.push(publicLocation(location));}}

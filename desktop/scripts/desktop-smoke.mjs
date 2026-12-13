@@ -55,7 +55,17 @@ export async function runDesktopSmoke({
     env,
     timeout: 30000,
   };
-  let app;
+  let app, page;
+  let phase = "launch";
+  const mark = value => { phase = value; console.log(`Desktop smoke: ${value}`); };
+  const watchdog=setTimeout(()=>{console.error(`Desktop smoke exceeded its ten-minute deadline during ${phase}`);app?.process()?.kill('SIGKILL');},600000);
+  watchdog.unref();
+  const closeApp=async()=>{
+    const current=app;if(!current)return;
+    let timer;
+    try{await Promise.race([current.close(),new Promise((_,reject)=>{timer=setTimeout(()=>{current.process()?.kill('SIGKILL');reject(new Error(`Desktop smoke application close timed out during ${phase}`));},10000);})]);}
+    finally{clearTimeout(timer);if(app===current)app=null;}
+  };
   let metadata;
   const reportPath = path.join(out, `${outputPrefix}-smoke.json`);
   try {
@@ -85,7 +95,10 @@ export async function runDesktopSmoke({
       );
     }
 
-    const page = await app.firstWindow();
+    page = await app.firstWindow();
+    page.setDefaultTimeout(30000);
+    page.setDefaultNavigationTimeout(30000);
+    mark("first-run window and preload");
     await page.waitForLoadState("domcontentloaded");
     await page.waitForFunction(() => !!window.game);
     const security = await app.evaluate(({ BrowserWindow }) => {
@@ -120,6 +133,7 @@ export async function runDesktopSmoke({
     await page.screenshot({
       path: path.join(out, `${outputPrefix}-first-run.png`),
     });
+    mark("create preset campaign");
     await page
       .getByRole("button", { name: "Begin a campaign", exact: true })
       .click();
@@ -158,6 +172,7 @@ export async function runDesktopSmoke({
       "Scene map",
       "Character",
     ]) {
+      mark(`read-only ${name} panel`);
       await page.getByRole("button", { name, exact: true }).click();
       await assertReferencePanelReadOnly(page, name);
       assert.equal(
@@ -169,6 +184,7 @@ export async function runDesktopSmoke({
     await page.screenshot({
       path: path.join(out, `${outputPrefix}-character.png`),
     });
+    mark("private note persistence");
     await page
       .getByRole("button", { name: "Settings and backups", exact: true })
       .click();
@@ -200,6 +216,7 @@ export async function runDesktopSmoke({
       .getByRole("button", { name: "Notes & journal", exact: true })
       .click();
     await assertReferencePanelReadOnly(page, "Notes & journal");
+    mark("scene map view preference");
     await page.getByRole("button", { name: "Scene map", exact: true }).click();
     await page.getByRole("button", { name: "Zoom in", exact: true }).click();
     await until(async () => {
@@ -213,6 +230,7 @@ export async function runDesktopSmoke({
       .view;
     assert.equal(current.revision, 0);
     assert.equal(current.preferences.sceneMap.zoom, 1.2);
+    mark("export and import independent campaign");
     const backup = path.join(data, "ui-backup.sdndsave");
     await app.evaluate(({ dialog }, backup) => {
       dialog.showSaveDialog = async () => ({
@@ -249,9 +267,13 @@ export async function runDesktopSmoke({
     assert.equal(imported.view.notes.length, 1);
     assert.equal(imported.view.revision, 0);
     const resumeId = imported.view.id;
-    await app.close();
+    mark("restart saved campaign");
+    await closeApp();
     app = await electron.launch(launchOptions);
     const resumed = await app.firstWindow();
+    page = resumed;
+    resumed.setDefaultTimeout(30000);
+    resumed.setDefaultNavigationTimeout(30000);
     await resumed.waitForFunction(() => !!window.game);
     const reopened = (
       await resumed.evaluate(() => window.game.invoke("bootstrap"))
@@ -260,6 +282,7 @@ export async function runDesktopSmoke({
     assert.equal(reopened.view.notes[0].title, "A private suspicion");
     assert.equal(reopened.view.preferences.sceneMap.zoom, 1.2);
     assert.equal(reopened.view.revision, 0);
+    mark("read-only wizard references");
     await inspectReadOnlyWizard(resumed);
     console.log(
       "Created, inspected seven panels, saved private note/map preferences, exported, imported and resumed through the real UI bridge.",
@@ -295,8 +318,9 @@ export async function runDesktopSmoke({
       ],
       dataDirectory: data,
     };
-    await app.close();
+    await closeApp();
     app = null;
+    mark("full custom creator scenario");
     await runCreatorSmoke({
       executablePath,
       packaged,
@@ -313,6 +337,7 @@ export async function runDesktopSmoke({
     );
     return report;
   } catch (error) {
+    if (page && !page.isClosed()) await page.screenshot({path:path.join(out,`${outputPrefix}-failure.png`)}).catch(()=>{});
     await writeFile(
       reportPath,
       JSON.stringify(
@@ -324,6 +349,7 @@ export async function runDesktopSmoke({
           architecture: process.arch,
           realAccount: false,
           metadata,
+          phase,
           error: String(error.message),
           dataDirectory: data,
         },
@@ -333,7 +359,8 @@ export async function runDesktopSmoke({
     );
     throw error;
   } finally {
-    if (app) await app.close().catch(() => {});
+    clearTimeout(watchdog);
+    if (app) await closeApp().catch(() => {});
   }
 }
 if (

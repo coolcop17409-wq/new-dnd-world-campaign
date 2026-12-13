@@ -9,6 +9,10 @@ import { ChatGPTAuth } from './auth.mjs';
 import { ChatGPTProvider, USAGE_URL } from './provider.mjs';
 import { modelSelectionStatus, selectedReasoningEffort } from './model-settings.mjs';
 import { WorldRepository } from './world-retrieval.mjs';
+import { VisualRepository } from './visual-repository.mjs';
+import { ReferenceImages } from './reference-images.mjs';
+import { ProjectGuidance } from './project-guidance.mjs';
+import { knownAtlasAssets, projectAtlasImages, projectVisualRows, mediaResponse, safeVisualSource } from './visual-projection.mjs';
 import { GameService } from './game.mjs';
 import { loadCharacterCatalog } from './character-catalog.mjs';
 import { previewCharacter } from './character-creator.mjs';
@@ -23,7 +27,8 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 // Test harnesses get a separate empty application profile. No fixture mode or fake provider.
 if(process.env.SDND_TEST_USER_DATA) app.setPath('userData',path.resolve(process.env.SDND_TEST_USER_DATA));
 protocol.registerSchemesAsPrivileged([{scheme:'sdnd',privileges:{standard:true,secure:true,supportFetchAPI:true}}]);
-let win, store, auth, provider, service, content, characterCatalog, worldRepository, config, configPath, models=[], catalogueLoaded=false, activeId=null;
+let win, store, auth, provider, service, content, characterCatalog, worldRepository, visualRepository, visualSnapshot, referenceImages, projectGuidance, guidanceSnapshot, config, configPath, models=[], catalogueLoaded=false, activeId=null;
+let visualNotice=null;
 let busy=false, pendingContentOffer=null, activeConversationController=null;
 const homebrewReviews=new Map();
 let pendingSourceImport=null;
@@ -36,21 +41,37 @@ function reasoningChoice(){
  if(config.reasoningEffort!==undefined)return config.reasoningEffort;
  return selectedReasoningEffort(models.find(model=>model.slug===config.model)||{slug:config.model});
 }
-function createService(){service=new GameService({store,content,provider,model:config.model||null,reasoningEffort:reasoningChoice(),conversationMode:'open',worldRepository,characterCatalog});}
+function createService(){service=new GameService({store,content,provider,model:config.model||null,reasoningEffort:reasoningChoice(),conversationMode:'open',worldRepository,characterCatalog,visualRepository,referenceImages,projectGuidance});}
 async function runConversation(operation){
  const currentService=service,controller=new AbortController();activeConversationController=controller;currentService.abortSignal=controller.signal;
  try{return await operation(currentService);}
  finally{if(activeConversationController===controller)activeConversationController=null;if(currentService.abortSignal===controller.signal)currentService.abortSignal=null;}
 }
 function publicContent(){return {...contentModule.publicCatalog(content),characterOptions:characterCatalog};}
-function currentView(id){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id});return {...view,maintenance};}
+function currentView(id){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id});return {...projectAtlasImages(store,id,view,visualSnapshot),maintenance};}
+async function warmAtlas(id){
+ if(!visualSnapshot)return;
+ const view=service.view(id),assets=knownAtlasAssets(view,visualSnapshot);
+ const selected=[assets.find(asset=>asset.kind==='city-map'),assets.find(asset=>asset.kind==='world-map')].filter(Boolean);
+ for(const asset of selected){
+  if(store.hasMedia(id,asset.sha256))continue;
+  try{store.putMedia(id,await visualSnapshot.load(asset.id));}
+  catch{visualNotice='Some map images are unavailable. Previously verified images and campaign saves are unchanged.';}
+ }
+}
+async function refreshVisualSources(){
+ const next=await visualRepository.snapshot({refresh:true});
+ const guidance=await projectGuidance.snapshot({commit:next.pin.commit,refresh:true});
+ visualSnapshot=next;guidanceSnapshot=guidance;visualNotice=next.status().notice||null;
+ if(activeId)await warmAtlas(activeId);
+}
 function worldContextStatus(){
  const status=worldRepository?.status()||null;if(!status||!activeId)return status;
  let pin=store.load(activeId).conversation?.world;
  if(!pin){const latest=store.history(activeId,1)[0];if(latest)pin=store.request(activeId,latest.requestId)?.result?.evidence?.worldPin;}
  return {...status,campaignCommit:pin?.commit||null};
 }
-async function bootstrap(){return {campaigns:store.list(),connection:auth.status(),models,model:config.model||null,modelSettings:{...modelSelectionStatus(models,config.model,config.reasoningEffort),catalogueLoaded,...(!catalogueLoaded?{available:null,error:null,reasoningEffort:reasoningChoice()}: {})},worldContext:worldContextStatus(),content:publicContent(),homebrew:{definitions:HOME_BREW_DEFINITIONS,defaultSelection:normalizeHomebrew()},saveFolder:store.directory,view:activeId?currentView(activeId):null};}
+async function bootstrap(){return {campaigns:store.list(),connection:auth.status(),models,model:config.model||null,modelSettings:{...modelSelectionStatus(models,config.model,config.reasoningEffort),catalogueLoaded,...(!catalogueLoaded?{available:null,error:null,reasoningEffort:reasoningChoice()}: {})},worldContext:worldContextStatus(),worldVisuals:{...visualSnapshot?.status?.(),commit:visualSnapshot?.pin?.commit||null,notice:visualNotice||visualSnapshot?.status?.().notice||null,available:!!visualSnapshot},projectGuidance:{...guidanceSnapshot?.status,commit:guidanceSnapshot?.pin?.commit||null,available:!!guidanceSnapshot},content:publicContent(),homebrew:{definitions:HOME_BREW_DEFINITIONS,defaultSelection:normalizeHomebrew()},saveFolder:store.directory,view:activeId?currentView(activeId):null};}
 function selected(args){
  const id=requireText(args.campaignId,'campaign',100);
  if(id!==activeId)throw Object.assign(new Error('Open this campaign before changing it.'),{code:'CAMPAIGN_MISMATCH'});
@@ -67,9 +88,9 @@ async function dispatch(method,args){
  case 'previewCharacter':return previewCharacter(args.characterChoices||{},characterCatalog);
  case 'createCampaign':{
   const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
-  activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});return view;
+  activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId);return currentView(activeId);
  }
- case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=currentView(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});return view;}
+ case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);currentView(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(id);return currentView(id);}
  case 'submit':{
   const id=selected(args);requireText(args.requestId,'request',160);if(!Number.isSafeInteger(args.expectedRevision)||args.expectedRevision<0)throw new Error('Invalid campaign revision');
   await runConversation(current=>current.submit({campaignId:id,requestId:args.requestId,expectedRevision:args.expectedRevision,input:requireText(args.input,'chat message',20000)},(text,meta={})=>event({type:'delta',text,reset:meta.reset===true,phase:meta.phase||'responding',requestId:meta.requestId||args.requestId,campaignId:id})));const view=currentView(id);event({type:'view',view,campaignId:id});return view;
@@ -84,7 +105,18 @@ async function dispatch(method,args){
   if(!saved||saved.review.campaignId!==id||saved.review.expectedRevision!==args.expectedRevision)throw new Error('Review the current homebrew settings before applying them.');
   applyHomebrewChange(store,saved.review,{requestId:saved.requestId,validateState:s=>service.validateImport(s)});homebrewReviews.delete(token);return currentView(id);
  }
- case 'searchTranscript':{const id=selected(args);return store.searchTranscript(id,requireText(args.query,'search text',500));}
+ case 'searchTranscript':{const id=selected(args);return projectVisualRows(store,id,store.searchTranscript(id,requireText(args.query,'search text',500)));}
+ case 'loadAtlasImage':{
+  const id=selected(args),assetId=requireText(args.assetId,'map',200);
+  if(!knownAtlasAssets(service.view(id),visualSnapshot).some(asset=>asset.id===assetId))throw new Error('This map is outside the current campaign’s known locations.');
+  store.putMedia(id,await visualSnapshot.load(assetId));return currentView(id);
+ }
+ case 'openVisualSource':{
+  const id=selected(args),sha=requireText(args.sha256,'image',64),media=store.getMedia(id,sha),url=safeVisualSource(media?.asset);
+  if(!url)throw new Error('This saved image has no supported source page.');
+  await shell.openExternal(url);return {opened:true};
+ }
+ case 'refreshVisuals':await refreshVisualSources();return bootstrap();
  case 'saveNote':{
   const id=requireText(args.campaignId,'campaign',100);const note=store.saveNote(id,{id:args.id||undefined,title:args.title||'',body:args.body||'',tags:args.tags||[],expectedRevision:args.expectedRevision??0});return {note,view:currentView(id)};
  }
@@ -95,7 +127,7 @@ async function dispatch(method,args){
  }
  case 'importCampaign':{
   const result=await dialog.showOpenDialog(win,{title:'Import or restore as a separate campaign',properties:['openFile'],filters:[{name:'Solo DnD World backup',extensions:['sdndsave']}]});
-  if(result.canceled)return {canceled:true};const imported=store.importCampaign(result.filePaths[0],{validateState:state=>service.validateImport(state)});activeId=imported.id||imported.state?.id||imported.campaignId;persistConfig({...config,lastCampaignId:activeId});return bootstrap();
+  if(result.canceled)return {canceled:true};const imported=store.importCampaign(result.filePaths[0],{validateState:state=>service.validateImport(state)});activeId=imported.id||imported.state?.id||imported.campaignId;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId);return bootstrap();
  }
  case 'previewSourceImport':{
   const result=await dialog.showOpenDialog(win,{title:'Review a source campaign import',properties:['openFile'],filters:[{name:'Solo DnD World source campaign',extensions:['sdndsource']}]});
@@ -109,7 +141,7 @@ async function dispatch(method,args){
   const token=requireText(args.token,'source review token',160),pending=pendingSourceImport;
   if(!pending||pending.token!==token)throw new Error('Select and review the source campaign before importing it.');
   const state=prepareSourceImport(pending.archive,{reviewedDigest:pending.preview.archiveDigest,...(args.name?{name:requireText(args.name,'campaign name',120)}:{})});
-  service.validateImport(state);store.create(state);activeId=state.id;pendingSourceImport=null;persistConfig({...config,lastCampaignId:activeId});return currentView(activeId);
+  service.validateImport(state);store.create(state);activeId=state.id;pendingSourceImport=null;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId);return currentView(activeId);
  }
  case 'chooseSaveFolder':{
   const result=await dialog.showOpenDialog(win,{title:'Choose campaign save folder',properties:['openDirectory','createDirectory']});if(result.canceled)return {canceled:true};
@@ -139,7 +171,7 @@ async function dispatch(method,args){
  }
 }
 function publicError(error){return {code:typeof error?.code==='string'?error.code:'APP_ERROR',message:typeof error?.message==='string'?error.message:'The operation did not complete. Your last accepted state remains available.'};}
-const reads=new Set(['bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','savePreferences','cancel','searchTranscript']);
+const reads=new Set(['bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','savePreferences','cancel','searchTranscript','loadAtlasImage','openVisualSource']);
 async function initialize(){
  const userData=app.getPath('userData');mkdirSync(userData,{recursive:true,mode:0o700});configPath=path.join(userData,'preferences.json');
  const initial={saveFolder:path.join(userData,'campaigns'),model:null,lastCampaignId:null};
@@ -149,10 +181,15 @@ async function initialize(){
  characterCatalog=loadCharacterCatalog();
  if(config.contentHash){if(!/^[a-f0-9]{64}$/.test(config.contentHash))throw new Error('Invalid saved content selection.');content=contentModule.loadContentFromDirectory(path.join(userData,'content-cache',config.contentHash));}
  auth=new ChatGPTAuth({storageDir:path.join(userData,'connection'),safeStorage,openExternal:async url=>{if(!allowedExternal(url))throw new Error('Unapproved sign-in address');await shell.openExternal(url);}});
- provider=new ChatGPTProvider({auth});worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});createService();
+ provider=new ChatGPTProvider({auth});worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});
+ visualRepository=new VisualRepository({cacheDir:path.join(userData,'visual-cache')});visualSnapshot=await visualRepository.snapshot();
+ projectGuidance=new ProjectGuidance({cacheDir:path.join(userData,'project-guidance')});guidanceSnapshot=await projectGuidance.snapshot();
+ referenceImages=new ReferenceImages({cacheDir:path.join(userData,'reference-images')});createService();
  if(store.list().some(c=>c.id===config.lastCampaignId))activeId=config.lastCampaignId;
+ if(activeId)await warmAtlas(activeId);
  await protocol.handle('sdnd',async request=>{
   const u=new URL(request.url);if(u.hostname!=='app')return new Response('Not found',{status:404});
+  if(u.pathname.startsWith('/media/'))return mediaResponse(store,activeId,request);
   const p=u.pathname==='/'?'/index.html':u.pathname;
   // Only application UI is served. Content/private state/auth directories are never static roots.
   const file=safeApplicationFile(path.join(root,'dist'),p);

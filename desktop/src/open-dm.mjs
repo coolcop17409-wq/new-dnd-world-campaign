@@ -23,6 +23,11 @@ const RECOVERABLE = new Set([
   'INVALID_CONTEXT_REQUEST', 'CONTEXT_RECORD_MISSING',
   'HAZARD_REVIEW_REQUIRED', 'SCHEME_REVIEW_REQUIRED',
   'OPERATION_COLLISION',
+  'VISUAL_REVIEW_REQUIRED', 'VISUAL_UNAVAILABLE', 'VISUAL_INVALID', 'VISUAL_SOURCE_DENIED',
+  'VISUAL_SOURCE_UNAVAILABLE', 'VISUAL_SUBJECT_PRIVATE', 'VISUAL_CANONICAL_REQUIRED', 'VISUAL_SEARCH_REQUIRED',
+  'VISUAL_NETWORK', 'VISUAL_NETWORK_UNAVAILABLE', 'VISUAL_RATE_LIMITED', 'VISUAL_ASSET_NOT_FOUND', 'VISUAL_SOURCE_INVALID',
+  'MEDIA_TOO_LARGE',
+  'PROJECT_GUIDANCE_SCOPE_DENIED', 'PROJECT_GUIDANCE_INVALID',
 ]);
 
 export const isOpenDMRequest = request => request?.command?.conversationVersion === OPEN_DM_VERSION;
@@ -123,7 +128,7 @@ function readEvidenceDelta(before, after) {
  * It never parses the player's words into a fixed action or calls a narrator. */
 export async function runOpenDM({
   service, campaignId, request, onDelta = () => {}, tools,
-  buildContext, executeTool, prepare = () => {}, finalize = () => {}, readOnlyTools = [],
+  buildContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, readOnlyTools = [],
   isRecoverableToolError = error => RECOVERABLE.has(error?.code),
   maxNewRounds = 24, maxTotalRounds = 96, maxToolCalls = 512,
   signal = service?.abortSignal,
@@ -209,6 +214,14 @@ export async function runOpenDM({
         if (ctx.changed && !ctx.finished) {
           input = [...input, ...response.output, { role: 'developer', content: 'The staged campaign changes are not saved yet. Call finish_turn with the exact next player decision before your final reply. Do not repeat completed operations, invent player choices, or reroll any recorded dice.' }];
           recoverableFinalFeedback.push({ round, reason: 'finish_turn_required' });
+          continue;
+        }
+        try { await beforeReply(ctx); }
+        catch (error) {
+          if (!isRecoverableToolError(error)) throw error;
+          const feedback = safeError(error);
+          input = [...input, ...response.output, { role: 'developer', content: `The reply needs a presentation correction before saving: ${JSON.stringify(feedback)}. Use the available visual tools, then return the final narration. Do not repeat played operations, choose player actions or reroll dice.` }];
+          recoverableFinalFeedback.push({ round, reason: feedback.code });
           continue;
         }
         finalText = response.text;

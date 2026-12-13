@@ -59,13 +59,17 @@ The app keeps the last accepted state visible while a response is pending. A str
 
 Unless you delegate character dice, the app asks for your actual rolls in chat. Reply with the requested faces, for example “I rolled 14.” For several dice, give each face rather than only the total. That reply continues the same pending action; retrying cannot spend or roll twice. Delegating dice does not let the DM choose your speech, spending or actions.
 
-The atlas contains the geography packaged with this version. Some original atlas artwork is not included; exact schematic maps are identified as diagrams. The battle map is a display: pan, zoom, grid and annotations do not move your character or make attacks. Undisclosed NPCs and private plans do not appear in ordinary panels.
+The atlas loads approved world and city map images from a verified GitHub revision. The world and Orsaven images are included for immediate offline use; other known city maps download when selected and remain cached. Choose a map in the Atlas panel and click an image to enlarge it. Map browsing does not travel, reveal hidden locations or add discoveries. Older tactical diagrams remain separate because their coordinates are not the artwork’s coordinates. The battle map is a display: pan, zoom, grid and annotations do not move your character or make attacks.
+
+The DM can attach existing images directly beside its chat replies. Approved maps come from GitHub; suitable public scene and object references can come from Wikimedia Commons with visible source, artist and license information. The app stores verified image bytes locally, so saved chat images survive restart and campaign export/import. An illustration is a reference, not evidence that equipment, events or secrets exist. A missing approved portrait produces an explicit notice rather than a replacement face. Companion galleries that remain in Drive are not automatically accessible through ChatGPT sign-in. The app does not generate images.
+
+Project instructions apply to your current character. They preserve player control, genuine dice, selected 2014 rules, knowledge boundaries and independent NPC behavior. V’s history, relationships, exceptions and remote writer are never defaults for another character. The local save remains the sole owner of your campaign. Settings can refresh approved images and project guidance without changing accepted play; an interrupted request retains the versions it originally used.
 
 The Notes & journal panel displays private notes and accepted events. Manage your own private notes in Settings; a suspicion saved there does not become a world fact. The full conversation remains on your computer. The DM receives the current state and relevant recent history, with search and exact reads across older messages and imported originals. A new session recovers the saved state rather than requiring a pasted recap. Closing the app never advances fictional time.
 
 ## Backups and recovery
 
-Choose **Export campaign** to create a complete portable `.sdndsave` backup. Exports include conversation, accepted evidence, pending work, notes, view preferences and pinned campaign content. They exclude ChatGPT credentials. Keep a separate copy on a drive you control.
+Choose **Export campaign** to create a complete portable `.sdndsave` backup. Exports include conversation, accepted evidence, pending work, notes, view preferences, pinned campaign content and saved image bytes. They exclude ChatGPT credentials. Keep a separate copy on a drive you control.
 
 Choose **Import / restore** to open a backup as a separate campaign. Existing saves and original evidence are preserved. If a backup fails integrity checks, it is rejected without changing your campaigns. Unknown future schemas are also rejected rather than guessed. Future migrations must create a verified backup first.
 

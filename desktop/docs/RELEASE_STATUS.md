@@ -1,35 +1,31 @@
-# Desktop 0.4 verification status
+# Desktop 0.5 verification status
 
-December 11, 2026 · 0.4.0-alpha.1 · development review build.
+December 12, 2026 · 0.5.0-alpha.1 · development review build.
 
-The production conversation path now sends the player's original message to one DM, with full eligible shared GitHub retrieval and complete local-history retrieval. It removes the pre-DM fixed action interpreter and separate narrator. Local adjudication can establish ordinary people/places and resolve source-grounded actions beyond the original prepared routes and seven spell calculators. The app retains chat-only play, local saves, full character creation and linked rest/recharge homebrew.
+The app now displays approved GitHub atlas images and persistent inline chat imagery. Project operating guidance is loaded from separately verified GitHub sources and adapted to the current player character. Local saves remain authoritative; no live Valenthia record or writer was changed.
 
 ## Implemented
 
-- Shared repository search/read/list across 772 eligible documents at a verified commit, tree and file hashes. A compressed offline seed and immutable local cache preserve source availability. Large single-line records use bounded lossless character paging and search-centered read hints. Personal instance owners and live execution contracts are excluded; mixed preparation is DM-only reference.
-- Full local transcript search, exact message paging and imported-original retrieval. Current counters, actor mechanics and knowledge boundaries remain explicit; history outside the context window remains retrievable.
-- Direct DM replies and provisional streaming, explicit model/reasoning selection, Stop/retry and one verified local commit. Durable tool/model/dice/authority receipts preserve pending operations across interruption and restart.
-- Typed general fiction, effects and genuine dice. Local encounters can use newly introduced NPCs and grounded tactical diagrams, with actual initiative and negotiated, surrendered or withdrawn endings. Consequential player choices are checked against the actual conversation. Existing exact mechanical calculators are optional helpers, not a menu that restricts ordinary play.
-- Independent local Valenthia imports with immutable source archive/baseline. No live campaign or activation-pinned writer changes. Shared retrieval has no remote-write capability.
+- A source-pinned catalogue of 35 approved bare maps: the world, Orsaven and 33 other cities. World and Orsaven images are bundled for offline use; other city images download lazily. Manifest sizes, SHA-256, Git blobs, raster formats and dimensions are checked. No executable atlas HTML or V-specific historical overlays enter the player view.
+- Atlas selection respects local known-location records. Reference browsing never records travel or discovery, and old schematic coordinates are not pasted onto new raster maps.
+- `search_visuals`, `show_visual` and `visual_unavailable` let the DM attach actual existing images to saved replies. First-scene/introduced-subject coverage is checked before final acceptance. Images cannot grant authority, spend resources, alter the clock or establish canon.
+- Public reference-image search uses Wikimedia Commons with verified original bytes, source attribution and license information. Canonical character likenesses cannot be replaced with random web portraits. No generated artwork or borrowed Work credentials.
+- Deduplicated immutable image storage in each local campaign, bounded portable export/import, exact readback and private local rendering. Arbitrary model URLs, HTML, local files and other campaigns’ images cannot become renderer images.
+- Eleven exact repository guidance sources are verified and retained. A compact character-neutral adaptation covers agency, genuine dice, 2014 rules, independent NPCs, pacing, visuals and knowledge boundaries. Local runtime equivalents preserve integrity without invoking GitHub live-writer commands. Only the selected imported campaign’s own experience profile is used.
+- Guidance and media revisions are separate from pinned campaign content. Refresh changes no gameplay state. Pending 0.4 requests retain their original tool schema, context and dice; new presentation capabilities begin with a subsequent request.
 
-## Observed verification
+## Verification scope
 
-The integrated unit run passed 570 tests with zero failures or skips, including authority, adjudication, replay, import preservation and cancellation regressions. Historical compatibility verified the actual prior source tree and V backup without creating V events. TypeScript and renderer build checks pass.
+Real public GitHub checks fetched and verified all catalogue metadata plus world, Orsaven and Allhaven images, then reopened the cache offline. A separate real check verified all eleven project-guidance blobs. Public image retrieval downloaded an actual Commons JPEG, matched the original SHA-1 and local SHA-256, independently decoded its pixels and reopened the exact image offline.
 
-Real GitHub verification made 774 read-only HTTP requests, fetched every eligible document without a seed, verified Git blobs, searched full bodies outside the starter and reproduced results after offline reopen. This is actual network retrieval, not a mocked repository.
+Focused tests cover source integrity, malicious paths/URLs, private identity masking, character isolation, canonical portrait protection, guidance budgets, interrupted replies, historical pending-request compatibility, portable media and wrong-coordinate overlays. Electron UI tests decode the real Orsaven PNG in both atlas and saved chat, enlarge it, preserve a missing approved portrait honestly and verify export/import/restart without gameplay changes. Those UI provider replies are explicitly synthetic.
 
-Sandbox-enabled Electron tests exercise the production open conversation path with a clearly labeled synthetic provider: the reported woman-at-quay approach and conversation, actual travel time, no automatic acceptance, Second Wind, Martial Points, manual chat dice, exact spending, read-only panels and restart. Model-settings tests cover explicit effort, removed-model handling without substitution and cache metadata.
+The accompanying build-specific verification report records final automated counts, exact source and artifact hashes, and observed native installation and executable results. Prior 0.4 verification does not certify this build. Independent agent evaluations, when included, are distinct from the installed account’s public Responses transport.
 
-An independent actual-agent integration evaluation completed all eight noncombat scenarios. It verified old-message recall, shared setting retrieval, a new present NPC, negotiation without acceptance, a rules explanation without spending, a genuine delegated check, local travel beyond the starter routes and restart continuity. A real inventory-field bug found during this run was fixed; the original pending request resumed with its preserved evidence. A separate actual-agent combat evaluation passed four stages: genuine initiative, an ordinary player attack/end turn, independent NPC actions, an encounter-specific ceasefire and exact OOC recall. It recorded seven genuine dice results and preserved optional resources and currency. Launch source hashes are retained; movement and transient-effect cleanup patches made after that evaluator loaded are covered separately by the final unit suite and native build tests. Its provider uses a fresh model agent responding to actual context/tools through a local test queue; it does not use canned DM answers. This evaluates model-driven gameplay through the real local service, but is not an authenticated public Responses session or a latency benchmark.
+## External limits
 
-The accompanying verification report records the exact frozen source, Windows package hashes, native installation and installed-executable results. This source document does not substitute for that build-specific evidence. Historical 0.3.1 evidence remains at workflow run 48907043826 and does not certify 0.4.
+The new build’s signed-in ChatGPT exchange cannot be independently tested here without the owner’s authorized installed-app profile and protected OS credential store. The app does not borrow credentials from ChatGPT Work. The optional live-account diagnostic remains isolated from existing campaign saves.
 
-## Genuine external verification still needed
+Companion portraits and other approved private galleries still outside GitHub need their own authorized source; ChatGPT sign-in does not grant Drive access. A failed image lookup remains explicit and does not stop play or authorize invented links. Commons is a limited reference collection, not a guarantee of a suitable image for every fictional subject.
 
-The owner previously connected the installed PC app and received live DM responses. This executor has no authorized installed-app account profile or protected OS credential store, so the new signed-in model/tool exchange cannot be certified here. The opt-in live-account diagnostic uses only an explicitly supplied installed-app profile and an isolated synthetic campaign; it never opens existing campaign saves or borrows Work credentials. See LIVE_ACCOUNT_CHECK.md.
-
-Windows signing and macOS signing/notarization credentials are absent. Multi-session player acceptance, clean personal-computer upgrade/uninstall behavior and all 2014 feature combinations are not certified by automated tests. The DM's prose and rule interpretation remain model-dependent; allowlisted panels protect private records, but the same-DM narrative is not a deterministic secrecy filter. Missing approved scene artwork remains a content gap. No artwork is generated without the owner's request.
-
-Generic adjudication is implemented; universal mechanical correctness, ongoing level-up, complete illustrated atlas delivery, software auto-update and monetization are not claimed. Rules and selected character definitions remain pinned. Public distribution/licensing is unchanged.
-
-See PLAYER_GUIDE.md, ARCHITECTURE.md, LOCAL_SAVE_FORMAT.md and ACCOUNT_CONNECTION.md. Exact native build provenance and final test counts will be recorded with the delivered artifact.
+Windows signing and macOS signing/notarization credentials remain unavailable. The build is unsigned. General DM interpretation, every 2014 feature combination, ongoing level-up, long-term player acceptance and software auto-update are not claimed as exhaustively verified.

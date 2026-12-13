@@ -18,6 +18,10 @@ export function fixtureAuthority({instructions,input,tools}, allowedInput) {
   return fixtureTools([fixtureCall('review_player_authority',{decision:'authorized',playerQuote:data.currentPlayerMessage,previousQuestionQuote:null,finding:'The isolated test player explicitly requested this operation.',clarification:null},'fixture-authority')]);
 }
 export async function fixtureStream(text,onDelta,holdMs=250,signal=null) {
+  // Cloud-only UI timing allowance: these are synthetic provider responses.
+  // Keep the draft visible long enough for real IPC and renderer assertions;
+  // production transport and native CI retain their original timings.
+  holdMs=Math.max(holdMs,Number(process.env.SDND_TEST_STREAM_HOLD_MS)||0);
   const split=Math.min(text.length-1,Math.max(16,Math.floor(text.length/2)));
   onDelta?.(text.slice(0,split));
   await new Promise((resolve,reject)=>{

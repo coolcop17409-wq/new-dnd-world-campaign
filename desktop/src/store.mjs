@@ -5,6 +5,7 @@ import { resolve, dirname, join } from 'node:path';
 
 const VERSION = 1;
 const MAX_JSON_BYTES = 96 * 1024 * 1024;
+const MAX_SAVE_BYTES = 512 * 1024 * 1024;
 const CREDENTIAL_KEYS = new Set(['access_token', 'refresh_token', 'id_token', 'client_secret', 'api_key', 'authorization', 'accessToken', 'refreshToken', 'idToken', 'clientSecret', 'apiKey']);
 
 export class StoreError extends Error {
@@ -20,7 +21,7 @@ const validId = value => typeof value === 'string' && /^[A-Za-z0-9][A-Za-z0-9_.:
 const integer = n => Number.isSafeInteger(n) && n >= 0;
 
 /** Canonical JSON is an integrity format, not a claim of authenticity from an untrusted export. */
-export function json(value) {
+export function json(value, {maxBytes=MAX_JSON_BYTES} = {}) {
   const seen = new Set();
   function walk(v, depth) {
     requireThat(depth <= 80, 'INVALID_DATA', 'Saved data is nested too deeply.');
@@ -43,7 +44,7 @@ export function json(value) {
     return out;
   }
   const result = JSON.stringify(walk(value, 0));
-  requireThat(Buffer.byteLength(result) <= MAX_JSON_BYTES, 'DATA_TOO_LARGE', 'The save exceeds the supported size.');
+  requireThat(Buffer.byteLength(result) <= maxBytes, 'DATA_TOO_LARGE', 'The save exceeds the supported size.');
   return result;
 }
 
@@ -156,6 +157,107 @@ const OBJECT_SCHEMA = `CREATE TABLE IF NOT EXISTS immutable_objects (hash TEXT P
 CREATE TRIGGER IF NOT EXISTS immutable_objects_update BEFORE UPDATE ON immutable_objects BEGIN SELECT RAISE(ABORT,'source objects are immutable'); END;
 CREATE TRIGGER IF NOT EXISTS immutable_objects_delete BEFORE DELETE ON immutable_objects BEGIN SELECT RAISE(ABORT,'source objects are immutable'); END;`;
 
+
+// Presentation assets are immutable local references, not campaign events or
+// instructions. This additive table leaves every existing schema-1 row intact.
+const MEDIA_SCHEMA = `CREATE TABLE IF NOT EXISTS media_assets (
+ campaign_id TEXT NOT NULL REFERENCES campaigns(id), sha256 TEXT NOT NULL,
+ asset_json TEXT NOT NULL, data_base64 TEXT NOT NULL, created_at TEXT NOT NULL,
+ PRIMARY KEY(campaign_id,sha256)
+) STRICT;
+CREATE TRIGGER IF NOT EXISTS immutable_media_update BEFORE UPDATE ON media_assets BEGIN SELECT RAISE(ABORT,'presentation assets are immutable'); END;
+CREATE TRIGGER IF NOT EXISTS immutable_media_delete BEFORE DELETE ON media_assets BEGIN SELECT RAISE(ABORT,'presentation assets are immutable'); END;`;
+const MAX_MEDIA_BYTES = 12 * 1024 * 1024;
+const MAX_CAMPAIGN_MEDIA_BYTES = 256 * 1024 * 1024;
+const MEDIA_FIELDS = ['id','name','kind','subject','locationName','mediaType','width','height','sha256','bytes','sourceUrl','sourceCommit','sourcePath','gitBlob','approvalSource','attribution','license','licenseUrl','referenceOnly','canonicalSubjectId','provider','originalSha1','timestamp'];
+const mediaText = (value,max=2000) => typeof value==='string' && value.length>0 && value.length<=max && !value.includes('\0');
+function publicMediaURL(value) {
+  try { const u=new URL(value); return u.protocol==='https:' && !u.username && !u.password && !u.port && !u.hash && ['github.com','raw.githubusercontent.com','commons.wikimedia.org','creativecommons.org','www.wikidata.org','www.gnu.org','gnu.org','artlibre.org'].includes(u.hostname); } catch { return false; }
+}
+/** Check actual raster container dimensions; arbitrary markup/data URLs never
+ * enter the asset table. A native decoder still determines display success. */
+export function validateMediaRaster(data, mediaType) {
+  requireThat(Buffer.isBuffer(data)||data instanceof Uint8Array,'MEDIA_INVALID','Image bytes are required.');
+  const b=Buffer.from(data); requireThat(b.length>16&&b.length<=MAX_MEDIA_BYTES,'MEDIA_TOO_LARGE','Images must be bounded raster files of at most 12 MB.');
+  let width=0,height=0;
+  if(mediaType==='image/png') {
+    requireThat(b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])),'MEDIA_INVALID','Invalid PNG signature.');
+    let offset=8,first=true,ended=false,imageData=false;
+    while(offset+12<=b.length) {
+      const size=b.readUInt32BE(offset),type=b.toString('ascii',offset+4,offset+8);
+      requireThat(size<=MAX_MEDIA_BYTES && offset+12+size<=b.length,'MEDIA_INVALID','Truncated PNG chunk.');
+      if(first) { requireThat(type==='IHDR'&&size===13,'MEDIA_INVALID','PNG dimensions are missing.');width=b.readUInt32BE(offset+8);height=b.readUInt32BE(offset+12);first=false; }
+      if(type==='IDAT')imageData=true;
+      offset+=12+size;
+      if(type==='IEND'){requireThat(size===0&&offset===b.length,'MEDIA_INVALID','PNG has invalid trailing content.');ended=true;break;}
+    }
+    requireThat(ended&&imageData,'MEDIA_INVALID','PNG raster data is incomplete.');
+  } else if(mediaType==='image/jpeg') {
+    requireThat(b[0]===255&&b[1]===216&&b.at(-2)===255&&b.at(-1)===217,'MEDIA_INVALID','Invalid JPEG container.');
+    let offset=2;
+    while(offset+4<b.length) {
+      requireThat(b[offset]===255,'MEDIA_INVALID','Invalid JPEG marker.');while(b[offset]===255)offset++;
+      const type=b[offset++];if(type===217||type===218)break;
+      if(type===1||(type>=208&&type<=215))continue;
+      const size=b.readUInt16BE(offset); requireThat(size>=2&&offset+size<=b.length,'MEDIA_INVALID','Truncated JPEG segment.');
+      if([192,193,194,195,197,198,199,201,202,203,205,206,207].includes(type)){requireThat(size>=8,'MEDIA_INVALID','JPEG dimensions are missing.');height=b.readUInt16BE(offset+3);width=b.readUInt16BE(offset+5);}
+      offset+=size;
+    }
+  } else if(mediaType==='image/webp') {
+    requireThat(b.toString('ascii',0,4)==='RIFF'&&b.toString('ascii',8,12)==='WEBP'&&b.readUInt32LE(4)+8===b.length,'MEDIA_INVALID','Invalid WebP container.');
+    let offset=12,hasImage=false;
+    while(offset+8<=b.length){
+      const type=b.toString('ascii',offset,offset+4),size=b.readUInt32LE(offset+4),start=offset+8;
+      requireThat(start+size<=b.length,'MEDIA_INVALID','Truncated WebP chunk.');
+      if(type==='VP8X'){requireThat(size>=10,'MEDIA_INVALID','Missing WebP dimensions.');width=1+b.readUIntLE(start+4,3);height=1+b.readUIntLE(start+7,3);}
+      if(type==='VP8 '){requireThat(size>=10&&b.subarray(start+3,start+6).equals(Buffer.from([157,1,42])),'MEDIA_INVALID','Invalid WebP image frame.');hasImage=true;if(!width){width=b.readUInt16LE(start+6)&16383;height=b.readUInt16LE(start+8)&16383;}}
+      if(type==='VP8L'){requireThat(size>=5&&b[start]===47,'MEDIA_INVALID','Invalid lossless WebP frame.');hasImage=true;if(!width){const bits=b.readUInt32LE(start+1);width=1+(bits&16383);height=1+((bits>>>14)&16383);}}
+      // Animated images are deliberately outside this static reference format.
+      requireThat(type!=='ANIM'&&type!=='ANMF','MEDIA_INVALID','Use a static image reference.');
+      offset=start+size+(size%2);
+    }
+    requireThat(offset===b.length&&hasImage,'MEDIA_INVALID','Incomplete WebP image.');
+  } else fail('MEDIA_INVALID','Only PNG, JPEG and static WebP images are supported.');
+  requireThat(integer(width)&&integer(height)&&width>0&&height>0&&width<=32768&&height<=32768&&width*height<=80_000_000,'MEDIA_INVALID','Image dimensions exceed the supported limits.');
+  return {width,height,bytes:b.length,sha256:sha(b),mediaType};
+}
+export function validatedMediaAsset(asset,data) {
+  requireThat(asset&&typeof asset==='object'&&!Array.isArray(asset),'MEDIA_INVALID','Verified image metadata is required.');
+  json(asset); // reject credentials/unsafe values even in fields we do not retain
+  const result=Object.fromEntries(MEDIA_FIELDS.filter(key=>asset[key]!==undefined&&!(key==='licenseUrl'&&!asset[key])).map(key=>[key,asset[key]]));
+  const facts=validateMediaRaster(data,result.mediaType);
+  requireThat(validId(result.id)&&mediaText(result.name,300)&&mediaText(result.kind,80),'MEDIA_INVALID','Image identity is invalid.');
+  for(const key of ['width','height','bytes','sha256'])requireThat(result[key]===facts[key],'MEDIA_INTEGRITY','Image metadata does not match its actual bytes.');
+  requireThat(publicMediaURL(result.sourceUrl)&&mediaText(result.sourcePath,1000)&&mediaText(result.sourceCommit,100),'MEDIA_INVALID','Image provenance is missing or invalid.');
+  for(const key of ['subject','locationName','canonicalSubjectId','provider','timestamp','gitBlob','originalSha1'])if(result[key]!==undefined)requireThat(mediaText(result[key],1000),'MEDIA_INVALID','Image metadata is invalid.');
+  for(const key of ['attribution','license'])if(result[key]!==undefined)requireThat(mediaText(result[key],5000),'MEDIA_INVALID','Image attribution is invalid.');
+  if(result.licenseUrl!==undefined)requireThat(publicMediaURL(result.licenseUrl),'MEDIA_INVALID','Image license address is invalid.');
+  if(result.referenceOnly!==undefined)requireThat(typeof result.referenceOnly==='boolean','MEDIA_INVALID','Image reference status is invalid.');
+  requireThat(json(result).length<=18000,'MEDIA_INVALID','Image metadata is too large.');
+  return clone(result);
+}
+function mediaRow(row,campaignId) {
+  requireThat(row&&json(Object.keys(row).sort())===json(['campaign_id','sha256','asset_json','data_base64','created_at'].sort())&&row.campaign_id===campaignId,'INVALID_EXPORT','An image belongs to another campaign or has unsupported fields.');
+  requireThat(typeof row.data_base64==='string'&&row.data_base64.length<=Math.ceil(MAX_MEDIA_BYTES/3)*4&&/^[A-Za-z0-9+/]*={0,2}$/.test(row.data_base64),'MEDIA_INVALID','Invalid encoded image bytes.');
+  const bytes=Buffer.from(row.data_base64,'base64');requireThat(bytes.toString('base64')===row.data_base64,'MEDIA_INVALID','Image encoding is not canonical.');
+  const original=parse(row.asset_json),asset=validatedMediaAsset(original,bytes);
+  requireThat(json(original)===json(asset),'MEDIA_INVALID','Saved image metadata has unsupported fields.');
+  requireThat(row.sha256===asset.sha256,'MEDIA_INTEGRITY','Image identity does not match its hash.');
+  return {asset,data:bytes};
+}
+function checkMediaEvidence(evidence,lookup) {
+  const subjectOK=s=>s&&['scene','person','creature','object','reference'].includes(s.kind)&&mediaText(s.id,180)&&mediaText(s.label,300);
+  for(const item of evidence?.outcomes||[])if(['visual','visual-unavailable'].includes(item?.kind)&&item.schemaVersion===1){
+    requireThat(Array.isArray(item.subjects)&&item.subjects.length>0&&item.subjects.length<=12&&item.subjects.every(subjectOK),'MEDIA_INVALID','Visual subjects are invalid.');
+    if(item.kind==='visual-unavailable'){requireThat(mediaText(item.reason,600),'MEDIA_INVALID','Visual notice is invalid.');continue;}
+    const asset=item.asset,saved=lookup(asset?.sha256);requireThat(saved,'MEDIA_MISSING','A delivered image is missing its verified local bytes.');
+    requireThat(asset&&validId(asset.id)&&publicMediaURL(asset.sourceUrl)&&mediaText(asset.sourcePath,1000)&&mediaText(asset.sourceCommit,100)&&mediaText(item.caption,600),'MEDIA_INVALID','Delivered image metadata is invalid.');
+    for(const key of ['sha256','mediaType','width','height','bytes'])requireThat(asset[key]===saved.asset[key],'MEDIA_INTEGRITY','A delivered image differs from its saved raster.');
+    for(const key of ['attribution','license'])if(asset[key]!==undefined)requireThat(mediaText(asset[key],5000),'MEDIA_INVALID','Delivered image credit is invalid.');
+    if(asset.licenseUrl)requireThat(publicMediaURL(asset.licenseUrl),'MEDIA_INVALID','Delivered image license address is invalid.');
+  }
+}
+
 function eventHash(event) {
   return sha(json({ requestId: event.request_id, revision: event.revision, predecessorHash: event.predecessor_hash,
     evidence: parse(event.evidence_json), stateHash: event.state_hash, assistant: parse(event.assistant_json) }));
@@ -181,7 +283,8 @@ export class CampaignStore {
         try { this.db.exec(SCHEMA); this.db.exec('COMMIT'); } catch (e) { this.db.exec('ROLLBACK'); throw e; }
       } else requireThat(version === VERSION, 'SCHEMA_UNSUPPORTED', `Save schema ${version} is unsupported. No migration or data change was performed.`);
       if (!this.readOnly) { this.db.exec('PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL;'); chmodSync(this.path, 0o600); }
-      if(!this.readOnly)this.db.exec(OBJECT_SCHEMA);
+      if(!this.readOnly){this.db.exec(OBJECT_SCHEMA);this.db.exec(MEDIA_SCHEMA);}
+      this.hasMediaTable=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='media_assets'").get();
       this.hasObjects=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='immutable_objects'").get();
       requireThat(this.db.prepare('PRAGMA quick_check').get().quick_check === 'ok', 'CORRUPT_SAVE', 'The save failed its integrity check. Restore a verified backup.');
       for (const row of this.db.prepare('SELECT id FROM campaigns').all()) validateExport(this._exportPayload(row.id));
@@ -369,6 +472,7 @@ export class CampaignStore {
       requireThat(json(objectRefs(state))===json(objectRefs(parse(previous.state_json))),'SOURCE_OBJECT_CHANGED','Accepted turns cannot replace their imported source archive or original ledgers.');
       this._writeObjects(packed.objects);
       this._checkObjects(state);
+      checkMediaEvidence(evidence,hash=>{if(!this.hasMediaTable||typeof hash!=='string')return null;const row=this.db.prepare('SELECT asset_json FROM media_assets WHERE campaign_id=? AND sha256=?').get(id,hash);return row?{asset:parse(row.asset_json)}:null;});
       const request = this.db.prepare('SELECT * FROM requests WHERE campaign_id=? AND id=?').get(id, requestId);
       requireThat(request, 'REQUEST_MISSING', 'The submitted request is not durable.');
       if (request.status === 'committed') {
@@ -464,6 +568,57 @@ export class CampaignStore {
     });
   }
 
+  /** Read only accepted presentation evidence for the visible transcript page.
+   * Do not inflate imported source archives or parse any campaign state here. */
+  visualEvidence(id,requestIds) {
+    requireThat(validId(id),'INVALID_ID','Invalid campaign identity.');
+    requireThat(Array.isArray(requestIds)&&requestIds.length<=2000,'INVALID_LIMIT','Read visual evidence for at most 2000 requests.');
+    requireThat(requestIds.every(validId),'INVALID_ID','Invalid request identity.');
+    requireThat(this.db.prepare('SELECT id FROM campaigns WHERE id=?').get(id),'CAMPAIGN_MISSING','That campaign was not found in this save folder.');
+    const ids=[...new Set(requestIds)],result=new Map();
+    for(let offset=0;offset<ids.length;offset+=800){
+      const chunk=ids.slice(offset,offset+800);
+      const rows=this.db.prepare(`SELECT id,json_extract(result_json,'$.evidence.outcomes') AS outcomes FROM requests WHERE campaign_id=? AND status='committed' AND id IN (${chunk.map(()=>'?').join(',')})`).all(id,...chunk);
+      for(const row of rows){const values=row.outcomes?parse(row.outcomes):[];result.set(row.id,{outcomes:Array.isArray(values)?values.filter(item=>['visual','visual-unavailable'].includes(item?.kind)&&item.schemaVersion===1):[]});}
+    }
+    return result;
+  }
+  visualHistory(id,limit=400) {
+    this._campaign(id);requireThat(integer(limit)&&limit>0&&limit<=2000,'INVALID_LIMIT','Invalid visual history limit.');
+    return this.db.prepare("SELECT json_extract(result_json,'$.evidence.outcomes') AS outcomes FROM requests WHERE campaign_id=? AND status='committed' ORDER BY updated_at DESC LIMIT ?").all(id,limit).flatMap(row=>row.outcomes?parse(row.outcomes):[]).filter(item=>['visual','visual-unavailable'].includes(item?.kind)&&item.schemaVersion===1).map(item=>clone(item));
+  }
+
+  /** Persist verified presentation bytes without changing campaign state/time. */
+  putMedia(id,{asset,data}) {
+    const bytes=Buffer.from(data),metadata=validatedMediaAsset(asset,bytes),encoded=bytes.toString('base64');
+    this._transaction(()=>{
+      this._campaign(id);
+      const existing=this.db.prepare('SELECT * FROM media_assets WHERE campaign_id=? AND sha256=?').get(id,metadata.sha256);
+      if(existing){const checked=mediaRow(existing,id);requireThat(checked.data.equals(bytes),'MEDIA_INTEGRITY','Saved image bytes disagree with their identity.');return;}
+      const rows=this.db.prepare('SELECT asset_json FROM media_assets WHERE campaign_id=?').all(id);
+      const total=rows.reduce((sum,row)=>sum+parse(row.asset_json).bytes,0);
+      requireThat(rows.length<512&&total+bytes.length<=MAX_CAMPAIGN_MEDIA_BYTES,'MEDIA_TOO_LARGE','This campaign has reached its 256 MB image archive limit. Existing images and play are preserved.');
+      this.db.prepare('INSERT INTO media_assets VALUES (?,?,?,?,?)').run(id,metadata.sha256,json(metadata),encoded,now());
+    });
+    const saved=this.getMedia(id,metadata.sha256);requireThat(saved?.data.equals(bytes),'SAVE_UNVERIFIED','Image save readback failed.');
+    return metadata;
+  }
+  hasMedia(id,hash) {
+    this._campaign(id);requireThat(typeof hash==='string'&&/^[a-f0-9]{64}$/.test(hash),'MEDIA_INVALID','Invalid image identity.');
+    return this.hasMediaTable&&!!this.db.prepare('SELECT 1 FROM media_assets WHERE campaign_id=? AND sha256=?').get(id,hash);
+  }
+
+  getMedia(id,hash) {
+    this._campaign(id);requireThat(typeof hash==='string'&&/^[a-f0-9]{64}$/.test(hash),'MEDIA_INVALID','Invalid image identity.');
+    if(!this.hasMediaTable)return null;
+    const row=this.db.prepare('SELECT * FROM media_assets WHERE campaign_id=? AND sha256=?').get(id,hash);
+    return row?mediaRow(row,id):null;
+  }
+  listMedia(id) {
+    this._campaign(id);if(!this.hasMediaTable)return [];
+    return this.db.prepare('SELECT sha256,asset_json FROM media_assets WHERE campaign_id=? ORDER BY sha256').all(id).map(row=>{const asset=parse(row.asset_json);requireThat(asset.sha256===row.sha256&&/^[a-f0-9]{64}$/.test(row.sha256)&&publicMediaURL(asset.sourceUrl),'MEDIA_INTEGRITY','Image metadata is damaged.');return clone(asset);});
+  }
+
   _exportPayload(id) {
     const campaign = { ...this._campaign(id) };
     const tables = {};
@@ -474,7 +629,8 @@ export class CampaignStore {
     const references=new Map();
     for(const encoded of [campaign.state_json,campaign.initial_json,...tables.accepted_events.map(e=>e.state_json)])for(const ref of objectRefs(parse(encoded)))references.set(ref.hash,ref);
     const objects=[...references.keys()].sort().map(hash=>{const object=this._object(hash);requireThat(object,'SOURCE_OBJECT_MISSING','The campaign is missing an immutable source object.');return {...object};});
-    return { campaign, ...tables, ...(objects.length?{immutable_objects:objects}:{}) };
+    const media=this.hasMediaTable?this.db.prepare('SELECT * FROM media_assets WHERE campaign_id=? ORDER BY sha256').all(id).map(row=>({...row})):[];
+    return { campaign, ...tables, ...(objects.length?{immutable_objects:objects}:{}),...(media.length?{media_assets:media}:{}) };
   }
   exportCampaign(id, path) {
     let payload;
@@ -482,8 +638,8 @@ export class CampaignStore {
     this.db.exec('BEGIN');
     try { payload = this._exportPayload(id); this.db.exec('COMMIT'); } catch (e) { try { this.db.exec('ROLLBACK'); } catch {} throw diskError(e); }
     validateExport(payload);
-    const envelope = { format: 'solo-dnd-world-save', schemaVersion: VERSION, exportedAt: now(), payload, sha256: sha(json(payload)) };
-    const bytes = json(envelope);
+    const envelope = { format: 'solo-dnd-world-save', schemaVersion: VERSION, exportedAt: now(), payload, sha256: sha(json(payload,{maxBytes:MAX_SAVE_BYTES})) };
+    const bytes = json(envelope,{maxBytes:MAX_SAVE_BYTES});
     atomicNewFile(resolve(path), bytes);
     const readback = readFileSync(resolve(path), 'utf8');
     requireThat(sha(readback) === sha(bytes), 'EXPORT_UNVERIFIED', 'The exported file did not match its readback.');
@@ -491,11 +647,11 @@ export class CampaignStore {
   }
   importCampaign(path, { validateState: validateImportedState } = {}) {
     const file = resolve(path);
-    requireThat(lstatSync(file).isFile() && lstatSync(file).size <= MAX_JSON_BYTES, 'INVALID_EXPORT', 'Select a supported portable campaign save.');
+    requireThat(lstatSync(file).isFile() && lstatSync(file).size <= MAX_SAVE_BYTES, 'INVALID_EXPORT', 'Select a supported portable campaign save.');
     let envelope;
     try { envelope = parse(readFileSync(file, 'utf8')); } catch { fail('INVALID_EXPORT', 'The selected file is not a valid portable save.'); }
     requireThat(envelope?.format === 'solo-dnd-world-save' && envelope.schemaVersion === VERSION, 'SCHEMA_UNSUPPORTED', 'This export format or schema is unsupported.');
-    requireThat(sha(json(envelope.payload)) === envelope.sha256, 'CORRUPT_EXPORT', 'The export checksum does not match. No campaign was imported.');
+    requireThat(sha(json(envelope.payload,{maxBytes:MAX_SAVE_BYTES})) === envelope.sha256, 'CORRUPT_EXPORT', 'The export checksum does not match. No campaign was imported.');
     validateExport(envelope.payload);
     const data = envelope.payload, id = randomUUID(), originalId = data.campaign.id;
     const current = parse(data.campaign.state_json); current.id = id;
@@ -510,6 +666,7 @@ export class CampaignStore {
       this._writeObjects(data.immutable_objects||[]);
       const origin = { importedFrom: originalId, exportSha256: envelope.sha256, importedAt: now(), previousOrigin: parse(c.origin_json) };
       this.db.prepare('INSERT INTO campaigns VALUES (?,?,?,?,?,?,?,?,?,?,?)').run(id, c.name, c.revision, stateJson, sha(stateJson), c.initial_json, c.initial_hash, c.head_hash, json(origin), c.created_at, now());
+      for(const row of data.media_assets||[])this.db.prepare('INSERT INTO media_assets VALUES (?,?,?,?,?)').run(id,row.sha256,row.asset_json,row.data_base64,row.created_at);
       for (const table of ['requests','receipt_intents','receipts','accepted_events','transcript','notes','note_history','preferences','projections']) {
         for (const source of data[table]) {
           const row = { ...source, campaign_id: id };
@@ -533,6 +690,7 @@ export class CampaignStore {
       try {
         requireThat(verify.prepare('PRAGMA integrity_check').get().integrity_check === 'ok', 'BACKUP_UNVERIFIED', 'The database backup did not pass its integrity check.');
         const snapshot=Object.create(this);snapshot.db=verify;
+        snapshot.hasMediaTable=!!verify.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='media_assets'").get();
         snapshot.hasObjects=!!verify.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='immutable_objects'").get();
         for(const row of verify.prepare('SELECT id FROM campaigns').all())validateExport(snapshot._exportPayload(row.id));
       }
@@ -555,11 +713,16 @@ const EXPORT_COLUMNS = {
 };
 
 function validateExport(payload) {
-  json(payload); // validates nested values, size, credential keys and unsafe keys before dynamic SQL
+  json(payload,{maxBytes:MAX_SAVE_BYTES}); // validates nested values, size, credential keys and unsafe keys before dynamic SQL
   const c = payload?.campaign;
   requireThat(c && validId(c.id), 'INVALID_EXPORT', 'The exported campaign identity is invalid.');
   requireThat(json(Object.keys(c).sort()) === json(['id','name','revision','state_json','state_hash','initial_json','initial_hash','head_hash','origin_json','created_at','updated_at'].sort()), 'INVALID_EXPORT', 'The campaign header has unsupported fields.');
   const state = parse(c.state_json), initial = parse(c.initial_json);
+  const media=new Map();let mediaBytes=0;
+  requireThat(payload.media_assets===undefined||Array.isArray(payload.media_assets),'INVALID_EXPORT','Image assets must be a list.');
+  requireThat((payload.media_assets||[]).length<=512,'MEDIA_TOO_LARGE','Too many archived images.');
+  for(const row of payload.media_assets||[]){const checked=mediaRow(row,c.id);requireThat(!media.has(row.sha256),'INVALID_EXPORT','Duplicate image assets.');media.set(row.sha256,checked);mediaBytes+=checked.data.length;}
+  requireThat(mediaBytes<=MAX_CAMPAIGN_MEDIA_BYTES,'MEDIA_TOO_LARGE','The image archive exceeds its size limit.');
   const objects=new Map();
   requireThat(payload.immutable_objects===undefined||Array.isArray(payload.immutable_objects),'INVALID_EXPORT','Immutable source objects must be a list.');
   for(const object of payload.immutable_objects||[]) {
@@ -587,6 +750,7 @@ function validateExport(payload) {
     if (r.status === 'pending' || r.status === 'failed') { unresolved++; requireThat(r.expected_revision === c.revision, 'CORRUPT_EXPORT', 'Pending request does not match the accepted revision.'); }
     if (r.status === 'committed') {
       const result = parse(r.result_json);
+      checkMediaEvidence(result.evidence,hash=>media.get(hash));
       checkReferences(result.state);
       const body = { expectedRevision: r.expected_revision, state: result.state, evidence: result.evidence, assistant: result.assistant, changed: result.changed };
       requireThat(sha(json(body)) === r.payload_hash && result.requestId === r.id && result.revision === r.expected_revision + (result.changed ? 1 : 0), 'CORRUPT_EXPORT', 'A committed result failed integrity validation.');

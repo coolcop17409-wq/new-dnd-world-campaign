@@ -1,0 +1,25 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { resolve, dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { ReferenceImages, inspectReferenceRaster } from '../src/reference-images.mjs';
+
+if (!process.argv.includes('--live')) throw new Error('Use --live to perform public Wikimedia GET requests. This diagnostic never opens a campaign or account.');
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..'), output = join(root, 'test-results', 'reference-images-live.json');
+const cacheDir = join(root, 'test-results', 'reference-images-live-cache'), calls = [];
+const fetchImpl = async (url, options) => { assert.equal(options.method, 'GET'); assert.equal(options.redirect, 'error'); assert.equal(options.headers.Authorization, undefined); calls.push({ origin: new URL(url).origin, path: new URL(url).pathname, method: options.method }); return fetch(url, options); };
+const service = new ReferenceImages({ cacheDir, fetchImpl, timeoutMs: 60000 });
+const query = 'Eilean Donan Castle Panorama';
+const search = await service.search(query, { kind: 'scene', limit: 3 });
+assert.ok(search.results.length > 0, search.notice || 'No supported public reference image was returned.');
+const candidate = search.results.find(row => row.sourcePath === 'File:Eilean Donan Castle Panorama.jpg') || search.results[0];
+const loaded = await service.load(candidate.id, candidate);
+assert.equal(createHash('sha1').update(loaded.data).digest('hex'), candidate.originalSha1);
+assert.equal(createHash('sha256').update(loaded.data).digest('hex'), loaded.asset.sha256);
+assert.deepEqual(inspectReferenceRaster(loaded.data, loaded.asset.mediaType), { width: loaded.asset.width, height: loaded.asset.height });
+const offline = new ReferenceImages({ cacheDir, fetchImpl: () => { throw new Error('Offline reopen must not use the network'); } });
+const reopened = await offline.load(candidate.id, candidate); assert.ok(reopened.data.equals(loaded.data));
+const report = { status: 'passed', kind: 'actual-public-image-retrieval', liveNetwork: true, provider: 'wikimedia-commons', query, asset: loaded.asset, networkRequests: calls, originalSHA1Verified: true, rasterStructureAndDimensionsVerified: true, offlineReopenExact: true, credentialsUsed: false, campaignOpened: false, gameplayEvents: 0, imageGeneration: false, decoderScope: 'Bounded raster structure/dimensions verified in Node; actual browser image decode is a separate UI check.' };
+mkdirSync(dirname(output), { recursive: true }); writeFileSync(output, JSON.stringify(report, null, 2) + '\n');
+console.log(JSON.stringify({ status: report.status, source: loaded.asset.sourceUrl, width: loaded.asset.width, height: loaded.asset.height, bytes: loaded.asset.bytes, sha256: loaded.asset.sha256, networkRequests: calls.length, offlineReopenExact: true, report: output }));

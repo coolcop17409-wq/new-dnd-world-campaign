@@ -1,0 +1,77 @@
+// Player projection only. Shared artwork never grants discovery or changes a save.
+import { publicVisualAttachments, visualNotes } from './visual-delivery.mjs';
+
+const hashPattern=/^[a-f0-9]{64}$/;
+const normalize=value=>String(value||'').normalize('NFKC').toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+export const mediaURL=sha256=>hashPattern.test(sha256||'')?`sdnd://app/media/${sha256}`:null;
+
+export function knownAtlasAssets(view,snapshot){
+  if(!snapshot)return [];
+  const known=[...(view.known?.locations||[]),view.scene||{}];
+  const names=new Set(known.flatMap(row=>[row.name,row.city,row.cityName]).filter(value=>typeof value==='string').map(normalize));
+  const currentNames=new Set(),seen=new Set();let current=known.find(row=>row.id===(view.scene?.locationId||view.scene?.id))||view.scene;
+  while(current&&!seen.has(current.id)){
+    seen.add(current.id);for(const name of [current.name,current.city,current.cityName])if(typeof name==='string')currentNames.add(normalize(name));
+    current=known.find(row=>row.id===current.parentId);
+  }
+  const priority=asset=>asset.kind==='city-map'&&currentNames.has(normalize(asset.locationName||asset.subject))?0:asset.kind==='world-map'?1:2;
+  return snapshot.catalogue().filter(asset=>asset.kind==='world-map'||asset.kind==='city-map'&&(
+    names.has(normalize(asset.locationName||asset.subject))||known.some(row=>typeof row.id==='string'&&row.id.split(/[.:/]/).some(part=>normalize(part)===normalize(asset.id.split(':').at(-1))))
+  )).sort((a,b)=>priority(a)-priority(b));
+}
+
+export function projectVisualRows(store,id,rows){
+  const missing=rows.filter(row=>row.role==='assistant'&&!Array.isArray(row.visuals));
+  const records=store.visualEvidence(id,missing.map(row=>row.requestId));
+  const cached=new Set(store.listMedia(id).map(asset=>asset.sha256));
+  return rows.map(row=>{
+    if(row.role!=='assistant')return row;
+    const evidence=records.get(row.requestId);
+    const visuals=(Array.isArray(row.visuals)?row.visuals:publicVisualAttachments(evidence)).map(asset=>({
+      ...asset,url:cached.has(asset.sha256)?mediaURL(asset.sha256):null,
+      alt:asset.alt||asset.caption||asset.name||'Visual reference'
+    }));
+    const notices=Array.isArray(row.visualNotices)?row.visualNotices:visualNotes(evidence);
+    return visuals.length||notices.length?{...row,visuals,visualNotices:notices}:row;
+  });
+}
+
+export function projectAtlasImages(store,id,view,snapshot){
+  const available=knownAtlasAssets(view,snapshot);
+  const cached=new Set(store.listMedia(id).map(asset=>asset.sha256));
+  const images=available.map(asset=>({
+    id:`github-${asset.id.replace(/:/g,'-')}`,assetId:asset.id,name:asset.name,
+    width:asset.width,height:asset.height,asset:cached.has(asset.sha256)?mediaURL(asset.sha256):null,
+    referenceOnly:true,overview:asset.kind==='world-map',public:asset.kind==='world-map',
+    description:'Approved map reference. Browsing it does not add discoveries or change the campaign.',
+    sourceUrl:asset.sourceUrl,sourceCommit:asset.sourceCommit,sha256:asset.sha256,
+    provenance:{kind:'github-atlas',commit:asset.sourceCommit,path:asset.sourcePath,sha256:asset.sha256},
+    locationName:asset.locationName||asset.subject
+  }));
+  // Prefer a known city reference, keeping old diagrams available separately.
+  images.sort((a,b)=>Number(a.overview)-Number(b.overview));
+  return {...view,transcript:projectVisualRows(store,id,view.transcript||[]),atlas:{...view.atlas,maps:[...images,...(view.atlas?.maps||[])],imageRevision:snapshot?.pin?.commit||null}};
+}
+
+export function safeVisualSource(asset){
+  let url;try{url=new URL(asset?.sourceUrl);}catch{return null;}
+  if(url.protocol!=='https:'||url.username||url.password||url.port)return null;
+  if(url.hostname==='commons.wikimedia.org'&&url.pathname.startsWith('/wiki/File:'))return url.href;
+  if(url.hostname==='github.com'&&url.pathname.startsWith('/coolcop17409-wq/new-dnd-world-campaign/blob/')&&!url.search)return url.href;
+  return null;
+}
+
+export function mediaResponse(store,campaignId,request){
+  if(!campaignId||!['GET','HEAD'].includes(request.method))return new Response('Not found',{status:404});
+  const url=new URL(request.url),match=/^\/media\/([a-f0-9]{64})$/.exec(url.pathname);
+  if(url.protocol!=='sdnd:'||url.hostname!=='app'||url.search||!match)return new Response('Not found',{status:404});
+  try{
+    const media=store.getMedia(campaignId,match[1]);
+    if(!media)return new Response('Not found',{status:404});
+    return new Response(request.method==='HEAD'?null:new Uint8Array(media.data),{headers:{
+      'Content-Type':media.asset.mediaType,'Content-Length':String(media.data.length),
+      'X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; sandbox",
+      'Cache-Control':'private, max-age=31536000, immutable'
+    }});
+  }catch{return new Response('Not found',{status:404});}
+}

@@ -19,3 +19,9 @@ Character creation validates choices against the pinned 2014 catalogue. Existing
 The public Responses adapter uses the supported ChatGPT account connection, explicit model, supported reasoning effort, namespaced function tools and completed streaming responses. Credentials remain in protected OS storage outside saves. No alternate billing or plaintext-token fallback exists. Local saves do not make AI inference offline.
 
 See RELEASE_STATUS.md for observed tests, native builds and remaining verification.
+
+## Shared guidance and images (0.5)
+
+ProjectGuidance and VisualRepository have independent immutable GitHub pins and bounded offline caches. They do not replace a campaign’s rules/content pin or accepted head. The former adapts verified operating guidance to the current character and the local writer; the latter exposes only approved bare map metadata and raster bytes. ReferenceImages resolves bounded Commons candidates and verifies exact original image identities. All network retrieval is read-only.
+
+Visual tools append presentation evidence and store deduplicated image bytes in the campaign database. The renderer receives only public attachment metadata and opaque `sdnd://app/media/<sha256>` addresses. The protocol resolves bytes from the active campaign, validates them and exposes no filesystem or executable atlas root. Knowledge filtering precedes projection; source data and model text cannot create arbitrary image URLs. Narrative subject matching remains a DM judgment, while exact known identities and private labels are checked.

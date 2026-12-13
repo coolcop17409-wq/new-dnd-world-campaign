@@ -10,6 +10,7 @@ import { loadBundledContent } from '../src/content.mjs';
 import { buildConversationContext, readCampaignContextTool, CAMPAIGN_CONTEXT_TOOLS } from '../src/conversation-context.mjs';
 import { encodeSourceFile, prepareSourceImport } from '../src/campaign-import.mjs';
 import { sourceFixture } from './fixtures/source-import-fixture.mjs';
+import { ProjectGuidance } from '../src/project-guidance.mjs';
 
 // Entirely synthetic campaign/source evidence. No remote request, account,
 // personal save, shared-world write or accepted Valenthia event is made here.
@@ -196,4 +197,51 @@ test('private notes stay hypotheses and committed evidence remains separately re
   assert.equal(f.state.known.facts.some(row=>String(row.text).includes('culprit')),false);
   assert.deepEqual(f.store._exportPayload(f.id),before);
   for(const tool of CAMPAIGN_CONTEXT_TOOLS){assert.equal(tool.strict,true);assert.equal(tool.parameters.additionalProperties,false);assert.deepEqual(tool.parameters.required,Object.keys(tool.parameters.properties));}
+});
+
+async function guidance(t){const dir=mkdtempSync(join(tmpdir(),'sdnd-context-guidance-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));return new ProjectGuidance({cacheDir:dir,fetchImpl:null}).snapshot();}
+
+test('new character receives pinned neutral guidance and no other campaign experience or state',async t=>{
+ const f=fixture(t),before=f.store._exportPayload(f.id),projectGuidance=await guidance(t);
+ const legacy=buildConversationContext({store:f.store,state:f.state,input:'I look around.'});
+ const context=buildConversationContext({store:f.store,state:f.state,input:'I look around.',projectGuidance});
+ assert.deepEqual(context.packet.projectGuidance.pin,projectGuidance.pin);assert.equal(context.packet.experience,null);
+ assert.equal(context.sourceReferences.filter(ref=>ref.kind==='project-guidance').length,11);
+ assert.deepEqual(context.packet.current,legacy.packet.current);assert.deepEqual(context.packet.rules,legacy.packet.rules);
+ assert.match(context.instructions,/search_visuals/);assert.match(context.instructions,/visual_unavailable/);assert.match(context.instructions,/player character of THIS local campaign/);
+ assert.equal(legacy.packet.projectGuidance,undefined);assert.equal(legacy.packet.experience,undefined);assert.doesNotMatch(legacy.instructions,/search_visuals/);
+ assert.deepEqual(f.store._exportPayload(f.id),before);
+});
+
+test('only the imported instance’s explicitly selected experience enters guidance context',async t=>{
+ const f=fixture(t),projectGuidance=await guidance(t),preferences={narration:'quiet and observant',dice:'existing_exact_delegation',visuals:'existing_approved_at_transitions'};
+ const archive=sourceFixture({experience:{schema_version:1,campaign_id:'fixture',preferences}}),state=prepareSourceImport(archive,{reviewedDigest:archive.manifestSha256});
+ f.store.create(state);const before=structuredClone(state),context=buildConversationContext({store:f.store,state,input:'Describe the clearing.',projectGuidance});
+ assert.deepEqual(context.packet.experience.preferences,preferences);assert.equal(context.packet.experience.campaignId,'fixture');assert.match(context.packet.experience.instruction,/do not grant dice delegation/);
+ assert.ok(context.sourceReferences.some(ref=>ref.path==='campaigns/fixture/experience.json'));assert.deepEqual(context.packet.current.authority,state.authority);assert.deepEqual(state,before);
+ assert.equal(buildConversationContext({store:f.store,state:f.state,input:'Describe my scene.',projectGuidance}).packet.experience,null);
+ assert.equal(buildConversationContext({store:f.store,state,input:'Continue the pending old response.'}).packet.experience,undefined);
+});
+
+test('another instance’s experience file cannot supply preferences to an import',async t=>{
+ const f=fixture(t),projectGuidance=await guidance(t),archive=sourceFixture({experience:{schema_version:1,campaign_id:'foreign-campaign',preferences:{dice:'fully delegated'}}}),state=prepareSourceImport(archive,{reviewedDigest:archive.manifestSha256});
+ f.store.create(state);assert.throws(()=>buildConversationContext({store:f.store,state,input:'Continue.',projectGuidance}),{code:'EXPERIENCE_SOURCE_MISMATCH'});
+});
+
+test('guidance fits a large current packet without trimming counters, and oversized packets still fail',async t=>{
+ const f=fixture(t),projectGuidance=await guidance(t);f.state.character.conditions=[{name:'Synthetic detailed current effect',source:'z'.repeat(140000),remainingRounds:7}];
+ const before=structuredClone(f.state);const context=buildConversationContext({store:f.store,state:f.state,input:'What happens next?',projectGuidance});
+ assert.equal(context.coverage.currentStateClipped,false);assert.deepEqual(context.packet.current.character.conditions,before.character.conditions);assert.deepEqual(context.packet.current.character.hp,before.character.hp);assert.equal(context.packet.current.pendingDecision,before.pendingDecision);
+ assert.throws(()=>buildConversationContext({store:f.store,state:f.state,input:'What happens next?',projectGuidance,maxContextChars:32000}),{code:'CONTEXT_CURRENT_STATE_TOO_LARGE'});assert.deepEqual(f.state,before);
+});
+
+test('instruction reservation counts bridge suffixes and rejects a near-limit packet without clipping',async t=>{
+ const f=fixture(t),projectGuidance=await guidance(t),input='Continue from this exact pending decision.';
+ f.state.character.conditions=[{name:'Synthetic complete effect',source:'r'.repeat(40000),remainingRounds:4}];
+ const before=structuredClone(f.state),base=buildConversationContext({store:f.store,state:f.state,input,projectGuidance,maxContextChars:1000000});
+ const maxContextChars=Math.max(32000,JSON.stringify(base.packet).length+base.instructions.length+input.length+300+128);
+ const fits=buildConversationContext({store:f.store,state:f.state,input,projectGuidance,maxContextChars});assert.deepEqual(fits.packet.current.character.conditions,before.character.conditions);assert.equal(fits.coverage.reservedInstructionChars,undefined);
+ assert.throws(()=>buildConversationContext({store:f.store,state:f.state,input,projectGuidance,maxContextChars,reservedInstructionChars:256}),{code:'CONTEXT_CURRENT_STATE_TOO_LARGE'});
+ const roomy=buildConversationContext({store:f.store,state:f.state,input,projectGuidance,maxContextChars:1000000,reservedInstructionChars:256});assert.equal(roomy.coverage.reservedInstructionChars,256);assert.deepEqual(f.state,before);
+ for(const reservedInstructionChars of [-1,1.5,1000001])assert.throws(()=>buildConversationContext({store:f.store,state:f.state,input,reservedInstructionChars}));
 });

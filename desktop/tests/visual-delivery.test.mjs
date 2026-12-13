@@ -1,0 +1,211 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, rmSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { createHash } from 'node:crypto';
+import { DatabaseSync } from 'node:sqlite';
+import { CampaignStore, json, validateMediaRaster } from '../src/store.mjs';
+import { executeVisualTool, publicVisualAttachments, visualNotes, visualRequirements, assertVisualCoverage } from '../src/visual-delivery.mjs';
+
+const png=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aJ1kAAAAASUVORK5CYII=','base64');
+const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
+const atlas={id:'atlas:city:orsaven',name:'Orsaven city map',kind:'city-map',subject:'Orsaven',locationName:'Orsaven',mediaType:'image/png',width:1,height:1,sha256:hash(png),bytes:png.length,sourceUrl:'https://github.com/example/world/blob/abc/atlas/orsaven.png',sourceCommit:'a'.repeat(40),sourcePath:'atlas/orsaven.png',gitBlob:'b'.repeat(40),approvalSource:[{path:'atlas/README.md',gitBlob:'c'.repeat(40),sha256:'d'.repeat(64)}],referenceOnly:true};
+const common={...atlas,id:'commons:42:'+ 'e'.repeat(40),name:'Existing quay reference',kind:'scene',subject:'quay',sourceUrl:'https://commons.wikimedia.org/wiki/File:Quay.png',sourcePath:'File:Quay.png',sourceCommit:'e'.repeat(40),originalSha1:'e'.repeat(40),downloadUrl:'https://upload.wikimedia.org/wikipedia/commons/1/12/Quay.png',attribution:'Example author',license:'CC BY 4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',provider:'wikimedia-commons'};
+const state=id=>({schemaVersion:1,id,name:'Independent synthetic campaign',revision:0,rules:{edition:'2014'},clock:{day:1,minute:480},pendingDecision:'What do you do?',character:{id:'ari',name:'Ari',inventory:[]},party:[],world:{actors:[],objects:[]},scene:{id:'quay',locationId:'quay',name:'North Quay'},known:{actors:[],locations:[{id:'quay',name:'North Quay',parentId:'orsaven'},{id:'orsaven',name:'Orsaven'}],facts:[]}});
+function setup(t){
+ const dir=mkdtempSync(join(tmpdir(),'sdnd-visual-')),stores=[];
+ const open=(options={})=>{const store=new CampaignStore(dir,options);stores.push(store);return store;};
+ t.after(()=>{for(const s of stores)try{s.close();}catch{}rmSync(dir,{recursive:true,force:true});});
+ const store=open();store.create(state('one'));store.create(state('two'));
+ let networkLoads=0;
+ const snapshot={pin:{commit:'a'.repeat(40)},catalogue:()=>[atlas],search:query=>query.toLowerCase().includes('orsaven')?[atlas]:[],get:id=>id===atlas.id?atlas:null,load:async id=>{assert.equal(id,atlas.id);networkLoads++;return{asset:atlas,data:png};}};
+ const service={store},ctx={id:'one',state:store.load('one'),base:store.load('one'),evidence:{sources:[],outcomes:[]},request:{input:'OOC show the map'},ooc:true,visualSnapshot:snapshot};
+ return{dir,open,store,service,ctx,snapshot,networkLoads:()=>networkLoads};
+}
+const reference={kind:'reference',id:atlas.id,label:'Orsaven'};
+const scene={kind:'scene',id:'quay',label:'North Quay'};
+const show=(service,ctx,subject=reference,assetId=atlas.id)=>executeVisualTool(service,ctx,'show_visual',{assetId,subjects:[subject],caption:'An approved map reference.'});
+const commit=(store,ctx,requestId='picture-1')=>{
+ store.beginRequest(ctx.id,{requestId,expectedRevision:0,input:ctx.request.input,command:{kind:'visual-fixture'}});
+ return store.commit(ctx.id,{requestId,expectedRevision:0,state:store.load(ctx.id),evidence:ctx.evidence,assistant:'Here is the reference.',changed:false});
+};
+function rewriteExport(path,change){const value=JSON.parse(readFileSync(path,'utf8'));change(value.payload);value.sha256=hash(json(value.payload));writeFileSync(path,json(value));}
+
+test('verified chat image is deduplicated, changes no game state and survives restart and portable import',async t=>{
+ const f=setup(t),before=f.store.load('one');
+ await show(f.service,f.ctx);await show(f.service,f.ctx);
+ assert.equal(f.networkLoads(),1);assert.equal(f.store.listMedia('one').length,1);assert.equal(f.ctx.evidence.outcomes.length,1);
+ assert.deepEqual(f.store.load('one'),before);assert.equal(f.store.events('one').length,0);assert.equal(f.store.hasMedia('two',atlas.sha256),false);assert.equal(f.store.getMedia('two',atlas.sha256),null);
+ commit(f.store,f.ctx);assert.equal(f.store.load('one').revision,0);
+ const originalHash=f.store.db.prepare('SELECT head_hash FROM campaigns WHERE id=?').get('one').head_hash;
+ const file=join(f.dir,'portable.sdndsave');f.store.exportCampaign('one',file);const payload=JSON.parse(readFileSync(file)).payload;
+ assert.equal(payload.media_assets.length,1);assert.equal(payload.accepted_events.length,0);assert.equal(payload.transcript.length,2);
+ f.store.close();const restarted=f.open();assert.ok(restarted.getMedia('one',atlas.sha256).data.equals(png));
+ assert.equal(restarted.db.prepare('SELECT head_hash FROM campaigns WHERE id=?').get('one').head_hash,originalHash);
+ const imported=restarted.importCampaign(file);assert.ok(restarted.getMedia(imported.id,atlas.sha256).data.equals(png));assert.equal(restarted.visualHistory(imported.id).length,1);
+ assert.deepEqual(publicVisualAttachments(restarted.request(imported.id,'picture-1').result.evidence),publicVisualAttachments(f.ctx.evidence));
+});
+
+test('old schema-1 campaign database and portable save remain valid without image tables or payload fields',t=>{
+ const f=setup(t),before=f.store.load('one'),file=join(f.dir,'old.sdndsave');f.store.exportCampaign('one',file);
+ assert.equal(JSON.parse(readFileSync(file)).payload.media_assets,undefined);
+ f.store.db.exec('DROP TRIGGER immutable_media_update; DROP TRIGGER immutable_media_delete; DROP TABLE media_assets;');f.store.close();
+ const read=f.open({readOnly:true});assert.deepEqual(read.load('one'),before);assert.deepEqual(read.listMedia('one'),[]);assert.equal(read.getMedia('one',atlas.sha256),null);read.close();
+ const migrated=f.open();assert.deepEqual(migrated.load('one'),before);assert.equal(migrated.events('one').length,0);assert.equal(migrated.importCampaign(file).state.revision,0);
+});
+
+test('portable images reject tampering, missing delivered bytes and foreign campaign records before import',async t=>{
+ const f=setup(t);await show(f.service,f.ctx);commit(f.store,f.ctx);
+ for(const [suffix,mutate,code] of [
+  ['tampered',p=>{p.media_assets[0].data_base64=Buffer.from('not an image, but a forged download').toString('base64');},'MEDIA_INVALID'],
+  ['missing',p=>{delete p.media_assets;},'MEDIA_MISSING'],
+  ['unsafe-presentation',p=>{const r=p.requests[0],result=JSON.parse(r.result_json);result.evidence.outcomes[0].asset.sourceUrl='file:///private-file';r.result_json=json(result);r.payload_hash=hash(json({expectedRevision:r.expected_revision,state:result.state,evidence:result.evidence,assistant:result.assistant,changed:result.changed}));},'MEDIA_INVALID'],
+  ['foreign',p=>{p.media_assets[0].campaign_id='two';},'INVALID_EXPORT'],
+  ['duplicate',p=>{p.media_assets.push({...p.media_assets[0]});},'INVALID_EXPORT']
+ ]){
+  const file=join(f.dir,suffix+'.sdndsave');f.store.exportCampaign('one',file);rewriteExport(file,mutate);
+  assert.throws(()=>f.store.importCampaign(file),error=>error.code===code);
+ }
+ assert.equal(f.store.list().length,2);
+});
+
+test('public image projection rejects unsafe URLs and malformed imported presentation records',()=>{
+ const valid={kind:'visual',schemaVersion:1,asset:atlas,subjects:[reference],caption:'Approved map reference.',referenceOnly:true};
+ assert.equal(publicVisualAttachments({outcomes:[valid]}).length,1);
+ assert.deepEqual(publicVisualAttachments({outcomes:[{...valid,asset:{...atlas,sourceUrl:'javascript:alert(1)'}},{...valid,caption:{private:'not text'}}]}),[]);
+ assert.deepEqual(visualNotes({outcomes:[{kind:'visual-unavailable',schemaVersion:1,subjects:[reference],reason:{private:'not text'}}]}),[]);
+});
+
+test('image store rejects markup, forged dimensions, arbitrary origins and credentials',t=>{
+ const f=setup(t);
+ assert.throws(()=>f.store.putMedia('one',{asset:{...atlas,mediaType:'image/svg+xml'},data:Buffer.from('<svg><script>bad()</script></svg>')}),e=>e.code==='MEDIA_INVALID');
+ assert.throws(()=>f.store.putMedia('one',{asset:{...atlas,width:999},data:png}),e=>e.code==='MEDIA_INTEGRITY');
+ assert.throws(()=>f.store.putMedia('one',{asset:{...atlas,sourceUrl:'file:///private-file'},data:png}),e=>e.code==='MEDIA_INVALID');
+ assert.throws(()=>f.store.putMedia('one',{asset:{...atlas,accessToken:'secret'},data:png}),e=>e.code==='CREDENTIAL_DATA');
+ assert.deepEqual(f.store.listMedia('one'),[]);
+ assert.throws(()=>validateMediaRaster(Buffer.alloc(12*1024*1024+1),'image/png'),e=>e.code==='MEDIA_TOO_LARGE');
+});
+
+test('licensed public references retain valid GNU/FAL credits and omit an absent optional license URL',t=>{
+ const f=setup(t);
+ for(const licenseUrl of ['', 'https://www.gnu.org/licenses/fdl-1.3.html','https://artlibre.org/licence/lal/en/']){
+  const metadata=f.store.putMedia('one',{asset:{...common,licenseUrl},data:png});
+  if(licenseUrl)assert.equal(metadata.licenseUrl,licenseUrl);else assert.equal(metadata.licenseUrl,undefined);
+ }
+ assert.equal(f.store.listMedia('one').length,1);
+ assert.equal(f.store.listMedia('one')[0].attribution,common.attribution);
+});
+
+test('media bytes and metadata are immutable even after an unrelated save',t=>{
+ const f=setup(t);f.store.putMedia('one',{asset:atlas,data:png});
+ assert.throws(()=>f.store.db.prepare('UPDATE media_assets SET data_base64=? WHERE campaign_id=?').run('AAAA','one'),/immutable/);
+ assert.throws(()=>f.store.db.prepare('DELETE FROM media_assets WHERE campaign_id=?').run('one'),/immutable/);
+ assert.equal(f.store.load('one').revision,0);
+ const backup=join(f.dir,'media-backup.sqlite');assert.equal(f.store.backupDatabase(backup).verified,true);
+});
+
+test('private actors, hidden identities and map-as-person substitutions cannot be attached',async t=>{
+ const f=setup(t);f.ctx.state.world.actors.push({id:'secret',name:'Hidden Enemy',locationId:'quay'});
+ await assert.rejects(show(f.service,f.ctx,{kind:'person',id:'secret',label:'Hidden Enemy'}),e=>e.code==='VISUAL_SUBJECT_PRIVATE');
+ f.ctx.state.known.actors.push({id:'guide',name:'The guide'});f.ctx.state.world.actors.push({id:'guide',name:'The guide',locationId:'quay'});
+ await assert.rejects(show(f.service,f.ctx,{kind:'person',id:'guide',label:'Secret royal heir'}),e=>e.code==='VISUAL_SUBJECT_PRIVATE');
+ await assert.rejects(show(f.service,f.ctx,{kind:'person',id:'guide',label:'The guide'}),e=>e.code==='VISUAL_INVALID');
+ assert.deepEqual(f.store.listMedia('one'),[]);
+});
+
+test('internet candidates retain pinned receipts and load only that verified descriptor',async t=>{
+ const f=setup(t);let supplied;
+ f.ctx.visualSnapshot={...f.snapshot,get:id=>{if(id!==atlas.id)throw Object.assign(new Error('Not an atlas asset'),{code:'VISUAL_ASSET_NOT_FOUND'});return atlas;}};
+ f.service.referenceImages={search:async()=>({results:[common]}),load:async(id,pinned)=>{assert.equal(id,common.id);supplied=pinned;return{asset:common,data:png};}};
+ const result=await executeVisualTool(f.service,f.ctx,'search_visuals',{query:'quay',kind:'scene'});
+ assert.equal(result.results[0].downloadUrl,undefined);assert.equal(result.delivered,false);
+ assert.equal(f.ctx.evidence.sources.find(s=>s.kind==='visual-candidate').asset.downloadUrl,common.downloadUrl);
+ f.ctx.ooc=false;await show(f.service,f.ctx,scene,common.id);
+ assert.equal(supplied.originalSha1,common.originalSha1);assert.equal(publicVisualAttachments(f.ctx.evidence)[0].referenceOnly,true);
+ assert.equal(f.store.getMedia('one',atlas.sha256).asset.downloadUrl,undefined);
+ const continued={...f.ctx,evidence:{sources:[],outcomes:[]}};
+ f.service.referenceImages.load=async()=>{throw new Error('A saved reference must not be downloaded again');};
+ await show(f.service,continued,scene,common.id);
+ assert.equal(publicVisualAttachments(continued.evidence)[0].sha256,common.sha256);
+});
+
+test('an OOC reference with no candidate can receive an honest source-checked unavailable notice',async t=>{
+ const f=setup(t);
+ const found=await executeVisualTool(f.service,f.ctx,'search_visuals',{query:'coiled rope',kind:'object'});
+ assert.deepEqual(found.results,[]);assert.equal(found.reference.kind,'reference');
+ await executeVisualTool(f.service,f.ctx,'visual_unavailable',{subjects:[found.reference],reason:'No fitting existing image was found in the available sources.'});
+ assert.match(visualNotes(f.ctx.evidence)[0].text,/coiled rope/);
+ assert.deepEqual(f.store.load('one'),f.ctx.base);
+ await assert.rejects(executeVisualTool(f.service,f.ctx,'visual_unavailable',{subjects:[{...found.reference,id:'visual-search:invented'}],reason:'Not available.'}),e=>e.code==='VISUAL_INVALID');
+});
+
+test('coverage and image notices use only the disclosed identity of a known masked actor',async t=>{
+ const f=setup(t);f.ctx.ooc=false;
+ f.ctx.state.world.actors.push({id:'masked',name:'Lord Secret',publicName:'Masked sailor',creatureType:'fiend'});
+ f.ctx.state.known.actors.push({id:'masked',name:'Masked sailor'});
+ const required=visualRequirements(f.service,f.ctx);
+ assert.ok(required.some(s=>s.id==='masked'&&s.label==='Masked sailor'&&s.kind==='person'));
+ assert.equal(JSON.stringify(required).includes('Lord Secret'),false);
+ await executeVisualTool(f.service,f.ctx,'search_visuals',{query:'Masked sailor',kind:'person'});
+ await assert.rejects(executeVisualTool(f.service,f.ctx,'visual_unavailable',{subjects:[{kind:'person',id:'masked',label:'Lord Secret'}],reason:'No image.'}),e=>e.code==='VISUAL_SUBJECT_PRIVATE');
+ await executeVisualTool(f.service,f.ctx,'visual_unavailable',{subjects:[{kind:'person',id:'masked',label:'Masked sailor'}],reason:'A fitting image is unavailable.'});
+ assert.equal(JSON.stringify(visualNotes(f.ctx.evidence)).includes('Lord Secret'),false);
+});
+
+test('a player or companion likeness cannot be replaced by an internet reference',async t=>{
+ const f=setup(t);f.service.referenceImages={search:async()=>({results:[{...common,kind:'person'}]}),load:async()=>({asset:common,data:png})};
+ await executeVisualTool(f.service,f.ctx,'search_visuals',{query:'elf portrait',kind:'person'});
+ await assert.rejects(show(f.service,f.ctx,{kind:'person',id:'ari',label:'Ari'},common.id),e=>e.code==='VISUAL_CANONICAL_REQUIRED');
+ const notice=await executeVisualTool(f.service,f.ctx,'visual_unavailable',{subjects:[{kind:'person',id:'ari',label:'Ari'}],reason:'The approved portrait is not available in this local campaign.'});
+ assert.equal(notice.ok,true);assert.match(visualNotes(f.ctx.evidence)[0].text,/Ari/);assert.equal(f.store.listMedia('one').length,0);
+});
+
+test('new scene and first introductions require actual image delivery or a checked honest notice',async t=>{
+ const f=setup(t);f.ctx.ooc=false;
+ assert.deepEqual(visualRequirements(f.service,f.ctx),[scene]);
+ assert.throws(()=>assertVisualCoverage(f.service,f.ctx),e=>e.code==='VISUAL_REVIEW_REQUIRED'&&e.message.includes('Missing subjects: [{"kind":"scene"'));
+ await assert.rejects(executeVisualTool(f.service,f.ctx,'visual_unavailable',{subjects:[scene],reason:'No image.'}),e=>e.code==='VISUAL_SEARCH_REQUIRED');
+ await executeVisualTool(f.service,f.ctx,'search_visuals',{query:'North Quay',kind:'scene'});
+ await executeVisualTool(f.service,f.ctx,'visual_unavailable',{subjects:[scene],reason:'No fitting approved scene image is available.'});
+ assert.deepEqual(assertVisualCoverage(f.service,f.ctx),{complete:true});
+ const original=f.store.load('one');assert.deepEqual(f.ctx.state,original);commit(f.store,f.ctx);
+ const next={...f.ctx,state:f.store.load('one'),base:f.store.load('one'),evidence:{sources:[],outcomes:[]}};
+ assert.deepEqual(visualRequirements(f.service,next),[],'unchanged scene must not repeat missing-image notices');
+ next.state.world.actors.push({id:'goblin',name:'The sentry',localFiction:true});next.state.known.actors.push({id:'goblin',name:'The sentry'});
+ assert.deepEqual(visualRequirements(f.service,next),[{kind:'person',id:'goblin',label:'The sentry'}]);
+ next.evidence.outcomes.push({kind:'visual-unavailable',schemaVersion:1,subjects:[{kind:'creature',id:'goblin',label:'The sentry'}],reason:'A fitting image is unavailable.'});
+ assert.equal(assertVisualCoverage(f.service,next).complete,true,'person/creature classification cannot create a retry loop');
+});
+
+test('first discovered objects and new inventory are covered while old personal facts stay scoped',t=>{
+ const f=setup(t);f.ctx.ooc=false;f.ctx.state.world.objects=[{id:'cup',name:'Silver cup',discovered:true},{id:'hidden',name:'Secret treasure',discovered:false}];f.ctx.state.character.inventory.push({id:'cloak',name:'Travel cloak'});
+ assert.deepEqual(visualRequirements(f.service,f.ctx).map(s=>s.id),['quay','cup','cloak']);
+ f.ctx.ooc=true;assert.deepEqual(visualRequirements(f.service,f.ctx),[]);
+});
+
+test('corrupt media cannot be served after bypassing immutable storage protection',t=>{
+ const f=setup(t);f.store.putMedia('one',{asset:atlas,data:png});f.store.db.exec('DROP TRIGGER immutable_media_update;');f.store.db.prepare('UPDATE media_assets SET data_base64=? WHERE campaign_id=?').run(png.subarray(0,50).toString('base64'),'one');
+ assert.throws(()=>f.store.getMedia('one',atlas.sha256),e=>e.code==='MEDIA_INVALID');
+});
+
+test('batched visual evidence reads no state or imported originals and excludes pending and foreign rows',async t=>{
+ const f=setup(t);await show(f.service,f.ctx);commit(f.store,f.ctx,'same-request');
+ const other={...f.ctx,id:'two',state:f.store.load('two'),base:f.store.load('two'),evidence:{outcomes:[{kind:'visual-unavailable',schemaVersion:1,subjects:[scene],reason:'Only the second campaign saw this notice.'},{kind:'private-fact',value:'Never a presentation record'}]}};
+ commit(f.store,other,'same-request');
+ f.store.beginRequest('one',{requestId:'pending-image',expectedRevision:0,input:'Pending request',command:{kind:'fixture'}});
+ const imported=state('with-originals');imported.sourceImport={archive:{originalEvidence:'x'.repeat(2*1024*1024)}};f.store.create(imported);
+ const importedContext={...f.ctx,id:'with-originals',state:f.store.load('with-originals'),base:f.store.load('with-originals'),evidence:{outcomes:[{kind:'visual-unavailable',schemaVersion:1,subjects:[scene],reason:'An approved picture is not available.'}]}};
+ commit(f.store,importedContext,'archive-request');
+ for(const name of ['load','request','_object','_campaign'])f.store[name]=()=>{throw new Error(`Visual projection must not call ${name}`);};
+ const result=f.store.visualEvidence('one',['same-request','pending-image','missing-request','same-request']);
+ assert.deepEqual([...result.keys()],['same-request']);assert.equal(result.get('same-request').outcomes[0].kind,'visual');
+ assert.equal(JSON.stringify(result.get('same-request')).includes('second campaign'),false);
+ const archived=f.store.visualEvidence('with-originals',['archive-request']);assert.equal(archived.get('archive-request').outcomes.length,1);
+ const foreign=f.store.visualEvidence('two',['same-request']);assert.equal(foreign.get('same-request').outcomes.length,1);assert.equal(foreign.get('same-request').outcomes[0].kind,'visual-unavailable');
+ const many=[...Array.from({length:1999},(_,i)=>`missing-${i}`),'same-request'];assert.equal(f.store.visualEvidence('one',many).size,1);
+ assert.equal(f.store.visualEvidence('one',[]).size,0);
+ assert.throws(()=>f.store.visualEvidence('one',Array(2001).fill('same-request')),e=>e.code==='INVALID_LIMIT');
+ assert.throws(()=>f.store.visualEvidence('one',["bad');DROP TABLE requests;--"]),e=>e.code==='INVALID_ID');
+ assert.throws(()=>f.store.visualEvidence('absent',[]),e=>e.code==='CAMPAIGN_MISSING');
+});

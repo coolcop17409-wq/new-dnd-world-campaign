@@ -17,6 +17,8 @@ import { JournalReference } from "./JournalReference";
 import { HomebrewRulesSelector, SourceImportReview } from "./HomebrewControls";
 import { selectionFrom, sameSelection } from "./homebrew-ui-state";
 import { applyDraftDelta } from "./chat-stream";
+import { MessageVisuals } from "./VisualMedia";
+import { isMapImageURL, referenceMapMarkers } from "./visual-media";
 
 type Row = Record<string, any>;
 type Result = {
@@ -920,13 +922,11 @@ function App() {
                     <div className="message-body">
                       <Text>{r.body}</Text>
                     </div>
-                    {r.imageUrl && /^app:\/\//.test(r.imageUrl) && (
-                      <img
-                        className="scene-image"
-                        src={r.imageUrl}
-                        alt={r.imageAlt || "Approved scene reference"}
-                      />
-                    )}
+                    {r.role === "assistant" && <MessageVisuals
+                      visuals={r.visuals}
+                      notices={r.visualNotices}
+                      openSource={async sha256 => { await api("openVisualSource", { campaignId: view.id, sha256 }); }}
+                    />}
                   </article>
                 ))}
                 {searching && (
@@ -1193,6 +1193,16 @@ function App() {
                     view={view}
                     content={content}
                     inspect={setDetail}
+                    visualStatus={boot?.worldVisuals}
+                    loadImage={async assetId => {
+                      const updated = await api("loadAtlasImage", { campaignId: view.id, assetId });
+                      if (viewRef.current?.id === (updated.view || updated).id) acceptView(updated);
+                    }}
+                    refreshImages={async () => {
+                      const updated = await api("refreshVisuals");
+                      setBoot(updated);
+                      if (updated.view && viewRef.current?.id === updated.view.id) acceptView(updated.view);
+                    }}
                     preferences={async (value) => {
                       try {
                         const updated = await api("savePreferences", {
@@ -2063,7 +2073,9 @@ function MapCanvas({
     [grid, setGrid] = useState(
       typeof initial.grid === "boolean" ? initial.grid : !map.asset,
     ),
-    [selected, setSelected] = useState<Row | null>(null);
+    [selected, setSelected] = useState<Row | null>(null),
+    [imageFailed, setImageFailed] = useState(false);
+  useEffect(() => setImageFailed(false), [map.asset]);
   const drag = useRef<Row | null>(null),
     svg = useRef<SVGSVGElement>(null);
   const width = map.width || 800,
@@ -2121,14 +2133,14 @@ function MapCanvas({
         >
           Fit map
         </button>
-        <label>
+        {!map.referenceOnly && <label>
           <input
             type="checkbox"
             checked={grid}
             onChange={(e) => setGrid(e.target.checked)}
           />
           Grid
-        </label>
+        </label>}
       </div>
       <svg
         ref={svg}
@@ -2180,8 +2192,7 @@ function MapCanvas({
         <g
           transform={`translate(${pan.x} ${pan.y}) translate(${width / 2} ${height / 2}) scale(${zoom}) translate(${-width / 2} ${-height / 2})`}
         >
-          {typeof map.asset === "string" &&
-            /^data:image\/(png|jpeg|webp);base64,/.test(map.asset) && (
+          {isMapImageURL(map.asset) && !imageFailed && (
               <image
                 href={map.asset}
                 x="0"
@@ -2189,9 +2200,10 @@ function MapCanvas({
                 width={width}
                 height={height}
                 preserveAspectRatio="xMidYMid meet"
+                onError={() => setImageFailed(true)}
               />
             )}
-          {rows(map.areas).map((a, i) => (
+          {rows(map.referenceOnly ? [] : map.areas).map((a, i) => (
             <g key={a.id || i}>
               {Array.isArray(a.polygon) ? (
                 <polygon
@@ -2228,7 +2240,7 @@ function MapCanvas({
               )}
             </g>
           ))}
-          {rows(map.lines).map((l, i) => (
+          {rows(map.referenceOnly ? [] : map.lines).map((l, i) => (
             <line
               key={l.id || i}
               x1={l.x1}
@@ -2248,7 +2260,7 @@ function MapCanvas({
               pointerEvents="none"
             />
           )}
-          {rows(map.labels).map((l, i) => (
+          {rows(map.referenceOnly ? [] : map.labels).map((l, i) => (
             <text
               x={l.x}
               y={l.y}
@@ -2324,6 +2336,7 @@ function MapCanvas({
           </g>
         )}
       </svg>
+      {imageFailed && <p className="visual-notice" role="status">The approved map image could not be loaded. Your campaign and known places are unchanged.</p>}
       {selected && (
         <div className="map-selection">
           <strong>{selected.name}</strong>
@@ -2340,8 +2353,8 @@ function MapCanvas({
         </div>
       )}
       <p className="map-caption">
-        {map.schematic ? "Reference schematic" : "Scene reference"} ·{" "}
-        {map.scaleFeet ? `${map.scaleFeet} ft per square` : "Approximate scale"}{" "}
+        {map.referenceOnly ? "Approved reference artwork" : map.schematic ? "Reference schematic" : "Scene reference"} ·{" "}
+        {map.referenceOnly ? "No tactical coordinates" : map.scaleFeet ? `${map.scaleFeet} ft per square` : "Approximate scale"}{" "}
         · Viewing and panning never move a character.
       </p>
     </div>
@@ -2352,23 +2365,46 @@ function AtlasPanel({
   content,
   inspect,
   preferences,
+  loadImage,
+  refreshImages,
+  visualStatus,
 }: {
   view: Row;
   content: Row;
   inspect: (r: Row) => void;
   preferences: (v: Row) => Promise<any>;
+  loadImage: (assetId: string) => Promise<void>;
+  refreshImages: () => Promise<void>;
+  visualStatus?: Row;
 }) {
   const [query, setQuery] = useState(""),
-    [selected, setSelected] = useState<Row | null>(null);
+    [selected, setSelected] = useState<Row | null>(null),
+    [mapChoice, setMapChoice] = useState<string | null>(null),
+    [loadingImage, setLoadingImage] = useState(false),
+    [imageError, setImageError] = useState("");
+  const attemptedImage = useRef<string | null>(null);
   const locations = rows(view.known?.locations);
   const maps = rows(view.atlas?.maps || view.maps || []);
   const map =
+    maps.find(m => m.id === mapChoice) ||
+    maps.find(m => m.referenceOnly && String(m.assetId || "").startsWith("atlas:city:") && locations.some(l => String(l.name || "").toLocaleLowerCase() === String(m.locationName || m.name || "").toLocaleLowerCase())) ||
     maps.find(
       (m) =>
         m.id === (selected?.mapId || content.atlas?.mapId || "atlas-orsaven"),
     ) ||
     maps.find((m) => m.overview || m.public) ||
     maps[0];
+  const loadSelectedImage = useCallback(async () => {
+    if (!map?.assetId) return;
+    attemptedImage.current = map.assetId;
+    setLoadingImage(true); setImageError("");
+    try { await loadImage(map.assetId); }
+    catch (error: any) { setImageError(error?.message || "The approved image is not available right now."); }
+    finally { setLoadingImage(false); }
+  }, [map?.assetId, loadImage]);
+  useEffect(() => {
+    if (map?.assetId && !map.asset && attemptedImage.current !== map.assetId) loadSelectedImage();
+  }, [map?.assetId, map?.asset, loadSelectedImage]);
   const filtered = locations.filter((l) =>
     `${l.name} ${l.description} ${l.kind}`
       .toLowerCase()
@@ -2386,15 +2422,21 @@ function AtlasPanel({
         onChange={setQuery}
         placeholder="Find a known place"
       />
-      {map && (
+      {maps.length > 1 && <label className="atlas-map-select">Reference map
+        <select aria-label="Reference map" value={map?.id || ""} onChange={event => { setMapChoice(event.target.value); setSelected(null); setImageError(""); }}>
+          {maps.map(m => <option key={m.id} value={m.id}>{m.name || m.id}{m.referenceOnly ? " · approved artwork" : " · diagram"}</option>)}
+        </select>
+      </label>}
+      {loadingImage && <p className="visual-notice" role="status">Loading approved map…</p>}
+      {imageError && <div className="visual-notice" role="status"><p>{imageError}</p><button className="text-button" onClick={loadSelectedImage} disabled={loadingImage}>Retry image download</button></div>}
+      {map && (!map.referenceOnly || map.asset) && (
         <MapCanvas
+          key={map.id}
           map={map}
-          markers={locations.filter(
-            (l) => l.mapId === map.id || (!l.mapId && map.overview),
-          )}
-          initial={view.preferences?.atlas}
+          markers={referenceMapMarkers(map, locations)}
+          initial={view.preferences?.atlas?.mapId === map.id || !view.preferences?.atlas?.mapId ? view.preferences?.atlas : {}}
           onViewChange={(p) => {
-            preferences({ ...view.preferences, atlas: p }).catch(() => {});
+            preferences({ ...view.preferences, atlas: { ...p, mapId: map.id } }).catch(() => {});
           }}
           onSelect={setSelected}
         />
@@ -2404,7 +2446,7 @@ function AtlasPanel({
           <button
             key={l.id}
             className={`location-row ${selected?.id === l.id ? "selected" : ""}`}
-            onClick={() => setSelected(l)}
+            onClick={() => { setSelected(l); if (l.mapId && maps.some(m => m.id === l.mapId)) setMapChoice(l.mapId); }}
           >
             <span className="location-pin">
               <Icon name="compass" size={18} />
@@ -2448,10 +2490,17 @@ function AtlasPanel({
         </div>
       )}
       <p className="fine">
-        {view.sourceImport
-          ? "This approved source map is a reference. Locations and discoveries remain tied to accepted records."
-          : "This alpha includes its reviewed starting region. Wider atlas assets require a permitted, versioned content release."}
+        Approved maps are visual references. Viewing a map never moves your character or adds discoveries. The list above contains only places known in this campaign.
       </p>
+      <div className="atlas-source-status">
+        <span className="fine">{visualStatus?.commit ? `Image collection ${String(visualStatus.commit).slice(0, 8)}.` : "Approved images are downloaded from the shared atlas and kept locally."}</span>
+        <button type="button" className="text-button" disabled={loadingImage} onClick={async () => {
+          setLoadingImage(true); setImageError("");
+          try { await refreshImages(); }
+          catch (error: any) { setImageError(error?.message || "The image collection could not be refreshed. Existing images remain available."); }
+          finally { setLoadingImage(false); }
+        }}>Refresh approved images</button>
+      </div>
     </div>
   );
 }

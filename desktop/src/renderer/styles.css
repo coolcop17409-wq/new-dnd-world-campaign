@@ -467,6 +467,29 @@ small {
   border-radius: 4px;
   margin-top: 15px;
 }
+.message-visuals { display: grid; gap: 12px; margin-top: 16px; }
+.message-visuals.multiple { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+.visual-card { min-width: 0; margin: 0; border: 1px solid #d6cebd; border-radius: 10px; overflow: hidden; background: #f4efe5; }
+.visual-image-button { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #e4ddcf; cursor: zoom-in; }
+.visual-image-button img { display: block; width: 100%; max-height: 420px; object-fit: contain; }
+.visual-expand { position: absolute; right: 10px; bottom: 10px; padding: 5px 9px; border-radius: 6px; background: #26372bd9; color: #fffaf0; font-size: 11px; opacity: 0; transition: opacity .15s; }
+.visual-image-button:hover .visual-expand, .visual-image-button:focus-visible .visual-expand { opacity: 1; }
+.visual-card figcaption { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; justify-content: space-between; padding: 10px 13px; font-size: 12px; line-height: 1.5; color: #59614f; }
+.visual-source { flex-shrink: 0; font-size: 11px; }
+.visual-credit { flex-basis: 100%; overflow-wrap: anywhere; color: #7d7868; font-size: 10px; line-height: 1.5; }
+.visual-notice, .visual-missing { color: #736c5b; font-size: 12px; line-height: 1.5; }
+.visual-notice { margin: 10px 0; }
+.visual-notice p { margin: 0 0 6px; }
+.visual-missing { padding: 20px; }
+.visual-card .visual-notice { padding: 0 13px 8px; }
+.visual-lightbox { width: fit-content; max-width: 94vw; max-height: 94vh; margin: auto; padding: 12px; border: 1px solid #c9c0ad; border-radius: 12px; background: #f5f0e6; color: #354431; box-shadow: 0 22px 90px #0008; }
+.visual-lightbox::backdrop { background: #172018d9; }
+.visual-lightbox img { display: block; max-width: min(1400px, 88vw); max-height: 78vh; object-fit: contain; margin: 0 auto; }
+.visual-lightbox p { max-width: 80ch; margin: 10px 4px 0; font-size: 13px; line-height: 1.5; }
+.visual-close { display: block; margin: 0 0 10px auto; border: 1px solid #c9c0ad; padding: 6px 10px; border-radius: 6px; color: #354431; background: #fffaf1; }
+.atlas-map-select { display: grid; gap: 6px; margin: 14px 0 10px; color: #66705c; font-size: 12px; }
+.atlas-map-select select { width: 100%; min-width: 0; border: 1px solid #d4cbb7; border-radius: 6px; background: #f8f4ec; color: #34432f; padding: 9px 10px; font: inherit; }
+.atlas-source-status { display: flex; gap: 10px; flex-wrap: wrap; align-items: baseline; justify-content: space-between; padding-top: 8px; }
 .inline-link {
   font: inherit;
   padding: 0;

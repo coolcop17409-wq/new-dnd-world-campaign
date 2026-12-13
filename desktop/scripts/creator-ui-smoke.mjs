@@ -51,9 +51,22 @@ export async function runCreatorSmoke({
   let app;
   let metadata;
   let page;
+  let phase = "launch";
+  const mark = value => { phase = value; console.log(`Creator smoke: ${value}`); };
+  const watchdog=setTimeout(()=>{console.error(`Creator smoke exceeded its ten-minute deadline during ${phase}`);app?.process()?.kill('SIGKILL');},600000);
+  watchdog.unref();
+  const closeApp=async()=>{
+    const current=app;if(!current)return;
+    let timer;
+    try{await Promise.race([current.close(),new Promise((_,reject)=>{timer=setTimeout(()=>{current.process()?.kill('SIGKILL');reject(new Error(`Creator smoke application close timed out during ${phase}`));},10000);})]);}
+    finally{clearTimeout(timer);if(app===current)app=null;}
+  };
   try {
     app = await launch();
     page = await app.firstWindow();
+    page.setDefaultTimeout(30000);
+    page.setDefaultNavigationTimeout(30000);
+    mark("first-run creator");
     metadata = await app.evaluate(({ app, BrowserWindow }) => {
       const prefs =
         BrowserWindow.getAllWindows()[0].webContents.getLastWebPreferences();
@@ -130,6 +143,7 @@ export async function runCreatorSmoke({
     await rules.locator(".homebrew-enrollment input").check();
     await rules.locator("summary").click();
     const step = async (index) => {
+      mark(`initial character step ${index}`);
       await creator.locator(".creator-nav button").nth(index).click();
     };
     const settled = async () => {
@@ -347,6 +361,7 @@ export async function runCreatorSmoke({
       path: path.join(out, `${outputPrefix}-review.png`),
       fullPage: true,
     });
+    mark("create compiled custom character");
     await creator
       .getByRole("button", { name: "Create campaign", exact: true })
       .click();
@@ -388,6 +403,7 @@ export async function runCreatorSmoke({
     await page
       .getByRole("button", { name: "Settings and backups", exact: true })
       .click();
+    mark("review and apply prospective house rules");
     const settingsRules = page.locator(".homebrew-settings");
     await settingsRules.locator(".homebrew-options input").nth(1).uncheck();
     await settingsRules.getByRole("button", { name: "Review rule changes", exact: true }).click();
@@ -407,6 +423,7 @@ export async function runCreatorSmoke({
     assert.equal(beforeApply.revision, 1);
     assert.deepEqual(beforeApply.character, expectedCharacter, "Applying a rule change does not refill or rewrite actor resources");
     assert.deepEqual(beforeApply.clock, expectedClock, "Applying a rule change does not advance fictional time");
+    mark("export and import custom character");
     await page
       .getByRole("button", { name: "Export campaign", exact: true })
       .click();
@@ -425,9 +442,12 @@ export async function runCreatorSmoke({
       .view;
     assert.deepEqual(state.character, expectedCharacter);
     const savedId = state.id;
-    await app.close();
+    mark("restart custom character");
+    await closeApp();
     app = await launch();
     page = await app.firstWindow();
+    page.setDefaultTimeout(30000);
+    page.setDefaultNavigationTimeout(30000);
     await page.waitForFunction(() => !!window.game);
     state = (await page.evaluate(() => window.game.invoke("bootstrap"))).data
       .view;
@@ -442,8 +462,10 @@ export async function runCreatorSmoke({
       .getByRole("button", { name: "New campaign", exact: true })
       .click();
     const advanced = page.locator(".character-creator");
-    const advancedStep = async (index) =>
-      advanced.locator(".creator-nav button").nth(index).click();
+    const advancedStep = async (index) => {
+      mark(`advanced draft step ${index}`);
+      await advanced.locator(".creator-nav button").nth(index).click();
+    };
     await advancedStep(1);
     await advanced
       .getByLabel("Class 1", { exact: true })
@@ -622,6 +644,7 @@ export async function runCreatorSmoke({
           realAccount: false,
           realGameplay: false,
           metadata,
+          phase,
           error: error.message,
           dataDirectory: data,
         },
@@ -631,7 +654,8 @@ export async function runCreatorSmoke({
     );
     throw error;
   } finally {
-    if (app) await app.close();
+    clearTimeout(watchdog);
+    if (app) await closeApp();
   }
 }
 if (
