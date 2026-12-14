@@ -109,6 +109,10 @@ Unless you delegate character dice, the app asks for your actual rolls in chat. 
 
 The atlas loads approved world and city map images from a verified GitHub revision. The world and Orsaven images are included for immediate offline use; other known city maps download when selected and remain cached. Choose a map in the Atlas panel and use Expand atlas. Map browsing does not travel, reveal hidden locations or add discoveries. Older tactical diagrams remain separate because their coordinates are not the artwork’s coordinates. The battle map is a display: pan, zoom, grid and annotations do not move your character or make attacks.
 
+Open **Atlas** for illustrated world and city maps. **Scene map** centers on your current place when the city has a verified pin. Turn districts or place labels on as needed. A location without calibrated coordinates has no invented marker. Encounter diagrams are reserved for the active scene. **Center on** returns to the current location after browsing.
+
+Under **Settings and backups** choose **Check recent image searches** for an explanation when only a collection photo appears. The game asks for existing fantasy artwork without a license preference. A blocked search, rejected image, or saved picture can change which source appears.
+
 Chat can show approved GitHub maps, your saved pictures and references from Wikimedia Commons, the Cleveland Museum of Art and ChatGPT web image search. Public searches use a visual description. Image hosts see ordinary network requests. Search and thumbnail checks can use your ChatGPT allowance. A web result needs a successful visual check before it can appear. The original page is linked and reuse rights may be unknown. Check those rights before sharing a save containing images.
 
 Selected pictures are saved locally and travel with exported campaigns. Illustrations never change what happened in play. A voice or a story about a creature can wait until you actually see it. Missing portraits stay missing until the correct likeness is available. Drive galleries require separate access. The app does not generate pictures. See [how images are selected](VISUAL_UPGRADE.md).

@@ -40,7 +40,7 @@ function presentationProfile(service,id,request){
   // capabilities start with the following request, never by replaying it.
   if(receipts.some(row=>row.operationId==='provider:open-dm:context'))return null;
   if(!service.visualRepository&&!service.projectGuidance)return null;
-  return service.store.receipt(id,request.requestId,'presentation:profile',{kind:'local-presentation-profile',version:1},()=>({version:1,visuals:!!service.visualRepository,guidance:!!service.projectGuidance}));
+  return service.store.receipt(id,request.requestId,'presentation:profile',{kind:'local-presentation-profile',version:1},()=>({version:1,visualSearch:3,visuals:!!service.visualRepository,guidance:!!service.projectGuidance}));
 }
 
 async function preparePresentation(service,ctx,profile){
@@ -116,6 +116,11 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
     scoped.parameters.properties.scope.description='null for all, or world, rules-reference, mixed-world-reference, shared-preparation, editorial-reference, shared-reference, mixed-preparation, mixed-npc-reference';
     tools[n]=scoped;
   }
+  // Pending turns retain their original schema hash and search receipts.
+  if(profile?.visuals&&profile.visualSearch===3){
+    const i=tools.findIndex(t=>t.name==='search_visuals');
+    if(i>=0)tools[i]={...tools[i],description:'Find existing fantasy illustrations on the open web, verified saved pictures and approved map references. Search with visible details only. Results are private candidates. Use show_visual for a fitting reviewed match. Preserve established character likenesses.'};
+  }
   const names=new Set(tools.map(t=>t.name));
   const instructionSuffix='\n\n'+DM_ADJUDICATION_GUIDE+(modern&&!selected.imported?'':'\n\n'+SOURCE_DOMAIN_INSTRUCTIONS)+'\n\n'+LOCAL_COMBAT_GUIDE+(profile?.visuals?'\n\n'+VISUAL_DM_GUIDE:'');
   return runOpenDM({service,campaignId:id,request,onDelta,tools,signal:service.abortSignal,
@@ -132,7 +137,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
         model:ctx.requestModel,reasoningEffort:ctx.reasoningEffort,modern,localScene,intelligence,toolChars:modern?JSON.stringify(tools).length:0,
         reservedInstructionChars:suffix.length,allowRecordPaging:names.has('campaign_record_read'),
         ...(ctx.projectGuidance?{projectGuidance:modern?directGuidance(ctx.projectGuidance,intelligence.topics):ctx.projectGuidance}:{})});
-      if(profile?.visuals)context.coverage.visualVersion=2;
+      if(profile?.visuals)context.coverage.visualVersion=profile.visualSearch||2;
       context.instructions+=suffix;
       // Already included verbatim in the developer message. Do not duplicate
       // the full scene, spell lists and transcript evidence on disk.

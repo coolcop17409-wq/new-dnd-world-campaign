@@ -30,6 +30,10 @@ try {
   await page.getByRole('button',{name:'Atlas',exact:true}).click();
   const mapChoice=page.getByLabel('Reference map',{exact:true});
   await mapChoice.waitFor();
+  const atlasOptions=await mapChoice.locator('option').allTextContents();
+  assert.ok(atlasOptions.length>=2);
+  assert.ok(atlasOptions.every(name=>!/diagram|glasshouse|silt gallery|public city plan/i.test(name)),
+    'Encounter plans and duplicate diagrams stay out of the illustrated atlas.');
   const orsavenOption=await mapChoice.locator('option').evaluateAll(options=>options.find(option=>/Orsaven.*approved artwork/.test(option.textContent||''))?.value);
   assert.ok(orsavenOption,'Approved city raster is a selectable map.');
   await mapChoice.selectOption(orsavenOption);

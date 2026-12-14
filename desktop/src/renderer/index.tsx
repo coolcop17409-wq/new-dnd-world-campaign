@@ -17,11 +17,13 @@ import {
 } from "./turn-presentation";
 import { CharacterCreator } from "./CharacterCreator";
 import { AtlasLayers } from "./AtlasLayers";
+import { atlasArtwork, calibratedPlaces, cityArtwork, sceneMaps } from "./map-routing";
 import { JournalReference, PlayedHistory, RelatedFacts } from "./JournalReference";
 import { HomebrewRulesSelector, SourceImportReview } from "./HomebrewControls";
 import { selectionFrom, sameSelection } from "./homebrew-ui-state";
 import { applyDraftDelta } from "./chat-stream";
 import { MessageVisuals } from "./VisualMedia";
+import { ImageSearchStatus } from "./ImageSearchStatus";
 import { isMapImageURL, referenceMapMarkers } from "./visual-media";
 
 type Row = Record<string, any>;
@@ -259,7 +261,8 @@ function Text({ children, onLink }: { children: any; onLink: (id: string) => voi
   if (typeof children !== "string") return <>{label(children, "")}</>;
   return (
     <>
-      {children.split(/(\[\[[^\]]+\]\])/g).map((s, i) =>
+      {children.split(/(\[\[[^\]]+\]\]|\*\*[^*\n]+\*\*)/g).map((s, i) =>
+        s.startsWith("**") && s.endsWith("**") && s.length>4 ? <strong key={i}>{s.slice(2,-2)}</strong> :
         s.startsWith("[[") ? (
           <button
             key={i}
@@ -1277,6 +1280,13 @@ function App() {
                 )}
                 {tab === "scene" && (
                   <ScenePanel
+                    key={view.id+":"+(view.scene?.locationId||view.scene?.id)+":"+view.scene?.mapId}
+                    api={api}
+                    loadImage={async assetId => {
+                      const updated = await api("loadAtlasImage", {campaignId:view.id, assetId});
+                      if (viewRef.current?.id === (updated.view || updated).id) acceptView(updated);
+                    }}
+                    openSource={openSource}
                     view={view}
                     content={content}
                     preferences={async (value) => {
@@ -1804,7 +1814,17 @@ function MapCanvas({
   }, [zoom, pan, grid]);
   useEffect(()=>{
     if(!focus?.center||!Number.isFinite(focus.x)||!Number.isFinite(focus.y))return;
-    const next=Math.max(zoom,map.overview?3:2.25);
+    // A waterfront location can sit close to the edge of the city raster.
+    // Frame the neighborhood without leaving most of the panel empty.
+    let minimum=map.overview?3:2.25;
+    const viewport=svg.current?.getBoundingClientRect();
+    if(focus.neighborhood&&viewport?.height&&viewport.width) {
+      const ratio=Math.min(viewport.width/width,viewport.height/height);
+      const dx=Math.max(1,Math.min(focus.x,width-focus.x));
+      const dy=Math.max(1,Math.min(focus.y,height-focus.y));
+      minimum=Math.min(4.5,Math.max(2.5,viewport.width/(2*ratio*dx),viewport.height/(2*ratio*dy)));
+    }
+    const next=Math.max(zoom,minimum);
     setCamera({zoom:next,x:(width/2-focus.x)*next,y:(height/2-focus.y)*next});
   },[focus,width,height]);
   // The viewBox may be letterboxed. Work in SVG units to preserve the point
@@ -1922,10 +1942,10 @@ function MapCanvas({
             />
           </pattern>
         </defs>
-        <rect width={width} height={height} fill="#e3d8bd" />
         <g
           transform={`translate(${pan.x} ${pan.y}) translate(${width / 2} ${height / 2}) scale(${zoom}) translate(${-width / 2} ${-height / 2})`}
         >
+          <rect width={width} height={height} fill="#e3d8bd" />
           {layers?.art!==false && isMapImageURL(map.asset) && !imageFailed && (
               <image
                 href={map.asset}
@@ -1963,16 +1983,6 @@ function MapCanvas({
                   strokeWidth="1.5"
                 />
               )}
-              {a.label && (
-                <text
-                  x={a.x + a.width / 2}
-                  y={a.y + a.height / 2 + 4}
-                  textAnchor="middle"
-                  className="map-area-label"
-                >
-                  {a.label}
-                </text>
-              )}
             </g>
           ))}
           {rows(map.referenceOnly ? [] : map.lines).map((l, i) => (
@@ -1995,6 +2005,13 @@ function MapCanvas({
               pointerEvents="none"
             />
           )}
+          {rows(map.referenceOnly ? [] : map.areas).map((a,i)=>a.label && Number.isFinite(a.x+a.width+a.y+a.height) && (
+            <text key={a.id||i} x={a.x+a.width/2} y={a.y+Math.min(a.height/2+4,23)}
+              textAnchor="middle" className="map-area-label"
+              fontSize={Math.min(15,Math.max(10,(a.width-10)/(a.label.length*.53)))}>
+              {a.label}
+            </text>
+          ))}
           {rows(map.referenceOnly ? [] : map.labels).map((l, i) => (
             <text
               x={l.x}
@@ -2104,13 +2121,15 @@ function AtlasPanel({
   loadImage,
   refreshImages,
   visualStatus,
+  sceneContext,
 }: {
+  sceneContext?: {city:Row; current:Row};
   view: Row;
   content: Row;
   inspect: (r: Row) => void;
   preferences: (v: Row) => Promise<any>;
   loadImage: (assetId: string) => Promise<void>;
-  refreshImages: () => Promise<void>;
+  refreshImages?: () => Promise<void>;
   visualStatus?: Row;
   api:(method:string,args:Row)=>Promise<any>;
 }) {
@@ -2121,12 +2140,15 @@ function AtlasPanel({
     [directory,setDirectory]=useState(false),[page,setPage]=useState(0),
     [layers,setLayers]=useState<Row>(()=>{
       const defaults={art:true,zones:true,districtNames:true,pins:true,names:false,states:true,coasts:false};
-      try{return {...defaults,...JSON.parse(localStorage.getItem("sdnd-layers")||"{}")};}catch{return defaults;}
+      if(sceneContext)return {...defaults,zones:false,districtNames:false,pins:false};
+      try{return {...defaults,...JSON.parse(localStorage.getItem("sdnd-layers")||"{}"),art:true};}catch{return defaults;}
     });
   const attemptedImage=useRef<string|null>(null);
   const locations=rows(view.known?.locations);
-  const maps=rows(view.atlas?.maps||view.maps||[]);
-  const map=maps.find(m=>m.id===mapChoice)||maps.find(m=>m.assetId?.startsWith("atlas:city:"))||maps[0];
+  const maps=atlasArtwork(rows(view.atlas?.maps||view.maps||[]));
+  const byId=new Map(locations.map(p=>[p.id,p]));
+  const here=byId.get(view.scene?.locationId||view.scene?.id) || view.scene;
+  const map=sceneContext?.city || maps.find(m=>m.id===mapChoice) || cityArtwork(here,maps,byId) || maps[0];
   const [expanded,setExpanded]=useState(false);
   const card=useRef<HTMLElement>(null);
   useEffect(()=>{
@@ -2138,43 +2160,34 @@ function AtlasPanel({
   useLayoutEffect(()=>{
     if(selected&&card.current)card.current.scrollIntoView({block:"nearest"});
   },[selected,map?.asset,geometry,expanded]);
-  const byId=new Map(locations.map(p=>[p.id,p]));
-  const findMap=(p:Row)=>{
-    let row:Row|undefined=p;
-    const seen=new Set();
-    while(row&&!seen.has(row.id)){
-      seen.add(row.id);
-      const match=maps.find(m=>m.assetId?.startsWith("atlas:city:")&&(m.locationName===row?.name||"atlas-"+m.assetId.slice(11)===row?.mapId));
-      if(match)return match;
-      row=byId.get(row.parentId);
-    }
-    return maps.find(m=>m.id===p.mapId)||maps.find(m=>m.assetId==="atlas:world");
-  };
+  const findMap=(p:Row)=>cityArtwork(p,maps,byId) || maps.find(m=>m.assetId==="atlas:world");
   useEffect(()=>{
     setGeometry(null);setLayerError("");
-    if(!map?.assetId)return;
+    if(!map?.assetId || map.imported)return;
     let live=true;
     api("atlasLayers",{campaignId:view.id,assetId:map.assetId,sha256:map.sha256})
       .then(result=>{if(live)setGeometry(result);})
       .catch(e=>{if(live)setLayerError(e.message);});
     return ()=>{live=false;};
   },[map?.assetId,map?.sha256,view.id,view.revision,api]);
-  const bind=(g:Row)=>({...byId.get(g.id),...g});
-  const overlay=geometry&&geometry.assetId===map?.assetId?{...geometry,markers:rows(geometry.markers).map(bind),districts:rows(geometry.districts).map(bind)}:null;
-  const projected=overlay?[...overlay.markers,...overlay.districts.filter(p=>p.id)]:[];
+  const overlay=calibratedPlaces(geometry,map,byId);
+  const projected:Row[]=overlay?[...overlay.markers,...overlay.districts.filter((p:Row)=>p.id)]:[];
+  const scenePlace=sceneContext && projected.find(p=>p.id===sceneContext.current.id);
+  const onMap=!!scenePlace && Number.isFinite(scenePlace.x) && Number.isFinite(scenePlace.y);
   const focused=useMemo(()=>{
-    if(!selected)return null;
+    if(!selected)return onMap?{...scenePlace,center:true,neighborhood:true}:null;
     const hit=projected.find(p=>p.id===selected.id);
-    if(hit)return {...hit,center:selected.center};
+    if(hit)return {...hit,center:selected.center,neighborhood:!!sceneContext};
     return map?.referenceOnly?{...selected,x:null,y:null}:selected;
-  },[geometry,selected,map?.id]);
+  },[geometry,selected,map?.id,sceneContext?.current.id,onMap]);
   const changeMap=(id:string)=>{
     setMapChoice(id);setSelected(null);setImageError("");setPage(0);setQuery("");setDirectory(false);
     attemptedImage.current=null;
   };
   const toggle=(id:string)=>{
     const next={...layers,[id]:!layers[id]};
-    setLayers(next);localStorage.setItem("sdnd-layers",JSON.stringify(next));
+    setLayers(next);
+    if(!sceneContext)localStorage.setItem("sdnd-layers",JSON.stringify(next));
   };
   const loadSelectedImage = useCallback(async () => {
     if (!map?.assetId) return;
@@ -2187,7 +2200,11 @@ function AtlasPanel({
   useEffect(() => {
     if (map?.assetId && !map.asset && attemptedImage.current !== map.assetId) loadSelectedImage();
   }, [map?.assetId, map?.asset, loadSelectedImage]);
-  const filtered=locations.filter(p=>[p.name,p.description,p.kind,byId.get(p.parentId)?.name].join(" ").toLowerCase().includes(query.trim().toLowerCase()))
+  // The directory describes this map. Typing can still find a known place
+  // on another map, including a location without a verified pin.
+  const searching=query.trim().length>0;
+  const indexPlaces=searching ? locations : projected;
+  const filtered=indexPlaces.filter(p=>[p.name,p.description,p.kind,byId.get(p.parentId)?.name].join(" ").toLowerCase().includes(query.trim().toLowerCase()))
     .sort((a,b)=>Number(findMap(b)?.id===map?.id)-Number(findMap(a)?.id===map?.id)||a.name.localeCompare(b.name));
   const target=focused&&findMap(focused);
   const select=(p:Row)=>{
@@ -2199,20 +2216,25 @@ function AtlasPanel({
   const layerOptions=map?.overview?[["art","Artwork"],["states","Borders"],["coasts","Coasts"],["pins","Pins"],["names","Place names"]]:
     [["art","Artwork"],["zones","Districts"],["districtNames","District names"],["pins","Pins"],["names","Place names"]];
   return (
-    <div className={"panel atlas-panel"+(expanded?" atlas-wide":"")}>
+    <div className={"panel atlas-panel"+(sceneContext?" scene-context":"")+(expanded?" atlas-wide":"")}>
       <div className="panel-heading">
-        <button className="secondary compact atlas-size" onClick={()=>setExpanded(!expanded)}>{expanded?"Close expanded atlas":"Expand atlas"}</button>
-        <span className="eyebrow">THE WORLD AROUND YOU</span>
-        <h2>Atlas</h2>
+        <button className="secondary compact atlas-size" onClick={()=>setExpanded(!expanded)}>{sceneContext?(expanded?"Close map":"Expand map"):(expanded?"Close expanded atlas":"Expand atlas")}</button>
+        {sceneContext ? <>
+          <span className="eyebrow">{[map?.locationName,byId.get(sceneContext.current.parentId)?.name].filter((n,i,a)=>n&&a.indexOf(n)===i).join(" · ")}</span>
+          <h2>{view.scene?.name}</h2>
+          {onMap?<button className="text-button" onClick={()=>setSelected({...scenePlace,center:true})}>Center on {scenePlace.name}</button>
+           :overlay&&<p className="fine">City view · No verified pin for this scene.</p>}
+        </> : <><span className="eyebrow">THE WORLD AROUND YOU</span><h2>Atlas</h2></>}
       </div>
+      {!sceneContext&&<>
       {maps.length>1&&<label className="atlas-map-select">Reference map
         <select aria-label="Reference map" value={map?.id||""} onChange={e=>changeMap(e.target.value)}>
-          {maps.map(m=><option key={m.id} value={m.id}>{m.name||m.id}{m.referenceOnly?" · approved artwork":" · diagram"}</option>)}
+          {maps.map(m=><option key={m.id} value={m.id}>{m.name||m.id}{m.imported?" · imported artwork":" · approved artwork"}</option>)}
         </select>
       </label>}
       <div className="atlas-find">
         <Search value={query} onChange={q=>{setQuery(q);setPage(0);setDirectory(true);}} placeholder="Search known places"/>
-        <button className="secondary compact" aria-expanded={directory} onClick={()=>setDirectory(!directory)}>{directory?"Close index":"Places ("+locations.length+")"}</button>
+        {(directory||projected.length>0)&&<button className="secondary compact" aria-expanded={directory} onClick={()=>setDirectory(!directory)}>{directory?"Close index":"On this map ("+projected.length+")"}</button>}
       </div>
       {directory&&<div className="location-list">
         {filtered.slice(page*8,page*8+8).map(p=><button key={p.id} className="location-row" onClick={()=>select(p)}>
@@ -2225,28 +2247,30 @@ function AtlasPanel({
           <button className="text-button" disabled={(page+1)*8>=filtered.length} onClick={()=>setPage(page+1)}>Next</button>
         </div>}
       </div>}
+      </>}
+      {!map&&<p role="status">No approved atlas image is available. Refresh the collection to try again.</p>}
       {overlay&&<div className="atlas-layers" role="group" aria-label="Map layers">
-        {layerOptions.map(([id,label])=><label key={id}><input type="checkbox" checked={!!layers[id]} onChange={()=>toggle(id)}/>{label}</label>)}
+        {layerOptions.filter(([id])=>!sceneContext || id!=="art").map(([id,label])=><label key={id}><input type="checkbox" checked={!!layers[id]} onChange={()=>toggle(id)}/>{label}</label>)}
       </div>}
       {layerError&&<p role="status">Layers unavailable. {layerError}</p>}
       {loadingImage&&<p role="status">Loading approved map…</p>}
       {imageError&&<div role="alert"><p>{imageError}</p><button className="text-button" onClick={loadSelectedImage} disabled={loadingImage}>Retry image download</button></div>}
       {map&&(!map.referenceOnly||map.asset)&&<MapCanvas key={map.id} map={map}
         markers={referenceMapMarkers(map,locations)} overlay={overlay} layers={overlay?layers:undefined} focus={focused}
-        initial={view.preferences?.atlas?.mapId===map.id?view.preferences.atlas:{}}
-        onViewChange={p=>{preferences({...view.preferences,atlas:{...p,mapId:map.id}}).catch(()=>{});}}
+        initial={!sceneContext&&view.preferences?.atlas?.mapId===map.id?view.preferences.atlas:{}}
+        onViewChange={sceneContext?undefined:p=>{preferences({...view.preferences,atlas:{...p,mapId:map.id}}).catch(()=>{});}}
         onSelect={p=>setSelected({...p,center:false})}/>}
-      {focused?<article className="place-card" ref={card}>
+      {focused&&selected?<article className="place-card" ref={card}>
         <button className="icon-button" aria-label="Close location" onClick={()=>setSelected(null)}><Icon name="close"/></button>
         <span className="eyebrow">{[words(focused.kind||"Location"),byId.get(focused.parentId)?.name].filter(Boolean).join(" · ")}</span>
         <h3>{focused.name}</h3>
         <p>{focused.description||focused.publicDescription||"No description recorded."}</p>
         <RelatedFacts view={view} entity={focused}/>
         {!Number.isFinite(focused.x)&&<p className="fine">No verified pin on this map.</p>}
-        {target?.assetId?.startsWith("atlas:city:")&&target.id!==map?.id&&<button className="text-button" onClick={()=>changeMap(target.id)}>Open {target.locationName} map</button>}
-        {rows(view.known?.quests).filter(q=>q.locationId===focused.id).map(q=><button key={q.id} className="text-button" onClick={()=>inspect(q)}>{q.title||q.name}</button>)}
+        {!sceneContext&&target?.assetId?.startsWith("atlas:city:")&&target.id!==map?.id&&<button className="text-button" onClick={()=>changeMap(target.id)}>Open {target.locationName} map</button>}
+        {!sceneContext&&rows(view.known?.quests).filter(q=>q.locationId===focused.id).map(q=><button key={q.id} className="text-button" onClick={()=>inspect(q)}>{q.title||q.name}</button>)}
       </article>:<p className="fine">Scroll to zoom · Drag to pan · Click a pin, label or district for details. Browsing never moves your character.</p>}
-      <div className="atlas-source-status">
+      {refreshImages&&<div className="atlas-source-status">
         <span className="fine">{visualStatus?.commit ? `Image collection ${String(visualStatus.commit).slice(0, 8)}.` : "Approved images are downloaded from the shared atlas and kept locally."}</span>
         <button type="button" className="text-button" disabled={loadingImage} onClick={async () => {
           setLoadingImage(true); setImageError("");
@@ -2254,7 +2278,7 @@ function AtlasPanel({
           catch (error: any) { setImageError(error?.message || "The image collection could not be refreshed. Existing images remain available."); }
           finally { setLoadingImage(false); }
         }}>Refresh approved images</button>
-      </div>
+      </div>}
     </div>
   );
 }
@@ -2262,14 +2286,20 @@ function ScenePanel({
   view,
   content,
   preferences,
+  api,
+  loadImage,
+  openSource,
 }: {
   view: Row;
   content: Row;
   preferences: (v: Row) => Promise<any>;
+  api:(method:string,args:Row)=>Promise<any>;
+  loadImage:(assetId:string)=>Promise<void>;
+  openSource:(sha256:string)=>Promise<void>;
 }) {
-  const maps = rows(view.atlas?.maps || view.maps || []),
-    map = view.scene?.map || maps.find((m) => m.id === view.scene?.mapId);
-  const positions = rows(view.scene?.markers).filter(
+  const {current,city,tactical:map}=sceneMaps(view.scene||{},rows(view.atlas?.maps || view.maps || []),rows(view.known?.locations));
+  const visible=rows(view.scene?.markers).filter(m=>m.visible!==false);
+  const positions = visible.filter(
     (marker) =>
       marker.visible !== false &&
       Number.isFinite(marker.x) &&
@@ -2306,22 +2336,22 @@ function ScenePanel({
     description: `Recorded coordinates ${marker.x}, ${marker.y}${marker.description ? ` · ${marker.description}` : ""}`,
   }));
   return (
-    <div className="panel">
-      <div className="panel-heading">
-        <span className="eyebrow">THE PRESENT MOMENT</span>
+    <div className="panel scene-panel">
+      {!map && city ? (
+        <AtlasPanel view={view} content={content} api={api} preferences={preferences}
+          sceneContext={{city,current}} loadImage={loadImage} inspect={()=>{}}/>
+      ) : <div className="panel-heading">
+        <span className="eyebrow">{map ? "LOCAL PLAN" : "THE PRESENT MOMENT"}</span>
         <h2>{view.scene?.name || "Scene map"}</h2>
-        <p>
-          {view.scene?.mapDescription ||
-            "A reference to your surroundings and accepted positions."}
-        </p>
-      </div>
+        {view.scene?.mapDescription && <p>{view.scene.mapDescription}</p>}
+      </div>}
       {map ? (
         <MapCanvas
           map={map}
-          markers={rows(view.scene?.markers)}
-          initial={view.preferences?.sceneMap}
+          markers={visible}
+          initial={view.preferences?.sceneMap?.mapId===map.id?view.preferences.sceneMap:{}}
           onViewChange={(p) => {
-            preferences({ ...view.preferences, sceneMap: p }).catch(() => {});
+            preferences({ ...view.preferences, sceneMap: {...p,mapId:map.id} }).catch(() => {});
           }}
         />
       ) : positions.length > 0 ? (
@@ -2336,12 +2366,15 @@ function ScenePanel({
             list below. No terrain, cover or travel distances are inferred.
           </p>
         </>
-      ) : (
+      ) : !city&&!view.scene?.illustration ? (
         <Empty title="No current map" icon="map">
-          A map will appear when a verified scene reference is available. Your
-          conversation and saved positions remain authoritative.
+          No verified plan or positions are available for this location.
         </Empty>
-      )}
+      ) : null}
+      {view.scene?.illustration && view.scene.illustration.assetId!==city?.assetId && <div className="scene-illustration">
+        <h3>Scene reference</h3>
+        <MessageVisuals visuals={[view.scene.illustration]} openSource={openSource}/>
+      </div>}
       {view.combat && (
         <div className="sheet-section">
           <div className="heading-inline">
@@ -2362,20 +2395,20 @@ function ScenePanel({
           ))}
         </div>
       )}
-      <div className="sheet-section">
+      {(visible.length>0||view.combat) && <div className="sheet-section">
         <h3>Known positions</h3>
-        {rows(view.scene?.markers).length ? (
-          rows(view.scene?.markers).map((m, i) => (
+        {visible.length ? (
+          visible.map((m, i) => (
             <div className="position-row" key={m.id || i}>
               <span>
-                {!map && positions.length > 0
-                  ? `${positions.findIndex((marker) => marker.id === m.id) + 1}. `
+                {!map && positions.includes(m)
+                  ? `${positions.indexOf(m) + 1}. `
                   : ""}
                 {m.name}
               </span>
               <small>
                 {m.description ||
-                  m.positionLabel ||
+                  m.positionLabel || m.label ||
                   (typeof m.x === "number" && typeof m.y === "number"
                     ? `Map coordinates ${m.x}, ${m.y}`
                     : "Position not verified")}
@@ -2385,11 +2418,7 @@ function ScenePanel({
         ) : (
           <p className="muted">No tactical markers are recorded.</p>
         )}
-      </div>
-      <p className="fine">
-        Display only. Map gestures do not target, attack, move, or advance time.
-        Hidden creatures and intentions are never shown here.
-      </p>
+      </div>}
     </div>
   );
 }
@@ -3368,6 +3397,7 @@ function Settings({
       {view && (
         <section>
           <h3>DM diagnostics</h3>
+          <ImageSearchStatus key={view.id} load={() => api("imageDiagnostics", { campaignId: view.id })} />
           <p>Export model settings, timings, token counts, errors and save status for up to 12 recent turns. No conversation text, campaign names, private story details or credentials. Nothing is uploaded.</p>
           <button className="secondary" disabled={!!working || busy} onClick={() => run("diagnostics", async () => {
             const r = await api("exportDiagnostics", { campaignId: view!.id });

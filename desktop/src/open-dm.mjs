@@ -182,7 +182,8 @@ export async function runOpenDM({
     context = receipt('provider:open-dm:context', contextSpec, () => clone(built));
   } else context = receipt('provider:open-dm:context', contextSpec, () => context);
   assertRunning();
-  ctx.legacyVisualReview=context.coverage?.visualVersion!==2;
+  ctx.legacyVisualReview=![2,3].includes(context.coverage?.visualVersion);
+  ctx.preserveVisualAliases=context.coverage?.visualVersion!==3;
   evidence.context = { hash: hash(context), coverage: clone(context.coverage || {}), worldPin: clone(ctx.worldPin ?? null) };
   for (const source of [...(context.sources || []), ...(context.sourceReferences || [])]) evidence.sources.push(clone(source));
   const initialEvidence = clone(evidence);

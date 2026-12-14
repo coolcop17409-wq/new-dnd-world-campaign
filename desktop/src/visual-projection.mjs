@@ -27,13 +27,49 @@ function cachedImages(store,id){
   return new Set(store.listMedia(id).map(asset=>asset.sha256));
 }
 
+// A description and a named actor can legitimately have separate evidence.
+// Group identical bytes within this reply, preferring the identified subject.
+export function uniquePictures(pictures){
+  const result=new Map();
+  const identified=pic=>pic.subjects?.some(s=>s.id&&!s.id.startsWith('illustration:')&&s.kind!=='reference');
+  for(const pic of pictures){
+    const key=pic.sha256||pic.assetId||pic;
+    const current=result.get(key);
+    if(!current||(!identified(current)&&identified(pic)))result.set(key,pic);
+  }
+  return [...result.values()];
+}
+
+function currentIllustration(store,id,scene,transcript,cached){
+  const place=scene?.locationId||scene?.id;
+  if(!place||!scene.name)return;
+  const qualifies=s=>s.kind==='scene'&&s.id===place&&normalize(s.label)===normalize(scene.name);
+  const suitable=pic=>pic.url&&!pic.assetId?.startsWith('atlas:')&&pic.subjects?.some(qualifies);
+  for(let i=transcript.length-1;i>=0;i--){
+    const row=transcript[i];
+    if(row.role!=='assistant')continue;
+    const pic=row.visuals?.find(suitable);
+    if(pic)return pic;
+  }
+  // Images earlier than the current transcript page are still available offline.
+  if(transcript.length<1000||!cached.size||!store.scenePicture)return;
+  const evidence=store.scenePicture(id,place,scene.name);
+  if(evidence){
+    const [pic]=publicVisualAttachments({outcomes:[evidence]});
+    if(pic&&cached.has(pic.sha256)){
+      const ready={...pic,url:mediaURL(pic.sha256)};
+      if(suitable(ready))return ready;
+    }
+  }
+}
+
 export function projectVisualRows(store,id,rows,cached=cachedImages(store,id)){
   const missing=rows.filter(row=>row.role==='assistant'&&!Array.isArray(row.visuals));
   const records=missing.length?store.visualEvidence(id,missing.map(row=>row.requestId)):new Map();
   return rows.map(row=>{
     if(row.role!=='assistant')return row;
     const evidence=records.get(row.requestId);
-    const visuals=(Array.isArray(row.visuals)?row.visuals:publicVisualAttachments(evidence)).map(asset=>({
+    const visuals=uniquePictures(Array.isArray(row.visuals)?row.visuals:publicVisualAttachments(evidence)).map(asset=>({
       ...asset,url:cached.has(asset.sha256)?mediaURL(asset.sha256):null,
       alt:asset.alt||asset.caption||asset.name||'Visual reference'
     }));
@@ -70,9 +106,11 @@ export function projectAtlasImages(store,id,view,snapshot){
     provenance:{kind:'github-atlas',commit:asset.sourceCommit,path:asset.sourcePath,sha256:asset.sha256},
     locationName:asset.locationName||asset.subject
   }));
-  // Prefer a known city reference, keeping old diagrams available separately.
+  // The renderer uses the non-atlas entries only for scene-local geometry.
   images.sort((a,b)=>Number(a.overview)-Number(b.overview));
-  return {...view,transcript:projectVisualRows(store,id,view.transcript||[],cached),atlas:{...view.atlas,maps:[...images,...(view.atlas?.maps||[])],imageRevision:snapshot?.pin?.commit||null}};
+  const transcript=projectVisualRows(store,id,view.transcript||[],cached);
+  const illustration=currentIllustration(store,id,view.scene,transcript,cached);
+  return {...view,...(illustration?{scene:{...view.scene,illustration}}:{}),transcript,atlas:{...view.atlas,maps:[...images,...(view.atlas?.maps||[])],imageRevision:snapshot?.pin?.commit||null}};
 }
 
 export function safeVisualSource(asset){

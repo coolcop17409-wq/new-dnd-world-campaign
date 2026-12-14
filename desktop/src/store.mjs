@@ -702,6 +702,20 @@ export class CampaignStore {
     }
     return result;
   }
+  // Consult accepted visual outcomes only, never private world or preparation.
+  scenePicture(id,scene,label){
+    const record=this.db.prepare(`SELECT o.value AS picture FROM
+      (SELECT r.id,CASE WHEN e.request_id IS NULL THEN json_extract(r.result_json,'$.evidence.outcomes')
+                ELSE json_extract(e.evidence_json,'$.outcomes') END AS outcomes
+       FROM requests r LEFT JOIN accepted_events e ON e.request_id=r.id AND e.campaign_id=r.campaign_id
+       WHERE r.campaign_id=? AND r.status='committed' ORDER BY r.rowid DESC LIMIT 400 OFFSET 500) v,
+      json_each(v.outcomes) o, json_each(o.value,'$.subjects') s
+      WHERE json_extract(o.value,'$.kind')='visual' AND json_extract(o.value,'$.schemaVersion')=1
+        AND json_extract(o.value,'$.asset.id') NOT LIKE 'atlas:%'
+        AND json_extract(s.value,'$.kind')='scene' AND json_extract(s.value,'$.id')=?
+        AND json_extract(s.value,'$.label')=? COLLATE NOCASE LIMIT 1`).get(id,scene,label);
+    return record?parse(record.picture):null;
+  }
   hasMissingScene(id,scene,label) {
     this._campaign(id);
     return !!this.db.prepare(`SELECT 1 FROM requests AS r,

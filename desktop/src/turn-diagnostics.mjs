@@ -52,7 +52,9 @@ function visualDiagnostics(tools,request){
     };
   });
   const outcomes=request.result?.evidence?.outcomes||[];
-  return {searches,attached:outcomes.filter(o=>o?.kind==='visual').length,
+  const attached=outcomes.filter(o=>o?.kind==='visual');
+  const unique=items=>new Set(items.map(o=>o.asset?.sha256||o.asset?.id).filter(Boolean)).size;
+  return {searches,attached:unique(attached),webAttached:unique(attached.filter(o=>o.asset?.provider==='openai-web')),
     unavailable:outcomes.filter(o=>o?.kind==='visual-unavailable').length,
     corrections:(request.result?.evidence?.completionFeedback||[]).filter(f=>f.reason==='VISUAL_REVIEW_REQUIRED').length};
 }

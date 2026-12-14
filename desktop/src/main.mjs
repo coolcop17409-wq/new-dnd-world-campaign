@@ -242,6 +242,11 @@ async function dispatch(method,args){
   if(existing&&existing.asset.canonicalSubjectId!==subject)throw Error('This image already has a different identity.');
   store.putMedia(id,image);return {saved:true};
  }
+ case 'imageDiagnostics':{
+  const id=selected(args);
+  return redactedDiagnostics(store,id,app.getVersion()).turns
+    .filter(t=>t.visuals.searches.length).slice(0,3).map(t=>t.visuals);
+ }
  case 'exportDiagnostics':{
   const id=selected(args);
   const result=await dialog.showSaveDialog(win,{title:'Save redacted DM diagnostics',defaultPath:`DM-check-${Date.now()}.json`,filters:[{name:'Redacted diagnostics',extensions:['json']}]});
@@ -301,7 +306,7 @@ async function dispatch(method,args){
  }
 }
 function publicError(error){return {code:typeof error?.code==='string'?error.code:'APP_ERROR',message:typeof error?.message==='string'?error.message:'The operation did not complete. Your last accepted state remains available.'};}
-const reads=new Set(['audioStatus','installSpeech','cancelSpeechInstall','permitAudioInput','finishDictation','cancelDictation','bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','removeNote','journalPage','savePreferences','cancel','searchTranscript','loadAtlasImage','atlasLayers','openVisualSource']);
+const reads=new Set(['imageDiagnostics','audioStatus','installSpeech','cancelSpeechInstall','permitAudioInput','finishDictation','cancelDictation','bootstrap','previewCharacter','openSaveFolder','manageUsage','saveNote','removeNote','journalPage','savePreferences','cancel','searchTranscript','loadAtlasImage','atlasLayers','openVisualSource']);
 async function initialize(){
  const userData=app.getPath('userData');mkdirSync(userData,{recursive:true,mode:0o700});configPath=path.join(userData,'preferences.json');
  const initial={saveFolder:path.join(userData,'campaigns'),model:null,lastCampaignId:null};

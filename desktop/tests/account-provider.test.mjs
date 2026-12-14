@@ -249,8 +249,11 @@ test('separate ChatGPT image search accepts only structured hosted results witho
  const response=await provider.searchReferenceImages({model:'known',query:'old stone port',input:['secret campaign']});
  assert.deepEqual(response,{status:'results',results:[row]});
  const [request]=requests;
- assert.deepEqual(request.tools,[{type:'web_search',search_content_types:['image','text'],image_settings:{max_results:6,caption:true}}]);
- assert.deepEqual(request.include,['web_search_call.results']);
+ assert.equal(request.tool_choice,'required');
+ assert.deepEqual(request.tools,[{type:'web_search',search_content_types:['image'],image_settings:{max_results:6,caption:true}}]);
+ assert.match(request.instructions,/fantasy illustrations/);
+ assert.doesNotMatch(request.instructions,/public.domain|licen[cs]e/i);
+ assert.deepEqual(request.include,['web_search_call.results','web_search_call.action.sources']);
  assert.deepEqual(request.input,[{role:'user',content:JSON.stringify({visualDescription:'old stone port'})}]);
  assert.equal(request.store,false);assert.equal(request.stream,true);
  await assert.rejects(provider.respond({model:'known',input:[],tools:[{type:'web_search'}]}),e=>e.code==='unsupported_tool');
@@ -261,4 +264,60 @@ test('web-search denial is a nonfatal result and ordinary DM chat remains availa
  const provider=new ChatGPTProvider({auth,fetchImpl:async(_url,opts)=>JSON.parse(opts.body).tools?json({error:{code:'denied',message:'Disabled'}},403):stream([completed([message('Done')])])});
  assert.equal((await provider.searchReferenceImages({model:'known',query:'empty quay'})).status,'denied');
  assert.equal((await provider.respond({model:'known',input:[]})).text,'Done');
+});
+
+test('a completed image tool can carry structured results in the done event without trusting deltas or incomplete streams',async()=>{
+ const row={type:'image_result',image_url:'https://cdn.example.org/glass.png',source_website_url:'https://art.example.org/scene'};
+ const item={id:'search-a',type:'web_search_call',status:'completed'};
+ const done={type:'response.output_item.done',item:{...item,results:[row]}};
+ const sequence=[
+  [done,completed([item,message('https://ignored.example.org')])],
+  [done,completed([{...item,status:'failed'}])],
+  [done,{type:'response.failed',response:{error:{code:'subscription_sharing_usage_limit_exceeded'}}}],
+  [done],
+  [done,completed([{...item,results:[]}])]
+ ];
+ const auth={models:async()=>[{slug:'known'}],accessToken:async()=> 'fixture'};
+ const provider=new ChatGPTProvider({auth,fetchImpl:async()=>stream(sequence.shift(),{split:1})});
+ const search=()=>provider.searchReferenceImages({model:'known',query:'stone arches'});
+ assert.deepEqual(await search(),{status:'results',results:[row]});
+ assert.deepEqual((await search()).results,[]);
+ assert.equal((await search()).status,'usage_limit');
+ assert.equal((await search()).status,'unavailable');
+ assert.deepEqual(await search(),{status:'empty',results:[]});
+});
+
+test('an explicit image-settings validation failure permits ordinary web search for structured sources on the same account',async()=>{
+ const auth={models:async()=>[{slug:'known'}],accessToken:async()=> 'fixture'};
+ const sources=[{type:'url',url:'https://gallery.example.org/painting'},{type:'oai-sports',url:'https://ignored.example.org/'},{type:'url',url:'https://gallery.example.org/painting'}];
+ const requests=[];
+ const provider=new ChatGPTProvider({auth,fetchImpl:async(_url,opts)=>{
+  const body=JSON.parse(opts.body);requests.push(body);
+  if(body.tools[0].image_settings)return json({error:{code:'invalid_parameter',param:'tools[0].image_settings'}},400);
+  return stream([completed([{type:'web_search_call',status:'completed',action:{type:'search',sources}},message('https://ignored.example.org/')])]);
+ }});
+ for(const query of ['stone quay','handwritten ledger']){
+  const result=await provider.searchReferenceImages({model:'known',query});
+  assert.deepEqual(result,{status:'results',results:[{type:'web_source',source_website_url:sources[0].url}]});
+ }
+ assert.equal(requests.length,3);
+ for(const body of requests.slice(1)){
+  assert.equal(body.tool_choice,'required');
+  assert.deepEqual(body.tools,[{type:'web_search'}]);
+  assert.deepEqual(body.include,['web_search_call.action.sources']);
+  assert.equal(body.store,false);assert.equal(body.stream,true);
+ }
+});
+
+test('web query validation, account policy, transport failure and rate limits cannot trigger a source retry',async()=>{
+ let tries=0;
+ const auth={models:async()=>[{slug:'known'}],accessToken:async()=> 'fixture'};
+ const provider=new ChatGPTProvider({auth,fetchImpl:async()=>{
+  const status=[403,429,500,400][tries++];
+  return json({error:{code:'refused',param:status===400?'tools':'tools[0].image_settings'}},status);
+ }});
+ const search=(query='old ledger')=>provider.searchReferenceImages({model:'known',query});
+ for(const query of ['www.address.example','https://example.org/','token=secret','name@example.org'])assert.equal((await search(query)).status,'blocked');
+ for(const status of ['denied','usage_limit','unavailable','unsupported'])assert.equal((await search()).status,status);
+ assert.equal(tries,4);
 });

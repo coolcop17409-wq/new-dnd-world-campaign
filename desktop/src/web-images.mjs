@@ -1,5 +1,5 @@
-// Only structured image_result items from a separate hosted search can reach
-// this adapter. No general URL tool or renderer network access is exposed.
+// Only structured image results or search sources from the separate hosted
+// search can enter this adapter. No model-written links or renderer requests.
 import {createHash} from 'node:crypto';
 import {BlockList,isIP} from 'node:net';
 import {lookup} from 'node:dns/promises';
@@ -38,11 +38,12 @@ export function webAssetValid(a){
 
 // Resolve only public IPv4 addresses and pin the TLS connection to that
 // answer. Use a fresh connection with no redirects, cookies or credentials.
-const maximum=3*1024*1024;
-async function download(address,signal){
+const maximum=3*1024*1024,headLimit=128*1024;
+async function download(address,signal,allowHead=false){
   const url=publicImageURL(address);
   if(!url)throw Error('Invalid reference address');
   const host=new URL(url).hostname;
+  signal.throwIfAborted();
   const entries=await lookup(host,{family:4,all:true});
   if(!entries.length||entries.some(row=>!publicIPv4(row.address)))throw Error('Reference address is not public');
   const ip=entries[0].address;
@@ -50,17 +51,27 @@ async function download(address,signal){
   return new Promise((resolve,reject)=>{
     const request=get(url,{signal,agent:false,family:4,autoSelectFamily:false,
       lookup:(_hostname,_options,cb)=>cb(null,ip,4),servername:host,
-      headers:{Accept:'image/jpeg,image/png,image/webp','Accept-Encoding':'identity','User-Agent':'SoloDnDWorld/0.7 (image reference)'}},
+      headers:{Accept:'image/jpeg,image/png,image/webp'+(allowHead?',text/html;q=0.8':''),'Accept-Encoding':'identity','User-Agent':'SoloDnDWorld/0.7 (image reference)'}},
       res=>{
         const type=String(res.headers['content-type']||'').split(';')[0].trim().toLowerCase();
+        const head=allowHead&&type==='text/html';
         const stop=()=>{res.destroy();reject(Error('Unavailable raster'));};
         res.on('error',reject);
         if(res.socket.remoteAddress!==ip||res.statusCode!==200||
-           !['image/jpeg','image/png','image/webp'].includes(type)||
+           (!head&&!['image/jpeg','image/png','image/webp'].includes(type))||
            (res.headers['content-encoding']||'identity')!=='identity'||
-           Number(res.headers['content-length'])>maximum)return stop();
+           (!head&&Number(res.headers['content-length'])>maximum))return stop();
         const chunks=[];let bytes=0;
-        res.on('data',chunk=>{bytes+=chunk.length;if(bytes>maximum)return stop();chunks.push(chunk);});
+        res.on('data',chunk=>{
+          if(head&&bytes+chunk.length>=headLimit){
+            chunks.push(chunk.subarray(0,headLimit-bytes));
+            resolve({data:Buffer.concat(chunks),mediaType:type});
+            res.destroy();return;
+          }
+          bytes+=chunk.length;
+          if(bytes>maximum)return stop();
+          chunks.push(chunk);
+        });
         res.on('aborted',()=>reject(Error('Incomplete raster')));
         res.on('end',()=>res.complete?resolve({data:Buffer.concat(chunks),mediaType:type}):reject(Error('Incomplete raster')));
       });
@@ -68,39 +79,90 @@ async function download(address,signal){
   });
 }
 
+// A plain web search may return a portfolio page instead of a direct image.
+// Bound parsing to a static page header. Never render it or follow scripts,
+// arbitrary links, redirects, a <base> tag or second-level HTML documents.
+function pageImage(data,source){
+  const header=data.subarray(0,headLimit).toString('utf8')
+    .replace(/<!--[\s\S]*?(?:-->|$)|<(script|style|title|noscript|template)\b[\s\S]*?(?:<\/\1\s*>|$)/gi,'')
+    .split(/<\/head\b|<body\b/i,1)[0];
+  for(const [tag] of header.matchAll(/<meta\s+[^<>]{1,2500}>/gi)){
+    const attrs=new Map();
+    for(const [,key,,quoted,plain] of tag.matchAll(/\s([a-z:-]{1,30})\s*=\s*(?:(["'])(.*?)\2|([^\s>"']+))/gi))
+      attrs.set(key.toLowerCase(),quoted??plain);
+    const type=attrs.get('property')||attrs.get('name');
+    if(!/^(?:og:image(?::(?:url|secure_url))?|twitter:image(?::src)?)$/i.test(type))continue;
+    const content=attrs.get('content')?.trim().replace(/&amp;|&#38;/gi,'&');
+    if(!content||content.length>1000||/[\s\\\0]/.test(content))continue;
+    try{
+      const url=publicImageURL(new URL(content,source).href);
+      if(url&&url!==source&&!excludedImage.test(url))return url;
+    }catch{/* Ignore a malformed metadata tag. */}
+  }
+  return null;
+}
+
+const excludedImage=/midjourney|generative[-_ ]?ai|stable[-_ ]?diffusion|dall[-_ ]?e\b|ai[-_ ]?(?:art|generated)|nsfw|pornographic/i;
+
+// DNS lookup can outlive the network request's signal. Bound it as well so a
+// single slow host cannot cause the other already loaded images to be lost.
+async function fetchBounded(fetchImage,sourcePath,signal,head){
+  const deadline=AbortSignal.any([signal,AbortSignal.timeout(3500)]);
+  deadline.throwIfAborted();
+  let abort;
+  const expired=new Promise((_,reject)=>{
+    abort=()=>reject(deadline.reason);
+    deadline.addEventListener('abort',abort,{once:true});
+  });
+  try{return await Promise.race([fetchImage(sourcePath,deadline,head),expired]);}
+  finally{deadline.removeEventListener('abort',abort);}
+}
+
 // Index captions can be misleading or contain third-party instructions.
-// Never send the caption, host HTML, source URL or arbitrary metadata to a DM.
+// Never send captions, host HTML, source URLs or arbitrary metadata to the DM.
 export async function collectWebImages(rows,query,kind,signal,inspect,fetchImage=download){
   const seen=new Set(),picks=[];
   for(const row of rows.slice(0,6)){
-    if(row?.type!=='image_result')continue;
-    const sourceUrl=publicImageURL(row.source_website_url),original=publicImageURL(row.image_url);
-    if(!sourceUrl||!original||seen.has(original)||
-       /midjourney|generative[-_ ]?ai|stable[-_ ]?diffusion|dall[-_ ]?e\b|ai[-_ ]?(?:art|generated)|nsfw|pornographic/i.test([sourceUrl,original,String(row.caption||'').slice(0,500)].join(' ')))continue;
-    seen.add(original);
-    const thumb=publicImageURL(row.thumbnail_url);
+    if(!['web_source','image_result'].includes(row?.type))continue;
+    const sourceUrl=publicImageURL(row.source_website_url);
+    const page=row.type==='web_source';
+    const original=page?sourceUrl:publicImageURL(row.image_url);
+    const thumb=page?null:publicImageURL(row.thumbnail_url);
+    if(!sourceUrl||(!original&&!thumb)||seen.has(original||thumb)||
+       excludedImage.test([sourceUrl,original,thumb,String(row.caption||'').slice(0,500)].join(' ')))continue;
+    seen.add(original||thumb);
     const large=Number(row.image_width)*Number(row.image_height)>4000000;
-    picks.push({sourceUrl,urls:[...new Set((large?[thumb,original]:[original,thumb]).filter(Boolean))]});
-    if(picks.length===3)break;
+    picks.push({sourceUrl,page,urls:[...new Set((large?[thumb,original]:[original,thumb]).filter(Boolean))]});
   }
-  const images=await Promise.all(picks.map(async ({sourceUrl,urls})=>{
-    for(const sourcePath of urls){
-      if(signal.aborted)break;
-      try{
-        const {data,mediaType}=await fetchImage(sourcePath,signal);
-        if(data.length>maximum)continue;
-        const {width,height}=inspect(data,mediaType);
-        if(Math.min(width,height)<96||width*height>16000000)continue;
-        const asset={provider:'openai-web',kind:kind||'reference',referenceOnly:true,
-          name:'Web image reference',subject:query,sourceUrl,sourcePath,sha256:digest(data),
-          mediaType,width,height,bytes:data.length,attribution:credit(sourceUrl),license:rights};
-        asset.sourceCommit=fingerprint(asset);asset.id='web:'+asset.sourceCommit;
-        return {asset,data};
-      }catch{/* A bad host cannot interrupt a turn. */}
-    }
-    return null;
-  }));
+  const deadline=AbortSignal.any([signal,AbortSignal.timeout(7500)]);
   const accepted=new Map();
-  for(const row of images)if(row&&!accepted.has(row.asset.sha256))accepted.set(row.asset.sha256,row);
+  // Ordered groups avoid starting extra downloads when early results are
+  // suitable. Backfill failed hosts or repeated bytes with lower-ranked hits.
+  while(picks.length&&accepted.size<3&&!deadline.aborted){
+    const group=picks.splice(0,3-accepted.size);
+    const images=await Promise.all(group.map(async ({sourceUrl,urls,page})=>{
+      for(let sourcePath of urls){
+        if(deadline.aborted)break;
+        try{
+          let {data,mediaType}=await fetchBounded(fetchImage,sourcePath,deadline,page);
+          if(page&&mediaType==='text/html'){
+            sourcePath=pageImage(data,sourceUrl);
+            if(!sourcePath)continue;
+            ({data,mediaType}=await fetchBounded(fetchImage,sourcePath,deadline,false));
+          }
+          if(data.length>maximum||!['image/jpeg','image/png','image/webp'].includes(mediaType))continue;
+          const {width,height}=inspect(data,mediaType);
+          if(Math.min(width,height)<96||width*height>16000000)continue;
+          const asset={provider:'openai-web',kind:kind||'reference',referenceOnly:true,
+            name:'Web image reference',subject:query,sourceUrl,sourcePath,sha256:digest(data),
+            mediaType,width,height,bytes:data.length,attribution:credit(sourceUrl),license:rights};
+          asset.sourceCommit=fingerprint(asset);asset.id='web:'+asset.sourceCommit;
+          return {asset,data};
+        }catch{/* A bad host cannot interrupt a turn. */}
+      }
+      return null;
+    }));
+    for(const row of images)if(row&&!accepted.has(row.asset.sha256))accepted.set(row.asset.sha256,row);
+  }
   return [...accepted.values()];
 }

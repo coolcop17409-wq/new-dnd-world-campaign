@@ -297,3 +297,61 @@ test('reviewed web images work offline and survive portable import, rejected ima
  const imported=store.importCampaign(file);assert.ok(store.getMedia(imported.id,image.sha256).data.equals(data));
  assert.equal(store.events('one').length,0);assert.equal(web,2);
 });
+
+test('the same portrait appears once per reply and keeps the named subject in current and historical views',async t=>{
+ const {store,ctx,service}=setup(t);
+ const {projectVisualRows}=await import('../src/visual-projection.mjs');
+ await show(service,ctx);
+ const attached=ctx.evidence.outcomes[0];
+ const older={...attached,subjects:[{id:'illustration:woman',label:'middle-aged woman',kind:'person'}],caption:'The middle-aged woman.'};
+ const named={...attached,subjects:[{id:'known.fenn',label:'Martha Fenn',kind:'person'}],caption:'Martha Fenn keeps the accounts.'};
+ ctx.evidence.outcomes=[older,named];commit(store,ctx);
+ const historical=projectVisualRows(store,'one',store.history('one')).at(-1);
+ assert.equal(historical.visuals.length,1);assert.equal(historical.visuals[0].alt,'Martha Fenn');
+ const ordered=publicVisualAttachments({outcomes:[named,older]});
+ const current=projectVisualRows(store,'one',[{role:'assistant',visuals:ordered}]);
+ assert.deepEqual(current[0].visuals,historical.visuals);
+ assert.equal(store.request('one','picture-1').result.evidence.outcomes.length,2);
+});
+
+test('a named introduction and an explicit alias do not request a second portrait, a different woman still does',async t=>{
+ const {service,ctx}=setup(t);ctx.ooc=false;
+ ctx.state.world.actors.push({id:'known.fenn',name:'Martha Fenn',visible:true});
+ ctx.state.known.actors.push({id:'known.fenn',name:'Martha Fenn'});
+ for(const draft of ['Martha Fenn, a middle-aged woman, checks the daybook.','A middle-aged woman named Martha Fenn looks up.']){
+  assert.throws(()=>assertVisualCoverage(service,ctx,draft),{code:'VISUAL_REVIEW_REQUIRED'});
+  assert.deepEqual(visualRequirements(service,ctx).filter(s=>s.kind==='person').map(s=>s.label),['Martha Fenn']);
+ }
+ assert.throws(()=>assertVisualCoverage(service,ctx,'Martha Fenn greets another woman.'),{code:'VISUAL_REVIEW_REQUIRED'});
+ assert.equal(visualRequirements(service,ctx).filter(s=>s.kind==='person').length,2);
+});
+
+test('scene art comes only from the same location and campaign and excludes maps and portraits',async t=>{
+ const {store,ctx,service,snapshot}=setup(t);
+ const {projectAtlasImages}=await import('../src/visual-projection.mjs');
+ ctx.ooc=false;ctx.state.scene={id:yard.id,name:yard.label};
+ assertVisualCoverage(service,ctx,'Wind across the stone.');
+ commit(store,ctx);
+ const project=(id,place)=>projectAtlasImages(store,id,{scene:place,transcript:store.history(id),atlas:{maps:[]}},snapshot).scene.illustration;
+ const illustration=project('one',ctx.state.scene);assert.equal(illustration.sha256,ctx.evidence.outcomes[0].asset.sha256);
+ assert.match(illustration.url,/^sdnd:\/\/app\/media\//);
+ assert.equal(project('one',{...ctx.state.scene,id:'other'}),undefined);
+ assert.equal(project('one',{...ctx.state.scene,name:'Different site'}),undefined);
+ assert.equal(project('two',ctx.state.scene),undefined);
+ assert.equal(store.events('one').length,0);
+});
+
+test('all three web pictures receive review before an unrelated archive picture can crowd one out',async t=>{
+ const {store,ctx,service}=setup(t);
+ const staged=[1,2,3].map(i=>({asset:{id:'web:test-'+i,provider:'openai-web',sha256:String(i).repeat(64),bytes:1000,width:600,height:400,referenceOnly:true,kind:'scene',name:'Web image reference',subject:'medieval waterworks'},data:Buffer.from([i])}));
+ service.referenceImages={
+   search:async()=>({results:[{...common,bytes:1000,width:600,height:400}]}),
+   webCandidates:async()=>staged,pinReviewedWeb:()=>{}
+ };
+ service.provider={searchReferenceImages:async()=>({status:'results',results:staged}),reviewImages:async({thumbnails})=>({status:'reviewed',matches:thumbnails[2]?.[0]===3?[3]:[]})};
+ service.referencePreview=async row=>({jpeg:row.data,light:'dark',framing:'wide'});
+ const r=await executeVisualTool(service,ctx,'search_visuals',{kind:'scene',query:'medieval waterworks'});
+ assert.deepEqual(r.results.map(x=>x.id),['web:test-3']);
+ assert.deepEqual(r.review.matches,['web:test-3']);
+ assert.equal(store.listMedia('one').length,0);
+});

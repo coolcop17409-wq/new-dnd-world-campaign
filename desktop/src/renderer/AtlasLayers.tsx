@@ -13,7 +13,7 @@ export function AtlasLayers({geometry,visible,zoom,selected,choose}:{
   const addLabel=(p:Row,isDistrict:boolean)=>{
     if(!p.name||!Number.isFinite(p.x))return;
     const active=selected?.id===p.id;
-    const size=(isDistrict?31:26)/Math.max(.9,zoom*.73);
+    const size=(active?32:isDistrict?31:26)/Math.max(.9,zoom*.73);
     const w=Math.min(geometry.width-8,p.name.length*size*.56+12);
     const x=Math.min(geometry.width-w/2-4,Math.max(w/2+4,p.x));
     const y=Math.max(size,Math.min(geometry.height-size*.4,p.y-(isDistrict?0:radius+7)));

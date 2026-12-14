@@ -23,3 +23,75 @@ test('web image adapter ignores prose, non-raster replies, flagged captions and 
  assert.ok(webAssetValid(asset));assert.equal(webAssetValid({...asset,sourceUrl:'https://different.example.org/'}),false);
  assert.equal(webAssetValid({...asset,license:'Public domain'}),false);
 });
+
+test('a structured web source accepts a direct raster or bounded portfolio head and keeps source and raster distinct',async()=>{
+ const source={type:'web_source',source_website_url:'https://art.example.org/gallery/work'};
+ const page='<head><base href="https://other.example.org/"><meta content="../study.png?x=1&amp;y=2" property="og:image"></head>';
+ const requests=[];
+ const [result]=await collectWebImages([source],'handwritten ledger','object',new AbortController().signal,inspectReferenceRaster,async(url,signal,head)=>{
+  requests.push([url,head]);return head?{data:Buffer.from(page),mediaType:'text/html'}:{data:bytes,mediaType:'image/png'};
+ });
+ assert.deepEqual(requests,[[source.source_website_url,true],['https://art.example.org/study.png?x=1&y=2',false]]);
+ assert.equal(result.asset.sourceUrl,source.source_website_url);assert.equal(result.asset.sourcePath,requests[1][0]);
+ assert.ok(webAssetValid(result.asset));
+ const [direct]=await collectWebImages([source],'handwritten ledger','object',new AbortController().signal,inspectReferenceRaster,async()=>({data:bytes,mediaType:'image/png'}));
+ assert.equal(direct.asset.sourcePath,source.source_website_url);
+});
+
+test('no arbitrary body links, unsafe metadata, nested HTML, or pages above the header limit are followed',async()=>{
+ const source={type:'web_source',source_website_url:'https://art.example.org/illustration'};
+ for(const head of [
+  '<head><link href="https://wrong.example.org/img.png"></head><body><meta content="https://wrong.example.org/b.png" property="og:image">',
+  '<script><meta property="og:image" content="https://cdn.example.org/script.png"></script>',
+  '<!-- <meta property="og:image" content="https://cdn.example.org/hidden.png"> -->',
+  '<meta property="og:image" content="https://127.0.0.1/a.png">',
+  '<meta name="twitter:image" content="https://cdn.example.org/a.png?access_token=abc">',
+  '<meta property="og:image" content="http://cdn.example.org/unsafe.png">',
+  ' '.repeat(128*1024)+'<meta name="twitter:image" content="https://cdn.example.org/too-late.png">'
+ ]){
+  let calls=0;
+  const result=await collectWebImages([source],'quay','scene',new AbortController().signal,inspectReferenceRaster,async()=>{calls++;return {data:Buffer.from(head),mediaType:'text/html'};});
+  assert.equal(calls,1);assert.equal(result.length,0);
+ }
+ let calls=0;
+ const result=await collectWebImages([source],'quay','scene',new AbortController().signal,inspectReferenceRaster,async()=>{
+  calls++;return {data:Buffer.from('<meta name="twitter:image" content="https://cdn.example.org/nested">'),mediaType:'text/html'};
+ });
+ assert.equal(calls,2);assert.equal(result.length,0);
+});
+
+test('remaining structured images replace unreachable first choices and a safe thumbnail can stand in for a signed URL',async()=>{
+ const candidates=Array.from({length:5},(_,n)=>({...row,image_url:row.image_url+n}));
+ candidates[3]={...row,image_url:row.image_url+'?signature=sensitive',thumbnail_url:row.image_url+'-thumb'};
+ const requests=[];
+ const images=await collectWebImages(candidates,'quay','scene',new AbortController().signal,inspectReferenceRaster,async url=>{
+   requests.push(url);if(!url.endsWith('-thumb'))throw Error('Unavailable');
+   return {data:bytes,mediaType:'image/png'};
+ });
+ assert.equal(requests.length,5);assert.doesNotMatch(JSON.stringify(requests),/signature/);
+ assert.equal(images.length,1);assert.equal(images[0].asset.sourcePath,candidates[3].thumbnail_url);
+});
+
+test('interrupted host lookup cannot retain the turn while another verified candidate is ready',async()=>{
+ const controller=new AbortController();
+ const result=await collectWebImages([row,{...row,image_url:row.image_url+'2'}],'quay','scene',controller.signal,inspectReferenceRaster,async url=>{
+  if(url.endsWith('2'))return new Promise(()=>{setImmediate(()=>controller.abort());});
+  return {data:bytes,mediaType:'image/png'};
+ });
+ assert.equal(result.length,1);
+});
+
+// A controlled public asset tests the real TLS/DNS path on clean runners.
+// Local and offline tests never require a public connection or credentials.
+if(process.env.GITHUB_ACTIONS==='true'&&process.env.GITHUB_REPOSITORY==='coolcop17409-wq/new-dnd-world-campaign'){
+ test('live pinned HTTPS image transport verifies exact public bytes on the build runner',async t=>{
+  const repo='coolcop17409-wq/new-dnd-world-campaign',rev='d759cc7fb8f0058f2c8f7cc3797862e01d48ad96';
+  const path='desktop/src/scene-art/PitkinRuinsManchesterCT.png';
+  const request={type:'image_result',image_url:'https://raw.githubusercontent.com/'+repo+'/'+rev+'/'+path,source_website_url:'https://github.com/'+repo+'/blob/'+rev+'/'+path};
+  const rows=await collectWebImages([request],'glassworks','scene',AbortSignal.timeout(10000),inspectReferenceRaster);
+  if(!rows.length){t.skip('Public image host unavailable. Transport is unverified.');return;}
+  assert.equal(rows.length,1);
+  assert.ok(webAssetValid(rows[0].asset));
+  assert.equal(rows[0].asset.sha256,'a94e2f21cf520ce30eae216e08d660201a208f498deac83a5fe0e92515a056d0');
+ });
+}

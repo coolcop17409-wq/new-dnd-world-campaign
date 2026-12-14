@@ -29,7 +29,16 @@ function onlyMentioned(kind,label,before,after){
     /^\s*(?:,\s*)?(?:still |remains? |is )?(?:unseen|invisible|out of sight|hidden from view)\b/i.test(after));
 }
 const tidy=v=>String(v||'').toLowerCase().replace(/[^\p{L}]+/gu,' ').trim();
-export function narrativeIntroductions(text,{location,excluded=[],seen=new Set(),legacy=false}={}){
+// Scope aliases to explicit identification in this clause. Mere proximity
+// to a known name is insufficient ("Martha calls another woman over").
+function identifiesPerson(names,before,after){
+  const preceding=before.match(/([^,;.!?—]+?)\s*[,—(]\s*$/u)?.[1];
+  const following=after.match(/^\s*(?:[,—(]\s*|(?:is|named|called|introduces herself as|introduces himself as)\s+)([^,;.!?—)]+)/iu)?.[1];
+  return names.some(name=>preceding&&(' '+tidy(preceding)).endsWith(' '+name)||
+    following&&(tidy(following)+' ').startsWith(name+' '));
+}
+export function narrativeIntroductions(text,{location,excluded=[],namedPeople=[],seen=new Set(),legacy=false}={}){
+  const names=namedPeople.map(tidy).filter(Boolean);
   const output=[],ignore=excluded.filter(Boolean).map(tidy).filter(Boolean);
   const prose=String(text||'').slice(0,16000).replace(/“[^”\n]{1,1200}”|"[^"\n]{1,1200}"|\x60[^\x60\n]{1,1000}\x60/g,' ').replace(/\*/g,'');
   for(const match of prose.matchAll(introduction)){
@@ -39,6 +48,7 @@ export function narrativeIntroductions(text,{location,excluded=[],seen=new Set()
     if(indirect.test(before)||kind==='scene'&&!arrivals.test(before)||/^(?:pair|flock|group|picture|drawing|story|rumor) /i.test(label))continue;
     if(/^\s*(?:\?|would\b|might\b|or\b)/i.test(prose.slice(match.index+match[0].length)))continue;
     if(!legacy&&onlyMentioned(kind,label,before,prose.slice(match.index+match[0].length,match.index+match[0].length+140)))continue;
+    if(kind==='person'&&!legacy&&names.length&&identifiesPerson(names,before,prose.slice(match.index+match[0].length,match.index+match[0].length+160)))continue;
     const key=tidy(label);
     if(ignore.some(name=>name===key||name.endsWith(' '+key)||key.endsWith(' '+name)))continue;
     const id='illustration:'+createHash('sha256').update(JSON.stringify([location||null,kind,key])).digest('hex').slice(0,28);

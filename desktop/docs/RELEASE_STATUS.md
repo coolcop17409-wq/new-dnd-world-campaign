@@ -1,3 +1,11 @@
+# Desktop 0.7.0-alpha.4 — scene maps and visual search
+
+The Atlas lists available world and known city artwork. Scene map opens the relevant illustrated city and centers on a verified marker when available. Tactical plans with their own coordinate systems remain in the scene where they apply. A local scene illustration can accompany the map. Opening or adjusting a map does not change gameplay.
+
+Web requests require a search and no longer ask for historic, openly licensed or public-domain pictures. The app checks for a fitting existing depiction and preserves reuse warnings, sources and approved likenesses. If an account rejects the image-specific fields, the app can use structured links from standard web search. A permission refusal ends that attempt. The public collections remain available. The same image appears once per reply, even in old conversations with duplicate records.
+
+Under **Settings and backups → DM diagnostics → Check recent image searches**, inspect how many candidates were returned, downloaded, approved and shown. No query or story text appears here. A local match or approved portrait may bypass web search. See [technical limits](VISUAL_UPGRADE.md). Existing source owners and gameplay evidence are unchanged.
+
 # Desktop 0.7.0-alpha.3 — web image search
 
 This version adds a separate request for existing web images through the selected ChatGPT account. It runs alongside the two public collections when an illustration is missing. Web results require a successful thumbnail review. Availability depends on the account, model and network. The application never requests image generation.
