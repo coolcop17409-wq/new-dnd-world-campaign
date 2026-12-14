@@ -115,7 +115,16 @@ try {
   await page.getByLabel('Your action or dialogue').fill(fixture.missingInput);
   await page.getByRole('button',{name:'Send',exact:true}).click();
   await page.locator('.message.dm:not(.streaming) .message-body').getByText(fixture.missingAnswer,{exact:true}).waitFor({timeout:30000});
-  await page.locator('.message.dm .visual-notice').getByText(/Image unavailable for Ari Image Fixture/).waitFor();
+  const disclosure=page.locator('.message.dm details.visual-notice').filter({hasText:'Ari Image Fixture'});
+  const summary=disclosure.locator('summary');
+  await summary.waitFor();
+  assert.match(await summary.innerText(),/Unavailable artwork.*Ari Image Fixture/);
+  const reason=disclosure.getByText('This isolated test has no approved portrait for that character.',{exact:true});
+  assert.equal(await reason.isVisible(),false,'A missing reference stays collapsed while reading.');
+  await summary.click();
+  await reason.waitFor();
+  await summary.click();
+  await reason.waitFor({state:'hidden'});
   assert.equal(await page.locator('.message-visuals img').count(),1,'Missing artwork does not fabricate another image.');
   const accepted=await current(page); assert.deepEqual(state(accepted),state(before));
   await app.evaluate(({dialog},file)=>{dialog.showSaveDialog=async()=>({canceled:false,filePath:file});dialog.showOpenDialog=async()=>({canceled:false,filePaths:[file]});},backup);
