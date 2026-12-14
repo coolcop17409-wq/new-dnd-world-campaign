@@ -13,8 +13,23 @@ const classes=new Map(Object.entries(nouns).flatMap(([kind,items])=>items.split(
 const introduction=new RegExp("\\b(?:a|an|another|(?:holds?|lifts?|slides?|uncovers?|reveals?|presents?|displays?|shows? you|sets? down|lays? out) the)\\s+((?:(?!a\\b|an\\b|the\\b|you\\b|with\\b|of\\b|and\\b|to\\b|in\\b|on\\b|from\\b|by\\b)[\\p{L}’'\\-]{2,26}\\s+){0,4}?("+[...classes.keys()].join('|')+"))\\b",'giu');
 const arrivals=/\b(?:enter|reach|step into|arrive at|find yourself in|lead[s]? (?:you )?into|open[s]? (?:onto|into)|emerge (?:in|into)|stand (?:in|before)|cross into)\s*$/i;
 const indirect=/\b(?:mentions?|describes?|says?|if|would|might|could|imagine|remember|like|as|perhaps|about|without|not|rumou?rs? of|search(?:ing)? for|look(?:ing)? for|seeking|seeks?|needs?|dreams? of)\b[^.!?]{0,70}$/i;
+// A mention, a sound, and an appearance are different events. Scope the
+// test to the clause so a later actual appearance can still be illustrated.
+const reported=/\b(?:mentioned|described|said|told|spoke of|warned|recalled|reported|heard|hears?|listens? to|sounds? (?:of|like)|voices? of|tales? of|stories? of|rumou?red|accounts? of|never saw|cannot see|can't see|didn't see|out of sight|without seeing)\b[^.!?;]*$/i;
+const audible=/^\s*(?:[’']s\s+(?:voice|whisper|cry|words?|shout|footsteps?|breathing|laughter)|(?:speaks?|answers?|calls?|whispers?|shouts?|cries|laughs?|mutters?)\b[^.!?;]{0,48}\b(?:behind|beyond|unseen|out of sight|in the dark|through the|inside the))/i;
+const hearsay=/^\s*(?:(?:that|whom|which)\s+)?(?:[\p{L}’'-]+\s+){0,3}(?:described|mentioned|spoke of|told you about|warned you about|reported|had seen|claimed to see|talked about|remembered|you heard about)\b/iu;
+function onlyMentioned(kind,label,before,after){
+  if(/\b(?:unseen|invisible|rumou?red|hypothetical|imagined)\b/i.test(label))return true;
+  const clause=before.split(/[.!?;]|\b(?:but|then|instead)\b/i).at(-1);
+  const visible=/\b(?:you (?:can )?(?:see|spot|notice)|into view (?:steps|comes)|before you stands)\s*$/i.test(clause)||
+    /\b(?:steps? into view|comes? into view|appears? before you|stands? before you|is now visible)\b/i.test(after.split(/[.!?;]/)[0].slice(0,80));
+  if(visible)return false;
+  if(reported.test(clause)||hearsay.test(after))return true;
+  return (kind==='person'||kind==='creature')&&(audible.test(after)||
+    /^\s*(?:,\s*)?(?:still |remains? |is )?(?:unseen|invisible|out of sight|hidden from view)\b/i.test(after));
+}
 const tidy=v=>String(v||'').toLowerCase().replace(/[^\p{L}]+/gu,' ').trim();
-export function narrativeIntroductions(text,{location,excluded=[],seen=new Set()}={}){
+export function narrativeIntroductions(text,{location,excluded=[],seen=new Set(),legacy=false}={}){
   const output=[],ignore=excluded.filter(Boolean).map(tidy).filter(Boolean);
   const prose=String(text||'').slice(0,16000).replace(/“[^”\n]{1,1200}”|"[^"\n]{1,1200}"|\x60[^\x60\n]{1,1000}\x60/g,' ').replace(/\*/g,'');
   for(const match of prose.matchAll(introduction)){
@@ -23,6 +38,7 @@ export function narrativeIntroductions(text,{location,excluded=[],seen=new Set()
     if(!/^(?:a|an|another)\s/i.test(match[0])&&kind!=='object')continue;
     if(indirect.test(before)||kind==='scene'&&!arrivals.test(before)||/^(?:pair|flock|group|picture|drawing|story|rumor) /i.test(label))continue;
     if(/^\s*(?:\?|would\b|might\b|or\b)/i.test(prose.slice(match.index+match[0].length)))continue;
+    if(!legacy&&onlyMentioned(kind,label,before,prose.slice(match.index+match[0].length,match.index+match[0].length+140)))continue;
     const key=tidy(label);
     if(ignore.some(name=>name===key||name.endsWith(' '+key)||key.endsWith(' '+name)))continue;
     const id='illustration:'+createHash('sha256').update(JSON.stringify([location||null,kind,key])).digest('hex').slice(0,28);

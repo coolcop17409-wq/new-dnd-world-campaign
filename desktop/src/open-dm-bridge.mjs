@@ -132,6 +132,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
         model:ctx.requestModel,reasoningEffort:ctx.reasoningEffort,modern,localScene,intelligence,toolChars:modern?JSON.stringify(tools).length:0,
         reservedInstructionChars:suffix.length,allowRecordPaging:names.has('campaign_record_read'),
         ...(ctx.projectGuidance?{projectGuidance:modern?directGuidance(ctx.projectGuidance,intelligence.topics):ctx.projectGuidance}:{})});
+      if(profile?.visuals)context.coverage.visualVersion=2;
       context.instructions+=suffix;
       // Already included verbatim in the developer message. Do not duplicate
       // the full scene, spell lists and transcript evidence on disk.

@@ -482,6 +482,7 @@ small {
 .visual-credit { flex-basis: 100%; overflow-wrap: anywhere; color: light-dark(#7d7868, #b2c1b8); font-size: 10px; line-height: 1.5; }
 .visual-notice, .visual-missing { color: light-dark(#736c5b, #cdd8d0); font-size: 12px; line-height: 1.5; }
 .visual-notice { margin: 10px 0; }
+.visual-notice summary { cursor: pointer; }
 .visual-notice p { margin: 0 0 6px; }
 .visual-missing { padding: 20px; }
 .visual-card .visual-notice { padding: 0 13px 8px; }

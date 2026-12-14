@@ -240,3 +240,60 @@ test('mixed history keeps artwork from accepted events and no-change replies in 
  assert.deepEqual(rows.get('played').outcomes.map(row=>row.kind),['visual-unavailable']);
  assert.equal(rows.get('no-change').outcomes[0].kind,'visual');
 });
+
+const yard={kind:'scene',id:'desktop.glasshouse.yard',label:'Abandoned glasshouse yard'};
+test('the glasshouse yard works offline and only visible introductions require art',async t=>{
+ const {service,ctx,store}=setup(t);
+ ctx.ooc=false;ctx.state.scene={id:yard.id,name:yard.label};ctx.base=structuredClone(ctx.state);
+ assertVisualCoverage(service,ctx,'You hear a man whisper. A glass-covered skeleton Iven described might be nearby.');
+ const images=publicVisualAttachments(ctx.evidence);
+ assert.equal(images.length,1);assert.equal(images[0].subjects[0].id,yard.id);
+ assert.ok(store.getMedia('one',images[0].sha256));assert.equal(visualNotes(ctx.evidence).length,0);
+ assert.throws(()=>assertVisualCoverage(service,ctx,'A glass-covered skeleton steps into view.'),e=>e.code==='VISUAL_REVIEW_REQUIRED');
+ assert.equal(store.events('one').length,0);
+});
+test('old glasshouse and unseen-subject notices recover on read without modifying the campaign',async t=>{
+ const {projectVisualRows,mediaResponse}=await import('../src/visual-projection.mjs');
+ const {store,ctx}=setup(t);
+ ctx.evidence.outcomes=[
+  {schemaVersion:1,kind:'visual-unavailable',subjects:[yard],reason:'No matching reference image was available for the old kiln yard.'},
+  {schemaVersion:1,kind:'visual-unavailable',subjects:[{kind:'person',id:'illustration:x',label:'man'},{kind:'creature',id:'illustration:y',label:'glass-covered skeleton'}],reason:'No fitting reference art was available for the unseen speaker or the glass-covered skeleton Iven described.'}
+ ];
+ commit(store,ctx);
+ const before=store.request('one','picture-1'),row=projectVisualRows(store,'one',store.history('one')).at(-1);
+ assert.equal(row.visuals.length,1);assert.equal(row.visualNotices.length,0);
+ assert.equal(mediaResponse(store,'one',new Request(row.visuals[0].url)).status,200);
+ assert.equal(mediaResponse(store,'two',new Request(row.visuals[0].url)).status,404);
+ assert.equal(store.listMedia('one').length,0);assert.deepEqual(store.request('one','picture-1'),before);
+});
+test('reviewed web images work offline and survive portable import, rejected images never reach play',async t=>{
+ const {ReferenceImages,inspectReferenceRaster}=await import('../src/reference-images.mjs');
+ const {collectWebImages}=await import('../src/web-images.mjs');
+ const {safeVisualSource}=await import('../src/visual-projection.mjs');
+ const {service,store,ctx,dir}=setup(t);ctx.ooc=false;
+ const data=readFileSync(new URL('../src/scene-art/PitkinRuinsManchesterCT.png',import.meta.url));
+ service.referenceImages=new ReferenceImages({cacheDir:join(dir,'web-cache')});
+ const queries=[];service.referenceImages.search=async q=>{queries.push(q);return {results:[]};};
+ service.referenceImages.webCandidates=(rows,q,k,signal)=>collectWebImages(rows,q,k,signal,inspectReferenceRaster,async()=>({data,mediaType:'image/png'}));
+ service.referencePreview=async()=>({jpeg:Buffer.from('test'),light:'dark',framing:'wide'});
+ let choice=[],web=0;
+ const source='https://art.example.org/page';
+ service.provider={
+  searchReferenceImages:async({query})=>{web++;return {status:'results',results:[{type:'image_result',image_url:'https://cdn.example.org/a.png',source_website_url:source}]};},
+  reviewImages:async()=>({status:'reviewed',matches:choice})
+ };
+ const search=query=>executeVisualTool(service,ctx,'search_visuals',{kind:'scene',query});
+ await search('https://example.org/private');assert.equal(web,0);
+ const rejected=await search('abandoned kiln yard');
+ assert.equal(queries.length,2);assert.equal(rejected.results.length,0);assert.equal(store.listMedia('one').length,0);
+ choice=[1];
+ const found=await search('old stone port');
+ assert.equal(found.results.length,1);assert.doesNotMatch(JSON.stringify(found),/example\.org/);
+ assert.equal(ctx.evidence.sources.at(-1).web.approved,1);
+ await show(service,ctx,scene,found.results[0].id);commit(store,ctx);
+ const [image]=publicVisualAttachments(ctx.evidence);assert.equal(image.sourceUrl,source);
+ assert.equal(safeVisualSource(store.getMedia('one',image.sha256).asset),source);
+ const file=join(dir,'web.sdndsave');store.exportCampaign('one',file);
+ const imported=store.importCampaign(file);assert.ok(store.getMedia(imported.id,image.sha256).data.equals(data));
+ assert.equal(store.events('one').length,0);assert.equal(web,2);
+});

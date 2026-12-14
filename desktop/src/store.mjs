@@ -1,3 +1,4 @@
+import {webAssetValid} from './web-images.mjs';
 import { DatabaseSync } from 'node:sqlite';
 import { createHash, randomUUID } from 'node:crypto';
 import { mkdirSync, existsSync, lstatSync, readFileSync, openSync, writeFileSync, fsyncSync, closeSync, linkSync, unlinkSync, chmodSync } from 'node:fs';
@@ -260,7 +261,7 @@ export function validatedMediaAsset(asset,data) {
       result.referenceOnly===true&&result.mediaType==='image/jpeg'&&result.license==='CC0 1.0'&&result.licenseUrl==='https://creativecommons.org/publicdomain/zero/1.0/'&&
       result.id==='cma:'+result.sourceCommit&&/^[a-f0-9]{64}$/.test(result.sourceCommit)&&mediaText(result.attribution,1000),'MEDIA_INVALID','Invalid CC0 collection source.');
   }
-  requireThat(publicMediaURL(result.sourceUrl)&&mediaText(result.sourcePath,1000)&&mediaText(result.sourceCommit,100),'MEDIA_INVALID','Image provenance is missing or invalid.');
+  requireThat((result.provider==='openai-web'?webAssetValid(result):publicMediaURL(result.sourceUrl))&&mediaText(result.sourcePath,1000)&&mediaText(result.sourceCommit,100),'MEDIA_INVALID','Image provenance is missing or invalid.');
   for(const key of ['subject','locationName','canonicalSubjectId','provider','timestamp','gitBlob','originalSha1'])if(result[key]!==undefined)requireThat(mediaText(result[key],1000),'MEDIA_INVALID','Image metadata is invalid.');
   for(const key of ['attribution','license'])if(result[key]!==undefined)requireThat(mediaText(result[key],5000),'MEDIA_INVALID','Image attribution is invalid.');
   if(result.licenseUrl!==undefined)requireThat(publicMediaURL(result.licenseUrl),'MEDIA_INVALID','Image license address is invalid.');
@@ -283,7 +284,7 @@ function checkMediaEvidence(evidence,lookup) {
     requireThat(Array.isArray(item.subjects)&&item.subjects.length>0&&item.subjects.length<=12&&item.subjects.every(subjectOK),'MEDIA_INVALID','Visual subjects are invalid.');
     if(item.kind==='visual-unavailable'){requireThat(mediaText(item.reason,600),'MEDIA_INVALID','Visual notice is invalid.');continue;}
     const asset=item.asset,saved=lookup(asset?.sha256);requireThat(saved,'MEDIA_MISSING','A delivered image is missing its verified local bytes.');
-    requireThat(asset&&validId(asset.id)&&publicMediaURL(asset.sourceUrl)&&mediaText(asset.sourcePath,1000)&&mediaText(asset.sourceCommit,100)&&mediaText(item.caption,600),'MEDIA_INVALID','Delivered image metadata is invalid.');
+    requireThat(asset&&validId(asset.id)&&(asset.provider==='openai-web'?webAssetValid(asset)&&asset.id===saved.asset.id:publicMediaURL(asset.sourceUrl))&&mediaText(asset.sourcePath,1000)&&mediaText(asset.sourceCommit,100)&&mediaText(item.caption,600),'MEDIA_INVALID','Delivered image metadata is invalid.');
     for(const key of ['sha256','mediaType','width','height','bytes'])requireThat(asset[key]===saved.asset[key],'MEDIA_INTEGRITY','A delivered image differs from its saved raster.');
     for(const key of ['attribution','license'])if(asset[key]!==undefined)requireThat(mediaText(asset[key],5000),'MEDIA_INVALID','Delivered image credit is invalid.');
     if(asset.licenseUrl)requireThat(publicMediaURL(asset.licenseUrl),'MEDIA_INVALID','Delivered image license address is invalid.');
@@ -701,6 +702,18 @@ export class CampaignStore {
     }
     return result;
   }
+  hasMissingScene(id,scene,label) {
+    this._campaign(id);
+    return !!this.db.prepare(`SELECT 1 FROM requests AS r,
+      json_each(r.result_json,'$.evidence.outcomes') AS o,
+      json_each(o.value,'$.subjects') AS s
+      WHERE r.campaign_id=? AND r.status='committed'
+      AND json_extract(o.value,'$.kind')='visual-unavailable'
+      AND json_extract(o.value,'$.schemaVersion')=1
+      AND json_extract(s.value,'$.kind')='scene'
+      AND json_extract(s.value,'$.id')=? AND json_extract(s.value,'$.label')=? LIMIT 1`).get(id,scene,label);
+  }
+
   visualHistory(id,limit=400) {
     this._campaign(id);requireThat(integer(limit)&&limit>0&&limit<=2000,'INVALID_LIMIT','Invalid visual history limit.');
     return this.db.prepare("SELECT json_extract(result_json,'$.evidence.outcomes') AS outcomes FROM requests WHERE campaign_id=? AND status='committed' ORDER BY updated_at DESC LIMIT ?").all(id,limit).flatMap(row=>row.outcomes?parse(row.outcomes):[]).filter(item=>['visual','visual-unavailable'].includes(item?.kind)&&item.schemaVersion===1).map(item=>clone(item));

@@ -12,7 +12,7 @@ const reviewInstructions=[
 // Decode in the installed application only after format, size, dimension and
 // hash validation. Strip metadata and cap both pixel count and transport size.
 export async function reviewThumbnail({asset,data}){
-  if(asset?.referenceOnly!==true||!['wikimedia-commons','cleveland-art'].includes(asset?.provider))return null;
+  if(asset?.referenceOnly!==true||!['wikimedia-commons','cleveland-art','openai-web'].includes(asset?.provider))return null;
   const {width,height}=inspectReferenceRaster(data,asset.mediaType);
   if(width!==asset.width||height!==asset.height||Math.min(width,height)<48)return null;
   if(!process.versions.electron)return null;
@@ -60,8 +60,8 @@ export async function assessThumbnails(provider,{model,brief,thumbnails,signal})
 
 // Results and source IDs are recorded in the original read-only tool receipt.
 // No large raster strings enter model history. Retry reuses that receipt.
-export async function reviewReferences(service,ctx,query,kind,assets,makePreview=reviewThumbnail){
-  const images=assets.filter(a=>a.referenceOnly===true&&['wikimedia-commons','cleveland-art'].includes(a.provider))
+export async function reviewReferences(service,ctx,query,kind,assets,makePreview=reviewThumbnail,web=new Map()){
+  const images=assets.filter(a=>a.referenceOnly===true&&['wikimedia-commons','cleveland-art','openai-web'].includes(a.provider))
     .filter(a=>a.bytes<=3*1024*1024&&Math.min(a.width,a.height)>=48).slice(0,3);
   if(!images.length||!service.referenceImages||(!process.versions.electron&&makePreview===reviewThumbnail))return null;
   const prior=ctx.evidence.sources.filter(row=>row.kind==='visual-search'&&row.review);
@@ -69,7 +69,7 @@ export async function reviewReferences(service,ctx,query,kind,assets,makePreview
   const started=performance.now();
   const previews=await Promise.all(images.map(async asset=>{
     try{
-      const loaded=(asset.sha256&&service.store.getMedia(ctx.id,asset.sha256))||await service.referenceImages.load(asset.id,asset);
+      const loaded=web.get(asset.id)||(asset.sha256&&service.store.getMedia(ctx.id,asset.sha256))||await service.referenceImages.load(asset.id,asset);
       const thumb=await makePreview(loaded);
       return thumb?{id:asset.id,sha256:loaded.asset.sha256,...thumb}:null;
     }catch{return null;}
@@ -84,6 +84,7 @@ export async function reviewReferences(service,ctx,query,kind,assets,makePreview
       finding=await service.provider.reviewImages({model:ctx.requestModel,brief:JSON.stringify({kind,query}),
         thumbnails:useful.map(row=>row.jpeg),signal});
     }catch{/* optional only */}
+    if(signal.aborted&&!service.abortSignal?.aborted)finding={status:'timeout'};
   }
   const checked=useful.map(({id,light,framing,sha256})=>({id,light,framing,sha256}));
   const matches=(finding.matches||[]).map(n=>checked[n-1]?.id).filter(Boolean);

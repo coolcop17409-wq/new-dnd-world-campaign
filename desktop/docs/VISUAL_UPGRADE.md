@@ -7,10 +7,20 @@ The DM can attach existing images to a reply without moving a character, adding 
 1. Use the established player or companion likeness. The application blocks an unrelated web portrait. An unavailable approved portrait can be reported immediately.
 2. Reuse relevant verified artwork in this campaign. Search matches the prior public subject as well as asset metadata.
 3. Consult the approved shared catalogue. Its present strength is mapped places. Maps cannot stand in for people or objects.
-4. Search the two licensed reference collections concurrently, interleaving results. Searching by a specific visual description works better than an invented place name.
+4. Search the two public collections and request web image results through the selected ChatGPT account concurrently. Use a generic description of what is actually visible. An empty collection result for a scene can trigger one more general search.
 5. If nothing fits, identify the missing image and continue play.
 
 External searches use generic visual descriptions. Both public servers receive the search phrase and normal request metadata. The app suppresses literal known private identities, unintroduced item names, protected character names, URLs and email-like strings. The DM still has to avoid putting private details in a search phrase. The registry accepts only built-in collection identifiers. No account token goes to either image service.
+
+## Existing web images in 0.7.0-alpha.3
+
+[Web search with image results](https://developers.openai.com/api/docs/guides/tools-web-search) is a separate streamed request containing a visual description. No transcript, save, game tools, rolls or map are attached to that request. Availability depends on [account and model support](https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations). The app requests up to six results per search, up to three web searches per turn. Search and image checks can consume account usage. An unsupported response, blocked download or failed review leaves other sources available.
+
+Only structured image results are eligible. Image servers receive ordinary HTTPS requests without account credentials. The app limits downloads to public IPv4 hosts, applies size and format checks and refuses redirects. Only a candidate positively matched by thumbnail review can be retained from the web route. The app pins its bytes and links its source page. Check rights separately before redistributing images or exporting a campaign to someone else. Third-party pages can change.
+
+The [Pitkin Glass Works photograph](https://commons.wikimedia.org/wiki/File:PitkinRuinsManchesterCT.png) is an unmodified public-domain architectural reference for the abandoned glasshouse yard. It does not establish any fictional details. Loading an old matching notice uses the packaged image without writing to the save. A voice or an account of a creature should wait for a visible introduction.
+
+In the diagnostic export, check `turns[].visuals.searches[]`. A public search has collection attempts and a web status. Compare `web.indexed`, `web.loaded`, `web.approved` and the turn’s `visuals.attached`. A result returned by the index may fail download or review. A local reuse or a protected subject can bypass external searches. Older exports do not contain this breakdown. No query text or result URLs are included.
 
 ## Provider review
 
@@ -21,7 +31,7 @@ External searches use generic visual descriptions. Both public servers receive t
 | [Art Institute of Chicago](https://api.artic.edu/docs/) | Reviewed as a later option. Public API with anonymous request limits. The institution requests contact information and conservative IIIF download pacing. | Public domain filters and serial downloading would require a collection-specific implementation. No publisher contact was assumed. |
 | [Openverse](https://docs.openverse.org/terms_of_service) | Broad discovery, including illustration, with usage limits and potential fees. Not enabled. | The service aggregates third-party records and requires independent license verification and product attribution. The app does not follow arbitrary third-party hosts. |
 
-Neither enabled provider requires a paid API credential in this implementation. A user may encounter provider limits, provider downtime or no matching artwork. Dedicated commercial fantasy collections are not included. Neither source guarantees a suitable fantasy illustration or an exact creature likeness. No public or commercial distribution clearance has been assumed.
+The two public collections work without a separate API key. A user may encounter provider limits, provider downtime or no matching artwork. Dedicated commercial fantasy collections are not included. Neither source guarantees a suitable fantasy illustration or an exact creature likeness. No public or commercial distribution clearance has been assumed.
 
 ## What the model sees
 
@@ -40,7 +50,7 @@ A narration-only subject has a temporary identity bound to the exact phrase and 
 
 ## Verification
 
-Run `node --test tests/visual-*.test.mjs tests/reference-images.test.mjs tests/account-provider.test.mjs` after preparing the desktop. The tests cover mocked public collections, forged metadata, altered rasters, an isolated image request, unsupported models, draft-only subjects, continuity after interruption, no-change replies, immutable media and portable transfer. A separate headless Electron check on Linux reduced a synthetic 960 × 640 JPEG to 320 × 213 pixels and 1,894 bytes, verified light and framing, and excluded a local portrait.
+Run `node --test tests/web-images.test.mjs tests/visual-*.test.mjs tests/reference-images.test.mjs tests/account-provider.test.mjs` after preparing the desktop. The tests cover mocked public collections, forged metadata, altered rasters, an isolated image request, unsupported models, draft-only subjects, continuity after interruption, no-change replies, immutable media and portable transfer. A separate headless Electron check on Linux reduced a synthetic 960 × 640 JPEG to 320 × 213 pixels and 1,894 bytes, verified light and framing, and excluded a local portrait.
 
 Run `node scripts/benchmark-visual.mjs /absolute/path/to/old/desktop` for a controlled comparison. Thirteen disposable caches per version used a 15 ms synthetic response delay, a small JPEG and one matching source. Each version made 26 metadata calls and 13 raster calls. The previous version queried one server twice per cache. The new version queried both concurrently once. The measured medians in milliseconds were as follows.
 

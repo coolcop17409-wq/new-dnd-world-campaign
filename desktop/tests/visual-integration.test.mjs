@@ -140,3 +140,19 @@ test('retry reconstructs the same narrative-only visual identities, with no repe
  assert.equal(f.store.events(f.id).length,0);
  assert.equal(f.store.history(f.id).at(-1).content,text);
 });
+
+test('the local DM diagnostic records search failures and alternate collection attempts without disclosing the query',async t=>{
+ const f=fixture(t);
+ f.game.referenceImages={search:async()=>({results:[],collections:{'wikimedia-commons':'empty','cleveland-art':'unavailable'}})};
+ f.rounds.push(response([call('search_visuals',{kind:'scene',query:'unusual abandoned kiln yard'})]),req=>{
+  const r=JSON.parse(req.input.findLast(x=>x.type==='function_call_output').output);
+  return response([call('visual_unavailable',{subjects:r.requiredSubjects,reason:'No matching artwork.'})]);
+ },response([],'The gulls cry.'));
+ await submit(f,'I wait here.');
+ const {redactedDiagnostics}=await import('../src/turn-diagnostics.mjs');
+ const report=redactedDiagnostics(f.store,f.id,'test');
+ const [search]=report.turns[0].visuals.searches;
+ assert.equal(search.attempts.length,2);assert.equal(search.attempts[0].commons,'empty');
+ assert.equal(search.attempts[0].museum,'unavailable');assert.equal(search.web.status,'disabled');
+ assert.doesNotMatch(JSON.stringify(report),/unusual|kiln|gulls|I wait here/);
+});

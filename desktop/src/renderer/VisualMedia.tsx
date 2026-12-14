@@ -52,7 +52,10 @@ export function MessageVisuals({ visuals, notices, openSource }: {
     {!!images.length && <div className={`message-visuals ${images.length > 1 ? "multiple" : ""}`}>
       {images.map((visual, index) => <VisualCard key={`${visual.sha256 || visual.assetId}-${index}`} visual={visual} enlarge={setExpanded} openSource={openSource} />)}
     </div>}
-    {missing.map((notice, index) => <p key={index} className="visual-notice" role="status">Image unavailable for {visualSubjectLabel(notice)}{notice.reason ? `: ${notice.reason}` : "."}</p>)}
+    {!!missing.length && <details className="visual-notice">
+      <summary>Unavailable artwork · {missing.map(visualSubjectLabel).join(", ")}</summary>
+      {missing.map((notice, index) => <p key={index}>{notice.reason || "No verified image was attached."}</p>)}
+    </details>}
     {expanded && isLocalVisualURL(expanded.url) && <VisualLightbox visual={expanded} close={() => setExpanded(null)} />}
   </>;
 }

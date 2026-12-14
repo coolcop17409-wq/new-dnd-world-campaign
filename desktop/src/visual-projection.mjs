@@ -1,4 +1,6 @@
+import {webAssetValid} from './web-images.mjs';
 // Player projection only. Shared artwork never grants discovery or changes a save.
+import { historicalSceneMedia, sceneReference } from './scene-references.mjs';
 import { museumSourceURL } from './store.mjs';
 import { publicVisualAttachments, visualNotes } from './visual-delivery.mjs';
 
@@ -35,8 +37,24 @@ export function projectVisualRows(store,id,rows,cached=cachedImages(store,id)){
       ...asset,url:cached.has(asset.sha256)?mediaURL(asset.sha256):null,
       alt:asset.alt||asset.caption||asset.name||'Visual reference'
     }));
-    const notices=Array.isArray(row.visualNotices)?row.visualNotices:visualNotes(evidence);
-    return visuals.length||notices.length?{...row,visuals,visualNotices:notices}:row;
+    const notices=[];
+    for(const notice of Array.isArray(row.visualNotices)?row.visualNotices:visualNotes(evidence)){
+      const subjects=[];
+      for(const subject of notice.subjects){
+        const ref=sceneReference(subject);
+        if(!ref){subjects.push(subject);continue;}
+        // Restore presentation for a previously missed scene without altering
+        // the accepted message, recorded failure or campaign database.
+        if(!visuals.some(item=>item.subjects?.some(s=>s.kind==='scene'&&s.id===subject.id))){
+          const [item]=publicVisualAttachments({outcomes:[{kind:'visual',schemaVersion:1,asset:ref.asset,subjects:[subject],
+            caption:ref.caption,referenceOnly:true}]});
+          visuals.push({...item,url:mediaURL(item.sha256)});
+        }
+      }
+      if(subjects.length)notices.push(subjects.length===notice.subjects.length?notice:
+        {subjects,reason:'No verified reference was attached for these subjects.'});
+    }
+    return visuals.length||notices.length||row.visualNotices?.length?{...row,visuals,visualNotices:notices}:row;
   });
 }
 
@@ -58,6 +76,7 @@ export function projectAtlasImages(store,id,view,snapshot){
 }
 
 export function safeVisualSource(asset){
+  if(asset?.provider==='openai-web')return webAssetValid(asset)?asset.sourceUrl:null;
   if(asset?.provider==='cleveland-art'&&museumSourceURL(asset.sourceUrl))return asset.sourceUrl;
   let url;try{url=new URL(asset?.sourceUrl);}catch{return null;}
   if(url.protocol!=='https:'||url.username||url.password||url.port)return null;
@@ -71,7 +90,7 @@ export function mediaResponse(store,campaignId,request){
   const url=new URL(request.url),match=/^\/media\/([a-f0-9]{64})$/.exec(url.pathname);
   if(url.protocol!=='sdnd:'||url.hostname!=='app'||url.search||!match)return new Response('Not found',{status:404});
   try{
-    const media=store.getMedia(campaignId,match[1]);
+    const media=store.getMedia(campaignId,match[1])||historicalSceneMedia(store,campaignId,match[1]);
     if(!media)return new Response('Not found',{status:404});
     return new Response(request.method==='HEAD'?null:new Uint8Array(media.data),{headers:{
       'Content-Type':media.asset.mediaType,'Content-Length':String(media.data.length),

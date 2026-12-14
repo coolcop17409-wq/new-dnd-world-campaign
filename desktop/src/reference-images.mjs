@@ -1,6 +1,7 @@
 import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, lstatSync, mkdirSync, readFileSync, realpathSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
+import { collectWebImages,webAssetValid } from './web-images.mjs';
 import { inspectVisualRaster } from './visual-repository.mjs';
 
 // Public MediaWiki Action API, not a ChatGPT account capability. Download exact
@@ -243,7 +244,9 @@ export class ReferenceImages {
     // Interleave so a long list of photographs cannot bury a museum piece.
     for(let i=0;i<limit;i++)for(const group of groups)if(group[i]&&results.length<limit)results.push(group[i]);
     const notices=replies.flatMap((row,i)=>row.status==='rejected'||row.value.notice?[providers[i]]:[]);
-    return {results, ...(notices.length?{notice:'No usable results or collection unavailable: '+notices.join(', ')+'.'}:{})};
+    const collections=Object.fromEntries(replies.map((r,i)=>[providers[i],
+      r.status==='rejected'||r.value.unavailable?'unavailable':r.value.results.length?'candidates':'empty']));
+    return {results, collections, ...(notices.length?{notice:'No usable results or collection unavailable: '+notices.join(', ')+'.'}:{})};
   }
   async museum(query,{limit,kind}) {
     const params=new URLSearchParams({q:query,has_image:'1',limit:String(Math.min(limit*2,24)),
@@ -262,13 +265,26 @@ export class ReferenceImages {
     const params = new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', generator: 'search', gsrsearch: `${query} filetype:bitmap`, gsrnamespace: '6', gsrlimit: String(Math.min(30, limit * 3)), prop: 'imageinfo', iiprop: 'url|size|mime|sha1|extmetadata|timestamp|user|comment' });
     let document;
     try { const { data } = await this.request(`${API}?${params}`, MAX_API, 'api'); document = JSON.parse(data.toString('utf8')); }
-    catch (error) { if (error.code === 'VISUAL_NETWORK') return { results: [], notice: error.message }; if (error instanceof SyntaxError) fail('Image search returned invalid metadata.'); throw error; }
-    if (document.error) return { results: [], notice: 'Public image search is temporarily unavailable. Continue without inventing a reference image.' };
+    catch (error) { if (error.code === 'VISUAL_NETWORK') return { results: [], unavailable:true, notice: error.message }; if (error instanceof SyntaxError) fail('Image search returned invalid metadata.'); throw error; }
+    if (document.error) return { results: [], unavailable:true, notice: 'Public image search is temporarily unavailable. Continue without inventing a reference image.' };
     const pages = document.query?.pages || []; need(Array.isArray(pages) && pages.length <= 30, 'Image search returned an invalid result set.');
     const results = pages.sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).map(page => fromPage(page, query, kind)).filter(Boolean).slice(0, limit).map(asset => this.remember(asset));
     return { results, ...(results.length ? {} : { notice: 'No supported, source-verified raster reference matched this search. Do not substitute an unrelated or generated picture.' }) };
   }
+  async webCandidates(rows,query,kind,signal){
+    return collectWebImages(rows,query,kind,signal,inspectReferenceRaster);
+  }
+  pinReviewedWeb({asset,data}){
+    need(webAssetValid(asset)&&sha(data)===asset.sha256,'The reviewed image has changed.');
+    immutableWrite(join(this.directory,'images','web-'+asset.sha256),data);
+  }
   async load(id, pinnedDescriptor = null) {
+    if(pinnedDescriptor?.provider==='openai-web'){
+      need(webAssetValid(pinnedDescriptor)&&pinnedDescriptor.id===id,'Invalid web image reference.');
+      const data=readCache(join(this.directory,'images','web-'+pinnedDescriptor.sha256),MAX_IMAGE);
+      need(data&&sha(data)===pinnedDescriptor.sha256,'The reviewed reference is no longer available.','VISUAL_UNAVAILABLE');
+      return {asset:copy(pinnedDescriptor),data};
+    }
     need(imageID(id), 'Choose an image identity returned by public image search.');
     const asset = pinnedDescriptor ? validateCandidate(pinnedDescriptor) : this.get(id);
     need(asset && asset.id === id, 'The image has no verified search source.', 'VISUAL_UNAVAILABLE');

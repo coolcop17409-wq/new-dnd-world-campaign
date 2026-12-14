@@ -1,3 +1,9 @@
+# Desktop 0.7.0-alpha.3 — web image search
+
+This version adds a separate request for existing web images through the selected ChatGPT account. It runs alongside the two public collections when an illustration is missing. Web results require a successful thumbnail review. Availability depends on the account, model and network. The application never requests image generation.
+
+An existing notice for the abandoned glasshouse yard can display a bundled architectural reference without changing saved history. A voice or a reported creature alone should no longer trigger an introduction. Missing illustrations are grouped under a disclosure in chat. Details of lookup and review outcomes appear in the redacted DM diagnostics for new searches. See [visual delivery and privacy](VISUAL_UPGRADE.md).
+
 # Desktop 0.7.0-alpha.2 — larger saves and interrupted requests
 
 Long NPC recollections, original scene descriptions, reference lists and extended effect evidence can be read in verified pages from the active local save. Positions, conditions, counters, permissions and turn order keep priority. A page references the current actor by identity. The app holds an oversized turn if active mechanics alone cannot fit. It never cuts them off to force a reply.

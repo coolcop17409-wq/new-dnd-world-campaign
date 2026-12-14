@@ -16,6 +16,7 @@ import { ChatGPTProvider, USAGE_URL } from './provider.mjs';
 import { modelSelectionStatus, selectedReasoningEffort } from './model-settings.mjs';
 import { WorldRepository } from './world-retrieval.mjs';
 import { VisualRepository } from './visual-repository.mjs';
+import { historicalSceneMedia } from './scene-references.mjs';
 import { ReferenceImages } from './reference-images.mjs';
 import { ProjectGuidance } from './project-guidance.mjs';
 import { knownAtlasAssets, projectAtlasImages, projectVisualRows, mediaResponse, safeVisualSource } from './visual-projection.mjs';
@@ -194,7 +195,7 @@ async function dispatch(method,args){
   store.putMedia(id,await visualSnapshot.load(assetId));return currentView(id);
  }
  case 'openVisualSource':{
-  const id=selected(args),sha=requireText(args.sha256,'image',64),media=store.getMedia(id,sha),url=safeVisualSource(media?.asset);
+  const id=selected(args),sha=requireText(args.sha256,'image',64),media=store.getMedia(id,sha)||historicalSceneMedia(store,id,sha),url=safeVisualSource(media?.asset);
   if(!url)throw new Error('This saved image has no supported source page.');
   await shell.openExternal(url);return {opened:true};
  }

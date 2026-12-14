@@ -237,3 +237,28 @@ test('error classification preserves safe diagnostics and never returns provider
   assert.equal((await responseError(json({detail:'sensitive provider detail'},403))).code,'permission_denied');
   assert.equal((await responseError(json({error:{code:'subscription_sharing_user_not_eligible'}},403))).code,'account_ineligible');
 });
+
+test('separate ChatGPT image search accepts only structured hosted results without granting the DM a web tool',async()=>{
+ const auth={models:async()=>[{slug:'known'}],accessToken:async()=> 'fixture'};
+ const row={type:'image_result',image_url:'https://cdn.example.org/scene.png',source_website_url:'https://art.example.org/scene'};
+ const requests=[];
+ const provider=new ChatGPTProvider({auth,fetchImpl:async(_url,opts)=>{
+  requests.push(JSON.parse(opts.body));
+  return stream([completed([{type:'web_search_call',status:'completed',results:[row,{type:'text_result'}]},message('https://wrong.example.org')])]);
+ }});
+ const response=await provider.searchReferenceImages({model:'known',query:'old stone port',input:['secret campaign']});
+ assert.deepEqual(response,{status:'results',results:[row]});
+ const [request]=requests;
+ assert.deepEqual(request.tools,[{type:'web_search',search_content_types:['image','text'],image_settings:{max_results:6,caption:true}}]);
+ assert.deepEqual(request.include,['web_search_call.results']);
+ assert.deepEqual(request.input,[{role:'user',content:JSON.stringify({visualDescription:'old stone port'})}]);
+ assert.equal(request.store,false);assert.equal(request.stream,true);
+ await assert.rejects(provider.respond({model:'known',input:[],tools:[{type:'web_search'}]}),e=>e.code==='unsupported_tool');
+ assert.equal(requests.length,1);
+});
+test('web-search denial is a nonfatal result and ordinary DM chat remains available',async()=>{
+ const auth={models:async()=>[{slug:'known'}],accessToken:async()=> 'fixture'};
+ const provider=new ChatGPTProvider({auth,fetchImpl:async(_url,opts)=>JSON.parse(opts.body).tools?json({error:{code:'denied',message:'Disabled'}},403):stream([completed([message('Done')])])});
+ assert.equal((await provider.searchReferenceImages({model:'known',query:'empty quay'})).status,'denied');
+ assert.equal((await provider.respond({model:'known',input:[]})).text,'Done');
+});
