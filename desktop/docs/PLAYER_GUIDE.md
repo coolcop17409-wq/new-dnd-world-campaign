@@ -1,6 +1,6 @@
 # Playing Solo DnD World
 
-## Updating to 0.7.0-alpha.1
+## Updating to 0.7.0-alpha.2
 
 Export your campaigns and close all copies of the app before updating. Keep the original exports. Install the x64 update using the same Windows account, then reopen the same campaign. If a response was interrupted, select **Retry response** once on the original message. Do not submit the action again. You can try a separate imported copy of a completed save for experiments.
 

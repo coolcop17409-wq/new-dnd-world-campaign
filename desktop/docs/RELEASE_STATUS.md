@@ -1,3 +1,9 @@
+# Desktop 0.7.0-alpha.2 — larger saves and interrupted requests
+
+Long NPC recollections, original scene descriptions, reference lists and extended effect evidence can be read in verified pages from the active local save. Positions, conditions, counters, permissions and turn order keep priority. A page references the current actor by identity. The app holds an oversized turn if active mechanics alone cannot fit. It never cuts them off to force a reply.
+
+Reopen the same campaign after updating and use **Retry response** on the existing interrupted message. The application reuses a completed request or resumes its original evidence. A turn stopped before context creation can now prepare the original input with paging. Do not send the same action separately.
+
 # Desktop 0.7.0-alpha.1 — campaign context and reference delivery
 
 This review build uses the existing local writer, 2014 rules, selected modules and saved model choice. A private scene packet now brings together scoped GitHub guidance, local memories, NPC relationships, conditional adventures and active clocks. It refreshes after relevant changes within a turn. Ordinary conversation cannot advance those clocks. The live campaign writer remains separate.

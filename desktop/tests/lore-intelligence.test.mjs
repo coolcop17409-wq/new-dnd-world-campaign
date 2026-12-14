@@ -89,8 +89,10 @@ test('an entire accepted-play appendix stays out of the scoped edition, includin
 });
 
 function localHistory(t){
-  const store=new CampaignStore(temp(t));
-  t.after(()=>store.close());
+  const dir=mkdtempSync(join(tmpdir(),'sdnd-lore-store-'));
+  const store=new CampaignStore(dir);
+  // Windows locks SQLite files while the handle is open.
+  t.after(()=>{store.close();rmSync(dir,{force:true,recursive:true,maxRetries:3});});
   const state=fresh();
   state.world.actors=[
     {id:'vera',name:'Vera Moss',aliases:['Sunfish'],locationId:state.scene.locationId,

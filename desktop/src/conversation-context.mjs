@@ -144,6 +144,110 @@ function currentPacket(state) {
   });
 }
 
+// A turn can include years of prior contacts or a transcribed document.
+// Page the data that grows with play, before assembling optional references.
+// Readers resolve only explicit paths in this campaign's private projection.
+// A second tool round may have moved an actor. Never resolve by array index.
+const roots=new Set(['current','currentKnowledge','conversation','domains','privateWorldIndex','rules','sourceImport']);
+function readPacketField(state,id) {
+  let parts;
+  try{parts=JSON.parse(id);}catch{}
+  need(Array.isArray(parts)&&parts.length>=1&&parts.length<=8&&roots.has(parts[0]),'Choose a supplied packet field.');
+  let result=currentPacket(state);
+  for(const part of parts){
+    if(Array.isArray(result)){
+      need(Array.isArray(part)&&part.length===1&&text(part[0],300),'Use the supplied record identity.');
+      const key=part[0];
+      result=key.startsWith('sha256:')?result.find(row=>sha(encode(row))===key.slice(7)):result.find(row=>row?.id===key);
+    }else{
+      need(typeof part==='string'&&!['__proto__','prototype','constructor'].includes(part),'Choose a supplied field name.');
+      if(!result||typeof result!=='object'||!Object.hasOwn(result,part))return undefined;
+      result=result[part];
+    }
+  }
+  return result;
+}
+
+function pageGrowingRecords(packet,initial,target) {
+  let size=initial,count=0;
+  const page=(parent,key,path,min,summary)=>{
+    const value=parent?.[key];
+    if(value==null||value?.paged===true||size<=target)return;
+    const body=encode(value),id=encode([...path,key]);
+    if(body.length<min||id.length>400)return;
+    const handle={paged:true,collection:'packet-field',id,chars:body.length,sha256:sha(body),
+      ...(Array.isArray(value)?{total:value.length}:{}),...(summary||{})};
+    const saved=body.length-encode(handle).length;
+    if(saved<128)return;
+    parent[key]=handle;size-=saved;count++;
+  };
+  const cur=packet.current;
+  const people=[[cur.character,['current','character']]];
+  for(const group of ['party','presentActors'])for(const a of cur[group])if(a.id)people.push([a,['current',group,[a.id]]]);
+  const recent=rows=>Array.isArray(rows)&&rows.length&&encode(rows.at(-1)).length<600?{last:rows.at(-1)}:null;
+  for(const min of [5000,900]){
+    if(size<=target)break;
+    for(const index of ['domains','conversation','privateWorldIndex','currentKnowledge']){
+      for(const [key,group] of Object.entries(packet[index]||{})){
+        if(group?.rows?.length)page(group,'rows',[index,key],min,recent(group.rows));
+        if(group?.rows?.paged)group.complete=false;
+        if(group?.keys?.length)page(group,'keys',[index,key],min);
+      }
+    }
+    for(const [a,path] of people){
+      for(const key of ['history','knowledge','memories','memory','dialogue','background','backstory','biography','publicDescription','privateDescription','relationships','notes','events','evidence','source','lore','journal','log'])
+        page(a,key,path,min,recent(a[key]));
+    }
+    for(const key of ['description','history','events','background','narrative','notes','log','source','dialogue'])page(cur.scene,key,['current','scene'],min);
+    for(const key of ['history','events','log','rounds','completedTurns'])page(cur.combat,key,['current','combat'],min);
+    for(const obj of cur.objects)if(obj.id)for(const key of LONG_DETAILS)page(obj,key,['current','objects',[obj.id]],min);
+    for(const key of ['directedRelationships','relationships','agreements']){
+      for(const [id,rel] of Object.entries(cur[key])){
+        if(!rel||typeof rel!=='object')continue;
+        for(const field of ['history','evidence','notes','events','knowledge'])page(rel,field,['current',key,id],min,recent(rel[field]));
+      }
+    }
+    for(const [a,path] of people){
+      for(const group of ['conditions','effects','resources']){
+        for(const item of list(a[group])){
+          if(size<=target)break;
+          if(!item||typeof item!=='object'||encode(item).length<min)continue;
+          // Some old effects have no ID. Bind their page to exact content,
+          // never an index that could later refer to another condition.
+          const pathKey=item.id||'sha256:'+sha(encode(item));
+          for(const key of ['description','source','text','sourceText','history','notes','sourceReferences']){
+            if(!item.id&&encode(item).includes('"paged":true'))break;
+            page(item,key,[...path,group,[pathKey]],min);
+          }
+        }
+      }
+      for(const key of ['feats','spells','traits','features','attacks','inventory']){
+        const rows=a[key];
+        if(!Array.isArray(rows)||!rows.length)continue;
+        const compact=rows.map(row=>typeof row==='object'&&row?pick(row,['id','name','equipped','attuned','quantity','charges','remaining','prepared','active','uses','containerId']):row);
+        // Prepared, equipped and active items must stay visible even in a
+        // very large collection. Full definitions remain readable by ID.
+        const active=compact.filter(row=>row?.equipped||row?.prepared||row?.active||row?.attuned);
+        page(a,key,path,min,{readItems:{collection:'actor-'+key,id:a.id},
+          ...(encode(compact).length<=5500?{index:compact}:{active})});
+      }
+    }
+    page(packet.rules,'legacyCapabilityNotes',['rules'],min);
+    page(packet.rules.homebrewMechanics,'exploits',['rules','homebrewMechanics'],min);
+    for(const key of ['directedRelationships','relationships','agreements'])if(size>target&&!encode(cur[key]).includes('"paged":true'))page(cur,key,['current'],min);
+    for(const key of ['conversation','domains','privateWorldIndex','currentKnowledge']){
+      if(size<=target)break;
+      // Group pages are reread from the original projection, so their hash
+      // must also describe the original rather than a set of earlier handles.
+      if(!encode(packet[key]).includes('"paged":true'))page(packet,key,[],min);
+    }
+  }
+  if(count)packet.recordPaging={count,tool:'campaign_record_read',
+    instruction:'Paged data is present, not empty. Use the exact collection and id on each relevant handle before relying on it. Start at 0 and follow nextStart. For bulk inventory or abilities use readItems or actorId/itemId. Index rows are partial. Check the current owner for later changes. Never reveal private facts.'};
+  return count;
+}
+
+
 function database(store, campaignId) {
   need(store?.db?.prepare && typeof store.history === 'function', 'Campaign history requires the local store.');
   // The existing store verifies campaign identity/checksum before these scoped
@@ -209,7 +313,7 @@ Use this application's local campaign tools to record accepted state changes and
 
 This is one conversation: retain the player's phrasing and earlier interpersonal context, handle OOC questions naturally without fictional events, and write the final player-facing answer yourself. The full local transcript remains available through campaign history search/read, including exchanges outside the recent input window. Search results are exact evidence excerpts, not authoritative summaries or a license to overwrite the present state. Player-authored private notes are notes and hypotheses, not established world facts. Stop at the next meaningful player choice.`;
 
-export function buildConversationContext({store,state,input,requestId=null,worldContext=null,projectGuidance=null,model=null,reasoningEffort=null,maxContextChars=196000,reservedInstructionChars=0,toolChars=0,localScene=null,intelligence=null,modern=true}={}) {
+export function buildConversationContext({store,state,input,requestId=null,worldContext=null,projectGuidance=null,model=null,reasoningEffort=null,maxContextChars=196000,reservedInstructionChars=0,toolChars=0,localScene=null,intelligence=null,modern=true,allowRecordPaging=false}={}) {
   need(text(input,20000),'Supply the original player message.');
   need(integer(maxContextChars,32000,1000000),'The context budget must be between 32,000 and 1,000,000 characters.');
   need(integer(reservedInstructionChars,0,1000000),'Reserve a nonnegative bounded instruction length.');
@@ -262,8 +366,22 @@ export function buildConversationContext({store,state,input,requestId=null,world
     }
     instructions+='\n\n'+DM_DIRECTION;
   }
-  const essential=encode(packet),overhead=instructions.length+input.length+300+reservedInstructionChars+toolChars;
-  need(essential.length+overhead<=maxContextChars,'The complete current scene/rules/resource packet exceeds this model context budget. No current value was clipped; raise the budget or reduce non-current reference preload.','CONTEXT_CURRENT_STATE_TOO_LARGE');
+  const overhead=instructions.length+input.length+300+reservedInstructionChars+toolChars;
+  let essential=encode(packet),paged=0;
+  // Only the open game with its read tool can follow a deferred field.
+  // Strict standalone audits still require the entire requested projection.
+  const available=maxContextChars-overhead;
+  if(allowRecordPaging&&essential.length>available-24000){
+    paged=pageGrowingRecords(packet,essential.length,Math.max(12000,available-27500));
+    if(paged)essential=encode(packet);
+  }
+  if(allowRecordPaging&&essential.length>available&&packet.sceneReferences){
+    // Advisory source leads are regenerable via world_search and world_read.
+    // Current tactical state and player decisions take precedence.
+    packet.sceneReferences={deferred:true,readMore:['world_search','world_read']};
+    essential=encode(packet);
+  }
+  need(essential.length+overhead<=maxContextChars,'The remaining active rules and tactical state are too large for one request. Your save and original message are intact. Export DM diagnostics from Settings for review.','CONTEXT_CURRENT_STATE_TOO_LARGE');
   let remaining=maxContextChars-essential.length-overhead;
   // Reserve room for the recent exchange first. A candidate dossier may be
   // deferred wholesale, never truncate a selected rule or current counter.
@@ -289,6 +407,7 @@ export function buildConversationContext({store,state,input,requestId=null,world
   }
   const coverage={totalTranscriptMessages:Number(stats.total),recentMessagesIncluded:history.length,recentMessagesConsidered:recent.length,retrievedMemoryMessages:packet.memory.entries.length,firstSavedSequence:stats.first===null?null:String(stats.first),lastSavedSequence:stats.last===null?null:String(stats.last),historyComplete:history.length===Number(stats.total),currentStateClipped:false,maximumContextChars:maxContextChars,originalInputSHA256:sha(input)};
   if(modern)Object.assign(coverage,{behaviorVersion:DM_REVISION,linkedMemories:packet.memory.linked.results.length,toolSchemaChars:toolChars,estimatedBudgetTokens:Math.ceil(maxContextChars/3)});
+  if(paged)coverage.recordPaging={fields:paged,essentialChars:essential.length};
   if(attached)coverage.intelligence={version:1,chars:encode(attached.body).length,sourceCount:attached.sources.length,triggers:attached.body.scope.triggers,deferred:attached.body.deferred||[]};
   if(reservedInstructionChars>0)coverage.reservedInstructionChars=reservedInstructionChars;
   packet.memory.historyComplete=coverage.historyComplete;
@@ -317,6 +436,7 @@ function chunkResult(state,value,{start=0,maxChars=12000}={},reference={}) {
 }
 
 function currentCollection(store,state,collection,id) {
+  if(collection==='packet-field')return readPacketField(state,id);
   if(collection==='actor')return id===null?actors(state):actorById(state,id);
   if(collection.startsWith('actor-')) {
     const fieldName={'actor-inventory':'inventory','actor-spells':'spells','actor-features':'features','actor-attacks':'attacks','actor-traits':'traits','actor-feats':'feats','actor-resources':'resources'}[collection];
