@@ -1,5 +1,7 @@
 # Controlled shared releases
 
+The current [data publication procedure](CONTENT_PIPELINE.md) uses a separate reviewed branch and a cumulative change package. It replaces the proposed promotion to main below. The bundled starter, local campaign and mechanic boundaries continue to apply.
+
 The desktop application reads GitHub over HTTPS. The local SQLite save owns every player's established facts. Campaign export carries the selected reference identities, conversation, original events, media evidence and preferences. Shared text outside the starter and saved evidence is a content-addressed cache. A fresh machine may need GitHub once to recover an uncached original. A missing pin fails closed. AI gameplay needs an eligible model connection even if every reference is cached.
 
 ## Audit and ownership
@@ -15,7 +17,7 @@ The desktop application reads GitHub over HTTPS. The local SQLite save owns ever
 | Initial definitions | A changed manifest could replace a starter at the same or an earlier version. A lost selected cache could prevent launch. | New-campaign selection uses a reviewed SHA and strictly newer stable starter version, preserving the rules digest. A lost or invalid cached starter produces a visible notice and falls back to the bundled starter for new games. Existing campaigns use their embedded original package. | Curated starter channel, downgrade, cache fallback and portable snapshot integrity checks. |
 | Save recovery | Request-level world, media and instruction receipts | Existing receipts override the new-release selection. Pending or failed requests lock preview, rollback and adoption. Each approved change affects only future requests. | Interrupted OOC reference lookup exercised offline on retry with the original receipts and no gameplay event. |
 
-## Distribution and promotion
+## Prior schema 1 proposal (historical)
 
 1. Freeze approved shared sources at a Git commit. The existing seed generator records the original Git blob IDs and index SHA-256. Review the scoped projections and permission to distribute every included item.
 2. `scripts/pack-references.mjs` generates `release-content/`, including the reviewed privacy projections, and derives `shared-release.json` from the resulting bytes. The separate `scripts/build-shared-release.mjs` describes the development seed only. Development files are never the desktop update endpoint.
@@ -23,7 +25,7 @@ The desktop application reads GitHub over HTTPS. The local SQLite save owns ever
 4. The app resolves the channel once and addresses every byte by the resulting commit. Filename allowlists, size and expansion limits, scope policy, SHA-256 hashes, original Git blobs and installed projection fingerprints protect the staging path. Only missing parts download. Selection takes effect after an explicit review, local source verification and preference readback. A failed preview may leave verified cache objects but no selected update.
 5. Review previous release allows offline rollback while the prior snapshot remains present and compatible with accepted citations. Removing a later adventure already cited in play requires reconciliation. Rolling back a reference selection never rolls back character state.
 
-## Verification and release limit
+## Historical verification and release limit
 
 Run `node --test tests/shared-release.test.mjs tests/content.test.mjs tests/visual-integration.test.mjs`. The tests use disposable campaign directories, local package bytes and simulated GitHub responses. The retry case uses a synthetic model provider and the real SQLite store.
 

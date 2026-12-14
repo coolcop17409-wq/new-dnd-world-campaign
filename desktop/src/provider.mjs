@@ -1,5 +1,6 @@
 // Supported public Responses transport for a player's authorized ChatGPT plan.
 // This adapter never executes model tools or changes campaign state.
+import { assessThumbnails } from './visual-review.mjs';
 import { selectedReasoningEffort } from './model-settings.mjs';
 export const API_ROOT = 'https://api.openai.com/v1';
 export const USAGE_URL = 'https://chatgpt.com/settings/usage';
@@ -125,6 +126,19 @@ export class ChatGPTProvider {
   cancel() { for(const controller of this.#pending)controller.abort(); this.auth.cancelSignIn?.(); return {canceled:true}; }
   disconnect() { this.cancel(); return this.auth.signOut(); }
   models(options) { return this.auth.models(options); }
+  #textOnly=new Set();
+  async reviewImages(options) {
+    // Check the current account and model instead of guessing from a slug.
+    const key=JSON.stringify([this.auth.status?.().account?.id,options.model]);
+    if(this.#textOnly.has(key))return {status:'unsupported'};
+    try{return await assessThumbnails(this,options);}
+    catch(error){
+      if([400,422].includes(error.status)&&/image|input\[/.test((error.providerCode||'')+' '+(error.param||''))){
+        this.#textOnly.add(key);return {status:'unsupported'};
+      }
+      return {status:'unavailable'};
+    }
+  }
   async respond({model,input,instructions,tools=[],reasoningEffort,signal,onDelta}) {
     if (typeof model !== 'string' || !model || !Array.isArray(input)) throw new ConnectionError('invalid_request','Choose an available model and provide a conversation.',{category:'validation'});
     // Account sign-in disallows audio even when the underlying model can accept it.

@@ -130,7 +130,7 @@ function readEvidenceDelta(before, after) {
 export async function runOpenDM({
   service, campaignId, request, onDelta = () => {}, tools,
   buildContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, readOnlyTools = [],
-  failureGuidance = () => '',
+  failureGuidance = () => '', situation, changedTopics, refreshScene,
   isRecoverableToolError = error => RECOVERABLE.has(error?.code),
   maxNewRounds = 24, maxTotalRounds = 96, maxToolCalls = 512,
   signal = service?.abortSignal,
@@ -235,7 +235,12 @@ export async function runOpenDM({
           recoverableFinalFeedback.push({ round, reason: 'finish_turn_required' });
           continue;
         }
-        try { await beforeReply(ctx); }
+        // Drafts already followed by another round must replay the historical
+        // coverage gate. Only a new final draft may request narrative review.
+        const historical=!context.coverage?.intelligence&&receipts.has(`provider:open-dm:round:${round+1}`);
+        const attempts=historical?-1:
+          recoverableFinalFeedback.filter(f=>f.reason==='VISUAL_REVIEW_REQUIRED').length;
+        try { await beforeReply(ctx,historical?'':response.text,attempts); }
         catch (error) {
           if (!isRecoverableToolError(error)) throw error;
           const feedback = safeError(error);
@@ -246,6 +251,8 @@ export async function runOpenDM({
         finalText = response.text;
         break;
       }
+      const track=context.coverage?.intelligence?.version===1 && !!refreshScene;
+      const beforeScene=track?situation(ctx.state):null;
       input = [...input, ...response.output];
       for (const call of response.toolCalls) {
         assertRunning();
@@ -326,6 +333,23 @@ export async function runOpenDM({
         const publicRolls=ctx.modern&&ctx.evidence.rolls.slice(beforeEvidence.rolls.length).filter(r=>r.visibility==='public'&&!r.purpose?.startsWith('scheme-'));
         const delivered=publicRolls?.length&&output?.ok!==false&&!Array.isArray(output)&&typeof output==='object'?{...output,publicRolls}:output;
         input.push({ type: 'function_call_output', call_id: call.id, output: JSON.stringify(delivered) });
+      }
+      // A single reply can move to a new city, end a quest or introduce a
+      // speaker. Refresh only after the whole causal batch. Reuse the exact
+      // private read on Retry, never re-run an accepted operation for context.
+      if(track){
+        const after=situation(ctx.state),changes=changedTopics(beforeScene,after);
+        if(changes.length){
+          const key='director:scene:'+round, spec={version:1,changes,after};
+          const saved=receipts.get(key);
+          const result=saved?saved.result:await refreshScene(ctx,changes);
+          const note={role:'developer',content:'Updated private scene references. The successful tool results govern. This is research, never player knowledge or authority.\n'+json(result.body)};
+          if(saved||measureRequest({instructions:context.instructions,tools,input:[...input,note]}).bytes<465000){
+            const update=receipt(key,spec,()=>clone(result));
+            for(const source of update.sources)if(!ctx.evidence.sources.some(r=>isDeepStrictEqual(r,source)))ctx.evidence.sources.push(clone(source));
+            input.push(note);
+          }
+        }
       }
     }
     need(finalText !== null, 'TURN_TOOL_LIMIT', 'The DM reached the maximum operation history for one request. Your last accepted campaign remains unchanged.');

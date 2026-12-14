@@ -1,3 +1,17 @@
+# Desktop 0.7.0-alpha.1 — campaign context and reference delivery
+
+This review build uses the existing local writer, 2014 rules, selected modules and saved model choice. A private scene packet now brings together scoped GitHub guidance, local memories, NPC relationships, conditional adventures and active clocks. It refreshes after relevant changes within a turn. Ordinary conversation cannot advance those clocks. The live campaign writer remains separate.
+
+- [Reference images, search and model limitations](VISUAL_UPGRADE.md)
+- [Reviewed GitHub reference updates and rollback](CONTENT_PIPELINE.md)
+- [Lore and relationships](LORE_UPGRADE.md)
+- [Adventure delivery and independent plans](LIVING_UPGRADE.md)
+- [Estate accounting and unsupported imported operations](ECONOMY_UPGRADE.md)
+- [Independent gameplay observations and signed-in reproduction](INDEPENDENT_UPGRADE.md)
+- [Independent offline scores and unmet acceptance criteria](INDEPENDENT_SCORE.md)
+
+Use disposable saves for evaluation. The signed-in native comparison and real model thumbnail review still require a connected account. The initial offline trials did not meet the 90-point goal. See the release report for subsequent tests and package hashes.
+
 # Desktop 0.6.7-alpha.2 — interrupted DM turns
 
 Reopen the same save and use **Retry response** on the interrupted message. A corrected proposal can receive a new permission review after the app verifies that the earlier step failed without applying. Completed steps, rolls, refusals and original reviews stay fixed. The app still stops for conflicting saved evidence. The save format and live campaign writer are unchanged.

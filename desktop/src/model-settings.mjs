@@ -32,6 +32,9 @@ export function reasoningCapabilities(model) {
 
 export function publicModelEntry(row) {
   const result = { slug: row.slug, display_name: row.display_name };
+  const modalities=row.input_modalities??row.capabilities?.input_modalities;
+  if(Array.isArray(modalities)&&modalities.every(v=>typeof v==='string'))result.imageInput=modalities.includes('image');
+  else if(typeof row.supports_image_input==='boolean')result.imageInput=row.supports_image_input;
   const capability = reasoningCapabilities(row);
   if (capability.source === 'account-catalogue' || capability.efforts.length) {
     result.reasoningEfforts = capability.efforts;

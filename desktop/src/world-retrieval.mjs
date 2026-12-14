@@ -80,6 +80,11 @@ function validateIndex(index) {
   need(Array.isArray(index.entries) && index.entries.length <= MAX_FILES, 'The cached shared source entries are invalid.');
   const fresh = entryList(index.entries.map(row => ({ path: row.path, mode: '100644', type: 'blob', sha: row.gitBlob, size: row.bytes })));
   need(JSON.stringify(fresh.entries) === JSON.stringify(index.entries) && fresh.totalBytes === index.totalBytes, 'The source catalogue no longer matches its ownership policy.', 'WORLD_CACHE_CORRUPT');
+  if(index.editions) {
+    const paths=new Set(index.entries.map(e=>e.path));
+    for(const [path,row] of Object.entries(index.editions))
+      need(paths.has(path)&&row?.version===1&&HEX64.test(row.sha256)&&HEX64.test(row.originalSha256),'The scoped edition metadata is invalid.');
+  }
   return index;
 }
 
@@ -139,12 +144,21 @@ export class WorldRepository {
   }
   cacheIndex(index) {
     validateIndex(index);
-    const path = join(this.cacheDir, 'indexes', `${index.commit}.json`), prior = safeRead(path, MAX_INDEX);
+    const path = join(this.cacheDir, 'indexes', index.editions ? `${index.commit}.${index.indexSha256}.json` : `${index.commit}.json`), prior = safeRead(path, MAX_INDEX);
     if (prior) need(validateIndex(readJSON(prior)).indexSha256 === index.indexSha256, 'An immutable source commit changed its catalogue.', 'WORLD_SOURCE_CONFLICT');
     else atomicWrite(path, Buffer.from(JSON.stringify(index)));
   }
-  cachedIndex(commit) {
+  cachedIndex(commit, digest=null) {
     need(HEX40.test(commit), 'Choose an exact immutable shared revision.');
+    if(digest){
+      need(HEX64.test(digest),'Choose a verified reference digest.');
+      const edition=safeRead(join(this.cacheDir,'indexes',`${commit}.${digest}.json`),MAX_INDEX);
+      if(edition){
+        const index=validateIndex(readJSON(edition));
+        need(index.commit===commit&&index.indexSha256===digest,'The scoped edition has changed.','WORLD_CACHE_CORRUPT');
+        return index;
+      }
+    }
     const bytes = safeRead(join(this.cacheDir, 'indexes', `${commit}.json`), MAX_INDEX);
     return bytes ? validateIndex(readJSON(bytes)) : null;
   }
@@ -172,7 +186,7 @@ export class WorldRepository {
     need(repository === WORLD_REPOSITORY && policyVersion === WORLD_POLICY_VERSION && (tree === null || commit && HEX40.test(tree)), 'The saved shared-reference repository or policy is invalid.', 'WORLD_SOURCE_CONFLICT');
     const checkPin = index => { if (indexSha256) need(index.indexSha256 === indexSha256, 'The campaign’s pinned reference catalogue changed.', 'WORLD_SOURCE_CONFLICT'); if (tree) need(index.tree === tree, 'The campaign’s pinned reference tree changed.', 'WORLD_SOURCE_CONFLICT'); return index; };
     if (commit) {
-      const cached = this.cachedIndex(commit);
+      const cached = this.cachedIndex(commit,indexSha256);
       if (cached) return this.lastSnapshot = this.snapshot(checkPin(cached), offline);
       need(!offline, 'The campaign’s pinned shared revision is not cached.', 'WORLD_SOURCE_UNAVAILABLE');
     } else if (!refresh || offline) {
@@ -214,7 +228,28 @@ export class WorldRepository {
     for (const row of decodedChunk) { const data = Buffer.from(row.text || '', 'utf8'); need(chunk.blobs.includes(row.gitBlob) && !this.seedObjects.has(row.gitBlob) && data.length <= MAX_TEXT && (this.isProjected(row.gitBlob)?sha256(data)===this.projections[row.gitBlob].sha256:gitBlobHash(data)===row.gitBlob), 'A bundled source object failed its Git checksum.', 'WORLD_CACHE_CORRUPT'); this.seedObjects.set(row.gitBlob, data); }
     return this.seedObjects.get(blob) || null;
   }
+  stageEdition(row) {
+    const bytes=Buffer.from(row.text,'utf8');
+    need(HEX64.test(row.sha256)&&bytes.length<=MAX_TEXT&&sha256(bytes)===row.sha256,'Incorrect reviewed reference bytes.');
+    const path=join(this.cacheDir,'objects',row.sha256+'.scoped');
+    const prior=safeRead(path,MAX_TEXT);
+    if(prior)need(prior.equals(bytes),'A shared edition changed.','WORLD_CACHE_CORRUPT');
+    else atomicWrite(path,bytes);
+  }
+  hasObject(index,entry){
+    const edition=index.editions?.[entry.path];
+    return edition ? existsSync(join(this.cacheDir,'objects',edition.sha256+'.scoped')) :
+      this.seedChunks.has(entry.gitBlob)||existsSync(join(this.cacheDir,'objects',entry.gitBlob+'.txt'));
+  }
   async object(index, entry, { offline = false } = {}) {
+    const edition=index.editions?.[entry.path];
+    if(edition) {
+      // Never fall back to the raw mixed owner for a reviewed projection.
+      const bytes=safeRead(join(this.cacheDir,'objects',edition.sha256+'.scoped'),MAX_TEXT);
+      need(bytes,'The released reference is unavailable.','WORLD_SOURCE_UNAVAILABLE');
+      need(sha256(bytes)===edition.sha256,'A shared edition failed verification.','WORLD_CACHE_CORRUPT');
+      return {text:decoded(bytes),sha256:edition.sha256,...(edition.sha256!==edition.originalSha256?{projection:edition}:{})};
+    }
     const key = entry.gitBlob;
     if (this.loads.has(key)) return this.loads.get(key);
     const pending = (async () => {
@@ -260,7 +295,7 @@ export class WorldSnapshot {
   constructor(repository, index, { offline = false, notice = '' } = {}) { this.repository = repository; this.index = index; this.offline = offline; this.notice = notice; this.documents = new Map(); this.warming = null; }
   get pin() { return { repository: WORLD_REPOSITORY, commit: this.index.commit, tree: this.index.tree, indexSha256: this.index.indexSha256, policyVersion: WORLD_POLICY_VERSION }; }
   status() {
-    const cached = this.index.entries.filter(e => existsSync(join(this.repository.cacheDir, 'objects', `${e.gitBlob}.txt`)) || this.repository.seedChunks.has(e.gitBlob)).length;
+    const cached = this.index.entries.filter(e => this.repository.hasObject(this.index,e)).length;
     return { available: true, ...this.pin, documents: this.index.entries.length, cachedDocuments: cached, complete: cached === this.index.entries.length, offline: this.offline, notice: this.notice, bytes: this.index.totalBytes };
   }
   list({ prefix = '', scope = null, offset = 0, limit = 80, sharedOnly=false } = {}) {

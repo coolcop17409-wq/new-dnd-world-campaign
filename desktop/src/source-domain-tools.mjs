@@ -1,7 +1,8 @@
 /** GameService adapter: all imported domain mutations are part of the pending local turn. */
 import { createHash, randomInt } from 'node:crypto';
 import { sourceText } from './campaign-import.mjs';
-import { applyDomainTransaction, campaignMoment, campaignStamp, reviewDueDomains } from './campaign-domains.mjs';
+import { routineAccrual, RATE_SOURCE, importShiftSources, importedBoundaries } from './estate-import.mjs';
+import { applyDomainTransaction, campaignMoment, campaignStamp, reviewDueDomains, parseCSV } from './campaign-domains.mjs';
 
 const copy = value => structuredClone(value);
 const fail = (condition, message) => { if (!condition) throw Object.assign(new Error(message), { code: 'INVALID_ACTION' }); };
@@ -18,7 +19,7 @@ export const SOURCE_DOMAIN_OPERATION_HELP = {
  common: {basis:'Actual outcome/dependency evidence',sourceRefs:'Array of exact inspected sourceRef objects',authority:{kind:'dm_independent or standing_delegation or rules_consequence',evidence:'Actual authority'},at:'Exact time inside elapsed interval; omitted means transaction cutoff',uncertain:'true for roll-backed review',rollIds:'Durable roll_source_domain IDs',checkSucceeded:'Must equal actual check results; mandatory when uncertain'},
  scheme_review:['schemeId','previous','outcome: acted|blocked|choice|ended|reused','nextCheck: D###Thh:mm|signal|closed','action: required for acted/ended','wakeOn: optional signal array','originalEvent: required for reused'],
  market_review:['dealerId','previous','outcome: acted|blocked|ended','nextDay: integer day or null','wakeCondition: required for null nextDay'],
- estate_review:['accountId','previous','outcome: closed|blocked','action','nextCheck','closedThroughDay: next completed day only','prerequisiteRefs: required for closed'],
+ estate_review:['accountId','previous','outcome: closed|blocked','action','nextCheck','closedThroughDay: next completed day only','prerequisiteRefs: required for closed','optional routine: from-register for a proven Blackthorn workday with the pinned staff rates cited. Creates wage and upkeep liabilities once. Optional repeatShiftDay (integer) for proven identical actual production or maintenance only. Cite the matching prior-week Work outcome record_id from data/estate/operational-checkpoint.csv in prerequisiteRefs and list that file, data/estate/events.csv, reports/estate-ledger.json and reports/blackthorn-operations.json in sourceRefs. Use rules_consequence only.'],
  estate_post:['accountId','beforeCashCp','kind: incur_expense|pay_liability|earn_receivable|collect_receivable|customer_advance|earn_advance','amountCp: positive integer','referenceId: exact bill/receivable/advance ID','prerequisiteRefs: actual accepted service for earning'],
  estate_transfer:['from','to','beforeFromCp','beforeToCp','amountCp','mandateId: exact imported shared-fund mandate','mandateRefs: exact shared-fund authority'],
  market_stock:['lotId','before','delta: signed integer','kind: actual_delivery|independent_sale|withdrawal|return','titleBasis','custodyBasis'],
@@ -61,9 +62,13 @@ function domainActor(domains,kind,id){
  if(kind==='estate'&&domains.estates[id])return `estate:${id}`;
  return null;
 }
+function pinnedRates(ctx) {
+ const source=sourceRecord(ctx,RATE_SOURCE);
+ return Array.isArray(source)?source:parseCSV(source);
+}
 function inspect(ctx,args){
  const domains=ctx.state.campaignDomains;fail(domains,'This campaign has no imported source domains.');
- if(args.kind==='operations')return {privateToDM:true,contract:copy(SOURCE_DOMAIN_OPERATION_HELP)};
+ if(args.kind==='operations')return {privateToDM:true,contract:copy(SOURCE_DOMAIN_OPERATION_HELP),estateSupport:copy(importedBoundaries)};
  if(args.kind==='due')return {privateToDM:true,through:args.through||campaignStamp(ctx.state.clock),reviews:reviewDueDomains(domains,{through:args.through||campaignStamp(ctx.state.clock),signals:parseSignals(args.signalsJson)}),operationTypes:['scheme_review','market_review','estate_review','estate_post','estate_transfer','market_stock','knowledge','relationship','disclose']};
  if(args.kind==='gaps')return {privateToDM:true,gaps:copy(domains.gaps),capabilities:copy(domains.capabilities),transferMandates:copy(domains.transferMandates||{})};
  if(args.kind==='source'){
@@ -77,7 +82,23 @@ function inspect(ctx,args){
  fail(map,'Unsupported imported domain inspection.');
  if(args.id===null)return {privateToDM:true,ids:Object.keys(map)};
  fail(Object.hasOwn(map,args.id),'Unknown imported domain record.');
- return {privateToDM:true,id:args.id,record:copy(map[args.id]),...(args.kind==='source'?{sourceRef:copy(domains.sourceRefs[args.id])}:{sourceRefs:copy(domains.sourceRefs)})};
+ const extra={};
+ if(args.kind==='estate'&&map[args.id].enabled){
+  extra.estateSupport=copy(importedBoundaries);
+  const path='reports/estate-ledger.json';
+  if(domains.sourceRefs[path]){
+   try{
+    const raw=sourceRecord(ctx,path),data=typeof raw==='string'?JSON.parse(raw):raw;
+    if(data.status==='PASS'&&data.estates?.[args.id]?.inventory_items)extra.openingInventory={source:domains.sourceRefs[path],asOf:'immutable imported cutoff only',items:data.estates[args.id].inventory_items};
+   }catch{extra.inventoryUnavailable=true;}
+  }
+  if(args.id==='Blackthorn'&&domains.sourceRefs[RATE_SOURCE]){
+   const day=map[args.id].review?.closedThroughDay+1;
+   try{extra.ratePreview={day,...routineAccrual(pinnedRates(ctx),day),source:domains.sourceRefs[RATE_SOURCE],previewOnly:true};}
+   catch{extra.ratesUnavailable=true;}
+  }
+ }
+ return {privateToDM:true,id:args.id,record:copy(map[args.id]),...extra,...(args.kind==='source'?{sourceRef:copy(domains.sourceRefs[args.id])}:{sourceRefs:copy(domains.sourceRefs)})};
 }
 
 export function executeSourceDomainTool(service,ctx,name,args){
@@ -119,6 +140,13 @@ export function executeSourceDomainTool(service,ctx,name,args){
   fail(op.playerChoice!==true&&op.playerSpend!==true&&op.from!==domains.playerId,'V choices and spending require a dedicated reviewed player action.');
   fail(op.authority&&['dm_independent','standing_delegation','rules_consequence'].includes(op.authority.kind),'Independent action requires actual NPC/rule/standing authority.');
   if(op.authority.kind==='standing_delegation')fail(Array.isArray(op.mandateRefs)&&op.mandateRefs.length,'Standing authority requires the exact source mandate.');
+  if(Object.hasOwn(op,'repeatShiftDay'))fail(op.routine==='from-register','A repeated grade shift requires the confirmed staff register.');
+  if(typeof op.type==='string'&&op.type.startsWith('estate_'))fail(['estate_transfer','estate_post','estate_review'].includes(op.type),importedBoundaries.held);
+  fail(!Object.hasOwn(op,'routineCp'),'The app computes actual routine amounts.');
+  if(op.routine){
+   fail(op.type==='estate_review'&&op.accountId==='Blackthorn'&&op.outcome==='closed'&&op.routine==='from-register'&&
+    op.sourceRefs?.some(ref=>ref.path===RATE_SOURCE),'Cite the actual Blackthorn staff register on a proven daily close.');
+  }
   fail(op.rolls===undefined,'Never supply die faces; use durable rollIds.');
   const reviewKind=op.type==='scheme_review'?'scheme':op.type==='market_review'?'market':op.type==='estate_review'?'estate':null;
   const reviewId=op.schemeId||op.dealerId||op.accountId;
@@ -145,7 +173,17 @@ export function executeSourceDomainTool(service,ctx,name,args){
  // still commit atomically in GameService. This never writes a standalone accepted event.
  const transaction={id:`${ctx.request.requestId}/${args.operationId}`,expectedRevision:domains.revision,at,signals,
   acceptedEvent:{id:`${ctx.request.requestId}/${args.operationId}`,accepted:true,at,evidence:`Local request ${ctx.request.requestId}: ${args.basis}`},operations};
- const updated=applyDomainTransaction(domains,transaction);
+ let updated,shift,rates;
+ const readShift=()=>shift??=importShiftSources(path=>{
+   const raw=sourceRecord(ctx,path);
+   if(typeof raw!=='string')return raw;
+   return path.endsWith('.json')?JSON.parse(raw):parseCSV(raw);
+ });
+ try{updated=applyDomainTransaction(domains,transaction,{readRates:()=>rates??=pinnedRates(ctx),readShift});}
+ catch(error){
+  if(operations.some(op=>op.routine) && !error.code)error.code='INVALID_ACTION';
+  throw error;
+ }
  for(const op of operations)for(const id of op.rollIds||[])if(updated.pendingChecks)delete updated.pendingChecks[id];
  ctx.state.campaignDomains=updated;ctx.changed=true;
  ctx.evidence.operations.push({id:args.operationId,kind:name,basis:args.basis});

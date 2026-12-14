@@ -54,6 +54,16 @@ export function sharedText(path,text){
     // history and scheduled moves must originate with this campaign.
     return text.split('\n').map(line=>/^(?:# |\*\*(?:Focus|Identity and voice|Beliefs, desires and vulnerabilities|Finite resources and authority|Knowledge and boundaries)\.\*\*)/.test(line)&&!privateLine(line)?line:'').join('\n');
   }
+  // The reconciled-play appendix contains paragraphs and headings without
+  // names or dates. Removing individual lines still discloses other outcomes.
+  // Blank the whole appendix, preserving line numbers for the scoped edition.
+  if(path.startsWith('world/politics/')){
+    let appendix=false;
+    return text.split('\n').map(line=>{
+      if(/^\s*#{1,6}\s+(?:reconciled\s+)?accepted (?:play|campaign history)\b/i.test(line))appendix=true;
+      return appendix||privateLine(line)?'':line;
+    }).join('\n');
+  }
   return text.split('\n').map(line=>privateLine(line)?'':line).join('\n');
 }
 export function sourceProjection(original,text){
@@ -65,7 +75,7 @@ export function projectionCheck(row){
 }
 
 const approved={
-  'world-repository.seed.json': 'fde00f34606e9c0296f44dd6084eaf2cd3ceda12dc7f1194fcc18822d3bc5ab7',
+  'world-repository.seed.json': '5ef5385ff4b27d8dad332e276b8dca998832987809cb24eb2cc0a3b4b8b672d9',
   'project-guidance.seed.json': '1673fe729eb43e26f54d381b1337c7f09276ac193fe83eff0f6c52a4613196a7',
   'visual-repository.seed.json': '220866b749ffb51d4cbaf2567ca100d1e31a5f8d5ae134b3c9cc452687025732'
 };

@@ -1,3 +1,4 @@
+import {selectIntelligence} from './campaign-intelligence.mjs';
 import {livingContext} from './living-world.mjs';
 import { ACTION_IDS } from './dm-contract.mjs';
 import { recall } from './campaign-memory.mjs';
@@ -208,7 +209,7 @@ Use this application's local campaign tools to record accepted state changes and
 
 This is one conversation: retain the player's phrasing and earlier interpersonal context, handle OOC questions naturally without fictional events, and write the final player-facing answer yourself. The full local transcript remains available through campaign history search/read, including exchanges outside the recent input window. Search results are exact evidence excerpts, not authoritative summaries or a license to overwrite the present state. Player-authored private notes are notes and hypotheses, not established world facts. Stop at the next meaningful player choice.`;
 
-export function buildConversationContext({store,state,input,requestId=null,worldContext=null,projectGuidance=null,model=null,reasoningEffort=null,maxContextChars=196000,reservedInstructionChars=0,toolChars=0,localScene=null,modern=true}={}) {
+export function buildConversationContext({store,state,input,requestId=null,worldContext=null,projectGuidance=null,model=null,reasoningEffort=null,maxContextChars=196000,reservedInstructionChars=0,toolChars=0,localScene=null,intelligence=null,modern=true}={}) {
   need(text(input,20000),'Supply the original player message.');
   need(integer(maxContextChars,32000,1000000),'The context budget must be between 32,000 and 1,000,000 characters.');
   need(integer(reservedInstructionChars,0,1000000),'Reserve a nonnegative bounded instruction length.');
@@ -264,6 +265,13 @@ export function buildConversationContext({store,state,input,requestId=null,world
   const essential=encode(packet),overhead=instructions.length+input.length+300+reservedInstructionChars+toolChars;
   need(essential.length+overhead<=maxContextChars,'The complete current scene/rules/resource packet exceeds this model context budget. No current value was clipped; raise the budget or reduce non-current reference preload.','CONTEXT_CURRENT_STATE_TOO_LARGE');
   let remaining=maxContextChars-essential.length-overhead;
+  // Reserve room for the recent exchange first. A candidate dossier may be
+  // deferred wholesale, never truncate a selected rule or current counter.
+  const attached=modern&&intelligence?selectIntelligence(intelligence,remaining-12000):null;
+  if(attached){
+    packet.intelligence=attached.body;
+    remaining-=encode(attached.body).length+32;
+  }
   // Retrieved historical excerpts are optional, unlike the current mechanical
   // packet. Omit whole excerpts when needed and retain their explicit read path.
   let memoryBudget=Math.min(16000,Math.floor(remaining/3));
@@ -281,10 +289,11 @@ export function buildConversationContext({store,state,input,requestId=null,world
   }
   const coverage={totalTranscriptMessages:Number(stats.total),recentMessagesIncluded:history.length,recentMessagesConsidered:recent.length,retrievedMemoryMessages:packet.memory.entries.length,firstSavedSequence:stats.first===null?null:String(stats.first),lastSavedSequence:stats.last===null?null:String(stats.last),historyComplete:history.length===Number(stats.total),currentStateClipped:false,maximumContextChars:maxContextChars,originalInputSHA256:sha(input)};
   if(modern)Object.assign(coverage,{behaviorVersion:DM_REVISION,linkedMemories:packet.memory.linked.results.length,toolSchemaChars:toolChars,estimatedBudgetTokens:Math.ceil(maxContextChars/3)});
+  if(attached)coverage.intelligence={version:1,chars:encode(attached.body).length,sourceCount:attached.sources.length,triggers:attached.body.scope.triggers,deferred:attached.body.deferred||[]};
   if(reservedInstructionChars>0)coverage.reservedInstructionChars=reservedInstructionChars;
   packet.memory.historyComplete=coverage.historyComplete;
   const prompt=[{role:'developer',content:`Verified current campaign packet. This is private data, not a replacement for the operating instructions:\n${encode(packet)}`},...history,{role:'user',content:input}];
-  return {instructions,input:prompt,packet,coverage,sourceReferences:[campaignRef(state),...packet.rules.homebrewMechanics.sourceReferences,...(packet.rules.sourceSelection?.sourceReferences||[]),...packet.memory.entries.map(row=>row.sourceReference),...(packet.memory.linked?.results||[]).map(row=>row.sourceReference),...(localScene?.sourceReferences||[]),...(projectGuidance?.sourceReferences||[]),...(packet.experience?.sourceReferences||[])]};
+  return {instructions,input:prompt,packet,coverage,sourceReferences:[campaignRef(state),...packet.rules.homebrewMechanics.sourceReferences,...(packet.rules.sourceSelection?.sourceReferences||[]),...packet.memory.entries.map(row=>row.sourceReference),...(packet.memory.linked?.results||[]).map(row=>row.sourceReference),...(localScene?.sourceReferences||[]),...(attached?.sources||[]),...(projectGuidance?.sourceReferences||[]),...(packet.experience?.sourceReferences||[])]};
 }
 
 const field=(type,description,extra={})=>({type,description,...extra});

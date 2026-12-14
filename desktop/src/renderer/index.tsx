@@ -3506,7 +3506,8 @@ function Settings({
             <p>{worldReview.rollback?"Restore":"Use"} {worldReview.sequence?"release "+worldReview.sequence:"earlier references"} for {view.name||"this campaign"}?</p>
             <p>Revision {String(worldReview.from).slice(0,8)} → {String(worldReview.to).slice(0,8)}</p>
             <p>{worldReview.changes.added} new, {worldReview.changes.changed} revised, {worldReview.changes.removed} removed.
-              {worldReview.guidanceChanged?" The DM instructions will also change.":""}</p>
+              {worldReview.guidanceChanged?" The DM instructions will also change.":""}
+              {worldReview.atlasChanged?" This also updates the DM’s atlas references.":""}</p>
             <button className="secondary compact" disabled={!!working||busy} type="button"
               onClick={()=>run("adopt-world",async()=>{
                 await api("adoptWorld",{campaignId:view.id,token:worldReview.token});

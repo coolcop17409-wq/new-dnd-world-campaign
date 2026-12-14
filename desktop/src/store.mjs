@@ -191,7 +191,11 @@ const MAX_MEDIA_BYTES = 12 * 1024 * 1024;
 const MAX_CAMPAIGN_MEDIA_BYTES = 256 * 1024 * 1024;
 const MEDIA_FIELDS = ['id','name','kind','subject','locationName','mediaType','width','height','sha256','bytes','sourceUrl','sourceCommit','sourcePath','gitBlob','approvalSource','attribution','license','licenseUrl','referenceOnly','canonicalSubjectId','provider','originalSha1','timestamp'];
 const mediaText = (value,max=2000) => typeof value==='string' && value.length>0 && value.length<=max && !value.includes('\0');
+export function museumSourceURL(value){
+  return typeof value==='string'&&/^https:\/\/www\.clevelandart\.org\/art\/[0-9]{3,4}(?:\.[a-zA-Z0-9-]{1,18}){1,5}$/.test(value);
+}
 function publicMediaURL(value) {
+  if(museumSourceURL(value))return true;
   if(typeof value==='string'&&/^local-portrait:[a-f0-9]{64}$/.test(value))return true;
   try { const u=new URL(value); return u.protocol==='https:' && !u.username && !u.password && !u.port && !u.hash && ['github.com','raw.githubusercontent.com','commons.wikimedia.org','creativecommons.org','www.wikidata.org','www.gnu.org','gnu.org','artlibre.org'].includes(u.hostname); } catch { return false; }
 }
@@ -251,6 +255,11 @@ export function validatedMediaAsset(asset,data) {
   for(const key of ['width','height','bytes','sha256'])requireThat(result[key]===facts[key],'MEDIA_INTEGRITY','Image metadata does not match its actual bytes.');
   if(result.provider==='approved-local'||String(result.sourceUrl).startsWith('local-portrait:'))
     requireThat(result.sourceUrl==='local-portrait:'+facts.sha256&&result.provider==='approved-local'&&result.id==='portrait:'+facts.sha256&&validId(result.canonicalSubjectId)&&result.sourcePath==='owner-selected'&&result.sourceCommit===facts.sha256&&result.kind==='person'&&result.referenceOnly===false,'MEDIA_INVALID','Invalid local portrait.');
+  if(result.provider==='cleveland-art'||museumSourceURL(result.sourceUrl)){
+    requireThat(museumSourceURL(result.sourceUrl)&&result.provider==='cleveland-art'&&result.sourceUrl.endsWith('/'+result.sourcePath)&&
+      result.referenceOnly===true&&result.mediaType==='image/jpeg'&&result.license==='CC0 1.0'&&result.licenseUrl==='https://creativecommons.org/publicdomain/zero/1.0/'&&
+      result.id==='cma:'+result.sourceCommit&&/^[a-f0-9]{64}$/.test(result.sourceCommit)&&mediaText(result.attribution,1000),'MEDIA_INVALID','Invalid CC0 collection source.');
+  }
   requireThat(publicMediaURL(result.sourceUrl)&&mediaText(result.sourcePath,1000)&&mediaText(result.sourceCommit,100),'MEDIA_INVALID','Image provenance is missing or invalid.');
   for(const key of ['subject','locationName','canonicalSubjectId','provider','timestamp','gitBlob','originalSha1'])if(result[key]!==undefined)requireThat(mediaText(result[key],1000),'MEDIA_INVALID','Image metadata is invalid.');
   for(const key of ['attribution','license'])if(result[key]!==undefined)requireThat(mediaText(result[key],5000),'MEDIA_INVALID','Image attribution is invalid.');
@@ -448,6 +457,14 @@ export class CampaignStore {
       this.db.prepare('INSERT INTO receipts VALUES (?,?,?,?,?,?,?)').run(id, requestId, operationId, specification, result, sha(result), now());
       return parse(result);
     });
+  }
+  // Never reparse every model response, campaign packet and image result just
+  // to check one prior permission. Preserve the ordinary receipt checksum.
+  requestReceipt(id, requestId, operationId) {
+    this._campaign(id);
+    requireThat(validId(requestId)&&validId(operationId),'INVALID_RECEIPT','A request and operation identity are required.');
+    const row=this.db.prepare('SELECT * FROM receipts WHERE campaign_id=? AND request_id=? AND operation_id=?').get(id,requestId,operationId);
+    return row?receiptValue(row):null;
   }
   receiptByOperation(id, operationId) {
     this._campaign(id);

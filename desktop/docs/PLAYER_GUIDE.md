@@ -1,5 +1,11 @@
 # Playing Solo DnD World
 
+## Updating to 0.7.0-alpha.1
+
+Export your campaigns and close all copies of the app before updating. Keep the original exports. Install the x64 update using the same Windows account, then reopen the same campaign. If a response was interrupted, select **Retry response** once on the original message. Do not submit the action again. You can try a separate imported copy of a completed save for experiments.
+
+Shared reference updates remain optional. Review the changes under Settings before applying them to a campaign. These update shared descriptions without rewriting your discoveries, previous transactions or recorded rolls. External reference searches can contact Wikimedia Commons and the Cleveland Museum of Art. A compatible model can also review a few small image previews. Existing portraits stay local. Unavailable pictures do not block play.
+
 ## Reading and navigating in 0.6.3
 
 Dark mode is the default. In Settings and backups → Appearance choose Light mode to switch back. The app remembers the choice on this device. New answers start at your most recent input. Turn on Auto-scroll replies to follow the end, or use Jump to latest once. Neither control sends a message.

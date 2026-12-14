@@ -1,6 +1,6 @@
 import {closeHelperShutter} from './mechanism.mjs';
 import {rollTotal,resourceDelta} from './mechanics-v5.mjs';
-import {LIVING_GUIDE,resolveLiving,questOwner} from './living-world.mjs';
+import {LIVING_GUIDE,resolveLiving,questOwner,isLivingEvent} from './living-world.mjs';
 import {storageIndex,clearStorage,limitOf} from "./storage.mjs";
 import { createHash, randomInt } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
@@ -144,7 +144,7 @@ function checkSceneDuration(ctx,args,description) {
 async function fiction(service, ctx, args) {
   const event = jsonData(args.eventJson), state = ctx.state;
   need(text(event.kind, 80), 'A typed event kind is required.');
-  if(['undertaking','dispatch','review','sale','deed','settle'].includes(event.kind)) {
+  if(isLivingEvent(event.kind)) {
     return resolveLiving(service,ctx,args,event,{need,keys,text,safeId,integer,actorById,awake,remember,record,provenance,authorize,money,setMoney});
   }
   const common = ['kind'];
@@ -249,7 +249,7 @@ async function fiction(service, ctx, args) {
   if (event.kind === 'quest') {
     keys(event, [...common, 'id', 'title', 'description', 'offererId', 'status', 'terms', 'expectedStatus', 'undertakingId'], ['id', 'status']);
     need(safeId(event.id) && ['offered', 'accepted', 'declined', 'active', 'completed', 'failed'].includes(event.status), 'Invalid local opportunity status.');
-    questOwner(state,event,need);
+    questOwner(state,event,need,ctx.request.requestId);
     let quest = state.known.quests.find(row => row.id === event.id);
     if (quest) { need(event.expectedStatus === quest.status, 'Quest disposition changed; reload the current terms.', 'STALE_STATE'); if (event.title != null) need(event.title === quest.title, 'An established quest identity cannot be renamed.'); }
     else { need(event.status === 'offered' && text(event.title, 300) && text(event.description, 6000) && text(event.terms, 8000), 'A new opportunity must be an actual disclosed offer with concrete terms.'); const offerer = actorById(state, event.offererId); need(offerer && offerer.id !== state.character.id && present(state, offerer) && awake(offerer), 'The offerer must actually be present.'); addKnownActor(state, offerer); }

@@ -12,6 +12,12 @@ const USER_AGENT = 'SoloDnDWorld/0.5 (https://github.com/coolcop17409-wq/new-dnd
 const MAX_IMAGE = 12 * 1024 * 1024, MAX_API = 2 * 1024 * 1024, MAX_METADATA = 16000;
 const MAX_PIXELS = 16_000_000, MAX_EDGE = 12000;
 const ID = /^commons:([1-9][0-9]{0,14}):([a-f0-9]{40})$/;
+const CMA_ID = /^cma:([a-f0-9]{64})$/;
+const imageID = value => typeof value === 'string' && (ID.test(value) || CMA_ID.test(value));
+const CMA_API = 'https://openaccess-api.clevelandart.org/api/artworks';
+const accession = value => typeof value==='string' && /^[0-9]{3,4}(?:\.[a-zA-Z0-9-]{1,18}){1,5}$/.test(value);
+const museumImage = number => 'https://openaccess-cdn.clevelandart.org/'+number+'/'+number+'_web.jpg';
+const museumPage = number => 'https://www.clevelandart.org/art/'+number;
 const KINDS = new Set(['scene', 'person', 'creature', 'object', 'reference']);
 const MIME = new Set(['image/png', 'image/jpeg', 'image/webp']);
 const sha = (data, algorithm = 'sha256') => createHash(algorithm).update(data).digest('hex');
@@ -29,7 +35,17 @@ function plain(value, max = 1000) {
     .replace(/[\0-\x1f\x7f]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, max);
 }
 
+// Public internet destinations are fixed here, never supplied by a model.
 function url(value, kind) {
+  if(kind==='cma-api'){
+    need(typeof value==='string' && value.startsWith(CMA_API+'?'),'Unknown collection API.');
+    return new URL(value).href;
+  }
+  if(kind==='cma-download'){
+    const number=typeof value==='string'&&value.split('/')[3];
+    need(accession(number) && value===museumImage(number),'Unapproved museum image URL.');
+    return value;
+  }
   let u; try { u = new URL(value); } catch { fail('The image source URL is invalid.'); }
   need(u.protocol === 'https:' && !u.username && !u.password && !u.port && !u.hash, 'Only verified public HTTPS image sources are supported.');
   let decoded; try { decoded = decodeURIComponent(u.pathname); } catch { fail('The image source path is invalid.'); }
@@ -102,6 +118,7 @@ export function inspectReferenceRaster(data, mediaType) {
 
 function validateCandidate(input) {
   need(input && typeof input === 'object' && !Array.isArray(input), 'A verified image-search result is required.');
+  if (input.provider==='cleveland-art') return validateMuseum(input);
   const match = ID.exec(input.id || '');
   need(match && input.provider === 'wikimedia-commons' && input.schemaVersion === 1 && input.referenceOnly === true && input.originalSha1 === match[2] && input.sourceCommit === match[2], 'Invalid pinned image identity.');
   need(MIME.has(input.mediaType) && integer(input.bytes, 1, MAX_IMAGE) && integer(input.width, 1, MAX_EDGE) && integer(input.height, 1, MAX_EDGE) && input.width * input.height <= MAX_PIXELS, 'Invalid pinned image dimensions or size.');
@@ -120,26 +137,60 @@ function fromPage(page, query, kind) {
   if (/\b(?:AI[- ](?:generated|created)|generative AI|Stable Diffusion|DALL[- ]?E|Midjourney|Adobe Firefly)\b/i.test(evidence)) return null;
   const license = plain(meta.LicenseShortName?.value, 200), attribution = plain(meta.Artist?.value || info.user, 1000);
   if (!/^(?:CC(?:0| BY(?:-SA)?)(?:[ -]|$)|Public domain|PD\b|GFDL\b|FAL\b)/i.test(license) || /\b(?:NC|ND)\b/i.test(license)) return null;
-  try { return validateCandidate({ schemaVersion: 1, provider: 'wikimedia-commons', id: `commons:${page.pageid}:${info.sha1}`, name: plain(page.title?.replace(/^File:/, '').replace(/_/g, ' '), 500), kind, subject: query, mediaType: info.mime, width: info.width, height: info.height, bytes: info.size, sourceUrl: info.descriptionurl, sourcePath: page.title, sourceCommit: info.sha1, originalSha1: info.sha1, timestamp: info.timestamp, downloadUrl: info.url, attribution, license, licenseUrl: meta.LicenseUrl?.value, description: plain(meta.ImageDescription?.value, 1200), referenceOnly: true }); }
+  try { return validateCandidate({ schemaVersion: 1, provider: 'wikimedia-commons', id: `commons:${page.pageid}:${info.sha1}`, name: plain(page.title?.replace(/^File:/, '').replace(/_/g, ' '), 300), kind, subject: query, mediaType: info.mime, width: info.width, height: info.height, bytes: info.size, sourceUrl: info.descriptionurl, sourcePath: page.title, sourceCommit: info.sha1, originalSha1: info.sha1, timestamp: info.timestamp, downloadUrl: info.url, attribution, license, licenseUrl: meta.LicenseUrl?.value, description: plain(meta.ImageDescription?.value, 1200), referenceOnly: true }); }
   catch { return null; }
 }
 
+// Cleveland provides CC0 web JPEGs but no per-file content digest. Bind
+// the descriptor to its accession and update, then pin the first verified
+// raster by SHA-256. A cached revision cannot silently change on replay.
+function museumIdentity(asset) {
+  return 'cma:'+sha(JSON.stringify([asset.sourcePath,asset.timestamp,asset.width,asset.height,asset.bytes,asset.name,asset.attribution]));
+}
+function validateMuseum(input) {
+  const number=input.sourcePath;
+  need(input.schemaVersion===1 && input.provider==='cleveland-art' && accession(number) && input.referenceOnly===true &&
+    input.sourceUrl===museumPage(number) && input.downloadUrl===museumImage(number) && input.mediaType==='image/jpeg' &&
+    input.license==='CC0 1.0' && input.licenseUrl==='https://creativecommons.org/publicdomain/zero/1.0/','Invalid museum provenance.');
+  need(integer(input.bytes,1,MAX_IMAGE) && integer(input.width,1,MAX_EDGE) && integer(input.height,1,MAX_EDGE) &&
+    input.width*input.height<=MAX_PIXELS && KINDS.has(input.kind) && text(input.name,300) && text(input.subject,300) &&
+    text(input.attribution,1000) && text(input.timestamp,60) && Number.isFinite(Date.parse(input.timestamp)),'Invalid museum descriptor.');
+  need(input.id===museumIdentity(input) && input.sourceCommit===input.id.slice(4),'The museum record differs from its pinned identity.');
+  return Object.fromEntries(['id','sourceCommit','sourcePath','sourceUrl','downloadUrl','provider','mediaType','bytes','width','height',
+    'kind','name','subject','attribution','license','licenseUrl','timestamp','schemaVersion','referenceOnly'].map(k=>[k,input[k]]));
+}
+function museumRecord(row,query,kind) {
+  const image=row?.images?.web, number=row?.accession_number;
+  if (row?.share_license_status!=='CC0'||!accession(number)||!image||image.url!==museumImage(number))return null;
+  if (/\b(?:AI[- ](?:generated|created)|generative AI|Stable Diffusion|DALL[- ]?E|Midjourney|Adobe Firefly)\b/i.test([row.title,row.description,row.technique].join(' ')))return null;
+  const asset={schemaVersion:1,provider:'cleveland-art',mediaType:'image/jpeg',referenceOnly:true,kind,subject:query,
+    name:plain(row.title,300),bytes:Number(image.filesize),width:Number(image.width),height:Number(image.height),timestamp:row.updated_at,
+    sourcePath:number,sourceUrl:museumPage(number),downloadUrl:image.url,
+    attribution:[plain(row.creators?.[0]?.description,250),plain(row.creditline,300),'Cleveland Museum of Art',number].filter(Boolean).join(' · '),
+    license:'CC0 1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'};
+  asset.id=museumIdentity(asset);asset.sourceCommit=asset.id.slice(4);
+  try{return validateMuseum(asset);}catch{return null;}
+}
+
+// The registry is local code. Authoring, saved data and model arguments
+// cannot register new origins or redirect a request.
+export const REFERENCE_SOURCES=Object.freeze(['wikimedia-commons','cleveland-art']);
 export class ReferenceImages {
-  constructor({ cacheDir, fetchImpl = globalThis.fetch, timeoutMs = 20000 } = {}) {
+  constructor({ cacheDir, fetchImpl = globalThis.fetch, timeoutMs = 9000 } = {}) {
     need(text(cacheDir, 4000) && typeof fetchImpl === 'function' && integer(timeoutMs, 1, 60000), 'Configure the public reference-image cache.');
     const directory = resolve(cacheDir); safeDirectory(directory);
-    this.directory = realpathSync(directory); this.fetch = fetchImpl; this.timeoutMs = timeoutMs; this.candidates = new Map();
+    this.directory = realpathSync(directory); this.fetch = fetchImpl; this.timeoutMs = timeoutMs; this.candidates = new Map(); this.searches=new Map(); this.inFlight=new Map();
     safeDirectory(join(this.directory, 'candidates')); safeDirectory(join(this.directory, 'images'));
   }
   async request(address, max, type) {
     const validated = url(address, type), controller = new AbortController(), timer = setTimeout(() => controller.abort(), this.timeoutMs);
     try {
-      const response = await this.fetch(validated, { method: 'GET', redirect: 'error', signal: controller.signal, headers: { Accept: type === 'api' ? 'application/json' : 'image/png,image/jpeg,image/webp', 'User-Agent': USER_AGENT } });
+      const response = await this.fetch(validated, { method: 'GET', redirect: 'error', signal: controller.signal, headers: { Accept: type.endsWith('api') ? 'application/json' : 'image/png,image/jpeg,image/webp', 'User-Agent': USER_AGENT } });
       need(response?.ok && !response.redirected, 'The public image source is unavailable.', 'VISUAL_NETWORK');
       if (response.url) need(url(response.url, type) === validated, 'The image source unexpectedly changed address.');
       const declared = response.headers?.get('content-length'); if (declared != null) need(/^\d+$/.test(declared) && Number(declared) <= max, 'The image response exceeds its size limit.');
       const typeHeader = response.headers?.get('content-type')?.split(';')[0]?.trim();
-      need(type === 'api' ? typeHeader === 'application/json' : MIME.has(typeHeader), 'The public source did not return the expected image data.');
+      need(type.endsWith('api') ? typeHeader === 'application/json' : MIME.has(typeHeader), 'The public source did not return the expected image data.');
       need(response.body?.getReader, 'The public source returned no readable data.', 'VISUAL_NETWORK');
       const reader = response.body.getReader(), parts = []; let size = 0;
       try { while (true) { const { done, value } = await reader.read(); if (done) break; size += value.length; need(size <= max, 'The image response exceeds its size limit.'); parts.push(Buffer.from(value)); } }
@@ -157,14 +208,54 @@ export class ReferenceImages {
     this.candidates.set(asset.id, asset); return copy(asset);
   }
   get(id) {
-    need(ID.test(id || ''), 'Choose an image identity returned by public image search.');
+    need(imageID(id), 'Choose an image identity returned by public image search.');
     if (this.candidates.has(id)) return copy(this.candidates.get(id));
     const bytes = readCache(join(this.directory, 'candidates', `${sha(id)}.json`), MAX_METADATA);
     if (!bytes) return null;
     let value; try { value = JSON.parse(bytes.toString('utf8')); } catch { fail('The cached image reference is corrupt.', 'VISUAL_CACHE_CORRUPT'); }
     const asset = validateCandidate(value); need(asset.id === id, 'The cached image identity changed.', 'VISUAL_CACHE_CORRUPT'); this.candidates.set(id, asset); return copy(asset);
   }
-  async search(query, { limit = 8, kind = 'reference' } = {}) {
+  async search(query, { limit = 8, kind = 'reference', providers=['wikimedia-commons'] } = {}) {
+    need(text(query,300)&&query.trim()&&integer(limit,1,12)&&KINDS.has(kind||'reference'),'Use a bounded visual description and result count.');
+    need(Array.isArray(providers) && providers.length>0 && providers.length<=REFERENCE_SOURCES.length &&
+      providers.every(p=>REFERENCE_SOURCES.includes(p)) && new Set(providers).size===providers.length,'Unapproved reference collection.');
+    const key=JSON.stringify([query.trim(),limit,kind,providers]);
+    const previous=this.searches.get(key);
+    if(previous?.until>Date.now())return copy(await previous.job);
+    const job=this.searchSources(query.trim(),limit,kind||'reference',providers);
+    this.searches.set(key,{job,until:Date.now()+180000});
+    if(this.searches.size>40)this.searches.delete(this.searches.keys().next().value);
+    try{
+      const found=await job;
+      if(!found.results.length)this.searches.delete(key);
+      return copy(found);
+    }catch(error){this.searches.delete(key);throw error;}
+  }
+  async searchSources(query,limit,kind,providers) {
+    const resolveSource={
+      'wikimedia-commons':()=>this.commons(query,{limit,kind}),
+      'cleveland-art':()=>this.museum(query,{limit,kind})
+    };
+    if(providers.length===1)return resolveSource[providers[0]]();
+    const replies=await Promise.allSettled(providers.map(name=>resolveSource[name]()));
+    const groups=replies.map(row=>row.status==='fulfilled'?row.value.results:[]);
+    const results=[];
+    // Interleave so a long list of photographs cannot bury a museum piece.
+    for(let i=0;i<limit;i++)for(const group of groups)if(group[i]&&results.length<limit)results.push(group[i]);
+    const notices=replies.flatMap((row,i)=>row.status==='rejected'||row.value.notice?[providers[i]]:[]);
+    return {results, ...(notices.length?{notice:'No usable results or collection unavailable: '+notices.join(', ')+'.'}:{})};
+  }
+  async museum(query,{limit,kind}) {
+    const params=new URLSearchParams({q:query,has_image:'1',limit:String(Math.min(limit*2,24)),
+      fields:'accession_number,title,images,updated_at,share_license_status,creditline,creators,technique'});
+    const {data}=await this.request(CMA_API+'?'+params,MAX_API,'cma-api');
+    let document;
+    try{document=JSON.parse(data.toString('utf8'));}catch{fail('The collection returned invalid metadata.');}
+    need(Array.isArray(document?.data)&&document.data.length<=24,'Unexpected public collection result.');
+    const results=document.data.map(row=>museumRecord(row,query,kind)).filter(Boolean).slice(0,limit).map(asset=>this.remember(asset));
+    return {results,...(results.length?{}:{notice:'No supported CC0 museum image matched.'})};
+  }
+  async commons(query, { limit, kind }) {
     need(text(query, 300) && query.trim(), 'Use a short description of the visible subject for image search.');
     need(integer(limit, 1, 12) && KINDS.has(kind || 'reference'), 'Choose a supported image reference kind and result limit.');
     query = query.trim(); kind ||= 'reference';
@@ -178,9 +269,37 @@ export class ReferenceImages {
     return { results, ...(results.length ? {} : { notice: 'No supported, source-verified raster reference matched this search. Do not substitute an unrelated or generated picture.' }) };
   }
   async load(id, pinnedDescriptor = null) {
-    need(ID.test(id || ''), 'Choose an image identity returned by public image search.');
+    need(imageID(id), 'Choose an image identity returned by public image search.');
     const asset = pinnedDescriptor ? validateCandidate(pinnedDescriptor) : this.get(id);
     need(asset && asset.id === id, 'The image has no verified search source.', 'VISUAL_UNAVAILABLE');
+    const key=JSON.stringify(asset);
+    if(this.inFlight.has(key))return this.inFlight.get(key);
+    const job=this.loadRaster(asset);
+    this.inFlight.set(key,job);
+    try{return await job;}finally{this.inFlight.delete(key);}
+  }
+  async loadRaster(asset) {
+    if(asset.provider==='cleveland-art'){
+      const folder=join(this.directory,'images'),pin=join(folder,'museum-'+asset.sourceCommit+'.sha256');
+      const previous=readCache(pin,64)?.toString();
+      need(previous===undefined||/^[a-f0-9]{64}$/.test(previous),'The museum cache pin is invalid.','VISUAL_CACHE_CORRUPT');
+      // CMA's web JPEG occasionally has a different metadata segment from
+      // the recorded file (e.g. 1958.425). Allow a small bounded difference
+      // on first fetch only. Pixel dimensions and subsequent hashes are exact.
+      const tolerance=Math.min(65536,Math.floor(asset.bytes*.03));
+      let data=previous?readCache(join(folder,previous+'.bin'),MAX_IMAGE):null;
+      if(!data){
+        const result=await this.request(asset.downloadUrl,Math.min(MAX_IMAGE,asset.bytes+tolerance),'cma-download');
+        need(result.mediaType===asset.mediaType,'The museum raster type changed.');
+        data=result.data;
+      }
+      const hash=sha(data),size=inspectReferenceRaster(data,asset.mediaType);
+      need((!previous||hash===previous)&&Math.abs(data.length-asset.bytes)<=tolerance&&size.width===asset.width&&size.height===asset.height,'The museum image no longer matches its record.');
+      immutableWrite(join(folder,hash+'.bin'),data);
+      immutableWrite(pin,Buffer.from(hash));
+      this.remember(asset);
+      return {asset:{...asset,bytes:data.length,sha256:hash},data};
+    }
     const path = join(this.directory, 'images', `${asset.originalSha1}.bin`);
     let data = readCache(path, MAX_IMAGE);
     if (!data) { const result = await this.request(asset.downloadUrl, asset.bytes, 'download'); need(result.mediaType === asset.mediaType, 'The downloaded image format changed.'); data = result.data; }

@@ -22,8 +22,10 @@ export async function authorizeDMOperation(service,ctx,operation){
   // The first proposal keeps the existing receipt key, including in old saves.
   // A subsequent call may correct an unapplied proposal, never rewrite a review.
   const originalId=`authority:${digest({operationId:operation.operationId,kind:operation.kind})}`;
-  const rows=service.store.receipts(ctx.id,ctx.request.requestId);
-  const original=rows.find(row=>row.operationId===originalId);
+  const lookup=id=>service.store.requestReceipt
+    ?service.store.requestReceipt(ctx.id,ctx.request.requestId,id)
+    :service.store.receipts(ctx.id,ctx.request.requestId).find(row=>row.operationId===id);
+  const original=lookup(originalId);
   const attempt=ctx.reviewAttempt, failed=attempt?.rejected;
   // A different operation family cannot inherit or replace this failed step.
   if(failed && failed.originalId!==originalId && (!attempt.replay || attempt.failureCode==='OPERATION_COLLISION')){
@@ -43,7 +45,7 @@ export async function authorizeDMOperation(service,ctx,operation){
     // Canonical JSON ignores key insertion order. Every distinct correction
     // must pass the same independent permission check against the original text.
     receiptId='authority:correction:'+createHash('sha256').update(json(proposal)).digest('hex');
-    prior=rows.find(row=>row.operationId===receiptId);
+    prior=lookup(receiptId);
   }
   if(failed && failed.decision!=='authorized' && failed.receiptId!==receiptId){
     throw Object.assign(new Error(failed.clarification||'The player did not authorize this choice. Ask before proceeding.'),{code:'ACTION_AUTHORITY_REQUIRED'});

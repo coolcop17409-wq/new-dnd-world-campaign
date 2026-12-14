@@ -83,6 +83,24 @@ export function makeGuidancePack({commit,tree,sources}){
  const encoded=Buffer.from(JSON.stringify(body));need(encoded.length<=MAX_PACK,'Project guidance pack exceeds its size allowance.');
  return {...body,packSha256:sha(encoded)};
 }
+// Live adapters stay in the installed application. A release may change only
+// the explicitly supported behavioral excerpts. Bind both the original Git
+// identities and the projected edition to the campaign's immutable pack hash.
+export function makeScopedGuidance({commit,tree,sources}){
+ need(HEX40.test(commit)&&HEX40.test(tree)&&Array.isArray(sources)&&sources.length===GUIDANCE_PATHS.length,'Invalid reviewed guidance.');
+ const rows=GUIDANCE_PATHS.map((path,i)=>{
+  const row=sources[i];
+  need(row?.path===path&&HEX40.test(row.gitBlob)&&HEX64.test(row.sha256)&&Number.isSafeInteger(row.bytes)&&row.bytes>0&&row.bytes<=MAX_SOURCE,'An instruction owner is missing.');
+  need(typeof row.text==='string'&&row.text===sharedGuidance(path,row.text)&&row.projection?.version===1&&row.projection.originalSha256===row.sha256&&row.projection.sha256===digestText(row.text),'Guidance must contain verified local sections only.');
+  return {path,gitBlob:row.gitBlob,bytes:row.bytes,sha256:row.sha256,text:row.text,
+    projection:{version:1,originalSha256:row.sha256,sha256:row.projection.sha256}};
+ });
+ compact(rows);
+ const body={schemaVersion:1,policyVersion:GUIDANCE_POLICY_VERSION,repository:GUIDANCE_REPOSITORY,commit,tree,sources:rows,projected:true};
+ const encoded=Buffer.from(JSON.stringify(body));
+ need(encoded.length<=MAX_PACK-128,'Reviewed guidance exceeds the size limit.');
+ return {...body,packSha256:sha(encoded)};
+}
 function validate(pack){
  need(pack?.schemaVersion===1&&pack.policyVersion===GUIDANCE_POLICY_VERSION&&pack.repository===GUIDANCE_REPOSITORY&&HEX64.test(pack.packSha256),'Project guidance has an invalid identity.');
  const expected=makeGuidancePack(pack);need(JSON.stringify(pack)===JSON.stringify(expected),'The guidance pack or its provenance changed.','PROJECT_GUIDANCE_CORRUPT');return pack;
@@ -129,7 +147,23 @@ export class ProjectGuidance{
   if(latest){const p=json(latest);need(HEX40.test(p.commit)&&HEX64.test(p.packSha256),'Guidance latest pointer is invalid.');const pack=this.cached(p.commit);need(pack&&pack.packSha256===p.packSha256,'The latest guidance pointer is corrupt.','PROJECT_GUIDANCE_CORRUPT');this.latest=pack;}
   if(!this.latest)this.latest=this.seed;
  }
- cached(commit){const bytes=readFile(join(this.cacheDir,'snapshots',commit+'.json'));return bytes?validate(json(bytes)):this.seed?.commit===commit?this.seed:null;}
+ cached(commit){
+  need(HEX40.test(commit),'Choose an immutable guidance commit.');
+  const bytes=readFile(join(this.cacheDir,'snapshots',commit+'.json'));
+  if(bytes)return validate(json(bytes));
+  if(this.seed?.commit===commit)return this.seed;
+  const saved=readFile(join(this.cacheDir,'snapshots',commit+'.scoped.json'));
+  if(!saved)return null;
+  const pack=makeScopedGuidance(json(saved));
+  need(Buffer.from(JSON.stringify(pack)).equals(saved),'Reviewed guidance changed.','PROJECT_GUIDANCE_CORRUPT');
+  return pack;
+ }
+ stageScoped(proposed){
+  const pack=makeScopedGuidance(proposed),prior=this.cached(pack.commit);
+  if(prior)need(prior.packSha256===pack.packSha256,'Cannot replace a pinned instruction pack.','PROJECT_GUIDANCE_CORRUPT');
+  else writeFile(join(this.cacheDir,'snapshots',pack.commit+'.scoped.json'),Buffer.from(JSON.stringify(pack)));
+  return this.cached(pack.commit);
+ }
  save(pack,latest=true){
   if(pack?.projected){
    need(pack===this.seed,'Only the bundled edition is an approved projection.');

@@ -51,6 +51,18 @@ async function dependencies(g,snap,t){
   }
   return g.packages.get(t.id);
 }
+// Keep discovery and local adaptation on the same vetted graph and package pins.
+export async function adventureCatalogue(snapshot){
+  if(!snapshot?.index?.entries||!snapshot.document||!snapshot.pin?.indexSha256)return;
+  const g=await graph(snapshot);
+  return {
+    templates:g.templates,entries:g.paths,sources:g.sources,
+    packageFor:t=>dependencies(g,snapshot,t),
+    cityLink:id=>g.links.find(link=>link.city_template_id===id&&g.paths.get(link.city_source?.path)?.gitBlob===link.city_source?.blob&&
+      g.templates.some(t=>t.id===id&&t.source.path===link.city_source?.path))
+  };
+}
+
 export async function sourceRoutes(snap,state,{nodes,cityKey,continent,topic,input}){
   if(!snap?.index?.entries||!snap.pin?.indexSha256)return null;
   const g=await graph(snap);

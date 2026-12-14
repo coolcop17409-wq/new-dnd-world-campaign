@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 import { isDeepStrictEqual as same } from 'node:util';
 import { gunzipSync } from 'node:zlib';
 import { WorldRepository, WORLD_REPOSITORY, WORLD_POLICY_VERSION, makeWorldIndex, gitBlobHash } from './world-retrieval.mjs';
+import { deltaFile,reviewDelta,lockedRule } from './reference-delta.mjs';
 import { sharedText,sharedPath } from './shared-projection.mjs';
 
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -37,9 +38,16 @@ export function describeRelease(sequence,worldBytes=local('world-repository.seed
     guidance:{commit:pack.commit,packSha256:pack.packSha256,sha256:sha(guidanceBytes)}};
 }
 export function validateRelease(value){
-  need(value?.schema===1&&value.repository===WORLD_REPOSITORY&&value.kind==='dm-reference'&&Number.isSafeInteger(value.sequence)&&value.sequence>0,'Choose an official world reference release.');
+  need([1,2].includes(value?.schema)&&value.repository===WORLD_REPOSITORY&&value.kind==='dm-reference'&&Number.isSafeInteger(value.sequence)&&value.sequence>0,'Choose an official world reference release.');
   need(same(value.dependencies,releaseDependencies()),'This release needs a different desktop or rules version. Existing selections are unchanged.');
   const {world,guidance}=value;
+  if(value.schema===2){
+    const {delta}=value;
+    need(hex64.test(value.base)&&hex40.test(world?.commit)&&hex40.test(world?.tree)&&hex64.test(world?.indexSha256)&&
+      delta?.file===deltaFile&&hex64.test(delta.sha256)&&Number.isSafeInteger(delta.bytes)&&delta.bytes>0&&delta.bytes<=8*mb,
+      'Invalid reviewed release.');
+    return value;
+  }
   need(hex40.test(world?.commit)&&hex64.test(world?.indexSha256)&&hex64.test(world?.sha256)&&hex40.test(guidance?.commit)&&hex64.test(guidance?.packSha256)&&hex64.test(guidance?.sha256),'Incomplete reference release.');
   return value;
 }
@@ -70,12 +78,12 @@ function changedEntries(oldIndex,index){
   const change={added:0,changed:0,removed:0};
   for(const row of index.entries){
     if(prior.get(row.path)!==row.gitBlob){
-      need(!/^(rulesets|world\/setting-rules)\//.test(row.path),'A rules change requires a reviewed upgrade.');
+      need(!lockedRule(row.path),'A rules change requires a reviewed upgrade.');
       change[prior.has(row.path)?'changed':'added']++;
     }
     prior.delete(row.path);
   }
-  need(![...prior.keys()].some(path=>/^(rulesets|world\/setting-rules)\//.test(path)),'Existing rules cannot be removed.');
+  need(![...prior.keys()].some(lockedRule),'Existing rules cannot be removed.');
   change.removed=prior.size;
   return change;
 }
@@ -85,18 +93,21 @@ function changedEntries(oldIndex,index){
 export function checkContinuity(store,id,index){
   const current=new Map(index.entries.map(x=>[x.path,x.gitBlob]));
   const rows=store.db.prepare(`SELECT DISTINCT
-    json_extract(s.value,'$.path') AS path, json_extract(s.value,'$.gitBlob') AS blob
+    json_extract(s.value,'$.path') AS path, json_extract(s.value,'$.gitBlob') AS blob, json_extract(s.value,'$.sha256') AS digest
     FROM accepted_events a, json_each(a.evidence_json,'$.sources') s
     WHERE a.campaign_id=? AND s.type='object' AND json_extract(s.value,'$.indexSha256') IS NOT NULL`).iterate(id);
-  for(const {path,blob} of rows){
-    need(current.get(path)===blob,'This release changes a source already cited in play. Keep the current revision pending reconciliation.','RELEASE_CONFLICT');
+  for(const {path,blob,digest} of rows){
+    const replacement=index.editions?.[path];
+    need(current.get(path)===blob&&(!replacement||!digest||digest===replacement.sha256),'This release changes a source already cited in play. Keep the current revision pending reconciliation.','RELEASE_CONFLICT');
   }
 }
 export function releaseSelection(store,id){
   const selection=store.preferences(id).referenceRelease;
   if(!selection)return null;
   const valid=p=>p?.world?.repository===WORLD_REPOSITORY&&hex40.test(p.world.commit)&&hex64.test(p.world.indexSha256)&&
-    p.world.policyVersion===WORLD_POLICY_VERSION&&hex40.test(p.world.tree)&&p.guidance?.repository===WORLD_REPOSITORY&&hex40.test(p.guidance.commit)&&hex64.test(p.guidance.packSha256)&&Number.isSafeInteger(p.sequence)&&p.sequence>=0;
+    p.world.policyVersion===WORLD_POLICY_VERSION&&hex40.test(p.world.tree)&&p.guidance?.repository===WORLD_REPOSITORY&&hex40.test(p.guidance.commit)&&hex64.test(p.guidance.packSha256)&&Number.isSafeInteger(p.sequence)&&p.sequence>=0&&
+    (!p.publication||(hex40.test(p.publication.commit)&&hex64.test(p.publication.sha256)))&&
+    (!p.atlas||(p.atlas.repository===WORLD_REPOSITORY&&hex40.test(p.atlas.commit)&&hex64.test(p.atlas.catalogueSha256)));
   need(selection.schema===1&&valid(selection.active)&&(!selection.previous||valid(selection.previous)),'The local release selection is invalid.');
   return selection;
 }
@@ -153,6 +164,65 @@ export async function stageRelease(world,guidance,raw,download){
   return {index,fetched,next:{sequence:descriptor.sequence,world:world.snapshot(index).pin,guidance:(await guidance.snapshot({commit:pack.commit})).pin}};
 }
 
+
+// A publication branch commit is independent of the source commit. Include
+// the former and the manifest hash in the portable selection so another PC can
+// recover this exact release after later promotions.
+const releaseRoot=commit=>'https://raw.githubusercontent.com/'+WORLD_REPOSITORY+'/'+commit+'/desktop/release-content/';
+const stageMemo=new WeakMap();
+export function describeChanges(sequence,index,body,bytes) {
+  return {schema:2,kind:'dm-reference',sequence,repository:WORLD_REPOSITORY,dependencies:releaseDependencies(),
+    base:body.base, world:{commit:index.commit,tree:index.tree,indexSha256:index.indexSha256},
+    delta:{file:deltaFile,bytes:bytes.length,sha256:sha(bytes)}};
+}
+async function stageChanges(world,guidance,visual,descriptor,download,publication) {
+  const {delta}=validateRelease(descriptor);
+  const compressed=await download(delta.file,delta.bytes);
+  need(compressed.length===delta.bytes && sha(compressed)===delta.sha256,'The reviewed changes failed their checksum.');
+  const body=json(gunzipSync(compressed,{maxOutputLength:24*mb}));
+  const base=world.seedIndex;
+  need(base && base.indexSha256===descriptor.base,'These changes require a different bundled edition.');
+  const {index,guidance:scoped}=reviewDelta(base,body);
+  need(same(descriptor,describeChanges(descriptor.sequence,index,body,compressed)),'Published world and reviewed changes differ.');
+  // Only a changed, approved atlas invokes the existing catalogue verifier.
+  // Raster bytes remain lazy. This never updates another campaign's selection.
+  const atlas=body.atlas ? (await visual?.snapshot(body.atlas))?.pin : null;
+  need(!body.atlas || same(atlas,body.atlas),'The atlas requires a compatible desktop edition.');
+  const guide=scoped ? guidance.stageScoped(scoped) : guidance.seed;
+  need(guide,'The approved instruction base is missing.');
+  const pin=(await guidance.snapshot({commit:guide.commit})).pin;
+  need(pin.packSha256===guide.packSha256,'Instruction selection changed during download.');
+  for(const row of body.updates)world.stageEdition(row);
+  world.cacheIndex(index);
+  const next={sequence:descriptor.sequence,world:world.snapshot(index).pin,
+    guidance:pin,...(atlas?{atlas}:{}),publication};
+  return {index,next,fetched:1};
+}
+
+export async function restoreRelease(service,id){
+  const selected=releaseSelection(service.store,id)?.active;
+  const world=service.worldRepository,guide=service.projectGuidance,visual=service.visualRepository;
+  if(!selected?.publication)return;
+  const key=sha(JSON.stringify(selected));
+  if(stageMemo.get(world)===key)return;
+  const {commit,sha256}=selected.publication;
+  const cached=world.cachedIndex(selected.world.commit,selected.world.indexSha256);
+  if(cached?.indexSha256===selected.world.indexSha256 &&
+     Object.keys(cached.editions||{}).every(path=>world.hasObject(cached,{path})) &&
+     guide?.cached(selected.guidance.commit)?.packSha256===selected.guidance.packSha256 &&
+     (!selected.atlas || visual?.cachedIndex(selected.atlas.commit)?.catalogueSha256===selected.atlas.catalogueSha256)){
+    stageMemo.set(world,key);
+    return;
+  }
+  const download=(name,limit)=>world.fetchBytes(releaseRoot(commit)+name,limit);
+  const bytes=await download('shared-release.json',32768);
+  need(sha(bytes)===sha256,'The saved publication proof no longer matches. The turn is unchanged.');
+  const {next}=await stageChanges(world,guide,visual,json(bytes),download,selected.publication);
+  need(same(next,selected),'An imported world selection conflicts with the original edition.','RELEASE_CONFLICT');
+  stageMemo.set(world,key);
+}
+
+
 export function currentWorldPin(store,id,state=store.load(id)){
   const choice=releaseSelection(store,id);
   if(choice)return choice.active.world;
@@ -173,7 +243,8 @@ async function localSelection(store,id,world,guidance){
   const bundledMatch=bundled.world.indexSha256===worldPin.indexSha256&&bundled.guidance.packSha256===guidancePin.packSha256;
   return {sequence:bundledMatch?bundled.sequence:0,world:worldPin,guidance:guidancePin};
 }
-async function verifyLocal(world,guidance,candidate){
+async function verifyLocal(world,guidance,candidate,visual){
+  if(candidate.atlas) need(visual?.cachedIndex(candidate.atlas.commit)?.catalogueSha256===candidate.atlas.catalogueSha256,'The previous approved atlas is not cached.');
   const snapshot=await world.open({...candidate.world,offline:true});
   need(same(snapshot.pin,candidate.world),'The locally staged catalogue changed.');
   const pack=guidance.cached(candidate.guidance.commit);
@@ -182,7 +253,10 @@ async function verifyLocal(world,guidance,candidate){
   return snapshot.index;
 }
 export class ReferenceReleases{
-  constructor(world,guidance){
+  constructor(world,guidance,{channel='main',visual=null}={}){
+    need(['main','desktop/shared-references'].includes(channel),'Unknown reference publication channel.');
+    this.channel=channel;
+    this.visual=visual;
     this.world=world;
     this.guidance=guidance;
     this.offer=null;
@@ -191,18 +265,25 @@ export class ReferenceReleases{
     this.offer=null;
     unlocked(store,id);
     const {revision}=store.load(id),{world,guidance}=this;
+    await restoreRelease({store,worldRepository:world,projectGuidance:guidance,visualRepository:this.visual},id);
     const current=await localSelection(store,id,world,guidance);
-    const prior=world.cachedIndex(current.world.commit);
+    const prior=world.cachedIndex(current.world.commit,current.world.indexSha256);
     need(prior&&prior.indexSha256===current.world.indexSha256,'The current source catalogue is missing. Open the campaign with its pinned revision before comparing changes.');
     let next,index,fetched=0,channel=null;
     if(rollback){
       next=releaseSelection(store,id)?.previous;
       need(next,'There is no earlier cached release to restore.');
-      index=await verifyLocal(world,guidance,next);
+      index=await verifyLocal(world,guidance,next,this.visual);
     }else{
       // One channel lookup pins the descriptor and every subsequent download.
       // No repository tree crawl, GitHub sign-in or campaign upload is required.
-      const metadata=json(await world.fetchBytes('https://api.github.com/repos/'+WORLD_REPOSITORY+'/commits/main',8*mb));
+      let metadata;
+      try { metadata=json(await world.fetchBytes('https://api.github.com/repos/'+WORLD_REPOSITORY+'/commits/'+encodeURIComponent(this.channel),8*mb)); }
+      catch(error){
+        if(error.code==='WORLD_NETWORK_UNAVAILABLE'&&/\((404|422)\)/.test(error.message))
+          return {available:false,message:'The review channel is unavailable. Your current references are unchanged.'};
+        throw error;
+      }
       need(hex40.test(metadata.sha),'Invalid GitHub release channel.');
       channel=metadata.sha;
       const download=(filename,max)=>world.fetchBytes('https://raw.githubusercontent.com/'+WORLD_REPOSITORY+'/'+channel+'/desktop/release-content/'+filename,max);
@@ -213,10 +294,17 @@ export class ReferenceReleases{
         throw error;
       }
       const descriptor=validateRelease(json(releaseBytes));
-      if(current.world.indexSha256===descriptor.world.indexSha256&&current.guidance.packSha256===descriptor.guidance.packSha256)
+      if(this.channel!=='main')need(descriptor.schema===2,'Only reviewed changes may be published on this channel.');
+      const previous=releaseSelection(store,id)?.previous;
+      if(previous?.publication&&previous.sequence===descriptor.sequence)
+        need(previous.publication.sha256===sha(releaseBytes),'An earlier release number was reused. Keep the current references.');
+      if(current.world.indexSha256===descriptor.world.indexSha256&&
+        (descriptor.schema===2?current.publication?.sha256===sha(releaseBytes):current.guidance.packSha256===descriptor.guidance.packSha256))
         return {available:false,message:'This campaign already uses the published references.'};
       need(current.sequence<descriptor.sequence,'The release is older or has reused an existing version. No change made.');
-      ({next,index,fetched}=await stageRelease(world,guidance,descriptor,download));
+      ({next,index,fetched}=descriptor.schema===2?
+        await stageChanges(world,guidance,this.visual,descriptor,download,{commit:channel,sha256:sha(releaseBytes)}) :
+        await stageRelease(world,guidance,descriptor,download));
     }
     const changes=changedEntries(prior,index);
     checkContinuity(store,id,index);
@@ -227,6 +315,7 @@ export class ReferenceReleases{
     // No hidden story names, NPCs, document paths or secret plot details to the UI.
     return {available:true,token,rollback,campaignId:id,revision,sequence:next.sequence,
       from:current.world.commit,to:next.world.commit,changes,channel,fetched,
+      atlasChanged:current.atlas?.catalogueSha256!==next.atlas?.catalogueSha256,
       guidanceChanged:current.guidance.packSha256!==next.guidance.packSha256};
   }
   async adopt(store,id,token){
@@ -235,7 +324,7 @@ export class ReferenceReleases{
     this.offer=null;
     const {current,next,revision}=review;
     unlocked(store,id);
-    const index=await verifyLocal(this.world,this.guidance,next);
+    const index=await verifyLocal(this.world,this.guidance,next,this.visual);
     const stillCurrent=await localSelection(store,id,this.world,this.guidance);
     unlocked(store,id);
     need(same(current,stillCurrent)&&store.load(id).revision===revision,'This preview expired. Review the release again.','STALE_RELEASE');

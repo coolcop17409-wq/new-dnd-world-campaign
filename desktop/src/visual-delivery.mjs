@@ -1,5 +1,8 @@
 import { createHash } from 'node:crypto';
-import { json } from './store.mjs';
+import { json, museumSourceURL } from './store.mjs';
+import { REFERENCE_SOURCES } from './reference-images.mjs';
+import { reviewReferences } from './visual-review.mjs';
+import { narrativeIntroductions } from './visual-introductions.mjs';
 
 const copy=value=>structuredClone(value);
 const list=value=>Array.isArray(value)?value:[];
@@ -16,7 +19,7 @@ export const VISUAL_DM_TOOLS=[
  {type:'function',name:'show_visual',description:'Attach an existing verified raster image to this reply. Uses only a retrieved asset identity; arbitrary URLs, markup and generated artwork are forbidden. Subjects must already be player-known or actually introduced in this staged turn. References illustrate appearance without establishing facts, equipment, relationships, actions or secrets. Persisted bytes survive restart and portable export.',strict:true,parameters:schema({assetId:field('string','Exact catalogue ID from search_visuals, or an approved atlas ID.'),subjects:subjectsField,caption:field('string','Brief accurate image caption. Reference art must not be described as a literal photograph or new canon.')})},
  {type:'function',name:'visual_unavailable',description:'Record a brief visible notice for a required image that could not be delivered after checking existing sources, or an approved canonical gallery unavailable to this app. For an OOC reference search with no suitable result, use the returned reference subject. This preserves play and the original likeness; it does not authorize fabrication or generation.',strict:true,parameters:schema({subjects:subjectsField,reason:field('string','Brief honest player-facing reason, at most 600 characters; omit internal diagnostics and private preparation.')})}
 ];
-export const VISUAL_DM_GUIDE=`For each new scene and each first introduced person, creature or object, use search_visuals and show_visual before completing the reply. The image itself is attached beside your narration after a verified local save. One appropriate picture may cover multiple actually visible subjects; a map does not portray an NPC. Keep canonical player and companion likenesses, reuse unchanged scenes, and never generate art. Search previews and Markdown image URLs are not delivery. If the approved likeness or a fitting existing image cannot be retrieved, use visual_unavailable with the affected known subject and continue the actual play. All reference art is illustrative, not a source of in-game discoveries, items, actions or secrets. A VISUAL_REVIEW_REQUIRED response contains the exact public missing subject records; satisfy them with a real attachment or an honest unavailable notice. This is presentation only and never creates a gameplay event.`;
+export const VISUAL_DM_GUIDE=`For each new scene and each first introduced person, creature or object, use search_visuals and show_visual before completing the reply. The image itself is attached beside your narration after a verified local save. One appropriate picture may cover multiple actually visible subjects; a map does not portray an NPC. Keep canonical player and companion likenesses, reuse unchanged scenes, and never generate art. Search previews and Markdown image URLs are not delivery. If the approved likeness or a fitting existing image cannot be retrieved, use visual_unavailable with the affected known subject and continue the actual play. All reference art is illustrative, not a source of in-game discoveries, items, actions or secrets. A VISUAL_REVIEW_REQUIRED response contains the exact public missing subject records; satisfy them with a real attachment or an honest unavailable notice. Search by a short generic visual description with atmosphere, lighting, culture, activity and distinguishing features, never private names, plot details, player text or URLs. Use actual thumbnail matches when available. If only local pixel characteristics and metadata are available, do not claim to have inspected the subject. Skip guesses. Use a different search phrase if the results are unsuitable. Check incidental discoveries including inside dialogue and combat. An illustration: ID refers only to an exact phrase in your proposed reply. Use that ID for a picture or unavailable notice, keep the phrase if true and never create a game record just to illustrate prose. This is presentation only and never creates a gameplay event.`;
 
 const sceneId=state=>state.scene?.locationId||state.scene?.id;
 const subjectKey=subject=>`${['person','creature'].includes(subject.kind)?'actor':subject.kind}:${subject.id}`;
@@ -29,6 +32,10 @@ function publicActor(state,id){
 }
 function subjectRecord(state,subject,asset,ctx) {
  need(subject&&Object.keys(subject).every(k=>['kind','id','label'].includes(k))&&['scene','person','creature','object','reference'].includes(subject.kind)&&text(subject.id,180)&&text(subject.label,300),'Choose an exact player-known visual subject.');
+ if(subject.id.startsWith('illustration:')){
+  need(list(ctx.proseSubjects).some(row=>json(row)===json(subject)),'Only an exact phrase identified in the staged narration can be illustrated.','VISUAL_SUBJECT_PRIVATE');
+  return copy(subject);
+ }
  let record;
  if(subject.kind==='scene') {
   need(subject.id===sceneId(state)||subject.id===state.scene?.id,'Scene art must refer to the current accepted or staged scene.');record=state.scene;
@@ -72,22 +79,51 @@ export async function executeVisualTool(service,ctx,name,args) {
   const kind=args.kind??null,query=args.query.trim();
   const local=ctx.visualSnapshot.search(query,{...(kind==='world-map'||kind==='city-map'?{kind}:{}),limit:10});
   const words=query.toLocaleLowerCase().split(/\s+/).filter(Boolean);
-  const cached=service.store.listMedia(ctx.id).filter(asset=>words.every(word=>`${asset.name} ${asset.subject||''} ${asset.locationName||''}`.toLocaleLowerCase().includes(word)));
-  const results=copy([...cached,...(Array.isArray(local)?local:local?.results||[])]);let notice=null;
-  const approved=cached.some(a=>a.provider==='approved-local');
-  if(!approved&&service.referenceImages&&!['world-map','city-map'].includes(kind)){
-   try{const found=await service.referenceImages.search(query,{limit:8,kind:kind||'reference'});results.push(...list(found?.results));notice=found?.notice||null;}
-   catch(error){notice='Internet image search is unavailable; verified local images remain available.';}
+  const known=service.store.listMedia(ctx.id);
+  const history=recentVisuals(service,ctx);
+  const normalize=v=>String(v||'').toLocaleLowerCase().trim();
+  const matchingHistory=new Set(history.filter(item=>item.kind==='visual'&&list(item.subjects).some(s=>normalize(s.label)===normalize(query))).map(item=>item.asset?.sha256));
+  const tokenized=value=>' '+normalize(value).replace(/[^\p{L}\p{N}]+/gu,' ').trim()+' ';
+  const phrase=tokenized(query);
+  const mentions=value=>text(value,300)&&phrase.includes(tokenized(value));
+  const matchingActors=[...knownActors(ctx.state)].filter(id=>mentions(publicActor(ctx.state,id)?.name));
+  // Avoid querying public collections with literal hidden NPC names,
+  // unrevealed items or URLs. Only generic descriptions should leave the app.
+  const withheld=allActors(ctx.state).some(a=>mentions(a.name)&&normalize(publicActor(ctx.state,a.id)?.name)!==normalize(a.name))||
+    list(ctx.state.world?.objects).some(o=>o.discovered!==true&&mentions(o.name))||
+    /(?:[a-z][a-z0-9+.-]*:\/\/|[\r\n@]|\b(?:token|secret|password)=)/i.test(query);
+  const matches=asset=>words.every(word=>normalize([asset.name,asset.subject,asset.locationName].join(' ')).includes(word));
+  const canonical=known.filter(a=>a.provider==='approved-local'&&(matchingActors.includes(a.canonicalSubjectId)||matches(a)));
+  const cached=known.filter(a=>a.provider!=='approved-local'&&(matchingHistory.has(a.sha256)||matches(a)));
+  const shared=copy(Array.isArray(local)?local:local?.results||[]);
+  const results=[...canonical,...cached,...shared];
+  const map=['city-map','world-map'].includes(kind);
+  const fixed=canonical.length>0||matchingActors.some(id=>canonicalSubject(ctx.state,{kind:'person',id}));
+  const reused=results.some(a=>!['world-map','city-map'].includes(a.kind)&&
+    (matchingHistory.has(a.sha256)||normalize(a.subject)===normalize(query)||normalize(a.name)===normalize(query)));
+  let notice=null,review=null;
+  if(withheld)notice='Local matches only. Search by a generic visible description without personal or hidden details.';
+  if(!withheld&&!fixed&&!reused&&service.referenceImages&&!map){
+   try{
+    const found=await service.referenceImages.search(query,{limit:8,kind:kind||'reference',providers:REFERENCE_SOURCES});
+    const fresh=list(found?.results);
+    review=await reviewReferences(service,ctx,query,kind,fresh).catch(()=>null);
+    const rank=a=>review?.matches?.includes(a.id)?review.matches.indexOf(a.id):100;
+    results.push(...fresh.sort((a,b)=>rank(a)-rank(b)));
+    notice=found?.notice||null;
+   }catch{notice='Internet image search is unavailable. Verified local images remain available.';}
   }
-  const unique=[...new Map(results.map(asset=>[asset.id,asset])).values()].slice(0,18);
+  const seen=new Set();
+  const unique=results.filter(asset=>!seen.has(asset.id)&&seen.add(asset.id)).slice(0,18);
   for(const asset of unique)appendSource(ctx,{kind:'visual-candidate',asset});
   const reference={kind:'reference',id:'visual-search:'+createHash('sha256').update(json({query,kind})).digest('hex').slice(0,24),label:query};
-  appendSource(ctx,{kind:'visual-search',query,subjectKind:kind,reference,resultIds:unique.map(a=>a.id),notice});
+  appendSource(ctx,{kind:'visual-search',query,subjectKind:kind,reference,resultIds:unique.map(a=>a.id),notice,...(review?{review}:{})});
   // During play a search query is never a public subject. Return the exact
   // staged identities, including objects, so the DM can attach or explain
   // missing artwork without inventing a discovery or exposing a private name.
   const subjects=ctx.ooc ? {reference} : {requiredSubjects:visualRequirements(service,ctx).slice(0,12)};
   return {privateToDM:true,results:unique.map(metadataOnly),...subjects,notice,delivered:false,
+   review:review||{status:'no visual check'},priority:'Use approved likenesses, suitable verified campaign images, then shared art. For new web imagery prefer review.matches. Never use a rejected or unrelated image. Metadata alone cannot prove a match.',
    instruction:ctx.ooc ? 'Use show_visual for an appropriate image or the returned reference for a failed OOC search.'
     : 'Use the exact matching requiredSubjects entry with show_visual or visual_unavailable. A newly seen local item needs its actual item and discovery records first. Never reveal, move or grant an object just to illustrate a mention.'};
  }
@@ -96,6 +132,8 @@ export async function executeVisualTool(service,ctx,name,args) {
   const fromAtlas=atlasAsset(ctx,args.assetId),pinned=fromAtlas||candidate(ctx,args.assetId)||service.store.listMedia(ctx.id).find(asset=>asset.id===args.assetId);
   need(pinned,'Search for this exact image before displaying it.','VISUAL_SOURCE_UNAVAILABLE');
   const subjects=checkedSubjects(ctx,args.subjects,pinned);
+  const check=[...ctx.evidence.sources].reverse().find(row=>row.review?.checked?.some(a=>a.id===pinned.id))?.review;
+  if(check?.status==='reviewed')need(check.matches.includes(pinned.id),'The selected thumbnail did not fit this search. Choose a suitable match or try a different query.','VISUAL_UNAVAILABLE');
   for(const subject of subjects){
    if(pinned.provider==='approved-local')need(['person','creature'].includes(subject.kind)&&subject.id===pinned.canonicalSubjectId,'A local portrait belongs only to its approved character.','VISUAL_CANONICAL_REQUIRED');
    if(canonicalSubject(ctx.state,subject)||service.store.listMedia(ctx.id).some(a=>a.provider==='approved-local'&&a.canonicalSubjectId===subject.id))need(pinned.canonicalSubjectId===subject.id&&pinned.referenceOnly!==true,'This character needs its approved likeness; an internet lookalike cannot replace it. Use an honest unavailable notice while the approved gallery is unavailable.','VISUAL_CANONICAL_REQUIRED');
@@ -104,8 +142,18 @@ export async function executeVisualTool(service,ctx,name,args) {
   }
   const prior=service.store.listMedia(ctx.id).find(asset=>asset.id===pinned.id&&asset.sourceCommit===pinned.sourceCommit);
   let loaded=prior?service.store.getMedia(ctx.id,prior.sha256):null;
-  if(!loaded)loaded=fromAtlas?await ctx.visualSnapshot.load(args.assetId):await service.referenceImages?.load(args.assetId,pinned);
+  if(!loaded){
+   try{loaded=fromAtlas?await ctx.visualSnapshot.load(args.assetId):await service.referenceImages?.load(args.assetId,pinned);}
+   catch(error){
+    // Fail closed for this candidate. An unavailable optional cache file
+    // cannot veto the turn or silently downgrade a corrupted campaign save.
+    if(['VISUAL_CACHE_UNSAFE','VISUAL_CACHE_CORRUPT','ENOENT','EACCES'].includes(error.code))
+      fail('This reference could not be verified. Use another existing image or an unavailable notice.','VISUAL_UNAVAILABLE');
+    throw error;
+   }
+  }
   need(loaded?.asset&&loaded?.data,'The verified image could not be loaded.','VISUAL_SOURCE_UNAVAILABLE');
+  if(check)need(check.checked.find(a=>a.id===pinned.id).sha256===loaded.asset.sha256,'The displayed image no longer matches its inspected thumbnail.','VISUAL_SOURCE_INVALID');
   const stored=service.store.putMedia(ctx.id,loaded),asset=metadataOnly({...loaded.asset,sha256:stored.sha256});
   const result={kind:'visual',schemaVersion:1,asset,subjects,caption:args.caption.trim(),referenceOnly:asset.referenceOnly===true};
   const existing=ctx.evidence.outcomes.find(item=>item.kind==='visual'&&item.asset?.sha256===asset.sha256&&json(item.subjects)===json(subjects));
@@ -123,6 +171,13 @@ export async function executeVisualTool(service,ctx,name,args) {
   });
   need(subjects.length>0&&subjects.length<=12&&new Set(subjects.map(subjectKey)).size===subjects.length,'Choose distinct affected visual subjects.');
   const canonical=subjects.every(subject=>canonicalSubject(ctx.state,subject));
+  if(!ctx.reviewAttempt?.replay||ctx.reviewAttempt.failureCode==='VISUAL_SEARCH_REQUIRED')need(subjects.every(subject=>canonicalSubject(ctx.state,subject)||
+    ctx.evidence.sources.some(source=>source.kind==='visual-search'&&(!source.subjectKind||source.subjectKind===subject.kind||
+     source.subjectKind==='reference'||subject.kind==='reference'||source.subjectKind==='city-map'&&subject.kind==='scene'||
+     ['person','creature'].includes(subject.kind)&&['person','creature'].includes(source.subjectKind)||
+     // One scene search may be used to illustrate a group in that scene.
+     source.subjectKind==='scene'&&subjects.some(s=>s.kind==='scene')))),
+    'Search for the uncovered subject or a scene showing the subjects together.','VISUAL_SEARCH_REQUIRED');
   need(canonical||ctx.evidence.sources.some(source=>source.kind==='visual-search'),'Check the existing image sources before claiming imagery is unavailable.','VISUAL_SEARCH_REQUIRED');
   const result={kind:'visual-unavailable',schemaVersion:1,subjects,reason:args.reason.trim()};
   if(!ctx.evidence.outcomes.some(item=>item.kind==='visual-unavailable'&&json(item.subjects)===json(subjects)))ctx.evidence.outcomes.push(result);
@@ -131,7 +186,7 @@ export async function executeVisualTool(service,ctx,name,args) {
  fail('Unknown visual presentation tool.');
 }
 
-function safeSourceURL(value){try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&['github.com','raw.githubusercontent.com','commons.wikimedia.org','creativecommons.org','www.gnu.org','gnu.org','artlibre.org','www.wikidata.org'].includes(u.hostname);}catch{return false;}}
+function safeSourceURL(value){if(museumSourceURL(value))return true;try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&['github.com','raw.githubusercontent.com','commons.wikimedia.org','creativecommons.org','www.gnu.org','gnu.org','artlibre.org','www.wikidata.org'].includes(u.hostname);}catch{return false;}}
 function publicSubjects(value){return Array.isArray(value)&&value.length>0&&value.length<=12&&value.every(s=>s&&['scene','person','creature','object','reference'].includes(s.kind)&&text(s.id,180)&&text(s.label,300));}
 function publicImage(item){const a=item?.asset;return item?.kind==='visual'&&item.schemaVersion===1&&publicSubjects(item.subjects)&&text(item.caption,600)&&/^[a-f0-9]{64}$/.test(a?.sha256||'')&&text(a.id,180)&&['image/png','image/jpeg','image/webp'].includes(a.mediaType)&&Number.isSafeInteger(a.width)&&a.width>0&&Number.isSafeInteger(a.height)&&a.height>0&&(safeSourceURL(a.sourceUrl)||(a.provider==='approved-local'&&a.sourceUrl==='local-portrait:'+a.sha256&&item.subjects.every(s=>s.id===a.canonicalSubjectId)));}
 
@@ -142,12 +197,19 @@ export function visualNotes(evidence) {
  return list(evidence?.outcomes).filter(item=>item?.kind==='visual-unavailable'&&item.schemaVersion===1&&publicSubjects(item.subjects)&&text(item.reason,600)).map(item=>({subjects:copy(item.subjects),reason:item.reason,text:`Image unavailable for ${item.subjects.map(s=>s.label).join(', ')}: ${item.reason}`}));
 }
 
+function recentVisuals(service,ctx){
+ // One bounded history query for a single in-memory turn. Never share across
+ // requests, saves, or a restarted operation.
+ if(ctx.request?.requestId)return ctx.priorVisuals??=service.store.visualHistory?.(ctx.id,400)||[];
+ return service.store.visualHistory?.(ctx.id,400)||[];
+}
 export function visualRequirements(service,ctx) {
  if(ctx.ooc)return [];
- const previous=service.store.visualHistory?.(ctx.id,400)||[];
+ const previous=recentVisuals(service,ctx);
  const handled=new Set(previous.flatMap(item=>list(item.subjects).map(subjectKey)));
  const required=[],state=ctx.state,base=ctx.base ?? state;
- const currentScene=sceneId(state),moved=currentScene!==sceneId(base);
+ const currentScene=sceneId(state),moved=currentScene!==sceneId(base)||
+   state.scene?.id!==base.scene?.id||state.scene?.name!==base.scene?.name||state.scene?.mapId!==base.scene?.mapId;
  if(currentScene&&text(state.scene?.name,300)&&(moved||!handled.has(`scene:${currentScene}`)))required.push({kind:'scene',id:currentScene,label:state.scene.name});
  const before=knownActors(base);
  for(const record of list(state.known?.actors)){
@@ -158,11 +220,34 @@ export function visualRequirements(service,ctx) {
  const visibleInventory=s=>[s.character,...list(s.party)].filter(Boolean).flatMap(a=>list(a.inventory));
  const oldObjects=new Set([...list(base.world?.objects).filter(o=>o.discovered===true),...visibleInventory(base)].map(o=>o.id));
  for(const item of [...list(state.world?.objects).filter(o=>o.discovered===true),...visibleInventory(state)])if(!oldObjects.has(item.id)&&text(item.name,300))required.push({kind:'object',id:item.id,label:item.name});
+ for(const phrase of list(ctx.proseSubjects))required.push(phrase);
  return [...new Map(required.map(s=>[subjectKey(s),s])).values()];
 }
-export function assertVisualCoverage(service,ctx) {
- const handled=new Set(list(ctx.evidence.outcomes).filter(item=>['visual','visual-unavailable'].includes(item.kind)&&item.schemaVersion===1).flatMap(item=>list(item.subjects).map(subjectKey)));
+export function assertVisualCoverage(service,ctx,draft='',attempts=0) {
+ if(ctx.ooc)return {complete:true};
+ const state=ctx.state;
+ ctx.proseSubjects=[];
+ if(draft){
+  const prior=recentVisuals(service,ctx);
+  // A draft-only reference cannot become a way to bypass canonical portraits
+  // or to reveal an existing hidden identity. Exclusions never leave this check.
+  const exclusions=[state.scene?.name,...allActors(state).flatMap(a=>[a.name,a.publicName,...list(a.inventory).map(i=>i.name)]),
+    ...list(state.known?.actors).map(a=>a.name),...list(state.world?.objects).map(a=>a.name)];
+  ctx.proseSubjects=narrativeIntroductions(draft,{location:sceneId(state),excluded:exclusions,
+    seen:new Set(prior.flatMap(row=>list(row.subjects).map(s=>s.id)))});
+ }
+ const phrases=new Set(ctx.proseSubjects.map(s=>s.id));
+ const relevant=row=>!draft||!['visual','visual-unavailable'].includes(row.kind)||
+   !list(row.subjects).some(s=>s.id.startsWith('illustration:')&&!phrases.has(s.id));
+ const handled=new Set(list(ctx.evidence.outcomes).filter(item=>relevant(item)&&['visual','visual-unavailable'].includes(item.kind)&&item.schemaVersion===1).flatMap(item=>list(item.subjects).map(subjectKey)));
  const missing=visualRequirements(service,ctx).filter(subject=>!handled.has(subjectKey(subject)));
- if(missing.length)fail(`Visual delivery is required for these player-known subjects. Attach an existing appropriate image with show_visual, or check the sources and use visual_unavailable without delaying play. Missing subjects: ${JSON.stringify(missing.slice(0,4))}`,'VISUAL_REVIEW_REQUIRED');
+ if(missing.length&&attempts<2)fail(`Visual delivery is required for these player-known subjects. Attach an existing appropriate image with show_visual, or check the sources and use visual_unavailable without delaying play. Missing subjects: ${JSON.stringify(missing.slice(0,4))}`,'VISUAL_REVIEW_REQUIRED');
+ // A completed, lawful reply must not be trapped in an image retry loop.
+ // Record the absence of delivery without claiming a provider searched.
+ for(let offset=0;offset<missing.length;offset+=12){
+  ctx.evidence.outcomes.push({kind:'visual-unavailable',schemaVersion:1,subjects:missing.slice(offset,offset+12),
+    reason:'No verified illustration was attached to this reply.'});
+ }
+ if(draft)ctx.evidence.outcomes=ctx.evidence.outcomes.filter(relevant);
  return {complete:true};
 }

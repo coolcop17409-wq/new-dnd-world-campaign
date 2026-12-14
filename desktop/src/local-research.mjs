@@ -18,7 +18,7 @@ const need=(ok,message)=>{if(!ok)throw Object.assign(Error(message),{code:'INVAL
 const norm=v=>String(v||'').toLowerCase().normalize('NFKD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
 const slug=v=>norm(v).replaceAll(' ','-');
 const maps=new WeakMap();
-async function geography(snap){
+export async function geography(snap){
  const entry=snap?.index?.entries?.find(e=>e.path==='world/geography/hierarchy-v1.json');
  if(!entry||typeof snap.document!=='function')return null;
  const key=snap.repository||snap;
@@ -61,8 +61,8 @@ export async function sceneLeads(snap,state,placeId=null,topic='city',input=''){
   seen.add(id);pending.push(...n.parent_ids||[]);
   nodes.push({id,name:n.name,kind:n.kind,parentIds:n.parent_ids,source:n.source?.path});
  }
- const city=nodes.find(n=>n.kind==='city'||n.source?.startsWith('content/city-maps/'));
- const cityKey=city?.source?.match(/city-maps\/([a-z0-9-]+)\.json$/)?.[1]||slug(city?.name?.split(' / ')[0]);
+ const city=nodes.find(n=>n.kind==='city'||n.kind==='city_state'||n.source?.startsWith('content/city-maps/'));
+ const cityKey=(g?.ids.get(city?.id)?.city_map?.path||city?.source)?.match(/city-maps\/([a-z0-9-]+)\.json$/)?.[1]||slug(city?.name?.split(' / ')[0]);
  const continent=slug(nodes.find(n=>n.kind==='continent')?.name);
  const routes=await sourceRoutes(snap,state,{nodes,cityKey,continent,topic,input});
  const {sources,...routing}=routes||{sources:[],leads:[]};

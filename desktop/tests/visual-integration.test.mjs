@@ -99,3 +99,44 @@ test('a first visual observation retains its public description until the NPC ac
  assert.equal(state.known.actors.find(actor=>actor.id==='nessa-reed').name,'Nessa Reed');
  assert.equal(f.store.load(f.id).known.actors.some(actor=>actor.id==='nessa-reed'),false,'A test observation cannot write an accepted campaign event.');
 });
+
+test('prose-only introductions are checked and missing art cannot hold an otherwise valid reply hostage',async t=>{
+ const f=fixture(t),requestId='visual-fallback';
+ const text='A messenger holds up a brass key.';
+ f.rounds.push(response([],text),request=>{
+   assert.match(request.input.at(-1).content,/VISUAL_REVIEW_REQUIRED/);
+   assert.match(request.input.at(-1).content,/brass key/);
+   return response([],text);
+ },response([],text));
+ await submit(f,'I take a moment to look around.',requestId);
+ const view=projectAtlasImages(f.store,f.id,f.game.view(f.id),await f.visualRepository.snapshot());
+ assert.equal(view.transcript.at(-1).content,text);
+ assert.ok(view.transcript.at(-1).visualNotices.some(n=>n.subjects.some(s=>s.label==='brass key')));
+ assert.equal(f.store.pending(f.id).length,0);
+ assert.equal(f.store.events(f.id).length,0);
+ assert.equal(f.store.load(f.id).character.inventory.some(i=>i.name==='brass key'),false);
+ assert.equal(f.rounds.length,0);
+});
+
+test('retry reconstructs the same narrative-only visual identities, with no repeated search or event',async t=>{
+ const f=fixture(t),requestId='visual-resume';
+ const text='A bell rings. A merchant shows a lantern.';
+ const repeat=()=>response([],text);
+ let searches=0;
+ f.game.referenceImages={search:async()=>{searches++;return {results:[]};}};
+ f.rounds.push(repeat(),response([call('search_visuals',{kind:'scene',query:'street with merchant and lantern'})]),request=>{
+   const result=JSON.parse(request.input.at(-1).output);
+   assert.ok(result.requiredSubjects.some(s=>s.label==='lantern'));
+   return response([call('visual_unavailable',{subjects:result.requiredSubjects,reason:'The fixture has no matching images.'})]);
+ },new Error('interrupted after presentation'));
+ await assert.rejects(submit(f,'I glance down the road.',requestId),/interrupted/);
+ const before=f.store.receipts(f.id,requestId);
+ f.rounds.push(repeat());
+ await f.game.retry({campaignId:f.id,requestId});
+ await f.game.retry({campaignId:f.id,requestId});
+ const after=f.store.receipts(f.id,requestId);
+ for(const prior of before)assert.deepEqual(after.find(r=>r.operationId===prior.operationId),prior);
+ assert.equal(searches,1);
+ assert.equal(f.store.events(f.id).length,0);
+ assert.equal(f.store.history(f.id).at(-1).content,text);
+});

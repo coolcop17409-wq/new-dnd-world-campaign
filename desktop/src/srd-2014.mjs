@@ -35,3 +35,29 @@ export function lookup2014({query,key,start}){
  const source={kind:'srd-2014',repository:db.repo,commit:db.commit,path:best.source.path,gitBlob:best.source.blob,key:best.key,sha256:hash(body),start:offset,end};
  return {...result,key:best.key,text:body.slice(offset,end),nextStart:end<body.length?end:null,complete:!offset&&end===body.length,sourceReferences:[source]};
 }
+
+// Exact names, never a fuzzy stat-block substitution. Build once from the
+// checksum-verified 2014 catalogue and keep campaign terms out of this index.
+let names;
+export function exact2014Mentions(text, tables=['monsters','spells','conditions'], limit=2) {
+  if(!names){
+    names=new Map();
+    for(const [table,{rows}] of Object.entries(data().tables))for(const row of rows){
+      const name=norm(row.name);
+      if(!name||name.length<3)continue;
+      const key=name.split(' ')[0];
+      if(!names.has(key))names.set(key,[]);
+      names.get(key).push({table,key:table+'/'+row.index,name:row.name,phrase:name});
+    }
+  }
+  const words=norm(text).split(' '), matches=[];
+  for(let i=0;i<words.length&&matches.length<limit;i++){
+    const candidates=(names.get(words[i])||[]).filter(e=>tables.includes(e.table) &&
+      words.slice(i,i+e.phrase.split(' ').length).join(' ')===e.phrase).sort((a,b)=>b.phrase.length-a.phrase.length);
+    const [first,second]=candidates;
+    if(!first||second?.phrase===first.phrase||matches.some(m=>m.key===first.key))continue;
+    matches.push(first);
+    i+=first.phrase.split(' ').length-1;
+  }
+  return matches.map(({key,name})=>lookup2014({key,query:name,start:0}));
+}

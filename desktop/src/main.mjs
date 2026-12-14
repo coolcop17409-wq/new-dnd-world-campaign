@@ -324,7 +324,7 @@ async function initialize(){
  worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});
  visualRepository=new VisualRepository({cacheDir:path.join(userData,'visual-cache')});visualSnapshot=await visualRepository.snapshot();
  projectGuidance=new ProjectGuidance({cacheDir:path.join(userData,'project-guidance')});guidanceSnapshot=await projectGuidance.snapshot();
- referenceReleases=new ReferenceReleases(worldRepository,projectGuidance);
+ referenceReleases=new ReferenceReleases(worldRepository,projectGuidance,{channel:'desktop/shared-references',visual:visualRepository});
  referenceImages=new ReferenceImages({cacheDir:path.join(userData,'reference-images')});createService();
  if(store.list().some(c=>c.id===config.lastCampaignId))activeId=config.lastCampaignId;
  if(activeId)await warmAtlas(activeId);

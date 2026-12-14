@@ -1,4 +1,5 @@
 // Player projection only. Shared artwork never grants discovery or changes a save.
+import { museumSourceURL } from './store.mjs';
 import { publicVisualAttachments, visualNotes } from './visual-delivery.mjs';
 
 const hashPattern=/^[a-f0-9]{64}$/;
@@ -57,6 +58,7 @@ export function projectAtlasImages(store,id,view,snapshot){
 }
 
 export function safeVisualSource(asset){
+  if(asset?.provider==='cleveland-art'&&museumSourceURL(asset.sourceUrl))return asset.sourceUrl;
   let url;try{url=new URL(asset?.sourceUrl);}catch{return null;}
   if(url.protocol!=='https:'||url.username||url.password||url.port)return null;
   if(url.hostname==='commons.wikimedia.org'&&url.pathname.startsWith('/wiki/File:'))return url.href;

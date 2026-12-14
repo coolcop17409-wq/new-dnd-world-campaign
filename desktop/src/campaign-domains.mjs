@@ -2,6 +2,7 @@
  * All state in this module is PRIVATE. Only projectCampaignDomains is renderer-safe.
  */
 import { createHash } from 'node:crypto';
+import { postRoutine, postShift, routineLiability } from './estate-import.mjs';
 
 const copy = value => structuredClone(value);
 const need = (value, message) => { if (!value) throw new Error(message); };
@@ -214,6 +215,7 @@ function accountPost(state, op, eventId) {
   const a = state.estates[op.accountId]; need(a?.enabled === true, 'Estate baseline is unavailable or unreconciled');
   need(integer(op.beforeCashCp) && op.beforeCashCp === a.cashCp && nonnegative(op.amountCp) && op.amountCp > 0, 'Stale estate cash or invalid amount');
   const amount = op.amountCp, ref = op.referenceId;
+  need(!(a.routine && op.kind==='incur_expense' && (routineLiability(ref)||ref==='BT-NONLABOR')), 'Use the rate register for accrued routine liabilities.');
   const record = (kind, classification) => {
     need(safeId(ref), 'Stable bill/receivable identity required');
     const records = a[kind];
@@ -234,7 +236,7 @@ function accountPost(state, op, eventId) {
 }
 
 /** Returns new state only after the whole accepted transaction validates. */
-export function applyDomainTransaction(state, tx) {
+export function applyDomainTransaction(state, tx, {readRates,readShift}={}) {
   need(state?.schemaVersion === 1 && safeId(tx?.id), 'Invalid domain transaction');
   const hash = digest(tx), previous = state.receipts[tx.id];
   if (previous) { need(previous.digest === hash, 'Domain idempotency identity reused with different content'); return copy(state); }
@@ -277,6 +279,11 @@ export function applyDomainTransaction(state, tx) {
       need(['closed', 'blocked'].includes(op.outcome) && text(op.action), 'Actual estate disposition required');
       need(campaignMoment(op.nextCheck) > opAt, 'Estate next review must follow actual cutoff');
       if (op.outcome === 'closed') { need(nonnegative(op.closedThroughDay) && op.closedThroughDay === row.review.closedThroughDay + 1 && op.closedThroughDay < Math.floor(opAt / 1440) && refList(op.prerequisiteRefs), 'Only the next completed source-verified day can close'); row.review.closedThroughDay = op.closedThroughDay; }
+      if (op.routine) postRoutine(row,op,event.id,next.receipts,tx.operations,readRates);
+      if (own(op,'repeatShiftDay')) {
+        need(op.routine==='from-register'&&typeof readShift==='function','Only verified registered shifts can enter inventory.');
+        postShift(row,op,readShift(),event.id);
+      }
       row.review.previous = receipt; row.review.nextCheck = op.nextCheck; row.review.lastBasis = op.basis; row.review.lastEvent = event.id; checked.add(`estate:${op.accountId}`);
     } else if (op.type === 'estate_post') accountPost(next, op, event.id);
     else if (op.type === 'estate_transfer') {
