@@ -26,7 +26,7 @@ export async function authorizeDMOperation(service,ctx,operation){
   const original=rows.find(row=>row.operationId===originalId);
   const attempt=ctx.reviewAttempt, failed=attempt?.rejected;
   // A different operation family cannot inherit or replace this failed step.
-  if(failed && failed.originalId!==originalId && !attempt.replay){
+  if(failed && failed.originalId!==originalId && (!attempt.replay || attempt.failureCode==='OPERATION_COLLISION')){
     throw Object.assign(new Error('Keep each distinct step separate. Do not replace an earlier proposal or retry a refused choice.'),{code:'OPERATION_COLLISION'});
   }
   let receiptId=originalId, prior=original;
@@ -38,7 +38,7 @@ export async function authorizeDMOperation(service,ctx,operation){
     need(failed.tool===attempt.tool && original.spec.proposal.actorId===proposal.actorId &&
       original.spec.proposal.changes?.actionId===proposal.changes?.actionId,
       'This is a different action. Keep the earlier step unresolved and do not transfer its permission.','OPERATION_COLLISION');
-    need(attempt.tool!=='roll_dice' && !rows.some(r=>r.operationId.startsWith('dice:')&&r.spec.semanticOperation===operation.operationId),
+    need(attempt.tool!=='roll_dice',
       'This step already has fixed dice or stakes. Keep the original result and do not change or repeat the roll.','OPERATION_COLLISION');
     // Canonical JSON ignores key insertion order. Every distinct correction
     // must pass the same independent permission check against the original text.

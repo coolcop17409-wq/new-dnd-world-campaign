@@ -23,7 +23,7 @@ const mechanism=(operationId,step)=>call('resolve_action',{operationId,basis:'Th
 const attempt=subjectId=>fiction('operate',{kind:'attempt',actorId:'hero',description:'Try the control.',outcome:'uncertain',subjectId});
 const watch=()=>fiction('watch',{kind:'attempt',actorId:'dellen-saye',description:'Keep watch for Orlan.',outcome:'uncertain',subjectId:'orlan-voss'});
 const shutter=side=>fiction('shutter-'+side,{kind:'shutter',actorId:'rue-alken',side});
-const consent=()=>fiction('agree',{kind:'relationship',fromId:'rue-alken',toId:'hero',public:true,disposition:'Willing to close both shutters.',agreement:{kind:'help'}});
+const consent=()=>fiction('agree',{kind:'relationship',fromId:'rue-alken',toId:'hero',public:true,disposition:'Willing to close both shutters.',agreement:{kind:'help',scope:'shutters'}});
 const checks=rows=>rows.filter(x=>x.operationId.startsWith('authority:'));
 
 function fixture(t,prepare=()=>{}) {
@@ -61,7 +61,7 @@ function fixture(t,prepare=()=>{}) {
   }
   prepare(state);
   store.create(state);
-  return {id,dir,requestId,rounds,reviews,decisions,get store(){return store;},
+  return {id,dir,requestId,rounds,reviews,decisions,get store(){return store;},get game(){return game;},
     receipts:()=>store.receipts(id,requestId),state:()=>store.load(id),
     submit:()=>game.submit({campaignId:id,expectedRevision:0,input:message,requestId}),
     retry:()=>game.retry({campaignId:id,requestId}),restart(){store.close();open();}};
@@ -177,4 +177,90 @@ test('a player request alone cannot move Rue or substitute the player at her con
   await f.retry();
   assert.equal(f.state().revision,0);
   assert.equal(f.reviews.length,0);
+});
+
+const skill=skillId=>call('resolve_action',{operationId:'check',dc:10,basis:'A delegated skill check in the fixture.',
+  commandJson:JSON.stringify({kind:'action',actionId:'check',skillId})});
+const diceRows=f=>f.receipts().filter(row=>row.operationId.startsWith('dice:'));
+
+for(const when of ['before draw','after draw','after checkpoint']){
+  test('a corrected check resumes without losing or repeating a roll on disconnect '+when,async t=>{
+    const f=fixture(t,state=>{state.authority.delegateDice=true;});
+    const draw=f.game.draw.bind(f.game);
+    f.game.draw=(...args)=>{
+      if(when==='before draw')throw new Error('disconnected');
+      const result=draw(...args);
+      if(when==='after draw')throw new Error('disconnected');
+      return result;
+    };
+    f.rounds.push(reply(skill('invalid-skill')),reply(skill('athletics')));
+    if(when==='after checkpoint')f.rounds.push(new Error('disconnected'));
+    await assert.rejects(f.submit(),/disconnected/);
+    const dice=diceRows(f);
+    assert.equal(dice.length,when==='before draw'?0:1);
+    f.restart();
+    f.rounds.push(reply(finish()),say('The check resolves.'));
+    await f.retry();
+    await f.retry();
+    assert.equal(f.reviews.length,2);
+    assert.equal(diceRows(f).length,1);
+    assert.equal(diceRows(f)[0].result.source,'node_crypto_randomInt');
+    if(dice.length)assert.deepEqual(diceRows(f),dice);
+    assert.equal(f.state().revision,1);
+    assert.equal(f.store.events(f.id).length,1);
+  });
+}
+
+test('a failed step that already drew dice cannot change the stakes or the skill',async t=>{
+  const f=fixture(t,state=>{state.authority.delegateDice=true;});
+  const draw=f.game.draw.bind(f.game);
+  f.game.draw=(...args)=>{
+    draw(...args);
+    throw Object.assign(new Error('fixture failure after the draw'),{code:'INVALID_ACTION'});
+  };
+  const alteredDC=skill('athletics');
+  alteredDC.arguments.dc=3;
+  f.rounds.push(reply(skill('athletics')),reply(skill('perception')),request=>{
+    assert.equal(lastResult(request).code,'OPERATION_COLLISION');
+    return reply(alteredDC);
+  },request=>{
+    assert.equal(lastResult(request).code,'OPERATION_COLLISION');
+    return reply(finish(false));
+  },say('The original check remains unresolved.'));
+  await f.submit();
+  assert.equal(diceRows(f).length,1);
+  assert.equal(diceRows(f)[0].result.dc,10);
+  assert.equal(f.reviews.length,1);
+  assert.equal(f.state().revision,0);
+});
+
+
+test('a different type of step under an existing ID is recoverable after restart',async t=>{
+  const f=fixture(t);
+  f.rounds.push(reply(attempt('missing-control')),reply(mechanism('operate','vent')),request=>{
+    assert.equal(lastResult(request).code,'OPERATION_COLLISION');
+    throw new Error('disconnected');
+  });
+  await assert.rejects(f.submit(),/disconnected/);
+  f.restart();
+  f.rounds.push(reply(finish(false)),say('Which control?'));
+  await f.retry();
+  assert.equal(f.reviews.length,1);
+  assert.equal(f.state().revision,0);
+});
+
+test('general help or withdrawn consent cannot operate the shutters',async t=>{
+  const f=fixture(t);
+  const generic=fiction('lookout-help',{kind:'relationship',fromId:'rue-alken',toId:'hero',public:true,disposition:'Willing to watch.',agreement:{kind:'help'}});
+  const withdraw=fiction('withdraw',{kind:'relationship',fromId:'rue-alken',toId:'hero',public:true,disposition:'Refuses to proceed.'});
+  f.rounds.push(reply(generic,shutter('left')),request=>{
+    assert.match(lastResult(request).message,/agree/);
+    return reply(consent(),withdraw,shutter('right'));
+  },request=>{
+    assert.match(lastResult(request).message,/agree/);
+    return reply(finish());
+  },say('The shutters stay open.'));
+  await f.submit();
+  assert.equal(f.state().scene.markers.length,1);
+  assert.equal(f.state().world.mechanism?.covered.left??false,false);
 });

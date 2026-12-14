@@ -189,7 +189,7 @@ export async function runOpenDM({
   const semanticOperations = new Map(), callIds = new Set();
   // Rebuild this only from earlier, verified failed calls in this request.
   // A review on its own is not evidence that an action failed to apply.
-  const rejectedReviews = new Map();
+  const rejectedReviews = new Map(), rolledFailures = new Map();
   let input = clone(context.input), finalText = null, newRounds = 0, callCount = 0;
   const stream = (value, meta = {}) => onDelta(value, { requestId: request.requestId, phase: 'responding', ...meta });
   const recoverableFinalFeedback = [];
@@ -263,6 +263,10 @@ export async function runOpenDM({
         try {
           validateOpenToolArguments(args, definition.parameters);
           if(ctx.modern&&ctx.ooc&&!readNames.has(call.name)&&call.name!=='finish_turn')fail('ACTION_AUTHORITY_REQUIRED','This reference question cannot change the scene or roll dice. Answer it without a played event.');
+          if (semanticId && rolledFailures.has(semanticId)) {
+            need(rolledFailures.get(semanticId) === semanticKey, 'OPERATION_COLLISION',
+              'This step has fixed dice. Keep its exact original choices and result. Do not change or repeat the roll.');
+          }
           const prior = semanticId && semanticOperations.get(semanticId);
           if (prior) {
             need(prior.key === semanticKey, 'OPERATION_COLLISION', 'An already completed operation cannot be changed or repeated under the same identity.');
@@ -309,6 +313,7 @@ export async function runOpenDM({
         };
         const durable = receipt(toolReceiptId, spec, () => clone(saved));
         need(isDeepStrictEqual(saved, durable), 'REPLAY_MISMATCH', 'A replayed campaign operation changed. Preserve the pending request and its original evidence.');
+        if (semanticId && saved.failed && attempt.drewDice) rolledFailures.set(semanticId, semanticKey);
         if (semanticId && saved.failed && attempt.review) {
           rejectedReviews.set(semanticId, attempt.review);
         }

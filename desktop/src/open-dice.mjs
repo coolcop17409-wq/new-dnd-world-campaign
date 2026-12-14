@@ -34,6 +34,9 @@ export function drawOpenDice(service,ctx,operationId,purpose,{actorId,sides,coun
     const total=rollTotal(faces,sides,mode,modifier);
     return{id:`${operationId}:${purpose}`,...spec,faces,total,source:supplied?'player_reported':'node_crypto_randomInt',...(dc===null?{}:{success:total>=dc}),...(visibility==='dm'?{privateToDM:true}:{})};
   });
+  // Track execution order, including a replayed draw. Later receipts on disk
+  // may belong to a correction that has not been reached on this replay.
+  if(ctx.reviewAttempt)ctx.reviewAttempt.drewDice=true;
   if(!ctx.evidence.rolls.some(row=>row.id===result.id))ctx.evidence.rolls.push(copy(result));
   return result;
 }

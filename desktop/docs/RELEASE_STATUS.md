@@ -1,4 +1,4 @@
-# Desktop 0.6.7-alpha.1 — interrupted DM turns
+# Desktop 0.6.7-alpha.2 — interrupted DM turns
 
 Reopen the same save and use **Retry response** on the interrupted message. A corrected proposal can receive a new permission review after the app verifies that the earlier step failed without applying. Completed steps, rolls, refusals and original reviews stay fixed. The app still stops for conflicting saved evidence. The save format and live campaign writer are unchanged.
 

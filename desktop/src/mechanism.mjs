@@ -61,11 +61,12 @@ export function closeHelperShutter(ctx,args,helpers,{actorId,side}){
    'Use a known helper actually present at the controls.');
  const agreement=s.world.localAgreements?.[actorId+':help'];
  const relationship=s.world.directedRelationships?.[actorId+'->'+s.character.id];
- const consent=agreement?.withId===s.character.id && agreement.sourceLocationId===d.locationId &&
+ const consent=agreement?.scope==='shutters' && agreement.withId===s.character.id && agreement.sourceLocationId===d.locationId &&
    relationship?.agreement?.kind==='help' && relationship.public===true &&
    relationship.provenance?.requestId===ctx.request.requestId &&
    agreement.provenance?.operationId===relationship.provenance.operationId;
- need(consent||s.world.relationships?.[actorId]?.mechanismHelp===true,
+ const priorHelp=s.world.relationships?.[actorId]?.mechanismHelp===true && !relationship;
+ need(consent||priorHelp,
    'The helper must independently agree to work the controls. A player instruction alone is insufficient.');
  need(side==='left'||side==='right','Specify exactly one shutter.');
  const result=operate(ctx,args,helpers,d,'cover-'+side,helper);
