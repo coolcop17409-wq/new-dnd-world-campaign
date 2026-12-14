@@ -145,6 +145,10 @@ try {
   assert.equal((await current(page)).id,importedId);
   assert.deepEqual(await decode(page.locator('.message-visuals img')),chat);
   assert.deepEqual(state(await current(page)),state(before));
+  await page.getByRole('button',{name:'Settings and backups',exact:true}).click();
+  await page.getByRole('button',{name:'Check recent image searches',exact:true}).click();
+  await page.getByText('No image searches were recorded in the last 12 turns.',{exact:true}).waitFor();
+  assert.deepEqual(state(await current(page)),state(before),'Reading search diagnostics leaves gameplay untouched.');
   await writeFile(path.join(output,'visual-ui-smoke.json'),JSON.stringify({status:'passed',syntheticProvider:true,realAccount:false,realGameplay:false,productionSingletonObserved:process.env.SDND_CLOUD_TCP_ONLY!=='1',metadata:security,image:chat,checks:['wheel anchor, no parent scroll, drag from pin, click to inspect and fit map','approved GitHub city raster decoded in atlas and chat','opaque verified local image URL; unknown hashes and path queries rejected','source button opens only the verified source through privileged IPC','no unrelated diagram pins on map raster','click-to-enlarge and Escape restore focus','explicit missing-image notice with no fabricated link','new non-V character retains all state during OOC image viewing','deduplicated image survives portable export/import and application restart','native preload and IPC; renderer sandbox and context isolation enabled']},null,2));
   console.log('PASS: approved raster displays in atlas/chat, enlarges, and survives export/import/restart without gameplay changes.');
 } catch(error) {

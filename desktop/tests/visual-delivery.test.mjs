@@ -292,10 +292,23 @@ test('reviewed web images work offline and survive portable import, rejected ima
  assert.equal(ctx.evidence.sources.at(-1).web.approved,1);
  await show(service,ctx,scene,found.results[0].id);commit(store,ctx);
  const [image]=publicVisualAttachments(ctx.evidence);assert.equal(image.sourceUrl,source);
+ // A non-collection host must remain valid in the campaign media index.
+ assert.equal(store.listMedia('one')[0].sourceUrl,source);
+ const {projectAtlasImages}=await import('../src/visual-projection.mjs');
+ const page=projectAtlasImages(store,'one',{scene:ctx.state.scene,transcript:store.history('one')},null);
+ assert.equal(page.scene.illustration.url,'sdnd://app/media/'+image.sha256);
+ assert.equal(page.transcript.at(-1).visuals[0].sourceUrl,source);
  assert.equal(safeVisualSource(store.getMedia('one',image.sha256).asset),source);
  const file=join(dir,'web.sdndsave');store.exportCampaign('one',file);
  const imported=store.importCampaign(file);assert.ok(store.getMedia(imported.id,image.sha256).data.equals(data));
+ assert.equal(store.listMedia(imported.id)[0].sourceUrl,source);
  assert.equal(store.events('one').length,0);assert.equal(web,2);
+ store.close();const reopened=new CampaignStore(dir,{readOnly:true});
+ try{
+  assert.equal(reopened.listMedia('one')[0].sourceUrl,source);
+  assert.equal(reopened.listMedia(imported.id)[0].sourceUrl,source);
+  assert.equal(reopened.listMedia('two').length,0);
+ }finally{reopened.close()}
 });
 
 test('the same portrait appears once per reply and keeps the named subject in current and historical views',async t=>{

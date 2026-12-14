@@ -29,7 +29,7 @@ const local:Record<string,string>={
 function explain({route,web,review}:Lookup){
   if(!web)return local[route]||"This older search has no web diagnostics.";
   if(web.status!=="results")return reason[web.status]||"Web search status is unknown.";
-  const counts=web.indexed+" web candidates · "+web.loaded+" loaded · "+web.approved+" approved.";
+  const counts=web.indexed+(web.indexed===1?" web candidate · ":" web candidates · ")+web.loaded+" loaded · "+web.approved+" approved.";
   if(web.approved)return counts;
   if(!web.loaded)return counts+" No usable picture could be downloaded.";
   if(review==="reviewed")return counts+" No new web picture was retained after review.";

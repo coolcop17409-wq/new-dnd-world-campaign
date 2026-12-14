@@ -256,7 +256,7 @@ export function validatedMediaAsset(asset,data) {
   for(const key of ['width','height','bytes','sha256'])requireThat(result[key]===facts[key],'MEDIA_INTEGRITY','Image metadata does not match its actual bytes.');
   if(result.provider==='approved-local'||String(result.sourceUrl).startsWith('local-portrait:'))
     requireThat(result.sourceUrl==='local-portrait:'+facts.sha256&&result.provider==='approved-local'&&result.id==='portrait:'+facts.sha256&&validId(result.canonicalSubjectId)&&result.sourcePath==='owner-selected'&&result.sourceCommit===facts.sha256&&result.kind==='person'&&result.referenceOnly===false,'MEDIA_INVALID','Invalid local portrait.');
-  if(result.provider==='cleveland-art'||museumSourceURL(result.sourceUrl)){
+  if(result.provider==='cleveland-art'||(result.provider!=='openai-web'&&museumSourceURL(result.sourceUrl))){
     requireThat(museumSourceURL(result.sourceUrl)&&result.provider==='cleveland-art'&&result.sourceUrl.endsWith('/'+result.sourcePath)&&
       result.referenceOnly===true&&result.mediaType==='image/jpeg'&&result.license==='CC0 1.0'&&result.licenseUrl==='https://creativecommons.org/publicdomain/zero/1.0/'&&
       result.id==='cma:'+result.sourceCommit&&/^[a-f0-9]{64}$/.test(result.sourceCommit)&&mediaText(result.attribution,1000),'MEDIA_INVALID','Invalid CC0 collection source.');
@@ -761,7 +761,7 @@ export class CampaignStore {
   }
   listMedia(id) {
     this._campaign(id);if(!this.hasMediaTable)return [];
-    return this.db.prepare('SELECT sha256,asset_json FROM media_assets WHERE campaign_id=? ORDER BY sha256').all(id).map(row=>{const asset=parse(row.asset_json);requireThat(asset.sha256===row.sha256&&/^[a-f0-9]{64}$/.test(row.sha256)&&publicMediaURL(asset.sourceUrl),'MEDIA_INTEGRITY','Image metadata is damaged.');return clone(asset);});
+    return this.db.prepare('SELECT sha256,asset_json FROM media_assets WHERE campaign_id=? ORDER BY sha256').all(id).map(row=>{const asset=parse(row.asset_json);requireThat(asset.sha256===row.sha256&&/^[a-f0-9]{64}$/.test(row.sha256)&&(asset.provider==='openai-web'?webAssetValid(asset):publicMediaURL(asset.sourceUrl)),'MEDIA_INTEGRITY','Image metadata is damaged.');return clone(asset);});
   }
 
   _exportPayload(id) {
