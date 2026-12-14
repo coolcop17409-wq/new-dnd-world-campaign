@@ -5,10 +5,95 @@
   "mode": "scheduled",
   "pr_number": 111,
   "request_sha": "bdb1770fa64afd9899309ffe84f716fa15ec7335",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr111-d1c11fee",
   "started_at": "2026-12-14T16:39:57.826Z",
   "claim_expires_at": "2026-12-14T17:08:57.826Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-14T16:40:53.634Z",
+  "tested_sha": "bf0bc98ac3d73225e1d83582860d7eb871b1ce35",
+  "phase_commits": {
+    "claim": "2add401ab014f11d5d08b86c02e715d31c29bca5"
+  },
+  "summary": "Verified shops coverage through Day462 11:00. Seven market source blobs match prior verified coverage; no due or unbound reviews, pending accepted effects or pending shops handoffs. No stock changes, RNG or gameplay advancement.",
+  "commands": [
+    {
+      "command": "python3 automation/sync_validate.py --scope shops",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS",
+        "scope": "shops",
+        "findings": [],
+        "notes": [],
+        "affected_files": [],
+        "source_hashes": {}
+      }
+    },
+    {
+      "command": "python3 automation/magic_shop_review_queue.py --campaign-day 462",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS",
+        "campaign_day": 462,
+        "due_count": 0,
+        "due_reviews": [],
+        "unbound_count": 0
+      }
+    }
+  ],
+  "source_shas": {
+    "trackers/csv/magic-shops/v-design-references.csv": "1a25be6b55321d2546e1a44da8a753bc689f20e0",
+    "trackers/csv/magic-shops/templates.csv": "3e6e3b2a3f760652bd473580d6435f257bf98fe0",
+    "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c",
+    "trackers/csv/magic-shops/rules.csv": "75cd47483ee0f1dca3e5399f0048c66c3f7adba6",
+    "trackers/csv/magic-shops/restock-candidates.csv": "b8addb036484432a00af18cf78a2ab69d04af3ec",
+    "trackers/csv/magic-shops/events.csv": "da8fba939bda20a38803f8722a1460139f897b51",
+    "trackers/csv/magic-shops/dealers.csv": "9ba7a3d0281dbd6e53ed9aa85efac82fcc9ef075",
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition": "21164e045c6e7b2e871ee34941f1fd12d846df09",
+    "profile": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "activation": "fb7be05411d06de7589f3669de6d6f8a6919bfcf",
+    "writer_lock": "1d2e0e96280bee380393766acf2eb053d3f768dc",
+    "request": "bdb1770fa64afd9899309ffe84f716fa15ec7335"
+  },
+  "validation": {
+    "same_repository": true,
+    "marker_only_diff": true,
+    "marker_sha": "efce14c7d5d558291dbd6a69b05a996a29375bf8",
+    "request_pin_matches": true,
+    "definition_pin_matches": true,
+    "instance_pins_match": true,
+    "production_and_smoke_verified": true,
+    "source_commit_parent_verified": true,
+    "prior_result_absent_at_expected_head": "bf0bc98ac3d73225e1d83582860d7eb871b1ce35",
+    "claim_readback_verified": true,
+    "cooperative_writer": "IDLE; receipt-only pass, no owner lease needed",
+    "runtime_bundle_verified": true,
+    "openHot_executed_before_and_after": true,
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "live_revision": 0,
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "pending_accepted_facts": 0,
+    "due_reviews": 0,
+    "unbound_reviews": 0,
+    "pending_shops_handoffs": 0,
+    "market_owners_unchanged": true
+  },
+  "owner_refs": [
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261206-01",
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261207-01",
+    "trackers/csv/magic-shops/dealers.csv",
+    "trackers/csv/magic-shops/stock.csv",
+    "automation/handoffs/results/shops/HANDOFF-D435-SHOPS-ELAPSED-DEALER-REVIEWS-001.json"
+  ],
+  "changed_owner_paths": [],
+  "blocker": null,
+  "next_trigger": "Existing next dealer review or newly accepted relevant commitment, source change or shops handoff. Actual disclosure requires appropriate contact and knowledge.",
+  "limitations": "Current-cutoff market validation only, not a fresh whole-catalogue source audit or all-future-maintenance completion. No unrelated specialty audit or generated report publication.",
+  "prior_verified_result": "automation/jobs/results/JOB-SCHEDULED-SHOPS-20261213.json",
+  "delivery_id": "d1c11fee-f7dc-11f1-87ad-d2eb2df27872",
+  "automation_settings_changed": false
 }
