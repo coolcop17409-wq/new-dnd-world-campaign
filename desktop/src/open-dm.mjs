@@ -23,7 +23,7 @@ const RECOVERABLE = new Set([
   'WORLD_SOURCE_INVALID',
   'INVALID_CONTEXT_REQUEST', 'CONTEXT_RECORD_MISSING',
   'HAZARD_REVIEW_REQUIRED', 'SCHEME_REVIEW_REQUIRED',
-  'OPERATION_COLLISION',
+  'OPERATION_COLLISION', 'HELPER_REQUIRED',
   'VISUAL_REVIEW_REQUIRED', 'VISUAL_UNAVAILABLE', 'VISUAL_INVALID', 'VISUAL_SOURCE_DENIED',
   'VISUAL_SOURCE_UNAVAILABLE', 'VISUAL_SUBJECT_PRIVATE', 'VISUAL_CANONICAL_REQUIRED', 'VISUAL_SEARCH_REQUIRED',
   'VISUAL_NETWORK', 'VISUAL_NETWORK_UNAVAILABLE', 'VISUAL_RATE_LIMITED', 'VISUAL_ASSET_NOT_FOUND', 'VISUAL_SOURCE_INVALID',
@@ -130,6 +130,7 @@ function readEvidenceDelta(before, after) {
 export async function runOpenDM({
   service, campaignId, request, onDelta = () => {}, tools,
   buildContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, readOnlyTools = [],
+  failureGuidance = () => '',
   isRecoverableToolError = error => RECOVERABLE.has(error?.code),
   maxNewRounds = 24, maxTotalRounds = 96, maxToolCalls = 512,
   signal = service?.abortSignal,
@@ -186,6 +187,9 @@ export async function runOpenDM({
   const initialEvidence = clone(evidence);
   const readCache = new Map();
   const semanticOperations = new Map(), callIds = new Set();
+  // Rebuild this only from earlier, verified failed calls in this request.
+  // A review on its own is not evidence that an action failed to apply.
+  const rejectedReviews = new Map();
   let input = clone(context.input), finalText = null, newRounds = 0, callCount = 0;
   const stream = (value, meta = {}) => onDelta(value, { requestId: request.requestId, phase: 'responding', ...meta });
   const recoverableFinalFeedback = [];
@@ -253,6 +257,8 @@ export async function runOpenDM({
         const recorded = receipts.get(toolReceiptId)?.result;
         const semanticId = typeof args?.operationId === 'string' ? args.operationId : null;
         const semanticKey = semanticId ? hash({ name: call.name, arguments: args }) : null;
+        const attempt = { tool: call.name, replay: !!recorded, failureCode: recorded?.result?.code, rejected: rejectedReviews.get(semanticId) };
+        ctx.reviewAttempt = attempt;
         let result, saved;
         try {
           validateOpenToolArguments(args, definition.parameters);
@@ -296,14 +302,22 @@ export async function runOpenDM({
           saved = { result, readOnly: readNames.has(call.name), failed: true };
           if (!readNames.has(call.name)) ctx.actionErrors.push({ tool: call.name, operationId: semanticId, ...safeError(error) });
         }
+        delete ctx.reviewAttempt;
         if (!readNames.has(call.name)) saved.checkpoint = {
           state: stateDigest(ctx.state), evidence: hash(ctx.evidence),
           flags: Object.fromEntries(FLAGS.map(key => [key, clone(ctx[key])])), actionErrors: clone(ctx.actionErrors),
         };
         const durable = receipt(toolReceiptId, spec, () => clone(saved));
         need(isDeepStrictEqual(saved, durable), 'REPLAY_MISMATCH', 'A replayed campaign operation changed. Preserve the pending request and its original evidence.');
+        if (semanticId && saved.failed && attempt.review) {
+          rejectedReviews.set(semanticId, attempt.review);
+        }
         assertRunning();
-        const output=ctx.modern&&result?.ok===false?{...result,applied:false,instruction:'This failed. Do not imply that the action occurred. Address the exact missing prerequisite, ask for clarification or explain the real limitation. Preserve prior successes and dice.'}:result;
+        const output=ctx.modern&&result?.ok===false?{...result,applied:false,instruction:[
+          'This failed. Do not imply that the action occurred. Address the exact missing prerequisite, ask for clarification or explain the real limitation. Preserve prior successes and dice.',
+          'Keep a distinct ID per actor and step. Correct only an unapplied error. Do not retry a refusal, change a roll or repeat a completed action.',
+          failureGuidance(ctx,call,result)
+        ].filter(Boolean).join(' ')}:result;
         const publicRolls=ctx.modern&&ctx.evidence.rolls.slice(beforeEvidence.rolls.length).filter(r=>r.visibility==='public'&&!r.purpose?.startsWith('scheme-'));
         const delivered=publicRolls?.length&&output?.ok!==false&&!Array.isArray(output)&&typeof output==='object'?{...output,publicRolls}:output;
         input.push({ type: 'function_call_output', call_id: call.id, output: JSON.stringify(delivered) });

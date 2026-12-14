@@ -1,3 +1,9 @@
+# Desktop 0.6.7-alpha.1 — interrupted DM turns
+
+Reopen the same save and use **Retry response** on the interrupted message. A corrected proposal can receive a new permission review after the app verifies that the earlier step failed without applying. Completed steps, rolls, refusals and original reviews stay fixed. The app still stops for conflicting saved evidence. The save format and live campaign writer are unchanged.
+
+In the lens chamber a willing, present NPC can close the two shutters separately outside combat. The player's wheel operations remain separate from those closures and from any choice to lift the prism. Run `node --test tests/turn-corrections.test.mjs` after preparation to check this behavior with a scripted provider and disposable local saves.
+
 # Desktop 0.6.6-alpha.1 performance update
 
 Typing and streamed replies leave saved messages mounted. Dictation reads only public names from the verified local head for spelling hints. Microphone input is encoded in small blocks as it arrives. No model, rules, save schema or gameplay writer changed. Keep the same save folder when updating.

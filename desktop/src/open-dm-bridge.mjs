@@ -95,6 +95,12 @@ function validateBeforeFinish(service,ctx){
   for(const actor of before)if(actor.hp!==null)need(after.find(row=>row.id===actor.id)?.hp!=null,'Established actors and HP cannot disappear or become unknown.','INVALID_STATE');
 }
 
+function sceneGuidance(ctx){
+  const mechanism=ctx.content.adventure?.mechanism;
+  if(mechanism?.id!=='glass-pressure-engine'||ctx.state.scene.id!==mechanism.locationId)return '';
+  return 'Inspect the mechanism and actual actors. Decide NPC responses independently. Use record_fiction attempt for a lookout. Outside combat, if a known present NPC agrees to help with the shutters, record that public NPC-to-player relationship with agreement {kind:"help"} in this turn, then record_fiction eventJson {kind:"shutter",actorId,side:"left"|"right"} separately for each actual closure. Never use the player as a substitute. For the player only, use resolve_action commandJson {kind:"action",actionId:"mechanism",options:{step:"cover-left"|"cover-right"|"vent"|"lift"|"lift-active"}}. After both shutters are covered, operating the wheel needs two consecutive vent actions with distinct operation IDs. Check results, available actions and interruptions between steps. Never infer a lift. No extra time charge.';
+}
+
 export async function runOpenConversation(service,id,request,onDelta,legacyTools){
   const profile=presentationProfile(service,id,request);
   const prior=service.store.receipts(id,request.requestId);
@@ -126,9 +132,13 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
         model:ctx.requestModel,reasoningEffort:ctx.reasoningEffort,modern,localScene,toolChars:modern?JSON.stringify(tools).length:0,
         ...(profile?{reservedInstructionChars:instructionSuffix.length}:{}),
         ...(ctx.projectGuidance?{projectGuidance:ctx.projectGuidance}:{})});
-      context.instructions+=instructionSuffix;return context;
+      const guidance=sceneGuidance(ctx);
+      context.instructions+=instructionSuffix+(guidance?'\n'+guidance:'');return context;
     },
     readOnlyTools:[...WORLD_NAMES,...CONTEXT_NAMES,'inspect','inspect_source_domains',...(profile?.visuals?[...VISUAL_NAMES]:[]),...(profile?.guidance?['project_guidance_read']:[]),...RESEARCH_TOOLS.map(t=>t.name)].filter(n=>names.has(n)),
+    // Older interrupted requests retain their pinned context and tool schemas.
+    // Attach current calculator usage to a rejection, never change saved calls.
+    failureGuidance:sceneGuidance,
     beforeReply:ctx=>profile?.visuals?assertVisualCoverage(service,ctx):undefined,
     executeTool:async(ctx,name,args)=>{
       if(modern&&RESEARCH_TOOLS.some(t=>t.name===name)){const result=await research(service,ctx,name,args);references(ctx,result);return result;}
@@ -149,6 +159,11 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
         let command;try{command=JSON.parse(args.commandJson);}catch{need(false,'The calculator needs a valid typed command JSON.');}
         need(command&&!Object.hasOwn(command,'rolls')&&!Object.hasOwn(command,'intentVersion'),'Dice and authority cannot be supplied in a calculator command.');
         service.validateCommand(command);
+        // Old, checkpointed calls predate the NPC route. Reproduce their result.
+        if(command.actionId==='mechanism' && (!ctx.reviewAttempt?.replay || ctx.reviewAttempt.failureCode==='HELPER_REQUIRED')){
+          need(command.options?.actorId==null||command.options.actorId===ctx.state.character.id,
+            'This control would move the player. Use the helper shutter event for an NPC who agrees.','HELPER_REQUIRED');
+        }
         await authorizeDMOperation(service,ctx,{operationId:args.operationId,kind:'mechanical-action',actorId:ctx.state.character.id,summary:`Resolve ${command.actionId} from the actual player intention, including only the listed choices and their normal disclosed costs.`,changes:copy(command),sourceRefs:[]});
         const original=ctx.request.command,performed=ctx.performed;
         ctx.request={...ctx.request,command};ctx.performed=false;

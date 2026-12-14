@@ -1,3 +1,4 @@
+import {closeHelperShutter} from './mechanism.mjs';
 import {rollTotal,resourceDelta} from './mechanics-v5.mjs';
 import {LIVING_GUIDE,resolveLiving,questOwner} from './living-world.mjs';
 import {storageIndex,clearStorage,limitOf} from "./storage.mjs";
@@ -147,6 +148,12 @@ async function fiction(service, ctx, args) {
     return resolveLiving(service,ctx,args,event,{need,keys,text,safeId,integer,actorById,awake,remember,record,provenance,authorize,money,setMoney});
   }
   const common = ['kind'];
+  if (event.kind === 'shutter') {
+    keys(event, ['kind','actorId','side'], ['actorId','side']);
+    need(safeId(event.actorId), 'Identify the actual helper.');
+    const result=closeHelperShutter(ctx,args,service.mechanismHelpers(ctx),event);
+    return record(ctx, args, result, 'shutter');
+  }
   if (event.kind === 'location') {
     keys(event, [...common, 'id', 'name', 'description', 'parentId', 'mapId', 'localFiction'], ['id', 'name', 'description', 'localFiction']);
     need(safeId(event.id) && text(event.name, 200) && text(event.description, 6000) && event.localFiction === true, 'Describe a new local location.');
