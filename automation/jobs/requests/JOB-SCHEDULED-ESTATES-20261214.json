@@ -1,0 +1,19 @@
+{
+  "advances_gameplay": false,
+  "created_at": "2026-12-14T10:53:40.263225+00:00",
+  "definition_path": "automation/jobs/definitions/estates.md",
+  "definition_sha": "74c626582e42d5dfb572686223e6e417adf11893",
+  "instance_route": {
+    "campaign_id": "valenthia",
+    "profile_blob": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "profile_path": "campaigns/valenthia/profile.json",
+    "registry_blob": "1278635727c1e00435f34113e5cda0891798ca47",
+    "worker_scope": "legacy_valenthia"
+  },
+  "lane": "estates",
+  "mode": "scheduled",
+  "request_id": "JOB-SCHEDULED-ESTATES-20261214",
+  "retry_of": null,
+  "schema_version": 1,
+  "source_commit": "b87e7ed75e303ea9fdb6d252db44330e6e5b68b6"
+}
