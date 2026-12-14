@@ -5,10 +5,601 @@
   "mode": "scheduled",
   "pr_number": 112,
   "request_sha": "ad0647b03aa78d26fc6606d21195cb20e5231413",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr112-ead324c4",
   "started_at": "2026-12-14T18:20:38.971Z",
-  "claim_expires_at": "2026-12-14T18:49:38.971Z",
-  "advances_gameplay": false
+  "claim_expires_at": null,
+  "advances_gameplay": false,
+  "delivery_id": "ead324c4-f7ea-11f1-9f10-c777de70a8ab",
+  "completed_at": "2026-12-14T18:24:45Z",
+  "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+  "source_commit": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+  "phase_commits": [
+    {
+      "phase": "durable_claim",
+      "commit": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46"
+    }
+  ],
+  "summary": "Completed bounded maintenance checks and independently verified the changed quest scope. Accepted state, owner checkpoint and generated play views agree at Day462 11:00 with no pending projection. Legacy queues have terminal receipts. Overall evidence remains partial for original historical provenance, the first real runtime turn/projection and Atlas offline-browser/original-derivative coverage. No gameplay or owner changes.",
+  "validation": [
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain quests",
+      "exit_code": 0,
+      "output_sha256": "72dad61997fb8865a01c83345b3ac201453128d66a2841bc0ec9ee86100cff92",
+      "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+      "result": "PASS; dirty quests scope validated; 855-pin candidate receipt produced."
+    },
+    {
+      "command": "python3 -m unittest automation.test_recovery_storage_path automation.test_recovery_chunk_bridge automation.test_recovery_chunks automation.test_recovery_format automation.test_recovery_journal automation.test_recovery_batch automation.test_rng_gate automation.test_historical_dice automation.test_auto_sync_submit automation.test_play_handoff -v",
+      "exit_code": 0,
+      "output_sha256": "966287189a61b51995b2d29c536a60b61afdfa71001ae98e265bc4c20996b5a6",
+      "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+      "result": "PASS; 122 storage, bridge, recovery, format, RNG and submission regression tests."
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope checkpoint --phase final",
+      "exit_code": 0,
+      "output_sha256": "a5e5bf790bf6f672c894a742f3ba5743aab1eefea1b5080a39bcd4da555f69d9",
+      "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+      "result": "PASS; checkpoint header and scoped continuity validation."
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope characters --phase final",
+      "exit_code": 0,
+      "output_sha256": "6f26b6724268db6a590bf4e1f98009407212d5fe5aa345305cc5513085c2fb61",
+      "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+      "result": "PASS; character resource overlay validation."
+    },
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 0,
+      "output_sha256": "69b78b886e0b969679954e2a09785668b88006df062afcbd41ac4d7c6092f8b5",
+      "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+      "result": "PASS; final scoped synchronization validation."
+    },
+    {
+      "command": "python3 automation/quest_delivery.py --verify-cache",
+      "exit_code": 0,
+      "output_sha256": "b2975f4af6e9900f6811cbd76e0766a4d2df3785ec87aa8bd99d9cec2dfebfd3",
+      "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+      "result": "PASS; quest watchdog cache parity."
+    },
+    {
+      "command": "python3 automation/build_npc_active.py --check",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+      "result": "PASS; NPC active cache matches owning sources."
+    },
+    {
+      "command": "python3 automation/shared_adventure_packages.py",
+      "exit_code": 0,
+      "output_sha256": "799809d65ddcef4381ba473943b645256971d225b03360460f6a0607aa0a1302",
+      "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+      "result": "PASS; 126 template pins and 110 city inventory pins; 271 legacy operational links retained for semantic review; no ready package certified."
+    },
+    {
+      "command": "Read-only actual archive boundary compatibility_journal build; python3 engine/verify-legacy-cutoff.py; isolated build_dashboard.main and build_play_packet.make_packet byte comparisons",
+      "tested_sha": "5b09a75f1a2e8c978389c5d876c4ac0fd951b459",
+      "exit_code": 0,
+      "result": "PASS; 562 original records, 794 events, 681 immutable original files; rebuilt dashboard and PLAY_NOW exactly match committed bytes.",
+      "journal_canonical_digest": "45b18952ae985c3d81b15a36fd8ae99e3d73e38beb926c71f37e6ffafca15fa8"
+    }
+  ],
+  "playable_continuity": {
+    "status": "PASS",
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_projection": 0,
+    "head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "pinned_connector": {
+      "ref": "d546813174404196a68cf25c2969ef7da7fb0a2c",
+      "blob": "70ad7645ecdfd095503fb60b492519811a5c01f8",
+      "openHot_and_projectionStatus": "Executed at start and immediately before publication; partition inventory and guard verified by activation-pinned openHot."
+    },
+    "accepted_prefix_originals": 562,
+    "compatibility_journal_sha256": "45b18952ae985c3d81b15a36fd8ae99e3d73e38beb926c71f37e6ffafca15fa8",
+    "cutoff": "HISTORICAL_CUTOFF {\"status\": \"PASS\", \"original_events_verified\": 794, \"exact_archive_objects\": 787, \"archive_only_annotated_objects\": 7, \"exact_originals\": 562, \"original_blobs_unchanged\": 681, \"new_gameplay_events\": 0, \"historical_rng_authentication\": \"not claimed\"}",
+    "dashboard_exact_rebuild": true,
+    "play_now_exact_rebuild": true,
+    "checkpoint_chars": 3059,
+    "readme_chars": 6265,
+    "log_chars": 5842,
+    "active_journal_bytes": 43,
+    "cache_checkpoint_match": {
+      "runtime/SCENE_CACHE.md": true,
+      "runtime/REGION_PREP.md": true,
+      "runtime/NPC_ACTIVE.md": true
+    },
+    "history": "No complete 64-revision page; no history sealing or compaction.",
+    "historical_execution_authenticated": false
+  },
+  "domain_validation": {
+    "statuses": {
+      "continuity": "UNCHANGED_VERIFIED",
+      "characters": "UNCHANGED_VERIFIED",
+      "npcs": "UNCHANGED_VERIFIED",
+      "quests": "VALIDATION_REQUIRED",
+      "estates": "UNCHANGED_VERIFIED",
+      "shops": "UNCHANGED_VERIFIED",
+      "world_atlas": "SOURCE_REVIEW_REQUIRED",
+      "rules": "SOURCE_REVIEW_REQUIRED"
+    },
+    "published": [
+      "quests"
+    ],
+    "path": "automation/jobs/watermarks/quests.json",
+    "source_pins_verified": 855,
+    "guarded_head": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+    "scope": "Automated validator evidence only. No whole-domain semantic certification.",
+    "shared_integration": "Shared-world/package/continental code, tests and content unchanged since prior maintenance tested commit ccc7f6ca11556d792740dd8d45b8d39f10a19393. Prior 24-test evidence reused by unchanged pins; required shared package validator rerun."
+  },
+  "queue_review": {
+    "open_pr_count": 67,
+    "legacy_receipts": [
+      {
+        "pr": 50,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-8AE36E16716AD0EB36A5811B.json",
+        "ref": "325798b1bc861cd204629dbcbe0c6666e0b046c2",
+        "sha": "772be480f91a19137ffd6f4bd4b00fdb4327b76a",
+        "status": "superseded",
+        "unchanged": true
+      },
+      {
+        "pr": 49,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-C88471FFE6F000D303F91C8B.json",
+        "ref": "7def439870d618142d5608bc3c69cc0c41be6c15",
+        "sha": "ddfef71810e7f64c1e19750947289c5315c62418",
+        "status": "superseded",
+        "unchanged": true
+      },
+      {
+        "pr": 48,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-3F42A025536A1F8CBD9BAFA6.json",
+        "ref": "e885418208a704cb8b3076ef428fa106a0f71754",
+        "sha": "1879bc1d1347072b9957f8a0459b08153ed91998",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 47,
+        "path": "automation/handoffs/play-sync/results/PLAY-D324-325-ORSAVEN-CORIS-FORWARDING-SYNC-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "90d7de2b8b1bba64e72afd59a4d35fb28c147723",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 46,
+        "path": "automation/handoffs/play-sync/results/PLAY-D316-324-ORSAVEN-ARRIVAL-SYNC-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "9e1b9273a46d6297074bfe013d223136a9d48a7b",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 45,
+        "path": "automation/handoffs/play-sync/results/PLAY-D308-316-CAERETH-DEFENSE-CONSULTATION-SYNC-002.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "02e18838a5512460bf1ad326ba75a3c9e2e2a172",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 44,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-AA219782C742E63AFD6695C7.json",
+        "ref": "509c207414830caa82ee0fd4dbbbaef1677e3545",
+        "sha": "90fd659fd779d91c2fed6669e913eba13884f3bb",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 43,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-5824A065DBBED3F42E25F859.json",
+        "ref": "7a8c7d46703ec23fe27d4980469ea0fa2549899e",
+        "sha": "10914a94f9e910804193bad263b46d775f0f7b61",
+        "status": "superseded",
+        "unchanged": true
+      },
+      {
+        "pr": 41,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-693DD40A98A1B630A3A291F0.json",
+        "ref": "6dd26103d30c1124c02715446f882da9f3478317",
+        "sha": "78c7e129b1001fd5d7b2a40f2e35697aadfb4dc5",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 40,
+        "path": "automation/handoffs/play-sync/results/PLAY-D308-CROWNSUNDER-TRAVEL-PERYTON-VERIFIED-COMBAT-SYNC-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "022d786176bc9d88994daf6e923aade52ceed36c",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 39,
+        "path": "automation/handoffs/play-sync/results/PLAY-D297-CAER-VEYLAN-MARKET-WESTBOUND-ROAD-SYNC-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "2cbbf4f05909790ff28c4978df7a9642dc4ab9eb",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 38,
+        "path": "automation/handoffs/play-sync/results/PLAY-D289-NIGHTGLASS-ARCHIVE-FUND-SEVERIN-SYNC-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "d96df370a57419c211e9bd9da4e8ba06c48b06e8",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 37,
+        "path": "automation/handoffs/play-sync/results/PLAY-D289-NIGHTGLASS-ARRIVAL-LUCKSTONE-REST-SYNC-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "c1c7fc936da74a48b34a871817a2483e70f86c6b",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 36,
+        "path": "automation/handoffs/play-sync/results/PLAY-D285-SEDGECROSS-CARE-HANDOFF-EASTWATCH-DEPARTURE-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "74842c69d51019f225520bdd76999267cedb57fc",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 35,
+        "path": "automation/handoffs/play-sync/results/PLAY-D285-SEDGECROSS-THREE-NIGHT-LONGREST-SYNC-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "730bb699ae45bdaa226ff09243c8756c50d852b4",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 32,
+        "path": "automation/handoffs/play-sync/results/PLAY-D281-KESTREL-VAULT-EVIDENCE-RECOVERY-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "23158e00e0c50696d4016e6408f4ad9d8f1b62c3",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 30,
+        "path": "automation/handoffs/play-sync/results/PLAY-D281-KESTREL-VAULT-GUARDIAN-END-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "850eb26425b045b69ad44052db19c30cd60fbc42",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 29,
+        "path": "automation/handoffs/play-sync/results/PLAY-D281-KESTREL-G6-VOICE-CHALLENGE-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "1b08556a6ce2052bf05417e422f0137105068ef6",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 27,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-C24A6FBE0911A681C1F80C54.json",
+        "ref": "daeeaf630529d8e242042fa5647791ad81837fcb",
+        "sha": "0f0fb4a4923a5967545edc61761275b6e45b9bb8",
+        "status": "superseded",
+        "unchanged": true
+      },
+      {
+        "pr": 25,
+        "path": "automation/handoffs/play-sync/results/PLAY-D281-KESTREL-LAB-ENTRY-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "8e8b8761990954112367681849341c3d68e1cd9d",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 23,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-64F503FBE5E2BF2CFA0784D9.json",
+        "ref": "f5b062609003985c94291386e802543cf41b50fe",
+        "sha": "94844a3cfaf47955832489b957269f4b0a86a5d7",
+        "status": "superseded",
+        "unchanged": true
+      },
+      {
+        "pr": 22,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-42B6FA85DCABF4EE9D65488B.json",
+        "ref": "b48a489e976ffb4f16c55b680be3dbeca3aec6f5",
+        "sha": "a4df08b2af2cd6312c806193c83d6093f368a3d7",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 21,
+        "path": "automation/handoffs/play-sync/results/PLAY-D279-FREIGHT-YARD-RESOLUTION-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "5c043d36f995dd769465d72c42caa82887c13f6a",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 20,
+        "path": "automation/handoffs/play-sync/results/PLAY-D278-279-CARAVAN-REST-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "a6ffd8eb6fddbe6c13f09370d13c20e71fe949ef",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 18,
+        "path": "automation/handoffs/play-sync/results/PLAY-D277-278-HARROW-CARAVAN-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "73c449f15416c284b25126d4773fc623f5da88a1",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 17,
+        "path": "automation/handoffs/play-sync/results/PLAY-D277-CAER-VEYLAN-SPLIT-VISITS-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "aabb1369dfaa56d0fd99171323f089ce6552186e",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 16,
+        "path": "automation/handoffs/play-sync/results/PLAY-D277-CAER-VEYLAN-TWO-ROOM-CORRECTION-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "d02297ee10b2500cc81e7057a3ce5a83b3bf8480",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 15,
+        "path": "automation/handoffs/play-sync/results/PLAY-D276-277-CAER-VEYLAN-REST-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "96f5598946e14cddf5bb44814d66e0a7efe037b2",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 14,
+        "path": "automation/handoffs/play-sync/results/PLAY-D275-276-CAER-VEYLAN-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "e32857fb7b4197f8e9a5cf2a1abe103884bde5b8",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 13,
+        "path": "automation/handoffs/play-sync/results/PLAY-D274-275-DEPART-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "34726d9a8e1c0083985d83083eb80dc0d9de111d",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 12,
+        "path": "automation/handoffs/play-sync/results/PLAY-D274-WTR-VENT-RESCUE-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "96b9cba4b77822bfca00053c01244872f359210e",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 11,
+        "path": "automation/handoffs/play-sync/results/PLAY-D268-273-TRAVEL-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "f9d5322af665c4731153b7718a304adf71778829",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 9,
+        "path": "automation/handoffs/play-sync/results/PLAY-D267-268-FOLLOWUP-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "595b6b94b01a9d6147d9c9134fe0a3135c1ea3d2",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 8,
+        "path": "automation/handoffs/play-sync/results/PLAY-D266-267-REST-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "08cfed9d9dd15e1e5363028161037eed10d10e7f",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 7,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-E6AF2FE664699C0E6C6D4122.json",
+        "ref": "9ea64274121d69657d7d7643ab4aad98c94d3e4c",
+        "sha": "ddb7219a5a244d63d417f060651f16f5f7172c37",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 6,
+        "path": "automation/handoffs/play-sync/results/PLAY-D266-TROLLS-CLOSED-001.json",
+        "ref": "8f1132976d73daa6f21efc3a3e2e7a7b82c06e46",
+        "sha": "d723991336c01fee4a45654544a3f79918de0395",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 5,
+        "path": "automation/handoffs/play-sync/results/PLAY-SMOKE-20261121-001.json",
+        "ref": "5e766454d7f180f7ec28f5a56f0cb4ccfbd2eece",
+        "sha": "8d3d326b1acf82b3cbde4a657a9327562e42c3b1",
+        "status": "complete",
+        "unchanged": true
+      },
+      {
+        "pr": 3,
+        "path": "automation/handoffs/results/sync-repair/HANDOFF-SYNC-REPAIR-66A3431DEDCB83B47FEC0694.json",
+        "ref": "13fa317a1ddba304078bfe9302b154292f4487aa",
+        "sha": "c47b023e6a387ab28addf20cd1ddb547c9cecc8a",
+        "status": "complete",
+        "unchanged": true
+      }
+    ],
+    "maintenance": [
+      {
+        "request": "HANDOFF-D325-MAINTENANCE-ACCEPTED-PLAY-BACKLOG-001",
+        "status": "complete"
+      },
+      {
+        "request": "HANDOFF-D369-MAINTENANCE-RECOVERY-EVIDENCE-SUPPLEMENT-001",
+        "status": "superseded"
+      }
+    ],
+    "additional_main_repair": {
+      "request": "HANDOFF-SYNC-REPAIR-C69B85201996DBFE5676596D",
+      "status": "superseded"
+    },
+    "eligible_unclaimed": 0,
+    "action": "Fresh main/PR-head terminal receipt readback for all 38 legacy transports. No replay, takeover or other job invocation. JOB transports excluded.",
+    "auto_sync_marker": "Existing Day281 sync-ready ID matches complete PR30 receipt; active.json empty (43 bytes), mode chunked. No new boundary inferred.",
+    "workflow": {
+      "id": 426473764,
+      "path": ".github/workflows/auto-sync-submit.yml",
+      "state": "active"
+    }
+  },
+  "specialist_coverage": {
+    "atlas": {
+      "path": "automation/jobs/results/JOB-SCHEDULED-ATLAS-20261214.json",
+      "blob": "bd95a1b959e16e8cc53cacc471daac175a779728",
+      "status": "partial",
+      "verified": false,
+      "summary": "Edition 77 remains current across the master, GitHub release and live Site. Fresh master/base byte verification, description validation, offline package verification and hosted-source equality passed. Live section navigation and local-place search passed. No new eligible geographic publication or handoff. Offline browser suite remains unverified because Chromium is unavailable and its official download returned HTTP403; three original legacy derivative identities remain inaccessible. No owner edits, publication or gameplay advancement."
+    },
+    "estates": {
+      "path": "automation/jobs/results/JOB-SCHEDULED-ESTATES-20261214.json",
+      "blob": "8530a786e404ae55debddf1a1286ba7e06115a79",
+      "status": "no_change",
+      "verified": true,
+      "summary": "Verified bounded estates pass through full Day461 and elapsed Day462 11:00 across all seven accounts. Sources, accepted time and operational prerequisites unchanged. No additional accruals or elapsed order releases; preserve existing future-time/authority dependencies and all original results."
+    },
+    "quests": {
+      "path": "automation/jobs/results/JOB-SCHEDULED-QUESTS-20261214.json",
+      "blob": "81d35ea2a8013b92f02ec7136c935deeb57849c6",
+      "status": "complete",
+      "verified": true,
+      "summary": "Completed one bounded individual quest-preparation improvement: fixed evidence access and custody, retained optional approaches and independent proof limits, and updated the existing private review cursor and delivery records. No gameplay or public knowledge advanced."
+    },
+    "shops": {
+      "path": "automation/jobs/results/JOB-SCHEDULED-SHOPS-20261214.json",
+      "blob": "d9e96cc60f3b5d90b1de6d9907a3ac2f880571e0",
+      "status": "no_change",
+      "verified": true,
+      "summary": "Verified shops coverage through Day462 11:00. Seven market source blobs match prior verified coverage; no due or unbound reviews, pending accepted effects or pending shops handoffs. No stock changes, RNG or gameplay advancement."
+    }
+  },
+  "historical_provenance": {
+    "status": "partial",
+    "accepted_prefix": "Actual read-only compatibility build passes for 562 originals; 794 archived events verified with 7 explicit source-bound annotations; all 681 original blob pins unchanged.",
+    "resolved_structural_findings": "Existing pinned format/storage/RNG compatibility adapters and final Day338 resource overlay pass. Original recovery files and historical migration report unchanged.",
+    "unresolved": "Passing serialization and regressions do not authenticate original external dice execution or close migration/TEST_REPORT.md comparisons. Revision0 provides no actual accepted main turn, fresh-chat continuation or first downstream projection evidence."
+  },
+  "blockers": [
+    {
+      "scope": "historical_provenance",
+      "reason": "Original external dice execution attestations and historical migration comparison evidence remain unverified.",
+      "next_trigger": "Original evidence available for source-backed verification; do not invent events or reroll."
+    },
+    {
+      "scope": "actual_live_cutover_evidence",
+      "reason": "Revision0 contains no new accepted main turn or first real downstream projection to verify.",
+      "next_trigger": "Actual player-directed accepted play and independently verified consumer results; no synthetic main event."
+    },
+    {
+      "scope": "atlas_specialist_coverage",
+      "reason": "Dec14 atlas receipt is partial: offline browser suite unavailable (Chromium missing; official install HTTP403) and three original legacy derivative identities unavailable.",
+      "next_trigger": "Existing Atlas lane with working browser/runtime and original asset access or explicit replacement identity authorization. No Atlas job invoked here."
+    }
+  ],
+  "resolved_prior_blockers": [
+    {
+      "scope": "atlas_verification_coverage",
+      "evidence": "Dec14 Atlas independently reports successful master/base byte, description, offline-package, hosted-source and live navigation/search checks; supersedes Dec13 lack of fresh validation for those specific checks only."
+    }
+  ],
+  "owner_refs": [
+    {
+      "path": "campaigns/valenthia/live/current.json",
+      "blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+    },
+    {
+      "path": "campaign/continuity/campaign-state.md",
+      "blob": "bddb93c886db96d708dceddb158ad719598b07c7"
+    },
+    {
+      "path": "campaign/continuity/readme.md",
+      "blob": "1d2e0e96280bee380393766acf2eb053d3f768dc"
+    },
+    {
+      "path": "campaign/continuity/session-log.md",
+      "blob": "8ac90b706b183f8e11534511c743e763695e7bf9"
+    },
+    {
+      "path": "runtime/PLAY_NOW.md",
+      "blob": "d6794f1ad5f6364859abbf83161404c287fbf423"
+    },
+    {
+      "path": "runtime/SCENE_CACHE.md",
+      "blob": "e7c66cdb6cd508893dfb65861d7fbdb40034326a"
+    },
+    {
+      "path": "runtime/REGION_PREP.md",
+      "blob": "d6243a9a5347e5fecf3d398e2efba066583a1a5e"
+    },
+    {
+      "path": "runtime/NPC_ACTIVE.md",
+      "blob": "2b98f9cdc841463194746506a4b3f0a5c55dc481"
+    },
+    {
+      "path": "archive/continuity/accepted-d325-d462/boundary.json",
+      "blob": "aacd9d83bf08bf9c92c85586367e01eabccc5b64"
+    },
+    {
+      "path": "archive/continuity/accepted-d325-d462/index.json",
+      "blob": "c68a82d2ecb84aed7c1499417107c798489b04de"
+    },
+    {
+      "path": "automation/recovery/historical-format-repairs.json",
+      "blob": "86b041c71911edd0956562c82d88e846b5f787d6"
+    },
+    {
+      "path": "engine/activation.json",
+      "blob": "fb7be05411d06de7589f3669de6d6f8a6919bfcf"
+    },
+    {
+      "path": "migration/TEST_REPORT.md",
+      "blob": "f63ec52e446c04937d06a65f84e12aae0d84aa6a"
+    }
+  ],
+  "changed_owner_paths": [],
+  "administrative_paths": [
+    "automation/jobs/results/JOB-SCHEDULED-MAINTENANCE-20261214.json",
+    "automation/jobs/watermarks/quests.json"
+  ],
+  "writer_lease": {
+    "state_observed": "IDLE",
+    "readme_blob": "1d2e0e96280bee380393766acf2eb053d3f768dc",
+    "acquired": false,
+    "reason": "Only this job's result and verified validator watermark are published; no campaign owner writes."
+  },
+  "next_trigger": "Existing subsequent scheduled maintenance checks new accepted evidence; retained gaps require original evidence or actual player-directed play. Do not rerun this claimed request without explicit evidence-preserving retry.",
+  "safeguards": {
+    "advances_gameplay": false,
+    "new_rolls": 0,
+    "owner_writes": 0,
+    "checkpoint_changed": false,
+    "immutable_originals_changed": false,
+    "other_jobs_invoked": false,
+    "auto_merge": false,
+    "worker_configuration_changed": false
+  }
 }
