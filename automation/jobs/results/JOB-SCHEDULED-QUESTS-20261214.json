@@ -5,10 +5,130 @@
   "mode": "scheduled",
   "pr_number": 110,
   "request_sha": "a1b69ac130a7f63a4df58de651f0f68b7ef87bac",
-  "status": "running",
-  "verified": false,
+  "status": "complete",
+  "verified": true,
   "claim_owner": "opened-pr110-e22d8f32",
   "started_at": "2026-12-14T12:44:14.092Z",
   "claim_expires_at": "2026-12-14T13:13:14.092Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-14T12:51:26.153Z",
+  "tested_sha": "2f8003cb6ead0aff0a20c0259bafa24b6545ff17",
+  "source_commit": "bf06cfc672265d8f83239c2ce353777b013a4ecc",
+  "request_source_commit": "419234e246d40b5c65ecba8bafa9bdeb36bac8ee",
+  "source_pins": {
+    "automation/jobs/config.json": "5152f771ba9a987e165e22df37bd76fbc2c8e755",
+    "automation/jobs/definitions/quests.md": "298c2cdc039730feb9e18d2e19279f31ac3265e8",
+    "campaigns/instance-registry.json": "1278635727c1e00435f34113e5cda0891798ca47",
+    "campaigns/valenthia/profile.json": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "engine/activation.json": "fb7be05411d06de7589f3669de6d6f8a6919bfcf",
+    "automation/jobs/executor.md": "23e1adc8235232b550c6a42e810e2da3be7b0c2e"
+  },
+  "transport": {
+    "delivery_id": "e22d8f32-f7bb-11f1-8fba-fbd51eddd85f",
+    "repository_id": 1464574445,
+    "head_sha": "ab2895df5f5b9a07015cfd652b819695624c8fc0",
+    "marker_sha": "1d0ab3ed565667b60876c3013d1e7069be6c09e7",
+    "same_repository_draft_marker_only_verified": true
+  },
+  "phase_commits": {
+    "claim": "ddf3490d3ae21228718e8c9fdb1f98e97a0151d4",
+    "writer_lease": "bbb6121d36d3a6a4eaee97a659118538f311d52d",
+    "owners": "2f8003cb6ead0aff0a20c0259bafa24b6545ff17",
+    "observed_generated_cache": "136c07c51a5d57a620f69e900dec450f9883ad5a"
+  },
+  "owner_refs": [
+    {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "sha": "8ec4a4e241e162813351b40614369898be987f2b",
+      "readback_verified": true
+    },
+    {
+      "path": "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md",
+      "sha": "be380a089b9cb022bb188749f5b1a3ea3eb32355",
+      "readback_verified": true
+    },
+    {
+      "path": "prep/dm-only/quest-delivery/arcs.csv",
+      "sha": "a3c0c35d4093de13015a93acc6a27f4b6ad8ff6c",
+      "readback_verified": true
+    },
+    {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "sha": "81b1400f3e6e8eb6d61ee099d279712dadacd2c9",
+      "readback_verified": true
+    }
+  ],
+  "commands": [
+    {
+      "command": "python3 -m unittest automation.test_quest_delivery -v",
+      "exit_code": 0,
+      "output_sha256": "b7b6bd638fe5c2998777b59eb6533744c50aa14e704af69572a8c1a17c618c90"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --report",
+      "exit_code": 0,
+      "output_sha256": "0427c5138fc82a1f3ec4723b0af33c4098e71a0a308b7a611300d3c76889ac47"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --verify-cache",
+      "exit_code": 0,
+      "output_sha256": "b2975f4af6e9900f6811cbd76e0766a4d2df3785ec87aa8bd99d9cec2dfebfd3"
+    },
+    {
+      "command": "python3 automation/shared_adventure_packages.py",
+      "exit_code": 0,
+      "output_sha256": "799809d65ddcef4381ba473943b645256971d225b03360460f6a0607aa0a1302"
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain quests --domain npcs",
+      "exit_code": 0,
+      "output_sha256": "7b80e442736589b11ee4e9607760b2c12a0b0211abe97f60523a4ee743ea7b12"
+    }
+  ],
+  "additional_verification": [
+    {
+      "command": "python3 -m automation.quest_delivery --verify-cache",
+      "tested_sha": "136c07c51a5d57a620f69e900dec450f9883ad5a",
+      "exit_code": 0,
+      "output_sha256": "b2975f4af6e9900f6811cbd76e0766a4d2df3785ec87aa8bd99d9cec2dfebfd3"
+    }
+  ],
+  "runtime": {
+    "bundle_commit": "d546813174404196a68cf25c2969ef7da7fb0a2c",
+    "bundle_sha": "70ad7645ecdfd095503fb60b492519811a5c01f8",
+    "openHot_executed_before_and_after": true,
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_count": 0,
+    "head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "latest_original": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
+    "live_head_unchanged": true
+  },
+  "summary": "Completed one bounded individual quest-preparation improvement: fixed evidence access and custody, retained optional approaches and independent proof limits, and updated the existing private review cursor and delivery records. No gameplay or public knowledge advanced.",
+  "verification_scope": {
+    "quest_delivery_tests": 18,
+    "watchdog_thresholds": 0,
+    "cache_matches_full_replay": true,
+    "shared_package_pin_validation": "passed; no shared package changed or newly certified ready",
+    "watermarks": "Quest changed-source validation executed successfully; NPC domain unchanged verified; no watermarks published.",
+    "editorial_review": "Seven regressions reviewed for the bounded discovery only; no whole-adventure certification.",
+    "played_experience": "No new accepted play sequence or prose; no new quality score. Existing correction retained.",
+    "handoffs": "Sole quests handoff already terminal complete; not rerun.",
+    "briefings": "Current region and scene remain applicable; no refresh.",
+    "generated_cache": "Existing repository workflow refreshed only derived cache after owner commit; preserved and independently checked. No workflow manually dispatched."
+  },
+  "blockers": [],
+  "remaining_scope": "Broader adventure and further attribution readiness remain held in the private owner. This result completes only this bounded specialist pass.",
+  "next_trigger": "Continue the saved unresolved preparation cursor on a later authorized pass, or review new accepted play and source changes when present.",
+  "safeguards": {
+    "advances_gameplay": false,
+    "player_choices_unchanged": true,
+    "no_dice_draws": true,
+    "no_resource_changes": true,
+    "no_auto_merge": true,
+    "no_other_job_invoked": true,
+    "worker_configuration_untouched": true
+  },
+  "writer_lease_released": true
 }
