@@ -5,10 +5,222 @@
   "mode": "scheduled",
   "pr_number": 108,
   "request_sha": "98f53d09f214634ad142560dd66f62c124577221",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr108-e0429e94",
   "started_at": "2026-12-14T08:19:54.372Z",
-  "claim_expires_at": "2026-12-14T08:48:54.373Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-14T08:25:10.011Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-14T08:25:10.011Z",
+  "delivery_id": "e0429e94-f796-11f1-83ba-c0ae7b6415f4",
+  "tested_sha": "3a493a15541a3e26276a91ad3e9a7a5447b4ca07",
+  "phase_commits": {
+    "claim": "d0fa67002dc7404e609821cb9edc1fa508211d4b"
+  },
+  "summary": "Edition 77 remains current across the master, GitHub release and live Site. Fresh master/base byte verification, description validation, offline package verification and hosted-source equality passed. Live section navigation and local-place search passed. No new eligible geographic publication or handoff. Offline browser suite remains unverified because Chromium is unavailable and its official download returned HTTP403; three original legacy derivative identities remain inaccessible. No owner edits, publication or gameplay advancement.",
+  "validation": {
+    "same_repository": true,
+    "draft_main_marker_only": true,
+    "request_marker_sha": "98f53d09f214634ad142560dd66f62c124577221",
+    "definition_pin": "8b5e313836d33a90a10978e80853f8400ec3ae7c",
+    "profile_pin": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry_pin": "1278635727c1e00435f34113e5cda0891798ca47",
+    "production_and_smoke_verified": true,
+    "source_commit_is_queue_parent": true,
+    "cooperative_writer": "IDLE rechecked before result; receipt-only writes",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_effects": 0
+  },
+  "release": {
+    "edition": 77,
+    "master_library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "master_version": 77,
+    "master_bytes_from_library_metadata": 51462031,
+    "master_sha256_from_prior_verified_release": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+    "fresh_master_byte_hash_verified": true,
+    "site_project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+    "site_version": 8,
+    "source_commit": "ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3",
+    "deployment_id": "appgdep_6b1b2307d0a88191a750a4e48a89d826",
+    "deployment_status": "succeeded",
+    "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
+    "unpublished_newer_site_version": false,
+    "master_sha256": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+    "original_map_sha256": "5e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767",
+    "original_map_dimensions": [
+      1774,
+      887
+    ],
+    "hosted_source_assets_verified": 36,
+    "city_records_verified": 34
+  },
+  "commands": [
+    {
+      "command": "python3 -m automation.domain_watermarks",
+      "exit_code": 0,
+      "output_sha256": "9f4867d846c7600394c2929f2ad2558254e26b47d4e8085af1fbe19570b0593c",
+      "result": {
+        "continuity": {
+          "status": "UNCHANGED_VERIFIED",
+          "changed_count": 0,
+          "pending": []
+        },
+        "characters": {
+          "status": "UNCHANGED_VERIFIED",
+          "changed_count": 0,
+          "pending": []
+        },
+        "npcs": {
+          "status": "UNCHANGED_VERIFIED",
+          "changed_count": 0,
+          "pending": []
+        },
+        "quests": {
+          "status": "UNCHANGED_VERIFIED",
+          "changed_count": 0,
+          "pending": []
+        },
+        "estates": {
+          "status": "UNCHANGED_VERIFIED",
+          "changed_count": 0,
+          "pending": []
+        },
+        "shops": {
+          "status": "UNCHANGED_VERIFIED",
+          "changed_count": 0,
+          "pending": []
+        },
+        "world_atlas": {
+          "status": "SOURCE_REVIEW_REQUIRED",
+          "changed_count": 371,
+          "pending": []
+        },
+        "rules": {
+          "status": "SOURCE_REVIEW_REQUIRED",
+          "changed_count": 352,
+          "pending": []
+        }
+      }
+    },
+    {
+      "command": "python3 -B automation/check_atlas_descriptions.py",
+      "exit_code": 0,
+      "output_sha256": "edbe3bdde2f96fda5de6a9b56bcd4fff8d78fd2b4c91812eade63642685e1832",
+      "result": "1564 descriptions match complete independent ADS-1 reviews. Recorded scores 85.5–100; all declared publication gates pass. Coverage, fingerprints and arithmetic verified; no automatic prose grading."
+    },
+    {
+      "command": "python3 -B automation/atlas_package.py --check",
+      "exit_code": 0,
+      "output_sha256": "3401edaf12f43f0a42695a2a4d2c5cb7160c17237847c97848527ca2abdf92cd",
+      "result": "Edition 77 verified. 34 cities, 1564 descriptions, 152 files."
+    },
+    {
+      "command": "python3 automation/atlas_browser.py",
+      "exit_code": 1,
+      "output_sha256": "8fd52c03fc123218a65f1010b6e776b0cb43cf56639f72f0e71bf905a3bcac5d",
+      "result": "Browser launch failed: required Playwright Chromium executable missing; suite did not run."
+    },
+    {
+      "command": "python3 automation/build_atlas_site.py ../master108.html ../site108/.sites-checkout --check --records-dir content/city-maps",
+      "exit_code": 0,
+      "result": "36 hosted assets and 34 extracted city records match verified master; original world and Orsaven PNG bytes preserved."
+    },
+    {
+      "command": "python3 automation/atlas_browser.py --chromium /usr/bin/chromium",
+      "exit_code": 1,
+      "output_sha256": "fe3b0da5f90b283fe8199bcdc0bd3a77d1b34f86097626a648b103e19c4747b6",
+      "result": "Installed wrapper points to missing /usr/lib/chromium/chromium; suite did not run."
+    },
+    {
+      "command": "python3 -m playwright install chromium",
+      "exit_code": 1,
+      "output_sha256": "50652ef20bca99638b9ac2a6df4a3ea5f6a535321cfd4f608792f78230a8d9c7",
+      "result": "Official cdn.playwright.dev Chromium download returned HTTP403 Site Unavailable. No offline browser installed."
+    }
+  ],
+  "executed_checks": [
+    {
+      "operation": "Activation-pinned openHot(main), repeated before receipt",
+      "result": "Live and owner checkpoint match, revision0, pending0; live head blob93cc728a85407c96ed2e9781b33f2cde1c2d4972. No gameplay mutation."
+    },
+    {
+      "operation": "Fresh Library master download and SHA-256 verification",
+      "result": "Version77,51462031 bytes, exact release SHA-256 matches. Original base preserved."
+    },
+    {
+      "operation": "Sites metadata, latest versions, deployment and project-scoped source checkout",
+      "result": "Latest saved version8 and succeeded deployment match index source ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3; no newer version awaits publication."
+    },
+    {
+      "operation": "Scoped source comparison since a421bbf15de4059478a5002259aa1161040a169b",
+      "result": "World/content/assets/tracker/estate sources unchanged. Private prep index delta has no eligible atlas effect; all existing ATLAS-PENDING holds retained. Domain planner reports world_atlas SOURCE_REVIEW_REQUIRED rather than automatic certification; scoped source comparison and existing release validation performed."
+    }
+  ],
+  "browser_verification": {
+    "status": "passed_scoped",
+    "checks": [
+      "World map loaded with329 entries",
+      "City maps directory34 cities",
+      "States and polities29 major150 minor",
+      "Journeys13 notes14 routes",
+      "Three Bells Square cross-atlas search returns world and city results",
+      "City result opens Orsaven Three Bells Square detail",
+      "World atlas entry returns to world detail; Explore Orsaven opens matching city location"
+    ],
+    "limits": "Representative live interaction only. Offline browser suite not executed; no claim of exhaustive interactive/export validation."
+  },
+  "queue_review": {
+    "atlas": "Only HANDOFF-D320-ATLAS-MINOR-JURISDICTION-TEXT-001; existing complete result blobf3f323e9b4771548f9be5c5489ca71f33aa5a94d. No eligible pending handoff.",
+    "pending_tables": "All four files containing ATLAS-PENDING inspected by relevant source/consumer/effect: property estates, magic-shop events, estate operational checkpoint and private quest outline index. No newly eligible public geographic effect. Existing undelivered/conflicting scopes remain pending; no new arrival, route geometry or knowledge inferred."
+  },
+  "blockers": [
+    {
+      "scope": "offline_browser_validation",
+      "reason": "Playwright browser binary missing; /usr/bin/chromium wrapper target missing; official browser installation failed HTTP403. No offline browser test pass claimed.",
+      "next_trigger": "Separately authorized future pass or explicit evidence-preserving retry with a working Chromium runtime."
+    },
+    {
+      "scope": "legacy_derivatives",
+      "ids": [
+        "libfile_9b506d61a5208191aaa86f32100ecfe0",
+        "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+        "libfile_58d6beffe2c481918bffb5c188806a48"
+      ],
+      "evidence": "Fresh exact-ID reads not visible; scoped title rediscovery did not locate original identities. Offline GitHub world exports remain distinct from those identities.",
+      "next_trigger": "Original access restored or explicit replacement identity authorization."
+    }
+  ],
+  "owner_refs": [
+    {
+      "path": "content/atlas-index.json",
+      "blob": "cb49910a0f4c6d15fcc0e1f6f5503450e86e1ed3"
+    },
+    {
+      "path": "assets/README.md",
+      "blob": "af4b01fa59659706b66c202780fcf3703b6bff22"
+    },
+    {
+      "path": "atlas/manifest.json",
+      "blob": "69d1ddbe80beb972426f57c8282ecd9c6ace5160"
+    },
+    {
+      "path": "atlas/README.md",
+      "blob": "ff351e2ab3bdc5cd49d0cb778d7e40a89215ed31"
+    },
+    {
+      "path": "campaign/continuity/campaign-state.md",
+      "blob": "bddb93c886db96d708dceddb158ad719598b07c7"
+    }
+  ],
+  "changed_owner_paths": [],
+  "next_trigger": "Existing separately authorized atlas pass or explicit retry/resume preserving this evidence when missing runtime/assets become available. Do not rerun this claimed request.",
+  "safeguards": {
+    "original_map_unchanged": true,
+    "gameplay_unchanged": true,
+    "no_auto_merge": true,
+    "no_other_jobs_invoked": true,
+    "no_automation_changes": true
+  }
 }
