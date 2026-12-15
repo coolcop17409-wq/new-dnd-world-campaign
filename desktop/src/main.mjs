@@ -153,7 +153,7 @@ async function dispatch(method,args){
   const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
   activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId,view);return currentView(activeId);
  }
- case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=service.view(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(id,view);return currentView(id);}
+ case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=service.openCampaign(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(id,view);return currentView(id);}
  case 'submit':
  case 'retry':{
   const id=selected(args),requestId=requireText(args.requestId,'request',160);
@@ -333,7 +333,7 @@ async function initialize(){
  referenceReleases=new ReferenceReleases(worldRepository,projectGuidance,{channel:'desktop/shared-references',visual:visualRepository});
  referenceImages=new ReferenceImages({cacheDir:path.join(userData,'reference-images')});createService();
  if(store.list().some(c=>c.id===config.lastCampaignId))activeId=config.lastCampaignId;
- if(activeId)await warmAtlas(activeId);
+ if(activeId)await warmAtlas(activeId,service.openCampaign(activeId));
  await protocol.handle('sdnd',async request=>{
   const u=new URL(request.url);if(u.hostname!=='app')return new Response('Not found',{status:404});
   if(u.pathname.startsWith('/media/'))return mediaResponse(store,activeId,request);

@@ -1,3 +1,9 @@
+# Desktop 0.7.0-alpha.5 — milestone leveling
+
+The chat DM can preview, validate and commit level gains from a character’s saved 2014 choices. The open sheet receives the updated character in the same response. The active save retains prior damage, resources spent, equipment, effects and original character creation evidence. Older interrupted requests keep their tool set. A narrow recovery path handles an unambiguous prior confirmation, with an explicit local chat correction available for an older save. See [the player guide](PLAYER_GUIDE.md).
+
+The tests use disposable campaigns. A scripted provider exercises tool use, refusal, request replay and recovery. The desktop test exercises the real renderer and save store offline. These tests make no claim about a personal Windows save or an authenticated account. The GitHub campaign writer and accepted history are unchanged.
+
 # Desktop 0.7.0-alpha.4 — scene maps and visual search
 
 The Atlas lists available world and known city artwork. Scene map opens the relevant illustrated city and centers on a verified marker when available. Tactical plans with their own coordinate systems remain in the scene where they apply. A local scene illustration can accompany the map. Opening or adjusting a map does not change gameplay.

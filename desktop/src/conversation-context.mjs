@@ -97,7 +97,7 @@ function selectedRules(state) {
   const { unsupported, sourceLimits, ...rules } = original;
   const homebrew = normalizeHomebrew(original.homebrew || {});
   return {
-    ...copy(rules), edition:'2014', homebrew, homebrewMechanics:selectedHomebrewMechanics(homebrew),
+    ...copy(rules), ...(state.progression?.mode==='milestone'?{advancement:'milestone'}:{}), edition:'2014', homebrew, homebrewMechanics:selectedHomebrewMechanics(homebrew),
     selectedRest:homebrew.restRecovery ? 'The selected linked homebrew rest/recharge rules govern; read the current module and actor exceptions. Legacy standard-rest defaults do not override the selected module.' : 'Standard 2014 resting applies unless this instance’s explicit source override says otherwise.',
     sourceSelection:importedRules(state),
     legacyCapabilityNotes:list(unsupported),
@@ -319,7 +319,7 @@ export function buildConversationContext({store,state,input,requestId=null,world
   need(integer(reservedInstructionChars,0,1000000),'Reserve a nonnegative bounded instruction length.');
   const packet=currentPacket(state), db=database(store,state.id);
   const stats=db.prepare('SELECT count(*) AS total,min(sequence) AS first,max(sequence) AS last FROM transcript WHERE campaign_id=?').get(state.id);
-  const recent=store.history(state.id,60).map(row=>historyRow(row)).filter(row=>row.requestId!==requestId);
+  const recent=store.history(state.id,60).filter(row=>row.role!=='user'||row.content).map(row=>historyRow(row)).filter(row=>row.requestId!==requestId);
   const queries=memoryQueries(input,state), bySequence=new Map();
   for(const query of queries) for(const row of queryHistory(store,state.id,{query,limit:12}).rows) {
     if(row.requestId===requestId)continue;

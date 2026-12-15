@@ -1,0 +1,200 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {randomUUID} from 'node:crypto';
+import {GameService} from '../src/game.mjs';
+import {CampaignStore} from '../src/store.mjs';
+import {loadBundledContent} from '../src/content.mjs';
+import {loadCharacterCatalog} from '../src/character-catalog.mjs';
+import {WorldRepository} from '../src/world-retrieval.mjs';
+import {sorcerer} from './fixtures/level-character.mjs';
+
+const stuck = "**Campaign progression:** Milestone leveling adopted. Your advancement and spell choice are confirmed, although the application's character sheet cannot currently apply the level-up and remains at Level 1 pending an update.";
+const intent = 'Sorc 2, magic missile';
+const explicit = 'Apply my confirmed milestone: Sorcerer 2, Magic Missile, fixed HP';
+const pick = {classId:'sorcerer',targetLevel:2,learnSpells:['Magic Missile'],optionsJson:null};
+const call = (name,args) => ({id:randomUUID(),namespace:'game',name,arguments:args});
+const grant = (args={}) => call('apply_level_up',{...pick,operationId:'award',basis:'The player chose this spell for the accepted advancement.',...args});
+const finish = () => call('finish_turn',{pendingDecision:'Change the pause?',changed:true});
+const response = (...calls) => ({id:randomUUID(),text:'',toolCalls:calls,output:calls.map(c=>({
+  type:'function_call',namespace:'game',name:c.name,call_id:c.id,arguments:JSON.stringify(c.arguments)
+}))});
+const say = text => ({...response(),text,output:[{type:'message',role:'assistant',content:[{type:'output_text',text}]}]});
+function setup(t) {
+  const root = mkdtempSync(join(tmpdir(),'level-chat-'));
+  const store = new CampaignStore(join(root,'save'));
+  t.after(()=>{store.close();rmSync(root,{force:true,recursive:true});});
+  const rounds = [],requests = [],reviews = [];
+  const provider = {async respond(req) {
+    if (req.tools.length===1 && req.tools[0].name==='review_player_authority') {
+      const input = JSON.parse(req.input[0].content);
+      reviews.push(input);
+      const allowed = !input.currentPlayerMessage.includes('decline');
+      return response(call('review_player_authority',{decision:allowed?'authorized':'declined',
+        playerQuote:input.currentPlayerMessage,previousQuestionQuote:null,
+        finding:'Synthetic choice check.',clarification:allowed?null:'Declined.'}));
+    }
+    requests.push(req);
+    const next=rounds.shift();
+    if(!next) throw Error('Interrupted synthetic reply.');
+    return typeof next==='function'?next(req):next;
+  }};
+  const game = new GameService({store,content:loadBundledContent(),characterCatalog:loadCharacterCatalog(),
+    conversationMode:'open',model:'synthetic',provider,worldRepository:new WorldRepository({
+      cacheDir:join(root,'world'),fetchImpl:async()=>{throw Error('Offline');}
+    })});
+  const id = game.createCampaign({name:'Disposable',characterChoices:sorcerer()}).id;
+  const submit = (input= intent,requestId=randomUUID()) => game.submit({
+    campaignId:id,requestId,input,expectedRevision:store.load(id).revision
+  });
+  return {root,id,store,game,submit,rounds,requests,reviews};
+}
+function old(f,input=intent,assistant=stuck) {
+  const {id,store}=f,requestId=randomUUID();
+  store.beginRequest(id,{requestId,input,expectedRevision:0,command:{kind:'chat',conversationVersion:1}});
+  store.commit(id,{requestId,expectedRevision:0,changed:false,state:store.load(id),assistant});
+}
+function verify(view) {
+  assert.equal(view.character.level,2);
+  assert.equal(view.character.hp.max,16);
+  assert.equal(view.character.resources.find(row=>row.id==='sorceryPoints').current,2);
+  assert.equal(view.character.spells.filter(row=>row.id==='magic-missile').length,1);
+  assert.equal(view.rules.advancement,'milestone');
+  assert.ok(view.actions.some(a=>a.id==='cast-magic-missile'));
+}
+
+test('DM corrects the stuck reply in the same chat turn, then levels again on a later milestone',async t=>{
+  const f=setup(t),start=f.store.load(f.id);
+  f.rounds.push(say(stuck),response(grant(),finish()),say('You are now a level 2 Sorcerer. You learned Magic Missile.'));
+  const view=await f.submit();
+  verify(view);
+  assert.equal(view.pendingDecision,start.pendingDecision);
+  assert.deepEqual(view.clock,start.clock);
+  assert.deepEqual(f.store.load(f.id).initialization,start.initialization);
+  assert.equal(f.reviews.length,1);
+  assert.ok(f.requests[0].tools.some(x=>x.name==='apply_level_up'));
+  assert.match(f.requests[1].input.at(-1).content,/No level has been applied/);
+  assert.equal(f.store.events(f.id).length,1);
+  const choices={'class:sorcerer:metamagic':['twinned-spell-phb','quickened-spell-phb']};
+  const level3={targetLevel:3,learnSpells:['Misty Step']};
+  f.rounds.push(response(call('preview_level_up',{...pick,...level3})),req=>{
+    const peek=JSON.parse(req.input.at(-1).output);
+    assert.ok(peek.requirements.groups.some(g=>g.id==='class:sorcerer:metamagic'));
+    return response(grant({...level3,optionsJson:JSON.stringify({choices})}),finish());
+  },say('You reach Sorcerer 3.'));
+  const next=await f.submit('For my next milestone take Sorcerer 3, Misty Step, Twinned Spell and Quickened Spell.');
+  assert.equal(next.character.level,3);
+  assert.ok(next.character.spells.some(s=>s.id==='magic-missile'));
+  assert.ok(next.character.spells.some(s=>s.id==='misty-step'));
+  assert.equal(next.revision,2);
+});
+
+test('preview asks for a missing choice and never grants an award in a reference question',async t=>{
+  const f=setup(t),start=f.store.load(f.id);
+  f.rounds.push(response(call('preview_level_up',{...pick,learnSpells:[]})),req=>{
+    const result=JSON.parse(req.input.at(-1).output);
+    assert.equal(result.ready,false);
+    assert.equal(result.requirements.spells.known,1);
+    return response(grant());
+  },say('Choose one more known spell.'));
+  const view=await f.submit('OOC: What happens at Sorcerer 2?');
+  assert.equal(view.revision,0);
+  assert.equal(f.reviews.length,0);
+  assert.deepEqual(f.store.load(f.id),start);
+});
+
+test('a dropped DM reply replays the same award once, then survives portable export and import',async t=>{
+  const f=setup(t),requestId=randomUUID();
+  f.rounds.push(response(grant(),grant(),finish()));
+  await assert.rejects(f.submit(intent,requestId),/Interrupted synthetic/);
+  assert.equal(f.store.load(f.id).character.level,1);
+  assert.equal(f.game.openCampaign(f.id).revision,0);
+  f.rounds.push(say('You learned Magic Missile.'));
+  verify(await f.game.retry({campaignId:f.id,requestId}));
+  verify(await f.game.retry({campaignId:f.id,requestId}));
+  assert.equal(f.reviews.length,1);
+  assert.equal(f.store.events(f.id).length,1);
+  const path=join(f.root,'restored.sdndsave');
+  f.store.exportCampaign(f.id,path);
+  const restored=f.store.importCampaign(path,{validateState:state=>f.game.validateImport(state)});
+  verify(f.game.openCampaign(restored.id));
+});
+
+test('a refused choice, skipped level and fabricated hit die cannot change the sheet',async t=>{
+  const f=setup(t),before=f.store.load(f.id);
+  for (const [input,op] of [['I decline Magic Missile.',grant()],[intent,grant({targetLevel:3})],
+    [intent,grant({optionsJson:'{"hpGain":2}'})],[intent,grant({optionsJson:'{"abilities":{"cha":20}}'})]]) {
+    f.rounds.push(response(op),req=>{
+      assert.equal(JSON.parse(req.input.at(-1).output).applied,false);
+      return say('The sheet is unchanged.');
+    });
+    await f.submit(input);
+    assert.deepEqual(f.store.load(f.id),before);
+  }
+  assert.equal(f.reviews.length,1);
+});
+
+test('milestone preference can persist before the actual spell choice',async t=>{
+  const f=setup(t);
+  f.rounds.push(response(call('adopt_milestones',{operationId:'mode'}),finish()),say('We will use milestones.'));
+  const view=await f.submit('Switch to milestone leveling.');
+  assert.equal(view.rules.advancement,'milestone');
+  assert.equal(view.character.level,1);
+  f.rounds.push(response(grant(),finish()),say('You learned Magic Missile.'));
+  verify(await f.submit());
+});
+
+test('recovery requires accepted unambiguous evidence, never replays history, and respects a stale target',async t=>{
+  const f=setup(t);
+  old(f);
+  const original=f.store.history(f.id);
+  assert.equal(f.game.view(f.id).character.level,1);
+  verify(f.game.openCampaign(f.id));
+  verify(f.game.openCampaign(f.id));
+  assert.deepEqual(f.store.history(f.id).slice(0,2),original);
+  verify(await f.submit(explicit));
+  assert.equal(f.store.events(f.id).length,1);
+  assert.equal(f.requests.length,0);
+});
+
+test('unconfirmed, ambiguous and hypothetical old replies do not change a save on open',async t=>{
+  const f=setup(t);
+  for(const [user,dm] of [['OOC: '+intent,stuck],['Maybe Magic Missile?',stuck],[intent,'An example: '+stuck],
+    [intent,'Choose another spell.'],['Sorc 2, Fireball',stuck],['Sorc 3, Magic Missile',stuck]]) {
+    old(f,user,dm);
+    assert.equal(f.game.openCampaign(f.id).revision,0);
+  }
+  old(f,'I would like to continue.',stuck);
+  verify(await f.submit(intent));
+  assert.equal(f.requests.length,0);
+});
+
+test('open requests pinned before the upgrade keep the earlier schema through retry',async t=>{
+  const f=setup(t),requestId=randomUUID();
+  f.store.beginRequest(f.id,{requestId,input:'Look around.',expectedRevision:0,command:{kind:'chat',conversationVersion:1}});
+  f.store.receipt(f.id,requestId,'dm:capabilities',{version:1},()=>({version:1,imported:false}));
+  f.rounds.push(say('The quay glints.'));
+  await f.game.retry({campaignId:f.id,requestId});
+  assert.equal(f.requests[0].tools.some(t=>t.name==='apply_level_up'),false);
+  f.rounds.push(say('The quay glints.'));
+  await f.submit('Look again.');
+  assert.equal(f.requests[1].tools.some(t=>t.name==='apply_level_up'),true);
+});
+
+test('a spell-only reply needs the exact pending award and stated matching class and level',t=>{
+  const f=setup(t);
+  old(f,'I choose Magic Missile.',stuck);
+  assert.equal(f.game.openCampaign(f.id).revision,0);
+  old(f,'I choose Magic Missile.','You chose Sorcerer 2. '+stuck);
+  verify(f.game.openCampaign(f.id));
+});
+
+test('a reported Hit Die and a fixed gain stay distinct in accepted evidence',async t=>{
+  const f=setup(t);
+  f.rounds.push(response(grant({optionsJson:'{"hpGain":5}'}),finish()),say('Your Hit Die was 5.'));
+  const view=await f.submit('For Sorcerer 2, I rolled a 5 for HP and chose Magic Missile.');
+  assert.equal(view.character.hp.max,17);
+  assert.equal(f.store.load(f.id).progression.last.reportedHitDie,5);
+});

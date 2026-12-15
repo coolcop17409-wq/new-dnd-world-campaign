@@ -16,6 +16,7 @@ import { SOURCE_DOMAIN_TOOLS, executeSourceDomainTool, sourceDomainsDue, SOURCE_
 import { SOURCE_SCENE_TOOLS, SOURCE_SCENE_INSTRUCTIONS, executeSourceSceneTool, sourceSceneActions, performSourceSceneAction } from './source-scene-tools.mjs';
 import { randomInt, randomUUID, createHash } from 'node:crypto';
 import { isOpenDMRequest } from './open-dm.mjs';
+import {milestoneCommand,commitMilestone,recoverConfirmedMilestone} from './milestone-recovery.mjs';
 import { runOpenConversation } from './open-dm-bridge.mjs';
 import { publicVisualAttachments, visualNotes } from './visual-delivery.mjs';
 import { authorizeDMOperation } from './dm-authority.mjs';
@@ -297,6 +298,10 @@ export class GameService {
   }
   validateImport(state) { validateState(state);this.contentFor(state);return state; }
   contentFor(state) { if(state.sourceImport)return sourceContentFor(state);validateContentSnapshot(state.contentSnapshot,state.content);const content = state.contentSnapshot; need(content && content.id === state.content.id && content.version === state.content.version && content.sha256 === state.content.sha256, 'Pinned content is missing or inconsistent.', 'CONTENT_INVALID'); return content; }
+  openCampaign(id) {
+    recoverConfirmedMilestone(this,id);
+    return this.view(id);
+  }
   view(id) {
     const state = validateState(this.store.load(id));
     const content = this.contentFor(state);
@@ -316,7 +321,7 @@ export class GameService {
       scene:{id:state.scene.id,...(state.scene.locationId?{locationId:state.scene.locationId}:{}),name:state.scene.name,description:state.scene.description,mapId:state.scene.mapId,restContext:state.scene.restContext||findLocations(content).find(l=>l.id===state.scene.id)?.restContext||null,markers,approximate:state.scene.approximate !== false,map:mapView(content,state),mechanism:state.scene.id==='desktop.glasshouse.lens-chamber'&&state.world.mechanism?{covered:copy(state.world.mechanism.covered),ventActions:state.world.mechanism.ventActions,pressureActive:state.world.mechanism.pressureActive,prismRemoved:state.world.mechanism.prismRemoved,flooded:state.world.mechanism.flooded}:null},
       atlas:{locations:copy(state.known.locations),maps:(content.atlas?.maps || []).filter(m => state.known.locations.some(l => l.mapId === m.id) || m.public === true || m.id==='atlas-orsaven' || m.id===state.scene.mapId).map(m => Object.fromEntries(['id','name','assetId','path','asset','width','height','approximate','areas','lines','labels','gridSize','scaleFeet','schematic','description'].filter(k=>Object.hasOwn(m,k)).map(k=>[k,copy(m[k])])))},
       combat,actions:this.actions(state),proposals:copy(proposals),transcript:this.expandConversation(id,rows),pending:this.store.pending(id).map(r => ({requestId:r.requestId,input:r.input,status:r.status,error:r.error || null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),
-      preferences:this.store.preferences?.(id) || {}, rules:{edition:'2014',name:state.rules.name || '2014 rules with selected world setting',homebrew:normalizeHomebrew(state.rules.homebrew)},revivalOpportunities:(state.world.revivalOpportunities||[]).filter(o=>o.eligible===true&&!o.used&&knownActor(state,o.targetId)).map(o=>({id:o.id,targetId:o.targetId,method:o.method,providerId:o.providerId,costs:copy(o.costs||[]),durationMinutes:o.durationMinutes,interactionsResolved:o.interactionsResolved===true})),delegateDice:state.authority.delegateDice,
+      preferences:this.store.preferences?.(id) || {}, rules:{edition:'2014',...(state.progression?.mode==='milestone'?{advancement:'milestone'}:{}),name:state.rules.name || '2014 rules with selected world setting',homebrew:normalizeHomebrew(state.rules.homebrew)},revivalOpportunities:(state.world.revivalOpportunities||[]).filter(o=>o.eligible===true&&!o.used&&knownActor(state,o.targetId)).map(o=>({id:o.id,targetId:o.targetId,method:o.method,providerId:o.providerId,costs:copy(o.costs||[]),durationMinutes:o.durationMinutes,interactionsResolved:o.interactionsResolved===true})),delegateDice:state.authority.delegateDice,
       journal:firstPage.entries,journalNext:firstPage.nextBefore,
       content:{...state.content},limitations:['Only the listed bounded mechanics are automated. Other actions pause for supported adjudication; resources are never guessed.',...(this.visualRepository?[]:['Scene artwork is pending asset permission; maps are reference diagrams.']),...rechargeLimitations]
     };
@@ -369,6 +374,7 @@ export class GameService {
     const visuals=this.store.visualEvidence(id,rows.filter(row=>row.role==='assistant').map(row=>row.requestId));
     const byParent=this.store.chatReplies(id,rows.filter(row=>row.role==='user').map(row=>row.requestId));
     return rows.flatMap(row=>{
+      if(row.role==='user'&&!row.content)return [];
       if(row.role!=='user'){
         const evidence=visuals.get(row.requestId);
         return [{...row,visuals:publicVisualAttachments(evidence),visualNotices:visualNotes(evidence)}];
@@ -410,7 +416,7 @@ export class GameService {
     const head = this.store.load(campaignId);
     const chatContext=existing||open?{}:this.latestChatContext(campaignId,head);
     const continued=!existing&&!command&&chatContext.pendingClarification?resolveIntentClarification(input,head,this.contentFor(head),chatContext.pendingClarification):null;
-    const interpretation=existing?existing.command:open?{kind:'chat',conversationVersion:1}:command?.kind==='action'?this.validateCommand(command):continued?.command||interpretPlayerIntent(input,head,this.contentFor(head),{pendingProposal:chatContext.pendingProposal});
+    const interpretation=existing?existing.command:open?(milestoneCommand(head,this.characterCatalog,input,this.store)??{kind:'chat',conversationVersion:1}):command?.kind==='action'?this.validateCommand(command):continued?.command||interpretPlayerIntent(input,head,this.contentFor(head),{pendingProposal:chatContext.pendingProposal});
     const continuedInput=continued?.combinedInput||continued?.clarification?.originalInput;
     const chosen=existing?existing.command:open?interpretation:{...interpretation,intentVersion:1,...(continuedInput?{intentContext:{sourceRequestId:chatContext.pendingClarification.sourceRequestId,originalInput:chatContext.pendingClarification.originalInput,reply:input,combinedInput:continuedInput}}:{})};
     const request = this.store.beginRequest(campaignId,{requestId,expectedRevision,input:originalInput,command:chosen});
@@ -445,6 +451,7 @@ export class GameService {
     return copy(command);
   }
   async run(id,request,onDelta) {
+    if(request.command?.kind==='confirmed-milestone')return commitMilestone(this,id,request);
     if(isOpenDMRequest(request))return runOpenConversation(this,id,request,onDelta,GAME_TOOLS);
     const base = validateState(this.store.load(id));
     need(!base.sourceImport||base.sourceImport.readiness.canPlay===true,'A verified player-facing source scene is required before local continuation.','SOURCE_SCENE_REVIEW_REQUIRED');

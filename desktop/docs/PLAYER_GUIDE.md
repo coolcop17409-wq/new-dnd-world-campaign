@@ -1,8 +1,24 @@
 # Playing Solo DnD World
 
-## Updating to 0.7.0-alpha.2
+## Updating to 0.7.0-alpha.5
 
 Export your campaigns and close all copies of the app before updating. Keep the original exports. Install the x64 update using the same Windows account, then reopen the same campaign. If a response was interrupted, select **Retry response** once on the original message. Do not submit the action again. You can try a separate imported copy of a completed save for experiments.
+
+### Milestone leveling
+
+Tell the DM your choices in chat. For example, when a milestone is earned, you can say “I’ll take Sorcerer 2 and learn Magic Missile.” Once the choices are complete, the saved reply updates the open sheet and spell list. You can keep playing without reopening the save or downloading a new version at each level.
+
+The app uses the character’s fixed HP setting unless you report an actual Hit Die result. If you use rolled HP, include the unmodified face in your reply, such as “I rolled a 5 for HP.” Existing damage and spent resources carry forward. A level gain never brings a character back from zero HP.
+
+If an older copy said your advancement was confirmed but the sheet could not apply it, open the same save. The app can reconcile the exact old message at the end of a conversation when the player’s spell, class, next level and fixed HP are clear. If the sheet still shows the old level, state your already confirmed choice in chat. For example, with fixed HP you can use this exact wording offline.
+
+> Apply my confirmed milestone: Sorcerer 2, Magic Missile, fixed HP
+
+The correction changes only the character and progression record. Time, the pending scene and earlier messages stay intact. Repeating the same target cannot award an extra level.
+
+This works with the desktop character creator's verified 2014 builds, one level at a time in an existing class. Imported live-source characters, old presets without a saved build, switching into a brand new class and incompatible catalogues are outside this feature.
+
+### Shared references
 
 Shared reference updates remain optional. Review the changes under Settings before applying them to a campaign. These update shared descriptions without rewriting your discoveries, previous transactions or recorded rolls. External reference searches can contact Wikimedia Commons and the Cleveland Museum of Art. A compatible model can also review a few small image previews. Existing portraits stay local. Unavailable pictures do not block play.
 

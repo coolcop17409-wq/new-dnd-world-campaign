@@ -1503,6 +1503,10 @@ function CharacterPanel({
       <div className="panel-heading">
         <span className="eyebrow">CHARACTER SHEET</span>
         <h2>{label(c.name, "Your character")}</h2>
+        {c.level != null && <p>
+          {label(c.class, "Character")} · Level {c.level}
+          {rules?.advancement === "milestone" && " · Milestone leveling"}
+        </p>}
         <p>
           {label(c.background, "Background unknown")} ·{" "}
           {rules?.name || "D&D 5e · 2014"}

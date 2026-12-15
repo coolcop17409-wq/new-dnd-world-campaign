@@ -129,7 +129,7 @@ function readEvidenceDelta(before, after) {
  * It never parses the player's words into a fixed action or calls a narrator. */
 export async function runOpenDM({
   service, campaignId, request, onDelta = () => {}, tools,
-  buildContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, readOnlyTools = [],
+  buildContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, readOnlyTools = [], reviewLevel = null,
   failureGuidance = () => '', situation, changedTopics, refreshScene,
   isRecoverableToolError = error => RECOVERABLE.has(error?.code),
   maxNewRounds = 24, maxTotalRounds = 96, maxToolCalls = 512,
@@ -237,12 +237,19 @@ export async function runOpenDM({
           recoverableFinalFeedback.push({ round, reason: 'finish_turn_required' });
           continue;
         }
+        const levelReview = reviewLevel?.(ctx,response.text);
+        if (levelReview && recoverableFinalFeedback.filter(f=>f.reason==='level_review').length<2) {
+          input = [...input,...response.output,{role:'developer',content:levelReview.correction}];
+          recoverableFinalFeedback.push({round,reason:'level_review'});
+          continue;
+        }
+        const draftText = levelReview?.fallback ?? response.text;
         // Drafts already followed by another round must replay the historical
         // coverage gate. Only a new final draft may request narrative review.
         const historical=!context.coverage?.intelligence&&receipts.has(`provider:open-dm:round:${round+1}`);
         const attempts=historical?-1:
           recoverableFinalFeedback.filter(f=>f.reason==='VISUAL_REVIEW_REQUIRED').length;
-        try { await beforeReply(ctx,historical?'':response.text,attempts); }
+        try { await beforeReply(ctx,historical?'':draftText,attempts); }
         catch (error) {
           if (!isRecoverableToolError(error)) throw error;
           const feedback = safeError(error);
@@ -250,7 +257,7 @@ export async function runOpenDM({
           recoverableFinalFeedback.push({ round, reason: feedback.code });
           continue;
         }
-        finalText = response.text;
+        finalText = draftText;
         break;
       }
       const track=context.coverage?.intelligence?.version===1 && !!refreshScene;
