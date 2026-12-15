@@ -1,3 +1,4 @@
+import {isDeepStrictEqual} from 'node:util';
 import {planLevel} from './level-compiler.mjs';
 import {advance,levelContext,supportsLevels} from './level-up.mjs';
 
@@ -93,15 +94,22 @@ export function commitMilestone(service,id,request,prepared) {
 // the store's paired transcript and identifies the prior source exchange.
 export function recoverConfirmedMilestone(service,id) {
   const {store,characterCatalog} = service;
-  if (store.pending(id).length) return;
+  const pending = store.pending(id);
+  if (pending.length && (pending.length!==1 || pending[0].command?.kind!=='confirmed-milestone' || pending[0].input!=='')) return;
   const state = store.load(id);
   if (!supportsLevels(state,characterCatalog)) return;
   const command = fromExchange(state,store);
   if (!command) return;
   const expectedRevision = state.revision, requestId = 'sheet-recovery-'+expectedRevision;
-  if (store.request(id,requestId)) return;
+  // A crash may have made the request durable just before its commit. Resume
+  // only this exact exchange, with the command rederived from the prior evidence.
+  const existing = store.request(id,requestId);
+  if (pending.length) {
+    if (pending[0].requestId!==requestId || existing?.expectedRevision!==expectedRevision ||
+        !isDeepStrictEqual(existing.command,command)) return;
+  } else if (existing) return;
   const prepared = prepare(service,state,requestId,command);
   if (!prepared.result) return;
-  const request = store.beginRequest(id,{requestId,expectedRevision,command,input:''});
+  const request = existing ?? store.beginRequest(id,{requestId,expectedRevision,command,input:''});
   return commitMilestone(service,id,request,{...prepared,state});
 }

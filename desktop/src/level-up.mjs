@@ -134,13 +134,21 @@ export function checkLevelDraft(ctx,text) {
   if (ctx.ooc) return null;
   const plain = text.replace(/[*_]/g,'').replace(/\s+/g,' ');
   const stale = /\b(?:sheet|application|app)\b.{0,80}\b(?:cannot|can't|can’t|unable|pending an update|doesn.t support)\b.{0,90}\b(?:level[- ]?up|leveling|advancement|upgrade)\b/i.test(plain);
-  const award = /\b(?:your (?:advancement|level[- ]?up)(?: and spell choice)? (?:is|are|has been) (?:confirmed|applied|complete|recorded)|you(?: are|['’]re) now (?:a )?(?:level ?\d+|[a-z]+ (?:level )?\d+)|you(?:.ve| have)? leveled up)\b/i.test(plain);
+  const award = /\b(?:your (?:advancement|level[- ]?up)(?: and spell choice)? (?:is|are|has been) (?:confirmed|applied|complete|recorded)|you(?:['’]ve| have)? leveled up)\b/i.test(plain);
   const hero = ctx.state.character, gained = hero.level !== ctx.base.character.level;
-  if (!stale && (!award || gained)) return null;
+  const claims = [...plain.matchAll(/\byou(?: are now|['’]re now|(?:['’]ve| have)? (?:advanced|leveled up|levelled up|risen) to) (?:a )?(?:([a-z]+) )?(?:level[ -]?)(\d{1,2})\b/gi)];
+  const matches = (name,level) => {
+    const part = hero.classes?.find(row=>row.id===name?.toLowerCase());
+    return Number(level)===(part?.level ?? hero.level);
+  };
+  const wrong = claims.some(([,name,level])=>!matches(name,level)) ||
+    [...plain.matchAll(/\byou(?: are now|['’]re now|(?:['’]ve| have)? advanced to) (?:a )?([a-z]+) (\d{1,2})\b/gi)]
+      .some(([,name,level])=>hero.classes?.some(row=>row.id===name.toLowerCase()) && !matches(name,level));
+  if (!stale && !wrong && (!award || gained || claims.length)) return null;
   return {
     correction:'The actual sheet is level '+hero.level+'. '+(gained
       ? 'The change succeeded. Use its returned values and never apply it again.'
-      : 'No level has been applied. Use preview_level_up and apply_level_up for the earned award and actual player choices now. If any choice is missing, ask for it. Never claim success or a required software update.'),
+      : 'No level has been applied. Only if an earned award and the player’s actual choices support a gain now, use preview_level_up and apply_level_up. Otherwise report the current sheet. If any choice is missing, ask for it. Never claim success or a required software update.'),
     fallback:gained ? hero.class+' · Level '+hero.level+'. '+ctx.state.progression.last.learnedSpells.join(', ')
       : 'Your sheet is still at level '+hero.level+'. I could not verify the advancement from that reply. Which class and level-up choices should I apply?'
   };

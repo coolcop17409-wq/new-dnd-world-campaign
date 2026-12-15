@@ -436,6 +436,14 @@ export class GameService {
   async retry({campaignId,requestId},onDelta = () => {}) {
     const request = this.store.request(campaignId,requestId);
     need(request,'The pending request does not exist.','REQUEST_MISSING');
+    if(request.command?.kind==='confirmed-milestone' && request.input===''){
+      need(!this.active.has(campaignId),'A turn is already running.','TURN_BUSY');
+      if(request.status!=='committed'){
+        need(['pending','failed'].includes(request.status) && recoverConfirmedMilestone(this,campaignId)?.saved,
+          'This recovery no longer matches the original confirmed choice. The sheet is unchanged.','REPLAY_MISMATCH');
+      }
+      return this.view(campaignId);
+    }
     return this.submit({campaignId,requestId,expectedRevision:request.expectedRevision,input:request.input,command:request.command},onDelta);
   }
   validateCommand(command) {

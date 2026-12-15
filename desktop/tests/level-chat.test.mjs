@@ -4,10 +4,13 @@ import {mkdtempSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
+import {checkLevelDraft} from '../src/level-up.mjs';
 import {GameService} from '../src/game.mjs';
 import {CampaignStore} from '../src/store.mjs';
 import {loadBundledContent} from '../src/content.mjs';
 import {loadCharacterCatalog} from '../src/character-catalog.mjs';
+import {VisualRepository} from '../src/visual-repository.mjs';
+import {ProjectGuidance} from '../src/project-guidance.mjs';
 import {WorldRepository} from '../src/world-retrieval.mjs';
 import {sorcerer} from './fixtures/level-character.mjs';
 
@@ -197,4 +200,58 @@ test('a reported Hit Die and a fixed gain stay distinct in accepted evidence',as
   const view=await f.submit('For Sorcerer 2, I rolled a 5 for HP and chose Magic Missile.');
   assert.equal(view.character.hp.max,17);
   assert.equal(f.store.load(f.id).progression.last.reportedHitDie,5);
+});
+
+test('automatic catch-up resumes an interruption between durable request and commit exactly once',async t=>{
+  for (const method of ['reopen','retry']) {
+    const f=setup(t);
+    old(f);
+    const commit=f.store.commit;
+    f.store.commit=()=>{throw Error('simulated process stop');};
+    assert.throws(()=>f.game.openCampaign(f.id),/simulated process stop/);
+    f.store.commit=commit;
+    const [pending]=f.store.pending(f.id);
+    assert.equal(pending.input,'');
+    assert.equal(f.store.load(f.id).character.level,1);
+    const args={campaignId:f.id,requestId:pending.requestId};
+    verify(method==='retry' ? await f.game.retry(args) : f.game.openCampaign(f.id));
+    verify(await f.game.retry(args));
+    assert.equal(f.store.events(f.id).length,1);
+    assert.equal(f.requests.length,0);
+  }
+});
+
+test('a mismatched pending automatic correction cannot replace the original choice',async t=>{
+  const f=setup(t);
+  old(f);
+  const requestId='sheet-recovery-0';
+  f.store.beginRequest(f.id,{requestId,expectedRevision:0,input:'',command:{
+    kind:'confirmed-milestone',sourceRequestId:f.store.history(f.id,1)[0].requestId,
+    targetLevel:2,changes:{classId:'sorc',learnSpells:['Sleep']}
+  }});
+  assert.equal(f.game.openCampaign(f.id).revision,0);
+  await assert.rejects(f.game.retry({campaignId:f.id,requestId}),{code:'REPLAY_MISMATCH'});
+  assert.equal(f.store.events(f.id).length,0);
+});
+
+test('readback of the actual level is allowed, a contradictory advancement needs correction',async t=>{
+  const f=setup(t),before=f.store.load(f.id);
+  assert.ok(checkLevelDraft({state:before,base:before},'You have advanced to Sorcerer level 2.'));
+  await f.submit(explicit);
+  const state=f.store.load(f.id);
+  assert.equal(checkLevelDraft({state,base:state},'You are now a level 2 Sorcerer. You know Magic Missile.'),null);
+  assert.equal(checkLevelDraft({state,base:state},'You are now Sorcerer 2.'),null);
+  assert.ok(checkLevelDraft({state,base:before},'You are now a level 3 Sorcerer.'));
+  assert.ok(checkLevelDraft({state,base:before},'You are now Sorcerer 3.'));
+});
+
+test('sheet-only gain uses the full reference stack without blocking on old scene artwork',async t=>{
+  const f=setup(t);
+  const offline=async()=>{throw Error('Offline');};
+  f.game.visualRepository=new VisualRepository({cacheDir:join(f.root,'visuals'),fetchImpl:offline});
+  f.game.projectGuidance=new ProjectGuidance({cacheDir:join(f.root,'guidance'),fetchImpl:offline});
+  f.rounds.push(response(grant(),finish()),say('You are now a level 2 Sorcerer. You know Magic Missile.'));
+  verify(await f.submit());
+  assert.equal(f.requests.length,2);
+  assert.ok(f.requests[0].tools.some(t=>t.name==='show_visual'));
 });

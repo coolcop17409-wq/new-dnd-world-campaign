@@ -162,7 +162,10 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
     // Attach current calculator usage to a rejection, never change saved calls.
     failureGuidance:sceneGuidance,
     reviewLevel:levels?checkLevelDraft:null,
-    beforeReply:(ctx,text,count)=>profile?.visuals?assertVisualCoverage(service,ctx,text,count):undefined,
+    // A sheet-only correction introduces no new scene. Do not delay it to
+    // look up artwork for the location the player was already occupying.
+    beforeReply:(ctx,text,count)=>profile?.visuals && !(levels&&onlyAdvancement(ctx))
+      ? assertVisualCoverage(service,ctx,text,count) : undefined,
     executeTool:async(ctx,name,args)=>{
       if(levels&&LEVEL_TOOLS.some(t=>t.name===name))return executeLevel(service,ctx,name,args);
       if(modern&&RESEARCH_TOOLS.some(t=>t.name===name)){const result=await research(service,ctx,name,args);references(ctx,result);return result;}
