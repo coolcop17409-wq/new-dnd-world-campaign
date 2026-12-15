@@ -1,0 +1,19 @@
+{
+  "advances_gameplay": false,
+  "created_at": "2026-12-15T09:59:27.432980+00:00",
+  "definition_path": "automation/jobs/definitions/atlas.md",
+  "definition_sha": "8b5e313836d33a90a10978e80853f8400ec3ae7c",
+  "instance_route": {
+    "campaign_id": "valenthia",
+    "profile_blob": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "profile_path": "campaigns/valenthia/profile.json",
+    "registry_blob": "1278635727c1e00435f34113e5cda0891798ca47",
+    "worker_scope": "legacy_valenthia"
+  },
+  "lane": "atlas",
+  "mode": "scheduled",
+  "request_id": "JOB-SCHEDULED-ATLAS-20261215",
+  "retry_of": null,
+  "schema_version": 1,
+  "source_commit": "b24fd9af12879b17608d9a1f403a9cfca88e2c7e"
+}
