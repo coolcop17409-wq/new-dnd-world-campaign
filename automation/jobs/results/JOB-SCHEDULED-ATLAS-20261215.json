@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-ATLAS-20261215",
+  "lane": "atlas",
+  "mode": "scheduled",
+  "pr_number": 113,
+  "request_sha": "dcd12edaa143f52895f50ae3ca14defb0df791fc",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr113-a55cb426",
+  "started_at": "2026-12-15T13:38:50.000Z",
+  "claim_expires_at": "2026-12-15T14:07:50.000Z",
+  "advances_gameplay": false
+}
