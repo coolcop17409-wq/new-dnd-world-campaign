@@ -5,10 +5,124 @@
   "mode": "scheduled",
   "pr_number": 115,
   "request_sha": "ecd26380c32d273a157ec75a7d981b003172ba4c",
-  "status": "running",
-  "verified": false,
+  "status": "complete",
+  "verified": true,
   "claim_owner": "opened-pr115-ca8ea482",
   "started_at": "2026-12-15T17:28:34Z",
-  "claim_expires_at": "2026-12-15T17:57:34.000Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-15T17:33:02Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-15T17:33:02Z",
+  "delivery_id": "ca8ea482-f8ac-11f1-94a6-1277d80e0841",
+  "source_commit": "b89d2872e147b37b16058f309e2aaca7724d11ba",
+  "request_source_commit": "8fd6bb35673048b38f3491683a3d0468c37ab832",
+  "tested_sha": "308d05c8fc07a4c97cd6cf33a26853c4550ed215",
+  "summary": "Completed one bounded individual quest-preparation improvement: established separate evidence custody and a limited attribution route at an existing location, preserved optional comparison and closure, and advanced the private review cursor. No accepted play or public knowledge changed.",
+  "phase_commits": {
+    "claim": "929de4e3c5a4f7db6e2c89438828c84a5b7b3f98",
+    "writer_lease": "72e022d30b8435f907f9fb81f7169e45fbdf7734",
+    "owners": "308d05c8fc07a4c97cd6cf33a26853c4550ed215",
+    "observed_generated_cache": "89cb67b7b1d04bc62a692d94ddb9fdf83d31c469"
+  },
+  "owner_refs": [
+    {
+      "path": "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md",
+      "sha": "76d5775ee7615ebcbd0ee569072204e6897691d9",
+      "readback_verified": true
+    },
+    {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "sha": "48a38ea91d821bd4b38677052e4eb5c9da23e0bf",
+      "readback_verified": true
+    },
+    {
+      "path": "prep/dm-only/quest-delivery/arcs.csv",
+      "sha": "488dfc5509b7a7e9a25bb77540059cf91e135893",
+      "readback_verified": true
+    },
+    {
+      "path": "prep/dm-only/quest-delivery/hooks.csv",
+      "sha": "4311bea63ba70339c6afc7f95ccaff1d30a9cf4f",
+      "readback_verified": true
+    }
+  ],
+  "commands": [
+    {
+      "command": "python3 -m unittest automation.test_quest_delivery -v",
+      "exit_code": 0,
+      "output_sha256": "80a93820d98a291bb2a371367025721ca92a5df3f3215a3553ea7a11c54fc62e"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --report",
+      "exit_code": 0,
+      "output_sha256": "7228a5cce28f0410add10d1c71f0532647f434eac21f5a702b6b56aefbc3f991"
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --verify-cache",
+      "exit_code": 0,
+      "output_sha256": "b2975f4af6e9900f6811cbd76e0766a4d2df3785ec87aa8bd99d9cec2dfebfd3"
+    },
+    {
+      "command": "python3 automation/shared_adventure_packages.py",
+      "exit_code": 0,
+      "output_sha256": "799809d65ddcef4381ba473943b645256971d225b03360460f6a0607aa0a1302"
+    },
+    {
+      "command": "python3 -m automation.domain_watermarks --validate --domain quests",
+      "exit_code": 0,
+      "output_sha256": "38bcef6c6497c491fa7c6252d08ea5596f5cc8ce2a1a9e3298e055e7f6dfb584"
+    }
+  ],
+  "verification_scope": {
+    "execution": "Trusted base checkout with the exact four proposed owner files; all four published files matched exact readback. Domain-watermark command ran against checkout HEAD and is not represented as a postcommit changed-source receipt; none was published.",
+    "tests": 18,
+    "watchdog_thresholds": 0,
+    "cache_matches_full_replay": true,
+    "shared_package_pins": 126,
+    "city_inventory_pins": 110,
+    "shared_ready_packages": 0,
+    "editorial": "Seven QDF regressions reviewed for bounded routine comparison only. Whole-adventure and command-attribution readiness remain held. Individual preparation; no shared definition edited.",
+    "handoffs": "One quests request with terminal complete receipt; preserved without replay.",
+    "played_experience": "No newer accepted play to rescore; retained existing quality correction.",
+    "briefings": "Current scene and region unchanged; neither briefing rewritten.",
+    "generated_cache": "Existing repository workflow refreshed derived cache; preserved and --verify-cache passed against its exact bytes. No workflow manually dispatched."
+  },
+  "runtime": {
+    "bundle_commit": "d546813174404196a68cf25c2969ef7da7fb0a2c",
+    "bundle_sha": "70ad7645ecdfd095503fb60b492519811a5c01f8",
+    "openHot_executed_before_and_after": true,
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_count": 0,
+    "head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "latest_original": "automation/recovery/chunks/D457/PLAY-REC-D457-462-SILARETH-ROCKFALL-DETOUR-GIANT-SPIDER-NEST-001.json",
+    "live_head_unchanged": true
+  },
+  "transport": {
+    "repository_id": 1464574445,
+    "head_sha": "3aed191585292268d194f395d099b9b9405d825f",
+    "marker_sha": "17171bd30d8b064944dea84c5d3e95900aa6f984",
+    "same_repository_draft_marker_only_verified": true,
+    "definition_sha": "298c2cdc039730feb9e18d2e19279f31ac3265e8",
+    "executor_sha": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "instance_route": {
+      "campaign_id": "valenthia",
+      "profile_blob": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+      "profile_path": "campaigns/valenthia/profile.json",
+      "registry_blob": "1278635727c1e00435f34113e5cda0891798ca47",
+      "worker_scope": "legacy_valenthia"
+    },
+    "activation_smoke_verified": true
+  },
+  "blocker": null,
+  "next_trigger": "Continue the saved unresolved preparation cursor on a later authenticated pass, or review new actual accepted play/source changes. This receipt completes only this bounded pass.",
+  "safeguards": {
+    "no_gameplay": true,
+    "no_dice": true,
+    "no_resource_change": true,
+    "no_merge": true,
+    "no_other_job_invoked": true,
+    "worker_configuration_untouched": true
+  },
+  "writer_lease_released": true
 }
