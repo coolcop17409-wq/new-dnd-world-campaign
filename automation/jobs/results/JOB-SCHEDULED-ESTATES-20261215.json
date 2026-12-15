@@ -5,10 +5,151 @@
   "mode": "scheduled",
   "pr_number": 114,
   "request_sha": "c2325574d7777fdd9bf0f0fbb79480e49a2e0e35",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr114-a30bfedc",
   "started_at": "2026-12-15T15:42:37Z",
-  "claim_expires_at": "2026-12-15T16:11:37.000Z",
-  "advances_gameplay": false
+  "claim_expires_at": "2026-12-15T15:45:19Z",
+  "advances_gameplay": false,
+  "completed_at": "2026-12-15T15:45:19Z",
+  "delivery_id": "a30bfedc-f89d-11f1-97b9-75c2ccc0a8f0",
+  "tested_sha": "e062c9dabe1b67358a6a99e3aeb82444db8dacb6",
+  "source_commit": "9d615174c5e31a7f12f8853ae61940d3bde22088",
+  "phase_commits": [
+    {
+      "phase": "central_claim",
+      "commit": "e062c9dabe1b67358a6a99e3aeb82444db8dacb6"
+    }
+  ],
+  "summary": "Source review found unchanged estate coverage through full Day461 and elapsed Day462 11:00 across seven accounts. All 420 recorded estate source pins match and 69 open order references resolve. No owner changes are supported by new elapsed time or changed inputs. Fresh Python domain-planner/accrual execution is unavailable, so this run is partial and not verified complete.",
+  "verification": {
+    "executor_sha": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition_sha": "74c626582e42d5dfb572686223e6e417adf11893",
+    "request_sha": "c2325574d7777fdd9bf0f0fbb79480e49a2e0e35",
+    "marker_sha": "b8531ca98164aafcb165f3931baddac09a70c5ec",
+    "instance_route": {
+      "campaign_id": "valenthia",
+      "profile_blob": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+      "profile_path": "campaigns/valenthia/profile.json",
+      "registry_blob": "1278635727c1e00435f34113e5cda0891798ca47",
+      "worker_scope": "legacy_valenthia"
+    },
+    "activation_smoke_verified": true,
+    "transport": "Same repository1464574445; open draft PR114 targeting main; expected campaign-job branch; marker-only diff; request source is queue commit parent.",
+    "checks": [
+      {
+        "method": "Pinned v5 connector openHot(main), executed in hosted JavaScript before work and before receipt",
+        "status": "PASS",
+        "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+        "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+        "revision": 0,
+        "pending_count": 0,
+        "head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+      },
+      {
+        "method": "GitHub recursive tree blob comparison against saved estate watermark source_pins, executed in hosted JavaScript",
+        "status": "PASS",
+        "source_pin_count": 420,
+        "changed_paths": []
+      },
+      {
+        "method": "GitHub recursive tree comparison against prior verified estates tested SHA",
+        "status": "PASS",
+        "prior_tested_sha": "f1558b5dde719679282e23db6e6ae0d717343a58",
+        "changed_estate_paths": [],
+        "scope": "Estate owners, property references, estate handoff request/results, Python automation, live state, estate rules and recent session log."
+      },
+      {
+        "method": "Hosted JavaScript CSV parse and exact open-order lookup in current operational checkpoint",
+        "status": "PASS",
+        "coverage_accounts": 7,
+        "full_closed_day": 461,
+        "partial_day": 462,
+        "partial_time": "11:00",
+        "open_order_refs": 69,
+        "missing_order_refs": [],
+        "order_end_before_cutoff_day": [],
+        "day462_releases": [
+          {
+            "id": "D447-E454-OF-CROWN-LOT-R-LOT-E462-RET-LOT",
+            "next": "Crown duty officer: next performance/release D462, after 11:00 if Day462."
+          },
+          {
+            "id": "D399-SW-TETHER-RET-NEXT-LOT-NEXT-LOT-NEXT-LOT-NEXT-LOT-R-LOT-R-LOT-R-LOT-E462-RET-LOT",
+            "next": "Hessa: next performance/release D462, after 11:00 if Day462."
+          }
+        ]
+      }
+    ],
+    "prior_evidence": {
+      "receipt": "automation/jobs/results/JOB-SCHEDULED-ESTATES-20261214.json",
+      "receipt_blob": "8530a786e404ae55debddf1a1286ba7e06115a79",
+      "tested_sha": "f1558b5dde719679282e23db6e6ae0d717343a58",
+      "status": "no_change",
+      "verified": true,
+      "reuse_limit": "Prior Python domain planner, accrual preview, ledger and Blackthorn evidence remains prior evidence only; no Python command was executed during this run."
+    },
+    "not_executed": [
+      {
+        "argv": [
+          "python3",
+          "-m",
+          "automation.domain_watermarks",
+          "--domain",
+          "estates"
+        ],
+        "reason": "No execution computer is attached and no environment attachment tool is exposed."
+      },
+      {
+        "argv": [
+          "python3",
+          "automation/routine_accruals.py",
+          "--closed-through-day",
+          "461"
+        ],
+        "reason": "No execution computer is attached and no environment attachment tool is exposed."
+      }
+    ],
+    "writer": {
+      "state": "IDLE",
+      "source_blob": "1d2e0e96280bee380393766acf2eb053d3f768dc",
+      "owner_lease_taken": false,
+      "reason": "Central administrative receipt only; no campaign owner mutation."
+    }
+  },
+  "owner_refs": [
+    "data/estate/events.csv",
+    "data/estate/blackthorn-operations-events.csv",
+    "data/estate/operational-checkpoint.csv",
+    "data/estate/routine-accrual-meta.json",
+    "campaign/continuity/rules-estate-economy.md",
+    "campaigns/valenthia/live/current.json"
+  ],
+  "owner_pins": {
+    "data/estate/events.csv": "6b6a304dac25711991d7fdd8ba9c58048b6ee0e7",
+    "data/estate/blackthorn-operations-events.csv": "f5971a0d605c9e7ac11ecfaaf2d3b01893a3e98a",
+    "data/estate/operational-checkpoint.csv": "3de6b8efa4ed8b5bc7912cd524ea544d58711876",
+    "data/estate/routine-accrual-meta.json": "f7d0e507c58f5b6e40fc35b6da48743d68676b1a",
+    "campaign/continuity/rules-estate-economy.md": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
+    "campaigns/valenthia/live/current.json": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+  },
+  "handoffs": {
+    "reviewed": [
+      "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
+      "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001"
+    ],
+    "preserved": [
+      "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001",
+      "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001"
+    ],
+    "changes": [],
+    "reason": "Current handoff request/result blobs unchanged from prior verified pass. Current result receipts reread. D338 remains dependent on actual Day464 receipt; D344 waits for Day462 afternoon retest and cart-survey permission. D368 complete is preserved without replay; D369 retains actual arrival and authority dependencies."
+  },
+  "changed_owner_paths": [],
+  "blocker": "Fresh repository Python domain planner and routine-accrual preview could not execute: no computer is attached and environment_management/list/attach is not available among exposed tools. Connector and hosted-JavaScript checks succeeded; this is not a verified complete estates execution.",
+  "remaining_dependencies": [
+    "Existing partial handoffs retain their saved time and authority gates; no underlying request was marked complete."
+  ],
+  "next_trigger": "Explicit authenticated retry/resume referencing this partial receipt once an execution computer is available. Preserve these source checks and reread any changed sources/current cutoff; do not replay accepted events. Later scheduled work remains governed by its own authenticated request.",
+  "scope_limits": "No gameplay, dice, time advance, owner edits, generated view edits, other job invocation, merge or automation changes. Partial transport remains draft/open."
 }
