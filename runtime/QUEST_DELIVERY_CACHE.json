@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "payload": {
-    "source_commit": "2f8003cb6ead0aff0a20c0259bafa24b6545ff17",
+    "source_commit": "308d05c8fc07a4c97cd6cf33a26853c4550ed215",
     "pins": {
       "automation/quest_delivery.py": "a89248036def2b87842f266d0ac7ef3a03a7c215",
       "automation/recovery_format.py": "5797e4d5c8c7d8eb6768794518ecbf5adcaa40f9",
       "prep/dm-only/quest-delivery/README.md": "8309600452d955c7359391423751ebd5abc8fe87",
-      "prep/dm-only/quest-delivery/arcs.csv": "a3c0c35d4093de13015a93acc6a27f4b6ad8ff6c",
+      "prep/dm-only/quest-delivery/arcs.csv": "488dfc5509b7a7e9a25bb77540059cf91e135893",
       "prep/dm-only/quest-delivery/baseline.json": "714e2c05c20e91750cda746f329f4a2189d7aa75",
       "prep/dm-only/quest-delivery/connections.csv": "d9536996203e32773496494d454a599e46eb09eb",
-      "prep/dm-only/quest-delivery/hooks.csv": "81b1400f3e6e8eb6d61ee099d279712dadacd2c9",
+      "prep/dm-only/quest-delivery/hooks.csv": "4311bea63ba70339c6afc7f95ccaff1d30a9cf4f",
       "prep/dm-only/quest-delivery/news-channels.csv": "9bba48c8f831af95e138d54777e6833729d51374",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-CIRREN-TELEPORT-ORSAVEN-MARA-TWO-DRAWINGS-001.json": "dff3da2d028f28c6b2eea4e2449631a42985d82c",
       "prep/dm-only/quest-delivery/reviews/PLAY-REC-D431-MARA-ARDEN-DOMINION-RISK-DISCUSSION-001.json": "438c94f506149b961ac5a336a9d37f0a84f16dc5",
@@ -1004,5 +1004,5 @@
       "D462-SILARETH-THREE-GIANT-SPIDERS-DEFEND-NEST-001"
     ]
   },
-  "digest": "251961ea9085b34353b49b5f6458dcaa5d4251c39093f6c41421303253e019d7"
+  "digest": "f560c8eaa84d76a3e5639f7609d9af939c8d0aac121d9242740a7bebced600fd"
 }
