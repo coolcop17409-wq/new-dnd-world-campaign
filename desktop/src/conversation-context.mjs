@@ -282,7 +282,7 @@ function queryHistory(store,campaignId,{query=null,afterSequence=null,beforeSequ
   }
   if (query !== null) {need(text(query,500),'Search needs a literal phrase of at most 500 characters.');clauses.push("instr(lower(json_extract(content_json, '$')),lower(?))>0");params.push(query);}
   const order = direction === 'oldest' ? 'ASC' : 'DESC';
-  const fetched = db.prepare(`SELECT sequence,request_id,role,content_json,revision,created_at FROM transcript WHERE ${clauses.join(' AND ')} ORDER BY sequence ${order} LIMIT ?`).all(...params,limit+1).map(historyRow);
+  const fetched = db.prepare(`SELECT sequence,request_id,role,content_json,revision,created_at FROM ${store.historyForDM?'transcript_context':'transcript'} WHERE ${clauses.join(' AND ')} ORDER BY sequence ${order} LIMIT ?`).all(...params,limit+1).map(historyRow);
   const hasMore=fetched.length>limit, rows=fetched.slice(0,limit);
   return {rows,hasMore,nextBeforeSequence:direction==='newest'&&hasMore?rows.at(-1)?.sequence:null,nextAfterSequence:direction==='oldest'&&hasMore?rows.at(-1)?.sequence:null};
 }
@@ -313,20 +313,21 @@ Use this application's local campaign tools to record accepted state changes and
 
 This is one conversation: retain the player's phrasing and earlier interpersonal context, handle OOC questions naturally without fictional events, and write the final player-facing answer yourself. The full local transcript remains available through campaign history search/read, including exchanges outside the recent input window. Search results are exact evidence excerpts, not authoritative summaries or a license to overwrite the present state. Player-authored private notes are notes and hypotheses, not established world facts. Stop at the next meaningful player choice.`;
 
-export function buildConversationContext({store,state,input,requestId=null,worldContext=null,projectGuidance=null,model=null,reasoningEffort=null,maxContextChars=196000,reservedInstructionChars=0,toolChars=0,localScene=null,intelligence=null,modern=true,allowRecordPaging=false}={}) {
+export function buildConversationContext({store,state,input,compactMode=null,requestId=null,worldContext=null,projectGuidance=null,model=null,reasoningEffort=null,maxContextChars=196000,reservedInstructionChars=0,toolChars=0,localScene=null,intelligence=null,modern=true,allowRecordPaging=false}={}) {
   need(text(input,20000),'Supply the original player message.');
   need(integer(maxContextChars,32000,1000000),'The context budget must be between 32,000 and 1,000,000 characters.');
   need(integer(reservedInstructionChars,0,1000000),'Reserve a nonnegative bounded instruction length.');
   const packet=currentPacket(state), db=database(store,state.id);
   const stats=db.prepare('SELECT count(*) AS total,min(sequence) AS first,max(sequence) AS last FROM transcript WHERE campaign_id=?').get(state.id);
-  const recent=store.history(state.id,60).filter(row=>row.role!=='user'||row.content).map(row=>historyRow(row)).filter(row=>row.requestId!==requestId);
+  const recent=(store.historyForDM?.(state.id,60)??store.history(state.id,60)).filter(row=>row.role!=='user'||row.content).map(row=>historyRow(row)).filter(row=>row.requestId!==requestId);
   const queries=memoryQueries(input,state), bySequence=new Map();
   for(const query of queries) for(const row of queryHistory(store,state.id,{query,limit:12}).rows) {
     if(row.requestId===requestId)continue;
     const existing=bySequence.get(row.sequence);
     if(existing)existing.matches++;else bySequence.set(row.sequence,{row,query,matches:1});
   }
-  const recentIds=new Set(recent.slice(-20).map(row=>row.sequence));
+  const recentLimit=compactMode==='reference'?10:compactMode==='conversation'?20:60;
+  const recentIds=new Set(recent.slice(-Math.min(20,recentLimit)).map(row=>row.sequence));
   const relevant=[...bySequence.values()].filter(match=>!recentIds.has(match.row.sequence)).sort((a,b)=>b.matches-a.matches||Number(b.row.sequence)-Number(a.row.sequence)).slice(0,10).map(({row,query})=>({...excerpt(row,query,1400),sourceReference:transcriptReference(state.id,row)}));
   packet.memory={retrieval:'literal full-transcript search; no generated summary',queries,entries:[],retrievedCandidates:relevant.length,totalTranscriptMessages:Number(stats.total),historyComplete:false,tools:['campaign_history_search','campaign_history_read','campaign_history_page'],instruction:'Older omitted exchanges remain retrievable. A message or source excerpt does not override newer accepted state.'};
   if(worldContext!==null)packet.sharedWorld=copy(worldContext);
@@ -364,7 +365,7 @@ export function buildConversationContext({store,state,input,requestId=null,world
       const {sourceReferences,...route}=localScene;
       packet.sceneReferences=route;
     }
-    instructions+='\n\n'+DM_DIRECTION;
+    if(compactMode!=='reference')instructions+='\n\n'+DM_DIRECTION;
   }
   const overhead=instructions.length+input.length+300+reservedInstructionChars+toolChars;
   let essential=encode(packet),paged=0;
@@ -400,7 +401,9 @@ export function buildConversationContext({store,state,input,requestId=null,world
   }
   for(const entry of relevant) {const size=encode(entry).length+1;if(size>memoryBudget)continue;packet.memory.entries.push(entry);memoryBudget-=size;remaining-=size;}
   const history=[];
-  for(const row of [...recent].reverse()) {
+  // On short requests retain immediate conversation, the active scene,
+  // linked promises and direct access to every older message.
+  for(const row of recent.slice(-recentLimit).reverse()) {
     const size=row.content.length+100;
     if(size>remaining)break;
     history.unshift({role:row.role==='assistant'?'assistant':'user',content:row.content});remaining-=size;
@@ -489,7 +492,7 @@ export function readCampaignContextTool({store,state,name,args={}}={}) {
   }
   if(name==='campaign_history_read') {
     need(/^\d+$/.test(String(args.sequence))&&Number.isSafeInteger(Number(args.sequence)),'Choose an exact transcript sequence.');
-    const raw=database(store,state.id).prepare('SELECT sequence,request_id,role,content_json,revision,created_at FROM transcript WHERE campaign_id=? AND sequence=?').get(state.id,Number(args.sequence));
+    const raw=database(store,state.id).prepare(`SELECT sequence,request_id,role,content_json,revision,created_at FROM ${store.historyForDM?'transcript_context':'transcript'} WHERE campaign_id=? AND sequence=?`).get(state.id,Number(args.sequence));
     need(raw,'That original message is not in this campaign.','CONTEXT_RECORD_MISSING');
     const row=historyRow(raw),start=args.start??0,maxChars=args.maxChars??12000;
     need(integer(start,0,row.content.length)&&integer(maxChars,1,24000),'Choose an existing message range of at most 24000 characters.');

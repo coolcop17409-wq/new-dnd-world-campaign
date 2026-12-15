@@ -35,4 +35,6 @@ Integrity checks prove consistency with the supplied commit, not the identity of
 
 ## Verification
 
+See [Source campaign continuity](SOURCE_CONTINUITY.md) for import statuses, disclosure limits and the disposable rehearsal.
+
 `node --test desktop/tests/campaign-import.test.mjs` exercises exact-byte and tree binding, original inventory checks, changed-packet rejection, duplicate paths, structural limits, unresolved disclosure review, preservation of unknown counters, player projection boundaries, and SQLite/portable-save recovery with synthetic fixtures. Personal campaign files are not test fixtures or packaged content.

@@ -331,3 +331,51 @@ test('repeated dialogue operation names identify different accepted statements a
  assert.deepEqual(lookup('reply').matches,old);
  assert.deepEqual(f.ctx.state,original);
 });
+
+test('speech cannot disclose to absent, deafened or unconscious listeners, even alongside a valid listener',async t=>{
+  const f=fixture(t),speaker=await npc(f),hero=f.ctx.state.character.id;
+  const listener=await npc(f,'second-listener');
+  const message='The festival gate is closed.';
+  const speech={kind:'dialogue',speakerId:speaker.id,statement:message,audienceIds:[hero,listener.id]};
+  const initial=structuredClone(f.ctx.state);
+  for(const change of [
+    {locationId:'elsewhere'},{present:false},{canHear:false},{dead:true},{hp:{current:0}},
+    {conditions:['deafened']},{conditions:[{name:'Unconscious'}]},{effects:[{id:'silence'}]}
+  ]){
+    f.ctx.state=structuredClone(initial);
+    const actor=f.ctx.state.world.actors.find(a=>a.id===listener.id);
+    Object.assign(actor,change);
+    f.ctx.state.scene.markers.push({id:listener.id,visible:true});
+    const before=structuredClone(f.ctx.state);
+    await assert.rejects(f.fiction(speech),{code:'INVALID_ADJUDICATION'});
+    assert.deepEqual(f.ctx.state,before);
+    const report={kind:'knowledge',actorId:listener.id,text:message,certainty:'reported'};
+    await assert.rejects(f.effects(mechanical(speaker.id,[report])),{code:'INVALID_ADJUDICATION'});
+    assert.deepEqual(f.ctx.state,before);
+  }
+  f.ctx.state=structuredClone(initial);
+  const actor=f.ctx.state.world.actors.find(a=>a.id===listener.id);
+  actor.canSpeak=false;
+  await f.fiction({...speech,audienceIds:[listener.id]},'mute-listener');
+  assert.equal(actor.knowledge.at(-1).text,message);
+  assert.equal(f.ctx.state.known.facts.some(k=>k.text===message),false);
+  actor.conditions=['deafened'];
+  const observed={kind:'knowledge',actorId:listener.id,text:'The gate is visibly barred.',certainty:'observed'};
+  await f.effects(mechanical(speaker.id,[observed]));
+  assert.equal(actor.knowledge.at(-1).certainty,'observed');
+});
+
+test('a dialogue receipt keeps its original time and place after the player walks to another site',async t=>{
+  const f=fixture(t),speaker=await npc(f),from=local(f.ctx);
+  const before=structuredClone(f.ctx.state.clock);
+  await f.fiction({kind:'dialogue',speakerId:speaker.id,statement:'I will be here until dark.',audienceIds:[f.ctx.state.character.id]},'by-desk');
+  await f.fiction({kind:'location',id:'reading-room',name:'Reading room',description:'An annex.',parentId:from,localFiction:true},'new-place');
+  await f.fiction({kind:'discovery',subject:'location',id:'reading-room'},'see-place');
+  await f.fiction({kind:'travel',fromId:from,toId:'reading-room',minutes:5,actorIds:[f.ctx.state.character.id],description:'Cross the lane.'},'walking');
+  const statement=f.ctx.evidence.operations.find(row=>row.id==='by-desk');
+  assert.deepEqual(statement.at,before);
+  assert.equal(statement.locationId,from);
+  const journey=f.ctx.evidence.operations.at(-1);
+  assert.equal(journey.locationId,'reading-room');
+  assert.equal(journey.at.minute,before.minute+5);
+});

@@ -1,5 +1,6 @@
 // Small verified source graph. It contains no player state. Selection below
 // is computed anew per request so two saves may safely share a revision.
+import {matchProfiles} from './npc-index.mjs';
 import {sharedPath} from './shared-projection.mjs';
 const cache=new WeakMap();
 const norm=s=>String(s||'').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -31,10 +32,13 @@ async function graph(snap){
   // guessed initials. Only consult already bundled records during setup.
   for(const owner of new Set((regional?.cases||[]).map(r=>r.owner))){
     const e=paths.get(owner);
-    if(!e||!snap.repository?.seedChunks?.has(e.gitBlob))continue;
+    if(!e||!(snap.repository?.hasObject?.(snap.index,e)||snap.repository?.seedChunks?.has(e.gitBlob)))continue;
     const doc=await snap.document(e,true);
-    const heading=doc.text.split('\n',1)[0];
-    regions.push({owner,title:heading});
+    // An approach *toward* a city or a hamlet miles outside it is not a
+    // local starting point. Prefer the actual first-step anchor.
+    const anchor=doc.text.match(/^\*\*Anchor\/first step:\*\* (.+)$/m)?.[1];
+    const heading=doc.text.split('\n',1)[0].split(' — ').at(-1);
+    regions.push({owner,location:norm(anchor||heading)});
   }
   const value={paths,templates,regions,links:cities?.interfaces||[],sources,pin:snap.pin.indexSha256,packages:new Map()};
   cache.set(key,value);return value;
@@ -63,6 +67,46 @@ export async function adventureCatalogue(snapshot){
   };
 }
 
+// Join the local quest to its actual undertaking *before* ranking. An
+// owner file can contain several independent, separately declined templates.
+export function templateStatuses(state,templates){
+  const quests=state.known?.quests||[];
+  const owners=state.world?.living?.owners||[];
+  const byId=new Set(templates.map(t=>t.id));
+  const byQuest=new Map(quests.map(q=>[q.id,q]));
+  const byOwner=new Map(quests.filter(q=>q.undertakingId).map(q=>[q.undertakingId,q]));
+  const status=new Map(),joined=new Set();
+  const matches=(t,title)=>norm(t.title).length>=6&&norm(t.title)===norm(title);
+  for(const owner of owners){
+    const quest=byQuest.get(owner.questId)||byOwner.get(owner.id);
+    const id=[owner.templateId,owner.definition?.id,quest?.templateId,quest?.definitionId].find(id=>byId.has(id));
+    const stage=quest?.status||owner.opening?.stage||owner.status||'in preparation';
+    if(id)status.set(id,stage);
+    else if(owner.template){
+      const sameFile=templates.filter(t=>t.source.path===owner.template);
+      const named=sameFile.filter(t=>[quest?.title,owner.name,owner.definition?.title].some(title=>matches(t,title)));
+      // A legacy single-file link may not identify a section. Do not
+      // recycle that file until its particular adaptation is established.
+      if(named.length===1)status.set(named[0].id,stage);
+      else for(const t of sameFile)status.set(t.id,sameFile.length===1?stage:'verify existing adaptation');
+    }else continue;
+    if(quest)joined.add(quest.id);
+  }
+  for(const q of quests){
+    if(joined.has(q.id))continue;
+    const id=[q.templateId,q.definitionId].find(id=>byId.has(id));
+    if(id)status.set(id,q.status||'recorded');
+    else if(!q.templateId&&!q.definitionId){
+      for(const t of templates)if(matches(t,q.title))status.set(t.id,q.status||'recorded');
+    }
+  }
+  return status;
+}
+export function withinLevels(state,t){
+  const range=t.level_range,level=state.character?.level;
+  return !Array.isArray(range)||range.length!==2||!Number.isInteger(level)||(level>=range[0]&&level<=range[1]);
+}
+
 export async function sourceRoutes(snap,state,{nodes,cityKey,continent,topic,input}){
   if(!snap?.index?.entries||!snap.pin?.indexSha256)return null;
   const g=await graph(snap);
@@ -78,9 +122,16 @@ export async function sourceRoutes(snap,state,{nodes,cityKey,continent,topic,inp
   for(const node of nodes)add(node.source,node.kind);
   if(topic==='rules')add('rulesets/dnd5e-2014/base.json','rules');
   add('world/economy-models/grain-into-gold-inspired-v1.json','economy and funding');
+  const profiles=await matchProfiles(snap,state,cityKey?[...g.paths.values()].filter(e=>e.path.startsWith('prep/dm-only/npcs/'+cityKey+'-')):[],input);
+  for(const p of profiles.matches.slice(0,3))add(p.entry.path,'candidate identity and motives');
   const related=g.templates.filter(t=>t.track_id&&match?.track_ids?.includes(t.track_id));
-  const regions=new Set(g.regions.filter(row=>cityKey&&(' '+norm(row.title)+' ').includes(' '+norm(cityKey)+' ')).map(r=>r.owner));
-  const regional=g.templates.find(t=>regions.has(t.source.path));
+  const regions=new Set(g.regions.filter(row=>cityKey&&(row.location+' ').startsWith(norm(cityKey)+' ')).map(r=>r.owner));
+  const statuses=templateStatuses(state,g.templates);
+  let regional;
+  for(const t of g.templates){
+    if(!regions.has(t.source.path)||statuses.get(t.id)||!withinLevels(state,t))continue;
+    if((await dependencies(g,snap,t)).verified){regional=t;break;}
+  }
   const spoken=norm(input);
   const direct=g.templates.filter(t=>t.title?.length>=6&&spoken.includes(norm(t.title))).slice(0,2);
   const continental=related.length?related:g.templates.filter(t=>continent&&t.source.path.startsWith(root+'continental-v1/'+continent+'-')).slice(0,2);
@@ -91,24 +142,19 @@ export async function sourceRoutes(snap,state,{nodes,cityKey,continent,topic,inp
     const d=await dependencies(g,snap,t);
     if(d.source)sources.push(d.source);
     const scope=t.track_id?.startsWith('GL-')?'global':t.track_id?'continental':t.scope;
-    const quest=(state.known?.quests||[]).find(q=>q.templateId===t.id||q.definitionId===t.id);
-    candidates.push({id:t.id,title:t.title,scope,owner:t.source.path,manifest:d.packagePath,rootAndDirectBlobsVerified:d.verified,
-      status:quest?.status||'unplayed candidate',review:t.review||t.status,...(t.level_range?{levelRange:t.level_range}:{})});
+    const outside=scope==='regional'&&!regions.has(t.source.path);
+    const status=statuses.get(t.id)||(outside?'verify location':!withinLevels(state,t)?'outside authored levels':undefined);
+    candidates.push({id:t.id,title:t.title,scope,owner:t.source.path,...(outside?{differentRegion:true}:{}),manifest:d.packagePath,rootAndDirectBlobsVerified:d.verified,
+      status:status||'unplayed candidate',review:t.review||t.status,...(t.level_range?{levelRange:t.level_range}:{})});
     add(t.source.path,scope);
     if(t===portfolio)for(const path of d.dependencies.slice(0,5))add(path,'city support');
   }
   if(match)add(interfaces,'city to track relationship');
-  if(cityKey){
-    const npc=[...g.paths.keys()].filter(path=>path.startsWith('prep/dm-only/npcs/'+cityKey+'-'));
-    const names=[spoken,...(state.known?.actors||[]).map(a=>norm(a.name))].join(' ');
-    const score=p=>norm(p.split('/').at(-1).slice(cityKey.length+1,-3)).split(' ').filter(s=>s&&names.includes(s)).length;
-    for(const p of npc.sort((a,b)=>score(b)-score(a)).slice(0,3))add(p,'candidate identity and motives');
-  }
   if(topic==='politics'||/\b(government|law|politics|guild|faction|religion|trade)\b/.test(spoken)){
     for(const file of ['institutions-wardens','languages-magic-trade','foundations-divinity','human-states'])add('world/politics/'+file+'.md','setting');
   }
   if(topic==='creature')for(const path of g.paths.keys())if(path.startsWith('prep/dm-only/bestiary-index/')&&path.endsWith('manifest.json'))add(path,'creature index');
-  return {leads:[...routes.values()],sources,candidates,trackIds:match?.track_ids||[],
+  return {leads:[...routes.values()],sources,candidates,...(profiles.ambiguous.length?{ambiguousPeople:profiles.ambiguous,identityCheck:'Resolve the local identity privately before consulting a profile.'}:{}),trackIds:match?.track_ids||[],
     atlasAsset:cityKey?'atlas:city:'+cityKey:null,
     guidance:'Check each owner, dependencies, local access and signals before use. A matching title or a linked campaign track never creates a contact, offer, approval, rumor or outcome. A dependency mismatch requires review.'};
 }

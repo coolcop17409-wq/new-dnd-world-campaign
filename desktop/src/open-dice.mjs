@@ -26,7 +26,7 @@ export function drawOpenDice(service,ctx,operationId,purpose,{actorId,sides,coun
   const standing=originalPurpose===`pre-rest-second-wind-${actorId}`&&actor.homebrew?.preShortRest?.secondWind===true;
   if(actorId===ctx.state.character.id&&!ctx.state.authority.delegateDice&&!standing){
     supplied=service.store.receipts(ctx.id,ctx.request.requestId).find(row=>row.operationId===`player-input:${operationId}:${purpose}`)?.result.faces;
-    if(!supplied)throw Object.assign(new Error(`Player roll required: ${originalPurpose}, ${count}d${sides}${modifier>=0?'+':''}${modifier}${dc===null?'':`, DC ${dc}`}${mode==='normal'?'':` with ${mode}`}. Enter your actual die faces to continue this request.`),{code:'PLAYER_ROLL_REQUIRED',details:{operationId,purpose,sides,count,modifier,dc,...(mode==='normal'?{}:{mode})}});
+    if(!supplied)throw Object.assign(new Error(`Player roll required: ${originalPurpose}, ${count}d${sides}${modifier>=0?'+':''}${modifier}${dc===null?'':`, DC ${dc}`}${mode==='normal'?'':` with ${mode}`}. Enter your actual die faces to continue this request.`),{code:'PLAYER_ROLL_REQUIRED',details:{operationId,purpose,originalPurpose,sides,count,modifier,dc,...(mode==='normal'?{}:{mode})}});
     need(Array.isArray(supplied)&&supplied.length===count&&supplied.every(face=>integer(face,1,sides)),'Player dice do not match the pending roll.');
   }
   const result=service.store.receipt(ctx.id,ctx.request.requestId,`dice:${operationId}:${purpose}`,spec,()=>{

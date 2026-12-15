@@ -1,5 +1,6 @@
 // Only reusable geography, institutional and political facts belong in the
 // shared cache. An edge is a reason to read two passages, never a new fact.
+import {preparedPeople} from './npc-index.mjs';
 import {geography} from './local-research.mjs';
 import {relationshipContext} from './relationship-context.mjs';
 
@@ -203,29 +204,35 @@ async function cityPassage(snapshot,city,query){
   }
   matches.sort((a,b)=>b.score-a.score);
   const hit=matches[0];
-  if(hit&&(!target||hit.links[0]===target))return fragment(snapshot,hit);
+  if(hit&&(target?hit.links[0]===target:hit.score>0))return fragment(snapshot,hit);
 }
 const uncertain=error=>['WORLD_SOURCE_UNAVAILABLE','WORLD_SOURCE_MISSING','WORLD_OFFLINE','WORLD_NETWORK','WORLD_NETWORK_UNAVAILABLE','WORLD_RATE_LIMITED'].includes(error.code);
 
+const unknownSite=/\b(?:unknown|unverified|unidentified|unfamiliar|unmapped|uncharted|unnamed|unexplored|unmarked|strange|mysterious|undiscovered)\s+(?:[a-z0-9]+\s+){0,3}(?:ruins?|dungeons?|caverns?|sites?|buildings?|places?|towers?|vaults?|shrines?|temples?|villages?|settlements?|cities|city|castles?|galleries|gallery|caves?|forts?|fortress(?:es)?|islands?|roads?|woods?|forests?|regions?|mountains?|lands?|passages?|tombs?)\b/;
+const unverified={unresolvedDestination:true,scope:'The described site lacks a verified identity. Use established scene facts and actual exploration. Do not substitute a known city, nearby ruin or route.'};
 async function selectLore(snapshot,state,input,scene){
-  if(!snapshot?.index?.entries||!snapshot.pin?.indexSha256||typeof snapshot.document!=='function')return {};
+  if(!snapshot?.index?.entries||!snapshot.pin?.indexSha256||typeof snapshot.document!=='function')return unknownSite.test(normal(input))?{result:unverified}:{};
   const lexical=new Set([...words(input)].slice(0,40)),query=normal(input),intent=topical(lexical);
   const g=await geography(snapshot);
-  if(!g)return {};
+  if(!g)return unknownSite.test(query)?{result:unverified}:{};
   const requests=matchPlaces(g,input),movement=transition.test(query);
   // An unknown site may be outside the established settlement. A mention
   // of its point of departure or an ambiguous "gate" is not a site ID.
-  const unknownSite=/\b(?:unknown|unverified|unidentified|unfamiliar|unmapped|uncharted|unnamed|unexplored|unmarked|strange|mysterious|undiscovered)\s+(?:[a-z0-9]+\s+){0,3}(?:ruins?|dungeons?|caverns?|sites?|buildings?|places?|towers?|temples?|villages?|settlements?|cities|city|castles?|galleries|gallery|caves?|forts?|fortress(?:es)?|islands?|roads?|woods?|forests?|regions?|mountains?|lands?|passages?|tombs?)\b/;
-  const unresolvedSite=unknownSite.test(query)&&!requests.some(hit=>hit.ids.length===1&&hit.label===hit.ids[0]);
-  if(unresolvedSite)return {result:{unresolvedDestination:true,scope:'The described site lacks a verified identity. Use only established scene facts and actual exploration. Do not substitute a known city, nearby ruin or route.'}};
+  if(unknownSite.test(query))return {result:unverified};
+  const destination=/\b(?:[Ee]nter|[Vv]isit|[Aa]rrive (?:at|in)|[Tt]ravel to|[Hh]ead to|[Rr]each)\s+((?:[A-Z][\p{L}’'-]*\s*){1,6})/u.exec(input)?.[1]?.trim();
+  if(destination&&!matchPlaces(g,destination).length&&!state.known?.locations?.some(p=>normal(p.name)===normal(destination)))
+    return {result:unverified};
   if(!intent.length&&!movement&&!requests.length)return {};
   const ambiguous=[],ids=new Map(),related=[];
+  const explicit=new Set(requests.filter(r=>r.ids.length===1).map(r=>r.ids[0]));
   for(const r of requests){
-    if(r.ids.length>1){
+    // Only a uniquely named, verified ancestor can disambiguate a namesake.
+    const within=r.ids.filter(id=>chain(g,id).slice(1).some(n=>explicit.has(n.id)));
+    if(r.ids.length>1&&within.length!==1){
       ambiguous.push({alias:r.label,options:r.ids.slice(0,5)});
       continue;
     }
-    const nodes=chain(g,r.ids[0]);
+    const nodes=chain(g,within[0]||r.ids[0]);
     related.push(...nodes);
     for(const n of nodes)ids.set(n.id,n);
   }
@@ -239,43 +246,25 @@ async function selectLore(snapshot,state,input,scene){
     ...(!requests.length&&movement?{scope:'Current surroundings only. No new destination verified.'}:{}),
     ...(!related.length&&scene?.ambiguous?{unresolvedCurrent:scene.matchIds}:{}),
   };
-  if(!requests.length&&/\b(?:enter|visit|arrive in|travel to|reach)\s+(?!the\b|here\b|town\b|city\b)[A-Z]/.test(input))
-    return {result:{unresolvedDestination:true,scope:'Verify the destination with local and pinned owners. Do not infer arrival or substitute the current city.'}};
   if(!ids.size&&ambiguous.length)return {result,geoSource:g.source};
   const names=[...new Set([...ids.values()].filter(n=>!['continent','region'].includes(n.kind))
     .flatMap(n=>[n.name,n.display_name,...(n.aliases||[])]).filter(n=>n&&!n.includes('.')).map(normal))].slice(0,16);
   if(requests.length&&intent.length&&!movement&&scene?.hierarchy){
     for(const n of scene.hierarchy)if(n.kind==='city'||n.kind==='state'){const name=normal(n.name);if(!names.includes(name))names.push(name);};
   }
-  const node=[...ids.values()].find(n=>n.city_map?.path||n.source?.path?.startsWith('content/city-maps/'));
-  const city=node?.city_map?{...node,source:node.city_map}:node;
+  // The verified site outranks its district, and the district its city,
+  // independent of word order. Do not reuse the current city's description
+  // as evidence for a destination which has not been established.
+  const parent=[...ids.values()].find(n=>n.city_map?.path);
+  const city=[...ids.values()].filter(n=>n.source_local_id&&n.source?.path?.startsWith('content/city-maps/'))
+    .sort((a,b)=>chain(g,b.id).length-chain(g,a.id).length)[0]||
+    (parent&&!ambiguous.length?{...parent,source:parent.city_map}:null);
   const [index,description]=await Promise.all([buildIndex(snapshot),
     city&&(movement||related.length)?cityPassage(snapshot,city,lexical):null]);
   const matches=rankPassages(index,lexical,intent,ids,names,query);
   const politics=matches.map(match=>fragment(snapshot,match));
   return {result,geoSource:requests.length||!scene?.sourceReferences?.length?g.source:null,
     passages:(description?(intent.length?[politics.shift(),description,...politics]:[description,...politics]):politics).filter(Boolean)};
-}
-
-// A nearby shared dossier can suggest identity and motive only. Require its
-// complete title in the query or in a selected local actor's name. Never
-// create a local actor, assume familiarity or inherit the model's new facts.
-async function preparedPeople(snapshot,scene,input,people){
-  if(!snapshot?.read||!Array.isArray(scene?.leads))return [];
-  const titles=[normal(input),...(people?.focus||[]).map(row=>normal(row.summary.name))];
-  const paths=scene.leads.filter(e=>e.scope==='mixed-npc-reference'&&e.path?.startsWith('prep/dm-only/npcs/')).slice(0,3)
-    .filter(e=>normal(e.path.split('/').at(-1).replace(/\.md$/,'')).split(' ').slice(1)
-      .some(label=>label.length>=3&&titles.some(t=>contains(t,label))));
-  const candidates=await Promise.all(paths.map(async lead=>{
-    const entry=snapshot.index.entries.find(e=>e.path===lead.path&&e.gitBlob===lead.gitBlob);
-    if(!entry||!available(snapshot,entry))return null;
-    const page=await snapshot.read(entry.path,{sharedOnly:true,maxChars:1200});
-    const title=page.text.split('\n',1)[0].replace(/^#\s+/,'').trim();
-    if(!title||!titles.some(text=>contains(text,normal(title))))return null;
-    return {quote:page.text,source:page.source,links:[title],truncated:page.truncated,
-      authority:'Candidate identity and motives only. Check local identity, prior information and access. No meeting, consent or knowledge inferred.'};
-  }));
-  return candidates.filter(Boolean);
 }
 
 export async function loreAndRelationships({snapshot,state,store,input,maxChars=9000,localScene=null}){
@@ -296,7 +285,7 @@ export async function loreAndRelationships({snapshot,state,store,input,maxChars=
     }),
     relationshipContext({snapshot,state,store,input,localScene})
   ]);
-  const dossiers=bundle.result?.unresolvedDestination?[]:await preparedPeople(snapshot,localScene,input,people).catch(error=>{
+  const dossiers=bundle.result?.unresolvedDestination?[]:await preparedPeople(snapshot,state,localScene,input).catch(error=>{
     if(!uncertain(error)&&error?.code!=='WORLD_SCOPE_DENIED')throw error;
     return [];
   });
@@ -307,7 +296,10 @@ export async function loreAndRelationships({snapshot,state,store,input,maxChars=
     Object.assign(packet.lore,bundle.result);
     if(!room()){packet.lore={};packet.sourceReferences=[];}
   }
-  if(people?.focus?.length){
+  if(localScene?.ambiguousPeople?.length&&!bundle.result?.unresolvedDestination){
+    add(packet.lore,'ambiguousPeople',localScene.ambiguousPeople);
+  }
+  if(people?.focus?.length&&!bundle.result?.unresolvedDestination){
     const {focus,...gate}=people;
     if(add(packet,'relationships',{...gate,focus:[]})){
       for(const row of focus){

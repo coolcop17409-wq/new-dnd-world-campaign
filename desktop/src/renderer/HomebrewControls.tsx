@@ -44,10 +44,20 @@ export function SourceImportReview({ preview, busy, onConfirm, onCancel }: {
       <dt>Playable revision</dt><dd>{preview.sourceRevision ?? "Not provided"}</dd>
       <dt>Checkpoint</dt><dd>{typeof preview.checkpoint === "string" ? preview.checkpoint : preview.checkpoint?.id || "Not provided"}</dd>
       <dt>Selected rules</dt><dd>{preview.rules?.edition || "2014"} · {preview.rules?.id || "Source ruleset"}{Array.isArray(preview.rules?.modules) ? ` · ${preview.rules.modules.join(", ")}` : ""}</dd>
-      <dt>Pause</dt><dd>{preview.pauseText || "The source pause is preserved. V’s next decision remains pending."}</dd>
+      <dt>Pause</dt><dd>{preview.pauseText || "The source pause is preserved. Your next decision remains pending."}</dd>
     </dl>
     {list(preview.party).length > 0 && <div className="import-party">{list(preview.party).map((actor) => <div key={actor.id} className="import-actor"><strong>{actor.name}</strong><span>Level {actor.level ?? "—"} · HP {actor.hp?.current ?? "—"}/{actor.hp?.max ?? "—"} · AC {actor.ac ?? "—"}</span><small>{list(actor.resources).map((resource) => `${resource.name}: ${resource.current ?? "—"}/${resource.max ?? "—"}`).join(" · ")}</small>{actor.rest && <small>Rest progress: {actor.rest.progress ?? "—"}/{actor.rest.limit ?? "—"}</small>}</div>)}</div>}
     <table className="coverage-table"><caption>Source coverage</caption><thead><tr><th>Campaign record</th><th>Status</th><th>What is preserved</th></tr></thead><tbody>{list(preview.coverage).map((coverage, index) => <tr key={coverage.domain || index}><th scope="row">{coverage.domain}</th><td>{coverage.status}</td><td>{coverage.detail}</td></tr>)}</tbody></table>
+    {list(preview.continuity).length > 0 && <details>
+      <summary>Check playable continuity</summary>
+      {list(preview.party).filter(actor => Array.isArray(actor.missing) && actor.missing.length).map(actor =>
+        <p className="fine" key={actor.id}><strong>{actor.name}</strong> · Unconfirmed {actor.missing.join(", ")}</p>
+      )}
+      <table className="coverage-table"><caption>Local records at the imported pause</caption>
+        <thead><tr><th>Record</th><th>Status</th><th>How to read it</th></tr></thead>
+        <tbody>{list(preview.continuity).map(row => <tr key={row.domain}><th scope="row">{row.domain}</th><td>{row.status}</td><td>{row.detail}</td></tr>)}</tbody>
+      </table>
+    </details>}
     <p className="fine">{preview.counts?.sources ?? 0} owning sources · {preview.counts?.originals ?? 0} originals · {preview.counts?.knownLocations ?? 0} known locations · {preview.counts?.approvedAssets ?? 0} approved assets.</p>
     <p className="fine">This creates an independent local copy. GitHub’s campaign and active writer remain unchanged. Player panels show disclosed knowledge and approved assets; hidden preparation remains private.</p>
     {list(preview.blockers).map((item, index) => <p role="alert" className="inline-error" key={item.code || index}>{item.message}</p>)}

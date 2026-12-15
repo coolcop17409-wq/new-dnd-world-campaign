@@ -13,6 +13,9 @@ try {
   const page=await app.firstWindow();
   page.setDefaultTimeout(10000);
   await page.getByRole('button',{name:'Settings and backups',exact:true}).click();
+  await page.getByText(/The bundled starter is current/).waitFor();
+  assert.equal(await page.getByRole('button',{name:'Check shared content'}).count(),0);
+  assert.equal(await page.getByRole('button',{name:'Refresh atlas and artwork'}).count(),1);
   await page.getByRole('button',{name:'Refresh models',exact:true}).click();
   await page.getByLabel('Thinking effort').waitFor();
   assert.equal(await page.getByLabel('Thinking effort').inputValue(),'high');

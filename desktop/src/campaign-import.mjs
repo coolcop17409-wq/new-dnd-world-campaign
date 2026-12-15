@@ -2,6 +2,8 @@ import { createHash, randomUUID } from 'node:crypto';
 import { gunzipSync, gzipSync } from 'node:zlib';
 import { createCampaignDomains, projectCampaignDomains } from './campaign-domains.mjs';
 import { applyHomebrewSelection, effectiveRecovery } from './homebrew-rules.mjs';
+import { deriveSourceContinuity, continuityCoverage } from './source-continuity.mjs';
+import { copperPurse } from './purse.mjs';
 import { enrichSourceActors } from './source-character.mjs';
 
 // This module never executes archived code or writes to GitHub. Source evidence is
@@ -179,16 +181,29 @@ export function validateSourceArchive(archive,{expectedRepository,expectedCommit
   if(archive.playerScene){
     const p=archive.playerScene;need(p.headBlob===tree.get(s.headPath)?.gitBlob&&text(p.description)&&text(p.pendingDecision)&&Array.isArray(p.visibleActorIds)&&p.visibleActorIds.every(id=>head.state.scene.present.includes(id))&&text(p.reviewBasis),'Player scene requires exact source-bound disclosure review.');
   }
-  const result={profile,activation,head,selection,knowledge,sourceBytes:total,originalCount:Object.keys(originals).length};
+  const continuity=deriveSourceContinuity({head,profile,knowledge,headPath:s.headPath,has:path=>paths.has(path),
+    readText:path=>sourceText(archive,path),reference:path=>sourceReference(archive,path)});
+  const status=continuityCoverage({head,profile,continuity,domains:importedDomains(archive,head,profile),reviewed:!!archive.playerScene});
+  const result={profile,activation,head,selection,knowledge,continuity,status,sourceBytes:total,originalCount:Object.keys(originals).length};
   validatedArchives.set(archive.manifestSha256,clone(result));
   if(validatedArchives.size>4)validatedArchives.delete(validatedArchives.keys().next().value);
   return result;
 }
 
+function importedDomains(archive,head,profile) {
+  return createCampaignDomains({source:archive.source,head,profile,readText:path=>sourceText(archive,path),sourceReference:path=>sourceReference(archive,path)});
+}
+
 const resourceIds={'Martial Points':'martialPoints','Hit Dice':'hitDice','Action Surge':'actionSurge','Second Wind':'secondWind','Psi Recovery':'psiRecovery','Psionic Energy Dice':'psionicEnergyDice','Superiority Dice':'superiorityDice','Knowledge from Past Life':'knowledgeFromPastLife','Psychic Whispers free use':'psychicWhispers','Channel Divinity':'channelDivinity','Harness Divine Power':'harnessDivinePower','Rage':'rage','Shift':'shift'};
 const slug = value => value.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 function actorProjection(archive,head,profile,id){
-  const a=head.state.actors[id], result={id,name:a.name,level:a.level??null,hp:clone(a.hp),ac:a.ac??null,speed:a.speed??null,initiative:a.initiative??null,abilities:{},skills:[],saves:[],spells:[],inventory:[],features:[],attacks:[],conditions:clone(a.combat?.conditions||[]),effects:[],resources:[],sourceReferences:[sourceReference(archive,archive.source.headPath)],sourceUnknowns:[],sourceStatuses:clone(a.statuses||{}),sourceController:a.controller};
+  const a=head.state.actors[id], result={id,name:a.name,level:a.level??null,hp:clone(a.hp),ac:a.ac??null,speed:a.speed??null,initiative:a.initiative??null,abilities:{},skills:[],saves:[],spells:[],inventory:[],features:[],attacks:[],conditions:[],effects:[],resources:[],sourceReferences:[sourceReference(archive,archive.source.headPath)],sourceUnknowns:[],sourceStatuses:clone(a.statuses||{}),sourceController:a.controller};
+  for(const field of ['conditions','effects','concentration','deathSaves']){
+    const owner=Object.hasOwn(a.combat??{},field)?a.combat:a;
+    if(!Object.hasOwn(owner,field)||(['conditions','effects'].includes(field)&&!Array.isArray(owner[field]))){
+      if(field!=='deathSaves')result.sourceUnknowns.push(field);
+    }else result[field]=clone(owner[field]);
+  }
   if(!a.hp)result.sourceUnknowns.push('hp');
   if(a.speed==null)result.sourceUnknowns.push('speed');
   const sheet=`trackers/csv/${id}/${id}-character.csv`;
@@ -214,7 +229,10 @@ function actorProjection(archive,head,profile,id){
     const slot=name.match(/^Spell Slots \((\d)/), recovery=/Short/i.test(pool.recovery)?'short':/Long/i.test(pool.recovery)?'long':null;
     result.resources.push({id:resourceIds[name]||(slot?`spellSlots${slot[1]}`:`source-${slug(name)}`),name,current:pool.current,max:pool.max,recovery,sourceRecovery:pool.recovery??null,sourceName:name});
   }
-  if(id===profile.player_id&&nn(a.purse_cp))result.currency={cp:a.purse_cp};
+  if(id===profile.player_id||nn(a.purse_cp)){
+    result.currency=nn(a.purse_cp)?copperPurse(a.purse_cp):null;
+    if(!result.currency)result.sourceUnknowns.push('currency');
+  }
   if(head.state.positions[id])result.position=clone(head.state.positions[id]);
   result.sourceRest=clone(head.state.rest[id]||null);
   const hd=result.resources.find(p=>p.id==='hitDice'), dice={barbarian:12,fighter:10,paladin:10,ranger:10,rogue:8,cleric:8,bard:8,druid:8,monk:8,warlock:8,artificer:8,sorcerer:6,wizard:6};
@@ -223,35 +241,57 @@ function actorProjection(archive,head,profile,id){
   return result;
 }
 
-function facts(head){return Object.entries(head.state.domain_facts).filter(([,f])=>f.visibility==='player_known'&&text(f.disclosure)).map(([id,f])=>({id,text:f.disclosure,certainty:'accepted',kind:f.kind}));}
+function facts(head){return Object.entries(head.state.domain_facts).filter(([,f])=>f.visibility==='player_known'&&text(f.disclosure)).map(([id,f])=>({id:'source-fact-'+sha(id).slice(0,24),text:f.disclosure,certainty:'accepted',kind:f.kind}));}
+function reviewParty(archive,head,profile){
+  return profile.player_view_actor_ids.map(id=>{
+    const a=actorProjection(archive,head,profile,id);
+    const missing=[
+      ...a.sourceUnknowns.map(field=>({hp:'HP',hitDiceAllocation:'hit dice by class'}[field]??field)),
+      ...(!a.resources.length?['resource pools']:[]),
+      ...(!a.sourceRest?['rest progress']:[]),
+      ...(a.ac==null?['AC']:[]),
+      ...(a.level==null?['level']:[]),
+      ...(head.state.scene.present.includes(id)&&!a.position?['position']:[])
+    ];
+    return {id,name:a.name,level:a.level,hp:a.hp,ac:a.ac,missing,
+      resources:a.resources.map(({name,current,max})=>({name,current,max})),
+      rest:a.sourceRest?{progress:a.sourceRest.progress,limit:profile.rest_progress_limit}:null};
+  });
+}
 function coverage(archive,parsed){
   const {profile}=parsed,paths=new Set(archive.files.map(f=>f.path));
-  const domains=[['scene','Exact current packet, positions, conditions, pending decision and counters preserved.',[archive.source.headPath]],['rules','Selected rules and character exceptions retained with original source pins.',[profile.ruleset_path,...profile.effective_rule_sources]],['companions','Sheets, relationship and knowledge owners retained; private records stay private.',profile.context_paths],['inventory-history','Owning inventory, quests and all immutable accepted originals retained.',[profile.owner_checkpoint,...profile.context_paths]],['economy-schemes','Owner ledgers and independent scheme state retained; import advances no time.',profile.scheme_paths],['atlas-artwork','Only explicitly known atlas entries project to the player; external artwork stays referenced.',[profile.discovery_path]]];
+  const domains=[['scene','Current packet, pending decision and recorded positions and counters preserved.',[archive.source.headPath]],['rules','Selected rules and character exceptions retained with original source pins.',[profile.ruleset_path,...profile.effective_rule_sources]],['companions','Sheets, relationship and knowledge owners retained; private records stay private.',profile.context_paths],['inventory-history','Owning inventory, quests and all immutable accepted originals retained.',[profile.owner_checkpoint,...profile.context_paths]],['economy-schemes','Owner ledgers and independent scheme state retained; import advances no time.',profile.scheme_paths],['atlas-artwork','Only explicitly known atlas entries project to the player; external artwork stays referenced.',[profile.discovery_path]]];
   return domains.map(([domain,detail,required])=>({domain,status:required.every(p=>paths.has(p))?'preserved':'incomplete',detail}));
 }
 export function previewSourceImport(archive){
-  const parsed=validateSourceArchive(archive),{head,profile,selection,knowledge}=parsed;
+  const parsed=validateSourceArchive(archive),{head,profile,selection,continuity}=parsed;
   const warnings=[{code:'LOCAL_FORK',message:'This creates an independent local campaign. It does not change the source campaign or its GitHub writer.'},{code:'SOURCE_BACKED_DOMAINS',message:'Detailed owning records and originals are preserved. Only verified typed mechanics are automated.'},{code:'EXTERNAL_ART',message:'External artwork links are preserved; unavailable assets are not generated or substituted.'}];
   const blockers=[];
   if(!archive.playerScene)blockers.push({code:'PLAYER_SCENE_REVIEW',message:'The raw scene includes DM information. A source-bound player scene projection is required before local play.'});
-  return {schemaVersion:1,archiveDigest:archive.manifestSha256,campaignId:archive.source.campaignId,campaignName:head.state.actors[profile.player_id].name,repository:archive.source.repository,sourceCommit:archive.source.commit,sourceRevision:head.revision,checkpoint:head.checkpoint,clock:clone(head.state.clock),location:head.state.scene.location,pauseText:archive.playerScene?.pendingDecision||'Exact pending decision preserved in the private source packet.',party:profile.player_view_actor_ids.map(id=>{const a=actorProjection(archive,head,profile,id);return {id,name:a.name,level:a.level,hp:a.hp,ac:a.ac,resources:a.resources.map(({name,current,max})=>({name,current,max})),rest:a.sourceRest?{progress:a.sourceRest.progress,limit:profile.rest_progress_limit}:null};}),counts:{sources:archive.files.length,originals:parsed.originalCount,knownLocations:knowledge.discoveries.filter(d=>d.status==='known').length,approvedAssets:(archive.approvedAssets||[]).length},rules:{edition:'2014',id:selection.id,modules:selection.modules.map(p=>p.split('/').at(-2))},coverage:coverage(archive,parsed),blockers,warnings,capabilities:['source-backed-inspection','exact-party-counters','known-skill-checks','explicit-homebrew-resources','causal-domain-receipts'],unresolved:['Unmapped mechanics require source adjudication; no replacement stats are assumed.','External asset references without attached approved bytes remain unavailable offline.'],canImport:true,canPlay:blockers.length===0};
+  return {schemaVersion:1,archiveDigest:archive.manifestSha256,campaignId:archive.source.campaignId,campaignName:head.state.actors[profile.player_id].name,repository:archive.source.repository,sourceCommit:archive.source.commit,sourceRevision:head.revision,checkpoint:head.checkpoint,clock:clone(head.state.clock),location:head.state.scene.location,pauseText:archive.playerScene?.pendingDecision||'Exact pending decision preserved in the private source packet.',party:reviewParty(archive,head,profile),counts:{sources:archive.files.length,originals:parsed.originalCount,knownLocations:continuity.locations.length,approvedAssets:(archive.approvedAssets||[]).length},rules:{edition:'2014',id:selection.id,modules:selection.modules.map(p=>p.split('/').at(-2))},coverage:coverage(archive,parsed),continuity:parsed.status,blockers,warnings,capabilities:['source-backed-inspection','exact-party-counters','known-skill-checks','explicit-homebrew-resources','causal-domain-receipts'],unresolved:['Unmapped mechanics require source adjudication; no replacement stats are assumed.','External asset references without attached approved bytes remain unavailable offline.'],canImport:true,canPlay:blockers.length===0};
 }
 
 export function prepareSourceImport(archive,{localId=randomUUID(),name,reviewedDigest}={}){
-  const {head,profile,selection,knowledge}=validateSourceArchive(archive),preview=previewSourceImport(archive);
+  const {head,profile,selection,continuity}=validateSourceArchive(archive),preview=previewSourceImport(archive);
   need(!reviewedDigest||reviewedDigest===archive.manifestSha256,'The source changed after review.');
   need(/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,179}$/.test(localId),'Invalid local campaign identity.');
   const all=Object.keys(head.state.actors).map(id=>actorProjection(archive,head,profile,id)), character=all.find(a=>a.id===profile.player_id), party=profile.required_actor_ids.filter(id=>id!==profile.player_id).map(id=>all.find(a=>a.id===id));
   const visible=new Set(archive.playerScene?.visibleActorIds||profile.player_view_actor_ids);
   const scene={id:head.state.scene.id,name:head.state.scene.location,description:archive.playerScene?.description||'The exact scene is preserved privately pending player disclosure review.',markers:[...visible].filter(id=>head.state.positions[id]).map(id=>({id,...clone(head.state.positions[id]),visible:true})),approximate:false,feetPerCell:1,coordinateScale:1,mapId:null,phase:head.state.scene.phase,safeShortRest:false,safeLongRest:false};
-  const state={schemaVersion:1,id:localId,lineageId:randomUUID(),name:(name||`${character.name} — local campaign`).trim(),revision:0,rules:{edition:'2014',id:selection.id,name:selection.id},clock:clone(head.state.clock),character,party,scene,combat:clone(head.state.combat),pendingDecision:archive.playerScene?.pendingDecision||'Player scene disclosure review is required.',authority:{delegateDice:/dice remain delegated|dice delegated/i.test(head.state.context?.delegation||'')},known:{locations:knowledge.discoveries.filter(d=>d.status==='known').map(d=>({id:d.id,name:d.name,region:d.region})),actors:all.filter(a=>visible.has(a.id)&&!profile.required_actor_ids.includes(a.id)).map(a=>({id:a.id,name:a.name})),facts:facts(head),quests:[]},world:{actors:all.filter(a=>!profile.required_actor_ids.includes(a.id)),schemes:[],encounters:[],events:[],lastLongRest:null},liveState:clone(head.state),sourceImport:{schemaVersion:1,archive:clone(archive),archiveDigest:archive.manifestSha256,sourceRevision:head.revision,checkpoint:head.checkpoint,mode:'independent-local',writer:'local-sqlite',readiness:{canPlay:preview.canPlay,blockers:preview.blockers},localAcceptedTurns:0},initialization:{kind:'verified_source_import',sourceCampaignId:archive.source.campaignId,sourceCommit:archive.source.commit,sourceRevision:head.revision,sourceCheckpoint:head.checkpoint,archiveDigest:archive.manifestSha256,acceptedEvents:0}};
+  if(continuity.locationId)scene.locationId=continuity.locationId;
+  for(const actor of all)if(!profile.required_actor_ids.includes(actor.id)&&head.state.scene.present.includes(actor.id))actor.locationId=scene.locationId||scene.id;
+  const state={schemaVersion:1,id:localId,lineageId:randomUUID(),name:(name||`${character.name} — local campaign`).trim(),revision:0,rules:{edition:'2014',id:selection.id,name:selection.id},clock:clone(head.state.clock),character,party,scene,combat:clone(head.state.combat),pendingDecision:archive.playerScene?.pendingDecision||'Player scene disclosure review is required.',authority:{delegateDice:/dice remain delegated|dice delegated/i.test(head.state.context?.delegation||'')},known:{locations:continuity.locations,actors:all.filter(a=>visible.has(a.id)&&!profile.required_actor_ids.includes(a.id)).map(a=>({id:a.id,name:a.name})),facts:facts(head),quests:continuity.quests},world:{actors:all.filter(a=>!profile.required_actor_ids.includes(a.id)),schemes:[],encounters:[],events:[],lastLongRest:null},liveState:clone(head.state),sourceImport:{schemaVersion:1,archive:clone(archive),archiveDigest:archive.manifestSha256,sourceRevision:head.revision,checkpoint:head.checkpoint,mode:'independent-local',writer:'local-sqlite',readiness:{canPlay:preview.canPlay,blockers:preview.blockers},localAcceptedTurns:0},initialization:{kind:'verified_source_import',sourceCampaignId:archive.source.campaignId,sourceCommit:archive.source.commit,sourceRevision:head.revision,sourceCheckpoint:head.checkpoint,archiveDigest:archive.manifestSha256,acceptedEvents:0}};
   const overrides=selection.character_overrides?sourceJSON(archive,selection.character_overrides).characters:{};
   for(const actor of all){
     const o=overrides[actor.id]||{},r=head.state.rest[actor.id];
     actor.homebrew={martialEnrolled:o.martial_enrolled===true,rebornShortRest:o.reborn_short_rest===true,preShortRest:{psiRecovery:o.pre_short_rest?.psi_recovery===true,secondWind:o.pre_short_rest?.second_wind===true},...(r?{rest:{units:r.progress,lastOvernightDay:head.state.clock.day,countedOvernightIds:[],context:'wilderness',sourceLastFullDay:r.last_full_day}}:{})};
     actor.sourceCharacterExceptions=clone(o);
   }
-  state.campaignDomains=createCampaignDomains({source:archive.source,head,profile,readText:path=>sourceText(archive,path),sourceReference:path=>sourceReference(archive,path)});
+  state.campaignDomains=importedDomains(archive,head,profile);
+  const {sourceRefs,knowledge,...details}=continuity.dm;
+  Object.assign(state.campaignDomains.sourceRefs,sourceRefs);
+  Object.assign(state.campaignDomains.knowledge,knowledge);
+  state.campaignDomains.continuity=details;
   const modules=new Set(selection.modules.map(p=>p.split('/').at(-2)));
   Object.assign(state,applyHomebrewSelection(state,{preset:'custom',martialPoints:modules.has('martial-points'),weightedRests:modules.has('weighted-resting'),revival:modules.has('revival'),dawnToLongRest:modules.has('item-recharge'),speciesLongToShortRest:true}));
   state.initialization.prospectiveRuleSelection={speciesLongToShortRest:true,basis:'Owner requested species features that recover on Long Rest to recover on Short Rest; applies only to subsequent local rests. Existing counters and source evidence unchanged.'};
@@ -289,6 +329,11 @@ export function sourceCampaignView(state,{transcript=[],pending=[],notes=[],pref
   const pick=(row,keys)=>Object.fromEntries(keys.filter(k=>Object.hasOwn(row,k)).map(k=>[k,clone(row[k])]));
   const publicActor=a=>{
     const out=pick(a,['id','name','level','class','classes','classLevels','ancestry','background','speciesId','species','subspecies','size','senses','speeds','traits','feats','proficiencies','languages','toolProficiencies','armorProficiencies','weaponProficiencies','hitDice','deathSaves','hp','ac','speed','initiative','abilities','skills','saves','spells','inventory','features','attacks','conditions','effects','proficiencyBonus','currency','sourceUnknowns','sourceReferences']);
+    for(const key of ['conditions','effects']){
+      out[key]=out[key].filter(row=>row?.private!==true&&row?.visible!==false&&
+        (!row?.visibility||['player_known','public'].includes(row.visibility)))
+        .map(row=>typeof row==='string'?row:pick(row||{},['id','kind','name','label','duration','expires','remaining','rounds','expiresAt']));
+    }
     out.resources=a.resources.map(pool=>({...pick(pool,['id','name','current','max','recovery','sourceRecovery','origin']),effectiveRecovery:effectiveRecovery(pool,state.rules.homebrew)}));
     if(a.homebrew){out.homebrew=pick(a.homebrew,['martialEnrolled','rebornShortRest','preShortRest']);if(a.homebrew.rest)out.homebrew.rest=pick(a.homebrew.rest,['units','lastOvernightDay','context']);if(a.homebrew.revival)out.homebrew.revival=pick(a.homebrew.revival,['dc','requiresWish']);}
     // Companion source descriptions can contain personal knowledge and private
@@ -297,8 +342,10 @@ export function sourceCampaignView(state,{transcript=[],pending=[],notes=[],pref
     return out;
   };
   const known={actors:state.known.actors.map(a=>pick(a,['id','name','description'])),locations:state.known.locations.map(l=>pick(l,['id','name','region','description','kind','parentId','mapId'])),facts:state.known.facts.map(f=>pick(f,['id','text','certainty','speakerId','speakerName'])),quests:state.known.quests.map(q=>pick(q,['id','title','description','status','terms','rewards']))};
-  const scene={...pick(state.scene,['id','name','description','mapId','approximate','feetPerCell','coordinateScale','gridSize','phase']),markers:state.scene.markers.filter(m=>m.visible!==false&&[state.character.id,...state.party.map(a=>a.id),...known.actors.map(a=>a.id)].includes(m.id)).map(m=>pick(m,['id','name','label','x','y','z','visible'])),map:null};
-  return {id:state.id,name:state.name,revision:state.revision,clock:clone(state.clock),pendingDecision:state.pendingDecision,character:publicActor(state.character),party:state.party.map(publicActor),known,scene,atlas:{locations:clone(known.locations),maps:publicSourceMaps(archive)},combat:state.combat?{round:state.combat.round,index:state.combat.index}:null,actions,proposals:[],transcript,pending,notes,preferences,rules:{edition:'2014',name:state.rules.name||state.rules.id,homebrew:clone(state.rules.homebrew)},delegateDice:state.authority.delegateDice,journal,domains:state.campaignDomains?projectCampaignDomains(state.campaignDomains,Object.fromEntries([state.character,...state.party].map(a=>[a.id,a]))):null,content:{id:`source-${archive.source.campaignId}`,version:archive.source.commit,sha256:archive.manifestSha256},sourceImport:{sourceCommit:archive.source.commit,sourceRevision:state.sourceImport.sourceRevision,checkpoint:state.sourceImport.checkpoint,mode:'independent-local',readiness:clone(state.sourceImport.readiness),coverage:preview.coverage},limitations:preview.warnings.map(w=>w.message)};
+  const playerIds=new Set(preview.party.map(actor=>actor.id));
+  const shownParty=state.party.filter(actor=>playerIds.has(actor.id)||known.actors.some(row=>row.id===actor.id));
+  const scene={...pick(state.scene,['id','name','description','locationId','mapId','approximate','feetPerCell','coordinateScale','gridSize','phase']),markers:state.scene.markers.filter(m=>m.visible!==false&&[state.character.id,...shownParty.map(a=>a.id),...known.actors.map(a=>a.id)].includes(m.id)).map(m=>pick(m,['id','name','label','x','y','z','visible'])),map:null};
+  return {id:state.id,name:state.name,revision:state.revision,clock:clone(state.clock),pendingDecision:state.pendingDecision,character:publicActor(state.character),party:shownParty.map(publicActor),known,scene,atlas:{locations:clone(known.locations),maps:publicSourceMaps(archive)},combat:state.combat?{round:state.combat.round,index:state.combat.index}:null,actions,proposals:[],transcript,pending,notes,preferences,rules:{edition:'2014',name:state.rules.name||state.rules.id,homebrew:clone(state.rules.homebrew)},delegateDice:state.authority.delegateDice,journal,domains:state.campaignDomains?projectCampaignDomains(state.campaignDomains,Object.fromEntries([state.character,...state.party].map(a=>[a.id,a]))):null,content:{id:`source-${archive.source.campaignId}`,version:archive.source.commit,sha256:archive.manifestSha256},sourceImport:{sourceCommit:archive.source.commit,sourceRevision:state.sourceImport.sourceRevision,checkpoint:state.sourceImport.checkpoint,mode:'independent-local',readiness:clone(state.sourceImport.readiness),coverage:preview.coverage},limitations:preview.warnings.map(w=>w.message)};
 }
 
 export function sourceContentFor(state){

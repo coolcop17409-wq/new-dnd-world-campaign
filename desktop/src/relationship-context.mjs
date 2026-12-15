@@ -1,3 +1,4 @@
+import {canHear,canSpeak} from './knowledge-boundaries.mjs';
 // Private retrieval only. Never turn a search hit into a meeting, statement,
 // rumor transmission, concession or mutable fact about a person.
 import {recall} from './campaign-memory.mjs';
@@ -87,7 +88,8 @@ function candidates(state,query,archive){
     const part=first?.length>=3&&!['the','her','his','that','their'].includes(first)&&contains(query,first);
     const role=roleWords([actor.role,actor.publicDescription,actor.localFiction&&actor.description].filter(Boolean).join(' '))
       .some(name=>['the ','that ','our ','my ','this '].some(det=>contains(query,det+name)));
-    const present=Boolean(place&&actor.locationId===place)||list(state.scene?.markers).some(row=>row.id===actor.id);
+    const present=actor.present!==false&&!actor.absent&&Boolean(actor.locationId?actor.locationId===place:
+      list(state.party).some(row=>row.id===actor.id)||list(state.scene?.markers).some(row=>row.id===actor.id&&row.visible!==false));
     const known=list(state.known?.actors).some(row=>row.id===actor.id);
     const companion=list(state.party).some(a=>a.id===actor.id);
     if(!direct&&!part&&!role&&!(intro&&(companion||present&&(known||actor.visible===true))))continue;
@@ -113,7 +115,7 @@ function speech(store,state,actor,query){
     const result=JSON.parse(receipt.result);
     if(typeof result.statement!=='string'||!result.speakerId||!(result.speakerId===actor.id||list(result.audienceIds).includes(actor.id)))continue;
     priorDialogue.push({statement:excerpt(result.statement,460),speakerId:result.speakerId,audienceIds:result.audienceIds,
-      visibility:row.visibility,certainty:row.certainty,at:row.at,source:ref});
+      visibility:row.visibility,certainty:row.certainty,at:row.at,locationId:row.locationId,source:ref});
     if(priorDialogue.length===2)break;
   }
   return priorDialogue.length?{priorDialogue}:{};
@@ -131,7 +133,7 @@ function localCard(state,selection,archive,store,query,history){
   const facts=entries(domains.knowledge).filter(k=>k.holder===id);
   const scheme=list(world.schemes).filter(s=>s.actorId===id);
   const shared=entries(domains.schemes).filter(s=>s.actor_id===id);
-  const summary={id,name:actor.name,presentByLocationOrMarker:present,knownToPlayer:known,companion,
+  const summary={id,name:actor.name,presentByLocationOrMarker:present,...(present?{canHear:canHear(actor),canSpeak:canSpeak(actor)}:{}),knownToPlayer:known,companion,
     ...(actor.dossierOnly?{dossierOnly:true,record:record.ref}:{record:{collection:'actor',id}}),
     ...pick(actor,['role','motive','personality','voice','mannerisms','disposition','emotion','goals','boundaries'])};
   if(world.relationships?.[id])summary.relationship=world.relationships[id];

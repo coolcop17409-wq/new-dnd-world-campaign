@@ -156,6 +156,10 @@ try {
     requestId,
     "The chat roll remains attached to its original action",
   );
+  const record=page.locator(".message.dm .roll-record");
+  await record.locator("summary").click();
+  assert.match(await record.innerText(), /1d20 \[14\].*DC 15.*Player reported/);
+  assert.doesNotMatch(await record.innerText(), /purpose-[a-f0-9]{32}/);
   await mkdir(path.join(root, "test-results"), { recursive: true });
   await page.screenshot({
     path: path.join(root, "test-results", "homebrew-manual-dice.png"),

@@ -50,7 +50,7 @@ function fixture(t, rounds, { decision, imported = false } = {}) {
 }
 const submit = (game, id, input, requestId = randomUUID(), onDelta = () => {}) => game.submit({ campaignId: id, expectedRevision: game.store.load(id).revision, requestId, input }, onDelta);
 
-test('novel raw chat reaches one direct DM without parser or narrator and streams provisionally', async t => {
+test('novel raw chat reaches one direct DM without parser or narrator and displays only committed text', async t => {
   const words = 'What would happen if I tried to whistle the tune backwards while watching the rain?';
   const { game, provider, store, id } = fixture(t, [request => { assert.equal(request.input.at(-1).content, words); return response([], 'You can try; the rain offers no opinion yet.'); }]);
   const before = store.load(id), chunks = [];
@@ -59,7 +59,8 @@ test('novel raw chat reaches one direct DM without parser or narrator and stream
   assert.deepEqual(store.load(id), before);
   assert.equal(store.request(id, 'raw-novel-chat').command.conversationVersion, 1);
   assert.equal(result.transcript.at(-1).content, 'You can try; the rain offers no opinion yet.');
-  assert.ok(chunks.some(row => row.phase === 'responding' && row.text.includes('rain')));
+  assert.ok(chunks.slice(0,-1).every(row=>row.text===''));
+  assert.match(chunks.at(-1).text,/rain/);
   assert.equal(chunks.at(-1).phase, 'saved');
 });
 

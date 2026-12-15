@@ -1,3 +1,4 @@
+import { publicRollRecord, publicSheetRecord } from './roll-record.mjs';
 import {webAssetValid} from './web-images.mjs';
 import { DatabaseSync } from 'node:sqlite';
 import { createHash, randomUUID } from 'node:crypto';
@@ -174,6 +175,31 @@ CREATE TRIGGER immutable_note_history_delete BEFORE DELETE ON note_history BEGIN
 PRAGMA user_version = 1;
 `;
 
+// Derived at connection time. A dice reply is an immutable receipt, not a
+// second turn. Keep the parent's transcript sequence stable across lookups.
+// The correlated query uses the receipt PK and never reads provider drafts.
+const TRANSCRIPT_CONTEXT = `CREATE TEMP VIEW transcript_context AS
+  SELECT t.sequence,t.campaign_id,t.request_id,t.role,t.revision,t.created_at,
+    CASE WHEN t.role='user' THEN json_quote(json_extract(t.content_json,'$') || COALESCE((
+      SELECT group_concat(char(10) || '[Player roll' ||
+        CASE WHEN json_type(r.spec_json,'$.required.originalPurpose')='text'
+          THEN ' · ' || json_extract(r.spec_json,'$.required.originalPurpose') ELSE '' END ||
+        CASE WHEN json_extract(r.spec_json,'$.required.mode') IN ('advantage','disadvantage')
+          THEN ' · ' || json_extract(r.spec_json,'$.required.mode') ELSE '' END ||
+        ']' || char(10) || json_extract(r.result_json,'$.input'),'' ORDER BY r.created_at,r.operation_id)
+      FROM main.receipts r WHERE r.campaign_id=t.campaign_id AND r.request_id=t.request_id
+        AND r.operation_id GLOB 'player-input-chat:*' AND json_type(r.result_json,'$.input')='text'
+      ), '')) ELSE t.content_json END AS content_json
+  FROM main.transcript t;`;
+
+// Local measurements are intentionally absent from campaign exports.
+const TIMING_SCHEMA = `CREATE TABLE IF NOT EXISTS turn_timings (
+  campaign_id TEXT NOT NULL, request_id TEXT NOT NULL, attempts INTEGER NOT NULL,
+  active_ms INTEGER NOT NULL, visible_ms INTEGER, verified_ms INTEGER, media_ms INTEGER NOT NULL,
+  PRIMARY KEY(campaign_id,request_id),
+  FOREIGN KEY(campaign_id,request_id) REFERENCES requests(campaign_id,id) ON DELETE CASCADE
+) STRICT;`;
+
 const OBJECT_SCHEMA = `CREATE TABLE IF NOT EXISTS immutable_objects (hash TEXT PRIMARY KEY,kind TEXT NOT NULL,value_json TEXT NOT NULL) STRICT;
 CREATE TRIGGER IF NOT EXISTS immutable_objects_update BEFORE UPDATE ON immutable_objects BEGIN SELECT RAISE(ABORT,'source objects are immutable'); END;
 CREATE TRIGGER IF NOT EXISTS immutable_objects_delete BEFORE DELETE ON immutable_objects BEGIN SELECT RAISE(ABORT,'source objects are immutable'); END;`;
@@ -190,7 +216,7 @@ CREATE TRIGGER IF NOT EXISTS immutable_media_update BEFORE UPDATE ON media_asset
 CREATE TRIGGER IF NOT EXISTS immutable_media_delete BEFORE DELETE ON media_assets BEGIN SELECT RAISE(ABORT,'presentation assets are immutable'); END;`;
 const MAX_MEDIA_BYTES = 12 * 1024 * 1024;
 const MAX_CAMPAIGN_MEDIA_BYTES = 256 * 1024 * 1024;
-const MEDIA_FIELDS = ['id','name','kind','subject','locationName','mediaType','width','height','sha256','bytes','sourceUrl','sourceCommit','sourcePath','gitBlob','approvalSource','attribution','license','licenseUrl','referenceOnly','canonicalSubjectId','provider','originalSha1','timestamp'];
+const MEDIA_FIELDS = ['id','name','kind','subject','locationName','mediaType','width','height','sha256','bytes','sourceUrl','sourceCommit','sourcePath','gitBlob','approvalSource','attribution','license','licenseUrl','referenceOnly','canonicalSubjectId','depicts','provider','originalSha1','timestamp'];
 const mediaText = (value,max=2000) => typeof value==='string' && value.length>0 && value.length<=max && !value.includes('\0');
 export function museumSourceURL(value){
   return typeof value==='string'&&/^https:\/\/www\.clevelandart\.org\/art\/[0-9]{3,4}(?:\.[a-zA-Z0-9-]{1,18}){1,5}$/.test(value);
@@ -254,6 +280,15 @@ export function validatedMediaAsset(asset,data) {
   const facts=validateMediaRaster(data,result.mediaType);
   requireThat(validId(result.id)&&mediaText(result.name,300)&&mediaText(result.kind,80),'MEDIA_INVALID','Image identity is invalid.');
   for(const key of ['width','height','bytes','sha256'])requireThat(result[key]===facts[key],'MEDIA_INTEGRITY','Image metadata does not match its actual bytes.');
+  if(result.depicts!==undefined) {
+    // Local cache binding only. Older media without it are resolved from the
+    // immutable visual outcomes that identified their original subjects.
+    requireThat(result.referenceOnly===true&&Array.isArray(result.depicts)&&result.depicts.length>0&&result.depicts.length<=12&&
+      result.depicts.every(s=>s&&Object.keys(s).every(key=>['id','kind','label'].includes(key))&&
+        ['scene','person','creature','object','reference'].includes(s.kind)&&
+        (s.kind===result.kind||s.kind==='reference'&&s.id===result.id)&&mediaText(s.id,180)&&mediaText(s.label,300)),
+      'MEDIA_INVALID','Invalid image subject binding.');
+  }
   if(result.provider==='approved-local'||String(result.sourceUrl).startsWith('local-portrait:'))
     requireThat(result.sourceUrl==='local-portrait:'+facts.sha256&&result.provider==='approved-local'&&result.id==='portrait:'+facts.sha256&&validId(result.canonicalSubjectId)&&result.sourcePath==='owner-selected'&&result.sourceCommit===facts.sha256&&result.kind==='person'&&result.referenceOnly===false,'MEDIA_INVALID','Invalid local portrait.');
   if(result.provider==='cleveland-art'||(result.provider!=='openai-web'&&museumSourceURL(result.sourceUrl))){
@@ -321,7 +356,8 @@ export class CampaignStore {
         try { this.db.exec(SCHEMA); this.db.exec('COMMIT'); } catch (e) { this.db.exec('ROLLBACK'); throw e; }
       } else requireThat(version === VERSION, 'SCHEMA_UNSUPPORTED', `Save schema ${version} is unsupported. No migration or data change was performed.`);
       if (!this.readOnly) { this.db.exec('PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL;'); chmodSync(this.path, 0o600); }
-      if(!this.readOnly){this.db.exec(OBJECT_SCHEMA);this.db.exec(MEDIA_SCHEMA);}
+      if(!this.readOnly){this.db.exec(OBJECT_SCHEMA);this.db.exec(MEDIA_SCHEMA);this.db.exec(TIMING_SCHEMA);}
+      this.db.exec(TRANSCRIPT_CONTEXT);
       this.hasMediaTable=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='media_assets'").get();
       this.hasObjects=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='immutable_objects'").get();
       requireThat(this.db.prepare('PRAGMA quick_check').get().quick_check === 'ok', 'CORRUPT_SAVE', 'The save failed its integrity check. Restore a verified backup.');
@@ -505,6 +541,9 @@ export class CampaignStore {
       const source = error.details, details = {};
       if (validId(source.operationId)) details.operationId = source.operationId;
       if (typeof source.purpose === 'string') details.purpose = source.purpose.slice(0,1000);
+      if (typeof source.originalPurpose === 'string' && source.originalPurpose.trim())
+        details.originalPurpose = source.originalPurpose.slice(0,1000);
+      if (['advantage','disadvantage','normal'].includes(source.mode)) details.mode = source.mode;
       for (const key of ['sides','count','modifier','dc']) {
         if (source[key] === null) details[key] = null;
         else if (Number.isSafeInteger(source[key]) && Math.abs(source[key]) <= 1_000_000) details[key] = source[key];
@@ -595,6 +634,12 @@ export class CampaignStore {
     return this.db.prepare('SELECT * FROM (SELECT * FROM transcript WHERE campaign_id=? ORDER BY sequence DESC LIMIT ?) ORDER BY sequence').all(id, limit)
       .map(r => ({ id: String(r.sequence), requestId: r.request_id, role: r.role, content: parse(r.content_json), revision: r.revision, createdAt: r.created_at }));
   }
+  historyForDM(id,limit=100) {
+    this._campaign(id);
+    requireThat(Number.isSafeInteger(limit) && limit>0 && limit<=100_000,'INVALID_LIMIT','Invalid history limit.');
+    return this.db.prepare('SELECT * FROM (SELECT * FROM transcript_context WHERE campaign_id=? ORDER BY sequence DESC LIMIT ?) ORDER BY sequence').all(id,limit)
+      .map(r=>({id:String(r.sequence),requestId:r.request_id,role:r.role,content:parse(r.content_json),revision:r.revision,createdAt:r.created_at}));
+  }
   searchTranscript(id, query, limit = 200) {
     this._campaign(id);
     requireThat(typeof query === 'string' && query.length <= 500 && !query.includes('\0'), 'INVALID_QUERY', 'Enter a search phrase of at most 500 characters.');
@@ -603,8 +648,25 @@ export class CampaignStore {
     if (!phrase) return [];
     // Search the decoded message rather than its JSON escapes. instr treats SQL
     // wildcard characters as literal text; both campaign and phrase are bound.
-    return this.db.prepare("SELECT * FROM (SELECT * FROM transcript WHERE campaign_id=? AND instr(lower(json_extract(content_json, '$')),lower(?))>0 ORDER BY sequence DESC LIMIT ?) ORDER BY sequence").all(id, phrase, limit)
-      .map(r => ({ id: String(r.sequence), requestId: r.request_id, role: r.role, content: parse(r.content_json), revision: r.revision, createdAt: r.created_at }));
+    // Search only accepted replies in this campaign, including saves from
+    // before roll replies were indexed. Return the original chat bubble.
+    const results = this.db.prepare(`SELECT * FROM (
+      SELECT sequence,request_id,role,content_json,revision,created_at,
+             NULL AS parent_id,NULL AS operation_id,NULL AS result_json,NULL AS result_hash,NULL AS spec_json
+        FROM transcript WHERE campaign_id=? AND instr(lower(json_extract(content_json,'$')),lower(?))>0
+      UNION ALL
+      SELECT t.sequence,json_extract(r.result_json,'$.replyRequestId'),'user',NULL,t.revision,r.created_at,
+             t.request_id,r.operation_id,r.result_json,r.result_hash,r.spec_json
+        FROM receipts r JOIN transcript t ON t.campaign_id=r.campaign_id AND t.request_id=r.request_id AND t.role='user'
+        WHERE r.campaign_id=? AND r.operation_id GLOB 'player-input-chat:*'
+          AND instr(lower(json_extract(r.result_json,'$.input')),lower(?))>0
+      ) ORDER BY sequence DESC, parent_id IS NOT NULL DESC, created_at DESC, operation_id DESC LIMIT ?`)
+      .all(id,phrase,id,phrase,limit);
+    return results.reverse().map(r=>({
+      id:r.parent_id?'reply-'+r.request_id:String(r.sequence),requestId:r.request_id,
+      ...(r.parent_id?{parentRequestId:r.parent_id}:{}),role:r.role,
+      content:r.parent_id?receiptValue(r).result.input:parse(r.content_json),revision:r.revision,createdAt:r.created_at
+    }));
   }
   // Keyset pagination over the event index. Never deserialize a saved world or
   // pass private operation receipts to the journal just to show an entry.
@@ -615,7 +677,7 @@ export class CampaignStore {
     const phrase=query.trim();
     const rows=this.db.prepare(`SELECT a.revision,a.request_id,a.created_at,
       json_extract(a.assistant_json,'$') AS reply, json_extract(t.content_json,'$') AS prompt
-      FROM accepted_events a LEFT JOIN transcript t
+      FROM accepted_events a LEFT JOIN transcript_context t
         ON t.campaign_id=a.campaign_id AND t.request_id=a.request_id AND t.role='user'
       WHERE a.campaign_id=? AND a.revision<? AND json_extract(a.evidence_json,'$.gameplayChanged') IS NOT 0
         ${phrase?"AND (instr(lower(json_extract(a.assistant_json,'$')),lower(?)) OR instr(lower(json_extract(t.content_json,'$')),lower(?)))":''}
@@ -693,12 +755,24 @@ export class CampaignStore {
       // Changed turns already have a separate, compact evidence record. Only
       // OOC / unchanged replies need extraction from the full saved result.
       const rows=this.db.prepare(`SELECT r.id,
+        json_extract(e.evidence_json,'$.sheetChanges') AS sheet,
+        CASE WHEN e.request_id IS NULL THEN json_extract(r.result_json,'$.evidence.rolls')
+             ELSE json_extract(e.evidence_json,'$.rolls') END AS rolls,
         CASE WHEN e.request_id IS NULL THEN json_extract(r.result_json,'$.evidence.outcomes')
              ELSE json_extract(e.evidence_json,'$.outcomes') END AS outcomes
         FROM requests r LEFT JOIN accepted_events e
           ON e.campaign_id=r.campaign_id AND e.request_id=r.id
         WHERE r.campaign_id=? AND r.status='committed' AND r.id IN (${chunk.map(()=>'?').join(',')})`).all(id,...chunk);
-      for(const row of rows){const values=row.outcomes?parse(row.outcomes):[];result.set(row.id,{outcomes:Array.isArray(values)?values.filter(item=>['visual','visual-unavailable'].includes(item?.kind)&&item.schemaVersion===1):[]});}
+      for(const row of rows){
+        const values=row.outcomes?parse(row.outcomes):[];
+        const publicRolls=publicRollRecord(row.rolls?parse(row.rolls):[], values);
+        const sheetChanges=publicSheetRecord(row.sheet?parse(row.sheet):[]);
+        result.set(row.id,{
+          outcomes:Array.isArray(values)?values.filter(item=>['visual','visual-unavailable'].includes(item?.kind)&&item.schemaVersion===1):[],
+          ...(publicRolls.length?{publicRolls}:{}),
+          ...(sheetChanges.length?{sheetChanges}:{})
+        });
+      }
     }
     return result;
   }

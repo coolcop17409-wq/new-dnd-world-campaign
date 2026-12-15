@@ -48,7 +48,7 @@ const open={id:'rates',action:'open',staff:[
   grades:[{id:'prime',material:'grain',perUnit:2,unit:'loaf'},{id:'rough',material:null,perUnit:0,unit:'piece'}],
   periodDays:2,payEveryDays:2,gates:['works']};
 const cash=a=>a.currency.gp*100+a.currency.sp*10+a.currency.cp;
-const bench=async t=>{
+const bench=async (t,{terms=open,capacity=12}={})=>{
   const f=await fixture(t),{ctx,run,place,now}=f;
   const actor=id=>ctx.state.world.actors.find(a=>a.id===id);
   for(const id of ['keeper','supplier','customer','guard','crafter']){
@@ -56,7 +56,7 @@ const bench=async t=>{
     actor(id).currency={gp:10,cp:0,sp:0};
   }
   actor('supplier').inventory.push({id:'grain',quantity:20,name:'Wheat',kind:'goods'});
-  const business={product:'Bread',unitCp:100,wagesCp:50,upkeepCp:10,taxBps:1000,outputPerDay:5,capacity:12,payees:{tax:'guard',upkeep:'supplier'}};
+  const business={product:'Bread',unitCp:100,wagesCp:50,upkeepCp:10,taxBps:1000,outputPerDay:5,capacity,payees:{tax:'guard',upkeep:'supplier'}};
   await run(start(now,{sector:'estate',business,steps:20,effort:20,nextDue:now+1440}));
   const book=()=>ctx.state.world.living.owners.find(o=>o.id==='council').business;
   const ops=()=>book().operations;
@@ -65,7 +65,7 @@ const bench=async t=>{
   const trade=(fromId,toId,itemId,quantity,amountCp)=>agreement(fromId,toId,{kind:'trade',itemId,quantity,amountCp});
   const tender=amountCp=>agreement('customer','keeper',{kind:'exchange',amountCp});
   const fund=async()=>{
-    await settle(open,{action:'fund',id:'capital',beforeCp:1000,amountCp:500});
+    await settle(terms,{action:'fund',id:'capital',beforeCp:1000,amountCp:500});
     await trade('supplier','keeper','grain',20,60);
     await settle({action:'buy',id:'grainlot',actorId:'supplier',itemId:'grain',material:'grain',quantity:20,amountCp:60});
   };
@@ -335,4 +335,74 @@ test('a hire needs agreed pay, cannot be duplicated and starts prospectively',as
   assert.equal(ops().staff.at(-1).fromDay,2);
   await assert.rejects(settle({...hire,id:'extra'}),/distinct/);
   await shift();assert.equal(book().payrollDueCp,122);
+});
+
+test('two six-day weeks reconcile goods, delayed cash, expenses, loss, tax, retry and restart',async t=>{
+  const terms={...open,periodDays:7,payEveryDays:7,workDays:[1,2,3,4,5,6],payOnRestDays:false};
+  const {ctx,book,ops,ready,shift,deal,tender,trade,settle,actor,store,service,id,content,directory,worldRepository}=
+    await bench(t,{terms,capacity:60});
+  await ready();
+  assert.equal(book().cashCp,500-60); // capital less actual grain purchase
+  const days=[];
+  for(let n=1;n<=2;n++)days.push((await shift()).period);
+  await deal('client');
+  await settle({action:'reserve',id:'client-stock',orderId:'client'},{action:'ship',id:'outbound',orderId:'client'});
+  await trade('customer','keeper','accept-client',3,300);
+  await settle({action:'accept',id:'receipt',orderId:'client'});
+  assert.equal(ops().orders[0].receivableCp,300);
+  assert.equal(book().cashCp,440);
+  await deal('unaccepted');
+  await settle({action:'reserve',id:'unaccepted-stock',orderId:'unaccepted'},{action:'ship',id:'in-transit',orderId:'unaccepted'});
+  await deal('held');
+  await settle({action:'reserve',id:'reserved',orderId:'held'},{action:'plan',id:'grade',gradeId:'rough'});
+  for(let n=3;n<=7;n++)days.push((await shift()).period);
+  assert.deepEqual(days.map(d=>d.output),[5,5,5,5,5,5,0]);
+  assert.equal(days[6].scheduledWorkDays,0);
+  assert.deepEqual([days[6].profitCp,days[6].taxCp,book().payrollDueCp,book().upkeepDueCp],[74,7,300,70]);
+  assert.equal(ops().orders[1].status,'shipped');
+  assert.equal(ops().orders[1].receivableCp,0);
+  await assert.rejects(settle({action:'collect',id:'invalid',orderId:'unaccepted',amountCp:300,beforeCp:1000}),/receivable/);
+  assert.equal(ops().revenueCp,300);
+  await shift('hold'); // A second period starts before the first order pays.
+  await tender(300);
+  await settle({action:'collect',id:'late',orderId:'client',amountCp:300,beforeCp:1000});
+  assert.equal(cash(actor('customer')),700);
+  const payments=ops().bills.filter(r=>r.dueDay<=7).map(r=>structuredClone(r));
+  for(const bill of payments)await settle({action:'pay',id:'settled-'+bill.id,billId:bill.id,
+    amountCp:bill.dueCp,beforeCp:cash(actor(bill.creditorId))});
+  for(let n=9;n<=14;n++)await shift('hold');
+  function verify(saved){
+    const {owners,ledger}=saved.world.living,b=owners[0].business,o=b.operations;
+    const periods=ledger.filter(row=>row.period).map(row=>row.period);
+    const sum=(rows,key)=>rows.reduce((n,r)=>n+r[key],0);
+    const units=sum(periods,'output'),reserved=sum(o.grades,'reserved'),free=b.stock-reserved;
+    const transit=sum(o.orders.filter(r=>r.status==='shipped'),'quantity');
+    const sold=sum(o.orders.filter(r=>r.status==='paid'),'quantity');
+    assert.deepEqual([units,reserved,free,transit,sold],[30,3,21,3,3]);
+    assert.equal(units,reserved+free+transit+sold);
+    const wages=sum(periods,'payrollCp'),costs=sum(periods,'upkeepCp'),paid=sum(payments,'dueCp');
+    assert.deepEqual([wages,costs,o.assessedCp,paid],[600,140,7,377]);
+    assert.deepEqual([o.lossCarryCp,o.revenueCp,o.expenseCp],[-370,300,596]);
+    assert.equal(b.cashCp,500-60+300-paid);
+    assert.equal(b.payrollDueCp+b.upkeepDueCp+b.taxDueCp,wages+costs+o.assessedCp-paid);
+    assert.equal(b.cashCp+sum(o.grades,'costCp')+sum(o.orders,'costCp')-sum(o.bills,'dueCp'),
+      o.capitalCp+o.revenueCp-o.expenseCp-o.assessedCp);
+    assert.equal(saved.world.actors.find(a=>a.id==='customer').inventory.at(-1).quantity,3);
+    assert.equal(periods.length,14);
+  }
+  verify(ctx.state);
+  const requestId=ctx.request.requestId;
+  ctx.state.revision++;
+  store.commit(id,{requestId,expectedRevision:0,state:ctx.state,evidence:ctx.evidence,assistant:'The second period has closed.'});
+  await service.retry({campaignId:id,requestId});
+  verify(store.load(id));
+  store.close();
+  const restarted=new CampaignStore(directory);
+  try{
+    const game=new GameService({store:restarted,content,model:'synthetic',conversationMode:'open',worldRepository});
+    await game.retry({campaignId:id,requestId});
+    verify(restarted.load(id));
+    assert.equal(restarted.events(id).length,1);
+    assert.deepEqual(restarted.load(id).world.living,ctx.state.world.living);
+  }finally{restarted.close();}
 });

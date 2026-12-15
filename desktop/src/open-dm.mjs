@@ -1,6 +1,8 @@
 import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
-import { measureRequest, roundMetrics } from './turn-diagnostics.mjs';
+import {isReference,toolsForMode} from './turn-mode.mjs';
+import {checkTurnFacts,unverifiedGain,withSheetConfirmation} from './turn-facts.mjs';
+import { measureRequest, roundMetrics, timeTool } from './turn-diagnostics.mjs';
 import { json } from './store.mjs';
 
 export const OPEN_DM_VERSION = 1;
@@ -130,7 +132,7 @@ function readEvidenceDelta(before, after) {
 export async function runOpenDM({
   service, campaignId, request, onDelta = () => {}, tools,
   buildContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, readOnlyTools = [], reviewLevel = null,
-  failureGuidance = () => '', situation, changedTopics, refreshScene,
+  failureGuidance = () => '', situation, changedTopics, refreshScene, guardMutation = null,
   isRecoverableToolError = error => RECOVERABLE.has(error?.code),
   maxNewRounds = 24, maxTotalRounds = 96, maxToolCalls = 512,
   signal = service?.abortSignal,
@@ -166,9 +168,10 @@ export async function runOpenDM({
     requestModel: configuration.model, reasoningEffort: configuration.reasoningEffort,
     conversationVersion: OPEN_DM_VERSION, openDM: true, intentEnabled: true,
     authorityInput: request.input, changed: false, performed: false, finished: false,
-    replyDecision: null, actionErrors: [], ooc: /^\s*(?:ooc\b|out of character\b|reference:)/i.test(request.input) };
+    replyDecision: null, actionErrors: [], ooc: isReference(request.input) };
   // Rehydrate pinned retrieval capabilities on every attempt. The capability
   // object stays in memory; only its plain provenance pin enters receipts.
+  onDelta('', {requestId:request.requestId,phase:'reading',reset:true});
   await prepare(ctx);
   assertRunning();
   const toolSchemaHash = hash(tools);
@@ -195,6 +198,13 @@ export async function runOpenDM({
   let input = clone(context.input), finalText = null, newRounds = 0, callCount = 0;
   const stream = (value, meta = {}) => onDelta(value, { requestId: request.requestId, phase: 'responding', ...meta });
   const recoverableFinalFeedback = [];
+  const mode = context.coverage?.turnMode;
+  const sheetOnly = () => ctx.changed && ctx.evidence.operations.every(o=>['adopt-milestones','level-up'].includes(o.kind));
+  const noEffects = () => !ctx.changed && !ctx.performed && !ctx.evidence.rolls.length;
+  const fallback = () => ctx.changed
+    ? 'The recorded changes are saved. I couldn’t verify the description of the result. Check the current sheet and pending decision.'
+    : 'I couldn’t verify that outcome. No change was made to your campaign.';
+  const phase = name => stream('', {reset:true,phase:name});
   try {
     for (let round = 0; round < maxTotalRounds; round++) {
       assertRunning();
@@ -203,10 +213,11 @@ export async function runOpenDM({
       stream('', { reset: true });
       if (!response) {
         need(newRounds++ < maxNewRounds, 'TURN_TOOL_LIMIT', 'The DM reached this attempt’s processing limit. Your accepted save is unchanged; Retry continues the same request and its existing rolls.');
-        let draft = '';
+        const available = toolsForMode(tools,mode,readNames,request.input,round>0);
+        let composing = false;
         // Preserve exact receipts on disk. Only evict old read outputs, leaving
         // the call and a refetch handle. Never trim the authoritative packet.
-        const measure=()=>measureRequest({input,instructions:context.instructions,tools});
+        const measure=()=>measureRequest({input,instructions:context.instructions,tools:available});
         let size=measure();
         if(ctx.modern&&size.bytes>480000){
           const reads=new Set(input.filter(x=>x.type==='function_call'&&readNames.has(x.name)).map(x=>x.call_id));
@@ -218,16 +229,51 @@ export async function runOpenDM({
         const started=performance.now();
         need(size.bytes<=720000,'CONTEXT_TOOL_LIMIT','This request reached the local context limit. The original pending request and dice are preserved.');
         const received = await service.provider.respond({ model: configuration.model, reasoningEffort: configuration.reasoningEffort,
-          input, instructions: context.instructions, tools, signal, onDelta: chunk => { if (typeof chunk === 'string') { draft += chunk; if(!ctx.modern||ctx.finished||ctx.ooc)stream(chunk); } } });
+          input, instructions: context.instructions, tools:available, signal,
+          onDelta:chunk=>{if(!composing&&typeof chunk==='string'&&chunk.trim()){composing=true; phase('composing');}} });
         need(received && typeof received.text === 'string' && Array.isArray(received.output) && Array.isArray(received.toolCalls), 'INCOMPLETE_RESPONSE', 'The DM response did not complete. Your accepted save is unchanged.');
-        response = receipt(operationId, { kind: 'open-dm-provider-round', round, ...configuration }, () => ({ id: received.id ?? null, metrics:roundMetrics(size,started,received), text: received.text, output: clone(received.output), toolCalls: clone(received.toolCalls) }));
+        response = receipt(operationId, { kind: 'open-dm-provider-round', round, ...configuration }, () => ({ id: received.id ?? null, metrics:roundMetrics(size,started,received), text: received.text, ...(received.refusal?{refusal:true}:{}), output: clone(received.output), toolCalls: clone(received.toolCalls) }));
         assertRunning();
-        if ((response.text !== draft || ctx.modern&&!ctx.finished&&!ctx.ooc) && !response.toolCalls.length) stream(response.text, { reset: true });
       } else {
         // Recheck the durable specification rather than silently accepting a
         // response generated with another model or effort configuration.
         response = receipt(operationId, { kind: 'open-dm-provider-round', round, ...configuration }, () => response);
-        if(!response.toolCalls.length)stream(response.text || '', { reset: true });
+      }
+      // Includes already-receipted refusals from older builds. A completed
+      // refusal must not hold the next message hostage or execute side calls.
+      const refusal = response.output.flatMap(item=>item.type==='message' && item.role==='assistant'?item.content||[]:[])
+        .find(part=>part?.type==='refusal')?.refusal;
+      if (response.refusal || typeof refusal==='string' || (!response.toolCalls.length && !response.text.trim())) {
+        const reason = refusal || (response.refusal?response.text:'');
+        if (noEffects() || ctx.finished) {
+          const answer = text(reason,10000) ? reason : 'No answer was returned. You can continue from the current pause.';
+          finalText = ctx.changed ? withSheetConfirmation(ctx,fallback(),sheetOnly()) :
+            (ctx.trustVersion && checkTurnFacts(ctx,answer) ? fallback() : answer);
+          recoverableFinalFeedback.push({round,reason:reason?'refusal':'empty_response'});
+          break;
+        }
+        // Staged effects or dice need to be settled against the ORIGINAL
+        // request. Continue only the bookkeeping, never repeat a refused act.
+        input=[...input,...response.output,{role:'developer',content:'Respect the refusal. Only conclude already executed operations using finish_turn, leaving the same decision open. Do not repeat any action or roll.'}];
+        recoverableFinalFeedback.push({round,reason:'settle_prior_operations'});
+        continue;
+      }
+      // Validate every call identity before applying any operation. A bad
+      // identity must never pin Retry to the same partially applied batch.
+      const ids=new Set(callIds);
+      const malformed=response.toolCalls.length>40 || response.toolCalls.some(call=>{
+        if(call?.namespace!=='game'||!definitions.has(call.name)||!text(call.id,180)||ids.has(call.id))return true;
+        ids.add(call.id);
+        return false;
+      });
+      if(malformed && ![...receipts.keys()].some(k=>k.startsWith('tool:open-dm:'+round+':'))) {
+        if(noEffects() && recoverableFinalFeedback.some(f=>f.reason==='invalid_batch')) {
+          finalText='I couldn’t process that request. The scene is unchanged. You can try again or continue from here.';
+          break;
+        }
+        recoverableFinalFeedback.push({round,reason:'invalid_batch'});
+        input=[...input,{role:'developer',content:'A batch of unavailable, duplicate or invalid calls was rejected in full. No operation from that batch ran. Use available game tools with unique call IDs. Do not repeat earlier completed actions.'}];
+        continue;
       }
       need(response.toolCalls.length <= 40 && (callCount += response.toolCalls.length) <= maxToolCalls, 'TURN_TOOL_LIMIT', 'The DM requested too many local operations. The original pending request and receipts are preserved.');
       if (!response.toolCalls.length) {
@@ -237,13 +283,29 @@ export async function runOpenDM({
           recoverableFinalFeedback.push({ round, reason: 'finish_turn_required' });
           continue;
         }
-        const levelReview = reviewLevel?.(ctx,response.text);
+        const hasGain = ctx.trustVersion && ctx.evidence.outcomes.some(o=>o.kind==='level-up');
+        const levelReview = hasGain && sheetOnly() ? null : (reviewLevel?.(ctx,response.text) ??
+          (ctx.trustVersion && unverifiedGain(ctx,response.text,service.characterCatalog) ? {
+            correction:'The saved sheet has no such level or spell change. Use apply_level_up only for an actual earned milestone with the player’s confirmed choices. Otherwise state the actual current sheet and ask only for missing selections.',
+            fallback:'Your sheet remains at level '+ctx.state.character.level+'. No new spell or level was saved.'
+          } : null));
         if (levelReview && recoverableFinalFeedback.filter(f=>f.reason==='level_review').length<2) {
           input = [...input,...response.output,{role:'developer',content:levelReview.correction}];
           recoverableFinalFeedback.push({round,reason:'level_review'});
           continue;
         }
-        const draftText = levelReview?.fallback ?? response.text;
+        let draftText = hasGain
+          ? withSheetConfirmation(ctx,levelReview?.fallback??response.text,sheetOnly())
+          : levelReview?.fallback ?? response.text;
+        const conflict = ctx.trustVersion && checkTurnFacts(ctx,draftText);
+        if(conflict) {
+          if(!recoverableFinalFeedback.some(f=>f.reason==='turn_evidence')) {
+            input = [...input,...response.output,{role:'developer',content:conflict+' Correct only this mismatch. Previously applied actions and rolls are final. Never repeat an attempt or a spend.'}];
+            recoverableFinalFeedback.push({round,reason:'turn_evidence'});
+            continue;
+          }
+          draftText=hasGain?withSheetConfirmation(ctx,fallback(),sheetOnly()):fallback();
+        }
         // Drafts already followed by another round must replay the historical
         // coverage gate. Only a new final draft may request narrative review.
         const historical=!context.coverage?.intelligence&&receipts.has(`provider:open-dm:round:${round+1}`);
@@ -260,6 +322,8 @@ export async function runOpenDM({
         finalText = draftText;
         break;
       }
+      phase(response.toolCalls.some(call=>call.name==='search_visuals')?'searching':
+        response.toolCalls.every(call=>readNames.has(call.name))?'reading':'resolving');
       const track=context.coverage?.intelligence?.version===1 && !!refreshScene;
       const beforeScene=track?situation(ctx.state):null;
       input = [...input, ...response.output];
@@ -279,6 +343,7 @@ export async function runOpenDM({
         try {
           validateOpenToolArguments(args, definition.parameters);
           if(ctx.modern&&ctx.ooc&&!readNames.has(call.name)&&call.name!=='finish_turn')fail('ACTION_AUTHORITY_REQUIRED','This reference question cannot change the scene or roll dice. Answer it without a played event.');
+          if (!readNames.has(call.name)) guardMutation?.(ctx,call.name);
           if (semanticId && rolledFailures.has(semanticId)) {
             need(rolledFailures.get(semanticId) === semanticKey, 'OPERATION_COLLISION',
               'This step has fixed dice. Keep its exact original choices and result. Do not change or repeat the roll.');
@@ -299,7 +364,7 @@ export async function runOpenDM({
             const hit=cacheKey&&readCache.get(cacheKey);
             if(hit) result=clone(hit);
             else {
-              result = await executeTool(ctx, call.name, args);
+              result = await timeTool(ctx,call.name,()=>executeTool(ctx, call.name, args),request);
               if(cacheKey && result?.ok!==false && readCache.size<32) readCache.set(cacheKey,clone(result));
             }
             need(result !== undefined, 'INCOMPLETE_TOOL', 'The local operation returned no result.');
@@ -322,6 +387,7 @@ export async function runOpenDM({
           saved = { result, readOnly: readNames.has(call.name), failed: true };
           if (!readNames.has(call.name)) ctx.actionErrors.push({ tool: call.name, operationId: semanticId, ...safeError(error) });
         }
+        if (call.name==='preview_level_up' && !saved.failed) ctx.levelPreview=true;
         delete ctx.reviewAttempt;
         if (!readNames.has(call.name)) saved.checkpoint = {
           state: stateDigest(ctx.state), evidence: hash(ctx.evidence),
@@ -383,6 +449,7 @@ export async function runOpenDM({
     ctx.evidence.turnStatus = { kind, changed: ctx.changed === true,
       conversationVersion: OPEN_DM_VERSION, decision: nextDecision };
     assertRunning();
+    phase('saving');
     const saved = store.commit(campaignId, { requestId: request.requestId, expectedRevision: base.revision,
       state: ctx.changed ? ctx.state : base, evidence: ctx.evidence, assistant: finalText, changed: ctx.changed });
     need(saved?.saved === true, 'SAVE_UNVERIFIED', 'The campaign save has not been independently verified. Retry the same request; do not repeat the action.');

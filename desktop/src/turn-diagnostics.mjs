@@ -4,6 +4,57 @@ const count = value => Number.isSafeInteger(value) && value >= 0 ? value : null;
 const efforts = new Set(['minimal','none','low','medium','high','xhigh','max']);
 const failures = new Set(['account_ineligible','usage_limit','model_unavailable','unsupported_reasoning_effort','unsupported_tool','response_incomplete','invalid_stream','TURN_CANCELLED','TURN_TOOL_LIMIT','REPLAY_MISMATCH','SAVE_UNVERIFIED','INVALID_ACTION','INVALID_ADJUDICATION','ACTION_AUTHORITY_REQUIRED','CONTEXT_CURRENT_STATE_TOO_LARGE','CONTEXT_TOOL_LIMIT','VISUAL_REVIEW_REQUIRED','VISUAL_UNAVAILABLE','VISUAL_SEARCH_REQUIRED','VISUAL_CANONICAL_REQUIRED','VISUAL_SUBJECT_PRIVATE','VISUAL_SOURCE_UNAVAILABLE','VISUAL_NETWORK','VISUAL_INVALID','VISUAL_SOURCE_INVALID','MEDIA_TOO_LARGE','SCHEME_REVIEW_REQUIRED','INVALID_TOOL_ARGUMENTS','AUTHORITY_REVIEW_REQUIRED','WORLD_OFFLINE']);
 const code = raw => failures.has(raw) ? raw : 'other';
+// Timings belong to this installation. Never include a stopwatch in a
+// replayed tool receipt, immutable turn, portable export or provider prompt.
+const attempts = new WeakMap();
+const milliseconds = start => Math.max(0,Math.round(performance.now()-start));
+const WRITE_TIMING = `INSERT INTO turn_timings
+  (campaign_id,request_id,attempts,active_ms,visible_ms,verified_ms,media_ms)
+  VALUES(?,?,1,?,?,?,?)
+  ON CONFLICT(campaign_id,request_id) DO UPDATE SET
+    attempts=attempts+1,
+    visible_ms=CASE WHEN excluded.visible_ms IS NOT NULL THEN active_ms+excluded.visible_ms ELSE visible_ms END,
+    verified_ms=CASE WHEN excluded.verified_ms IS NOT NULL THEN active_ms+excluded.verified_ms ELSE verified_ms END,
+    active_ms=active_ms+excluded.active_ms,
+    media_ms=media_ms+excluded.media_ms`;
+
+export function beginTurnTiming(store,id,request,onDelta,start=performance.now()) {
+  const timing={mediaMs:0,firstText:null};
+  attempts.set(request,timing);
+  return {
+    onDelta(value,meta) {
+      // A draft or activity label is not an answer. This is the moment the
+      // service releases readable text, not a renderer paint timestamp.
+      if (timing.firstText===null && meta?.phase==='saved' && typeof value==='string' && value.trim())
+        timing.firstText=milliseconds(start);
+      onDelta(value,meta);
+    },
+    finish(verified) {
+      if(!attempts.delete(request))return;
+      const ms=milliseconds(start);
+      try {
+        store.db.prepare(WRITE_TIMING).run(id,request.requestId,ms,timing.firstText,verified?ms:null,Math.round(timing.mediaMs));
+      } catch {
+        // Optional telemetry cannot interrupt or invalidate an accepted turn.
+      }
+    }
+  };
+}
+export async function timeTool(ctx,name,run,request=ctx.request) {
+  const timing=attempts.get(request);
+  if(!timing || !['search_visuals','show_visual','visual_unavailable'].includes(name)) return run();
+  const start=performance.now();
+  try{return await run();}finally{timing.mediaMs+=performance.now()-start;}
+}
+function timingReport(store,id,key,request) {
+  const row=store.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='turn_timings'").get()
+    ? store.db.prepare('SELECT attempts,active_ms,visible_ms,verified_ms,media_ms FROM turn_timings WHERE campaign_id=? AND request_id=?').get(id,key)
+    : null;
+  return {attempts:count(row?.attempts),activeMs:count(row?.active_ms),firstMeaningfulTextMs:count(row?.visible_ms),
+    verifiedCompletionMs:count(row?.verified_ms),imageToolMs:count(row?.media_ms),
+    requestWallMs:request.status==='committed'?count(Date.parse(request.updatedAt)-Date.parse(request.createdAt)):null};
+}
+
 export function measureRequest({input, instructions, tools}) {
   const bytes = Buffer.byteLength(JSON.stringify({input,instructions,tools}));
   return {bytes, estimatedTokens:Math.ceil(bytes/3), toolCount:tools.length};
@@ -62,19 +113,22 @@ function visualDiagnostics(tools,request){
 export function redactedDiagnostics(store,id,version) {
   store.load(id);
   const rows=store.db.prepare("SELECT id FROM requests WHERE campaign_id=? AND json_extract(command_json,'$.conversationVersion')=1 ORDER BY rowid DESC LIMIT 12").all(id);
-  return {schema:2,version,platform:process.platform,arch:process.arch,scope:'Latest 12 open conversations in the selected local save. No conversation, identifiers, sources or tool arguments. Model call timings are processing time. Fictional minutes measure the change in the saved minute clock. Completed combat rounds count initiative cycles.',turns:rows.map(({id:key})=>{
+  return {schema:2,version,platform:process.platform,arch:process.arch,scope:'Latest 12 open conversations in the selected local save. No conversation, identifiers, sources or tool arguments. Model calls measure provider time. Active, first meaningful text and verified completion times sum service attempts, excluding waits between attempts. First meaningful text measures release of accepted text, before renderer paint. Image timing measures visual tools. Request wall time includes player waits and retries through the database write. Null timings were not measured. Fictional minutes measure the change in the saved minute clock. Completed combat rounds count initiative cycles.',turns:rows.map(({id:key})=>{
     const r=store.request(id,key), receipts=store.receipts(id,key);
     const single=name=>receipts.find(x=>x.operationId===name)?.result;
     const config=single('provider:open-dm:configuration'), c=single('provider:open-dm:context')?.coverage;
     const tools=receipts.filter(x=>x.operationId.startsWith('tool:open-dm:'));
     const rounds=receipts.filter(x=>x.operationId.startsWith('provider:open-dm:round:')).sort((a,b)=>Number(a.operationId.split(':').at(-1))-Number(b.operationId.split(':').at(-1)));
+    const reads=tools.filter(x=>x.result.readOnly);
+    const signatures=new Set(reads.map(x=>JSON.stringify([x.spec?.name,x.spec?.arguments])));
+    const followups=receipts.filter(x=>x.operationId.startsWith('player-input-chat:')).length;
     const m=config?.model;
     return {status:r.status,error:r.error?code(r.error.code):null,model:typeof m==='string'&&/^gpt-[0-9][a-z0-9.-]{0,60}$/.test(m)?m:null,effort:efforts.has(config?.reasoningEffort)?config.reasoningEffort:null,
-      visuals:visualDiagnostics(tools,r),
+      visuals:visualDiagnostics(tools,r),timing:timingReport(store,id,key,r),
       context:{recent:count(c?.recentMessagesIncluded),history:count(c?.totalTranscriptMessages),memory:count(c?.retrievedMemoryMessages),linked:count(c?.linkedMemories),clipped:c?.currentStateClipped===false?false:null},
       modelCalls:rounds.map(x=>safeRound(x.result?.metrics)), authorityChecks:receipts.filter(x=>x.operationId.startsWith('authority:')).length,
-      toolCalls:tools.length, retrievalCalls:tools.filter(x=>x.result.readOnly).length,errors:tools.filter(x=>x.result.failed).map(x=>code(x.result.result?.code)),
+      toolCalls:tools.length, retrievalCalls:reads.length,repeatedReads:reads.length-signatures.size,errors:tools.filter(x=>x.result.failed).map(x=>code(x.result.result?.code)),
       ...elapsed(store.db,id,key,r.status),
-      transcriptMessages:store.db.prepare('SELECT count(*) AS n FROM transcript WHERE campaign_id=? AND request_id=?').get(id,key).n};
+      transcriptMessages:(r.status==='committed'?followups:0)+store.db.prepare('SELECT count(*) AS n FROM transcript WHERE campaign_id=? AND request_id=?').get(id,key).n};
   })};
 }

@@ -1,3 +1,4 @@
+import { copperPurse as purse, purseCopper } from './purse.mjs';
 // Bounded local adventure state transitions. Content is data, not executable rules.
 // Called only on the runtime's staged state; the single store writer commits evidence.
 const clone = value => structuredClone(value);
@@ -9,12 +10,10 @@ const actor = (state, id) => id === state.character.id ? state.character : (stat
 const known = (state, id) => id === state.character.id || (state.party || []).some(a => a.id === id) || (state.known.actors || []).some(a => a.id === id);
 const here = (state, a) => a?.id === state.character.id || a?.locationId === state.scene.id || (state.party || []).some(p => p.id === a?.id);
 const placeId = state => state.scene.locationId || state.scene.id;
-const money = a => {
-  need(a?.currency && ['gp','sp','cp'].every(k => count(a.currency[k] ?? 0)), 'The actor’s purse is not initialized.');
-  const total = (a.currency.gp || 0) * 100 + (a.currency.sp || 0) * 10 + (a.currency.cp || 0);
+const money = actor => {
+  const total = purseCopper(actor);
   need(count(total), 'The actor’s purse is outside supported bounds.'); return total;
 };
-const purse = n => ({gp:Math.floor(n / 100),sp:Math.floor(n % 100 / 10),cp:n % 10});
 const metadata = (args, state) => ({operationId:args.operationId,basis:args.basis,at:clone(state.clock),sourceRevision:state.revision});
 const questDefinition = (content,id) => (content.adventure?.quests || []).find(q => q.id === id);
 const publicQuest = (state,id) => (state.known.quests || []).find(q => q.id === id);

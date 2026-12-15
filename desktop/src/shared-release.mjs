@@ -6,6 +6,7 @@ import { isDeepStrictEqual as same } from 'node:util';
 import { gunzipSync } from 'node:zlib';
 import { WorldRepository, WORLD_REPOSITORY, WORLD_POLICY_VERSION, makeWorldIndex, gitBlobHash } from './world-retrieval.mjs';
 import { deltaFile,reviewDelta,lockedRule } from './reference-delta.mjs';
+import {matchesSupplement} from './npc-release-supplement.mjs';
 import { sharedText,sharedPath } from './shared-projection.mjs';
 
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -98,7 +99,7 @@ export function checkContinuity(store,id,index){
     WHERE a.campaign_id=? AND s.type='object' AND json_extract(s.value,'$.indexSha256') IS NOT NULL`).iterate(id);
   for(const {path,blob,digest} of rows){
     const replacement=index.editions?.[path];
-    need(current.get(path)===blob&&(!replacement||!digest||digest===replacement.sha256),'This release changes a source already cited in play. Keep the current revision pending reconciliation.','RELEASE_CONFLICT');
+    need(current.get(path)===blob&&(!replacement||!digest||digest===replacement.sha256||matchesSupplement(path,blob,replacement,digest)),'This release changes a source already cited in play. Keep the current revision pending reconciliation.','RELEASE_CONFLICT');
   }
 }
 export function releaseSelection(store,id){

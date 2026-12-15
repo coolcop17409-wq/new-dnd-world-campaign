@@ -23,6 +23,12 @@ const references = new Map([
     }
   }]
 ]);
+// A bundled illustration is approved only for the exact site and label.
+export function sceneReferenceFits(asset,subject){
+  const entry=[...references].find(([,row])=>row.asset.id===asset?.id);
+  return !entry || (subject?.kind==='scene'&&subject.id===entry[0]&&subject.label===entry[1].label&&
+    asset.sha256===entry[1].asset.sha256);
+}
 const verified=new Map();
 export function sceneReference(subject){
   if(subject?.kind!=='scene')return null;

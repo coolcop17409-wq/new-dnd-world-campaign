@@ -200,6 +200,15 @@ export function publicCatalog(content) {
     distribution: content.manifest.distribution });
 }
 
+// This alpha ships the current starter inside the app. Previously reviewed
+// local pins still work independently of world and atlas releases.
+export function starterStatus(content, hasPin = false) {
+  const bundled = !hasPin || content.sha256 === loadBundledContent().sha256;
+  return {channel:bundled?'bundled':'local', message:bundled
+    ? 'The bundled starter is current for this build. There is no separate starter download.'
+    : 'New campaigns use your previously selected local package. There is no separate starter download.'};
+}
+
 async function boundedFetch(url, fetchImpl) {
   const u = new URL(url);
   requireValue(u.protocol === 'https:' && ['api.github.com', 'raw.githubusercontent.com'].includes(u.hostname) && !u.username && !u.password && !u.port, 'Unapproved content origin');

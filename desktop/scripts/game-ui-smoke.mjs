@@ -124,7 +124,9 @@ try {
   await editor.fill("I use Second Wind");
   assert.equal(await page.getByRole("button",{name:"Play recording"}).count(),0);
   await page.getByRole("button", { name: "Send", exact: true }).click();
-  await page.locator('.streaming .message-body').getByText(/^TEST FIXTURE: You catch your breath/).waitFor();
+  await page.locator('.streaming [data-phase="composing"]').waitFor();
+  assert.doesNotMatch(await page.locator('.streaming').innerText(), /TEST FIXTURE/,
+    'The provider draft must remain private until verification');
   const promptGap=()=>page.evaluate(()=>document.querySelector('.message.player').getBoundingClientRect().top-document.querySelector('.conversation').getBoundingClientRect().top);
   assert.ok(Math.abs(await promptGap()-14)<3,'Begin at the submitted player message');
   await page.locator('.streaming').evaluate(el=>{el.style.minHeight='1500px';});
@@ -207,6 +209,11 @@ try {
   const raw=await readFile(diagnostics,'utf8'), report=JSON.parse(raw);
   assert.equal(report.turns.length,1);
   assert.equal(report.turns[0].gameplayEvent,true);
+  const timing=report.turns[0].timing;
+  assert.equal(timing.attempts,2);
+  assert.ok(Number.isInteger(timing.firstMeaningfulTextMs));
+  assert.ok(timing.verifiedCompletionMs>=timing.firstMeaningfulTextMs);
+  assert.ok(Number.isInteger(timing.imageToolMs));
   assert.equal(report.turns[0].transcriptMessages,2);
   assert.equal(report.turns[0].modelCalls.length,4,'Tools, initial draft, missing visual correction, final draft');
   assert.ok(report.turns[0].modelCalls.every(r=>r.bytes>0&&r.ms>=0));

@@ -40,6 +40,33 @@ function insert(index,record,body) {
  index.rows.push({record:{...record,types:categories(words,record.kind)},body,words,topics,normalized:' '+normalize(body)+' '});
  for(const word of words)index.freq.set(word,(index.freq.get(word)||0)+1);
 }
+// Legacy saves may have a clock only on the immutable event ledger. A
+// verified journey bounds the local operations on either side. A turn's
+// final snapshot cannot establish when or where an earlier statement arose.
+function operationAnchors(operations,ledger,requestId,clock){
+ const evidence=new Map(ledger.map(e=>[e.id,e]));
+ const anchors=[];
+ let departure=null,arrival=null;
+ for(let i=operations.length-1;i>=0;i--){
+  const op=operations[i],out=op?.result;
+  if((op?.kind||out?.kind)==='travel')departure=out?.fromId??null;
+  anchors[i]={departure};
+ }
+ return operations.map((op,n)=>{
+  const out=op?.result,kind=op?.kind||out?.kind;
+  const event=op?.id&&evidence.get(requestId+':'+op.id);
+  const {departure}=anchors[n];
+  if(kind==='travel')arrival=out?.locationId??null;
+  const local=['dialogue','relationship','attempt','briefing','discovery','quest','mechanical-resolution'].includes(kind);
+  const adjacent=arrival&&departure&&arrival!==departure?null:arrival||departure;
+  const locationId=Object.hasOwn(op||{},'locationId')?op.locationId:
+    event?.locationId??out?.locationId??(kind==='travel'?arrival:local?adjacent:null);
+  // With exactly one accepted operation the snapshot clock is also its
+  // completion time. The final location is never used as a historical guess.
+  const at=op?.at??event?.at??out?.at??(operations.length===1?clock:null);
+  return {at,locationId:locationId??null};
+ });
+}
 function loadIndex(store,id) {
  let campaigns=stores.get(store);
  if(!campaigns)stores.set(store,campaigns=new Map());
@@ -48,19 +75,37 @@ function loadIndex(store,id) {
   if(campaigns.size>=4)campaigns.delete(campaigns.keys().next().value);
   campaigns.set(id,index={last:0,rows:[],freq:new Map()});
  }
- const sql=store.db.prepare("SELECT t.sequence,t.request_id,t.role,t.revision,t.content_json,e.event_hash,json_extract(e.state_json,'$.clock') clock,json_extract(e.state_json,'$.scene.id') place,CASE WHEN t.role='assistant' THEN json_extract(e.evidence_json,'$.operations') END ops FROM transcript t LEFT JOIN accepted_events e ON e.campaign_id=t.campaign_id AND e.request_id=t.request_id WHERE t.campaign_id=? AND t.sequence>? ORDER BY t.sequence");
+ // Restrict recovery to events for this request. New receipts already have
+ // their own anchors, so ordinary indexing never copies a growing world log.
+ const sql=store.db.prepare(`SELECT t.sequence,t.request_id,t.role,t.revision,t.content_json,e.event_hash,
+   CASE WHEN t.role='assistant' AND coalesce(json_array_length(e.evidence_json,'$.operations'),0)<=1
+     THEN json_extract(e.state_json,'$.clock') END clock,
+   CASE WHEN t.role='assistant' AND coalesce(json_array_length(e.evidence_json,'$.operations'),0)<=1
+     THEN json_extract(e.evidence_json,'$.operations[0].locationId') END place,
+   CASE WHEN t.role='assistant' THEN json_extract(e.evidence_json,'$.operations') END ops,
+   CASE WHEN t.role='assistant' AND EXISTS(
+       SELECT 1 FROM json_each(e.evidence_json,'$.operations') o
+       WHERE o.type='object' AND (json_type(o.value,'$.at') IS NULL OR json_type(o.value,'$.locationId') IS NULL)
+   ) THEN (SELECT json_group_array(json_object('id',v.value->>'$.id','at',v.value->'$.at','locationId',v.value->>'$.locationId'))
+       FROM json_each(e.state_json,'$.world.events') v
+       WHERE v.type='object' AND substr(v.value->>'$.id',1,length(t.request_id)+1)=t.request_id||':')
+   END ledger
+   FROM ${store.historyForDM?'transcript_context':'transcript'} t
+   LEFT JOIN accepted_events e ON e.campaign_id=t.campaign_id AND e.request_id=t.request_id
+   WHERE t.campaign_id=? AND t.sequence>? ORDER BY t.sequence`);
  for(const r of sql.iterate(id,index.last)) {
   const text=JSON.parse(r.content_json), sequence=String(r.sequence);
   const anchor={sequence,requestId:r.request_id,revision:r.revision,at:r.clock?JSON.parse(r.clock):null,locationId:r.place??null};
   const ref={campaignId:id,requestId:r.request_id,sequence,revision:r.revision};
   const question=r.role==='user',uncertain=/\b(?:rumou?r|possibly|alleged|claims?|might|perhaps|suspect|thinks?|if)\b/i.test(text);
   insert(index,{...anchor,id:r.request_id+':'+r.role,kind:r.role,visibility:'conversation',certainty:!r.event_hash?'reference-only':question?'player-input':uncertain?'reported-or-uncertain':'narration',sourceReference:{...ref,kind:'local-transcript',sha256:digest(text)}},text);
-  const operations=JSON.parse(r.ops||'[]');
-  for(const [n,op] of (Array.isArray(operations)?operations:[]).entries()){
+  const parsed=JSON.parse(r.ops||'[]'),operations=Array.isArray(parsed)?parsed:[];
+  const anchors=operationAnchors(operations,JSON.parse(r.ledger||'[]'),r.request_id,anchor.at);
+  for(const [n,op] of operations.entries()){
    if(!op||op.preparationOnly)continue;
    const out=op.result||{}, body=[out.statement,out.description,out.summary,out.disposition,out.terms,out.title,out.text,out.status].filter(v=>typeof v==='string').join(' ');
    const people=[out.actorId,out.speakerId,out.offererId,out.fromId,out.toId,...(Array.isArray(out.audienceIds)?out.audienceIds:[])].filter(x=>typeof x==='string');
-   insert(index,{...anchor,id:r.request_id+':op:'+n,kind:op.kind||out.kind||'event',visibility:op.privateToDM||out.privateToDM?'dm-only':'event-check-disclosure',participants:people,certainty:out.certainty||(out.statement?'reported':'recorded-effect'),sourceReference:{...ref,kind:'accepted-operation',eventHash:r.event_hash,operationIndex:n,operationId:op.id??null}},body);
+   insert(index,{...anchor,...anchors[n],id:r.request_id+':op:'+n,kind:op.kind||out.kind||'event',visibility:op.privateToDM||out.privateToDM?'dm-only':'event-check-disclosure',participants:people,certainty:out.certainty||(out.statement?'reported':'recorded-effect'),sourceReference:{...ref,kind:'accepted-operation',eventHash:r.event_hash,operationIndex:n,operationId:op.id??null}},body);
    // A generic narration such as "Settled." must not hide the actual transaction.
    // Include only typed scalar evidence and a pointer into the immutable operation.
    // No text from private notes, unexecuted proposals, quoted sources or full actor objects.
@@ -73,7 +118,7 @@ function loadIndex(store,id) {
      const amounts=['amountCp','costCp','priceCp','taxCp','payrollCp','profitCp','quantity','before','after','delta','progress'].filter(key=>Number.isSafeInteger(e[key])).map(key=>key+' '+e[key]+(key.endsWith('Cp')?' copper':''));
      if(!parties.length&&!ids.length&&!amounts.length)continue;
      const row=[kind,...parties,...ids,...amounts].join(' ');
-     insert(index,{...anchor,id:r.request_id+':op:'+n+':effect:'+k,kind,visibility:'dm-only',participants:parties,entityKeys:ids,
+     insert(index,{...anchor,...anchors[n],id:r.request_id+':op:'+n+':effect:'+k,kind,visibility:'dm-only',participants:parties,entityKeys:ids,
        certainty:'recorded-effect',sourceReference:{...ref,kind:'accepted-operation',eventHash:r.event_hash,operationIndex:n,operationId:op.id??null,...(Array.isArray(out.effects)?{effectIndex:k}:{})}},row);
    }
   }
@@ -106,6 +151,7 @@ export function recall(store,state,query,{limit=8,offset=0,actorId=null,exclude=
   let score=direct.length*9+exact.reduce((n,w)=>n+2+Math.min(5,Math.log((idx.rows.length+1)/(idx.freq.get(w)||1))),0)+semantic.length*2.6;
   if(q.size&&normalized.includes(phrases))score+=10;
   if(record.locationId&&record.locationId===place)score+=1;
+  if(record.kind==='dialogue'&&record.sourceReference.kind==='accepted-operation')score+=1;
   if(related.some(e=>hit(e,row)))score+=1;
   if(record.certainty==='reference-only')score*=0.84;
   if(record.types.includes('ruling')||record.types.includes('promise'))score+=0.8;

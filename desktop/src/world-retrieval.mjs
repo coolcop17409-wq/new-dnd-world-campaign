@@ -1,9 +1,18 @@
+import {supplementProfile} from './npc-release-supplement.mjs';
+import reviewedProfiles from './npc-reviewed.mjs';
 import {assertScopedSeed,sharedText,sharedPath,digestText} from './shared-projection.mjs';
 import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, lstatSync, mkdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gunzipSync } from 'node:zlib';
+
+// A separately reviewed supplement restores only unplayed characterization
+// from this exact source revision. Keep old reference releases immutable.
+if(digestText(JSON.stringify(reviewedProfiles))!=='e2029c23dfa1e55b682e7fd782994f77a171ae91d3d49dedf1091ea1538f5c70')
+  throw Error('Unverified NPC reference supplement.');
+for(const row of Object.values(reviewedProfiles))Object.freeze(row);
+Object.freeze(reviewedProfiles);
 
 export const WORLD_REPOSITORY = 'coolcop17409-wq/new-dnd-world-campaign';
 export const WORLD_POLICY_VERSION = 1;
@@ -309,7 +318,15 @@ export class WorldSnapshot {
   async document(entry,sharedOnly=false) {
     if (!this.documents.has(entry.path)) this.documents.set(entry.path, await this.repository.object(this.index, entry, { offline: this.offline }));
     const original=this.documents.get(entry.path);
-    if(!sharedOnly||original.projection)return original;
+    if(!sharedOnly)return original;
+    const edition=this.index.editions?.[entry.path];
+    if(edition&&entry.scope==='mixed-npc-reference')return supplementProfile(entry,edition,original)||original;
+    const profile=entry.scope==='mixed-npc-reference'&&reviewedProfiles[entry.gitBlob];
+    if(profile&&profile[0]===entry.path&&profile[1]===(original.projection?.originalSha256||original.sha256)){
+      const [,originalSha256,text]=profile,sha256=digestText(text);
+      return {text,sha256,projection:{version:1,originalSha256,sha256}};
+    }
+    if(original.projection)return original;
     const text=sharedText(entry.path,original.text);
     return text===original.text?original:{text,sha256:digestText(text),projection:{version:1,originalSha256:original.sha256,sha256:digestText(text)}};
   }

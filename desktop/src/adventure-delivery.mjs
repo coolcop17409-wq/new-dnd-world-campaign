@@ -1,5 +1,7 @@
 // DM-only, read-only context. Never create a campaign event while evaluating a lead.
-import {adventureCatalogue as catalogue} from './scene-index.mjs';
+import {canHear,canSpeak} from './knowledge-boundaries.mjs';
+import {importedFollowups} from './source-continuity.mjs';
+import {adventureCatalogue as catalogue,templateStatuses,withinLevels} from './scene-index.mjs';
 import {sceneLeads} from './local-research.mjs';
 const rows=value=>Array.isArray(value)?value:[];
 const at=state=>state.scene?.locationId||state.scene?.id;
@@ -10,7 +12,7 @@ const interfaces='content/adventure-templates/continental-v1/city-interfaces.jso
 const ownerPins=new WeakMap();
 const norm=value=>String(value||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const able=a=>!!a&&!a.dead&&!a.defeated&&a.canSpeak!==false&&a.hp?.current!==0&&!rows(a.conditions).some(c=>['dead','petrified','paralyzed','unconscious','incapacitated'].includes(typeof c==='string'?c:c.id||c.name||c.kind));
-const canReach=(state,actor)=>able(actor)&&actor.locationId===at(state)&&
+const canReach=(state,actor,legacy=false)=>able(actor)&&(legacy||canSpeak(actor)&&canHear(state.character))&&actor.locationId===at(state)&&
   (rows(state.party).some(a=>a.id===actor.id)||rows(state.known?.actors).some(a=>a.id===actor.id));
 
 export const DELIVERY_GUIDE=`DM only. Select at most one natural opening after verifying prerequisites and freedom to ignore. Treat candidate and eligibility as private preparation. For a grounded undertaking use record_fiction opportunity {kind,id:undertakingId,stage:"eligible",firstStep,access,knowledge,opposition,alternatives,funding,levelMin,levelMax}. State exact means or no reward. Then stage "introduced" with eventId of a later actual dialogue to the player from the lead, or "missed" with eventId and nextTrigger for a genuine skipped opening. For actual disclosed terms use quest with undertakingId. Refusal stands. Use stage "reopen" only for an explicit new request from the player to revisit the declined terms. After closure use stage "consequence" with eventId of actual subsequent event. Never substitute plan progress for player success.`;
@@ -28,7 +30,7 @@ async function preview(snapshot,registry,t) {
   const anchor=norm(t.source.anchor||t.title);
   let start=lines.findIndex(line=>line.startsWith('#')&&anchor&&norm(line).includes(anchor));
   if(start<0)return;
-  const goal=t.scope==='city'?/^##+ (Arrival|Opening|First contact|Independent doors)/i:t.scope==='regional'?/^\*\*(?:Entry|Opening|Situation|Regional situation|Premise)/i:/^#+ (Autonomous plan|Independent|Antagonist design)/i;
+  const goal=t.scope==='city'?/^##+ (Arrival|Opening|First contact|Independent doors)/i:t.scope==='regional'?/^\*\*(?:Entry|Opening|Situation|Regional situation|Premise|Independent [A-Z] )/i:/^#+ (Autonomous plan|Independent|Antagonist design)/i;
   let pick=-1;
   for(let i=start+1;i<Math.min(start+72,lines.length);i++){
     if(goal.test(lines[i])){pick=i;break;}
@@ -98,7 +100,8 @@ function watch(state,actors,owners,quests) {
 }
 
 export async function adventureContext({state,snapshot,localScene,input=''}){
-  if(!state?.world||state.sourceImport)return;
+  if(!state?.world)return;
+  if(state.sourceImport)return importedFollowups(state,input);
   const owners=rows(state.world.living?.owners);
   const actors=new Map([...rows(state.world.actors),...rows(state.party)].map(a=>[a.id,a]));
   const quests=new Map(rows(state.known?.quests).map(q=>[q.id,q]));
@@ -117,27 +120,46 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
   const closures=[...quests.values()].filter(q=>['completed','failed'].includes(q.status)&&
     !owners.some(o=>o.questId===q.id&&o.opening?.consequence)).slice(-2);
   if(closures.length)result.reviewConsequences=closures.map(q=>({id:q.id,status:q.status}));
-  const refused=[...quests.values()].filter(q=>q.status==='declined').slice(-4);
+  const request=norm(input);
+  const mentioned=q=>norm(q.title).length>=5&&request.includes(norm(q.title));
+  const refused=[...quests.values()].filter(q=>q.status==='declined')
+    .sort((a,b)=>Number(mentioned(a))-Number(mentioned(b))).slice(-4);
   if(refused.length)result.doNotRepeat=refused.map(q=>({id:q.id,title:clip(q.title,80)}));
-  const party=rows(state.party).filter(a=>canReach(state,a)&&a.motive);
-  if(party.length)result.personal=party.slice(0,2).map(a=>({id:a.id,scope:'companion',motive:clip(a.motive,112),status:'Check actual shared history and willingness.'}));
+  // A companion can volunteer or withhold a report for their own reasons.
+  // Preserve its source and certainty. Proximity alone transfers nothing.
+  const party=rows(state.party).filter(a=>!a.absent&&a.present!==false&&(!a.locationId||a.locationId===at(state))&&
+    canSpeak(a)&&canHear(state.character));
+  const personal=[];
+  for(const actor of party){
+    const learned=rows(actor.knowledge).findLast(k=>k?.sourceEventId&&k.text&&k.certainty&&
+      !rows(state.known?.facts).some(f=>f.sourceEventId===k.sourceEventId));
+    if(!actor.motive&&!learned)continue;
+    const disposition=state.world.directedRelationships?.[actor.id+'->'+state.character.id]?.disposition;
+    personal.push({id:actor.id,scope:'companion',motive:clip(actor.motive,112),disposition:clip(disposition,112),
+      ...(learned?{privateLead:{sourceEventId:learned.sourceEventId,certainty:learned.certainty,speaker:learned.speakerId,
+        read:'Verify the holder’s actual knowledge before using it.'}}:{}),
+      status:'Check willingness and real stakes. May disagree, volunteer information or stay quiet. No disclosure until actual speech.'});
+    if(personal.length===2)break;
+  }
+  if(personal.length)result.personal=personal;
   if(state.combat||localScene?.ambiguous||localScene?.atCurrentPlace===false||!localScene?.candidates?.length)return result;
   const registry=await catalogue(snapshot);
   if(!registry)return result;
   const level=state.character?.level;
   const candidates=[];
+  const statuses=templateStatuses(state,registry.templates);
   const city=localScene.candidates.find(c=>c.scope==='city');
   const links=city&&registry.cityLink(city.id);
   // Even verified publication metadata is still conditional DM preparation.
   for(const c of localScene.candidates){
     const t=registry.templates.find(t=>t.id===c.id&&t.source.path===c.owner);
-    if(!t||owners.some(o=>o.templateId===t.id||!o.templateId&&o.template===c.owner)||[...quests.values()].some(q=>sameQuest(t,q)))continue;
+    if(!t||c.differentRegion||!c.rootAndDirectBlobsVerified||statuses.get(t.id)||!withinLevels(state,t))continue;
     const range=t.level_range;
     const challenge=Array.isArray(range)&&range.length===2&&Number.isInteger(level)?
-      (level<range[0]||level>range[1]?'outside authored levels':'within authored levels'):'verify against this party';
+      'within authored levels':'verify against this party';
     const linked=t.track_id&&rows(links?.track_ids).includes(t.track_id);
     const direct=norm(t.title).length>5&&norm(input).includes(norm(t.title));
-    const score=(direct?20:0)+(c.scope==='city'?8:c.scope==='regional'?6:linked?3:0)+(c.rootAndDirectBlobsVerified?2:0)-(challenge==='outside authored levels'?6:0);
+    const score=(direct?20:0)+(c.scope==='city'?8:c.scope==='regional'?6:linked?3:0);
     candidates.push({t,c,challenge,linked,score});
   }
   const selected=candidates.sort((a,b)=>b.score-a.score).slice(0,3);
@@ -152,7 +174,8 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
       readiness:c.rootAndDirectBlobsVerified?t.review||t.status:'verify dependencies before use',
       ...(linked?{conditionalTrack:t.track_id}:{}),...(p?{startLine:p.source.startLine,excerpt:p.excerpt}:{entry:clip(t.entry,170)})};
   });
-  if(links&&selected.some(row=>row.linked))result.conditionalLink={source:interfaces,city:city.id,condition:clip(links.city_to_track,260)};
+  if(links)result.conditionalLink={source:interfaces,city:city.id,condition:clip(links.city_to_track,260),
+    hasSelectedTrack:selected.some(row=>row.linked)};
   if(result.preparation.length)result.check='G1 verify era, cause, actors and stakes. G2 verify knowledge, access, funding, calibrated opposition, objective, alternatives and exit. G3 before resolution verify 2014 mechanics, positions, hazards, consequences, custody and payer. No automatic adoption.';
   return result;
 }
@@ -161,6 +184,7 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
 // the existing quest owner on a real offer. Track review history privately.
 export async function openingEvent(service,ctx,args,e,h,owner,save) {
   const {need,keys,text,integer,actorById}=h;
+  const replay=ctx.trustVersion===0&&ctx.reviewAttempt?.replay===true;
   const state=ctx.state,lead=actorById(state,owner?.actorId);
   const identity=ctx.request.requestId+':'+args.operationId;
   const base=['kind','id','stage'];
@@ -186,14 +210,14 @@ export async function openingEvent(service,ctx,args,e,h,owner,save) {
   if(e.stage==='reopen'){
     keys(e,base,base);
     const q=state.known.quests.find(q=>q.id===owner.questId);
-    need(q?.status==='declined'&&op?.stage==='introduced'&&canReach(state,lead)&&!state.combat&&
+    need(q?.status==='declined'&&op?.stage==='introduced'&&canReach(state,lead,replay)&&!state.combat&&
       owner.status==='waiting'&&owner.nextDue>now(state)&&op.locationId===at(state),
       'Only a current reachable opportunity may be revisited at the player’s request.');
     await h.authorize(service,ctx,args,'quest-choice','Revisit the declined offer without accepting it.',{questId:q.id,terms:q.terms});
     op.revisit={requestId:ctx.request.requestId,declined:q.lastEvidence.requestId+':'+q.lastEvidence.operationId};
     return save(owner,{stage:e.stage,questId:q.id},true);
   }
-  need(!owner.questId&&owner.status==='waiting'&&owner.nextDue>now(state)&&!state.combat&&canReach(state,lead),
+  need(!owner.questId&&owner.status==='waiting'&&owner.nextDue>now(state)&&!state.combat&&canReach(state,lead,replay),
     'This opening needs its actual known lead available here, a current plan and a natural break.');
   const level=state.character.level;
   if(e.stage==='eligible'){

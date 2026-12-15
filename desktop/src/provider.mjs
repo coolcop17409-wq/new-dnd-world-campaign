@@ -108,6 +108,9 @@ export async function consumeResponseStream(response, {onDelta,signal,collectWeb
     if (!completed) throw new ConnectionError('response_incomplete','The connection ended before ChatGPT completed the response. Retry the preserved pending turn.',{category:'interrupted',retryable:true});
     const output = completed.output;
     if (!Array.isArray(output)) throw new ConnectionError('invalid_stream','ChatGPT completed without a valid output list.',{category:'protocol'});
+    const refusal = output.filter(item=>item.type==='message' && item.role==='assistant')
+      .flatMap(item=>item.content || []).filter(item=>item.type==='refusal' && typeof item.refusal==='string')
+      .map(item=>item.refusal.trim()).filter(Boolean).join(' ');
     const text = output.filter(item=>item.type==='message' && item.role==='assistant')
       .flatMap(item=>item.content || []).filter(item=>item.type==='output_text').map(item=>item.text).join('');
     const toolCalls = output.filter(item=>item.type==='function_call').map(item=> {
@@ -119,7 +122,7 @@ export async function consumeResponseStream(response, {onDelta,signal,collectWeb
       return {id:item.call_id,name:item.name,namespace:item.namespace || null,arguments:args};
     });
     if(new Set(toolCalls.map(call=>call.id)).size!==toolCalls.length)throw new ConnectionError('invalid_tool_call','ChatGPT returned duplicate function-call identities.',{category:'protocol'});
-    const result={id:completed.id,text,toolCalls,output,usage:completed.usage || null};
+    const result={id:completed.id,text:refusal||text,...(refusal?{refusal:true}:{}),toolCalls,output,usage:completed.usage || null};
     if(collectWeb){
       result.webCalls=[];
       for(const item of output){

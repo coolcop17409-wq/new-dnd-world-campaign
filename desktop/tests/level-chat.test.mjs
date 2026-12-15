@@ -255,3 +255,15 @@ test('sheet-only gain uses the full reference stack without blocking on old scen
   assert.equal(f.requests.length,2);
   assert.ok(f.requests[0].tools.some(t=>t.name==='show_visual'));
 });
+
+test('asking for a missing milestone choice keeps the pause and defers scene art',async t=>{
+  const f=setup(t);
+  const offline=async()=>{throw Error('Offline');};
+  f.game.visualRepository=new VisualRepository({cacheDir:join(f.root,'visuals'),fetchImpl:offline});
+  f.game.projectGuidance=new ProjectGuidance({cacheDir:join(f.root,'guidance'),fetchImpl:offline});
+  f.rounds.push(response(call('preview_level_up',{...pick,learnSpells:[]})),say('Which new first-level spell do you want?'));
+  const view=await f.submit('Apply my earned milestone. Sorcerer 2, fixed HP. What is missing?');
+  assert.equal(view.revision,0);
+  assert.equal(f.requests.length,2);
+  assert.match(view.transcript.at(-1).content,/Which new first-level spell/);
+});

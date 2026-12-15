@@ -171,9 +171,12 @@ test('new scene and first introductions require actual image delivery or a check
  assert.deepEqual(assertVisualCoverage(f.service,f.ctx),{complete:true});
  const original=f.store.load('one');assert.deepEqual(f.ctx.state,original);commit(f.store,f.ctx);
  const next={...f.ctx,state:f.store.load('one'),base:f.store.load('one'),evidence:{sources:[],outcomes:[]}};
- assert.deepEqual(visualRequirements(f.service,next),[],'unchanged scene must not repeat missing-image notices');
+ assert.deepEqual(visualRequirements(f.service,next),[scene],'an unchanged scene remains eligible for retry');
+ assert.equal(f.ctx.evidence.outcomes[0].status,'missing');
+ assert.deepEqual(assertVisualCoverage(f.service,next,'Rain falls.'),{complete:true});
+ assert.deepEqual(next.evidence.outcomes,[],'dialogue must not repeat missing-image notices');
  next.state.world.actors.push({id:'goblin',name:'The sentry',localFiction:true});next.state.known.actors.push({id:'goblin',name:'The sentry'});
- assert.deepEqual(visualRequirements(f.service,next),[{kind:'person',id:'goblin',label:'The sentry'}]);
+ assert.deepEqual(visualRequirements(f.service,next),[scene,{kind:'person',id:'goblin',label:'The sentry'}]);
  next.evidence.outcomes.push({kind:'visual-unavailable',schemaVersion:1,subjects:[{kind:'creature',id:'goblin',label:'The sentry'}],reason:'A fitting image is unavailable.'});
  assert.equal(assertVisualCoverage(f.service,next).complete,true,'person/creature classification cannot create a retry loop');
 });
@@ -314,8 +317,8 @@ test('reviewed web images work offline and survive portable import, rejected ima
 test('the same portrait appears once per reply and keeps the named subject in current and historical views',async t=>{
  const {store,ctx,service}=setup(t);
  const {projectVisualRows}=await import('../src/visual-projection.mjs');
- await show(service,ctx);
- const attached=ctx.evidence.outcomes[0];
+ const asset=store.putMedia('one',{asset:{...common,kind:'person',name:'Portrait',subject:'woman'},data:png});
+ const attached={kind:'visual',schemaVersion:1,asset,referenceOnly:true};
  const older={...attached,subjects:[{id:'illustration:woman',label:'middle-aged woman',kind:'person'}],caption:'The middle-aged woman.'};
  const named={...attached,subjects:[{id:'known.fenn',label:'Martha Fenn',kind:'person'}],caption:'Martha Fenn keeps the accounts.'};
  ctx.evidence.outcomes=[older,named];commit(store,ctx);
@@ -367,4 +370,137 @@ test('all three web pictures receive review before an unrelated archive picture 
  assert.deepEqual(r.results.map(x=>x.id),['web:test-3']);
  assert.deepEqual(r.review.matches,['web:test-3']);
  assert.equal(store.listMedia('one').length,0);
+});
+
+test('undiscovered cities stay hidden through OOC, search, legacy evidence and re-opened cache paths',async t=>{
+ const {knownAtlasAssets,mediaResponse,mediaURL,projectVisualRows,safeVisualSource}=await import('../src/visual-projection.mjs');
+ const f=setup(t),hidden=state('hidden');
+ hidden.known.locations=[{id:'district.orsaven.quay',name:'North Quay',kind:'district',parentId:'orsaven',mapId:'atlas-orsaven'}];
+ hidden.scene.city='Orsaven'; // private source field outside the public scene
+ f.store.create(hidden);
+ const asset={...atlas,sourceUrl:'https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/'+atlas.sourceCommit+'/atlas/orsaven.png'};
+ f.store.putMedia(hidden.id,{asset,data:png});
+ const old={kind:'visual',schemaVersion:1,asset,subjects:[reference],caption:'City plan',referenceOnly:true};
+ const notice={kind:'visual-unavailable',schemaVersion:1,subjects:[reference],reason:'Missing city plan.'};
+ commit(f.store,{...f.ctx,id:hidden.id,evidence:{sources:[],outcomes:[old,notice]}});
+ f.store.close();
+ const store=f.open(),view=store.load(hidden.id);
+ let remote=0;
+ const service={store,referenceImages:{search:async()=>{remote++;return {results:[]};}}};
+ for(const ooc of [false,true]){
+  const ctx={...f.ctx,id:hidden.id,state:view,base:view,ooc,evidence:{sources:[],outcomes:[]}};
+  assert.deepEqual(knownAtlasAssets(view,f.snapshot),[]);
+  for(const kind of ['city-map',null,'reference']){
+   const result=await executeVisualTool(service,ctx,'search_visuals',{query:'Orsaven',kind});
+   assert.deepEqual(result.results,[]);
+   if(ooc)await assert.rejects(executeVisualTool(service,ctx,'visual_unavailable',{subjects:[result.reference],reason:'No image.'}),{code:'VISUAL_SUBJECT_PRIVATE'});
+  }
+  await assert.rejects(show(service,ctx),{code:'VISUAL_SUBJECT_PRIVATE'});
+  await assert.rejects(executeVisualTool(service,ctx,'visual_unavailable',{subjects:[reference],reason:'No image.'}),{code:'VISUAL_SUBJECT_PRIVATE'});
+  assert.deepEqual(ctx.evidence.outcomes,[]);
+ }
+ assert.equal(remote,0);assert.equal(f.networkLoads(),0);
+ assert.equal(mediaResponse(store,hidden.id,new Request(mediaURL(asset.sha256))).status,404);
+ assert.equal(safeVisualSource(asset,store,hidden.id),null);
+ const evidence=store.request(hidden.id,'picture-1').result.evidence;
+ assert.deepEqual(publicVisualAttachments(evidence,view),[]);assert.deepEqual(visualNotes(evidence,view),[]);
+ assert.equal(projectVisualRows(store,hidden.id,store.history(hidden.id)).at(-1).visuals?.length||0,0);
+ const fromPage=[{role:'assistant',visuals:publicVisualAttachments(evidence),visualNotices:visualNotes(evidence)}];
+ const row=projectVisualRows(store,hidden.id,fromPage).at(-1);
+ assert.deepEqual(row.visuals,[]);assert.deepEqual(row.visualNotices,[]);
+ assert.deepEqual(store.request(hidden.id,'picture-1').result.evidence.outcomes,[old,notice]);
+ assert.deepEqual(store.load(hidden.id),hidden);assert.equal(store.events(hidden.id).length,0);
+});
+
+test('a discovered city remains a navigation reference and cannot satisfy a scene illustration',async t=>{
+ const {service,ctx,store}=setup(t);
+ ctx.ooc=false;
+ const result=await executeVisualTool(service,ctx,'search_visuals',{kind:'scene',query:'Orsaven'});
+ assert.deepEqual(result.results,[]);
+ await show(service,ctx);
+ await assert.rejects(show(service,ctx,scene),{code:'VISUAL_INVALID'});
+ const stale={...ctx.evidence.outcomes[0],subjects:[scene]};
+ ctx.evidence.outcomes.push(stale);
+ assert.equal(publicVisualAttachments(ctx.evidence,ctx.state).length,1);
+ assert.throws(()=>assertVisualCoverage(service,ctx,'The rain stops.'),{code:'VISUAL_REVIEW_REQUIRED'});
+ commit(store,ctx);
+ const next={...ctx,evidence:{sources:[],outcomes:[]}};
+ assert.deepEqual(visualRequirements(service,next),[scene]);
+ assert.equal(store.events('one').length,0);
+});
+
+test('scene art cannot change kind or site using an old candidate or a cached ID',async t=>{
+ const {sceneReference}=await import('../src/scene-references.mjs');
+ const {service,ctx,store}=setup(t);
+ const art=sceneReference(yard);store.putMedia('one',art);
+ ctx.ooc=false;
+ ctx.state.known.actors.push({id:'eli',name:'Eli'});
+ const person={kind:'person',id:'eli',label:'Eli'};
+ for(const subject of [person,scene]){
+  const search=await executeVisualTool(service,ctx,'search_visuals',{query:art.asset.subject,kind:subject.kind});
+  assert.deepEqual(search.results,[]);
+  await assert.rejects(show(service,ctx,subject,art.asset.id),{code:'VISUAL_UNAVAILABLE'});
+ }
+ service.referenceImages={search:async()=>({results:[common]}),load:async()=>({asset:common,data:png})};
+ await executeVisualTool(service,ctx,'search_visuals',{kind:'scene',query:'quay'});
+ ctx.state.scene={id:'landing',name:'Landing'};
+ const landing={kind:'scene',id:'landing',label:'Landing'};
+ await assert.rejects(show(service,ctx,landing,common.id),{code:'VISUAL_UNAVAILABLE'});
+ assert.deepEqual(ctx.evidence.outcomes,[]);
+ assert.equal(store.listMedia('one').length,1);
+});
+
+test('a portrait keeps its actor identity across a name change, restart and portable import',async t=>{
+ const f=setup(t),record=state('people');
+ record.known.actors=[{id:'eli',name:'The clerk'},{id:'wen',name:'Wen'}];
+ record.world.actors=record.known.actors.map(actor=>({...actor,visible:true,locationId:'quay'}));
+ f.store.create(record);
+ const portrait={...common,name:'A clerk',kind:'person',subject:'clerk at a desk'};
+ const service={store:f.store,referenceImages:{search:async()=>({results:[portrait]}),load:async()=>({asset:portrait,data:png})}};
+ const ctx={...f.ctx,id:record.id,state:f.store.load(record.id),base:f.store.load(record.id),ooc:false};
+ await executeVisualTool(service,ctx,'search_visuals',{query:'clerk at a desk',kind:'person'});
+ const clerk={kind:'person',id:'eli',label:'The clerk'};
+ await show(service,ctx,clerk,portrait.id);
+ assert.deepEqual(f.store.listMedia(record.id)[0].depicts,[clerk]);
+ commit(f.store,ctx);
+ const backup=join(f.dir,'portraits.sdndsave');f.store.exportCampaign(record.id,backup);f.store.close();
+ const store=f.open(),imported=store.importCampaign(backup);
+ for(const id of [record.id,imported.id]){
+  const state=store.load(id),next={...ctx,id,state,base:store.load(id),evidence:{sources:[],outcomes:[]}};
+  state.known.actors[0].name='Eli';
+  const found=await executeVisualTool({store},next,'search_visuals',{query:'Eli',kind:'person'});
+  assert.equal(found.results[0].id,portrait.id);
+  await show({store},next,{...clerk,label:'Eli'},portrait.id);
+  await assert.rejects(show({store},next,{kind:'person',id:'wen',label:'Wen'},portrait.id),{code:'VISUAL_UNAVAILABLE'});
+  assert.equal(next.evidence.outcomes.length,1);
+  assert.equal(store.events(id).length,0);
+ }
+});
+
+test('a deferred scene can be retried through chat after restart without replaying play or repeating warnings',async t=>{
+ const f=setup(t);f.ctx.ooc=false;
+ const before=f.store.load('one');
+ assert.equal(assertVisualCoverage(f.service,f.ctx,'Rain falls.',2).complete,true);
+ assert.equal(f.ctx.evidence.outcomes[0].status,'deferred');
+ commit(f.store,f.ctx,'deferred');
+ f.store.close();
+ const store=f.open(),service={store,referenceImages:{search:async()=>({results:[common]}),load:async()=>({asset:common,data:png})}};
+ const next={...f.ctx,state:store.load('one'),base:store.load('one'),evidence:{sources:[],outcomes:[]}};
+ assert.deepEqual(visualRequirements(service,next),[scene]);
+ assert.equal(assertVisualCoverage(service,next,'The rain continues.').complete,true);
+ assert.deepEqual(next.evidence.outcomes,[]);
+ next.ooc=true;next.request={input:'OOC: Please try the quay picture again.'};
+ const result=await executeVisualTool(service,next,'search_visuals',{kind:'scene',query:'quay'});
+ assert.deepEqual(result.requiredSubjects,[scene]);assert.equal(result.results[0].id,common.id);
+ await show(service,next,scene,common.id);
+ assert.equal(next.evidence.outcomes[0].status,'delivered');
+ commit(store,next,'retry');
+ assert.equal(store.request('one','deferred').result.evidence.outcomes[0].status,'deferred');
+ assert.deepEqual(visualRequirements(service,{...next,ooc:false,evidence:{sources:[],outcomes:[]}}),[]);
+ assert.deepEqual(store.load('one'),before);assert.equal(store.events('one').length,0);
+ const moved=store.load('one');moved.scene={id:'new-quay',name:'North Quay'};
+ const elsewhere={...next,state:moved,evidence:{sources:[],outcomes:[]}};
+ const wrong=await executeVisualTool({store},elsewhere,'search_visuals',{kind:'scene',query:'quay'});
+ assert.deepEqual(wrong.results,[]);
+ await assert.rejects(show({store},elsewhere,{...scene,id:'new-quay'},common.id),{code:'VISUAL_UNAVAILABLE'});
 });

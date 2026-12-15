@@ -1,7 +1,7 @@
 import { encodeSourceFile, gitObjectHash, sourceDigest, treeHash, sealSourceArchive } from '../../src/campaign-import.mjs';
 
 // Synthetic fixture only. No campaign content, personal history or private V data.
-export function sourceFixture({playerScene=true,experience=null}={}) {
+export function sourceFixture({playerScene=true,experience=null,configure=null}={}) {
   const profile={schema_version:1,repository:'fixture/repository',campaign_id:'fixture',player_id:'v',required_actor_ids:['v','mara'],player_view_actor_ids:['v','mara'],rest_progress_limit:6,live_root:'campaigns/fixture/live',activation_path:'engine/activation.json',owner_checkpoint:'owners/checkpoint.md',context_paths:['owners/npcs.md'],scheme_paths:[],effective_rule_sources:['rules/base.json'],ruleset_path:'campaigns/fixture/ruleset.json',ruleset_id:'fixture-rules',discovery_path:'campaigns/fixture/discovery.json',recovery_root:'recovery/chunks'};
   if(experience)profile.experience_path='campaigns/fixture/experience.json';
   const originals={'recovery/chunks/baseline.json':'{"mode":"accepted_play","fixture":true}'};
@@ -10,6 +10,13 @@ export function sourceFixture({playerScene=true,experience=null}={}) {
   const head={schema_version:2,mode:'active',campaign_id:'fixture',revision:0,checkpoint:'D005-1100-FIXTURE',baseline_checkpoint:'D005-1100-FIXTURE',baseline_original:'recovery/chunks/baseline.json',baseline_sources:{},turns:[],state,recovery};
   const files={...originals,'campaigns/fixture/profile.json':JSON.stringify(profile),'campaigns/fixture/live/current.json':JSON.stringify(head),'campaigns/fixture/live/history-index.json':JSON.stringify({schema_version:1,checkpoint:head.checkpoint,recovery}),'campaigns/fixture/ruleset.json':JSON.stringify({id:'fixture-rules',campaign_id:'fixture',base:'rules/base.json',setting:'rules/setting.json',modules:[]}),'campaigns/fixture/discovery.json':JSON.stringify({schema_version:1,campaign_id:'fixture',discoveries:[{id:'fixture-place',name:'Fixture place',region:'Known fixture',status:'known',basis:'Fixture disclosure'}]}),'owners/checkpoint.md':'Fixture owner','owners/npcs.md':'PRIVATE PROFILE SENTINEL','rules/base.json':'{"edition":"2014"}','rules/setting.json':'{"edition":"2014"}','trackers/csv/v/v-character.csv':'Fixture hero\nRogue1\nCURRENT HP,9,MAX HP,9\nINITIATIVE,0,SPEED,30,PROFICIENCY,2\nSTR,10,0,No,0\nDEX,10,0,Yes,2\nCON,10,0,No,0\nINT,10,0,Yes,2\nWIS,10,0,No,0\nCHA,10,0,No,0\nTRACKED RESOURCES'};
   if(experience)files[profile.experience_path]=JSON.stringify(experience);
+  if(configure){
+    const discovery=JSON.parse(files[profile.discovery_path]);
+    configure({head,state,profile,discovery,files});
+    files[profile.discovery_path]=JSON.stringify(discovery);
+    files['campaigns/fixture/profile.json']=JSON.stringify(profile);
+    files['campaigns/fixture/live/current.json']=JSON.stringify(head);
+  }
   const blob=p=>gitObjectHash(Buffer.from(files[p]));
   files['engine/activation.json']=JSON.stringify({mode:'active',entrypoint:'campaigns/fixture/live/current.json',profile_path:'campaigns/fixture/profile.json',profile_blob:blob('campaigns/fixture/profile.json'),history_blob:blob('campaigns/fixture/live/history-index.json'),baseline_checkpoint:head.checkpoint,discovery_seed_blob:blob(profile.discovery_path),connector_bundle_blob:'1'.repeat(40)});
   const treeEntries=Object.entries(files).map(([path,body])=>({path,mode:'100644',gitBlob:gitObjectHash(Buffer.from(body))})),tree=treeHash(treeEntries);

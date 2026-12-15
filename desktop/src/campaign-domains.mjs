@@ -5,7 +5,9 @@ import { createHash } from 'node:crypto';
 import { postRoutine, postShift, routineLiability } from './estate-import.mjs';
 
 const copy = value => structuredClone(value);
-const need = (value, message) => { if (!value) throw new Error(message); };
+const need = (value, message) => {
+  if (!value) throw Object.assign(new Error(message), {code:'INVALID_ACTION'});
+};
 const text = value => typeof value === 'string' && value.trim().length > 0;
 const own = (object, key) => Object.hasOwn(object, key);
 const safeId = value => text(value) && !['__proto__', 'constructor', 'prototype'].includes(value);
@@ -186,7 +188,11 @@ export function reviewDueDomains(state, { through = state.through, signals = [] 
     if (row.next_check === 'closed') continue;
     const timed = row.next_check !== 'signal' && campaignMoment(row.next_check) <= cutoff;
     const matched = (row.wake_on || '').split(/\s+/).filter(signal => signals.includes(signal));
-    if (timed || matched.length) result.push({ kind: 'scheme', id, due: timed ? row.next_check : through, duePrecision: 'minute', previous: row.last_review, signals: matched, source: copy(row) });
+    const pending=state.pendingSignals?.[id];
+    const reached=pending&&campaignMoment(pending.at)<=cutoff;
+    if (reached&&!matched.includes(pending.signal))matched.push(pending.signal);
+    const due=reached&&(!timed||campaignMoment(pending.at)<campaignMoment(row.next_check)) ? pending.at : timed ? row.next_check : through;
+    if (timed || matched.length) result.push({ kind: 'scheme', id, due, duePrecision: 'minute', previous: row.last_review, signals: matched, source: copy(row) });
   }
   for (const [id, row] of Object.entries(state.marketReviews)) {
     if (row.nextDay !== null && row.nextDay <= Math.floor(cutoff / 1440)) result.push({ kind: 'market', id, dueDay: row.nextDay, duePrecision: 'day', previous: row.previous, source: copy(row.raw) });
@@ -235,8 +241,22 @@ function accountPost(state, op, eventId) {
   for (const key of ['cashCp', 'liabilitiesCp', 'receivablesCp', 'incomeCp', 'expenseCp']) need(nonnegative(a[key]), 'Invalid or overflowing estate balance');
 }
 
+// Prior receipts are immutable. A supported adjustment is an additional
+// current leg with all the usual source, balance and authority checks.
+function checkCorrection(state,op,cutoff) {
+  const ref=op.correctionOf;
+  need(ref&&safeId(ref.transactionId)&&nonnegative(ref.index)&&text(ref.reason)&&
+    (!op.at||op.at===cutoff),'Cite the original transaction, entry and reason at the current cutoff');
+  const receipt=state.receipts[ref.transactionId];
+  const original=receipt?.original?.operations?.[ref.index];
+  need(original&&receipt.digest===digest(receipt.original)&&original.type===op.type&&
+    (op.type==='estate_post'&&op.accountId===original.accountId&&op.referenceId===original.referenceId||
+     op.type==='market_stock'&&op.lotId===original.lotId&&original.kind!=='player_purchase'),
+    'A correction requires the exact prior estate bill or stock lot and its immutable receipt');
+}
+
 /** Returns new state only after the whole accepted transaction validates. */
-export function applyDomainTransaction(state, tx, {readRates,readShift}={}) {
+export function applyDomainTransaction(state, tx, {readRates,readShift,legacyReplay=false,pairedPurchase}={}) {
   need(state?.schemaVersion === 1 && safeId(tx?.id), 'Invalid domain transaction');
   const hash = digest(tx), previous = state.receipts[tx.id];
   if (previous) { need(previous.digest === hash, 'Domain idempotency identity reused with different content'); return copy(state); }
@@ -247,25 +267,39 @@ export function applyDomainTransaction(state, tx, {readRates,readShift}={}) {
   need(!Object.values(state.receipts).some(receipt => receipt.eventId === event?.id), 'Accepted event already applied under another transaction identity');
   need(event?.accepted === true && safeId(event.id) && event.at === tx.at && text(event.evidence), 'Accepted original event with exact cutoff required');
   need(Array.isArray(tx.operations) && Array.isArray(tx.signals || []) && (tx.signals || []).every(text), 'Invalid domain operation list');
+  need(legacyReplay || tx.operations.length || at > start, 'An empty review at unchanged time cannot create an event');
   const next = copy(state), initialDue = reviewDueDomains(next, { through: tx.at, signals: tx.signals || [] });
   const checked = new Set(); let last = start;
   for (const [index, op] of tx.operations.entries()) {
     operationEvidence(op);
+    if(!legacyReplay&&own(op,'correctionOf'))checkCorrection(state,op,tx.at);
     const opAt = campaignMoment(op.at || tx.at); need(opAt >= last && opAt <= at, 'Domain operations are outside interval or causal order'); last = opAt;
     const receipt = `${tx.id}/${index + 1}`;
     if (op.type === 'scheme_review') {
       const row = next.schemes[op.schemeId]; need(row && row.next_check !== 'closed' && op.previous === row.last_review, 'Stale or closed scheme');
       need(['acted', 'reused', 'blocked', 'choice', 'ended'].includes(op.outcome), 'Invalid scheme outcome');
-      const eligible = row.next_check !== 'signal' && campaignMoment(row.next_check) <= opAt || (row.wake_on || '').split(/\s+/).some(signal => (tx.signals || []).includes(signal));
+      const triggered = next.pendingSignals?.[op.schemeId];
+      const eligible = triggered&&campaignMoment(triggered.at)<=opAt || row.next_check !== 'signal' && campaignMoment(row.next_check) <= opAt || (row.wake_on || '').split(/\s+/).some(signal => (tx.signals || []).includes(signal));
       need(eligible, 'Scheme is not eligible at this actual time');
+      need(legacyReplay||!op.trigger||op.trigger.eventId!==row.last_trigger?.eventId, 'A single event cannot wake the same scheme twice');
       need(op.nextCheck === 'closed' || op.nextCheck === 'signal' || campaignMoment(op.nextCheck) > opAt, 'Next review must follow this attempt');
       need(op.outcome !== 'ended' || op.nextCheck === 'closed', 'Ended scheme must close');
       need(op.nextCheck !== 'closed' || ['ended', 'reused'].includes(op.outcome), 'Only ended or previously resolved schemes may close');
       need(op.outcome !== 'choice' || opAt === at, 'Time cannot pass an actual V decision');
+      need(legacyReplay || op.outcome !== 'choice' || index === tx.operations.length - 1, 'No operation can follow a player decision');
       if (op.outcome === 'reused') need(text(op.originalEvent) && op.sourceRefs.some(ref => typeof ref === 'string' ? ref.includes(op.originalEvent) : ref.eventId === op.originalEvent), 'Reuse requires exact original event');
       if (['acted', 'ended'].includes(op.outcome)) need(text(op.action), 'Actual independent action required');
       row.last_check = op.rolls ? { rolls: copy(op.rolls), succeeded: op.rolls.every(roll => roll.total >= roll.dc) } : null; row.last_disposition = op.outcome;
-      row.last_review = receipt; row.next_check = op.nextCheck; row.last_verified_milestone = op.basis; row.last_event = event.id;
+      row.last_review = receipt; row.next_check = op.nextCheck;
+      if (!legacyReplay) row.last_review_basis = op.basis;
+      if (legacyReplay || ['acted','ended'].includes(op.outcome)) {
+        row.last_verified_milestone = op.basis;
+        row.last_event = event.id;
+      }
+      if(op.trigger||triggered)row.last_trigger=copy(op.trigger||triggered);
+      if(triggered)delete next.pendingSignals[op.schemeId];
+      for(const [key,hint] of Object.entries(next.triggerHints||{}))
+        if(hint.schemeId===op.schemeId&&campaignMoment(hint.at)<=opAt)delete next.triggerHints[key];
       if (op.wakeOn) { need(Array.isArray(op.wakeOn) && op.wakeOn.length && op.wakeOn.every(value => /^[a-z0-9-]+$/.test(value)), 'Invalid wake signals'); row.wake_on = op.wakeOn.join(' '); }
       checked.add(`scheme:${op.schemeId}`);
     } else if (op.type === 'market_review') {
@@ -298,7 +332,10 @@ export function applyDomainTransaction(state, tx, {readRates,readShift}={}) {
     } else if (op.type === 'market_stock') {
       const row = next.markets[op.lotId]; need(row && row.quantity === op.before && integer(op.delta) && op.delta !== 0 && nonnegative(op.before + op.delta), 'Invalid stock delta');
       need(['actual_delivery', 'independent_sale', 'withdrawal', 'return', 'player_purchase'].includes(op.kind) && text(op.titleBasis) && text(op.custodyBasis), 'Stock requires actual title/custody evidence');
-      if (op.kind === 'player_purchase') throw new Error('Player purchase requires paired character purse/inventory transaction; domain-only posting is prohibited');
+      if (op.kind === 'player_purchase') need(op===pairedPurchase&&op.playerSpend===true&&op.payment?.buyerId===state.playerId&&
+        safeId(op.itemId)&&op.payment.amountCp===-op.delta*gpToCopper(row.priceGp)&&
+        op.payment.buyerAfter===op.payment.buyerBefore-op.payment.amountCp&&op.payment.sellerAfter===op.payment.sellerBefore+op.payment.amountCp,
+        'Player purchase requires paired character purse/inventory transaction; domain-only posting is prohibited');
       if (op.kind === 'actual_delivery' || op.kind === 'return') need(op.delta > 0, 'Delivery/return must add actual stock'); else need(op.delta < 0, 'Sale/withdrawal must remove stock');
       row.quantity += op.delta; row.lastEvent = event.id;
     } else if (op.type === 'knowledge') {
@@ -339,5 +376,5 @@ export function projectCampaignDomains(state, currentActors) {
       speed: sheet.speed ?? null, resources: copy(sheet.resources || {}), statuses: copy(sheet.statuses || {}), healthNote: sheet.health_note || null };
   });
   return { companions, knownFacts: Object.values(state.knowledge).filter(row => row.holder === state.playerId && row.visibility === 'player_known').map(row => ({ factId: row.factId, statement: row.statement, sourceEvent: row.sourceEvent })),
-    disclosedRecords: Object.values(state.disclosures).map(row => ({ kind: row.kind, id: row.id, statement: row.statement, asOf: row.asOf, sourceEvent: row.sourceEvent })) };
+    disclosedRecords: Object.values(state.disclosures).map(row => ({ kind: row.kind, id: 'disclosure-'+digest([row.kind,row.id]).slice(0,24), statement: row.statement, asOf: row.asOf, sourceEvent: row.sourceEvent })) };
 }

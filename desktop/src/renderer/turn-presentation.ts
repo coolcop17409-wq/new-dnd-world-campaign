@@ -86,18 +86,23 @@ export function pendingRollText(request: Row): string {
   const count = Number.isInteger(roll.count) && roll.count > 0 ? roll.count : 1;
   const sides =
     Number.isInteger(roll.sides) && roll.sides > 0 ? roll.sides : "?";
-  const purpose =
-    typeof roll.purpose === "string"
-      ? roll.purpose.replace(/[-_]/g, " ")
-      : "This action";
+  // Older pending requests carry the display label and mode only in the
+  // original prompt. Keep the stored operation identity intact on replay.
+  const legacy = text(request.error?.message);
+  const prompt = legacy?.match(/^Player roll required: (.+), \d+d\d+[+-]\d+(?:, DC \d+)?(?: with (advantage|disadvantage))?\./i);
+  const identity = text(roll.purpose);
+  const raw = text(roll.originalPurpose) || prompt?.[1] || identity;
+  const purpose = !raw || /^(?:purpose|roll)-[\da-f]{32}$/i.test(raw)
+    ? "This action" : raw.replace(/[-_]/g, " ");
+  const method = roll.mode ?? prompt?.[2]?.toLowerCase();
   const modifier = Number.isFinite(roll.modifier)
     ? ` Modifier: ${roll.modifier >= 0 ? "+" : ""}${roll.modifier}.`
     : "";
   const dc = Number.isFinite(roll.dc) ? ` DC ${roll.dc}.` : "";
   const mode =
-    roll.mode === "disadvantage"
+    method === "disadvantage"
       ? " With disadvantage; use the lower d20."
-      : roll.mode === "advantage"
+      : method === "advantage"
         ? " With advantage; use the higher d20."
         : "";
   return `${purpose}: roll ${count}d${sides}.${modifier}${dc}${mode} Tell me the actual ${count === 1 ? "die face" : "die faces"} in your next message, before modifiers${count > 1 ? ", separated by commas" : ""}.`;

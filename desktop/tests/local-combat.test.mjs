@@ -151,3 +151,32 @@ test('withdrawal and surrender retain player choice; rejected conclusion leaves 
  await recordFiction(g,'npc-surrender',{kind:'relationship',fromId:'local-foe',toId:g.hero.id,disposition:'Actually yields the bout and awaits the player’s response.',agreement:{kind:'surrender',encounterId:g.args.encounterId},public:true});
  await endLocalEncounter(g.service,g.ctx,ending(g,'npc-surrender',['npc-surrender']));assert.equal(g.ctx.state.world.encounters.at(-1).resolution,'npc-surrender');assert.equal(g.ctx.state.world.actors.find(actor=>actor.id==='local-foe').hp.current,30);
 });
+
+test('Known positions include the visible practice partner at row zero and withhold hidden or unverified positions',async t=>{
+ const {service,store,ctx,args,hero}=fixture(t);
+ const state=ctx.state;
+ const partner=state.world.actors.find(actor=>actor.id==='local-foe');
+ partner.name='Ren';
+ state.known.actors.find(row=>row.id===partner.id).name=partner.name;
+ const participants=[{actorId:hero.id,side:'ally',x:0,y:0},{actorId:partner.id,side:'hostile',x:1,y:0}];
+ state.scene={...state.scene,approximate:false,coordinateScale:5,markers:participants.map(({actorId,x,y})=>({id:actorId,x,y,visible:true}))};
+ await startLocalEncounter(service,ctx,{...args,participants});
+ const project=()=>{
+   const snapshot=structuredClone(state);
+   snapshot.id=randomUUID();
+   store.create(snapshot);
+   return service.view(snapshot.id).scene;
+ };
+ const visible=project();
+ assert.equal(visible.map.scaleFeet,5);
+ assert.equal(visible.map.gridSize,40);
+ assert.deepEqual(visible.markers.map(({id,name,x,y,approximate})=>[id,name,x,y,approximate]),
+    [[hero.id,'Ari',0,0,false],[partner.id,'Ren',40,0,false]]);
+ // A previously known partner is now out of sight. An undisclosed third
+ // actor's private position and a known bystander's mere presence are not pins.
+ state.scene.markers.find(marker=>marker.id===partner.id).visible=false;
+ state.world.actors.push({...structuredClone(partner),id:'unseen-local',name:'Undisclosed visitor',visible:false});
+ state.scene.markers.push({id:'unseen-local',name:'Undisclosed visitor',x:120,y:0,visible:true});
+ assert.deepEqual(project().markers.map(m=>m.id),[hero.id]);
+ assert.equal(state.scene.markers.length,3);
+});

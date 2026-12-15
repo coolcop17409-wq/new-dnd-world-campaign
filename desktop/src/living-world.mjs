@@ -1,4 +1,6 @@
 // Private, instance-owned adjudication. Never run from startup, maintenance or panels.
+import {canHear,canSpeak} from './knowledge-boundaries.mjs';
+import { replayingLegacy } from './domain-activity.mjs';
 import { campaignMoment, campaignStamp, assessPositiveProfitCp, accrueDailyRatesCp, copperToGp } from './campaign-domains.mjs';
 import {ESTATE_GUIDE,resolveEstate,closeEstate,estateContext} from './estate-operations.mjs';
 import {DELIVERY_GUIDE,openingEvent,checkTemplate,verifyOpeningOffer} from './adventure-delivery.mjs';
@@ -47,7 +49,9 @@ export function livingContext(state) {
     }
     if(signals.length>=3)break;
   }
-  return {privateToDM:true,clockMinute:now,...estateContext(state),
+  const heldStock=rows(living.owners).filter(o=>o.status!=='waiting'&&o.business?.stock>0).slice(0,8)
+    .map(o=>({id:o.id,product:o.business.product,onHand:o.business.stock,tool:o.business.operations?'settle':'sale'}));
+  return {privateToDM:true,clockMinute:now,...estateContext(state),...(heldStock.length?{heldStock}:{}),
     ...(signals.length?{possibleSignals:signals,signalRule:'Only signal a material cause, never event type alone.'}:{}),due:index.filter(o=>o.nextDue<=now).length,total:index.length,
     upcoming:index.slice(0,8).map(compact),nearby:index.slice(8).filter(o=>o.locationId===(state.scene.locationId||state.scene.id)).slice(0,4).map(compact),
     read:'campaign_record_read living by id. Preparations are not player knowledge. Use review only for living-world deadlines.'};
@@ -74,6 +78,7 @@ function closePeriod(owner,at,producing,need) {
 
 function witnessed(state,actor,id,origin=rows(state.world.events).find(e=>e.id===id)) {
   if(!origin||origin.preparationOnly||!origin.at||minute(origin.at)>minute(state.clock))return false;
+  if(origin.kind==='dialogue'&&(origin.speakerId===actor.id||rows(origin.audienceIds).includes(actor.id)))return true;
   const matches=row=>row?.provenance&&row.provenance.requestId===origin.provenance?.requestId&&row.provenance.operationId===origin.provenance?.operationId;
   return rows(actor.knowledge).some(matches)||rows(state.known.facts).some(f=>f.speakerId===actor.id&&origin.kind==='dialogue'&&(
       f.sourceEventId===origin.id||(!f.sourceEventId&&f.id===origin.provenance?.operationId&&
@@ -127,7 +132,7 @@ export async function resolveLiving(service,ctx,args,e,h) {
     const n=rows(world.news).find(n=>n.id===e.id);
     const speaker=independent(e.speakerId);
     const delivery=living.owners.find(o=>o.type==='dispatch'&&o.newsId===e.id&&o.recipientId===speaker.id&&o.status==='delivered');
-    need(n&&!n.disclosure&&awake(speaker)&&isActorAt(speaker,state.scene.locationId||state.scene.id)&&
+    need(n&&!n.disclosure&&(replayingLegacy(ctx)?awake(speaker):canSpeak(speaker)&&canHear(state.character))&&isActorAt(speaker,state.scene.locationId||state.scene.id)&&
       state.known.actors.some(a=>a.id===speaker.id)&&(n.speakerId===speaker.id||delivery),
       'A fresh report requires an actual informed speaker present and known here.');
     const source=delivery?.lastOutcome.eventId||n.sourceEventId;
@@ -202,7 +207,12 @@ export async function resolveLiving(service,ctx,args,e,h) {
     return schedule({type:e.kind,id:e.id,name:'Deliver report',newsId:news.id,actorId:sender.id,recipientId:recipient.id,mode:e.mode,
       ...(previous?{afterId:previous.id}:{}),origin:sender.locationId,locationId:recipient.locationId,departed:now,nextDue:now+e.minutes});
   }
-  need(owner&&scheme?.resolver==='living-world'&&(owner.status==='waiting'||e.kind==='settle')&&owner.nextDue===scheme.nextDue,'Choose an active living-world record.');
+  // Closing an undertaking stops further work. It does not destroy title
+  // to the goods already produced or extinguish outstanding obligations.
+  const finishedSale=e.kind==='sale'&&owner?.business&&owner.nextDue===null&&
+    ['completed','exhausted','ended'].includes(owner.status);
+  need(owner&&scheme?.resolver==='living-world'&&(owner.status==='waiting'||e.kind==='settle'||finishedSale)&&
+    owner.nextDue===scheme.nextDue,'Choose an active living-world record or remaining stock.');
   const actor=independent(owner.actorId);
   if(e.kind==='signal')return triggerPlan(ctx,e,owner,scheme,now,witnessed,actor,save,h);
   if(owner.business?.operations && ['settle','sale'].includes(e.kind))need(false,'Use settle with entries for the detailed estate ledger.');
@@ -239,10 +249,16 @@ export async function resolveLiving(service,ctx,args,e,h) {
   if(e.kind==='sale'){
     const fields=['kind','id','buyerId','beforeStock','beforeCp','quantity'];keys(e,fields,fields);
     const b=owner.business,buyer=actorById(state,e.buyerId);
-    need(b&&buyer&&buyer!==actor&&isActorAt(actor,owner.locationId)&&(buyer===state.character?(state.scene.locationId||state.scene.id)===owner.locationId:isActorAt(buyer,owner.locationId))&&awake(actor)&&awake(buyer)&&owner.nextDue>now,'Resolve due production first. Require present and capable parties.');
+    need(b&&buyer&&buyer!==actor&&isActorAt(actor,owner.locationId)&&(buyer===state.character?(state.scene.locationId||state.scene.id)===owner.locationId:isActorAt(buyer,owner.locationId))&&awake(actor)&&awake(buyer)&&(finishedSale||owner.nextDue>now),'Resolve due production first. Require present and capable parties.');
     const trade=world.localAgreements?.[actor.id+':trade'];
     need(trade?.withId===buyer.id&&trade.sourceLocationId===owner.locationId&&trade.itemId===owner.id&&trade.quantity===e.quantity&&trade.amountCp===e.quantity*b.unitCp,'Obtain exact NPC trade terms with itemId equal to the enterprise id, quantity and total amountCp.');
     const price=trade.amountCp;
+    const current=(from,to,terms)=>{
+      const rel=world.directedRelationships?.[from.id+'->'+to.id];
+      return replayingLegacy(ctx)||rel?.agreement?.kind===terms?.kind&&rel.provenance?.requestId===terms.provenance?.requestId&&
+        rel.provenance?.operationId===terms.provenance?.operationId;
+    };
+    need(current(actor,buyer,trade),'The quoted trade terms have been superseded.');
     need(e.beforeStock===b.stock&&integer(e.quantity,1,b.stock)&&integer(e.beforeCp,price)&&money(buyer)===e.beforeCp,'Insufficient stock, unknown funds or stale quotation.');
     need(b.ownerId!==buyer.id,'An enterprise sale requires a separate buyer.');
     if(b.ownerId===state.character.id)await authorize(service,ctx,args,'mechanical-resolution','Sell '+e.quantity+' '+b.product+' from '+owner.name+' for '+price+' cp to '+buyer.name+'.',{...e,priceCp:price,product:b.product});
@@ -250,14 +266,15 @@ export async function resolveLiving(service,ctx,args,e,h) {
     else {
       const agreement=world.localAgreements?.[buyer.id+':exchange'];
       need(agreement?.withId===actor.id&&agreement.amountCp===price&&agreement.sourceLocationId===owner.locationId,'A nonplayer buyer needs actual exact exchange authority.');
-      delete world.localAgreements[buyer.id+':exchange'];
+      need(current(buyer,actor,agreement),'The buyer has changed the exchange terms.');
     }
     const itemId='goods-'+owner.id+'-'+living.ledger.length;
-    need(!buyer.inventory.some(item=>item.id===itemId)&&integer(b.cashCp+price)&&integer(b.salesCp+price),'Stock identity collision or accounting overflow.');
+    need(Array.isArray(buyer.inventory)&&!buyer.inventory.some(item=>item.id===itemId)&&integer(b.cashCp+price)&&integer(b.salesCp+price),'Stock identity collision or accounting overflow.');
     setMoney(buyer,e.beforeCp-price);
+    if(buyer!==state.character)delete world.localAgreements[buyer.id+':exchange'];
     delete world.localAgreements[actor.id+':trade'];
     b.stock-=e.quantity;b.salesCp+=price;b.cashCp+=price;
-    buyer.inventory.push({id:itemId,name:b.product,quantity:e.quantity,kind:'goods',equipped:false,source:'Local sale',sourceReferences:clone(owner.provenance.sourceReferences)});
+    buyer.inventory.push({id:itemId,...(replayingLegacy(ctx)?{}:{ownerId:buyer.id,custody:'carried',titleEventId:eventId}),name:b.product,quantity:e.quantity,kind:'goods',equipped:false,source:'Local sale',sourceReferences:clone(owner.provenance.sourceReferences)});
     return save(owner,{buyerId:buyer.id,itemId,quantity:e.quantity,priceCp:price,summary:'Sale of '+e.quantity+' '+b.product+' for '+price+' cp.'},false,buyer!==state.character&&b.ownerId!==state.character.id);
   }
   const fields=['kind','id','action','expectedNextDue','nextDue'];keys(e,fields,fields);
@@ -271,7 +288,7 @@ export async function resolveLiving(service,ctx,args,e,h) {
   let status=e.action==='end'?'ended':'waiting';
   if(owner.type==='dispatch'&&e.action==='attempt'){
     const news=world.news.find(n=>n.id===owner.newsId),recipient=independent(owner.recipientId);
-    need(news&&isActorAt(recipient,owner.locationId)&&awake(recipient)&&e.nextDue===null,'A delivery needs the addressee present and capable. Hold or end if unreachable.');
+    need(news&&isActorAt(recipient,owner.locationId)&&(replayingLegacy(ctx)?awake(recipient):canHear(recipient))&&e.nextDue===null,'A delivery needs the addressee present and capable. Hold or end if unreachable.');
     const hop={from:owner.origin,to:owner.locationId,sender:actor.id,recipient:recipient.id,basis:args.basis,mode:owner.mode,
       departed_at:stamp(owner.departed),arrived_at:stamp(now),certainty:'reported'};
     const route={origin:hop.from,destination:hop.to,speaker:recipient.id,occurred_at:campaignStamp(news.at),departed_at:hop.departed_at,arrived_at:hop.arrived_at,heard_at:stamp(now),certainty:'reported',hops:[hop]};

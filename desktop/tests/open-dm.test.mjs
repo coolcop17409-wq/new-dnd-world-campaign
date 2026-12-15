@@ -95,7 +95,7 @@ test('raw open-ended message reaches one DM directly; no action parser or narrat
   assert.equal(evidence.nextDecision, null);
 });
 
-test('one DM retrieves a broader source, records several grounded events and streams its own final reply before one verified commit', async t => {
+test('one DM retrieves a broader source, records several grounded events and releases its final reply only after one verified commit', async t => {
   const f = fixture(t, { rounds: [response('', [call('lookup', { query: 'outer road ferry' })]), response('', [
     call('record', { operationId: 'meet-guide', event: 'At the ferry road, the party meets a local guide.' }),
     call('record', { operationId: 'negotiate-offer', event: 'The guide offers a lower fare; the player has not accepted or paid.' }), finish('Do you accept the guide’s offer?')]),
@@ -107,7 +107,8 @@ test('one DM retrieves a broader source, records several grounded events and str
   assert.equal(f.store.load(f.campaignId).revision, 1);
   assert.equal(f.store.load(f.campaignId).world.events.length, f.base.world.events.length + 2);
   assert.deepEqual(f.store.load(f.campaignId).character, f.base.character);
-  assert.ok(updates.some(x => x.text === 'The guide considers your counteroffer. ' && x.revision === 0 && x.meta.phase === 'responding'));
+  assert.ok(updates.slice(0,-1).every(x=>x.text===''));
+  assert.equal(updates.at(-1).revision,1);
   assert.equal(updates.at(-1).meta.phase, 'saved');
   assert.equal(updates.at(-1).revision, 1);
   assert.equal(updates.map(x => x.text).join('').includes('SECRET'), false);

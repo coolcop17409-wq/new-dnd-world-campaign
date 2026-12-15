@@ -83,6 +83,13 @@ try {
   await openTab("Spells & features");
   await checkSpellView(1);
   const editor = page.getByLabel("Your action or dialogue");
+  const ooc = page.getByRole("button", { name: "Out of character (read only)" });
+  await editor.fill("Where were we?");
+  await ooc.click();
+  assert.equal(await editor.inputValue(), "OOC: Where were we?");
+  assert.equal(await ooc.getAttribute("aria-pressed"), "true");
+  await ooc.click();
+  assert.equal(await editor.inputValue(), "Where were we?");
   await editor.fill(input);
   await editor.press("Enter");
   await page.locator(".message.dm[data-request], [data-testid=pending-response]").first().waitFor();

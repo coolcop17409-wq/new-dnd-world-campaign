@@ -1,3 +1,4 @@
+import {assertClockAdvance} from './domain-activity.mjs';
 import { isDeepStrictEqual } from 'node:util';
 import { sourceText, sourceReference } from './campaign-import.mjs';
 
@@ -112,9 +113,10 @@ export function performSourceSceneAction(service,ctx,args,command){
   const scout=actor(state,route.scoutActorId);need(scout?.hp&&scout.hp.current>0&&!scout.defeated,'The selected scout must be able to undertake the actual survey.');
   need(!(scout.conditions||[]).some(value=>['blinded','frightened','poisoned','incapacitated','paralyzed','petrified','stunned','unconscious','grappled','restrained'].includes(condition(value))),'This scout’s current condition requires additional mechanics before this survey.','UNSUPPORTED_ACTION');
   const skill=scout.skills.find(row=>row.id===route.skillId);need(skill?.modifier===route.modifier,'The scout’s modifier changed after preparation.');
+  assertClockAdvance(state,route.scoutingMinutes,ctx);
   const roll=service.draw(ctx,args.operationId,`source-scout-${ROUTE}`,{actorId:scout.id,sides:20,modifier:route.modifier,dc:route.dc,ability:route.ability});
   route.status=roll.success?'verified':'unresolved';route.survey={requestId:ctx.request.requestId,roll:copy(roll),startedAt:copy(state.clock)};
-  service.elapse(state,route.scoutingMinutes);route.survey.completedAt=copy(state.clock);
+  service.elapse(state,route.scoutingMinutes,ctx);route.survey.completedAt=copy(state.clock);
   const description=roll.success?`${scout.name} returns after surveying the lower track. The bypass is verified passable for the mounted party; taking it remains a separate choice.`:`${scout.name} returns without establishing that the lower track is passable for the horses. Clearance remains unresolved; the party has not moved or entered the spiders’ territory.`;
   const fact={id:`survey-${ROUTE}`,text:description,certainty:'observed',speakerId:scout.id,speakerName:scout.name};
   state.known.facts.push(fact);
@@ -128,7 +130,7 @@ export function performSourceSceneAction(service,ctx,args,command){
  need(ids.length===party.length&&party.every(who=>ids.includes(who.id)),'This bounded mounted bypass keeps the established party together; a split needs separate supported adjudication.','UNSUPPORTED_ACTION');
  need(route.travelConsent?.requestId===ctx.request.requestId,'Record the companions’ actual decisions for this journey.');
  for(const id of ids){const who=actor(state,id);need(who&&state.scene.markers.some(marker=>marker.id===id)&&!who.defeated&&(!who.hp||who.hp.current>0)&&!(who.conditions||[]).some(value=>['incapacitated','paralyzed','petrified','stunned','unconscious','grappled','restrained'].includes(condition(value))),'Every traveler must actually be present and able to travel.');if(who!==state.character)need(route.travelConsent.rows.some(row=>row.actorId===id&&row.decision==='join'),'A companion independently declined this journey.');}
- service.elapse(state,route.travelMinutes);route.status='traversed';route.traversal={requestId:ctx.request.requestId,actorIds:copy(ids),at:copy(state.clock)};
+ service.elapse(state,route.travelMinutes,ctx);route.status='traversed';route.traversal={requestId:ctx.request.requestId,actorIds:copy(ids),at:copy(state.clock)};
  for(const who of party)who.locationId=DESTINATION;
  // No invented tactical geometry at the new location. A later combat needs actual positions.
  state.scene={id:DESTINATION,name:'Silareth Ridges, beyond the spider nest',description:'The mounted party has followed the verified lower track and rejoined the direct homeward trail beyond the defended nest. The remaining journey to Raukhar’s Rest is still pending.',markers:[],mapId:null,approximate:true,safeShortRest:false,safeLongRest:false,phase:'exploration'};

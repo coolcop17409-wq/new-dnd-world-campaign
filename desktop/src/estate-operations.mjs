@@ -4,7 +4,7 @@ import {assessPositiveProfitCp} from './campaign-domains.mjs';
 
 export const ESTATE_GUIDE='For detailed local businesses use settle {kind,id,expectedRevision,entries} with verified sourceRefs. Inspect campaign_record_read living by id before acting. Never infer revenue or commissions from time. Imported estates use inspect_source_domains operations.';
 export const ESTATE_DETAIL=`Detailed local operations (private). Use record_fiction settle {kind:"settle",id:enterpriseId,expectedRevision:business.operations?.revision or 0,entries:[{action,id,...}]} with cited sourceRefs and actual evidence, stable entry ids, integer units/copper. Re-read living by id. One batch per actual decision. Never infer consent, funds, work, shipments or acceptance. Only NPC-operated local undertaking with business. Before first review on empty accounts:
-open {staff:[{actorId,role:manager|guard|worker,dailyCp}],grades:[{id,unit,material,perUnit}],gates:[gateIds],periodDays,payEveryDays,bands?:[{aboveCp,bps}]}. Include manager operator. Staff total equals wagesCp. material null + perUnit 0 for extraction. Marginal tax bands start at zero, ordered, or use business taxBps. First grade is active. Prior deed handles actual title. commission {gateId,proofId} per actual world event. plan {gradeId}. Each due review attempt closes full days, accrues payroll/upkeep, produces only with gates, staff and inputs, accrues positive profit tax. No implicit sale.
+open {staff:[{actorId,role:manager|guard|worker,dailyCp}],grades:[{id,unit,material,perUnit}],gates:[gateIds],periodDays,payEveryDays,workDays?:[1..7],payOnRestDays?:boolean,bands?:[{aboveCp,bps}]}. With a verified weekly schedule, workDays counts from the first shift as day 1. State explicitly whether staff are paid during days off. Upkeep continues daily. Without a schedule every day is a workday. Include manager operator. Staff total equals wagesCp. material null + perUnit 0 for extraction. Marginal tax bands start at zero, ordered, or use business taxBps. First grade is active. Prior deed handles actual title. commission {gateId,proofId} per actual world event. plan {gradeId}. Each due review attempt closes full days, accrues payroll/upkeep, produces only with gates, staff and inputs, accrues positive profit tax. No implicit sale.
 hire {actorId,role:worker|guard,dailyCp} at shift boundary via trade itemId hire-<id> with operator, quantity 1 and daily pay. fund {amountCp,beforeCp} from owner. mandate {untilDay,payLimitCp,saleLimit} explicitly delegates payment of accrued bills and sales at/above list, zero to revoke. buy {actorId,itemId,material,quantity,amountCp} raw goods from present seller with exact trade to operator. lead {actorId,proofId} actual outreach. contract {actorId,gradeId,quantity,amountCp} needs buyer trade to operator, itemId contract-<id>. reserve/ship {orderId}. accept/return {orderId} needs buyer trade itemId accept-<orderId> or return-<orderId>, original quantity and price. advance/collect/refund {orderId,amountCp,beforeCp} with actual settlement, incoming buyer exchange to operator. sale {actorId,gradeId,quantity,amountCp,beforeCp} direct market sale needs operator trade itemId <enterpriseId>-<gradeId> and nonplayer buyer exchange. damage {proofId}. expense/repair/improve {actorId,amountCp,proofId} creditor trade itemId bill-<id>, quantity 1. pay {billId,amountCp,beforeCp} verified recipient. proofId uses successful staff attempt or same estate's successful review event id. For real offscreen sales only, lead can include cashTerms:{gradeId,quantity,amountCp} after a successful review with established buyer at site and actual NPC terms. Add leadId on matching sale the same instant. No proposal is a sale. No outside-party balances or generic player authority. Resolve real uncertainty first. Imported owners stay separate.`;
 
 const copy=structuredClone;
@@ -93,13 +93,19 @@ export function closeEstate(owner,state,at,producing,need){
     !available?'Missing staff':o.broken?'Repair required':null;
   const direct=total(o.staff.filter(s=>s.role==='worker'),'dailyCp');
   const result={days,gradeId:grade.id,output:0,consumed:0,inventoryAddedCp:0,retainedLaborCp:0,
-    payrollCp:days*b.wagesCp,upkeepCp:days*b.upkeepCp,taxCp:0,blocked};
+    payrollCp:0,upkeepCp:days*b.upkeepCp,taxCp:0,blocked};
+  let paidDays=0,workDays=0;
   for(let i=0;i<days;i++){
     const day=++o.days;
+    const scheduled=!o.workDays||o.workDays.includes((day-1)%7+1);
+    const wages=scheduled||o.payOnRestDays?b.wagesCp:0;
+    if(scheduled)workDays++;
+    if(scheduled||o.payOnRestDays)paidDays++;
+    result.payrollCp+=wages;
     const remaining=b.capacity-stock(o);
     const material=grade.perUnit?Math.floor((input?.stock||0)/grade.perUnit):Infinity;
-    const qty=blocked?0:Math.min(remaining,b.outputPerDay,material);
-    if(!blocked&&qty===0)result.blocked=!remaining?'Storage full':'Awaiting materials';
+    const qty=blocked||!scheduled?0:Math.min(remaining,b.outputPerDay,material);
+    if(!blocked&&scheduled&&qty===0)result.blocked=!remaining?'Storage full':'Awaiting materials';
     // Productive labor is capitalized. Idle labor, supervision and
     // maintenance are period expenses. Paying the accrued bill is separate.
     const worked=Number((BigInt(direct)*BigInt(qty)+BigInt(Math.floor(b.outputPerDay/2)))/BigInt(b.outputPerDay));
@@ -107,11 +113,12 @@ export function closeEstate(owner,state,at,producing,need){
     const costCp=worked+(consumed?release(input,consumed):0);
     grade.stock+=qty;grade.costCp+=costCp;
     result.output+=qty;result.consumed+=consumed;result.inventoryAddedCp+=costCp;result.retainedLaborCp+=worked;
-    o.expenseCp+=b.wagesCp-worked+b.upkeepCp;
+    o.expenseCp+=wages-worked+b.upkeepCp;
     if(day%o.payEveryDays===0||i===days-1){
       const count=Math.min(i+1,(day-1)%o.payEveryDays+1);
       const payday=Math.ceil(day/o.payEveryDays)*o.payEveryDays;
-      for(const s of o.staff)incur(o,'pay:'+day+':'+s.actorId,'payroll',s.actorId,s.dailyCp*count,payday);
+      for(const s of o.staff)incur(o,'pay:'+day+':'+s.actorId,'payroll',s.actorId,s.dailyCp*paidDays,payday);
+      paidDays=0;
       incur(o,'upkeep:'+day,'upkeep',b.payees?.upkeep||null,count*b.upkeepCp);
     }
     if(day%o.periodDays===0){
@@ -123,6 +130,7 @@ export function closeEstate(owner,state,at,producing,need){
       o.openingProfitCp=net(o);
     }
   }
+  if(o.workDays)result.scheduledWorkDays=workDays;
   b.throughMinute+=days*1440;
   reconcile(b,o,need);
   result.throughMinute=b.throughMinute;
@@ -134,7 +142,12 @@ function openBook(row,owner,state,h){
   need(!b.operations&&b.stock===0&&!b.cashCp&&!b.salesCp&&!b.payrollDueCp&&!b.upkeepDueCp&&!b.taxDueCp&&owner.effort>0,
     'Enable detailed accounts before opening transactions. Existing balances cannot be reset.');
   const required=['action','id','staff','grades','gates','periodDays','payEveryDays'];
-  keys(row,[...required,'bands'],required);
+  keys(row,[...required,'bands','workDays','payOnRestDays'],required);
+  if(Object.hasOwn(row,'workDays')||Object.hasOwn(row,'payOnRestDays')){
+    need(Array.isArray(row.workDays)&&integer(row.workDays.length,1,7)&&row.workDays.every(n=>integer(n,1,7))&&
+      new Set(row.workDays).size===row.workDays.length&&typeof row.payOnRestDays==='boolean',
+      'Use distinct weekdays from 1 to 7 and specify the agreed pay policy on days off.');
+  }
   need(integer(row.periodDays,1,3660)&&integer(row.payEveryDays,1,366),'Use the actual tax and wage intervals in full days.');
   if(row.bands){
     need(Array.isArray(row.bands)&&integer(row.bands.length,1,20),'Use the exact established marginal tax bands.');
@@ -160,6 +173,7 @@ function openBook(row,owner,state,h){
   }
   need(Array.isArray(row.gates)&&row.gates.length<=30&&unique(row.gates),'List the actual distinct operational prerequisites.');
   b.operations={revision:0,days:0,staff:copy(row.staff),periodDays:row.periodDays,payEveryDays:row.payEveryDays,
+    ...(row.workDays?{workDays:copy(row.workDays),payOnRestDays:row.payOnRestDays}:{}),
     bands:copy(row.bands||null),activeGradeId:row.grades[0].id,grades:row.grades.map(g=>({...g,stock:0,reserved:0,costCp:0})),
     gates:row.gates.map(id=>({id,proofId:null})),inputs:[],leads:[],orders:[],bills:[],posted:[],proofs:[],
     assetsCp:0,capitalCp:0,revenueCp:0,expenseCp:0,taxAccruedCp:0,assessedCp:0,openingProfitCp:0,lossCarryCp:0,broken:false};

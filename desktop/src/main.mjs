@@ -36,7 +36,7 @@ if(process.env.SDND_TEST_USER_DATA) app.setPath('userData',path.resolve(process.
 protocol.registerSchemesAsPrivileged([{scheme:'sdnd',privileges:{standard:true,secure:true,supportFetchAPI:true}}]);
 let win, store, auth, provider, service, content, characterCatalog, worldRepository, visualRepository, visualSnapshot, referenceImages, projectGuidance, guidanceSnapshot, config, configPath, models=[], catalogueLoaded=false, activeId=null;
 let visualNotice=null,starterNotice=null,referenceReleases;
-let busy=false, pendingContentOffer=null, activeConversationController=null;
+let busy=false, activeConversationController=null;
 const homebrewReviews=new Map();
 let pendingSourceImport=null;
 const CSP="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'";
@@ -65,7 +65,7 @@ async function runConversation(operation){
  try{return await operation(currentService);}
  finally{if(activeConversationController===controller)activeConversationController=null;if(currentService.abortSignal===controller.signal)currentService.abortSignal=null;}
 }
-function publicContent(){return {...contentModule.publicCatalog(content),characterOptions:characterCatalog};}
+function publicContent(){return {...contentModule.publicCatalog(content),starter:contentModule.starterStatus(content,!!config.contentHash),characterOptions:characterCatalog};}
 function currentView(id,completedView){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id,completedView});return {...projectAtlasImages(store,id,view,visualSnapshot),maintenance};}
 async function warmAtlas(id,existingView){
  if(!visualSnapshot)return;
@@ -195,7 +195,7 @@ async function dispatch(method,args){
   store.putMedia(id,await visualSnapshot.load(assetId));return currentView(id);
  }
  case 'openVisualSource':{
-  const id=selected(args),sha=requireText(args.sha256,'image',64),media=store.getMedia(id,sha)||historicalSceneMedia(store,id,sha),url=safeVisualSource(media?.asset);
+  const id=selected(args),sha=requireText(args.sha256,'image',64),media=store.getMedia(id,sha)||historicalSceneMedia(store,id,sha),url=safeVisualSource(media?.asset,store,id);
   if(!url)throw new Error('This saved image has no supported source page.');
   await shell.openExternal(url);return {opened:true};
  }
@@ -300,8 +300,6 @@ async function dispatch(method,args){
  case 'refreshWorld':return referenceReleases.preview(store,selected(args),{rollback:args.rollback===true});
  case 'adoptWorld':return referenceReleases.adopt(store,selected(args),args.token);
  case 'manageUsage':await shell.openExternal(USAGE_URL);return {opened:true};
- case 'checkContent':{pendingContentOffer=null;const result=await contentModule.checkForContentUpdate({current:content,curated:true});pendingContentOffer=result.available?result:null;return result;}
- case 'adoptContent':{if(!pendingContentOffer||pendingContentOffer.manifestSha256!==args.manifestSha256||args.version!==pendingContentOffer.version)throw new Error('Check for a content update first.');const next=await contentModule.downloadContent({offer:pendingContentOffer,cacheDir:path.join(app.getPath('userData'),'content-cache')});persistConfig({...config,contentHash:next.sha256});content=next;starterNotice=null;createService();pendingContentOffer=null;return {...await bootstrap(),contentNotice:'This version is selected for new campaigns. Existing campaigns keep their original version.'};}
  default:throw new Error('Unsupported command');
  }
 }

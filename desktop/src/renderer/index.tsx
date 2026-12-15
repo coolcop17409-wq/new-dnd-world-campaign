@@ -279,6 +279,30 @@ function Text({ children, onLink }: { children: any; onLink: (id: string) => voi
   );
 }
 
+function RollRecord({ message }: { message: Row }) {
+  const rolls = rows(message.publicRolls);
+  const changes = rows(message.sheetChanges);
+  if (!rolls.length && !changes.length) return null;
+  return <details className="roll-record">
+    <summary>{[rolls.length && (rolls.length === 1 ? "1 roll" : rolls.length + " rolls"),
+      changes.length && (changes.length === 1 ? "1 sheet change" : changes.length + " sheet changes")]
+      .filter(Boolean).join(" · ")}</summary>
+    {rolls.map((roll, index) => <div key={index}>
+      <strong>{roll.purpose}</strong>
+      <span>{roll.count}d{roll.sides} [{roll.faces.join(", ")}]
+        {roll.mode !== "normal" && ` · ${roll.mode}`}
+        {` · ${signed(roll.modifier)} = ${roll.total}`}
+        {roll.dc != null && ` · DC ${roll.dc}`}
+        {roll.result && ` · ${roll.result}`}
+        {` · ${roll.source === "player_reported" ? "Player reported" : "App rolled"}`}
+      </span>
+    </div>)}
+    {changes.map(({name, before, after}, index) => <div key={index}>
+      {name} · {before != null && <>{before} → </>}{after}
+    </div>)}
+  </details>;
+}
+
 // Draft edits, audio levels and streamed tokens do not change accepted messages.
 // A fresh player view, search result or campaign switch still replaces the list.
 const SavedMessages = React.memo(function SavedMessages({ messages, view, onLink, openSource }: {
@@ -309,6 +333,7 @@ const SavedMessages = React.memo(function SavedMessages({ messages, view, onLink
         <div className="message-body">
           <Text onLink={onLink}>{r.body}</Text>
         </div>
+        {r.role === "assistant" && <RollRecord message={r} />}
         {r.role === "assistant" && <MessageVisuals
           visuals={r.visuals}
           notices={r.visualNotices}
@@ -502,7 +527,7 @@ function App() {
     }
   };
   const send = async (input = draft) => {
-    if (!view || dictating || busyRef.current || !input.trim()) return;
+    if (!view || dictating || busyRef.current || !input.trim() || /^OOC:\s*$/i.test(input)) return;
     if (boot?.connection?.planEnabled && !boot.model) {
       setError("Choose your DM model in Settings before sending your first message.");
       setSettings(true);
@@ -1093,8 +1118,13 @@ function App() {
                       </div>
                       <div className="message-body">
                         {stream || (
-                          <span className="thinking">
-                            {streamPhase === "saving" ? "Saving the response" : streamPhase === "reading" || streamPhase === "searching" ? "Consulting the campaign" : "The DM is responding"}<span>…</span>
+                          <span className="thinking" data-phase={streamPhase} role="status">
+                            {streamPhase === "saving" ? "Saving the response"
+                              : streamPhase === "reading" ? "Consulting the campaign"
+                              : streamPhase === "searching" ? "Checking references"
+                              : streamPhase === "resolving" ? "Checking the outcome"
+                              : streamPhase === "composing" ? "Writing the reply"
+                              : "The DM is responding"}<span>…</span>
                           </span>
                         )}
                       </div>
@@ -1167,6 +1197,14 @@ function App() {
                         Stop response
                       </button>
                     )}
+                    {!busy && !pending.length && <button type="button" className="ooc-button"
+                      aria-label="Out of character (read only)" aria-pressed={/^OOC:/i.test(draft)}
+                      disabled={dictating || view.sourceImport?.readiness?.canPlay === false}
+                      title="Ask the DM a question without playing a turn"
+                      onClick={() => {
+                        setDraft(/^OOC:/i.test(draft) ? draft.replace(/^OOC:\s?/i,"") : "OOC: " + draft);
+                        document.getElementById("chat-input")?.focus();
+                      }}>{/^OOC:/i.test(draft) ? "Read only" : "OOC"}</button>}
                     <Dictation key={view.id} campaignId={view.id} setDraft={setDraft} draft={draft} onActive={setDictating} onConfigure={()=>setAudioOpen(true)}
                       disabled={busy||settings||audioOpen||creating||historyOpen||!!detail||view.sourceImport?.readiness?.canPlay===false}/>
                     <button
@@ -1175,7 +1213,7 @@ function App() {
                       disabled={
                         busy ||
                         dictating ||
-                        !draft.trim() ||
+                        !draft.trim() || /^OOC:\s*$/i.test(draft) ||
                         pending.some((request) => !request.requiredRoll) ||
                         view.sourceImport?.readiness?.canPlay === false
                       }
@@ -3046,7 +3084,6 @@ function Settings({
 }) {
   const [working, setWorking] = useState(""),
     [model, setModel] = useState(boot.model || ""),
-    [update, setUpdate] = useState<Row | null>(null),
     [worldReview,setWorldReview] = useState<Row|null>(null),
     [homebrewSelection, setHomebrewSelection] = useState(() =>
       selectionFrom(view?.rules?.homebrew),
@@ -3554,48 +3591,17 @@ function Settings({
       </section>
       <section>
         <h3>Starting package</h3>
-        <p>
-          {boot.content?.name || "Solo DnD World starting package"}
-          <span className="version">
-            {boot.content?.version ? `v${boot.content.version}` : ""}
-          </span>
-        </p>
-        <p className="fine">
-          Each campaign keeps its selected content version. Checking for content
-          never rewrites its history, rules, or resources.
-        </p>
-        <button
-          className="secondary compact"
-          disabled={!!working || busy}
-          onClick={() =>
-            run("content", async () => setUpdate(await api("checkContent")))
-          }
-        >
-          {working === "content" ? "Checking…" : "Check shared content"}
+        <p>{boot.content?.name} <span className="version">v{boot.content?.version} · {boot.content?.sha256?.slice(0, 12)}</span></p>
+        <p className="fine">{boot.content?.starter?.message} Existing saves keep their original starter.</p>
+      </section>
+      <section>
+        <h3>Atlas and artwork</h3>
+        <p className="fine">{boot.worldVisuals?.commit ? "Verified image collection " + boot.worldVisuals.commit.slice(0, 10) : "Image collection unavailable"}. Refreshing keeps discoveries and the game clock unchanged.</p>
+        {boot.worldVisuals?.notice && <p role="status">{boot.worldVisuals.notice}</p>}
+        <button type="button" className="secondary compact" disabled={!!working || busy}
+          onClick={() => run("visuals", async () => { await api("refreshVisuals"); })}>
+          {working === "visuals" ? "Refreshing…" : "Refresh atlas and artwork"}
         </button>
-        {update && (
-          <div className="review-box">
-            <p>
-              {update.message || update.status || "Content check finished."}
-            </p>
-            {update.available && (
-              <button
-                className="secondary compact"
-                onClick={() =>
-                  run("adopt", async () => {
-                    const result=await api("adoptContent", {
-                      campaignId: view?.id,
-                      version: update.version,
-                      manifestSha256:update.manifestSha256,
-                    });setUpdate(null);onNotice(result.contentNotice);
-                  })
-                }
-              >
-                Use for new campaigns
-              </button>
-            )}
-          </div>
-        )}
       </section>
       <p className="fine">
         Desktop development alpha · signed release and independent

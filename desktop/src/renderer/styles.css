@@ -458,6 +458,16 @@ small {
 .message.streaming {
   opacity: 0.85;
 }
+.roll-record {
+  margin-top: 12px;
+  color: light-dark(#526250, #b2c1b8);
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.roll-record summary { cursor: pointer; width: fit-content; }
+.roll-record > div { margin-top: 7px; font-variant-numeric: tabular-nums; }
+.roll-record strong { display: block; color: light-dark(#273a2d, #dbe8dd); }
 .thinking {
   color: light-dark(#87917c, #b2c1b8);
   font-style: italic;
@@ -553,6 +563,19 @@ small {
   justify-content: space-between;
   gap: 10px;
   padding: 8px 10px 9px 14px;
+}
+.ooc-button {
+  flex: none;
+  padding: 5px 7px;
+  font-size: 11px;
+  color: inherit;
+  border: 1px solid light-dark(#bbccc4, #4e655d);
+  border-radius: 5px;
+  background: transparent;
+}
+.ooc-button[aria-pressed="true"] {
+  background: light-dark(#193c37, #305f53);
+  color: #f4f1df;
 }
 .composer-bottom > span {
   font-size: 9px;

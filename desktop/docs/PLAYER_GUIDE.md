@@ -1,8 +1,16 @@
 # Playing Solo DnD World
 
-## Updating to 0.7.0-alpha.5
+## Updating to 0.7.0-alpha.6
 
 Export your campaigns and close all copies of the app before updating. Keep the original exports. Install the x64 update using the same Windows account, then reopen the same campaign. If a response was interrupted, select **Retry response** once on the original message. Do not submit the action again. You can try a separate imported copy of a completed save for experiments.
+
+### Asking a question without playing a turn
+
+Click **OOC** beside the message box. It adds a visible `OOC: ` prefix to your draft. Click **Read only** to remove the prefix before sending. You can also type `(OOC)` or `/ooc`. A reference question can read information and display approved references. It cannot roll, spend, change the scene or advance time. If the DM is waiting for your dice, finish that pending action first.
+
+During a reply you see brief activity updates. Only the verified reply appears in chat. Expand the record beside the message to inspect public dice and sheet changes. The app distinguishes your reported faces from rolls it generated. Private DM rolls stay private. A refusal with no effects leaves the next message available. If a connection breaks, use **Retry response** on that request to keep its existing rolls.
+
+Open **Settings and backups** to see the bundled starting package, the shared references selected for the current campaign and the atlas collection separately. The starter arrives with this build. No separate starter release is published. The atlas and chat apply the same map discovery rules. To check for missing art again without moving, ask in chat, for example *OOC: Please look again for a picture of this scene.*
 
 ### Milestone leveling
 
@@ -119,7 +127,7 @@ Play through ordinary chat. Describe what your character attempts or says: appro
 
 Your original message goes directly to the DM. Play does not have to match a programmed command or prepared route. The same DM can retrieve shared world sources and local history, establish ordinary local people or places, resolve your approach, record its consequences and write the reply. When a target, resource choice or other necessary detail is genuinely ambiguous, the DM asks in chat. Actual locations and travel time remain consistent; an offer does not become acceptance without your choice. Dice and resource changes use checked local tools.
 
-The app keeps the last accepted state visible while a response is pending. A streamed draft is not saved play. On successful completion and verified saving, all panels update to the same accepted revision. Errors preserve the pending request. Use **Retry** for that same request; already recorded dice and accepted effects are reused, never rerolled or charged again.
+The app keeps the last accepted state visible while a response is pending. Draft prose stays private until the final save succeeds. On successful completion and verified saving, all panels update to the same accepted revision. Errors preserve the pending request. Use **Retry** for that same request; already recorded dice and accepted effects are reused, never rerolled or charged again.
 
 Unless you delegate character dice, the app asks for your actual rolls in chat. Reply with the requested faces, for example “I rolled 14.” For several dice, give each face rather than only the total. That reply continues the same pending action; retrying cannot spend or roll twice. Delegating dice does not let the DM choose your speech, spending or actions.
 

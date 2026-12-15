@@ -220,3 +220,36 @@ test('open DM saves an independent campaign across ten exchanges, one interrupte
   const other=service.createCampaign({name:'Isolated other save',starterId:'fighter',characterName:'Other',delegateDice:false});
   assert.equal(store.load(other.id).world.living,undefined);
 });
+
+test('the final five units remain sellable after production ends, with no repeat payment on retry',async t=>{
+  const {ctx,run,authority,now,store,service,id}=await fixture(t);
+  const business={product:'Bread',unitCp:20,outputPerDay:5,capacity:5,wagesCp:25,upkeepCp:5,taxBps:1000};
+  await run(start(now,{id:'bakery',sector:'estate',business,steps:1,effort:1,nextDue:now+1440}));
+  await run(wait(1440));
+  assert.equal((await run(step('bakery',now+1440,null))).period.output,5);
+  const owner=()=>ctx.state.world.living.owners[0];
+  const buyerId=ctx.state.character.id;
+  ctx.state.character.currency={cp:125};
+  const sale={kind:'sale',id:'bakery',quantity:5,buyerId,beforeCp:125,beforeStock:5};
+  await assert.rejects(run(sale),/trade terms/);
+  await run({kind:'relationship',fromId:'keeper',toId:buyerId,public:true,disposition:'Selling the last batch.',
+    agreement:{kind:'trade',itemId:'bakery',amountCp:100,quantity:5}});
+  await assert.rejects(run({...sale,beforeCp:124}),/stale/);
+  assert.equal(owner().business.stock,5);
+  await run(sale);
+  assert.equal(authority.at(-1).changes.priceCp,100);
+  await assert.rejects(run(sale),/trade terms/);
+  assert.equal(owner().status,'completed');
+  assert.equal(owner().nextDue,null);
+  const requestId=ctx.request.requestId;
+  ctx.state.revision++;
+  store.commit(id,{requestId,expectedRevision:0,state:ctx.state,evidence:ctx.evidence,assistant:'The last batch is yours.'});
+  await service.retry({campaignId:id,requestId});
+  const saved=store.load(id),sold=saved.world.living.owners[0].business;
+  assert.deepEqual([sold.stock,sold.cashCp],[0,100]);
+  assert.deepEqual(saved.character.currency,{gp:0,sp:2,cp:5});
+  assert.equal(saved.character.inventory.at(-1).quantity,5);
+  assert.equal(saved.character.inventory.at(-1).ownerId,buyerId);
+  assert.equal(saved.world.living.ledger.filter(r=>r.buyerId===buyerId).length,1);
+  assert.equal(store.events(id).length,1);
+});

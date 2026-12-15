@@ -1,3 +1,13 @@
+# Desktop 0.7.0-alpha.6 — private testing
+
+**Keep live play on its existing writer.** The Windows builds are unsigned. Use isolated saves for evaluation. Keep a backup before installing. The desktop reads the selected shared content and saves each campaign on this device.
+
+Chat now waits for a verified save before displaying completed outcomes. Read-only questions, genuine public rolls, character changes, imported knowledge and clock boundaries have new checks. The app uses the same visibility rules for the atlas and chat. Current starter content ships with the build.
+
+See [the alpha.5 follow-up](ALPHA6_REVIEW.md) and [the import rehearsal](SOURCE_CONTINUITY.md). Offline results cover controlled behavior. Signed-in Windows play, a matched native comparison, complete spell automation and live migration remain unverified. Keep the source review gate in place.
+
+## Earlier changes
+
 # Desktop 0.7.0-alpha.5 — milestone leveling
 
 The chat DM can preview, validate and commit level gains from a character’s saved 2014 choices. The open sheet receives the updated character in the same response. The active save retains prior damage, resources spent, equipment, effects and original character creation evidence. Older interrupted requests keep their tool set. A narrow recovery path handles an unambiguous prior confirmation, with an explicit local chat correction available for an older save. See [the player guide](PLAYER_GUIDE.md).

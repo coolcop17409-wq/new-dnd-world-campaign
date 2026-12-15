@@ -1,3 +1,4 @@
+import {isReference} from './turn-mode.mjs';
 // Read-only private context. An intent match may retrieve evidence. It never
 // grants permission, starts a plot, selects a die or moves the clock.
 import {isDeepStrictEqual} from 'node:util';
@@ -51,7 +52,7 @@ export function turnSignals(state,input,changes=[]){
   const named=people.find(a=>a.name?.split(' ').some(w=>w.length>2&&words.includes(w.toLowerCase())));
   if(named)topics.add('dialogue');
   if(named&&(state.world?.directedRelationships?.[named.id+'->'+state.character.id]||state.party?.includes(named)))topics.add('recurring');
-  if(state.revision===0&&!state.sourceImport&&!/^\s*(?:ooc\b|out of character\b|reference:)/i.test(input))topics.add('city');
+  if(state.revision===0&&!state.sourceImport&&!isReference(input))topics.add('city');
   if(topicsOf(topics,'offer','closure','city','travel','exploration'))topics.add('opportunity');
   if(topicsOf(topics,'encounter','hazard','combat','dispute','rest'))topics.add('rules');
   if(topicsOf(topics,'travel','rest','politics','closure','economy','opportunity'))topics.add('plans');
@@ -123,17 +124,15 @@ export async function assembleIntelligence({state,input,snapshot,store,guidance,
   const selection=verifySelectedRules(state);
   const procedures=applicableInstructions(guidance,topics);
   let localScene=await optional('geography',()=>sceneLeads(snapshot,state,null,routeName(topics),input));
-  // Unknown sites must not be populated with the current city's private
-  // contacts or opportunities. The real position remains in packet.current.
-  if(/\b(unknown|unidentified|unfamiliar|uncharted|unnamed) (?:[a-z]+ ){0,2}(?:ruin|dungeon|cave|tomb|vault|tower|shrine|island|forest)s?\b/i.test(input)){
-    localScene={atCurrentPlace:false,unverifiedSite:true,instruction:'No destination verified. Consult actual local exploration evidence before assuming a site, route or arrival.'};
-  }
   const args={snapshot,state,store,input,localScene};
   const broad=topicsOf(topics,'travel','city','exploration','recurring','politics','history','economy','closure');
+  // Use the same destination decision for lore, opportunities and the
+  // scene. A named departure must not populate an unidentified destination.
+  const links=optional('lore or relationships',()=>loreAndRelationships({...args,maxChars:broad?9500:5200}));
   const [people,adventures,reference]=await Promise.all([
-    optional('lore or relationships',()=>loreAndRelationships({...args,maxChars:broad?9500:5200})),
+    links,
     topicsOf(topics,'opportunity','plans','recurring')||state.world?.living||state.known?.quests?.length?
-      optional('adventures',()=>adventureContext(args)):null,
+      links.then(p=>p?.lore?.unresolvedDestination?null:optional('adventures',()=>adventureContext(args))):null,
     optional('2014 reference',()=>{
       const matches=exact2014Mentions(input,topics.has('rules')?['monsters','spells','conditions','skills','features']:['monsters']);
       // Ordinary occupations and ambiguous words do not imply a monster.
@@ -144,6 +143,8 @@ export async function assembleIntelligence({state,input,snapshot,store,guidance,
         (!occupations.test(r.key)&&r.complete&&JSON.parse(r.text).type!=='beast'));
     })
   ]);
+  if(people?.lore?.unresolvedDestination)
+    localScene={atCurrentPlace:false,unverifiedSite:true,instruction:'No destination verified. Use established local evidence before inferring a site, route or arrival.'};
   if(Array.isArray(reference)&&reference.some(r=>r.key.startsWith('monsters/'))&&!topics.has('encounter')){
     topics.add('encounter');topics.add('visual');
     const extra=applicableInstructions(guidance,new Set(['encounter']));

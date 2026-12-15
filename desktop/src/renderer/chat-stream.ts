@@ -1,13 +1,12 @@
 export type DraftStream = { text: string; phase: string };
-const phases = new Set(['responding', 'reading', 'searching', 'resolving', 'saving']);
+const phases = new Set(['responding', 'reading', 'searching', 'resolving', 'composing', 'saving']);
 
-// Renderer-only presentation. A stream is provisional until the accepted view
-// arrives. Late events from a previous request must never replace current chat.
+// Only the verified response is released as a single complete message.
+// Unsettled tool rounds and malformed or late IPC can never expose a draft.
 export function applyDraftDelta(current: DraftStream, event: Record<string, any>, activeIds: readonly string[], busy: boolean): DraftStream {
-  if (!busy || (event.requestId && !activeIds.includes(event.requestId))) return current;
-  const delta = typeof event.text === 'string' ? event.text : typeof event.delta === 'string' ? event.delta : '';
-  return {
-    text: event.reset === true ? delta : current.text + delta,
-    phase: phases.has(event.phase) ? event.phase : current.phase,
-  };
+  if (!busy || !activeIds.includes(event.requestId) || current.phase === 'saved') return current;
+  if (event.phase === 'saved' && event.reset === true && typeof event.text === 'string' && event.text.trim()) {
+    return { text: event.text, phase: 'saved' };
+  }
+  return phases.has(event.phase) ? {text: '', phase: event.phase} : current;
 }

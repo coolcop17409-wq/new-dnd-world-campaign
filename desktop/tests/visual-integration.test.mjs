@@ -156,3 +156,29 @@ test('the local DM diagnostic records search failures and alternate collection a
  assert.equal(search.attempts[0].museum,'unavailable');assert.equal(search.web.status,'disabled');
  assert.doesNotMatch(JSON.stringify(report),/unusual|kiln|gulls|I wait here/);
 });
+
+test('undisclosed city diagrams and atlas bytes remain unavailable even when an old save pins the map ID',async t=>{
+ const f=fixture(t),state=f.store.load(f.id),snapshot=await f.visualRepository.snapshot();
+ const map=await snapshot.load('atlas:city:orsaven');
+ const before=f.game.view(f.id);
+ assert.ok(before.atlas.maps.some(m=>m.id==='atlas-orsaven'));
+ state.id=randomUUID();
+ state.known.locations=[{id:state.scene.id,name:'North Quay',kind:'district',mapId:'atlas-orsaven'}];
+ state.scene.mapId='atlas-orsaven';
+ f.store.create(state);
+ f.store.putMedia(state.id,map);
+ const current=f.game.view(state.id);
+ assert.equal(current.scene.map,null);
+ assert.equal(current.scene.mapId,null);
+ assert.equal(current.known.locations[0].mapId,undefined);
+ assert.equal(current.atlas.locations[0].mapId,undefined);
+ assert.equal(current.atlas.maps.some(m=>m.id==='atlas-orsaven'),false);
+ const page=projectAtlasImages(f.store,state.id,current,snapshot);
+ assert.equal(page.atlas.maps.some(m=>m.assetId===map.asset.id),false);
+ assert.ok(page.atlas.maps.some(m=>m.assetId==='atlas:world'));
+ const request=new Request('sdnd://app/media/'+map.asset.sha256);
+ assert.equal(mediaResponse(f.store,state.id,request).status,404);
+ assert.equal(safeVisualSource(map.asset,f.store,state.id),null);
+ assert.equal(f.store.events(state.id).length,0);
+ assert.equal(f.store.load(state.id).scene.mapId,'atlas-orsaven');
+});

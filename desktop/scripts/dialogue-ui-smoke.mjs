@@ -183,8 +183,12 @@ try {
         text.includes(input),
       ),
     );
-    await page.locator('.streaming .message-body').getByText(narration.slice(0,Math.floor(narration.length/2)),{exact:true}).waitFor();
-    assert.equal(savedEvidence(before.id).state.revision,input===fixture.firstInput?0:1,'Partial streamed narration is not yet an accepted save.');
+    await page.locator('.streaming [data-phase="composing"]').waitFor();
+    const pendingBody = await page.locator(".streaming .message-body").innerText();
+    assert.match(pendingBody, /Writing the reply/);
+    assert.doesNotMatch(pendingBody, /TEST FIXTURE/, "Keep the provider's partial narration private.");
+    assert.equal(savedEvidence(before.id).state.revision,input===fixture.firstInput?0:1,
+      "Composing the reply must leave the last accepted revision intact.");
     await page
       .locator(".message.dm:not(.streaming) .message-body")
       .getByText(narration, { exact: true })

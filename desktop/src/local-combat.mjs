@@ -1,3 +1,4 @@
+import {expireTurn,legacyCombatReplay} from './combat-integrity.mjs';
 import {createHash} from 'node:crypto';
 
 const copy=value=>structuredClone(value);
@@ -114,7 +115,8 @@ export async function endLocalEncounter(service,ctx,args){
     need(typeof service.authorizeDMOperation==='function','Player authority review is unavailable.','AUTHORITY_REVIEW_REQUIRED');
     await service.authorizeDMOperation(ctx,{operationId:args.operationId,kind:'combat-conclusion',actorId:state.character.id,summary:`Conclude initiative by ${args.resolution} based on these actually recorded outcomes. Verify the player explicitly makes or accepts this choice; do not infer surrender, mercy, acceptance of terms or successful escape. This does not move, heal, spend or transfer anything.`,changes:{encounterId:args.encounterId,resolution:args.resolution,evidence,basis:args.basis},sourceRefs:[]});
   }
-  for(const row of combat.order){const actor=actorById(state,row.id);if(actor)actor.effects=(actor.effects||[]).filter(effect=>!(effect.until==='start-of-next-turn'&&['dodge','shield'].includes(effect.id)));}
+  if(!legacyCombatReplay(ctx))expireTurn(state,null,'end-combat');
+  else for(const row of combat.order){const actor=actorById(state,row.id);if(actor)actor.effects=(actor.effects||[]).filter(effect=>!(effect.until==='start-of-next-turn'&&['dodge','shield'].includes(effect.id)));}
   encounter.status='resolved';encounter.resolution=args.resolution;encounter.resolvedAt=copy(state.clock);encounter.resolutionEvidence=copy(args.evidence);state.combat=null;
   const result={encounterId:args.encounterId,resolution:args.resolution,description:args.basis,noMovementOrResourceChange:true};
   ctx.evidence.operations.push({id:args.operationId,kind:'end-local-encounter',basis:args.basis,result:copy(result),preparationOnly:false});ctx.evidence.outcomes.push({action:'combat-end',...copy(result)});

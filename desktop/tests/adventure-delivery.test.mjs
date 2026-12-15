@@ -296,3 +296,22 @@ test('the real open DM and portable save retain hidden plan details while the pl
   assert.equal((await service.retry({campaignId:id,requestId})).revision,1);
   assert.equal(store.events(id).length,1);
 });
+
+test('the private opening prompt distinguishes an informed companion from a bystander without disclosing the report',async t=>{
+  const {run,here,ctx,context,lastId}=await setup(t);
+  await run(npc('friend',here));
+  await run(npc('observer',here));
+  const actor=id=>ctx.state.world.actors.find(a=>a.id===id);
+  ctx.state.party.push(actor('friend'),actor('observer'));
+  ctx.state.world.actors=ctx.state.world.actors.filter(a=>!['friend','observer'].includes(a.id));
+  const secrets=structuredClone(ctx.state.known);
+  await run(speak('warden','friend'));
+  const before=structuredClone(ctx.state);
+  const options=(await context()).personal;
+  assert.equal(options.find(p=>p.id==='friend').privateLead.sourceEventId,lastId());
+  assert.equal(options.find(p=>p.id==='observer')?.privateLead,undefined);
+  assert.deepEqual(ctx.state.known,secrets);
+  assert.deepEqual(ctx.state,before);
+  ctx.state.character.conditions=['deafened'];
+  assert.equal((await context()).personal,undefined);
+});

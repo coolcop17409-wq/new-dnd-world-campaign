@@ -1,3 +1,5 @@
+import {allowedNotice,assetVisible,knownAtlasAssets,knownDiagram,normalize,subjectFits,mapAsset} from './visual-policy.mjs';
+export {knownAtlasAssets};
 import {webAssetValid} from './web-images.mjs';
 // Player projection only. Shared artwork never grants discovery or changes a save.
 import { historicalSceneMedia, sceneReference } from './scene-references.mjs';
@@ -5,27 +7,7 @@ import { museumSourceURL } from './store.mjs';
 import { publicVisualAttachments, visualNotes } from './visual-delivery.mjs';
 
 const hashPattern=/^[a-f0-9]{64}$/;
-const normalize=value=>String(value||'').normalize('NFKC').toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 export const mediaURL=sha256=>hashPattern.test(sha256||'')?`sdnd://app/media/${sha256}`:null;
-
-export function knownAtlasAssets(view,snapshot){
-  if(!snapshot)return [];
-  const known=[...(view.known?.locations||[]),view.scene||{}];
-  const names=new Set(known.flatMap(row=>[row.name,row.city,row.cityName]).filter(value=>typeof value==='string').map(normalize));
-  const currentNames=new Set(),seen=new Set();let current=known.find(row=>row.id===(view.scene?.locationId||view.scene?.id))||view.scene;
-  while(current&&!seen.has(current.id)){
-    seen.add(current.id);for(const name of [current.name,current.city,current.cityName])if(typeof name==='string')currentNames.add(normalize(name));
-    current=known.find(row=>row.id===current.parentId);
-  }
-  const priority=asset=>asset.kind==='city-map'&&currentNames.has(normalize(asset.locationName||asset.subject))?0:asset.kind==='world-map'?1:2;
-  return snapshot.catalogue().filter(asset=>asset.kind==='world-map'||asset.kind==='city-map'&&(
-    names.has(normalize(asset.locationName||asset.subject))||known.some(row=>typeof row.id==='string'&&row.id.split(/[.:/]/).some(part=>normalize(part)===normalize(asset.id.split(':').at(-1))))
-  )).sort((a,b)=>priority(a)-priority(b));
-}
-
-function cachedImages(store,id){
-  return new Set(store.listMedia(id).map(asset=>asset.sha256));
-}
 
 // A description and a named actor can legitimately have separate evidence.
 // Group identical bytes within this reply, preferring the identified subject.
@@ -63,18 +45,28 @@ function currentIllustration(store,id,scene,transcript,cached){
   }
 }
 
-export function projectVisualRows(store,id,rows,cached=cachedImages(store,id)){
+export function projectVisualRows(store,id,rows,cached=null,view=null,metadata=null){
+  metadata??=new Map(store.listMedia(id).map(asset=>[asset.sha256,asset]));
+  cached??=new Set(metadata.keys());
+  const viewer=()=>view??=store.load(id);
+  const visible=pic=>{
+    const asset=metadata.get(pic.sha256);
+    if(!asset)return false;
+    if(asset.id!==pic.assetId||!pic.subjects?.every(s=>subjectFits(asset,s)))return false;
+    return !(mapAsset(asset)||asset.provider==='approved-local')||assetVisible(viewer(),asset);
+  };
   const missing=rows.filter(row=>row.role==='assistant'&&!Array.isArray(row.visuals));
   const records=missing.length?store.visualEvidence(id,missing.map(row=>row.requestId)):new Map();
   return rows.map(row=>{
     if(row.role!=='assistant')return row;
     const evidence=records.get(row.requestId);
-    const visuals=uniquePictures(Array.isArray(row.visuals)?row.visuals:publicVisualAttachments(evidence)).map(asset=>({
+    const visuals=uniquePictures(Array.isArray(row.visuals)?row.visuals:publicVisualAttachments(evidence)).filter(visible).map(asset=>({
       ...asset,url:cached.has(asset.sha256)?mediaURL(asset.sha256):null,
       alt:asset.alt||asset.caption||asset.name||'Visual reference'
     }));
     const notices=[];
     for(const notice of Array.isArray(row.visualNotices)?row.visualNotices:visualNotes(evidence)){
+      if(notice.subjects.some(subject=>subject.id.startsWith('atlas:')&&!allowedNotice(viewer(),subject)))continue;
       const subjects=[];
       for(const subject of notice.subjects){
         const ref=sceneReference(subject);
@@ -90,13 +82,19 @@ export function projectVisualRows(store,id,rows,cached=cachedImages(store,id)){
       if(subjects.length)notices.push(subjects.length===notice.subjects.length?notice:
         {subjects,reason:'No verified reference was attached for these subjects.'});
     }
-    return visuals.length||notices.length||row.visualNotices?.length?{...row,visuals,visualNotices:notices}:row;
+    const projected=visuals.length||notices.length||row.visualNotices?.length||row.visuals?.length?
+      {...row,visuals,visualNotices:notices}:row;
+    const changes=!row.sheetChanges?.length && evidence?.sheetChanges;
+    const rolls=!row.publicRolls?.length && evidence?.publicRolls;
+    return changes?.length || rolls?.length?
+      {...projected,...(changes?.length?{sheetChanges:changes}:{}),...(rolls?.length?{publicRolls:rolls}:{})}:projected;
   });
 }
 
 export function projectAtlasImages(store,id,view,snapshot){
   const available=knownAtlasAssets(view,snapshot);
-  const cached=cachedImages(store,id);
+  const metadata=new Map(store.listMedia(id).map(asset=>[asset.sha256,asset]));
+  const cached=new Set([...metadata.values()].filter(asset=>assetVisible(view,asset)).map(asset=>asset.sha256));
   const images=available.map(asset=>({
     id:`github-${asset.id.replace(/:/g,'-')}`,assetId:asset.id,name:asset.name,
     width:asset.width,height:asset.height,asset:cached.has(asset.sha256)?mediaURL(asset.sha256):null,
@@ -108,12 +106,13 @@ export function projectAtlasImages(store,id,view,snapshot){
   }));
   // The renderer uses the non-atlas entries only for scene-local geometry.
   images.sort((a,b)=>Number(a.overview)-Number(b.overview));
-  const transcript=projectVisualRows(store,id,view.transcript||[],cached);
+  const transcript=projectVisualRows(store,id,view.transcript||[],cached,view,metadata);
   const illustration=currentIllustration(store,id,view.scene,transcript,cached);
-  return {...view,...(illustration?{scene:{...view.scene,illustration}}:{}),transcript,atlas:{...view.atlas,maps:[...images,...(view.atlas?.maps||[])],imageRevision:snapshot?.pin?.commit||null}};
+  return {...view,...(illustration?{scene:{...view.scene,illustration}}:{}),transcript,atlas:{...view.atlas,maps:[...images,...(view.atlas?.maps||[]).filter(map=>knownDiagram(view,map))],imageRevision:snapshot?.pin?.commit||null}};
 }
 
-export function safeVisualSource(asset){
+export function safeVisualSource(asset,store=null,id=null){
+  if(store&&mapAsset(asset)&&!assetVisible(store.load(id),asset))return null;
   if(asset?.provider==='openai-web')return webAssetValid(asset)?asset.sourceUrl:null;
   if(asset?.provider==='cleveland-art'&&museumSourceURL(asset.sourceUrl))return asset.sourceUrl;
   let url;try{url=new URL(asset?.sourceUrl);}catch{return null;}
@@ -129,11 +128,14 @@ export function mediaResponse(store,campaignId,request){
   if(url.protocol!=='sdnd:'||url.hostname!=='app'||url.search||!match)return new Response('Not found',{status:404});
   try{
     const media=store.getMedia(campaignId,match[1])||historicalSceneMedia(store,campaignId,match[1]);
-    if(!media)return new Response('Not found',{status:404});
+    if(!media||((mapAsset(media.asset)||media.asset.provider==='approved-local')&&!assetVisible(store.load(campaignId),media.asset)))
+      return new Response('Not found',{status:404});
     return new Response(request.method==='HEAD'?null:new Uint8Array(media.data),{headers:{
       'Content-Type':media.asset.mediaType,'Content-Length':String(media.data.length),
       'X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; sandbox",
-      'Cache-Control':'private, max-age=31536000, immutable'
+      // Two campaigns can address identical bytes. Check the active campaign
+      // at each read, including after switching saves within a single window.
+      'Cache-Control':'private, no-store'
     }});
   }catch{return new Response('Not found',{status:404});}
 }

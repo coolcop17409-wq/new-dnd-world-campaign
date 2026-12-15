@@ -19,6 +19,10 @@ const reported=/\b(?:mentioned|described|said|told|spoke of|warned|recalled|repo
 const audible=/^\s*(?:[’']s\s+(?:voice|whisper|cry|words?|shout|footsteps?|breathing|laughter)|(?:speaks?|answers?|calls?|whispers?|shouts?|cries|laughs?|mutters?)\b[^.!?;]{0,48}\b(?:behind|beyond|unseen|out of sight|in the dark|through the|inside the))/i;
 const hearsay=/^\s*(?:(?:that|whom|which)\s+)?(?:[\p{L}’'-]+\s+){0,3}(?:described|mentioned|spoke of|told you about|warned you about|reported|had seen|claimed to see|talked about|remembered|you heard about)\b/iu;
 function onlyMentioned(kind,label,before,after){
+  // A greedy noun match can cross a verb into a reference to existing gear.
+  // "A steady breath steadies your sword hand" introduces no new object.
+  if(kind==='object' && (/\b(?:my|your|his|her|our|their|its)\s+\S+$/i.test(label) ||
+     /\bsword$/i.test(label)&&/^\s+(?:hand|arm|grip)\b/i.test(after)))return true;
   if(/\b(?:unseen|invisible|rumou?red|hypothetical|imagined)\b/i.test(label))return true;
   const clause=before.split(/[.!?;]|\b(?:but|then|instead)\b/i).at(-1);
   const visible=/\b(?:you (?:can )?(?:see|spot|notice)|into view (?:steps|comes)|before you stands)\s*$/i.test(clause)||
