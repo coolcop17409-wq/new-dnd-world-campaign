@@ -180,3 +180,18 @@ test('a local scene with old mirror fields saves only the current decision and c
   assert.deepEqual(saved.scene.clock,saved.clock);
   assert.deepEqual(f.store.load(f.id),before);
 });
+
+test('a shared initiative sentence checks player dice against the player clause in both orders',()=>{
+  const ctx=context();
+  const init={...roll,dc:null,purpose:'initiative',success:undefined};
+  ctx.evidence.rolls.push({...init,actorId:'ren',faces:[7],modifier:1,total:8},
+    {...init,faces:[2],modifier:2,total:4},
+    {...init,actorId:'ren',purpose:'attack',faces:[5],modifier:3,total:8});
+  const line='**Initiative** — Ren rolled 7 + 1 = **8**, you rolled 2 + 2 = **4**. His opening attack rolled 5 + 3 = **8** against AC 18. A miss.';
+  assert.equal(checkTurnFacts(ctx,line),null);
+  assert.equal(checkTurnFacts(ctx,'You rolled 2 + 2 = 4 and Ren rolled 7 + 1 = 8.'),null);
+  assert.ok(checkTurnFacts(ctx,line.replace('2 + 2 = **4**','7 + 1 = **8**')));
+  assert.ok(checkTurnFacts(ctx,line.replace('7 + 1 = **8**','9 + 1 = **10**')));
+  ctx.evidence.rolls[0].visibility='dm';
+  assert.ok(checkTurnFacts(ctx,line));
+});

@@ -3275,3 +3275,12 @@ small {
 .scene-context .panel-heading h2 {margin-bottom:6px;}
 .scene-illustration {margin:18px 0;}
 .scene-illustration .visual-image-button img {max-height:300px;}
+
+.encounter-legend {display:flex; flex-wrap:wrap; gap:8px 16px; margin:12px 0 8px; font-size:12px;}
+.encounter-legend span {display:inline-flex; align-items:center; gap:6px;}
+.encounter-legend strong {display:grid; place-items:center; width:22px; height:22px; border-radius:50%; color:#fff6df; background:#816943;}
+.encounter-legend strong.player {background:#283c37;}
+.encounter-legend .is-current strong {outline:2px solid light-dark(#955b21,#edc087); outline-offset:1px;}
+.encounter-legend b {font-variant-numeric:tabular-nums; opacity:.8;}
+.encounter-legend + .map-display {margin-top:10px;}
+.encounter-legend + .map-display .map-canvas {background:#34463f; max-height:clamp(300px,44vh,600px);}

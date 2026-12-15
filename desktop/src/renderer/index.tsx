@@ -17,7 +17,7 @@ import {
 } from "./turn-presentation";
 import { CharacterCreator } from "./CharacterCreator";
 import { AtlasLayers } from "./AtlasLayers";
-import { atlasArtwork, calibratedPlaces, cityArtwork, sceneMaps } from "./map-routing";
+import { atlasArtwork, calibratedPlaces, cityArtwork, sceneMaps, encounterBoard } from "./map-routing";
 import { JournalReference, PlayedHistory, RelatedFacts } from "./JournalReference";
 import { HomebrewRulesSelector, SourceImportReview } from "./HomebrewControls";
 import { selectionFrom, sameSelection } from "./homebrew-ui-state";
@@ -1799,7 +1799,7 @@ function Resources({ resources }: { resources: Row[] }) {
   );
 }
 function MapCanvas({
-  overlay, layers, focus,
+  overlay, layers, focus, axes,
   map,
   markers = [],
   initial = {},
@@ -1809,6 +1809,7 @@ function MapCanvas({
   map: Row;
   markers?: Row[];
   overlay?:Row|null;layers?:Row;focus?:Row|null;
+  axes?:{columns:string[];numbers:number[]};
   initial?: Row;
   onViewChange?: (v: Row) => void;
   onSelect?: (m: Row) => void;
@@ -1830,6 +1831,7 @@ function MapCanvas({
   const width = map.width || 800,
     height = map.height || 520,
     unit = map.gridSize || 40;
+  const margin = axes ? 18 : 0;
   const latestView = useRef({ zoom, x: pan.x, y: pan.y, grid }),
     saveView = useRef(onViewChange),
     dirtyView = useRef(false),
@@ -1933,7 +1935,7 @@ function MapCanvas({
       <svg
         ref={svg}
         className="map-canvas"
-        viewBox={`0 0 ${width} ${height}`}
+        viewBox={`${-margin} ${-margin} ${width+2*margin} ${height+2*margin}`}
         role="group"
         aria-label={`${map.name || "Scene"} ${map.asset ? "approved map" : "position diagram"}. Scroll to zoom, drag to pan, click to inspect.`}
         onPointerDown={(e)=>{
@@ -1987,6 +1989,13 @@ function MapCanvas({
         <g
           transform={`translate(${pan.x} ${pan.y}) translate(${width / 2} ${height / 2}) scale(${zoom}) translate(${-width / 2} ${-height / 2})`}
         >
+          {axes && (
+            <g pointerEvents="none" aria-hidden="true" textAnchor="middle" fontSize="9" fill="#f5e6c7" fontFamily="system-ui, sans-serif">
+              <rect x={-margin} y={-margin} width={width+2*margin} height={height+2*margin} fill="#34463f"/>
+              {axes.columns.map((c,i)=><text key={c} x={(i+.5)*unit} y={-6}>{c}</text>)}
+              {axes.numbers.map((r,i)=><text key={r} x={-margin/2} y={(i+.5)*unit+3}>{r}</text>)}
+            </g>
+          )}
           <rect width={width} height={height} fill="#e3d8bd" />
           {layers?.art!==false && isMapImageURL(map.asset) && !imageFailed && (
               <image
@@ -2079,7 +2088,7 @@ function MapCanvas({
                 className="map-marker"
                 role="button"
                 tabIndex={0}
-                aria-label={`Inspect ${m.name || "known marker"}`}
+                aria-label={`Inspect ${m.name || "known marker"}${axes && m.cell ? " at "+m.cell : ""}`}
                 transform={`translate(${m.x} ${m.y})`}
                 onClick={() => {
                   setSelected(m);
@@ -2093,6 +2102,7 @@ function MapCanvas({
                   }
                 }}
               >
+                {axes && m.active && <circle r="17" fill="none" stroke="#94591a" strokeWidth="2"/>}
                 <circle
                   r="13"
                   fill={m.type === "player" ? "#283c37" : "#816943"}
@@ -2147,7 +2157,8 @@ function MapCanvas({
         </div>
       )}
       <p className="map-caption">
-        {map.referenceOnly ? "Approved reference artwork" : map.schematic ? "Reference schematic" : "Scene reference"} ·{" "}
+        {axes ? "Encounter grid" : map.referenceOnly ? "Approved reference artwork" : map.schematic ? "Reference schematic" : "Scene reference"} ·{" "}
+        {axes && map.areas.length>0 && "Dark squares block sight · "}
         {map.referenceOnly ? "No tactical coordinates" : map.scaleFeet ? `${map.scaleFeet} ft per square` : "Approximate scale"}{" "}
         · Viewing and panning never move a character.
       </p>
@@ -2341,6 +2352,7 @@ function ScenePanel({
 }) {
   const {current,city,tactical:map}=sceneMaps(view.scene||{},rows(view.atlas?.maps || view.maps || []),rows(view.known?.locations));
   const visible=rows(view.scene?.markers).filter(m=>m.visible!==false);
+  const board=encounterBoard(map,visible,view.character?.id,view.combat?.currentActorId);
   const positions = visible.filter(
     (marker) =>
       marker.visible !== false &&
@@ -2388,14 +2400,23 @@ function ScenePanel({
         {view.scene?.mapDescription && <p>{view.scene.mapDescription}</p>}
       </div>}
       {map ? (
-        <MapCanvas
-          map={map}
-          markers={visible}
-          initial={view.preferences?.sceneMap?.mapId===map.id?view.preferences.sceneMap:{}}
-          onViewChange={(p) => {
-            preferences({ ...view.preferences, sceneMap: {...p,mapId:map.id} }).catch(() => {});
-          }}
-        />
+        <>
+          {board && <div className="encounter-legend">
+            {board.pieces.map(m=><span key={m.id} className={m.active?"is-current":""}>
+              <strong className={m.type}>{m.markerLabel}</strong> {m.name} {m.cell && <b>{m.cell}</b>}{m.active && " · Current turn"}
+            </span>)}
+          </div>}
+          <MapCanvas
+            key={map.id}
+            map={board?.map ?? map}
+            axes={board?.map.axes}
+            markers={board?.pieces ?? visible}
+            initial={view.preferences?.sceneMap?.mapId===map.id?view.preferences.sceneMap:{}}
+            onViewChange={(p) => {
+              preferences({ ...view.preferences, sceneMap: {...p,mapId:map.id} }).catch(() => {});
+            }}
+          />
+        </>
       ) : positions.length > 0 ? (
         <>
           <MapCanvas
@@ -2449,7 +2470,7 @@ function ScenePanel({
                 {m.name}
               </span>
               <small>
-                {m.description ||
+                {board?.pieces.find(p=>p.id===m.id)?.description || m.description ||
                   m.positionLabel || m.label ||
                   (typeof m.x === "number" && typeof m.y === "number"
                     ? `Map coordinates ${m.x}, ${m.y}`

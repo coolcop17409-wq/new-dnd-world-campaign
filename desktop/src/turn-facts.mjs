@@ -57,7 +57,12 @@ function checkRollTable(text,receipts) {
 }
 
 function checkDice(ctx,plain,publicRolls) {
-  for (const sentence of plain.split(/(?<=[.!?])\s+(?!success\b|failure\b)|,?\s+(?=ahead of |behind (?:[A-Z][a-z]+)|versus )/i)) {
+  // "Ren rolled …, you rolled …" contains two independent claims. Keep the
+  // player-only receipt filter local to its clause, in either word order.
+  const clauses = plain.split(/(?<=[.!?])\s+(?!success\b|failure\b)|,?\s+(?=ahead of |behind (?:[A-Z][a-z]+)|versus )/i)
+    .flatMap(line => hypothetical.test(line) ? [line] :
+      line.split(/(?:[,;]\s*(?:(?:and|but|while)\s+)?|\s+(?:and|but|while)\s+)(?=[\p{L}'’-]+ (?:have )?rolled\b)/iu));
+  for (const sentence of clauses) {
     if (hypothetical.test(sentence) && !/\b(?:you (?:actually |already )?(?:rolled|succeeded|failed))\b/i.test(sentence)) continue;
     const figures=[...sentence.matchAll(arithmetic)], mentions=[...sentence.matchAll(rolled)];
     const claim=completed.test(sentence) || /\b(?:check|roll|save)\b.{0,48}\b(?:success|failure)\b/i.test(sentence) ||
