@@ -5,10 +5,206 @@
   "mode": "scheduled",
   "pr_number": 113,
   "request_sha": "dcd12edaa143f52895f50ae3ca14defb0df791fc",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr113-a55cb426",
   "started_at": "2026-12-15T13:38:50.000Z",
-  "claim_expires_at": "2026-12-15T14:07:50.000Z",
-  "advances_gameplay": false
+  "claim_expires_at": null,
+  "advances_gameplay": false,
+  "completed_at": "2026-12-15T13:41:59Z",
+  "delivery_id": "a55cb426-f88c-11f1-8b36-55ad03e5c2d2",
+  "tested_sha": "447ee777d6f2ff83984160045089b68736994278",
+  "phase_commits": [
+    {
+      "phase": "claim",
+      "commit": "16b32c6eb3e7ec6c0206a6a2f1ec7c37ef9dc27b"
+    }
+  ],
+  "summary": "Edition77 remains aligned across the exact Library master, GitHub release and existing published Site. Fresh description, offline-package, original-base and hosted-source/city-record checks passed. No new eligible public geographic effect or pending atlas handoff. Offline browser suite remains unverified because Chromium is missing and its official download returned HTTP403; three original derivative identities remain inaccessible. No owner edits, publication or gameplay advancement.",
+  "validation": {
+    "same_repository": true,
+    "draft_main_marker_only": true,
+    "request_marker_sha": "dcd12edaa143f52895f50ae3ca14defb0df791fc",
+    "definition_pin": "8b5e313836d33a90a10978e80853f8400ec3ae7c",
+    "profile_pin": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry_pin": "1278635727c1e00435f34113e5cda0891798ca47",
+    "production_and_smoke_verified": true,
+    "cooperative_writer": "IDLE; receipt-only writes",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_effects": 0
+  },
+  "release": {
+    "edition": 77,
+    "master_library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "master_version": 77,
+    "master_bytes_from_library_metadata": 51462031,
+    "master_sha256_from_prior_verified_release": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+    "fresh_master_byte_hash_verified": true,
+    "site_project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+    "site_version": 8,
+    "source_commit": "ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3",
+    "deployment_id": "appgdep_6b1b2307d0a88191a750a4e48a89d826",
+    "deployment_status": "succeeded",
+    "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
+    "unpublished_newer_site_version": false,
+    "master_sha256": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+    "original_map_sha256": "5e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767",
+    "original_map_dimensions": [
+      1774,
+      887
+    ],
+    "hosted_source_assets_verified": 36,
+    "city_records_verified": 34
+  },
+  "commands": [
+    {
+      "command": "python3 -m automation.domain_watermarks",
+      "exit_code": 0,
+      "output_sha256": "506ad57a3b3aba3724482b3518f6842003f416e3a22bf21aeaeae595512395f1",
+      "result": {
+        "continuity": {
+          "status": "UNCHANGED_VERIFIED",
+          "pending": []
+        },
+        "characters": {
+          "status": "UNCHANGED_VERIFIED",
+          "pending": []
+        },
+        "npcs": {
+          "status": "UNCHANGED_VERIFIED",
+          "pending": []
+        },
+        "quests": {
+          "status": "UNCHANGED_VERIFIED",
+          "pending": []
+        },
+        "estates": {
+          "status": "UNCHANGED_VERIFIED",
+          "pending": []
+        },
+        "shops": {
+          "status": "UNCHANGED_VERIFIED",
+          "pending": []
+        },
+        "world_atlas": {
+          "status": "SOURCE_REVIEW_REQUIRED",
+          "pending": []
+        },
+        "rules": {
+          "status": "SOURCE_REVIEW_REQUIRED",
+          "pending": []
+        }
+      }
+    },
+    {
+      "command": "python3 -B automation/check_atlas_descriptions.py",
+      "exit_code": 0,
+      "output_sha256": "8a25a5421f1c410b082e9c7ec8a8af49fda81e3542d068e04d8f502f4d30b4c0",
+      "result": "1564 descriptions match complete independent ADS-1 reviews. Recorded scores 85.5–100; all declared publication gates pass. Coverage, fingerprints and arithmetic verified; no automatic prose grading.\n"
+    },
+    {
+      "command": "python3 -B automation/atlas_package.py --check",
+      "exit_code": 0,
+      "output_sha256": "c7bf6b53e063a7fe6f73b2af539e1ae1f386901c17cf49894f16b2fb3e0e1766",
+      "result": "Edition 77 verified. 34 cities, 1564 descriptions, 152 files.\n"
+    },
+    {
+      "command": "python3 automation/atlas_browser.py",
+      "exit_code": 1,
+      "output_sha256": "59a7ad258abe4baf85207df8a76ab169e233c4ad4a9305ea48b530ad7beb560b",
+      "result": "n/lib/python3.12/site-packages/playwright/_impl/_sync_base.py\", line 115, in _sync\n    return task.result()\n           ^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_browser_type.py\", line 97, in launch\n    await self._channel.send(\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py\", line 76, in send\n    return await self._connection.wrap_api_call(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py\", line 632, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.Error: BrowserType.launch: Executable doesn't exist at /home/agent/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     playwright install                                     ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝\n"
+    },
+    {
+      "command": "python3 automation/build_atlas_site.py <materialized-version77-master> <fresh-site-checkout> --check --records-dir content/city-maps",
+      "exit_code": 0,
+      "result": "36 assets and 34 city records match. Fresh Site source HEAD ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3."
+    },
+    {
+      "command": "python3 automation/atlas_browser.py --chromium /usr/bin/chromium",
+      "exit_code": 1,
+      "result": "Wrapper target /usr/lib/chromium/chromium missing; suite not executed."
+    },
+    {
+      "command": "python3 -m playwright install chromium",
+      "exit_code": 1,
+      "result": "Official Chromium download failed HTTP403; no offline browser installed."
+    }
+  ],
+  "executed_checks": [
+    {
+      "operation": "Exact Library master read/download/hash",
+      "result": "Version77, 51462031 bytes, SHA256 711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa. Original1774x887 base hash 5e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767 preserved."
+    },
+    {
+      "operation": "Sites current metadata, saved versions, source checkout and deployment",
+      "result": "Active Site, latest version8 and succeeded deployment match exact existing release. No newer saved version pending."
+    },
+    {
+      "operation": "Pinned openHot at start and before result",
+      "result": "Revision0, pending0, unchanged exact accepted and owner checkpoint; no writes."
+    },
+    {
+      "operation": "Scoped source diff since prior atlas tested commit 3a493a15541a3e26276a91ad3e9a7a5447b4ca07",
+      "result": "World, atlas content/assets, estate and market source paths unchanged. Changed private quest index describes unplayed preparation and grants no public geographic knowledge. All four ATLAS-PENDING sources retain prior eligibility/holds; no new public effect. Atlas handoff directory unchanged, sole request complete."
+    }
+  ],
+  "browser_verification": {
+    "status": "unverified_this_run",
+    "reason": "Offline runtime unavailable. Prior live four-section/search results retained in prior Dec14 receipt as historical evidence, not claimed rerun.",
+    "prior_receipt": "automation/jobs/results/JOB-SCHEDULED-ATLAS-20261214.json"
+  },
+  "queue_review": {
+    "atlas": "Sole HANDOFF-D320-ATLAS-MINOR-JURISDICTION-TEXT-001 complete; no pending request.",
+    "pending_tables": "Scoped comparison of all four ATLAS-PENDING sources and changed private preparation found no newly eligible public effect. Existing holds remain untouched."
+  },
+  "blockers": [
+    {
+      "scope": "offline_browser_validation",
+      "reason": "Playwright browser binary missing; /usr/bin/chromium wrapper target missing; official browser installation failed HTTP403. No offline browser test pass claimed.",
+      "next_trigger": "Separately authorized future pass or explicit evidence-preserving retry with a working Chromium runtime."
+    },
+    {
+      "scope": "legacy_derivatives",
+      "ids": [
+        "libfile_9b506d61a5208191aaa86f32100ecfe0",
+        "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+        "libfile_58d6beffe2c481918bffb5c188806a48"
+      ],
+      "evidence": "Fresh exact-ID reads not visible; scoped title rediscovery did not locate original identities. Offline GitHub world exports remain distinct from those identities.",
+      "next_trigger": "Original access restored or explicit replacement identity authorization."
+    }
+  ],
+  "owner_refs": [
+    {
+      "path": "content/atlas-index.json",
+      "blob": "cb49910a0f4c6d15fcc0e1f6f5503450e86e1ed3"
+    },
+    {
+      "path": "assets/README.md",
+      "blob": "af4b01fa59659706b66c202780fcf3703b6bff22"
+    },
+    {
+      "path": "atlas/manifest.json",
+      "blob": "69d1ddbe80beb972426f57c8282ecd9c6ace5160"
+    },
+    {
+      "path": "atlas/README.md",
+      "blob": "ff351e2ab3bdc5cd49d0cb778d7e40a89215ed31"
+    },
+    {
+      "path": "campaign/continuity/campaign-state.md",
+      "blob": "bddb93c886db96d708dceddb158ad719598b07c7"
+    }
+  ],
+  "changed_owner_paths": [],
+  "next_trigger": "Existing separately authorized atlas pass with working browser and original derivative access, or explicit evidence-preserving retry. Do not rerun this claimed request.",
+  "safeguards": {
+    "original_map_unchanged": true,
+    "gameplay_unchanged": true,
+    "no_auto_merge": true,
+    "no_other_jobs_invoked": true,
+    "no_automation_changes": true
+  }
 }
