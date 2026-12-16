@@ -5,10 +5,158 @@
   "mode": "scheduled",
   "pr_number": 118,
   "request_sha": "9b917c59de1ee9e21c6668698dd7e17051a651b5",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr118-81f18d5c",
   "started_at": "2026-12-16T08:57:20Z",
-  "claim_expires_at": "2026-12-16T09:26:20Z",
-  "advances_gameplay": false
+  "claim_expires_at": null,
+  "advances_gameplay": false,
+  "completed_at": "2026-12-16T09:01:30Z",
+  "delivery_id": "81f18d5c-f92e-11f1-92f4-a68682db7cd4",
+  "tested_sha": "37e2f6569d1e75ee991590c9c78c22c9757c0386",
+  "phase_commits": [
+    {
+      "phase": "claim",
+      "commit": "ff7473c120c7737df1dcdc0a7888c986703a4e27"
+    }
+  ],
+  "summary": "Edition 77 metadata remains aligned across the existing Library master, GitHub release and published Site. Live navigation through all four sections and cross-atlas search opening a city landmark passed. No newly eligible public geographic effect was identified. Local command execution is unavailable, so fresh Python validation, byte hashing, offline browser and Site source comparison remain unverified. Three original derivative identities remain inaccessible. No owner edits, publication or gameplay advancement.",
+  "validation": {
+    "same_repository": true,
+    "draft_main_marker_only": true,
+    "request_marker_sha": "9b917c59de1ee9e21c6668698dd7e17051a651b5",
+    "definition_pin": "8b5e313836d33a90a10978e80853f8400ec3ae7c",
+    "profile_pin": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry_pin": "1278635727c1e00435f34113e5cda0891798ca47",
+    "production_and_smoke_verified": true,
+    "cooperative_writer": "IDLE; receipt-only writes",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_effects": 0,
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "runtime_bundle_blob": "70ad7645ecdfd095503fb60b492519811a5c01f8"
+  },
+  "release": {
+    "edition": 77,
+    "master_library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "master_version": 77,
+    "master_bytes_from_library_metadata": 51462031,
+    "master_sha256_from_prior_verified_release": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+    "fresh_master_byte_hash_verified": false,
+    "site_project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+    "site_version": 8,
+    "source_commit": "ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3",
+    "deployment_id": "appgdep_6b1b2307d0a88191a750a4e48a89d826",
+    "deployment_status": "succeeded",
+    "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
+    "unpublished_newer_site_version": false,
+    "fresh_hosted_source_assets_verified": false,
+    "original_map_hash_and_registration": "Retained existing release evidence only; no fresh byte-level verification this run."
+  },
+  "commands": [],
+  "runtime_attempts": [
+    {
+      "operation": "exec_command process creation",
+      "status": "failed_before_execution",
+      "error": "exec-server rejected request (-32603): No such file or directory (os error 2)"
+    }
+  ],
+  "executed_checks": [
+    {
+      "operation": "Exact Library master metadata and content-prefix read",
+      "result": "Original ID visible, version 77, 51462031 bytes, last modified 2026-12-10T22:07:35.996819Z; HTML prefix readable. Full bytes not materialized or hashed."
+    },
+    {
+      "operation": "Sites get_site, list_site_versions and get_deployment_status",
+      "result": "Existing project active, latest saved version 8, source commit and succeeded deployment match recorded release. No newer saved version awaiting publication."
+    },
+    {
+      "operation": "Pinned openHot at start and before result",
+      "result": "Identical accepted and posted owner checkpoint, revision 0, pending 0; read-only."
+    },
+    {
+      "operation": "Complete GitHub source comparison from 447ee777d6f2ff83984160045089b68736994278 to tested_sha",
+      "result": "World, atlas content/assets, estate, shop, live/checkpoint and atlas handoff sources unchanged. Changed quest material is private preparation and grants no new public geographic knowledge. Existing pending scopes and release triggers retained."
+    },
+    {
+      "operation": "Atlas handoff directory and exact result read",
+      "result": "Sole HANDOFF-D320-ATLAS-MINOR-JURISDICTION-TEXT-001 remains complete; result blob f3f323e9b4771548f9be5c5489ca71f33aa5a94d. No pending atlas request."
+    },
+    {
+      "operation": "Exact legacy derivative ID reads and scoped Library title rediscovery",
+      "result": "All three original derivative IDs remain not visible; title search did not recover the original identities. No replacement identities created."
+    }
+  ],
+  "browser_verification": {
+    "status": "passed_scoped_live_navigation",
+    "method": "Cloud browser UI; observed current rendered pages and followed visible controls",
+    "checks": [
+      "World map rendered with known-hemisphere view and 329 gazetteer entries.",
+      "City maps directory opened and displayed 34 cities.",
+      "States & polities opened and displayed 29 major states and 150 minor polities.",
+      "Journeys opened and displayed 13 journey notes and 14 mapped routes.",
+      "Header search Copper Hart returned world-place and city-landmark results; city-landmark link opened Orsaven, existing-006, selected Copper Hart in Eastgate Ward with 24 districts and 87 pins.",
+      "City Layers control expanded and exposed six checkbox controls."
+    ],
+    "result_url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=search&q=Copper+Hart&city=orsaven&place=existing-006",
+    "limits": "Does not substitute for the offline browser suite, full visual or export checks, exact byte hashes, or hosted-source/master comparison."
+  },
+  "queue_review": {
+    "atlas": "No pending request; sole exact handoff receipt complete.",
+    "pending_tables": "Existing four ATLAS-PENDING source scopes unchanged since prior review; no new release event identified. Undelivered/conflicting effects retain their existing holds. No new APPLIED acknowledgments."
+  },
+  "blockers": [
+    {
+      "scope": "fresh_local_validation",
+      "reason": "Command runner failed before process creation. Fresh check_atlas_descriptions.py, atlas_package.py --check, atlas_browser.py, build_atlas_site.py --check, full master byte hash and base registration checks could not execute. Earlier successful validator results are historical evidence only.",
+      "next_trigger": "A separately authorized future pass or explicit evidence-preserving retry with a working command runtime and access to the exact master and existing Site source."
+    },
+    {
+      "scope": "legacy_derivatives",
+      "ids": [
+        "libfile_9b506d61a5208191aaa86f32100ecfe0",
+        "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+        "libfile_58d6beffe2c481918bffb5c188806a48"
+      ],
+      "reason": "Exact original Library identities not visible and scoped title rediscovery did not recover them.",
+      "next_trigger": "Restore original access or explicitly authorize replacement identities."
+    }
+  ],
+  "owner_refs": [
+    {
+      "path": "content/atlas-index.json",
+      "blob": "cb49910a0f4c6d15fcc0e1f6f5503450e86e1ed3"
+    },
+    {
+      "path": "assets/README.md",
+      "blob": "af4b01fa59659706b66c202780fcf3703b6bff22"
+    },
+    {
+      "path": "atlas/manifest.json",
+      "blob": "69d1ddbe80beb972426f57c8282ecd9c6ace5160"
+    },
+    {
+      "path": "atlas/README.md",
+      "blob": "ff351e2ab3bdc5cd49d0cb778d7e40a89215ed31"
+    },
+    {
+      "path": "campaign/continuity/campaign-state.md",
+      "blob": "bddb93c886db96d708dceddb158ad719598b07c7"
+    },
+    {
+      "path": "campaigns/valenthia/live/current.json",
+      "blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+    }
+  ],
+  "changed_owner_paths": [],
+  "prior_evidence": "automation/jobs/results/JOB-SCHEDULED-ATLAS-20261215.json; prior tests are not claimed as fresh execution.",
+  "next_trigger": "Existing separately authorized atlas pass after runtime/access restoration, or explicit evidence-preserving retry referencing this receipt. Do not rerun this claimed request automatically.",
+  "safeguards": {
+    "original_map_unchanged": true,
+    "gameplay_unchanged": true,
+    "no_auto_merge": true,
+    "no_other_jobs_invoked": true,
+    "no_automation_changes": true
+  }
 }
