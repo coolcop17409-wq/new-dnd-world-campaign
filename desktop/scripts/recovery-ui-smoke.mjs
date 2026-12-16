@@ -10,7 +10,7 @@ import {CampaignStore} from '../src/store.mjs';
 import {loadBundledContent} from '../src/content.mjs';
 import {makeExercise,decline} from '../tests/fixtures/recovery.mjs';
 
-const root=fileURLToPath(new URL('../',import.meta.url)),data=realpathSync(mkdtempSync(join(tmpdir(),'sdnd-ui-integrity-')));
+const root=fileURLToPath(new URL('../',import.meta.url)),data=realpathSync.native(mkdtempSync(join(tmpdir(),'sdnd-ui-integrity-')));
 const saveFolder=join(data,'campaigns');
 const store=new CampaignStore(saveFolder),game=new GameService({store,content:loadBundledContent(),conversationMode:'open'});
 const id=await makeExercise(game),battle=await makeExercise(game,true),before=store.load(battle);
@@ -77,5 +77,5 @@ try{
  throw e;
 } finally{
  if(app)await app.close();
- if(dirname(data)===realpathSync(tmpdir())&&basename(data).startsWith('sdnd-ui-integrity-'))rmSync(data,{recursive:true,force:true});
+ if(dirname(data)===realpathSync.native(tmpdir())&&basename(data).startsWith('sdnd-ui-integrity-'))rmSync(data,{recursive:true,force:true});
 }

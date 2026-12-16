@@ -10,11 +10,13 @@ import {loadBundledContent} from '../src/content.mjs';
 
 export async function importLegacySave(app,page,options){
   await page.waitForFunction(()=>!!window.game);
-  const profile=await app.evaluate(({app})=>app.getPath('userData'));
-  assert.equal(dirname(realpathSync(profile)),realpathSync(tmpdir()));
+  // Electron expands Windows short paths (RUNNER~1), while TMP can retain
+  // the alias. Resolve both sides with the same OS path implementation.
+  const profile=realpathSync.native(await app.evaluate(({app})=>app.getPath('userData')));
+  assert.equal(dirname(profile),realpathSync.native(tmpdir()));
   assert.match(basename(profile),/^sdnd-/);
   const folder=await page.evaluate(async()=>(await window.game.invoke('bootstrap')).data.saveFolder);
-  assert.equal(realpathSync(folder),join(realpathSync(profile),'campaigns'));
+  assert.equal(realpathSync.native(folder),join(profile,'campaigns'));
   const dir=mkdtempSync(join(tmpdir(),'sdnd-legacy-ui-'));
   try{
     const path=join(dir,'legacy.sdndsave');

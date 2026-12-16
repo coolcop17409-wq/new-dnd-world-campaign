@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtempSync,rmSync} from 'node:fs';
+import {mkdtempSync,realpathSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
@@ -27,7 +27,9 @@ const response = (...calls) => ({id:randomUUID(),text:'',toolCalls:calls,output:
 }))});
 const say = text => ({...response(),text,output:[{type:'message',role:'assistant',content:[{type:'output_text',text}]}]});
 function setup(t,imported=null) {
-  const root = mkdtempSync(join(tmpdir(),'level-chat-'));
+  // macOS may expose its temporary directory through /var. Give the
+  // reference caches the real test directory, as the desktop harness does.
+  const root = realpathSync(mkdtempSync(join(tmpdir(),'level-chat-')));
   const store = new CampaignStore(join(root,'save'));
   t.after(()=>{store.close();rmSync(root,{force:true,recursive:true});});
   const rounds = [],requests = [],reviews = [];

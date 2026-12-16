@@ -5,7 +5,7 @@ import {tmpdir} from 'node:os';
 import assert from 'node:assert/strict';
 import {fillLevelOneFighter} from './creator-ui-smoke.mjs';
 
-const data=realpathSync(mkdtempSync(join(tmpdir(),'sdnd-first-adventures-')));
+const data=realpathSync.native(mkdtempSync(join(tmpdir(),'sdnd-first-adventures-')));
 const executablePath=process.argv[2];
 const env={...process.env,SDND_TEST_USER_DATA:data};
 delete env.SDND_TEST_PROVIDER;
@@ -176,6 +176,6 @@ try{
   console.log(result.version,result.buildId,'resumed on the exact starting choice');
 }finally{
   await app?.close();
-  if(basename(data).startsWith('sdnd-first-adventures-')&&realpathSync(join(data,'..'))===realpathSync(tmpdir()))
+  if(basename(data).startsWith('sdnd-first-adventures-')&&realpathSync.native(join(data,'..'))===realpathSync.native(tmpdir()))
     rmSync(data,{recursive:true,force:true,maxRetries:5});
 }
