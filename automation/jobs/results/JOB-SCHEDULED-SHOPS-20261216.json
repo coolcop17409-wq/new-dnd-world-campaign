@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-SHOPS-20261216",
+  "lane": "shops",
+  "mode": "scheduled",
+  "pr_number": 121,
+  "request_sha": "8cb9f134578abdee3f3cb0bb0343a438650b4567",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr121-05827e70",
+  "claim_expires_at": "2026-12-16T15:23:06Z",
+  "started_at": "2026-12-16T14:53:06Z",
+  "advances_gameplay": false,
+  "phase_commits": {},
+  "summary": "Authenticated shops pass claimed; verifying accepted cutoff, market coverage, due reviews and own handoffs."
+}
