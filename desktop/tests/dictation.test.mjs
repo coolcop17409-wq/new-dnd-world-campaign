@@ -131,6 +131,8 @@ test('insertion preserves selection, spacing, existing text and caret position',
   assert.equal(insertDictation('Test','  ',0,4).value,'Test');
 });
 if(process.platform==='win32')test('basic speech accepts in-memory audio from the Windows synthesizer when available',async t=>{
+  // A cold Windows runner can take more than 20 seconds to initialize
+  // System.Speech. Bound sample generation like the recognition process.
   const speech=spawnSync(join(process.env.SystemRoot,'System32','WindowsPowerShell','v1.0','powershell.exe'),
     ['-NoProfile','-NonInteractive','-Command',String.raw`$ErrorActionPreference='Stop'
     Add-Type -AssemblyName System.Speech
@@ -142,7 +144,8 @@ if(process.platform==='win32')test('basic speech accepts in-memory audio from th
     $s.Speak('Please open the door and look outside.')
     $s.SetOutputToNull()
     [Console]::Write([Convert]::ToBase64String($m.ToArray()))
-    $s.Dispose()`],{timeout:20000,encoding:'utf8'});
+    $s.Dispose()`],{timeout:90000,windowsHide:true,encoding:'utf8'});
+  assert.ifError(speech.error);
   if(speech.status===3){t.diagnostic('Windows speech audio test unavailable');return;}
   assert.equal(speech.status,0,speech.stderr);
   const result=await basicTranscript(Buffer.from(speech.stdout.trim(),'base64'),new AbortController().signal);
