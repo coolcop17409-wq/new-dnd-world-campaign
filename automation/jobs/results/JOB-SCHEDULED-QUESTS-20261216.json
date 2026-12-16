@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-QUESTS-20261216",
+  "lane": "quests",
+  "mode": "scheduled",
+  "pr_number": 120,
+  "request_sha": "a6100f1007249cfbff0f97cd76edcc21ed5b21b5",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "opened-pr120-7bebc726",
+  "claim_expires_at": "2026-12-16T13:24:00Z",
+  "started_at": "2026-12-16T12:56:00Z",
+  "source_commit": "53b68edca9a77be2cfd5984b092124b24e58799a",
+  "advances_gameplay": false,
+  "phase_commits": {},
+  "summary": "Authenticated specialist request; scoped quest preparation and verification in progress."
+}
