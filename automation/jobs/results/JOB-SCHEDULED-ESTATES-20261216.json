@@ -5,10 +5,125 @@
   "mode": "scheduled",
   "pr_number": 119,
   "request_sha": "db68cc5e013535d8fc0f46f4a4d93e0bee9f462a",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr119-6b3963cc",
   "started_at": "2026-12-16T10:50:57Z",
-  "claim_expires_at": "2026-12-16T11:20:00Z",
-  "advances_gameplay": false
+  "claim_expires_at": null,
+  "advances_gameplay": false,
+  "completed_at": "2026-12-16T10:53:47Z",
+  "delivery_id": "6b3963cc-f93e-11f1-9197-910eb41953c6",
+  "tested_sha": "8b20363b9792bdb2573877c0c1161053398dd661",
+  "source_commit": "a60c55c06a41bf61cfec9bcc4f724e4b6cb5f6f0",
+  "phase_commits": [
+    {
+      "phase": "central_claim",
+      "commit": "340ce76c04e4fed3ac9da5edfe634e4c71d8acc3"
+    }
+  ],
+  "summary": "Verified unchanged estate sources and accepted cutoff. Seven accounts remain covered through full Day461 and elapsed Day462 11:00; all 69 open order references resolve. Fresh execution of the repository planner core returned UNCHANGED_VERIFIED and routine-accrual generation returned PASS with zero rows. No new elapsed opportunity or changed authority supports an owner posting. Existing partial handoff dependencies remain open.",
+  "verification": {
+    "executor_sha": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition_sha": "74c626582e42d5dfb572686223e6e417adf11893",
+    "request_sha": "db68cc5e013535d8fc0f46f4a4d93e0bee9f462a",
+    "marker_sha": "35ed15072f55bb5eb37160c61f6a06d275337d65",
+    "instance_route": {
+      "campaign_id": "valenthia",
+      "profile_blob": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+      "profile_path": "campaigns/valenthia/profile.json",
+      "registry_blob": "1278635727c1e00435f34113e5cda0891798ca47",
+      "worker_scope": "legacy_valenthia"
+    },
+    "activation_smoke_verified": true,
+    "transport": "Same repository 1464574445, open draft PR119, expected branch and base main, marker-only diff with exact request blob; source commit equals queue commit parent; prior receipt absent at guarded base.",
+    "live": {
+      "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "revision": 0,
+      "pending_count": 0,
+      "head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+      "bundle_blob": "70ad7645ecdfd095503fb60b492519811a5c01f8",
+      "read_before_and_after": true
+    },
+    "source_pin_count": 420,
+    "changed_paths": [],
+    "planner_status": "UNCHANGED_VERIFIED",
+    "prior_verified_commit": "4c4d82c3f26a33c1e8652f715d2bfd4c099efc09",
+    "prior_proof_validation": "Fresh GitHub compare confirms validated commit is ancestor (80 ahead, 0 behind). Complete old/current Git trees retrieved. Python verified exact prior source set, original covered request and no pending effects; current estate plan validates prior command receipts and identical full 420-pin source set.",
+    "materialized_input_validation": "Nine connector-fetched files independently matched Git blob hashes before successful run. CSV CRLF serialization mismatch in initial local materialization was detected, exact bytes restored from connector content, then all hashes passed.",
+    "writer": {
+      "state": "IDLE",
+      "source_blob": "f35aadf5add3d1516082f51b9b37e4c8ce44a8b1",
+      "owner_lease_taken": false,
+      "reason": "Administrative receipt only; no owner changes."
+    }
+  },
+  "commands": [
+    {
+      "command": "python verified119/check.py",
+      "exit_code": 0,
+      "driver_sha256": "03fe8bd466232056b6752323df7198b1e766c1369d7b4d8848c884ee160e16e8",
+      "result_sha256": "48ff75d980222eaa929bb933b703fa47fb9f4377deafe0d225cda373fde3c4e5",
+      "method": "Calls unmodified pinned automation.domain_watermarks.plan using connector-supplied exact current and prior Git trees, current head/checkpoint, config and independently checked previous receipt. Calls pinned automation.routine_accruals.generate(load_rates(),461,461,{}) with zero elapsed closed days; empty existing map cannot affect a zero-day range. Parses actual operational CSV and resolves every open order reference.",
+      "result": {
+        "planner": "UNCHANGED_VERIFIED",
+        "accrual_status": "PASS",
+        "event_count": 0,
+        "conflicts": [],
+        "coverage_accounts": 7,
+        "open_order_refs": 69,
+        "missing_refs": []
+      }
+    }
+  ],
+  "execution_limits": [
+    "Full git-backed domain_watermarks CLI and full ledger/Blackthorn replay were not rerun: exact existing validator evidence was reused by the repository planner after independent source/ancestry validation.",
+    "Direct HTTPS clone failed certificate-chain verification. No TLS checks were disabled; scoped exact files and trees were obtained through the GitHub connector instead.",
+    "No whole-campaign completion or unresolved handoff completion claimed."
+  ],
+  "handoffs": {
+    "reviewed": [
+      "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
+      "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001"
+    ],
+    "preserved": [
+      "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001",
+      "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001"
+    ],
+    "changes": [],
+    "reason": "D338 awaits actual Day464 return; D344 awaits Day462 afternoon retest and separate cart-survey authority. D368 complete preserved; D369 shares existing time/rights gates. No new event or receipt replay."
+  },
+  "coverage": {
+    "accounts": 7,
+    "full_closed_day": 461,
+    "partial_day": 462,
+    "partial_time": "11:00",
+    "open_order_refs": 69,
+    "missing_refs": [],
+    "orders_ending_before_cutoff_day": 0,
+    "day462_endings": "Two current-day Crown/tether orders explicitly specify performance/release after 11:00; no due release before cutoff identified.",
+    "portfolio": "D462-EST-PORTFOLIO preserves all seven stewards' next actions, open commercial and technical gates, and continuing outreach mandate."
+  },
+  "owner_pins": {
+    "data/estate/events.csv": "6b6a304dac25711991d7fdd8ba9c58048b6ee0e7",
+    "data/estate/blackthorn-operations-events.csv": "f5971a0d605c9e7ac11ecfaaf2d3b01893a3e98a",
+    "data/estate/operational-checkpoint.csv": "3de6b8efa4ed8b5bc7912cd524ea544d58711876",
+    "data/estate/routine-accrual-meta.json": "f7d0e507c58f5b6e40fc35b6da48743d68676b1a",
+    "campaign/continuity/rules-estate-economy.md": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
+    "campaigns/valenthia/live/current.json": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+  },
+  "changed_owner_paths": [],
+  "blocker": null,
+  "remaining_dependencies": [
+    "Existing time-gated or authority-gated work remains pending with saved responsible roles and triggers; no account or handoff was closed merely by review."
+  ],
+  "next_trigger": "New accepted campaign time, material source/authority change, or separately authenticated request. Do not rerun this terminal job.",
+  "safeguards": {
+    "advances_gameplay": false,
+    "no_rolls": true,
+    "no_owner_changes": true,
+    "no_auto_merge": true,
+    "no_other_jobs_invoked": true,
+    "no_automation_changes": true
+  }
 }
