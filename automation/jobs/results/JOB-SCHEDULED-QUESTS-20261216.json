@@ -12,6 +12,17 @@
   "started_at": "2026-12-16T12:56:00Z",
   "source_commit": "53b68edca9a77be2cfd5984b092124b24e58799a",
   "advances_gameplay": false,
-  "phase_commits": {},
-  "summary": "Authenticated specialist request; scoped quest preparation and verification in progress."
+  "phase_commits": {
+    "claim": "89c3fd508466b43da85170b7d94031c12a3cd096",
+    "writer_lease": "c727c1577501638419de666cd1b25b7370c7c995",
+    "owners": "bc8a5329ba8ac9d4221fbc8b9d9dfefcf4304b12",
+    "watchdog_generated": "c1fb5e19622af07ee6e13ab031961e839adf85f4"
+  },
+  "summary": "Private preparation verified; quest watchdog and 18 tests passed. Final live-state and released-writer validation pending.",
+  "owner_pins": {
+    "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md": "e7568dcd66d6c5424cb489656a385ed755083638",
+    "prep/dm-only/dm-only-secret-quest-outlines.md": "e7fd57825be7cda5f5beccbe9164c948cfca5039",
+    "prep/dm-only/quest-delivery/arcs.csv": "b2e0444d92c0bf374b8033a182a33856128fb3ad"
+  },
+  "validation_note": "Production runtime check on owner commit reached deployment verification and correctly rejected ACTIVE cooperative writer. Lease now releasing; no runtime defect inferred."
 }
