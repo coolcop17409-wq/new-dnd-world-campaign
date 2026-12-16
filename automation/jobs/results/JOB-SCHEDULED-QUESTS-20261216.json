@@ -5,10 +5,10 @@
   "mode": "scheduled",
   "pr_number": 120,
   "request_sha": "a6100f1007249cfbff0f97cd76edcc21ed5b21b5",
-  "status": "running",
-  "verified": false,
+  "status": "complete",
+  "verified": true,
   "claim_owner": "opened-pr120-7bebc726",
-  "claim_expires_at": "2026-12-16T13:24:00Z",
+  "claim_expires_at": "2026-12-16T13:04:53Z",
   "started_at": "2026-12-16T12:56:00Z",
   "source_commit": "53b68edca9a77be2cfd5984b092124b24e58799a",
   "advances_gameplay": false,
@@ -16,13 +16,111 @@
     "claim": "89c3fd508466b43da85170b7d94031c12a3cd096",
     "writer_lease": "c727c1577501638419de666cd1b25b7370c7c995",
     "owners": "bc8a5329ba8ac9d4221fbc8b9d9dfefcf4304b12",
-    "watchdog_generated": "c1fb5e19622af07ee6e13ab031961e839adf85f4"
+    "watchdog_generated": "c1fb5e19622af07ee6e13ab031961e839adf85f4",
+    "writer_release": "d5a1a2f7bcf4c58babf1c5e78b96d1336c7b3f1b"
   },
-  "summary": "Private preparation verified; quest watchdog and 18 tests passed. Final live-state and released-writer validation pending.",
-  "owner_pins": {
-    "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md": "e7568dcd66d6c5424cb489656a385ed755083638",
-    "prep/dm-only/dm-only-secret-quest-outlines.md": "e7fd57825be7cda5f5beccbe9164c948cfca5039",
-    "prep/dm-only/quest-delivery/arcs.csv": "b2e0444d92c0bf374b8033a182a33856128fb3ad"
+  "summary": "Completed a bounded private quest-preparation pass: reconciled conflicting evidence routes, preserved witness agency and clarified remaining readiness limits. Three private owners independently read back. Fresh quest watchdog and 18 tests passed; released-state deployment verifier passed. No gameplay, public discovery, resources or campaign time changed.",
+  "validation_note": "The separate production Actions job 153437917354 stopped at 'Migration writer not idle' on the ACTIVE-lease owner snapshot. After release, the identical unmodified deployment verifier passed using exact connector-backed source/tree reads. That historical workflow remains failed; later steps in that workflow were not run here. An initial local full quest-suite attempt lacked repository fixture files and failed; the exact-commit GitHub quest suite subsequently passed all18. Public Git fetch failed TLS verification; connector source access was used without disabling verification.",
+  "completed_at": "2026-12-16T13:04:53Z",
+  "tested_sha": "bc8a5329ba8ac9d4221fbc8b9d9dfefcf4304b12",
+  "tested_commit": "bc8a5329ba8ac9d4221fbc8b9d9dfefcf4304b12",
+  "changed_owner_paths": [
+    "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md",
+    "prep/dm-only/dm-only-secret-quest-outlines.md",
+    "prep/dm-only/quest-delivery/arcs.csv"
+  ],
+  "owner_refs": [
+    {
+      "path": "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md",
+      "blob": "e7568dcd66d6c5424cb489656a385ed755083638",
+      "commit": "bc8a5329ba8ac9d4221fbc8b9d9dfefcf4304b12"
+    },
+    {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "blob": "e7fd57825be7cda5f5beccbe9164c948cfca5039",
+      "commit": "bc8a5329ba8ac9d4221fbc8b9d9dfefcf4304b12"
+    },
+    {
+      "path": "prep/dm-only/quest-delivery/arcs.csv",
+      "blob": "b2e0444d92c0bf374b8033a182a33856128fb3ad",
+      "commit": "bc8a5329ba8ac9d4221fbc8b9d9dfefcf4304b12"
+    }
+  ],
+  "source_shas": {
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "request": "a6100f1007249cfbff0f97cd76edcc21ed5b21b5",
+    "definition": "298c2cdc039730feb9e18d2e19279f31ac3265e8",
+    "activation": "fb7be05411d06de7589f3669de6d6f8a6919bfcf",
+    "profile": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "connector_bundle": "70ad7645ecdfd095503fb60b492519811a5c01f8",
+    "active_head": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "owner_checkpoint": "bddb93c886db96d708dceddb158ad719598b07c7",
+    "original": "5f53f74d71971cdbe6afa64948a016187ced554d"
   },
-  "validation_note": "Production runtime check on owner commit reached deployment verification and correctly rejected ACTIVE cooperative writer. Lease now releasing; no runtime defect inferred."
+  "commands": [
+    {
+      "command": "python3 check120.py (repository domain_watermarks.plan over connector-pinned current tree/head/config/watermark)",
+      "exit_code": 0,
+      "result": "UNCHANGED_VERIFIED before edits; 855 exact source pins unchanged; no pending projection. Prior validated commit ancestry verified through GitHub compare."
+    },
+    {
+      "command": "python3 -m unittest automation.test_quest_delivery -v",
+      "execution": "GitHub Actions job 153437921749, exact owner commit",
+      "exit_code": 0,
+      "result": "18 tests passed."
+    },
+    {
+      "command": "python3 -m unittest automation.test_shared_adventure_packages automation.test_continental_packages automation.test_dependency_inventory -v",
+      "execution": "same Actions job",
+      "exit_code": 0,
+      "result": "15 tests passed; no shared package edited or newly certified ready."
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --incremental --write --actions --report",
+      "execution": "same Actions job",
+      "exit_code": 0,
+      "result": "77 arc records; zero watchdog thresholds; exact accepted D462 checkpoint. Changed catalogue invalidated prior cache and required replay. Workflow alone refreshed its cache."
+    },
+    {
+      "command": "repository domain_watermarks.plan after owner publication",
+      "exit_code": 0,
+      "result": "VALIDATION_REQUIRED for exactly the three changed private paths; no pending effects. Fresh watchdog succeeded. No new watermark published because no matching exact validator receipt was generated."
+    },
+    {
+      "command": "node engine/verify-deployment.mjs",
+      "execution": "Released commit d5a1a2f7bcf4c58babf1c5e78b96d1336c7b3f1b, unmodified pinned verifier and modules; read-only Git adapter supplies 13 exact connector-backed tree/blob reads. All 67 materialized current files and five historical blobs verified by Git object hash; no assertion bypass or TLS bypass.",
+      "exit_code": 0,
+      "result": "PRODUCTION_DEPLOYMENT PASS; active revision0; pending0; 681 historical originals unchanged; five lanes; prospective scheme refresh 27 to131; gameplay_advanced=false."
+    },
+    {
+      "command": "activation-pinned connector openHot(main), before and after",
+      "exit_code": 0,
+      "result": "Same checkpoint, revision0, active-head blob and owner coverage; no pending effects or world-news obligations."
+    }
+  ],
+  "validation": {
+    "same_repository": true,
+    "exact_opened_event": true,
+    "draft": true,
+    "base_main": true,
+    "marker_only_diff": true,
+    "request_matches_marker": true,
+    "definition_and_instance_pins": true,
+    "production_and_smoke_gate": true,
+    "central_claim_guarded": true,
+    "owner_batch_expected_head_guarded": true,
+    "independent_owner_readback": true,
+    "writer_released": true,
+    "watchdog_run": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/runs/49802462174",
+    "watchdog_job": 153437921749,
+    "watchdog_generated_commit": "c1fb5e19622af07ee6e13ab031961e839adf85f4",
+    "scope": "Conditional evidence/agency preparation and its routing, not whole-adventure readiness, observed play quality, shared-package adoption, deployment of new code or a full campaign audit."
+  },
+  "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "revision": 0,
+  "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+  "handoff_status": "Only quest request HANDOFF-D337-QUESTS-ANCESTRAL-SEAT-APPROACH-001 remains terminal complete; no duplicate processing.",
+  "readiness_limits": "Private dossier source identity, geography, custody, access and independent corroboration remain open design/HOLD before a committing clue. No new ready hook or paid offer. Existing current-region preparation and prior played-experience correction remain unchanged.",
+  "blocker": null,
+  "next_trigger": "Continue the precise next preparation cursor in the private index on a later authenticated quest request; actual delivery requires an eligible source and player choice. Reassess played quality only after new accepted play."
 }
