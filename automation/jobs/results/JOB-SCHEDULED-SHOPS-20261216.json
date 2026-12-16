@@ -5,12 +5,130 @@
   "mode": "scheduled",
   "pr_number": 121,
   "request_sha": "8cb9f134578abdee3f3cb0bb0343a438650b4567",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr121-05827e70",
-  "claim_expires_at": "2026-12-16T15:23:06Z",
+  "claim_expires_at": "2026-12-16T14:55:33Z",
   "started_at": "2026-12-16T14:53:06Z",
   "advances_gameplay": false,
-  "phase_commits": {},
-  "summary": "Authenticated shops pass claimed; verifying accepted cutoff, market coverage, due reviews and own handoffs."
+  "phase_commits": {
+    "claim": "6ccdc1729d238d6cc00f03421b48fc653175ff69"
+  },
+  "summary": "Verified bounded shops pass through Day462 11:00. Seven market owner blobs unchanged; no due reviews, pending accepted effects or pending shops requests. Existing per-consumer delivery conditions preserved. No owner changes, RNG or gameplay advancement.",
+  "completed_at": "2026-12-16T14:55:33Z",
+  "delivery_id": "05827e70-f960-11f1-8644-425224a54255",
+  "tested_sha": "425e5696e0031e1d71a648d15133b1ac891da66c",
+  "commands": [
+    {
+      "command": "python3 automation/sync_validate.py --scope shops --phase final",
+      "exit_code": 0,
+      "result": {
+        "schema_version": 1,
+        "status": "PASS",
+        "scope": "shops",
+        "phase": "final",
+        "findings": [],
+        "notes": [],
+        "affected_files": [],
+        "source_hashes": {}
+      }
+    },
+    {
+      "command": "python3 automation/magic_shop_review_queue.py --campaign-day 462",
+      "exit_code": 0,
+      "result": {
+        "status": "PASS",
+        "campaign_day": 462,
+        "due_count": 0,
+        "due_reviews": [],
+        "unbound_count": 0,
+        "note": "Queue only. Apply the Magic Shops Rules once for each elapsed due review; this script does not roll, reveal, or post turnover."
+      }
+    },
+    {
+      "command": "Python: exact trusted automation.domain_watermarks.plan on connector-fetched current tree, current head, owner checkpoint, config and prior shops receipt",
+      "exit_code": 0,
+      "result": {
+        "status": "UNCHANGED_VERIFIED",
+        "source_pin_count": 361,
+        "changed_paths": [],
+        "pending": [],
+        "prior_validated_commit": "4c4d82c3f26a33c1e8652f715d2bfd4c099efc09",
+        "prior_commit_ancestor_verified": true,
+        "prior_tree_source_pins_independently_matched": true,
+        "prior_head_and_owner_blobs_match_current": true,
+        "new_watermark_created": false
+      },
+      "execution_note": "Executed planner core locally, not the Git-dependent CLI. Independently checked historical tree and ancestor via GitHub connector."
+    }
+  ],
+  "source_shas": {
+    "trackers/csv/magic-shops/dealers.csv": "9ba7a3d0281dbd6e53ed9aa85efac82fcc9ef075",
+    "trackers/csv/magic-shops/events.csv": "da8fba939bda20a38803f8722a1460139f897b51",
+    "trackers/csv/magic-shops/restock-candidates.csv": "b8addb036484432a00af18cf78a2ab69d04af3ec",
+    "trackers/csv/magic-shops/rules.csv": "75cd47483ee0f1dca3e5399f0048c66c3f7adba6",
+    "trackers/csv/magic-shops/stock.csv": "ea890cfb8b364cceea850d9c674e8a4477f28e3c",
+    "trackers/csv/magic-shops/templates.csv": "3e6e3b2a3f760652bd473580d6435f257bf98fe0",
+    "trackers/csv/magic-shops/v-design-references.csv": "1a25be6b55321d2546e1a44da8a753bc689f20e0",
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition": "21164e045c6e7b2e871ee34941f1fd12d846df09",
+    "config": "5152f771ba9a987e165e22df37bd76fbc2c8e755",
+    "request": "8cb9f134578abdee3f3cb0bb0343a438650b4567",
+    "marker": "14e6d1c90114d620d42c9fcaefaa96f88f921f1c",
+    "profile": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "activation": "fb7be05411d06de7589f3669de6d6f8a6919bfcf",
+    "bundle": "70ad7645ecdfd095503fb60b492519811a5c01f8",
+    "writer_lock": "f955845611b98b8f086402c9d810d8e27f11fe28",
+    "live_head": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "owner_checkpoint": "bddb93c886db96d708dceddb158ad719598b07c7",
+    "watermark": "8e6024825de909167b0e92519ada3560563d06b8"
+  },
+  "validation": {
+    "same_repository": true,
+    "draft": true,
+    "base_main": true,
+    "expected_branch": true,
+    "marker_only_diff": true,
+    "request_and_definition_pins_match": true,
+    "instance_pins_match": true,
+    "production_and_smoke_verified": true,
+    "source_commit_ancestor": true,
+    "prior_result_absent_at_expected_head": "425e5696e0031e1d71a648d15133b1ac891da66c",
+    "claim_readback_verified": true,
+    "cooperative_writer": "IDLE; receipt-only pass, no owner lease needed",
+    "exact_local_git_blobs_verified": 19,
+    "openHot_executed_before_and_after": true,
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "live_revision": 0,
+    "pending_accepted_facts": 0,
+    "due_reviews": 0,
+    "unbound_reviews": 0,
+    "next_dealer_review_day": 463,
+    "pending_shops_requests": 0,
+    "market_owners_unchanged": true,
+    "market_rows": {
+      "dealers": 199,
+      "stock": 188,
+      "events": 693,
+      "templates": 174,
+      "rules": 39,
+      "restock_candidates": 56,
+      "design_references": 25
+    }
+  },
+  "owner_refs": [
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261206-01",
+    "trackers/csv/magic-shops/events.csv#ADMIN-MARKET-D462-20261207-01",
+    "trackers/csv/magic-shops/dealers.csv",
+    "trackers/csv/magic-shops/stock.csv",
+    "automation/handoffs/results/shops/HANDOFF-D435-SHOPS-ELAPSED-DEALER-REVIEWS-001.json"
+  ],
+  "prior_verified_result": "automation/jobs/results/JOB-SCHEDULED-SHOPS-20261215.json",
+  "changed_owner_paths": [],
+  "blocker": null,
+  "next_trigger": "Existing Day463 dealer review after actual accepted elapsed time, or new relevant commitment/source/handoff. Retained live-DM handoffs require actual appropriate contact and knowledge; no delivery inferred.",
+  "limitations": "Current-cutoff market validation and source-pinned reuse only. No fresh whole-catalogue source audit, future-maintenance completion, unrelated audit or generated report publication.",
+  "automation_settings_changed": false
 }
