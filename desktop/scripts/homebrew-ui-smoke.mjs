@@ -1,3 +1,4 @@
+import {importLegacySave} from "./legacy-ui-save.mjs";
 import { _electron as electron } from "playwright";
 import { assertReferencePanelReadOnly } from "./reference-panel-assertions.mjs";
 import { mkdtemp, writeFile, mkdir, realpath } from "node:fs/promises";
@@ -45,18 +46,7 @@ try {
   await page.locator(".creation-rules .homebrew-options input").first().check();
   await page.locator(".creation-rules .homebrew-enrollment input").check();
   await page.locator(".creation-rules summary").click();
-  await page.getByRole("button", { name: "Use a preset", exact: true }).click();
-  await page
-    .locator(".creation-preset")
-    .getByLabel("Campaign name", { exact: true })
-    .fill("TEST FIXTURE — manual Martial Points");
-  await page
-    .locator(".creation-preset")
-    .getByLabel("Character name", { exact: true })
-    .fill("Fixture Martial");
-  await page
-    .getByRole("button", { name: "Create campaign", exact: true })
-    .click();
+  await importLegacySave(app,page,{name:'TEST FIXTURE — manual Martial Points',characterName:'Fixture Martial',homebrewSelection:{martialPoints:true},martialEnrollment:true});
   await page
     .getByRole("heading", { name: "Fixture Martial", exact: true })
     .first()
@@ -175,7 +165,7 @@ try {
         chromiumSandbox: true,
         productionSingletonObserved: process.env.SDND_CLOUD_TCP_ONLY !== "1",
         checks: [
-          "explicit preset homebrew and Martial Points enrollment",
+          "legacy homebrew and Martial Points enrollment",
           "explicit skill and points choice in ordinary chat without an action card",
           "pending manual die faces preserve resources",
           "invalid chat-reported faces preserve the same request and resources",

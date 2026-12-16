@@ -1,5 +1,6 @@
 import { isDeepStrictEqual as equal } from 'node:util';
 import { martialPointMaximum } from './homebrew-rules.mjs';
+import {gainHitPoints,gainSpeed} from './travel-exposure.mjs';
 
 function check(ok, field) {
   if (!ok) throw Object.assign(new Error(`Level-up paused. Check the saved ${field} against the previous build before applying this advancement.`), { code: 'LEVEL_DRIFT' });
@@ -98,8 +99,7 @@ export function mergeLevel(state, { previous, compiled }) {
 
   const hpGain = compiled.hp.max - previous.hp.max;
   check(validCounter(actor.hp) && Number.isInteger(hpGain) && hpGain > 0, 'hit points');
-  actor.hp.max += hpGain;
-  if (actor.hp.current > 0) actor.hp.current += hpGain; // Never revive or clear death saves.
+  gainHitPoints(actor,hpGain);
   updatePools(actor, previous, compiled);
 
   for (const key of ['level', 'class', 'subclass', 'classes', 'classLevels', 'proficiencyBonus', 'abilities']) {
@@ -116,7 +116,8 @@ export function mergeLevel(state, { previous, compiled }) {
     if (previous[key] == null) actor[key] = compiled[key];
     else {
       check(Number.isFinite(actor[key]), key);
-      actor[key] += compiled[key] - previous[key];
+      if(key==='speed')gainSpeed(actor,compiled[key]-previous[key]);
+      else actor[key] += compiled[key] - previous[key];
     }
   }
   const armor = actor.effects?.find(effect => effect.id === 'mage-armor');

@@ -1,8 +1,38 @@
 # Playing Solo DnD World
 
-## Updating to 0.7.0-alpha.6
+## Your first adventure
+
+Choose **Begin a campaign** to build a level 1 character. You can open **World history** or **Stories** beside Settings at any time. The history follows the Convergence, the day several worlds joined, through to the present. Each of the fourteen stories has a separate history note. Closing the library returns you to your draft.
+
+Choose a beginning in **Your story**. The optional **Character interview** can suggest a place based on your answers. You can choose another place and decide whether to add a personal connection. Check the scene, your shared details and the people who know them in **Review**. Original interview drafts and your private biography stay on this computer.
+
+| Continent | Starting place | First glimpse |
+| --- | --- | --- |
+| Arden | Brackenfold, outlying Kheldorn | **The Winter Herd** begins as soldiers drive off the sheep a mountain village needs for winter. |
+| Orath | Occupied Dunwall | In **Wanted Alive**, the occupying army offers a reward for a man who asks you to turn him in before the wrong soldier finds him. |
+| Namarra | Selwick on the mainland Charter Coast | In **The Road Below**, a road collapses beneath a wagon. Four people are alive on a ledge, and someone farther down has heard them. |
+
+You decide whether to help, negotiate, take another route or walk away. Approving a beginning leaves that decision open. Existing campaigns keep their original adventures and history.
+
+Each adventure has two milestones. The DM looks for what your actions accomplish. A rescue, a bargain or a clever way around a fight can count. At a safe pause, the DM tells you when you have earned a level and asks for your choices. You can continue playing and use **Review choices** later. It puts a question in your chat draft. Your current sheet stays in effect until you decide. Leveling up costs no game time and grants no free rest.
+
+Older North Quay saves still open. The original level 3 preset characters lack the character choices needed for automatic advancement.
+
+## Updating the app
 
 Export your campaigns and close all copies of the app before updating. Keep the original exports. Install the x64 update using the same Windows account, then reopen the same campaign. If a response was interrupted, select **Retry response** once on the original message. Do not submit the action again. You can try a separate imported copy of a completed save for experiments.
+
+### Asking about a trip
+
+Ask an OOC question about the last interrupted rest. For new interruptions the game keeps the journey day, end time, elapsed and required minutes and reason, even after the journey ends. Older saves can lack this record. A correction to an unseen draft should give you the full answer without repeating an action or die roll.
+
+### Regional battles
+
+A creature with a verified fixed Multiattack can make its listed strikes against one target. Each hit has its own roll and effects. If the game asks about Shield, choose whether to cast it before damage. Returning to a save keeps the pending attack. The sequence ends when the target goes down. See [the Alpha 10 trial](ALPHA10_TRIAL.md) for current limits.
+
+### Drafting from a card
+
+Open the details for an item, feature, spell or action. Choose **Add to chat draft**, review the wording and add your intended target. You decide when to send. Adding a name keeps your existing draft, including an OOC prefix. If the sheet changed, reopen the card. See the [Alpha 9 playtest notes](ALPHA9_PROGRESS.md) for travel and returning to an older save.
 
 ### Asking a question without playing a turn
 
@@ -22,9 +52,55 @@ If an older copy said your advancement was confirmed but the sheet could not app
 
 > Apply my confirmed milestone: Sorcerer 2, Magic Missile, fixed HP
 
+This exact correction is a **manual milestone override**. It works offline and checks the character choices, but it cannot verify whether you earned the award. The composer and saved reply label it as an override. For normal play, tell the DM about your choices in conversation.
+
 The correction changes only the character and progression record. Time, the pending scene and earlier messages stay intact. Repeating the same target cannot award an extra level.
 
-This works with the desktop character creator's verified 2014 builds, one level at a time in an existing class. Imported live-source characters, old presets without a saved build, switching into a brand new class and incompatible catalogues are outside this feature.
+At a milestone you can take a level in a new class. For example, tell the DM “I want my next level in Fighter and I choose Defense.” The app checks the ability scores required for your current classes and the new one at the time you enter it. A later ability increase cannot qualify an earlier level. The new class starts at level 1 with its multiclass proficiencies and Hit Die. You keep your starting saves, equipment and unspent resources.
+
+An imported character can advance in the local campaign when the original sheet and the current counters agree. Tell the DM which class gets the milestone. For V, “Preview Rogue 6” shows the two remaining expertise choices. “Check whether I can enter Wizard” checks the ability requirements without spending the milestone. The original campaign and its archived sheet stay unchanged.
+
+Use the active chat for imported characters. Older messages in an archive never award levels on their own. If the sheet is missing class, training, spell or Hit Die information needed to verify a gain, the app leaves the level unchanged. Older presets without a saved build still require a supported character record.
+
+In the creator, skill, tool and language options show what you already know and which choices you have selected elsewhere. Existing proficiency can qualify you for expertise. Level-up previews in chat show the same labels and distinguish previously saved choices from current picks.
+
+### News after a quest
+
+The end of a quest can be a quiet moment. News from another storyline may arrive later through a witness or a messenger. The recipient must actually learn it and be able to tell you. A courier arriving elsewhere does not put the report in your journal or commit you to another adventure.
+
+### Companions and unfinished business
+
+In both new and imported campaigns, companions can pursue their own goals while you are elsewhere. They need a reason, information they actually possess, time and a way to act. They can make progress, fail, wait or give up. Opening a save or leaving the app closed does not advance the world.
+
+You can invite a willing local NPC to join in conversation. A new recruit needs established statistics and an agreement to join. They can later leave or decline a trip. For a split party, say who goes where. For example, “I walk to the ridge alone. Reed can decide whether to stay and check the quay records.”
+
+When you meet again, a companion may volunteer a result or ask for your help. You can decline. The journal reflects what you have heard. A job might already have gone to someone else by the time you return. An unanswered offer can lapse, while a job you accepted keeps its agreed terms. A quiet scene or missed meeting never counts as accepting or failing a quest.
+
+### Traveling and resuming a journey
+
+Name the destination, companions and route in chat. For example, “Take the east road with Mara on foot at a normal pace. Check our provisions before we leave.” A local walk uses the established route time. Overland travel also tracks the travel day, terrain, pace, available rations and any riding or draft animals.
+
+The party can stop partway along a route. The location header shows the remaining travel minutes. After a road encounter, describe what you do. Once it is resolved, “Continue along the same road” resumes the saved leg. You can close and reopen an accepted save at that point. The party keeps the time and provisions already spent.
+
+At the end of a travel day, choose where to camp and how to spend the evening. An exposed camp can bring a night encounter. A secured shelter needs evidence. Camping by itself grants no healing. Request a rest separately and say who takes part. If supplies run short, arrange food or feed before continuing.
+
+In an imported campaign, travel uses the campaign's selected encounter rules and current shared stores when available. A short, surveyed bypass in an existing travel day preserves that day's outstanding accounting. Continuing the overland journey settles it.
+
+### Weather and the road
+
+The opening screen and Settings show the desktop version. New arrivals at North Quay see a diver looking for rope. You can approach, inspect the landing or walk away. Existing saves keep their own opening and history.
+
+At normal pace on easy ground, the party covers 24 miles in eight hours. Slow pace covers 18 miles and permits stealth when feasible. Fast pace covers 30 miles and reduces passive Perception by five while traveling. Ordinary mounts do not increase the sustained rate. Difficult ground halves movement once, even if rain also makes the same path difficult.
+
+For example, a 24-mile crossing on difficult ground takes the party 12 miles on the first day. If the path dries overnight, only the remaining 12 miles take another four hours. The header shows the conditions and remaining time while stopped. Mileage appears only for a measured route.
+
+Ask what is observable. Heavy rain can hide a crossing and make a faint call harder to hear. When weather closes a road, wait for a real change or try to clear it. The party stays put until the way opens. A closure itself costs no travel time or provisions. Waiting and resting are separate actions.
+
+Where the region is established, the DM can use the campaign's regional encounter tables. A rolled situation gives the people or creatures a reason to be there. You can choose how to respond. If no grounded situation fits, the DM must resolve the gap with the original result intact.
+
+During extreme heat or cold, the game pauses at the end of each hour on the road. Tell the DM what protection each traveler actually had. For example, mention the spring you refilled at or the cold-weather gear you put on before leaving. Exhaustion can slow the party. When resting, mention what you ate and drank.
+
+If the trail gives way, you can try another route, secure the crossing or accept the risk. The game keeps the original encounter while you decide. A hostile group can be built on the spot using the lead character’s level and the number of participating party members. In mixed-level parties, the planning calculation uses the lead character’s level for everyone. Actual play uses each participant’s own sheet. See [Travel checks and creatures](EXPOSURE.md) for the current limits.
 
 ### Shared references
 
@@ -66,13 +142,13 @@ This is a private alpha for separate local campaigns. You can create a new chara
 
 Install the package for your operating system, then open **Solo DnD World**. Windows uses a normal installer; Linux uses the Debian package or extracted application. Required application runtimes are included. Do not disable your operating system's security checks to launch an unsigned build; signing remains a release task.
 
-Choose **Begin campaign** to build your own character. The creator covers identity, species, background, class and subclass, ability scores, skills and class choices, feats, equipment, spells and final review. Search or filter choices by source. The two original starter characters remain available through **Use a preset**.
+Choose **Begin a campaign** to build your own character. The creator covers identity, species, background, class and subclass, ability scores, skills and class choices, feats, equipment, spells and final review. Search or filter choices by source.
 
 The catalogue uses 2014-era rules and source-specific versions. Species options that grant a flying speed, including flight gained at a later level, and changelings are excluded. A nonflying variant remains available when it has its own supported definition. A class feature or spell granting flight does not ban the class or spell. The species rule applies to newly created characters; it does not rewrite an existing character or Valenthia's campaign.
 
-Choose standard array, 27-point buy, or your own reported ability scores. For hit points, use fixed gains or enter your actual Hit Die rolls after first level. The app does not pretend to roll dice you enter yourself. Select class levels and any multiclass order explicitly; required subclass, proficiency, feat and spell decisions appear as you build. Optional origin customization is an explicit choice. The review calculates the sheet and lists missing or ineligible choices. Character creation remains separate from accepted play: it does not spend a campaign's resources or manufacture past adventures.
+Choose standard array, 27-point buy, or your own reported ability scores. At level 1 your character starts with the maximum Hit Die value, adjusted by Constitution and other bonuses. The creator shows the subclass, proficiency, feat and spell choices your character needs at this level. Optional origin customization is an explicit choice. The review calculates the sheet and lists missing or ineligible choices. Character creation remains separate from accepted play: it does not spend a campaign's resources or manufacture past adventures.
 
-Source references and selected options are saved with your character. The DM can read rules and resolve actions through general local adjudication, including spells and creative approaches outside the older calculators. Selecting a reference does not manufacture an effect: actual eligibility, costs, targets, dice and results must be established. Missing rule evidence or a genuinely unspecified consequential choice is explained in chat. The prepared starter was built around level three; choosing another level does not silently rewrite or rebalance its encounters. Ongoing level-up is separate from initial character creation.
+Source references and selected options are saved with your character. The DM can read rules and resolve actions through general local adjudication, including spells and creative approaches outside the older calculators. Selecting a reference does not manufacture an effect: actual eligibility, costs, targets, dice and results must be established. Missing rule evidence or a genuinely unspecified consequential choice is explained in chat. Ongoing level-up is separate from initial character creation.
 
 You may create separate campaigns with the same account. Existing saves retain their original selected definitions and accepted state when the application or catalogue changes.
 
@@ -131,7 +207,7 @@ The app keeps the last accepted state visible while a response is pending. Draft
 
 Unless you delegate character dice, the app asks for your actual rolls in chat. Reply with the requested faces, for example “I rolled 14.” For several dice, give each face rather than only the total. That reply continues the same pending action; retrying cannot spend or roll twice. Delegating dice does not let the DM choose your speech, spending or actions.
 
-The atlas loads approved world and city map images from a verified GitHub revision. The world and Orsaven images are included for immediate offline use; other known city maps download when selected and remain cached. Choose a map in the Atlas panel and use Expand atlas. Map browsing does not travel, reveal hidden locations or add discoveries. Older tactical diagrams remain separate because their coordinates are not the artwork’s coordinates. The battle map is a display: pan, zoom, grid and annotations do not move your character or make attacks.
+The atlas loads approved world and city maps from a verified GitHub revision. The world and Orsaven maps come with the game for offline use. Other city maps stream when selected and require an internet connection. Choose a map in the Atlas panel and use Expand atlas. Browsing a map leaves your character and discoveries unchanged. Older tactical diagrams have their own coordinates. Panning, zooming, grid changes and annotations do not move your character or make attacks.
 
 Open **Atlas** for illustrated world and city maps. **Scene map** centers on your current place when the city has a verified pin. Turn districts or place labels on as needed. A location without calibrated coordinates has no invented marker. Encounter diagrams are reserved for the active scene. **Center on** returns to the current location after browsing.
 
@@ -139,7 +215,9 @@ Under **Settings and backups** choose **Check recent image searches** for an exp
 
 Chat can show approved GitHub maps, your saved pictures and references from Wikimedia Commons, the Cleveland Museum of Art and ChatGPT web image search. Public searches use a visual description. Image hosts see ordinary network requests. Search and thumbnail checks can use your ChatGPT allowance. A web result needs a successful visual check before it can appear. The original page is linked and reuse rights may be unknown. Check those rights before sharing a save containing images.
 
-Selected pictures are saved locally and travel with exported campaigns. Illustrations never change what happened in play. A voice or a story about a creature can wait until you actually see it. Missing portraits stay missing until the correct likeness is available. Drive galleries require separate access. The app does not generate pictures. See [how images are selected](VISUAL_UPGRADE.md).
+The game loads online illustrations from their sources when you view them. Campaign saves and exports keep source links, captions, credits and fingerprints. The image stays in memory briefly so you can enlarge it without a second request. If you are offline or the original changes or disappears, the picture may be unavailable. Choose **Retry image** to try the source again. Existing local files, approved local portraits and offline map assets are preserved.
+
+Illustrations never change what happened in play. A voice or a story about a creature can wait until you actually see it. Missing portraits stay missing until the correct likeness is available. Drive galleries require separate access. The app does not generate pictures. See [how images are selected](VISUAL_UPGRADE.md).
 
 Project instructions apply to your current character. They preserve player control, genuine dice, selected 2014 rules, knowledge boundaries and independent NPC behavior. V’s history, relationships, exceptions and remote writer are never defaults for another character. The local save remains the sole owner of your campaign. Settings can refresh approved images and project guidance without changing accepted play; an interrupted request retains the versions it originally used.
 
@@ -149,7 +227,13 @@ The Notes & quests panel holds private notes, known quests and people. Edit note
 
 If an older version stopped a reply with `listener.knowledge.push is not a function` or `actor.knowledge.push is not a function`, install 0.5.1 or later, reopen that same campaign and select **Retry response** on the interrupted message. The app uses the pending request and its saved dice. Keep the original message in place.
 
-Choose **Export campaign** to create a complete portable `.sdndsave` backup. Exports include conversation, accepted evidence, pending work, notes, view preferences, pinned campaign content and saved image bytes. They exclude ChatGPT credentials. Keep a separate copy on a drive you control.
+Choose **Export campaign** to create a portable `.sdndsave` backup. Exports include conversation, accepted evidence, pending work, notes, view preferences, pinned campaign content, local images and online illustration references. They exclude ChatGPT credentials. Keep a separate copy on a drive you control.
+
+If the header says **Not saved**, your message is still an editable draft. Restore write access and send it again before closing the window. If the game already stored it, use **Retry response** to resume the same turn with its recorded results. **Return to draft** is available for older setup failures that never reached the DM or performed any actions. You can still read your sheet, consult local references and edit notes while disconnected.
+
+To permanently remove a campaign, open it and choose **Settings and backups → Saves & recovery → Delete campaign**. Check the name, revision and creation date in the confirmation dialog. Cancel is selected by default. Deletion removes the local campaign, including chat, notes and unfinished turns. Other campaigns and exported backup files stay in place.
+
+On a tactical **Scene map**, choose **Add map note**, select a square, type a short reminder and choose **Save map note**. The numbered pins and their Remove buttons belong to this campaign’s map preferences. They never move pieces, select targets or spend a turn. In Settings, the build code identifies the exact installed package for a playtest report.
 
 Choose **Import / restore** to open a backup as a separate campaign. Existing saves and original evidence are preserved. If a backup fails integrity checks, it is rejected without changing your campaigns. Unknown future schemas are also rejected rather than guessed. Future migrations must create a verified backup first.
 

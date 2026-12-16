@@ -33,17 +33,17 @@ export function classSupplementRequirements(ctx) {
       automation: 'reference', supported: false, selections: [...selected] });
   }
   function chooseSkills(c, suffix, label, count, from = skillIds, double = false) {
-    const selected = group(`subclass.${c.id}.${suffix}`, label, 'skill', count, from.filter(id => !skills.has(id)));
+    const selected = group(`subclass.${c.id}.${suffix}`, label, 'skill', count, from.filter(id => !skills.has(id)), {allOptions:from});
     selected.forEach(id => { skills.add(id); if (double) expertise.add(id); });
     record(c, suffix, label, selected);
     return selected;
   }
   function chooseTools(c, suffix, label, count, from = availableArtisans) {
-    const selected = group(`subclass.${c.id}.${suffix}`, label, 'tool', count, from.filter(id => !tools.has(id)));
+    const selected = group(`subclass.${c.id}.${suffix}`, label, 'tool', count, from.filter(id => !tools.has(id)), {allOptions:from});
     selected.forEach(addTool); record(c, suffix, label, selected); return selected;
   }
   function chooseLanguages(c, suffix, label, count) {
-    const selected = group(`subclass.${c.id}.${suffix}`, label, 'language', count, languageIds.filter(id => !languages.has(id)));
+    const selected = group(`subclass.${c.id}.${suffix}`, label, 'language', count, languageIds.filter(id => !languages.has(id)), {allOptions:languageIds});
     selected.forEach(id => languages.add(id)); record(c, suffix, label, selected); return selected;
   }
   function skillOrLanguage(c, from) {

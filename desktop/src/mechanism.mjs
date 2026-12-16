@@ -1,5 +1,6 @@
 // The starter's authored pressure engine. No generated dice, arbitrary state patches,
 // automatic player choices, or assumption that selecting the package played a scene.
+import {actorIsPresent} from './local-interaction.mjs';
 const copy=x=>structuredClone(x);
 const need=(x,message,code='INVALID_ACTION')=>{if(!x)throw Object.assign(new Error(message),{code});};
 const int=(x,min=0,max=100000)=>Number.isSafeInteger(x)&&x>=min&&x<=max;
@@ -56,7 +57,7 @@ export function closeHelperShutter(ctx,args,helpers,{actorId,side}){
  const s=ctx.state,d=definition(ctx);
  need(!s.combat && s.scene.id===d.locationId,'Helper shutter operations require an unopposed approach in the chamber.');
  const helper=actor(s,actorId);
- need(helper && helper!==s.character && !helper.dead && !helper.defeated &&
+ need(actorIsPresent(s,helper) && helper!==s.character && !helper.dead && !helper.defeated &&
    helper.locationId===d.locationId && (s.party.some(a=>a.id===actorId)||s.known.actors.some(a=>a.id===actorId)),
    'Use a known helper actually present at the controls.');
  const agreement=s.world.localAgreements?.[actorId+':help'];

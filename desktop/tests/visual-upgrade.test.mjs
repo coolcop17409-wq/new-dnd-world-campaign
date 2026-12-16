@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mkdtempSync,rmSync,writeFileSync} from 'node:fs';
+import {mkdtempSync,rmSync,readFileSync,existsSync} from 'node:fs';
 import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {createHash} from 'node:crypto';
@@ -40,7 +40,7 @@ function setup(t,rows=[row]){
  return {service:{store,referenceImages},dir,calls,ctx,tool:(name,args)=>executeVisualTool({store,referenceImages},ctx,name,args)};
 }
 
-test('CC0 collection works during Commons outage, caches a previewed image, delivers inline, reopens after transfer',async t=>{
+test('CC0 collection works during Commons outage and streams from a portable reference after transfer',async t=>{
  const {service,ctx,tool,dir,calls}=setup(t);
  const text='A porter shows a brass key.';
  assert.throws(()=>assertVisualCoverage(service,ctx,text),{code:'VISUAL_REVIEW_REQUIRED'});
@@ -67,7 +67,14 @@ test('CC0 collection works during Commons outage, caches a previewed image, deli
  service.store.commit('one',{requestId,expectedRevision:0,state:ctx.state,evidence:ctx.evidence,assistant:text,changed:false});
  const path=join(dir,'portable.sdndsave');service.store.exportCampaign('one',path);
  const restored=service.store.importCampaign(path);
- assert.deepEqual(service.store.getMedia(restored.id,photo.sha256).data,jpg);
+ const saved=service.store.getMedia(restored.id,photo.sha256);
+ assert.equal(saved.data,null);
+ assert.equal(readFileSync(path,'utf8').includes(jpg.toString('base64')),false);
+ assert.equal(existsSync(join(dir,'images','images')),false);
+ const fresh=new ReferenceImages({cacheDir:join(dir,'fresh'),fetchImpl:async url=>{
+   assert.equal(url,download);return new Response(jpg,{headers:{'content-type':'image/jpeg'}});
+ }});
+ assert.deepEqual((await fresh.load(saved.asset.id,saved.asset)).data,jpg);
  assert.equal(service.store.events(restored.id).length,0);
  ctx.evidence={sources:[],outcomes:[]};
  assert.equal(assertVisualCoverage(service,ctx,text).complete,true);
@@ -88,10 +95,10 @@ test('new registry entries require real CC0 flags, strict paths, valid pins and 
    await assert.rejects(ref.load(asset.id,{...asset,...override}),{code:'VISUAL_SOURCE_INVALID'});
  }
  await assert.rejects(ref.search('key',{providers:['https://test.invalid']}),{code:'VISUAL_SOURCE_INVALID'});
- await ref.load(asset.id);
+ const {asset:pinned}=await ref.load(asset.id);
  const different=Buffer.from(jpg);different[different.length-5]^=1;
- writeFileSync(join(dir,'images','images',sha(jpg)+'.bin'),different);
- await assert.rejects(ref.load(asset.id),{code:'VISUAL_SOURCE_INVALID'});
+ const changed=new ReferenceImages({cacheDir:join(dir,'fresh'),fetchImpl:async()=>new Response(different,{headers:{'content-type':'image/jpeg'}})});
+ await assert.rejects(changed.load(asset.id,pinned),{code:'VISUAL_SOURCE_INVALID'});
 });
 
 test('untrusted thumbnails go to an isolated non-tool image request and only in-range matches come back',async t=>{

@@ -1,5 +1,9 @@
 // Private, instance-owned adjudication. Never run from startup, maintenance or panels.
 import {canHear,canSpeak} from './knowledge-boundaries.mjs';
+import {creditNews} from './closure-news.mjs';
+import {STORY_GUIDE,actorSite,prepareStory,personalPlan,recordDevelopment,discloseDevelopment} from './story-initiative.mjs';
+import {actorIsPresent} from './local-interaction.mjs';
+import {currentOffer} from './market-access.mjs';
 import { replayingLegacy } from './domain-activity.mjs';
 import { campaignMoment, campaignStamp, assessPositiveProfitCp, accrueDailyRatesCp, copperToGp } from './campaign-domains.mjs';
 import {ESTATE_GUIDE,resolveEstate,closeEstate,estateContext} from './estate-operations.mjs';
@@ -15,18 +19,20 @@ const sectors=['political','military','religious','criminal','supernatural','eco
 const scopes=['local','city','regional','multi-state','continental','global','companion'];
 const livingEvents = new Set(['undertaking','dispatch','review','sale','deed','settle','opportunity','signal','briefing']);
 export const isLivingEvent=kind=>livingEvents.has(kind);
-const isActorAt=(a,id)=>a?.locationId===id;
+const isActorAt=(a,id)=>a?.locationId===id&&!a.absent&&a.present!==false&&!a.defeated&&!a.dead;
 const moneyKeys=['unitCp','wagesCp','upkeepCp','taxBps','outputPerDay','capacity','product'];
 const dueError='SCHEME_REVIEW_REQUIRED';
 
-export const LIVING_GUIDE=`New local campaigns only. DM-private record_fiction schemas. Use when grounded by actual local history or retrieved shared definitions. No imported outcomes. Read campaign_record_read living by id, or world/living for the ledger.
-undertaking {kind,id,actorId,name,scope:local|city|regional|multi-state|continental|global|companion,sector:political|military|religious|criminal|supernatural|economic|estate|market|personal,goal,constraint,steps,effort,nextDue,triggerId?,template?,templateId?,plan?,check?:{dc,modifier},business?:{product,unitCp,wagesCp,upkeepCp,taxBps,outputPerDay,capacity,payees?:{payroll?,upkeep?,tax?}}}. An NPC or faction's actual lead, finite effort, milestone count and optional uncertain d20 fixed before resolution. nextDue is absolute day*1440+minute. Cite verified sourceRefs, or triggerId of actual event known to lead. Template is a read shared path, local adaptation only. Offer via quest with optional undertakingId separately. Business is an NPC enterprise with daily costs, empty opening stock and cash; no free property or player obligations.
+export const LIVING_GUIDE=`DM-private record_fiction schemas. Imports allow local dispatch, briefing, personal plans, linked story plans and their own review, signal and opportunity steps. Imported source schemes and businesses retain their own resolvers. Use when grounded by actual local history or retrieved shared definitions. No imported outcomes. Read campaign_record_read living by id, or world/living for the ledger.
+undertaking {kind,id,actorId,name,scope:local|city|regional|multi-state|continental|global|companion,sector:political|military|religious|criminal|supernatural|economic|estate|market|personal,goal,constraint,steps,effort,nextDue,triggerId?,knowledgeId?,storyId?,onCompletion?,template?,templateId?,plan?,check?:{dc,modifier},business?:{product,unitCp,wagesCp,upkeepCp,taxBps,outputPerDay,capacity,payees?:{payroll?,upkeep?,tax?}}}. An NPC or faction's actual lead, finite effort, milestone count and optional uncertain d20 fixed before resolution. nextDue is absolute day*1440+minute. Cite verified sourceRefs, or triggerId of actual event known to lead. Template is a read shared path, local adaptation only. Offer via quest with optional undertakingId separately. Business is an NPC enterprise with daily costs, empty opening stock and cash; no free property or player obligations.
 dispatch {kind,id,newsId,recipientId,mode:road|ship|official-courier|guild|temple,minutes}. Established private news to a located NPC via real route.
+For pigeon or magical mode additionally give transport:{senderId,origin,destination,poolId,before,basis} and cite the exact channel source. The actual independent sender must own a verified available dedicated resource. A homing-pigeon pool must name its trained homeLoft. A message-channel pool must name the exact recipientId and destination. One bird or use leaves at dispatch. No implicit reverse service, spellcasting, paired stones, replies or refunds. Review at arrival and hold or end if delivery fails.
 review {kind,id,expectedNextDue,action:attempt|hold|end,nextDue:number|null}. For earliest due living-world plan. Hold requires actual obstruction and next time. Attempt resolves fixed check and effort, or delivers dispatch. Give next time for ongoing work; closes automatically on completion/exhaustion. No offscreen disclosure.
 sale {kind,id,buyerId,quantity,beforeStock,beforeCp}. Actual agreed local sale from enterprise stock. State actual terms and cite interactions. Seller relationship trade agreement sets itemId=id, quantity, amountCp=total. No auto-payment.
 deed {kind,id,beforeCp,priceCp,sellerBeforeCp} actual player purchase with NPC operator retained, trade itemId=deed-<id>, quantity 1. settle {kind,id,account:payroll|upkeep|tax,beforeCashCp,beforeDueCp,amountCp,recipientBeforeCp} pays a pre-established local NPC creditor only from enterprise cash. Player property needs explicit authority.
 ${DELIVERY_GUIDE}
 ${PLAN_GUIDE}
+${STORY_GUIDE}
 ${ESTATE_GUIDE}`;
 
 export function livingContext(state) {
@@ -105,7 +111,7 @@ export function questOwner(state,event,need,requestId) {
     return;
   }
   const owner=state.world.living?.owners.find(o=>o.id===event.undertakingId);
-  need(owner?.type==='undertaking'&&owner.status==='waiting'&&!owner.questId&&owner.actorId===event.offererId&&event.status==='offered'&&
+  need(owner?.type==='undertaking'&&owner.status==='waiting'&&!owner.questId&&!owner.storyId&&owner.actorId===event.offererId&&event.status==='offered'&&
     !state.known.quests.some(q=>q.id===event.id),'Link a new actual offer by an active undertaking’s lead. A private plan cannot backdate an accepted quest.');
   verifyOpeningOffer(state,owner,need);
   owner.questId=event.id;
@@ -114,7 +120,12 @@ export function questOwner(state,event,need,requestId) {
 export async function resolveLiving(service,ctx,args,e,h) {
   const {need,keys,text,safeId,integer,actorById,awake,remember,record,provenance,authorize,money,setMoney}=h;
   const state=ctx.state,now=minute(state.clock),world=state.world;
-  need(ctx.modern&&!state.sourceImport,'Use the imported campaign’s owning domains for this operation.');
+  const localDelivery=e.kind==='dispatch'||e.kind==='briefing'||e.kind==='review'&&
+    world.living?.owners?.some(o=>o.id===e.id&&o.type==='dispatch');
+  const existing=world.living?.owners?.find(o=>o.id===e.id);
+  const localStory=e.kind==='undertaking'?personalPlan(e):
+    ['opportunity','signal','review'].includes(e.kind)&&personalPlan(existing);
+  need(ctx.modern&&(!state.sourceImport||localDelivery||localStory),'Use the imported campaign’s owning domains for this operation.');
   const living=world.living||={version:1,owners:[],ledger:[]};
   const owner=living.owners.find(o=>o.id===e.id),scheme=world.schemes.find(s=>s.id===e.id);
   const eventId=ctx.request.requestId+':'+args.operationId;
@@ -132,13 +143,16 @@ export async function resolveLiving(service,ctx,args,e,h) {
     const n=rows(world.news).find(n=>n.id===e.id);
     const speaker=independent(e.speakerId);
     const delivery=living.owners.find(o=>o.type==='dispatch'&&o.newsId===e.id&&o.recipientId===speaker.id&&o.status==='delivered');
-    need(n&&!n.disclosure&&(replayingLegacy(ctx)?awake(speaker):canSpeak(speaker)&&canHear(state.character))&&isActorAt(speaker,state.scene.locationId||state.scene.id)&&
+    need(n&&!n.disclosure&&(replayingLegacy(ctx)?awake(speaker):canSpeak(speaker)&&canHear(state.character))&&actorIsPresent(state,speaker)&&
       state.known.actors.some(a=>a.id===speaker.id)&&(n.speakerId===speaker.id||delivery),
       'A fresh report requires an actual informed speaker present and known here.');
     const source=delivery?.lastOutcome.eventId||n.sourceEventId;
     const fact={id:eventId,sourceEventId:eventId,speakerId:speaker.id,speakerName:speaker.name,certainty:'reported',text:n.statement};
     state.known.facts.push(fact);
-    n.disclosure={eventId,speakerId:speaker.id,source,at:clone(state.clock)};
+    const disclosure={eventId,speakerId:speaker.id,source,at:clone(state.clock)};
+    discloseDevelopment(state,n.sourceEventId,speaker,eventId,need,{byNews:true});
+    creditNews(ctx,n,disclosure);
+    n.disclosure=disclosure;
     return save({id:n.id,actorId:speaker.id},{speakerId:speaker.id,statement:n.statement,certainty:'reported'},false,false);
   }
   if(e.kind==='settle' && Object.hasOwn(e,'entries')) return resolveEstate(service,ctx,args,e,h,{owner,scheme,now,save,independent});
@@ -152,19 +166,25 @@ export async function resolveLiving(service,ctx,args,e,h) {
   };
   if(e.kind==='undertaking'){
     const required=['kind','id','actorId','name','goal','constraint','sector','scope','steps','effort','nextDue'];
-    keys(e,[...required,'triggerId','template','templateId','plan','check','business'],required);
+    keys(e,[...required,'triggerId','template','templateId','plan','check','business','storyId','knowledgeId','onCompletion'],required);
     const a=independent(e.actorId);
-    need(awake(a)&&a.locationId&&text(e.name,120)&&text(e.goal,1200)&&text(e.constraint,1200)&&scopes.includes(e.scope)&&sectors.includes(e.sector),'Require a located, capable lead, named goal, scope and actual constraints.');
+    const site=personalPlan(e)?actorSite(state,a):a.locationId;
+    need(awake(a)&&site&&text(e.name,120)&&text(e.goal,1200)&&text(e.constraint,1200)&&scopes.includes(e.scope)&&sectors.includes(e.sector),'Require a located, capable lead, named goal, scope and actual constraints.');
     need(integer(e.effort,1,10000)&&integer(e.steps,1,e.effort),'Commit finite effort and reachable progress before attempting a plan.');
-    need(e.triggerId!=null?witnessed(state,a,e.triggerId):args.sourceRefs.length>0,'Require an actual trigger known to this NPC, or verified source references.');
-    const row={...clone(e),type:e.kind,locationId:a.locationId,progress:0};
+    const row={...clone(e),type:e.kind,locationId:site,progress:0};
+    if(personalPlan(row)){
+      need(!state.campaignDomains?.schemes?.[row.id],'Use a distinct local identity. Imported schemes keep their own review history.');
+      prepareStory(state,row,a,witnessed,need);
+    }else{
+      need(e.knowledgeId==null&&e.onCompletion==null&&e.storyId==null,'Link these fields to an actual companion or story plan.');
+      need(e.triggerId!=null?witnessed(state,a,e.triggerId):args.sourceRefs.length>0,'Require an actual trigger known to this NPC, or verified source references.');
+    }
     if(e.templateId!=null){
       need(safeId(e.templateId)&&typeof e.template==='string'&&!living.owners.some(o=>o.templateId===e.templateId),
         'Identify a unique verified shared template. Continue an established adaptation from its local owner.');
       row.definition=await checkTemplate(ctx.worldSnapshot,e.templateId,e.template,e.scope,need);
     }
     if(e.plan!=null)validatePlan(state,row,independent,h);
-    if(e.scope==='companion')need(state.party.some(a=>a.id===e.actorId)&&e.triggerId,'Require an actual companion and a witnessed trigger.');
     if(e.template!=null){
       const source=ctx.evidence.sources.find(s=>s?.path===e.template&&s.gitBlob&&s.sha256&&s.commit===ctx.worldPin?.commit);
       const folder=['global','multi-state'].includes(e.scope)?'continental':e.scope;
@@ -193,9 +213,9 @@ export async function resolveLiving(service,ctx,args,e,h) {
     return schedule(row);
   }
   if(e.kind==='dispatch'){
-    const fields=['kind','id','newsId','recipientId','mode','minutes'];keys(e,[...fields,'afterId'],fields);
+    const fields=['kind','id','newsId','recipientId','mode','minutes'];keys(e,[...fields,'afterId','transport'],fields);
     const news=rows(world.news).find(n=>n.id===e.newsId),recipient=independent(e.recipientId);
-    need(news&&recipient.locationId&&integer(e.minutes,1,525600)&&['road','ship','official-courier','guild','temple'].includes(e.mode),'Use an actual private report, grounded route and travel duration.');
+    need(news&&recipient.locationId&&integer(e.minutes,1,525600)&&['road','ship','official-courier','guild','temple','pigeon','magical'].includes(e.mode),'Use an actual private report, grounded route and travel duration.');
     const previous=e.afterId!=null?living.owners.find(o=>o.id===e.afterId):null;
     need(e.afterId==null||previous?.type==='dispatch'&&previous.status==='delivered'&&previous.newsId===news.id&&
       previous.lastOutcome.route.hops.length<24,'Relay only a verified earlier delivery of the same report.');
@@ -204,8 +224,26 @@ export async function resolveLiving(service,ctx,args,e,h) {
     need(isActorAt(sender,origin)&&awake(sender)&&sender!==recipient&&recipient.id!==news.speakerId,
       'The dispatch needs its actual sender at the origin and a different recipient.');
     need(!living.owners.some(o=>o.newsId===news.id&&o.recipientId===recipient.id&&o.status!=='ended'),'This addressee already has a delivery or a dispatch in transit.');
+    let transport;
+    if(['pigeon','magical'].includes(e.mode)){
+      const data=e.transport,required=['senderId','origin','destination','poolId','before','basis'];
+      keys(data,required,required);
+      const pool=sender.resources?.find(r=>r.id===data.poolId);
+      need(data.senderId===sender.id&&data.origin===origin&&data.destination===recipient.locationId&&origin!==data.destination&&
+        text(data.basis,700)&&pool&&integer(pool.current,1,pool.max)&&pool.current===data.before&&
+        pool.sourceRef&&args.sourceRefs.includes(pool.sourceRef)&&pool.minutes===e.minutes&&
+        !pool.shared&&!pool.spellSlot&&!pool.disabled&&!pool.unavailable,
+        'Verify the sender, actual origin, route duration and available dedicated resource against the cited source.');
+      const pigeon=e.mode==='pigeon';
+      need(pigeon?pool.kind==='homing-pigeon'&&pool.homeLoft===data.destination&&text(pool.loftBasis,500):
+        pool.kind==='message-channel'&&pool.recipientId===recipient.id&&pool.destination===data.destination&&text(pool.channelBasis,500),
+        'A trained home loft or an established magical channel to this actual recipient is required.');
+      transport={...clone(data),sourceRef:pool.sourceRef,...(pigeon?{home_loft:pool.homeLoft,loft_basis:pool.loftBasis}:
+        {channel_basis:pool.channelBasis,availability_basis:data.basis})};
+      pool.current--;
+    }else need(e.transport===undefined,'Use special transport only for a verified bird or magical channel.');
     return schedule({type:e.kind,id:e.id,name:'Deliver report',newsId:news.id,actorId:sender.id,recipientId:recipient.id,mode:e.mode,
-      ...(previous?{afterId:previous.id}:{}),origin:sender.locationId,locationId:recipient.locationId,departed:now,nextDue:now+e.minutes});
+      ...(previous?{afterId:previous.id}:{}),...(transport?{transport}:{}),origin:sender.locationId,locationId:recipient.locationId,departed:now,nextDue:now+e.minutes});
   }
   // Closing an undertaking stops further work. It does not destroy title
   // to the goods already produced or extinguish outstanding obligations.
@@ -222,7 +260,12 @@ export async function resolveLiving(service,ctx,args,e,h) {
     if(e.kind==='deed'){
       const fields=['kind','id','beforeCp','priceCp','sellerBeforeCp'];keys(e,fields,fields);
       const quote=world.localAgreements?.[actor.id+':trade'];
+      const relation=world.directedRelationships?.[actor.id+'->'+player.id];
       need(awake(player)&&(state.scene.locationId||state.scene.id)===owner.locationId&&b.ownerId===actor.id&&
+        (replayingLegacy(ctx)||currentOffer(quote)&&currentOffer(relation)&&currentOffer(relation.agreement)&&
+          relation.agreement.kind==='trade'&&relation.agreement.itemId===quote.itemId&&relation.agreement.quantity===1&&
+          relation.agreement.amountCp===quote.amountCp&&relation.provenance?.requestId===quote.provenance?.requestId&&
+          relation.provenance?.operationId===quote.provenance?.operationId)&&
         quote?.itemId==='deed-'+owner.id&&quote.quantity===1&&quote.withId===player.id&&quote.sourceLocationId===owner.locationId&&quote.amountCp===e.priceCp,
         'A present current owner must agree to the exact title price and continued stewardship.');
       need(integer(e.priceCp,1,100000000)&&money(player)===e.beforeCp&&e.beforeCp>=e.priceCp&&money(actor)===e.sellerBeforeCp&&
@@ -255,7 +298,9 @@ export async function resolveLiving(service,ctx,args,e,h) {
     const price=trade.amountCp;
     const current=(from,to,terms)=>{
       const rel=world.directedRelationships?.[from.id+'->'+to.id];
-      return replayingLegacy(ctx)||rel?.agreement?.kind===terms?.kind&&rel.provenance?.requestId===terms.provenance?.requestId&&
+      return replayingLegacy(ctx)||currentOffer(terms)&&currentOffer(rel)&&currentOffer(rel.agreement)&&
+        rel.agreement.amountCp===terms.amountCp&&rel.agreement.itemId===terms.itemId&&rel.agreement.quantity===terms.quantity&&
+        rel.agreement.kind===terms.kind&&rel.provenance?.requestId===terms.provenance?.requestId&&
         rel.provenance?.operationId===terms.provenance?.operationId;
     };
     need(current(actor,buyer,trade),'The quoted trade terms have been superseded.');
@@ -277,7 +322,7 @@ export async function resolveLiving(service,ctx,args,e,h) {
     buyer.inventory.push({id:itemId,...(replayingLegacy(ctx)?{}:{ownerId:buyer.id,custody:'carried',titleEventId:eventId}),name:b.product,quantity:e.quantity,kind:'goods',equipped:false,source:'Local sale',sourceReferences:clone(owner.provenance.sourceReferences)});
     return save(owner,{buyerId:buyer.id,itemId,quantity:e.quantity,priceCp:price,summary:'Sale of '+e.quantity+' '+b.product+' for '+price+' cp.'},false,buyer!==state.character&&b.ownerId!==state.character.id);
   }
-  const fields=['kind','id','action','expectedNextDue','nextDue'];keys(e,fields,fields);
+  const fields=['kind','id','action','expectedNextDue','nextDue'];keys(e,owner.business?.operations?[...fields,'followUps']:fields,fields);
   need(e.kind==='review'&&e.expectedNextDue===owner.nextDue&&now>=owner.nextDue&&service.dueSchemes(state)[0]?.id===owner.id,'Review the earliest actual deadline with its unchanged cursor.',dueError);
   // Existing owners retain their original review policy. A scoped plan may
   // have several real deadlines within the same elapsed travel interval.
@@ -291,6 +336,8 @@ export async function resolveLiving(service,ctx,args,e,h) {
     need(news&&isActorAt(recipient,owner.locationId)&&(replayingLegacy(ctx)?awake(recipient):canHear(recipient))&&e.nextDue===null,'A delivery needs the addressee present and capable. Hold or end if unreachable.');
     const hop={from:owner.origin,to:owner.locationId,sender:actor.id,recipient:recipient.id,basis:args.basis,mode:owner.mode,
       departed_at:stamp(owner.departed),arrived_at:stamp(now),certainty:'reported'};
+    if(owner.transport)for(const key of ['home_loft','loft_basis','channel_basis','availability_basis'])
+      if(owner.transport[key])hop[key]=owner.transport[key];
     const route={origin:hop.from,destination:hop.to,speaker:recipient.id,occurred_at:campaignStamp(news.at),departed_at:hop.departed_at,arrived_at:hop.arrived_at,heard_at:stamp(now),certainty:'reported',hops:[hop]};
     if(owner.afterId){
       const previous=living.owners.find(o=>o.id===owner.afterId&&o.status==='delivered'&&o.newsId===news.id&&o.recipientId===actor.id);
@@ -322,12 +369,41 @@ export async function resolveLiving(service,ctx,args,e,h) {
       if(owner.progress>=owner.steps)status='completed';
       else if(!owner.effort)status='exhausted';
     }
-    if(owner.business)result.period=owner.business.operations?closeEstate(owner,state,now,result.success===true,need):closePeriod(owner,now,result.success===true,need);
+    if(owner.business?.operations){
+      const o=owner.business.operations;
+      const due=o.leads.filter(l=>l.nextContact!=null&&l.nextContact<=now);
+      const replies=e.followUps??[];
+      need(Array.isArray(replies)&&replies.length===due.length&&new Set(replies.map(r=>r?.leadId)).size===due.length,
+        'Give one actual outcome per due customer contact.');
+      for(const lead of due){
+        const reply=replies.find(r=>r?.leadId===lead.id);
+        need(reply&&['retry','lost','quote'].includes(reply.outcome)&&text(reply.basis,1200),'Record a dated retry, lost customer or actual quote.');
+        const quote=reply.outcome==='quote',lost=reply.outcome==='lost';
+        const required=['leadId','basis','outcome',...(lost?[]:['nextContact']),...(quote?['gradeId','quantity','amountCp']:[])];
+        keys(reply,required,required);
+        need(lost||status==='waiting'&&integer(reply.nextContact,e.nextDue),'Schedule a real follow-up at or after the next business review.');
+        if(quote){
+          const customer=independent(lead.actorId);
+          need(result.success&&lead.stewardId===actor.id&&awake(customer)&&isActorAt(customer,owner.locationId)&&
+            o.grades.some(g=>g.id===reply.gradeId)&&integer(reply.quantity,1,10000)&&integer(reply.amountCp,1,100000000),
+            'Quote only after successful contact with the available buyer at this site.');
+          lead.quote={gradeId:reply.gradeId,quantity:reply.quantity,amountCp:reply.amountCp};
+        }else delete lead.quote;
+        Object.assign(lead,{status:quote?'quoted':reply.outcome,nextContact:reply.nextContact??null,lastContactEvent:eventId});
+      }
+      if(due.length)result.followUps=clone(replies);
+      for(const lead of o.leads.filter(l=>l.nextContact!=null)){
+        if(status!=='waiting')Object.assign(lead,{status:'closed',nextContact:null});
+        else need(lead.nextContact>=e.nextDue,'The next review cannot skip a customer appointment.');
+      }
+      result.period=closeEstate(owner,state,now,result.success===true,need);
+    }else if(owner.business)result.period=closePeriod(owner,now,result.success===true,need);
     result.progress=owner.progress;result.effort=owner.effort;
   }
   result.status=status;
   result.nextDue=status==='waiting'?e.nextDue:null;
   if(owner.plan)clockCheck(owner,result,eventId,need);
+  if(personalPlan(owner))recordDevelopment(state,owner,result,eventId,actor,remember,provenance(ctx,args,true));
   owner.status=scheme.status=status;
   owner.nextDue=scheme.nextDue=result.nextDue;
   if(status!=='waiting')scheme.status='resolved';

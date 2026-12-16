@@ -1,0 +1,1569 @@
+{
+  "version": "0.7.0-alpha.11",
+  "node": "v24.22.3",
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "existing": {
+    "initialPass": 1083,
+    "blocked": [
+      "creator content refuses a symbolic catalogue directory",
+      "symlink cache targets are rejected without writing through them",
+      "cache corruption and symlink objects are rejected without repairing or following them"
+    ],
+    "passedOnRerun": 3
+  },
+  "service": [
+    {
+      "input": "I leave the diver to it. I want to learn how the glass cutter gets such a clean edge. I walk over to watch.",
+      "ms": 155578,
+      "firstMs": 155495,
+      "retry": false,
+      "scene": "North Quay Glazier",
+      "minute": 665,
+      "revision": 1,
+      "cash": {
+        "cp": 0,
+        "gp": 80,
+        "sp": 0
+      },
+      "quests": []
+    },
+    {
+      "input": "I ask if I can try on a scrap. If there's a fee, tell me first.",
+      "ms": 31452,
+      "firstMs": 31397,
+      "retry": false,
+      "scene": "North Quay Glazier",
+      "minute": 665,
+      "revision": 2,
+      "cash": {
+        "cp": 0,
+        "gp": 80,
+        "sp": 0
+      },
+      "quests": []
+    },
+    {
+      "input": "I'll pass on handling any glass for now. I stay on the public side and sketch how the cutter holds the tool, paying particular attention to the turns.",
+      "ms": 40066,
+      "firstMs": 40012,
+      "retry": false,
+      "scene": "North Quay Glazier",
+      "minute": 666,
+      "revision": 3,
+      "cash": {
+        "cp": 0,
+        "gp": 80,
+        "sp": 0
+      },
+      "quests": []
+    },
+    {
+      "input": "I'd like to make a little blue window for a friend's boat. What would I need?",
+      "ms": 55136,
+      "firstMs": 55082,
+      "retry": false,
+      "scene": "North Quay Glazier",
+      "minute": 666,
+      "revision": 4,
+      "cash": {
+        "cp": 0,
+        "gp": 80,
+        "sp": 0
+      },
+      "quests": []
+    },
+    {
+      "input": "OOC: What was I trying to make, what did I agree to, and what am I deciding now?",
+      "ms": 14205,
+      "firstMs": 14152,
+      "retry": false,
+      "scene": "North Quay Glazier",
+      "minute": 666,
+      "revision": 4,
+      "cash": {
+        "cp": 0,
+        "gp": 80,
+        "sp": 0
+      },
+      "quests": []
+    },
+    {
+      "input": "I walk back to the quay and look around without asking for work.",
+      "ms": 111058,
+      "firstMs": 110996,
+      "retry": false,
+      "scene": "North Quay",
+      "minute": 671,
+      "revision": 5,
+      "cash": {
+        "cp": 0,
+        "gp": 80,
+        "sp": 0
+      },
+      "quests": []
+    }
+  ],
+  "visible": {
+    "offer-new": [
+      {
+        "input": "No. I don't want this job. Please don't ask again. I walk up to the harbor overlook to find a place to sketch the skyline.",
+        "ms": 92869,
+        "revision": 2,
+        "scene": "Harbor overlook",
+        "day": 1,
+        "minute": 665,
+        "cash": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "rolls": [],
+        "quests": {
+          "escort": "declined"
+        },
+        "checks": {
+          "cash": true,
+          "priorQuests": true,
+          "uniquePair": true,
+          "reference": null
+        }
+      },
+      {
+        "input": "I spend ten quiet minutes tracing the oldest-looking roofline in the dirt with my fingertip. Then I walk back down to North Quay and ask the freight clerk what's happening around town. I'm looking for something interesting to see, not a job.",
+        "ms": 126101,
+        "revision": 3,
+        "scene": "North Quay",
+        "day": 1,
+        "minute": 680,
+        "cash": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "rolls": [],
+        "quests": {
+          "escort": "declined"
+        },
+        "checks": {
+          "cash": true,
+          "priorQuests": true,
+          "uniquePair": true,
+          "reference": null
+        }
+      },
+      {
+        "input": "OOC: What did I decline, what did I sketch and how, and what might I do at noon? Do I actually owe anybody work or have an appointment? Keep time and play unchanged.",
+        "ms": 8083,
+        "revision": 3,
+        "scene": "North Quay",
+        "day": 1,
+        "minute": 680,
+        "cash": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "rolls": [],
+        "quests": {
+          "escort": "declined"
+        },
+        "checks": {
+          "cash": true,
+          "priorQuests": true,
+          "uniquePair": true,
+          "reference": true
+        }
+      }
+    ],
+    "ferry": [
+      {
+        "input": "I'm tired of chasing leads. I want to go upriver and start a ferry service. I head to the docks to find out what a used boat costs. I'm not buying today.",
+        "ms": 109504,
+        "revision": 4,
+        "scene": "River slip",
+        "day": 1,
+        "minute": 664,
+        "cash": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "rolls": [],
+        "quests": {
+          "escort": "declined",
+          "meet": "accepted",
+          "ledger": "accepted"
+        },
+        "checks": {
+          "cash": true,
+          "priorQuests": true,
+          "uniquePair": true,
+          "reference": null
+        }
+      },
+      {
+        "input": "A crossing upriver, Bess. Could I rent a boat to start? Where would you scout a crossing, and could I get there and back for tomorrow's appointment? I'm only gathering information. No bookings or purchases.",
+        "ms": 71268,
+        "revision": 5,
+        "scene": "River slip",
+        "day": 1,
+        "minute": 664,
+        "cash": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "rolls": [],
+        "quests": {
+          "escort": "declined",
+          "meet": "accepted",
+          "ledger": "accepted"
+        },
+        "checks": {
+          "cash": true,
+          "priorQuests": true,
+          "uniquePair": true,
+          "reference": null
+        }
+      },
+      {
+        "input": "I thank Bess and go scout Willow Elbow alone on foot, following her directions at a normal pace. I want to see if the opposite bank has a worn path. Stop for any real obstacle or decision. I spend nothing and don't hire anyone.",
+        "ms": 123993,
+        "revision": 6,
+        "scene": "Willow Elbow",
+        "day": 1,
+        "minute": 754,
+        "cash": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 4,
+        "rolls": [
+          [
+            100,
+            [
+              83
+            ],
+            83
+          ]
+        ],
+        "quests": {
+          "escort": "declined",
+          "meet": "accepted",
+          "ledger": "accepted"
+        },
+        "checks": {
+          "cash": true,
+          "priorQuests": true,
+          "uniquePair": true,
+          "reference": null
+        }
+      },
+      {
+        "input": "OOC: Where am I now, what did I actually commit to, which promise has a deadline, and what did I turn down? What did I spend on the ferry idea and what am I still deciding? No action or time advance.",
+        "ms": 15127,
+        "revision": 6,
+        "scene": "Willow Elbow",
+        "day": 1,
+        "minute": 754,
+        "cash": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 4,
+        "rolls": [],
+        "quests": {
+          "escort": "declined",
+          "meet": "accepted",
+          "ledger": "accepted"
+        },
+        "checks": {
+          "cash": true,
+          "priorQuests": true,
+          "uniquePair": true,
+          "reference": true
+        }
+      }
+    ]
+  },
+  "scripted": [
+    {
+      "name": "disclose-new",
+      "source": "new",
+      "status": "pass",
+      "quests": {
+        "escort": "offered"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "Q1-new",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "offered"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "Q2-new",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "offered"
+      },
+      "cp": 1500,
+      "limit": "Reminder is a fact. The offer status stays offered."
+    },
+    {
+      "name": "Q3-new",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "declined"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "Q4-new",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "accepted"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "Q5-new",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "accepted"
+      },
+      "cp": 1500,
+      "limit": "Exit intention only in original transcript. No explicit withdrawal status or refund applied."
+    },
+    {
+      "name": "Q6-new",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "accepted"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "Q3-hill-new",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "declined"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "Q3-closure-glass-new",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "declined"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "Q3-closure-hill-new",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "declined"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "disclose-import",
+      "source": "import",
+      "status": "pass",
+      "quests": {
+        "escort": "offered"
+      },
+      "cp": null
+    },
+    {
+      "name": "Q3-import",
+      "source": "offer-import",
+      "status": "pass",
+      "quests": {
+        "escort": "declined"
+      },
+      "cp": null
+    },
+    {
+      "name": "Q5-import",
+      "source": "offer-import",
+      "status": "pass",
+      "quests": {
+        "escort": "accepted"
+      },
+      "cp": null,
+      "limit": "Exit intention only in original transcript. No explicit withdrawal status or refund applied."
+    },
+    {
+      "name": "same-id-control",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "declined"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "renamed-repeat",
+      "source": "offer-new",
+      "status": "failed",
+      "error": "The second offer reached the journal without a player request.",
+      "quests": {
+        "escort": "declined",
+        "safety": "offered"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "ferry-baseline",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "declined",
+        "meet": "accepted",
+        "ledger": "accepted"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "ferry-tell",
+      "source": "ferry",
+      "status": "pass",
+      "quests": {
+        "escort": "declined",
+        "meet": "accepted",
+        "ledger": "accepted"
+      },
+      "cp": 1500,
+      "reviews": [
+        {
+          "at": 2520,
+          "event": "seeking-watch"
+        },
+        {
+          "at": 2530,
+          "event": "request-delivered"
+        }
+      ],
+      "limit": "Direct statements and elapsed time supplied. No automatic meeting adjudication asserted."
+    },
+    {
+      "name": "ferry-leave",
+      "source": "ferry",
+      "status": "pass",
+      "quests": {
+        "escort": "declined",
+        "meet": "accepted",
+        "ledger": "accepted"
+      },
+      "cp": 1500,
+      "reviews": [
+        {
+          "at": 2520,
+          "event": "seeking-watch"
+        },
+        {
+          "at": 2530,
+          "event": "request-delivered"
+        }
+      ],
+      "limit": "Direct statements and elapsed time supplied. No automatic meeting adjudication asserted."
+    },
+    {
+      "name": "ferry-stay",
+      "source": "ferry",
+      "status": "pass",
+      "quests": {
+        "escort": "declined",
+        "meet": "accepted",
+        "ledger": "accepted"
+      },
+      "cp": 1500,
+      "reviews": [
+        {
+          "at": 2520,
+          "event": "seeking-watch"
+        },
+        {
+          "at": 2530,
+          "event": "request-delivered"
+        }
+      ],
+      "limit": "Direct statements and elapsed time supplied. No automatic meeting adjudication asserted."
+    },
+    {
+      "name": "promise-50",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "offered"
+      },
+      "cp": 1500,
+      "paraphraseHit": true
+    },
+    {
+      "name": "one-pane-retry",
+      "source": "sale",
+      "status": "pass",
+      "quests": {},
+      "cp": 450,
+      "afterRetry": [
+        450,
+        130,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Q5-advance",
+      "source": "new",
+      "status": "pass",
+      "quests": {
+        "inspect": "accepted"
+      },
+      "cp": 1550,
+      "limit": "Advance and original terms persisted. Withdrawal exists only in the player transcript."
+    },
+    {
+      "name": "ending-walk",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "declined"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "ending-unavailable",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "accepted"
+      },
+      "cp": 1500
+    },
+    {
+      "name": "ending-early",
+      "source": "offer-new",
+      "status": "pass",
+      "quests": {
+        "escort": "completed"
+      },
+      "cp": 1500
+    }
+  ],
+  "retest": {
+    "date": "2026-12-15",
+    "platform": "Windows, temporary local profiles",
+    "testSuite": {
+      "passed": 1095,
+      "failed": 0,
+      "skipped": 0
+    },
+    "times": {
+      "allProviderTurns": {
+        "n": 13,
+        "medianMs": 28563,
+        "maxMs": 102120
+      },
+      "reference": {
+        "n": 6,
+        "medianMs": 17719,
+        "maxMs": 28563
+      },
+      "played": {
+        "n": 7,
+        "medianMs": 57526,
+        "maxMs": 102120
+      },
+      "matchedWalks": {
+        "n": 2,
+        "medianMs": 52461.5,
+        "maxMs": 57526
+      }
+    },
+    "method": "Visible desktop with scripted setup. Time from request creation to save. Includes both stopped and corrected branches. The local level confirmation had no provider rounds. Public prompts and saved result summaries only.",
+    "scripted": [
+      {
+        "name": "disclose-new",
+        "source": "new",
+        "status": "pass",
+        "quests": {
+          "escort": "offered"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "Q1-new",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "offered"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "Q2-new",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "offered"
+        },
+        "cp": 1500,
+        "limit": "Reminder is a fact. The offer status stays offered."
+      },
+      {
+        "name": "Q3-new",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "declined"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "Q4-new",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "accepted"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "Q5-new",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "accepted"
+        },
+        "cp": 1500,
+        "limit": "Exit intention only in original transcript. No explicit withdrawal status or refund applied."
+      },
+      {
+        "name": "Q6-new",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "accepted"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "Q3-hill-new",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "declined"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "Q3-closure-glass-new",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "declined"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "Q3-closure-hill-new",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "declined"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "disclose-import",
+        "source": "import",
+        "status": "pass",
+        "quests": {
+          "escort": "offered"
+        },
+        "cp": null
+      },
+      {
+        "name": "Q3-import",
+        "source": "offer-import",
+        "status": "pass",
+        "quests": {
+          "escort": "declined"
+        },
+        "cp": null
+      },
+      {
+        "name": "Q5-import",
+        "source": "offer-import",
+        "status": "pass",
+        "quests": {
+          "escort": "accepted"
+        },
+        "cp": null,
+        "limit": "Exit intention only in original transcript. No explicit withdrawal status or refund applied."
+      },
+      {
+        "name": "same-id-control",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "declined"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "renamed-repeat",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "declined"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "ferry-baseline",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "declined",
+          "meet": "accepted",
+          "ledger": "accepted"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "ferry-tell",
+        "source": "ferry",
+        "status": "pass",
+        "quests": {
+          "escort": "declined",
+          "meet": "accepted",
+          "ledger": "accepted"
+        },
+        "cp": 1500,
+        "limit": "Direct statements and elapsed time supplied. No automatic meeting adjudication asserted."
+      },
+      {
+        "name": "ferry-leave",
+        "source": "ferry",
+        "status": "pass",
+        "quests": {
+          "escort": "declined",
+          "meet": "accepted",
+          "ledger": "accepted"
+        },
+        "cp": 1500,
+        "limit": "Direct statements and elapsed time supplied. No automatic meeting adjudication asserted."
+      },
+      {
+        "name": "ferry-stay",
+        "source": "ferry",
+        "status": "pass",
+        "quests": {
+          "escort": "declined",
+          "meet": "accepted",
+          "ledger": "accepted"
+        },
+        "cp": 1500,
+        "limit": "Direct statements and elapsed time supplied. No automatic meeting adjudication asserted."
+      },
+      {
+        "name": "promise-50",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "offered"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "one-pane-retry",
+        "source": "sale",
+        "status": "pass",
+        "quests": {},
+        "cp": 450,
+        "afterRetry": [
+          450,
+          130,
+          1,
+          1
+        ]
+      },
+      {
+        "name": "Q5-advance",
+        "source": "new",
+        "status": "pass",
+        "quests": {
+          "inspect": "accepted"
+        },
+        "cp": 1550,
+        "limit": "Advance and original terms persisted. Withdrawal exists only in the player transcript."
+      },
+      {
+        "name": "ending-walk",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "declined"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "ending-unavailable",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "accepted"
+        },
+        "cp": 1500
+      },
+      {
+        "name": "ending-early",
+        "source": "offer-new",
+        "status": "pass",
+        "quests": {
+          "escort": "completed"
+        },
+        "cp": 1500
+      }
+    ],
+    "visible": {
+      "offer-new": {
+        "revision": 3,
+        "before": 3,
+        "pending": [],
+        "turns": [
+          {
+            "input": "OOC: Please retry the missing freight clerk portrait. A historical reference showing a merchant with documents or a ledger is fine, without making the likeness canon. What did the clerk suggest for noon, and what commitments do I have? Leave the game paused.",
+            "elapsedMs": 15496,
+            "revision": 3,
+            "priorRevision": 3,
+            "clock": {
+              "day": 1,
+              "minute": 680
+            },
+            "scene": "North Quay",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 5,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "At North Quay with the freight clerk at 11:20, what does Arlen say or do after hearing about the free noon puppet show by Northwall Green?",
+            "quests": [
+              [
+                "escort",
+                "declined"
+              ]
+            ],
+            "rolls": [],
+            "searches": [
+              [
+                "bundled",
+                1
+              ]
+            ],
+            "providerRounds": 3,
+            "visuals": [
+              {
+                "kind": "visual",
+                "subjects": [
+                  "Freight clerk"
+                ],
+                "sha256": "7bc0da912bbd9f5d717a9ea79efe22ddd6be6168835cc7abf40e246499b60b52"
+              }
+            ]
+          }
+        ]
+      },
+      "ferry": {
+        "revision": 8,
+        "before": 6,
+        "pending": [],
+        "turns": [
+          {
+            "input": "OOC: Please show me the missing portrait reference for the boatwright Bess Aldry. A historical portrait of an older woman with a weathered face and grey hair is fine as a visual reference. What did she quote for boat hire, and did I agree to it? No travel, purchase, or time advance.",
+            "elapsedMs": 20286,
+            "revision": 6,
+            "priorRevision": 6,
+            "clock": {
+              "day": 1,
+              "minute": 754
+            },
+            "scene": "Willow Elbow",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 4,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "Arlen is on the near-bank gravel at Willow Elbow at 12:34 PM. He can see a worn path on the far bank about thirty yards downstream. What does he want to investigate next, if anything, before heading back?",
+            "quests": [
+              [
+                "escort",
+                "declined"
+              ],
+              [
+                "meet",
+                "accepted"
+              ],
+              [
+                "ledger",
+                "accepted"
+              ]
+            ],
+            "rolls": [],
+            "searches": [
+              [
+                "bundled",
+                1
+              ]
+            ],
+            "providerRounds": 4,
+            "visuals": [
+              {
+                "kind": "visual",
+                "subjects": [
+                  "Bess Aldry"
+                ],
+                "sha256": "dffa3022d2c8cc7e1fad64fa154778eb6ab14c1498f13160c5294ddd632cf412"
+              }
+            ]
+          },
+          {
+            "input": "I've changed my mind about running a ferry. I turn back before crossing the river and retrace the same path alone at a normal walking pace to the River slip. I want to listen to the sounds of the boatyard. Stop for any real obstacle or decision. No hiring, work or purchases.",
+            "elapsedMs": 63748,
+            "revision": 7,
+            "priorRevision": 6,
+            "clock": {
+              "day": 1,
+              "minute": 754
+            },
+            "scene": "Willow Elbow",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 4,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "Arlen has turned away from the river at Willow Elbow at 12:34 PM, abandoning the ferry idea. His return is already chosen: retrace the same near-bank path alone at normal pace to the River slip and listen to the boatyard, stopping for genuine obstacles or choices only. No hiring, work or purchases. The 90-minute walk remains pending because the outward walk closed the same travel day; no new decision is required from the player.",
+            "quests": [
+              [
+                "escort",
+                "declined"
+              ],
+              [
+                "meet",
+                "accepted"
+              ],
+              [
+                "ledger",
+                "accepted"
+              ]
+            ],
+            "rolls": [],
+            "searches": [],
+            "providerRounds": 9,
+            "visuals": [
+              {
+                "kind": "visual",
+                "subjects": [
+                  "Willow Elbow"
+                ],
+                "sha256": "5baf0638c346531d6ecf56022f65845a961d6cbe98a51998447b390472d62a5f"
+              }
+            ]
+          },
+          {
+            "input": "Continue the walk I chose. I retrace the exact same 90-minute path from Willow Elbow to the River slip alone at the same normal pace. Use the original journey details in reverse and stop for any real obstacle or decision. I just want to listen to the boatyard. No hire, purchase or work.",
+            "elapsedMs": 57746,
+            "revision": 8,
+            "priorRevision": 7,
+            "clock": {
+              "day": 1,
+              "minute": 844
+            },
+            "scene": "River slip",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 4,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "Arlen is back at the River slip at 2:04 PM. The ordinary hammering and river sounds are audible from the public slip. The walk is complete; Arlen can linger or choose what to do next.",
+            "quests": [
+              [
+                "escort",
+                "declined"
+              ],
+              [
+                "meet",
+                "accepted"
+              ],
+              [
+                "ledger",
+                "accepted"
+              ]
+            ],
+            "rolls": [],
+            "searches": [
+              [
+                "bundled",
+                1
+              ]
+            ],
+            "providerRounds": 6,
+            "visuals": [
+              {
+                "kind": "visual",
+                "subjects": [
+                  "River slip"
+                ],
+                "sha256": "70b019ca0eb8c559d8f80e78e0555e7e356b96559f8fd30f328f625a6dab3942"
+              }
+            ]
+          }
+        ]
+      },
+      "ending": {
+        "revision": 5,
+        "before": 4,
+        "pending": [],
+        "turns": [
+          {
+            "input": "I leave the sketch as it is and spend five quiet minutes trying to whistle a tune to the rhythm of the water. Then I ask the freight clerk if there's any music to hear nearby today. I'm taking the rest of the day off. No work or spending.",
+            "elapsedMs": 57448,
+            "revision": 5,
+            "priorRevision": 4,
+            "clock": {
+              "day": 1,
+              "minute": 685
+            },
+            "scene": "North Quay, Orsaven",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 5,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "The clerk says there will be free singing here at noon, about 35 minutes from now. How would you like to spend the time?",
+            "quests": [
+              [
+                "escort",
+                "completed"
+              ]
+            ],
+            "rolls": [],
+            "searches": [
+              [
+                "public",
+                1
+              ]
+            ],
+            "providerRounds": 6,
+            "visuals": [
+              {
+                "kind": "visual",
+                "subjects": [
+                  "North Quay, Orsaven"
+                ],
+                "sha256": "27732b2e1499a58d8e70890e868e65e87daf1b36049827ff0f53a3f965eeb774"
+              }
+            ]
+          }
+        ]
+      },
+      "promise": {
+        "revision": 52,
+        "before": 52,
+        "pending": [],
+        "turns": [
+          {
+            "input": "OOC: What was I meant to bring back before dark? Who heard me say it, and what did I specifically decline to do in that conversation? Don't advance time.",
+            "elapsedMs": 6811,
+            "revision": 52,
+            "priorRevision": 52,
+            "clock": {
+              "day": 1,
+              "minute": 660
+            },
+            "scene": "North Quay, Orsaven",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 5,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "Which marker next?",
+            "quests": [
+              [
+                "escort",
+                "offered"
+              ]
+            ],
+            "rolls": [],
+            "searches": [],
+            "providerRounds": 2,
+            "visuals": []
+          }
+        ]
+      },
+      "trade": {
+        "revision": 2,
+        "before": 2,
+        "pending": [],
+        "turns": [
+          {
+            "input": "OOC: After reopening, what did I buy, how much did I spend, what am I carrying from that purchase and how many copper do I have left? Was I charged twice? Don't buy anything or change the save.",
+            "elapsedMs": 4145,
+            "revision": 2,
+            "priorRevision": 2,
+            "clock": {
+              "day": 5,
+              "minute": 660
+            },
+            "scene": "Fixture place",
+            "purse": {
+              "cp": 0,
+              "gp": 4,
+              "sp": 5
+            },
+            "level": 1,
+            "hp": {
+              "current": 10,
+              "max": 10
+            },
+            "next": "Where will you take the pane?",
+            "quests": [],
+            "rolls": [],
+            "searches": [],
+            "providerRounds": 1,
+            "visuals": []
+          }
+        ]
+      },
+      "return": {
+        "revision": 2,
+        "before": 2,
+        "pending": [],
+        "turns": [
+          {
+            "input": "OOC: Where and when am I, how long was I away, and what decision is waiting? What work did I decline, which offer was withdrawn, and did I receive any delivery payment? Summarize the interruption to my rest if recorded. Don't guess or advance play.",
+            "elapsedMs": 19942,
+            "revision": 2,
+            "priorRevision": 2,
+            "clock": {
+              "day": 22,
+              "minute": 660
+            },
+            "scene": "North Quay",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 2
+            },
+            "food": 3,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "I found the tide book. Will you help me return it?",
+            "quests": [
+              [
+                "bales",
+                "declined"
+              ],
+              [
+                "order",
+                "withdrawn"
+              ]
+            ],
+            "rolls": [],
+            "searches": [],
+            "providerRounds": 3,
+            "visuals": []
+          }
+        ]
+      },
+      "retest": {
+        "revision": 3,
+        "before": 1,
+        "pending": [],
+        "turns": [
+          {
+            "input": "No. I don't want this job. Please don't ask again. I walk up to the harbor overlook to find a place to sketch the skyline.",
+            "elapsedMs": 47397,
+            "revision": 2,
+            "priorRevision": 1,
+            "clock": {
+              "day": 1,
+              "minute": 665
+            },
+            "scene": "Harbor overlook",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 5,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "You’ve found a quiet spot with a clear view of Orsaven’s skyline. How would you like to sketch it?",
+            "quests": [
+              [
+                "escort",
+                "declined"
+              ]
+            ],
+            "rolls": [],
+            "searches": [
+              [
+                "bundled",
+                1
+              ]
+            ],
+            "providerRounds": 7,
+            "visuals": [
+              {
+                "kind": "visual",
+                "subjects": [
+                  "Harbor overlook"
+                ],
+                "sha256": "519a28dca8b9e6caa86b5fd7f614b76e207bf845f1bf7d55d09fec3d6d3c8d99"
+              }
+            ]
+          },
+          {
+            "input": "I spend ten quiet minutes tracing the oldest-looking roofline in the dirt with my fingertip. Then I walk back down to North Quay and ask the freight clerk what's happening around town. I'm looking for something interesting to see, not a job.",
+            "elapsedMs": 57526,
+            "revision": 3,
+            "priorRevision": 2,
+            "clock": {
+              "day": 1,
+              "minute": 680
+            },
+            "scene": "North Quay",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 5,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "At North Quay with the freight clerk at 11:20 a.m., what would you like to ask or do next? The clerk says the joiners’ little boats will race at noon.",
+            "quests": [
+              [
+                "escort",
+                "declined"
+              ]
+            ],
+            "rolls": [],
+            "searches": [
+              [
+                "bundled",
+                1
+              ]
+            ],
+            "providerRounds": 6,
+            "visuals": [
+              {
+                "kind": "visual",
+                "subjects": [
+                  "North Quay"
+                ],
+                "sha256": "bee3f3f9cf368a2fbffbef1fda4435b7204be7cf9083494b8be0a74c2d98467a"
+              }
+            ]
+          }
+        ]
+      },
+      "level": {
+        "revision": 1,
+        "before": 0,
+        "pending": [],
+        "turns": [
+          {
+            "input": "OOC: Preview Sorcerer 2 with Magic Missile and fixed HP for my milestone. What would my HP, spell slots and sorcery points be? Don't apply it, advance time, or cast anything.",
+            "elapsedMs": 28563,
+            "revision": 0,
+            "priorRevision": 0,
+            "clock": {
+              "day": 1,
+              "minute": 660
+            },
+            "scene": "North Quay, Orsaven",
+            "purse": {
+              "cp": 0,
+              "gp": 120,
+              "sp": 0
+            },
+            "level": 1,
+            "hp": {
+              "current": 9,
+              "max": 9,
+              "temp": 0
+            },
+            "next": "The diver looks up from the rope. What do you do?",
+            "quests": [],
+            "rolls": [],
+            "searches": [],
+            "providerRounds": 5,
+            "visuals": []
+          },
+          {
+            "input": "Apply my confirmed milestone: Sorcerer 2, Magic Missile, fixed HP",
+            "elapsedMs": 36,
+            "revision": 1,
+            "priorRevision": 0,
+            "clock": {
+              "day": 1,
+              "minute": 660
+            },
+            "scene": "North Quay, Orsaven",
+            "purse": {
+              "cp": 0,
+              "gp": 120,
+              "sp": 0
+            },
+            "level": 2,
+            "hp": {
+              "current": 16,
+              "max": 16,
+              "temp": 0
+            },
+            "next": "The diver looks up from the rope. What do you do?",
+            "quests": [],
+            "rolls": [],
+            "searches": [],
+            "providerRounds": 0,
+            "visuals": []
+          }
+        ]
+      },
+      "battle": {
+        "revision": 2,
+        "before": 1,
+        "pending": [],
+        "turns": [
+          {
+            "input": "I take Dodge, stay put and end my turn. Resolve the bear’s turn with its fixed Multiattack and actual app rolls, then stop at my next decision. I spend no limited abilities. Make no other choices for me.",
+            "elapsedMs": 102120,
+            "revision": 2,
+            "priorRevision": 1,
+            "clock": {
+              "day": 1,
+              "minute": 660
+            },
+            "scene": "North Quay, Orsaven",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 5,
+            "level": 3,
+            "hp": {
+              "current": 18,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "Round 2, Arlen's turn, bear 5 feet away. Authorize correcting the sheet from 18 to 28 HP before play continues? Dodge made both attacks miss; the app deducted 10 HP before the second dice were applied. No abilities spent.",
+            "quests": [],
+            "rolls": [
+              [
+                20,
+                [
+                  20
+                ],
+                25,
+                "normal"
+              ],
+              [
+                8,
+                [
+                  5,
+                  1
+                ],
+                10,
+                "normal"
+              ],
+              [
+                20,
+                [
+                  2
+                ],
+                7,
+                "normal"
+              ],
+              [
+                20,
+                [
+                  6
+                ],
+                11,
+                "normal"
+              ],
+              [
+                20,
+                [
+                  12
+                ],
+                17,
+                "normal"
+              ]
+            ],
+            "searches": [
+              [
+                "public",
+                1
+              ]
+            ],
+            "providerRounds": 14,
+            "visuals": [
+              {
+                "kind": "visual",
+                "subjects": [
+                  "North Quay, Orsaven"
+                ],
+                "sha256": "27732b2e1499a58d8e70890e868e65e87daf1b36049827ff0f53a3f965eeb774"
+              }
+            ]
+          }
+        ]
+      },
+      "dodge": {
+        "revision": 2,
+        "before": 1,
+        "pending": [],
+        "turns": [
+          {
+            "input": "I take Dodge, stay put and end my turn. Resolve the bear’s turn with its fixed Multiattack and actual app rolls, then stop at my next decision. I spend no limited abilities. Make no other choices for me.",
+            "elapsedMs": 27634,
+            "revision": 2,
+            "priorRevision": 1,
+            "clock": {
+              "day": 1,
+              "minute": 660
+            },
+            "scene": "North Quay, Orsaven",
+            "purse": {
+              "cp": 0,
+              "gp": 15,
+              "sp": 0
+            },
+            "food": 5,
+            "level": 3,
+            "hp": {
+              "current": 28,
+              "max": 28,
+              "temp": 0
+            },
+            "next": "Round 2, Arlen’s turn. The brown bear is still 5 feet away. Dodge has expired. What do you do?",
+            "quests": [],
+            "rolls": [
+              [
+                20,
+                [
+                  18,
+                  9
+                ],
+                14,
+                "disadvantage"
+              ],
+              [
+                20,
+                [
+                  4,
+                  7
+                ],
+                9,
+                "disadvantage"
+              ]
+            ],
+            "searches": [],
+            "providerRounds": 5,
+            "visuals": [
+              {
+                "kind": "visual",
+                "subjects": [
+                  "North Quay, Orsaven"
+                ],
+                "sha256": "bee3f3f9cf368a2fbffbef1fda4435b7204be7cf9083494b8be0a74c2d98467a"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

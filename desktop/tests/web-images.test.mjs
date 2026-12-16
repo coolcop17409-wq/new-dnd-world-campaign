@@ -3,9 +3,43 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {publicIPv4,publicImageURL,collectWebImages,webAssetValid} from '../src/web-images.mjs';
 import {inspectReferenceRaster} from '../src/reference-images.mjs';
+import {galleryLeads,loadGallery} from '../src/gallery-references.mjs';
 
 const row={type:'image_result',image_url:'https://cdn.example.org/a.png',source_website_url:'https://art.example.org/page'};
 const bytes=readFileSync(new URL('../src/scene-art/PitkinRuinsManchesterCT.png',import.meta.url));
+test('only the public DeviantArt preview can use an ephemeral display query and it never enters saved metadata',async()=>{
+ const page='https://www.deviantart.com/test-artist/art/Autumn-123';
+ const preview='https://images-wixmp-abc123.wixmp.com/f/a/b.png/v1/fill/w_500,h_400/autumn-pre.jpg';
+ const query='?token=one.two.three';
+ assert.equal(publicImageURL(preview+query),null);
+ const check=async(source,link)=>{
+   let calls=0;
+   const items=await collectWebImages([{type:'web_source',source_website_url:source}],'river','scene',new AbortController().signal,inspectReferenceRaster,async(url,signal,head,part)=>{
+     calls++;
+     if(head)return {data:Buffer.from('<meta property="og:image" content="'+link+'">'),mediaType:'text/html'};
+     assert.equal(url,preview);assert.equal(part,query);
+     return {data:bytes,mediaType:'image/png'};
+   });
+   return {calls,items};
+ };
+ const {items}=await check(page,preview+query);
+ assert.ok(webAssetValid(items[0].asset));assert.equal(items[0].asset.sourcePath,page);
+ assert.ok(!JSON.stringify(items[0].asset).includes(query));
+ for(const [source,target] of [[page+'.evil',preview],[row.source_website_url,preview],[page,preview.replace('.com/','.com.example.org/')],[page,preview.replace('-pre.jpg','.jpg')]]){
+   assert.equal((await check(source,target+query)).calls,1);
+ }
+});
+test('gallery suggestions honor site, scene and checksum, never portrait substitutions',async()=>{
+ for(const [phrase,source] of [['longship in a fjord','pinterest'],['mountain fortress','artstation'],['country river bend','deviantart']]){
+   const leads=galleryLeads(phrase,'scene');
+   assert.equal(leads.length,1);
+   assert.equal(leads[0].source,source);
+   assert.deepEqual(galleryLeads(phrase,'person'),[]);
+   assert.deepEqual(galleryLeads(phrase+' '+(source==='pinterest'?'artstation':'pinterest'),'reference'),[]);
+   const changed={webCandidates:async()=>[{asset:{sourceUrl:leads[0].url,sha256:'0'.repeat(64)}}]};
+   assert.deepEqual(await loadGallery(changed,leads,phrase,'scene',new AbortController().signal),[]);
+ }
+});
 test('web references accept only public HTTPS and reject reserved addresses, tokens and lookalikes',()=>{
  for(const ip of ['127.0.0.1','10.1.1.1','::1','::ffff:127.0.0.1','169.254.169.254','100.64.0.1','192.168.3.1','0.0.0.0','198.51.100.2','255.255.255.255'])assert.equal(publicIPv4(ip),false);
  assert.ok(publicIPv4('8.8.8.8'));

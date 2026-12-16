@@ -1,3 +1,4 @@
+import {importLegacySave} from "./legacy-ui-save.mjs";
 import { _electron as electron } from 'playwright';
 import { mkdtemp, mkdir, writeFile, readFile, realpath } from 'node:fs/promises';
 import os from 'node:os';
@@ -19,11 +20,7 @@ try {
   app=await start(); page=await app.firstWindow(); page.setDefaultTimeout(30000); await page.setViewportSize({width:1400,height:900});
   const security=await app.evaluate(({app,BrowserWindow})=>{const pref=BrowserWindow.getAllWindows()[0].webContents.getLastWebPreferences();return {sandbox:pref.sandbox,contextIsolation:pref.contextIsolation,nodeIntegration:pref.nodeIntegration,chromiumSandboxDisabled:app.commandLine.hasSwitch('no-sandbox')};});
   assert.deepEqual(security,{sandbox:true,contextIsolation:true,nodeIntegration:false,chromiumSandboxDisabled:false});
-  await page.getByRole('button',{name:'Begin a campaign',exact:true}).click();
-  await page.getByRole('button',{name:'Use a preset',exact:true}).click();
-  await page.locator('.creation-preset').getByLabel('Campaign name',{exact:true}).fill('TEST FIXTURE — approved imagery');
-  await page.locator('.creation-preset').getByLabel('Character name',{exact:true}).fill('Ari Image Fixture');
-  await page.getByRole('button',{name:'Create campaign',exact:true}).click();
+  await importLegacySave(app,page,{name:'TEST FIXTURE — approved imagery',characterName:'Ari Image Fixture'});
   await page.getByLabel('Your action or dialogue').waitFor();
   const before=await current(page);
   console.log('Visual UI: created isolated character; opening atlas.');

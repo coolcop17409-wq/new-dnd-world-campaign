@@ -8,6 +8,7 @@ import {GameService} from '../src/game.mjs';
 import {loadBundledContent} from '../src/content.mjs';
 import {encodeSourceFile,prepareSourceImport} from '../src/campaign-import.mjs';
 import {sourceFixture} from './fixtures/source-import-fixture.mjs';
+import {executeDMAdjudication} from '../src/dm-adjudication.mjs';
 import {sourceSceneActions,executeSourceSceneTool,performSourceSceneAction,validateSourceSceneCompletion} from '../src/source-scene-tools.mjs';
 
 const ROUTE='silareth-lower-track-bypass',quote='Fenar can see the start of a lower route, estimates one or two extra hours with the horses, and has yet to verify its clearance.';
@@ -82,6 +83,34 @@ test('unverified travel and absent NPC consent cannot advance the party',t=>{
 test('separately selected agreed travel uses fixed time, preserves unknown HP and does not imply arrival or rest',t=>{
  const f=fixture(t);prepare(f);scout(f);const next=travelContext(f);executeSourceSceneTool(f.game,next.ctx,'configure_source_scene',next.args);const baseline=structuredClone(f.state.liveState),result=performSourceSceneAction(f.game,next.ctx,{operationId:'travel'},next.command);
  assert.equal(result.minutes,90);assert.deepEqual(f.state.clock,{day:462,minute:770});assert.equal(f.state.scene.id,'silareth-beyond-spider-nest');assert.equal(f.state.scene.approximate,true);assert.deepEqual(f.state.scene.markers,[]);assert.equal(f.state.scene.safeLongRest,false);assert.equal(f.state.party.find(row=>row.id==='mara').hp,null);assert.equal(f.state.travel.daily_debit_pending,true);assert.equal(f.state.travel.rest_pending,true);assert.deepEqual(f.state.liveState,baseline);assert.match(f.state.scene.description,/remaining journey/);
+});
+test('an interrupted Silareth bypass retains consent and records arrival only after the final minute',async t=>{
+ const f=fixture(t);prepare(f);scout(f);
+ const next=travelContext(f),ctx=next.ctx;
+ executeSourceSceneTool(f.game,ctx,'configure_source_scene',next.args);
+ ctx.modern=true;f.game.authorizeDMOperation=async()=>{};
+ const original=structuredClone(ctx.state.liveState);
+ ctx.state.world.schemes=[{id:'rival',status:'pending',resolver:'open-dm',nextDue:462*1440+710}];
+ const stop=performSourceSceneAction(f.game,ctx,{operationId:'bypass'},next.command);
+ assert.equal(stop.minutes,30);
+ assert.equal(stop.remainingMinutes,60);
+ assert.equal(ctx.state.world.sourceRoutes[ROUTE].status,'verified');
+ assert.equal(ctx.state.travel?.lastAcceptedRoute,undefined);
+ ctx.state.world.schemes[0].status='resolved';
+ const resume=()=>executeDMAdjudication(f.game,ctx,'record_fiction',{operationId:'resume',sourceRefs:[],
+   basis:'Continue the surveyed bypass with the agreed party.',
+   eventJson:JSON.stringify({kind:'journey',action:'advance',id:stop.journeyId,version:stop.version})});
+ ctx.state.world.sourceRoutes[ROUTE].status='blocked';
+ await assert.rejects(resume(),/clearance/);
+ ctx.state.world.sourceRoutes[ROUTE].status='verified';
+ const end=await resume();
+ assert.equal(end.completed,true);
+ assert.equal(end.minutes,60);
+ assert.equal(ctx.state.world.sourceRoutes[ROUTE].status,'traversed');
+ assert.equal(ctx.state.travel.lastAcceptedRoute.minutes,90);
+ assert.deepEqual(ctx.state.world.journeys[0].actorIds,['v','fenar','mara']);
+ assert.equal(ctx.state.travel.daily_debit_pending,true);
+ assert.deepEqual(ctx.state.liveState,original);
 });
 test('false source quotes, missing independent agreement, OOC mutation and resting at the unresolved nest are rejected',t=>{
  const f=fixture(t,{scout:'fenar'});assert.throws(()=>executeSourceSceneTool(f.game,f.ctx,'prepare_source_route',{...f.prepared,sourceQuote:'SYNTHETIC false lower route assertion'}),/quotation/);assert.throws(()=>executeSourceSceneTool(f.game,f.ctx,'prepare_source_route',{...f.prepared,actorAgreement:null}),/independently agree/);

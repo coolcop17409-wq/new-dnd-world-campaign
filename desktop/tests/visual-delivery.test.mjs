@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, rmSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { createHash } from 'node:crypto';
@@ -245,6 +245,74 @@ test('mixed history keeps artwork from accepted events and no-change replies in 
 });
 
 const yard={kind:'scene',id:'desktop.glasshouse.yard',label:'Abandoned glasshouse yard'};
+test('reviewed waterfront links need no extra search and remain site specific',async t=>{
+ const {service,store,ctx}=setup(t);
+ const {riversideArt}=await import('../src/scene-artwork.mjs');
+ const {sceneReference,sceneReferenceFits}=await import('../src/scene-references.mjs');
+ const {projectVisualRows,mediaResponse}=await import('../src/visual-projection.mjs');
+ let searches=0;
+ service.referenceImages={search:async()=>{searches++;return {results:[]};}};
+ ctx.ooc=false;
+ for(const [id,row] of riversideArt){
+   const subject={kind:'scene',id,label:row.label};
+   ctx.state.scene={id,locationId:id,name:row.label};
+   ctx.evidence={sources:[],outcomes:[]};
+   const result=await executeVisualTool(service,ctx,'search_visuals',{kind:'scene',query:row.label});
+   assert.equal(result.results[0].id,row.asset.id);
+   assert.equal(sceneReference({...subject,label:'Elsewhere'}),null);
+   assert.equal(sceneReferenceFits(row.asset,{...subject,id:'other'}),false);
+   ctx.evidence.outcomes.push({kind:'visual-unavailable',schemaVersion:1,subjects:[subject],reason:'No external match.'});
+   assertVisualCoverage(service,ctx,'The water is quiet.');
+   assertVisualCoverage(service,ctx,'The water is quiet.');
+   assert.equal(ctx.evidence.outcomes.length,1);
+   assert.equal(publicVisualAttachments(ctx.evidence)[0].sha256,row.asset.sha256);
+   const saved=store.getMedia('one',row.asset.sha256);
+   assert.equal(saved.data,null);
+   assert.equal(new URL(saved.asset.streamUrl).hostname,'upload.wikimedia.org');
+   assert.throws(()=>store.putMedia('one',{asset:{...saved.asset,sha256:'0'.repeat(64)},data:null}),{code:'MEDIA_INVALID'});
+ }
+ assert.equal(searches,0);
+ const subject={kind:'scene',id:'slip',label:'River slip'};
+ ctx.evidence={sources:[],outcomes:[{kind:'visual-unavailable',schemaVersion:1,subjects:[subject,{id:'clerk',kind:'person',label:'Clerk'}],reason:'No images.'}]};
+ commit(store,ctx);
+ const row=projectVisualRows(store,'one',store.history('one')).at(-1);
+ assert.equal(row.visuals.length,1);
+ assert.equal(row.visualNotices.length,1);
+ assert.equal(mediaResponse(store,'one',new Request(row.visuals[0].url,{method:'HEAD'})).status,200);
+ assert.equal((await mediaResponse(store,'one',new Request(row.visuals[0].url))).status,404);
+});
+test('curated portrait links require selection, remain bound and never replace an approved likeness',async t=>{
+ const {service,ctx,store}=setup(t);
+ const {sceneReference}=await import('../src/scene-references.mjs');
+ assert.ok(sceneReference({id:'atlas.north-quay.182513b3',kind:'scene',label:'North Quay, Orsaven'}));
+ ctx.state.known.actors.push({id:'worker',name:'Worker'});
+ let searches=0;
+ service.referenceImages={search:async()=>{searches++;return {results:[]};}};
+ const search=query=>executeVisualTool(service,ctx,'search_visuals',{kind:'person',query});
+ const result=await search('older woman with weathered face and grey hair');
+ assert.equal(searches,0);
+ assert.equal(result.results.length,1);
+ assert.equal(store.listMedia('one').length,0);
+ const subject={id:'worker',kind:'person',label:'Worker'};
+ const assetId=result.results[0].id;
+ await assert.rejects(show(service,ctx,{id:'ari',kind:'person',label:'Ari'},assetId),{code:'VISUAL_CANONICAL_REQUIRED'});
+ await show(service,ctx,subject,assetId);
+ assert.deepEqual(store.listMedia('one')[0].depicts,[subject]);
+ assert.equal(store.getMedia('one',store.listMedia('one')[0].sha256).data,null);
+ ctx.state.known.actors.push({id:'neighbor',name:'Neighbor'});
+ await assert.rejects(show(service,ctx,{id:'neighbor',kind:'person',label:'Neighbor'},assetId),{code:'VISUAL_SOURCE_INVALID'});
+ assert.equal((await search('bearded merchant working at a ledger')).results.length,1);
+ assert.equal((await search('young merchant with a ledger')).results.length,0);
+ assert.equal(searches,1);
+});
+test('a long trade portrait brief uses a single short collection query and stays subject to review',async t=>{
+ const {service,ctx}=setup(t);
+ const queries=[];
+ service.referenceImages={search:async q=>{queries.push(q);return {results:[]};}};
+ const result=await executeVisualTool(service,ctx,'search_visuals',{kind:'person',query:'Medieval scribe with a quill at work behind a desk'});
+ assert.deepEqual(queries,['scribe writing painting']);
+ assert.equal(result.results.length,0);
+});
 test('the glasshouse yard works offline and only visible introductions require art',async t=>{
  const {service,ctx,store}=setup(t);
  ctx.ooc=false;ctx.state.scene={id:yard.id,name:yard.label};ctx.base=structuredClone(ctx.state);
@@ -269,10 +337,10 @@ test('old glasshouse and unseen-subject notices recover on read without modifyin
  assert.equal(mediaResponse(store,'two',new Request(row.visuals[0].url)).status,404);
  assert.equal(store.listMedia('one').length,0);assert.deepEqual(store.request('one','picture-1'),before);
 });
-test('reviewed web images work offline and survive portable import, rejected images never reach play',async t=>{
+test('web art streams after restart and export without saving raster bytes or displaying a changed source',async t=>{
  const {ReferenceImages,inspectReferenceRaster}=await import('../src/reference-images.mjs');
  const {collectWebImages}=await import('../src/web-images.mjs');
- const {safeVisualSource}=await import('../src/visual-projection.mjs');
+ const {safeVisualSource,mediaResponse,mediaURL}=await import('../src/visual-projection.mjs');
  const {service,store,ctx,dir}=setup(t);ctx.ooc=false;
  const data=readFileSync(new URL('../src/scene-art/PitkinRuinsManchesterCT.png',import.meta.url));
  service.referenceImages=new ReferenceImages({cacheDir:join(dir,'web-cache')});
@@ -303,7 +371,12 @@ test('reviewed web images work offline and survive portable import, rejected ima
  assert.equal(page.transcript.at(-1).visuals[0].sourceUrl,source);
  assert.equal(safeVisualSource(store.getMedia('one',image.sha256).asset),source);
  const file=join(dir,'web.sdndsave');store.exportCampaign('one',file);
- const imported=store.importCampaign(file);assert.ok(store.getMedia(imported.id,image.sha256).data.equals(data));
+ assert.equal(store.getMedia('one',image.sha256).data,null);
+ assert.equal(existsSync(join(dir,'web-cache','images')),false);
+ const contents=readFileSync(file,'utf8');
+ assert.equal(JSON.parse(contents).payload.media_assets[0].data_base64,'');
+ assert.equal(contents.includes(data.toString('base64')),false);
+ const imported=store.importCampaign(file);assert.equal(store.getMedia(imported.id,image.sha256).data,null);
  assert.equal(store.listMedia(imported.id)[0].sourceUrl,source);
  assert.equal(store.events('one').length,0);assert.equal(web,2);
  store.close();const reopened=new CampaignStore(dir,{readOnly:true});
@@ -311,6 +384,28 @@ test('reviewed web images work offline and survive portable import, rejected ima
   assert.equal(reopened.listMedia('one')[0].sourceUrl,source);
   assert.equal(reopened.listMedia(imported.id)[0].sourceUrl,source);
   assert.equal(reopened.listMedia('two').length,0);
+  let loads=0;
+  const fresh=new ReferenceImages({cacheDir:join(dir,'new-session')});
+  fresh.webCandidates=(rows,q,k,signal)=>{
+    loads++;
+    assert.equal(rows[0].source_website_url,source);
+    assert.equal(rows[0].image_url,'https://cdn.example.org/a.png');
+    return service.referenceImages.webCandidates(rows,q,k,signal);
+  };
+  const view=(images=fresh,id=imported.id,method='GET',active)=>mediaResponse(reopened,id,new Request(mediaURL(image.sha256),{method}),images,active);
+  assert.equal((await view(fresh,'two')).status,404);
+  assert.equal((await view(fresh,imported.id,'HEAD')).status,200);
+  assert.equal(loads,0);
+  const [card,lightbox]=await Promise.all([view(),view()]);
+  assert.equal(loads,1);
+  assert.equal(card.status,200);assert.equal(lightbox.status,200);
+  assert.match(card.headers.get('cache-control'),/no-store/);
+  assert.deepEqual(Buffer.from(await card.arrayBuffer()),data);
+  assert.equal((await view(fresh,imported.id,'GET',()=>false)).status,404);
+  assert.equal((await view({load:async()=>{throw Error('offline');}})).status,404);
+  const altered=Buffer.from(data);altered[altered.length-8]^=1;
+  assert.equal((await view({load:async()=>({data:altered})})).status,404);
+  assert.equal(existsSync(join(dir,'new-session','images')),false);
  }finally{reopened.close()}
 });
 

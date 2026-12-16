@@ -1,4 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import {proposal,Review,reviewKey} from "./OpeningPlanner";
+import {AdventureChoice,routeFor,type Planner} from "./WorldIntroduction";
 import {
   abilityOrder,
   pointBuyCost,
@@ -12,6 +14,7 @@ import {
 type Row = Record<string, any>;
 type Props = {
   catalog: Row;
+  plan: Planner;
   content: Row;
   onCreate: (data: Row) => Promise<any>;
   onPreview: (choices: Row) => Promise<any>;
@@ -243,8 +246,7 @@ function MultiChoice({
               checked={selected.includes(o.id)}
               disabled={
                 !selected.includes(o.id) &&
-                count != null &&
-                selected.length >= count
+                (o.training?.blocked || (count != null && selected.length >= count))
               }
               onChange={(e) =>
                 onChange(
@@ -256,6 +258,14 @@ function MultiChoice({
             />
             <span>
               <strong>{o.name || human(o.id)}</strong>
+              {o.training && (
+                <span className="creator-training">
+                  {selected.includes(o.id) && <span>Selected</span>}
+                  {o.training.labels.filter((label: string) => label !== "Selected").map((label: string) => (
+                    <span key={label}>{label}</span>
+                  ))}
+                </span>
+              )}
               {o.source && (
                 <small>
                   {sourceLabel(o.source, catalog)}
@@ -274,6 +284,7 @@ function MultiChoice({
 
 export function CharacterCreator({
   catalog,
+  plan,
   content,
   onCreate,
   onPreview,
@@ -281,9 +292,9 @@ export function CharacterCreator({
   onChooseFolder,
   saveFolder,
 }: Props) {
+  const [campaignName,setCampaignName]=useState("");
+  const [characterName,setCharacterName]=useState("");
   const [step, setStep] = useState(0),
-    [campaignName, setCampaignName] = useState(""),
-    [characterName, setCharacterName] = useState(""),
     [delegateDice, setDelegateDice] = useState(false);
   const [choices, setChoices] = useState<Row>({
     speciesId: "",
@@ -346,6 +357,7 @@ export function CharacterCreator({
   }, [signature]);
   const update = (patch: Row) => setChoices((old) => ({ ...old, ...patch }));
   const go = (n: number) => {
+    if(plan.draft.mode && plan.draft.mode!=="sheet")plan.change({...plan.draft,mode:"sheet"});
     setStep(Math.max(0, Math.min(steps.length - 1, n)));
     requestAnimationFrame(() => {
       panelRef.current?.focus();
@@ -372,48 +384,24 @@ export function CharacterCreator({
           ]
         : []),
     ],
-    warnings = list(preview?.warnings);
+    creationWarnings = list(preview?.warnings);
   const current = preview?.character || {},
     totalLevel = list(choices.classes).reduce(
       (sum, c) => sum + Number(c.level || 0),
       0,
     );
-  const setClass = (index: number, patch: Row) => {
-    const previous = choices.classes[index];
-    const changedClass =
-      patch.classId !== undefined && patch.classId !== previous.classId;
-    const next = { ...previous, ...patch };
-    if (
-      next.level <
-      (classes.find((c) => c.id === next.classId)?.subclassLevel ?? 99)
-    )
-      next.subclassId = undefined;
-    update({
-      classes: list(choices.classes).map((c, i) => (i === index ? next : c)),
-      hpRolls: changedClass || patch.level !== undefined ? [] : choices.hpRolls,
-      classOrder:
-        patch.level !== undefined || changedClass
-          ? undefined
-          : choices.classOrder,
-      ...(changedClass
-        ? {
-            spells: Object.fromEntries(
-              Object.entries(choices.spells || {}).filter(
-                ([id]) => id !== previous.classId,
-              ),
-            ),
-            asi: list(choices.asi).filter(
-              (a) => a.classId !== previous.classId,
-            ),
-            equipment: index === 0 ? [] : choices.equipment,
-          }
-        : {
-            asi: list(choices.asi).filter(
-              (a) => a.classId !== previous.classId || a.level <= next.level,
-            ),
-          }),
-    });
-  };
+  const route=routeFor(content.introduction,plan,choices.backgroundId);
+  const opening=totalLevel===1?route.start:undefined;
+  const inGuide=step===0&&plan.draft.mode==="interview";
+  useEffect(()=>{
+    if(step===0)panelRef.current?.querySelector(".creator-step-scroll")?.scrollTo(0,0);
+  },[step,plan.draft.mode,plan.draft.question]);
+  const warnings=creationWarnings.filter(w=>w.code!=="STARTER_LEVEL");
+  const selection=choices.classes[0];
+  const classOption=classes.find(c=>c.id===selection.classId);
+  const setClass=(classId:string)=>update({
+    classes:[{classId,level:1}],spells:{},equipment:[],asi:[]
+  });
   const setGroup = (id: string, values: string[]) =>
     update({ choices: { ...choices.choices, [id]: values } });
   const groupKind = (g: Row) => String(g.type || g.kind || "").toLowerCase();
@@ -447,8 +435,8 @@ export function CharacterCreator({
   const groupUI = (g: Row) => {
     const options = (
       list(g.options).length
-        ? list(g.options)
-        : names(g.from).map((id) => ({ id, name: human(id) }))
+        ? [...list(g.options), ...list(g.unavailable)]
+        : list(g.unavailable).length ? list(g.unavailable) : names(g.from).map((id) => ({ id, name: human(id) }))
     ).map((option) => {
       const definition = allOptions.find((row) => row.id === option.id);
       return {
@@ -529,7 +517,9 @@ export function CharacterCreator({
         : [...old, { itemId: id, quantity: 1, equipped: false, ...patch }],
     });
   };
+  const openingReady=!!opening&&plan.draft.approval===reviewKey(opening,plan,signature,current.languages);
   const canCreate =
+    openingReady&&
     !creating &&
     !previewing &&
     previewSignature === signature &&
@@ -544,21 +534,12 @@ export function CharacterCreator({
         <h3>Character options are not available</h3>
         <p>
           The character catalogue could not be loaded. Your existing saves have
-          not changed. Preset characters remain available as a separate
-          shortcut.
+          not changed.
         </p>
       </div>
     );
   return (
     <div className="character-creator">
-      <div className="creator-intro">
-        <span className="eyebrow">BUILD YOUR ADVENTURER</span>
-        <p>
-          Choose your character using 2014 rules. Flying species and changelings
-          are excluded.
-        </p>
-        <small>{sourceCounts}</small>
-      </div>
       <div className="creator-layout">
         <nav className="creator-nav" aria-label="Character creation steps">
           {steps.map((name, i) => (
@@ -579,15 +560,13 @@ export function CharacterCreator({
         </nav>
         <div className="creator-main" ref={panelRef} tabIndex={-1}>
           <div className="creator-step-scroll">
-            <div className="creator-step-heading">
-              <span className="eyebrow">
-                STEP {step + 1} OF {steps.length}
-              </span>
+            {!inGuide&&<div className="creator-step-heading">
               <h3>{steps[step]}</h3>
-            </div>
+              <span>Step {step + 1} of {steps.length}</span>
+            </div>}
             {step === 0 && (
               <div className="form creator-form">
-                <div className="form-columns">
+                {!inGuide&&<div className="form-columns story-names">
                   <label>
                     Campaign name
                     <input
@@ -608,10 +587,9 @@ export function CharacterCreator({
                       placeholder="Who will you be?"
                     />
                   </label>
-                </div>
-                <label>
-                  Pronouns
-                  <input
+                  <label>
+                    Pronouns
+                    <input
                     value={choices.details?.pronouns || ""}
                     onChange={(e) =>
                       update({
@@ -625,9 +603,15 @@ export function CharacterCreator({
                     placeholder="Optional"
                   />
                 </label>
-                <label>
-                  Appearance & personal history
+                </div>}
+                <AdventureChoice guide={content.introduction} biography={choices.details?.backstory} plan={plan} backgroundId={choices.backgroundId}/>
+                {!inGuide&&<>
+                <details className="story-biography">
+                  <summary>Appearance and personal history · Optional</summary>
+                  <p className="fine">This draft stays private. You can share an edited summary in the character interview.</p>
+                  <label>
                   <textarea
+                    aria-label="Appearance and personal history"
                     value={choices.details?.backstory || ""}
                     onChange={(e) =>
                       update({
@@ -638,10 +622,11 @@ export function CharacterCreator({
                       })
                     }
                     maxLength={5000}
-                    rows={5}
-                    placeholder="Describe who you are. This does not create completed adventures or relationships."
+                    rows={4}
+                    placeholder="Who or what would you cross the world for?"
                   />
-                </label>
+                  </label>
+                </details>
                 <label className="checkbox-label">
                   <input
                     type="checkbox"
@@ -673,184 +658,37 @@ export function CharacterCreator({
                     Change folder
                   </button>
                 </div>
+                </>}
               </div>
             )}
             {step === 1 && (
               <div className="form creator-form">
-                <p className="fine">
-                  Total starting level: <strong>{totalLevel} / 20</strong>. The
-                  first class determines your first-level proficiencies and
-                  starting equipment. Multiclass prerequisites are checked.
-                </p>
-                {list(choices.classes).map((selection, index) => {
-                  const classOption = classes.find(
-                      (c) => c.id === selection.classId,
-                    ),
-                    subclasses = list(catalog.subclasses).filter(
-                      (s) => s.classId === selection.classId,
-                    ),
-                    atSubclass =
-                      selection.level >= (classOption?.subclassLevel ?? 99);
-                  return (
-                    <section className="creator-class-card" key={index}>
-                      <div className="heading-inline">
-                        <h4>
-                          {index === 0
-                            ? "Starting class"
-                            : `Additional class ${index + 1}`}
-                        </h4>
-                        {index > 0 && (
-                          <button
-                            type="button"
-                            className="text-button"
-                            onClick={() =>
-                              update({
-                                classes: list(choices.classes).filter(
-                                  (_, i) => i !== index,
-                                ),
-                                classOrder: undefined,
-                                hpRolls: [],
-                                spells: Object.fromEntries(
-                                  Object.entries(choices.spells || {}).filter(
-                                    ([id]) => id !== selection.classId,
-                                  ),
-                                ),
-                                asi: list(choices.asi).filter(
-                                  (a) => a.classId !== selection.classId,
-                                ),
-                              })
-                            }
-                          >
-                            Remove class
-                          </button>
-                        )}
-                      </div>
-                      <div className="creator-class-grid">
-                        <OptionSelect
-                          label={`Class ${index + 1}`}
-                          options={classes.filter(
-                            (c) =>
-                              c.id === selection.classId ||
-                              !choices.classes.some(
-                                (x: Row) => x.classId === c.id,
-                              ),
-                          )}
-                          value={selection.classId}
-                          onChange={(classId) =>
-                            setClass(index, { classId, subclassId: undefined })
-                          }
-                          catalog={catalog}
-                          filter={false}
-                        />
-                        <label>
-                          Levels in {classOption?.name || `class ${index + 1}`}
-                          <input
-                            type="number"
-                            min={1}
-                            max={20}
-                            value={selection.level}
-                            onChange={(e) =>
-                              setClass(index, { level: Number(e.target.value) })
-                            }
-                          />
-                        </label>
-                      </div>
-                      {classOption && (
-                        <p className="fine">
-                          Hit Die d{classOption.hitDie} · Saving throws{" "}
-                          {names(classOption.saves)
-                            .map((x) => x.toUpperCase())
-                            .join(", ")}{" "}
-                          · Subclass at class level {classOption.subclassLevel}
-                        </p>
-                      )}
-                      {atSubclass && (
-                        <OptionSelect
-                          label={`Subclass for ${classOption?.name || "class"}`}
-                          options={subclasses}
-                          value={selection.subclassId || ""}
-                          onChange={(subclassId) =>
-                            setClass(index, { subclassId })
-                          }
-                          catalog={catalog}
-                        />
-                      )}
-                      {!atSubclass && classOption && (
-                        <p className="fine">
-                          Your subclass choice becomes available at{" "}
-                          {classOption.name} level {classOption.subclassLevel}.
-                        </p>
-                      )}
-                    </section>
-                  );
-                })}
-                <button
-                  type="button"
-                  className="secondary compact"
-                  disabled={
-                    totalLevel >= 20 || choices.classes.length >= classes.length
-                  }
-                  onClick={() =>
-                    update({
-                      classes: [...choices.classes, { classId: "", level: 1 }],
-                      classOrder: undefined,
-                    })
-                  }
-                >
-                  Add another class
-                </button>
-                {choices.classes.length > 1 &&
-                  totalLevel > 0 &&
-                  totalLevel <= 20 && (
-                    <details className="creator-feature-review">
-                      <summary>Class advancement order</summary>
-                      <p className="fine">
-                        Record which class you took at each level. This
-                        determines when ability improvements and feat
-                        prerequisites apply.
-                      </p>
-                      <div className="creator-ability-grid">
-                        {(
-                          choices.classOrder ||
-                          choices.classes.flatMap((c: Row) =>
-                            Array(Math.max(0, Math.min(20, c.level || 0))).fill(
-                              c.classId,
-                            ),
-                          )
-                        ).map((id: string, index: number, order: string[]) => (
-                          <label key={index}>
-                            Level {index + 1}
-                            <select
-                              aria-label={`Class at character level ${index + 1}`}
-                              disabled={index === 0}
-                              value={id}
-                              onChange={(e) =>
-                                update({
-                                  hpRolls: [],
-                                  classOrder: order.map((current, i) =>
-                                    i === index ? e.target.value : current,
-                                  ),
-                                })
-                              }
-                            >
-                              {choices.classes
-                                .filter((c: Row) => c.classId)
-                                .map((c: Row) => (
-                                  <option key={c.classId} value={c.classId}>
-                                    {human(c.classId)}
-                                  </option>
-                                ))}
-                            </select>
-                          </label>
-                        ))}
-                      </div>
-                    </details>
-                  )}
-                <p className="fine">
-                  The prepared Orsaven adventure was authored around level 3. A
-                  different starting level is a character choice; it does not
-                  silently change an encounter’s statistics.
-                </p>
+                <details className="creator-sources"><summary>Available 2014 character options</summary>
+                  <p>{sourceCounts}. Flying species and changelings are excluded.</p>
+                </details>
+                <section className="creator-class-card">
+                  <OptionSelect
+                    label="Starting class"
+                    options={classes}
+                    value={selection.classId}
+                    onChange={setClass}
+                    catalog={catalog}
+                    filter={false}
+                  />
+                  {classOption && <>
+                    <p className="fine">
+                      Hit Die d{classOption.hitDie} · Saving throws {names(classOption.saves).map(x=>x.toUpperCase()).join(", ")}
+                    </p>
+                    {classOption.subclassLevel===1?
+                      <OptionSelect
+                        label={`Subclass for ${classOption.name}`}
+                        options={list(catalog.subclasses).filter(s=>s.classId===selection.classId)}
+                        value={selection.subclassId||""}
+                        onChange={subclassId=>update({classes:[{...selection,subclassId}]})}
+                        catalog={catalog}
+                      />:<p className="fine">You’ll choose a subclass at {classOption.name} level {classOption.subclassLevel}.</p>}
+                  </>}
+                </section>
               </div>
             )}
             {step === 2 && (
@@ -1005,6 +843,10 @@ export function CharacterCreator({
                   A background supplies starting choices, not a history of
                   completed quests.
                 </p>
+                {opening&&plan.draft.pick===undefined&&<div className="world-fit" aria-live="polite">
+                  <strong>Suggested start · {opening.city} </strong>{route.suggested.reason}{" "}
+                  <button type="button" className="text-button" onClick={()=>go(0)}>Choose another</button>
+                </div>}
               </div>
             )}
             {step === 4 && (
@@ -1084,59 +926,6 @@ export function CharacterCreator({
                     Your first level uses the maximum Hit Die. Constitution and
                     other bonuses apply at each level.
                   </p>
-                  <label>
-                    Hit points after first level
-                    <select
-                      aria-label="Hit points after first level"
-                      value={choices.hpMethod || "fixed"}
-                      onChange={(e) =>
-                        update({ hpMethod: e.target.value, hpRolls: [] })
-                      }
-                    >
-                      <option value="fixed">
-                        Use the fixed value for each class
-                      </option>
-                      <option value="manual">
-                        Enter my actual Hit Die rolls
-                      </option>
-                    </select>
-                  </label>
-                  {choices.hpMethod === "manual" && (
-                    <>
-                      <p className="fine">
-                        Enter each actual roll below. These are your reported
-                        dice, not rolls made by the game.
-                      </p>
-                      <div className="creator-ability-grid">
-                        {list(requirements.hitPoints?.rolls).map(
-                          (roll, index) => (
-                            <label key={roll.characterLevel}>
-                              Level {roll.characterLevel} ·{" "}
-                              {human(roll.classId)} d{roll.sides}
-                              <input
-                                aria-label={`Hit points roll at level ${roll.characterLevel}`}
-                                type="number"
-                                min={1}
-                                max={roll.sides}
-                                value={choices.hpRolls?.[index] ?? ""}
-                                onChange={(e) =>
-                                  update({
-                                    hpRolls: list(
-                                      requirements.hitPoints?.rolls,
-                                    ).map((_, i) =>
-                                      i === index
-                                        ? Number(e.target.value)
-                                        : (choices.hpRolls?.[i] ?? null),
-                                    ),
-                                  })
-                                }
-                              />
-                            </label>
-                          ),
-                        )}
-                      </div>
-                    </>
-                  )}
                   <p>
                     Total starting hit points:{" "}
                     <strong>{current.hp?.max ?? "—"}</strong>
@@ -1165,6 +954,9 @@ export function CharacterCreator({
                       .join(", ") || "No selections yet"}
                   </p>
                   <p>{names(current.languages).map(human).join(" · ")}</p>
+                  {!!current.toolProficiencies?.length && (
+                    <p>Tools · {names(current.toolProficiencies).map(human).join(" · ")}</p>
+                  )}
                 </div>
               </div>
             )}
@@ -1582,9 +1374,9 @@ export function CharacterCreator({
             )}
             {step === 9 && (
               <div className="creator-review">
-                <p className="fine">
-                  Review your character, then begin your story.
-                </p>
+                {opening?<Review start={opening} plan={plan} identity={signature} languages={current.languages}/>:
+                  <p className="fine">Choose your beginning before creating the campaign.</p>}
+                <button type="button" className="text-button" onClick={()=>go(0)}>Change opening</button>
                 <div className="creator-review-identity">
                   <h4>{characterName || "Your adventurer"}</h4>
                   <p>
@@ -1768,32 +1560,36 @@ export function CharacterCreator({
           </div>
           <div className="creator-bottom">
             <span role="status">
-              {previewing
+              {inGuide ? "Optional · You can come back anytime"
+                : step===0 ? opening?.title??"You can choose a beginning later"
+                : previewing
                 ? "Checking choices…"
                 : previewError
                   ? "Review unavailable"
                   : issues.length
                     ? `${issues.length} choices to complete`
+                    : !openingReady
+                      ? (opening?"Approve your beginning in Review":"Choose a beginning in Your story")
                     : preview
                       ? "Ready to begin"
                       : "Choose your character"}
             </span>
             <div className="button-row">
-              <button
+              {!inGuide&&<button
                 type="button"
                 className="secondary"
                 disabled={creating}
                 onClick={step === 0 ? onCancel : () => go(step - 1)}
               >
                 {step === 0 ? "Cancel" : "Back"}
-              </button>
+              </button>}
               {step < steps.length - 1 ? (
                 <button
                   type="button"
                   className="primary"
-                  onClick={() => go(step + 1)}
+                  onClick={() => go(inGuide?0:step+1)}
                 >
-                  Continue
+                  {inGuide?"Back to your story":"Next · "+steps[step+1]}
                 </button>
               ) : (
                 <button
@@ -1808,6 +1604,7 @@ export function CharacterCreator({
                         name: campaignName.trim(),
                         characterName: characterName.trim(),
                         characterChoices: completeChoices,
+                        ...(opening?{firstAdventureId:opening.id,openingAnswers:proposal(opening,plan,current.languages)}:{}),
                         delegateDice,
                       });
                     } catch (e: any) {

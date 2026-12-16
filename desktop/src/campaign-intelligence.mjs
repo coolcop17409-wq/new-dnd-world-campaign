@@ -131,7 +131,7 @@ export async function assembleIntelligence({state,input,snapshot,store,guidance,
   const links=optional('lore or relationships',()=>loreAndRelationships({...args,maxChars:broad?9500:5200}));
   const [people,adventures,reference]=await Promise.all([
     links,
-    topicsOf(topics,'opportunity','plans','recurring')||state.world?.living||state.known?.quests?.length?
+    topicsOf(topics,'opportunity','plans','recurring')||state.world?.living||state.known?.quests?.length||state.party?.length?
       links.then(p=>p?.lore?.unresolvedDestination?null:optional('adventures',()=>adventureContext(args))):null,
     optional('2014 reference',()=>{
       const matches=exact2014Mentions(input,topics.has('rules')?['monsters','spells','conditions','skills','features']:['monsters']);

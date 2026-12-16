@@ -1,14 +1,17 @@
 // Extends the same undertaking, deed, review and private ledger. A sale is
 // recorded only against an actual local buyer. No background clock or writer.
 import {assessPositiveProfitCp} from './campaign-domains.mjs';
+import {currentOffer} from './market-access.mjs';
+import {applyTemplate,isService,reserveService,performServices} from './estate-templates.mjs';
 
-export const ESTATE_GUIDE='For detailed local businesses use settle {kind,id,expectedRevision,entries} with verified sourceRefs. Inspect campaign_record_read living by id before acting. Never infer revenue or commissions from time. Imported estates use inspect_source_domains operations.';
+export const ESTATE_GUIDE='Use the appropriate estate template for new local goods producers, storage, farms, inns, landlord/security or ferry/taxi businesses. For detailed local businesses use settle {kind,id,expectedRevision,entries} with verified sourceRefs. Inspect campaign_record_read living by id before acting. Never infer revenue or commissions from time. Imported estates use inspect_source_domains operations.';
 export const ESTATE_DETAIL=`Detailed local operations (private). Use record_fiction settle {kind:"settle",id:enterpriseId,expectedRevision:business.operations?.revision or 0,entries:[{action,id,...}]} with cited sourceRefs and actual evidence, stable entry ids, integer units/copper. Re-read living by id. One batch per actual decision. Never infer consent, funds, work, shipments or acceptance. Only NPC-operated local undertaking with business. Before first review on empty accounts:
-open {staff:[{actorId,role:manager|guard|worker,dailyCp}],grades:[{id,unit,material,perUnit}],gates:[gateIds],periodDays,payEveryDays,workDays?:[1..7],payOnRestDays?:boolean,bands?:[{aboveCp,bps}]}. With a verified weekly schedule, workDays counts from the first shift as day 1. State explicitly whether staff are paid during days off. Upkeep continues daily. Without a schedule every day is a workday. Include manager operator. Staff total equals wagesCp. material null + perUnit 0 for extraction. Marginal tax bands start at zero, ordered, or use business taxBps. First grade is active. Prior deed handles actual title. commission {gateId,proofId} per actual world event. plan {gradeId}. Each due review attempt closes full days, accrues payroll/upkeep, produces only with gates, staff and inputs, accrues positive profit tax. No implicit sale.
-hire {actorId,role:worker|guard,dailyCp} at shift boundary via trade itemId hire-<id> with operator, quantity 1 and daily pay. fund {amountCp,beforeCp} from owner. mandate {untilDay,payLimitCp,saleLimit} explicitly delegates payment of accrued bills and sales at/above list, zero to revoke. buy {actorId,itemId,material,quantity,amountCp} raw goods from present seller with exact trade to operator. lead {actorId,proofId} actual outreach. contract {actorId,gradeId,quantity,amountCp} needs buyer trade to operator, itemId contract-<id>. reserve/ship {orderId}. accept/return {orderId} needs buyer trade itemId accept-<orderId> or return-<orderId>, original quantity and price. advance/collect/refund {orderId,amountCp,beforeCp} with actual settlement, incoming buyer exchange to operator. sale {actorId,gradeId,quantity,amountCp,beforeCp} direct market sale needs operator trade itemId <enterpriseId>-<gradeId> and nonplayer buyer exchange. damage {proofId}. expense/repair/improve {actorId,amountCp,proofId} creditor trade itemId bill-<id>, quantity 1. pay {billId,amountCp,beforeCp} verified recipient. proofId uses successful staff attempt or same estate's successful review event id. For real offscreen sales only, lead can include cashTerms:{gradeId,quantity,amountCp} after a successful review with established buyer at site and actual NPC terms. Add leadId on matching sale the same instant. No proposal is a sale. No outside-party balances or generic player authority. Resolve real uncertainty first. Imported owners stay separate.`;
+For new properties add template and unique assetId to open. Require manager, inspection gate and worker (guard for landlord-security). Use goods-producer or farm with explicit harvestDays from day 1 for crops. For storage, inn, landlord-security, ferry-taxi use nonmaterial grade, capacity and outputPerDay in service units. Contract includes firstDay, lastDay on the operating calendar and serviceBasis. Occupied slots need successful staffed reviews each day, one simultaneous party per craft. Use accept after performed, return on interrupted work and refund any actual advance. No service inventory or shipping.
+open {staff:[{actorId,role:manager|guard|worker,dailyCp}],grades:[{id,unit,material,perUnit}],gates:[gateIds],periodDays,payEveryDays,cycleDays?:6|7,workDays?:[1..cycleDays],payOnRestDays?:boolean,bands?:[{aboveCp,bps}]}. Count workDays from the first shift. Keep seven days unless a six-day cycle is established. State explicitly whether staff are paid during days off. Upkeep continues daily. Without a schedule every day is a workday. Include manager operator. Staff total equals wagesCp. material null + perUnit 0 for extraction. Marginal tax bands start at zero, ordered, or use business taxBps. First grade is active. Prior deed handles actual title. commission {gateId,proofId} per actual world event. plan {gradeId}. Each due review attempt closes full days, accrues payroll/upkeep, produces only with gates, staff and inputs, accrues positive profit tax. No implicit sale.
+hire {actorId,role:worker|guard,dailyCp} at shift boundary via trade itemId hire-<id> with operator, quantity 1 and daily pay. fund {amountCp,beforeCp} from owner. mandate {untilDay,payLimitCp,saleLimit} explicitly delegates payment of accrued bills and sales at/above list, zero to revoke. buy {actorId,itemId,material,quantity,amountCp} raw goods from present seller with exact trade to operator. lead {actorId,proofId,nextContact?} actual outreach. For an agreed future onsite appointment use an absolute minute at or after the next review. Never skip it. Supply review.followUps for every due contact [{leadId,outcome:lost|retry|quote,basis,nextContact?}] with new date unless lost. For quote also give gradeId,quantity,amountCp. Booking is separate. contract {actorId,gradeId,quantity,amountCp,leadId?} needs buyer trade to operator, itemId contract-<id>. reserve/ship {orderId}. accept/return {orderId} needs buyer trade itemId accept-<orderId> or return-<orderId>, original quantity and price. advance/collect/refund {orderId,amountCp,beforeCp} with actual settlement, incoming buyer exchange to operator. sale {actorId,gradeId,quantity,amountCp,beforeCp} direct market sale needs operator trade itemId <enterpriseId>-<gradeId> and nonplayer buyer exchange. damage {proofId}. expense/repair/improve {actorId,amountCp,proofId} creditor trade itemId bill-<id>, quantity 1. pay {billId,amountCp,beforeCp} verified recipient. proofId uses successful staff attempt or same estate's successful review event id. For real offscreen sales only, lead can include cashTerms:{gradeId,quantity,amountCp} after a successful review with established buyer at site and actual NPC terms. Add leadId on matching sale the same instant. No proposal is a sale. No outside-party balances or generic player authority. Resolve real uncertainty first. Imported owners stay separate.`;
 
 const copy=structuredClone;
-const absent=a=>a.dead||a.defeated||a.hp?.current===0||
+const absent=a=>a.absent||a.present===false||a.dead||a.defeated||a.hp?.current===0||
   Array.isArray(a.conditions)&&a.conditions.some(c=>['incapacitated','paralyzed','petrified','stunned','unconscious','dead'].includes(typeof c==='string'?c:c?.kind||c?.id||c?.name));
 const net=o=>o.revenueCp-o.expenseCp;
 const total=(rows,field)=>rows.reduce((s,r)=>s+r[field],0);
@@ -28,6 +31,8 @@ export function estateContext(state) {
   return {accounts:owners.slice(0,6).map(a=>{
     const b=a.business,o=b.operations;
     return {id:a.id,operator:a.actorId,ownerId:b.ownerId,...balances(b,o),
+      ...(o.template?{template:o.template,assetId:o.assetId}:{}),
+      contacts:o.leads.filter(l=>l.nextContact!=null).map(({id,actorId,nextContact,status})=>({id,actorId,nextContact,status})),
       outstanding:o.orders.filter(r=>r.status!=='paid'&&r.status!=='cancelled').length,
       blocked:o.gates.filter(g=>!g.proofId).map(g=>g.id),selectedGrade:o.activeGradeId};
   })};
@@ -94,18 +99,19 @@ export function closeEstate(owner,state,at,producing,need){
   const direct=total(o.staff.filter(s=>s.role==='worker'),'dailyCp');
   const result={days,gradeId:grade.id,output:0,consumed:0,inventoryAddedCp:0,retainedLaborCp:0,
     payrollCp:0,upkeepCp:days*b.upkeepCp,taxCp:0,blocked};
-  let paidDays=0,workDays=0;
+  let workDays=0;
   for(let i=0;i<days;i++){
     const day=++o.days;
-    const scheduled=!o.workDays||o.workDays.includes((day-1)%7+1);
+    const scheduled=!o.workDays||o.workDays.includes((day-1)%(o.cycleDays??7)+1);
     const wages=scheduled||o.payOnRestDays?b.wagesCp:0;
     if(scheduled)workDays++;
-    if(scheduled||o.payOnRestDays)paidDays++;
     result.payrollCp+=wages;
     const remaining=b.capacity-stock(o);
     const material=grade.perUnit?Math.floor((input?.stock||0)/grade.perUnit):Infinity;
-    const qty=blocked||!scheduled?0:Math.min(remaining,b.outputPerDay,material);
-    if(!blocked&&scheduled&&qty===0)result.blocked=!remaining?'Storage full':'Awaiting materials';
+    const service=isService(o),harvest=!o.harvestDays||o.harvestDays.includes(day);
+    if(service)performServices(o,day,!blocked&&scheduled,result);
+    const qty=blocked||!scheduled||service||!harvest?0:Math.min(remaining,b.outputPerDay,material);
+    if(!blocked&&scheduled&&!service&&harvest&&qty===0)result.blocked=!remaining?'Storage full':'Awaiting materials';
     // Productive labor is capitalized. Idle labor, supervision and
     // maintenance are period expenses. Paying the accrued bill is separate.
     const worked=Number((BigInt(direct)*BigInt(qty)+BigInt(Math.floor(b.outputPerDay/2)))/BigInt(b.outputPerDay));
@@ -114,13 +120,10 @@ export function closeEstate(owner,state,at,producing,need){
     grade.stock+=qty;grade.costCp+=costCp;
     result.output+=qty;result.consumed+=consumed;result.inventoryAddedCp+=costCp;result.retainedLaborCp+=worked;
     o.expenseCp+=wages-worked+b.upkeepCp;
-    if(day%o.payEveryDays===0||i===days-1){
-      const count=Math.min(i+1,(day-1)%o.payEveryDays+1);
-      const payday=Math.ceil(day/o.payEveryDays)*o.payEveryDays;
-      for(const s of o.staff)incur(o,'pay:'+day+':'+s.actorId,'payroll',s.actorId,s.dailyCp*paidDays,payday);
-      paidDays=0;
-      incur(o,'upkeep:'+day,'upkeep',b.payees?.upkeep||null,count*b.upkeepCp);
-    }
+    // Bill identity follows the day worked even if several days are reviewed together.
+    const payday=Math.ceil(day/o.payEveryDays)*o.payEveryDays;
+    if(wages)for(const s of o.staff)incur(o,'pay:'+day+':'+s.actorId,'payroll',s.actorId,s.dailyCp,payday);
+    incur(o,'upkeep:'+day,'upkeep',b.payees?.upkeep||null,b.upkeepCp);
     if(day%o.periodDays===0){
       const base=tax(b,o,need);
       incur(o,'tax:'+day,'tax',b.payees?.tax||null,o.taxAccruedCp);
@@ -142,11 +145,12 @@ function openBook(row,owner,state,h){
   need(!b.operations&&b.stock===0&&!b.cashCp&&!b.salesCp&&!b.payrollDueCp&&!b.upkeepDueCp&&!b.taxDueCp&&owner.effort>0,
     'Enable detailed accounts before opening transactions. Existing balances cannot be reset.');
   const required=['action','id','staff','grades','gates','periodDays','payEveryDays'];
-  keys(row,[...required,'bands','workDays','payOnRestDays'],required);
-  if(Object.hasOwn(row,'workDays')||Object.hasOwn(row,'payOnRestDays')){
-    need(Array.isArray(row.workDays)&&integer(row.workDays.length,1,7)&&row.workDays.every(n=>integer(n,1,7))&&
+  keys(row,[...required,'bands','workDays','payOnRestDays','cycleDays','template','assetId','harvestDays'],required);
+  const cycle=row.cycleDays??7;
+  if(Object.hasOwn(row,'workDays')||Object.hasOwn(row,'payOnRestDays')||Object.hasOwn(row,'cycleDays')){
+    need([6,7].includes(cycle)&&Array.isArray(row.workDays)&&integer(row.workDays.length,1,cycle)&&row.workDays.every(n=>integer(n,1,cycle))&&
       new Set(row.workDays).size===row.workDays.length&&typeof row.payOnRestDays==='boolean',
-      'Use distinct weekdays from 1 to 7 and specify the agreed pay policy on days off.');
+      'Use distinct days of the six or seven day cycle and specify the agreed pay policy on days off.');
   }
   need(integer(row.periodDays,1,3660)&&integer(row.payEveryDays,1,366),'Use the actual tax and wage intervals in full days.');
   if(row.bands){
@@ -173,7 +177,8 @@ function openBook(row,owner,state,h){
   }
   need(Array.isArray(row.gates)&&row.gates.length<=30&&unique(row.gates),'List the actual distinct operational prerequisites.');
   b.operations={revision:0,days:0,staff:copy(row.staff),periodDays:row.periodDays,payEveryDays:row.payEveryDays,
-    ...(row.workDays?{workDays:copy(row.workDays),payOnRestDays:row.payOnRestDays}:{}),
+    ...applyTemplate(row,owner,state,h),
+    ...(row.workDays?{workDays:copy(row.workDays),cycleDays:cycle,payOnRestDays:row.payOnRestDays}:{}),
     bands:copy(row.bands||null),activeGradeId:row.grades[0].id,grades:row.grades.map(g=>({...g,stock:0,reserved:0,costCp:0})),
     gates:row.gates.map(id=>({id,proofId:null})),inputs:[],leads:[],orders:[],bills:[],posted:[],proofs:[],
     assetsCp:0,capitalCp:0,revenueCp:0,expenseCp:0,taxAccruedCp:0,assessedCp:0,openingProfitCp:0,lossCarryCp:0,broken:false};
@@ -206,7 +211,9 @@ export async function resolveEstate(service,ctx,args,e,h,{owner,scheme,now,save,
   const consent=(a,to,itemId,quantity,amountCp,kind='trade')=>{
     const key=a.id+':'+kind,terms=agreements[key];
     const live=state.world.directedRelationships?.[a.id+'->'+to];
-    need(terms?.withId===to&&terms.sourceLocationId===owner.locationId&&terms.amountCp===amountCp&&
+    need(currentOffer(terms)&&currentOffer(live)&&currentOffer(live.agreement)&&
+      live.agreement.amountCp===amountCp&&live.agreement.itemId===terms.itemId&&live.agreement.quantity===terms.quantity&&
+      terms.withId===to&&terms.sourceLocationId===owner.locationId&&terms.amountCp===amountCp&&
       (kind==='exchange'||(terms.itemId===itemId&&terms.quantity===quantity))&&
       live?.provenance?.requestId===terms.provenance?.requestId&&live?.provenance?.operationId===terms.provenance?.operationId&&
       live?.agreement?.kind===kind,'The exact independently agreed current terms are missing, changed or consumed.');
@@ -314,10 +321,15 @@ export async function resolveEstate(service,ctx,args,e,h,{owner,scheme,now,save,
       input.stock+=quantity;input.costCp+=amountCp;
       if(pcOwns)review=true;
     }else if(action==='lead'){
-      keys(row,['action','id','actorId','proofId','cashTerms'],['actorId','proofId']);active();
+      keys(row,['action','id','actorId','proofId','cashTerms','nextContact'],['actorId','proofId']);active();
       const a=independent(row.actorId);
       need(a.id!==manager.id,'Use an independent prospect.');
       const lead={id,actorId:a.id,proofId:proof(row.proofId,action),at:now};
+      if(Object.hasOwn(row,'nextContact')){
+        need(!row.cashTerms&&integer(row.nextContact,owner.nextDue)&&!absent(a)&&awake(a)&&a.locationId===owner.locationId&&
+          !o.leads.some(l=>l.actorId===a.id&&l.nextContact!=null),'Agree a future local follow-up with an available customer only once.');
+        Object.assign(lead,{nextContact:row.nextContact,stewardId:manager.id,status:'contacted'});
+      }
       if(row.cashTerms){
         const terms=row.cashTerms;
         keys(terms,['gradeId','quantity','amountCp'],['gradeId','quantity','amountCp']);
@@ -359,15 +371,26 @@ export async function resolveEstate(service,ctx,args,e,h,{owner,scheme,now,save,
       cash(creditor,amountCp,row.beforeCp);bill.dueCp-=amountCp;
     }else if(action==='contract'||action==='sale'){
       const terms=['action','id','actorId','gradeId','quantity','amountCp'];
+      if(isService(o)){
+        need(action==='contract'&&now===b.throughMinute,'Book actual service at a shift boundary. Service slots cannot be sold as stock.');
+        terms.push('firstDay','lastDay','serviceBasis');
+      }
       if(action==='sale')terms.push('beforeCp');
-      keys(row,action==='sale'?[...terms,'leadId']:terms,terms);amount();count();
+      keys(row,[...terms,'leadId'],terms);amount();count();
       const buyer=party(row.actorId),g=gradeFor(row.gradeId);
       need(buyer.id!==manager.id&&buyer.id!==b.ownerId,'An actual independent buyer is required.');
       if(action==='contract'){
         active();
         need(buyer.id!==player.id,'Player purchases require direct terms and paired custody.');
+        if(row.leadId){
+          const lead=o.leads.find(l=>l.id===row.leadId);
+          need(lead?.status==='quoted'&&lead.actorId===buyer.id&&lead.nextContact>now&&lead.quote.gradeId===g.id&&
+            lead.quote.quantity===quantity&&lead.quote.amountCp===amountCp,'Require the current unexpired quote for this customer and grade.');
+          Object.assign(lead,{status:'booked',nextContact:null,orderId:id});
+        }
         consent(buyer,manager.id,'contract-'+id,quantity,amountCp);
         o.orders.push({id,actorId:buyer.id,gradeId:g.id,quantity,amountCp,status:'confirmed',
+          ...(isService(o)?reserveService(b,row,h):{}),
           confirmedAt:now,advanceCp:0,receivableCp:0,costCp:0,
           repeatOf:o.orders.findLast(x=>x.actorId===buyer.id&&x.status==='paid')?.id||null});
       }else{
@@ -395,6 +418,8 @@ export async function resolveEstate(service,ctx,args,e,h,{owner,scheme,now,save,
       const order=o.orders.find(r=>r.id===row.orderId);
       need(order,'Use an existing confirmed contract before payment or delivery.');
       const grade=gradeFor(order.gradeId);
+      if(isService(o))need(['accept','return','advance','collect','refund'].includes(action),
+        'Service capacity cannot be shipped or reserved a second time.');
       if(['advance','collect','refund'].includes(action)){
         fields('orderId','amountCp','beforeCp');amount();
         const buyer=party(order.actorId);
@@ -427,19 +452,22 @@ export async function resolveEstate(service,ctx,args,e,h,{owner,scheme,now,save,
           order.costCp=release(grade,order.quantity);
           grade.reserved-=order.quantity;order.status='shipped';order.shippedAt=now;
         }else{
-          need(['accept','return'].includes(action)&&order.status==='shipped','Only a shipment in transit can be accepted or returned.');
+          const delivered=isService(o)?order.status==='performed'||action==='return'&&order.status==='interrupted':order.status==='shipped';
+          need(['accept','return'].includes(action)&&delivered,'Only completed work or an actual shipment can be accepted. Interrupted service can be returned.');
           const buyer=party(order.actorId);
           consent(buyer,manager.id,action+'-'+order.id,order.quantity,order.amountCp);
           if(action==='return'){
-            need(stock(o)+order.quantity<=b.capacity,'Arrange physical storage for the returned lot.');
-            grade.stock+=order.quantity;grade.costCp+=order.costCp;
+            if(!isService(o)){
+              need(stock(o)+order.quantity<=b.capacity,'Arrange physical storage for the returned lot.');
+              grade.stock+=order.quantity;grade.costCp+=order.costCp;
+            }
             order.costCp=0;order.status=order.advanceCp?'returned':'cancelled';
           }else{
             order.receivableCp=order.amountCp-order.advanceCp;order.advanceCp=0;
             order.recognizedCostCp=order.costCp;
             o.revenueCp+=order.amountCp;o.expenseCp+=order.costCp;order.costCp=0;
             order.status=order.receivableCp?'accepted':'paid';order.acceptedAt=now;
-            goods(buyer,grade,order.quantity,order.id);
+            if(!isService(o))goods(buyer,grade,order.quantity,order.id);
           }
         }
       }

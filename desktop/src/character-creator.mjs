@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { markTraining } from './training-options.mjs';
 import { customBackgroundRequirements } from './character-custom-background.mjs';
 import { characterHitPoints } from './character-hit-points.mjs';
 import { speciesSupplementRequirements } from './character-species-choices.mjs';
@@ -36,6 +37,26 @@ function safeJSON(value,depth=0){
  if(!Array.isArray(value)&&![Object.prototype,null].includes(Object.getPrototypeOf(value)))throw new Error('Choices must be plain JSON objects.');
  for(const [k,v]of Object.entries(value)){if(['__proto__','prototype','constructor'].includes(k))throw new Error('Unsafe creation property.');safeJSON(v,depth+1);}
 }
+function entryRequirement(id){
+ return (MULTI[id]||[]).map(option=>Object.entries(option)
+   .map(([ability,min])=>ability.toUpperCase()+' '+min).join(' and ')).join(' or ');
+}
+
+export function multiclassIssues(classes,abilities,entering,level){
+ const issues=[];
+ for(const candidate of classes){
+  const rules=MULTI[candidate.id]||[];
+  if(rules.some(option=>Object.entries(option).every(([ability,min])=>
+    Number.isInteger(abilities?.[ability])&&abilities[ability]>=min)))continue;
+  const scores=[...new Set(rules.flatMap(option=>Object.keys(option)))].map(ability=>
+    ability.toUpperCase()+' '+(abilities?.[ability]??'unknown')).join(', ');
+  issues.push({path:'classes.'+candidate.id,code:'MULTICLASS_PREREQUISITE',
+    message:candidate.name+' requires '+entryRequirement(candidate.id)+' before taking '+entering.name+
+      ' at character level '+level+'. Your scores at entry are '+scores+'.'});
+ }
+ return issues;
+}
+
 export function characterCatalog(catalog){
  if(!catalog||catalog.schemaVersion!==1||catalog.edition!=='2014')throw Object.assign(new Error('A verified 2014 character catalogue is required.'),{code:'CATALOG_INVALID'});
  for(const key of ['classes','species','subclasses','backgrounds','feats','spells','equipment'])if(!Array.isArray(catalog[key])||new Set(catalog[key].map(x=>x.id)).size!==catalog[key].length)throw Object.assign(new Error(`Invalid catalogue ${key}.`),{code:'CATALOG_INVALID'});
@@ -89,7 +110,9 @@ function resource(id,name,max,recovery,extra={}){return {id,name,max,current:max
 function featureCard(row,level,extra={}){return {id:row.id,name:row.name,description:row.description||`Refer to ${source(row)} for this feature's complete rules.`,source:source(row),level:row.level||level,automation:row.referenceOnly===false?'automated':'reference',supported:false,...extra};}
 function normalizeIdList(value){return array(value).filter(x=>typeof x==='string');}
 
-export function previewCharacter(input,catalog){
+// The optional starting sheet comes only from a verified campaign import.
+// It is never a creation choice. Earlier levels are already earned.
+export function previewCharacter(input,catalog,startingSheet=null){
  characterCatalog(catalog);
  const issues=[],warnings=[],requirements={groups:[],classes:[],asi:[]};
  const issue=(path,code,message)=>issues.push({path,code,message});
@@ -99,7 +122,7 @@ export function previewCharacter(input,catalog){
  for(const k of Object.keys(choices))if(!ALLOWED_KEYS.has(k))issue(k,'UNKNOWN_FIELD',`Unknown character choice: ${k}. Submit choices, not a calculated character.`);
  const choiceMap=choices.choices&&typeof choices.choices==='object'&&!Array.isArray(choices.choices)?choices.choices:{};
  const usedGroups=new Set(),allSkills=(catalog.skills?.length?catalog.skills:SKILLS),skillIds=allSkills.map(s=>s.id),languageIds=array(catalog.languages).map(x=>typeof x==='string'?x:x.id),toolIds=array(catalog.tools).map(x=>typeof x==='string'?x:x.id);
- function group(id,label,type,count,from,{optional=false,allowDuplicates=false,selected,exact=true,weights}={}){
+ function group(id,label,type,count,from,{optional=false,allowDuplicates=false,selected,exact=true,weights,allOptions}={}){
   const optionNames=new Map(array(from).filter(x=>x&&typeof x==='object').map(x=>[x.id,x.name]));
   from=Array.from(new Set(array(from).map(x=>typeof x==='string'?x:x.id)));
   count=Number.isSafeInteger(count)?count:1;
@@ -107,15 +130,20 @@ export function previewCharacter(input,catalog){
   const picked=normalizeIdList(choiceMap[id]??selected);
   usedGroups.add(id);
   requirements.groups.push({id,label,type,count,options:from.map(v=>({id:v,name:optionNames.get(v)||names.get(v)||title(v)})),optional,exact,...(weights?{weights}:{}),selected:picked});
+  if(allOptions){
+   const excluded=allOptions.map(o=>typeof o==='string'?{id:o,name:names.get(o)||title(o)}:o).filter(o=>!from.includes(o.id));
+   if(excluded.length)requirements.groups.at(-1).unavailable=excluded;
+  }
   if((exact&&picked.length!==count&&!(optional&&!picked.length))||(!exact&&picked.length>count))issue(`choices.${id}`,'CHOICE_COUNT',`${label}: choose ${exact?'exactly':'up to'} ${count}.`);
   if(!allowDuplicates&&new Set(picked).size!==picked.length)issue(`choices.${id}`,'DUPLICATE_CHOICE',`${label}: choose distinct options.`);
   for(const v of picked)if(!from.includes(v))issue(`choices.${id}`,'INVALID_CHOICE',`${label}: ${v} is not eligible.`);
   return picked.filter(v=>from.includes(v));
  }
  let species=catalog.species.find(s=>s.id===choices.speciesId);let background=catalog.backgrounds.find(s=>s.id===choices.backgroundId);
+ if(startingSheet)species={id:startingSheet.speciesId,name:startingSheet.ancestry||''};
  if(!species)issue('speciesId','SPECIES_REQUIRED','Choose a species option.');
  else if(isFlightSpecies(species))issue('speciesId','SPECIES_BANNED','Changelings and species options granting flight are excluded.');
- if(!background)issue('backgroundId','BACKGROUND_REQUIRED','Choose a background.');
+ if(!background&&!startingSheet)issue('backgroundId','BACKGROUND_REQUIRED','Choose a background.');
  background=customBackgroundRequirements({background,catalog,group,equipmentMethod:choices.equipmentMethod||'package'});
  if(typeof choices.name!=='string'||!choices.name.trim()||choices.name.length>80)issue('name','NAME_REQUIRED','Enter a character name of 1–80 characters.');
  const classes=[];
@@ -135,8 +163,8 @@ export function previewCharacter(input,catalog){
  if(!order.length)order=classes.flatMap(c=>Array(c.level).fill(c.id));
  if(order.length!==level||order.some(id=>!classLevels[id])||classes.some(c=>order.filter(id=>id===c.id).length!==c.level))issue('classOrder','CLASS_ORDER','Class advancement order must contain exactly the selected class levels.');
  if(classes.length&&order[0]!==classes[0].id)issue('classOrder','STARTING_CLASS','The first class in the order must match the starting class.');
- const abilities=Object.fromEntries(ABILITIES.map(a=>[a,number(choices.abilities?.[a],3,18)?choices.abilities[a]:10]));
- for(const a of ABILITIES)if(!number(choices.abilities?.[a],3,18))issue(`abilities.${a}`,'ABILITY_SCORE','Enter a base score from 3 to 18 before species/feat increases.');
+ const abilities=startingSheet?clone(startingSheet.abilities):Object.fromEntries(ABILITIES.map(a=>[a,number(choices.abilities?.[a],3,18)?choices.abilities[a]:10]));
+ if(!startingSheet)for(const a of ABILITIES)if(!number(choices.abilities?.[a],3,18))issue(`abilities.${a}`,'ABILITY_SCORE','Enter a base score from 3 to 18 before species/feat increases.');
  if(choices.abilityMethod==='standard-array'){
   if(Object.values(choices.abilities||{}).sort((a,b)=>a-b).join(',')!=='8,10,12,13,14,15')issue('abilities','STANDARD_ARRAY','Assign 15, 14, 13, 12, 10 and 8 once each.');
  }else if(choices.abilityMethod==='point-buy'){
@@ -168,12 +196,12 @@ export function previewCharacter(input,catalog){
   addProfs(row.armorProficiencies);addProfs(row.weaponProficiencies);addProfs(row.toolProficiencies);
   array(row.toolProficiencies).forEach(s=>tools.add(s));
   for(const id of array(row.skills)){
-   if(skills.has(id)){group(`${prefix}.replacement.${id}`,`${row.name}: replacement for duplicate ${title(id)}`,'skill',1,skillIds.filter(s=>!skills.has(s))).forEach(s=>skills.add(s));}
+   if(skills.has(id)){group(`${prefix}.replacement.${id}`,`${row.name}: replacement for duplicate ${title(id)}`,'skill',1,skillIds.filter(s=>!skills.has(s)),{allOptions:skillIds}).forEach(s=>skills.add(s));}
    else skills.add(id);
   }
   array(row.skillChoices).forEach((g,i)=>group(`${prefix}.skill.${i}`,g.label||`${row.name}: skills`,'skill',g.count,g.from||skillIds).forEach(s=>{if(skills.has(s))issue(`choices.${prefix}.skill.${i}`,'DUPLICATE_PROFICIENCY',`Already proficient in ${title(s)}; choose another skill.`);skills.add(s);}));
   array(row.languages).forEach(l=>languages.add(l));
-  if(row.languageChoices)group(`${prefix}.language`,`${row.name}: languages`,'language',row.languageChoices,languageIds.filter(l=>!languages.has(l))).forEach(l=>languages.add(l));
+  if(row.languageChoices)group(`${prefix}.language`,`${row.name}: languages`,'language',row.languageChoices,languageIds.filter(l=>!languages.has(l)),{allOptions:languageIds}).forEach(l=>languages.add(l));
   array(row.weaponChoices).forEach((g,i)=>group(`${prefix}.weapon.${i}`,`${row.name}: weapon proficiencies`,'feature',g.count,g.from).forEach(w=>addProfs([w])));
   if(row.toolAndLanguageChoices){const g=row.toolAndLanguageChoices,pool=[...array(g.tools).map(t=>({id:`tool:${t}`,name:`Tool: ${title(t)}`})),...array(g.languages).map(l=>({id:`language:${l}`,name:`Language: ${l}`}))];for(const picked of group(`${prefix}.tool-language`,`${row.name}: tools and languages`,'feature',g.count,pool)){const [kind,...name]=picked.split(':');if(kind==='tool')tools.add(name.join(':'));else languages.add(name.join(':'));}}
   array(row.toolChoices).forEach((g,i)=>group(`${prefix}.tool.${i}`,g.label||`${row.name}: tools`,'tool',g.count,g.from||toolIds).forEach(t=>tools.add(t)));
@@ -205,18 +233,33 @@ export function previewCharacter(input,catalog){
  if(species){bonuses(species.abilityBonuses,'species',species.name);grants(species,'species');features.push(...array(species.traits).filter(f=>speciesFeatureLevel(f)<=level).map(f=>featureCard(f,level,{level:speciesFeatureLevel(f),origin:{kind:'species',speciesId:species.id,featureId:f.id}})));}
  if(background){grants(background,'background');features.push(...array(background.features).map(f=>featureCard(f,level)));}
  const first=classes[0];
+ if(startingSheet){
+  for(const skill of startingSheet.skills)skills.add(skill);
+  for(const language of startingSheet.languages)languages.add(language);
+  for(const tool of startingSheet.tools)tools.add(tool);
+  for(const skill of startingSheet.otherExpertise)expertise.add(skill);
+  addProfs(startingSheet.proficiencies);
+ }
  if(first){
   addProfs(first.armorProficiencies);addProfs(first.weaponProficiencies);addProfs(first.toolProficiencies);array(first.toolProficiencies).forEach(x=>tools.add(x));
-  const g=first.skillChoices||{count:0,from:skillIds};group(`class.${first.id}.skills`,`${first.name}: class skills`,'skill',g.count,g.from,{selected:choices.skills}).forEach(s=>{if(skills.has(s))issue(`choices.class.${first.id}.skills`,'DUPLICATE_PROFICIENCY',`${title(s)} is already granted by another choice.`);skills.add(s);});
-  array(first.toolChoices).forEach((g,i)=>group(`class.${first.id}.tool.${i}`,g.label||`${first.name}: tools`,'tool',g.count,g.from||toolIds).forEach(t=>tools.add(t)));
+  if(!startingSheet){
+   const g=first.skillChoices||{count:0,from:skillIds};group(`class.${first.id}.skills`,`${first.name}: class skills`,'skill',g.count,g.from,{selected:choices.skills}).forEach(s=>{if(skills.has(s))issue(`choices.class.${first.id}.skills`,'DUPLICATE_PROFICIENCY',`${title(s)} is already granted by another choice.`);skills.add(s);});
+   array(first.toolChoices).forEach((g,i)=>group(`class.${first.id}.tool.${i}`,g.label||`${first.name}: tools`,'tool',g.count,g.from||toolIds).forEach(t=>tools.add(t)));
+  }
  }
  const baseProficiencies=[...proficiencies];
  for(const c of classes.slice(1)){
   addProfs(MULTI_PROFS[c.id]||[]);for(const t of MULTI_PROFS[c.id]||[])if(/tools$/.test(t))tools.add(t);
+  if(startingSheet?.classLevels[c.id])continue;
   if(['bard','ranger','rogue'].includes(c.id))group(`class.${c.id}.multiclass-skill`,`${c.name}: multiclass skill`,'skill',1,(c.id==='bard'?skillIds:c.skillChoices?.from)||skillIds).forEach(s=>{if(skills.has(s))issue(`choices.class.${c.id}.multiclass-skill`,'DUPLICATE_PROFICIENCY','Choose a new skill.');skills.add(s);});
-  if(c.id==='bard')group('class.bard.multiclass-tool','Bard: musical instrument','tool',1,toolIds.filter(t=>/instrument|lute|flute|drum|horn|lyre|viol|dulcimer|pan/.test(t))).forEach(t=>tools.add(t));
+  if(c.id==='bard'){
+   group('class.bard.multiclass-tool','Bard: musical instrument','tool',1,toolIds.filter(t=>/instrument|lute|flute|drum|horn|lyre|viol|dulcimer|pan/.test(t))).forEach(t=>{
+    if(tools.has(t))issue('choices.class.bard.multiclass-tool','DUPLICATE_PROFICIENCY',title(t)+' is already proficient.');
+    tools.add(t);
+   });
+  }
  }
- const savingThrows=new Set(array(first?.saves));
+ const savingThrows=new Set(startingSheet?.saves??array(first?.saves));
  const speciesSupplements=speciesSupplementRequirements({species,level,classes,abilities,catalog,group,issue,skills,tools,languages,features,proficiencies});features.push(...speciesSupplements.features);
  const supplements=classSupplementRequirements({classes,catalog,group,issue,skills,tools,languages,expertise,savingThrows,proficiencies,spells:choices.spells});features.push(...supplements.features);
  const canCast=classes.some(c=>casterLevel(c.level,classCasting(c,c.subclass).progression)>0||classCasting(c,c.subclass).progression==='pact');
@@ -251,7 +294,7 @@ export function previewCharacter(input,catalog){
    const variant=group(`${prefix}.giant-strike`,`${feat.name}: strike`,'feature',1,['cloud','fire','frost','hill','stone','storm'])[0];selectedFeat.selectedVariant=variant;
    if(variant)features.push({...featureCard(feat,atLevel),id:`${feat.id}-${variant}`,name:`Strike of the Giants: ${title(variant)}`,selectedVariant:variant});
   }
-  if(feat.id==='skilled-phb'){const pool=[...skillIds.filter(s=>!skills.has(s)).map(s=>({id:`skill:${s}`,name:title(s)})),...toolIds.filter(t=>!tools.has(t)).map(t=>({id:`tool:${t}`,name:title(t)}))];for(const selected of group(`${prefix}.skills-tools`,`${feat.name}: three skills or tools`,'feature',3,pool)){const [kind,...parts]=selected.split(':');if(kind==='skill')skills.add(parts.join(':'));else tools.add(parts.join(':'));}}
+  if(feat.id==='skilled-phb'){const allOptions=[...skillIds.map(s=>({id:'skill:'+s,name:title(s)})),...toolIds.map(t=>({id:'tool:'+t,name:title(t)}))];const pool=[...skillIds.filter(s=>!skills.has(s)).map(s=>({id:`skill:${s}`,name:title(s)})),...toolIds.filter(t=>!tools.has(t)).map(t=>({id:`tool:${t}`,name:title(t)}))];for(const selected of group(`${prefix}.skills-tools`,`${feat.name}: three skills or tools`,'feature',3,pool,{allOptions})){const [kind,...parts]=selected.split(':');if(kind==='skill')skills.add(parts.join(':'));else tools.add(parts.join(':'));}}
   feats.push(selectedFeat);bonuses(feat.abilityBonuses,prefix,feat.name);selectedFeat.abilityIncreaseChoice=requirements.groups.filter(g=>g.id.startsWith(prefix+'.ability.')&&g.type==='ability').flatMap(g=>g.selected)[0];grants(feat,prefix);features.push(featureCard(feat,atLevel),...array(feat.features).map(f=>featureCard(f,atLevel)));
   if(/^resilient\b/i.test(feat.name)){const selected=requirements.groups.filter(g=>g.id.startsWith(prefix+'.ability.')).flatMap(g=>g.selected);for(const a of selected)savingThrows.add(a);}
  }
@@ -270,6 +313,7 @@ export function previewCharacter(input,catalog){
  for(const id of order){characterLevel++;running[id]=(running[id]||0)+1;const c=classes.find(x=>x.id===id);if(c?.asiLevels?.includes(running[id]))milestoneLevels.set(`${id}:${running[id]}`,characterLevel);}
  const asiRows=array(choices.asi);
  for(const c of classes)for(const l of array(c.asiLevels).filter(l=>l<=c.level)){
+  if(l<=startingSheet?.classLevels[c.id])continue;
   requirements.asi.push({classId:c.id,className:c.name,level:l,characterLevel:milestoneLevels.get(`${c.id}:${l}`)||level});
  }
  requirements.asi.sort((a,b)=>a.characterLevel-b.characterLevel);
@@ -285,7 +329,18 @@ export function previewCharacter(input,catalog){
   abilityTimeline.push({atLevel:milestone.characterLevel,abilities:{...abilities}});
  }
  for(const [i,row]of asiRows.entries())if(!requirements.asi.some(a=>a.classId===row.classId&&a.level===row.level))issue(`asi.${i}`,'UNAVAILABLE_ASI','This class level does not grant an ability improvement.');
- if(classes.length>1){const entered=new Set();for(const [index,id]of order.entries()){if(entered.has(id))continue;entered.add(id);if(index===0)continue;const earned=abilityTimeline.filter(t=>t.atLevel<index+1).at(-1)?.abilities||abilityTimeline[0].abilities;for(const candidate of [first,classes.find(c=>c.id===id)]){const req=MULTI[candidate?.id]||[];if(!req.some(r=>Object.entries(r).every(([a,n])=>earned[a]>=n)))issue(`classes.${candidate?.id}`,'MULTICLASS_PREREQUISITE',`${candidate?.name} multiclass prerequisites must be met when entering ${title(id)} at character level ${index+1}.`);}}}
+ requirements.multiclass=Object.fromEntries(classes.map(c=>[c.id,entryRequirement(c.id)]));
+ if(classes.length>1){
+  const entered=new Map();
+  for(const [index,id]of order.entries()){
+   const candidate=classes.find(c=>c.id===id);
+   if(!candidate||entered.has(id))continue;
+   entered.set(id,candidate);
+   if(entered.size===1||index<startingSheet?.level)continue;
+   const earned=abilityTimeline.filter(t=>t.atLevel<index+1).at(-1)?.abilities||abilityTimeline[0].abilities;
+   for(const err of multiclassIssues(entered.values(),earned,candidate,index+1))issue(err.path,err.code,err.message);
+  }
+ }
  for(const a of ABILITIES)if(abilities[a]>20)issue(`abilities.${a}`,'ABILITY_CAP','Ordinary creation choices cannot raise an ability above 20.');
  if(classLevels.barbarian===20){abilities.str=Math.min(24,abilities.str+4);abilities.con=Math.min(24,abilities.con+4);}
  for(const c of classes){
@@ -299,8 +354,11 @@ export function previewCharacter(input,catalog){
  const selectedOptional=classChoiceResult.selected;
  for(const option of selectedOptional)features.push(featureCard(option,classLevels[option.classId]||level,{classId:option.classId}));
  // Expertise is chosen only among actual proficiencies; no free doubling.
- for(const c of classes){const count=c.id==='rogue'?(c.level>=6?4:2):c.id==='bard'?(c.level>=10?4:c.level>=3?2:0):0;if(count)group(`class.${c.id}.expertise`,`${c.name}: expertise`,'expertise',count,[...skills,...(c.id==='rogue'?[...tools].filter(t=>slug(t).replace('thieves-s','thieves')==='thieves-tools'):[])],{selected:classes.length===1?choices.expertise:undefined}).forEach(x=>expertise.add(x));}
- for(const feat of feats){if(/skill expert|prodigy/i.test(feat.name))group(`feat.${feat.id}.expertise`,`${feat.name}: expertise`,'expertise',1,[...skills].filter(s=>!expertise.has(s))).forEach(s=>expertise.add(s));}
+ for(const c of classes){const count=c.id==='rogue'?(c.level>=6?4:2):c.id==='bard'?(c.level>=10?4:c.level>=3?2:0):0;if(count)group(`class.${c.id}.expertise`,`${c.name}: expertise`,'expertise',count,[...skills,...(c.id==='rogue'?[...tools].filter(t=>slug(t).replace('thieves-s','thieves')==='thieves-tools'):[])],{selected:classes.length===1?choices.expertise:undefined}).forEach(x=>{
+  if(expertise.has(x))issue('choices.class.'+c.id+'.expertise','DUPLICATE_EXPERTISE',title(x)+' already has expertise. Choose another proficiency.');
+  expertise.add(x);
+ });}
+ for(const feat of feats){if(/skill expert|prodigy/i.test(feat.name))group(`feat.${feat.id}.expertise`,`${feat.name}: expertise`,'expertise',1,[...skills].filter(s=>!expertise.has(s)),{allOptions:[...skills]}).forEach(s=>expertise.add(s));}
  const profBonus=2+Math.floor((Math.max(1,level)-1)/4),hasFeat=n=>feats.some(f=>slug(f.name)===slug(n)),hasOption=n=>selectedOptional.some(f=>slug(f.name)===slug(n));
  const resources=[...supplements.resources,...array(classChoiceResult.resources),...speciesResourceCounters({species,level,proficiencyBonus:profBonus,catalog}),...speciesSupplements.resources.map(r=>({...r,...(r.id==='simicAcidSpit'?{max:Math.max(1,mod(abilities.con)),current:Math.max(1,mod(abilities.con)),saveDC:8+mod(abilities.con)+profBonus}:{}),origin:{kind:'species',speciesId:species.id,source:source(species)}}))],spells=[],spellRequirements=[];
  let totalCasterLevel=0;
@@ -439,7 +497,9 @@ export function previewCharacter(input,catalog){
   const existing=inventory.find(x=>x.id===item.id);if(existing){existing.quantity+=quantity;existing.equipped||=equipped;return;}
   inventory.push({id:item.id,catalogueId:item.id,name:item.name,kind:item.armorCategory?'armor':item.damageDice?'weapon':artificerTool?'tool-focus':focusKind(item)||item.category||'gear',quantity,weight:item.weight||0,description:item.description||`Equipment reference: ${source(item)}.`,source:source(item),equipped:equipped===true,attuned:false,identified:true,...(artificerTool?{allowedClassIds:['artificer']}:item.focusClasses?{allowedClassIds:item.focusClasses}:item.focusType?{allowedClassIds:item.focusType==='arcane'?['wizard','sorcerer','warlock']:item.focusType==='holy'?['cleric','paladin']:['druid']}:{}),costCp:item.costCp,armorCategory:item.armorCategory,armorAC:item.baseAC,dexCap:item.dexCap,strengthRequirement:item.strengthRequirement,stealthDisadvantage:item.stealthDisadvantage===true,properties:clone(item.properties||[]),...(item.armorCategory==='shield'?{shield:true}:{}),...(item.weaponCategory?{weaponCategory:item.weaponCategory}:{})});
  };
- if(equipmentMethod==='wealth'){
+ if(startingSheet){
+  // Equipment and money are read from the live actor at merge time.
+ }else if(equipmentMethod==='wealth'){
   const faces=array(choices.startingGoldRolls);
   if(faces.length!==wealthSpec.dice||faces.some(f=>!number(f,1,wealthSpec.sides||4)))issue('startingGoldRolls','WEALTH_ROLLS',`Enter your actual ${wealthSpec.dice}d${wealthSpec.sides||4} starting-wealth roll; the app does not invent these dice.`);
   else wealthCP+=faces.reduce((a,b)=>a+b,0)*(wealthSpec.multiplierGp||1)*100;
@@ -515,6 +575,7 @@ export function previewCharacter(input,catalog){
  const character={id:'hero',name:typeof choices.name==='string'?choices.name.trim():'Your character',class:classes.map(c=>c.name).join(' / '),subclass:classes.filter(c=>c.subclass).map(c=>c.subclass.name).join(' / '),classes:classes.map(c=>({id:c.id,name:c.name,level:c.level,subclassId:c.subclass?.id||null,subclassName:c.subclass?.name||null,hitDie:c.hitDie})),classLevels,level,ancestry:species?.name||'',speciesId:species?.id,background:background?.name||'',backgroundId:background?.id,abilities,proficiencyBonus:profBonus,hp:{current:hp,max:hp,temp:0},ac,speed,speeds:{...clone(species?.speeds||{}),...Object.fromEntries(Object.entries(speciesSupplements.speeds).map(([kind])=>[kind,speed])),...(roving?{climb:speed,swim:speed}:{}),walk:speed},initiative:mod(abilities.dex)+jack+(hasFeat('Alert')?5:0),saves,skills:computedSkills,passivePerception:10+(computedSkills.find(s=>s.id==='perception')?.modifier||0)+(hasFeat('Observant')?5:0),hitDice:{current:level,max:level,sides:classes.length===1?first?.hitDie:null,pools:hpParts},conditions:[],effects:[],concentration:null,deathSaves:{successes:0,failures:0},currency:{gp:Math.floor(currency/100),sp:Math.floor(currency%100/10),cp:currency%10},inventory,spells,companionDefinitions:classChoiceResult.companionDefinitions||[],features:[...new Map(features.map(f=>[f.id,f])).values()],resources:[...new Map(resources.map(r=>[r.id,r])).values()],attacks,attackCount,proficiencies:[...new Set([...proficiencies,...tools])],expertise:[...expertise],toolProficiencies:[...tools],languages:[...languages],darkvision:species?.darkvision||0,resistances:[...new Set([...clone(species?.resistances||[]),...feats.map(f=>f.selectedResistance).filter(Boolean)])],size:earnedSize||choices.size||species?.size?.[0]||'Medium',equippedArmorProficient,castingBlockedByArmor:!equippedArmorProficient,details:clone(choices.details||{}),...(primary?{spellcastingAbility:primary.castingAbility,spellAttack:profBonus+mod(abilities[primary.castingAbility]),spellAttackModifier:profBonus+mod(abilities[primary.castingAbility]),spellSaveDC:8+profBonus+mod(abilities[primary.castingAbility]),preparedSpellLimit:primary.prepared,spellcasting:spellRequirements.map(s=>({classId:s.classId,ability:s.castingAbility,preparedLimit:s.prepared,maxSpellLevel:s.maxSpellLevel}))}:{})};
  if(!earnedSize&&species?.size?.length&&((choices.size&&!species.size.includes(choices.size))||(species.size.length>1&&!choices.size)))issue('size','SIZE_CHOICE','Choose one of the species sizes.');
  const provenance={schemaVersion:1,kind:'explicit-character-creation',edition:'2014',catalogueVersion:catalog.version,catalogueId:catalog.id||'character-options',catalogueSHA256:catalog.sha256||hash(catalog),choiceSHA256:hash(choices),sourceReferences:[...new Set([...([species,background,...classes,...classes.map(c=>c.subclass),...feats].filter(Boolean).map(source)),...features.map(f=>f.source).filter(Boolean)])],dice:{method:choices.abilityMethod==='manual'?'player-reported':'not-rolled',...(choices.manualRolls?{reportedAbilityFaces:clone(choices.manualRolls)}:{}),...(choices.hpMethod==='manual'?{reportedHitPointFaces:clone(choices.hpRolls||[])}:{}),...(equipmentMethod==='wealth'?{reportedWealthFaces:clone(choices.startingGoldRolls||[])}:{})},creationPolicy:{customOrigin:choices.customOrigin===true,settingSourceAccess:'owner-authorized',settingOriginPrerequisitesWaived:true,mechanicalPrerequisitesEnforced:true,speciesExclusions:['flight-granting','changeling']},acceptedEvents:0};
+ markTraining(requirements.groups,character);
  return clean({character,issues,warnings,choices,requirements,provenance});
 }
 

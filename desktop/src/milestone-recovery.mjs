@@ -4,7 +4,7 @@ import {advance,levelContext,supportsLevels} from './level-up.mjs';
 
 // Narrow owner correction for an already earned award. Ordinary play and
 // questions always take the regular DM route. Never parse an arbitrary draft.
-const explicit = /^apply my confirmed milestone\s*:\s*([a-z]+)\s+(?:level\s+)?(\d{1,2})(?:\s*,\s*([\p{L} ’'-]+?))?\s*,\s*fixed hp[.!]?$/iu;
+import {explicit} from './milestone-input.mjs';
 const blocked = /milestone leveling adopted\. your advancement and spell choice are confirmed, although the application['’]s character sheet cannot currently apply the level-up and remains at level (\d{1,2}) pending an update\.?$/i;
 const clean = text => text.replace(/[*_\\]/g,'').replaceAll('&#x20;',' ').replace(/\s+/g,' ').trim();
 
@@ -42,7 +42,7 @@ function fromExchange(state, store) {
 }
 
 export function milestoneCommand(state, catalog, input, store) {
-  if (!supportsLevels(state,catalog)) return null;
+  if (state.sourceImport || !supportsLevels(state,catalog)) return null;
   const found = input.trim().match(explicit);
   if (found) return {kind:'confirmed-milestone',targetLevel:Number(found[2]),
     changes:{classId:found[1],learnSpells:found[3]?[found[3]]:[]}};
@@ -68,7 +68,8 @@ function prepare(service,state,requestId,command) {
   }
   state.revision++;
   service.validateImport(state);
-  const assistant = ['Milestone applied. '+result.className+' '+result.toClassLevel+'.',
+  const assistant = [command.sourceRequestId?'Milestone applied.':'Manual milestone override applied. No award was verified.',
+    result.className+' '+result.toClassLevel+'.',
     result.learnedSpells.length ? 'Learned '+result.learnedSpells.join(', ')+'.' : '',
     'HP '+result.hp.current+'/'+result.hp.max+' (fixed increase of '+result.hpGain+').',
     ...result.resources.map(r=>r.name+' '+r.current+'/'+r.max+'.'),
@@ -82,7 +83,8 @@ export function commitMilestone(service,id,request,prepared) {
   const {assistant,result} = prepared ?? prepare(service,state,requestId,command);
   const changed = !!result;
   const evidence = {schemaVersion:1,requestId,authority:{input,command},
-    operations:changed?[{kind:'level-up',operationId:requestId,changes:command.changes}]:[],
+    operations:changed?[{kind:'level-up',operationId:requestId,changes:command.changes,
+      basis:command.sourceRequestId?'confirmed-exchange':'manual-override'}]:[],
     outcomes:changed?[result]:[],rolls:[],sources:command.sourceRequestId?[{requestId:command.sourceRequestId}]:[],
     turnStatus:{kind:changed?'resolved':'unchanged',changed,decision:state.pendingDecision},
     nextDecision:state.pendingDecision};
@@ -97,7 +99,7 @@ export function recoverConfirmedMilestone(service,id) {
   const pending = store.pending(id);
   if (pending.length && (pending.length!==1 || pending[0].command?.kind!=='confirmed-milestone' || pending[0].input!=='')) return;
   const state = store.load(id);
-  if (!supportsLevels(state,characterCatalog)) return;
+  if (state.sourceImport || !supportsLevels(state,characterCatalog)) return;
   const command = fromExchange(state,store);
   if (!command) return;
   const expectedRevision = state.revision, requestId = 'sheet-recovery-'+expectedRevision;

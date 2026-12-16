@@ -62,7 +62,7 @@ export const SHIFT_SOURCES=['reports/blackthorn-operations.json','reports/estate
   'data/estate/events.csv','data/estate/operational-checkpoint.csv'];
 export const importedBoundaries={
   enabled:'Exact existing obligations, proven expenses, settlement, accepted receivables and advances, shared-mandate transfers. A verified Blackthorn workday may use estate_review routine from-register. Add repeatShiftDay only for actual identical six-grade production or maintenance with an unchanged prior-week roster.',
-  held:'No inferred production, quality certification, new historical order overlay, arbitrary dispatch, automated Carrow/tax adjustment or civic-variance settlement. Use actual reconciled independent postings only. Report any unsupported calculation and leave it unresolved instead of estimating. Never double-post the production bridge.'
+  held:'Use estate_order for indexed finite contracts, estate_labor and estate_fleet for verified workers and voyages, and civic_tax for district filings. Corporate profit tax, Carrow and historical reservations stay separate. No automatic certification, consent or payment.'
 };
 
 function fixed4(value){
@@ -87,6 +87,26 @@ export function importShiftSources(read){
     'Nonlabor carry includes a non-posted or open-day event.');
   const supplier=sum(invoices,'liability_delta_gp');
   return {ops,ledger,invoices,roster,coverage,supplier};
+}
+
+// Share the opening valuation with postShift even when a pickup precedes the
+// first local production day. Prior allocations stay outside the free pool.
+export function tradeGrade(account,inventoryId,grade,source){
+  const {ops,ledger,supplier}=source;
+  const original=ops.on_site[grade],actual=ledger.estates.Blackthorn.inventory_items[inventoryId];
+  check(account.id==='Blackthorn'&&original&&actual?.verification_status==='verified'&&
+    ledger.accounting_coverage.Blackthorn.cutoff===account.coverage.cutoff&&
+    fixed4(original.quantity_t)===fixed4(actual.book_quantity)&&
+    cpOf(fixed4(original.cost_gp))===cpOf(fixed4(actual.on_site_cost_basis_gp))&&
+    fixed4(actual.eligible_to_ship_quantity)===fixed4(actual.book_quantity)-fixed4(actual.reserved_quantity)&&
+    fixed4(actual.in_transit_quantity)===0,'Unreconciled grade, reservation, or prior shipment.');
+  const goods=account.production||={supplierTicks:supplier,grades:{}};
+  const item=goods.grades[inventoryId]||={grade,quantityTicks:fixed4(original.quantity_t),costTicks:fixed4(original.cost_gp),
+    units:'0.0001 tonnes and 0.0001 gp'};
+  item.openingReservedTicks??=fixed4(actual.reserved_quantity);
+  item.reservedTicks??=0;
+  item.status='Opening reservations protected. Local releases require separate buyer quality clearance.';
+  return item;
 }
 
 // Reuse only an explicitly verified identical shift, including the previous

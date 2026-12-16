@@ -1,5 +1,7 @@
 // A selected water-hatch journey is an actual attempt, never a prepared success.
 // The caller supplies the runtime's immutable dice receipts and fictional clock.
+import {actorIsPresent} from './local-interaction.mjs';
+import {assertClockAdvance} from './domain-activity.mjs';
 const copy=value=>structuredClone(value);
 const need=(value,message,code='INVALID_ACTION')=>{if(!value)throw Object.assign(new Error(message),{code});};
 const condition=value=>typeof value==='string'?value:value.kind;
@@ -17,14 +19,15 @@ export function attemptWaterCrossing(ctx,operationId,route,helpers){
  need(able(state.character),'You cannot manage the crossing while incapacitated.');
  need(command.options.guideId===definition.ownerActorId,'Choose the actual owner and guide for this crossing.','ACTION_AUTHORITY_REQUIRED');
  const guide=actor(state,definition.ownerActorId);
- need(able(guide)&&known(state,guide.id)&&guide.locationId===state.scene.id,'The able, known guide must actually be at the departure point.');
+ need(able(guide)&&known(state,guide.id)&&actorIsPresent(state,guide),'The able, known guide must actually be at the departure point.');
  need(state.world.relationships?.[guide.id]?.crossingReady===true,'The guide has not actually agreed to this crossing.');
  need(Array.isArray(definition.requiredItemIds)&&definition.requiredItemIds.length===2&&definition.requiredItemIds.includes(definition.transportId),'The prepared transport requirements are incomplete.');
  for(const itemId of definition.requiredItemIds){const item=guide.inventory?.find(i=>i.id===itemId);need(item&&Number.isSafeInteger(item.quantity)&&item.quantity>=1&&item.serviceable===true,'The actual skiff and secured line must both be available and serviceable.');}
  const escortIds=command.options.escortIds||[];
  need(Array.isArray(escortIds)&&new Set(escortIds).size===escortIds.length&&!escortIds.includes(guide.id)&&!escortIds.includes(state.character.id),'Choose each additional passenger once.');
  need(Number.isSafeInteger(definition.capacity)&&2+escortIds.length<=definition.capacity,'The selected party exceeds the skiff’s prepared passenger capacity.');
- for(const id of escortIds){const person=actor(state,id);need(able(person)&&known(state,id)&&person.locationId===state.scene.id&&state.world.relationships?.[id]?.escortReady===true,'Each passenger must actually be present, able, and willing to accompany you.');}
+ for(const id of escortIds){const person=actor(state,id);need(able(person)&&known(state,id)&&actorIsPresent(state,person)&&state.world.relationships?.[id]?.escortReady===true,'Each passenger must actually be present, able, and willing to accompany you.');}
+ assertClockAdvance(state,definition.minutes,ctx);
  const challenge=definition.check,skill=state.character.skills.find(s=>s.id===challenge?.skill);
  need(skill&&Number.isSafeInteger(skill.modifier)&&Number.isSafeInteger(challenge.dc)&&challenge.dc>=0&&challenge.dc<=40,'The prepared crossing check is unavailable.');
  need(Number.isSafeInteger(definition.minutes)&&definition.minutes>0&&definition.minutes<=60,'The crossing duration is uninitialized.');

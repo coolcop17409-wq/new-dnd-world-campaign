@@ -1,6 +1,7 @@
 // One scheduled step at a time. The existing global due queue orders local,
 // prepared and detailed reviews. The pinned world clock verifies the step.
 import createWorldClock from './compiled/world-clock.mjs';
+import {actorSite,available} from './story-initiative.mjs';
 import {campaignMoment,campaignStamp} from './campaign-domains.mjs';
 const isDue=(row,stamp)=>row.next_check!=='closed'&&campaignMoment(row.next_check)<=campaignMoment(stamp);
 const clock=createWorldClock({clone:structuredClone},{
@@ -16,18 +17,17 @@ export function validatePlan(state,owner,independent,{need,text,keys,safeId,inte
   const fields=['means','knowledge','participants','intervalMinutes','wakeOn'];
   keys(p,[...fields,'organization','dependsOn'],fields);
   const unique=ids=>Array.isArray(ids)&&ids.length<=12&&new Set(ids).size===ids.length&&ids.every(safeId);
-  need(!owner.business&&(owner.templateId||owner.triggerId)&&text(p.means,640)&&text(p.knowledge,640)&&
+  need(!owner.business&&(owner.templateId||owner.triggerId||owner.knowledgeId)&&text(p.means,640)&&text(p.knowledge,640)&&
     (p.organization==null||text(p.organization,180))&&integer(p.intervalMinutes,1,525600)&&
     unique(p.participants)&&!p.participants.includes(owner.actorId)&&unique(p.wakeOn)&&
     p.wakeOn.every(k=>['dialogue','attempt','review','dispatch','quest','briefing','news','sale'].includes(k)),
     'Use a cited definition or known actual trigger, specific knowledge and means, real participants and a finite review interval.');
   need(p.participants.every(id=>{
     const actor=independent(id);
-    return awake(actor)&&actor.locationId===owner.locationId;
+    return awake(actor)&&available(state,actor)&&actorSite(state,actor)===owner.locationId;
   }),'Establish the actual local participants first. Do not assume distant involvement.');
   if(p.dependsOn!=null)need(unique(p.dependsOn)&&p.dependsOn.every(id=>
     state.world.living.owners.some(o=>o.id===id&&o.type==='undertaking')),'Name an existing undertaking for each dependency.');
-  if(owner.scope==='companion')need(state.party.some(a=>a.id===owner.actorId)&&owner.triggerId,'Use the actual companion and a witnessed local trigger.');
 }
 
 export function triggerPlan(ctx,e,owner,scheme,now,witnessed,actor,save,{need,keys}){
@@ -49,7 +49,7 @@ export function validateParticipants(owner,state,independent,{need,awake}){
   const p=owner.plan;
   need([owner.actorId,...p.participants].every(id=>{
     const actor=independent(id);
-    return awake(actor)&&!actor.defeated&&actor.locationId===owner.locationId;
+    return awake(actor)&&available(state,actor)&&actorSite(state,actor)===owner.locationId;
   }),'A participant is unavailable. Hold or end without rolling.');
   for(const id of p.dependsOn||[]){
     const source=state.world.living.owners.find(o=>o.id===id);

@@ -9,7 +9,9 @@ const hypothetical = /^(?:example\b|e\.g\.|if (?:you|they|he|she|the|a)\b|suppos
 const target = /\bDC\s*[:=]?\s*(\d{1,3})\b/i;
 const result = /\b(success(?:ful)?|succeed(?:s|ed)?|fail(?:ed|ure|s)?)\b/i;
 const arithmetic = /(?<![\w.])(\d{1,4})\s*([+-])\s*(\d{1,3})\s*(?:=|for(?: a total of)?|total(?:s|ing)?)\s*(-?\d{1,5})\b/g;
-const rolled = /\b(?:roll(?:ed|s)?(?:\s+(?:of|was|is))?|d(?:4|6|8|10|12|20|100)|nat(?:ural)?)\s*(?:[:=]\s*)?(?:an?\s+)?(\d{1,4})(?![.\d]*\w)/ig;
+// In "rolls were 97 on a d100", 97 is a face. The last zero of d100
+// cannot also be treated as a face following d10.
+const rolled = /\b(?:roll(?:ed|s)?(?:\s+(?:of|was|were|is))?|d(?:4|6|8|10|12|20|100)\b|nat(?:ural)?)\s*(?:[:=]\s*)?(?:an?\s+)?(\d{1,4})(?![.\d]*\w)/ig;
 const rollWord = /\b(?:roll(?:s|ed)?|d(?:4|6|8|10|12|20|100)|natural|DC|saving throw|check|initiative|attack roll)\b/i;
 const completed = /\b(?:you|he|she|they|we|I) (?:have )?rolled\b|\b(?:you|they|he|she) (?:pass(?:es|ed)?|fail(?:s|ed)?|beat) (?:the )?DC\s*\d+|\b(?:passed|failed|made|succeeded on) (?:the |your |a |an )?(?:[\w'-]+ ){0,2}(?:save|check|saving throw)\b|\b(?:check|save|saving throw) (?:succeeds|fails|succeeded|failed)\b/i;
 const rollFailure = 'Your report of a completed check, roll or result does not match the public dice receipts. Use the actual public faces, modifiers, totals and outcome. Do not expose hidden results or invent a check. If a roll is needed, call the proper tool and respect player dice.';

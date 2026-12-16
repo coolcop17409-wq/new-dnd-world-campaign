@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { loadCharacterCatalog } from '../src/character-catalog.mjs';
-import { compileCharacter } from '../src/character-creator.mjs';
+import { compileCharacter, previewCharacter, multiclassIssues } from '../src/character-creator.mjs';
+import { mergeLevel } from '../src/level-merge.mjs';
 import { planLevel } from '../src/level-compiler.mjs';
 import { sorcerer } from './fixtures/level-character.mjs';
 
@@ -152,7 +153,7 @@ test('no re-spec, arbitrary class, actor injection, campaign import or incompati
   reject(state,{...advance,choices:{'class.sorcerer.skills':['persuasion','deception']}},'LOCKED_CHOICE');
   reject(state,{...advance,choices:{asi:{kind:'ability',increases:{cha:2}}}},'UNAVAILABLE_ASI');
   reject(state,{...advance,subclassId:'sorcerer-wild-magic-phb'},'SUBCLASS_INVALID');
-  reject(state,{classId:'fighter'},'CLASS_REQUIRED');
+  reject(state,{classId:'unlisted-class'},'CLASS_REQUIRED');
   reject({...state,sourceImport:{}},advance,'MISSING_CREATION_CHOICES');
   reject({...state,character:{...state.character,level:2}},advance,'CLASS_HISTORY_MISMATCH');
   reject({...state,rules:{edition:'2024'}},advance,'CATALOG_MISMATCH');
@@ -183,4 +184,77 @@ test('level 20 is a hard cap even with a valid saved build', () => {
   x.asi = ['str','str','dex','wis','cha'].map((ability,i) =>
     ({classId:'barbarian',level:[4,8,12,16,19][i],kind:'ability',increases:{[ability]:2}}));
   reject(setup(x),{classId:'barbarian'},'LEVEL_CAP');
+});
+
+test('all 13 entry rules check every prior class, alternatives, paired scores and exact thresholds',()=>{
+  const minimum={artificer:'int',barbarian:'str',bard:'cha',cleric:'wis',druid:'wis',fighter:'str',monk:'dex wis',
+    paladin:'str cha',ranger:'dex wis',rogue:'dex',sorcerer:'cha',warlock:'cha',wizard:'int'};
+  assert.equal(catalog.classes.length,13);
+  for(const cls of catalog.classes){
+    const scores=Object.fromEntries(minimum[cls.id].split(' ').map(stat=>[stat,13]));
+    assert.deepEqual(multiclassIssues([cls],scores,cls,2),[]);
+    for(const stat of Object.keys(scores))
+      assert.equal(multiclassIssues([cls],{...scores,[stat]:12},cls,2)[0].code,'MULTICLASS_PREREQUISITE');
+  }
+  const fighter=catalog.classes.find(c=>c.id==='fighter');
+  assert.deepEqual(multiclassIssues([fighter],{dex:13,str:8},fighter,2),[]);
+  const classes=['sorcerer','wizard','fighter'].map(id=>catalog.classes.find(c=>c.id===id));
+  assert.deepEqual(multiclassIssues(classes,{cha:16,int:12,dex:13},fighter,3).map(i=>i.path),['classes.wizard']);
+  const weak=sorcerer();
+  [weak.abilities.cha,weak.abilities.wis]=[weak.abilities.wis,weak.abilities.cha];
+  const state=setup(weak);
+  assert.match(reject(state,{classId:'fighter'},'MULTICLASS_PREREQUISITE').issues[0].message,/CHA 13/);
+  assert.equal(step(state,advance).character.level,2);
+  const n=setup();
+  assert.match(reject(n,{classId:'monk'},'MULTICLASS_PREREQUISITE').issues[0].message,/DEX 13 and WIS 13/);
+  n.character.abilities.dex=11;
+  reject(n,{classId:'fighter'},'ABILITY_HISTORY_MISMATCH');
+});
+
+test('entering a class through a saved milestone grants the correct Hit Die and preserves spent pools and starting saves',()=>{
+  const s=setup(),actor=s.character;
+  actor.hitDice.current=0;actor.hitDice.pools[0].current=0;
+  actor.resources.find(p=>p.id==='hitDice').current=0;actor.resources.find(p=>p.id==='spellSlots1').current=1;
+  const missing=reject(s,{classId:'fighter'},'CHOICE_COUNT');
+  assert.equal(missing.requirements.groups[0].id,'class:fighter:fighting-style');
+  const plan=planLevel(s,catalog,{classId:'Fighter',choices:{'class:fighter:fighting-style':['defense-phb']}});
+  assert.equal(plan.ready,true);assert.equal(plan.summary.fromClassLevel,0);
+  const a=mergeLevel(s,plan);
+  assert.deepEqual(a.classLevels,{sorcerer:1,fighter:1});
+  assert.deepEqual(a.saves,actor.saves);assert.deepEqual(a.inventory,actor.inventory);
+  assert.deepEqual(a.hitDice.pools.map(p=>[p.sides,p.current]),[[6,0],[10,1]]);
+  assert.equal(a.resources.find(p=>p.id==='spellSlots1').current,1);
+  assert.ok(a.proficiencies.includes('medium armor'));assert.ok(!a.proficiencies.includes('heavy armor'));
+  const more=step({...s,character:a,progression:{characterChoices:plan.choices}},{classId:'fighter'});
+  assert.deepEqual(more.progression.characterChoices.classOrder,['sorcerer','fighter','fighter']);
+});
+
+test('a new wizard needs class-level spells despite combined slots and INT 13 qualifies exactly',()=>{
+  const s=setup(),opts={classId:'wizard',learnSpells:['Fire Bolt','Light','Mage Hand','Mage Armor','Shield','Sleep','Identify','Alarm','Detect Magic'],prepareSpells:['Shield']};
+  const p=planLevel(s,catalog,opts);
+  assert.equal(p.ready,true);assert.equal(mergeLevel(s,p).spellcasting.length,2);
+  assert.equal(p.compiled.resources.find(r=>r.id==='spellSlots1').max,3);
+  reject(s,{...opts,learnSpells:[...opts.learnSpells.slice(0,-1),'Misty Step']},'SPELL_UNAVAILABLE');
+});
+
+test('creator and level previews label languages, skills, tools and expertise without disabling eligible expertise',()=>{
+  const find=(p,group,id)=>{
+    const g=p.requirements.groups.find(g=>g.id===group);
+    return [...g.options,...(g.unavailable||[])].find(o=>o.id===id).training;
+  };
+  const c=previewCharacter(sorcerer(),catalog);
+  assert.deepEqual(find(c,'species.language','Dwarvish').labels,['Selected']);
+  assert.equal(find(c,'background.language','Common').blocked,true);
+  assert.ok(find(c,'background.language','Dwarvish').labels.includes('Selected elsewhere'));
+  assert.deepEqual(find(c,'class.sorcerer.skills','insight'),{labels:['Proficient'],blocked:true});
+  const p=planLevel(setup(),catalog,{classId:'rogue',choices:{'class.rogue.multiclass-skill':['stealth']}});
+  assert.equal(find(p,'class.rogue.multiclass-skill','deception').blocked,true);
+  assert.equal(find(p,'class.rogue.multiclass-skill','stealth').labels[0],'Selected');
+  for(const id of ['deception','stealth','thieves-tools'])
+    assert.deepEqual(find(p,'class.rogue.expertise',id),{labels:['Proficient'],blocked:false});
+  const rogue=step(setup(),{classId:'rogue',choices:{'class.rogue.multiclass-skill':['stealth'],'class.rogue.expertise':['stealth','thieves-tools']}});
+  assert.ok(rogue.character.expertise.includes('thieves-tools'));
+  const b=planLevel(rogue,catalog,{classId:'bard'});
+  assert.equal(find(b,'class.bard.multiclass-skill','stealth').blocked,true);
+  assert.ok(find(b,'class.bard.multiclass-skill','stealth').labels.includes('Expertise'));
 });

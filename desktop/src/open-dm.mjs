@@ -1,6 +1,9 @@
 import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
 import {isReference,toolsForMode} from './turn-mode.mjs';
+import {sceneSteps,sceneInterrupted,sceneDraft,sceneIllustration} from './scene-batch.mjs';
+import {projectImportedPlans} from './campaign-import.mjs';
+import {trainingSummary} from './training-options.mjs';
 import {checkTurnFacts,unverifiedGain,withSheetConfirmation} from './turn-facts.mjs';
 import { measureRequest, roundMetrics, timeTool } from './turn-diagnostics.mjs';
 import { json } from './store.mjs';
@@ -17,7 +20,7 @@ const RECOVERABLE = new Set([
   'INVALID_ACTION', 'UNSUPPORTED_ACTION', 'ACTION_AUTHORITY_REQUIRED',
   'ADJUDICATION_INVALID', 'INVALID_ADJUDICATION', 'AUTHORITY_REQUIRED',
   'RULE_SOURCE_REQUIRED', 'SOURCE_REFERENCE_REQUIRED', 'SOURCE_NOT_FOUND',
-  'SOURCE_REQUIRED', 'DICE_EVIDENCE_REQUIRED', 'STALE_RESOURCE', 'STALE_STATE', 'ROLL_IDENTITY_CHANGED',
+  'SOURCE_REQUIRED', 'DICE_EVIDENCE_REQUIRED', 'JOURNEY_EVIDENCE_REQUIRED', 'STALE_RESOURCE', 'STALE_STATE', 'ROLL_IDENTITY_CHANGED',
   'KNOWN_TARGET_REQUIRED', 'UNSUPPORTED_MECHANICS', 'INVALID_TOOL_ARGUMENTS',
   'WORLD_NOT_FOUND', 'WORLD_SOURCE_NOT_FOUND', 'WORLD_SOURCE_MISSING', 'WORLD_SCOPE_DENIED',
   'WORLD_OFFLINE', 'WORLD_NETWORK', 'CONTEXT_NOT_FOUND', 'CONTEXT_QUERY_INVALID',
@@ -131,7 +134,7 @@ function readEvidenceDelta(before, after) {
  * It never parses the player's words into a fixed action or calls a narrator. */
 export async function runOpenDM({
   service, campaignId, request, onDelta = () => {}, tools,
-  buildContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, readOnlyTools = [], reviewLevel = null,
+  buildContext, restoreContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, afterReply, readOnlyTools = [], reviewLevel = null,
   failureGuidance = () => '', situation, changedTopics, refreshScene, guardMutation = null,
   isRecoverableToolError = error => RECOVERABLE.has(error?.code),
   maxNewRounds = 24, maxTotalRounds = 96, maxToolCalls = 512,
@@ -149,7 +152,8 @@ export async function runOpenDM({
   }
   const readNames = new Set(readOnlyTools);
   for (const name of readNames) need(definitions.has(name), 'CONVERSATION_CONFIGURATION', 'An unavailable retrieval tool was configured.');
-  const store = service.store, base = store.load(campaignId);
+  const store = service.store, savedBase = store.load(campaignId);
+  const base = request.command.planRefresh ? projectImportedPlans(savedBase,request.command.planRefresh>=2,request.command.planRefresh===3) : savedBase;
   need(base.revision === request.expectedRevision, 'STALE_REVISION', 'The campaign changed before this request could finish.');
   service.validateImport?.(base);
   const receipts = new Map(store.receipts(campaignId, request.requestId).map(row => [row.operationId, row]));
@@ -185,6 +189,9 @@ export async function runOpenDM({
     context = receipt('provider:open-dm:context', contextSpec, () => clone(built));
   } else context = receipt('provider:open-dm:context', contextSpec, () => context);
   assertRunning();
+  // Reconstruct pinned private instructions in memory, including on retry.
+  // Evidence covers the actual provider context, while the receipt stays portable.
+  if(restoreContext)context=restoreContext(ctx,context);
   ctx.legacyVisualReview=![2,3].includes(context.coverage?.visualVersion);
   ctx.preserveVisualAliases=context.coverage?.visualVersion!==3;
   evidence.context = { hash: hash(context), coverage: clone(context.coverage || {}), worldPin: clone(ctx.worldPin ?? null) };
@@ -199,6 +206,7 @@ export async function runOpenDM({
   const stream = (value, meta = {}) => onDelta(value, { requestId: request.requestId, phase: 'responding', ...meta });
   const recoverableFinalFeedback = [];
   const mode = context.coverage?.turnMode;
+  let expanded=false,awaitingArt=null,awaitingFinish=null;
   const sheetOnly = () => ctx.changed && ctx.evidence.operations.every(o=>['adopt-milestones','level-up'].includes(o.kind));
   const noEffects = () => !ctx.changed && !ctx.performed && !ctx.evidence.rolls.length;
   const fallback = () => ctx.changed
@@ -213,7 +221,7 @@ export async function runOpenDM({
       stream('', { reset: true });
       if (!response) {
         need(newRounds++ < maxNewRounds, 'TURN_TOOL_LIMIT', 'The DM reached this attempt’s processing limit. Your accepted save is unchanged; Retry continues the same request and its existing rolls.');
-        const available = toolsForMode(tools,mode,readNames,request.input,round>0);
+        const available = toolsForMode(tools,mode,readNames,request.input,context.coverage?.sceneBatch?expanded:round>0);
         let composing = false;
         // Preserve exact receipts on disk. Only evict old read outputs, leaving
         // the call and a refetch handle. Never trim the authoritative packet.
@@ -276,156 +284,231 @@ export async function runOpenDM({
         continue;
       }
       need(response.toolCalls.length <= 40 && (callCount += response.toolCalls.length) <= maxToolCalls, 'TURN_TOOL_LIMIT', 'The DM requested too many local operations. The original pending request and receipts are preserved.');
-      if (!response.toolCalls.length) {
-        need(text(response.text, 250000), 'INCOMPLETE_RESPONSE', 'No complete player-facing response was received.');
-        if (ctx.changed && !ctx.finished) {
-          input = [...input, ...response.output, { role: 'developer', content: 'The staged campaign changes are not saved yet. Call finish_turn with the exact next player decision before your final reply. Do not repeat completed operations, invent player choices, or reroll any recorded dice.' }];
-          recoverableFinalFeedback.push({ round, reason: 'finish_turn_required' });
-          continue;
-        }
-        const hasGain = ctx.trustVersion && ctx.evidence.outcomes.some(o=>o.kind==='level-up');
-        const levelReview = hasGain && sheetOnly() ? null : (reviewLevel?.(ctx,response.text) ??
-          (ctx.trustVersion && unverifiedGain(ctx,response.text,service.characterCatalog) ? {
-            correction:'The saved sheet has no such level or spell change. Use apply_level_up only for an actual earned milestone with the player’s confirmed choices. Otherwise state the actual current sheet and ask only for missing selections.',
-            fallback:'Your sheet remains at level '+ctx.state.character.level+'. No new spell or level was saved.'
-          } : null));
-        if (levelReview && recoverableFinalFeedback.filter(f=>f.reason==='level_review').length<2) {
-          input = [...input,...response.output,{role:'developer',content:levelReview.correction}];
-          recoverableFinalFeedback.push({round,reason:'level_review'});
-          continue;
-        }
-        let draftText = hasGain
-          ? withSheetConfirmation(ctx,levelReview?.fallback??response.text,sheetOnly())
-          : levelReview?.fallback ?? response.text;
-        const conflict = ctx.trustVersion && checkTurnFacts(ctx,draftText);
-        if(conflict) {
-          if(!recoverableFinalFeedback.some(f=>f.reason==='turn_evidence')) {
-            input = [...input,...response.output,{role:'developer',content:conflict+' Correct only this mismatch. Previously applied actions and rolls are final. Never repeat an attempt or a spend.'}];
-            recoverableFinalFeedback.push({round,reason:'turn_evidence'});
-            continue;
-          }
-          draftText=hasGain?withSheetConfirmation(ctx,fallback(),sheetOnly()):fallback();
-        }
-        // Drafts already followed by another round must replay the historical
-        // coverage gate. Only a new final draft may request narrative review.
-        const historical=!context.coverage?.intelligence&&receipts.has(`provider:open-dm:round:${round+1}`);
-        const attempts=historical?-1:
-          recoverableFinalFeedback.filter(f=>f.reason==='VISUAL_REVIEW_REQUIRED').length;
-        try { await beforeReply(ctx,historical?'':draftText,attempts); }
-        catch (error) {
-          if (!isRecoverableToolError(error)) throw error;
-          const feedback = safeError(error);
-          input = [...input, ...response.output, { role: 'developer', content: `The reply needs a presentation correction before saving: ${JSON.stringify(feedback)}. Use the available visual tools, then return the final narration. Do not repeat played operations, choose player actions or reroll dice.` }];
-          recoverableFinalFeedback.push({ round, reason: feedback.code });
-          continue;
-        }
-        finalText = draftText;
-        break;
-      }
-      phase(response.toolCalls.some(call=>call.name==='search_visuals')?'searching':
-        response.toolCalls.every(call=>readNames.has(call.name))?'reading':'resolving');
-      const track=context.coverage?.intelligence?.version===1 && !!refreshScene;
-      const beforeScene=track?situation(ctx.state):null;
-      input = [...input, ...response.output];
-      for (const call of response.toolCalls) {
-        assertRunning();
-        need(call.namespace === 'game' && definitions.has(call.name) && text(call.id, 180) && !callIds.has(call.id), 'UNSUPPORTED_TOOL', 'The DM returned an unavailable or duplicate local tool call.');
-        callIds.add(call.id);
-        const definition = definitions.get(call.name), args = call.arguments;
-        const beforeState = copyState(ctx.state), beforeEvidence = clone(ctx.evidence), beforeFlags = Object.fromEntries(FLAGS.map(key => [key, clone(ctx[key])])), beforeErrors = clone(ctx.actionErrors);
-        const toolReceiptId = `tool:open-dm:${round}:${hash(call.id)}`, spec = { name: call.name, callId: call.id, arguments: clone(args) };
-        const recorded = receipts.get(toolReceiptId)?.result;
-        const semanticId = typeof args?.operationId === 'string' ? args.operationId : null;
-        const semanticKey = semanticId ? hash({ name: call.name, arguments: args }) : null;
-        const attempt = { tool: call.name, replay: !!recorded, failureCode: recorded?.result?.code, rejected: rejectedReviews.get(semanticId) };
-        ctx.reviewAttempt = attempt;
-        let result, saved;
-        try {
-          validateOpenToolArguments(args, definition.parameters);
-          if(ctx.modern&&ctx.ooc&&!readNames.has(call.name)&&call.name!=='finish_turn')fail('ACTION_AUTHORITY_REQUIRED','This reference question cannot change the scene or roll dice. Answer it without a played event.');
-          if (!readNames.has(call.name)) guardMutation?.(ctx,call.name);
-          if (semanticId && rolledFailures.has(semanticId)) {
-            need(rolledFailures.get(semanticId) === semanticKey, 'OPERATION_COLLISION',
-              'This step has fixed dice. Keep its exact original choices and result. Do not change or repeat the roll.');
-          }
-          const prior = semanticId && semanticOperations.get(semanticId);
-          if (prior) {
-            need(prior.key === semanticKey, 'OPERATION_COLLISION', 'An already completed operation cannot be changed or repeated under the same identity.');
-            result = clone(prior.result);
-            saved = { result, duplicateOf: semanticId };
-          } else if (readNames.has(call.name) && recorded) {
-            need(recorded.readOnly === true && (recorded.readEvidence || recorded.failed === true), 'REPLAY_MISMATCH', 'The saved retrieval result has the wrong operation type.');
-            result = clone(recorded.result);
-            for (const key of EVIDENCE_ARRAYS) ctx.evidence[key].push(...clone(recorded.readEvidence?.[key] || []));
-            saved = clone(recorded);
-          } else {
-            // Only immutable, pinned reads can share a result across staged changes.
-            const cacheKey=['world_read','world_search','world_list','project_guidance_read','campaign_source_read','campaign_source_search'].includes(call.name) && hash([call.name,args]);
-            const hit=cacheKey&&readCache.get(cacheKey);
-            if(hit) result=clone(hit);
-            else {
-              result = await timeTool(ctx,call.name,()=>executeTool(ctx, call.name, args),request);
-              if(cacheKey && result?.ok!==false && readCache.size<32) readCache.set(cacheKey,clone(result));
+      if(response.toolCalls.length){
+        let draft=null;
+        const finishOnly=response.toolCalls.length===1&&response.toolCalls[0].name==='finish_turn'&&!response.text.trim();
+        if(!finishOnly)awaitingFinish=null;
+        // Keep a checked draft only across presentation work. A changed
+        // action, any other research or a replacement reply supersedes it.
+        const artOnly=response.toolCalls.every(c=>['search_visuals','show_visual','visual_unavailable'].includes(c.name));
+        if(!artOnly||response.text.trim())awaitingArt=null;
+        let presented=false,artFailure=false;
+        phase(response.toolCalls.some(call=>call.name==='search_visuals')?'searching':
+          response.toolCalls.every(call=>readNames.has(call.name))?'reading':'resolving');
+        const track=context.coverage?.intelligence?.version===1 && !!refreshScene;
+        const beforeScene=track?situation(ctx.state):null;
+        input = [...input, ...response.output];
+        for (const parent of response.toolCalls) {
+          // Older offline providers omit nullable fields. Absence can only
+          // mean no DM nomination, never an inferred choice or award.
+          if(context.coverage?.reviewMilestones&&['finish_turn','record_scene'].includes(parent.name)&&
+            parent.arguments&&typeof parent.arguments==='object'&&!Object.hasOwn(parent.arguments,'milestone'))
+            parent.arguments={...parent.arguments,milestone:null};
+          if(parent.name==='more_tools')expanded=true;
+          const batch=parent.name==='record_scene'&&context.coverage?.sceneBatch;
+          const knownRolls=context.coverage?.resumeNarration>=2?ctx.evidence.rolls.length:0;
+          const results=[];
+          let steps=[parent];
+          if(batch){
+            callIds.add(parent.id);
+            try{
+              validateOpenToolArguments(parent.arguments,definitions.get(parent.name).parameters);
+              need(!ctx.ooc&&!ctx.state.combat&&!ctx.state.world?.journey&&response.toolCalls.length===1,
+                'INVALID_TOOL_ARGUMENTS','Use record_scene alone for an ordinary scene, outside combat and active journeys.');
+              steps=sceneSteps(parent,hash(parent.id));
+            }catch(error){
+              if(!isRecoverableToolError(error))throw error;
+              input.push({type:'function_call_output',call_id:parent.id,output:JSON.stringify({ok:false,applied:false,...safeError(error)})});
+              continue;
             }
-            need(result !== undefined, 'INCOMPLETE_TOOL', 'The local operation returned no result.');
-            if (readNames.has(call.name)) {
-              need(sameState(ctx.state, beforeState) && FLAGS.every(key => isDeepStrictEqual(ctx[key], beforeFlags[key])), 'READ_TOOL_MUTATION', 'A retrieval operation attempted to change the campaign.');
-              saved = { result: clone(result), readOnly: true, readEvidence: readEvidenceDelta(beforeEvidence, ctx.evidence) };
-            } else {
-              if (call.name !== 'finish_turn' && !sameState(ctx.state, beforeState)) {
-                ctx.finished = false; ctx.replyDecision = null;
+            need((callCount+=steps.length-1)<=maxToolCalls,'TURN_TOOL_LIMIT','The DM reached the local operation limit.');
+          }
+          for(const call of steps){
+            assertRunning();
+            need(call.namespace === 'game' && definitions.has(call.name) && text(call.id, 180) && !callIds.has(call.id), 'UNSUPPORTED_TOOL', 'The DM returned an unavailable or duplicate local tool call.');
+            callIds.add(call.id);
+            const definition = definitions.get(call.name), args = call.arguments;
+            const beforeState = copyState(ctx.state), beforeEvidence = clone(ctx.evidence), beforeFlags = Object.fromEntries(FLAGS.map(key => [key, clone(ctx[key])])), beforeErrors = clone(ctx.actionErrors);
+            const toolReceiptId = `tool:open-dm:${round}:${hash(call.id)}`, spec = { name: call.name, callId: call.id, arguments: clone(args) };
+            const recorded = receipts.get(toolReceiptId)?.result;
+            const semanticId = typeof args?.operationId === 'string' ? args.operationId : null;
+            const semanticKey = semanticId ? hash({ name: call.name, arguments: args }) : null;
+            const attempt = { tool: call.name, replay: !!recorded, failureCode: recorded?.result?.code, rejected: rejectedReviews.get(semanticId) };
+            ctx.reviewAttempt = attempt;
+            let result, saved;
+            try {
+              validateOpenToolArguments(args, definition.parameters);
+              if(ctx.modern&&ctx.ooc&&!readNames.has(call.name)&&call.name!=='finish_turn')fail('ACTION_AUTHORITY_REQUIRED','This reference question cannot change the scene or roll dice. Answer it without a played event.');
+              if (!readNames.has(call.name)) guardMutation?.(ctx,call.name);
+              if (semanticId && rolledFailures.has(semanticId)) {
+                need(rolledFailures.get(semanticId) === semanticKey, 'OPERATION_COLLISION',
+                  'This step has fixed dice. Keep its exact original choices and result. Do not change or repeat the roll.');
               }
-              saved = { result: clone(result), readOnly: false };
+              const prior = semanticId && semanticOperations.get(semanticId);
+              if (prior) {
+                need(prior.key === semanticKey, 'OPERATION_COLLISION', 'An already completed operation cannot be changed or repeated under the same identity.');
+                result = clone(prior.result);
+                saved = { result, duplicateOf: semanticId };
+              } else if (readNames.has(call.name) && recorded) {
+                need(recorded.readOnly === true && (recorded.readEvidence || recorded.failed === true), 'REPLAY_MISMATCH', 'The saved retrieval result has the wrong operation type.');
+                result = clone(recorded.result);
+                for (const key of EVIDENCE_ARRAYS) ctx.evidence[key].push(...clone(recorded.readEvidence?.[key] || []));
+                saved = clone(recorded);
+              } else {
+                // Only immutable, pinned reads can share a result across staged changes.
+                const cacheKey=['world_read','world_search','world_list','project_guidance_read','campaign_source_read','campaign_source_search'].includes(call.name) && hash([call.name,args]);
+                const hit=cacheKey&&readCache.get(cacheKey);
+                if(hit) result=clone(hit);
+                else {
+                  result = await timeTool(ctx,call.name,()=>executeTool(ctx, call.name, args),request);
+                  if(cacheKey && result?.ok!==false && readCache.size<32) readCache.set(cacheKey,clone(result));
+                }
+                need(result !== undefined, 'INCOMPLETE_TOOL', 'The local operation returned no result.');
+                if (readNames.has(call.name)) {
+                  need(sameState(ctx.state, beforeState) && FLAGS.every(key => isDeepStrictEqual(ctx[key], beforeFlags[key])), 'READ_TOOL_MUTATION', 'A retrieval operation attempted to change the campaign.');
+                  saved = { result: clone(result), readOnly: true, readEvidence: readEvidenceDelta(beforeEvidence, ctx.evidence) };
+                } else {
+                  if (call.name !== 'finish_turn' && !sameState(ctx.state, beforeState)) {
+                    ctx.finished = false; ctx.replyDecision = null;
+                  }
+                  saved = { result: clone(result), readOnly: false };
+                }
+                if (result?.ok !== false && semanticId) semanticOperations.set(semanticId, { key: semanticKey, result: clone(result) });
+              }
+              if (result?.ok !== false && semanticId) ctx.actionErrors = ctx.actionErrors.filter(error => error.operationId !== semanticId);
+            } catch (error) {
+              ctx.state = beforeState; ctx.evidence = beforeEvidence; Object.assign(ctx, beforeFlags); ctx.actionErrors = beforeErrors;
+              if (!isRecoverableToolError(error)) throw error;
+              result = { ok: false, ...safeError(error) };
+              saved = { result, readOnly: readNames.has(call.name), failed: true };
+              if (!readNames.has(call.name)) ctx.actionErrors.push({ tool: call.name, operationId: semanticId, ...safeError(error) });
             }
-            if (result?.ok !== false && semanticId) semanticOperations.set(semanticId, { key: semanticKey, result: clone(result) });
+            if (call.name==='preview_level_up' && !saved.failed) {
+              ctx.levelPreview=true;
+              ctx.levelTraining=trainingSummary(result);
+            }
+            delete ctx.reviewAttempt;
+            if (!readNames.has(call.name)) saved.checkpoint = {
+              state: stateDigest(ctx.state), evidence: hash(ctx.evidence),
+              flags: Object.fromEntries(FLAGS.map(key => [key, clone(ctx[key])])), actionErrors: clone(ctx.actionErrors),
+            };
+            const durable = receipt(toolReceiptId, spec, () => clone(saved));
+            need(isDeepStrictEqual(saved, durable), 'REPLAY_MISMATCH', 'A replayed campaign operation changed. Preserve the pending request and its original evidence.');
+            if (semanticId && saved.failed && attempt.drewDice) rolledFailures.set(semanticId, semanticKey);
+            if (semanticId && saved.failed && attempt.review) {
+              rejectedReviews.set(semanticId, attempt.review);
+            }
+            assertRunning();
+            const output=ctx.modern&&result?.ok===false?{...result,applied:false,instruction:[
+              'This failed. Do not imply that the action occurred. Address the exact missing prerequisite, ask for clarification or explain the real limitation. Preserve prior successes and dice.',
+              'Keep a distinct ID per actor and step. Correct only an unapplied error. Do not retry a refusal, change a roll or repeat a completed action.',
+              failureGuidance(ctx,call,result)
+            ].filter(Boolean).join(' ')}:result;
+            const publicRolls=ctx.modern&&ctx.evidence.rolls.slice(beforeEvidence.rolls.length).filter(r=>r.visibility==='public'&&!r.purpose?.startsWith('scheme-'));
+            const delivered=publicRolls?.length&&output?.ok!==false&&!Array.isArray(output)&&typeof output==='object'?{...output,publicRolls}:output;
+            if(awaitingArt){
+              if(delivered?.ok===false)artFailure=true;
+              if(delivered?.ok&&(delivered.attached||delivered.notice))presented=true;
+            }
+            if(batch){
+              results.push(delivered);
+              if(sceneInterrupted(delivered)||ctx.state.combat||ctx.state.world?.journey)break;
+              if(call.name==='search_visuals'){
+                const attachment=sceneIllustration(call,delivered);
+                if(attachment){
+                  need(++callCount<=maxToolCalls,'TURN_TOOL_LIMIT','The DM reached the local operation limit.');
+                  steps.push(attachment);
+                }
+              }
+            }else{
+              const needsFinish=context.coverage?.resumeNarration>=2&&call.name==='record_fiction'&&
+                delivered?.ok!==false&&ctx.changed&&!ctx.finished;
+              const message=needsFinish?{...delivered,completion:'This new change requires finish_turn with the actual next choice before you narrate. If another grounded observation is needed, record_scene includes completion.'}:delivered;
+              input.push({type:'function_call_output',call_id:call.id,output:JSON.stringify(message)});
+              if(awaitingFinish&&delivered?.ok&&ctx.finished&&!ctx.actionErrors.length)draft=awaitingFinish;
+            }
           }
-          if (result?.ok !== false && semanticId) ctx.actionErrors = ctx.actionErrors.filter(error => error.operationId !== semanticId);
-        } catch (error) {
-          ctx.state = beforeState; ctx.evidence = beforeEvidence; Object.assign(ctx, beforeFlags); ctx.actionErrors = beforeErrors;
-          if (!isRecoverableToolError(error)) throw error;
-          result = { ok: false, ...safeError(error) };
-          saved = { result, readOnly: readNames.has(call.name), failed: true };
-          if (!readNames.has(call.name)) ctx.actionErrors.push({ tool: call.name, operationId: semanticId, ...safeError(error) });
+          if(batch&&context.coverage.sceneBatch>=2)draft=sceneDraft(parent,results,ctx,steps,knownRolls);
+          if(batch)input.push({type:'function_call_output',call_id:parent.id,output:JSON.stringify({
+            results,finished:ctx.finished,unapplied:steps.length-results.length,
+              instruction:ctx.finished?'If no further action is needed, narrate now. For an additional grounded discovery after a journey, use record_scene with the observation and full narration. Any new change reopens completion. Never repeat completed operations.':
+              'Stopped here. Preserve earlier successes. Resolve the actual issue or leave it open before finish_turn.'
+          })});
         }
-        if (call.name==='preview_level_up' && !saved.failed) ctx.levelPreview=true;
-        delete ctx.reviewAttempt;
-        if (!readNames.has(call.name)) saved.checkpoint = {
-          state: stateDigest(ctx.state), evidence: hash(ctx.evidence),
-          flags: Object.fromEntries(FLAGS.map(key => [key, clone(ctx[key])])), actionErrors: clone(ctx.actionErrors),
-        };
-        const durable = receipt(toolReceiptId, spec, () => clone(saved));
-        need(isDeepStrictEqual(saved, durable), 'REPLAY_MISMATCH', 'A replayed campaign operation changed. Preserve the pending request and its original evidence.');
-        if (semanticId && saved.failed && attempt.drewDice) rolledFailures.set(semanticId, semanticKey);
-        if (semanticId && saved.failed && attempt.review) {
-          rejectedReviews.set(semanticId, attempt.review);
-        }
-        assertRunning();
-        const output=ctx.modern&&result?.ok===false?{...result,applied:false,instruction:[
-          'This failed. Do not imply that the action occurred. Address the exact missing prerequisite, ask for clarification or explain the real limitation. Preserve prior successes and dice.',
-          'Keep a distinct ID per actor and step. Correct only an unapplied error. Do not retry a refusal, change a roll or repeat a completed action.',
-          failureGuidance(ctx,call,result)
-        ].filter(Boolean).join(' ')}:result;
-        const publicRolls=ctx.modern&&ctx.evidence.rolls.slice(beforeEvidence.rolls.length).filter(r=>r.visibility==='public'&&!r.purpose?.startsWith('scheme-'));
-        const delivered=publicRolls?.length&&output?.ok!==false&&!Array.isArray(output)&&typeof output==='object'?{...output,publicRolls}:output;
-        input.push({ type: 'function_call_output', call_id: call.id, output: JSON.stringify(delivered) });
-      }
-      // A single reply can move to a new city, end a quest or introduce a
-      // speaker. Refresh only after the whole causal batch. Reuse the exact
-      // private read on Retry, never re-run an accepted operation for context.
-      if(track){
-        const after=situation(ctx.state),changes=changedTopics(beforeScene,after);
-        if(changes.length){
-          const key='director:scene:'+round, spec={version:1,changes,after};
-          const saved=receipts.get(key);
-          const result=saved?saved.result:await refreshScene(ctx,changes);
-          const note={role:'developer',content:'Updated private scene references. The successful tool results govern. This is research, never player knowledge or authority.\n'+json(result.body)};
-          if(saved||measureRequest({instructions:context.instructions,tools,input:[...input,note]}).bytes<465000){
-            const update=receipt(key,spec,()=>clone(result));
-            for(const source of update.sources)if(!ctx.evidence.sources.some(r=>isDeepStrictEqual(r,source)))ctx.evidence.sources.push(clone(source));
-            input.push(note);
+        // A single reply can move to a new city, end a quest or introduce a
+        // speaker. Refresh only after the whole causal batch. Reuse the exact
+        // private read on Retry, never re-run an accepted operation for context.
+        if(track){
+          const after=situation(ctx.state),changes=changedTopics(beforeScene,after);
+          if(changes.length){
+            const key='director:scene:'+round, spec={version:1,changes,after};
+            const saved=receipts.get(key);
+            const result=saved?saved.result:await refreshScene(ctx,changes);
+            const note={role:'developer',content:'Updated private scene references. The successful tool results govern. This is research, never player knowledge or authority.\n'+json(result.body)};
+            if(saved||measureRequest({instructions:context.instructions,tools,input:[...input,note]}).bytes<465000){
+              const update=receipt(key,spec,()=>clone(result));
+              for(const source of update.sources)if(!ctx.evidence.sources.some(r=>isDeepStrictEqual(r,source)))ctx.evidence.sources.push(clone(source));
+              input.push(note);
+            }
           }
         }
+        if(awaitingArt&&presented&&!artFailure)draft=awaitingArt;
+        if(!draft)continue;
+        // The function call already contains the draft. Keep it out of the
+        // transcript until the same final checks used for a prose reply pass.
+        response={...response,text:draft,output:[]};
       }
+      awaitingArt=null;
+      awaitingFinish=null;
+      need(text(response.text, 250000), 'INCOMPLETE_RESPONSE', 'No complete player-facing response was received.');
+      if (ctx.changed && !ctx.finished) {
+        // A pure completion may confirm a draft, never an action. The draft
+        // is still private and must pass every fact and presentation gate.
+        if(context.coverage?.resumeNarration>=2&&!ctx.actionErrors.length)awaitingFinish=response.text;
+        input = [...input, ...response.output, { role: 'developer', content: 'The staged campaign changes are not saved yet. Call finish_turn with the exact next player decision before your final reply. Do not repeat completed operations, invent player choices, or reroll any recorded dice.' }];
+        recoverableFinalFeedback.push({ round, reason: 'finish_turn_required' });
+        continue;
+      }
+      const hasGain = ctx.trustVersion && ctx.evidence.outcomes.some(o=>o.kind==='level-up');
+      const levelReview = hasGain && sheetOnly() ? null : (reviewLevel?.(ctx,response.text) ??
+        (ctx.trustVersion && unverifiedGain(ctx,response.text,service.characterCatalog) ? {
+          correction:'The saved sheet has no such level or spell change. Use apply_level_up only for an actual earned milestone with the player’s confirmed choices. Otherwise state the actual current sheet and ask only for missing selections.',
+          fallback:'Your sheet remains at level '+ctx.state.character.level+'. No new spell or level was saved.'
+        } : null));
+      if (levelReview && recoverableFinalFeedback.filter(f=>f.reason==='level_review').length<2) {
+        input = [...input,...response.output,{role:'developer',content:levelReview.correction}];
+        recoverableFinalFeedback.push({round,reason:'level_review'});
+        continue;
+      }
+      let draftText = hasGain
+        ? withSheetConfirmation(ctx,levelReview?.fallback??response.text,sheetOnly())
+        : levelReview?.fallback ?? response.text;
+      const conflict = ctx.trustVersion && checkTurnFacts(ctx,draftText);
+      if(conflict) {
+        if(!recoverableFinalFeedback.some(f=>f.reason==='turn_evidence')) {
+          input = [...input,...response.output,{role:'developer',content:conflict+' The player has not seen your draft. Return a complete replacement answer to the original request. Correct the mismatch and retain all other verified parts, including the pending decision. Previously applied actions and rolls are final. Never repeat an attempt or a spend.'}];
+          recoverableFinalFeedback.push({round,reason:'turn_evidence'});
+          continue;
+        }
+        draftText=hasGain?withSheetConfirmation(ctx,fallback(),sheetOnly()):fallback();
+      }
+      // Drafts already followed by another round must replay the historical
+      // coverage gate. Only a new final draft may request narrative review.
+      const historical=!context.coverage?.intelligence&&receipts.has(`provider:open-dm:round:${round+1}`);
+      const attempts=historical?-1:
+        recoverableFinalFeedback.filter(f=>f.reason==='VISUAL_REVIEW_REQUIRED').length;
+      try { await beforeReply(ctx,historical?'':draftText,attempts); }
+      catch (error) {
+        if (!isRecoverableToolError(error)) throw error;
+        const feedback = safeError(error);
+        if(context.coverage?.resumeNarration&&feedback.code==='VISUAL_REVIEW_REQUIRED')awaitingArt=draftText;
+        const next=awaitingArt?'Complete the missing illustrations with the visual tools. The game will recheck your existing narration automatically.':'Use the available visual tools, then return the final narration.';
+        input = [...input, ...response.output, { role: 'developer', content: `The reply needs a presentation correction before saving: ${JSON.stringify(feedback)}. ${next} Do not repeat played operations, choose player actions or reroll dice.` }];
+        recoverableFinalFeedback.push({ round, reason: feedback.code });
+        continue;
+      }
+      finalText = draftText+(ctx.levelTraining&&ctx.state.character.level===base.character.level?ctx.levelTraining:'');
+      break;
     }
     need(finalText !== null, 'TURN_TOOL_LIMIT', 'The DM reached the maximum operation history for one request. Your last accepted campaign remains unchanged.');
     need(!ctx.ooc || !ctx.changed, 'OOC_MUTATION', 'An out-of-character exchange cannot advance the campaign.');
@@ -433,6 +516,8 @@ export async function runOpenDM({
     if (!ctx.changed) need(isDeepStrictEqual(ctx.evidence.rolls, initialEvidence.rolls) || ctx.performed, 'UNRECORDED_ROLL', 'A completed roll must retain its actual adjudication evidence.');
     assertRunning();
     await finalize(ctx);
+    const announcement=afterReply?.(ctx);
+    if(announcement)finalText+='\n\n'+announcement;
     assertRunning();
     need(!ctx.ooc || !ctx.changed, 'OOC_MUTATION', 'An out-of-character exchange cannot advance the campaign.');
     ctx.state.revision = base.revision + (ctx.changed ? 1 : 0);
@@ -451,7 +536,7 @@ export async function runOpenDM({
     assertRunning();
     phase('saving');
     const saved = store.commit(campaignId, { requestId: request.requestId, expectedRevision: base.revision,
-      state: ctx.changed ? ctx.state : base, evidence: ctx.evidence, assistant: finalText, changed: ctx.changed });
+      state: ctx.changed ? ctx.state : savedBase, evidence: ctx.evidence, assistant: finalText, changed: ctx.changed });
     need(saved?.saved === true, 'SAVE_UNVERIFIED', 'The campaign save has not been independently verified. Retry the same request; do not repeat the action.');
     stream(finalText, { reset: true, phase: 'saved' });
     return saved;

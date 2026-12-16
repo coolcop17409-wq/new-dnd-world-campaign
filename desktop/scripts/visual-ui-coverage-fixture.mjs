@@ -7,11 +7,13 @@ function lastCoverage(input) {
   for(let index=input.length-1;index>=0;index--) {
     const row=input[index];
     if(row.role!=='developer'||typeof row.content!=='string'||!row.content.includes('VISUAL_REVIEW_REQUIRED'))continue;
-    const prefix='The reply needs a presentation correction before saving: ',suffix='. Use the available visual tools, then return the final narration.';
+    const prefix='The reply needs a presentation correction before saving: ';
     if(!row.content.startsWith(prefix))return null;
-    const end=row.content.indexOf(suffix,prefix.length);
-    if(end<0)return null;
-    const feedback=JSON.parse(row.content.slice(prefix.length,end));
+    // Both the original and resumable narration prompts carry the same
+    // feedback object. Their instructions after the JSON differ.
+    const end=row.content.lastIndexOf('}. ');
+    if(end<prefix.length)return null;
+    const feedback=JSON.parse(row.content.slice(prefix.length,end+1));
     if(feedback.code!=='VISUAL_REVIEW_REQUIRED')return null;
     const marker='Missing subjects: ',start=feedback.message.lastIndexOf(marker);
     if(start<0)return null;
@@ -30,8 +32,14 @@ export function installVisualCoverageFixture(Provider) {
     if(!coverage)return respond.call(this,options);
     const calls=[];
     for(let offset=0;offset<coverage.subjects.length;offset+=12) {
-      const subjects=coverage.subjects.slice(offset,offset+12),first=subjects[0];
-      calls.push(fixtureCall('search_visuals',{query:first.label,kind:first.kind},`fixture-visual-coverage-${coverage.index}-search-${offset}`));
+      const subjects=coverage.subjects.slice(offset,offset+12);
+      // A portrait search cannot justify an unavailable notice for an item.
+      const searched=new Set();
+      for(const {kind,label} of subjects){
+        if(searched.has(kind))continue;
+        searched.add(kind);
+        calls.push(fixtureCall('search_visuals',{query:label,kind},`fixture-visual-coverage-${coverage.index}-search-${offset}-${kind}`));
+      }
       calls.push(fixtureCall('visual_unavailable',{subjects,reason:'This synthetic UI fixture has no approved image for these subjects.'},`fixture-visual-coverage-${coverage.index}-notice-${offset}`));
     }
     return fixtureTools(calls);

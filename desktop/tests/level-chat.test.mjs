@@ -13,6 +13,7 @@ import {VisualRepository} from '../src/visual-repository.mjs';
 import {ProjectGuidance} from '../src/project-guidance.mjs';
 import {WorldRepository} from '../src/world-retrieval.mjs';
 import {sorcerer} from './fixtures/level-character.mjs';
+import {importedV} from './fixtures/source-level.mjs';
 
 const stuck = "**Campaign progression:** Milestone leveling adopted. Your advancement and spell choice are confirmed, although the application's character sheet cannot currently apply the level-up and remains at Level 1 pending an update.";
 const intent = 'Sorc 2, magic missile';
@@ -25,7 +26,7 @@ const response = (...calls) => ({id:randomUUID(),text:'',toolCalls:calls,output:
   type:'function_call',namespace:'game',name:c.name,call_id:c.id,arguments:JSON.stringify(c.arguments)
 }))});
 const say = text => ({...response(),text,output:[{type:'message',role:'assistant',content:[{type:'output_text',text}]}]});
-function setup(t) {
+function setup(t,imported=null) {
   const root = mkdtempSync(join(tmpdir(),'level-chat-'));
   const store = new CampaignStore(join(root,'save'));
   t.after(()=>{store.close();rmSync(root,{force:true,recursive:true});});
@@ -48,7 +49,7 @@ function setup(t) {
     conversationMode:'open',model:'synthetic',provider,worldRepository:new WorldRepository({
       cacheDir:join(root,'world'),fetchImpl:async()=>{throw Error('Offline');}
     })});
-  const id = game.createCampaign({name:'Disposable',characterChoices:sorcerer()}).id;
+  const id = imported ? store.create(imported).id : game.createCampaign({name:'Disposable',characterChoices:sorcerer()}).id;
   const submit = (input= intent,requestId=randomUUID()) => game.submit({
     campaignId:id,requestId,input,expectedRevision:store.load(id).revision
   });
@@ -67,6 +68,15 @@ function verify(view) {
   assert.equal(view.rules.advancement,'milestone');
   assert.ok(view.actions.some(a=>a.id==='cast-magic-missile'));
 }
+
+test('explicit unverified level correction is visibly and durably labeled a manual override',async t=>{
+  const f=setup(t);f.game.model=null;f.game.provider=null;
+  assert.equal(f.store.events(f.id).length,0);
+  verify(await f.submit(explicit));
+  assert.match(f.store.history(f.id,1)[0].content,/Manual milestone override applied/);
+  assert.equal(f.store.events(f.id)[0].evidence.operations[0].basis,'manual-override');
+  assert.equal(f.requests.length,0);
+});
 
 test('DM corrects the stuck reply in the same chat turn, then levels again on a later milestone',async t=>{
   const f=setup(t),start=f.store.load(f.id);
@@ -266,4 +276,47 @@ test('asking for a missing milestone choice keeps the pause and defers scene art
   assert.equal(view.revision,0);
   assert.equal(f.requests.length,2);
   assert.match(view.transcript.at(-1).content,/Which new first-level spell/);
+});
+
+test('multiclass previews show proficiency markers in the saved reply and entry preserves the world clock',async t=>{
+  const f=setup(t),start=f.store.load(f.id);
+  const newClass={classId:'rogue',targetLevel:2,learnSpells:[],optionsJson:null};
+  f.rounds.push(response(call('preview_level_up',newClass)),say('Choose a skill and two proficiencies for expertise.'));
+  await f.submit('At my milestone I want to multiclass into rogue. What can I choose?');
+  assert.match(f.store.history(f.id).at(-1).content,/Insight \(Proficient\)/);
+  assert.equal(f.store.load(f.id).character.level,1);
+  const choices={'class.rogue.multiclass-skill':['stealth'],'class.rogue.expertise':['stealth','thieves-tools']};
+  f.rounds.push(response(grant({...newClass,optionsJson:JSON.stringify({choices})}),finish()),say('You gain your first Rogue level.'));
+  await f.submit('Take Rogue 1 for the milestone, with Stealth and expertise in Stealth and thieves’ tools, fixed HP.');
+  const saved=f.store.load(f.id);
+  assert.deepEqual(saved.character.classLevels,{sorcerer:1,rogue:1});
+  assert.deepEqual(saved.clock,start.clock);
+  assert.deepEqual(saved.progression.characterChoices.classOrder,['sorcerer','rogue']);
+  assert.ok(saved.character.expertise.includes('thieves-tools'));
+});
+
+test('imported V receives marked previews, earned levels and a new class in local chat',async t=>{
+  const f=setup(t,importedV()),start=f.store.load(f.id);
+  const pick={targetLevel:9,classId:'rogue',learnSpells:[],optionsJson:null};
+  f.rounds.push(response(call('preview_level_up',pick)),say('Choose your two additional expert proficiencies.'));
+  await f.submit('Use my earned milestone for Rogue 6. What are the choices?');
+  const answer=f.store.history(f.id).at(-1).content;
+  assert.match(answer,/Insight \(Proficient\)/);
+  assert.match(answer,/Stealth \(Previously selected, Expertise\)/);
+  assert.equal(f.store.load(f.id).revision,0);
+  const optionsJson=JSON.stringify({choices:{'class.rogue.expertise':['insight','perception']}});
+  f.rounds.push(response(grant({...pick,optionsJson}),finish()),say('You are now a level 6 Rogue.'));
+  await f.submit('Take Rogue 6 with expertise in Insight and Perception, fixed HP.');
+  const saved=f.store.load(f.id);
+  assert.equal(saved.character.level,9);
+  const bard={targetLevel:10,classId:'bard',learnSpells:['Light','Mage Hand','Healing Word','Charm Person','Detect Magic','Sleep'],
+    optionsJson:JSON.stringify({choices:{'class.bard.multiclass-skill':['arcana'],'class.bard.multiclass-tool':['lute']}})};
+  f.rounds.push(response(grant(bard),finish()),say('You gain your first Bard level.'));
+  await f.submit('For my next milestone, take Bard 1 with Arcana, lute, Light, Mage Hand, Healing Word, Charm Person, Detect Magic and Sleep. Fixed HP.');
+  const after=f.store.load(f.id);
+  assert.deepEqual(after.character.classLevels,{rogue:6,fighter:3,bard:1});
+  assert.equal(after.sourceImport.localAcceptedTurns,2);
+  assert.deepEqual(after.sourceImport.archive,start.sourceImport.archive);
+  for(const key of ['clock','party','scene','liveState','pendingDecision'])
+    assert.deepEqual(after[key],start[key],key);
 });

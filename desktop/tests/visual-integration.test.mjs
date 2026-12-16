@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {installVisualCoverageFixture} from '../scripts/visual-ui-coverage-fixture.mjs';
 import assert from 'node:assert/strict';
 import {mkdtempSync,realpathSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
@@ -118,25 +119,64 @@ test('prose-only introductions are checked and missing art cannot hold an otherw
  assert.equal(f.rounds.length,0);
 });
 
+test('the desktop fixture repairs missing artwork without repeating the draft or inventing a turn',async t=>{
+ const f=fixture(t);
+ const text='A merchant shows a lantern.';
+ f.game.referenceImages={search:async()=>({results:[]})};
+ class UIProvider {
+  respond(){assert.fail('The UI fixture missed a visual correction request.');}
+ }
+ installVisualCoverageFixture(UIProvider);
+ const provider=new UIProvider();
+ f.rounds.push(response([],text),request=>provider.respond(request));
+ await submit(f,'I look around the quay.');
+ const {redactedDiagnostics}=await import('../src/turn-diagnostics.mjs');
+ const [turn]=redactedDiagnostics(f.store,f.id,'test').turns;
+ assert.deepEqual(turn.errors,[]);
+ assert.equal(turn.visuals.attached,1);
+ assert.equal(turn.visuals.corrections,1);
+ assert.equal(turn.visuals.searches.length,2);
+ assert.equal(turn.visuals.unavailable,1);
+ assert.equal(turn.modelCalls.length,2,'One narration and one presentation repair');
+ const saved=projectVisualRows(f.store,f.id,f.store.history(f.id)).at(-1);
+ assert.equal(saved.content,text);
+ const subjects=saved.visualNotices.flatMap(row=>row.subjects.map(s=>s.label));
+ assert.ok(subjects.includes('merchant')&&subjects.includes('lantern'));
+ assert.equal(f.store.events(f.id).length,0);
+});
+
 test('retry reconstructs the same narrative-only visual identities, with no repeated search or event',async t=>{
  const f=fixture(t),requestId='visual-resume';
  const text='A bell rings. A merchant shows a lantern.';
- const repeat=()=>response([],text);
+ // A successful visual repair no longer needs a second narration request.
+ // Interrupt after the actual presentation receipt, before the turn commits.
+ const receipt=f.store.receipt.bind(f.store);
+ let interrupted=false;
+ f.store.receipt=(...args)=>{
+   const saved=receipt(...args);
+   if(!interrupted&&args[1]===requestId&&args[3]?.name==='visual_unavailable'){
+     interrupted=true;
+     throw Error('interrupted after presentation');
+   }
+   return saved;
+ };
  let searches=0;
  f.game.referenceImages={search:async()=>{searches++;return {results:[]};}};
- f.rounds.push(repeat(),response([call('search_visuals',{kind:'scene',query:'street with merchant and lantern'})]),request=>{
+ f.rounds.push(response([],text),response([call('search_visuals',{kind:'scene',query:'street with merchant and lantern'})]),request=>{
    const result=JSON.parse(request.input.at(-1).output);
    assert.ok(result.requiredSubjects.some(s=>s.label==='lantern'));
    return response([call('visual_unavailable',{subjects:result.requiredSubjects,reason:'The fixture has no matching images.'})]);
- },new Error('interrupted after presentation'));
+ });
  await assert.rejects(submit(f,'I glance down the road.',requestId),/interrupted/);
  const before=f.store.receipts(f.id,requestId);
- f.rounds.push(repeat());
+ assert.ok(before.some(r=>r.spec.name==='visual_unavailable'));
+ assert.equal(f.store.history(f.id).length,0);
  await f.game.retry({campaignId:f.id,requestId});
  await f.game.retry({campaignId:f.id,requestId});
  const after=f.store.receipts(f.id,requestId);
  for(const prior of before)assert.deepEqual(after.find(r=>r.operationId===prior.operationId),prior);
  assert.equal(searches,1);
+ assert.equal(f.requests.length,3);
  assert.equal(f.store.events(f.id).length,0);
  assert.equal(f.store.history(f.id).at(-1).content,text);
 });

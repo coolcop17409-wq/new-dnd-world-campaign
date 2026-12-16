@@ -24,4 +24,4 @@ export function selectTools(tools,state) {
   return tools.filter(t=>state.sourceImport||!(/^(?:campaign_source_|domain_|source_domain_)/.test(t.name)||['inspect_source_domains','roll_source_domain','apply_source_domains','resolve_domain_check'].includes(t.name)));
 }
 
-export const ACTION_IDS=Object.freeze(['attack','cast','second-wind','action-surge','equip','travel','short-rest','long-rest','check','end-turn','decline-reaction','death-save','move','use-item','escape-grapple','quest-choice','claim-reward','transfer','relationship','mechanism','stand-up','overnight-rest','martial-exploit','revival-attempt','source-scout-route','source-travel-route','approach-talk']);
+export const ACTION_IDS=Object.freeze(['attack','cast','second-wind','action-surge','equip','travel','short-rest','long-rest','check','dodge','end-turn','decline-reaction','death-save','move','use-item','escape-grapple','quest-choice','claim-reward','transfer','relationship','mechanism','stand-up','overnight-rest','martial-exploit','revival-attempt','source-scout-route','source-travel-route','approach-talk']);

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "solo-dnd-world-orsaven-starter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": "Orsaven • Glass Below the Water",
   "edition": "2014",
   "channel": "local-alpha",
@@ -41,8 +41,8 @@
     },
     {
       "path": "starting-scene.json",
-      "sha256": "c1418cb6cd5de311ad73d28042c6abcbe5c93e322de6449c051bf62d822dd873",
-      "bytes": 871,
+      "sha256": "fa87117dff7532e243b248525cd27408e0418c130c1098cc511b5f98eb8c217b",
+      "bytes": 936,
       "mediaType": "application/json"
     }
   ],

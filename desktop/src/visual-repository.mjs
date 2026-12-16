@@ -148,11 +148,24 @@ function atomicWrite(path, bytes) {
   const temporary = `${path}.${randomUUID()}.tmp`; try { writeFileSync(temporary, bytes, { flag: 'wx', mode: 0o600 }); renameSync(temporary, path); } finally { if (existsSync(temporary)) unlinkSync(temporary); }
 }
 
+// Reconstruct the only valid address from the approved atlas layout. Never
+// fetch a URL supplied by a save. The pinned catalogue is checked on load.
+export function atlasStreamURL(asset) {
+  const city=/^atlas:city:([a-z][a-z0-9-]{0,79})$/.exec(asset.id)?.[1];
+  const path=city ? (city==='orsaven'?'atlas/orsaven.png':`atlas/cities/${city}.webp`) : 'atlas/world.png';
+  if(!(city?asset.kind==='city-map':asset.id==='atlas:world'&&asset.kind==='world-map')||
+    asset.provider!==undefined||asset.sourcePath!==path||!HEX40.test(asset.sourceCommit)||!HEX40.test(asset.gitBlob)||
+    asset.mediaType!==(path.endsWith('.png')?'image/png':'image/webp')||
+    asset.sourceUrl!==`https://github.com/${VISUAL_REPOSITORY}/blob/${asset.sourceCommit}/${path}`)return null;
+  return `https://raw.githubusercontent.com/${VISUAL_REPOSITORY}/${asset.sourceCommit}/${path}`;
+}
+
 export class VisualRepository {
-  constructor({ cacheDir, fetchImpl = globalThis.fetch, seedPath = resolve(dirname(fileURLToPath(import.meta.url)), '../content/visual-repository.seed.json'), timeoutMs = 20000 } = {}) {
+  constructor({ cacheDir, fetchImpl = globalThis.fetch, seedPath = resolve(dirname(fileURLToPath(import.meta.url)), '../content/visual-repository.seed.json'), timeoutMs = 20000, streamMaps = false } = {}) {
     need(typeof cacheDir === 'string' && cacheDir.length && typeof fetchImpl === 'function' && Number.isSafeInteger(timeoutMs) && timeoutMs > 0 && timeoutMs <= 60000, 'Visual cache options are invalid.');
     this.cacheDir = resolve(cacheDir); safeDir(this.cacheDir, true); for (const folder of ['indexes', 'objects']) safeDir(join(this.cacheDir, folder), true);
     this.fetch = fetchImpl; this.timeoutMs = timeoutMs; this.seedIndex = null; this.seedObjects = new Map(); this.pending = new Map(); this.lastSnapshot = null;
+    this.streamMaps=streamMaps;
     const bytes = seedPath && safeRead(seedPath, MAX_INDEX, false);
     if (bytes) { const seed = json(bytes); need(seed.schemaVersion === 1 && Array.isArray(seed.objects) && seed.objects.length <= 35, 'Visual seed is invalid.'); this.seedIndex = seed.index.projected ? assertScopedSeed('visual-repository.seed.json',bytes,seed.index) : validateIndex(seed.index);
       if(this.seedIndex.projected)need(digest(buildCatalogue(this.seedIndex))===digest(this.seedIndex.catalogue),'Visual release catalogue differs from its approved identities.');
@@ -200,12 +213,28 @@ export class VisualRepository {
     try { const index = check(await this.fetchIndex(commit)); if(!index.projected)this.cacheIndex(index); if (!commit) atomicWrite(join(this.cacheDir, 'latest.json'), Buffer.from(JSON.stringify({ commit: index.commit }))); const result = new VisualSnapshot(this, index); if (!commit) this.lastSnapshot = result; return result; }
     catch (error) { if (!prior || commit || error.code === 'VISUAL_CACHE_UNSAFE') throw error; return this.lastSnapshot = new VisualSnapshot(this, prior, { offline: true, notice: 'The artwork update could not be verified; the previous verified catalogue is retained.', refreshError: error.code || 'VISUAL_SOURCE_INVALID' }); }
   }
+  streamDescriptor(asset) {
+    if(!this.streamMaps||this.seedObjects.has(asset.gitBlob))return null;
+    const streamUrl=atlasStreamURL(asset);
+    return streamUrl?{...asset,streamUrl}:null;
+  }
   async load(index, asset) {
     const key = asset.gitBlob;
-    if (!this.pending.has(key)) this.pending.set(key, (async () => { const path = join(this.cacheDir, 'objects', `${key}.raster`); let data = safeRead(path, MAX_IMAGE); if (!data && this.seedObjects.has(key)) data = safeRead(this.seedObjects.get(key), MAX_IMAGE, false); if (!data) data = await this.fetchBytes(`https://raw.githubusercontent.com/${VISUAL_REPOSITORY}/${index.commit}/${asset.sourcePath}`, MAX_IMAGE, asset.mediaType);
-      need(data.length === asset.bytes && sha256(data) === asset.sha256 && visualGitBlobHash(data) === asset.gitBlob, 'Artwork differs from its verified source.', 'VISUAL_CACHE_CORRUPT'); const inspected = inspectVisualRaster(data, asset.mediaType); need(inspected.width === asset.width && inspected.height === asset.height, 'Artwork dimensions differ from its catalogue.'); if (!existsSync(path)) atomicWrite(path, data); return data;
+    if (!this.pending.has(key)) this.pending.set(key, (async () => {
+      const path = join(this.cacheDir, 'objects', `${key}.raster`);
+      let data = this.streamMaps ? this.recentMap?.key===key && this.recentMap.data : safeRead(path, MAX_IMAGE);
+      if (!data && this.seedObjects.has(key)) data = safeRead(this.seedObjects.get(key), MAX_IMAGE, false);
+      if (!data) data = await this.fetchBytes(`https://raw.githubusercontent.com/${VISUAL_REPOSITORY}/${index.commit}/${asset.sourcePath}`, MAX_IMAGE, asset.mediaType);
+      need(data.length === asset.bytes && sha256(data) === asset.sha256 && visualGitBlobHash(data) === asset.gitBlob, 'Artwork differs from its verified source.', 'VISUAL_CACHE_CORRUPT');
+      const inspected = inspectVisualRaster(data, asset.mediaType);
+      need(inspected.width === asset.width && inspected.height === asset.height, 'Artwork dimensions differ from its catalogue.');
+      if(this.streamMaps){
+        clearTimeout(this.recentMap?.timer);
+        this.recentMap={key,data,timer:setTimeout(()=>{this.recentMap=null;},60000).unref()};
+      }else if(!existsSync(path))atomicWrite(path, data);
+      return data;
     })());
-    try { return { asset: freeze(copy(asset)), data: Buffer.from(await this.pending.get(key)) }; } finally { this.pending.delete(key); }
+    try { return { asset: freeze(copy(this.streamDescriptor(asset)||asset)), data: Buffer.from(await this.pending.get(key)) }; } finally { this.pending.delete(key); }
   }
 }
 

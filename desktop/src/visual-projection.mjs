@@ -3,7 +3,8 @@ export {knownAtlasAssets};
 import {webAssetValid} from './web-images.mjs';
 // Player projection only. Shared artwork never grants discovery or changes a save.
 import { historicalSceneMedia, sceneReference } from './scene-references.mjs';
-import { museumSourceURL } from './store.mjs';
+import { museumSourceURL, validatedMediaAsset } from './store.mjs';
+import {isStreamedReference} from './reference-images.mjs';
 import { publicVisualAttachments, visualNotes } from './visual-delivery.mjs';
 
 const hashPattern=/^[a-f0-9]{64}$/;
@@ -33,7 +34,7 @@ function currentIllustration(store,id,scene,transcript,cached){
     const pic=row.visuals?.find(suitable);
     if(pic)return pic;
   }
-  // Images earlier than the current transcript page are still available offline.
+  // Earlier references can still be resolved beyond the current transcript page.
   if(transcript.length<1000||!cached.size||!store.scenePicture)return;
   const evidence=store.scenePicture(id,place,scene.name);
   if(evidence){
@@ -122,7 +123,7 @@ export function safeVisualSource(asset,store=null,id=null){
   return null;
 }
 
-export function mediaResponse(store,campaignId,request){
+export function mediaResponse(store,campaignId,request,images=null,stillActive=()=>true){
   if(!campaignId||!['GET','HEAD'].includes(request.method))return new Response('Not found',{status:404});
   const url=new URL(request.url),match=/^\/media\/([a-f0-9]{64})$/.exec(url.pathname);
   if(url.protocol!=='sdnd:'||url.hostname!=='app'||url.search||!match)return new Response('Not found',{status:404});
@@ -130,12 +131,21 @@ export function mediaResponse(store,campaignId,request){
     const media=store.getMedia(campaignId,match[1])||historicalSceneMedia(store,campaignId,match[1]);
     if(!media||((mapAsset(media.asset)||media.asset.provider==='approved-local')&&!assetVisible(store.load(campaignId),media.asset)))
       return new Response('Not found',{status:404});
-    return new Response(request.method==='HEAD'?null:new Uint8Array(media.data),{headers:{
-      'Content-Type':media.asset.mediaType,'Content-Length':String(media.data.length),
+    const send=data=>new Response(request.method==='HEAD'?null:new Uint8Array(data),{headers:{
+      'Content-Type':media.asset.mediaType,'Content-Length':String(media.asset.bytes),
       'X-Content-Type-Options':'nosniff','Content-Security-Policy':"default-src 'none'; sandbox",
       // Two campaigns can address identical bytes. Check the active campaign
       // at each read, including after switching saves within a single window.
       'Cache-Control':'private, no-store'
     }});
+    if(request.method==='HEAD')return send(null);
+    if(!isStreamedReference(media.asset))return send(media.data);
+    const unavailable=()=>new Response('Image unavailable',{status:404,headers:{'Cache-Control':'no-store'}});
+    if(!images||request.signal?.aborted)return unavailable();
+    return images.load(media.asset.id,media.asset).then(({data})=>{
+      if(!stillActive()||request.signal?.aborted)return unavailable();
+      validatedMediaAsset(media.asset,data);
+      return send(data);
+    }).catch(unavailable);
   }catch{return new Response('Not found',{status:404});}
 }

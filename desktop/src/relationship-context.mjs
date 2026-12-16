@@ -1,4 +1,5 @@
 import {canHear,canSpeak} from './knowledge-boundaries.mjs';
+import {actorIsPresent} from './local-interaction.mjs';
 // Private retrieval only. Never turn a search hit into a meeting, statement,
 // rumor transmission, concession or mutable fact about a person.
 import {recall} from './campaign-memory.mjs';
@@ -74,7 +75,6 @@ function dossier(archive,id){
 }
 function candidates(state,query,archive){
   const local=new Map([...list(state.party),...list(state.world?.actors)].map(a=>[a.id,a]));
-  const place=state.scene?.locationId||state.scene?.id;
   const actors=new Map(local);
   for(const [id,{row}] of archive?.indexed||[]){
     if(!local.has(id)&&contains(query,norm(row.name)))actors.set(id,{id,name:row.name,role:row.role,dossierOnly:true});
@@ -88,8 +88,7 @@ function candidates(state,query,archive){
     const part=first?.length>=3&&!['the','her','his','that','their'].includes(first)&&contains(query,first);
     const role=roleWords([actor.role,actor.publicDescription,actor.localFiction&&actor.description].filter(Boolean).join(' '))
       .some(name=>['the ','that ','our ','my ','this '].some(det=>contains(query,det+name)));
-    const present=actor.present!==false&&!actor.absent&&Boolean(actor.locationId?actor.locationId===place:
-      list(state.party).some(row=>row.id===actor.id)||list(state.scene?.markers).some(row=>row.id===actor.id&&row.visible!==false));
+    const present=actorIsPresent(state,actor);
     const known=list(state.known?.actors).some(row=>row.id===actor.id);
     const companion=list(state.party).some(a=>a.id===actor.id);
     if(!direct&&!part&&!role&&!(intro&&(companion||present&&(known||actor.visible===true))))continue;

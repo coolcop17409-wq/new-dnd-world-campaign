@@ -1,6 +1,8 @@
 import {knownDiagram} from './visual-policy.mjs';
 import {spellRules,checkCaster,checkSight,checkSpellBudget} from './spell-integrity.mjs';
 import {assertClockAdvance} from './domain-activity.mjs';
+import {beginJourney,journeyView,rememberTraversal} from './journey.mjs';
+import {planTravel} from './travel-days.mjs';
 import { beginTurnTiming } from './turn-diagnostics.mjs';
 import {legacyCombatReplay,conditionName,incapacitated,requireBudget,consumeBudget,expireTurn,recoverFromZero,damageAtZero,deathSaveDue,clearPath} from './combat-integrity.mjs';
 import { ACTION_IDS } from './dm-contract.mjs';
@@ -9,13 +11,20 @@ import { performMechanism, mechanismHazardDue, resolveMechanismHazard } from './
 import { attemptWaterCrossing } from './crossing.mjs';
 import { isDeepStrictEqual } from 'node:util';
 import { validateContentSnapshot } from './content.mjs';
+import {advanceOpening} from './opening-play.mjs';
+import {fingerprint} from './first-adventures-v3.mjs';
+import {permitted,validateInterview,preferencesFor,defaultPreferences,propose} from './opening-choice-v3.mjs';
+import {firstAdventure,openingFor,campaignOpening,savedIntroduction,localContent,wayfarer} from './first-adventures.mjs';
+import {visibleAward} from './milestone-review.mjs';
 import { preparationIndex, applyAdventureEffect } from './adventure-effects.mjs';
 import { narrateTurn, makeTurnStatus } from './narration.mjs';
 import { interpretPlayerIntent, resolveSemanticIntent, getIntentClarification, resolveIntentClarification, getAttemptScope } from './player-intent.mjs';
-import { sceneLocationId, actorIsPresent, localObservation, planActorInteraction } from './local-interaction.mjs';
+import { sceneLocationId, actorIsPresent, localObservation, planActorInteraction, travelRoute } from './local-interaction.mjs';
 import { compileCharacter } from './character-creator.mjs';
 import { normalizeHomebrew, martialPointMaximum, shortRestRequirement, advanceRestProgress, effectiveRecovery, martialExploitPlan, revivalOutcome } from './homebrew-rules.mjs';
-import { validateSourceState, sourceCampaignView, sourceContentFor } from './campaign-import.mjs';
+import { validateSourceState, sourceCampaignView, sourceContentFor, projectImportedPlans } from './campaign-import.mjs';
+import {join} from 'node:path';
+import {isReference} from './turn-mode.mjs';
 import { inspectSourceCampaign, sourceRuntimeInstructions, finishSourceTurn, sourceAttackGuard, compactSourceNarration } from './source-runtime.mjs';
 import { SOURCE_DOMAIN_TOOLS, assertDomainDecision, executeSourceDomainTool, sourceDomainsDue, SOURCE_DOMAIN_INSTRUCTIONS } from './source-domain-tools.mjs';
 import { SOURCE_SCENE_TOOLS, SOURCE_SCENE_INSTRUCTIONS, executeSourceSceneTool, sourceSceneActions, performSourceSceneAction } from './source-scene-tools.mjs';
@@ -26,6 +35,7 @@ import { runOpenConversation } from './open-dm-bridge.mjs';
 import { publicVisualAttachments, visualNotes } from './visual-delivery.mjs';
 import { authorizeDMOperation } from './dm-authority.mjs';
 import { drawOpenDice } from './open-dice.mjs';
+import {exhaustion,tiredRoll,recoverExhaustion,savingThrow,checkShelter} from './travel-exposure.mjs';
 
 // This is a separately selected desktop writer. It never imports the live writer,
 // activation, Valenthia's state, a Git transport, or executable downloaded content.
@@ -228,7 +238,7 @@ export const GAME_TOOLS = [
   { type:'function',name:'reveal',description:'Record an actual observation of an existing actor, location, fact, or quest. A public local frontage can be observed from its enclosing local area; retain the actor’s actual location and approach before conversation. This never accepts a quest or transfers an item.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),kind:field('string','actor, location, fact, quest'),id:field('string','Definition identity'),publicReference:field(['string','null'],'For an observed actor: the exact public visual reference used in narration, such as woman pinning a likeness. Null for other disclosures.'),basis:field('string','Actual perceptible source of this disclosure')}) },
   { type:'function',name:'testimony',description:'Record actual speech from a present disclosed NPC as reported information. This never makes the statement a confirmed hidden world fact.',strict:true,parameters:object({operationId:field('string','Stable speech identity'),speakerId:field('string','Present disclosed NPC'),statement:field('string','The actual words or clear reported claim'),basis:field('string','Actual conversation and speaker knowledge basis')}) },
   { type:'function',name:'start_encounter',description:'Activate a prepared encounter at its actual location and roll genuine initiative; preserve the player choice and stop on player turns.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),encounterId:field('string','Prepared encounter identity'),basis:field('string','Actual trigger and access, never merely a candidate')}) },
-  { type:'function',name:'npc_turn',description:'Resolve the current independent NPC attack or defensive turn from its motives. No player action or resource choice.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),actorId:field('string','Current NPC identity'),targetId:field(['string','null'],'Actual visible target for attack'),action:field('string','attack, dodge, disengage, or wait'),basis:field('string','NPC motive and tactical basis')}) },
+  { type:'function',name:'npc_turn',description:'Resolve the current independent NPC attack or defensive turn from its motives. No player action or resource choice.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),actorId:field('string','Current NPC identity'),targetId:field(['string','null'],'Actual visible target for attack'),action:field('string','attack, multiattack (fixed regional melee sequence, one target), dodge, disengage, or wait'),basis:field('string','NPC motive and tactical basis')}) },
   { type:'function',name:'npc_martial_exploit',description:'Resolve an enrolled, present independent NPC’s supported Figure It Out check using its own Martial Points and real dice. Never chooses an action or spends for the player.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),actorId:field('string','Present independent actor identity'),exploitId:field('string','figure-it-out'),skillId:field('string','Initialized nonproficient skill'),points:field('integer','Explicit NPC spend from 1 to 10'),dc:field('integer','Fixed situational DC before rolling'),basis:field('string','Actual independent motive and fixed skill-check stakes')}) },
   { type:'function',name:'resolve_hazard',description:'Resolve a genuinely due prepared pressure hazard, using actual occupants, cover and persisted dice. Never trigger it early.',strict:true,parameters:object({operationId:field('string','Stable hazard resolution identity'),basis:field('string','Actual elapsed rounds and affected occupants')}) },
   { type:'function',name:'review_scheme',description:'Resolve one actually due prepared NPC scheme. Only fictional elapsed time makes it due; pending receipts do not yet become events.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),schemeId:field('string','Due scheme identity'),basis:field('string','Actual means, dependencies and outcome basis')}) },
@@ -242,15 +252,21 @@ export class GameService {
     this.store = store; this.content = content; this.characterCatalog = characterCatalog; this.provider = provider; this.model = model; this.active = new Set();
     need(['legacy','open'].includes(conversationMode),'Unsupported conversation mode.','CONFIGURATION');
     this.conversationMode=conversationMode;this.worldRepository=worldRepository;this.reasoningEffort=reasoningEffort;
+    this.planBackups=new Map();
     this.visualRepository=visualRepository;this.referenceImages=referenceImages;this.projectGuidance=projectGuidance;
   }
   validateOpenState(state) { return validateState(state); }
   authorizeDMOperation(ctx,operation) { return authorizeDMOperation(this,ctx,operation); }
   setModel(model) { need(text(model, 200), 'Choose an available model.', 'MODEL_REQUIRED'); this.model = model; }
-  createCampaign({ name, characterName, starterId, characterChoices, delegateDice = false, homebrewSelection = {}, martialEnrollment = false }) {
+  createCampaign({ name, characterName, starterId, characterChoices, firstAdventureId, openingAnswers, delegateDice = false, homebrewSelection = {}, martialEnrollment = false }) {
     characterName ??= characterChoices?.name;
     need(text(name, 100) && text(characterName, 80), 'Enter a campaign and character name.');
     need(typeof delegateDice === 'boolean', 'Dice authority must be explicit.');
+    if(starterId==='wayfarer' && !characterChoices) {
+      need(firstAdventureId,'Choose a continent for the level 1 preset.');
+      characterChoices=wayfarer(characterName.trim());
+      starterId=undefined;
+    }
     const custom=characterChoices!=null;
     need(!(custom && starterId), 'Choose either character creation choices or a legacy starter.');
     let compiled=null, starter=null, cataloguePin=null;
@@ -266,8 +282,28 @@ export class GameService {
       need(starter, 'Choose character creation options or a supported legacy starter.');
     }
     need(this.content.edition === '2014' && this.content.sha256, 'The 2014 content package is not verified.', 'CONTENT_INVALID');
-    const starting = copy(this.content.startingScene);
-    const locations = findLocations(this.content);
+    const third=firstAdventureId!=null&&(openingAnswers===undefined||openingAnswers?.edition===3);
+    const story=firstAdventureId==null?null:firstAdventure(firstAdventureId,third?3:2);
+    need(!story||custom,'Choose a level 1 character for the introductory adventure.');
+    let opening;
+    if(third){
+      openingAnswers??={edition:3,token:randomUUID(),facts:[],preferences:defaultPreferences(),hook:'',confirmed:true,
+        premise:propose(story.public,'',starter.character.languages)};
+      const input=validateInterview(openingAnswers);
+      const original={facts:input.facts,biography:starter.character.details?.backstory??''};
+      opening={original,token:input.token,digest:fingerprint({name,characterName,characterChoices,delegateDice,homebrewSelection,martialEnrollment,input}),
+        preferences:{play:preferencesFor(input.preferences,input.facts.filter(permitted).map(f=>f.id)),...(input.reader?{reader:input.reader}:{})}};
+      // The sheet's free-form biography is a private draft too. A player can
+      // submit specific excerpts separately as reviewed interpretations.
+      compiled=copy(compiled);
+      characterChoices=copy(characterChoices);
+      for(const sheet of [starter.character,compiled.choices,characterChoices])if(sheet?.details)delete sheet.details.backstory;
+    }
+    const content=localContent(this.content,story);
+    const locations=findLocations(content);
+    need(story||openingAnswers===undefined,'Opening answers require a continental adventure.');
+    const start=story&&openingFor(firstAdventureId,starter.character,locations,openingAnswers);
+    const starting = copy(start?.scene??this.content.startingScene);
     const scene = { ...starting, id:starting.id || starting.locationId, approximate:starting.positionsVerified !== true, markers:copy(starting.markers || []), feetPerCell:starting.scaleFeet || 5, coordinateScale:starting.gridSize ? (starting.scaleFeet || 5)/starting.gridSize : null };
     const initialMap = this.content.atlas?.maps?.find(m => m.id === scene.mapId);
     if(initialMap) {scene.coordinateScale=(initialMap.scaleFeet || 5)/(initialMap.gridSize || 1);scene.gridSize=initialMap.gridSize || 1;}
@@ -283,10 +319,11 @@ export class GameService {
     }
     if(custom){
       actor.creationWarnings=copy(compiled.warnings||[]);
-      if(actor.level!==3&&!actor.creationWarnings.some(w=>w.code==='STARTER_LEVEL'))actor.creationWarnings.push({code:'STARTER_LEVEL',message:'The starting adventure is calibrated for level 3. Its encounters remain unchanged for this character.'});
+      if(start)actor.creationWarnings=actor.creationWarnings.filter(w=>w.code!=='STARTER_LEVEL');
+      else if(actor.level!==3&&!actor.creationWarnings.some(w=>w.code==='STARTER_LEVEL'))actor.creationWarnings.push({code:'STARTER_LEVEL',message:'The starting adventure is calibrated for level 3. Its encounters remain unchanged for this character.'});
     }
-    const allActors = (this.content.adventure?.actors || []).map(normalActor);
-    for (const encounter of this.content.adventure?.encounters || []) for (const opposition of encounter.opposition || []) {
+    const allActors = (content.adventure?.actors || []).filter(a=>!third||a.locationId===scene.id).map(a=>third?copy(a):normalActor(a));
+    for (const encounter of content.adventure?.encounters || []) for (const opposition of encounter.opposition || []) {
       const definition = this.content.adventure.monsters?.find(m => m.id === opposition.definitionId);
       need(definition, 'Encounter monster definition is missing.', 'CONTENT_INVALID');
       allActors.push(normalActor({...copy(definition),id:opposition.id,locationId:encounter.locationId || this.content.adventure.sites?.find(s => s.mapId === encounter.mapId)?.id}));
@@ -298,16 +335,18 @@ export class GameService {
       rules: { ...copy(this.content.rules), edition: '2014', homebrew, ...(custom?{characterCreationPolicy:{source:'owner instruction',date:'2026-12-11',edition:'2014',scope:'This new campaign character only',allowed:'Approved official 2014 options in the pinned character catalogue',excludedSpecies:['species that grant a flying speed','changelings'],settingSourceAccess:'Official 2014 setting-book character options are available at creation regardless of campaign-origin labels. Mechanical background, ability, class and feat prerequisites remain required. Selecting an option does not establish organizational membership, setting history or campaign events.',supersedes:'Earlier species restrictions for this character creation only; existing world spell and rest rules remain in force.'}}:{}) }, clock: copy(starting.clock || { day: 1, minute: 660 }),
       authority: { delegateDice }, character: actor, party: [], scene, combat: null,
       pendingDecision: starting.pendingDecision || 'What do you do?',
-      known: { locations: locations.filter(l => l.public === true || l.initiallyKnown === true || this.content.atlas?.knownAtStart?.includes(l.id) || l.id === scene.id).map(publicLocation), actors: [], facts: [], quests: [] },
-      world: { actors: allActors, schemes: (this.content.adventure?.schemes || []).map(s => ({ ...copy(s), status: 'waiting', attempts: 0, nextDue: s.nextCheck ? moment(s.nextCheck) : s.firstDueMinutes != null ? moment(starting.clock || { day: 1, minute: 660 }) + s.firstDueMinutes : null })), encounters: [], events: [], lastLongRest: null },
-      initialization: { kind: 'player_choices', ...(custom?{characterChoices:copy(compiled.choices||characterChoices),characterCatalog:cataloguePin,...(compiled.provenance?{characterProvenance:copy(compiled.provenance)}:{}),warnings:copy(actor.creationWarnings)}:{starterId}), characterName: actor.name, campaignName: name.trim(), delegateDice, homebrewSelection:copy(homebrew), martialEnrollment, acceptedEvents: 0 }
+      known: { locations: locations.filter(l => l.public === true || l.initiallyKnown === true || this.content.atlas?.knownAtStart?.includes(l.id) || l.id === scene.id || l.id===story?.public.cityId).map(publicLocation), actors: [], facts: [], quests: [] },
+      world: { actors: allActors, schemes: (content.adventure?.schemes || []).map(s => ({ ...copy(s), status: 'waiting', attempts: 0, nextDue: s.nextCheck ? moment(s.nextCheck) : s.firstDueMinutes != null ? moment(starting.clock || { day: 1, minute: 660 }) + s.firstDueMinutes : null })), encounters: [], events: [], lastLongRest: null },
+      ...(third?{openingPlay:{events:[],reactions:[],...(openingAnswers.hook?{proposal:openingAnswers.hook}:{})}}:{}),
+      ...(start?{progression:{mode:'milestone',awards:[]}}:{}),
+      initialization: { kind: 'player_choices', ...(start?{firstAdventure:start.pin}:{}), ...(custom?{characterChoices:copy(compiled.choices||characterChoices),characterCatalog:cataloguePin,...(compiled.provenance?{characterProvenance:copy(compiled.provenance)}:{}),warnings:copy(actor.creationWarnings)}:{starterId}), characterName: actor.name, campaignName: name.trim(), delegateDice, homebrewSelection:copy(homebrew), martialEnrollment, acceptedEvents: 0 }
     });
     if (initialLocation) state.scene.description ||= initialLocation.publicDescription || initialLocation.description || '';
-    this.store.create(state);
-    return this.view(state.id);
+    const created=this.store.create(state,opening);
+    return this.view(created.id);
   }
   validateImport(state) { validateState(state);this.contentFor(state);return state; }
-  contentFor(state) { if(state.sourceImport)return sourceContentFor(state);validateContentSnapshot(state.contentSnapshot,state.content);const content = state.contentSnapshot; need(content && content.id === state.content.id && content.version === state.content.version && content.sha256 === state.content.sha256, 'Pinned content is missing or inconsistent.', 'CONTENT_INVALID'); return content; }
+  contentFor(state) { if(state.sourceImport)return sourceContentFor(state);validateContentSnapshot(state.contentSnapshot,state.content);const content = state.contentSnapshot; need(content && content.id === state.content.id && content.version === state.content.version && content.sha256 === state.content.sha256, 'Pinned content is missing or inconsistent.', 'CONTENT_INVALID'); return localContent(content,campaignOpening(state)); }
   openCampaign(id) {
     recoverConfirmedMilestone(this,id);
     return this.view(id);
@@ -321,12 +360,16 @@ export class GameService {
     const turnStatus=latestEvidence?.turnStatus?{...copy(latestEvidence.turnStatus),requestId:latestRequestId}:null;
     const rechargeLimitations=!normalizeHomebrew(state.rules.homebrew).dawnToLongRest&&[state.character,...state.party].some(a=>a.resources.some(r=>effectiveRecovery(r,{})==='dawn'))?['Calendar-dawn item recharge requires separate adjudication while the campaign rest and recharge option is off.']:[];
     const firstPage=this.store.journalPage?.(id)??{entries:[],nextBefore:null};
-    if(state.sourceImport){const view=sourceCampaignView(state,{actions:state.sourceImport.readiness.canPlay?this.actions(state):[],transcript:this.expandConversation(id,rows,state),pending:this.store.pending(id).map(r=>({requestId:r.requestId,input:r.input,status:r.status,error:r.error||null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),preferences:this.store.preferences?.(id)||{},journal:firstPage.entries});view.journalNext=firstPage.nextBefore;view.limitations.push(...rechargeLimitations);view.turnStatus=turnStatus;if(state.world.localTacticalMaps?.some(map=>map.id===state.scene.mapId))view.scene.map=mapView(content,state);return view;}
+    if(state.sourceImport){const view=sourceCampaignView(state,{actions:state.sourceImport.readiness.canPlay?this.actions(state):[],transcript:this.expandConversation(id,rows,state),pending:this.store.pending(id).map(r=>({requestId:r.requestId,input:r.input,status:r.status,error:r.error||null,requiredRoll:r.error?.code==='PLAYER_ROLL_REQUIRED'?r.error.details||null:null})),notes:this.store.notes(id),preferences:this.store.preferences?.(id)||{},journal:firstPage.entries});view.journalNext=firstPage.nextBefore;view.limitations.push(...rechargeLimitations);view.turnStatus=turnStatus;if(state.world.journey)view.journey=journeyView(state);if(state.world.localTacticalMaps?.some(map=>map.id===state.scene.mapId))view.scene.map=mapView(content,state);return {...view,...visibleAward(state)};}
     const proposals=latestEvidence?.proposals || [],known=publicKnown(state.known);
+    const introduction=savedIntroduction(state);
+    if(introduction?.edition===3)introduction.journal=copy(state.openingPlay.events.map(({at,description,paid})=>({at,description,...(paid?{paid}:{})})));
     const markers = (state.scene.markers || []).filter(m => m.visible !== false && knownActor(state, m.id)).map(m => ({ id:m.id, name:actorById(state,m.id)?.name || m.name, x:m.x, y:m.y, label:m.label || '', approximate:state.scene.approximate !== false }));
     const combat = state.combat ? { round:state.combat.round, index:state.combat.index, currentActorId:currentActor(state), order:state.combat.order.filter(a => knownActor(state,a.id)).map(a => ({id:a.id,name:actorById(state,a.id)?.name,initiative:a.initiative})), playerBudget:copy(state.combat.budgets[state.character.id]), pendingReaction:state.combat.pendingReaction ? { kind:state.combat.pendingReaction.kind, attacker:actorById(state,state.combat.pendingReaction.actorId)?.name, targetId:state.combat.pendingReaction.targetId, attackTotal:state.combat.pendingReaction.total, options:['shield','decline'] } : null } : null;
     return {
       id:state.id,name:state.name,revision:state.revision,clock:copy(state.clock),pendingDecision:state.pendingDecision,turnStatus,
+      ...(introduction?{introduction:copy(introduction)}:{}),...visibleAward(state),
+      ...(state.world.journey?{journey:journeyView(state)}:{}),
       character:publicCharacter(state.character,state.rules.homebrew||{}),party:state.party.map(actor=>publicCharacter(actor,state.rules.homebrew||{})),known,
       scene:{id:state.scene.id,...(state.scene.locationId?{locationId:state.scene.locationId}:{}),name:state.scene.name,description:state.scene.description,mapId:knownDiagram(state,state.scene.mapId)?state.scene.mapId:null,restContext:state.scene.restContext||findLocations(content).find(l=>l.id===state.scene.id)?.restContext||null,markers,approximate:state.scene.approximate !== false,map:mapView(content,state),mechanism:state.scene.id==='desktop.glasshouse.lens-chamber'&&state.world.mechanism?{covered:copy(state.world.mechanism.covered),ventActions:state.world.mechanism.ventActions,pressureActive:state.world.mechanism.pressureActive,prismRemoved:state.world.mechanism.prismRemoved,flooded:state.world.mechanism.flooded}:null},
       atlas:{locations:copy(known.locations),maps:(content.atlas?.maps || []).filter(m => knownDiagram(state,m) && (state.known.locations.some(l => l.mapId === m.id) || m.public === true || m.id===state.scene.mapId)).map(m => Object.fromEntries(['id','name','assetId','path','asset','width','height','approximate','areas','lines','labels','gridSize','scaleFeet','schematic','description'].filter(k=>Object.hasOwn(m,k)).map(k=>[k,copy(m[k])])))},
@@ -343,7 +386,15 @@ export class GameService {
     const gate = status => isIncapacitated(hero) ? 'Unavailable' : !pcTurn ? 'Unavailable' : status;
     actions.push(...sourceSceneActions(state));
     for (const attack of hero.attacks || []) add(`attack-${attack.id}`,attack.name || 'Attack','Action',state.combat?.budgets[hero.id]?.attacksRemaining>0?`One of ${state.combat.budgets[hero.id].attacksRemaining} remaining attacks`:hero.attackCount>1?`One action; up to ${hero.attackCount} separately chosen attacks`:'One action',{kind:'action',actionId:'attack',attackId:attack.id},attack.supported===false||attack.automation==='reference'?'Unknown':gate('Conditional'),attack.supported===false||attack.automation==='reference'?'This attack is reference-only; its mechanics need supported adjudication.':!pcTurn?'Wait for your turn.':'Requires a visible target, verified range and actual combat.');
-    if (resource(hero,'secondWind')) add('second-wind','Second Wind','Bonus action','1 use',{kind:'action',actionId:'second-wind'},gate(resource(hero,'secondWind').current ? 'Available' : 'Unavailable'),resource(hero,'secondWind').current?'Regain 1d10 + fighter level HP.':'No uses remaining.');
+    if (resource(hero,'secondWind')) {
+      let reason=resource(hero,'secondWind').current<=0?'No uses remaining.':isIncapacitated(hero)?'You cannot act while incapacitated.':'';
+      if(!reason)try{this.checkBudget(state,'bonus');}catch(error){
+        if(error.code!=='INVALID_ACTION')throw error;
+        reason=error.message.replace('No bonus remaining','No bonus action remaining');
+      }
+      add('second-wind','Second Wind','Bonus action','1 use',{kind:'action',actionId:'second-wind'},
+        reason?'Unavailable':'Available',reason||'Regain 1d10 + fighter level HP.');
+    }
     if (resource(hero,'actionSurge')) add('action-surge','Action Surge','Free','1 use',{kind:'action',actionId:'action-surge'},gate(state.combat && resource(hero,'actionSurge').current&&!state.combat.budgets[hero.id]?.actionSurgeUsed?'Available':'Unavailable'),'Requires your combat turn and a remaining use.');
     for (const spell of hero.spells || []) {
       const supported = SUPPORTED_SPELLS.has(spell.id)&&(spell.castingProfiles?.length?spell.castingProfiles.some(p=>!p.referenceOnly):spell.supported!==false&&spell.automation!=='reference');
@@ -432,6 +483,25 @@ export class GameService {
     const interpretation=existing?existing.command:open?(milestoneCommand(head,this.characterCatalog,input,this.store)??{kind:'chat',conversationVersion:1}):command?.kind==='action'?this.validateCommand(command):continued?.command||interpretPlayerIntent(input,head,this.contentFor(head),{pendingProposal:chatContext.pendingProposal});
     const continuedInput=continued?.combinedInput||continued?.clarification?.originalInput;
     const chosen=existing?existing.command:open?interpretation:{...interpretation,intentVersion:1,...(continuedInput?{intentContext:{sourceRequestId:chatContext.pendingClarification.sourceRequestId,originalInput:chatContext.pendingClarification.originalInput,reply:input,combinedInput:continuedInput}}:{})};
+    // Fail before any request, receipt, backup or roll. A replay may already
+    // own a provider configuration and must retain its original identity.
+    if(!existing && chosen.kind!=='confirmed-milestone'){
+      const connection=this.provider?.auth?.status?.();
+      need(this.provider && (!connection || (connection.connected && connection.planEnabled)),
+        'Connect ChatGPT in Settings before sending. Your draft is still editable.','CONNECTION_REQUIRED');
+      need(text(this.model,200),'Choose an available ChatGPT model in Settings.','MODEL_REQUIRED');
+      need(this.modelAvailable!==false,'Refresh models and select an available model in Settings.','MODEL_REQUIRED');
+    }
+    // Pin the upgrade to a new request. Interrupted older requests replay
+    // against their original schedule, including their existing roll receipts.
+    if(!existing && head.revision===expectedRevision && head.sourceImport && !isReference(input) &&
+        !this.store.pending(campaignId).length && projectImportedPlans(head,true,true)!==head) {
+      if(this.planBackups.get(campaignId)!==head.revision) {
+        this.store.exportCampaign(campaignId,join(this.store.directory,'before-plan-refresh-'+randomUUID()+'.sdndsave'));
+        this.planBackups.set(campaignId,head.revision);
+      }
+      chosen.planRefresh=3;
+    }
     const request = this.store.beginRequest(campaignId,{requestId,expectedRevision,input:originalInput,command:chosen});
     if (request.status === 'committed') return this.view(campaignId);
     this.active.add(campaignId);
@@ -479,7 +549,8 @@ export class GameService {
   async run(id,request,onDelta) {
     if(request.command?.kind==='confirmed-milestone')return commitMilestone(this,id,request);
     if(isOpenDMRequest(request))return runOpenConversation(this,id,request,onDelta,GAME_TOOLS);
-    const base = validateState(this.store.load(id));
+    const savedBase = validateState(this.store.load(id));
+    const base = request.command.planRefresh ? projectImportedPlans(savedBase,request.command.planRefresh>=2,request.command.planRefresh===3) : savedBase;
     need(!base.sourceImport||base.sourceImport.readiness.canPlay===true,'A verified player-facing source scene is required before local continuation.','SOURCE_SCENE_REVIEW_REQUIRED');
     need(base.revision===request.expectedRevision,'The campaign changed; reload before continuing.','STALE_REVISION');
     need(this.provider,'Connect your eligible ChatGPT account to play. Offline references and notes remain available.','CONNECTION_REQUIRED');
@@ -576,7 +647,7 @@ export class GameService {
       narration=this.store.receipt(id,request.requestId,'provider:narration',{kind:'public-narration',revision:base.revision,model:requestModel},()=>({text:clarificationText&&!response.text.includes(clarificationText)?`${response.text}\n\n${clarificationText}`:response.text}));
     }
     finalText=narration.text;
-    const saved=this.store.commit(id,{requestId:request.requestId,expectedRevision:base.revision,state:changed?finalState:base,evidence:context.evidence,assistant:finalText,changed});
+    const saved=this.store.commit(id,{requestId:request.requestId,expectedRevision:base.revision,state:changed?finalState:savedBase,evidence:context.evidence,assistant:finalText,changed});
     need(saved.saved===true,'The turn could not be independently read back.','SAVE_UNVERIFIED');
     onDelta(finalText);
     return saved;
@@ -584,7 +655,7 @@ export class GameService {
   narrationPacket(ctx) {
     const s=ctx.state;
     const outcomes=ctx.evidence.outcomes.filter(o=>!o.privateToDM).map(o=>{const out={};for(const k of ['action','spellId','slotLevel','slotResourceId','healed','hit','critical','damage','absorbed','total','position','minutes','destination','skillId','cost','kind','questId','status','terms','milestoneId','rewardId','amountCp','quantity','itemId','fromId','toId','speakerName','statement','certainty','step','covered','ventActions','pressureActive','warning','delayRounds','itemName','ownership','flooded','completed','approach','description','intent','routeId'])if(Object.hasOwn(o,k))out[k]=copy(o[k]);if(o.targets)out.affected=o.targets.filter(t=>knownActor(s,t.actorId)).map(t=>({name:actorById(s,t.actorId)?.name,damage:t.damage??0,pushedFeet:t.pushedFeet??0,protected:t.protected===true}));if(o.targetId)out.target=actorById(s,o.targetId)?.name||'Known target';return out;});
-    const rolls=ctx.evidence.rolls.filter(r=>!r.purpose.startsWith('scheme-')&&r.visibility!=='dm'&&(knownActor(s,r.actorId)||r.visibility==='public')).map(r=>({purpose:r.purpose,actor:actorById(s,r.actorId)?.name||(r.actorId==='glass-pressure-engine'?'Pressure release':'Known actor'),faces:r.faces,modifier:r.modifier,source:r.source,...(r.dc===null?{}:{dc:r.dc}),...(r.mode?{mode:r.mode}:{}),...(r.faces.length===1||r.mode?{total:r.total}:{}),...(typeof r.success==='boolean'?{success:r.success}:{})}));
+    const rolls=ctx.evidence.rolls.filter(r=>!r.purpose.startsWith('scheme-')&&r.visibility!=='dm'&&(knownActor(s,r.actorId)||r.visibility==='public')).map(r=>({purpose:r.purpose,actor:actorById(s,r.actorId)?.name||(r.actorId==='world'?'Travel':r.actorId==='glass-pressure-engine'?'Pressure release':'Known actor'),faces:r.faces,modifier:r.modifier,source:r.source,...(r.dc===null?{}:{dc:r.dc}),...(r.mode?{mode:r.mode}:{}),...(r.faces.length===1||r.mode?{total:r.total}:{}),...(typeof r.success==='boolean'?{success:r.success}:{})}));
     return compactSourceNarration({name:s.name,revision:s.revision,clock:copy(s.clock),pendingDecision:s.pendingDecision,turnStatus:ctx.evidence.turnStatus||makeTurnStatus({...ctx,pendingDecision:s.pendingDecision,proposals:ctx.evidence.proposals}),character:publicCharacter(s.character),party:s.party.map(actor=>publicCharacter(actor)),known:publicKnown(s.known),scene:{name:s.scene.name,description:s.scene.description,markers:(s.scene.markers||[]).filter(m=>m.visible!==false&&knownActor(s,m.id)).map(m=>({name:actorById(s,m.id)?.name||m.name,x:m.x,y:m.y}))},combat:s.combat?{round:s.combat.round,currentActor:actorById(s,currentActor(s))?.name,pendingReaction:!!s.combat.pendingReaction}:null,outcomes,actionResults:[...rolls,...ctx.evidence.proposals.map(p=>({proposedAction:p.title,cost:p.cost,description:p.description}))],errors:copy(ctx.actionErrors),rules:{edition:'2014',homebrew:normalizeHomebrew(s.rules.homebrew),rest:normalizeHomebrew(s.rules.homebrew).weightedRests?'Selected weighted resting: six qualifying overnight units.':'Standard 2014 rest.'}},s);
   }
   instructions({state,content,request,ooc}) {
@@ -705,7 +776,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   draw(ctx,operationId,purpose,{actorId,sides,count=1,modifier=0,dc=null,ability=null,mode='normal',visibility='public'}) {
     if(ctx.openDM)return drawOpenDice(this,ctx,operationId,purpose,{actorId,sides,count,modifier,dc,ability,mode,visibility});
     const roller=actorById(ctx.state,actorId);
-    const disadvantage=sides===20&&count===1&&((roller?.castingBlockedByArmor===true&&['str','dex'].includes(ability))||(purpose==='check-stealth'&&roller?.inventory?.some(i=>i.equipped&&i.stealthDisadvantage)));
+    const disadvantage=mode==='disadvantage'||sides===20&&count===1&&(tiredRoll(roller,purpose,ability)||(roller?.castingBlockedByArmor===true&&['str','dex'].includes(ability))||(purpose==='check-stealth'&&roller?.inventory?.some(i=>i.equipped&&i.stealthDisadvantage)));
     if(disadvantage)count=2;
     need(integer(sides,2,1000)&&integer(count,1,20)&&integer(modifier,-50,100)&&(dc===null||integer(dc,0,100)),'Invalid dice specification.');
     const spec={actorId,purpose,sides,count,modifier,dc,...(disadvantage?{mode:'disadvantage'}:{})};
@@ -748,6 +819,10 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     need(state.scene.approximate===false,'This map is illustrative; precise range is unverified.');
     const d=distance(p,q,state.scene.coordinateScale || state.scene.feetPerCell || 5);need(d<=feet,`Target is ${d} feet away, beyond ${feet} feet.`);return d;
   }
+  applyDodge(actor) {
+    actor.effects=(actor.effects||[]).filter(effect=>effect.id!=='dodge');
+    actor.effects.push({id:'dodge',name:'Dodge',until:'start-of-next-turn',description:'Attacks have disadvantage while the dodger can see the attacker and is able to move; Dexterity saves have advantage.'});
+  }
   ensurePlayerCanAct(state) {need(!isIncapacitated(state.character),'Your character cannot take this action while incapacitated.');need(!state.combat?.pendingReaction,'Resolve the pending reaction first.');if(state.combat)need(currentActor(state)===state.character.id,'Wait for your combat turn.');}
   perform(ctx,args) {
     const command=this.authorize(ctx,args),state=ctx.state,hero=state.character;
@@ -766,8 +841,14 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     else {
       this.ensurePlayerCanAct(state);
       if(['source-scout-route','source-travel-route'].includes(command.actionId))outcome=performSourceSceneAction(this,ctx,args,command);
-      else if(command.actionId==='approach-talk')outcome=this.approachTalk(ctx,command);
+      else if(command.actionId==='approach-talk')outcome=this.approachTalk(ctx,command,id);
       else if(command.actionId==='mechanism') outcome=performMechanism(ctx,args,this.mechanismHelpers(ctx));
+      else if(command.actionId==='dodge') {
+        need(state.combat,'Dodge requires an active combat turn.');
+        this.budget(state,'action');
+        this.applyDodge(hero);
+        outcome={action:'dodge',actorId:hero.id,until:'start-of-next-turn'};
+      }
       else if(command.actionId==='stand-up'){need(state.combat&&hero.conditions.some(c=>conditionName(c)==='prone'),'You are not prone in an active combat.');const b=state.combat.budgets[hero.id],cost=Math.floor(hero.speed/2);need(b.movement>=cost&&!hero.conditions.some(c=>['grappled','restrained'].includes(conditionName(c))),'Standing requires available movement and freedom to move.');b.movement-=cost;hero.conditions=hero.conditions.filter(c=>conditionName(c)!=='prone');outcome={action:'stand-up',cost};}
       else if(command.actionId==='second-wind') {
         const pool=resource(hero,'secondWind');need(pool?.current>0,'Second Wind is unavailable.');
@@ -794,7 +875,15 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
         if(challenge)need(args.dc===challenge.dc,'This prepared challenge has an established DC; it cannot be changed.');
         if(!legacyCombatReplay(ctx))this.checkBudget(state,'action');
         if(ctx.evidence.authority?.scopedAttempt){const spec={...copy(ctx.evidence.authority.scopedAttempt),dc:args.dc,basis:args.basis};this.store.receipt(ctx.id,ctx.request.requestId,'intent:scoped-check',spec,()=>({command:copy(command)}));}
-        const roll=this.draw(ctx,id,`check-${skill.id}`,{actorId:hero.id,sides:20,modifier:skill.modifier,dc:args.dc,ability:skill.ability});
+        const weather=skill.id==='perception'&&state.world.journey?.road;
+        const sense=command.options?.sense;
+        if(weather?.hearingDisadvantage||weather?.heavyObscurement){
+          need(['ordinary-sight','hearing','other'].includes(sense),'Identify the actual sense used for Perception in these conditions.');
+          need(sense!=='ordinary-sight'||!weather.heavyObscurement,'Ordinary sight through heavy obscuration cannot establish this observation.');
+        }
+        const impaired=weather?.hearingDisadvantage&&sense==='hearing';
+        const roll=this.draw(ctx,id,`check-${skill.id}`,{actorId:hero.id,sides:20,modifier:skill.modifier,dc:args.dc,ability:skill.ability,
+          ...(impaired?{count:2,mode:'disadvantage'}:{})});
         if(!legacyCombatReplay(ctx))this.budget(state,'action');
         state.world.checks ||= [];state.world.checks.push({skillId:skill.id,dc:args.dc,success:roll.success,roll:copy(roll),locationId:state.scene.id,requestId:ctx.request.requestId,basis:args.basis});outcome={action:'check',skillId:skill.id,roll};
       } else if(command.actionId==='move') outcome=this.move(ctx,command);
@@ -825,7 +914,8 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     need(target.hp&&integer(target.ac,1,40),'The target defenses are uninitialized.');
     const spec=this.attackSpec(attack);if(ctx.openDM&&attack.ranged==null&&attack.reach==null&&typeof attack.range==='number'&&attack.range<=5)spec.ranged=false;need(integer(spec.modifier,-20,30),'Attack modifier is unknown.');
     const actualDistance=this.range(ctx.state,actor.id,target.id,spec.ranged?spec.longRange:spec.range);
-    need(!spec.onHit || attack.id==='claw','This attack needs an unimplemented on-hit resolver.','UNSUPPORTED_ACTION');
+    need(!spec.onHit||attack.id==='claw'||actor.regionalRef&&['prone','poison'].includes(spec.onHit.kind),
+      'This attack needs an unimplemented on-hit resolver.','UNSUPPORTED_ACTION');
     need(this.clearLine(ctx.state,this.position(ctx.state,actor.id),this.position(ctx.state,target.id),ctx),'Solid prepared cover blocks this attack.');
     // Cover and advantage are represented explicitly in the accepted tactical state.
     const cover=ctx.state.scene.cover?.[target.id] ?? 0;
@@ -836,15 +926,26 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     let disadvantage=['blinded','frightened','poisoned','restrained','prone'].some(c=>aConditions.has(c))||tConditions.has('invisible')||(tConditions.has('prone')&&actualDistance>5)||(spec.ranged&&actualDistance>spec.range)||(player&&actor.castingBlockedByArmor===true&&['str','dex'].includes(attack.ability));
     if(target.effects?.some(effect=>effect.id==='dodge')&&target.speed>0&&!tConditions.has('grappled')&&!tConditions.has('restrained')&&!isIncapacitated(target)&&!tConditions.has('blinded')&&!aConditions.has('invisible'))disadvantage=true;
     if(spec.ranged&&ctx.state.combat?.order.some(o=>o.id!==actor.id&&opposedActors(ctx.state,actor.id,o.id)&&!actorById(ctx.state,o.id)?.defeated&&knownActor(ctx.state,o.id)&&distance(this.position(ctx.state,actor.id),this.position(ctx.state,o.id),ctx.state.scene.coordinateScale||5)<=5))disadvantage=true;
-    const mode=ctx.state.combat?.advantages?.[actor.id]?.[target.id] || (advantage===disadvantage?'normal':advantage?'advantage':'disadvantage');
-    need(['normal','advantage','disadvantage'].includes(mode),'Attack advantage is unverified.');
+    if(actor.packTactics&&ctx.state.combat?.order.some(({id})=>{
+      const ally=actorById(ctx.state,id);
+      return id!==actor.id&&id!==target.id&&ally&&!ally.defeated&&ally.hp?.current>0&&!isIncapacitated(ally)&&
+        !opposedActors(ctx.state,actor.id,id)&&distance(this.position(ctx.state,id),this.position(ctx.state,target.id),ctx.state.scene.coordinateScale||5)<=5;
+    }))advantage=true;
+    const override=ctx.state.combat?.advantages?.[actor.id]?.[target.id];
+    need(!override||['normal','advantage','disadvantage'].includes(override),'Attack advantage is unverified.');
+    if(override){advantage=override==='advantage';disadvantage=override==='disadvantage';}
+    if(exhaustion(actor)>=3)disadvantage=true;
+    const mode=advantage===disadvantage?'normal':advantage?'advantage':'disadvantage';
     need([19,20].includes(spec.critical),'This critical threshold needs a source-backed ruling.','UNSUPPORTED_ACTION');
     const roll=this.draw(ctx,id,'attack',{actorId:actor.id,sides:20,count:mode==='normal'?1:2,modifier:spec.modifier,mode});
-    const {face,total,hit,critical:naturalCritical}=resolveV5Attack({faces:roll.faces,mode,modifier:spec.modifier,ac:target.ac+shieldBonus,cover,crit:spec.critical});
+    const defense=tConditions.has('prone')&&target.proneAC!=null?target.proneAC:target.ac;
+    const {face,total,hit,critical:naturalCritical}=resolveV5Attack({faces:roll.faces,mode,modifier:spec.modifier,ac:defense+shieldBonus,cover,crit:spec.critical});
     const critical=hit&&(naturalCritical || actualDistance<=5&&(tConditions.has('paralyzed')||tConditions.has('unconscious')));
-    return {roll,face,total,critical,hit,ac:target.ac+cover+shieldBonus,spec,actorId:actor.id,targetId:target.id};
+    return {roll,face,total,critical,hit,ac:defense+cover+shieldBonus,spec,actorId:actor.id,targetId:target.id};
   }
   damage(ctx,id,target,amount,type,critical=false) {
+    if(target.regionalRef)need(![...target.immunities,...target.resistances,...target.vulnerabilities]
+      .some(rule=>rule.includes(type)&&rule!==type),'Check the conditional defense on the exact creature sheet before applying this damage.','UNSUPPORTED_ACTION');
     need(target.hp&&integer(target.hp.current,0,target.hp.max),'Damage requires the actor’s known source HP; an unknown value cannot be invented.','UNSUPPORTED_ACTION');
     need(integer(amount,0,500),'Invalid damage.');
     if(/^(acid|bludgeoning|cold|fire|force|lightning|necrotic|piercing|poison|psychic|radiant|slashing|thunder)$/.test(type)){
@@ -881,7 +982,26 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const actor=actorById(ctx.state,attack.actorId),target=actorById(ctx.state,attack.targetId);
     const roll=attack.spec.count?this.draw(ctx,id,'damage',{actorId:actor.id,sides:attack.spec.sides,count:attack.spec.count*(attack.critical?2:1),modifier:attack.spec.flat}):null;
     const result={hit:true,critical:attack.critical,attack:attack.roll,total:attack.total,ac:attack.ac,...(roll?{damageRoll:roll}:{flatDamage:attack.spec.flat}),...this.damage(ctx,id,target,Math.max(0,roll?roll.total:attack.spec.flat),attack.spec.type,attack.critical)};
-    if(attack.spec.onHit&&target.hp.current>0&&!target.conditionImmunities?.includes('grappled')){target.conditions.push('grappled');target.grappledBy={actorId:actor.id,dc:11};result.grappled=true;}
+    if(attack.spec.onHit?.kind==='poison'){
+      const {dc,count,sides}=attack.spec.onHit;
+      if(target.immunities?.includes('poison'))result.poison={immune:true};
+      else if(!target.dead&&target.deathSaves?.failures!==3){
+        const save=savingThrow(this,ctx,id,target,'poison-save','con',dc);
+        const dice=this.draw(ctx,id,'poison-damage',{actorId:actor.id,count,sides});
+        const amount=save.success?Math.floor(dice.total/2):dice.total;
+        const extra=this.damage({...ctx,openDMOperationId:(ctx.openDMOperationId||id)+':poison'},id+':poison',target,amount,'poison');
+        result.poison={save,dice,...extra};
+        result.damage+=extra.damage;
+        result.absorbed+=extra.absorbed;
+        result.hp=target.hp.current;
+      }
+    }else if(attack.spec.onHit?.kind==='prone'){
+      if(target.hp.current>0&&!target.conditionImmunities?.includes('prone')&&!target.conditions.some(c=>conditionName(c)==='prone')){
+        const {ability,dc}=attack.spec.onHit;
+        result.proneSave=savingThrow(this,ctx,id,target,'knockdown-save',ability,dc);
+        if(!result.proneSave.success)target.conditions.push('prone');
+      }
+    }else if(attack.spec.onHit&&target.hp.current>0&&!target.conditionImmunities?.includes('grappled')){target.conditions.push('grappled');target.grappledBy={actorId:actor.id,dc:11};result.grappled=true;}
     return result;
   }
   playerAttack(ctx,id,command) {
@@ -1032,8 +1152,10 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const b=state.combat.budgets[state.character.id];need(b.movement>=cost,'Not enough movement remains.');b.movement-=cost;p.x=q.x;p.y=q.y;if(ctx.openDM)state.character.position={x:p.x,y:p.y};return {action:'move',cost,position:{x:p.x,y:p.y}};
   }
   rest(ctx,id,command) {
+    need(!['camp','encounter','exposure'].includes(ctx.state.world.journey?.status),'Resolve the journey encounter or establish camp before resting.');
     const {state,content}=ctx,selection=normalizeHomebrew(state.rules.homebrew),options=command.options||{};
     need(!state.combat,'Rest cannot complete during combat.');
+    need(checkShelter(state,options.shelterFactId),'Establish weather protection here before resting in extreme weather.');
     const location=findLocations(content).find(l=>l.id===state.scene.id),weighted=selection.weightedRests;
     const overnight=command.actionId==='overnight-rest';
     need(!overnight||weighted,'Overnight progress requires the weighted-rest module.');
@@ -1044,7 +1166,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const actors=actorIds.map(actorId=>{
       const actor=actorById(state,actorId);need(actor&&(actor===state.character||state.party.includes(actor)),'Only the current character and actual companions can join this rest.');
       need(actor.hp&&integer(actor.hp.current,1,actor.hp.max),'Rest requires known HP and at least 1 HP at its start.');
-      if(actor!==state.character)need((!actor.locationId||actor.locationId===state.scene.id)&&actor.homebrew?.restConsent?.sceneId===state.scene.id&&actor.homebrew.restConsent.granted===true,'A companion must actually be present and independently agree to this rest.');
+      if(actor!==state.character)need(actorIsPresent(state,actor)&&actor.homebrew?.restConsent?.sceneId===state.scene.id&&actor.homebrew.restConsent.granted===true,'A companion must actually be present and independently agree to this rest.');
       return actor;
     });
     let context=null;
@@ -1081,7 +1203,10 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       if(actor.homebrew?.preShortRest?.secondWind&&actor.hp.current<actor.hp.max&&resource(actor,'secondWind')?.current>0){const roll=this.draw(ctx,id,`pre-rest-second-wind-${actor.id}`,{actorId:actor.id,sides:10,modifier:classLevel(actor,'fighter')});resource(actor,'secondWind').current-=1;const before=actor.hp.current;actor.hp.current=Math.min(actor.hp.max,before+Math.max(0,roll.total));preRest.push({feature:'secondWind',healed:actor.hp.current-before,roll});}
       const recharges=[];
       if(completed){
-        if(long){actor.hp.current=actor.hp.max;actor.deathSaves={successes:0,failures:0};actor.conditions=actor.conditions.filter(c=>conditionName(c)!=='unconscious');for(const choice of dice.selections)choice.pool.current+=choice.count;}
+        if(long){
+          recoverExhaustion(this,state,actor,options.nourishment?.[actor.id]);
+          actor.hp.current=actor.hp.max;actor.deathSaves={successes:0,failures:0};actor.conditions=actor.conditions.filter(c=>conditionName(c)!=='unconscious');for(const choice of dice.selections)choice.pool.current+=choice.count;
+        }
         else for(const {pool,count} of dice.selections){for(let n=0;n<count;n++){const purpose=pool.classId==='legacy'?`hit-die-${n+1}`:`hit-die-${pool.classId}-${n+1}`;const r=this.draw(ctx,id,purpose,{actorId:actor.id,sides:pool.sides,modifier:mod(actor.abilities.con)});actor.hp.current=Math.min(actor.hp.max,actor.hp.current+Math.max(0,r.total));}pool.current-=count;}
         syncHitDice(actor,dice.pools);
         for(const pool of actor.resources){
@@ -1105,6 +1230,12 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       outcomes.push({actorId:actor.id,hp:actor.hp.current,preRest,recharges,completedShortRest:short,completedLongRest:long,...(weighted?{progress:copy(actor.homebrew.rest)}:{})});
     }
     this.elapse(state,actualMinutes,ctx);
+    const trip=state.world.journey;
+    if(!completed&&trip?.days?.length&&state.world.travelHistory&&actors.some(a=>a.id===state.character.id)){
+      state.world.travelHistory.lastInterruptedRest={travelDay:trip.days.at(-1).number,endedAt:copy(state.clock),
+        action:command.actionId,minutes:actualMinutes,requiredMinutes:minutes,reason:window.basis};
+    }
+    if(completed&&(standardLong||overnight)&&state.travel?.rest_pending)state.travel.rest_pending=false;
     if(window){delete state.scene.restWindow;if(!completed){state.scene.safeShortRest=false;state.scene.safeLongRest=false;}}
     return {action:command.actionId,minutes:actualMinutes,hp:state.character.hp.current,completed,participants:outcomes,...(!completed?{interruption:window.basis}:{}),due:this.dueSchemes(state)};
   }
@@ -1148,9 +1279,13 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     opportunity.used=true;opportunity.requestId=ctx.request.requestId;this.elapse(state,opportunity.durationMinutes,ctx);
     return {action:'revival-attempt',targetId:target.id,attemptId:opportunity.id,roll,...result,costs:copy(opportunity.costs),hp:target.hp.current};
   }
-  approachTalk(ctx,command) {
+  approachTalk(ctx,command,operationId='approach') {
     const {state,content}=ctx,plan=planActorInteraction(state,content,command.targetId);
-    if(plan.minutes){this.elapse(state,plan.minutes,ctx);state.scene=sceneFromLocation(content,plan.destination);}
+    if(plan.minutes){
+      const outcome=beginJourney(this,ctx,{operationId},{originKind:'scripted',from:sceneLocationId(state),
+        to:plan.to,minutes:plan.minutes,actorIds:[state.character.id],arrival:sceneFromLocation(content,plan.destination)});
+      if(!outcome.completed)return {...outcome,due:this.dueSchemes(state)};
+    }
     state.scene.interlocutorId=plan.actor.id;
     state.world.interactions||=[];
     const interaction={actorId:plan.actor.id,locationId:sceneLocationId(state),intent:ctx.authorityInput||ctx.request.input,at:copy(state.clock),requestId:ctx.request.requestId};
@@ -1159,22 +1294,35 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   }
   travel(ctx,command,operationId) {
     const {state,content}=ctx;need(!state.combat,'Resolve combat before leaving.');
+    need(!state.world.journey,'Continue the existing journey first.');
     const destination=findLocations(content).find(l=>l.id===command.locationId);
     need(destination&&state.known.locations.some(l=>l.id===destination.id),'Choose a known destination.');
-    const routes=content.adventure?.routes || content.atlas?.routes || [];
-    const route=routes.find(r=>(r.from===state.scene.id&&r.to===destination.id)||(r.bidirectional!==false&&r.to===state.scene.id&&r.from===destination.id));
-    need(route&&integer(route.minutes,1,1440),'A verified local route is required.','UNSUPPORTED_ACTION');
+    const route=travelRoute(state,content,destination.id);
     need(!command.options?.approach||command.options.approach==='water-hatch'&&route.waterHatch,'The selected approach is not available for this route.');
-    if(route.waterHatch){const result=attemptWaterCrossing(ctx,operationId,route,this.mechanismHelpers(ctx));if(result.completed){for(const id of result.passengerIds)actorById(state,id).locationId=destination.id;state.scene=sceneFromLocation(content,destination);}return {...result,due:this.dueSchemes(state)};}
-    need(route.unobstructed===true||route.requiresEncounterResolved&&state.world.encounters.some(e=>e.id===route.requiresEncounterResolved&&e.status==='resolved')||state.world.routeAccess?.[`${route.from}->${route.to}`]?.open===true,'This route needs actual access adjudication before completion.','UNSUPPORTED_ACTION');
+    if(route.waterHatch){
+      const started=copy(state.clock),from=sceneLocationId(state);
+      const result=attemptWaterCrossing(ctx,operationId,route,this.mechanismHelpers(ctx));
+      if(result.completed)rememberTraversal(ctx,operationId,{from,to:destination.id,originKind:'scripted',mode:'crossing',
+        minutes:moment(state.clock)-moment(started),actorIds:[state.character.id,...result.passengerIds],
+        arrival:sceneFromLocation(content,destination)},started);
+      return {...result,due:this.dueSchemes(state)};
+    }
     const escortIds=command.options?.escortIds || [];need(Array.isArray(escortIds)&&escortIds.length<=8,'Invalid escort list.');
-    for(const actorId of escortIds){const actor=actorById(state,actorId);need(actor&&!isIncapacitated(actor)&&!actor.defeated&&knownActor(state,actorId)&&actor.locationId===state.scene.id&&state.world.relationships?.[actorId]?.escortReady===true,'A companion must be present, able, and independently agree before being escorted.');}
+    need(new Set([state.character.id,...escortIds]).size===escortIds.length+1,'Choose distinct travelers.');
+    for(const actorId of escortIds){const actor=actorById(state,actorId);need(actorIsPresent(state,actor)&&!isIncapacitated(actor)&&!actor.defeated&&knownActor(state,actorId)&&state.world.relationships?.[actorId]?.escortReady===true,'A companion must be present, able, and independently agree before being escorted.');}
     if(state.world.mechanism?.hazard&&state.world.mechanism.locationId===state.scene.id){state.world.mechanism.hazard.snapshot=copy(state.scene.markers||[]);state.world.mechanism.hazard.protection=copy(state.scene.hazardProtection||{});state.world.mechanism.hazard.blockedCells=copy(state.scene.blockedCells||[]);}
-    this.elapse(state,route.minutes,ctx);for(const actorId of escortIds)actorById(state,actorId).locationId=destination.id;state.scene=sceneFromLocation(content,destination);return {action:'travel',destination:destination.id,minutes:route.minutes,due:this.dueSchemes(state)};
+    const actorIds=[state.character.id,...escortIds],options=route.journey||command.options?.journey;
+    const plan=options?planTravel(state,options,route.minutes,actorIds):null;
+    const result=beginJourney(this,ctx,{operationId,basis:route.basis||'Established route'},{from:sceneLocationId(state),to:destination.id,originKind:'scripted',
+      minutes:route.minutes,actorIds,plan,arrival:sceneFromLocation(content,destination),
+      ...(route.id?{routeId:route.id}:{})});
+    return {...result,due:this.dueSchemes(state)};
   }
   elapse(state,minutes,ctx) {
+    need(!minutes||!state.world.journey?.pendingExposure,'Resolve the pending weather exposure before advancing time.');
     assertClockAdvance(state,minutes,ctx);
     state.clock=addTime(state.clock,minutes);
+    if(minutes)advanceOpening(state);
     for(const actor of [state.character,...state.party,...state.world.actors]) {
       for(const effect of actor.effects || [])if(effect.expiresAt!=null&&effect.expiresAt<=moment(state.clock)&&effect.id==='mage-armor')actor.ac=effect.baseAC;
       actor.effects=(actor.effects||[]).filter(e=>e.expiresAt==null||e.expiresAt>moment(state.clock));
@@ -1198,7 +1346,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const encounter=content.adventure?.encounters?.find(e=>e.id===encounterId)||(state.world.localEncounters||[]).find(e=>e.id===encounterId&&e.localFiction===true);need(encounter,'Unknown established encounter.');
     need(encounter.locationId===state.scene.id,'The encounter is not at the actual location.');
     const actorIds=encounter.actorIds || encounter.opposition?.map(a=>a.id) || encounter.actors?.map(a=>typeof a==='string'?a:a.id);
-    need(Array.isArray(actorIds)&&actorIds.length>0&&actorIds.length<=8,'Encounter actors are missing.');
+    need(Array.isArray(actorIds)&&actorIds.length>0&&actorIds.length<=(encounter.regional?27:8),'Encounter actors are missing.');
     const actors=actorIds.map(id=>actorById(state,id));need(actors.every(a=>a&&a.id!==state.character.id&&!a.defeated),'Encounter actor state is unavailable.');
     const positions=encounter.positions || encounter.markers || [];
     const map=content.atlas.maps.find(m=>m.id===encounter.mapId)||(state.world.localTacticalMaps||[]).find(m=>m.id===encounter.mapId&&m.localFiction===true);
@@ -1246,22 +1394,29 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const {state}=ctx,c=state.combat,legacy=legacyCombatReplay(ctx);
     need(c&&!c.pendingReaction&&currentActor(state)===actorId&&actorId!==state.character.id,'This is not an available NPC turn.');
     const actor=actorById(state,actorId);
-    need(['attack','dodge','disengage','wait'].includes(action),'Unsupported NPC action.');
+    need(['attack','multiattack','dodge','disengage','wait'].includes(action),'Unsupported NPC action.');
     need(actor&&((action==='wait'&&!legacy)||(!actor.defeated&&!isIncapacitated(actor))),legacy?'The NPC cannot act.':'The NPC cannot act. Use wait to pass this turn.');
     if(!legacy&&action!=='wait')requireBudget(state,actorId,'action');
-    if(action!=='attack'){
+    if(action!=='attack'&&action!=='multiattack'){
       if(!legacy&&action!=='wait')consumeBudget(state,actorId,'action');
       if(ctx.openDM&&action==='dodge'){
         if(legacy){need(c.budgets[actor.id]?.action>0,'No action remains for Dodge.');c.budgets[actor.id].action=0;}
-        actor.effects=(actor.effects||[]).filter(effect=>effect.id!=='dodge');
-        actor.effects.push({id:'dodge',name:'Dodge',until:'start-of-next-turn',description:'Attacks have disadvantage while the dodger can see the attacker and is able to move; Dexterity saves have advantage.'});
+        this.applyDodge(actor);
       }
       this.nextTurn(state,ctx);return {actorId,action,basis,nextActorId:currentActor(state)};
     }
     const target=actorById(state,targetId);need(target&&target.id!==actor.id,'Unknown NPC target.');
+    if(actor.regionalRef)need(!actor.specialTurn&&actor.attacks.length,'Resolve this creature’s special turn with the exact sheet and general effects.','UNSUPPORTED_ACTION');
     const availableAttacks=actor.attacks || [];need(availableAttacks.length,'NPC attack mechanics are not initialized.');
     const p=this.position(state,actor.id),q=this.position(state,target.id),scale=state.scene.coordinateScale || 5;
-    let attack=availableAttacks.find(a=>(a.range||5)>=distance(p,q,scale)) || availableAttacks[0];
+    const multi=action==='multiattack';
+    if(multi)need(ctx.openDM&&!legacy&&actor.regionalRef&&!actor.specialTurn&&actor.multiattack?.length>=2&&
+      actor.multiattack.length<=3&&actor.multiattack.every(key=>availableAttacks.some(a=>a.id===key&&!a.ranged))&&
+      c.order.some(o=>o.id===target.id)&&opposedActors(state,actorId,targetId)&&target.hp?.current>0,
+      'Use a verified fixed Multiattack against one active opponent.','UNSUPPORTED_ACTION');
+    const sequence=multi?actor.multiattack.map(key=>availableAttacks.find(a=>a.id===key)):null;
+    const attack=multi?sequence.reduce((a,b)=>a.range<=b.range?a:b):
+      availableAttacks.find(a=>(a.range||5)>=distance(p,q,scale)) || availableAttacks[0];
     const reach=typeof attack.range==='number'?attack.range:5;
     if(distance(p,q,scale)>reach) {
       need(legacy||!actor.conditions?.some(row=>['grappled','restrained'].includes(conditionName(row))),'Movement is prevented by the current condition.');
@@ -1273,27 +1428,72 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       }
       if(distance(p,q,scale)>reach){this.nextTurn(state,ctx);return {actorId,action:'approach',position:{x:p.x,y:p.y},nextActorId:currentActor(state)};}
     }
+    if(multi){
+      consumeBudget(state,actorId,'action');
+      return this.multiattack(ctx,{operationId,actorId,targetId,basis,sequence:copy(sequence),strikes:[]});
+    }
     const rolled=this.attackRoll(ctx,operationId,actor,target,attack);
     if(legacy)c.budgets[actor.id].action=0;
     else consumeBudget(state,actorId,'action');
-    const shield=target.id===state.character.id&&target.castingBlockedByArmor!==true&&target.spells.some(s=>s.id==='shield'&&(s.castingProfiles?.length?s.castingProfiles.some(p=>!p.referenceOnly&&p.prepared!==false):s.prepared!==false&&s.supported!==false&&s.automation!=='reference'))&&spellSlots(target,1).some(pool=>pool.current>0)&&c.budgets[target.id]?.reaction>0;
-    if(rolled.hit&&shield&&(legacy||this.canReactWithShield(state,target))) {
+    if(rolled.hit&&this.shieldAvailable(state,target,legacy)) {
       c.pendingReaction={kind:'shield',actorId,targetId,attack:rolled,total:rolled.total,operationId,basis};
       return {actorId,attack:rolled.roll,total:rolled.total,pendingReaction:true,decision:'Cast Shield or decline the reaction?'};
     }
     const outcome=this.applyAttack(ctx,operationId,rolled);ctx.evidence.outcomes.push({action:'npc-attack',targetId:target.id,...outcome});this.nextTurn(state,ctx);this.maybeEndCombat(state,ctx);return {actorId,action,...outcome,nextActorId:currentActor(state)};
   }
+  shieldAvailable(state,target,legacy=false){
+    return target.id===state.character.id&&target.castingBlockedByArmor!==true&&
+      target.spells.some(s=>s.id==='shield'&&(s.castingProfiles?.length?s.castingProfiles.some(p=>!p.referenceOnly&&p.prepared!==false):s.prepared!==false&&s.supported!==false&&s.automation!=='reference'))&&
+      spellSlots(target,1).some(pool=>pool.current>0)&&state.combat.budgets[target.id]?.reaction>0&&
+      (legacy||this.canReactWithShield(state,target));
+  }
+  multiattack(ctx,turn,resumed=null){
+    const {state}=ctx,{actorId,targetId,operationId,basis,sequence,strikes}=turn;
+    const actor=actorById(state,actorId),target=actorById(state,targetId);
+    need(currentActor(state)===actorId&&actor?.regionalRef&&!actor.specialTurn&&target&&
+      opposedActors(state,actorId,targetId)&&actor.multiattack?.length===sequence.length&&
+      sequence.every((a,i)=>actor.multiattack[i]===a.id&&actor.attacks.some(row=>equal(a,row)))&&strikes.length<sequence.length,
+      'The remaining Multiattack no longer matches its source.');
+    while(strikes.length<sequence.length&&target.hp.current>0&&!target.defeated&&!target.dead){
+      const index=strikes.length,attack=sequence[index],key=operationId+':strike:'+(index+1);
+      const scoped={...ctx,openDMOperationId:key};
+      const rolled=resumed||this.attackRoll(scoped,key,actor,target,attack);
+      if(!resumed&&rolled.hit&&this.shieldAvailable(state,target)){
+        state.combat.pendingReaction={kind:'shield',actorId,targetId,attack:rolled,total:rolled.total,operationId,basis,multiattack:copy(turn)};
+        return {actorId,targetId,action:'multiattack',strikes:copy(strikes),attack:rolled.roll,total:rolled.total,
+          pendingReaction:true,decision:'Cast Shield or decline the reaction?'};
+      }
+      resumed=null;
+      const hit=this.applyAttack(scoped,key,rolled);
+      strikes.push({attackId:attack.id,...hit});
+      ctx.evidence.outcomes.push({action:'npc-attack',actorId,targetId,strike:index+1,...hit});
+    }
+    this.nextTurn(state,ctx);
+    this.maybeEndCombat(state,ctx);
+    return {actorId,targetId,action:'multiattack',strikes,nextActorId:currentActor(state)};
+  }
   resolveReaction(ctx,id,command) {
     const {state}=ctx,c=state.combat,pending=c?.pendingReaction,hero=state.character;
     need(pending&&pending.targetId===hero.id,'There is no pending Shield reaction.');
     const attack=copy(pending.attack);let shield=false;
+    if(pending.multiattack){
+      const turn=pending.multiattack;
+      need(turn.operationId===pending.operationId&&turn.actorId===pending.actorId&&turn.targetId===pending.targetId&&
+        attack.actorId===turn.actorId&&attack.targetId===turn.targetId&&attack.total===pending.total&&attack.hit,
+        'The pending strike does not match this Multiattack.');
+    }
     if(command.actionId==='cast') {
       const knownSpell=hero.spells.find(s=>s.id==='shield');need(command.spellId==='shield'&&knownSpell&&c.budgets[hero.id].reaction>0,'Shield is unavailable.');const spell=castingSpell(knownSpell,command.options);need(spell.prepared!==false,'Shield is not prepared.');
       if(!legacyCombatReplay(ctx))this.checkComponents(state,hero,spellRules(spell));
       else {checkCastingHands(hero,spell,state);if(spell.requiredFocus)need(hasMaterialComponent(hero,spell,state),'The required class-appropriate focus or material component is unavailable.');}
       need(hero.castingBlockedByArmor!==true,'Casting is prevented by equipped armor without proficiency.');const {pool}=selectedSpellSlot(hero,1,command.options);consumeBudget(state,hero.id,'reaction',{resolvingReaction:true});this.spend(hero,pool.id,1,state);hero.effects.push({id:'shield',name:'Shield',until:'start-of-next-turn',acBonus:5});shield=true;attack.ac+=5;attack.hit=attack.face!==1&&(attack.critical||attack.total>=attack.ac);
     }
-    const outcome=this.applyAttack(ctx,id,attack);c.pendingReaction=null;this.nextTurn(state,ctx);this.maybeEndCombat(state,ctx);return {action:shield?'shield':'decline-reaction',...outcome,nextActorId:currentActor(state)};
+    c.pendingReaction=null;
+    if(pending.multiattack){
+      const result=this.multiattack(ctx,copy(pending.multiattack),attack);
+      return {...result,action:shield?'shield':'decline-reaction'};
+    }
+    const outcome=this.applyAttack(ctx,id,attack);this.nextTurn(state,ctx);this.maybeEndCombat(state,ctx);return {action:shield?'shield':'decline-reaction',...outcome,nextActorId:currentActor(state)};
   }
   maybeEndCombat(state,ctx) {
     if(!state.combat)return;
@@ -1302,6 +1502,10 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       const encounter=state.world.encounters.find(e=>e.id===state.combat.encounterId);if(encounter)encounter.status='resolved';
       if(!legacyCombatReplay(ctx))expireTurn(state,null,'end-combat');
       else if(state.combat.hostileIds)for(const row of state.combat.order){const actor=actorById(state,row.id);if(actor)actor.effects=(actor.effects||[]).filter(effect=>!(effect.until==='start-of-next-turn'&&['dodge','shield'].includes(effect.id)));}
+      if(state.world.journey?.incident?.combatId===state.combat.encounterId){
+        state.world.events.push({id:ctx.request.requestId+':defeat:'+state.combat.encounterId,kind:'combat-end',
+          encounterId:state.combat.encounterId,resolution:'defeat',at:copy(state.clock),privateToDM:false});
+      }
       state.combat=null;
     }
   }

@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import {actorIsPresent} from './local-interaction.mjs';
 
 const text = x => typeof x === 'string' && x.trim().length > 0;
 const list = x => Array.isArray(x) ? x : [];
@@ -17,7 +18,7 @@ export function importedFollowups(state,input='') {
   const query = key(input);
   const actors = [state.character,...list(state.party),...list(state.world?.actors)];
   const named = new Set(actors.filter(a=>a && relevant(a.name,query)).map(a=>a.id));
-  const here = new Set([...list(state.scene?.markers).map(m=>m.id),...list(state.scene?.present)]);
+  const here = new Set(actors.filter(a=>actorIsPresent(state,a)).map(a=>a.id));
   const references = new Map();
   function remember(row) {
     for (const ref of list(row.sourceRefs || row.sourceReferences)) {
@@ -207,8 +208,12 @@ export function continuityCoverage({head,profile,continuity,domains,reviewed}) {
     'Only explicit decisions are indexed. A past refusal never creates an open offer.');
   add('Individual knowledge',Object.keys(dm.knowledge).length?'partial':'unavailable',
     'Knowledge is scoped to its holder. Other historical prose still requires source review.');
-  add('Next triggers',status(Object.values(domains.schemes),s=>text(s.last_review)&&text(s.next_check)&&(s.next_check!=='signal'||text(s.in_game_trigger))),
-    'Recorded checks remain private. Import resolves no events.');
+  const plans=domains.schemeCoverage;
+  const complete=status(Object.values(domains.schemes),s=>text(s.last_review)&&text(s.next_check)&&(s.next_check!=='signal'||text(s.in_game_trigger)));
+  add('Next triggers',plans?.status==='verified'?complete:plans?.status==='unavailable'?'unavailable':'partial',
+    plans?.status==='partial'?'Plan sources or accepted reviews could not be fully reconciled. Check the original records before continuing.':
+      plans?.changed.length?'Updated plan sources reconciled with the saved reviews. Import resolves no events.':
+      'Recorded checks remain private. Import resolves no events.');
   add('Estate cutoffs',status(estates,row=>Number.isSafeInteger(row.coverage?.calendar_through)),
     'An unknown accounting cutoff requires review before time-based postings.');
   add('Estate balances',status(estates,row=>row.enabled===true&&[row.cashCp,row.liabilitiesCp,row.receivablesCp].every(Number.isSafeInteger)),

@@ -14,6 +14,19 @@ function data(){
 }
 const norm=t=>String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 export const SRD_TOOL={type:'function',name:'reference_2014',description:'After consulting local selected rules and repository RULES, search licensed SRD 5.1 by creature, spell, feature, item, condition, skill or rule name. Supply an exact returned key and next start to page. A reference never adds a creature, capability or permission.',strict:true,parameters:{type:'object',additionalProperties:false,required:['query','key','start'],properties:{query:{type:'string'},key:{type:['string','null']},start:{type:['integer','null']}}}};
+// The travel index supplies names and CR only. Accept an equivalent 2014
+// sheet only on an unambiguous edition, exact name and exact CR match.
+export function monster2014(ref,cr,{conditional=false}={}){
+ const [name,source,...extra]=ref.split('|');
+ if(source!=='MM'||extra.length||!/^\d+(?:\/\d+)?$/.test(String(cr)))return null;
+ const [n,d=1]=String(cr).split('/').map(Number);
+ const rows=data().tables.monsters.rows.filter(r=>r.name.toLowerCase()===name.toLowerCase()&&r.challenge_rating===n/d);
+ if(rows.length!==1||!conditional&&rows[0].armor_class.length!==1)return null;
+ const row=rows[0],key='monsters/'+row.index;
+ const refPage=lookup2014({query:name,key,start:0});
+ return {row:structuredClone(row),reference:refPage.sourceReferences[0]};
+}
+
 export function lookup2014({query,key,start}){
  const db=data(),q=norm(query),offset=start??0;
  const invalid=()=>{throw Object.assign(Error('Provide a valid 2014 reference or page offset.'),{code:'INVALID_CONTEXT_REQUEST'});};

@@ -1,26 +1,34 @@
 import React, { useEffect, useRef, useState } from "react";
 import { isLocalVisualURL, visualSubjectLabel, type VisualRow } from "./visual-media";
 
+function displaySubject(visual: VisualRow) {
+  const label = visualSubjectLabel(visual);
+  if (visual.localPortrait) return visual.caption || label;
+  return label.replace(/^(?:Pinterest|ArtStation|DeviantArt)\s+(?:fantasy (?:art|landscape)\s+)?/i, "")
+    .replace(/\s+(?:from |on )?(?:Pinterest|ArtStation|DeviantArt)$/i, "").trim() || label;
+}
+
 function VisualCard({ visual, enlarge, openSource }: {
   visual: VisualRow;
   enlarge: (visual: VisualRow) => void;
   openSource?: (sha256: string) => Promise<void>;
 }) {
   const [failed, setFailed] = useState(false), [sourceError, setSourceError] = useState("");
-  const valid = isLocalVisualURL(visual.url), title = visualSubjectLabel(visual);
+  const valid = isLocalVisualURL(visual.url), title = displaySubject(visual);
   useEffect(() => setFailed(false), [visual.url]);
   return <figure className="visual-card" data-visual-id={visual.assetId}>
     {valid && !failed ? <button type="button" className="visual-image-button" aria-label={`Enlarge image: ${title}`} onClick={() => enlarge(visual)}>
       <img src={visual.url} alt={visual.alt || title} loading="lazy" decoding="async" onError={() => setFailed(true)} />
       <span className="visual-expand" aria-hidden="true">View image</span>
-    </button> : <div className="visual-missing" role="status">Image unavailable for {title}. The conversation and saved campaign remain available.</div>}
+    </button> : <div className="visual-missing" role="status">Image unavailable for {title}. The conversation and saved campaign remain available.
+      {valid && failed && <button type="button" className="text-button" onClick={() => setFailed(false)}>Retry image</button>}
+    </div>}
     <figcaption>
-      <span>{visual.caption || title}</span>
+      <span>{title}</span>
       {openSource && !visual.localPortrait && /^[a-f0-9]{64}$/.test(visual.sha256 || "") && <button type="button" className="text-button visual-source" onClick={() => {
         setSourceError("");
         openSource(visual.sha256).catch(error => setSourceError(error?.message || "The image source could not be opened."));
       }}>Image source</button>}
-      {(visual.attribution || visual.license) && <small className="visual-credit">{[visual.attribution, visual.license].filter(Boolean).join(" · ")}</small>}
     </figcaption>
     {sourceError && <p className="visual-notice" role="status">{sourceError}</p>}
   </figure>;
@@ -37,7 +45,7 @@ function VisualLightbox({ visual, close }: { visual: VisualRow; close: () => voi
   return <dialog ref={dialog} className="visual-lightbox" aria-label={`Image: ${visualSubjectLabel(visual)}`} onCancel={event => { event.preventDefault(); close(); }} onClick={event => { if (event.target === event.currentTarget) close(); }}>
     <button type="button" className="visual-close" onClick={close} autoFocus aria-label="Close image">Close image ×</button>
     <img src={visual.url} alt={visual.alt || visualSubjectLabel(visual)} />
-    <p>{visual.caption || visualSubjectLabel(visual)}</p>
+    <p>{displaySubject(visual)}</p>
   </dialog>;
 }
 

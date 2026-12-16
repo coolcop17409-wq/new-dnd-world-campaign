@@ -1,6 +1,8 @@
 import {planLevel} from './level-compiler.mjs';
 import {mergeLevel} from './level-merge.mjs';
+import {mergeSourceLevel,hasSourceLevels} from './source-level.mjs';
 import {authorizeDMOperation} from './dm-authority.mjs';
+import {dueAward,visibleAward} from './milestone-review.mjs';
 
 const copy = structuredClone;
 function need(ok, message) {
@@ -8,7 +10,7 @@ function need(ok, message) {
 }
 
 export const supportsLevels = (state, catalog) =>
-  !!(catalog && !state.sourceImport && state.initialization?.characterChoices);
+  !!(catalog && (state.sourceImport ? hasSourceLevels(state) : state.initialization?.characterChoices));
 
 function tool(name, description, properties) {
   return {type:'function',name,description,strict:true,parameters:{
@@ -17,7 +19,7 @@ function tool(name, description, properties) {
 }
 const selection = {
   targetLevel:{type:'integer',description:'Absolute new total character level, exactly current + 1.'},
-  classId:{type:'string',description:'Existing class gaining one level.'},
+  classId:{type:'string',description:'Class gaining one level. Use the new class for an explicitly chosen multiclass entry.'},
   learnSpells:{type:'array',items:{type:'string'},description:'New spells and cantrips by name or catalogue ID. [] if none.'},
   optionsJson:{type:['string','null'],description:'Usually null. JSON with optional subclassId, hpGain (actual player-reported die face before modifiers), replaceSpells:[{from,to}], prepareSpells:[names], choices:{groupId:[optionIds],asi:{kind:"ability",increases:{cha:2}} or {kind:"feat",featId}}. Never send a character or computed stats.'}
 };
@@ -32,6 +34,8 @@ export const LEVEL_TOOLS = [
 export const LEVEL_GUIDE = [
   'The saved character is authoritative. Milestone advancement is supported here. Record an explicit switch with adopt_milestones or as part of apply_level_up.',
   'At an earned milestone, preview_level_up if needed. Ask only for decisions still missing. Carry choices across replies. Follow the current HP method unless the player changes it. Never invent or reroll a die.',
+  'For an explicit multiclass choice, preview the new class at total level + 1. Check the returned ability requirements for current and new classes before asking for features or spells. Class level starts at 1. Keep existing equipment and saves. If ineligible, explain the exact missing scores and leave the award available.',
+  'When offering skills, tools, languages or expertise, use preview_level_up. The app appends marked proficiencies and selections to pending previews. Ask only for remaining picks and present available options. A proficient skill is eligible for expertise unless blocked.',
   'Once the player makes the last choice, call apply_level_up immediately, including for a previously confirmed level missing from the sheet. Use the existing class for a single-class character unless directed otherwise. No extra confirmation, download, refresh, rest or repeated adventure.',
   'Use finish_turn changed=true after success. Preserve the in-world pause on a sheet-only change. Report only the returned level and gains. A preview, proposal, or prose alone never grants a level. Do not choose player options.'
 ].join(' ');
@@ -40,6 +44,7 @@ export function levelContext(state) {
   const build = state.progression?.characterChoices ?? state.initialization?.characterChoices;
   return {
     mode:state.progression?.mode ?? 'unselected', level:state.character.level,
+    ...(state.sourceImport?{imported:true,classLevels:state.character.classLevels,abilities:state.character.abilities}:{}),
     hpMethod:state.progression?.last?.hpMethod ?? build?.hpMethod ?? 'fixed',
     ...(state.progression?.last ? {last:state.progression.last} : {})
   };
@@ -60,23 +65,31 @@ function preview(plan) {
   const {groups,asi,subclasses,spells} = plan.requirements;
   // Bound the preview to the next decisions and keep it out of the character record.
   return {ready:plan.ready,summary:plan.summary,issues:plan.issues.slice(0,16),
-    requirements:{spells,subclasses,asi,groups:groups.map(({id,label,count,selected,optional,exact,options})=>({
-      id,label,count,selected,optional,exact,options:options?.slice(0,80).map(({id,name,label})=>({id,name:name||label}))
+    requirements:{spells,subclasses,asi,groups:groups.map(({id,label,count,selected,optional,exact,options,unavailable})=>({
+      id,label,count,selected,optional,exact,remaining:Math.max(0,count-selected.length),
+      options:[...options,...(unavailable||[])].filter((o,i)=>i<80||o.training?.labels.length)
+        .map(({id,name,label,training})=>({id,name:name||label,training}))
     }))}};
 }
 
 export function advance(state, plan, requestId, changes) {
   let character;
-  try { character = mergeLevel(state,plan); }
+  try { character = state.sourceImport ? mergeSourceLevel(state,plan) : mergeLevel(state,plan); }
   catch (error) {
     if (error.code !== 'LEVEL_DRIFT') throw error;
     need(false,error.message);
   }
   const last = {...plan.summary, requestId, ...(changes.hpGain != null ? {reportedHitDie:changes.hpGain} : {})};
+  const previousResources=state.character.resources;
+  const award=dueAward(state);
+  if(award){
+    award.appliedBy=requestId;
+    last.earnedBy=award.requestId;
+  }
   state.character = character;
-  state.progression = {...state.progression,mode:'milestone',characterChoices:copy(plan.choices),last};
+  state.progression = {...state.progression,mode:'milestone',characterChoices:copy(plan.choices),...(plan.sourcePin?{sourcePin:copy(plan.sourcePin)}:{}),last};
   return {kind:'level-up',...last,hp:copy(character.hp),resources:character.resources
-    .filter(pool=>plan.previous.resources.find(row=>row.id===pool.id)?.max !== pool.max)
+    .filter(pool=>previousResources.find(row=>row.id===pool.id)?.max !== pool.max)
     .map(({id,name,current,max})=>({id,name,current,max}))};
 }
 
@@ -94,6 +107,10 @@ export async function executeLevel(service, ctx, name, args) {
     changes = parseChanges(args);
     plan = planLevel(state,service.characterCatalog,changes);
     if (review) return JSON.parse(JSON.stringify(preview(plan)));
+    if(state.initialization?.firstAdventure)need(dueAward(state)?.announcedBy,
+      'No confirmed award is waiting at a safe pause. Resolve the current objective first.');
+    if(dueAward(state))need(visibleAward(state).levelOffer,
+      'Keep the earned milestone for the next safe pause.');
     need(state.character.level === base.character.level,'Only one level may be gained in one reply.');
     need(args.basis.trim() && args.basis.length <= 1500,'Identify the actual milestone and player choices.');
     need(plan.ready,plan.issues.slice(0,5).map(issue=>issue.message).join(' '));

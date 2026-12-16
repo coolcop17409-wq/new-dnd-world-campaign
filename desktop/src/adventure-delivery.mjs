@@ -1,6 +1,9 @@
 // DM-only, read-only context. Never create a campaign event while evaluating a lead.
 import {canHear,canSpeak} from './knowledge-boundaries.mjs';
+import {actorIsPresent} from './local-interaction.mjs';
 import {importedFollowups} from './source-continuity.mjs';
+import {closureContext,protectedScene} from './closure-news.mjs';
+import {storyContext} from './story-initiative.mjs';
 import {adventureCatalogue as catalogue,templateStatuses,withinLevels} from './scene-index.mjs';
 import {sceneLeads} from './local-research.mjs';
 const rows=value=>Array.isArray(value)?value:[];
@@ -12,7 +15,7 @@ const interfaces='content/adventure-templates/continental-v1/city-interfaces.jso
 const ownerPins=new WeakMap();
 const norm=value=>String(value||'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const able=a=>!!a&&!a.dead&&!a.defeated&&a.canSpeak!==false&&a.hp?.current!==0&&!rows(a.conditions).some(c=>['dead','petrified','paralyzed','unconscious','incapacitated'].includes(typeof c==='string'?c:c.id||c.name||c.kind));
-const canReach=(state,actor,legacy=false)=>able(actor)&&(legacy||canSpeak(actor)&&canHear(state.character))&&actor.locationId===at(state)&&
+const canReach=(state,actor,legacy=false)=>able(actor)&&(legacy||canSpeak(actor)&&canHear(state.character))&&actorIsPresent(state,actor)&&
   (rows(state.party).some(a=>a.id===actor.id)||rows(state.known?.actors).some(a=>a.id===actor.id));
 
 export const DELIVERY_GUIDE=`DM only. Select at most one natural opening after verifying prerequisites and freedom to ignore. Treat candidate and eligibility as private preparation. For a grounded undertaking use record_fiction opportunity {kind,id:undertakingId,stage:"eligible",firstStep,access,knowledge,opposition,alternatives,funding,levelMin,levelMax}. State exact means or no reward. Then stage "introduced" with eventId of a later actual dialogue to the player from the lead, or "missed" with eventId and nextTrigger for a genuine skipped opening. For actual disclosed terms use quest with undertakingId. Refusal stands. Use stage "reopen" only for an explicit new request from the player to revisit the declined terms. After closure use stage "consequence" with eventId of actual subsequent event. Never substitute plan progress for player success.`;
@@ -76,7 +79,7 @@ function watch(state,actors,owners,quests) {
     const speaker=new Map(rows(state.known.facts).slice(-64).filter(f=>f.speakerId).map(f=>[f.sourceEventId,f.speakerId]));
     for(let i=Math.max(lastStop+1,events.length-128);i<events.length;i++){
       const event=events[i];
-      if(event.kind==='dialogue'&&!event.privateToDM&&speaker.has(event.id))publicSpeech.set(speaker.get(event.id),i);
+      if(event.kind==='dialogue'&&!event.privateToDM&&!event.protectedScene&&speaker.has(event.id))publicSpeech.set(speaker.get(event.id),i);
     }
   }
   for(const owner of owners){
@@ -85,7 +88,7 @@ function watch(state,actors,owners,quests) {
     const lead=actors.get(owner.actorId),op=owner.opening;
     const status=quest?.status||op?.stage;
     const possible=op&&op.locationId===here&&canReach(state,lead)&&owner.status==='waiting'&&
-      owner.nextDue>now(state)&&!state.combat&&level>=op.levelMin&&level<=op.levelMax;
+      owner.nextDue>now(state)&&!protectedScene(state)&&level>=op.levelMin&&level<=op.levelMax;
     const ready=possible&&!quest&&status==='eligible';
     const after=['completed','failed'].includes(status)&&!op?.consequence;
     if(!ready&&!after&&!(status==='introduced'&&possible)&&!['active','accepted','offered'].includes(status))continue;
@@ -101,48 +104,39 @@ function watch(state,actors,owners,quests) {
 
 export async function adventureContext({state,snapshot,localScene,input=''}){
   if(!state?.world)return;
-  if(state.sourceImport)return importedFollowups(state,input);
   const owners=rows(state.world.living?.owners);
   const actors=new Map([...rows(state.world.actors),...rows(state.party)].map(a=>[a.id,a]));
   const quests=new Map(rows(state.known?.quests).map(q=>[q.id,q]));
-  const local=watch(state,actors,owners,quests);
   const news=rows(state.world.news);
   const hearable=[];
-  for(const n of news.slice(-32)){
+  for(const n of news){
     const couriers=owners.filter(o=>o.type==='dispatch'&&o.status==='delivered'&&o.newsId===n.id).map(o=>o.recipientId);
     const speakers=[n.speakerId,...couriers].filter(id=>canReach(state,actors.get(id)));
     if(speakers.length&&!n.disclosure)hearable.push({newsId:n.id,speakers:speakers.slice(0,3),certainty:'reported'});
   }
+  const closureNews=closureContext(state,hearable);
+  const stories=storyContext(state);
+  const local=watch(state,actors,owners,quests);
+  if(state.sourceImport){
+    const result=importedFollowups(state,input);
+    if(!closureNews&&!hearable.length&&!local.length&&!Object.keys(stories).length)return result;
+    return {...result,...stories,privateToDM:true,newsChannels:hearable.slice(-3),
+      ...(local.length?{localOpenings:local}:{}),...(closureNews?{closureNews}:{})};
+  }
   const plans=owners.filter(o=>o.status==='waiting'&&o.plan).sort((a,b)=>a.nextDue-b.nextDue).slice(0,3)
     .map(o=>({id:o.id,lead:o.actorId,goal:clip(o.goal,120),constraint:clip(o.constraint,120),nextDue:o.nextDue,wakeOn:o.plan.wakeOn}));
-  const result={privateToDM:true,local,plans,newsChannels:hearable.slice(-3),sourceReferences:[],
+  const result={privateToDM:true,...stories,local,plans,newsChannels:hearable.slice(-3),sourceReferences:[],
     instruction:'DM only. Prioritize a missed opening at the next compatible trigger. Check current access and knowledge again. Earn closure and quiet moments. Unintroduced leads and untransmitted reports stay private.'};
+  if(closureNews)result.closureNews=closureNews;
   const closures=[...quests.values()].filter(q=>['completed','failed'].includes(q.status)&&
-    !owners.some(o=>o.questId===q.id&&o.opening?.consequence)).slice(-2);
+    !owners.some(o=>o.questId===q.id&&o.opening?.consequence));
   if(closures.length)result.reviewConsequences=closures.map(q=>({id:q.id,status:q.status}));
   const request=norm(input);
   const mentioned=q=>norm(q.title).length>=5&&request.includes(norm(q.title));
   const refused=[...quests.values()].filter(q=>q.status==='declined')
     .sort((a,b)=>Number(mentioned(a))-Number(mentioned(b))).slice(-4);
   if(refused.length)result.doNotRepeat=refused.map(q=>({id:q.id,title:clip(q.title,80)}));
-  // A companion can volunteer or withhold a report for their own reasons.
-  // Preserve its source and certainty. Proximity alone transfers nothing.
-  const party=rows(state.party).filter(a=>!a.absent&&a.present!==false&&(!a.locationId||a.locationId===at(state))&&
-    canSpeak(a)&&canHear(state.character));
-  const personal=[];
-  for(const actor of party){
-    const learned=rows(actor.knowledge).findLast(k=>k?.sourceEventId&&k.text&&k.certainty&&
-      !rows(state.known?.facts).some(f=>f.sourceEventId===k.sourceEventId));
-    if(!actor.motive&&!learned)continue;
-    const disposition=state.world.directedRelationships?.[actor.id+'->'+state.character.id]?.disposition;
-    personal.push({id:actor.id,scope:'companion',motive:clip(actor.motive,112),disposition:clip(disposition,112),
-      ...(learned?{privateLead:{sourceEventId:learned.sourceEventId,certainty:learned.certainty,speaker:learned.speakerId,
-        read:'Verify the holder’s actual knowledge before using it.'}}:{}),
-      status:'Check willingness and real stakes. May disagree, volunteer information or stay quiet. No disclosure until actual speech.'});
-    if(personal.length===2)break;
-  }
-  if(personal.length)result.personal=personal;
-  if(state.combat||localScene?.ambiguous||localScene?.atCurrentPlace===false||!localScene?.candidates?.length)return result;
+  if(protectedScene(state)||localScene?.ambiguous||localScene?.atCurrentPlace===false||!localScene?.candidates?.length)return result;
   const registry=await catalogue(snapshot);
   if(!registry)return result;
   const level=state.character?.level;
@@ -189,7 +183,8 @@ export async function openingEvent(service,ctx,args,e,h,owner,save) {
   const identity=ctx.request.requestId+':'+args.operationId;
   const base=['kind','id','stage'];
   const op=owner?.opening;
-  need(owner?.type==='undertaking','Choose an established undertaking.');
+  need(owner?.type==='undertaking'&&!owner.storyId,'Choose a distinct undertaking. A tracked storyline already has its own quest.');
+  need(e.stage==='consequence'||!protectedScene(state),'Preserve a quiet or protected scene. Do not count it as a missed opening.');
   const events=rows(state.world.events);
   const eventIndex=events.findIndex(row=>row.id===e.eventId&&!row.preparationOnly);
   const after=id=>{
@@ -238,7 +233,7 @@ export async function openingEvent(service,ctx,args,e,h,owner,save) {
       const [min,max]=owner.definition.levelRange;
       need(level>=min&&level<=max,'The party is outside the reviewed challenge range. Keep this as a candidate.');
     }
-    owner.opening={...structuredClone(e),locationId:lead.locationId,sourceEventId:identity,missed:0};
+    owner.opening={...structuredClone(e),locationId:at(state),sourceEventId:identity,missed:0};
     return save(owner,{stage:e.stage},true);
   }
   const keysForStage=[...base,'eventId',...(e.stage==='missed'?['nextTrigger']:[])];
@@ -246,25 +241,26 @@ export async function openingEvent(service,ctx,args,e,h,owner,save) {
   need(['missed','introduced'].includes(e.stage)&&op?.stage==='eligible'&&op.locationId===at(state)&&
     integer(level,op.levelMin,op.levelMax),'Only a current eligible opening can be introduced or passed over.');
   const fact=state.known.facts.find(f=>f.sourceEventId===e.eventId&&f.speakerId===lead.id);
-  need(fact&&after(op.sourceEventId)&&events[eventIndex].kind==='dialogue'&&!events[eventIndex].privateToDM&&
+  need(fact&&after(op.sourceEventId)&&events[eventIndex].kind==='dialogue'&&!events[eventIndex].privateToDM&&!events[eventIndex].protectedScene&&
     !events.slice(eventIndex+1).some(r=>r.kind==='travel')&&
     !state.world.living.ledger.some(r=>['missed','introduced'].includes(r.stage)&&r.sourceEventId===e.eventId),
     'Use a later actual local conversation heard by the player from this lead, once only.');
   if(e.stage==='missed'){
     need(text(e.nextTrigger,320),'Describe the next compatible opportunity.');
     op.missed++;
+    op.missReason=args.basis;
     op.nextTrigger=e.nextTrigger;
   }else{
     op.stage='introduced';op.dialogueId=e.eventId;
   }
   op.sourceEventId=identity;
-  return save(owner,{stage:e.stage,sourceEventId:e.eventId,...(e.stage==='missed'?{nextTrigger:e.nextTrigger}:{})},true);
+  return save(owner,{stage:e.stage,sourceEventId:e.eventId,...(e.stage==='missed'?{reason:op.missReason,nextTrigger:e.nextTrigger}:{})},true);
 }
 
 export function verifyOpeningOffer(state,owner,need){
   if(!owner.opening&&!owner.plan&&!owner.templateId)return; // Retain original untracked quest behavior.
   const op=owner.opening,level=state.character.level;
   need(op?.stage==='introduced'&&op.locationId===at(state)&&owner.nextDue>now(state)&&
-    level>=op.levelMin&&level<=op.levelMax&&!state.combat,
+    level>=op.levelMin&&level<=op.levelMax&&!protectedScene(state),
     'The player must first hear the actual introduction from the eligible lead.');
 }

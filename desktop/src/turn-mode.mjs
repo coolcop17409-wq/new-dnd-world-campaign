@@ -12,7 +12,7 @@ export const EXPAND = {
 
 export function chooseMode(state,input,topics) {
   if (isReference(input)) return 'reference';
-  if (state.combat || state.sourceImport || input.length > 650 ||
+  if (state.combat || state.sourceImport || state.world?.journey || state.progression?.awards?.some(a=>a.announcedBy&&!a.appliedBy) || input.length > 650 ||
       /(?:\blevel\b|\bmilestone\w*\b|\badvance\w*\b|\bspell\w*\b|\b(?:sorc|sorcerer)\s*\d|\bmagic missile\b)/i.test(input)) return 'play';
   const procedural = ['combat','rest','hazard','travel','shop','economy','encounter','dispute','exploration','rules','closure','offer'];
   if (procedural.some(key=>topics.has(key))) return 'play';
@@ -21,7 +21,7 @@ export function chooseMode(state,input,topics) {
 
 const common = new Set(['campaign_record_read','recall_memory','world_search','world_read','project_guidance_read',
   'local_research','reference_2014','calculate','more_tools']);
-const play = new Set(['record_fiction','resolve_action','finish_turn','roll_dice','apply_effects','apply_level_up']);
+const play = new Set(['record_scene','record_fiction','resolve_action','finish_turn','roll_dice','apply_effects','apply_level_up']);
 const visual = new Set(['show_visual','search_visuals','visual_unavailable']);
 const asksVisual = /\b(map|atlas|art|image|portrait|picture|show|look[s]? like|illustration|visual)\w*\b/i;
 
@@ -37,6 +37,9 @@ export function toolsForMode(tools,mode,readNames,input,expanded) {
 }
 
 export const CHECKED_PLAY = [
+  'A short same-day walk back along the same ordinary route is supported. Submit travel with reversed endpoints and the original duration, travelers, risk, region, terrain, pace and journey details. Keep the earlier daily check and supplies. Stop for new obstacles or decisions.',
+  'For a player taking Dodge use resolve_action with commandJson {"kind":"action","actionId":"dodge"}. The calculator applies disadvantage and expiry. Do not use a condition label or roll supplemental attack dice.',
+  'For a simple choice, use the supplied scene, commitments and recent dialogue first. Retrieve only missing facts needed for this action, grouping independent calls in one round. Once grounded, submit independent records together with finish_turn when no unknown result or decision intervenes. Never seek alternate versions of an established fact or re-offer declined work through a different messenger.',
   'The app will display verified outcomes. Keep the answer natural. Narrate only actions and outcomes supported by the completed tools. Never announce a roll, spend, discovery, resolved check, spell learned, time change or movement that you did not record.',
   'Give every nontrivial mechanical result its actual public evidence. Never publish private rolls. The application supplies the level-up confirmation from the resulting character. Preserve any scene prose separately.',
   'Answer a grounded question directly in one response. Batch independent reads in one call and use supplied material before searching. Keep the same operation identity for the same step. Never repeat successful changes or rolls. A refused proposal gives no authority.',

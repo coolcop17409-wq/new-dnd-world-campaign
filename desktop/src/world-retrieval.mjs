@@ -319,6 +319,19 @@ export class WorldSnapshot {
     if (!this.documents.has(entry.path)) this.documents.set(entry.path, await this.repository.object(this.index, entry, { offline: this.offline }));
     const original=this.documents.get(entry.path);
     if(!sharedOnly)return original;
+    // Keep the verified upstream manifest immutable. The desktop edition
+    // uses a local bridge guide grounded in the shared map instead of
+    // inheriting a companion, a meeting or a relationship from another save.
+    if(entry.path==='content/adventure-templates/packages/city-harrowdelve-v1.dependencies.json'&&
+      entry.gitBlob==='c23464f089ac5cc449b5a56aee3e122a91f23558'&&
+      original.sha256==='eaf6bea13a2b37a7c6d94c92e234c2723c239d5f050a130b6d08a2f8eba48f5e'){
+      const {schema_version,template_id,version,status,root,shared_dependencies}=JSON.parse(original.text);
+      const text=JSON.stringify({schema_version,template_id,version,status,root,
+        shared_dependencies:[...shared_dependencies.filter(r=>sharedPath(r.path)),
+          {path:'content/city-maps/harrowdelve.json',blob:'2753337aef393bcdb172c6d298a1a255a66983a9',role:'local navigation'}],
+        localSupport:'At Centerbridge Exchange, an available bridge guide can point out the road to the Temple of the Bridgewardens. The guide prefers to inspect cracks before taking another crossing. Establish their presence, terms and knowledge locally. The party can also ask at the temple or leave.'},null,2);
+      return {text,sha256:digestText(text),projection:{version:1,originalSha256:original.sha256,sha256:digestText(text)}};
+    }
     const edition=this.index.editions?.[entry.path];
     if(edition&&entry.scope==='mixed-npc-reference')return supplementProfile(entry,edition,original)||original;
     const profile=entry.scope==='mixed-npc-reference'&&reviewedProfiles[entry.gitBlob];

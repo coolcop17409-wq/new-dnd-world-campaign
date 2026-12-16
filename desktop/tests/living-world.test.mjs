@@ -253,3 +253,34 @@ test('the final five units remain sellable after production ends, with no repeat
   assert.equal(saved.world.living.ledger.filter(r=>r.buyerId===buyerId).length,1);
   assert.equal(store.events(id).length,1);
 });
+
+for(const mode of ['pigeon','magical'])for(const succeeds of [true,false]){
+  test(mode+' dispatch uses the verified route once and '+(succeeds?'informs only the recipient':'fails without delivery or refund'),async t=>{
+    const {run,ctx,now,place}=await fixture(t);
+    await run({kind:'location',id:'far-bank',name:'Far bank',description:'Known destination.',localFiction:true});
+    await run({...npc('far-bank','scribe'),visible:false});
+    const sender=()=>ctx.state.world.actors.find(a=>a.id==='keeper');
+    const recipient=()=>ctx.state.world.actors.find(a=>a.id==='scribe');
+    const capability=mode==='pigeon'?{kind:'homing-pigeon',homeLoft:'far-bank',loftBasis:'Trained on the far bank.'}:
+      {kind:'message-channel',destination:'far-bank',recipientId:'scribe',channelBasis:'Dedicated one-way link to the scribe.'};
+    sender().resources.push({id:'post-use',name:'Dispatch',...capability,current:1,max:1,minutes:12,sourceRef:'synthetic/local-rates.md'});
+    await run(start(now));await run(wait(5));
+    const review=await run(step('council',now+5,now+60));
+    await run({kind:'news',id:'vote',speakerId:'keeper',locationId:place,sourceEventId:review.eventId,channel:'dispatch',statement:'The quorum was reached.'});
+    const transport={senderId:'keeper',origin:place,destination:'far-bank',poolId:'post-use',before:1,basis:'Actual authorized channel available.'};
+    const e={kind:'dispatch',id:'post',newsId:'vote',recipientId:'scribe',mode,minutes:12,transport};
+    await assert.rejects(run(e,[]));
+    await assert.rejects(run({...e,minutes:1}));
+    for(const patch of [{senderId:'scribe'},{before:2},{destination:place},{poolId:'absent'}])
+      await assert.rejects(run({...e,transport:{...transport,...patch}}));
+    assert.equal(sender().resources.at(-1).current,1);
+    await run(e);
+    await assert.rejects(run({...e,id:'copy'}));
+    await run(wait(12));
+    const result=await run(step('post',now+17,null,succeeds?'attempt':'end'));
+    assert.equal(result.status,succeeds?'delivered':'ended');
+    assert.equal(recipient().knowledge.length,Number(succeeds));
+    assert.equal(sender().resources.at(-1).current,0);
+    assert.ok(!JSON.stringify(ctx.state.known).includes('quorum'));
+  });
+}

@@ -41,6 +41,45 @@ test('independent campaigns use separate state, requests, notes and history', t 
   assert.deepEqual(store.load('one').known.facts, []);
 });
 
+test('deletion is atomic, scoped by campaign ID and revision, and preserves shared originals and backups', t => {
+  const {store,open,dir}=setup(t);
+  for(const id of ['one','two']){
+    store.create({...fixture(id),sourceImport:{archive:{id}}});
+    start(store,id);
+    store.receipt(id,'turn-1','observation',{kind:'test'},()=>({value:id}));
+    finish(store,id);
+    store.saveNote(id,{id:'memo',title:'For later',body:id,tags:[],expectedRevision:0});
+  }
+  const backup=join(dir,'one.sdndsave');
+  store.exportCampaign('one',backup);
+  const retained=store._exportPayload('two');
+  start(store,'one','unfinished');
+  throwsCode(()=>store.deleteCampaign('one',0),'STALE_REVISION');
+  throwsCode(()=>store.deleteCampaign('missing',1),'CAMPAIGN_MISSING');
+  store.failureHook=stage=>{if(stage==='beforeCommit')throw Error('interrupted');};
+  throwsCode(()=>store.deleteCampaign('one',1),'STORE_FAILURE');
+  store.failureHook=null;
+  assert.equal(store.events('one').length,1);
+  assert.throws(()=>store.db.exec('DELETE FROM accepted_events'),/immutable/);
+  store.deleteCampaign('one',1);
+  assert.equal(store.db.prepare('SELECT COUNT(*) AS n FROM immutable_objects').get().n,2);
+  for(const table of ['receipt_intents','receipts','accepted_events','transcript','notes','note_history','preferences','projections','media_assets','requests','turn_timings']){
+    assert.equal(store.db.prepare(`SELECT count(*) AS n FROM ${table} WHERE campaign_id=?`).get('one').n,0);
+  }
+  assert.throws(()=>store.db.exec('DELETE FROM transcript'),/immutable/);
+  assert.throws(()=>store.db.exec('DELETE FROM immutable_objects'),/immutable/);
+  assert.deepEqual(store.db.prepare('PRAGMA foreign_key_check').all(),[]);
+  store.close();
+  const reopened=open();
+  assert.deepEqual(reopened._exportPayload('two'),retained);
+  assert.deepEqual(reopened.list().map(c=>c.id),['two']);
+  const restored=reopened.importCampaign(backup);
+  assert.equal(reopened.history(restored.id).length,2);
+  reopened.deleteCampaign(restored.id,1);
+  reopened.deleteCampaign('two',1);
+  assert.equal(reopened.db.prepare('SELECT COUNT(*) AS n FROM immutable_objects').get().n,0);
+});
+
 test('an accepted request is idempotent and cannot be replaced with another result', t => {
   const { store } = setup(t); store.create(fixture('one')); start(store);
   const original = finish(store), payload = { requestId: original.requestId, expectedRevision: 0, ...original };
@@ -455,4 +494,46 @@ test('paged reply lookups match individual checks, isolate campaigns and reject 
   store.db.exec("DROP TRIGGER immutable_receipts_update; UPDATE receipts SET result_hash='broken' WHERE campaign_id='one' AND operation_id='player-input-chat:1'");
   throwsCode(()=>store.chatReplies('one',ids),'CORRUPT_SAVE');
   assert.equal(store.chatReplies('two',ids).get('turn-1').length,2);
+});
+
+test('a volume without hard links restores into a fresh profile and refuses an overwrite race',async t=>{
+  const {default:fs}=await import('node:fs');
+  const {syncBuiltinESMExports}=await import('node:module');
+  const {dir,store}=setup(t);
+  store.create(fixture('one'));start(store);finish(store);
+  const original=store.load('one');
+  const link=fs.linkSync,copy=fs.copyFileSync;
+  const destination=join(dir,'portable.sdndsave');
+  const race=join(dir,'winner.sdndsave');
+  try{
+    let exclusive=false;
+    fs.linkSync=(_from,to)=>{
+      if(to===race)writeFileSync(to,'earlier backup',{flag:'wx'});
+      throw Object.assign(Error('No links'),{code:'ENOTSUP'});
+    };
+    fs.copyFileSync=(from,to,mode)=>{
+      exclusive=mode===fs.constants.COPYFILE_EXCL;
+      return copy(from,to,mode);
+    };
+    syncBuiltinESMExports();
+    const proof=store.exportCampaign('one',destination);
+    assert.ok(exclusive);
+    assert.equal(createHash('sha256').update(readFileSync(destination)).digest('hex'),proof.sha256);
+    const second=new CampaignStore(join(dir,'fresh'));
+    try{
+      const restored=second.importCampaign(destination);
+      assert.deepEqual({...second.load(restored.id),id:'one'},original);
+    }finally{second.close();}
+    throwsCode(()=>store.exportCampaign('one',race),'FILE_EXISTS');
+    assert.equal(readFileSync(race,'utf8'),'earlier backup');
+    fs.copyFileSync=()=>{throw Object.assign(Error('Restricted'),{code:'EACCES'});};
+    syncBuiltinESMExports();
+    const restricted=join(dir,'readonly.sdndsave');
+    assert.throws(()=>store.exportCampaign('one',restricted),e=>e.code==='STORAGE_UNAVAILABLE'&&/writable folder/.test(e.message));
+    assert.equal(existsSync(restricted),false);
+    assert.deepEqual(store.load('one'),original);
+    assert.ok(!fs.readdirSync(dir).some(f=>f.endsWith('.partial')));
+  }finally{
+    fs.linkSync=link;fs.copyFileSync=copy;syncBuiltinESMExports();
+  }
 });

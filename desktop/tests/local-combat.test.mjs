@@ -101,6 +101,46 @@ test('friendly proximity does not impose ranged disadvantage or block movement; 
  f.service.npcTurn(f.ctx,{operationId:'npc-approach-position',actorId:foe.id,targetId:f.hero.id,action:'attack',basis:'The actual distant opponent approaches and attacks through its initiative turn.'});const foeMarker=f.service.position(state,foe.id);assert.deepEqual(foe.position,{x:foeMarker.x,y:foeMarker.y});
 });
 
+test('player Dodge spends one action, protects both strikes, then expires at the start of the next turn',async t=>{
+ const {ctx,service,args,hero}=fixture(t);
+ const command={kind:'action',actionId:'dodge'};
+ service.validateCommand(command);
+ await startLocalEncounter(service,ctx,args);
+ const {state}=ctx;
+ const current=()=>state.combat.order[state.combat.index].id;
+ while(current()!==hero.id)service.nextTurn(state,ctx);
+ ctx.request.command=command;
+ ctx.performed=false; // new authorized calculator action, after initiative
+ const budget=state.combat.budgets[hero.id],move=budget.movement;
+ service.perform(ctx,{operationId:'dodge-once',actionId:'dodge'});
+ assert.equal(budget.action,0);
+ assert.equal(budget.movement,move);
+ assert.equal(hero.effects.filter(e=>e.id==='dodge').length,1);
+ ctx.performed=false;
+ assert.throws(()=>service.perform(ctx,{operationId:'dodge-twice',actionId:'dodge'}),/action/i);
+ while(current()!=='local-foe')service.nextTurn(state,ctx);
+ const foe=state.world.actors.find(a=>a.id==='local-foe');
+ for(const strike of ['bite','claws']){
+   const {roll}=service.attackRoll(ctx,strike,foe,hero,{id:strike,attackBonus:5,range:5,ranged:false,damage:'1d6',damageType:'piercing'});
+   assert.equal(roll.mode,'disadvantage');
+   assert.equal(roll.faces.length,2);
+   assert.equal(roll.total,Math.min(...roll.faces)+5);
+ }
+ while(current()!==hero.id)service.nextTurn(state,ctx);
+ assert.ok(!hero.effects.some(e=>e.id==='dodge'));
+});
+test('a descriptive Dodging condition cannot replace the mechanical player action',async t=>{
+ const {ctx,service,args,hero}=fixture(t);
+ await startLocalEncounter(service,ctx,args);
+ while(ctx.state.combat.order[ctx.state.combat.index].id!==hero.id)service.nextTurn(ctx.state,ctx);
+ ctx.evidence.sources.push({path:'rules/test-dodge'});
+ const effect={kind:'condition',actorId:hero.id,name:'Dodging',add:true,until:'start-of-next-turn',turnActorId:hero.id};
+ await assert.rejects(executeDMAdjudication(service,ctx,'apply_effects',{operationId:'label-only',
+   effectsJson:JSON.stringify({actorId:hero.id,budget:'action',effects:[effect]}),
+   basis:'The player attempts to Dodge.',sourceRefs:['rules/test-dodge']}),/resolve_action/);
+ assert.equal(ctx.state.combat.budgets[hero.id].action,1);
+});
+
 test('Dodge Dexterity saving throws gain advantage, cancel armor disadvantage and stop when speed becomes zero',t=>{
  const f=fixture(t);f.hero.effects.push({id:'dodge'});
  let roll=f.service.draw(f.ctx,'dodge-save','dexterity-save',{actorId:f.hero.id,sides:20,count:1,modifier:2,dc:12,ability:'dex'});assert.equal(roll.mode,'advantage');assert.equal(roll.total,Math.max(...roll.faces)+2);

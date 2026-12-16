@@ -1,4 +1,5 @@
 import { copperPurse as purse, purseCopper } from './purse.mjs';
+import {actorIsPresent as here} from './local-interaction.mjs';
 // Bounded local adventure state transitions. Content is data, not executable rules.
 // Called only on the runtime's staged state; the single store writer commits evidence.
 const clone = value => structuredClone(value);
@@ -8,7 +9,6 @@ const text = (value, max = 2000) => typeof value === 'string' && value.trim().le
 const count = (value, max = 1000000000) => Number.isSafeInteger(value) && value >= 0 && value <= max;
 const actor = (state, id) => id === state.character.id ? state.character : (state.party || []).find(a => a.id === id) || (state.world.actors || []).find(a => a.id === id);
 const known = (state, id) => id === state.character.id || (state.party || []).some(a => a.id === id) || (state.known.actors || []).some(a => a.id === id);
-const here = (state, a) => a?.id === state.character.id || a?.locationId === state.scene.id || (state.party || []).some(p => p.id === a?.id);
 const placeId = state => state.scene.locationId || state.scene.id;
 const money = actor => {
   const total = purseCopper(actor);

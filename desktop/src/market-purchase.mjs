@@ -3,19 +3,26 @@
 import {createHash} from 'node:crypto';
 import {applyDomainTransaction,campaignStamp,gpToCopper} from './campaign-domains.mjs';
 import {copperPurse,purseCopper} from './purse.mjs';
+import {marketOpen,currentOffer,dealerKey,saleReleased} from './market-access.mjs';
+import {canHear,canSpeak} from './knowledge-boundaries.mjs';
 
 const digest=value=>createHash('sha256').update(value).digest('hex').slice(0,24);
 const normalize=value=>String(value||'').trim().toLowerCase();
 const stockPath='trackers/csv/magic-shops/stock.csv';
 
-export function saleTerms(lot){
+export function saleTerms(lot,domains={}){
   const tradeItemId='lot-'+digest(lot.id);
   let unitCp=null;
   try{unitCp=gpToCopper(lot.priceGp);}catch{/* Missing terms must not make inspection fail. */}
-  const status=normalize(lot.status);
-  const released=/^(?:prepared )?(?:open (?:owner-authorized )?sale|available for sale|available · owner-authorized sale|for sale)(?: · |$)/.test(status)&&
-    !/conditional|pending|withdraw|reserved|not (?:offered|for sale)|retained/.test(status);
-  return {tradeItemId,unitCp,eligibleForQuote:released&&lot.quantity>0&&unitCp>0};
+  return {tradeItemId,unitCp,eligibleForQuote:saleReleased(lot)&&lot.quantity>0&&unitCp>0&&marketOpen(domains,lot)};
+}
+
+export function quoteVersion(domains,agreement) {
+  if (!domains || agreement?.kind!=='trade') return;
+  const lot=Object.values(domains.markets).find(row=>'lot-'+digest(row.id)===agreement.itemId);
+  if (!lot) return;
+  const dealer=domains.marketReviews[dealerKey(lot)];
+  return digest(JSON.stringify([lot.id,lot.priceGp,lot.quantity,lot.status,lot.lastEvent,dealer?.previous,dealer?.lastEvent]));
 }
 
 export async function resolveMarketPurchase(service,ctx,args,event,h) {
@@ -26,10 +33,11 @@ export async function resolveMarketPurchase(service,ctx,args,event,h) {
   const lot=d?.markets?.[event.lotId],seller=actorById(state,event.sellerId);
   need(state.sourceImport&&d?.playerId===player.id&&lot?.id===event.lotId&&!state.combat,
     'Inspect an existing imported market lot outside combat.');
-  const source=d.sourceRefs[stockPath];
-  need(source?.gitBlob&&args.sourceRefs.includes(stockPath)&&source.gitBlob===lot.sourceRef?.gitBlob&&
-    lot.sourceRef.path===stockPath,'Cite the pinned market stock record.','SOURCE_REQUIRED');
-  const terms=saleTerms(lot);
+  const path=lot.templateId?'trackers/csv/magic-shops/templates.csv':stockPath;
+  const source=d.sourceRefs[path];
+  need(source?.gitBlob&&args.sourceRefs.includes(path)&&source.gitBlob===lot.sourceRef?.gitBlob&&
+    lot.sourceRef.path===path,'Cite the pinned market stock record.','SOURCE_REQUIRED');
+  const terms=saleTerms(lot,d);
   need(terms.eligibleForQuote&&integer(event.quantity,1,lot.quantity)&&event.beforeStock===lot.quantity&&
     integer(event.amountCp,1)&&event.amountCp===event.quantity*terms.unitCp,
     'Verify sale permission, exact units on hand and the listed total price.','STALE_RESOURCE');
@@ -41,10 +49,12 @@ export async function resolveMarketPurchase(service,ctx,args,event,h) {
   const sellerNamed=normalize(seller?.name)===normalize(lot.dealer);
   const sellerOnFile=seller?.marketDealerId===JSON.stringify([lot.settlement,lot.dealer]);
   need(inTown&&(sellerNamed||sellerOnFile)&&seller&&seller!==player&&present(state,seller)&&awake(seller)&&awake(player)&&
-    !seller.defeated&&!player.defeated,'Verify the actual dealer, settlement, capacity and presence of both participants.');
+    canSpeak(seller)&&canHear(player)&&!seller.defeated&&!player.defeated,'Verify the actual dealer, settlement, capacity and presence of both participants.');
   const quote=state.world.localAgreements?.[seller.id+':trade'];
   const live=state.world.directedRelationships?.[seller.id+'->'+player.id];
-  need(quote?.withId===player.id&&quote.sourceLocationId===here&&quote.itemId===terms.tradeItemId&&
+  need(currentOffer(quote)&&currentOffer(live)&&currentOffer(live.agreement)&&
+    quote.kind==='trade'&&quote.version===quoteVersion(d,quote)&&quote.withId===player.id&&quote.sourceLocationId===here&&quote.itemId===terms.tradeItemId&&
+    live.agreement.itemId===quote.itemId&&live.agreement.amountCp===quote.amountCp&&live.agreement.quantity===quote.quantity&&
     quote.amountCp===event.amountCp&&quote.quantity===event.quantity&&live?.public===true&&live.agreement?.kind==='trade'&&
     quote.provenance?.requestId&&quote.provenance?.operationId&&
     live.provenance?.requestId===quote.provenance.requestId&&live.provenance?.operationId===quote.provenance.operationId,

@@ -1,3 +1,4 @@
+import {importLegacySave} from "./legacy-ui-save.mjs";
 import assert from "node:assert/strict";
 
 const gameplayControl =
@@ -47,20 +48,8 @@ export async function assertReferencePanelReadOnly(page, name) {
     "Proposal execution controls must not accompany reference panels",
   );
 }
-export async function inspectReadOnlyWizard(page) {
-  await page.getByRole("button", { name: "New campaign", exact: true }).click();
-  await page.getByRole("button", { name: "Use a preset", exact: true }).click();
-  const creation = page.locator(".creation-preset");
-  await creation
-    .getByLabel("Campaign name", { exact: true })
-    .fill("TEST FIXTURE — read-only spell references");
-  await creation
-    .getByLabel("Character name", { exact: true })
-    .fill("Reference Wizard");
-  await creation.locator('input[type="radio"][value="wizard"]').check();
-  await page
-    .getByRole("button", { name: "Create campaign", exact: true })
-    .click();
+export async function inspectReadOnlyWizard(app,page) {
+  await importLegacySave(app,page,{name:'TEST FIXTURE — read-only spell references',characterName:'Reference Wizard',starterId:'wizard'});
   await page
     .getByRole("heading", { name: "Reference Wizard", exact: true })
     .first()

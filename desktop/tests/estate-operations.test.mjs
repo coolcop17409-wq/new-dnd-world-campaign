@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,mkdtempSync,rmSync} from 'node:fs';
-import {progressiveTaxCp} from '../src/estate-operations.mjs';
+import {progressiveTaxCp,closeEstate} from '../src/estate-operations.mjs';
 import {randomUUID} from 'node:crypto';
 import {join} from 'node:path';
 import {tmpdir} from 'node:os';
@@ -290,6 +290,8 @@ test('six-grade imported bridge matches the pinned production ledger, separate s
   const d=createCampaignDomains({source:{commit:'fixture'},head,profile:{player_id:'fixture'},readText:read,sourceReference});
   const a=d.estates.Blackthorn;
   // Only this test book has due dates; no writer or live campaign is involved.
+  // This fixture exercises production in isolation from signed customer work.
+  a.orders={};
   d.estates={Blackthorn:a};d.marketReviews={};
   const paths=[RATE_SOURCE,...SHIFT_SOURCES];
   d.sourceRecords=Object.fromEntries(paths.map(path=>[path,read(path)]));
@@ -405,4 +407,112 @@ test('two six-day weeks reconcile goods, delayed cash, expenses, loss, tax, retr
     assert.equal(restarted.events(id).length,1);
     assert.deepEqual(restarted.load(id).world.living,ctx.state.world.living);
   }finally{restarted.close();}
+});
+
+test('a missed appointment stays private while away and the next visit needs a current exact quote',async t=>{
+  const {ready,shift,ctx,run,settle,ops,trade,actor}=await bench(t);
+  await ready();const first=await shift(),due=first.nextDue;
+  await settle({id:'regular',action:'lead',actorId:'customer',proofId:first.eventId,nextContact:due});
+  const place=ctx.state.scene.locationId||ctx.state.scene.id;
+  ctx.state.scene.locationId='away';
+  actor('customer').absent=true;
+  await run(wait(1440));
+  await assert.rejects(run(step('council',due,due+1440)),/outcome/);
+  const reply={leadId:'regular',basis:'Customer travelling',nextContact:due+1440,outcome:'retry'};
+  const quote={...reply,basis:'Offer made',outcome:'quote',quantity:2,amountCp:230,gradeId:'prime'};
+  await assert.rejects(run({...step('council',due,due+1440),followUps:[quote]}),/available buyer/);
+  await run({...step('council',due,due+1440),followUps:[reply]});
+  assert.equal(ops().leads[0].status,'retry');
+  actor('customer').absent=false;
+  await run(wait(1440));
+  await run({...step('council',due+1440,due+2880),followUps:[{...quote,nextContact:due+2880}]});
+  assert.equal(ops().leads[0].status,'quoted');assert.equal(ops().revenueCp,0);
+  assert.ok(!JSON.stringify(ctx.state.known).includes('Offer made'));
+  ctx.state.scene.locationId=place;
+  const book={action:'contract',id:'agreed',actorId:'customer',leadId:'regular',gradeId:'prime',quantity:2,amountCp:230};
+  await trade('customer','keeper','contract-agreed',2,230);
+  await assert.rejects(settle({...book,amountCp:220}),/quote/);
+  ctx.state.world.localAgreements['customer:trade'].cancelled=true;
+  await assert.rejects(settle(book),/agreed/);
+  await trade('customer','keeper','contract-agreed',2,230);
+  await settle(book);
+  assert.equal(ops().leads[0].status,'booked');assert.equal(ops().revenueCp,0);
+  await assert.rejects(settle({...book,id:'again'}),/quote/);
+});
+
+test('sixty six-day cycles match four quarters and 360 individual closes without changing seven-day payroll',async t=>{
+  const {ready,ctx}=await bench(t,{terms:{...open,cycleDays:6,workDays:[1,2,3,4,5],payOnRestDays:false,payEveryDays:6,periodDays:90}});
+  await ready();
+  const initial=ctx.state.world.living.owners.find(r=>r.id==='council');
+  const simulate=(step,cycle=6)=>{
+    const owner=structuredClone(initial),b=owner.business,o=b.operations;
+    o.cycleDays=cycle;o.payEveryDays=cycle;
+    let scheduled=0;
+    for(let day=0;day<360;day+=step)
+      scheduled+=closeEstate(owner,ctx.state,b.throughMinute+step*1440,true,assert.ok).scheduledWorkDays;
+    const {revision,...accounts}=o;
+    return {scheduled,accounts,wages:b.payrollDueCp,upkeep:b.upkeepDueCp};
+  };
+  const weekly=simulate(6);
+  assert.equal(weekly.scheduled,300);
+  assert.equal(weekly.wages,15000);assert.equal(weekly.upkeep,3600);
+  assert.deepEqual(weekly,simulate(90));
+  assert.deepEqual(weekly,simulate(1));
+  assert.equal(simulate(1,7).scheduled,258);
+  assert.equal(simulate(90,7).accounts.bills.find(r=>r.type==='payroll').dueDay,7);
+});
+
+test('reusable business templates require commissioning, crop windows and staff for actual output',async t=>{
+  for(const template of ['goods-producer','farm']){
+    const terms={...open,template,assetId:'bakery',...(template==='farm'?{harvestDays:[2]}:{})};
+    const f=await bench(t,{terms});await f.ready();
+    assert.equal((await f.shift()).period.output,template==='farm'?0:5);
+    assert.equal((await f.shift()).period.output,5);
+    assert.equal(f.book().stock,template==='farm'?5:10);
+    assert.equal(f.ops().revenueCp,0);
+  }
+});
+
+test('service templates reserve actual capacity, earn only at acceptance, never deliver goods and reconcile cash',async t=>{
+  for(const template of ['inn','storage','landlord-security','ferry-taxi']){
+    const terms={...open,template,assetId:'site',grades:[{id:'room',material:null,perUnit:0,unit:'occupied unit'}]};
+    const f=await bench(t,{terms}),{settle,trade,book,ops,actor,check,shift,tender}=f;
+    await settle(terms,{action:'commission',id:'inspect',gateId:'works',proofId:await check()});
+    const booking={action:'contract',id:'stay',actorId:'customer',gradeId:'room',quantity:3,amountCp:300,
+      firstDay:1,lastDay:2,serviceBasis:'Confirmed staffed use'};
+    await trade('customer','keeper','contract-stay',3,300);
+    await settle(booking);
+    const quantity=template==='ferry-taxi'?1:3;
+    await trade('customer','keeper','contract-conflict',quantity,300);
+    await assert.rejects(settle({...booking,id:'conflict',quantity}),/already committed/);
+    const before=structuredClone(actor('customer').inventory);
+    assert.equal((await shift()).period.serviceUnits,3);
+    assert.equal(ops().orders[0].status,'confirmed');
+    await shift();
+    assert.equal(ops().orders[0].status,'performed');assert.equal(ops().revenueCp,0);assert.equal(book().stock,0);
+    await trade('customer','keeper','accept-stay',3,300);
+    await settle({action:'accept',orderId:'stay',id:'received'});
+    assert.equal(ops().revenueCp,300);assert.equal(book().cashCp,0);
+    assert.deepEqual(actor('customer').inventory,before);
+    await tender(300);
+    await settle({action:'collect',orderId:'stay',id:'paid',amountCp:300,beforeCp:1000});
+    assert.equal(book().cashCp,300);assert.equal(ops().orders[0].status,'paid');
+  }
+});
+
+test('an interrupted inn booking keeps its advance refundable and cannot earn the full stay',async t=>{
+  const terms={...open,template:'inn',assetId:'inn',grades:[{id:'room',material:null,perUnit:0,unit:'room'}]};
+  const {settle,trade,ops,check,shift,tender,book}=await bench(t,{terms});
+  await settle(terms,{action:'commission',id:'inspect',gateId:'works',proofId:await check()});
+  await trade('customer','keeper','contract-stay',2,200);
+  await settle({action:'contract',id:'stay',actorId:'customer',gradeId:'room',quantity:2,amountCp:200,
+    firstDay:1,lastDay:2,serviceBasis:'Two rooms and nights'});
+  await tender(100);await settle({action:'advance',orderId:'stay',id:'deposit',amountCp:100,beforeCp:1000});
+  await shift();await settle({action:'damage',id:'closed',proofId:await check()});
+  await shift();
+  assert.equal(ops().orders[0].status,'interrupted');
+  await assert.rejects(settle({action:'accept',orderId:'stay',id:'early'}),/completed work/);
+  await trade('customer','keeper','return-stay',2,200);
+  await settle({action:'return',orderId:'stay',id:'release'},{action:'refund',orderId:'stay',id:'refund',amountCp:100,beforeCp:900});
+  assert.equal(ops().orders[0].status,'cancelled');assert.equal(book().cashCp,0);assert.equal(ops().revenueCp,0);
 });

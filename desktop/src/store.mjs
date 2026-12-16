@@ -1,8 +1,11 @@
 import { publicRollRecord, publicSheetRecord } from './roll-record.mjs';
 import {webAssetValid} from './web-images.mjs';
+import {isStreamedReference,validStreamSource} from './reference-images.mjs';
+import {riversideArt} from './scene-artwork.mjs';
+import {portraitArt} from './portrait-artwork.mjs';
 import { DatabaseSync } from 'node:sqlite';
 import { createHash, randomUUID } from 'node:crypto';
-import { mkdirSync, existsSync, lstatSync, readFileSync, openSync, writeFileSync, fsyncSync, closeSync, linkSync, unlinkSync, chmodSync } from 'node:fs';
+import { mkdirSync, existsSync, lstatSync, readFileSync, openSync, writeFileSync, fsyncSync, closeSync, linkSync, unlinkSync, chmodSync, copyFileSync, constants } from 'node:fs';
 import { resolve, dirname, join } from 'node:path';
 
 const VERSION = 1;
@@ -214,9 +217,21 @@ const MEDIA_SCHEMA = `CREATE TABLE IF NOT EXISTS media_assets (
 ) STRICT;
 CREATE TRIGGER IF NOT EXISTS immutable_media_update BEFORE UPDATE ON media_assets BEGIN SELECT RAISE(ABORT,'presentation assets are immutable'); END;
 CREATE TRIGGER IF NOT EXISTS immutable_media_delete BEFORE DELETE ON media_assets BEGIN SELECT RAISE(ABORT,'presentation assets are immutable'); END;`;
+
+// Only run inside BEGIN IMMEDIATE. SQLite rolls back trigger DDL along with
+// the affected rows on failure. Never execute SQL supplied by a save file.
+function withMaintenanceGuards(db, names, work) {
+  requireThat(db.isTransaction, 'STORE_FAILURE', 'Maintenance requires a write transaction.');
+  const schema=[SCHEMA,OBJECT_SCHEMA,MEDIA_SCHEMA].join('\n').split('\n');
+  const definitions=names.map(name=>schema.find(line=>line.startsWith('CREATE TRIGGER ') && line.includes(' '+name+' BEFORE ')));
+  requireThat(definitions.every(Boolean), 'STORE_FAILURE', 'Missing save protection.');
+  for(const name of names) db.exec('DROP TRIGGER '+name);
+  work();
+  for(const definition of definitions) db.exec(definition);
+}
 const MAX_MEDIA_BYTES = 12 * 1024 * 1024;
 const MAX_CAMPAIGN_MEDIA_BYTES = 256 * 1024 * 1024;
-const MEDIA_FIELDS = ['id','name','kind','subject','locationName','mediaType','width','height','sha256','bytes','sourceUrl','sourceCommit','sourcePath','gitBlob','approvalSource','attribution','license','licenseUrl','referenceOnly','canonicalSubjectId','depicts','provider','originalSha1','timestamp'];
+const MEDIA_FIELDS = ['id','name','kind','subject','locationName','mediaType','width','height','sha256','bytes','sourceUrl','sourceCommit','sourcePath','gitBlob','approvalSource','attribution','license','licenseUrl','referenceOnly','canonicalSubjectId','depicts','provider','originalSha1','timestamp','streamUrl','sourceBytes'];
 const mediaText = (value,max=2000) => typeof value==='string' && value.length>0 && value.length<=max && !value.includes('\0');
 export function museumSourceURL(value){
   return typeof value==='string'&&/^https:\/\/www\.clevelandart\.org\/art\/[0-9]{3,4}(?:\.[a-zA-Z0-9-]{1,18}){1,5}$/.test(value);
@@ -274,10 +289,14 @@ export function validateMediaRaster(data, mediaType) {
   return {width,height,bytes:b.length,sha256:sha(b),mediaType};
 }
 export function validatedMediaAsset(asset,data) {
+  return checkedMediaMetadata(asset,validateMediaRaster(data,asset?.mediaType));
+}
+function checkedMediaMetadata(asset,facts) {
   requireThat(asset&&typeof asset==='object'&&!Array.isArray(asset),'MEDIA_INVALID','Verified image metadata is required.');
   json(asset); // reject credentials/unsafe values even in fields we do not retain
   const result=Object.fromEntries(MEDIA_FIELDS.filter(key=>asset[key]!==undefined&&!(key==='licenseUrl'&&!asset[key])).map(key=>[key,asset[key]]));
-  const facts=validateMediaRaster(data,result.mediaType);
+  if(isStreamedReference(result)||result.sourceBytes!==undefined)
+    requireThat(validStreamSource(result),'MEDIA_INVALID','Invalid remote artwork reference.');
   requireThat(validId(result.id)&&mediaText(result.name,300)&&mediaText(result.kind,80),'MEDIA_INVALID','Image identity is invalid.');
   for(const key of ['width','height','bytes','sha256'])requireThat(result[key]===facts[key],'MEDIA_INTEGRITY','Image metadata does not match its actual bytes.');
   if(result.depicts!==undefined) {
@@ -308,17 +327,22 @@ function mediaRow(row,campaignId) {
   requireThat(row&&json(Object.keys(row).sort())===json(['campaign_id','sha256','asset_json','data_base64','created_at'].sort())&&row.campaign_id===campaignId,'INVALID_EXPORT','An image belongs to another campaign or has unsupported fields.');
   requireThat(typeof row.data_base64==='string'&&row.data_base64.length<=Math.ceil(MAX_MEDIA_BYTES/3)*4&&/^[A-Za-z0-9+/]*={0,2}$/.test(row.data_base64),'MEDIA_INVALID','Invalid encoded image bytes.');
   const bytes=Buffer.from(row.data_base64,'base64');requireThat(bytes.toString('base64')===row.data_base64,'MEDIA_INVALID','Image encoding is not canonical.');
-  const original=parse(row.asset_json),asset=validatedMediaAsset(original,bytes);
+  const original=parse(row.asset_json);
+  // An empty payload is reserved for verified web sources. It is never a
+  // substitute for missing bytes of a portrait, built-in illustration or map.
+  const link=bytes.length===0;
+  if(link)requireThat(validStreamSource(original),'MEDIA_INVALID','Missing image bytes or invalid streaming reference.');
+  const asset=link?checkedMediaMetadata(original,original):validatedMediaAsset(original,bytes);
   requireThat(json(original)===json(asset),'MEDIA_INVALID','Saved image metadata has unsupported fields.');
   requireThat(row.sha256===asset.sha256,'MEDIA_INTEGRITY','Image identity does not match its hash.');
-  return {asset,data:bytes};
+  return {asset,data:link?null:bytes};
 }
 function checkMediaEvidence(evidence,lookup) {
   const subjectOK=s=>s&&['scene','person','creature','object','reference'].includes(s.kind)&&mediaText(s.id,180)&&mediaText(s.label,300);
   for(const item of evidence?.outcomes||[])if(['visual','visual-unavailable'].includes(item?.kind)&&item.schemaVersion===1){
     requireThat(Array.isArray(item.subjects)&&item.subjects.length>0&&item.subjects.length<=12&&item.subjects.every(subjectOK),'MEDIA_INVALID','Visual subjects are invalid.');
     if(item.kind==='visual-unavailable'){requireThat(mediaText(item.reason,600),'MEDIA_INVALID','Visual notice is invalid.');continue;}
-    const asset=item.asset,saved=lookup(asset?.sha256);requireThat(saved,'MEDIA_MISSING','A delivered image is missing its verified local bytes.');
+    const asset=item.asset,saved=lookup(asset?.sha256);requireThat(saved,'MEDIA_MISSING','A delivered image is missing its verified source.');
     requireThat(asset&&validId(asset.id)&&(asset.provider==='openai-web'?webAssetValid(asset)&&asset.id===saved.asset.id:publicMediaURL(asset.sourceUrl))&&mediaText(asset.sourcePath,1000)&&mediaText(asset.sourceCommit,100)&&mediaText(item.caption,600),'MEDIA_INVALID','Delivered image metadata is invalid.');
     for(const key of ['sha256','mediaType','width','height','bytes'])requireThat(asset[key]===saved.asset[key],'MEDIA_INTEGRITY','A delivered image differs from its saved raster.');
     for(const key of ['attribution','license'])if(asset[key]!==undefined)requireThat(mediaText(asset[key],5000),'MEDIA_INVALID','Delivered image credit is invalid.');
@@ -400,24 +424,75 @@ export class CampaignStore {
     return row;
   }
 
-  create(state) {
+  // Original interview drafts stay in this database, outside portable save
+  // payloads, DM reads and renderer projections. One token per confirmed draft.
+  openingDraft(id) {
+    this._campaign(id);
+    if(!this.db.prepare("SELECT 1 FROM sqlite_master WHERE name='opening_drafts'").get())return;
+    const row=this.db.prepare('SELECT original FROM opening_drafts WHERE campaign_id=?').get(id);
+    if(row)return parse(row.original);
+  }
+  create(state,opening) {
     const packed=packState(state);state=packed.state;
     const value = validateState(state);
     requireThat(state.revision === 0, 'INVALID_STATE', 'A new campaign must begin at revision zero.');
     const time = now();
+    let created=state.id;
     this._transaction(() => {
+      if(opening){
+        this.db.exec('CREATE TABLE IF NOT EXISTS opening_drafts(campaign_id TEXT PRIMARY KEY REFERENCES campaigns(id) ON DELETE CASCADE, token TEXT UNIQUE, digest TEXT, original TEXT)');
+        const prior=this.db.prepare('SELECT campaign_id,digest FROM opening_drafts WHERE token=?').get(opening.token);
+        if(prior){
+          requireThat(prior.digest===opening.digest,'REQUEST_COLLISION','The reviewed character changed. Start a new draft.');
+          created=prior.campaign_id;
+          return;
+        }
+      }
       requireThat(!this.db.prepare('SELECT id FROM campaigns WHERE id=?').get(state.id), 'CAMPAIGN_EXISTS', 'That campaign already exists.');
       this._writeObjects(packed.objects);
       this._checkObjects(state);
       const hash = sha(value);
       this.db.prepare('INSERT INTO campaigns VALUES (?,?,?,?,?,?,?,?,?,?,?)').run(state.id, state.name, 0, value, hash, value, hash, hash, '{}', time, time);
+      if(opening){
+        this.db.prepare('INSERT INTO opening_drafts VALUES (?,?,?,?)').run(state.id,opening.token,opening.digest,json(opening.original));
+        this.db.prepare('INSERT INTO preferences VALUES (?,1,?)').run(state.id,json(opening.preferences));
+      }
     });
-    return this.load(state.id);
+    return this.load(created);
   }
 
   list() {
     return this.db.prepare('SELECT id,name,revision,created_at,updated_at FROM campaigns ORDER BY updated_at DESC,id').all()
       .map(r => ({ id: r.id, name: r.name, revision: r.revision, createdAt: r.created_at, updatedAt: r.updated_at }));
+  }
+
+  deleteCampaign(id, expectedRevision) {
+    this._transaction(()=>{
+      const campaign=this._campaign(id);
+      requireThat(campaign.revision===expectedRevision,'STALE_REVISION','Campaign changed. Review it before deleting.');
+      // Objects may be shared by imported copies. Only collect this game's
+      // objects, including historical references, and exclude surviving owners.
+      const references=(comparison,visit)=>{
+        const query=this.db.prepare(`SELECT state_json FROM campaigns WHERE id ${comparison} ?
+          UNION ALL SELECT initial_json FROM campaigns WHERE id ${comparison} ?
+          UNION ALL SELECT state_json FROM accepted_events WHERE campaign_id ${comparison} ?`);
+        for(const row of query.iterate(id,id,id)) for(const ref of objectRefs(parse(row.state_json))) visit(ref.hash);
+      };
+      const unused=new Set();
+      references('=',hash=>unused.add(hash));
+      if(unused.size) references('<>',hash=>unused.delete(hash));
+      const guards=['immutable_events_delete','immutable_receipts_delete','immutable_intents_delete',
+        'immutable_transcript_delete','immutable_note_history_delete','immutable_media_delete','immutable_objects_delete'];
+      withMaintenanceGuards(this.db,guards,()=>{
+        for(const table of ['receipt_intents','receipts','accepted_events','transcript','notes','note_history',
+          'preferences','projections','media_assets','requests']) {
+          this.db.prepare(`DELETE FROM ${table} WHERE campaign_id=?`).run(id);
+        }
+        this.db.prepare('DELETE FROM campaigns WHERE id=?').run(id);
+        const remove=this.db.prepare('DELETE FROM immutable_objects WHERE hash=?');
+        for(const hash of unused) remove.run(hash);
+      });
+    });
   }
   _object(hash) {return this.hasObjects?this.db.prepare('SELECT * FROM immutable_objects WHERE hash=?').get(hash):null;}
   _checkObjects(state) {for(const ref of objectRefs(state)){const object=this._object(ref.hash);requireThat(object&&object.kind===ref.kind&&sha(object.value_json)===ref.hash,'SOURCE_OBJECT_MISSING','An immutable campaign source object is missing or damaged.');}}
@@ -559,11 +634,23 @@ export class CampaignStore {
     });
     return this.request(id, requestId);
   }
+  canWithdrawSetup(id, request) {
+    if(request?.status!=='failed'||request.command?.kind!=='chat'||
+       !['MODEL_REQUIRED','CONNECTION_REQUIRED'].includes(request.error?.code))return false;
+    // Older builds could write these two setup receipts before noticing
+    // there was no model. Never discard an intent with an uncertain result.
+    const ops=this.db.prepare(`SELECT i.operation_id, i.spec_json, r.result_hash
+      FROM receipt_intents i LEFT JOIN receipts r USING(campaign_id,request_id,operation_id)
+      WHERE i.campaign_id=? AND i.request_id=?`).all(id,request.requestId);
+    return ops.every(op=>op.result_hash&&(
+      op.operation_id==='presentation:profile'&&op.spec_json===json({kind:'local-presentation-profile',version:1})||
+      op.operation_id==='dm:capabilities'&&op.spec_json===json({version:1})));
+  }
   abandonRequest(id, requestId) {
     this._transaction(() => {
       const request = this.request(id, requestId);
       requireThat(request && ['pending','failed'].includes(request.status), 'REQUEST_CLOSED', 'Only an unresolved request can be withdrawn.');
-      requireThat(!this.db.prepare('SELECT 1 FROM receipt_intents WHERE campaign_id=? AND request_id=? LIMIT 1').get(id, requestId), 'RECOVERY_REQUIRED', 'This request contains executed or unresolved operations. Recover it without discarding or rerolling them.');
+      requireThat(!this.db.prepare('SELECT 1 FROM receipt_intents WHERE campaign_id=? AND request_id=? LIMIT 1').get(id, requestId)||this.canWithdrawSetup(id,request), 'RECOVERY_REQUIRED', 'This request contains executed or unresolved operations. Recover it without discarding or rerolling them.');
       this.db.prepare("UPDATE requests SET status='abandoned',updated_at=? WHERE campaign_id=? AND id=?").run(now(), id, requestId);
     });
   }
@@ -807,19 +894,65 @@ export class CampaignStore {
     return this.db.prepare("SELECT json_extract(result_json,'$.evidence.outcomes') AS outcomes FROM requests WHERE campaign_id=? AND status='committed' ORDER BY updated_at DESC LIMIT ?").all(id,limit).flatMap(row=>row.outcomes?parse(row.outcomes):[]).filter(item=>['visual','visual-unavailable'].includes(item?.kind)&&item.schemaVersion===1).map(item=>clone(item));
   }
 
-  /** Persist verified presentation bytes without changing campaign state/time. */
+  // Explicit migration only. Verify every original against the source before
+  // taking a write lock. No network call or change to gameplay inside the lock.
+  async streamLegacyReferences(id, images) {
+    const before=this._campaign(id), replacements=[];
+    for(const asset of this.listMedia(id)) {
+      const map=images.atlas?.streamDescriptor(asset);
+      if(!map&&!['openai-web','wikimedia-commons','cleveland-art'].includes(asset.provider))continue;
+      const saved=this.getMedia(id,asset.sha256);
+      if(!saved.data)continue;
+      let source=map||asset;
+      if(!isStreamedReference(source)){
+        const candidate=images.get(asset.id);
+        requireThat(candidate?.id===asset.id && candidate.sourceCommit===asset.sourceCommit &&
+          candidate.sourceUrl===asset.sourceUrl,'MEDIA_MISSING','Original artwork source is missing or has changed.');
+        source={...asset,streamUrl:candidate.downloadUrl,sourceBytes:candidate.bytes};
+      }
+      requireThat(validStreamSource(source),'MEDIA_INVALID','Invalid artwork source.');
+      const {data}=await images.load(asset.id,source);
+      requireThat(saved.data.equals(data),'MEDIA_INTEGRITY','The original artwork no longer matches this save.');
+      replacements.push({original:json(asset),replacement:json(validatedMediaAsset(source,data)),hash:asset.sha256});
+    }
+    if(!replacements.length)return 0;
+    this._transaction(()=>{
+      requireThat(this._campaign(id).head_hash===before.head_hash,'STALE_REVISION','Campaign changed during verification.');
+      withMaintenanceGuards(this.db,['immutable_media_update'],()=>{
+        const update=this.db.prepare("UPDATE media_assets SET asset_json=?,data_base64='' WHERE campaign_id=? AND sha256=? AND asset_json=? AND data_base64<>''");
+        for(const row of replacements){
+          requireThat(update.run(row.replacement,id,row.hash,row.original).changes===1,'MEDIA_INTEGRITY','Saved artwork changed during verification.');
+        }
+      });
+      validateExport(this._exportPayload(id));
+    });
+    return replacements.length;
+  }
+
+  /** External art retains only a verified source and subject binding. */
   putMedia(id,{asset,data}) {
-    const bytes=Buffer.from(data),metadata=validatedMediaAsset(asset,bytes),encoded=bytes.toString('base64');
+    // Only the shipped, hash-pinned catalogue can introduce a new link
+    // without first downloading the bytes for review.
+    const preset=data===null&&[...riversideArt,...portraitArt].find(([,entry])=>entry.asset.id===asset.id);
+    if(data===null)requireThat(preset&&Object.entries(preset[1].asset).every(([k,v])=>asset[k]===v),
+      'MEDIA_INVALID','Only reviewed catalogue artwork can be linked directly.');
+    const bytes=preset?null:Buffer.from(data),metadata=preset?checkedMediaMetadata(asset,preset[1].asset):validatedMediaAsset(asset,bytes);
+    const streamed=isStreamedReference(metadata),encoded=streamed?'':bytes.toString('base64');
     this._transaction(()=>{
       this._campaign(id);
       const existing=this.db.prepare('SELECT * FROM media_assets WHERE campaign_id=? AND sha256=?').get(id,metadata.sha256);
-      if(existing){const checked=mediaRow(existing,id);requireThat(checked.data.equals(bytes),'MEDIA_INTEGRITY','Saved image bytes disagree with their identity.');return;}
-      const rows=this.db.prepare('SELECT asset_json FROM media_assets WHERE campaign_id=?').all(id);
-      const total=rows.reduce((sum,row)=>sum+parse(row.asset_json).bytes,0);
-      requireThat(rows.length<512&&total+bytes.length<=MAX_CAMPAIGN_MEDIA_BYTES,'MEDIA_TOO_LARGE','This campaign has reached its 256 MB image archive limit. Existing images and play are preserved.');
+      if(existing){
+        const checked=mediaRow(existing,id);
+        requireThat(checked.data&&bytes?checked.data.equals(bytes):streamed&&checked.asset.id===metadata.id,'MEDIA_INTEGRITY','Saved image identity changed.');
+        return;
+      }
+      const rows=this.db.prepare("SELECT asset_json,data_base64<>'' AS embedded FROM media_assets WHERE campaign_id=?").all(id);
+      const total=rows.reduce((sum,row)=>sum+(row.embedded?parse(row.asset_json).bytes:0),0);
+      requireThat(rows.length<512&&total+(streamed?0:bytes.length)<=MAX_CAMPAIGN_MEDIA_BYTES,'MEDIA_TOO_LARGE','This campaign has reached its media limit. Existing images and play are preserved.');
       this.db.prepare('INSERT INTO media_assets VALUES (?,?,?,?,?)').run(id,metadata.sha256,json(metadata),encoded,now());
     });
-    const saved=this.getMedia(id,metadata.sha256);requireThat(saved?.data.equals(bytes),'SAVE_UNVERIFIED','Image save readback failed.');
+    const saved=this.getMedia(id,metadata.sha256);
+    requireThat(saved?.data&&bytes?saved.data.equals(bytes):streamed&&saved?.asset.id===metadata.id,'SAVE_UNVERIFIED','Image save readback failed.');
     return metadata;
   }
   hasMedia(id,hash) {
@@ -848,7 +981,10 @@ export class CampaignStore {
     const references=new Map();
     for(const encoded of [campaign.state_json,campaign.initial_json,...tables.accepted_events.map(e=>e.state_json)])for(const ref of objectRefs(parse(encoded)))references.set(ref.hash,ref);
     const objects=[...references.keys()].sort().map(hash=>{const object=this._object(hash);requireThat(object,'SOURCE_OBJECT_MISSING','The campaign is missing an immutable source object.');return {...object};});
-    const media=this.hasMediaTable?this.db.prepare('SELECT * FROM media_assets WHERE campaign_id=? ORDER BY sha256').all(id).map(row=>({...row})):[];
+    const media=this.hasMediaTable?this.db.prepare('SELECT * FROM media_assets WHERE campaign_id=? ORDER BY sha256').all(id).map(row=>{
+      const {asset}=mediaRow(row,id);
+      return {...row,data_base64:isStreamedReference(asset)?'':row.data_base64};
+    }):[];
     return { campaign, ...tables, ...(objects.length?{immutable_objects:objects}:{}),...(media.length?{media_assets:media}:{}) };
   }
   exportCampaign(id, path) {
@@ -885,7 +1021,7 @@ export class CampaignStore {
       this._writeObjects(data.immutable_objects||[]);
       const origin = { importedFrom: originalId, exportSha256: envelope.sha256, importedAt: now(), previousOrigin: parse(c.origin_json) };
       this.db.prepare('INSERT INTO campaigns VALUES (?,?,?,?,?,?,?,?,?,?,?)').run(id, c.name, c.revision, stateJson, sha(stateJson), c.initial_json, c.initial_hash, c.head_hash, json(origin), c.created_at, now());
-      for(const row of data.media_assets||[])this.db.prepare('INSERT INTO media_assets VALUES (?,?,?,?,?)').run(id,row.sha256,row.asset_json,row.data_base64,row.created_at);
+      for(const row of data.media_assets||[])this.db.prepare('INSERT INTO media_assets VALUES (?,?,?,?,?)').run(id,row.sha256,row.asset_json,isStreamedReference(parse(row.asset_json))?'':row.data_base64,row.created_at);
       for (const table of ['requests','receipt_intents','receipts','accepted_events','transcript','notes','note_history','preferences','projections']) {
         for (const source of data[table]) {
           const row = { ...source, campaign_id: id };
@@ -940,7 +1076,7 @@ function validateExport(payload) {
   const media=new Map();let mediaBytes=0;
   requireThat(payload.media_assets===undefined||Array.isArray(payload.media_assets),'INVALID_EXPORT','Image assets must be a list.');
   requireThat((payload.media_assets||[]).length<=512,'MEDIA_TOO_LARGE','Too many archived images.');
-  for(const row of payload.media_assets||[]){const checked=mediaRow(row,c.id);requireThat(!media.has(row.sha256),'INVALID_EXPORT','Duplicate image assets.');media.set(row.sha256,checked);mediaBytes+=checked.data.length;}
+  for(const row of payload.media_assets||[]){const checked=mediaRow(row,c.id);requireThat(!media.has(row.sha256),'INVALID_EXPORT','Duplicate image assets.');media.set(row.sha256,checked);mediaBytes+=checked.data?.length??0;}
   requireThat(mediaBytes<=MAX_CAMPAIGN_MEDIA_BYTES,'MEDIA_TOO_LARGE','The image archive exceeds its size limit.');
   const objects=new Map();
   requireThat(payload.immutable_objects===undefined||Array.isArray(payload.immutable_objects),'INVALID_EXPORT','Immutable source objects must be a list.');
@@ -1018,10 +1154,30 @@ function atomicNewFile(target, bytes) {
   try {
     fd = openSync(temporary, 'wx', 0o600); writeFileSync(fd, bytes, 'utf8'); fsyncSync(fd); closeSync(fd); fd = undefined;
     // A hard link publishes the already-fsynced file without an overwrite race.
-    linkSync(temporary, target);
+    try { linkSync(temporary, target); }
+    catch (error) {
+      if(error.code==='EEXIST')fail('FILE_EXISTS','Choose a new filename. This destination already exists.');
+      if(!['EPERM','ENOTSUP','EOPNOTSUPP','ENOSYS','EXDEV','EMLINK','EINVAL','EACCES'].includes(error.code))throw error;
+      // Some Windows and removable volumes permit new files but prohibit links.
+      // Exclusive creation still protects a backup created concurrently.
+      try { copyFileSync(temporary,target,constants.COPYFILE_EXCL); }
+      catch (copyError) {
+        if(copyError.code==='EEXIST')fail('FILE_EXISTS','Choose a new filename. This destination already exists.');
+        throw copyError;
+      }
+      // Export verifies the complete file by digest before reporting success.
+      fd=openSync(target,'r+');
+      fsyncSync(fd);closeSync(fd);fd=undefined;
+    }
     unlinkSync(temporary);
     // Directory fsync is supported by POSIX; Windows may refuse directory handles.
     let dir;
     try { dir = openSync(dirname(target), 'r'); fsyncSync(dir); } catch (e) { if (process.platform !== 'win32') throw e; } finally { if (dir !== undefined) closeSync(dir); }
-  } catch (e) { if (fd !== undefined) closeSync(fd); try { unlinkSync(temporary); } catch {} throw diskError(e); }
+  } catch (e) {
+    if (fd !== undefined) closeSync(fd);
+    try { unlinkSync(temporary); } catch {}
+    if(['EPERM','EACCES','ENOTSUP','EOPNOTSUPP','EROFS','ENOENT','ENOTDIR'].includes(e.code))
+      throw new StoreError('STORAGE_UNAVAILABLE','Backup could not be verified here. Choose a writable folder and a new filename. Your original campaign is unchanged.',{cause:e});
+    throw diskError(e);
+  }
 }

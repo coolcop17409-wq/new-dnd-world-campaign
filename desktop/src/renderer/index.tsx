@@ -16,12 +16,18 @@ import {
   pendingRollText,
 } from "./turn-presentation";
 import { CharacterCreator } from "./CharacterCreator";
+import {newDraft} from "./OpeningPlanner";
+import {SavedReader,type Shelf} from "./OpeningReader";
+import {JournalLimits} from "./JournalReference";
+import {usePlanner,WorldIntroduction,type Planner} from "./WorldIntroduction";
 import { AtlasLayers } from "./AtlasLayers";
 import { atlasArtwork, calibratedPlaces, cityArtwork, sceneMaps, encounterBoard } from "./map-routing";
 import { JournalReference, PlayedHistory, RelatedFacts } from "./JournalReference";
 import { HomebrewRulesSelector, SourceImportReview } from "./HomebrewControls";
 import { selectionFrom, sameSelection } from "./homebrew-ui-state";
 import { applyDraftDelta } from "./chat-stream";
+import { explicit as offlineMilestone } from "../milestone-input.mjs";
+import {replyParts} from "./reply-tables";
 import { MessageVisuals } from "./VisualMedia";
 import { ImageSearchStatus } from "./ImageSearchStatus";
 import { isMapImageURL, referenceMapMarkers } from "./visual-media";
@@ -331,7 +337,12 @@ const SavedMessages = React.memo(function SavedMessages({ messages, view, onLink
           )}
         </div>
         <div className="message-body">
-          <Text onLink={onLink}>{r.body}</Text>
+          {r.role==="assistant"&&typeof r.body==="string" ? replyParts(r.body).map((part,index)=>
+            typeof part==="string"?<Text key={index} onLink={onLink}>{part}</Text>:
+              <div key={index} className="reply-grid"><table>
+                <thead><tr>{part.headers.map((h,i)=><th key={i} scope="col"><Text onLink={onLink}>{h}</Text></th>)}</tr></thead>
+                <tbody>{part.body.map((cells,j)=><tr key={j}>{cells.map((cell,i)=><td key={i}><Text onLink={onLink}>{cell}</Text></td>)}</tr>)}</tbody>
+              </table></div>):<Text onLink={onLink}>{r.body}</Text>}
         </div>
         {r.role === "assistant" && <RollRecord message={r} />}
         {r.role === "assistant" && <MessageVisuals
@@ -345,6 +356,17 @@ const SavedMessages = React.memo(function SavedMessages({ messages, view, onLink
 });
 
 function App() {
+  const [readingWorld,setReadingWorld]=useState<Shelf|null>(null);
+  const [guestBookmarks,setGuestBookmarks]=useState<Row>({});
+  const plan=usePlanner();
+  const saveOpening=async (update:Row)=>{
+    const id=viewRef.current?.id;
+    if(!id)return;
+    try{const updated=await api("savePreferences",{campaignId:id,...update});
+      if(viewRef.current?.id===id)acceptView(updated);
+    }catch(e:any){setError(e.message)}
+  };
+  const begin=()=>{plan.change(newDraft());setCreating(true);};
   const [theme,setTheme]=useState(()=>localStorage.getItem("sdnd-theme")==="light"?"light":"dark");
   const [follow,setFollow]=useState(()=>localStorage.getItem("sdnd-follow")==="yes");
   useLayoutEffect(()=>{
@@ -367,6 +389,7 @@ function App() {
     [stream, setStream] = useState(""),
     [streamPhase, setStreamPhase] = useState("responding"),
     [draft, setDraft] = useState(""),
+    [unsaved, setUnsaved] = useState(false),
     [dictating,setDictating]=useState(false),
     [historyOpen,setHistoryOpen]=useState(false),
     [chatSearch, setChatSearch] = useState(""),
@@ -376,6 +399,7 @@ function App() {
     [notesKey, setNotesKey] = useState(0),
     [split, setSplit] = useState(53);
   const viewRef = useRef<Row | null>(null),
+    failedDrafts = useRef(new Map<string,{input:string,requestId:string,revision:number}>()),
     busyRef = useRef(false),
     activeRequest = useRef<string | null>(null),
     streamRequestIds = useRef<string[]>([]),
@@ -442,7 +466,9 @@ function App() {
   useEffect(() => {
     if (view?.id !== lastCampaign.current) {
       lastCampaign.current = view?.id || null;
-      setDraft("");
+      const recovery = failedDrafts.current.get(view?.id);
+      setDraft(recovery?.input || "");
+      setUnsaved(!!recovery);
       setStream("");
       streamState.current = { text: "", phase: "responding" };
       streamRequestIds.current = [];
@@ -505,16 +531,16 @@ function App() {
   useEffect(() => {
     function key(e: KeyboardEvent) {
       if (e.key === "Escape") {
+        if(readingWorld){setReadingWorld(null);return;}
         setDetail(null);
         setSettings(false);
         setAudioOpen(false);
-
         setCreating(false);
       }
     }
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
-  }, []);
+  }, [readingWorld]);
   const act = async (fn: () => Promise<any>, success?: string) => {
     setError("");
     try {
@@ -526,11 +552,18 @@ function App() {
       return null;
     }
   };
+  const blockedReason = (input: string) => {
+    if (view?.pending?.some((r:Row)=>r.requiredRoll) || (!view?.sourceImport && offlineMilestone.test(input.trim()))) return "";
+    if (!connected || !boot?.connection?.planEnabled) return "Connect ChatGPT in Settings to send a message.";
+    if (!boot?.model || boot.modelSettings?.available===false || boot.modelSettings?.error)
+      return "Choose an available DM model in Settings to send a message.";
+    return "";
+  };
   const send = async (input = draft) => {
     if (!view || dictating || busyRef.current || !input.trim() || /^OOC:\s*$/i.test(input)) return;
-    if (boot?.connection?.planEnabled && !boot.model) {
-      setError("Choose your DM model in Settings before sending your first message.");
-      setSettings(true);
+    const blocked=blockedReason(input);
+    if (blocked) {
+      setError(blocked);
       return;
     }
     if (view.sourceImport?.readiness?.canPlay === false) {
@@ -547,14 +580,14 @@ function App() {
       setError("Retry the interrupted response before sending a new message.");
       return;
     }
-    const requestId = makeId();
+    const previous=failedDrafts.current.get(view.id);
+    const requestId = previous && previous.input.trim()===input.trim() && previous.revision===view.revision ? previous.requestId : makeId();
     activeRequest.current = unfinished?.requestId || requestId;
     streamRequestIds.current = [requestId, ...(unfinished?.requestId ? [unfinished.requestId] : [])];
     streamState.current = { text: "", phase: "responding" };
     setStreamPhase("responding");
     setError("");
     setRollFeedback("");
-    setDraft("");
     setChatSearch("");
     setSubmitted({ requestId, input: input.trim() });
     busyRef.current = true;
@@ -568,16 +601,31 @@ function App() {
         input: input.trim(),
       });
       acceptView(data);
+      failedDrafts.current.delete(view.id);
+      setUnsaved(false);
+      setDraft("");
     } catch (e: any) {
       const refreshed = await refresh().catch(() => null);
-      const waiting = rows(refreshed?.view?.pending).some(
-        (request) => request.requiredRoll,
-      );
-      if (waiting || e.code === "PLAYER_ROLL_REQUIRED") {
+      const current=refreshed?.view;
+      const retained=rows(current?.pending).find(r=>r.requestId===(unfinished?.requestId||requestId));
+      const accepted=rows(current?.transcript).some(r=>r.requestId===(unfinished?.requestId||requestId)&&r.role==="assistant");
+      if (accepted || (retained && !unfinished?.requiredRoll)) {
+        failedDrafts.current.delete(view.id);
+        setUnsaved(false);
+        setDraft("");
+      } else if(!unfinished?.requiredRoll || e.code!=="PLAYER_ROLL_REQUIRED") {
+        // Reuse this identity if the acknowledgment or the follow-up read
+        // failed. The store returns an existing result on an exact retry.
+        failedDrafts.current.set(view.id,{input,requestId,revision:view.revision});
+        setUnsaved(true);
+        setDraft(input);
+      }
+      if(accepted)setError("");
+      else if (e.code === "PLAYER_ROLL_REQUIRED") {
         setError("");
         setRollFeedback(unfinished?.requiredRoll ? e.message : "");
-        if (unfinished?.requiredRoll) setDraft(input);
-      } else setError(e.message);
+      } else setError(retained&&!unfinished?.requiredRoll ? e.message :
+        (current?"Not saved. ":"Save unconfirmed. ")+e.message+" Your draft is still here.");
     } finally {
       busyRef.current = false;
       setBusy(false);
@@ -607,7 +655,9 @@ function App() {
         }),
       );
       setError("");
-      setDraft("");
+      if(unsaved&&failedDrafts.current.get(view.id)?.requestId===request.requestId){
+        failedDrafts.current.delete(view.id);setUnsaved(false);setDraft("");
+      }
     } catch (e: any) {
       const refreshed = await refresh().catch(() => null);
       if (
@@ -644,8 +694,8 @@ function App() {
     pending = rows(view?.pending).filter(
       (p) => p.status !== "committed" && p.status !== "completed",
     ),
-    content = boot?.content || {},
-    starters = rows(content.starters);
+    content = boot?.content || {};
+  const savedBook=!creating&&view?.introduction?.edition===3;
   useEffect(() => {
     if (!chatSearch.trim() || !view?.id) {
       setSearchResults(null);
@@ -748,7 +798,7 @@ function App() {
             SOLO DND WORLD<small>Your story. A living world.</small>
           </div>
         </div>
-        <div className="campaign-switch">
+        <div className="campaign-switch" inert={creating || readingWorld!==null}>
           <label className="sr-only" htmlFor="campaign-select">
             Open campaign
           </label>
@@ -770,12 +820,13 @@ function App() {
             title="New campaign"
             aria-label="New campaign"
             disabled={busy}
-            onClick={() => setCreating(true)}
+            onClick={begin}
           >
             <Icon name="plus" />
           </button>
         </div>
         <button
+          disabled={creating || readingWorld!==null}
           className={`connection-pill ${connected ? "online" : ""}`}
           onClick={() => setSettings(true)}
         >
@@ -788,7 +839,12 @@ function App() {
                 ? "Plan access needed"
                 : "Offline reference mode"}
         </button>
+        {content.introduction&&<nav className="library-links" aria-label="World library">
+          <button type="button" aria-haspopup="dialog" onClick={()=>setReadingWorld("history")}><Icon name="book" size={16}/>World history</button>
+          <button type="button" aria-haspopup="dialog" onClick={()=>setReadingWorld("stories")}>Stories</button>
+        </nav>}
         <button
+          disabled={creating || readingWorld!==null}
           className="icon-button"
           aria-label="Settings and backups"
           title="Settings and backups"
@@ -824,18 +880,19 @@ function App() {
       {!view ? (
         <main className="welcome">
           <div className="welcome-intro">
-            <span className="eyebrow">A place for your next adventure</span>
+            <span className="eyebrow">Solo DnD World{boot?.version && <> · {boot.version}</>}</span>
             <h1>
               One world.
               <br />
               <em>Your own story.</em>
             </h1>
             <p>
-              Explore, speak, take chances. Keep your character, conversation,
-              and discoveries together in a campaign saved on your computer.
+              Twelve centuries ago, whole kingdoms woke beneath a different sky.
+              The roads have been rebuilt. Some of the gods are dead.
+              Where will your story begin?
             </p>
             <div className="welcome-buttons">
-              <button className="primary" onClick={() => setCreating(true)}>
+              <button className="primary" onClick={begin}>
                 <Icon name="plus" />
                 Begin a campaign
               </button>
@@ -883,8 +940,8 @@ function App() {
               ))
             ) : (
               <p>
-                No campaigns yet. Build your own character and explore the
-                included opening region, or restore an exported save.
+                Build a level 1 character and choose where to begin in Arden, Orath or Namarra.
+                Your campaigns save on this computer.
               </p>
             )}
           </section>
@@ -921,15 +978,32 @@ function App() {
                   ? `${String(Math.floor(view.clock.minute / 60)).padStart(2, "0")}:${String(view.clock.minute % 60).padStart(2, "0")}`
                   : "Time unknown"}
               </small>
+              {view.journey && (
+                <small>
+                  {view.journey.status === "blocked" ? "Route blocked"
+                    : view.journey.status === "exposure" ? "Exposure check · hour " + view.journey.exposureHour
+                    : view.journey.status === "camp" ? "Choose camp"
+                    : view.journey.status === "overnight" ? "Overnight stop"
+                    : view.journey.status === "encounter" ? "Encounter"
+                    : "Travel paused"}
+                  {view.journey.remainingMinutes > 0 && view.journey.status !== "blocked" && (
+                    <> · {view.journey.remainingMinutes} min left</>
+                  )}
+                  {view.journey.weather && <> · {view.journey.weather}</>}
+                  {view.journey.ground === "difficult" && <> · Half speed</>}
+                  {view.journey.fatigue && <> · Slowed by exhaustion</>}
+                  {view.journey.milesLeft > 0 && <> · {view.journey.milesLeft} mi</>}
+                </small>
+              )}
             </div>
             <div
-              className={`save-status ${busy ? "pending" : ""}`}
+              className={`save-status ${busy ? "pending" : unsaved ? "danger-text" : ""}`}
               role="status"
             >
-              <Icon name={busy ? "refresh" : "check"} size={15} />
+              <Icon name={busy || unsaved ? "refresh" : "check"} size={15} />
               {busy
                 ? "Turn pending"
-                : pending.length
+                : unsaved ? "Not saved" : pending.length
                   ? "Pending turn retained"
                   : "Saved locally"}
             </div>
@@ -1000,6 +1074,11 @@ function App() {
                   </span>
                 </div>
                 <article className="opening">
+                  {view.introduction&&view.introduction.edition!==3&&<details className="world-reread">
+                    <summary>{view.introduction.title} · {view.introduction.continent} · World history</summary>
+                    <WorldIntroduction prefs={view.preferences} save={saveOpening} guide={content.introduction} selected={view.introduction.id} saved={view.introduction}
+                      onQuestion={!busy&&!pending.length&&!draft.trim()?text=>{setDraft(text);document.getElementById("chat-input")?.focus();}:undefined}/>
+                  </details>}
                   <span className="eyebrow">
                     {view.revision === 0 && !view.sourceImport
                       ? "Starting situation"
@@ -1007,11 +1086,7 @@ function App() {
                   </span>
                   <h2>{label(view.scene?.name, "Your next decision")}</h2>
                   <p>
-                    <Text onLink={knownLink}>
-                      {view.scene?.description ||
-                        turn.decision ||
-                        "Your campaign is ready."}
-                    </Text>
+                    <Text onLink={knownLink}>{view.scene?.description || turn.decision || "Your campaign is ready."}</Text>
                   </p>
                   {view.revision === 0 && (
                     <span className="caption">
@@ -1083,6 +1158,13 @@ function App() {
                             >
                               Retry response
                             </button>
+                            {pending[0].canEdit && <button className="secondary compact"
+                              disabled={!!draft.trim()} onClick={()=>act(async()=>{
+                                const result=await api("editUnstartedRequest",{campaignId:view.id,requestId:pending[0].requestId});
+                                failedDrafts.current.set(view.id,{input:result.input,requestId:makeId(),revision:view.revision});
+                                acceptView(result);setDraft(result.input);setUnsaved(true);
+                                document.getElementById("chat-input")?.focus();
+                              })}>Return to draft</button>}
                           </>
                         )}
                       </div>
@@ -1139,6 +1221,13 @@ function App() {
                     {turn.status}
                   </p>
                 )}
+                {!busy && !pending.length && view.levelOffer && <div className="earned-level" role="status">
+                  <strong>Level {view.levelOffer.level} earned</strong>
+                  <button type="button" className="text-button" disabled={!!draft.trim()||dictating} onClick={()=>{
+                    setDraft("Show me my choices for level "+view.levelOffer.level+".");
+                    document.getElementById("chat-input")?.focus();
+                  }}>Review choices</button>
+                </div>}
                 {!busy && !pending.length && turn.decision && (
                   <p className="decision">
                     <span>{turn.label}</span> <Text onLink={knownLink}>{turn.decision}</Text>
@@ -1169,7 +1258,12 @@ function App() {
                           : "What do you do or say?"
                     }
                     rows={3}
-                    onChange={(e) => setDraft(e.target.value)}
+                    onChange={(e) => {
+                      const value=e.target.value;
+                      setDraft(value);
+                      if(!value.trim()){setUnsaved(false);failedDrafts.current.delete(view.id);}
+                      else if(unsaved)failedDrafts.current.set(view.id,{input:value,revision:view.revision,requestId:makeId()});
+                    }}
                     onKeyDown={(e) => {
                       if (
                         e.key === "Enter" &&
@@ -1183,9 +1277,11 @@ function App() {
                   />
                   <div className="composer-bottom">
                     <span>
-                      {connected && connection.planEnabled
+                      {offlineMilestone.test(draft.trim()) && !view.sourceImport
+                        ? "Manual milestone override · applies locally without checking an award"
+                        : blockedReason(draft) || (connected && connection.planEnabled
                         ? boot?.model ? `Using your ChatGPT plan · ${boot.models?.find((entry: Row) => entry.slug === boot.model)?.display_name || boot.model}${boot.modelSettings?.reasoningEffort ? ` · ${words(boot.modelSettings.reasoningEffort)} thinking` : ""}` : "Choose a DM model in Settings"
-                        : "Connect ChatGPT to continue the story"}{" "}
+                        : "Connect ChatGPT to continue the story")}{" "}
                       · Enter to send · Shift+Enter for a new line
                     </span>
                     {busy && (
@@ -1214,10 +1310,11 @@ function App() {
                         busy ||
                         dictating ||
                         !draft.trim() || /^OOC:\s*$/i.test(draft) ||
+                        !!blockedReason(draft) ||
                         pending.some((request) => !request.requiredRoll) ||
                         view.sourceImport?.readiness?.canPlay === false
                       }
-                      title="Send your action"
+                      title={blockedReason(draft)||"Send your action"}
                     >
                       <Icon name="send" size={18} />
                       <span>Send</span>
@@ -1278,7 +1375,7 @@ function App() {
                 )}
                 {["inventory","magic","actions"].includes(tab) &&
                   <SheetReference tab={tab} view={view} catalog={content.characterOptions}
-                    inspect={setDetail} toggle={async(kind,id,enabled)=>{
+                    inspect={entry=>setDetail({...entry,fromSheet:{campaignId:view.id,revision:view.revision}})} toggle={async(kind,id,enabled)=>{
                       try {
                         const updated=await api("savePreferences",{campaignId:view.id,actionPin:{kind,id,enabled}});
                         if(viewRef.current?.id===view.id)
@@ -1329,6 +1426,11 @@ function App() {
                     content={content}
                     preferences={async (value) => {
                       try {
+                        if(value.mapNote){
+                          const updated=await api("savePreferences",{campaignId:view.id,mapNote:value.mapNote});
+                          if(viewRef.current?.id===view.id)acceptView({...viewRef.current,preferences:updated.preferences});
+                          return;
+                        }
                         const updated = await api("savePreferences", {
                           campaignId: view.id,
                           value,
@@ -1343,6 +1445,10 @@ function App() {
                   />
                 )}
                 {tab === "journal" && <JournalReference key={view.id+":"+notesKey} view={view}>
+                    {view.introduction&&view.introduction.edition!==3&&<details className="world-reread"><summary>World history &amp; setting</summary>
+                      <WorldIntroduction prefs={view.preferences} save={saveOpening} guide={content.introduction} selected={view.introduction?.id||""} saved={view.introduction}/>
+                    </details>}
+                    {view.introduction?.edition===3&&<JournalLimits view={view} save={saveOpening}/>}
                     <PrivateNotesManager view={view} api={api} onError={setError}
                       onInclude={text=>{setDraft(d=>d?d+"\n"+text:text);document.getElementById("chat-input")?.focus();}}
                       onRefresh={(notes:Row[])=>{
@@ -1356,13 +1462,13 @@ function App() {
       )}
       {creating && (
         <Modal
-          title="Begin your own campaign"
-          subtitle="A separate story, saved on your computer."
+          title="New campaign"
+          belowHeader
           onClose={() => setCreating(false)}
         >
           <CreateForm
-            starters={starters}
             content={content}
+            plan={plan}
             homebrew={boot?.homebrew || {}}
             onPreview={(characterChoices) =>
               api("previewCharacter", { characterChoices })
@@ -1380,6 +1486,14 @@ function App() {
           />
         </Modal>
       )}
+      {readingWorld&&<Modal title={readingWorld==="history"?"World history":"Stories"} onClose={()=>setReadingWorld(null)}
+        headerAction={<button type="button" className="book-switch" onClick={()=>setReadingWorld(readingWorld==="history"?"stories":"history")}>
+          {readingWorld==="history"?"Read stories":"Read world history"} →
+        </button>}>
+        <SavedReader shelf={readingWorld} guide={savedBook?view!.introduction:content.introduction}
+          prefs={savedBook?view!.preferences:guestBookmarks}
+          save={savedBook?(!busy&&!pending.length&&!view!.sourceImport?saveOpening:undefined):setGuestBookmarks}/>
+      </Modal>}
       {historyOpen&&view&&<Modal title="Past play" onClose={()=>setHistoryOpen(false)}>
         <PlayedHistory key={view.id} view={view} api={api} initial={chatSearch}/>
       </Modal>}
@@ -1402,6 +1516,14 @@ function App() {
             onNotice={setNotice}
             onError={setError}
             onView={acceptView}
+            onDeleted={() => {
+              if(view)failedDrafts.current.delete(view.id);
+              viewRef.current = null;
+              setView(null);
+              setSettings(false);
+              setError("");
+              setNotice("Campaign deleted from this save folder.");
+            }}
             onManageNotes={() => {
               setSettings(false);
               setTab("journal"); setNotesKey(n=>n+1);
@@ -1415,6 +1537,16 @@ function App() {
           subtitle="Reference · opening this card changes nothing"
           onClose={() => setDetail(null)}
         >
+          {detail.fromSheet&&detail.name&&detail.fromSheet.campaignId===view?.id&&(
+            <button type="button" className="quiet" disabled={busy||!!pending.length||dictating||detail.fromSheet.revision!==view?.revision}
+              onClick={()=>{
+                if(busyRef.current||viewRef.current?.id!==detail.fromSheet.campaignId||viewRef.current?.revision!==detail.fromSheet.revision)return;
+                const name=String(detail.name).replace(/\s+/g," ").trim();
+                setDraft(previous=>previous?previous+" "+name:"I want to use "+name);
+                setDetail(null);
+                requestAnimationFrame(()=>document.getElementById("chat-input")?.focus());
+              }}>Add to chat draft</button>
+          )}
           <div className="prose">
             <p>
               {detail.description ||
@@ -1800,6 +1932,7 @@ function Resources({ resources }: { resources: Row[] }) {
 }
 function MapCanvas({
   overlay, layers, focus, axes,
+  notes=[], onNote,
   map,
   markers = [],
   initial = {},
@@ -1810,6 +1943,8 @@ function MapCanvas({
   markers?: Row[];
   overlay?:Row|null;layers?:Row;focus?:Row|null;
   axes?:{columns:string[];numbers:number[]};
+  notes?:Row[];
+  onNote?:(note:Row)=>Promise<void>;
   initial?: Row;
   onViewChange?: (v: Row) => void;
   onSelect?: (m: Row) => void;
@@ -1819,6 +1954,19 @@ function MapCanvas({
   });
   const {zoom}=camera,pan=camera;
   const stopClick=useRef(false);
+  const plane=useRef<SVGGElement>(null);
+  const [placing,setPlacing]=useState(false),[point,setPoint]=useState<Row|null>(null),
+    [noteText,setNoteText]=useState(""),[savingNote,setSavingNote]=useState(false);
+  const saveNote=async(note:Row)=>{
+    if(!onNote||savingNote)return;
+    setSavingNote(true);
+    try{
+      await onNote({mapId:map.id,x:note.x,y:note.y,text:note.text,remove:note.remove===true});
+      setPoint(null);setNoteText("");setPlacing(false);
+    }catch{/* The owning panel reports the error. Keep the draft editable. */}
+    finally{setSavingNote(false);}
+  };
+  const square=(p:Row)=>axes ? axes.columns[Math.floor(p.x*width/unit)]+String(axes.numbers[Math.floor(p.y*height/unit)]) : "";
   const
     [grid, setGrid] = useState(
       typeof initial.grid === "boolean" ? initial.grid : !map.asset,
@@ -1931,7 +2079,19 @@ function MapCanvas({
           />
           Grid
         </label>}
+        {onNote&&<button className="fit" aria-pressed={placing} disabled={savingNote}
+          onClick={()=>{setPlacing(!placing);setPoint(null);setNoteText("");}}>
+          {placing?"Cancel note":"Add map note"}
+        </button>}
       </div>
+      {placing&&<div className="map-note-editor">
+        {!point ? <span>Choose a point on the map. This note is private.</span> :
+          <form onSubmit={e=>{e.preventDefault();if(noteText.trim())void saveNote({...point,text:noteText});}}>
+            <label>{square(point)} <input autoFocus aria-label="Map note" placeholder="Private map note" maxLength={160}
+              value={noteText} onChange={e=>setNoteText(e.target.value)} disabled={savingNote}/></label>
+            <button className="secondary compact" disabled={savingNote||!noteText.trim()}>Save map note</button>
+          </form>}
+      </div>}
       <svg
         ref={svg}
         className="map-canvas"
@@ -1963,6 +2123,17 @@ function MapCanvas({
         }}
         onClickCapture={e=>{
           if(stopClick.current&&e.detail!==0){e.preventDefault();e.stopPropagation();}
+          else if(placing){
+            e.preventDefault();e.stopPropagation();
+            const matrix=plane.current?.getScreenCTM();
+            if(matrix){
+              const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());
+              if(p.x>=0&&p.x<width&&p.y>=0&&p.y<height)setPoint({
+                x:(axes?(Math.floor(p.x/unit)+.5)*unit:p.x)/width,
+                y:(axes?(Math.floor(p.y/unit)+.5)*unit:p.y)/height,
+              });
+            }
+          }
           stopClick.current=false;
         }}
         onPointerUp={e=>{if(drag.current?.id===e.pointerId){drag.current=null;e.currentTarget.classList.remove("is-panning");}}}
@@ -1987,6 +2158,7 @@ function MapCanvas({
           </pattern>
         </defs>
         <g
+          ref={plane}
           transform={`translate(${pan.x} ${pan.y}) translate(${width / 2} ${height / 2}) scale(${zoom}) translate(${-width / 2} ${-height / 2})`}
         >
           {axes && (
@@ -2125,6 +2297,11 @@ function MapCanvas({
                 )}
               </g>
             ))}
+          {onNote && [...notes,...(point?[point]:[])].map((n,i)=>
+            <g key={i} pointerEvents="none" transform={`translate(${n.x*width+unit*.27} ${n.y*height-unit*.27})`}>
+              <circle r="8" fill={n===point?"#f9f2ce":"#ffd478"} stroke="#4c3919"/>
+              <text textAnchor="middle" fontSize="10" y="3.4" fill="#392c17">{n===point?"+":i+1}</text>
+            </g>)}
         </g>
         {map.showNorth !== false && !map.asset && (
           <g className="map-north" transform={`translate(${width - 30} 30)`}>
@@ -2140,6 +2317,11 @@ function MapCanvas({
           </g>
         )}
       </svg>
+      {onNote&&notes.map((n,i)=><div className="map-note-row" key={i}>
+        <strong>{i+1} {square(n)}</strong><span>{n.text}</span>
+        <button className="quiet" disabled={savingNote||placing} aria-label={"Remove map note "+(i+1)}
+          onClick={()=>void saveNote({...n,remove:true})}>Remove</button>
+      </div>)}
       {imageFailed && <p className="visual-notice" role="status">The approved map image could not be loaded. Your campaign and known places are unchanged.</p>}
       {selected && !onSelect && (
         <div className="map-selection">
@@ -2410,6 +2592,8 @@ function ScenePanel({
             key={map.id}
             map={board?.map ?? map}
             axes={board?.map.axes}
+            notes={rows(view.preferences?.battleNotes).filter(n=>n?.mapId===map.id&&Number.isFinite(n.x)&&Number.isFinite(n.y)&&typeof n.text==="string")}
+            onNote={async mapNote=>{await preferences({mapNote});}}
             markers={board?.pieces ?? visible}
             initial={view.preferences?.sceneMap?.mapId===map.id?view.preferences.sceneMap:{}}
             onViewChange={(p) => {
@@ -2746,11 +2930,15 @@ function PrivateNotesManager({
 }
 
 function Modal({
+  belowHeader,
+  headerAction,
   title,
   subtitle,
   onClose,
   children,
 }: {
+  belowHeader?: boolean;
+  headerAction?: React.ReactNode;
   title: string;
   subtitle?: string;
   onClose: () => void;
@@ -2767,7 +2955,7 @@ function Modal({
       ).filter((element) => element.getClientRects().length > 0);
     focusable()[0]?.focus();
     function trap(e: KeyboardEvent) {
-      if (e.key !== "Tab") return;
+      if (belowHeader || e.key !== "Tab") return;
       const items = focusable();
       const first = items[0],
         last = items.at(-1);
@@ -2779,9 +2967,10 @@ function Modal({
         first?.focus();
       }
     }
-    ref.current?.addEventListener("keydown", trap);
+    const dialog=ref.current;
+    dialog?.addEventListener("keydown", trap);
     return () => {
-      ref.current?.removeEventListener("keydown", trap);
+      dialog?.removeEventListener("keydown", trap);
       prior?.focus();
     };
   }, []);
@@ -2795,7 +2984,7 @@ function Modal({
       <div
         className="modal"
         role="dialog"
-        aria-modal="true"
+        aria-modal={!belowHeader}
         aria-label={title}
         ref={ref}
       >
@@ -2804,6 +2993,7 @@ function Modal({
             <h2>{title}</h2>
             {subtitle && <p>{subtitle}</p>}
           </div>
+          {headerAction}
           <button
             className="icon-button"
             aria-label="Close dialog"
@@ -2818,8 +3008,8 @@ function Modal({
   );
 }
 function CreateForm(props: {
+  plan: Planner;
   homebrew: Row;
-  starters: Row[];
   content: Row;
   onPreview: (choices: Row) => Promise<any>;
   onCreate: (data: Row) => Promise<any>;
@@ -2827,8 +3017,7 @@ function CreateForm(props: {
   onChooseFolder: () => Promise<any>;
   saveFolder?: string;
 }) {
-  const [mode, setMode] = useState("custom"),
-    [homebrewSelection, setHomebrewSelection] = useState(() =>
+  const [homebrewSelection, setHomebrewSelection] = useState(() =>
       selectionFrom(props.homebrew.defaultSelection),
     ),
     [martialEnrollment, setMartialEnrollment] = useState(false);
@@ -2840,9 +3029,10 @@ function CreateForm(props: {
     });
   return (
     <div className="creation-flow">
+      <section className="creation-toolbar">
       <details className="creation-rules">
         <summary>
-          Campaign homebrew ·{" "}
+          Rules ·{" "}
           {homebrewSelection.preset === "standard-2014"
             ? "Standard 2014"
             : homebrewSelection.preset === "campaign-homebrew"
@@ -2857,30 +3047,11 @@ function CreateForm(props: {
           onEnrollment={setMartialEnrollment}
         />
       </details>
-      <div
-        className="creation-mode"
-        role="group"
-        aria-label="Character creation mode"
-      >
-        <button
-          type="button"
-          className={mode === "custom" ? "active" : ""}
-          aria-pressed={mode === "custom"}
-          onClick={() => setMode("custom")}
-        >
-          Build a character
-        </button>
-        <button
-          type="button"
-          className={mode === "preset" ? "active" : ""}
-          aria-pressed={mode === "preset"}
-          onClick={() => setMode("preset")}
-        >
-          Use a preset
-        </button>
-      </div>
-      <div hidden={mode !== "custom"}>
+      <strong>Level 1 character</strong>
+      </section>
+      <div>
         <CharacterCreator
+          plan={props.plan}
           catalog={props.content.characterOptions || {}}
           content={props.content}
           onPreview={props.onPreview}
@@ -2890,196 +3061,9 @@ function CreateForm(props: {
           saveFolder={props.saveFolder}
         />
       </div>
-      <div hidden={mode !== "preset"} className="creation-preset">
-        <PresetCreateForm {...props} onCreate={create} />
-      </div>
     </div>
   );
 }
-function PresetCreateForm({
-  starters,
-  content,
-  onCreate,
-  onCancel,
-  onChooseFolder,
-  saveFolder,
-}: {
-  starters: Row[];
-  content: Row;
-  onCreate: (data: Row) => Promise<any>;
-  onCancel: () => void;
-  onChooseFolder: () => Promise<any>;
-  saveFolder?: string;
-}) {
-  const [name, setName] = useState(""),
-    [characterName, setCharacterName] = useState(""),
-    [starterId, setStarterId] = useState(starters[0]?.id || ""),
-    [delegateDice, setDelegateDice] = useState(false),
-    [working, setWorking] = useState(false),
-    [error, setError] = useState("");
-  const selected = starters.find((s) => s.id === starterId);
-  return (
-    <form
-      className="form"
-      onSubmit={async (e) => {
-        e.preventDefault();
-        setWorking(true);
-        setError("");
-        try {
-          await onCreate({
-            name: name.trim(),
-            characterName: characterName.trim(),
-            starterId,
-            delegateDice,
-          });
-        } catch (e: any) {
-          setError(e.message);
-        } finally {
-          setWorking(false);
-        }
-      }}
-    >
-      <div className="form-columns">
-        <label>
-          Campaign name
-          <input
-            autoComplete="off"
-            required
-            maxLength={100}
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            placeholder="A name for your journey"
-          />
-        </label>
-        <label>
-          Character name
-          <input
-            autoComplete="off"
-            required
-            maxLength={80}
-            value={characterName}
-            onChange={(e) => setCharacterName(e.target.value)}
-            placeholder="Who will you be?"
-          />
-        </label>
-      </div>
-      <fieldset>
-        <legend>Choose a starting character</legend>
-        <div className="starter-options">
-          {starters.map((s) => (
-            <label
-              key={s.id}
-              className={`starter-option ${starterId === s.id ? "selected" : ""}`}
-            >
-              <input
-                type="radio"
-                name="starter"
-                value={s.id}
-                checked={starterId === s.id}
-                onChange={() => setStarterId(s.id)}
-              />
-              <Icon
-                name={
-                  /wizard|mage|cleric/i.test(s.class || s.id)
-                    ? "spark"
-                    : "sword"
-                }
-                size={24}
-              />
-              <span>
-                <strong>{s.name || s.class || s.id}</strong>
-                <small>
-                  {s.class} · Level {s.level ?? s.character?.level ?? "—"}
-                </small>
-                <p>{s.description}</p>
-              </span>
-            </label>
-          ))}
-        </div>
-        {!starters.length && (
-          <p className="danger-text">
-            No validated starting package is available. Campaign creation is
-            held until content can be loaded.
-          </p>
-        )}
-      </fieldset>
-      {selected?.character && (
-        <div className="review-box">
-          <span className="eyebrow">Starting character</span>
-          <DetailRows
-            data={{
-              Ancestry: selected.character.ancestry,
-              Background: selected.character.background,
-              "Hit points": selected.character.hp?.max,
-              "Armor class": selected.character.ac,
-              Rules: content.rules?.name || "2014 rules + selected setting",
-            }}
-          />
-        </div>
-      )}
-      <label className="checkbox-label">
-        <input
-          type="checkbox"
-          checked={delegateDice}
-          onChange={(e) => setDelegateDice(e.target.checked)}
-        />
-        <span>
-          <strong>Let the game roll my character’s dice</strong>
-          <small>
-            Genuine rolls are saved and shown. Otherwise, you provide your rolls
-            when a check is called for. This never delegates your choices or
-            resource spending.
-          </small>
-        </span>
-      </label>
-      <div className="save-location">
-        <Icon name="folder" />
-        <div>
-          <strong>Save location</strong>
-          <small>{saveFolder || "Your local application data folder"}</small>
-        </div>
-        <button
-          type="button"
-          className="text-button"
-          disabled={working}
-          onClick={() => onChooseFolder().catch((e) => setError(e.message))}
-        >
-          Change folder
-        </button>
-      </div>
-      <p className="fine">
-        Creating a campaign initializes your character and opening situation. It
-        does not accept a quest or invent earlier adventures. You can use
-        references offline and connect ChatGPT when ready to play.
-      </p>
-      {error && (
-        <p role="alert" className="inline-error">
-          {error}
-        </p>
-      )}
-      <div className="modal-actions">
-        <button
-          type="button"
-          className="secondary"
-          onClick={onCancel}
-          disabled={working}
-        >
-          Cancel
-        </button>
-        <button
-          className="primary"
-          disabled={
-            working || !starterId || !name.trim() || !characterName.trim()
-          }
-        >
-          {working ? "Creating…" : "Create campaign"}
-          <Icon name="arrow" size={16} />
-        </button>
-      </div>
-    </form>
-  );
-}
-
 function Settings({
   theme,setTheme,
   boot,
@@ -3090,6 +3074,7 @@ function Settings({
   onNotice,
   onError,
   onView,
+  onDeleted,
   onManageNotes,
 }: {
   boot: Row;
@@ -3100,6 +3085,7 @@ function Settings({
   onNotice: (m: string) => void;
   onError: (m: string) => void;
   onView: (v: Row) => void;
+  onDeleted: () => void;
   onManageNotes: () => void;
   theme: string; setTheme: (value:string)=>void;
 }) {
@@ -3550,6 +3536,24 @@ function Settings({
         >
           Import source campaign
         </button>
+        {view && (
+          <div className="campaign-removal">
+            <div>
+              <strong>{view.name}</strong>
+              <small>Export a backup first if you want to keep a copy.</small>
+            </div>
+            <button
+              className="secondary"
+              disabled={!!working || busy}
+              onClick={() => run("delete", async () => {
+                const result = await api("deleteCampaign", { campaignId: view.id, expectedRevision: view.revision });
+                if (result.deleted) onDeleted();
+              })}
+            >
+              Delete campaign
+            </button>
+          </div>
+        )}
         {sourceReview && (
           <SourceImportReview
             preview={sourceReview}
@@ -3611,7 +3615,8 @@ function Settings({
         <p className="fine">Checking downloads verified references for review. Only an approved change affects future replies in this campaign. Rules, past events and the game clock stay unchanged.</p>
       </section>
       <section>
-        <h3>Starting package</h3>
+        <h3>Desktop {boot.version} · Starting package</h3>
+        <p>Build <code>{boot.buildId}</code></p>
         <p>{boot.content?.name} <span className="version">v{boot.content?.version} · {boot.content?.sha256?.slice(0, 12)}</span></p>
         <p className="fine">{boot.content?.starter?.message} Existing saves keep their original starter.</p>
       </section>

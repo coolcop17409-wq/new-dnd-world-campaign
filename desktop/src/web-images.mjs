@@ -39,7 +39,7 @@ export function webAssetValid(a){
 // Resolve only public IPv4 addresses and pin the TLS connection to that
 // answer. Use a fresh connection with no redirects, cookies or credentials.
 const maximum=3*1024*1024,headLimit=128*1024;
-async function download(address,signal,allowHead=false){
+async function download(address,signal,allowHead=false,previewQuery=''){
   const url=publicImageURL(address);
   if(!url)throw Error('Invalid reference address');
   const host=new URL(url).hostname;
@@ -49,7 +49,7 @@ async function download(address,signal,allowHead=false){
   const ip=entries[0].address;
   signal.throwIfAborted();
   return new Promise((resolve,reject)=>{
-    const request=get(url,{signal,agent:false,family:4,autoSelectFamily:false,
+    const request=get(url+previewQuery,{signal,agent:false,family:4,autoSelectFamily:false,
       lookup:(_hostname,_options,cb)=>cb(null,ip,4),servername:host,
       headers:{Accept:'image/jpeg,image/png,image/webp'+(allowHead?',text/html;q=0.8':''),'Accept-Encoding':'identity','User-Agent':'SoloDnDWorld/0.7 (image reference)'}},
       res=>{
@@ -95,8 +95,21 @@ function pageImage(data,source){
     const content=attrs.get('content')?.trim().replace(/&amp;|&#38;/gi,'&');
     if(!content||content.length>1000||/[\s\\\0]/.test(content))continue;
     try{
-      const url=publicImageURL(new URL(content,source).href);
-      if(url&&url!==source&&!excludedImage.test(url))return url;
+      const target=new URL(content,source);
+      const url=publicImageURL(target.href);
+      if(url&&url!==source&&!excludedImage.test(url))return {url};
+      // DeviantArt publishes expiring social previews for individual public
+      // works. Only the page's own static preview may supply the query, never
+      // the caller. Pass it once to the named CDN and never cache or log it.
+      if(/^https:\/\/www\.deviantart\.com\/[\w-]+\/art\/[\w-]+-\d+$/i.test(source)&&
+        /^images-wixmp-[a-z0-9]+\.wixmp\.com$/.test(target.hostname)&&
+        /^\/f\/[\w-]+\/[\w.-]+\/v1\/fill\/[\w,.-]+\/[\w.-]+-pre\.(?:jpg|png|webp)$/i.test(target.pathname)&&
+        /^\?token=[\w-]+\.[\w-]+\.[\w-]+$/.test(target.search)){
+        const query=target.search;
+        target.search='';
+        const base=publicImageURL(target.href);
+        if(base&&!excludedImage.test(base))return {url:base,query};
+      }
     }catch{/* Ignore a malformed metadata tag. */}
   }
   return null;
@@ -106,7 +119,7 @@ const excludedImage=/midjourney|generative[-_ ]?ai|stable[-_ ]?diffusion|dall[-_
 
 // DNS lookup can outlive the network request's signal. Bound it as well so a
 // single slow host cannot cause the other already loaded images to be lost.
-async function fetchBounded(fetchImage,sourcePath,signal,head){
+async function fetchBounded(fetchImage,sourcePath,signal,head,previewQuery){
   const deadline=AbortSignal.any([signal,AbortSignal.timeout(3500)]);
   deadline.throwIfAborted();
   let abort;
@@ -114,7 +127,7 @@ async function fetchBounded(fetchImage,sourcePath,signal,head){
     abort=()=>reject(deadline.reason);
     deadline.addEventListener('abort',abort,{once:true});
   });
-  try{return await Promise.race([fetchImage(sourcePath,deadline,head),expired]);}
+  try{return await Promise.race([fetchImage(sourcePath,deadline,head,previewQuery),expired]);}
   finally{deadline.removeEventListener('abort',abort);}
 }
 
@@ -146,9 +159,10 @@ export async function collectWebImages(rows,query,kind,signal,inspect,fetchImage
         try{
           let {data,mediaType}=await fetchBounded(fetchImage,sourcePath,deadline,page);
           if(page&&mediaType==='text/html'){
-            sourcePath=pageImage(data,sourceUrl);
-            if(!sourcePath)continue;
-            ({data,mediaType}=await fetchBounded(fetchImage,sourcePath,deadline,false));
+            const preview=pageImage(data,sourceUrl);
+            if(!preview)continue;
+            sourcePath=preview.query?sourceUrl:preview.url;
+            ({data,mediaType}=await fetchBounded(fetchImage,preview.url,deadline,false,preview.query));
           }
           if(data.length>maximum||!['image/jpeg','image/png','image/webp'].includes(mediaType))continue;
           const {width,height}=inspect(data,mediaType);

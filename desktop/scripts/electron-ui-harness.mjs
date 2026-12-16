@@ -53,6 +53,8 @@ if(['second-wind','homebrew','dialogue'].includes(process.env.SDND_TEST_PROVIDER
  installVisualCoverageFixture(ChatGPTProvider);
 }
 if(['second-wind','homebrew','dialogue','visuals'].includes(process.env.SDND_TEST_PROVIDER)) {
+ const {ChatGPTAuth}=await import('../src/auth.mjs');
+ ChatGPTAuth.prototype.status=()=>({connected:true,planEnabled:true,accounts:[]});
  // These prerecorded provider fixtures verify UI and persistence, not live web
  // search. GitHub atlas bytes remain real; unrelated reference searches have
  // an explicit synthetic empty response instead of a nondeterministic network.

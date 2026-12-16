@@ -2,7 +2,7 @@ import { createHash, randomUUID } from 'node:crypto';
 import { existsSync, lstatSync, mkdirSync, readFileSync, realpathSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { collectWebImages,webAssetValid } from './web-images.mjs';
-import { inspectVisualRaster } from './visual-repository.mjs';
+import { atlasStreamURL, inspectVisualRaster } from './visual-repository.mjs';
 
 // Public MediaWiki Action API, not a ChatGPT account capability. Download exact
 // originals so the API's SHA-1 can be checked before any image reaches the UI.
@@ -176,12 +176,39 @@ function museumRecord(row,query,kind) {
 // The registry is local code. Authoring, saved data and model arguments
 // cannot register new origins or redirect a request.
 export const REFERENCE_SOURCES=Object.freeze(['wikimedia-commons','cleveland-art']);
+export const isStreamedReference=asset=>asset?.provider==='openai-web'||asset?.streamUrl!==undefined;
+
+function collectionSource(asset){
+  return validateCandidate({...asset,schemaVersion:1,bytes:asset.sourceBytes,downloadUrl:asset.streamUrl});
+}
+export function validStreamSource(asset){
+  if(asset?.kind==='city-map'||asset?.kind==='world-map'){
+    return asset.referenceOnly===true&&!asset.canonicalSubjectId&&asset.sourceBytes===undefined&&
+      integer(asset.width,1,MAX_EDGE)&&integer(asset.height,1,MAX_EDGE)&&asset.width*asset.height<=MAX_PIXELS&&
+      integer(asset.bytes,1,MAX_IMAGE)&&/^[a-f0-9]{64}$/.test(asset.sha256)&&
+      typeof asset.streamUrl==='string'&&asset.streamUrl===atlasStreamURL(asset);
+  }
+  if(!asset?.referenceOnly||asset.canonicalSubjectId||!MIME.has(asset.mediaType)||
+    !KINDS.has(asset.kind)||!integer(asset.width,1,MAX_EDGE)||!integer(asset.height,1,MAX_EDGE)||
+    asset.width*asset.height>MAX_PIXELS||!integer(asset.bytes,1,MAX_IMAGE)||!/^[a-f0-9]{64}$/.test(asset.sha256))return false;
+  if(asset.provider==='openai-web')return asset.streamUrl===undefined&&asset.sourceBytes===undefined&&webAssetValid(asset);
+  try{
+    const source=collectionSource(asset);
+    const tolerance=source.provider==='cleveland-art'?Math.min(65536,Math.floor(source.bytes*.03)):0;
+    return source.downloadUrl===asset.streamUrl&&Math.abs(source.bytes-asset.bytes)<=tolerance;
+  }catch{return false;}
+}
 export class ReferenceImages {
-  constructor({ cacheDir, fetchImpl = globalThis.fetch, timeoutMs = 9000 } = {}) {
+  constructor({ cacheDir, fetchImpl = globalThis.fetch, timeoutMs = 9000, atlas = null } = {}) {
+    this.atlas=atlas;
     need(text(cacheDir, 4000) && typeof fetchImpl === 'function' && integer(timeoutMs, 1, 60000), 'Configure the public reference-image cache.');
     const directory = resolve(cacheDir); safeDirectory(directory);
     this.directory = realpathSync(directory); this.fetch = fetchImpl; this.timeoutMs = timeoutMs; this.candidates = new Map(); this.searches=new Map(); this.inFlight=new Map();
-    safeDirectory(join(this.directory, 'candidates')); safeDirectory(join(this.directory, 'images'));
+    safeDirectory(join(this.directory, 'candidates'));
+    // Keep the reviewed pixels just long enough for the tool, card and
+    // lightbox to share one request. Never write raster data to the cache.
+    this.previews=new Map();
+    this.previewBytes=0;
   }
   async request(address, max, type) {
     const validated = url(address, type), controller = new AbortController(), timer = setTimeout(() => controller.abort(), this.timeoutMs);
@@ -274,54 +301,83 @@ export class ReferenceImages {
   async webCandidates(rows,query,kind,signal){
     return collectWebImages(rows,query,kind,signal,inspectReferenceRaster);
   }
+  retain(id,data){
+    const drop=key=>{
+      const row=this.previews.get(key);
+      if(row){clearTimeout(row.timer);this.previewBytes-=row.data.length;this.previews.delete(key);}
+    };
+    drop(id);
+    while(this.previews.size&&this.previewBytes+data.length>16*1024*1024)drop(this.previews.keys().next().value);
+    const timer=setTimeout(()=>drop(id),60000);
+    timer.unref();
+    this.previews.set(id,{data,timer});
+    this.previewBytes+=data.length;
+  }
   pinReviewedWeb({asset,data}){
     need(webAssetValid(asset)&&sha(data)===asset.sha256,'The reviewed image has changed.');
-    immutableWrite(join(this.directory,'images','web-'+asset.sha256),data);
+    this.retain(asset.id,data);
   }
   async load(id, pinnedDescriptor = null) {
-    if(pinnedDescriptor?.provider==='openai-web'){
-      need(webAssetValid(pinnedDescriptor)&&pinnedDescriptor.id===id,'Invalid web image reference.');
-      const data=readCache(join(this.directory,'images','web-'+pinnedDescriptor.sha256),MAX_IMAGE);
-      need(data&&sha(data)===pinnedDescriptor.sha256,'The reviewed reference is no longer available.','VISUAL_UNAVAILABLE');
-      return {asset:copy(pinnedDescriptor),data};
+    if(pinnedDescriptor?.kind==='city-map'||pinnedDescriptor?.kind==='world-map'){
+      need(this.atlas?.streamMaps&&pinnedDescriptor.id===id&&validStreamSource(pinnedDescriptor),'Invalid map source.');
+      const snapshot=await this.atlas.snapshot({commit:pinnedDescriptor.sourceCommit});
+      const approved=snapshot.get(id);
+      need(approved.gitBlob===pinnedDescriptor.gitBlob&&approved.sha256===pinnedDescriptor.sha256,'The atlas source changed.');
+      return snapshot.load(id);
     }
-    need(imageID(id), 'Choose an image identity returned by public image search.');
-    const asset = pinnedDescriptor ? validateCandidate(pinnedDescriptor) : this.get(id);
+    const web=pinnedDescriptor?.provider==='openai-web';
+    need(web?webAssetValid(pinnedDescriptor):imageID(id),'Choose a valid image returned by public image search.');
+    const asset=web?copy(pinnedDescriptor):pinnedDescriptor?.streamUrl?collectionSource(pinnedDescriptor):
+      pinnedDescriptor?validateCandidate(pinnedDescriptor):this.get(id);
     need(asset && asset.id === id, 'The image has no verified search source.', 'VISUAL_UNAVAILABLE');
-    const key=JSON.stringify(asset);
-    if(this.inFlight.has(key))return this.inFlight.get(key);
-    const job=this.loadRaster(asset);
-    this.inFlight.set(key,job);
-    try{return await job;}finally{this.inFlight.delete(key);}
+    let data=this.previews.get(id)?.data;
+    if(!data){
+      let job=this.inFlight.get(id);
+      if(!job){
+        job=this.loadRaster(asset).catch(async error=>{
+          // Retry a transient failure once for previously saved illustrations.
+          // Never retry a rejected source, a changed image or a fresh search.
+          if(!pinnedDescriptor?.sha256||error.code!=='VISUAL_NETWORK')throw error;
+          await new Promise(resolve=>setTimeout(resolve,1500));
+          return this.loadRaster(asset);
+        }).finally(()=>this.inFlight.delete(id));
+        this.inFlight.set(id,job);
+      }
+      data=await job;
+    }
+    const hash=sha(data),size=inspectReferenceRaster(data,asset.mediaType);
+    const tolerance=asset.provider==='cleveland-art'?Math.min(65536,Math.floor(asset.bytes*.03)):0;
+    need(Math.abs(data.length-asset.bytes)<=tolerance&&size.width===asset.width&&size.height===asset.height&&
+      (!pinnedDescriptor?.sha256||hash===pinnedDescriptor.sha256)&&
+      (asset.provider!=='wikimedia-commons'||sha(data,'sha1')===asset.originalSha1),
+      'The source image has changed.','VISUAL_SOURCE_INVALID');
+    if(!this.previews.has(id))this.retain(id,data);
+    if(web)return {asset,data};
+    const result={...asset,streamUrl:asset.downloadUrl,sourceBytes:asset.bytes,bytes:data.length,sha256:hash};
+    return {asset:result,data};
   }
   async loadRaster(asset) {
+    if(asset.provider==='openai-web'){
+      // Re-resolve public page previews, including expiring DeviantArt URLs.
+      // Direct links use the same guarded transport as the initial search.
+      const row={source_website_url:asset.sourceUrl,type:asset.sourcePath===asset.sourceUrl?'web_source':'image_result',
+        image_url:asset.sourcePath};
+      const [loaded]=await this.webCandidates([row],asset.subject,asset.kind,AbortSignal.timeout(this.timeoutMs));
+      need(loaded&&loaded.asset.id===asset.id&&loaded.asset.mediaType===asset.mediaType,
+        'The reviewed image is no longer available from this source.','VISUAL_UNAVAILABLE');
+      return loaded.data;
+    }
     if(asset.provider==='cleveland-art'){
-      const folder=join(this.directory,'images'),pin=join(folder,'museum-'+asset.sourceCommit+'.sha256');
-      const previous=readCache(pin,64)?.toString();
-      need(previous===undefined||/^[a-f0-9]{64}$/.test(previous),'The museum cache pin is invalid.','VISUAL_CACHE_CORRUPT');
       // CMA's web JPEG occasionally has a different metadata segment from
       // the recorded file (e.g. 1958.425). Allow a small bounded difference
       // on first fetch only. Pixel dimensions and subsequent hashes are exact.
       const tolerance=Math.min(65536,Math.floor(asset.bytes*.03));
-      let data=previous?readCache(join(folder,previous+'.bin'),MAX_IMAGE):null;
-      if(!data){
-        const result=await this.request(asset.downloadUrl,Math.min(MAX_IMAGE,asset.bytes+tolerance),'cma-download');
-        need(result.mediaType===asset.mediaType,'The museum raster type changed.');
-        data=result.data;
-      }
-      const hash=sha(data),size=inspectReferenceRaster(data,asset.mediaType);
-      need((!previous||hash===previous)&&Math.abs(data.length-asset.bytes)<=tolerance&&size.width===asset.width&&size.height===asset.height,'The museum image no longer matches its record.');
-      immutableWrite(join(folder,hash+'.bin'),data);
-      immutableWrite(pin,Buffer.from(hash));
-      this.remember(asset);
-      return {asset:{...asset,bytes:data.length,sha256:hash},data};
+      const result=await this.request(asset.downloadUrl,Math.min(MAX_IMAGE,asset.bytes+tolerance),'cma-download');
+      need(result.mediaType===asset.mediaType,'The museum raster type changed.');
+      return result.data;
     }
-    const path = join(this.directory, 'images', `${asset.originalSha1}.bin`);
-    let data = readCache(path, MAX_IMAGE);
-    if (!data) { const result = await this.request(asset.downloadUrl, asset.bytes, 'download'); need(result.mediaType === asset.mediaType, 'The downloaded image format changed.'); data = result.data; }
-    need(data.length === asset.bytes && sha(data, 'sha1') === asset.originalSha1, 'The original reference image no longer matches its source hash.', 'VISUAL_SOURCE_INVALID');
-    const size = inspectReferenceRaster(data, asset.mediaType); need(size.width === asset.width && size.height === asset.height, 'The reference image dimensions differ from its source.');
-    immutableWrite(path, data); this.remember(asset);
-    return { asset: { ...copy(asset), sha256: sha(data) }, data };
+    const result=await this.request(asset.downloadUrl,asset.bytes,'download');
+    need(result.mediaType===asset.mediaType,'The downloaded image format changed.');
+    return result.data;
   }
 }

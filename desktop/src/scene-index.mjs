@@ -46,11 +46,17 @@ async function graph(snap){
 async function dependencies(g,snap,t){
   if(!g.packages.has(t.id)){
     const sources=[];
-    const packagePath=t.package||root+'packages/'+t.id+'.dependencies.json';
+    const packagePath=t.package||(t.id==='city-gorvath-v1'&&t.source.blob==='a5bf1a5a935c006431621c9e55e16905927abe72'
+      ?root+'city-v1/gorvath.dependencies.json':root+'packages/'+t.id+'.dependencies.json');
     const data=await read(snap,g.paths,packagePath,sources);
     const matches=r=>!!r?.blob&&g.paths.get(r.path)?.gitBlob===r.blob;
     const deps=data?.shared_dependencies||[];
-    const ok=!!data&&data.template_id===t.id&&data.root?.path===t.source.path&&matches(data.root)&&deps.every(matches);
+    let ok=!!data&&data.template_id===t.id&&data.root?.path===t.source.path&&matches(data.root)&&deps.every(matches);
+    if(ok&&['city-harrowdelve-v1','city-gorvath-v1'].includes(t.id)){
+      const docs=await Promise.all([data.root,...deps].map(r=>snap.document(g.paths.get(r.path),true)));
+      ok=deps.length===5&&new Set(deps.map(r=>r.path)).size===5&&docs.every(d=>!!d.text?.trim());
+      if(t.id==='city-harrowdelve-v1')ok=ok&&!!data.localSupport&&docs.at(-1).text.includes('centerbridge-exchange');
+    }
     g.packages.set(t.id,{packagePath,source:sources[0],verified:ok,dependencies:ok?deps.map(d=>d.path):[]});
   }
   return g.packages.get(t.id);

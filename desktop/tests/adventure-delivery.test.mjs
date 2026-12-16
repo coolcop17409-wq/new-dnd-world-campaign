@@ -13,6 +13,8 @@ import {executeDMAdjudication} from '../src/dm-adjudication.mjs';
 import {adventureContext} from '../src/adventure-delivery.mjs';
 import {livingContext} from '../src/living-world.mjs';
 import {sceneLeads} from '../src/local-research.mjs';
+import {prepareSourceImport,sourceCampaignView} from '../src/campaign-import.mjs';
+import {sourceFixture} from './fixtures/source-import-fixture.mjs';
 
 const template='content/adventure-templates/city-v1/orsaven.md',templateId='city-orsaven-v1';
 const review=(id,expectedNextDue,nextDue,action='attempt')=>({kind:'review',id,action,expectedNextDue,nextDue});
@@ -29,13 +31,13 @@ const offer={kind:'quest',undertakingId:'guild-plan',id:'ferry',title:'The ferry
    status:'offered',offererId:'warden',terms:'No reward promised.'};
 const q=(status,expectedStatus)=>({kind:'quest',id:'ferry',status,expectedStatus});
 
-async function setup(t){
+async function setup(t,imported=false,archive=null){
   const root=mkdtempSync(join(tmpdir(),'adv-delivery-'));
   const store=new CampaignStore(root),content=loadBundledContent();
   t.after(()=>{store.close();rmSync(root,{recursive:true,force:true});});
   const worldRepository=new WorldRepository({cacheDir:join(root,'cache'),fetchImpl:async()=>{throw Error('Offline fixture');}});
   const service=new GameService({store,content,worldRepository,model:'synthetic',conversationMode:'open'});
-  const id=service.createCampaign({name:'Disposable',characterName:'Test',starterId:'fighter'}).id;
+  const id=imported?store.create(prepareSourceImport(archive??sourceFixture())).id:service.createCampaign({name:'Disposable',characterName:'Test',starterId:'fighter'}).id;
   const state=store.load(id),base=structuredClone(state);
   const request=store.beginRequest(id,{requestId:randomUUID(),expectedRevision:0,input:'Test',command:{kind:'chat',conversationVersion:1}});
   const snapshot=await worldRepository.open();
@@ -197,6 +199,27 @@ test('two hops require real elapsed time and a knowledgeable speaker before one 
 });
 
 
+for (const imported of [false,true]) test((imported?'imported':'new')+' refusal follows disclosed work across titles and messengers', async t=>{
+  const {run,here,ctx}=await setup(t,imported);
+  await run(npc('courier',here));
+  const {undertakingId,...local}=offer;
+  const job={...local,terms:'Watch the red barge. No payment.'};
+  await run(job);
+  await run(q('declined','offered'));
+  const alias={...job,id:'new-job',title:'Cargo safety',offererId:'courier',
+    terms:'  WATCH  the RED barge — no payment!',description:'A new name.'};
+  await assert.rejects(run({...alias,revisit:true}),/refusal/);
+  assert.ok(!ctx.state.known.quests.some(q=>q.id===alias.id));
+  await run({...alias,terms:'Count the blue sails. No payment.'});
+  await assert.rejects(run({...alias,expectedStatus:'offered'}),/refusal/);
+  await run({...local,id:'lost'});
+  await run({...q('declined','offered'),id:'lost'});
+  await assert.rejects(run({...local,id:'missing',title:'Lost boat'}),/refusal/);
+  await run({...local,id:'music',description:'Sing at the fair.'});
+  await run({...q('offered','declined'),revisit:true});
+  assert.equal(ctx.state.known.quests.find(q=>q.id===job.id).status,'offered');
+});
+
 test('tracked quest refusal suppresses candidate and needs fresh authority even with a new messenger',async t=>{
   const {run,ctx,now,lastId,context,service,reviews}=await setup(t);
   await run(start(now));
@@ -314,4 +337,471 @@ test('the private opening prompt distinguishes an informed companion from a byst
   assert.deepEqual(ctx.state,before);
   ctx.state.character.conditions=['deafened'];
   assert.equal((await context()).personal,undefined);
+});
+
+for(const imported of [false,true])test((imported?'imported':'new')+' closures survive a quiet scene and restart, one credit per source',async t=>{
+  const {ctx,run,context,here,lastId}=await setup(t,imported);
+  await run(npc('clerk',here));
+  for(const [id,status] of [['first','completed'],['second','failed'],['third','completed'],['other','active']]){
+    const {undertakingId,...plain}=offer;
+    await run({...plain,id,title:'Task '+id});
+    await run({...q('accepted','offered'),id});
+    await run({...q(status,'accepted'),id});
+  }
+  const blocked={kind:'defer_news',questId:'first',reason:'The family asked for privacy.',nextTrigger:'When the clerk reopens the quay.'};
+  await run(blocked);
+  await assert.rejects(run(blocked),/already recorded/);
+  await assert.rejects(run({...q('completed','completed'),id:'first'}));
+  ctx.state.scene.quiet=true;
+  const before=structuredClone(ctx.state);
+  assert.equal((await context()).closureNews.protected,true);
+  assert.deepEqual(ctx.state,before);
+  const dir=mkdtempSync(join(tmpdir(),'pending-news-'));
+  t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  const reopen=()=>{
+    const store=new CampaignStore(dir);
+    try{ctx.state.id=randomUUID();store.create(ctx.state);}
+    finally{store.close();}
+    const again=new CampaignStore(dir);
+    try{ctx.state=again.load(ctx.state.id);}
+    finally{again.close();}
+    ctx.request.requestId=randomUUID();
+  };
+  reopen();
+  const queue=(await context()).closureNews;
+  assert.deepEqual(queue.pending.map(r=>r.questId),['first','second','third']);
+  assert.equal(queue.pending[0].nextTrigger,blocked.nextTrigger);
+  assert.equal(queue.pending[0].reason,blocked.reason);
+  assert.ok(!JSON.stringify(ctx.state.known).includes(blocked.reason));
+  if(imported)assert.ok(!JSON.stringify(sourceCampaignView(ctx.state)).includes(blocked.reason));
+  delete ctx.state.scene.quiet;
+  const statement='The pass has reopened beyond the north ridge.';
+  await run({...speak('warden','clerk'),statement});
+  const sourceEventId=lastId();
+  const news={kind:'news',id:'ridge',sourceEventId,speakerId:'warden',locationId:here,statement,channel:'witness',arcQuestId:'other'};
+  await assert.rejects(run({...news,arcQuestId:'no-such-quest'}),/established storyline/);
+  await run(news);
+  await run({...news,id:'copy',speakerId:'clerk'});
+  assert.ok(!JSON.stringify(ctx.state.known).includes(statement));
+  assert.equal((await context()).closureNews.count,3);
+  await run({kind:'briefing',id:'ridge',speakerId:'warden'});
+  assert.equal((await context()).closureNews.count,2);
+  assert.equal(ctx.state.world.closureNews[0].delivery.sourceEventId,sourceEventId);
+  reopen();
+  await run({kind:'briefing',id:'copy',speakerId:'clerk'});
+  assert.equal((await context()).closureNews.count,2);
+  assert.ok(ctx.state.known.facts.some(f=>f.text===statement&&f.certainty==='reported'));
+  assert.ok(ctx.state.known.quests.some(q=>q.id==='other'&&q.status==='active'));
+});
+
+test('an imported local courier needs elapsed time and a present recipient, without taking over source schemes',async t=>{
+  const {run,here,ctx,now,lastId,service}=await setup(t,true);
+  const baseline=structuredClone(ctx.state.liveState);
+  await run(npc('scribe',here));
+  await run(npc('clerk',here));
+  await assert.rejects(run(start(now)),/owning domains/);
+  await run(speak('warden','scribe'));
+  await run({kind:'news',id:'petition',speakerId:'warden',sourceEventId:lastId(),channel:'witness',locationId:here,statement:'The ferry petition arrived.'});
+  await run({kind:'dispatch',id:'toward-quay',newsId:'petition',recipientId:'clerk',mode:'road',minutes:7});
+  const disclose={kind:'briefing',id:'petition',speakerId:'clerk'};
+  await assert.rejects(run(disclose),/informed speaker/);
+  await assert.rejects(run(review('toward-quay',now+7,null)),/earliest/);
+  await run(wait(7));
+  assert.equal(service.dueSchemes(ctx.state)[0].id,'toward-quay');
+  await run(review('toward-quay',now+7,null));
+  assert.ok(!JSON.stringify(ctx.state.known).includes('petition arrived'));
+  await run(disclose);
+  assert.ok(ctx.state.known.facts.some(f=>f.text==='The ferry petition arrived.'));
+  assert.deepEqual(ctx.state.liveState,baseline);
+});
+
+const personalWork=(actorId,now,triggerId,more={})=>({
+  ...start(now,{actorId,id:'private-search',scope:'companion',sector:'personal',template:undefined,templateId:undefined,triggerId}),
+  name:'PRIVATE missing book',goal:'Find the missing tide book',constraint:'Only one clerk can check the stacks',...more
+});
+const sayTo=(speakerId,recipient,statement)=>({kind:'dialogue',speakerId,statement,audienceIds:[recipient]});
+const hireVolunteer=async f=>{
+  const {run,ctx,here}=f;
+  await run({...npc('reed',here),motive:'PRIVATE find my missing book'});
+  const join={...sayTo('reed',ctx.state.character.id,'I would like to come with you.'),companion:'join'};
+  await assert.rejects(run(join),/verified statistics/);
+  await run({kind:'actor_stats',actorId:'reed',hp:{current:8,max:8},ac:11,speed:30,abilities:{str:10,dex:12,con:10,int:13,wis:12,cha:10}});
+  await run(join);
+  return 'reed';
+};
+const split=async(f,minutes=2)=>{
+  const {run,ctx,here}=f,s=ctx.state;
+  if(!s.known.locations.some(l=>l.id===here))s.known.locations.push({id:here,name:'Quay'});
+  s.known.locations.push({id:'ridge',name:'Ridge'});
+  const travel=(fromId,toId)=>run({kind:'travel',fromId,toId,minutes,actorIds:[ctx.state.character.id],
+    description:'I walk alone on the local path.'});
+  await travel(here,'ridge');
+  return ()=>travel('ridge',here);
+};
+
+for(const imported of [false,true]){
+  const label=imported?'imported':'new';
+  test(label+' companion pursues a private goal across a split, obstruction and reunion',async t=>{
+    const f=await setup(t,imported),{ctx,run,context,lastId,now,service,store,reviews}=f;
+    const id=imported?'mara':await hireVolunteer(f),player=ctx.state.character.id;
+    const original=structuredClone(ctx.state.liveState);
+    await run(sayTo('warden',id,'PRIVATE I saw your tide book on the upper shelf.'));
+    const trigger=lastId(),plan=personalWork(id,now,trigger);
+    assert.equal((await context()).personal.find(a=>a.id===id).privateLead.sourceEventId,trigger);
+    await run(plan);
+    await assert.rejects(run({...plan,id:'double'}),/existing commitment/);
+    const back=await split(f);
+    assert.equal((await context()).personal,undefined);
+    assert.equal((await context()).initiative.find(a=>a.id===id).canMeet,false);
+    await assert.rejects(run(wait(9)),/review is due in 8/);
+    await run(wait(8));
+    assert.equal(service.dueSchemes(ctx.state)[0].id,'private-search');
+    const due=now+10;
+    await run(review(plan.id,due,due+15));
+    const first=lastId();
+    await assert.rejects(run(review(plan.id,due,due+15)),/earliest/);
+    assert.equal(ctx.state.world.living.owners[0].progress,1);
+    await run(wait(15));
+    ctx.state.party.find(a=>a.id===id).conditions.push('unconscious');
+    await assert.rejects(run(review(plan.id,due+15,null)),/unavailable/);
+    await run(review(plan.id,due+15,due+30,'hold'));
+    assert.equal(ctx.state.world.living.owners[0].effort,2);
+    ctx.state.party.find(a=>a.id===id).conditions=[];
+    await run(wait(15));
+    const result=await run(review(plan.id,due+30,null));
+    assert.equal(result.status,'completed');
+    assert.equal(ctx.state.world.living.owners[0].development.eventId,result.eventId);
+    const disclose={...sayTo(id,player,'I found my tide book. Could you help me return it?'),developmentId:result.eventId};
+    await assert.rejects(run(disclose),/present speaking/);
+    const copy=store.create({...ctx.state,id:randomUUID()});
+    assert.doesNotMatch(JSON.stringify(service.view(copy.id)),/PRIVATE missing book|PRIVATE I saw|PRIVATE find my/);
+    ctx.state=store.load(copy.id);
+    await back();
+    assert.deepEqual((await context()).personal.find(a=>a.id===id).developments,[result.eventId]);
+    await assert.rejects(run({...disclose,developmentId:first}),/fresh development/);
+    await assert.rejects(run({...disclose,speakerId:'warden'}),/fresh development/);
+    ctx.state.scene.protected=true;
+    await assert.rejects(run(disclose),/compatible meeting/);
+    delete ctx.state.scene.protected;
+    assert.ok(!ctx.state.known.facts.some(row=>row.text.includes('my tide book')));
+    const question=await run({...disclose,askPlayer:true});
+    assert.equal(question.stopForDecision,true);
+    await assert.rejects(run(wait(1)),/player decision/);
+    ctx.evidence.outcomes=[]; // start the next reply at the same pause
+    await assert.rejects(run(disclose),/fresh development/);
+    assert.equal(ctx.state.known.facts.filter(row=>row.text===disclose.statement).length,1);
+    assert.equal(ctx.state.known.quests.length,0);
+    assert.equal(reviews.some(r=>r.kind==='companion-join'),!imported);
+    assert.deepEqual(ctx.state.liveState,original);
+  });
+
+  test(label+' unaccepted terms can lapse privately and require a genuine report',async t=>{
+    const f=await setup(t,imported),{ctx,run,context,lastId,now}=f;
+    const {undertakingId,...plain}=offer;
+    await run(plain);
+    const plan=personalWork('warden',now,lastId(),{scope:'local',storyId:offer.id,onCompletion:'withdraw',steps:1});
+    await run(plan);
+    const back=await split(f);
+    await run(wait(8));
+    const result=await run(review(plan.id,now+10,null));
+    assert.equal(result.withdrawnOffer,offer.id);
+    const pending=(await context()).storylines.review.find(r=>r.questId===offer.id);
+    assert.equal(pending.minutesSinceUpdate,10);
+    assert.equal(pending.termsLapsed,true);
+    assert.equal(ctx.state.known.quests[0].status,'offered');
+    await assert.rejects(run(q('accepted','offered')),/lapsed/);
+    await back();
+    await run({...sayTo('warden',ctx.state.character.id,'Another crew took the job. My offer is withdrawn.'),developmentId:result.eventId});
+    assert.equal(ctx.state.known.quests[0].status,'withdrawn');
+    await assert.rejects(run(q('accepted','withdrawn')),/silently reopened/);
+    assert.equal((await context()).storylines,undefined);
+    assert.equal(ctx.state.world.closureNews,undefined);
+  });
+}
+
+test('archived holder facts can ground a plan but private limits, refusals and another holder’s evidence cannot',async t=>{
+  const archive=sourceFixture({configure({state}){
+    state.domain_facts={
+      note:{kind:'npc_knowledge',visibility:'private',value:{holder:'mara',statement:'PRIVATE ink mark',learning_basis:'Inspected the page.'}},
+      limits:{kind:'npc_knowledge',visibility:'private',value:{holder:'mara',statement:'Do not infer.',learning_basis:'source_profile_limits'}},
+      other:{kind:'npc_knowledge',visibility:'private',value:{holder:'v',statement:'The trip',learning_basis:'Direct account'}},
+      job:{kind:'quest',visibility:'player_known',value:{arc:'Count the boats',status:'accepted'},disclosure:'Count the boats.'},
+      refused:{kind:'quest',visibility:'player_known',value:{arc:'Count the birds',status:'declined'},disclosure:'Pass on the bird count.'}
+    };
+  }});
+  const f=await setup(t,true,archive),{ctx,run,now,context}=f;
+  const quest=status=>ctx.state.known.quests.find(q=>q.status===status);
+  const activeId=quest('accepted').id;
+  const initial=structuredClone(ctx.state.known);
+  const plan=personalWork('mara',now,undefined,{storyId:activeId,knowledgeId:'note',steps:1});
+  assert.equal((await context()).initiative[0].knowledgeId,'note');
+  await assert.rejects(run({...plan,knowledgeId:'other'}),/held by this actor/);
+  await assert.rejects(run({...plan,knowledgeId:'limits'}),/Profile limits/);
+  await assert.rejects(run({...plan,storyId:quest('declined').id}),/Preserve refusals/);
+  await assert.rejects(run({...plan,storyId:'missing'}),/open storyline/);
+  await run(plan);
+  await split(f);
+  await run(wait(8));
+  const r=await run(review(plan.id,now+10,null));
+  const item=(await context()).storylines.review.find(o=>o.questId===activeId);
+  assert.equal(item.developmentId,r.eventId);
+  assert.equal(item.sinceImportOnly,true);
+  assert.equal(item.minutesSinceUpdate,10);
+  for(const key of ['facts','quests','actors'])assert.deepEqual(ctx.state.known[key],initial[key]);
+  assert.equal(quest('declined').description,'Pass on the bird count.');
+  assert.equal((await context()).personal,undefined);
+  assert.doesNotMatch(JSON.stringify(sourceCampaignView(ctx.state)),/PRIVATE ink mark|private-search/);
+  await assert.rejects(run({...plan,id:'repeat',nextDue:now+20}),/already initiated/);
+});
+
+test('consent, a private companion roll and a voluntary local departure preserve agency',async t=>{
+  const f=await setup(t),{ctx,run,service,now,lastId}=f;
+  const auth=service.authorizeDMOperation;
+  service.authorizeDMOperation=async()=>{throw Error('No invitation');};
+  await assert.rejects(hireVolunteer(f),/No invitation/);
+  assert.equal(ctx.state.party.length,0);
+  service.authorizeDMOperation=auth;
+  const agree={...sayTo('reed','hero','I will help with the records.'),companion:'join'};
+  await run(agree);
+  await run(sayTo('warden','hero','This concerns the archives.'));
+  await assert.rejects(run(personalWork('reed',now,lastId())),/personally witnessed/);
+  await run(sayTo('warden','reed','The archives will shut at dusk.'));
+  const plan=personalWork('reed',now,lastId(),{effort:1,steps:1,check:{dc:60,modifier:0}});
+  await run(plan);
+  await run(wait(10));
+  const r=await run(review(plan.id,now+10,null));
+  assert.equal(r.roll.visibility,'dm');
+  assert.equal(r.status,'exhausted');
+  assert.equal(r.progress,0);
+  assert.equal(ctx.evidence.rolls.length,1);
+  await assert.rejects(run(review(plan.id,now+10,null)));
+  assert.equal(ctx.evidence.rolls.length,1);
+  await run({...sayTo('reed','hero','I will remain here.'),companion:'leave'});
+  assert.equal(ctx.state.party.length,0);
+  assert.equal(ctx.state.world.actors.filter(a=>a.id==='reed').length,1);
+  assert.equal(ctx.state.world.actors.find(a=>a.id==='reed').knowledge.at(-1).sourceEventId,r.eventId);
+});
+
+for(const imported of [false,true])test((imported?'imported':'new')+' story plan cannot revoke accepted terms or reopen a refusal',async t=>{
+  for(const choice of ['accepted','declined']){
+    const f=await setup(t,imported),{ctx,run,lastId,now,context}=f;
+    const {undertakingId,...plain}=offer;
+    await run(plain);
+    const plan=personalWork('warden',now,lastId(),{scope:'local',storyId:'ferry',onCompletion:'withdraw',steps:1});
+    await run(plan);
+    await run(q(choice,'offered'));
+    await split(f);
+    await run(wait(8));
+    const r=await run(review(plan.id,now+10,null));
+    assert.equal(r.withdrawnOffer,undefined);
+    assert.equal(ctx.state.known.quests[0].status,choice);
+    if(choice==='declined')assert.equal((await context()).storylines,undefined);
+    assert.equal(ctx.state.world.closureNews,undefined);
+  }
+});
+
+test('a missed opening needs real contact, preserves the reason and follows the plan while the player is away',async t=>{
+  const f=await setup(t),{ctx,run,now,context,lastId}=f;
+  await run(start(now,{steps:1}));
+  await run(opening);
+  await run(speak('warden','hero'));
+  const missed={kind:'opportunity',id:'guild-plan',stage:'missed',eventId:lastId(),nextTrigger:'Evening bell'};
+  ctx.state.scene.quiet=true;
+  await assert.rejects(run(missed),/quiet or protected/);
+  delete ctx.state.scene.quiet;
+  await run(missed);
+  await split(f);
+  await run(wait(8));
+  await run(review('guild-plan',now+10,null));
+  const snapshot=structuredClone(ctx.state);
+  const lead=(await context()).storylines.review[0];
+  assert.equal(lead.reason,'Disposable local test.');
+  assert.equal(lead.nextTrigger,'Evening bell');
+  assert.equal(lead.state,'completed');
+  assert.equal(lead.status,'eligible');
+  assert.equal(lead.missed,1);
+  assert.equal((await context()).local.length,0);
+  assert.deepEqual(ctx.state,snapshot);
+  assert.equal(ctx.state.known.quests.length,0);
+});
+
+for(const imported of [false,true])test((imported?'imported':'new')+' away review saves once in chat and stays private after export, reload and retry',async t=>{
+  const f=await setup(t,imported),{ctx,store,service,now,run,lastId}=f;
+  const companion=imported?'mara':await hireVolunteer(f);
+  await run(sayTo('warden',companion,'PRIVATE the keeper has a duplicate.'));
+  const trigger=lastId();
+  await split(f);
+  const id=store.create({...ctx.state,id:randomUUID()}).id;
+  const requestId=randomUUID();
+  const tool=(name,args)=>({id:randomUUID(),name,namespace:'game',arguments:args});
+  const record=(event,operationId=randomUUID())=>tool('record_fiction',{
+    operationId,eventJson:JSON.stringify(event),sourceRefs:[],basis:'The clerk has time to check the register while the player is away.'});
+  const plan=personalWork(companion,now,trigger,{steps:1});
+  const queue=[[record(plan),record(wait(8))],
+    [record(review(plan.id,now+10,null),'resolve'),tool('finish_turn',{changed:true,pendingDecision:'Where next?'})],[]];
+  service.provider={async respond(req){
+    for(const row of req.input.filter(item=>item.type==='function_call_output')){
+      const answer=JSON.parse(row.output);
+      assert.notEqual(answer.ok,false,answer.message);
+    }
+    const toolCalls=queue.shift();
+    assert.ok(toolCalls);
+    return {id:randomUUID(),toolCalls,text:toolCalls.length?'':'Eight minutes pass on the ridge.',
+      output:toolCalls.map(c=>({type:'function_call',call_id:c.id,name:c.name,arguments:JSON.stringify(c.arguments)}))};
+  }};
+  const view=await service.submit({campaignId:id,requestId,expectedRevision:0,input:'I wait eight minutes on the ridge.'});
+  const secret=/PRIVATE|private-search|check the register/;
+  assert.doesNotMatch(JSON.stringify(view),secret);
+  assert.equal(store.load(id).world.living.owners[0].development.eventId,requestId+':resolve');
+  assert.equal((await service.retry({campaignId:id,requestId})).revision,1);
+  assert.equal(store.events(id).length,1);
+  const dir=mkdtempSync(join(tmpdir(),'companion-away-'));
+  t.after(()=>rmSync(dir,{recursive:true,force:true}));
+  const file=join(dir,'away.sdndsave');
+  store.exportCampaign(id,file);
+  const restored=store.importCampaign(file);
+  const saved=store.load(restored.id);
+  assert.equal(saved.world.living.owners[0].progress,1);
+  assert.equal(saved.world.living.owners[0].status,'completed');
+  assert.equal(saved.world.living.ledger.filter(r=>r.action==='attempt').length,1);
+  assert.doesNotMatch(JSON.stringify(service.view(restored.id)),secret);
+  assert.equal(saved.clock.day*1440+saved.clock.minute,now+10);
+});
+
+test('a recruited companion chooses each leg and a missed opening cannot be inferred from protected speech',async t=>{
+  const f=await setup(t),{ctx,here,run,now,lastId,context}=f;
+  await hireVolunteer(f);
+  await run(start(now));
+  await run(opening);
+  ctx.state.scene.quiet=true;
+  await run(speak('warden','hero'));
+  const contact=lastId();
+  delete ctx.state.scene.quiet;
+  await assert.rejects(run({kind:'opportunity',id:'guild-plan',stage:'missed',eventId:contact,nextTrigger:'Evening bell'}),/conversation/);
+  assert.equal((await context()).local[0].reviewContact,undefined);
+  ctx.state.known.locations.push({id:'pier',name:'Pier'});
+  const step={kind:'travel',fromId:here,toId:'pier',description:'Walk to the pier.',minutes:2,actorIds:['hero','reed']};
+  await assert.rejects(run(step),/willing to travel this leg/);
+  await run({kind:'relationship',fromId:'reed',toId:'hero',disposition:'I will come this far.',public:true,
+    agreement:{kind:'travel',destinationId:'pier'}});
+  await run(step);
+  assert.equal(ctx.state.party[0].locationId,'pier');
+  assert.equal(ctx.state.world.localAgreements['reed:travel'],undefined);
+});
+
+test('an imported companion opening can be introduced and refused without importing a template or changing a source scheme',async t=>{
+  const f=await setup(t,true),{ctx,now,lastId,context,run}=f;
+  const baseline=structuredClone(ctx.state.campaignDomains.schemes);
+  await run(sayTo('warden','mara','The tide record is missing.'));
+  const personal=personalWork('mara',now,lastId());
+  await run(personal);
+  await run({...opening,id:personal.id});
+  await run(sayTo('mara','v','I need help finding the tide record.'));
+  assert.equal((await context()).localOpenings[0].reviewContact,lastId());
+  await run({kind:'opportunity',id:personal.id,stage:'introduced',eventId:lastId()});
+  await run({...offer,undertakingId:personal.id,offererId:'mara'});
+  await run(q('declined','offered'));
+  assert.equal((await context()).refused[0].id,'ferry');
+  assert.equal((await context()).localOpenings,undefined);
+  await run(wait(10));
+  await run(review(personal.id,now+10,now+25));
+  assert.equal(ctx.state.known.quests[0].status,'declined');
+  assert.deepEqual(ctx.state.campaignDomains.schemes,baseline);
+});
+
+test('a credible courier can deliver a privately withdrawn offer to the player without the absent lead',async t=>{
+  const f=await setup(t,true),{ctx,now,lastId,run}=f;
+  const {undertakingId,...plain}=offer;
+  await run(plain);
+  const job=personalWork('warden',now,lastId(),{scope:'local',storyId:offer.id,steps:1,onCompletion:'withdraw'});
+  await run(job);
+  await split(f);
+  await run(npc('courier','ridge'));
+  await run(wait(8));
+  const r=await run(review(job.id,now+10,null));
+  const news={kind:'news',id:'change',sourceEventId:r.eventId,speakerId:'warden',arcQuestId:offer.id,channel:'witness',
+    locationId:f.here,statement:'The warden has withdrawn the ferry job.'};
+  await run(news);
+  await run({kind:'dispatch',id:'express',newsId:'change',recipientId:'courier',mode:'road',minutes:4});
+  await run(wait(4));
+  await run(review('express',now+14,null));
+  assert.equal(ctx.state.known.quests[0].status,'offered');
+  await run({kind:'briefing',id:'change',speakerId:'courier'});
+  assert.equal(ctx.state.known.quests[0].status,'withdrawn');
+  assert.equal(ctx.state.known.facts.at(-1).certainty,'reported');
+  assert.equal(ctx.state.known.facts.at(-1).speakerId,'courier');
+});
+
+for(const imported of [false,true])test((imported?'imported':'new')+' neglect clock rotates blocked stories, rechecks changes and never postpones a real deadline',async t=>{
+  const f=await setup(t,imported),{ctx,run,now,context,lastId,store}=f;
+  const {undertakingId,...plain}=offer;
+  for(let i=0;i<7;i++)await run({...plain,id:'job-'+i,title:'Book '+i});
+  const plan=personalWork('warden',now,lastId(),{scope:'local',storyId:'job-6',steps:1,onCompletion:'withdraw'});
+  await run(plan);
+  await run(wait(1));
+  const leads=async()=> (await context()).storylines;
+  assert.equal((await leads()).count,7);
+  const defer={kind:'defer_story',questId:'job-0',expectedStatus:'offered',reason:'PRIVATE ferry is blocked',nextTrigger:'Check at the next crossing.',nextCheck:now+6};
+  await assert.rejects(run({...defer,nextCheck:now}),/future review/);
+  await run(defer);
+  await assert.rejects(run(defer),/pending reminder/);
+  assert.ok((await leads()).review.some(r=>r.questId==='job-6'));
+  await run({...defer,questId:'job-1'});
+  await run({...defer,questId:'job-6',nextCheck:now+40});
+  assert.equal((await leads()).postponed,3);
+  const copy=store.create({...ctx.state,id:randomUUID()});
+  ctx.state=store.load(copy.id);
+  assert.equal((await leads()).nextCheck,now+6);
+  await run({...q('accepted','offered'),id:'job-1'});
+  assert.equal((await leads()).postponed,2);
+  await run(wait(6));
+  assert.equal((await leads()).review[0].reason,defer.reason);
+  assert.equal((await leads()).review[0].reviewDue,now+6);
+  await assert.rejects(run(wait(4)),/due in 3/);
+  await run(wait(3));
+  await run(review(plan.id,now+10,null));
+  assert.equal((await leads()).review[0].termsLapsed,true);
+  assert.equal((await leads()).postponed,undefined);
+  assert.doesNotMatch(JSON.stringify(ctx.state.known),/PRIVATE ferry/);
+});
+
+test('all pinned template packages resolve and the two reviewed cities expose usable neutral text only',async t=>{
+  const {adventureCatalogue}=await import('../src/scene-index.mjs');
+  const {ctx}=await setup(t);
+  const snap=ctx.worldSnapshot,registry=await adventureCatalogue(snap);
+  assert.equal(registry.templates.length,123);
+  for(const candidate of registry.templates){
+    const p=await registry.packageFor(candidate);
+    assert.equal(p.verified,true,candidate.id);
+    if(!['city-harrowdelve-v1','city-gorvath-v1'].includes(candidate.id))continue;
+    for(const path of [p.packagePath,candidate.source.path,...p.dependencies]){
+      assert.ok(!path.includes('companion-v1'));
+      const doc=await snap.document(registry.entries.get(path),true);
+      assert.ok(doc.text.trim().length>100);
+      if(path===p.packagePath&&candidate.id==='city-harrowdelve-v1'){
+        assert.match(doc.text,/Centerbridge Exchange/);
+        assert.doesNotMatch(doc.text,/mara-convergence|companion-v1/);
+      }
+    }
+  }
+});
+
+test('Orsaven routine leads follow verified access and local decisions without seeding another save',async t=>{
+  const {quayPilot,simulationStatus}=await import('../src/simulation-status.mjs');
+  const {ctx}=await setup(t);
+  const a=ctx.state,b=structuredClone(a),before=structuredClone(b);
+  const initial=quayPilot(a);
+  assert.equal(initial.route.minutes,5);
+  assert.ok(initial.leads.some(r=>r.id==='nessa-reed'));
+  assert.ok(initial.leads.some(r=>r.id==='orlan-voss'));
+  assert.ok(initial.leads.some(r=>r.id==='tammel-vane'));
+  a.world.actors.find(r=>r.id==='tammel-vane').absent=true;
+  assert.ok(!quayPilot(a).leads.some(r=>r.id==='tammel-vane'));
+  a.world.routeAccess={[initial.route.from+'->'+initial.route.to]:{blocked:true}};
+  assert.equal(quayPilot(a),undefined);
+  assert.deepEqual(quayPilot(b),initial);
+  assert.deepEqual(b,before);
+  assert.equal(quayPilot({...b,sourceImport:{}}),undefined);
+  b.world.schemes=[{id:'later',nextDue:8012},{id:'sooner',nextDue:7121}];
+  assert.equal(simulationStatus(b).nextReview,7121);
 });

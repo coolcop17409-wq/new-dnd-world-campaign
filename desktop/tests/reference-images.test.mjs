@@ -1,11 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { mkdtempSync, rmSync, readFileSync, writeFileSync, symlinkSync } from 'node:fs';
+import { mkdtempSync, rmSync, readFileSync, writeFileSync, symlinkSync, mkdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { deflateSync } from 'node:zlib';
 import { ReferenceImages, inspectReferenceRaster } from '../src/reference-images.mjs';
+import { CampaignStore } from '../src/store.mjs';
 
 const digest = (data, algorithm = 'sha256') => createHash(algorithm).update(data).digest('hex');
 function crc(data) { let n = 0xffffffff; for (const byte of data) { n ^= byte; for (let i = 0; i < 8; i++) n = n >>> 1 ^ (n & 1 ? 0xedb88320 : 0); } return (n ^ 0xffffffff) >>> 0; }
@@ -29,12 +30,50 @@ test('public image search uses exact read-only Commons API and sanitizes attribu
   for (const call of f.calls) { assert.equal(call.options.method, 'GET'); assert.equal(call.options.redirect, 'error'); assert.equal(call.options.headers.Authorization, undefined); }
 });
 
-test('downloaded image can reopen offline and pinned descriptors work after portable transfer to an empty cache', async t => {
-  const f = fixture(t), [asset] = (await f.service.search('castle')).results; await f.service.load(asset.id);
+test('only metadata survives restart and a portable source can be fetched online', async t => {
+  const f = fixture(t), [asset] = (await f.service.search('castle')).results;
+  const {asset:pinned}=await f.service.load(asset.id);
+  assert.equal(existsSync(join(f.directory,'cache','images')),false);
   const offline = new ReferenceImages({ cacheDir: join(f.directory, 'cache'), fetchImpl: () => { throw new Error('No network'); } });
-  assert.equal(offline.get(asset.id).id, asset.id); assert.deepEqual((await offline.load(asset.id)).data, PNG);
+  assert.equal(offline.get(asset.id).id, asset.id); await assert.rejects(offline.load(asset.id),{code:'VISUAL_NETWORK'});
   const transferred = new ReferenceImages({ cacheDir: join(f.directory, 'portable'), fetchImpl: f.fetchImpl });
-  assert.equal(transferred.get(asset.id), null); assert.deepEqual((await transferred.load(asset.id, asset)).data, PNG);
+  assert.equal(transferred.get(asset.id), null); assert.deepEqual((await transferred.load(asset.id,pinned)).data,PNG);
+  await assert.rejects(transferred.load(asset.id,{...pinned,sha256:'0'.repeat(64)}),{code:'VISUAL_SOURCE_INVALID'});
+  await assert.rejects(transferred.load(asset.id,{...pinned,streamUrl:'https://localhost/file.png'}),{code:'VISUAL_SOURCE_INVALID'});
+});
+
+test('legacy artwork conversion verifies the remote bytes, rolls back failures and preserves campaign history',async t=>{
+  let store;
+  t.after(()=>store?.close());
+  const f=fixture(t), [candidate]=(await f.service.search('castle')).results;
+  const asset={...candidate,sha256:digest(PNG)};
+  store=new CampaignStore(f.directory);
+  store.create({schemaVersion:1,id:'one',name:'Legacy',revision:0});
+  store.beginRequest('one',{requestId:'old',expectedRevision:0,input:'Look at the castle'});
+  store.commit('one',{requestId:'old',expectedRevision:0,state:{...store.load('one'),revision:1},evidence:{},assistant:'A tower.'});
+  store.putMedia('one',{asset,data:PNG});
+  const previous=store._exportPayload('one');
+  const migrate=images=>store.streamLegacyReferences('one',images);
+  await assert.rejects(migrate({get:()=>null}),{code:'MEDIA_MISSING'});
+  await assert.rejects(migrate({get:()=>candidate,load:async()=>({data:Buffer.from('wrong')})}),{code:'MEDIA_INTEGRITY'});
+  store.failureHook=()=>{throw Error('interrupted');};
+  await assert.rejects(migrate(f.service),{code:'STORE_FAILURE'});
+  store.failureHook=null;
+  assert.deepEqual(store._exportPayload('one'),previous);
+  assert.equal(await migrate(f.service),1);
+  assert.equal(await migrate(f.service),0);
+  const {media_assets,...current}=store._exportPayload('one');
+  assert.deepEqual({...current,media_assets:previous.media_assets},previous);
+  assert.equal(media_assets[0].data_base64,'');
+  assert.throws(()=>store.db.exec("UPDATE media_assets SET data_base64=''"),/immutable/);
+  const saved=store.getMedia('one',digest(PNG));
+  assert.equal(saved.data,null);
+  let calls=0;
+  const fresh=new ReferenceImages({cacheDir:join(f.directory,'fresh'),fetchImpl:(...args)=>++calls===1?new Response(null,{status:503}):f.fetchImpl(...args)});
+  assert.deepEqual((await fresh.load(asset.id,saved.asset)).data,PNG);
+  assert.equal(calls,2);
+  store.deleteCampaign('one',1);
+  assert.equal(store.db.prepare('SELECT count(*) AS n FROM media_assets').get().n,0);
 });
 
 test('unsafe URLs, unsupported image formats, AI labels and missing license cannot become image candidates', async t => {
@@ -71,12 +110,16 @@ test('pinned descriptor cannot change identity or substitute an unapproved origi
   assert.equal(f.calls.length, 1); await assert.rejects(f.service.load('file:///tmp/a'));
 });
 
-test('cache byte corruption and symlink replacement fail closed without returning another local file', async t => {
-  const f = fixture(t), [asset] = (await f.service.search('castle')).results; await f.service.load(asset.id);
+test('legacy image cache files and symlinks are neither used nor overwritten', async t => {
+  const f = fixture(t), [asset] = (await f.service.search('castle')).results;
+  mkdirSync(join(f.directory,'cache','images'));
   const path = join(f.directory, 'cache', 'images', `${asset.originalSha1}.bin`); writeFileSync(path, Buffer.from('wrong image'));
-  await assert.rejects(f.service.load(asset.id), { code: 'VISUAL_SOURCE_INVALID' });
+  assert.deepEqual((await f.service.load(asset.id)).data,PNG);
+  assert.equal(readFileSync(path,'utf8'),'wrong image');
   const outside = join(f.directory, 'private.txt'); writeFileSync(outside, 'private contents'); rmSync(path); symlinkSync(outside, path);
-  await assert.rejects(f.service.load(asset.id), { code: 'VISUAL_CACHE_UNSAFE' }); assert.equal(readFileSync(outside, 'utf8'), 'private contents');
+  const fresh=new ReferenceImages({cacheDir:join(f.directory,'cache'),fetchImpl:f.fetchImpl});
+  assert.deepEqual((await fresh.load(asset.id)).data,PNG);
+  assert.equal(readFileSync(outside,'utf8'),'private contents');
 });
 
 test('search metadata cannot redirect downloads and response redirects are rejected', async t => {

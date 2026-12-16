@@ -1,4 +1,5 @@
 import {rollTotal} from './mechanics-v5.mjs';
+import {tiredRoll} from './travel-exposure.mjs';
 import {randomInt,createHash} from 'node:crypto';
 const copy=value=>structuredClone(value);
 const integer=(value,min,max)=>Number.isSafeInteger(value)&&value>=min&&value<=max;
@@ -10,7 +11,7 @@ export function drawOpenDice(service,ctx,operationId,purpose,{actorId,sides,coun
   const actor=[ctx.state.character,...ctx.state.party,...ctx.state.world.actors].find(row=>row.id===actorId);
   need(actor&&typeof operationId==='string'&&operationId.length>0&&typeof purpose==='string'&&purpose.length>0,'Dice need an actual actor, operation and purpose.');
   need(['normal','advantage','disadvantage'].includes(mode)&&['public','dm'].includes(visibility),'Invalid dice mode or visibility.');
-  const armorDisadvantage=sides===20&&((actor.castingBlockedByArmor===true&&['str','dex'].includes(ability))||(purpose==='check-stealth'&&actor.inventory?.some(item=>item.equipped&&item.stealthDisadvantage)));
+  const armorDisadvantage=sides===20&&(tiredRoll(actor,purpose,ability)||(actor.castingBlockedByArmor===true&&['str','dex'].includes(ability))||(purpose==='check-stealth'&&actor.inventory?.some(item=>item.equipped&&item.stealthDisadvantage)));
   const conditions=(actor.conditions||[]).map(condition=>typeof condition==='string'?condition:condition.kind||condition.id||condition.name);
   const dodgeSave=sides===20&&ability==='dex'&&/save/i.test(purpose)&&actor.effects?.some(effect=>effect.id==='dodge')&&actor.hp?.current>0&&actor.speed>0&&!conditions.some(condition=>['grappled','restrained','incapacitated','paralyzed','petrified','stunned','unconscious'].includes(condition));
   if(armorDisadvantage||dodgeSave){const advantage=mode==='advantage'||dodgeSave,disadvantage=mode==='disadvantage'||armorDisadvantage;mode=advantage===disadvantage?'normal':advantage?'advantage':'disadvantage';count=mode==='normal'?1:2;}

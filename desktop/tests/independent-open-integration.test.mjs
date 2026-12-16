@@ -50,6 +50,58 @@ function fixture(t, rounds, { decision, imported = false } = {}) {
 }
 const submit = (game, id, input, requestId = randomUUID(), onDelta = () => {}) => game.submit({ campaignId: id, expectedRevision: game.store.load(id).revision, requestId, input }, onDelta);
 
+const sceneBatch=(...items)=>call('record_scene',{narration:null,events:items.map(item=>item.arguments),pendingDecision:'Where next?'});
+test('a routine verified scene can finish in a single DM round with independent authority',async t=>{
+  const f=fixture(t,[]),before=f.store.load(f.id);
+  const call=sceneBatch(fiction('pause',{kind:'time',minutes:5,description:'Watch the light change for five minutes.'}));
+  call.arguments.narration='For five minutes the light shifts across the water. Where next?';
+  f.provider.rounds.push(response([call]));
+  await submit(f.game,f.id,'I stay here for five minutes watching the light.');
+  assert.equal(f.store.load(f.id).clock.minute,before.clock.minute+5);
+  assert.equal(f.store.history(f.id,10).at(-1).content,call.arguments.narration);
+  assert.equal(f.provider.calls.filter(r=>r.tools[0]?.name!=='review_player_authority').length,1);
+  assert.equal(f.provider.calls.filter(r=>r.tools[0]?.name==='review_player_authority').length,1);
+});
+test('one scene round preserves individual authority, mutation receipts, the next choice and retry',async t=>{
+  const f=fixture(t,[]),s=f.store.load(f.id),id='walk-batch';
+  const places=fiction('place',{kind:'location',id:'park',name:'Park',description:'A quiet public garden.',localFiction:true});
+  const walk=fiction('walk',{kind:'travel',fromId:s.scene.locationId||s.scene.id,toId:'park',minutes:5,
+    actorIds:[s.character.id],description:'Walk across the square.'});
+  const see=fiction('see',{kind:'discovery',subject:'location',id:'park',text:'The public sign gives directions to the park.'});
+  f.provider.rounds.push(response([sceneBatch(places,see,walk)]),new Error('Disconnect after staging'));
+  await assert.rejects(submit(f.game,f.id,'I walk to the park.',id));
+  assert.equal(f.store.load(f.id).revision,0);
+  f.provider.rounds.push(r=>{
+    const result=JSON.parse(r.input.find(i=>i.type==='function_call_output').output);
+    assert.equal(result.finished,true,JSON.stringify(result));
+    assert.equal(result.results.length,4);
+    return response([],'You reach the quiet park.');
+  });
+  await f.game.retry({campaignId:f.id,requestId:id});
+  const after=f.store.load(f.id);
+  assert.equal(after.revision,1);
+  assert.equal(after.clock.minute,s.clock.minute+5);
+  assert.equal(after.pendingDecision,'Where next?');
+  assert.equal(f.provider.calls.filter(r=>r.tools[0]?.name==='review_player_authority').length,1);
+});
+test('a rejected scene step skips the remaining work and never finishes it silently',async t=>{
+  const f=fixture(t,[],{decision:'clarify'}),s=f.store.load(f.id);
+  const walk=fiction('walk',{kind:'travel',fromId:s.scene.locationId||s.scene.id,toId:'park',minutes:5,
+    actorIds:[s.character.id],description:'Walk to the park.'});
+  const draft=sceneBatch(walk,fiction('forbidden',{kind:'location',id:'park',name:'Park',description:'A park.',localFiction:true}));
+  draft.arguments.narration='The park gate shuts behind you.';
+  f.provider.rounds.push(response([draft]),
+    r=>{
+      const outcome=JSON.parse(r.input.at(-1).output);
+      assert.equal(outcome.results[0].ok,false);
+      assert.equal(outcome.unapplied,2);
+      assert.equal(outcome.finished,false);
+      return response([],'Which place do you mean?');
+    });
+  await submit(f.game,f.id,'Can I walk there?');
+  assert.deepEqual(f.store.load(f.id),s);
+});
+
 test('novel raw chat reaches one direct DM without parser or narrator and displays only committed text', async t => {
   const words = 'What would happen if I tried to whistle the tune backwards while watching the rain?';
   const { game, provider, store, id } = fixture(t, [request => { assert.equal(request.input.at(-1).content, words); return response([], 'You can try; the rain offers no opinion yet.'); }]);

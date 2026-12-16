@@ -16,12 +16,12 @@ export function speciesSupplementRequirements({ species, level, abilities, catal
   const addProf = name => { if (!proficiencies.includes(name)) proficiencies.push(name); };
   const record = (id, name, selections, extra = {}) => features.push({ id: `species-${species.id}-${id}`, name, source: [species.source, species.page != null ? `p. ${species.page}` : null].filter(Boolean).join(', '), level: 1, description: `Selected: ${selections.join(', ')}.`, selections: [...selections], automation: 'reference', supported: false, ...extra });
   function skillChoice(id, name, count) {
-    const selected = group(`species.${id}`, name, 'skill', count, skillIds.filter(s => !skills.has(s)));
+    const selected = group(`species.${id}`, name, 'skill', count, skillIds.filter(s => !skills.has(s)), {allOptions:skillIds});
     selected.forEach(s => skills.add(s)); record(id, name, selected);
   }
   function weaponToolChoice(id, name, count) {
     const options = [...toolIds.filter(t => !tools.has(t)).map(t => ({ id: `tool:${t}`, name: t })), ...weapons.filter(w => !proficiencies.some(p => slug(p) === slug(w.name))).map(w => ({ id: `weapon:${w.id}`, name: w.name }))];
-    const selected = group(`species.${id}`, name, 'feature-choice', count, options);
+    const selected = group(`species.${id}`, name, 'feature-choice', count, options, {allOptions:toolIds.map(t=>({id:'tool:'+t,name:t}))});
     for (const id of selected) {
       if (id.startsWith('tool:')) { const tool = id.slice(5); tools.add(tool); addProf(tool); }
       else { const weapon = weapons.find(w => `weapon:${w.id}` === id); if (weapon) addProf(weapon.name); }
@@ -63,9 +63,9 @@ export function speciesSupplementRequirements({ species, level, abilities, catal
   if (species.id === 'gith-githyanki-mtf') {
     const selected = group('species.decadent-mastery.kind', 'Decadent Mastery: skill or tool', 'feature-choice', 1, ['skill', 'tool']);
     if (selected[0] === 'skill') skillChoice('decadent-mastery.skill', 'Decadent Mastery: skill', 1);
-    if (selected[0] === 'tool') { const picked = group('species.decadent-mastery.tool', 'Decadent Mastery: tool', 'tool', 1, toolIds.filter(t => !tools.has(t))); picked.forEach(t => { tools.add(t); addProf(t); }); record('decadent-mastery', 'Decadent Mastery', picked); }
+    if (selected[0] === 'tool') { const picked = group('species.decadent-mastery.tool', 'Decadent Mastery: tool', 'tool', 1, toolIds.filter(t => !tools.has(t)), {allOptions:toolIds}); picked.forEach(t => { tools.add(t); addProf(t); }); record('decadent-mastery', 'Decadent Mastery', picked); }
     const languageIds = list(catalog.languages).map(x => typeof x === 'string' ? x : x.id);
-    const language = group('species.decadent-mastery.language', 'Decadent Mastery: language', 'language', 1, languageIds.filter(l => !languages.has(l)));
+    const language = group('species.decadent-mastery.language', 'Decadent Mastery: language', 'language', 1, languageIds.filter(l => !languages.has(l)), {allOptions:languageIds});
     language.forEach(l => languages.add(l));
   }
   return { features, resources, speeds, naturalAttacks, acBonusWithoutHeavyArmor };

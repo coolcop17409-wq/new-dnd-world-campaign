@@ -101,7 +101,9 @@ export function JournalReference({ view, children }: { view: Row; children:React
               {(quest.terms || quest.offeredTerms) && (
                 <div className="quest-terms">
                   <strong>
-                    {quest.terms ? "Accepted terms" : "Offered terms"}
+                    {quest.status === "declined" ? "Declined terms"
+                      : ["accepted", "active", "completed", "failed"].includes(quest.status)
+                        ? "Accepted terms" : "Offered terms"}
                   </strong>
                   <p>{quest.terms || quest.offeredTerms}</p>
                 </div>
@@ -126,4 +128,23 @@ export function JournalReference({ view, children }: { view: Row; children:React
       )}
     </div>
   ;
+}
+
+import {PlayPreferences} from './OpeningReader';
+import {defaultPreferences,type Preferences} from '../opening-choice-v3.mjs';
+export function JournalLimits({view,save}:{view:Row,save:(update:Row)=>Promise<void>}){
+  const [p,change]=useState<Preferences>(view.preferences?.play??defaultPreferences());
+  const intro=view.introduction;
+  return <details className="edition-three world-reread">
+    <summary>Your goals and limits</summary>
+    <p>These settings apply to future play. Past events and your opening stay as played.</p>
+    <PlayPreferences value={p} change={change}/>
+    {intro.threads.map((t:Row)=><label className="approval" key={t.id}>
+      <input type="checkbox" checked={!p.retired.includes(t.id)}
+        onChange={e=>change({...p,retired:e.target.checked?p.retired.filter(k=>k!==t.id):[...p.retired,t.id]})}/>
+      Keep in play · {t.meaning}</label>)}
+    <button type="button" className="world-classic" onClick={()=>save({play:p})}>Save future preferences</button>
+    <details><summary>{intro.title} · Your first decision</summary><p className="premise">{intro.scene}</p>{intro.decision}</details>
+    {intro.journal.map((e:Row,i:number)=><p key={i}>Day {e.at.day} · {e.description}{e.paid&&' · Received '+e.paid.gp+' gp'}</p>)}
+  </details>;
 }

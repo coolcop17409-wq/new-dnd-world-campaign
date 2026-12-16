@@ -77,6 +77,45 @@ function fixture(t, { rounds = [], delegateDice = true } = {}) {
     counts: () => ({ builds, preparations, lookups, mutations }) };
 }
 
+test('a missing finish keeps a private draft for validation only across successful completion',async t=>{
+  for(const extra of [false,true]){
+    const original='The bell rings.',replacement='The bell rings twice.';
+    const event=n=>call('record',{operationId:'ring-'+n,event:'A bell rings.'});
+    const f=fixture(t,{rounds:[response('',[event(1)]),response(original),
+      response('',[...(extra?[event(2)]:[]),finish('What next?')]),...(extra?[response(replacement)]:[])]});
+    const checked=[];
+    await f.invoke(f.begin('Listen.'),{
+      buildContext:async ctx=>{const c=await f.buildContext(ctx);c.coverage.resumeNarration=2;return c;},
+      beforeReply:(ctx,text)=>{assert.equal(ctx.finished,true);checked.push(text);}
+    });
+    assert.deepEqual(checked,[extra?replacement:original]);
+    assert.equal(f.provider.calls.length,extra?4:3);
+    assert.equal(f.store.history(f.campaignId).at(-1).content,extra?replacement:original);
+  }
+});
+
+test('only presentation tools may resume a checked draft and the visual gate runs again',async t=>{
+  for(const extra of [false,true]){
+    const original='The river slips past the quay.',replacement='The north bank curves out of sight.';
+    const f=fixture(t,{rounds:[response(original),response('',[
+      ...(extra?[call('lookup',{query:'north bank'})]:[]),call('show_visual',{})
+    ]),...(extra?[response(replacement)]:[])]});
+    const checked=[];
+    await f.invoke(f.begin('What is the view?'),{
+      tools:[...TOOLS,tool('show_visual',{})],
+      buildContext:async ctx=>{const c=await f.buildContext(ctx);c.coverage.resumeNarration=1;return c;},
+      beforeReply:(_ctx,text)=>{
+        checked.push(text);
+        if(checked.length===1)throw Object.assign(new Error('Need a river scene'),{code:'VISUAL_REVIEW_REQUIRED'});
+      },
+      executeTool:(ctx,name,args)=>name==='show_visual'?{ok:true,attached:true}:f.executeTool(ctx,name,args)
+    });
+    assert.deepEqual(checked,[original,extra?replacement:original]);
+    assert.equal(f.provider.calls.length,extra?3:2);
+    assert.equal(f.store.history(f.campaignId).at(-1).content,extra?replacement:original);
+  }
+});
+
 test('raw open-ended message reaches one DM directly; no action parser or narrator request', async t => {
   const f = fixture(t, { rounds: [response('The map shows the ferry road. What do you want to know about it?')] });
   const input = 'Before choosing a direction, I unfold the map and ask what people say about the road beyond the city.\nCould a caravan guide know more?';

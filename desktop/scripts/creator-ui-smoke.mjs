@@ -7,6 +7,149 @@ import assert from "node:assert/strict";
 import { previewCharacter } from "../src/character-creator.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+  const groupStep = (group) =>
+    /ability/.test(group.type)
+      ? 4
+      : /feat|feature|option/.test(group.type)
+        ? 6
+        : /equipment|item|weapon|armor/.test(group.type)
+          ? 8
+          : /spell/.test(group.type)
+            ? 7
+            : 5;
+
+function fighterChoices(catalog,name="Mara Stoneward"){
+    const species = catalog.species.find(
+      (row) => row.id === "dwarf-mountain-phb",
+    );
+    const background = catalog.backgrounds.find(
+      (row) => row.id === "soldier-phb",
+    );
+    assert.ok(species && background, "Expected official 2014 fixture options");
+    const choices = {
+      name,
+      speciesId: species.id,
+      backgroundId: background.id,
+      classes: [{ classId: "fighter", level: 1 }],
+      abilityMethod: "standard-array",
+      abilities: { str: 15, dex: 14, con: 13, int: 12, wis: 10, cha: 8 },
+      choices: {},
+      asi: [],
+      skills: [],
+      expertise: [],
+      languages: [],
+      tools: [],
+      equipmentMethod: "package",
+      startingGoldRolls: [],
+      equipment: [],
+      spells: {},
+      details: {},
+    };
+    return {choices,species,background};
+}
+
+async function waitForPreview(page,creator){
+      await page.waitForTimeout(220);
+      await creator
+        .locator('.creator-bottom [role="status"]')
+        .filter({ hasNotText: "Checking choices" })
+        .waitFor();
+}
+
+async function finishFighter(page,creator,catalog,choices,step){
+    const settled=()=>waitForPreview(page,creator);
+    // Choose every required group through rendered controls. Nested package choices
+    // are discovered from the same privileged rules used by preview, never by
+    // injecting a finished character or modifying campaign state.
+    for (let pass = 0; pass < 12; pass++) {
+      const preview = previewCharacter(choices, catalog);
+      const missing = preview.requirements.groups.filter(
+        (group) =>
+          !choices.choices[group.id] && !group.optional && group.count > 0,
+      );
+      if (!missing.length) break;
+      for (const group of missing) {
+        let picked;
+        if (group.id === "class.fighter.skills")
+          picked = ["acrobatics", "perception"];
+        else if (
+          group.type === "feature" &&
+          group.options.some((option) => option.id === "defense-phb")
+        )
+          picked = ["defense-phb"];
+        else
+          picked = [...group.options]
+            .sort((a, b) =>
+              a.id === "longsword-phb" ? -1 : b.id === "longsword-phb" ? 1 : 0,
+            )
+            .slice(0, group.count)
+            .map((option) => option.id);
+        assert.equal(
+          picked.length,
+          group.count,
+          `Fixture has enough choices for ${group.id}`,
+        );
+        await step(groupStep(group));
+        const field = creator.locator(
+          `[data-choice-group=${JSON.stringify(group.id)}]`,
+        );
+        for (const id of picked)
+          await field
+            .locator(`input[data-option-id=${JSON.stringify(id)}]`)
+            .check();
+        choices.choices[group.id] = picked;
+        await settled();
+        if (group.id === "class.fighter.skills") {
+          const granted = field.locator("label").filter({ hasText: "Athletics" });
+          assert.match(await granted.innerText(), /Proficient/);
+          assert.equal(await granted.locator("input").isDisabled(), true);
+          assert.match(
+            await field.locator("label").filter({ hasText: "Acrobatics" }).innerText(),
+            /Selected/,
+          );
+          console.log("Creator smoke: granted and selected training labels verified");
+        }
+      }
+    }
+    await step(8);
+    const preEquip = previewCharacter(choices, catalog);
+    for (const item of preEquip.character.inventory.filter((item) =>
+      /^(Chain Mail|Shield|Longsword)$/i.test(item.name),
+    )) {
+      await creator.getByLabel(`Equip ${item.name}`, { exact: true }).check();
+      choices.equipment.push({
+        itemId: item.id,
+        quantity: item.quantity,
+        equipped: true,
+      });
+      await settled();
+    }
+    const expected = previewCharacter(choices, catalog);
+    assert.deepEqual(
+      expected.issues,
+      [],
+      "A fully selected non-preset character compiles",
+    );
+    return expected;
+}
+
+// Use the real sheet for every regional opening, including nested loadout choices.
+export async function fillLevelOneFighter(page,creator,name){
+  const catalog=await page.evaluate(async()=>(await window.game.invoke("bootstrap")).data.content.characterOptions);
+  const {choices,species,background}=fighterChoices(catalog,name);
+  const step=index=>creator.locator(".creator-nav button").nth(index).click();
+  await step(1);
+  await creator.getByLabel("Starting class",{exact:true}).selectOption("fighter");
+  await step(2);
+  await creator.getByLabel("Species or lineage",{exact:true}).selectOption(species.id);
+  await step(3);
+  await creator.getByLabel("Background",{exact:true}).selectOption(background.id);
+  await waitForPreview(page,creator);
+  await finishFighter(page,creator,catalog,choices,step);
+  await step(9);
+  await waitForPreview(page,creator);
+}
+
 export async function runCreatorSmoke({
   executablePath,
   packaged = false,
@@ -19,16 +162,6 @@ export async function runCreatorSmoke({
   const out = path.join(root, "test-results");
   const data = await realpath(await mkdtemp(path.join(os.tmpdir(), "sdnd-creator-ui-")));
   await mkdir(out, { recursive: true });
-  const groupStep = (group) =>
-    /ability/.test(group.type)
-      ? 4
-      : /feat|feature|option/.test(group.type)
-        ? 6
-        : /equipment|item|weapon|armor/.test(group.type)
-          ? 8
-          : /spell/.test(group.type)
-            ? 7
-            : 5;
   const env = { ...process.env, SDND_TEST_USER_DATA: data };
   delete env.SDND_TEST_PROVIDER;
   if (packaged) delete env.SDND_CLOUD_TCP_ONLY;
@@ -94,38 +227,7 @@ export async function runCreatorSmoke({
     );
     assert.equal(actualBootstrap.ok, true);
     const catalog = actualBootstrap.data.content.characterOptions;
-    const species = catalog.species.find(
-      (row) => row.id === "dwarf-mountain-phb",
-    );
-    const background = catalog.backgrounds.find(
-      (row) => row.id === "soldier-phb",
-    );
-    const subclass = catalog.subclasses.find(
-      (row) => row.id === "fighter-champion-phb",
-    );
-    assert.ok(
-      species && background && subclass,
-      "Expected official 2014 fixture options",
-    );
-    const choices = {
-      name: "Mara Stoneward",
-      speciesId: species.id,
-      backgroundId: background.id,
-      classes: [{ classId: "fighter", level: 3, subclassId: subclass.id }],
-      abilityMethod: "standard-array",
-      abilities: { str: 15, dex: 14, con: 13, int: 12, wis: 10, cha: 8 },
-      choices: {},
-      asi: [],
-      skills: [],
-      expertise: [],
-      languages: [],
-      tools: [],
-      equipmentMethod: "package",
-      startingGoldRolls: [],
-      equipment: [],
-      spells: {},
-      details: {},
-    };
+    const {choices,species,background}=fighterChoices(catalog);
 
     await page
       .getByRole("button", { name: "Begin a campaign", exact: true })
@@ -146,19 +248,14 @@ export async function runCreatorSmoke({
       mark(`initial character step ${index}`);
       await creator.locator(".creator-nav button").nth(index).click();
     };
-    const settled = async () => {
-      await page.waitForTimeout(220);
-      await creator
-        .locator('.creator-bottom [role="status"]')
-        .filter({ hasNotText: "Checking choices" })
-        .waitFor();
-    };
+    const settled=()=>waitForPreview(page,creator);
     await creator
       .getByLabel("Campaign name", { exact: true })
       .fill("UI custom character verification");
     await creator
       .getByLabel("Character name", { exact: true })
       .fill(choices.name);
+    await creator.locator('[data-origin="orath"]').click();
     await creator.getByLabel("Pronouns", { exact: true }).fill("she/her");
     choices.details.pronouns = "she/her";
     await step(9);
@@ -171,12 +268,10 @@ export async function runCreatorSmoke({
     );
     await step(1);
     await creator
-      .getByLabel("Class 1", { exact: true })
+      .getByLabel("Starting class", { exact: true })
       .selectOption("fighter");
-    await creator.getByLabel("Levels in Fighter", { exact: true }).fill("3");
-    await creator
-      .getByLabel("Subclass for Fighter", { exact: true })
-      .selectOption(subclass.id);
+    assert.equal(await creator.getByLabel("Levels in Fighter").count(),0);
+    assert.equal(await creator.getByLabel("Subclass for Fighter").count(),0);
     await step(2);
     const speciesOptions = await creator
       .getByLabel("Species or lineage", { exact: true })
@@ -219,36 +314,7 @@ export async function runCreatorSmoke({
     await creator
       .getByLabel("Ability score method", { exact: true })
       .selectOption("standard-array");
-    await creator
-      .getByLabel("Hit points after first level", { exact: true })
-      .selectOption("manual");
-    await creator
-      .getByLabel("Hit points roll at level 2", { exact: true })
-      .fill("4");
-    await creator
-      .getByLabel("Hit points roll at level 3", { exact: true })
-      .fill("6");
-    await creator
-      .getByLabel("Hit points after first level", { exact: true })
-      .selectOption("fixed");
-    await creator
-      .getByLabel("Hit points after first level", { exact: true })
-      .selectOption("manual");
-    assert.equal(
-      await creator
-        .getByLabel("Hit points roll at level 2", { exact: true })
-        .inputValue(),
-      "",
-      "Switching HP method clears incompatible reported faces",
-    );
-    await creator
-      .getByLabel("Hit points roll at level 2", { exact: true })
-      .fill("4");
-    await creator
-      .getByLabel("Hit points roll at level 3", { exact: true })
-      .fill("6");
-    choices.hpMethod = "manual";
-    choices.hpRolls = [4, 6];
+    assert.equal(await creator.getByLabel("Hit points after first level").count(),0);
     await step(0);
     assert.equal(
       await creator.getByLabel("Character name", { exact: true }).inputValue(),
@@ -264,70 +330,10 @@ export async function runCreatorSmoke({
       "Moving steps retains species",
     );
     await settled();
-    // Choose every required group through rendered controls. Nested package choices
-    // are discovered from the same privileged rules used by preview, never by
-    // injecting a finished character or modifying campaign state.
-    for (let pass = 0; pass < 12; pass++) {
-      const preview = previewCharacter(choices, catalog);
-      const missing = preview.requirements.groups.filter(
-        (group) =>
-          !choices.choices[group.id] && !group.optional && group.count > 0,
-      );
-      if (!missing.length) break;
-      for (const group of missing) {
-        let picked;
-        if (group.id === "class.fighter.skills")
-          picked = ["acrobatics", "perception"];
-        else if (
-          group.type === "feature" &&
-          group.options.some((option) => option.id === "defense-phb")
-        )
-          picked = ["defense-phb"];
-        else
-          picked = [...group.options]
-            .sort((a, b) =>
-              a.id === "longsword-phb" ? -1 : b.id === "longsword-phb" ? 1 : 0,
-            )
-            .slice(0, group.count)
-            .map((option) => option.id);
-        assert.equal(
-          picked.length,
-          group.count,
-          `Fixture has enough choices for ${group.id}`,
-        );
-        await step(groupStep(group));
-        const field = creator.locator(
-          `[data-choice-group=${JSON.stringify(group.id)}]`,
-        );
-        for (const id of picked)
-          await field
-            .locator(`input[data-option-id=${JSON.stringify(id)}]`)
-            .check();
-        choices.choices[group.id] = picked;
-        await settled();
-      }
-    }
-    await step(8);
-    const preEquip = previewCharacter(choices, catalog);
-    for (const item of preEquip.character.inventory.filter((item) =>
-      /^(Chain Mail|Shield|Longsword)$/i.test(item.name),
-    )) {
-      await creator.getByLabel(`Equip ${item.name}`, { exact: true }).check();
-      choices.equipment.push({
-        itemId: item.id,
-        quantity: item.quantity,
-        equipped: true,
-      });
-      await settled();
-    }
-    const expected = previewCharacter(choices, catalog);
-    assert.deepEqual(
-      expected.issues,
-      [],
-      "A fully selected non-preset character compiles",
-    );
+    const expected=await finishFighter(page,creator,catalog,choices,step);
     await step(9);
     await settled();
+    await creator.getByLabel(/I approve this beginning/).check();
     assert.equal(
       await creator
         .getByRole("button", { name: "Create campaign", exact: true })
@@ -372,7 +378,8 @@ export async function runCreatorSmoke({
     let state = (await page.evaluate(() => window.game.invoke("bootstrap")))
       .data.view;
     assert.equal(state.character.ancestry, species.name);
-    assert.equal(state.character.classes[0].subclassId, subclass.id);
+    assert.equal(state.character.level, 1);
+    assert.equal(state.introduction.id,"orath");
     assert.equal(state.character.abilities.str, 17);
     assert.equal(state.character.abilities.con, 15);
     assert.equal(state.character.hp.max, expected.character.hp.max);
@@ -468,23 +475,10 @@ export async function runCreatorSmoke({
     };
     await advancedStep(1);
     await advanced
-      .getByLabel("Class 1", { exact: true })
+      .getByLabel("Starting class", { exact: true })
       .selectOption("wizard");
-    await advanced.getByLabel("Levels in Wizard", { exact: true }).fill("4");
-    const evocation = catalog.subclasses.find(
-      (row) =>
-        row.classId === "wizard" &&
-        /evocation/i.test(row.name) &&
-        row.source === "PHB",
-    );
-    assert.ok(evocation);
-    await advanced
-      .getByLabel("Subclass for Wizard", { exact: true })
-      .selectOption(evocation.id);
-    await advanced
-      .getByRole("button", { name: "Add another class", exact: true })
-      .click();
-    await advanced.getByLabel("Class 2", { exact: true }).selectOption("rogue");
+    assert.equal(await advanced.getByLabel("Levels in Wizard").count(),0);
+    assert.equal(await advanced.getByRole("button",{name:"Add another class"}).count(),0);
     await advancedStep(2);
     await advanced
       .getByLabel("Species or lineage", { exact: true })
@@ -536,16 +530,6 @@ export async function runCreatorSmoke({
         )
         .count()) > 20,
     );
-    await advancedStep(6);
-    await advanced
-      .getByLabel("Improvement at Wizard 4", { exact: true })
-      .selectOption("feat");
-    const alert = catalog.feats.find(
-      (row) => row.name === "Alert" && row.source === "PHB",
-    );
-    await advanced
-      .getByLabel("Feat at Wizard 4", { exact: true })
-      .selectOption(alert.id);
     await advancedStep(7);
     const cantrips = advanced.locator('[data-choice-title="Wizard cantrips"]');
     const spellbook = advanced.locator(
@@ -561,25 +545,22 @@ export async function runCreatorSmoke({
         if (selectedNames.has(spell.name)) continue;
         await option.check();
         selectedNames.add(spell.name);
-        if (++picked === (pool === cantrips ? 4 : 6)) break;
+        if (++picked === (pool === cantrips ? 3 : 6)) break;
       }
     }
     await advancedStep(4);
     await advancedStep(7);
-    assert.equal(await cantrips.locator("input:checked").count(), 4);
+    assert.equal(await cantrips.locator("input:checked").count(), 3);
     assert.equal(await spellbook.locator("input:checked").count(), 6);
-    await advancedStep(6);
-    assert.equal(
-      await advanced
-        .getByLabel("Feat at Wizard 4", { exact: true })
-        .inputValue(),
-      alert.id,
-    );
     await advancedStep(1);
-    assert.equal(
-      await advanced.getByLabel("Class 2", { exact: true }).inputValue(),
-      "rogue",
-    );
+    assert.equal(await advanced.getByLabel("Starting class", {exact:true}).inputValue(),"wizard");
+    await advanced.getByLabel("Starting class",{exact:true}).selectOption("sorcerer");
+    await advanced.getByLabel("Subclass for Sorcerer",{exact:true}).selectOption({index:1});
+    const selectedSubclass=await advanced.getByLabel("Subclass for Sorcerer",{exact:true}).inputValue();
+    assert.ok(selectedSubclass);
+    await advancedStep(2);
+    await advancedStep(1);
+    assert.equal(await advanced.getByLabel("Subclass for Sorcerer",{exact:true}).inputValue(),selectedSubclass);
     await page
       .getByRole("button", { name: "Close dialog", exact: true })
       .click();
@@ -617,10 +598,10 @@ export async function runCreatorSmoke({
             "privileged compiled stats",
             "no gameplay event at creation",
             "exact custom-character export/import/restart",
-            "actual reported HP faces and point-buy controls",
+            "maximum first-level hit points and point-buy controls",
             "PHB custom background source, equipment package and combined training selectors",
             "explicit Tasha custom-origin proficiency replacement controls",
-            "multiclass draft, feat and separate spellbook/cantrip selections retain choices without changing a saved campaign",
+            "level 1 subclass and separate spellbook/cantrip selections retain choices without changing a saved campaign",
           ],
         },
         null,

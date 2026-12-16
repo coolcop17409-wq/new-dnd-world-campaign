@@ -1,4 +1,26 @@
-# Desktop 0.7.0-alpha.6 — private testing
+# Desktop development · First steps
+
+New campaigns begin with a player-built level 1 character in Brackenfold, Dunwall or mainland Selwick. World history and fourteen stories are available beside Settings. The optional character interview and approved connections can change the opening and later play. The player reviews the starting scene before creation and can decline the adventure.
+
+Existing North Quay and regional saves keep their own opening editions. Source campaign imports remain independent local copies. See the [player guide](PLAYER_GUIDE.md) for creation and import instructions.
+
+The Windows development build passed isolated desktop, regional and recovery checks. First-time reading, unscripted narration and encounter balance still need human playtesting. This source update does not issue an installer or change the live campaign writer.
+
+## Earlier releases
+
+# Desktop 0.7.0-alpha.11 - private testing
+
+In the Alpha 10 live trial the DM remembered the fighter’s remaining HP and next action after a brown bear’s Multiattack. A separate three-week journey exposed a recap error. The dice check interpreted the final zero in d100 as a roll. The player received only a correction. This update treats the die size as a whole, still checks reported faces and requests a complete replacement answer. An interrupted rest on a journey leaves a dated record for future recaps. The game does not infer missing past events.
+
+# Desktop 0.7.0-alpha.10 — private testing
+
+See [the Alpha 10 trial](ALPHA10_TRIAL.md) for supported enemy attacks, the signed-in comparison with Alpha 9 and remaining release checks. Use a separate test campaign. Keep the live campaign on its current writer.
+
+# Desktop 0.7.0-alpha.9 — private testing
+
+See [Alpha 9 playtest notes](ALPHA9_PROGRESS.md) for interruption evidence, encounter source recovery, sheet drafts, the three-week simulation and the remaining live checks.
+
+This Windows candidate includes the revised North Quay opening, travel interruptions, weather, [hourly exposure, hazard resolution and regional creature mechanics](EXPOSURE.md), and an exclusive-copy backup fallback. The desktop version is visible in Settings. Existing saves retain their own content snapshots. A signed-in comparison and independent Windows installation trial remain open.
 
 **Keep live play on its existing writer.** The Windows builds are unsigned. Use isolated saves for evaluation. Keep a backup before installing. The desktop reads the selected shared content and saves each campaign on this device.
 

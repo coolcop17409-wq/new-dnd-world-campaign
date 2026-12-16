@@ -72,9 +72,10 @@ jobs:
           path: desktop/test-results/
           retention-days: 14
           if-no-files-found: warn
+      # PRs verify packages locally. Only a manual run can share installers.
       # The Windows app includes local speech weights. Offer each format alone.
       - name: Upload Windows installer
-        if: runner.os == 'Windows'
+        if: github.event_name == 'workflow_dispatch' && runner.os == 'Windows'
         uses: actions/upload-artifact@v4
         with:
           name: desktop-installer-windows-latest
@@ -83,7 +84,7 @@ jobs:
           if-no-files-found: error
           compression-level: 0
       - name: Upload Windows portable build
-        if: runner.os == 'Windows'
+        if: github.event_name == 'workflow_dispatch' && runner.os == 'Windows'
         uses: actions/upload-artifact@v4
         with:
           name: desktop-portable-windows-latest
@@ -92,7 +93,7 @@ jobs:
           if-no-files-found: error
           compression-level: 0
       - name: Upload Linux or macOS build
-        if: runner.os != 'Windows'
+        if: github.event_name == 'workflow_dispatch' && runner.os != 'Windows'
         uses: actions/upload-artifact@v4
         with:
           name: desktop-alpha-${{ matrix.os }}

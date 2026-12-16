@@ -1,13 +1,22 @@
 import {dispatchConflict} from './delivery-times.mjs';
-import {resolveMarketPurchase} from './market-purchase.mjs';
+import {beginJourney,continueJourney,JOURNEY_GUIDE} from './journey.mjs';
+import {currentStop,validateJourneyOutcome} from './journey-evidence.mjs';
+import {accountOutdoorWait,tiredRoll} from './travel-exposure.mjs';
+import {planTravel,sameDayReturn} from './travel-days.mjs';
+import {resolveMarketPurchase,quoteVersion} from './market-purchase.mjs';
 import {spellRules,checkSpellBudget,checkSpellSource,checkSpellCost,checkSpellEffects} from './spell-integrity.mjs';
 import {aware,canHear,canSpeak} from './knowledge-boundaries.mjs';
+import {applyOpening,recordReturn,arriveOpening,discloseThread} from './opening-play.mjs';
+import {actorIsPresent as present,moveTravelers,travelRoute,sceneLocationId as currentLocation} from './local-interaction.mjs';
 import { replayingLegacy, assertDomainDecision, assertClockAdvance, observeDomainEvent } from './domain-activity.mjs';
 import {legacyCombatReplay,incapacitated,requireBudget,consumeBudget,recoverFromZero,turnExpiry} from './combat-integrity.mjs';
 import { copperPurse, purseCopper as money } from './purse.mjs';
 import {closeHelperShutter} from './mechanism.mjs';
 import {rollTotal,resourceDelta} from './mechanics-v5.mjs';
 import {LIVING_GUIDE,resolveLiving,questOwner,isLivingEvent} from './living-world.mjs';
+import {rememberClosure,deferNews,protectedScene} from './closure-news.mjs';
+import {companionDialogue,discloseDevelopment,checkOffer,deferStory} from './story-initiative.mjs';
+import {sourceDomainsDue} from './source-domain-tools.mjs';
 import {storageIndex,clearStorage,limitOf} from "./storage.mjs";
 import { createHash, randomInt } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
@@ -20,7 +29,6 @@ const fail = (message, code = 'INVALID_ADJUDICATION') => { throw Object.assign(n
 const need = (value, message, code) => { if (!value) fail(message, code); };
 const safeId = value => text(value, 160) && /^[A-Za-z0-9][A-Za-z0-9_.:-]*$/.test(value);
 const list = value => Array.isArray(value) ? value : [];
-const currentLocation = state => state.scene.locationId || state.scene.id;
 const actors = state => [state.character, ...list(state.party), ...list(state.world.actors)];
 const actorById = (state, id) => actors(state).find(actor => actor.id === id);
 const clockValue = clock => clock.day * 1440 + clock.minute;
@@ -51,16 +59,18 @@ const sourceField = field('array', 'Exact verified source IDs/paths returned by 
 export const DM_ADJUDICATION_GUIDE = `Open-ended local adjudication records what actually happens; it is not a menu of allowable player actions. Use the player's original wording and resolve reasonable creative approaches with the selected 2014 rules. Do not invent old campaign history, player speech/choices/spending, die faces, knowledge, or source facts. A candidate preparation is not a played event. New ordinary people, places and objects may be established as local fiction where canon is silent; preserve that provenance. Read relevant world/rule/history sources when material, rather than requiring an authored route or encounter for every action.
 ${LIVING_GUIDE}
 record_fiction eventJson kinds:
+Both local and imported saves support local news {kind,id,sourceEventId,speakerId,statement,channel:'witness'|'dispatch'|'public-notice',locationId,arcQuestId?}. Only cite a genuine known quest for a report about that arc. Use dispatch and its review for transit. Use briefing {kind,id:newsId,speakerId} only for actual disclosure. For delayed closure news use defer_news {kind,questId,reason,nextTrigger} privately. Preserve quiet scenes, give the ending room and wait for a natural opening.
 location {kind,id,name,description,parentId?,mapId?,localFiction:true}; creates a local place, never moves anyone.
 actor {kind,id,name,description,locationId,motive?,knowledge?:string[],visible:boolean,localFiction:true}; establishes a new NPC with unknown HP/stats. Existing actors cannot be overwritten.
 actor_stats {kind,actorId,hp?:{max,current,temp},ac?,speed?,abilities?,skills?,saves?,attacks?,spells?,features?,resources?,currency?}; establishes previously unknown NPC mechanics from retrieved sources, never overwrites known values or changes player/companion sheets.
 item {kind,id,name,description,locationId,quantity,ownerId?,privateDescription?,localFiction:true}; establishes a physical object outside player inventory. Existing identities cannot be reused.
 discovery {kind,subject:'location'|'actor'|'item'|'fact',id,text?,certainty?:'observed'|'reported'|'inferred'}; record actual accessible perception; remote truth requires its actual reported source.
 attempt {kind,actorId,description,outcome:'succeeded'|'failed'|'uncertain',rollIds?:string[],subjectId?:string,combatPurpose?:'withdrawal',encounterId?:string}; actual action outcome, including failed checks, without inventing discoveries or success. Cited DC roll outcomes must agree.
-dialogue {kind,speakerId,statement,audienceIds:string[]}; actual present NPC speech, reported certainty. Include only witnesses who actually heard it and can hear. Silence, deafness and unconsciousness block spoken reports. Never assigns the player's speech or feelings.
-quest {kind,id,title?,description?,offererId?,status:'offered'|'accepted'|'declined'|'active'|'completed'|'failed',terms?,expectedStatus?:string|null}; new or negotiated local quest. Acceptance/decline needs player authority; completion needs evidence, not payment. Offered terms can change through actual negotiation; accepted terms require explicit agreement.
+dialogue {kind,speakerId,statement,audienceIds:string[],companion?:'join'|'leave',developmentId?,askPlayer?:true}; actual present NPC speech, reported certainty. Include only witnesses who actually heard it and can hear. Silence, deafness and unconsciousness block spoken reports. Never assigns the player's speech or feelings.
+quest {kind,id,title?,description?,offererId?,status:'offered'|'accepted'|'declined'|'active'|'completed'|'failed',terms?,expectedStatus?:string|null,revisit?:boolean}. Only use revisit:true on an improvised offer if the player explicitly requests reopening the declined terms. A linked opportunity needs its own reopen step. Acceptance, refusal and changed accepted terms require player authority. Completion requires evidence.
 relationship {kind,fromId,toId,disposition,agreement?:{scope?:'shutters',kind:'travel'|'help'|'trade'|'exchange'|'ceasefire'|'surrender'|'withdrawal',encounterId?:string,destinationId?:string,itemId?:string,quantity?:number,amountCp?:number},public:boolean}; NPC's directed attitude/agreement after actual interaction, never player's feelings. Combat agreement kinds record the NPC's actual disclosed decision for the exact current encounter, not proposed terms or a keyword inferred from dialogue.
-travel {kind,fromId,toId,minutes,actorIds:string[],description}; an actually authorized journey/approach with real time and consenting present travelers, not restricted to packaged routes. Destination must be known, accessible and established; hazards and interruption points must be resolved rather than bypassed.
+travel {kind,fromId,toId,minutes,actorIds:string[],description,journey?} requires actual authority and consenting present travelers. Use a known, accessible destination and resolve hazards.
+${JOURNEY_GUIDE}
 time {kind,minutes,description}; actual authorized waiting or independent scene activity, no wall-clock catch-up.
 scheme {kind,id,actorId?,description?,nextDue:number|null,status:'waiting'|'resolved',expectedNextDue?:number|null}; local independent plans only, advance through real fictional time; never replace imported or prepared source schemes.
 apply_effects effectsJson {actorId,sourceId?:string,castingClassId?:string,castMode?:'standard'|'ritual',elapsedMinutes?:number,budget:'action'|'bonus'|'reaction'|'none',effects:[...]}. A spell/feature source may be actor:<id>:spell|feature:<id>. An owned reference-only spell is eligible for grounded general adjudication; select its actual casting profile. Innate resource grants spend their actual pool, at-will grants need no slot, and eligible rituals explicitly add their actual casting minutes; no silent free casting. Each effect has kind and actorId or holder IDs. Resource {kind:'resource',actorId,resourceId,before,delta}; HP {kind:'hp',actorId,before,mode:'damage'|'healing'|'temporary',amount,damageType?,rollIds?:string[],multiplier?:0|0.5|1|2,add?:number}; condition {kind:'condition',actorId,name,add:boolean,durationMinutes?,concentration?:boolean}; concentration:true links that condition to this acting caster and cast, so loss/replacement of concentration removes only its own cause; on removal it removes this caster’s linked cause only. Independent preexisting conditions remain. ongoing effect {kind:'effect',actorId,id,name,description,durationMinutes?,concentration:boolean,remove?:boolean}; position {kind:'position',actorId,before:{x,y},after:{x,y},mode?:'walk'|'forced'|'teleport'}; inventory transfer {kind:'transfer',fromId,toId,itemId,quantity,before,attemptId?:string}; physical pickup {kind:'pickup',objectId,toId,quantity,before,attemptId?:string}; currency transfer {kind:'currency',fromId,toId,amountCp,beforeCp,attemptId?:string}; storage {kind:'storage',actorId,itemId,before:string|null,containerId:string|null} moves one entire unequipped stack between the same actor's accessible physical bags or loose possessions. Match before to the current container ID (starter 'pack' means 'backpack'); null means loose. Check fit and access. Only on explicit instruction for the player. Do not infer packing from a question. equipment {kind:'equipment',actorId,itemId,equipped:boolean,before:boolean}; knowledge {kind:'knowledge',actorId,text,certainty:'observed'|'reported'|'inferred'}. Outgoing NPC property requires an exact relationship exchange agreement (consumed once) or an actual succeeded opposed attempt naming that holder/object and its real roll IDs, passed as attemptId. No effect changes maximum HP/resources, arbitrary fields, immutable imports, or past evidence. Resource recovery uses the rest resolver; generic effects may spend or apply a sourced recovery feature, never fabricate an unearned rest. Dice-derived amounts must cite actual current roll IDs and bounded arithmetic. Fixed effects need an actual rule/source. Use resolve_action for supported casts including Magic Missile. General spell effects require the owned spell sourceId and exact cost. For rolled spells cite current roll_dice receipts by the caster with the spell name in the purpose or its sourceId in the roll references. Magic Missile needs one 1d4 + 1 per dart. Combat condition/effect durations may use until:'start-of-next-turn'|'end-of-turn'|'end-of-next-turn' with turnActorId (defaults to recipient) instead of minutes. When unable to act, use npc_turn wait or the player's end-turn after any required death save.
@@ -71,6 +81,20 @@ export const DM_ADJUDICATION_TOOLS = [
   { type: 'function', name: 'apply_effects', description: 'Apply a complete sourced mechanical resolution as typed effects, including effects of spells/features without a dedicated calculator. Validate exact before-values, resource totals, genuine rolls, player authority and action economy. No arbitrary patches or fabricated outcomes.', strict: true, parameters: object({ operationId: field('string', 'Stable unique semantic operation identity'), effectsJson: field('string', 'Typed resolution JSON: actorId, optional sourceId, budget, effects array'), basis: field('string', 'Rule adjudication, actual targets/range/components, costs and outcome evidence'), sourceRefs: sourceField }) },
   { type: 'function', name: 'roll_dice', description: 'Execute genuine persistent dice for the current actual attempt or independent NPC action, fixing the specification first. No faces supplied by the model. Player dice remain player-owned unless delegated. Roll does not itself change resources or determine unrecorded fictional outcomes.', strict: true, parameters: object({ operationId: field('string', 'Stable semantic roll identity'), actorId: field('string', 'Existing actor rolling'), purpose: field('string', 'Actual bounded question resolved by this roll'), sides: field('integer', 'Sides from 2 to 1000'), count: field('integer', 'Dice from 1 to 20'), modifier: field('integer', 'Grounded modifier fixed before rolling'), dc: field(['integer', 'null'], 'Grounded DC fixed before rolling, or null for damage/random selection'), mode: field('string', 'normal, advantage or disadvantage'), visibility: field('string', 'public or dm; player-owned rolls are public'), basis: field('string', 'Actual attempt, applicable ability/skill/save and grounded stakes'), sourceRefs: sourceField }) }
 ];
+
+// Identity and messenger can change. Compare the work the player actually
+// refused, without treating a shared price or "No reward" as the same job.
+function repeatsRefusal(quests, event, current) {
+  const normalize = value => typeof value === 'string'
+    ? value.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim() : '';
+  const terms = normalize(event.terms ?? current?.terms);
+  const description = normalize(current?.description ?? event.description);
+  const specific = terms.split(' ').filter(word => /\p{L}/u.test(word) &&
+    !/^(?:a|an|the|and|or|of|for|no|cp|sp|gp|pp|ep|gold|silver|copper|pieces?|coins?|pay|payment|paid|reward|promised|offered|deadline|upon|on|completion|advance|in|return)$/.test(word)).length >= 2;
+  return quests.some(q => q.id !== event.id && q.status === 'declined' &&
+    terms && terms === normalize(q.terms ?? q.offeredTerms) &&
+    (specific || (description && description === normalize(q.description ?? q.summary))));
+}
 
 function intrinsicSource(state, ref) {
   const match = /^actor:(.+):(spell|feature|resource):([^:]+)$/.exec(ref);
@@ -104,15 +128,6 @@ function factKey(ctx,args,slot){
 }
 function provenance(ctx, args, localFiction = false) { return { requestId: ctx.request.requestId, operationId: args.operationId, at: copy(ctx.state.clock), basis: args.basis, sourceReferences: copy(args.sourceRefs), localFiction }; }
 function existingLocation(ctx, id) { return [...list(ctx.state.world.locations), ...list(ctx.state.known.locations), ...list(ctx.content?.atlas?.locations), ...list(ctx.content?.adventure?.sites)].find(location => location.id === id); }
-function present(state, actor) {
-  if (actor.id === state.character.id || state.party.some(row => row.id === actor.id)) return !actor.locationId || actor.locationId === currentLocation(state);
-  return actor.locationId === currentLocation(state) || state.scene.markers.some(marker => marker.id === actor.id && marker.visible !== false);
-}
-function presentWitness(ctx,actor) {
-  // A stale visible map pin cannot override an explicit location.
-  return actor && present(ctx.state,actor) && (replayingLegacy(ctx) ||
-    (actor.present!==false&&!actor.absent&&(!actor.locationId||actor.locationId===currentLocation(ctx.state))));
-}
 function awake(actor) { return actor.dead !== true && actor.hp?.current !== 0 && actor.canSpeak !== false && !list(actor.conditions).some(condition => ['dead', 'unconscious', 'paralyzed', 'petrified'].includes(typeof condition === 'string' ? condition : condition.id || condition.name)); }
 async function authorize(service, ctx, args, kind, summary, changes, actorId = ctx.state.character.id) {
   need(typeof service.authorizeDMOperation === 'function', 'Player authority review is unavailable.', 'AUTHORITY_REVIEW_REQUIRED');
@@ -149,6 +164,18 @@ function record(ctx, args, result, kind, { changed = true, privateToDM = false, 
   ctx.evidence.outcomes.push({ ...copy(result), preparationOnly, ...(privateToDM ? { privateToDM: true } : {}) });
   if (changed) { ctx.changed = true; if (!preparationOnly) ctx.performed = true; ctx.state.world.events ||= []; ctx.state.world.events.push({ id: `${ctx.request.requestId}:${args.operationId}`, kind, at: copy(ctx.state.clock), provenance: provenance(ctx, args, result.localFiction === true), privateToDM, preparationOnly, summary: result.summary || result.description || result.statement || kind });
     const event=ctx.state.world.events.at(-1);
+    if(result.journeyOutcome){
+      event.journeyOutcome=copy(result.journeyOutcome);
+      event.locationId=row.locationId;
+      if(kind==='discovery')Object.assign(event,{subject:result.subject,factId:result.id});
+    }
+    if((ctx.state.world.journey?.incident||ctx.state.world.journey?.blockedAt)&&['attempt','discovery'].includes(kind)){
+      event.locationId=row.locationId;
+      if(kind==='discovery')event.certainty=result.certainty;
+      if(kind==='attempt')Object.assign(event,{actorId:result.actorId,outcome:result.outcome,...(result.subjectId?{subjectId:result.subjectId}:{})});
+    }
+    if(ctx.modern&&kind==='dialogue'&&protectedScene(ctx.state))event.protectedScene=true;
+    if(ctx.modern&&!replayingLegacy(ctx)&&kind==='quest')rememberClosure(ctx,result,event);
     if(!replayingLegacy(ctx)&&kind==='dialogue')Object.assign(event,{speakerId:result.speakerId,audienceIds:copy(result.audienceIds),locationId:row.locationId});
     observeDomainEvent(ctx,result,event);
   }
@@ -166,11 +193,25 @@ function checkSceneDuration(ctx,args,description) {
 async function fiction(service, ctx, args) {
   const event = jsonData(args.eventJson), state = ctx.state;
   need(text(event.kind, 80), 'A typed event kind is required.');
+  if(ctx.modern&&['travel','journey'].includes(event.kind)){
+    const refs=(event.kind==='travel'?event.journey:event.change)?.ecology?.worldRefs;
+    if(Array.isArray(refs)){
+      const known=new Set([...state.known.locations,...state.known.facts].map(r=>r.id));
+      validateReferences(ctx,refs.filter(ref=>!known.has(ref)));
+    }
+  }
+  if(ctx.modern&&event.kind==='defer_news')return deferNews(ctx,args,event,{keys,text,need,record});
+  if(ctx.modern&&event.kind==='journey')return continueJourney(service,ctx,args,event,{keys,authorize,record});
+  if(ctx.modern&&event.kind==='defer_story')return deferStory(ctx,args,event,{keys,text,need,integer,record});
   if(event.kind==='market_purchase')return resolveMarketPurchase(service,ctx,args,event,{keys,need,integer,actorById,awake,present,authorize,record});
   if(isLivingEvent(event.kind)) {
     return resolveLiving(service,ctx,args,event,{need,keys,text,safeId,integer,actorById,awake,remember,record,provenance,authorize,money,setMoney});
   }
   const common = ['kind'];
+  if(ctx.modern&&['attempt','dialogue','discovery'].includes(event.kind)){
+    common.push('journeyOutcome');
+    validateJourneyOutcome(state,event);
+  }
   if (event.kind === 'shutter') {
     keys(event, ['kind','actorId','side'], ['actorId','side']);
     need(safeId(event.actorId), 'Identify the actual helper.');
@@ -234,11 +275,11 @@ async function fiction(service, ctx, args) {
     if (event.subject === 'actor') { const actor = actorById(state, event.id); need(actor && present(state, actor), 'This NPC is not actually perceptible in the current scene.'); actor.visible = true; addKnownActor(state, actor); }
     if (event.subject === 'location') { const location = existingLocation(ctx, event.id); need(location, 'Unknown location.'); need(event.text && text(event.text, 5000) || location.id === currentLocation(state) || location.parentId === currentLocation(state), 'Explain the actual perceptible/reporting source for a remote place.'); if (!state.known.locations.some(row => row.id === location.id)) state.known.locations.push({ id: location.id, name: location.name, description: location.publicDescription || location.description || '', parentId: location.parentId || null, mapId: location.mapId || null }); }
     if (event.subject === 'item') { const item = list(state.world.objects).find(row => row.id === event.id); need(item && item.locationId === currentLocation(state), 'The object is not in the current scene.'); item.discovered = true; }
-    if (event.subject === 'fact') { need(text(event.text, 6000) && ['observed', 'reported', 'inferred'].includes(event.certainty), 'Record the actual disclosure and its epistemic status.'); need(!state.known.facts.some(row => row.id === event.id), 'This fact is already recorded.'); state.known.facts.push({ id: event.id, text: event.text, certainty: event.certainty, sourceReferences: copy(args.sourceRefs), provenance: provenance(ctx, args) }); }
-    return record(ctx, args, { kind: 'discovery', subject: event.subject, id: event.id, ...(event.text ? { description: event.text } : {}), certainty: event.certainty || 'observed' }, 'discovery');
+    if (event.subject === 'fact') { need(text(event.text, 6000) && ['observed', 'reported', 'inferred'].includes(event.certainty), 'Record the actual disclosure and its epistemic status.'); need(!state.known.facts.some(row => row.id === event.id), 'This fact is already recorded.'); state.known.facts.push({ id: event.id, text: event.text, certainty: event.certainty, ...(state.world.journey&&event.certainty==='observed'?{observedLocationId:currentLocation(state)}:{}), sourceReferences: copy(args.sourceRefs), provenance: provenance(ctx, args) }); }
+    return record(ctx, args, { kind: 'discovery', ...(event.journeyOutcome?{journeyOutcome:event.journeyOutcome}:{}), subject: event.subject, id: event.id, ...(event.text ? { description: event.text } : {}), certainty: event.certainty || 'observed' }, 'discovery');
   }
   if (event.kind === 'attempt') {
-    keys(event, [...common, 'actorId', 'description', 'outcome', 'rollIds', 'subjectId', 'combatPurpose', 'encounterId'], ['actorId', 'description', 'outcome']);
+    keys(event, [...common, 'actorId', 'description', 'outcome', 'rollIds', 'subjectId', 'combatPurpose', 'encounterId', 'opening', 'tellThread'], ['actorId', 'description', 'outcome']);
     const actor = actorById(state, event.actorId);
     need(actor && present(state, actor) && text(event.description, 6000) && ['succeeded', 'failed', 'uncertain'].includes(event.outcome), 'Record an actual present actor’s attempted action and observed outcome.');
     need(event.rollIds == null || Array.isArray(event.rollIds) && event.rollIds.length <= 20 && new Set(event.rollIds).size === event.rollIds.length, 'Use unique actual roll references.');
@@ -248,24 +289,38 @@ async function fiction(service, ctx, args) {
     const checks = rolls.filter(row => typeof row.success === 'boolean');
     if (checks.length) { if (event.outcome === 'succeeded') need(checks.every(row => row.success), 'A failed actual check cannot be rewritten as success.'); if (event.outcome === 'failed') need(checks.some(row => !row.success), 'The actual successful checks do not support a failed outcome.'); }
     if (actor.id === state.character.id) await authorize(service, ctx, args, 'player-attempt', 'Record the outcome of the player’s actual chosen attempt, without inventing a second action or limited-resource spend.', event);
-    if (event.subjectId != null) need(actorById(state, event.subjectId) || list(state.world.objects).some(row => row.id === event.subjectId), 'An attempt’s opposed subject must actually exist.');
-    const result = { kind: 'attempt', actorId: actor.id, description: event.description, outcome: event.outcome, rollIds: copy(event.rollIds || []), ...(event.subjectId ? { subjectId: event.subjectId } : {}), ...(event.combatPurpose ? {combatPurpose:event.combatPurpose,encounterId:event.encounterId} : {}) };
+    if (event.subjectId != null) need(actorById(state, event.subjectId) || event.journeyOutcome&&currentStop(state)?.id===event.subjectId || state.world.journey?.incident?.hazard?.id===event.subjectId || list(state.world.objects).some(row => row.id === event.subjectId), 'An attempt’s opposed subject must actually exist.');
+    const result = { kind: 'attempt', ...(event.journeyOutcome?{journeyOutcome:event.journeyOutcome}:{}), actorId: actor.id, description: event.description, outcome: event.outcome, rollIds: copy(event.rollIds || []), ...(event.subjectId ? { subjectId: event.subjectId } : {}), ...(event.combatPurpose ? {combatPurpose:event.combatPurpose,encounterId:event.encounterId} : {}) };
+    if(event.tellThread!==undefined)result.tellThread=discloseThread(ctx,args,event,service.store,need);
+    if(event.opening!==undefined)result.opening=applyOpening(ctx,args,event,need);
     (state.world.attempts ||= []).push({ ...copy(result), id: args.operationId, provenance: provenance(ctx, args) });
     return record(ctx, args, result, 'attempt', { privateToDM: actor.id !== state.character.id && !state.known.actors.some(row => row.id === actor.id) });
   }
   if (event.kind === 'dialogue') {
-    keys(event, [...common, 'speakerId', 'statement', 'audienceIds'], ['speakerId', 'statement', 'audienceIds']);
+    keys(event, [...common, 'speakerId', 'statement', 'audienceIds','companion','developmentId','askPlayer','threadId'], ['speakerId', 'statement', 'audienceIds']);
     const speaker = actorById(state, event.speakerId);
-    need(speaker && speaker.id !== state.character.id && presentWitness(ctx,speaker) && (replayingLegacy(ctx)?awake(speaker):canSpeak(speaker)), 'An actually present speaking NPC is required; never write player speech.');
+    need(speaker && speaker.id !== state.character.id && present(state,speaker) && (replayingLegacy(ctx)?awake(speaker):canSpeak(speaker)), 'An actually present speaking NPC is required; never write player speech.');
     need(text(event.statement, 8000) && Array.isArray(event.audienceIds) && event.audienceIds.length > 0 && event.audienceIds.length <= 30 && new Set(event.audienceIds).size === event.audienceIds.length, 'Record bounded actual speech and listeners.');
     for (const id of event.audienceIds) {
       const listener=actorById(state,id);
-      need(presentWitness(ctx,listener),'An absent actor cannot hear this conversation.');
+      need(present(state,listener),'An absent actor cannot hear this conversation.');
       need(replayingLegacy(ctx)||canHear(listener),'Only a conscious listener who can hear this speech may be included.');
     }
     const timingError=dispatchConflict(ctx,event.statement,speaker.id);
     need(!timingError,timingError);
     const heardByPlayer = event.audienceIds.includes(state.character.id);
+    if(event.askPlayer!=null){
+      need(event.askPlayer===true&&event.developmentId&&state.party.includes(speaker)&&heardByPlayer,
+        'Only a present companion making an actual request about their own development can pause for an answer.');
+      need(!service.dueSchemes(state).length&&!sourceDomainsDue(state).length,
+        'Resolve the due private reviews before stopping for a companion request.','SCHEME_REVIEW_REQUIRED');
+    }
+    if(event.companion!=null)await companionDialogue(service,ctx,args,event,speaker,{need,authorize});
+    if(event.developmentId!=null){
+      need(ctx.modern&&heardByPlayer,'A private conversation cannot disclose a development to the player.');
+      discloseDevelopment(state,event.developmentId,speaker,ctx.request.requestId+':'+args.operationId,need);
+    }
+    if(event.threadId!==undefined)recordReturn(ctx,args,event,service.store,need);
     if (heardByPlayer) { addKnownActor(state, speaker); state.known.facts.push({ ...factKey(ctx,args,'dialogue'), text: event.statement, certainty: 'reported', speakerId: speaker.id, speakerName: speaker.name, sourceReferences: copy(args.sourceRefs) }); }
     for (const id of event.audienceIds) {
       if (id !== state.character.id) remember(actorById(state, id), {
@@ -273,15 +328,32 @@ async function fiction(service, ctx, args) {
         speakerId: speaker.id, provenance: provenance(ctx, args)
       });
     }
-    return record(ctx, args, { kind: 'dialogue', speakerId: speaker.id, speakerName: speaker.name, statement: event.statement, certainty: 'reported', audienceIds: copy(event.audienceIds) }, 'dialogue', { privateToDM: !heardByPlayer });
+    return record(ctx,args,{kind:'dialogue',...(event.journeyOutcome?{journeyOutcome:event.journeyOutcome}:{}),speakerId:speaker.id,speakerName:speaker.name,statement:event.statement,
+      certainty:'reported',audienceIds:copy(event.audienceIds),...(event.companion?{companion:event.companion}:{}),
+      ...(event.askPlayer?{stopForDecision:true}:{})},'dialogue',{privateToDM:!heardByPlayer});
   }
   if (event.kind === 'quest') {
-    keys(event, [...common, 'id', 'title', 'description', 'offererId', 'status', 'terms', 'expectedStatus', 'undertakingId'], ['id', 'status']);
+    keys(event, [...common, 'id', 'title', 'description', 'offererId', 'status', 'terms', 'expectedStatus', 'undertakingId','revisit'], ['id', 'status']);
     need(safeId(event.id) && ['offered', 'accepted', 'declined', 'active', 'completed', 'failed'].includes(event.status), 'Invalid local opportunity status.');
-    questOwner(state,event,need,ctx.request.requestId);
     let quest = state.known.quests.find(row => row.id === event.id);
+    checkOffer(state,quest,need);
+    if (event.status==='offered' && !quest?.sourceQuest) {
+      const speaker=actorById(state,quest?.offererId||event.offererId);
+      need(speaker && speaker!==state.character && present(state,speaker) && canSpeak(speaker) && canHear(state.character),
+        'The offerer must actually be present and able to speak to a listening player.');
+      if (quest?.status==='declined' && !replayingLegacy(ctx) &&
+          !state.world.living?.owners?.some(o=>o.questId===quest.id && o.opening)) {
+        need(quest.localFiction && event.revisit===true && event.expectedStatus==='declined',
+          'Keep this refusal until the player explicitly asks to revisit these terms.');
+        await authorize(service,ctx,args,'quest-choice','Revisit this declined offer at the player’s explicit request without accepting it.',
+          {questId:quest.id,terms:quest.terms,declined:quest.lastEvidence});
+      }
+      need(!quest || !event.offererId || event.offererId===quest.offererId,'An established offerer cannot be replaced to bypass a refusal.');
+      if (!replayingLegacy(ctx)) need(!repeatsRefusal(state.known.quests,event,quest),
+        'Keep the prior refusal. Revisit the original quest only at the player’s explicit request.');
+    }
     if (quest) { need(event.expectedStatus === quest.status, 'Quest disposition changed; reload the current terms.', 'STALE_STATE'); if (event.title != null) need(event.title === quest.title, 'An established quest identity cannot be renamed.'); }
-    else { need(event.status === 'offered' && text(event.title, 300) && text(event.description, 6000) && text(event.terms, 8000), 'A new opportunity must be an actual disclosed offer with concrete terms.'); const offerer = actorById(state, event.offererId); need(offerer && offerer.id !== state.character.id && present(state, offerer) && awake(offerer), 'The offerer must actually be present.'); addKnownActor(state, offerer); }
+    else need(event.status === 'offered' && text(event.title, 300) && text(event.description, 6000) && text(event.terms, 8000), 'A new opportunity must be an actual disclosed offer with concrete terms.');
     if (event.terms != null) need(text(event.terms, 8000), 'Invalid negotiated terms.');
     if(quest?.sourceQuest){
       const transitions={offered:['accepted','declined'],accepted:['active','completed','failed'],active:['active','completed','failed']};
@@ -290,14 +362,11 @@ async function fiction(service, ctx, args) {
     if(ctx.modern&&quest?.localFiction){
       const allowed={offered:['offered','accepted','declined'],accepted:['accepted','active','completed','failed'],active:['active','completed','failed'],declined:['offered'],completed:[],failed:[]};
       need(allowed[quest.status]?.includes(event.status),'An established quest cannot be silently reopened, unaccepted or rewarded twice.');
-      if(event.status==='offered'){
-        const speaker=actorById(state,quest.offererId);
-        need(speaker&&present(state,speaker)&&awake(speaker),'An updated offer requires its actual offerer.');
-      }
     }
     if (['accepted', 'declined'].includes(event.status) || quest && ['accepted', 'active'].includes(quest.status) && event.terms && event.terms !== quest.terms) await authorize(service, ctx, args, 'quest-choice', 'Agree to or decline the actual disclosed quest terms.', event);
     if (['active', 'completed', 'failed'].includes(event.status)) need(quest && ['accepted', 'active'].includes(quest.status), 'An unaccepted offer cannot be progressed or completed.');
-    if (!quest) { quest = { id: event.id, title: event.title, description: event.description, offererId: event.offererId, status: 'offered', terms: event.terms, localFiction: true, sourceReferences: copy(args.sourceRefs) }; state.known.quests.push(quest); }
+    questOwner(state,event,need,ctx.request.requestId);
+    if (!quest) { addKnownActor(state,actorById(state,event.offererId)); quest = { id: event.id, title: event.title, description: event.description, offererId: event.offererId, status: 'offered', terms: event.terms, localFiction: true, sourceReferences: copy(args.sourceRefs) }; state.known.quests.push(quest); }
     quest.status = event.status; if (event.terms != null) quest.terms = event.terms; quest.lastEvidence = provenance(ctx, args, quest.localFiction === true);
     return record(ctx, args, { kind: 'quest', questId: quest.id, title: quest.title, status: quest.status, terms: quest.terms, summary: 'Actual quest disposition or negotiated terms recorded; no money or reward transferred.' }, 'quest');
   }
@@ -314,10 +383,13 @@ async function fiction(service, ctx, args) {
     else if(event.agreement)need(event.agreement.encounterId==null,'Only combat agreements may name an encounter.');
     const key = `${from.id}->${to.id}`; (state.world.directedRelationships ||= {})[key] = { ...copy(event), provenance: provenance(ctx, args) };
     if (event.agreement) (state.world.localAgreements ||= {})[`${from.id}:${event.agreement.kind}`] = { ...copy(event.agreement), withId: to.id, at: copy(state.clock), sourceLocationId: currentLocation(state), provenance: provenance(ctx, args) };
+    const version=quoteVersion(state.campaignDomains,event.agreement);
+    if (version) state.world.localAgreements[from.id+':trade'].version=version;
     return record(ctx, args, { kind: 'relationship', fromId: from.id, toId: to.id, disposition: event.disposition, ...(event.agreement ? { agreement: copy(event.agreement) } : {}) }, 'relationship', { privateToDM: !event.public });
   }
   if (event.kind === 'travel') {
-    keys(event, [...common, 'fromId', 'toId', 'minutes', 'actorIds', 'description'], ['fromId', 'toId', 'minutes', 'actorIds', 'description']);
+    keys(event, [...common, 'fromId', 'toId', 'minutes', 'actorIds', 'description','journey'], ['fromId', 'toId', 'minutes', 'actorIds', 'description']);
+    need(!state.world.journey,'Use the existing journey to continue.');
     need(!state.combat, 'Use actual tactical movement during combat; travel cannot skip the encounter.');
     need(event.fromId === currentLocation(state), 'Travel must begin at the current accepted location.', 'STALE_STATE');
     const destination = existingLocation(ctx, event.toId);
@@ -325,21 +397,54 @@ async function fiction(service, ctx, args) {
     need(integer(event.minutes, event.fromId === event.toId ? 0 : 1, 525600) && text(event.description, 6000), 'Describe the actual route/time and resolved access or interruption points.');
     need(Array.isArray(event.actorIds) && event.actorIds.includes(state.character.id) && event.actorIds.length <= 30 && new Set(event.actorIds).size === event.actorIds.length, 'Choose actual travelers without duplicates.');
     const travelers = event.actorIds.map(id => actorById(state, id));
-    for (const actor of travelers) { need(actor && present(state, actor), 'An absent actor cannot accompany this journey.'); if (actor.id !== state.character.id && !state.party.some(row => row.id === actor.id)) { const agreement = state.world.localAgreements?.[`${actor.id}:travel`]; const legacy = state.world.relationships?.[actor.id]; need(agreement?.withId === state.character.id && (!agreement.destinationId || agreement.destinationId === event.toId) || legacy?.disposition === 'escort-ready' || legacy?.status === 'escort-ready', 'The NPC has not actually agreed to travel.'); } }
+    const route=!replayingLegacy(ctx)&&travelRoute(state,ctx.content,event.toId,{freeform:true,minutes:event.minutes});
+    for(const actor of travelers){
+      need(actor&&present(state,actor),'An absent actor cannot accompany this journey.');
+      if(actor===state.character)continue;
+      const agreement=state.world.localAgreements?.[actor.id+':travel'];
+      if(actor.joinedLocally){
+        need(awake(actor)&&!actor.defeated&&agreement?.withId===state.character.id&&
+          agreement.sourceLocationId===event.fromId&&agreement.destinationId===event.toId,
+          'The companion must be able and willing to travel this leg.');
+      }else if(!state.party.includes(actor)){
+        const legacy=state.world.relationships?.[actor.id];
+        need(agreement?.withId===state.character.id&&(!agreement.destinationId||agreement.destinationId===event.toId)||
+          legacy?.disposition==='escort-ready'||legacy?.status==='escort-ready','The NPC has not actually agreed to travel.');
+      }
+    }
     if(event.minutes)checkSceneDuration(ctx,args,event.description);
-    assertClockAdvance(state,event.minutes,ctx);
+    const linked=ctx.modern&&!replayingLegacy(ctx)&&event.fromId!==event.toId;
+    if(!linked)assertClockAdvance(state,event.minutes,ctx);
+    need(linked||!event.journey,'An overland journey must travel to another destination.');
+    need(!linked||event.journey||route||event.minutes<=30,'Supply the actual overland journey plan for this route.');
+    const options=route?.journey||event.journey;
+    const plan=options?planTravel(state,options,event.minutes,event.actorIds):null;
     if(replayingLegacy(ctx)&&ctx.modern&&event.minutes){
       const stop=state.world.schemes.filter(s=>s.resolver==='living-world'&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
       if(stop)fail('An independent review is due in '+Math.max(0,stop.nextDue-clockValue(state.clock))+' minutes. Advance to its cursor, review, then use only the remaining journey time.','SCHEME_REVIEW_REQUIRED');
     }
-    await authorize(service, ctx, args, 'travel', 'Move the selected travelers along the described route for the actual elapsed time.', event);
+    const returning=plan&&!(ctx.reviewAttempt?.replay&&ctx.reviewAttempt.failureCode)&&sameDayReturn(state,{from:event.fromId,to:event.toId,
+      minutes:event.minutes,actorIds:event.actorIds,plan,originKind:'chat',routeId:route?.id});
+    await authorize(service, ctx, args, 'travel', 'Move the selected travelers along the described route for the actual elapsed time.',
+      plan?{...event,journey:plan,dailyCosts:{ration_days:returning?0:plan.eaters.length,feed_days:plan.mounts}}:event);
+    for(const actor of travelers)if(actor.joinedLocally)delete state.world.localAgreements[actor.id+':travel'];
+    if(linked){
+      const arrival={id:destination.id,locationId:destination.id,name:destination.name,
+        description:destination.publicDescription||destination.description||event.description,
+        mapId:destination.mapId||null,markers:[],approximate:true,...(destination.restContext?{restContext:destination.restContext}:{})};
+      const result=beginJourney(service,ctx,args,{from:event.fromId,to:event.toId,minutes:event.minutes,actorIds:event.actorIds,
+        arrival,description:event.description,plan,originKind:'chat',...(route?.id?{routeId:route.id}:{})});
+      arriveOpening(state,ctx.content);
+      return record(ctx,args,{kind:'travel',...result},'travel');
+    }
     if(event.minutes) advanceTime(service, ctx, event.minutes);
-    for (const actor of travelers) { actor.locationId = event.toId; delete actor.position; }
+    if (replayingLegacy(ctx)) for (const actor of travelers) { actor.locationId = event.toId; delete actor.position; }
+    else moveTravelers(state,event.actorIds,event.toId,{locatePlayer:true});
     state.scene = { id: destination.id, locationId: destination.id, name: destination.name, description: destination.publicDescription || destination.description || event.description, mapId: destination.mapId || null, markers: [], approximate: true, ...(destination.restContext ? { restContext: destination.restContext } : {}) };
     return record(ctx, args, { kind: 'travel', action: 'travel', fromId: event.fromId, destination: destination.name, locationId: destination.id, minutes: event.minutes, actorIds: copy(event.actorIds), description: event.description }, 'travel');
   }
   if (event.kind === 'time') {
-    keys(event, [...common, 'minutes', 'description'], ['minutes', 'description']);
+    keys(event, [...common, 'minutes', 'description','shelterFactId'], ['minutes', 'description']);
     need(integer(event.minutes, 1, 525600) && text(event.description, 6000) && !state.combat, 'Record actual noncombat elapsed time with its basis.');
     checkSceneDuration(ctx,args,event.description);
     assertClockAdvance(state,event.minutes,ctx);
@@ -348,14 +453,25 @@ async function fiction(service, ctx, args) {
       const stop=state.world.schemes.filter(s=>['open-dm','living-world'].includes(s.resolver)&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue>=clockValue(state.clock)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
       if(stop)fail('A local plan falls due in '+(stop.nextDue-clockValue(state.clock))+' minutes. Advance only to that point, resolve it, then stop if a choice is reachable.','SCHEME_REVIEW_REQUIRED');
     }
+    const stop=ctx.modern&&state.world.journey?accountOutdoorWait(state,event.minutes,event.shelterFactId):null;
     advanceTime(service, ctx, event.minutes);
-    return record(ctx, args, { kind: 'time', minutes: event.minutes, description: event.description }, 'time');
+    return record(ctx, args, { kind: 'time', minutes: event.minutes, description: event.description,...stop?.() }, 'time');
   }
   if (event.kind === 'news') {
-    keys(event,['kind','id','sourceEventId','speakerId','statement','channel','factionId','locationId'],['id','sourceEventId','speakerId','statement','channel','locationId']);
+    keys(event,['kind','id','sourceEventId','speakerId','statement','channel','factionId','locationId','arcQuestId'],['id','sourceEventId','speakerId','statement','channel','locationId']);
     const actor=actorById(state,event.speakerId),origin=state.world.events.find(e=>e.id===event.sourceEventId);
     need(safeId(event.id)&&actor&&actor.id!==state.character.id&&awake(actor)&&actor.locationId===event.locationId,'News requires an actual independent local speaker at its origin.');
     need(origin&&!origin.preparationOnly&&origin.kind!=='news'&&origin.at&&clockValue(origin.at)<=clockValue(state.clock),'News must derive from an actual past event. Never circulate a proposal, future plan or a chain of rumors.');
+    if(event.arcQuestId!=null){
+      const arc=state.known.quests.find(q=>q.id===event.arcQuestId);
+      const ledger=state.world.living?.ledger?.find(row=>row.eventId===origin.id);
+      const owner=ledger&&state.world.living.owners.find(o=>o.id===ledger.id);
+      need(ctx.modern&&arc&&arc.status!=='declined'&&(!owner?.questId||owner.questId===arc.id)&&(!owner?.storyId||owner.storyId===arc.id)&&
+        !['briefing','dispatch','quest'].includes(origin.kind)&&owner?.type!=='dispatch'&&
+        !list(origin.audienceIds).includes(state.character.id)&&
+        list(state.world.news).every(n=>n.sourceEventId!==origin.id||!n.arcQuestId||n.arcQuestId===arc.id),
+        'Link fresh news to an established storyline. A repeated disclosure, refusal or delivery is not a new source.');
+    }
     need(!list(state.world.news).some(r=>r.id===event.id||r.sourceEventId===event.sourceEventId&&r.speakerId===event.speakerId),'This report is already recorded.');
     need(text(event.statement,2000)&&['witness','dispatch','public-notice'].includes(event.channel),'Specify the report and how it reached the speaker.');
     const learned=actor.knowledge;
@@ -573,9 +689,12 @@ async function effects(service, ctx, args) {
       }
       if(!legacy&&effect.rollIds?.length)results.at(-1).rollIds=copy(effect.rollIds);
     } else if (effect.kind === 'condition') {
+      if((!ctx.reviewAttempt?.replay || ctx.reviewAttempt.failureCode) && effect.add && /^dodg(?:e|ing)$/i.test(String(effect.name).trim()))
+        need(false,'Use resolve_action with actionId "dodge" for a player or npc_turn dodge for an NPC. A condition label does not implement Dodge.');
       const expiry=turnExpiry(state,effect);
       keys(effect, ['kind', 'actorId', 'name', 'add', 'durationMinutes', 'concentration', 'until', 'turnActorId'], ['actorId', 'name', 'add']);
       need(text(effect.name, 100) && typeof effect.add === 'boolean' && (effect.durationMinutes == null || integer(effect.durationMinutes, 0, 525600)) && (effect.concentration == null || typeof effect.concentration === 'boolean'), 'Invalid condition.');
+      need(effect.name.toLowerCase()!=='exhaustion','Use the leveled exhaustion and recovery rules.');
       const matches = condition => (typeof condition === 'string' ? condition : condition.id || condition.name) === effect.name;
       const allowed = !list(actor.conditionImmunities).includes(effect.name);
       if (effect.add && allowed) {
@@ -592,6 +711,8 @@ async function effects(service, ctx, args) {
       }
       results.push({ kind: 'condition', actorId: actor.id, name: effect.name, applied: effect.add && !list(actor.conditionImmunities).includes(effect.name) });
     } else if (effect.kind === 'effect') {
+      if((!ctx.reviewAttempt?.replay || ctx.reviewAttempt.failureCode) && !effect.remove && [effect.id,effect.name].some(v=>/^dodg(?:e|ing)$/i.test(String(v).trim())))
+        need(false,'Use resolve_action with actionId "dodge" for a player or npc_turn dodge for an NPC. Dodge costs an action and expires on the next turn.');
       const expiry=turnExpiry(state,effect);
       keys(effect, ['kind', 'actorId', 'id', 'name', 'description', 'durationMinutes', 'concentration', 'remove', 'until', 'turnActorId'], ['actorId', 'id', 'concentration']);
       need(safeId(effect.id) && typeof effect.concentration === 'boolean' && (effect.durationMinutes == null || integer(effect.durationMinutes, 0, 525600)), 'Invalid ongoing effect.');
@@ -684,7 +805,7 @@ async function effects(service, ctx, args) {
       item.equipped = effect.equipped; results.push({ kind: 'equipment', actorId: actor.id, itemId: item.id, equipped: item.equipped });
     } else if (effect.kind === 'knowledge') {
       keys(effect, ['kind', 'actorId', 'text', 'certainty'], ['actorId', 'text', 'certainty']); need(text(effect.text, 6000) && ['observed', 'reported', 'inferred'].includes(effect.certainty), 'Record actual scoped knowledge, not omniscience.');
-      need(presentWitness(ctx,actor), 'Choose an actual present recipient for this knowledge.');
+      need(present(state,actor), 'Choose an actual present recipient for this knowledge.');
       need(replayingLegacy(ctx)||(effect.certainty==='reported'?canHear(actor):aware(actor)),
         'A recipient needs an actual means to learn this fact. Record only what they could perceive.');
       if (actor.id === state.character.id) state.known.facts.push({ ...factKey(ctx,args,results.length), text: effect.text, certainty: effect.certainty, sourceReferences: copy(args.sourceRefs) });
@@ -703,6 +824,10 @@ async function effects(service, ctx, args) {
 
 async function roll(service, ctx, args) {
   const actor = actorById(ctx.state, args.actorId);
+  if(args.sides===20&&tiredRoll(actor,args.purpose==='attack'?'attack roll':args.purpose,null)&&args.mode!=='disadvantage'){
+    const cancel=args.mode==='advantage';
+    args={...args,mode:cancel?'normal':'disadvantage',count:cancel?1:2};
+  }
   need(actor && text(args.purpose, 140) && integer(args.sides, 2, 1000) && integer(args.count, 1, 20) && integer(args.modifier, -100, 200) && (args.dc === null || integer(args.dc, 0, 200)), 'Invalid actual dice specification.');
   need(['normal', 'advantage', 'disadvantage'].includes(args.mode) && ['public', 'dm'].includes(args.visibility), 'Invalid dice mode/visibility.');
   need(args.mode === 'normal' || args.sides === 20 && args.count === 2, 'Advantage/disadvantage requires exactly two d20 faces.');

@@ -3,6 +3,8 @@
 An integrated desktop alpha with local campaign ownership, ChatGPT account integration and versioned shared content. New and imported campaigns remain independent local saves; Valenthia's existing GitHub campaign and writer are preserved. Version 0.4 uses an open-ended DM conversation with shared GitHub retrieval and full local-history retrieval.
 
 - [Player setup and backup guide](docs/PLAYER_GUIDE.md)
+- [D&D stress test plan and playtest scorecard](docs/DND_STRESS_TEST_PLAN.md)
+- [Stress test results and open issues](docs/DND_STRESS_TEST_RESULTS.md)
 - [Implemented behavior and actual verification status](docs/RELEASE_STATUS.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Account integration and protocol evidence](docs/ACCOUNT_CONNECTION.md)

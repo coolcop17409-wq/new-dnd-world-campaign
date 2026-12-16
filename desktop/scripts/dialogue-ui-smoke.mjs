@@ -1,3 +1,4 @@
+import {importLegacySave} from "./legacy-ui-save.mjs";
 import { _electron as electron } from "playwright";
 import { mkdtemp, mkdir, writeFile, realpath } from "node:fs/promises";
 import { DatabaseSync } from "node:sqlite";
@@ -94,28 +95,7 @@ try {
   page = await app.firstWindow();
   metadata = await security(app);
   await page.setViewportSize({ width: 1400, height: 900 });
-  await page
-    .getByRole("button", { name: "Begin a campaign", exact: true })
-    .click();
-  await page.getByRole("button", { name: "Use a preset", exact: true }).click();
-  const creation = page.locator(".creation-preset");
-  await creation
-    .getByLabel("Campaign name", { exact: true })
-    .fill("TEST FIXTURE — ordinary dialogue");
-  await creation
-    .getByLabel("Character name", { exact: true })
-    .fill("Dialogue Fixture Adventurer");
-  // No dice delegation: approaching a visible person over the prepared open
-  // route does not need an invented roll or a resource-spending action card.
-  assert.equal(
-    await creation
-      .getByLabel("Let the game roll my character’s dice")
-      .isChecked(),
-    false,
-  );
-  await page
-    .getByRole("button", { name: "Create campaign", exact: true })
-    .click();
+  await importLegacySave(app,page,{name:'TEST FIXTURE — ordinary dialogue',characterName:'Dialogue Fixture Adventurer'});
   await page.getByLabel("Your action or dialogue").waitFor();
   const before = (await page.evaluate(() => window.game.invoke("bootstrap")))
     .data.view;

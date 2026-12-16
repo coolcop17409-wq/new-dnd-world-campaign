@@ -1,3 +1,4 @@
+import {importLegacySave} from "./legacy-ui-save.mjs";
 import { _electron as electron } from "playwright";
 import { assertReferencePanelReadOnly } from "./reference-panel-assertions.mjs";
 import { mkdtemp, writeFile, readFile, mkdir, realpath } from "node:fs/promises";
@@ -7,6 +8,7 @@ import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const fromSheet=process.argv.includes("--from-sheet");
 const data = await realpath(await mkdtemp(path.join(os.tmpdir(), "sdnd-game-ui-fixture-")));
 await writeFile(
   path.join(data, "preferences.json"),
@@ -53,25 +55,7 @@ try {
   await assertSandbox(app);
   const page = await app.firstWindow();
   await page.setViewportSize({ width: 1400, height: 900 });
-  await page
-    .getByRole("button", { name: "Begin a campaign", exact: true })
-    .click();
-  await page.getByRole("button", { name: "Use a preset", exact: true }).click();
-  await page
-    .locator(".creation-preset")
-    .getByLabel("Campaign name", { exact: true })
-    .fill("TEST FIXTURE — saved action");
-  await page
-    .locator(".creation-preset")
-    .getByLabel("Character name", { exact: true })
-    .fill("Fixture Adventurer");
-  await page
-    .locator(".creation-preset")
-    .getByLabel("Let the game roll my character’s dice")
-    .check();
-  await page
-    .getByRole("button", { name: "Create campaign", exact: true })
-    .click();
+  await importLegacySave(app,page,{name:'TEST FIXTURE — saved action',characterName:'Fixture Adventurer',delegateDice:true});
   const editor=page.getByLabel("Your action or dialogue");
   await editor.fill("I reach the desk");
   assert.ok(await page.evaluate(async()=>{
@@ -121,7 +105,17 @@ try {
   await page.getByRole("button",{name:"Play recording"}).waitFor();
   assert.equal((await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view.revision,0,"Dictation must not submit gameplay.");
   console.log("PASS: synthetic dictation requires a user click, cancels cleanly and inserts editable draft text only.");
-  await editor.fill("I use Second Wind");
+  if(fromSheet){
+    await editor.fill("I use");
+    await page.getByRole("button",{name:"Spells & features",exact:true}).click();
+    await page.getByRole("button",{name:"Features",exact:true}).click();
+    await page.getByRole("button",{name:"Details for Second Wind",exact:true}).first().click();
+    await page.getByRole("button",{name:"Add to chat draft",exact:true}).click();
+    assert.equal(await editor.inputValue(),"I use Second Wind");
+    const unsent=(await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view;
+    assert.equal(unsent.revision,0);
+    assert.equal(unsent.character.resources.find(r=>r.id==="secondWind").current,1);
+  }else await editor.fill("I use Second Wind");
   assert.equal(await page.getByRole("button",{name:"Play recording"}).count(),0);
   await page.getByRole("button", { name: "Send", exact: true }).click();
   await page.locator('.streaming [data-phase="composing"]').waitFor();
@@ -215,8 +209,23 @@ try {
   assert.ok(timing.verifiedCompletionMs>=timing.firstMeaningfulTextMs);
   assert.ok(Number.isInteger(timing.imageToolMs));
   assert.equal(report.turns[0].transcriptMessages,2);
-  assert.equal(report.turns[0].modelCalls.length,4,'Tools, initial draft, missing visual correction, final draft');
-  assert.ok(report.turns[0].modelCalls.every(r=>r.bytes>0&&r.ms>=0));
+  // Stop interrupts the first draft before a provider receipt is written.
+  // Retry reuses the tools. North Quay has an exact scene reference, so
+  // neither a visual correction nor a second narration is needed.
+  const {modelCalls,visuals,errors}=report.turns[0];
+  assert.equal(modelCalls.length,2,'One saved tool round and one completed narration');
+  assert.ok(modelCalls.every(r=>r.bytes>0&&r.ms>=0));
+  assert.deepEqual(errors,[]);
+  assert.equal(visuals.attached,1);
+  assert.equal(visuals.corrections,0);
+  assert.equal(visuals.unavailable,0);
+  assert.equal(visuals.searches.length,0);
+  const reply=state.transcript.at(-1);
+  assert.equal(reply.visuals.length,1);
+  const [picture]=reply.visuals;
+  assert.deepEqual(picture.subjects,[{kind:'scene',id:state.scene.id,label:state.scene.name}]);
+  assert.equal(picture.referenceOnly,true);
+  assert.equal(picture.url,'sdnd://app/media/'+picture.sha256);
   assert.ok(!raw.includes('brass latch')&&!raw.includes('TEST FIXTURE')&&!raw.includes(requestId));
   await page.getByRole('button',{name:'Add portrait',exact:true}).click();
   await page.getByText('Approved portrait saved with this campaign.',{exact:true}).waitFor();
@@ -241,6 +250,7 @@ try {
     0,
   );
   assert.equal(recovered.transcript.length, 2);
+  assert.deepEqual(recovered.transcript.at(-1).visuals,reply.visuals,'Restart preserves the attached scene');
   const knowledge=savedGuardKnowledge(recovered.id);
   assert.equal(knowledge.length,2);
   assert.equal(knowledge[0],priorKnowledge);
@@ -248,7 +258,7 @@ try {
   assert.equal(knowledge[1].provenance.requestId,requestId);
   assert.ok(!JSON.stringify(recovered).includes(knowledge[1].text));
   await writeFile(
-    path.join(root, "test-results", "game-ui-smoke.json"),
+    path.join(root, "test-results", fromSheet?"sheet-ui-smoke.json":"game-ui-smoke.json"),
     JSON.stringify(
       {
         syntheticProvider: true,
@@ -259,9 +269,10 @@ try {
           "redacted local diagnostics and approved raster portrait import without gameplay changes",
           "former account dictation setting migrated to Whisper, failed transcription retried with identical bytes and no new microphone access",
           "synthetic dictation through real preload and IPC, trusted gesture required, Escape discards, Done inserts into editable draft without a gameplay event",
-          "explicit typed action through UI IPC",
+          fromSheet?"sheet draft sent as ordinary chat through UI IPC":"explicit typed action through UI IPC",
           "genuine saved dice via runtime",
           "single resource spend",
+          "two saved model rounds after retry and one automatic scene illustration retained across restart",
           "Retry preserves the prepared NPC's original knowledge and appends one private dialogue record across restart",
           "real draft deltas before completion; Stop preserves pending request and accepted resources; Retry resumes once",
           "all seven panels informational only with no gameplay controls and the same revision",

@@ -63,6 +63,33 @@ test('lazy image fetch verifies PNG pixels, WebP structure, Git blob and SHA256 
   assert.ok(requests.every(row => row.options.method === 'GET' && row.options.redirect === 'error' && !row.options.headers.Authorization));
 });
 
+test('desktop streams approved non-bundled maps, including old embedded copies, from the pinned catalogue', async t=>{
+  let store;
+  t.after(()=>store?.close());
+  const {directory,fetchImpl,requests}=setup(t);
+  const {CampaignStore}=await import('../src/store.mjs');
+  const {ReferenceImages}=await import('../src/reference-images.mjs');
+  const cacheDir=join(directory,'maps');
+  const atlas=new VisualRepository({cacheDir,seedPath:null,streamMaps:true,fetchImpl});
+  const images=new ReferenceImages({cacheDir:join(directory,'references'),atlas});
+  const snapshot=await atlas.snapshot({refresh:true}),id='atlas:city:allhaven';
+  const streamed=await snapshot.load(id);
+  const original=snapshot.get(id);
+  assert.equal(existsSync(join(cacheDir,'objects',original.gitBlob+'.raster')),false);
+  store=new CampaignStore(join(directory,'save'));
+  store.create({schemaVersion:1,id:'one',name:'Legacy',revision:0});
+  store.putMedia('one',{asset:original,data:streamed.data});
+  assert.equal(await store.streamLegacyReferences('one',images),1);
+  const saved=store.getMedia('one',original.sha256);
+  assert.equal(saved.data,null);
+  assert.equal(saved.asset.streamUrl,streamed.asset.streamUrl);
+  assert.deepEqual((await images.load(id,saved.asset)).data,WEBP);
+  const count=requests.length;
+  await assert.rejects(images.load(id,{...saved.asset,streamUrl:'https://localhost/other'}));
+  await assert.rejects(images.load(id,{...saved.asset,gitBlob:'0'.repeat(40)}));
+  assert.equal(requests.length,count);
+});
+
 test('refresh preserves previous snapshots and exact offline pin reopen, including source identity checks', async t => {
   const { repository, directory, setHead } = setup(t), first = await repository.snapshot({ refresh: true }); const original = await first.load('atlas:city:orsaven');
   setHead(B); const second = await repository.snapshot({ refresh: true }); assert.equal(second.pin.commit, B); assert.notEqual(second.get('atlas:city:orsaven').sha256, original.asset.sha256); assert.equal((await first.load('atlas:city:orsaven')).asset.sha256, original.asset.sha256);

@@ -1,4 +1,6 @@
 import {assertClockAdvance} from './domain-activity.mjs';
+import {actorIsPresent as present} from './local-interaction.mjs';
+import {beginJourney} from './journey.mjs';
 import { isDeepStrictEqual } from 'node:util';
 import { sourceText, sourceReference } from './campaign-import.mjs';
 
@@ -7,7 +9,6 @@ const need=(ok,message,code='INVALID_ACTION')=>{if(!ok)throw Object.assign(new E
 const text=value=>typeof value==='string'&&value.trim().length>0;
 const integer=(value,min,max)=>Number.isSafeInteger(value)&&value>=min&&value<=max;
 const actor=(state,id)=>[state.character,...state.party].find(row=>row.id===id);
-const present=(state,who)=>who&&(who.locationId===state.scene.id||state.scene.markers.some(marker=>marker.id===who.id));
 const condition=value=>typeof value==='string'?value:value.kind;
 const ROUTE='silareth-lower-track-bypass';
 const DESTINATION='silareth-beyond-spider-nest';
@@ -61,7 +62,7 @@ export function executeSourceSceneTool(service,ctx,name,args){
   need(args.routeId===ROUTE&&nestScene(state),'This route has no supported source scene resolver.','UNSUPPORTED_ACTION');
   need([state.sourceImport.archive.source.headPath,'runtime/SCENE_CACHE.md'].includes(args.sourcePath)&&/lower/i.test(args.sourceQuote),'Use the exact current source for the observed lower track.');
   const source=proof(ctx,args),scout=actor(state,args.scoutActorId);
-  need(scout&&state.scene.markers.some(marker=>marker.id===scout.id),'The selected scout is not present.');
+  need(present(state,scout)&&state.scene.markers.some(marker=>marker.id===scout.id),'The selected scout is not present.');
   need(args.actorAgrees===true&&(scout===state.character?args.actorAgreement===null:text(args.actorAgreement)&&args.actorAgreement.length<=2000),'A companion must independently agree to this actual survey.');
   const skill=scout.skills.find(row=>row.id===args.skillId);
   need(['perception','survival','investigation'].includes(args.skillId)&&skill&&integer(skill.modifier,-20,30),'Choose an initialized skill appropriate to the survey.');
@@ -110,7 +111,7 @@ export function performSourceSceneAction(service,ctx,args,command){
  need(!state.combat&&route&&route.id===ROUTE&&route.from===state.scene.id&&nestScene(state),'This source route is not available from the current scene.','UNSUPPORTED_ACTION');
  if(command.actionId==='source-scout-route'){
   need(route.status==='prepared'&&route.preparedRequest===ctx.request.requestId&&route.scoutActorId===command.options.actorId,'The exact scouting question and stakes must be prepared before its single check.');
-  const scout=actor(state,route.scoutActorId);need(scout?.hp&&scout.hp.current>0&&!scout.defeated,'The selected scout must be able to undertake the actual survey.');
+  const scout=actor(state,route.scoutActorId);need(present(state,scout)&&scout?.hp&&scout.hp.current>0&&!scout.defeated,'The selected scout must be able to undertake the actual survey.');
   need(!(scout.conditions||[]).some(value=>['blinded','frightened','poisoned','incapacitated','paralyzed','petrified','stunned','unconscious','grappled','restrained'].includes(condition(value))),'This scout’s current condition requires additional mechanics before this survey.','UNSUPPORTED_ACTION');
   const skill=scout.skills.find(row=>row.id===route.skillId);need(skill?.modifier===route.modifier,'The scout’s modifier changed after preparation.');
   assertClockAdvance(state,route.scoutingMinutes,ctx);
@@ -129,11 +130,10 @@ export function performSourceSceneAction(service,ctx,args,command){
  const party=[state.character,...state.party];
  need(ids.length===party.length&&party.every(who=>ids.includes(who.id)),'This bounded mounted bypass keeps the established party together; a split needs separate supported adjudication.','UNSUPPORTED_ACTION');
  need(route.travelConsent?.requestId===ctx.request.requestId,'Record the companions’ actual decisions for this journey.');
+ need(party.every(who=>present(state,who)),'Every traveler must actually be present.');
  for(const id of ids){const who=actor(state,id);need(who&&state.scene.markers.some(marker=>marker.id===id)&&!who.defeated&&(!who.hp||who.hp.current>0)&&!(who.conditions||[]).some(value=>['incapacitated','paralyzed','petrified','stunned','unconscious','grappled','restrained'].includes(condition(value))),'Every traveler must actually be present and able to travel.');if(who!==state.character)need(route.travelConsent.rows.some(row=>row.actorId===id&&row.decision==='join'),'A companion independently declined this journey.');}
- service.elapse(state,route.travelMinutes,ctx);route.status='traversed';route.traversal={requestId:ctx.request.requestId,actorIds:copy(ids),at:copy(state.clock)};
- for(const who of party)who.locationId=DESTINATION;
  // No invented tactical geometry at the new location. A later combat needs actual positions.
- state.scene={id:DESTINATION,name:'Silareth Ridges, beyond the spider nest',description:'The mounted party has followed the verified lower track and rejoined the direct homeward trail beyond the defended nest. The remaining journey to Raukhar’s Rest is still pending.',markers:[],mapId:null,approximate:true,safeShortRest:false,safeLongRest:false,phase:'exploration'};
- state.travel||=copy(state.liveState.travel||{});state.travel.lastAcceptedRoute={id:route.id,at:copy(state.clock),minutes:route.travelMinutes};
- return {action:command.actionId,routeId:route.id,destination:DESTINATION,minutes:route.travelMinutes,completed:true,description:state.scene.description};
+ const arrival={id:DESTINATION,name:'Silareth Ridges, beyond the spider nest',description:'The mounted party has followed the verified lower track and rejoined the direct homeward trail beyond the defended nest. The remaining journey to Raukhar’s Rest is still pending.',markers:[],mapId:null,approximate:true,safeShortRest:false,safeLongRest:false,phase:'exploration'};
+ return beginJourney(service,ctx,args,{from:route.from,to:DESTINATION,minutes:route.travelMinutes,
+   actorIds:ids,arrival,originKind:'source',mode:'mounted',routeId:route.id});
 }

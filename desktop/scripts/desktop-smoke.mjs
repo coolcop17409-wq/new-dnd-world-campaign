@@ -1,3 +1,4 @@
+import {importLegacySave} from "./legacy-ui-save.mjs";
 import { _electron as electron } from "playwright";
 import { runCreatorSmoke } from "./creator-ui-smoke.mjs";
 import {
@@ -9,6 +10,8 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import assert from "node:assert/strict";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
 const until = async (fn) => {
   for (let i = 0; i < 100; i++) {
     if (await fn()) return;
@@ -133,24 +136,8 @@ export async function runDesktopSmoke({
     await page.screenshot({
       path: path.join(out, `${outputPrefix}-first-run.png`),
     });
-    mark("create preset campaign");
-    await page
-      .getByRole("button", { name: "Begin a campaign", exact: true })
-      .click();
-    await page
-      .getByRole("button", { name: "Use a preset", exact: true })
-      .click();
-    await page
-      .locator(".creation-preset")
-      .getByLabel("Campaign name", { exact: true })
-      .fill("UI verification campaign");
-    await page
-      .locator(".creation-preset")
-      .getByLabel("Character name", { exact: true })
-      .fill("Test Adventurer");
-    await page
-      .getByRole("button", { name: "Create campaign", exact: true })
-      .click();
+    mark("open a legacy campaign");
+    await importLegacySave(app,page,{name:'UI verification campaign',characterName:'Test Adventurer'});
     await page
       .getByRole("heading", { name: "Test Adventurer", exact: true })
       .first()
@@ -222,6 +209,14 @@ export async function runDesktopSmoke({
     await assertReferencePanelReadOnly(page, "Notes & quests");
     mark("save a sheet reference");
     await page.getByRole("button",{name:"Inventory",exact:true}).click();
+    const beforeDraft=(await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view;
+    await page.locator("#chat-input").fill("OOC: Explain");
+    await page.getByRole("button",{name:"Details for Longsword",exact:true}).first().click();
+    await page.getByRole("button",{name:"Add to chat draft",exact:true}).click();
+    assert.equal(await page.locator("#chat-input").inputValue(),"OOC: Explain Longsword");
+    const afterDraft=(await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view;
+    assert.deepEqual([afterDraft.revision,afterDraft.character,afterDraft.clock,afterDraft.pending],[beforeDraft.revision,beforeDraft.character,beforeDraft.clock,beforeDraft.pending]);
+    await page.locator("#chat-input").fill("");
     await page.getByRole("checkbox",{name:"Show Longsword in Actions",exact:true}).click();
     await until(async()=> (await page.evaluate(()=>window.game.invoke("bootstrap"))).data.view.preferences.actionList?.items.includes("longsword"));
     mark("scene map view preference");
@@ -275,6 +270,18 @@ export async function runDesktopSmoke({
     assert.equal(imported.view.notes.length, 1);
     assert.equal(imported.view.revision, 0);
     const resumeId = imported.view.id;
+    if (packaged && process.platform === "win32") {
+      mark("second launch against the same disposable profile");
+      await promisify(execFile)(metadata.executable, [], {
+        env, windowsHide: true, timeout: 20000,
+      });
+      assert.equal(await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().length),1);
+      const original=(await page.evaluate(()=>window.game.invoke("bootstrap"))).data;
+      assert.equal(original.campaigns.length,2);
+      assert.equal(original.view.id,resumeId);
+      assert.equal(original.view.revision,imported.view.revision);
+      assert.deepEqual(original.view.pendingDecision,imported.view.pendingDecision);
+    }
     mark("restart saved campaign");
     await closeApp();
     app = await electron.launch(launchOptions);
@@ -295,9 +302,9 @@ export async function runDesktopSmoke({
     assert.deepEqual(reopened.view.preferences.actionList.items,["longsword"]);
     assert.equal(reopened.view.revision, 0);
     mark("read-only wizard references");
-    await inspectReadOnlyWizard(resumed);
+    await inspectReadOnlyWizard(app,resumed);
     console.log(
-      "Created, inspected seven panels, saved private note/map preferences, exported, imported and resumed through the real UI bridge.",
+      "Opened a legacy save, inspected seven panels, saved private note/map preferences, exported, imported and resumed through the real UI bridge.",
     );
     const report = {
       status: "passed",
@@ -321,6 +328,7 @@ export async function runDesktopSmoke({
         "seven reference panels read only, including a wizard’s populated spell list and reference dialog",
         "sidebar note create, edit, remove and restart with dark default and persisted reading preferences",
         "map zoom without movement",
+        "adding a name from inventory preserves OOC, clock, resources and revision",
         "grouped spells, features and equipment, opt-in Actions, exact reaction filter and campaign-specific preferences across export and restart",
         "export/import via real IPC with native dialogs stubbed",
         "restart exact local campaign",
@@ -333,6 +341,35 @@ export async function runDesktopSmoke({
     };
     await closeApp();
     app = null;
+    if (packaged) {
+      mark("restore the export into a different empty desktop profile");
+      const profile=await realpath(await mkdtemp(path.join(os.tmpdir(),"sdnd-packaged-restore-")));
+      app=await electron.launch({...launchOptions,env:{...env,SDND_TEST_USER_DATA:profile}});
+      page=await app.firstWindow();
+      page.setDefaultTimeout(30000);
+      await page.getByRole("button",{name:"Import a save",exact:true}).waitFor();
+      const snapshot=async()=> (await page.evaluate(()=>window.game.invoke("bootstrap"))).data;
+      const fresh=await snapshot();
+      assert.equal(fresh.campaigns.length,0);
+      assert.equal(fresh.connection.connected,false);
+      await app.evaluate(({dialog},backup)=>{
+        dialog.showOpenDialog=async()=>({canceled:false,filePaths:[backup]});
+      },backup);
+      await page.getByRole("button",{name:"Import a save",exact:true}).click();
+      await page.getByRole("button",{name:"Inventory",exact:true}).waitFor();
+      const restored=await snapshot();
+      assert.equal(restored.connection.connected,false);
+      assert.equal(restored.campaigns.length,1);
+      assert.notEqual(restored.view.id,created.data.view.id);
+      assert.notEqual(restored.view.id,resumeId);
+      for(const field of ["revision","clock","pendingDecision","character","party","known","preferences"])
+        assert.deepEqual(restored.view[field],imported.view[field],field);
+      assert.equal(restored.view.notes[0].body,imported.view.notes[0].body);
+      report.checks.push("backup restored into a separate empty disconnected profile");
+      if(process.platform==="win32")report.checks.push("simultaneous second launch left one window and the same active save");
+      await closeApp();
+      app=null;
+    }
     mark("full custom creator scenario");
     await runCreatorSmoke({
       executablePath,

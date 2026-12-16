@@ -1,11 +1,14 @@
 import {ReferenceReleases,currentWorldPin,releaseSelection} from './shared-release.mjs';
+import {validateInterview,validateReader,preferencesFor} from './opening-choice-v3.mjs';
+import {publicIntroduction} from './first-adventures.mjs';
 import { LocalWhisper } from './local-whisper.mjs';
 import { audioPermissions } from './audio-permission.mjs';
 import { DraftDictation, speechPreferences } from './dictation.mjs';
 import { portraitAsset } from './portrait.mjs';
 import { nativeImage, app, BrowserWindow, ipcMain, protocol, session, safeStorage, shell, dialog } from 'electron';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, renameSync, realpathSync, lstatSync } from 'node:fs';
-import { randomUUID } from 'node:crypto';
+import { createHash, randomUUID } from 'node:crypto';
+import { createRequire } from 'node:module';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -27,10 +30,14 @@ import { HOME_BREW_DEFINITIONS, normalizeHomebrew } from './homebrew-rules.mjs';
 import { previewHomebrewChange, applyHomebrewChange, retryHomebrewChange } from './campaign-settings.mjs';
 import { previewSourceImport, prepareSourceImport } from './campaign-import.mjs';
 import { refreshPlayerView } from './local-maintenance.mjs';
+import { saveMapNote } from './map-notes.mjs';
 import * as contentModule from './content.mjs';
 import { checkIPC, safeApplicationFile, allowedExternal, requireText } from './ipc-security.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const buildId=app.isPackaged
+ ? createHash('sha256').update(createRequire(import.meta.url)('original-fs').readFileSync(app.getAppPath())).digest('hex').slice(0,12)
+ : 'development';
 // Test harnesses get a separate empty application profile. No fixture mode or fake provider.
 if(process.env.SDND_TEST_USER_DATA) app.setPath('userData',path.resolve(process.env.SDND_TEST_USER_DATA));
 protocol.registerSchemesAsPrivileged([{scheme:'sdnd',privileges:{standard:true,secure:true,supportFetchAPI:true}}]);
@@ -59,14 +66,23 @@ function reasoningChoice(){
  if(config.reasoningEffort!==undefined)return config.reasoningEffort;
  return selectedReasoningEffort(models.find(model=>model.slug===config.model)||{slug:config.model});
 }
-function createService(){service=new GameService({store,content,provider,model:config.model||null,reasoningEffort:reasoningChoice(),conversationMode:'open',worldRepository,characterCatalog,visualRepository,referenceImages,projectGuidance});}
+function createService(){
+ service=new GameService({store,content,provider,model:config.model||null,reasoningEffort:reasoningChoice(),conversationMode:'open',worldRepository,characterCatalog,visualRepository,referenceImages,projectGuidance});
+ service.modelAvailable=!catalogueLoaded||models.some(m=>m.slug===config.model);
+}
 async function runConversation(operation){
  const currentService=service,controller=new AbortController();activeConversationController=controller;currentService.abortSignal=controller.signal;
  try{return await operation(currentService);}
  finally{if(activeConversationController===controller)activeConversationController=null;if(currentService.abortSignal===controller.signal)currentService.abortSignal=null;}
 }
-function publicContent(){return {...contentModule.publicCatalog(content),starter:contentModule.starterStatus(content,!!config.contentHash),characterOptions:characterCatalog};}
-function currentView(id,completedView){const {view,maintenance}=refreshPlayerView({store,service,campaignId:id,completedView});return {...projectAtlasImages(store,id,view,visualSnapshot),maintenance};}
+function publicContent(){
+ const {starters,...catalog}=contentModule.publicCatalog(content);
+ return {...catalog,introduction:publicIntroduction(3,content.atlas.locations),starter:contentModule.starterStatus(content,!!config.contentHash),characterOptions:characterCatalog};}
+function currentView(id,completedView){
+ const {view,maintenance}=refreshPlayerView({store,service,campaignId:id,completedView});
+ for(const row of view.pending||[])if(row.status==='failed'&&store.canWithdrawSetup(id,store.request(id,row.requestId)))row.canEdit=true;
+ return {...projectAtlasImages(store,id,view,visualSnapshot),maintenance};
+}
 async function warmAtlas(id,existingView){
  if(!visualSnapshot)return;
  const view=existingView??service.view(id),assets=knownAtlasAssets(view,visualSnapshot);
@@ -87,7 +103,7 @@ function worldContextStatus(){
  const pin=currentWorldPin(store,activeId),selection=releaseSelection(store,activeId);
  return {...status,campaignCommit:pin?.commit||null,sequence:selection?.active.sequence,canRollback:!!selection?.previous};
 }
-async function bootstrap(){return {starterNotice,campaigns:store.list(),connection:auth.status(),models,model:config.model||null,modelSettings:{...modelSelectionStatus(models,config.model,config.reasoningEffort),catalogueLoaded,...(!catalogueLoaded?{available:null,error:null,reasoningEffort:reasoningChoice()}: {})},worldContext:worldContextStatus(),worldVisuals:{...visualSnapshot?.status?.(),commit:visualSnapshot?.pin?.commit||null,notice:visualNotice||visualSnapshot?.status?.().notice||null,available:!!visualSnapshot},projectGuidance:{...guidanceSnapshot?.status,commit:(activeId&&releaseSelection(store,activeId)?.active.guidance.commit)||guidanceSnapshot?.pin?.commit||null,available:!!guidanceSnapshot},content:publicContent(),homebrew:{definitions:HOME_BREW_DEFINITIONS,defaultSelection:normalizeHomebrew()},saveFolder:store.directory,view:activeId?currentView(activeId):null};}
+async function bootstrap(){return {version:app.getVersion(),buildId,starterNotice,campaigns:store.list(),connection:auth.status(),models,model:config.model||null,modelSettings:{...modelSelectionStatus(models,config.model,config.reasoningEffort),catalogueLoaded,...(!catalogueLoaded?{available:null,error:null,reasoningEffort:reasoningChoice()}: {})},worldContext:worldContextStatus(),worldVisuals:{...visualSnapshot?.status?.(),commit:visualSnapshot?.pin?.commit||null,notice:visualNotice||visualSnapshot?.status?.().notice||null,available:!!visualSnapshot},projectGuidance:{...guidanceSnapshot?.status,commit:(activeId&&releaseSelection(store,activeId)?.active.guidance.commit)||guidanceSnapshot?.pin?.commit||null,available:!!guidanceSnapshot},content:publicContent(),homebrew:{definitions:HOME_BREW_DEFINITIONS,defaultSelection:normalizeHomebrew()},saveFolder:store.directory,view:activeId?currentView(activeId):null};}
 function selected(args){
  const id=requireText(args.campaignId,'campaign',100);
  if(id!==activeId)throw Object.assign(new Error('Open this campaign before changing it.'),{code:'CAMPAIGN_MISMATCH'});
@@ -150,10 +166,19 @@ async function dispatch(method,args){
  case 'cancelDictation':grant.clear();return dictation.cancel(args);
  case 'previewCharacter':return previewCharacter(args.characterChoices||{},characterCatalog);
  case 'createCampaign':{
-  const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),...(args.characterChoices?{characterChoices:args.characterChoices}:{starterId:requireText(args.starterId,'starter',100)}),delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
+  if(!args.characterChoices||args.starterId!=null||!['arden','orath','namarra'].includes(args.firstAdventureId))
+    throw Error('Build a level 1 character and choose a starting adventure.');
+  validateInterview(args.openingAnswers);
+  const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),characterChoices:args.characterChoices,firstAdventureId:args.firstAdventureId,openingAnswers:args.openingAnswers,delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
   activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId,view);return currentView(activeId);
  }
  case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=service.openCampaign(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(id,view);return currentView(id);}
+ case 'editUnstartedRequest':{
+  const id=selected(args),requestId=requireText(args.requestId,'request',160),request=store.request(id,requestId);
+  if(!store.canWithdrawSetup(id,request))throw Error('Recover the original request to preserve its operations.');
+  store.abandonRequest(id,requestId);
+  return {input:request.input,view:currentView(id)};
+ }
  case 'submit':
  case 'retry':{
   const id=selected(args),requestId=requireText(args.requestId,'request',160);
@@ -207,6 +232,7 @@ async function dispatch(method,args){
  }
  case 'savePreferences':{
   const id=selected(args),preferences=store.preferences(id);
+  if(args.mapNote)return {preferences:saveMapNote(store,id,args.mapNote)};
   // Merge at the SQLite boundary so a delayed map save cannot undo a sheet toggle.
   if(args.actionPin){
    const {kind,id:key,enabled}=args.actionPin;
@@ -224,6 +250,20 @@ async function dispatch(method,args){
   // Only the verified release review can set a selection. An old map save
   // cannot override it, even when the renderer sends an earlier preferences object.
   const value={...args.value};
+  delete value.play;
+  delete value.reader;
+  if(args.play!==undefined||args.reader!==undefined){
+    const state=store.load(id),pin=state.initialization?.firstAdventure;
+    if(pin?.edition!==3||state.sourceImport||store.pending(id).length)throw Error('Finish any pending turn in this campaign before editing the reader or limits.');
+    if(args.play!==undefined)preferences.play=preferencesFor(args.play,pin.inputs.facts.map(f=>f.id));
+    if(args.reader!==undefined)preferences.reader=validateReader(args.reader);
+    store.savePreferences(id,preferences);
+    return currentView(id);
+  }
+  if(preferences.play)value.play=preferences.play;
+  if(preferences.reader)value.reader=preferences.reader;
+  delete value.battleNotes;
+  if(preferences.battleNotes)value.battleNotes=preferences.battleNotes;
   delete value.referenceRelease;
   if(preferences.referenceRelease)value.referenceRelease=preferences.referenceRelease;
   store.savePreferences(id,{...value,...(preferences.actionList?{actionList:preferences.actionList}:{})});
@@ -258,6 +298,22 @@ async function dispatch(method,args){
  case 'exportCampaign':{
   const id=selected(args);const result=await dialog.showSaveDialog(win,{title:'Export a complete campaign backup',defaultPath:`${store.load(id).name.replace(/[^a-z0-9-]/gi,'-')}-${Date.now()}.sdndsave`,filters:[{name:'Solo DnD World backup',extensions:['sdndsave']}]});
   if(result.canceled)return {canceled:true};store.exportCampaign(id,result.filePath);return {saved:true,path:result.filePath};
+ }
+ case 'deleteCampaign':{
+  const id=selected(args), campaign=store.list().find(row=>row.id===id);
+  if(!campaign||campaign.revision!==args.expectedRevision)throw new Error('Reopen the campaign to review the latest save before deleting it.');
+  const result=await dialog.showMessageBox(win,{
+   type:'warning',title:'Delete campaign',message:`Delete “${campaign.name}”?`,
+   detail:`Revision ${campaign.revision} · Created ${new Date(campaign.createdAt).toLocaleString()}\n\nThis permanently deletes its progress, chat, notes and pending turns from this save folder. Other campaigns and exported backups will be kept.`,
+   buttons:['Cancel','Delete campaign'],defaultId:0,cancelId:0,noLink:true
+  });
+  if(result.response!==1)return {canceled:true};
+  store.deleteCampaign(id,campaign.revision);
+  activeId=null;homebrewReviews.clear();pendingSourceImport=null;cancelSpeech();
+  // A stale preference is ignored on startup. A failed preference write
+  // must not leave the renderer pointing at a deleted game.
+  try{persistConfig({...config,lastCampaignId:null});}catch{config.lastCampaignId=null;}
+  return {deleted:true};
  }
  case 'importCampaign':{
   const result=await dialog.showOpenDialog(win,{title:'Import or restore as a separate campaign',properties:['openFile'],filters:[{name:'Solo DnD World backup',extensions:['sdndsave']}]});
@@ -326,15 +382,18 @@ async function initialize(){
  }
  dictation=new DraftDictation({local:localSpeech,view:id=>store.speechContext(id),settings:()=>config.speech||{},notify:event});
  worldRepository=new WorldRepository({cacheDir:path.join(userData,'world-cache')});
- visualRepository=new VisualRepository({cacheDir:path.join(userData,'visual-cache')});visualSnapshot=await visualRepository.snapshot();
+ visualRepository=new VisualRepository({cacheDir:path.join(userData,'visual-cache'),streamMaps:true});visualSnapshot=await visualRepository.snapshot();
  projectGuidance=new ProjectGuidance({cacheDir:path.join(userData,'project-guidance')});guidanceSnapshot=await projectGuidance.snapshot();
  referenceReleases=new ReferenceReleases(worldRepository,projectGuidance,{channel:'desktop/shared-references',visual:visualRepository});
- referenceImages=new ReferenceImages({cacheDir:path.join(userData,'reference-images')});createService();
+ referenceImages=new ReferenceImages({cacheDir:path.join(userData,'reference-images'),atlas:visualRepository});createService();
  if(store.list().some(c=>c.id===config.lastCampaignId))activeId=config.lastCampaignId;
  if(activeId)await warmAtlas(activeId,service.openCampaign(activeId));
  await protocol.handle('sdnd',async request=>{
   const u=new URL(request.url);if(u.hostname!=='app')return new Response('Not found',{status:404});
-  if(u.pathname.startsWith('/media/'))return mediaResponse(store,activeId,request);
+  if(u.pathname.startsWith('/media/')){
+    const current=store,id=activeId;
+    return mediaResponse(current,id,request,referenceImages,()=>store===current&&activeId===id);
+  }
   const p=u.pathname==='/'?'/index.html':u.pathname;
   // Only application UI is served. Content/private state/auth directories are never static roots.
   const file=safeApplicationFile(path.join(root,'dist'),p);

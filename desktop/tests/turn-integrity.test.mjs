@@ -77,6 +77,7 @@ test('a false outcome that persists after correction bypasses neither search nor
   const falseResult='You rolled 18 + 4 = 22 against DC 13. Success.';
   const f=fixture(t,[reply(falseResult),reply(falseResult),reply('No such result is recorded.')]);
   await f.send('I test my balance.');
+  assert.match(f.requests[1].input.at(-1).content,/complete replacement answer/);
   await f.send('OOC: What happened?');
   assert.equal(f.store.searchTranscript(f.id,'18 + 4').length,0);
   assert.ok(!JSON.stringify(f.requests.at(-1).input).includes(falseResult));
@@ -96,6 +97,14 @@ test('a check needs its actor, faces, modifier, DC, mode and result on the same 
     'You rolled 12 against DC 14. Failure.', 'You rolled 19.', 'You rolled 16.', 'You rolled 12 with advantage.',
     'You rolled 12 with a modifier of +4.'])assert.ok(checkTurnFacts(ctx,text),text);
   assert.equal(checkTurnFacts(context(),'If you roll 12 + 3 = 15 against DC 14, that would work.'),null);
+});
+test('a percentile die label cannot manufacture a zero in a travel recap',()=>{
+  const ctx={...context(),ooc:true,recapRolls:[{sides:100,faces:[97],total:97,modifier:0}]};
+  assert.equal(checkTurnFacts(ctx,'All 21 daytime and nine nighttime occurrence rolls were 97 on a d100.'),null);
+  assert.equal(checkTurnFacts(context(),'Travel checks use a d100.'),null);
+  assert.ok(checkTurnFacts(ctx,'The occurrence rolls were 96 on a d100.'));
+  assert.ok(checkTurnFacts(ctx,'The result was d100: 0.'));
+  assert.ok(checkTurnFacts(context(),'The rolls were 97 on a d100.'));
 });
 test('a recap can refer back to an accepted public receipt without rolling or reusing it in play',t=>{
   const f=fixture(t,[]),before=f.store.load(f.id),next=structuredClone(before);

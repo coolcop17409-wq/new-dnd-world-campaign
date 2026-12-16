@@ -1,7 +1,7 @@
 // Private evidence for independent reviews. Nothing here generates a game
 // event, chooses an action, rolls a die or calls a clock outside the game.
 import {aware,canHear} from './knowledge-boundaries.mjs';
-import {campaignMoment,campaignStamp,reviewDueDomains} from './campaign-domains.mjs';
+import {campaignMoment,campaignStamp,reviewDueDomains,dueMinute} from './campaign-domains.mjs';
 
 export const replayingLegacy = ctx => ctx?.trustVersion===0 && ctx.reviewAttempt?.replay===true;
 const fail = message => {throw Object.assign(new Error(message),{code:'INVALID_ACTION'});};
@@ -21,23 +21,31 @@ export function assertDomainDecision(ctx,name) {
 // Calls that consume time must reach, then resolve, the next uncertain
 // deadline. Otherwise discovering a choice after a rest would require
 // rolling back completed healing, movement, and possibly already-drawn dice.
-export function assertClockAdvance(state,minutes,ctx) {
+export function nextDeadline(state,minutes,ctx,{allSchemes=false}={}) {
   const d=state.campaignDomains;
-  if(!minutes||replayingLegacy(ctx))return;
+  if(!minutes||replayingLegacy(ctx))return Infinity;
   const start=at(state.clock),end=start+minutes;
   let due=Infinity;
-  if(ctx?.modern){
+  if(ctx?.modern||allSchemes){
     for(const row of state.world.schemes||[]){
-      if(['open-dm','living-world'].includes(row.resolver)&&row.status!=='resolved'&&Number.isSafeInteger(row.nextDue))
+      if((allSchemes||['open-dm','living-world'].includes(row.resolver))&&row.status!=='resolved'&&Number.isSafeInteger(row.nextDue))
         due=Math.min(due,row.nextDue);
     }
   }
   if(d){
     const through=campaignStamp({day:Math.floor(end/1440),minute:end%1440});
-    const first=reviewDueDomains(d,{through}).find(row=>row.kind==='scheme');
-    if(first)due=Math.min(due,campaignMoment(first.due));
+    if (d.schemeCoverage?.status==='partial') fail('Reconcile incomplete plan sources before advancing time.');
+    const first=reviewDueDomains(d,{through})[0];
+    if(first)due=Math.min(due,dueMinute(first));
     for(const check of Object.values(d.pendingChecks||{}))due=Math.min(due,campaignMoment(check.at));
   }
+  return due;
+}
+
+export function assertClockAdvance(state,minutes,ctx) {
+  const due=nextDeadline(state,minutes,ctx);
+  if(due===Infinity)return;
+  const start=at(state.clock),end=start+minutes;
   if(due<end)throw Object.assign(new Error('An independent review is due in '+Math.max(0,due-start)+
     ' minutes. Stop there and review the actual situation before advancing further.'),{code:'SCHEME_REVIEW_REQUIRED'});
 }
@@ -48,6 +56,10 @@ export function observeDomainEvent(ctx,result,event) {
   const state=ctx.state,d=state.campaignDomains;
   if(!d||replayingLegacy(ctx)||event.preparationOnly||ctx.ooc)return;
   const observed=result.kind==='discovery'&&result.certainty==='observed';
+  if(observed) for(const row of Object.values(d.marketReviews||{})) {
+    if(row.wakeCondition===result.id && row.lastOutcome!=='ended' && row.lastTrigger?.eventId!==event.id)
+      row.pendingSignal??={dealerId:row.id,signal:result.id,eventId:event.id,at:campaignStamp(event.at)};
+  }
   const succeeded=result.kind==='attempt'&&result.outcome==='succeeded';
   const delivered=result.kind==='dialogue'||result.kind==='review'&&result.status==='delivered';
   if(!observed&&!succeeded&&!delivered)return;
@@ -83,10 +95,13 @@ export function observeDomainEvent(ctx,result,event) {
 export function domainTriggers(ctx) {
   const state=ctx.state,d=state.campaignDomains;
   if(!d)return [];
-  const rows=[...Object.values(d.pendingSignals||{}),...Object.values(d.triggerHints||{})];
+  const rows=[...Object.values(d.pendingSignals||{}),...Object.values(d.triggerHints||{}),
+    ...Object.values(d.marketReviews||{}).map(row=>row.pendingSignal).filter(Boolean)];
   return rows.filter(row=>{
     const scheme=d.schemes[row.schemeId];
-    return scheme&&scheme.next_check!=='closed'&&scheme.last_trigger?.eventId!==row.eventId&&
+    const dealer=d.marketReviews?.[row.dealerId];
+    return (dealer ? dealer.wakeCondition===row.signal && dealer.lastTrigger?.eventId!==row.eventId :
+      scheme&&scheme.next_check!=='closed'&&scheme.last_trigger?.eventId!==row.eventId)&&
       state.world?.events?.some(event=>event.id===row.eventId&&!event.preparationOnly&&campaignStamp(event.at)===row.at);
   }).map(row=>({...row}));
 }

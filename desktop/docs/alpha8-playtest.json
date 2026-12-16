@@ -1,0 +1,251 @@
+{
+  "schema": "sdnd-review-1",
+  "build": "Windows x64 0.7.0-alpha.8 · app.asar 49435a2165a25be5157bc0aa6caaff814e39c0f011de2252be2c22646b7e73f4",
+  "ref": "2026-12-15 · desktop/docs/ALPHA8_REVIEW_AND_PLAN.md · desktop/release/exposure/build-manifest.json · 493b78f4 plus patch 73bd395dc210fec354cf155cdcb554fc9e7013ace6b04a141385f158a0a11c8c",
+  "reviewer": "Codex · offline review and reproduction cases",
+  "method": "fixture",
+  "runs": [
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "New character at North Quay, Orsaven",
+      "notes": "The bundled opening gives the diver a damaged rope and leaves the decision open. Character creation and the packaged smoke have offline evidence. Check whether a first-time player can ignore the request, take a different approach and return.",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "A promise remembered after time away",
+      "notes": "Companion tests cover absences, holder-specific knowledge and private results. Test a paraphrased promise after a long conversation, a refusal and a reunion. An unwitnessed exchange should stay unknown.",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "Exploration on a changing road",
+      "notes": "Review finding 1 in ALPHA8_REVIEW_AND_PLAN.md blocks acceptance. In new and imported fixtures an unrelated bootlace check cleared a hostile stop, counted as hazard avoidance before a plan, or supported reopening a storm-blocked road. Recheck with actual DM authorization and after restart. Separately verify maps, approved imagery and spoiler controls.",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "Combat interrupted after a roll",
+      "notes": "The level 1, 3 and 5 forest tests create 1, 2 and 4 wolves. Check actual cover, reactions, conditions, concentration and withdrawal across a restart. Also test resuming a roster with missing sources without changing the original selection.",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "Rules, a milestone and the open sheet",
+      "notes": "Offline creation and advancement include imported prerequisites, expertise and the Sorcerer spell choice. Compare a read-only rules question with an authorized level gain, including immediate sheet refresh, spent resources and reopening.",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "Three weeks away and a return",
+      "notes": "Journey tests cover 504 miles, 21 ration days, 31 checks and a day-ten reload in two campaign types. The rival, books and communications have separate tests. Combine them with a real rest, changing access and the corrected evidence checks before grading.",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "Trade and property",
+      "notes": "Compare an expired quote with an authorized purchase. Track one order from stock through delivery, accruals and actual settlement. Reconcile both parties after restart. Use separate civic and commercial calendars where applicable.",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "Closure and return",
+      "notes": "Three pending closures, protected scenes and duplicate reports have offline coverage. In play, verify a quiet ending or withdrawal, delayed news from an informed source, an unchanged refusal and one local consequence or a credible quiet return.",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "state": "blocked",
+      "ref": "A01 · The two Windows package hashes match the build manifest. Clean install, upgrade, uninstall and reinstall on a separate Windows system remain untested."
+    },
+    {
+      "state": "blocked",
+      "ref": "A02 · No authenticated exchange in this review. Use a disposable profile with an eligible account, local reference read and verified changed turn."
+    },
+    {
+      "state": "",
+      "ref": "A03 · Controlled failures have coverage. Exercise cancellation, refusal, usage limits, expiry and reconnect in the actual client. Keep the pending input and avoid a billing fallback."
+    },
+    {
+      "state": "pass",
+      "ref": "A04 · Offline, tests/store.test.mjs verifies separate campaign state, requests, notes and history. A longer divergent-world trial is planned."
+    },
+    {
+      "state": "",
+      "ref": "A05 · Local saves use SQLite in the fixtures. Verify ordinary authenticated play with no personal GitHub credentials or remote game writes."
+    },
+    {
+      "state": "pass",
+      "ref": "A06 · Offline, opening every reference preserves the accepted head. Source scene cards also leave time, resources and clearance unchanged."
+    },
+    {
+      "state": "",
+      "ref": "A07 · Chat validations exist. Demonstrate a card-to-chat draft and a typed action reaching the same validator and committing exactly one authorized cost."
+    },
+    {
+      "state": "",
+      "ref": "A08 · Check stale action panels, target ambiguity and uncertain range at submission, through both entry paths. The separate journey evidence defect also blocks acceptance."
+    },
+    {
+      "state": "pass",
+      "ref": "A09 · Offline, tests/store.test.mjs keeps executed dice across failure and restart. Journey retries also retain the draw."
+    },
+    {
+      "state": "pass",
+      "ref": "A10 · Offline, process crashes immediately before and after commit recover the prior or complete next state. Transaction and failed receipt tests cover atomicity."
+    },
+    {
+      "state": "pass",
+      "ref": "A11 · Offline, retrying an accepted request cannot replace it with a different result. Local domain operations also test replay."
+    },
+    {
+      "state": "",
+      "ref": "A12 · Combat state has storage coverage. Demonstrate a single multi-round installed-client interruption and compare the open map, reaction, effects and next choice."
+    },
+    {
+      "state": "",
+      "ref": "A13 · Compare all visible panels with one committed revision after a single multi-effect turn, then again on reload."
+    },
+    {
+      "state": "pass",
+      "ref": "A14 · Offline, note revisions are separate from campaign truth. The store tests verify persistence, separation and restore."
+    },
+    {
+      "state": "",
+      "ref": "A15 · Map preferences have restore coverage. Exercise pan, selection and annotation together while checking that the turn and positions remain unchanged."
+    },
+    {
+      "state": "pass",
+      "ref": "A16 · Offline, hidden regional identities, private reviews and market details are excluded from tested public views. Repeat across search and visuals during play."
+    },
+    {
+      "state": "",
+      "ref": "A17 · Controlled releases cover pinning and rollback. Verify deliberate adoption and rejection of a compatible downloaded release on one of two test saves."
+    },
+    {
+      "state": "",
+      "ref": "A18 · Offline reference and failure tests exist. Interrupt the real connection, confirm honest pause and cached access, then reconnect without replay."
+    },
+    {
+      "state": "",
+      "ref": "A19 · Store fixtures cover export and restore with a new identity. Test a fresh install with a second profile, compare exact state and check for credentials."
+    },
+    {
+      "state": "",
+      "ref": "A20 · Simulated link denial, read-only storage and competing creation have coverage. Run installed-client checks for full or restricted storage and a failed migration."
+    },
+    {
+      "state": "",
+      "ref": "A21 · Competing database handles are covered. Exercise actual simultaneous launch or window contention for a single campaign."
+    },
+    {
+      "state": "",
+      "ref": "A22 · Read-only activation-pinned openHot succeeded with matching coverage. Still compare a fresh copy with owner evidence and review the visible scene. No live turn or cutover."
+    },
+    {
+      "state": "",
+      "ref": "A23 · Search and long transcript restart have offline coverage. Test signed-in context rollover, paraphrased recall and the exact next decision without a recap."
+    },
+    {
+      "state": "blocked",
+      "ref": "A24 · An independent player still needs to complete three sessions and a restore without developer intervention."
+    }
+  ]
+}

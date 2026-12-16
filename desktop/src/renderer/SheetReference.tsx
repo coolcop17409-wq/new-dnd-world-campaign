@@ -122,7 +122,8 @@ export function SheetReference({tab,view,inspect,catalog,toggle}:Props){
             </React.Fragment>)}
           </div>:section.entries.map((a,i)=><button key={i} className="sheet-entry" data-reference={a.from||"inherent"} aria-label={"Details for "+a.name} onClick={()=>inspect({...a,actionStats:details(a)})}>
             <span className="sheet-title"><strong>{a.name}</strong>
-            {(details(a)||a.from?.startsWith("Spell")||a.cost)&&<small>{[a.from?.startsWith("Spell")?a.from.slice(8):null,details(a),a.cost].filter(Boolean).join(" · ")}</small>}</span>
+            {(details(a)||a.from?.startsWith("Spell")||a.cost)&&<small>{[a.from?.startsWith("Spell")?a.from.slice(8):null,details(a),a.cost].filter(Boolean).join(" · ")}</small>}
+            {a.status==="Unavailable"&&a.reason&&<small className="sheet-caution">{a.reason}</small>}</span>
             {a.status&&!["Reference","Conditional"].includes(a.status)&&<span className={"sheet-status "+(a.status==="Unavailable"?"sheet-caution":"")}>{title(a.status)}</span>}
             <span aria-hidden="true">›</span>
           </button>)}
