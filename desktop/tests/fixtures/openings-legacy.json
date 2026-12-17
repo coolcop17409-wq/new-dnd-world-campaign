@@ -1,0 +1,344 @@
+[
+  {
+    "pin": {
+      "edition": 1,
+      "id": "orath",
+      "sha256": "f1c5c7a1c90978853323143eaa85aeb3a7230a57583f3cb3e940afa04d15a793"
+    },
+    "scene": "An iron wheel rolls upright across the court. A second follows it, then two more. Rain runs down the sides of an invisible coach between them. A fist pounds on the glass from inside.\n\n“Bram?” A carter drops her tea. “Bram, if that’s you, pull the red cord!”\n\nA real brass handle jolts into view, close enough to catch. The wheels are turning toward a bricked-up arch. A stable lad has a hand on the yard brake, waiting for a signal.",
+    "pendingDecision": "The coach is picking up speed. What do you do?",
+    "journal": {
+      "id": "orath",
+      "continent": "Orath",
+      "country": "Ossent",
+      "city": "Orsaven",
+      "cityId": "atlas.orsaven.2b74c018",
+      "title": "The Last Mile",
+      "flavor": "A ghost road and a family divided",
+      "local": "Eighty years ago a war over the throne split Ossent in two. Crownsunder still claims the crown. In the old capital, a carter can have kin on both sides and a pass good for neither.",
+      "hook": "A coach is coming down a road that was torn up eighty years ago. Someone inside is trying to get out.",
+      "question": "Why would a carter here risk crossing the border?",
+      "place": "Bridgeward Carters’ Court",
+      "locationId": "city.orsaven.site.design-025",
+      "scene": "An iron wheel rolls upright across the court. A second follows it, then two more. Rain runs down the sides of an invisible coach between them. A fist pounds on the glass from inside.\n\n“Bram?” A carter drops her tea. “Bram, if that’s you, pull the red cord!”\n\nA real brass handle jolts into view, close enough to catch. The wheels are turning toward a bricked-up arch. A stable lad has a hand on the yard brake, waiting for a signal.",
+      "decision": "The coach is picking up speed. What do you do?",
+      "history": [
+        {
+          "label": "The broken road",
+          "title": "The mile home",
+          "text": "Imagine a woman walking home from market. She knows the last mile by heart. Today the road ends at a cliff. Across the gulf, where her house should be, a city is ringing bells she has never heard.",
+          "detail": "About 1,200 years ago the Convergence joined pieces of several worlds to a human one. Whole kingdoms arrived with their gods, their enemies and their own accounts of how the world began. Some of the first neighbors went to war over a well. Others built a bridge. An elder elf alive today might once have sat on the knee of someone who remembered the old road."
+        },
+        {
+          "label": "The empty shrine",
+          "title": "Who killed a god?",
+          "text": "Bane came back wounded from a fight with another god. He expected his people to shelter him. Soldiers, defectors and ordinary citizens finished what his enemy had begun.",
+          "detail": "Gods walk this earth in bodies that can die. When one falls, the spells of the god’s ordinary priests fail. When Lathander died three centuries ago, his followers gathered at his last sanctuary. Their descendants still tend it. If you are hurt on the road to Lastlight, a priest can wash and bind the wound. The old prayer for healing has gone unanswered for three hundred years."
+        },
+        {
+          "label": "The pilgrim road",
+          "title": "Five dragons and a grave",
+          "text": "Long before the worlds met, five Great Wyrms killed Tiamat. All five were wounded. Dragonborn clans seized the chance to take them captive.",
+          "detail": "Pilgrims still travel to Tiamat’s burial place at Vathrune. For some, her fall is a sacred tragedy. Ask someone whose family remembers life under a dragon what ought to be mourned. You might get a long silence before the answer."
+        },
+        {
+          "label": "The frontier",
+          "title": "A place at the table",
+          "text": "A family sits down to supper in a farmhouse the Dominion gave them. Another family, a hundred miles away, can still tell you which stair creaks and where the best apples grow.",
+          "detail": "Gruumsh chose the emperor who has ruled for the past thirty years. Veterans settle the land they conquer. Their children grow grain for the next campaign. Neighboring rulers have exchanged promises of aid for years. If the army comes to your valley, whose banners will you actually see on the road?"
+        }
+      ]
+    }
+  },
+  {
+    "pin": {
+      "edition": 2,
+      "id": "orath",
+      "answers": {
+        "home": "orath",
+        "motive": "truth"
+      },
+      "sha256": "dea611dfe1eef4061a2d109d9dc4844933a0d7d76386b90cca04cbf771be7e37"
+    },
+    "scene": "“One for the oar, two for the tide…”\n\nA woman’s voice drifts through the coach curtains. In occupied Dunwall the Veyran army has forbidden the last verse. Here in Orsaven six exiles have come to sing it. Two climb aboard.\n\nBeside you, a woman drops a bag of pears. “That’s me in there.” She grabs the sleeve of a passing carter. “Listen. I cough just before the high note.”\n\nThe voice coughs. The driver slips a bolt across the outside of the door.\n\nA boy selling pears mouths the cough in perfect time. “Third trip today,” he says. “Always the same cough.”",
+    "pendingDecision": "The driver gathers the reins. What do you do?",
+    "journal": {
+      "id": "orath",
+      "continent": "Orath",
+      "country": "Ossent",
+      "city": "Orsaven",
+      "cityId": "atlas.orsaven.2b74c018",
+      "place": "Bridgeward Carters’ Court",
+      "locationId": "city.orsaven.site.design-025",
+      "title": "The Second Voice",
+      "flavor": "Espionage in a city of exiles",
+      "local": "Dunwall surrendered when the Veyran Commonwealth promised to honor its charter. Then the generals suspended the council. Here in Orsaven, singers who escaped the occupation are gathering to perform the verses Veyr struck from the schoolbooks.",
+      "hook": "Six people have come for a ride to rehearsal. The woman calling them aboard is standing outside the coach, listening to herself sing.",
+      "question": "Why did no army come to Dunwall’s aid?",
+      "scene": "“One for the oar, two for the tide…”\n\nA woman’s voice drifts through the coach curtains. In occupied Dunwall the Veyran army has forbidden the last verse. Here in Orsaven six exiles have come to sing it. Two climb aboard.\n\nBeside you, a woman drops a bag of pears. “That’s me in there.” She grabs the sleeve of a passing carter. “Listen. I cough just before the high note.”\n\nThe voice coughs. The driver slips a bolt across the outside of the door.\n\nA boy selling pears mouths the cough in perfect time. “Third trip today,” he says. “Always the same cough.”",
+      "decision": "The driver gathers the reins. What do you do?",
+      "history": [
+        {
+          "label": "The broken road",
+          "title": "The boy who went for salt",
+          "text": "The sea was six doors down from the boy’s house. One morning his mother sent him to the shore for a pail of salt water. He came back with a pine cone.\n\n“Where’s the water?”\n“There’s a forest in the way.”",
+          "detail": "That’s how one telling of the Convergence begins. Twelve centuries ago, pieces of other worlds joined a world of humans. Elven kingdoms came with their forests. Dwarven roads ended in midair. On the far side of every broken road, someone else was trying to get home."
+        },
+        {
+          "label": "The empty shrine",
+          "title": "Who killed a god?",
+          "text": "When the wounded god Bane came home, he called for his soldiers. Some of them took their places beside the people who had come to kill him.",
+          "detail": "Gods walk this world in flesh. About 950 years ago, mortals finished what another god had begun. The rebels of Veyr promised that no god would ever own their country again. Their generals kept the army. Today, on Orath, that army decides which songs the people of occupied Dunwall may teach their children."
+        },
+        {
+          "label": "The long pilgrimage",
+          "title": "What survives a dead god?",
+          "text": "At Lastlight, a priest can wash a wound, set a bone and sit up with you through the fever. The prayer that once closed the wound has gone unanswered for three hundred years.",
+          "detail": "When Lathander died, his ordinary priests lost their spells. The faithful built a home around his last sanctuary. Elsewhere in Namarra, pilgrims still make the journey to the grave of Tiamat, the dragon goddess, at Vathrune. Five Great Wyrms killed her long before the worlds met. People still argue over whether to mourn."
+        },
+        {
+          "label": "The new borders",
+          "title": "Two families, one kitchen",
+          "text": "A family sits down to supper in a farmhouse the emperor gave them. A hundred miles away, another family can still tell you which stair creaks and where the best apples grow.",
+          "detail": "On Arden, the living god Gruumsh rules the Iron Dominion. His emperor settles veterans on conquered land. Across the sea on Orath, Veyr makes conquests of its own. In Namarra, people escaping slavery in the Underdark can reach the surface and still have a long way to run."
+        }
+      ],
+      "answers": {
+        "home": "orath",
+        "motive": "truth"
+      }
+    }
+  },
+  {
+    "pin": {
+      "edition": 1,
+      "id": "arden",
+      "sha256": "2521c79689abb9bde844c9df4ef4939cde6d1e2b93e683c84b82c8242a2163ba"
+    },
+    "scene": "A silver fish hits a melon stall hard enough to split a melon. High over South Bridge Square a ribbon of brown water pours between two stone arches. A flatboat rides it upside down. Two hands grip the rail.\n\nAn old woman at a fruit press is already winding out a striped awning. “Take the other end!” she calls. Above her, the boat’s trailing line snags on a balcony. The balcony starts to crack.",
+    "pendingDecision": "The square is filling with people looking up. What do you do?",
+    "journal": {
+      "id": "arden",
+      "continent": "Arden",
+      "country": "Zafira",
+      "city": "Sarazir",
+      "cityId": "atlas.sarazir.ff89c602",
+      "title": "A River Overhead",
+      "flavor": "A rescue in the sky above a thirsty city",
+      "local": "The Serevan waters the fields of Zafira. Upstream, independent Oathmark holds important headwaters. Here a pilot can read a season’s fortunes from the height of the stain on a stone.",
+      "hook": "A branch of the river has lifted out of its bed. A boat hangs above a crowded market, and the water is starting to fall.",
+      "question": "Why would growers here care who rules the headwaters?",
+      "place": "South Bridge Square",
+      "locationId": "city.sarazir.site.south-bridge-square",
+      "district": "Bridge Market",
+      "districtId": "city.sarazir.district.bridge-market",
+      "siteDescription": "Fruit growers, smallholders and boat crews trade small lots by the southern crossing.",
+      "scene": "A silver fish hits a melon stall hard enough to split a melon. High over South Bridge Square a ribbon of brown water pours between two stone arches. A flatboat rides it upside down. Two hands grip the rail.\n\nAn old woman at a fruit press is already winding out a striped awning. “Take the other end!” she calls. Above her, the boat’s trailing line snags on a balcony. The balcony starts to crack.",
+      "decision": "The square is filling with people looking up. What do you do?",
+      "history": [
+        {
+          "label": "The broken road",
+          "title": "The mile home",
+          "text": "Imagine a woman walking home from market. She knows the last mile by heart. Today the road ends at a cliff. Across the gulf, where her house should be, a city is ringing bells she has never heard.",
+          "detail": "About 1,200 years ago the Convergence joined pieces of several worlds to a human one. Whole kingdoms arrived with their gods, their enemies and their own accounts of how the world began. Some of the first neighbors went to war over a well. Others built a bridge. An elder elf alive today might once have sat on the knee of someone who remembered the old road."
+        },
+        {
+          "label": "The empty shrine",
+          "title": "Who killed a god?",
+          "text": "Bane came back wounded from a fight with another god. He expected his people to shelter him. Soldiers, defectors and ordinary citizens finished what his enemy had begun.",
+          "detail": "Gods walk this earth in bodies that can die. When one falls, the spells of the god’s ordinary priests fail. When Lathander died three centuries ago, his followers gathered at his last sanctuary. Their descendants still tend it. If you are hurt on the road to Lastlight, a priest can wash and bind the wound. The old prayer for healing has gone unanswered for three hundred years."
+        },
+        {
+          "label": "The pilgrim road",
+          "title": "Five dragons and a grave",
+          "text": "Long before the worlds met, five Great Wyrms killed Tiamat. All five were wounded. Dragonborn clans seized the chance to take them captive.",
+          "detail": "Pilgrims still travel to Tiamat’s burial place at Vathrune. For some, her fall is a sacred tragedy. Ask someone whose family remembers life under a dragon what ought to be mourned. You might get a long silence before the answer."
+        },
+        {
+          "label": "The frontier",
+          "title": "A place at the table",
+          "text": "A family sits down to supper in a farmhouse the Dominion gave them. Another family, a hundred miles away, can still tell you which stair creaks and where the best apples grow.",
+          "detail": "Gruumsh chose the emperor who has ruled for the past thirty years. Veterans settle the land they conquer. Their children grow grain for the next campaign. Neighboring rulers have exchanged promises of aid for years. If the army comes to your valley, whose banners will you actually see on the road?"
+        }
+      ]
+    }
+  },
+  {
+    "pin": {
+      "edition": 2,
+      "id": "arden",
+      "answers": {
+        "home": "arden",
+        "motive": "shelter"
+      },
+      "sha256": "7cc6cafad4bd1cacf565fcc9e48d35906ebc44be4a62e4ce90b9950dcf16a7ae"
+    },
+    "scene": "A silver fish hits a melon stall hard enough to split a melon.\n\nThirty feet above the square, a river is flowing uphill. A flatboat rides it toward a shuttered grain tower. Eight people cling to the rail beside a bundle of saplings. A man in a torn Iron Dominion coat is lowering a girl on a rope.\n\n“Catch her!” he shouts.\n\nA grower throws you one corner of a striped awning. The rope won’t reach the ground.\n\nThe girl is keeping the rope wrapped tight around her wrists. “You’ve got to count to three,” she calls. “I can’t just let go.”",
+    "pendingDecision": "The boat is drifting past the awning. What do you do?",
+    "journal": {
+      "id": "arden",
+      "continent": "Arden",
+      "country": "Zafira",
+      "city": "Sarazir",
+      "cityId": "atlas.sarazir.ff89c602",
+      "place": "South Bridge Square",
+      "locationId": "city.sarazir.site.south-bridge-square",
+      "district": "Bridge Market",
+      "districtId": "city.sarazir.district.bridge-market",
+      "siteDescription": "Fruit growers, smallholders and boat crews trade small lots by the southern crossing.",
+      "title": "The Last Boat Out",
+      "flavor": "A river rescue during the invasion",
+      "local": "As the Iron Dominion invades the north, its veterans take over conquered farms. Oathmark wants Zafira’s help defending the frontier. While the two sides argue, families who lost their land are arriving by boat in Sarazir.",
+      "hook": "A boat full of displaced families hangs above the market. One of the people trying to save them wears the colors of the army that drove them out.",
+      "question": "Why does Zafira need Oathmark if the two still argue over the river?",
+      "scene": "A silver fish hits a melon stall hard enough to split a melon.\n\nThirty feet above the square, a river is flowing uphill. A flatboat rides it toward a shuttered grain tower. Eight people cling to the rail beside a bundle of saplings. A man in a torn Iron Dominion coat is lowering a girl on a rope.\n\n“Catch her!” he shouts.\n\nA grower throws you one corner of a striped awning. The rope won’t reach the ground.\n\nThe girl is keeping the rope wrapped tight around her wrists. “You’ve got to count to three,” she calls. “I can’t just let go.”",
+      "decision": "The boat is drifting past the awning. What do you do?",
+      "history": [
+        {
+          "label": "The broken road",
+          "title": "The boy who went for salt",
+          "text": "The sea was six doors down from the boy’s house. One morning his mother sent him to the shore for a pail of salt water. He came back with a pine cone.\n\n“Where’s the water?”\n“There’s a forest in the way.”",
+          "detail": "That’s how one telling of the Convergence begins. Twelve centuries ago, pieces of other worlds joined a world of humans. Elven kingdoms came with their forests. Dwarven roads ended in midair. On the far side of every broken road, someone else was trying to get home."
+        },
+        {
+          "label": "The empty shrine",
+          "title": "Who killed a god?",
+          "text": "When the wounded god Bane came home, he called for his soldiers. Some of them took their places beside the people who had come to kill him.",
+          "detail": "Gods walk this world in flesh. About 950 years ago, mortals finished what another god had begun. The rebels of Veyr promised that no god would ever own their country again. Their generals kept the army. Today, on Orath, that army decides which songs the people of occupied Dunwall may teach their children."
+        },
+        {
+          "label": "The long pilgrimage",
+          "title": "What survives a dead god?",
+          "text": "At Lastlight, a priest can wash a wound, set a bone and sit up with you through the fever. The prayer that once closed the wound has gone unanswered for three hundred years.",
+          "detail": "When Lathander died, his ordinary priests lost their spells. The faithful built a home around his last sanctuary. Elsewhere in Namarra, pilgrims still make the journey to the grave of Tiamat, the dragon goddess, at Vathrune. Five Great Wyrms killed her long before the worlds met. People still argue over whether to mourn."
+        },
+        {
+          "label": "The new borders",
+          "title": "Two families, one kitchen",
+          "text": "A family sits down to supper in a farmhouse the emperor gave them. A hundred miles away, another family can still tell you which stair creaks and where the best apples grow.",
+          "detail": "On Arden, the living god Gruumsh rules the Iron Dominion. His emperor settles veterans on conquered land. Across the sea on Orath, Veyr makes conquests of its own. In Namarra, people escaping slavery in the Underdark can reach the surface and still have a long way to run."
+        }
+      ],
+      "answers": {
+        "home": "arden",
+        "motive": "shelter"
+      }
+    }
+  },
+  {
+    "pin": {
+      "edition": 1,
+      "id": "namarra",
+      "sha256": "8eb1428bd835de71a43c116bae956d37fab6d8c54d01dcd10fd930c81ef18b8a"
+    },
+    "scene": "A red fox limps out of the hazel and places a wedding ring on the path. “Please,” it says in a woman’s voice. “My husband is about to set the dogs on me.”\n\nA horn sounds. A man in a green coat comes around the bend with two hounds on a leash. Beside him walks a woman with blood on her bare feet. She opens her mouth and barks.",
+    "pendingDecision": "The man reaches for the leash clip. What do you do?",
+    "journal": {
+      "id": "namarra",
+      "continent": "Namarra",
+      "country": "The Elderweald",
+      "city": "Thalanor",
+      "cityId": "atlas.thalanor.f96c220b",
+      "title": "The Hunt in Borrowed Skins",
+      "flavor": "A forest hunt where prey can speak",
+      "local": "Wood elven halls stand on the forest floor among farms and fishponds. In the Elderweald a family that has tended a path for six generations may have more right to use it than a visiting elf of royal blood.",
+      "hook": "A fox begs a hunting party for sanctuary. The woman beside the hounds can only bark.",
+      "question": "Whose welcome does a visitor need to enter the woods around Thalanor?",
+      "place": "The common path by Return Hall",
+      "locationId": "city.thalanor.site.return-hall",
+      "district": "Returning Walk",
+      "districtId": "city.thalanor.district.returning-walk",
+      "siteDescription": "At Return Hall travelers bring word of paths and riverbanks to their hosts.",
+      "scene": "A red fox limps out of the hazel and places a wedding ring on the path. “Please,” it says in a woman’s voice. “My husband is about to set the dogs on me.”\n\nA horn sounds. A man in a green coat comes around the bend with two hounds on a leash. Beside him walks a woman with blood on her bare feet. She opens her mouth and barks.",
+      "decision": "The man reaches for the leash clip. What do you do?",
+      "history": [
+        {
+          "label": "The broken road",
+          "title": "The mile home",
+          "text": "Imagine a woman walking home from market. She knows the last mile by heart. Today the road ends at a cliff. Across the gulf, where her house should be, a city is ringing bells she has never heard.",
+          "detail": "About 1,200 years ago the Convergence joined pieces of several worlds to a human one. Whole kingdoms arrived with their gods, their enemies and their own accounts of how the world began. Some of the first neighbors went to war over a well. Others built a bridge. An elder elf alive today might once have sat on the knee of someone who remembered the old road."
+        },
+        {
+          "label": "The empty shrine",
+          "title": "Who killed a god?",
+          "text": "Bane came back wounded from a fight with another god. He expected his people to shelter him. Soldiers, defectors and ordinary citizens finished what his enemy had begun.",
+          "detail": "Gods walk this earth in bodies that can die. When one falls, the spells of the god’s ordinary priests fail. When Lathander died three centuries ago, his followers gathered at his last sanctuary. Their descendants still tend it. If you are hurt on the road to Lastlight, a priest can wash and bind the wound. The old prayer for healing has gone unanswered for three hundred years."
+        },
+        {
+          "label": "The pilgrim road",
+          "title": "Five dragons and a grave",
+          "text": "Long before the worlds met, five Great Wyrms killed Tiamat. All five were wounded. Dragonborn clans seized the chance to take them captive.",
+          "detail": "Pilgrims still travel to Tiamat’s burial place at Vathrune. For some, her fall is a sacred tragedy. Ask someone whose family remembers life under a dragon what ought to be mourned. You might get a long silence before the answer."
+        },
+        {
+          "label": "The frontier",
+          "title": "A place at the table",
+          "text": "A family sits down to supper in a farmhouse the Dominion gave them. Another family, a hundred miles away, can still tell you which stair creaks and where the best apples grow.",
+          "detail": "Gruumsh chose the emperor who has ruled for the past thirty years. Veterans settle the land they conquer. Their children grow grain for the next campaign. Neighboring rulers have exchanged promises of aid for years. If the army comes to your valley, whose banners will you actually see on the road?"
+        }
+      ]
+    }
+  },
+  {
+    "pin": {
+      "edition": 2,
+      "id": "namarra",
+      "answers": {
+        "home": "namarra",
+        "motive": "wonder"
+      },
+      "sha256": "b568d8c8f767535902332ad1b960b5b4897c2f283b98c730463d16d18fd5cd8d"
+    },
+    "scene": "The pear trees beside Return Hall sink straight down. For a moment the fruit hangs in the air. Then every pear drops at once.\n\nA kitchen hangs in the roots of the last standing tree. Beyond it, a ribbon of blue fungus winds down into the Underdark. A pot is still swinging over the fire. A woman in a floury apron leans out and calls, “Is there a tall man up there with a green scarf?”\n\nA man in a green scarf is tying a rope around the trunk.\n\n“Please,” she says. “He sold me once.”\n\nFar beneath the kitchen a wheel turns in empty air. With every revolution, a line of blue mushrooms goes dark beneath the road.",
+    "pendingDecision": "The man tests the rope. The tree leans toward the hole. What do you do?",
+    "journal": {
+      "id": "namarra",
+      "continent": "Namarra",
+      "country": "The Elderweald",
+      "city": "Thalanor",
+      "cityId": "atlas.thalanor.f96c220b",
+      "place": "The common path by Return Hall",
+      "locationId": "city.thalanor.site.return-hall",
+      "district": "Returning Walk",
+      "districtId": "city.thalanor.district.returning-walk",
+      "siteDescription": "At Return Hall travelers bring word of paths and riverbanks to their hosts.",
+      "title": "Where the Orchard Fell",
+      "flavor": "A descent into the Underdark",
+      "local": "At the edge of Thalanor, wood elves tend orchards above a maze of old watercourses. People who have escaped slavery in the Underdark sometimes come north through these woods. There are still people willing to sell them back.",
+      "hook": "An orchard sinks into the earth. Below it, someone has been building houses in the roots.",
+      "question": "How can someone who has escaped the Underdark still be in danger here?",
+      "scene": "The pear trees beside Return Hall sink straight down. For a moment the fruit hangs in the air. Then every pear drops at once.\n\nA kitchen hangs in the roots of the last standing tree. Beyond it, a ribbon of blue fungus winds down into the Underdark. A pot is still swinging over the fire. A woman in a floury apron leans out and calls, “Is there a tall man up there with a green scarf?”\n\nA man in a green scarf is tying a rope around the trunk.\n\n“Please,” she says. “He sold me once.”\n\nFar beneath the kitchen a wheel turns in empty air. With every revolution, a line of blue mushrooms goes dark beneath the road.",
+      "decision": "The man tests the rope. The tree leans toward the hole. What do you do?",
+      "history": [
+        {
+          "label": "The broken road",
+          "title": "The boy who went for salt",
+          "text": "The sea was six doors down from the boy’s house. One morning his mother sent him to the shore for a pail of salt water. He came back with a pine cone.\n\n“Where’s the water?”\n“There’s a forest in the way.”",
+          "detail": "That’s how one telling of the Convergence begins. Twelve centuries ago, pieces of other worlds joined a world of humans. Elven kingdoms came with their forests. Dwarven roads ended in midair. On the far side of every broken road, someone else was trying to get home."
+        },
+        {
+          "label": "The empty shrine",
+          "title": "Who killed a god?",
+          "text": "When the wounded god Bane came home, he called for his soldiers. Some of them took their places beside the people who had come to kill him.",
+          "detail": "Gods walk this world in flesh. About 950 years ago, mortals finished what another god had begun. The rebels of Veyr promised that no god would ever own their country again. Their generals kept the army. Today, on Orath, that army decides which songs the people of occupied Dunwall may teach their children."
+        },
+        {
+          "label": "The long pilgrimage",
+          "title": "What survives a dead god?",
+          "text": "At Lastlight, a priest can wash a wound, set a bone and sit up with you through the fever. The prayer that once closed the wound has gone unanswered for three hundred years.",
+          "detail": "When Lathander died, his ordinary priests lost their spells. The faithful built a home around his last sanctuary. Elsewhere in Namarra, pilgrims still make the journey to the grave of Tiamat, the dragon goddess, at Vathrune. Five Great Wyrms killed her long before the worlds met. People still argue over whether to mourn."
+        },
+        {
+          "label": "The new borders",
+          "title": "Two families, one kitchen",
+          "text": "A family sits down to supper in a farmhouse the emperor gave them. A hundred miles away, another family can still tell you which stair creaks and where the best apples grow.",
+          "detail": "On Arden, the living god Gruumsh rules the Iron Dominion. His emperor settles veterans on conquered land. Across the sea on Orath, Veyr makes conquests of its own. In Namarra, people escaping slavery in the Underdark can reach the surface and still have a long way to run."
+        }
+      ],
+      "answers": {
+        "home": "namarra",
+        "motive": "wonder"
+      }
+    }
+  }
+]

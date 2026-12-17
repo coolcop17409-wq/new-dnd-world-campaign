@@ -1,0 +1,30 @@
+.settings .audio-devices .heading-inline { flex-wrap: wrap; }
+.settings .audio-devices > p { font-size: 12px; line-height: 1.52; }
+.settings .audio-devices > .inline-error { color: var(--danger); }
+.audio-choice {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 135px;
+  gap: 12px;
+  align-items: end;
+  margin-block: 14px;
+}
+.settings .audio-choice label { margin: 0; font-size: 12px; }
+.audio-choice select { min-width: 0; text-overflow: ellipsis; }
+.audio-choice button { min-height: 40px; padding-inline: 6px; }
+.audio-test {
+  border: 1px solid var(--line);
+  background: var(--warm);
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+.audio-test span { margin-right: auto; }
+.audio-test meter { flex: 1; min-width: 55px; height: 15px; }
+@media (max-width: 500px) {
+  .audio-choice { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .audio-choice button { min-height: 34px; }
+}

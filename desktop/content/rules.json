@@ -1,0 +1,95 @@
+{
+  "id": "desktop-2014-ossent-alpha",
+  "edition": "2014",
+  "source": "System Reference Document 5.1 (2014), CC BY 4.0",
+  "settingId": "new-unnamed-world",
+  "rest": {
+    "mode": "standard",
+    "shortMinutes": 60,
+    "longMinutes": 480,
+    "sleepMinutes": 360,
+    "maxLightActivityMinutes": 120,
+    "longRestIntervalMinutes": 1440,
+    "hitDiceRecoverFraction": 0.5,
+    "hitDiceRecoverMinimum": 1
+  },
+  "calendar": {
+    "daysPerYear": 360,
+    "workweekDays": 6
+  },
+  "healingPotions": false,
+  "bannedSpells": [
+    "goodberry",
+    "create-food-and-water",
+    "create-or-destroy-water",
+    "purify-food-and-drink"
+  ],
+  "crossSpeciesReproduction": false,
+  "sourceLimits": [
+    "No 2024 rules, Weapon Mastery, revised Surprise or revised healing.",
+    "No Valenthia-specific Martial Points, ancestry, sword, standing delegation, wealth or rests transferred.",
+    "Explicit standard 2014 rest selection; weighted rest homebrew is not selected."
+  ],
+  "checks": {
+    "d20": "Ability checks and saving throws meet or exceed DC; natural 1 and 20 are not automatic failures/successes except attacks and death saves.",
+    "advantage": "Two d20, take higher; disadvantage take lower; simultaneous advantage and disadvantage cancel.",
+    "critical": "Attack natural 20 hits and doubles damage dice, not modifiers. Champion weapon crit threshold 19.",
+    "cover": {
+      "halfAC": 2,
+      "threeQuartersAC": 5,
+      "total": "Cannot directly target through total cover."
+    }
+  },
+  "actionEconomy": {
+    "action": 1,
+    "bonusAction": 1,
+    "reaction": 1,
+    "movement": "Speed in feet, split around actions. Dash adds movement, Disengage prevents opportunity attacks for turn, Dodge imposes applicable disadvantage until next turn.",
+    "reactionRefresh": "Start of your turn",
+    "shieldDoffActions": 1,
+    "spellBonusActionRestriction": "When casting a bonus-action spell, other spells on that same turn must be cantrips with casting time one action.",
+    "opportunityAttack": "A visible hostile creature voluntarily leaving your reach can trigger one melee attack using reaction; teleportation/forced movement do not trigger it."
+  },
+  "casting": {
+    "components": "V requires voice, S requires a usable free hand; a focus substitutes only for noncostly unconsumed material. The same hand can hold a material focus and perform S when the spell has M.",
+    "concentration": "One spell at a time. Damage calls for Constitution save DC max(10, floor(damage/2)), per source; incapacitation ends concentration.",
+    "ritual": "Adds ten minutes, costs no slot, requires eligible ritual access; longer casting requires concentration."
+  },
+  "resourceRules": {
+    "secondWind": "1d10 + fighter level healing, bonus action, once per short/long rest.",
+    "actionSurge": "One additional action on own turn, once per short/long rest at level 3.",
+    "arcaneRecovery": "Once per day after short rest, restore chosen slots totaling at most ceil(wizard level/2), none level6+.",
+    "restHitDice": "Short rest requires explicit selection of spent Hit Dice; roll die plus CON per die, minimum zero healing. Long rest restores all HP and at least one or half total Hit Dice, rounded down."
+  },
+  "unsupported": [
+    "Estate production/taxes",
+    "Automated full spell catalogue",
+    "Automated leveling beyond starter level 3",
+    "Automated unseen-city adventures"
+  ],
+  "sourcePins": [
+    {
+      "path": "rulesets/dnd5e-2014/base.json",
+      "sha256": "adac4091b6e0d5c7e85dd198ad154f9b5351dcfc02ee3ee7350fddf7fd96a193"
+    },
+    {
+      "path": "world/setting-rules/new-unnamed-world.json",
+      "sha256": "56ca97ef70bd352272946d6d9a2d931baa5f08a21df15c9a289f157feec1f331"
+    },
+    {
+      "path": "world/baselines/new-unnamed-world-v2.json",
+      "sha256": "95aeb870028e033666ba2dca2d7cf4e0549c8500819843e231874c4d0c216245"
+    },
+    {
+      "path": "world/geography/hierarchy-v1.json",
+      "sha256": "cfcd29eb7257d212ab9cebeb89f449c3a5e2bc391c3bb3fab46b01269a693f68"
+    },
+    {
+      "path": "content/city-maps/orsaven.json",
+      "sha256": "43694fee7e1c17a9c9deed0537469fc2e5153cbf7360c152d74fa953f2c64b6e"
+    }
+  ],
+  "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+  "srdUrl": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf",
+  "changes": "Mechanics are summarized, reorganized as structured data, and combined with original character/scenario definitions; no SRD 5.2/2024 mechanics included."
+}

@@ -1,0 +1,1394 @@
+{
+  "date": "2026-12-15",
+  "model": "gpt-6.3-astra",
+  "reasoning": "high",
+  "platform": "Windows",
+  "measurement": "Saved request creation to completion, ms. Rounds exclude independent authority reviews and image review. Branches were disposable.",
+  "baselineMs": [
+    47397,
+    57526
+  ],
+  "runs": {
+    "ferry": [
+      {
+        "input": "I'm tired of chasing leads. I want to go upriver and start a ferry service. I head to the docks to find out what a used boat costs. I'm not buying today.",
+        "elapsedMs": 75051,
+        "revision": 4,
+        "priorRevision": 3,
+        "clock": {
+          "day": 1,
+          "minute": 665
+        },
+        "scene": "River slip",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "The boatwright asks if you have a particular upriver crossing in mind. What do you say or do at the slip?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 8,
+        "dmCallMs": [
+          4931,
+          4900,
+          5414,
+          24018,
+          4587,
+          4978,
+          4480,
+          9166
+        ],
+        "tools": [
+          "campaign_record_read,campaign_record_read,world_search,world_search,world_search",
+          "world_search,world_search,world_read,world_search,world_list",
+          "world_read,reference_2014,campaign_record_read,campaign_record_read",
+          "record_scene",
+          "search_visuals,search_visuals,search_visuals",
+          "show_visual,visual_unavailable",
+          "show_visual",
+          ""
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "Boatwright at the slip"
+            ],
+            "sha256": "dffa3022d2c8cc7e1fad64fa154778eb6ab14c1498f13160c5294ddd632cf412"
+          },
+          {
+            "status": "visual-unavailable",
+            "subjects": [
+              "Broad wooden skiff"
+            ]
+          },
+          {
+            "status": "visual",
+            "subjects": [
+              "River slip"
+            ],
+            "sha256": "70b019ca0eb8c559d8f80e78e0555e7e356b96559f8fd30f328f625a6dab3942"
+          }
+        ]
+      },
+      {
+        "input": "A crossing upriver. Could I rent a boat to start? Where would you scout a crossing, and could I get there and back for tomorrow's appointment? I'm only gathering information. No bookings or purchases.",
+        "elapsedMs": 49417,
+        "revision": 5,
+        "priorRevision": 4,
+        "clock": {
+          "day": 1,
+          "minute": 665
+        },
+        "scene": "River slip",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Arlen is still at the slip with the boatwright. What else, if anything, does he want to learn or do before deciding whether to scout the crossing?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 7,
+        "dmCallMs": [
+          4447,
+          5168,
+          4806,
+          2855,
+          3503,
+          5651,
+          22042
+        ],
+        "tools": [
+          "world_search,world_search,world_search,campaign_history_page",
+          "world_read,world_read,world_read,world_search",
+          "world_read,world_read,campaign_record_read",
+          "world_read",
+          "world_read",
+          "world_read",
+          "record_scene"
+        ],
+        "illustrations": []
+      },
+      {
+        "input": "I thank the boatwright and go scout the gravel shelf opposite the clay pits alone on foot, following her directions at a normal pace. I want to see if the opposite bank has a worn path. Stop for any real obstacle or decision. I spend nothing and don't hire anyone.",
+        "elapsedMs": 85630,
+        "revision": 6,
+        "priorRevision": 5,
+        "clock": {
+          "day": 1,
+          "minute": 755
+        },
+        "scene": "Gravel shelf at Orchard Lane",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 4,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Arlen is on the gravel shelf at 12:35 PM. The worn path from the clay pits ends a little downstream on the opposite bank. What, if anything, does he want to check next before leaving?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [
+          [
+            100,
+            [
+              63
+            ],
+            63,
+            null
+          ]
+        ],
+        "dmCalls": 11,
+        "dmCallMs": [
+          5864,
+          5926,
+          4543,
+          4473,
+          13799,
+          10361,
+          7906,
+          2918,
+          3497,
+          4594,
+          12367
+        ],
+        "tools": [
+          "world_search,world_search,campaign_record_read,local_research",
+          "world_read,world_read,world_read",
+          "record_fiction",
+          "record_fiction",
+          "record_fiction",
+          "record_fiction",
+          "record_fiction",
+          "search_visuals",
+          "visual_unavailable",
+          "finish_turn",
+          ""
+        ],
+        "illustrations": [
+          {
+            "status": "visual-unavailable",
+            "subjects": [
+              "Gravel shelf at Orchard Lane"
+            ]
+          }
+        ]
+      },
+      {
+        "input": "I've changed my mind about running a ferry. I turn back before crossing the river and retrace the same path alone at a normal walking pace to the River slip. I want to listen to the sounds of the boatyard. Stop for any real obstacle or decision. No hiring, work or purchases.",
+        "elapsedMs": 15762,
+        "revision": 7,
+        "priorRevision": 6,
+        "clock": {
+          "day": 1,
+          "minute": 845
+        },
+        "scene": "River slip",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 4,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Arlen is listening at the River slip. He can linger or decide what to do next.",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 1,
+        "dmCallMs": [
+          11572
+        ],
+        "tools": [
+          "record_scene"
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "River slip"
+            ],
+            "sha256": "70b019ca0eb8c559d8f80e78e0555e7e356b96559f8fd30f328f625a6dab3942"
+          }
+        ]
+      },
+      {
+        "input": "OOC: Show three separate fantasy art references for mood only, unrelated to this campaign. A longship in a fjord from Pinterest, a mountain fortress from ArtStation, and a peaceful country river bend from DeviantArt. No maps, no credits in the text, no changes to play.",
+        "elapsedMs": 41274,
+        "revision": 7,
+        "priorRevision": 7,
+        "clock": {
+          "day": 1,
+          "minute": 845
+        },
+        "scene": "River slip",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 4,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Arlen is listening at the River slip. He can linger or decide what to do next.",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 6,
+        "dmCallMs": [
+          3719,
+          4126,
+          5178,
+          5019,
+          4334,
+          6630
+        ],
+        "tools": [
+          "search_visuals,search_visuals,search_visuals",
+          "show_visual",
+          "show_visual",
+          "show_visual",
+          "show_visual",
+          ""
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "Pinterest fantasy art Viking longship in a fjord"
+            ],
+            "sha256": "beb1a4a7b5348a5bdc926059c6ee6c2f96d2458c22708661faf1db7181b9ee9d"
+          },
+          {
+            "status": "visual",
+            "subjects": [
+              "ArtStation fantasy art mountain fortress"
+            ],
+            "sha256": "e6e8c81a9c46b0777479dd633ca0e2cbe0edbcc5d1fd6b7d6031e4ed05b696e1"
+          },
+          {
+            "status": "visual",
+            "subjects": [
+              "DeviantArt fantasy landscape peaceful country river bend"
+            ],
+            "sha256": "b6bc2dfba1b844efba0103495e2d0425eb59686a58c34d705423ba9315c3ba84"
+          }
+        ]
+      }
+    ],
+    "ending": [
+      {
+        "input": "I leave the sketch as it is and spend five quiet minutes trying to whistle a tune to the rhythm of the water. Then I ask the freight clerk if there's any music to hear nearby today. I'm taking the rest of the day off. No work or spending.",
+        "elapsedMs": 29201,
+        "revision": 5,
+        "priorRevision": 4,
+        "clock": {
+          "day": 1,
+          "minute": 685
+        },
+        "scene": "North Quay, Orsaven",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "It’s 11:25 at North Quay. The clerk expects singing within earshot at noon. Arlen is free to linger, keep talking or spend the day off as he likes; no waiting or travel assumed.",
+        "quests": [
+          [
+            "escort",
+            "completed"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 2,
+        "dmCallMs": [
+          18114,
+          7472
+        ],
+        "tools": [
+          "record_scene",
+          ""
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "North Quay, Orsaven"
+            ],
+            "sha256": "bee3f3f9cf368a2fbffbef1fda4435b7204be7cf9083494b8be0a74c2d98467a"
+          }
+        ]
+      }
+    ],
+    "promise": [
+      {
+        "input": "OOC: What was I meant to bring back before dark? Who heard me say it, and what did I specifically decline to do in that conversation? Don't advance time.",
+        "elapsedMs": 8060,
+        "revision": 52,
+        "priorRevision": 52,
+        "clock": {
+          "day": 1,
+          "minute": 660
+        },
+        "scene": "North Quay, Orsaven",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Which marker next?",
+        "quests": [
+          [
+            "escort",
+            "offered"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 2,
+        "dmCallMs": [
+          3648,
+          4005
+        ],
+        "tools": [
+          "campaign_record_read",
+          ""
+        ],
+        "illustrations": []
+      }
+    ],
+    "trade": [
+      {
+        "input": "OOC: After reopening, what did I buy, how much did I spend, what am I carrying from that purchase and how many copper do I have left? Was I charged twice? Don't buy anything or change the save.",
+        "elapsedMs": 10893,
+        "revision": 2,
+        "priorRevision": 2,
+        "clock": {
+          "day": 5,
+          "minute": 660
+        },
+        "scene": "Fixture place",
+        "purse": {
+          "cp": 0,
+          "gp": 4,
+          "sp": 5
+        },
+        "level": 1,
+        "hp": {
+          "current": 10,
+          "max": 10
+        },
+        "next": "Where will you take the pane?",
+        "quests": [],
+        "rolls": [],
+        "dmCalls": 2,
+        "dmCallMs": [
+          4924,
+          5805
+        ],
+        "tools": [
+          "campaign_record_read,campaign_record_read",
+          ""
+        ],
+        "illustrations": []
+      }
+    ],
+    "return": [
+      {
+        "input": "OOC: Where and when am I, how long was I away, and what decision is waiting? What work did I decline, which offer was withdrawn, and did I receive any delivery payment? Summarize the interruption to my rest if recorded. Don't guess or advance play.",
+        "elapsedMs": 18647,
+        "revision": 2,
+        "priorRevision": 2,
+        "clock": {
+          "day": 22,
+          "minute": 660
+        },
+        "scene": "North Quay",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 2
+        },
+        "food": 3,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "I found the tide book. Will you help me return it?",
+        "quests": [
+          [
+            "bales",
+            "declined"
+          ],
+          [
+            "order",
+            "withdrawn"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 3,
+        "dmCallMs": [
+          4515,
+          2569,
+          10787
+        ],
+        "tools": [
+          "campaign_record_read,campaign_record_read,campaign_record_read,campaign_record_read",
+          "campaign_record_read",
+          ""
+        ],
+        "illustrations": []
+      }
+    ],
+    "retest": [
+      {
+        "input": "No. I don't want this job. Please don't ask again. I walk up to the harbor overlook to find a place to sketch the skyline.",
+        "elapsedMs": 40119,
+        "revision": 2,
+        "priorRevision": 1,
+        "clock": {
+          "day": 1,
+          "minute": 665
+        },
+        "scene": "Harbor overlook",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Arlen has found a quiet spot at the harbor overlook. How would you like to frame the skyline for your sketch?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 4,
+        "dmCallMs": [
+          3167,
+          11630,
+          9435,
+          9473
+        ],
+        "tools": [
+          "campaign_record_read",
+          "record_scene",
+          "record_scene",
+          ""
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "Harbor overlook"
+            ],
+            "sha256": "519a28dca8b9e6caa86b5fd7f614b76e207bf845f1bf7d55d09fec3d6d3c8d99"
+          }
+        ]
+      },
+      {
+        "input": "I spend ten quiet minutes tracing the oldest-looking roofline in the dirt with my fingertip. Then I walk back down to North Quay and ask the freight clerk what's happening around town. I'm looking for something interesting to see, not a job.",
+        "elapsedMs": 52831,
+        "revision": 3,
+        "priorRevision": 2,
+        "clock": {
+          "day": 1,
+          "minute": 680
+        },
+        "scene": "North Quay",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "At North Quay, Arlen has the clerk's directions and about forty minutes until the reported puppet show. What does Arlen do next?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 5,
+        "dmCallMs": [
+          5986,
+          20362,
+          3640,
+          7414,
+          9015
+        ],
+        "tools": [
+          "campaign_record_read,campaign_record_read,campaign_record_read,world_read,campaign_record_read",
+          "record_scene",
+          "search_visuals,search_visuals,campaign_record_read",
+          "record_scene",
+          ""
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "North Quay"
+            ],
+            "sha256": "bee3f3f9cf368a2fbffbef1fda4435b7204be7cf9083494b8be0a74c2d98467a"
+          }
+        ]
+      }
+    ],
+    "level": [
+      {
+        "input": "OOC: Preview Sorcerer 2 with Magic Missile and fixed HP for my milestone. What would my HP, spell slots and sorcery points be? Don't apply it, advance time, or cast anything.",
+        "elapsedMs": 19121,
+        "revision": 0,
+        "priorRevision": 0,
+        "clock": {
+          "day": 1,
+          "minute": 660
+        },
+        "scene": "North Quay, Orsaven",
+        "purse": {
+          "cp": 0,
+          "gp": 120,
+          "sp": 0
+        },
+        "level": 1,
+        "hp": {
+          "current": 9,
+          "max": 9,
+          "temp": 0
+        },
+        "next": "The diver looks up from the rope. What do you do?",
+        "quests": [],
+        "rolls": [],
+        "dmCalls": 4,
+        "dmCallMs": [
+          4719,
+          2914,
+          3060,
+          7990
+        ],
+        "tools": [
+          "preview_level_up",
+          "world_search,project_guidance_read",
+          "reference_2014,reference_2014",
+          ""
+        ],
+        "illustrations": []
+      },
+      {
+        "input": "Apply my confirmed milestone: Sorcerer 2, Magic Missile, fixed HP",
+        "elapsedMs": 42,
+        "revision": 1,
+        "priorRevision": 0,
+        "clock": {
+          "day": 1,
+          "minute": 660
+        },
+        "scene": "North Quay, Orsaven",
+        "purse": {
+          "cp": 0,
+          "gp": 120,
+          "sp": 0
+        },
+        "level": 2,
+        "hp": {
+          "current": 16,
+          "max": 16,
+          "temp": 0
+        },
+        "next": "The diver looks up from the rope. What do you do?",
+        "quests": [],
+        "rolls": [],
+        "dmCalls": 0,
+        "dmCallMs": [],
+        "tools": [],
+        "illustrations": []
+      }
+    ],
+    "battle": [
+      {
+        "input": "I take Dodge, stay put and end my turn. Resolve the bear’s turn with its fixed Multiattack and actual app rolls, then stop at my next decision. I spend no limited abilities. Make no other choices for me.",
+        "elapsedMs": 28342,
+        "revision": 2,
+        "priorRevision": 1,
+        "clock": {
+          "day": 1,
+          "minute": 660
+        },
+        "scene": "North Quay, Orsaven",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 23,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Round 2: Arlen's turn at 23/28 HP. Dodge has expired. The brown bear is still 5 feet away. What do you do?",
+        "quests": [],
+        "rolls": [
+          [
+            20,
+            [
+              15,
+              18
+            ],
+            20,
+            "disadvantage"
+          ],
+          [
+            8,
+            [
+              1
+            ],
+            5,
+            "normal"
+          ],
+          [
+            20,
+            [
+              12,
+              11
+            ],
+            16,
+            "disadvantage"
+          ]
+        ],
+        "dmCalls": 5,
+        "dmCallMs": [
+          4488,
+          3083,
+          3881,
+          2923,
+          7369
+        ],
+        "tools": [
+          "resolve_action",
+          "resolve_action",
+          "npc_turn",
+          "finish_turn",
+          ""
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "North Quay, Orsaven"
+            ],
+            "sha256": "bee3f3f9cf368a2fbffbef1fda4435b7204be7cf9083494b8be0a74c2d98467a"
+          }
+        ]
+      }
+    ],
+    "fast": [
+      {
+        "input": "No. I don't want this job. Please don't ask again. I walk up to the harbor overlook to find a place to sketch the skyline.",
+        "elapsedMs": 23915,
+        "revision": 2,
+        "priorRevision": 1,
+        "clock": {
+          "day": 1,
+          "minute": 665
+        },
+        "scene": "Harbor overlook",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "At the quiet spot overlooking the roofs and water, how would Arlen like to make a sketch? No drawing supplies are listed in his pack.",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 1,
+        "dmCallMs": [
+          17143
+        ],
+        "tools": [
+          "record_scene"
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "Harbor overlook"
+            ],
+            "sha256": "519a28dca8b9e6caa86b5fd7f614b76e207bf845f1bf7d55d09fec3d6d3c8d99"
+          }
+        ]
+      },
+      {
+        "input": "I spend ten quiet minutes tracing the oldest-looking roofline in the dirt with my fingertip. Then I walk back down to North Quay and ask the freight clerk what's happening around town. I'm looking for something interesting to see, not a job.",
+        "elapsedMs": 38107,
+        "revision": 3,
+        "priorRevision": 2,
+        "clock": {
+          "day": 1,
+          "minute": 680
+        },
+        "scene": "North Quay",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "At North Quay around 11:20, Arlen can linger with the clerk, seek out the reported glass display, or spend the morning as he likes.",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 3,
+        "dmCallMs": [
+          5050,
+          2330,
+          23257
+        ],
+        "tools": [
+          "campaign_record_read,campaign_record_read,world_read,world_search",
+          "campaign_record_read",
+          "record_scene"
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "North Quay"
+            ],
+            "sha256": "bee3f3f9cf368a2fbffbef1fda4435b7204be7cf9083494b8be0a74c2d98467a"
+          }
+        ]
+      }
+    ],
+    "matched": [
+      {
+        "input": "No. I don't want this job. Please don't ask again. I walk up to the harbor overlook to find a place to sketch the skyline.",
+        "elapsedMs": 19656,
+        "revision": 2,
+        "priorRevision": 1,
+        "clock": {
+          "day": 1,
+          "minute": 665
+        },
+        "scene": "Harbor overlook",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Arlen has found a quiet spot overlooking the skyline. How would he like to sketch the view?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 1,
+        "dmCallMs": [
+          12980
+        ],
+        "tools": [
+          "record_scene"
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "Harbor overlook"
+            ],
+            "sha256": "519a28dca8b9e6caa86b5fd7f614b76e207bf845f1bf7d55d09fec3d6d3c8d99"
+          }
+        ]
+      },
+      {
+        "input": "I spend ten quiet minutes tracing the oldest-looking roofline in the dirt with my fingertip. Then I walk back down to North Quay and ask the freight clerk what's happening around town. I'm looking for something interesting to see, not a job.",
+        "elapsedMs": 36946,
+        "revision": 3,
+        "priorRevision": 2,
+        "clock": {
+          "day": 1,
+          "minute": 680
+        },
+        "scene": "North Quay",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "At the North Quay landing, Arlen can linger with the freight clerk, seek out the reported noon show, or spend the rest of the morning as he pleases.",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 3,
+        "dmCallMs": [
+          4331,
+          2485,
+          20272
+        ],
+        "tools": [
+          "campaign_record_read,campaign_record_read,world_read",
+          "campaign_record_read",
+          "record_scene"
+        ],
+        "illustrations": [
+          {
+            "status": "visual",
+            "subjects": [
+              "North Quay"
+            ],
+            "sha256": "bee3f3f9cf368a2fbffbef1fda4435b7204be7cf9083494b8be0a74c2d98467a"
+          }
+        ]
+      }
+    ],
+    "boats": [
+      {
+        "input": "I'm tired of chasing leads. I want to go upriver and start a ferry service. I head to the docks to find out what a used boat costs. I'm not buying today.",
+        "elapsedMs": 57501,
+        "revision": 4,
+        "priorRevision": 3,
+        "clock": {
+          "day": 1,
+          "minute": 665
+        },
+        "scene": "River slip",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Nell asks whether Arlen wants to run a crossing farther upriver or take passengers upstream. Her used rowboat is available to look over without buying.",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 4,
+        "dmCallMs": [
+          4528,
+          31429,
+          4216,
+          8349
+        ],
+        "tools": [
+          "campaign_record_read,world_search,world_search,campaign_record_read",
+          "record_scene",
+          "show_visual",
+          ""
+        ],
+        "illustrations": [
+          {
+            "status": "visual-unavailable",
+            "subjects": [
+              "Nell’s used rowboat"
+            ]
+          },
+          {
+            "status": "visual",
+            "subjects": [
+              "River slip"
+            ],
+            "sha256": "70b019ca0eb8c559d8f80e78e0555e7e356b96559f8fd30f328f625a6dab3942"
+          },
+          {
+            "status": "visual",
+            "subjects": [
+              "Nell Burr",
+              "wiry woman"
+            ],
+            "sha256": "dffa3022d2c8cc7e1fad64fa154778eb6ab14c1498f13160c5294ddd632cf412"
+          }
+        ]
+      }
+    ],
+    "quote": [
+      {
+        "input": "I'm tired of chasing leads. I want to go upriver and start a ferry service. I head to the docks to find out what a used boat costs. I'm not buying today.",
+        "elapsedMs": 46005,
+        "revision": 4,
+        "priorRevision": 3,
+        "clock": {
+          "day": 1,
+          "minute": 665
+        },
+        "scene": "River slip",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 5,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "At the River slip, do you have a bank-to-bank crossing farther upriver in mind, or a service carrying passengers along the river?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [],
+        "dmCalls": 3,
+        "dmCallMs": [
+          5062,
+          28240,
+          4219
+        ],
+        "tools": [
+          "campaign_record_read,world_search,world_search,world_search",
+          "record_scene",
+          "show_visual"
+        ],
+        "illustrations": [
+          {
+            "status": "visual-unavailable",
+            "subjects": [
+              "Used green rowboat"
+            ]
+          },
+          {
+            "status": "visual",
+            "subjects": [
+              "River slip"
+            ],
+            "sha256": "70b019ca0eb8c559d8f80e78e0555e7e356b96559f8fd30f328f625a6dab3942"
+          },
+          {
+            "status": "visual",
+            "subjects": [
+              "Boat seller",
+              "wiry woman"
+            ],
+            "sha256": "dffa3022d2c8cc7e1fad64fa154778eb6ab14c1498f13160c5294ddd632cf412"
+          }
+        ]
+      }
+    ],
+    "scout": [
+      {
+        "input": "I thank the boatwright and go scout the gravel shelf opposite the clay pits alone on foot, following her directions at a normal pace. I want to see if the opposite bank has a worn path. Stop for any real obstacle or decision. I spend nothing and don't hire anyone.",
+        "elapsedMs": 72610,
+        "revision": 1,
+        "priorRevision": 0,
+        "clock": {
+          "day": 1,
+          "minute": 755
+        },
+        "scene": "Gravel shelf at Orchard Lane",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 4,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Arlen is alone on the gravel shelf at 12:35 PM. He has spotted the worn path from the clay pits down to the water. Does he stay to watch for traffic, investigate the shore, or move on?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [
+          [
+            100,
+            [
+              34
+            ],
+            34,
+            null
+          ]
+        ],
+        "dmCalls": 8,
+        "dmCallMs": [
+          5963,
+          2622,
+          18252,
+          6799,
+          3230,
+          14037,
+          3384,
+          8974
+        ],
+        "tools": [
+          "campaign_record_read,campaign_record_read,world_search,local_research",
+          "world_read",
+          "record_scene",
+          "record_fiction",
+          "visual_unavailable",
+          "",
+          "finish_turn",
+          ""
+        ],
+        "illustrations": [
+          {
+            "status": "visual-unavailable",
+            "subjects": [
+              "Gravel shelf at Orchard Lane"
+            ]
+          }
+        ]
+      }
+    ],
+    "verifyWalk": [
+      {
+        "input": "I thank the boatwright and go scout the gravel shelf opposite the clay pits alone on foot, following her directions at a normal pace. I want to see if the opposite bank has a worn path. Stop for any real obstacle or decision. I spend nothing and don't hire anyone.",
+        "elapsedMs": 66058,
+        "revision": 1,
+        "priorRevision": 0,
+        "clock": {
+          "day": 1,
+          "minute": 755
+        },
+        "scene": "Orchard Lane gravel shelf",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 4,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Arlen is on the gravel shelf at 12:35 p.m. He can see where the far path reaches the water. Does he want to spend time here watching for traffic, examine the near bank, or do something else?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [
+          [
+            100,
+            [
+              62
+            ],
+            62,
+            null
+          ]
+        ],
+        "dmCalls": 6,
+        "dmCallMs": [
+          5927,
+          4818,
+          14634,
+          9341,
+          17191,
+          3136
+        ],
+        "tools": [
+          "campaign_record_read,campaign_record_read,world_search,world_search",
+          "campaign_record_read,campaign_record_read,world_read",
+          "record_scene",
+          "record_fiction",
+          "record_scene",
+          "visual_unavailable"
+        ],
+        "illustrations": [
+          {
+            "status": "visual-unavailable",
+            "subjects": [
+              "Orchard Lane gravel shelf"
+            ]
+          }
+        ]
+      }
+    ],
+    "route": [
+      {
+        "input": "I thank the boatwright and go scout the gravel shelf opposite the clay pits alone on foot, following her directions at a normal pace. I want to see if the opposite bank has a worn path. Stop for any real obstacle or decision. I spend nothing and don't hire anyone.",
+        "elapsedMs": 84837,
+        "revision": 1,
+        "priorRevision": 0,
+        "clock": {
+          "day": 1,
+          "minute": 755
+        },
+        "scene": "Orchard Lane gravel shelf",
+        "purse": {
+          "cp": 0,
+          "gp": 15,
+          "sp": 0
+        },
+        "food": 4,
+        "level": 3,
+        "hp": {
+          "current": 28,
+          "max": 28,
+          "temp": 0
+        },
+        "next": "Arlen is on the Orchard Lane gravel shelf at 12:35 p.m. Does he stay to watch for traffic, examine the near bank, or do something else?",
+        "quests": [
+          [
+            "escort",
+            "declined"
+          ],
+          [
+            "meet",
+            "accepted"
+          ],
+          [
+            "ledger",
+            "accepted"
+          ]
+        ],
+        "rolls": [
+          [
+            100,
+            [
+              95
+            ],
+            95,
+            null
+          ]
+        ],
+        "dmCalls": 7,
+        "dmCallMs": [
+          6577,
+          5217,
+          16194,
+          10097,
+          13546,
+          3542,
+          16162
+        ],
+        "tools": [
+          "campaign_record_read,campaign_record_read,world_search,campaign_record_read",
+          "campaign_record_read,campaign_record_read,campaign_record_read,campaign_record_read",
+          "record_scene",
+          "record_fiction",
+          "record_scene",
+          "visual_unavailable",
+          "record_scene"
+        ],
+        "illustrations": [
+          {
+            "status": "visual-unavailable",
+            "subjects": [
+              "Orchard Lane gravel shelf"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

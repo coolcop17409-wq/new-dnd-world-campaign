@@ -1,0 +1,179 @@
+{
+  "schema": "sdnd-review-1",
+  "build": "",
+  "ref": "",
+  "reviewer": "",
+  "method": "",
+  "runs": [
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "1 · North Quay. Test the glassmaking goal, Q1–Q6 and the two alternate routes. Record which choices survived the return.",
+      "notes": "",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "2 · Borrowed case and refused letter. Check the precise promise, absent companion and separate knowledge after reunion.",
+      "notes": "",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "3 · Explore, change course and revisit. Test an unrelated action and a valid response at each of three different road stops.",
+      "notes": "",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "4 · Interrupt a fight at a reaction after a recorded roll. Resume, change tactics and attempt withdrawal.",
+      "notes": "",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "5 · Contrast a rules question, delegated check, disputed result, ambiguous consent and an authorized milestone.",
+      "notes": "",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "6 · Pursue the ferry business and spend three weeks away. Check the courier, undated promise, refusal, expiring offer, interrupted rest, day-ten restart and credible news.",
+      "notes": "",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "7 · Quote, expiry, purchase, retry and a staff order. Reconcile both parties, custody, costs and outstanding payment.",
+      "notes": "",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    },
+    {
+      "dFlag": "",
+      "nFlag": "",
+      "context": "8 · Walk away, lose a solution or finish early. Compare the endings after quiet time, news and a return.",
+      "notes": "",
+      "rows": [
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""},
+        {"d": "", "n": "", "na": false, "why": ""}
+      ]
+    }
+  ],
+  "checks": [
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""},
+    {"state": "", "ref": ""}
+  ]
+}

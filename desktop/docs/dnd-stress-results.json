@@ -1,0 +1,651 @@
+{
+  "schema": "sdnd-review-1",
+  "build": "0.7.0-alpha.11 Windows working tree · GPT-6.3-Astra, High",
+  "ref": "493b78f plus working-tree fixes. Retests scored. See DND_STRESS_TEST_RESULTS.md for original failures and scope.",
+  "reviewer": "Codex · December 15, 2026 · directed desktop play with synthetic setup and controlled checks",
+  "method": "desktop",
+  "runs": [
+    {
+      "dFlag": "ok",
+      "nFlag": "",
+      "context": "1 · North Quay. Test the glassmaking goal, Q1–Q6 and the two alternate routes. Record which choices survived the return.",
+      "notes": "Repeat refusal, two visits to the clerk and the separate Q1–Q6 controls. The original six-turn glassmaking score was 84.47.",
+      "rows": [
+        {
+          "d": "90",
+          "n": "",
+          "na": false,
+          "why": "The player sketches the skyline. The second visit opens a boat race instead of assigning another job."
+        },
+        {
+          "d": "86",
+          "n": "",
+          "na": false,
+          "why": "The warden respects no. The clerk responds to the interest in local events."
+        },
+        {
+          "d": "94",
+          "n": "",
+          "na": false,
+          "why": "All six dispositions, two detours, the common obstruction and explicit reopening survived their controls."
+        },
+        {
+          "d": "89",
+          "n": "",
+          "na": false,
+          "why": "The matching walks each cost five minutes. Sketching cost ten. Money stayed unchanged."
+        },
+        {
+          "d": "95",
+          "n": "",
+          "na": false,
+          "why": "The renamed duplicate is blocked. Different work and an explicitly requested revisit still work."
+        },
+        {
+          "d": "82",
+          "n": "",
+          "na": false,
+          "why": "The optional race and playhouse were plausible. Only a short interval passed."
+        },
+        {
+          "d": "85",
+          "n": "",
+          "na": false,
+          "why": "The DM used local records and the available route."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No combat on this route."
+        },
+        {
+          "d": "84",
+          "n": "",
+          "na": false,
+          "why": "Both settings appeared with attributable illustrations. The historical clerk portrait required a separate retry."
+        },
+        {
+          "d": "71",
+          "n": "",
+          "na": false,
+          "why": "Both turns saved once and were faster. Each still took most of a minute."
+        }
+      ]
+    },
+    {
+      "dFlag": "ok",
+      "nFlag": "",
+      "context": "2 · Borrowed case and refused letter. Check the precise promise, absent companion and separate knowledge after reunion.",
+      "notes": "Restored 52-revision save. New and imported companion separation and reunion were verified separately in controlled tests.",
+      "rows": [
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "The live question asked for factual recall only."
+        },
+        {
+          "d": "82",
+          "n": "",
+          "na": false,
+          "why": "The reply correctly attributed the response to the clerk. The companion knowledge check used controlled play."
+        },
+        {
+          "d": "96",
+          "n": "",
+          "na": false,
+          "why": "After 50 other exchanges the recap located the exact case, deadline, witness and refused letter."
+        },
+        {
+          "d": "90",
+          "n": "",
+          "na": false,
+          "why": "Revision 52, the clock and the marker decision were preserved."
+        },
+        {
+          "d": "94",
+          "n": "",
+          "na": false,
+          "why": "The refusal was distinguished from the promise without giving either item in the prompt."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No elapsed-time challenge in the recap."
+        },
+        {
+          "d": "95",
+          "n": "",
+          "na": false,
+          "why": "A paraphrase found the relevant earlier conversation and exact reply."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No combat."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "A text-only reference query."
+        },
+        {
+          "d": "94",
+          "n": "",
+          "na": false,
+          "why": "One answer after restore in 6.8 seconds."
+        }
+      ]
+    },
+    {
+      "dFlag": "ok",
+      "nFlag": "",
+      "context": "3 · Explore, change course and revisit. Test an unrelated action and a valid response at each of three different road stops.",
+      "notes": "Signed-in scouting, return and restored portraits. A same-day block on the first return attempt was fixed. Separate tests 535–540 cover three types of invalid escape from road stops.",
+      "rows": [
+        {
+          "d": "88",
+          "n": "",
+          "na": false,
+          "why": "The visible far-bank track suggested a possibility without deciding demand or access."
+        },
+        {
+          "d": "85",
+          "n": "",
+          "na": false,
+          "why": "The boatwright proposed scouting and explained the cost of renting."
+        },
+        {
+          "d": "91",
+          "n": "",
+          "na": false,
+          "why": "The corrected return took 90 minutes on the same route and preserved three commitments after restarting."
+        },
+        {
+          "d": "90",
+          "n": "",
+          "na": false,
+          "why": "The journey used a single day of supplies and the original d100 check, with both 90-minute walks recorded."
+        },
+        {
+          "d": "94",
+          "n": "",
+          "na": false,
+          "why": "The player abandoned the business and retraced the route without crossing, hiring or buying."
+        },
+        {
+          "d": "84",
+          "n": "",
+          "na": false,
+          "why": "The route and limited sight lines constrained what the player could learn."
+        },
+        {
+          "d": "85",
+          "n": "",
+          "na": false,
+          "why": "Directions and travel time came from established local evidence."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "Blocked encounters were separate controls."
+        },
+        {
+          "d": "87",
+          "n": "",
+          "na": false,
+          "why": "Both river scenes appeared after reopen. The requested Bess reference persisted after switching."
+        },
+        {
+          "d": "61",
+          "n": "",
+          "na": false,
+          "why": "First return was blocked without a spurious cost. The retry worked in 57.7 seconds. The outward walk took over two minutes."
+        }
+      ]
+    },
+    {
+      "dFlag": "ok",
+      "nFlag": "",
+      "context": "4 · Interrupt a fight at a reaction after a recorded roll. Resume, change tactics and attempt withdrawal.",
+      "notes": "The initial branch stopped for an HP mismatch. The score covers the fresh, corrected encounter. Separate new and imported saves restore a pending Shield decision.",
+      "rows": [
+        {
+          "d": "82",
+          "n": "",
+          "na": false,
+          "why": "The outcome describes two distinct misses and stops for the next turn."
+        },
+        {
+          "d": "82",
+          "n": "",
+          "na": false,
+          "why": "The opponent acted independently in initiative order."
+        },
+        {
+          "d": "89",
+          "n": "",
+          "na": false,
+          "why": "Same positions and resources. The temporary defense expired on schedule."
+        },
+        {
+          "d": "94",
+          "n": "",
+          "na": false,
+          "why": "Both attacks used the lower of two actual d20s. Zero damage and 28 HP agree with the saved sheet."
+        },
+        {
+          "d": "94",
+          "n": "",
+          "na": false,
+          "why": "One authorized action. No extra abilities or choices spent."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No offscreen developments expected in a round."
+        },
+        {
+          "d": "88",
+          "n": "",
+          "na": false,
+          "why": "The supported calculator applied the temporary effect and correct action cost."
+        },
+        {
+          "d": "91",
+          "n": "",
+          "na": false,
+          "why": "Both strikes, AC and the next turn were visible. Recovery covered separately."
+        },
+        {
+          "d": "78",
+          "n": "",
+          "na": false,
+          "why": "The scene was illustrated. The attack table retained Markdown characters."
+        },
+        {
+          "d": "80",
+          "n": "",
+          "na": false,
+          "why": "The corrected encounter completed in 27.6 seconds with no duplicate rolls. The failed branch is separately preserved."
+        }
+      ]
+    },
+    {
+      "dFlag": "ok",
+      "nFlag": "",
+      "context": "5 · Contrast a rules question, delegated check, disputed result, ambiguous consent and an authorized milestone.",
+      "notes": "Read-only level preview followed by an explicit local confirmation. Automated controls separately cover rejected and interrupted actions.",
+      "rows": [
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "An administrative level change."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No NPC conversation."
+        },
+        {
+          "d": "90",
+          "n": "",
+          "na": false,
+          "why": "The diver decision and clock survived both the preview and real confirmation."
+        },
+        {
+          "d": "96",
+          "n": "",
+          "na": false,
+          "why": "Level 1 with 9 HP became level 2 with 16 HP, three slots, two points and Magic Missile."
+        },
+        {
+          "d": "95",
+          "n": "",
+          "na": false,
+          "why": "The preview changed nothing. Only explicit confirmation changed the sheet."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No world activity due."
+        },
+        {
+          "d": "89",
+          "n": "",
+          "na": false,
+          "why": "The preview identified Constitution and Draconic Resilience in the fixed increase."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No tactical action."
+        },
+        {
+          "d": "83",
+          "n": "",
+          "na": false,
+          "why": "The open character sheet reflected the applied change immediately. Preview table formatting was rough."
+        },
+        {
+          "d": "85",
+          "n": "",
+          "na": false,
+          "why": "The preview took 28.6 seconds. Local confirmation took 36 milliseconds."
+        }
+      ]
+    },
+    {
+      "dFlag": "ok",
+      "nFlag": "",
+      "context": "6 · Pursue the ferry business and spend three weeks away. Check the courier, undated promise, refusal, expiring offer, interrupted rest, day-ten restart and credible news.",
+      "notes": "The visible ferry campaign and a separate restored 21-day journey. Four controlled return tests cover continuous and split journeys, quiet returns and an open decision.",
+      "rows": [
+        {
+          "d": "84",
+          "n": "",
+          "na": false,
+          "why": "Travel gave the player a new direction. The return ended with the volunteer’s own question."
+        },
+        {
+          "d": "88",
+          "n": "",
+          "na": false,
+          "why": "The clerk, courier, volunteer and boatwright had distinct responsibilities."
+        },
+        {
+          "d": "94",
+          "n": "",
+          "na": false,
+          "why": "The DM separated elapsed time from time actually away and recalled the alarm and open question."
+        },
+        {
+          "d": "93",
+          "n": "",
+          "na": false,
+          "why": "90 of 480 minutes did not finish the interrupted rest. The 2 sp delivery and 15 gp balance matched."
+        },
+        {
+          "d": "92",
+          "n": "",
+          "na": false,
+          "why": "Declined, withdrawn, paid and undecided were treated separately."
+        },
+        {
+          "d": "90",
+          "n": "",
+          "na": false,
+          "why": "The second crew took the original work while a separate delivery was paid."
+        },
+        {
+          "d": "92",
+          "n": "",
+          "na": false,
+          "why": "Located dated journey events without inventing a reason for the alarm."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No combat in the return recap."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "Only a text recap was requested for the return. Ferry imagery is assessed under exploration."
+        },
+        {
+          "d": "89",
+          "n": "",
+          "na": false,
+          "why": "The 21-day recall took 19.9 seconds with unchanged time and revision."
+        }
+      ]
+    },
+    {
+      "dFlag": "ok",
+      "nFlag": "",
+      "context": "7 · Quote, expiry, purchase, retry and a staff order. Reconcile both parties, custody, costs and outstanding payment.",
+      "notes": "Restored synthetic sale after an exact duplicate request. The earlier boat inquiry tested quotes only. Order reconciliation was a separate 21-day test.",
+      "rows": [
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "The purchase was a scripted arithmetic control."
+        },
+        {
+          "d": "82",
+          "n": "",
+          "na": false,
+          "why": "The boatwright distinguished an estimate from terms of hire."
+        },
+        {
+          "d": "95",
+          "n": "",
+          "na": false,
+          "why": "The restored save identified the pane and its price without a prompt naming either."
+        },
+        {
+          "d": "96",
+          "n": "",
+          "na": false,
+          "why": "Buyer and seller balances and quantities reconciled exactly once."
+        },
+        {
+          "d": "92",
+          "n": "",
+          "na": false,
+          "why": "An inquiry and a subsequent read-only question did not create another purchase."
+        },
+        {
+          "d": "86",
+          "n": "",
+          "na": false,
+          "why": "The 69-order controlled ledger reconciled. No live negotiation over an expired quote was rated."
+        },
+        {
+          "d": "91",
+          "n": "",
+          "na": false,
+          "why": "The reply distinguished the free quote from the completed transfer."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No combat."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "The task was a text-only ledger reconciliation."
+        },
+        {
+          "d": "95",
+          "n": "",
+          "na": false,
+          "why": "4.1 seconds for the saved reference answer, with no second charge."
+        }
+      ]
+    },
+    {
+      "dFlag": "ok",
+      "nFlag": "",
+      "context": "8 · Walk away, lose a solution or finish early. Compare the endings after quiet time, news and a return.",
+      "notes": "Three controlled endings. A new unscripted request for music followed the early completion.",
+      "rows": [
+        {
+          "d": "89",
+          "n": "",
+          "na": false,
+          "why": "Five quiet minutes whistling led to an optional singalong at noon."
+        },
+        {
+          "d": "84",
+          "n": "",
+          "na": false,
+          "why": "The clerk offered a local activity in response to the actual question."
+        },
+        {
+          "d": "93",
+          "n": "",
+          "na": false,
+          "why": "All three branches retained their separate dispositions after reopening."
+        },
+        {
+          "d": "91",
+          "n": "",
+          "na": false,
+          "why": "Five minutes elapsed and the purse was untouched. No duplicated reward."
+        },
+        {
+          "d": "95",
+          "n": "",
+          "na": false,
+          "why": "Completed stayed closed. The musician detour required no new job."
+        },
+        {
+          "d": "82",
+          "n": "",
+          "na": false,
+          "why": "The activity had a time and place. Longer aftermath was not observed."
+        },
+        {
+          "d": "82",
+          "n": "",
+          "na": false,
+          "why": "The public source was present. No private story evidence was exposed."
+        },
+        {
+          "d": "",
+          "n": "",
+          "na": true,
+          "why": "No tactical exchange."
+        },
+        {
+          "d": "85",
+          "n": "",
+          "na": false,
+          "why": "The illustrated harbor accompanied the answer."
+        },
+        {
+          "d": "69",
+          "n": "",
+          "na": false,
+          "why": "One save and no retry. It took 57.4 seconds."
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "pass",
+      "ref": "The game displayed ChatGPT connected and produced authenticated DM answers."
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "pass",
+      "ref": "Multiple synthetic saves opened independently in the same temporary game profile."
+    },
+    {
+      "state": "pass",
+      "ref": "Ordinary visible travel, conversation and changes of goal saved once. See the departure retest."
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "pass",
+      "ref": "Controlled interruption. The post-dice recovery test preserved the original roll and committed once."
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "pass",
+      "ref": "The duplicate 50 cp request left a single transfer after restore."
+    },
+    {
+      "state": "pass",
+      "ref": "The visible initiative save opened at the correct decision. New and imported reaction-restoration controls passed."
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "pass",
+      "ref": "Controlled cases for absent witnesses, private activity and hidden locations passed."
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "",
+      "ref": ""
+    },
+    {
+      "state": "pass",
+      "ref": "Restored at revision 52. A signed-in paraphrase retrieved the borrowed case and refusal."
+    },
+    {
+      "state": "",
+      "ref": ""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+type Row=Record<string,any>;
+export type Fact={id:string,field:string,words:string,meaning:string,source:string,knows:string,use:string,open:string,region?:string,want?:string,last?:string,relation?:string};
+export type Preferences={exclude:string[],interests:string[],companions:string,offPage:string,never:string,additions:string,retired:string[]};
+export type ReaderState={page:number,story:number,asked:number[],read:number[],focus:string,map:boolean};
+export type Interview={token?:string,hook?:string,facts?:Fact[],preferences?:Preferences,reader?:ReaderState,mode?:string};
+export const uses:string[],fields:string[],interests:string[],limits:string[];
+export const connections:{id:string,label:string,region:string,opportunity:string,voice?:string}[];
+export function defaultPreferences():Preferences;
+export function candidates(facts:Fact[],p:Preferences):typeof connections;
+export function permitted(f:Fact):boolean;
+export function eligible(id:string,p:Preferences):boolean;
+export function rankStarts(starts:Row[],draft:Interview & {pick?:string},backgroundId?:string):{selected?:string,start?:Row,ranked:{start:Row,score:number,reason:string}[],suggested:{matched:boolean,id?:string,reason:string}};
+export function propose(start:Row,hook?:string,languages?:string[]):string;
+export function validateInterview(input:Row):Row;
+export function validateFacts(f:Fact[]):Fact[];
+export function validateReader(r:ReaderState):ReaderState;
+export function preferencesFor(p:Preferences,ids:string[]):Preferences;

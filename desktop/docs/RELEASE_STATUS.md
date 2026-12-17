@@ -1,0 +1,171 @@
+# Desktop development · First steps
+
+New campaigns begin with a player-built level 1 character in Brackenfold, Dunwall or mainland Selwick. World history and fourteen stories are available beside Settings. The optional character interview and approved connections can change the opening and later play. The player reviews the starting scene before creation and can decline the adventure.
+
+Existing North Quay and regional saves keep their own opening editions. Source campaign imports remain independent local copies. See the [player guide](PLAYER_GUIDE.md) for creation and import instructions.
+
+The Windows development build passed isolated desktop, regional and recovery checks. First-time reading, unscripted narration and encounter balance still need human playtesting. This source update does not issue an installer or change the live campaign writer.
+
+## Earlier releases
+
+# Desktop 0.7.0-alpha.11 - private testing
+
+In the Alpha 10 live trial the DM remembered the fighter’s remaining HP and next action after a brown bear’s Multiattack. A separate three-week journey exposed a recap error. The dice check interpreted the final zero in d100 as a roll. The player received only a correction. This update treats the die size as a whole, still checks reported faces and requests a complete replacement answer. An interrupted rest on a journey leaves a dated record for future recaps. The game does not infer missing past events.
+
+# Desktop 0.7.0-alpha.10 — private testing
+
+See [the Alpha 10 trial](ALPHA10_TRIAL.md) for supported enemy attacks, the signed-in comparison with Alpha 9 and remaining release checks. Use a separate test campaign. Keep the live campaign on its current writer.
+
+# Desktop 0.7.0-alpha.9 — private testing
+
+See [Alpha 9 playtest notes](ALPHA9_PROGRESS.md) for interruption evidence, encounter source recovery, sheet drafts, the three-week simulation and the remaining live checks.
+
+This Windows candidate includes the revised North Quay opening, travel interruptions, weather, [hourly exposure, hazard resolution and regional creature mechanics](EXPOSURE.md), and an exclusive-copy backup fallback. The desktop version is visible in Settings. Existing saves retain their own content snapshots. A signed-in comparison and independent Windows installation trial remain open.
+
+**Keep live play on its existing writer.** The Windows builds are unsigned. Use isolated saves for evaluation. Keep a backup before installing. The desktop reads the selected shared content and saves each campaign on this device.
+
+Chat now waits for a verified save before displaying completed outcomes. Read-only questions, genuine public rolls, character changes, imported knowledge and clock boundaries have new checks. The app uses the same visibility rules for the atlas and chat. Current starter content ships with the build.
+
+See [the alpha.5 follow-up](ALPHA6_REVIEW.md) and [the import rehearsal](SOURCE_CONTINUITY.md). Offline results cover controlled behavior. Signed-in Windows play, a matched native comparison, complete spell automation and live migration remain unverified. Keep the source review gate in place.
+
+## Earlier changes
+
+# Desktop 0.7.0-alpha.5 — milestone leveling
+
+The chat DM can preview, validate and commit level gains from a character’s saved 2014 choices. The open sheet receives the updated character in the same response. The active save retains prior damage, resources spent, equipment, effects and original character creation evidence. Older interrupted requests keep their tool set. A narrow recovery path handles an unambiguous prior confirmation, with an explicit local chat correction available for an older save. See [the player guide](PLAYER_GUIDE.md).
+
+The tests use disposable campaigns. A scripted provider exercises tool use, refusal, request replay and recovery. The desktop test exercises the real renderer and save store offline. These tests make no claim about a personal Windows save or an authenticated account. The GitHub campaign writer and accepted history are unchanged.
+
+# Desktop 0.7.0-alpha.4 — scene maps and visual search
+
+The Atlas lists available world and known city artwork. Scene map opens the relevant illustrated city and centers on a verified marker when available. Tactical plans with their own coordinate systems remain in the scene where they apply. A local scene illustration can accompany the map. Opening or adjusting a map does not change gameplay.
+
+Web requests require a search and no longer ask for historic, openly licensed or public-domain pictures. The app checks for a fitting existing depiction and preserves reuse warnings, sources and approved likenesses. If an account rejects the image-specific fields, the app can use structured links from standard web search. A permission refusal ends that attempt. The public collections remain available. The same image appears once per reply, even in old conversations with duplicate records.
+
+Under **Settings and backups → DM diagnostics → Check recent image searches**, inspect how many candidates were returned, downloaded, approved and shown. No query or story text appears here. A local match or approved portrait may bypass web search. See [technical limits](VISUAL_UPGRADE.md). Existing source owners and gameplay evidence are unchanged.
+
+# Desktop 0.7.0-alpha.3 — web image search
+
+This version adds a separate request for existing web images through the selected ChatGPT account. It runs alongside the two public collections when an illustration is missing. Web results require a successful thumbnail review. Availability depends on the account, model and network. The application never requests image generation.
+
+An existing notice for the abandoned glasshouse yard can display a bundled architectural reference without changing saved history. A voice or a reported creature alone should no longer trigger an introduction. Missing illustrations are grouped under a disclosure in chat. Details of lookup and review outcomes appear in the redacted DM diagnostics for new searches. See [visual delivery and privacy](VISUAL_UPGRADE.md).
+
+# Desktop 0.7.0-alpha.2 — larger saves and interrupted requests
+
+Long NPC recollections, original scene descriptions, reference lists and extended effect evidence can be read in verified pages from the active local save. Positions, conditions, counters, permissions and turn order keep priority. A page references the current actor by identity. The app holds an oversized turn if active mechanics alone cannot fit. It never cuts them off to force a reply.
+
+Reopen the same campaign after updating and use **Retry response** on the existing interrupted message. The application reuses a completed request or resumes its original evidence. A turn stopped before context creation can now prepare the original input with paging. Do not send the same action separately.
+
+# Desktop 0.7.0-alpha.1 — campaign context and reference delivery
+
+This review build uses the existing local writer, 2014 rules, selected modules and saved model choice. A private scene packet now brings together scoped GitHub guidance, local memories, NPC relationships, conditional adventures and active clocks. It refreshes after relevant changes within a turn. Ordinary conversation cannot advance those clocks. The live campaign writer remains separate.
+
+- [Reference images, search and model limitations](VISUAL_UPGRADE.md)
+- [Reviewed GitHub reference updates and rollback](CONTENT_PIPELINE.md)
+- [Lore and relationships](LORE_UPGRADE.md)
+- [Adventure delivery and independent plans](LIVING_UPGRADE.md)
+- [Estate accounting and unsupported imported operations](ECONOMY_UPGRADE.md)
+- [Independent gameplay observations and signed-in reproduction](INDEPENDENT_UPGRADE.md)
+- [Independent offline scores and unmet acceptance criteria](INDEPENDENT_SCORE.md)
+
+Use disposable saves for evaluation. The signed-in native comparison and real model thumbnail review still require a connected account. The initial offline trials did not meet the 90-point goal. See the release report for subsequent tests and package hashes.
+
+# Desktop 0.6.7-alpha.2 — interrupted DM turns
+
+Reopen the same save and use **Retry response** on the interrupted message. A corrected proposal can receive a new permission review after the app verifies that the earlier step failed without applying. Completed steps, rolls, refusals and original reviews stay fixed. The app still stops for conflicting saved evidence. The save format and live campaign writer are unchanged.
+
+In the lens chamber a willing, present NPC can close the two shutters separately outside combat. The player's wheel operations remain separate from those closures and from any choice to lift the prism. Run `node --test tests/turn-corrections.test.mjs` after preparation to check this behavior with a scripted provider and disposable local saves.
+
+# Desktop 0.6.6-alpha.1 performance update
+
+Typing and streamed replies leave saved messages mounted. Dictation reads only public names from the verified local head for spelling hints. Microphone input is encoded in small blocks as it arrives. No model, rules, save schema or gameplay writer changed. Keep the same save folder when updating.
+
+For repeatable measurements run `npm run prepare` and `node scripts/benchmark-campaign.mjs` from the desktop directory with dependencies installed. This creates and removes a temporary SQLite campaign. Each timing is the median of nine calls after warmup. To compare with 0.6.5, run the same script there with `store.speechContext(id)` replaced by the former `service.view(id)` lookup.
+
+| Synthetic turns | Transcript rows including roll replies | Hint lookup, 0.6.5 → 0.6.6 | Local refresh, 0.6.5 → 0.6.6 |
+| ---: | ---: | ---: | ---: |
+| 0 | 0 | 35.40 → 5.87 ms | 50.85 → 56.41 ms |
+| 50 | 105 | 196.73 → 3.22 ms | 235.20 → 63.20 ms |
+| 500 | 1,050 | 1,731.16 → 3.16 ms | 1,761.07 → 69.60 ms |
+
+Recorded on a Linux development machine with Node 24.24.0. Refresh includes the local player view, maintenance checks and media projection with no remote atlas. An empty campaign was slightly slower to refresh in this run. These timings exclude UI rendering, audio recognition, network traffic and model generation. Actual results depend on CPU, save complexity and storage.
+
+The chat reader now groups player replies by request, keeps the original time and operation ordering and verifies each receipt checksum. Accepted events supply their own image records. Unchanged replies still use their committed evidence. The desktop uses one returned player view per submitted or retried turn and verifies the current revision before acknowledging projection coverage.
+
+## Previous milestone
+
+# Desktop 0.6.5-alpha.1 local dictation fix
+
+Windows x64 includes the Whisper Small English model. The former online preference moves to an installed Whisper Turbo model when available and to Small otherwise. The app preserves local engine choices, spelling hints, device preferences, DM connection and campaign saves. After a transcription failure, retry or discard the unsent recording in chat. No audio goes to the ChatGPT connection.
+
+These Windows packages are unsigned review builds. See DICTATION and LOCAL_WHISPER for device setup and verification limits.
+
+## Previous milestone
+
+# Desktop 0.6.4-alpha.1 audio update
+
+Choose the recording input and playback output, test the signal, and use an explicitly selected transcription engine. The local Windows x64 Whisper runtime ships with the app. Verified model weights download separately. The online option introduced here was incompatible with the sign-in route and was removed in 0.6.5. See DICTATION and LOCAL_WHISPER for the privacy boundary and tests.
+
+The installer and portable build are unsigned review packages. No campaign migration or change to the live writer is included. Account access, accuracy on the player's microphone and parity with native ChatGPT require direct testing.
+
+## Previous milestone
+
+# Desktop 0.6.3-alpha.1 review build
+
+The runtime now compiles reviewed GitHub mechanics and information routing, separates reference projections from upstream originals and checks shared releases per campaign. Reference navigation, storage groups and Windows dictation are described in PLAYER_GUIDE. Refer to INTEGRATION_AUDIT for the implementation matrix and to the separate checks report for actual results. This is an unsigned private review candidate. Public promotion, a full mixed-source rights review, signed-in account testing and a matched native campaign assessment remain open. No production migration or merge is authorized by this build.
+
+## Previous milestone
+
+# Desktop 0.6.2-alpha.1 review build
+
+This unsigned desktop update reorganizes sheet references, saves per-campaign Actions preferences and moves the played-exchange archive into chat. Related discoveries appear with known people, places and quests. Optional diagnostic exports use schema 2 with modelCalls, fictionalMinutes and completedCombatRounds. Previous exports remain unchanged. Natural pacing applies to new DM requests. An interrupted response retains its original context and evidence.
+
+Recovered source labels depend on the sheet and the 2014 catalogue. Unknown locations and unavailable feature metadata remain unassigned. Automated provider tests use synthetic conversations. A previous installed version’s diagnostics do not verify a live account exchange in this build.
+
+## Previous milestone
+
+# Desktop 0.6.1-alpha.1 review build
+
+Reading controls, dark and light themes, sidebar note editing, bounded journal pages and approved atlas overlays. This is an unsigned development build. The signed-in account gate from 0.6.0 remains open. Verification for each build is recorded separately.
+
+The city layers use the verified per-city JSON from the selected GitHub atlas snapshot and its own coordinate plane. Only known places receive interactive labels. The world overlay is a bounded geometry extract from edition 77 at a3ecf294c487dd04325e5564085457a7174059a5. It uses 115 positions before knowledge filtering, 31 major state outlines and three coastline paths. Source hashes from atlas/manifest.json must match the bundle before display. This omits private routes, prose and finer local claims. The app never runs remote SVG or HTML. Saved campaigns retain their original rules and maps.
+
+## Previous milestone
+
+# Desktop 0.6.0-alpha.1 review build
+
+This unsigned development candidate continues the open DM application. It adds typed local memory, scoped tools, source-linked geographic leads, licensed 2014 reference lookup, dice details, private reports from due plans, local portraits and opt-in redacted diagnostics. See DM_PARITY.md for scope, sources, recovery and open gates. Automated tests and independently model-driven checks are separate. The current signed-in installed Responses path and matched native ChatGPT evaluation remain release gates. Use the build-specific verification report for exact results and hashes. No personal campaign archive or credentials ship with this app.
+
+## Prior 0.5 verification status
+
+December 12, 2026 · 0.5.1-alpha.1 · development review build.
+
+This patch fixes interrupted dialogue and knowledge effects for NPCs whose initial knowledge is stored as text. It keeps the original text as the first entry when that NPC learns something. Opening a campaign leaves accepted history and pending request checkpoints intact. Reopen the affected campaign and choose **Retry response** to continue the original turn.
+
+The app now displays approved GitHub atlas images and persistent inline chat imagery. Project operating guidance is loaded from separately verified GitHub sources and adapted to the current player character. Local saves remain authoritative; no live Valenthia record or writer was changed.
+
+## Implemented
+
+- A source-pinned catalogue of 35 approved bare maps: the world, Orsaven and 33 other cities. World and Orsaven images are bundled for offline use; other city images download lazily. Manifest sizes, SHA-256, Git blobs, raster formats and dimensions are checked. No executable atlas HTML or V-specific historical overlays enter the player view.
+- Atlas selection respects local known-location records. Reference browsing never records travel or discovery, and old schematic coordinates are not pasted onto new raster maps.
+- `search_visuals`, `show_visual` and `visual_unavailable` let the DM attach actual existing images to saved replies. First-scene/introduced-subject coverage is checked before final acceptance. Images cannot grant authority, spend resources, alter the clock or establish canon.
+- Public reference-image search uses Wikimedia Commons with verified original bytes, source attribution and license information. Canonical character likenesses cannot be replaced with random web portraits. No generated artwork or borrowed Work credentials.
+- Deduplicated immutable image storage in each local campaign, bounded portable export/import, exact readback and private local rendering. Arbitrary model URLs, HTML, local files and other campaigns’ images cannot become renderer images.
+- Eleven exact repository guidance sources are verified and retained. A compact character-neutral adaptation covers agency, genuine dice, 2014 rules, independent NPCs, pacing, visuals and knowledge boundaries. Local runtime equivalents preserve integrity without invoking GitHub live-writer commands. Only the selected imported campaign’s own experience profile is used.
+- Guidance and media revisions are separate from pinned campaign content. Refresh changes no gameplay state. Pending 0.4 requests retain their original tool schema, context and dice; new presentation capabilities begin with a subsequent request.
+
+## Verification scope
+
+Real public GitHub checks fetched and verified all catalogue metadata plus world, Orsaven and Allhaven images, then reopened the cache offline. A separate real check verified all eleven project-guidance blobs. Public image retrieval downloaded an actual Commons JPEG, matched the original SHA-1 and local SHA-256, independently decoded its pixels and reopened the exact image offline.
+
+Focused tests cover source integrity, malicious paths/URLs, private identity masking, character isolation, canonical portrait protection, guidance budgets, interrupted replies, historical pending-request compatibility, portable media and wrong-coordinate overlays. Electron UI tests decode the real Orsaven PNG in both atlas and saved chat, enlarge it, preserve a missing approved portrait honestly and verify export/import/restart without gameplay changes. Those UI provider replies are explicitly synthetic.
+
+The accompanying build-specific verification report records final automated counts, exact source and artifact hashes, and observed native installation and executable results. Prior 0.4 verification does not certify this build. Independent agent evaluations, when included, are distinct from the installed account’s public Responses transport.
+
+## External limits
+
+The new build’s signed-in ChatGPT exchange cannot be independently tested here without the owner’s authorized installed-app profile and protected OS credential store. The app does not borrow credentials from ChatGPT Work. The optional live-account diagnostic remains isolated from existing campaign saves.
+
+Companion portraits and other approved private galleries still outside GitHub need their own authorized source; ChatGPT sign-in does not grant Drive access. A failed image lookup remains explicit and does not stop play or authorize invented links. Commons is a limited reference collection, not a guarantee of a suitable image for every fictional subject.
+
+Windows signing and macOS signing/notarization credentials remain unavailable. The build is unsigned. General DM interpretation, every 2014 feature combination, ongoing level-up, long-term player acceptance and software auto-update are not claimed as exhaustively verified.

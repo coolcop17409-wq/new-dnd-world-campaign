@@ -1,0 +1,26 @@
+# Shared reference audit and verification
+
+This review covers the desktop development branch and independent local campaigns. It leaves the repository writer, instance owners, map sources and unplayed templates unchanged.
+
+| Area | Owner and previous behavior | Implemented change | Remaining boundary |
+| --- | --- | --- | --- |
+| City and geography | world/geography/hierarchy-v1.json and content/city-maps. Existing lookup traversed parents for exact matches. | Resolve stable aliases and local child links, rank the owning city map, retain country and continent as distinct nodes and link the approved atlas identity. | Ambiguous locations need clarification. Geography alone grants no access or discovery. |
+| Adventure delivery | content/adventure-templates/index.json, its versioned packets and city-interfaces.json. Previous matching used path prefixes. | Follow pinned city-to-track edges, title references and household-neutral regional owner headings. Check template roots and direct support blobs against manifests. Cross-check local quest IDs. | The source can be a draft. This verification does not certify transitive dependencies, party suitability, funding, acceptance or outcome. |
+| NPCs and independent activity | prep/dm-only/npcs, world/politics and campaign-local actor owners. Formerly broad mixed material available to new worlds. | Restrict possible NPC templates to identity, motive, means and knowledge boundaries. Strip relationship history and original pending plans. Order candidates by local contacts, name and user query. Preserve locals as separate records. | Coverage varies by city. No contact or offer is created by reading. |
+| Politics and economy | world/politics, world/economy-models and regional owners. Previously broad whole-tree search. | Routes include political parent owners and economy, plus topic-dependent government, trade and religious guidance. | Model must establish specific local prices or institutions from actual evidence. |
+| Memory and agency | Desktop campaign-memory and SQLite transcript/evidence, current agreements and history. | Current commitments, due plans, recent event evidence, archive search, local living records and scoped reference leads coexist. Source hashes stay in evidence while model input omits repetitive full source URLs. | Local records remain final for actual events. Titles are candidate matches only. |
+| Search | Desktop world-retrieval. Repeated full text normalization and first textual matches. | Memoized, revision-scoped term postings, stable aliases, rarity, authority, scene and literal matching. Retain substring fallback and exact excerpt offsets. Cache contains no personal queries or saved state. | Initial indexing still reads the scoped corpus. A partial cache can need GitHub. No embedding service is required. |
+
+## Release boundary
+
+The source development seed at 3935fb4e31c8550e1b51ce298a759783cd250770 has 772 index entries. The installer retains their identities for immutable pins. It has 551 nonempty world reference documents. The release process verifies the source bytes, projects or omits 447 blobs, separates personal preparation, and checks the generated manifest against the reviewed SHA-256. The guidance and visual sources use a3ecf294c487dd04325e5564085457a7174059a5. The package includes behavior sections for the current player and geometry for the 35 approved map identities. Full original readable guidance and city-history metadata are excluded from those shipping seeds. The desktop build consumes generated release-content. Never publish a raw development checkout as the game.
+
+A projected excerpt's offsets and content digest identify the scoped edition. Its original Git blob and SHA-256 identify the upstream owner. Never substitute a projection for a Git object. Cached raw records have separate read checks. Personal characters and accepted evidence require an explicit instance import. The source and release versions preserve compatible pins. Visibility also depends on local discovery. A file path, an NPC template or a linked track proves no player knowledge.
+
+New owner formats still require review. Source projections use structural allowlists for specific mixed data and conservative exclusions for legacy prose. This is not a proof that every future editor will avoid names or indirect spoilers. An unreviewed revision should not be distributed.
+
+## Checks
+
+Run npm run build before SDND_TEST_RELEASE=1 node --test tests/scene-index.test.mjs. The test exercises both source and packaged references, including real pinned Git blobs, exact offsets, candidate status, campaign isolation, city aliases, mixed-text markers, atlas identity count, and a synthetic attempt to read private evidence. Five queries returned the expected owner first in both editions. They were North Quay Glazier, its stable site alias, Ilarath, the sovereign alias geo.polity.ilvaran, and The Five Broken Crowns. A separate test run covered 36 world, visual and guidance cases including corruption, redirects, offline behavior, long-line paging and previous pin recovery.
+
+These measure lookup accuracy on the named corpus. The samples do not establish gameplay quality or prove a live signed-in model used the source correctly.
