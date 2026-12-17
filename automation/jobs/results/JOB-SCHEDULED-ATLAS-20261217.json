@@ -5,12 +5,231 @@
   "mode": "scheduled",
   "pr_number": 123,
   "request_sha": "8b1ae0515a6960046401c21a7ba412c579d543b7",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "UNIVERSAL_CAMPAIGN_EXECUTOR_V1:041f3734-f9f7-11f1-884e-865221d67908",
-  "claim_expires_at": "2026-12-17T09:24:18Z",
+  "claim_expires_at": null,
   "started_at": "2026-12-17T08:54:18Z",
   "tested_sha": "14504146c23ae278d0ae15341c38a125475b3048",
-  "phase_commits": [],
-  "advances_gameplay": false
+  "phase_commits": [
+    {
+      "phase": "claim",
+      "commit": "f66859f2d2467883b7b8169c5397d901fc7e2a8e"
+    }
+  ],
+  "advances_gameplay": false,
+  "completed_at": "2026-12-17T09:00:49Z",
+  "delivery_id": "041f3734-f9f7-11f1-884e-865221d67908",
+  "summary": "Edition 77 unchanged: exact master/city-pack hashes, all 1564 recorded description reviews, offline package (34 cities, 152 files), Git tree equality and scoped live navigation verified. No newly eligible public geographic effect. Site source checkout failed TLS certificate validation; full offline browser suite could not launch; three original derivative identities remain inaccessible. No owner edits, publication or gameplay advancement.",
+  "validation": {
+    "same_repository": true,
+    "draft_main_marker_only": true,
+    "request_marker_sha": "8b1ae0515a6960046401c21a7ba412c579d543b7",
+    "definition_pin": "8b5e313836d33a90a10978e80853f8400ec3ae7c",
+    "profile_pin": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry_pin": "1278635727c1e00435f34113e5cda0891798ca47",
+    "production_and_smoke_verified": true,
+    "cooperative_writer": "IDLE; only central receipt written, no owner batch lease taken.",
+    "live_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "pending_effects": 0,
+    "live_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "runtime_bundle_blob": "70ad7645ecdfd095503fb60b492519811a5c01f8"
+  },
+  "release": {
+    "edition": 77,
+    "master_library_id": "libfile_70639e30a8e88191893e8c0afca5ed4b",
+    "master_version": 77,
+    "master_backing_file": "file_000000001de881fd9a7bd6ff414377c1",
+    "master_bytes": 51462031,
+    "master_sha256": "711caf1358bf776ecd15dd40295c5940edccb4d95b1e5a396c3ad61b1174f2aa",
+    "fresh_master_byte_hash_verified": true,
+    "city_pack_library_id": "libfile_0a4501de30dc81919ffecee24643c03e",
+    "city_pack_version": 4,
+    "city_pack_bytes": 41107843,
+    "city_pack_sha256": "25b577cdb1765e1b5ad87c6a4b6a22bd2391c0d5d75fd1569b8faa3a82ce7cfe",
+    "fresh_city_pack_hash_verified": true,
+    "original_world_sha256": "5e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767",
+    "world_dimensions": [
+      1774,
+      887
+    ],
+    "site_project_id": "appgprj_6b199a3047c88191aea676bfdb3dea41",
+    "site_version": 8,
+    "source_commit": "ebebb9a8ec0cd9c1c7e06771a40260259cdd5cb3",
+    "deployment_id": "appgdep_6b1b2307d0a88191a750a4e48a89d826",
+    "deployment_status": "succeeded",
+    "url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/",
+    "unpublished_newer_site_version": false,
+    "fresh_hosted_source_assets_verified": false
+  },
+  "commands": [
+    {
+      "command": "library_file_transfer.py materialize --expected-sha256 (original master and city pack, separate transfers)",
+      "result": "Both exact hashes passed; Library identity/version attributes retained."
+    },
+    {
+      "command": "python3 -B automation/check_atlas_descriptions.py",
+      "exit_code": 0,
+      "result": "1564 descriptions match complete independent ADS-1 reviews. Recorded scores 85.5-100; coverage, fingerprints and arithmetic verified. No new editorial grading."
+    },
+    {
+      "command": "python3 -B automation/atlas_package.py --import-release <verified-master.html> <verified-city-pack.zip>",
+      "exit_code": 0,
+      "result": "Scratch-only reconstruction of unchanged release. Edition 77 verified; 34 cities, 1564 descriptions, 152 files."
+    },
+    {
+      "command": "python3 -B automation/atlas_package.py --check",
+      "exit_code": 0,
+      "result": "Edition 77 verified; 34 cities, 1564 descriptions, 152 files."
+    },
+    {
+      "command": "Git blob SHA-1 comparison of reconstructed atlas files against full current-main tree",
+      "exit_code": 0,
+      "result": "154 local atlas files including manifest/README equal exact published Git blobs; zero mismatches."
+    },
+    {
+      "command": "Static register validation",
+      "exit_code": 0,
+      "result": "329 unique place identities; valid acyclic parent links, coordinates within 1774x887 registration, unique entries within alias lists, 14 route records. Existing route content unchanged."
+    },
+    {
+      "command": "python3 -B automation/atlas_browser.py",
+      "exit_code": 1,
+      "result": "Browser launch failed: Playwright Chromium headless shell not installed. No browser assertions ran."
+    },
+    {
+      "command": "python3 -B automation/atlas_browser.py --chromium /usr/bin/chromium",
+      "exit_code": 1,
+      "result": "System launcher exists but /usr/lib/chromium/chromium is absent. No browser assertions ran."
+    },
+    {
+      "command": "Sites site-workflow.mjs opening existing project with fresh scoped credential",
+      "exit_code": 128,
+      "result": "TLS certificate validation failed: self-signed certificate in certificate chain. No source checkout, push or publication; certificate checking preserved."
+    }
+  ],
+  "executed_checks": [
+    {
+      "operation": "Exact current-main request/marker/pin/activation authentication and guarded claim readback",
+      "result": "passed"
+    },
+    {
+      "operation": "Pinned openHot at start and before result",
+      "result": "Accepted and posted checkpoint identical; revision 0, pending 0, same live blob."
+    },
+    {
+      "operation": "Complete previous and current Git tree comparison",
+      "result": "No changed atlas, public geography, estate, shop, live/checkpoint or atlas handoff source. Non-lane application changes excluded. Private quest revisions do not authorize public discovery."
+    },
+    {
+      "operation": "All four ATLAS-PENDING source scopes",
+      "result": "Three complete source blobs unchanged; all ten ATLAS-PENDING paragraphs in the changed private owner are semantically unchanged after whitespace normalization. Existing completed scopes and unreleased knowledge/conflict holds retained; no new ACK or public release."
+    },
+    {
+      "operation": "Atlas handoff queue",
+      "result": "Sole HANDOFF-D320-ATLAS-MINOR-JURISDICTION-TEXT-001 remains complete, result blob f3f323e9b4771548f9be5c5489ca71f33aa5a94d; no pending eligible handoff."
+    },
+    {
+      "operation": "Exact derivative IDs and scoped Library title rediscovery",
+      "result": "All three original identities not visible; search did not recover original records. No replacement identities created."
+    }
+  ],
+  "browser_verification": {
+    "status": "passed_scoped_live_navigation",
+    "method": "Cloud browser UI",
+    "checks": [
+      "World map displays 329 gazetteer entries.",
+      "City directory displays 34 maps.",
+      "States and polities displays 29 major states and 150 minor polities.",
+      "Journeys displays 13 notes and 14 mapped routes.",
+      "Cross-atlas search Copper Hart returns world/local results and opens Orsaven existing-006 in Eastgate Ward with 24 districts and 87 pins.",
+      "City Layers expands six controls; location-label checkbox toggles 0 to 1 with visible labels, then restored to 0."
+    ],
+    "result_url": "https://solo-dnd-world-atlas.talentedfennel6.chatgpt.site/?section=search&q=Copper+Hart&city=orsaven&place=existing-006",
+    "limits": "Does not substitute for all-city offline browser suite, download interaction tests or byte comparison of hosted source."
+  },
+  "queue_review": {
+    "atlas": "No pending handoff.",
+    "pending_tables": "Four scopes reviewed; no newly eligible effect; existing holds and applied history preserved."
+  },
+  "blockers": [
+    {
+      "scope": "site_source_comparison",
+      "reason": "Existing Site source helper failed TLS verification (self-signed certificate in certificate chain). build_atlas_site.py --check against actual hosted source could not run.",
+      "next_trigger": "Future authorized pass with working trusted Site repository TLS/access."
+    },
+    {
+      "scope": "offline_browser_suite",
+      "reason": "Both packaged Playwright browser and system Chromium binary unavailable; live scoped UI check passed separately.",
+      "next_trigger": "Future authorized pass with supported working local browser runtime."
+    },
+    {
+      "scope": "legacy_derivatives",
+      "ids": [
+        "libfile_9b506d61a5208191aaa86f32100ecfe0",
+        "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+        "libfile_58d6beffe2c481918bffb5c188806a48"
+      ],
+      "reason": "Original Library identities remain inaccessible after exact-ID reads and scoped title rediscovery.",
+      "next_trigger": "Restore original access or explicit authorization for replacement identities."
+    }
+  ],
+  "owner_refs": [
+    {
+      "path": "content/atlas-index.json",
+      "blob": "cb49910a0f4c6d15fcc0e1f6f5503450e86e1ed3"
+    },
+    {
+      "path": "assets/README.md",
+      "blob": "af4b01fa59659706b66c202780fcf3703b6bff22"
+    },
+    {
+      "path": "atlas/manifest.json",
+      "blob": "69d1ddbe80beb972426f57c8282ecd9c6ace5160"
+    },
+    {
+      "path": "atlas/README.md",
+      "blob": "ff351e2ab3bdc5cd49d0cb778d7e40a89215ed31"
+    },
+    {
+      "path": "world/politics/geography-seats.md",
+      "blob": "50b79a8ad1c03a3b3c62d8d1b14d71f505fa432d"
+    },
+    {
+      "path": "campaign/continuity/campaign-state.md",
+      "blob": "bddb93c886db96d708dceddb158ad719598b07c7"
+    },
+    {
+      "path": "campaigns/valenthia/live/current.json",
+      "blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+    },
+    {
+      "path": "trackers/csv/property/estates.csv",
+      "blob": "0eeddd6f74f121a326cf1a4931524e37dc9f90b6"
+    },
+    {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "blob": "e7fd57825be7cda5f5beccbe9164c948cfca5039"
+    },
+    {
+      "path": "archive/continuity/continuity-readme-pre-fastplay.md",
+      "blob": "263491db3d684fe31ea87ea3c0e85f4382396983"
+    },
+    {
+      "path": "archive/continuity/readme-day244-246-receipts-before-fastplay-repair.md",
+      "blob": "4a102007ababa8b5e790bc18af8308550f611973"
+    }
+  ],
+  "changed_owner_paths": [],
+  "prior_evidence": "automation/jobs/results/JOB-SCHEDULED-ATLAS-20261216.json; prior failures retained as history, this request independently claimed and tested.",
+  "next_trigger": "Existing future atlas request or explicit evidence-preserving retry for uncompleted verification after runtime/access restoration. Do not automatically rerun this claimed request.",
+  "safeguards": {
+    "original_map_unchanged": true,
+    "gameplay_unchanged": true,
+    "no_auto_merge": true,
+    "no_other_jobs_invoked": true,
+    "no_automation_changes": true
+  }
 }
