@@ -5,10 +5,453 @@
   "mode": "scheduled",
   "pr_number": 127,
   "request_sha": "59800ba57ab26144969ca38df05edfa2ba7e2867",
-  "status": "running",
+  "status": "partial",
   "verified": false,
   "claim_owner": "opened-pr127-1eabb058",
   "started_at": "2026-12-17T15:42:23.000Z",
-  "claim_expires_at": "2026-12-17T16:07:23.000Z",
-  "advances_gameplay": false
+  "claim_expires_at": null,
+  "advances_gameplay": false,
+  "completed_at": "2026-12-17T15:46:55Z",
+  "delivery_id": "1eabb058-fa30-11f1-8741-e9b46b13bc4f",
+  "tested_sha": "4b000c9dcaa77d4e032f55ac2a79983f4d4af03b",
+  "phase_commits": {
+    "claim": "4b000c9dcaa77d4e032f55ac2a79983f4d4af03b"
+  },
+  "summary": "Verified unchanged Day462 11:00 live and owner coverage, zero pending projection, terminal maintenance/legacy queues, resource/checkpoint and NPC validation, 122 recovery regressions, shared package pins and actual 562-original prefix build. No owner changes supported. Exact checkout and Git-dependent quest cache parity remain unavailable; no watermark published. Historical evidence, actual first-turn parity and scoped atlas gaps remain explicit.",
+  "commands": [
+    {
+      "command": "python3 automation/sync_validate.py --scope final --phase final",
+      "exit_code": 0,
+      "result": "PASS; no findings."
+    },
+    {
+      "command": "python3 automation/build_npc_active.py --check",
+      "exit_code": 0,
+      "result": "PASS after retrieving exact source dependencies; current NPC packet matches."
+    },
+    {
+      "command": "python3 -m unittest automation.test_recovery_storage_path automation.test_recovery_chunk_bridge automation.test_recovery_chunks automation.test_recovery_format automation.test_recovery_journal automation.test_recovery_batch automation.test_rng_gate automation.test_historical_dice automation.test_auto_sync_submit automation.test_play_handoff",
+      "exit_code": 0,
+      "result": "122 tests passed."
+    },
+    {
+      "command": "python3 automation/shared_adventure_packages.py",
+      "exit_code": 0,
+      "result": "126 template pins and 110 city inventory pins verified; declared package dependencies passed. Legacy operational links remain semantic-review findings, not readiness certification."
+    },
+    {
+      "command": "Python compatibility_journal with exact accepted-d325-d462 boundary, original texts and current recovery mode",
+      "exit_code": 0,
+      "result": "562 original entries built; read-only."
+    },
+    {
+      "command": "Python automation.domain_watermarks.plan core with connector tree and Git-blob-verified head/checkpoint/config/prior receipts",
+      "exit_code": 0,
+      "result": "No pending effects. Source-pin comparisons unchanged for continuity, characters, NPCs, estates, shops; quests dirty for three private owners; world_atlas/rules require source review. Prior watermark ancestry not independently rechecked this run; comparison-only, not exact-checkout CLI or a new verified watermark."
+    },
+    {
+      "command": "python3 automation/quest_delivery.py --verify-cache",
+      "exit_code": 1,
+      "result": "Missing historical Git object 4fe9d8c3db5e532a915ef166f0949db099f5df91 in connector-materialized files; Git-dependent parity unverified."
+    },
+    {
+      "command": "git clone --filter=blob:none --no-checkout https://github.com/coolcop17409-wq/new-dnd-world-campaign.git campaign127",
+      "exit_code": 128,
+      "result": "SSL certificate problem: self-signed certificate in certificate chain. TLS verification retained."
+    }
+  ],
+  "playable_continuity": {
+    "status": "PASS",
+    "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+    "revision": 0,
+    "head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+    "pending_projection": 0,
+    "openHot_and_projectionStatus": "Executed at opening and finish",
+    "complete_history_pages": 0,
+    "checkpoint_chars": 3059,
+    "readme_chars": 6261,
+    "log_chars": 5842,
+    "active_journal_bytes": 43,
+    "generated_checkpoint_pins_match": true
+  },
+  "queue_review": {
+    "open_pr_count": 73,
+    "legacy_transports": 38,
+    "legacy_receipts": [
+      {
+        "pr": 50,
+        "sha": "772be480f91a19137ffd6f4bd4b00fdb4327b76a",
+        "unchanged": true,
+        "status": "superseded"
+      },
+      {
+        "pr": 49,
+        "sha": "ddfef71810e7f64c1e19750947289c5315c62418",
+        "unchanged": true,
+        "status": "superseded"
+      },
+      {
+        "pr": 48,
+        "sha": "1879bc1d1347072b9957f8a0459b08153ed91998",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 47,
+        "sha": "90d7de2b8b1bba64e72afd59a4d35fb28c147723",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 46,
+        "sha": "9e1b9273a46d6297074bfe013d223136a9d48a7b",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 45,
+        "sha": "02e18838a5512460bf1ad326ba75a3c9e2e2a172",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 44,
+        "sha": "90fd659fd779d91c2fed6669e913eba13884f3bb",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 43,
+        "sha": "10914a94f9e910804193bad263b46d775f0f7b61",
+        "unchanged": true,
+        "status": "superseded"
+      },
+      {
+        "pr": 41,
+        "sha": "78c7e129b1001fd5d7b2a40f2e35697aadfb4dc5",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 40,
+        "sha": "022d786176bc9d88994daf6e923aade52ceed36c",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 39,
+        "sha": "2cbbf4f05909790ff28c4978df7a9642dc4ab9eb",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 38,
+        "sha": "d96df370a57419c211e9bd9da4e8ba06c48b06e8",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 37,
+        "sha": "c1c7fc936da74a48b34a871817a2483e70f86c6b",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 36,
+        "sha": "74842c69d51019f225520bdd76999267cedb57fc",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 35,
+        "sha": "730bb699ae45bdaa226ff09243c8756c50d852b4",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 32,
+        "sha": "23158e00e0c50696d4016e6408f4ad9d8f1b62c3",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 30,
+        "sha": "850eb26425b045b69ad44052db19c30cd60fbc42",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 29,
+        "sha": "1b08556a6ce2052bf05417e422f0137105068ef6",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 27,
+        "sha": "0f0fb4a4923a5967545edc61761275b6e45b9bb8",
+        "unchanged": true,
+        "status": "superseded"
+      },
+      {
+        "pr": 25,
+        "sha": "8e8b8761990954112367681849341c3d68e1cd9d",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 23,
+        "sha": "94844a3cfaf47955832489b957269f4b0a86a5d7",
+        "unchanged": true,
+        "status": "superseded"
+      },
+      {
+        "pr": 22,
+        "sha": "a4df08b2af2cd6312c806193c83d6093f368a3d7",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 21,
+        "sha": "5c043d36f995dd769465d72c42caa82887c13f6a",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 20,
+        "sha": "a6ffd8eb6fddbe6c13f09370d13c20e71fe949ef",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 18,
+        "sha": "73c449f15416c284b25126d4773fc623f5da88a1",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 17,
+        "sha": "aabb1369dfaa56d0fd99171323f089ce6552186e",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 16,
+        "sha": "d02297ee10b2500cc81e7057a3ce5a83b3bf8480",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 15,
+        "sha": "96f5598946e14cddf5bb44814d66e0a7efe037b2",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 14,
+        "sha": "e32857fb7b4197f8e9a5cf2a1abe103884bde5b8",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 13,
+        "sha": "34726d9a8e1c0083985d83083eb80dc0d9de111d",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 12,
+        "sha": "96b9cba4b77822bfca00053c01244872f359210e",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 11,
+        "sha": "f9d5322af665c4731153b7718a304adf71778829",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 9,
+        "sha": "595b6b94b01a9d6147d9c9134fe0a3135c1ea3d2",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 8,
+        "sha": "08cfed9d9dd15e1e5363028161037eed10d10e7f",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 7,
+        "sha": "ddb7219a5a244d63d417f060651f16f5f7172c37",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 6,
+        "sha": "d723991336c01fee4a45654544a3f79918de0395",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 5,
+        "sha": "8d3d326b1acf82b3cbde4a657a9327562e42c3b1",
+        "unchanged": true,
+        "status": "complete"
+      },
+      {
+        "pr": 3,
+        "sha": "c47b023e6a387ab28addf20cd1ddb547c9cecc8a",
+        "unchanged": true,
+        "status": "complete"
+      }
+    ],
+    "receipt_verification": "26 unchanged result blobs present on current main and 12 exact branch result receipts freshly read; all 38 terminal, no replay. Two maintenance handoffs complete/superseded.",
+    "eligible_unclaimed": 0,
+    "active_journal_entries": 0
+  },
+  "specialist_coverage": [
+    {
+      "path": "automation/jobs/results/JOB-SCHEDULED-ATLAS-20261217.json",
+      "sha": "fc84342c1bdd38e1dad0efbafbc35551fd793b0e",
+      "status": "partial",
+      "verified": false,
+      "summary": "Edition 77 unchanged: exact master/city-pack hashes, all 1564 recorded description reviews, offline package (34 cities, 152 files), Git tree equality and scoped live navigation verified. No newly eligible public geographic effect. Site source checkout failed TLS certificate validation; full offline browser suite could not launch; three original derivative identities remain inaccessible. No owner edits, publication or gameplay advancement.",
+      "blockers": [
+        {
+          "scope": "site_source_comparison",
+          "reason": "Existing Site source helper failed TLS verification (self-signed certificate in certificate chain). build_atlas_site.py --check against actual hosted source could not run.",
+          "next_trigger": "Future authorized pass with working trusted Site repository TLS/access."
+        },
+        {
+          "scope": "offline_browser_suite",
+          "reason": "Both packaged Playwright browser and system Chromium binary unavailable; live scoped UI check passed separately.",
+          "next_trigger": "Future authorized pass with supported working local browser runtime."
+        },
+        {
+          "scope": "legacy_derivatives",
+          "ids": [
+            "libfile_9b506d61a5208191aaa86f32100ecfe0",
+            "libfile_cb3bd386e910819187a767f1b4b6ee7a",
+            "libfile_58d6beffe2c481918bffb5c188806a48"
+          ],
+          "reason": "Original Library identities remain inaccessible after exact-ID reads and scoped title rediscovery.",
+          "next_trigger": "Restore original access or explicit authorization for replacement identities."
+        }
+      ]
+    },
+    {
+      "path": "automation/jobs/results/JOB-SCHEDULED-ESTATES-20261217.json",
+      "sha": "15c12996f68f56e730c7fdfd8b8dc04c26b22597",
+      "status": "no_change",
+      "verified": true,
+      "summary": "Verified unchanged estate sources and accepted cutoff. Seven accounts remain covered through full Day461 and elapsed Day462 11:00; all 69 open order references resolve. Fresh repository planner execution returned UNCHANGED_VERIFIED; routine-accrual generation returned PASS with zero rows. No new elapsed opportunity or changed authority supports owner posting. Existing partial handoff dependencies remain open.",
+      "blockers": null
+    },
+    {
+      "path": "automation/jobs/results/JOB-SCHEDULED-QUESTS-20261217.json",
+      "sha": "93e05d1ed19b52502246333ce22727324da61353",
+      "status": "complete",
+      "verified": true,
+      "summary": "Completed bounded private quest knowledge-boundary preparation. Reconciled a player/companion knowledge ambiguity against current owning records, preserved independent evidence routes and explicit identity/readiness holds. Three private records independently read back. Fresh watchdog and runtime workflow passed. No gameplay, knowledge delivery, resources or time changed.",
+      "blockers": null
+    },
+    {
+      "path": "automation/jobs/results/JOB-SCHEDULED-SHOPS-20261217.json",
+      "sha": "b56deef2cf08e41a56f285a07f06341529810ab9",
+      "status": "no_change",
+      "verified": true,
+      "summary": "Verified bounded shops pass through Day462 11:00. Seven market owners unchanged; no due reviews, pending accepted effects or pending shops requests. No owner edits, RNG, delivery, resource or gameplay changes.",
+      "blockers": null
+    }
+  ],
+  "historical_provenance": {
+    "original_blob_pins": 681,
+    "all_original_pins_unchanged": true,
+    "comparison_commit": "5eb671cfe0638b299e23d2aeed796c467cf14fb7",
+    "actual_prefix_entries": 562,
+    "external_rng_authentication": "Not claimed; original historical evidence remains unavailable.",
+    "actual_live_cutover": "Revision0; no actual new main turn or downstream projection observed."
+  },
+  "blockers": [
+    {
+      "scope": "exact_checkout_and_quest_cache",
+      "reason": "Git checkout certificate validation failed; historical object required for full quest cache parity unavailable.",
+      "next_trigger": "Future authorized maintenance pass with trusted working Git checkout. No invented PASS watermark."
+    },
+    {
+      "scope": "historical_provenance",
+      "reason": "Original external dice attestations and migration comparison evidence remain unverified.",
+      "next_trigger": "Original evidence; no reroll."
+    },
+    {
+      "scope": "actual_live_cutover",
+      "reason": "No new actual accepted turn at revision0.",
+      "next_trigger": "Real player-directed accepted play and verified consumers."
+    },
+    {
+      "scope": "atlas",
+      "reason": "Today's atlas receipt remains partial for Site-source TLS access, offline browser suite and three original derivative identities.",
+      "next_trigger": "Existing atlas lane with required source access/runtime; no other job invoked."
+    }
+  ],
+  "changed_owner_paths": [],
+  "owner_refs": [
+    {
+      "path": "campaigns/valenthia/live/current.json",
+      "blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+    },
+    {
+      "path": "campaign/continuity/campaign-state.md",
+      "blob": "bddb93c886db96d708dceddb158ad719598b07c7"
+    },
+    {
+      "path": "campaign/continuity/readme.md",
+      "blob": "0fef773b3a5a52fa4e2e2e724cb9211aff89d5e1"
+    },
+    {
+      "path": "campaign/continuity/session-log.md",
+      "blob": "8ac90b706b183f8e11534511c743e763695e7bf9"
+    },
+    {
+      "path": "runtime/PLAY_NOW.md",
+      "blob": "d6794f1ad5f6364859abbf83161404c287fbf423"
+    },
+    {
+      "path": "runtime/SCENE_CACHE.md",
+      "blob": "e7c66cdb6cd508893dfb65861d7fbdb40034326a"
+    },
+    {
+      "path": "runtime/REGION_PREP.md",
+      "blob": "d6243a9a5347e5fecf3d398e2efba066583a1a5e"
+    },
+    {
+      "path": "runtime/NPC_ACTIVE.md",
+      "blob": "2b98f9cdc841463194746506a4b3f0a5c55dc481"
+    },
+    {
+      "path": "archive/continuity/accepted-d325-d462/boundary.json",
+      "blob": "aacd9d83bf08bf9c92c85586367e01eabccc5b64"
+    },
+    {
+      "path": "archive/continuity/accepted-d325-d462/index.json",
+      "blob": "c68a82d2ecb84aed7c1499417107c798489b04de"
+    },
+    {
+      "path": "automation/recovery/historical-format-repairs.json",
+      "blob": "86b041c71911edd0956562c82d88e846b5f787d6"
+    },
+    {
+      "path": "engine/activation.json",
+      "blob": "fb7be05411d06de7589f3669de6d6f8a6919bfcf"
+    },
+    {
+      "path": "migration/TEST_REPORT.md",
+      "blob": "f63ec52e446c04937d06a65f84e12aae0d84aa6a"
+    }
+  ],
+  "next_trigger": "Future authenticated maintenance request or explicit evidence-preserving retry when required checkout/source evidence is available. Preserve all accepted history, partial scope and existing specialist dependencies.",
+  "automation_settings_changed": false
 }
