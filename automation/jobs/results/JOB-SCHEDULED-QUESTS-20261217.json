@@ -5,10 +5,122 @@
   "mode": "scheduled",
   "pr_number": 125,
   "request_sha": "903f101a8ea8bb4e233c766603dc01c0cff3b943",
-  "status": "running",
-  "verified": false,
+  "status": "complete",
+  "verified": true,
   "claim_owner": "opened-pr125-51465bfc",
   "started_at": "2026-12-17T12:51:00Z",
-  "claim_expires_at": "2026-12-17T13:20:00Z",
-  "advances_gameplay": false
+  "claim_expires_at": null,
+  "advances_gameplay": false,
+  "completed_at": "2026-12-17T12:54:24Z",
+  "delivery_id": "51465bfc-fa18-11f1-9657-0a1cd3ea06ad",
+  "source_commit": "3db3184dffd2f347aad8c6c61b03c80f641efeb3",
+  "tested_sha": "c4d6d22a5349a990d237be4402bba76228caab1a",
+  "phase_commits": {
+    "claim": "982af17189b84c8d1a1fca56e41ce010f091513a",
+    "writer_lease": "5a85b2b201ae51a353f4aeb83f9a175b12a3905c",
+    "owners_and_release": "c4d6d22a5349a990d237be4402bba76228caab1a",
+    "watchdog_generated": "82ef79f3d94b72b5098903a17bdcaf1389e8b8b5"
+  },
+  "summary": "Completed bounded private quest knowledge-boundary preparation. Reconciled a player/companion knowledge ambiguity against current owning records, preserved independent evidence routes and explicit identity/readiness holds. Three private records independently read back. Fresh watchdog and runtime workflow passed. No gameplay, knowledge delivery, resources or time changed.",
+  "changed_owner_paths": [
+    "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md",
+    "prep/dm-only/dm-only-secret-quest-outlines.md",
+    "prep/dm-only/quest-delivery/arcs.csv"
+  ],
+  "owner_refs": [
+    {
+      "path": "prep/dm-only/dm-only-three-divine-deaths-glass-spear.md",
+      "blob": "60f35e46df376d69a928f9d57ebe3a260250692c",
+      "commit": "c4d6d22a5349a990d237be4402bba76228caab1a"
+    },
+    {
+      "path": "prep/dm-only/dm-only-secret-quest-outlines.md",
+      "blob": "3de4013231f6865f80ce855ffabd8653bf16cc41",
+      "commit": "c4d6d22a5349a990d237be4402bba76228caab1a"
+    },
+    {
+      "path": "prep/dm-only/quest-delivery/arcs.csv",
+      "blob": "5767e2333cd6e151440fe0b8f4c58c05164f29ca",
+      "commit": "c4d6d22a5349a990d237be4402bba76228caab1a"
+    }
+  ],
+  "source_shas": {
+    "executor": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition": "298c2cdc039730feb9e18d2e19279f31ac3265e8",
+    "request": "903f101a8ea8bb4e233c766603dc01c0cff3b943",
+    "marker": "9d7796b9e95d87c07e794916a6183139735b24ab",
+    "activation": "fb7be05411d06de7589f3669de6d6f8a6919bfcf",
+    "profile": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+    "registry": "1278635727c1e00435f34113e5cda0891798ca47",
+    "active_head": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+  },
+  "validation": {
+    "same_repository": true,
+    "exact_opened_event": true,
+    "marker_only_diff": true,
+    "definition_instance_and_production_smoke_gates": true,
+    "expected_head_guarded_claim_and_owner_batch": true,
+    "independent_readback": true,
+    "writer_released": true,
+    "checkpoint_unchanged": true,
+    "pending_projection": 0,
+    "watchdog_run": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/runs/50057362127",
+    "watchdog_job": 154318930157,
+    "runtime_run": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/actions/runs/50057362068",
+    "scope": "Knowledge-boundary consistency and conditional agency, not whole-adventure readiness or observed play quality."
+  },
+  "commands": [
+    {
+      "command": "repository automation.domain_watermarks.plan before and after publication via exact connector tree/head/config/watermark inputs",
+      "exit_code": 0,
+      "result": "855 source pins; VALIDATION_REQUIRED for the three private owners changed since prior watermark; no pending effects. Fresh watchdog subsequently passed. No watermark forged or published."
+    },
+    {
+      "command": "python3 -m unittest automation.test_quest_delivery -v",
+      "execution": "GitHub Actions exact owner commit, job154318930157",
+      "exit_code": 0,
+      "result": "18 tests passed."
+    },
+    {
+      "command": "Quest delivery watchdog: shared/dependency, geography and isolation suites",
+      "execution": "same exact-commit Actions job",
+      "exit_code": 0,
+      "result": "Additional 15, 8 and 4 tests passed."
+    },
+    {
+      "command": "python3 -m automation.quest_delivery --incremental --write --actions --report",
+      "execution": "same exact-commit Actions job; retrieved logs",
+      "exit_code": 0,
+      "result": "Accepted D462 11:00; zero threshold findings; generated packet unchanged, cache refreshed by repository workflow."
+    },
+    {
+      "command": "Production runtime migration validation",
+      "execution": "GitHub Actions job154318929432",
+      "exit_code": 0,
+      "result": "All workflow steps completed successfully."
+    },
+    {
+      "command": "activation-pinned openHot(main) before and after",
+      "exit_code": 0,
+      "result": "Same checkpoint, revision0, head blob and owner coverage; no pending projection or world-news obligations."
+    },
+    {
+      "command": "Python csv.DictReader on proposed arcs.csv",
+      "exit_code": 0,
+      "result": "77 arcs, no extra columns."
+    }
+  ],
+  "handoffs": "Sole quests handoff HANDOFF-D337-QUESTS-ANCESTRAL-SEAT-APPROACH-001 remains complete; no duplicate processing. Latest estate no_change and atlas partial create no fictional event.",
+  "readiness_limits": "Specific personal-knowledge/identity/chronology authoring hold remains before a dated unvisited source can be fixed. No new ready hook. Conditional distant buyer review still lacks a changed opportunity; no repeated review or scheme advancement. Prior played-experience correction retained because no new accepted play is available to score.",
+  "blocker": null,
+  "next_trigger": "Later authenticated quest request may resolve the precise private authoring hold; actual delivery requires eligible source and player choice. Reassess experience after new accepted play. Do not rerun this terminal request.",
+  "safeguards": {
+    "no_gameplay": true,
+    "no_rolls": true,
+    "no_live_owner_changes": true,
+    "no_auto_merge": true,
+    "no_automation_changes": true,
+    "no_other_job_dispatched": true
+  },
+  "execution_notes": "Existing repository push workflows ran automatically; no workflow or other automation was explicitly dispatched. The scoped lease's entered start time was later than actual acquisition; the guarded acquisition and subsequent IDLE release commits are authoritative. No lease takeover or parallel owner write occurred."
 }
