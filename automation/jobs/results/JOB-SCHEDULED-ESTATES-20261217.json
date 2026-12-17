@@ -5,10 +5,130 @@
   "mode": "scheduled",
   "pr_number": 124,
   "request_sha": "b00d7646f176110d5f6b1698367a163d07d33bf9",
-  "status": "running",
-  "verified": false,
+  "status": "no_change",
+  "verified": true,
   "claim_owner": "opened-pr124-bc56e77a",
-  "claim_expires_at": "2026-12-17T11:15:00Z",
+  "claim_expires_at": null,
   "started_at": "2026-12-17T10:45:55Z",
-  "advances_gameplay": false
+  "advances_gameplay": false,
+  "completed_at": "2026-12-17T10:48:00Z",
+  "delivery_id": "bc56e77a-fa06-11f1-8a1e-2d1caae0cc38",
+  "tested_sha": "f3e64777b92af6b3674e1faf6302a973e734245d",
+  "source_commit": "036b07917d002ded7a684377432957ade32fb4d5",
+  "phase_commits": [
+    {
+      "phase": "central_claim",
+      "commit": "298e5276748bb640d4ccf88ab6c882089e791008"
+    }
+  ],
+  "summary": "Verified unchanged estate sources and accepted cutoff. Seven accounts remain covered through full Day461 and elapsed Day462 11:00; all 69 open order references resolve. Fresh repository planner execution returned UNCHANGED_VERIFIED; routine-accrual generation returned PASS with zero rows. No new elapsed opportunity or changed authority supports owner posting. Existing partial handoff dependencies remain open.",
+  "verification": {
+    "executor_sha": "23e1adc8235232b550c6a42e810e2da3be7b0c2e",
+    "definition_sha": "74c626582e42d5dfb572686223e6e417adf11893",
+    "request_sha": "b00d7646f176110d5f6b1698367a163d07d33bf9",
+    "marker_sha": "85bb64a91406dbd0ee9e5c049db0377be620e20b",
+    "instance_route": {
+      "campaign_id": "valenthia",
+      "profile_blob": "805769a5915c6cc7fb3f067ba0a40c86cee190c0",
+      "profile_path": "campaigns/valenthia/profile.json",
+      "registry_blob": "1278635727c1e00435f34113e5cda0891798ca47",
+      "worker_scope": "legacy_valenthia"
+    },
+    "activation_smoke_verified": true,
+    "transport": "Same repository 1464574445; open draft PR124, exact branch/base, marker-only diff with matching main request blob; source commit equals queue commit parent; prior result absent at guarded base.",
+    "live": {
+      "checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "owner_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
+      "revision": 0,
+      "pending_count": 0,
+      "head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
+      "bundle_blob": "70ad7645ecdfd095503fb60b492519811a5c01f8",
+      "read_before_and_after": true
+    },
+    "source_pin_count": 420,
+    "changed_paths": [],
+    "planner_status": "UNCHANGED_VERIFIED",
+    "prior_verified_commit": "4c4d82c3f26a33c1e8652f715d2bfd4c099efc09",
+    "prior_proof_validation": "Fresh GitHub compare confirms validated commit is ancestor: 150 ahead, 0 behind. Complete current and tested trees retrieved; Python verified exact old source set, covered request, no pending effects, matching validator evidence, and identical current full 420-pin source set.",
+    "materialized_input_validation": "Nine exact connector-fetched input files independently matched their Git blob hashes before execution.",
+    "writer": {
+      "state": "IDLE",
+      "source_blob": "f955845611b98b8f086402c9d810d8e27f11fe28",
+      "owner_lease_taken": false,
+      "reason": "Administrative claim/result only; no owning-record changes."
+    }
+  },
+  "commands": [
+    {
+      "command": "python estates124/check.py",
+      "exit_code": 0,
+      "driver_sha256": "9a9631ec18335c9ef408b254e5685705526e6074fc28f18a2b2d266b68893667",
+      "result_sha256": "bb7f09a550b58c02654d5ed3a12aba11e3a0c0c5e1493b3226936cf0b97aaefd",
+      "method": "Invokes unmodified trusted automation.domain_watermarks.plan against connector-fetched exact current and tested Git trees after ancestry/previous-proof validation. Invokes unmodified automation.routine_accruals.generate(load_rates(),461,461,{}) for zero elapsed closed days. Resolves actual operational CSV coverage and open order IDs.",
+      "result": {
+        "planner": "UNCHANGED_VERIFIED",
+        "source_pin_count": 420,
+        "changed_paths": [],
+        "pending": [],
+        "accrual_status": "PASS",
+        "event_count": 0,
+        "conflicts": [],
+        "coverage_accounts": 7,
+        "open_order_refs": 69,
+        "missing_refs": []
+      }
+    }
+  ],
+  "execution_limits": [
+    "Full git-backed planner CLI and full ledger/Blackthorn replay were not rerun; existing exact validator evidence was reused through the repository planner after independent source/ancestry checks.",
+    "No whole-campaign or unresolved handoff completion claimed."
+  ],
+  "handoffs": {
+    "reviewed": [
+      "HANDOFF-D338-ESTATES-SILVERWARD-FUNDED-STARTUP-001",
+      "HANDOFF-D344-ESTATES-ANCESTRAL-SEAT-COORDINATED-DEVELOPMENT-001"
+    ],
+    "preserved": [
+      "HANDOFF-D368-ESTATES-SILVERWARD-SEAT-SHARED-FUND-1000GP-001",
+      "HANDOFF-D369-ESTATES-PRIORITY-CROWN-INSPECTIONS-001"
+    ],
+    "changes": [],
+    "reason": "D338 awaits actual Day464 return. D344 awaits Day462 afternoon retest and separate cart-survey authority. D368 complete preserved; D369 retains existing time/rights gates. No new event, changed evidence or receipt replay."
+  },
+  "coverage": {
+    "accounts": 7,
+    "full_closed_day": 461,
+    "partial_day": 462,
+    "partial_time": "11:00",
+    "open_order_refs": 69,
+    "missing_refs": [],
+    "orders_ending_before_cutoff_day": 0,
+    "day462_endings": "Two Crown/tether orders explicitly require performance/release after 11:00.",
+    "portfolio": "D462-EST-PORTFOLIO and seven D462-LINES rows preserve responsible stewards and dated next actions."
+  },
+  "owner_pins": {
+    "data/estate/operational-checkpoint.csv": "3de6b8efa4ed8b5bc7912cd524ea544d58711876",
+    "data/estate/routine-accrual-meta.json": "f7d0e507c58f5b6e40fc35b6da48743d68676b1a",
+    "campaign/continuity/rules-estate-economy.md": "8f03fce04e9d77d4f369c7484060fb97f9e68b48",
+    "campaigns/valenthia/live/current.json": "93cc728a85407c96ed2e9781b33f2cde1c2d4972"
+  },
+  "owner_refs": [
+    "data/estate/operational-checkpoint.csv",
+    "data/estate/routine-accrual-meta.json",
+    "automation/jobs/watermarks/estates.json"
+  ],
+  "changed_owner_paths": [],
+  "blocker": null,
+  "remaining_dependencies": [
+    "Existing time/authority-gated work remains pending with saved responsible roles and triggers; review did not close any account or handoff."
+  ],
+  "next_trigger": "New accepted campaign time, material source/authority change, or separately authenticated request. Do not rerun this terminal job.",
+  "safeguards": {
+    "advances_gameplay": false,
+    "no_rolls": true,
+    "no_owner_changes": true,
+    "no_auto_merge": true,
+    "no_other_jobs_invoked": true,
+    "no_automation_changes": true
+  }
 }
