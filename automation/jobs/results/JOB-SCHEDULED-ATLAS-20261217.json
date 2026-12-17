@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "request_id": "JOB-SCHEDULED-ATLAS-20261217",
+  "lane": "atlas",
+  "mode": "scheduled",
+  "pr_number": 123,
+  "request_sha": "8b1ae0515a6960046401c21a7ba412c579d543b7",
+  "status": "running",
+  "verified": false,
+  "claim_owner": "UNIVERSAL_CAMPAIGN_EXECUTOR_V1:041f3734-f9f7-11f1-884e-865221d67908",
+  "claim_expires_at": "2026-12-17T09:24:18Z",
+  "started_at": "2026-12-17T08:54:18Z",
+  "tested_sha": "14504146c23ae278d0ae15341c38a125475b3048",
+  "phase_commits": [],
+  "advances_gameplay": false
+}
