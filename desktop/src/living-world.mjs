@@ -3,6 +3,7 @@ import {canHear,canSpeak} from './knowledge-boundaries.mjs';
 import {creditNews} from './closure-news.mjs';
 import {STORY_GUIDE,actorSite,prepareStory,personalPlan,recordDevelopment,discloseDevelopment} from './story-initiative.mjs';
 import {actorIsPresent} from './local-interaction.mjs';
+import {conveyTitle,sameSite} from './estate-title.mjs';
 import {currentOffer} from './market-access.mjs';
 import { replayingLegacy } from './domain-activity.mjs';
 import { campaignMoment, campaignStamp, assessPositiveProfitCp, accrueDailyRatesCp, copperToGp } from './campaign-domains.mjs';
@@ -29,7 +30,7 @@ dispatch {kind,id,newsId,recipientId,mode:road|ship|official-courier|guild|templ
 For pigeon or magical mode additionally give transport:{senderId,origin,destination,poolId,before,basis} and cite the exact channel source. The actual independent sender must own a verified available dedicated resource. A homing-pigeon pool must name its trained homeLoft. A message-channel pool must name the exact recipientId and destination. One bird or use leaves at dispatch. No implicit reverse service, spellcasting, paired stones, replies or refunds. Review at arrival and hold or end if delivery fails.
 review {kind,id,expectedNextDue,action:attempt|hold|end,nextDue:number|null}. For earliest due living-world plan. Hold requires actual obstruction and next time. Attempt resolves fixed check and effort, or delivers dispatch. Give next time for ongoing work; closes automatically on completion/exhaustion. No offscreen disclosure.
 sale {kind,id,buyerId,quantity,beforeStock,beforeCp}. Actual agreed local sale from enterprise stock. State actual terms and cite interactions. Seller relationship trade agreement sets itemId=id, quantity, amountCp=total. No auto-payment.
-deed {kind,id,beforeCp,priceCp,sellerBeforeCp} actual player purchase with NPC operator retained, trade itemId=deed-<id>, quantity 1. settle {kind,id,account:payroll|upkeep|tax,beforeCashCp,beforeDueCp,amountCp,recipientBeforeCp} pays a pre-established local NPC creditor only from enterprise cash. Player property needs explicit authority.
+settle {kind,id,account:payroll|upkeep|tax,beforeCashCp,beforeDueCp,amountCp,recipientBeforeCp} pays a pre-established local NPC creditor only from enterprise cash. Player property needs explicit authority.
 ${DELIVERY_GUIDE}
 ${PLAN_GUIDE}
 ${STORY_GUIDE}
@@ -57,7 +58,9 @@ export function livingContext(state) {
   }
   const heldStock=rows(living.owners).filter(o=>o.status!=='waiting'&&o.business?.stock>0).slice(0,8)
     .map(o=>({id:o.id,product:o.business.product,onHand:o.business.stock,tool:o.business.operations?'settle':'sale'}));
-  return {privateToDM:true,clockMinute:now,...estateContext(state),...(heldStock.length?{heldStock}:{}),
+  const holdings=rows(living.owners).filter(o=>o.title||o.business?.ownerId===state.character.id)
+    .map(o=>({id:o.id,name:o.name,locationId:o.locationId,status:o.status,operations:o.business?(o.business.operations?'detailed':'basic'):'unestablished'}));
+  return {privateToDM:true,clockMinute:now,...(holdings.length?{holdings:holdings.slice(0,12),holdingCount:holdings.length}:{}),...estateContext(state),...(heldStock.length?{heldStock}:{}),
     ...(signals.length?{possibleSignals:signals,signalRule:'Only signal a material cause, never event type alone.'}:{}),due:index.filter(o=>o.nextDue<=now).length,total:index.length,
     upcoming:index.slice(0,8).map(compact),nearby:index.slice(8).filter(o=>o.locationId===(state.scene.locationId||state.scene.id)).slice(0,4).map(compact),
     read:'campaign_record_read living by id. Preparations are not player knowledge. Use review only for living-world deadlines.'};
@@ -155,13 +158,18 @@ export async function resolveLiving(service,ctx,args,e,h) {
     n.disclosure=disclosure;
     return save({id:n.id,actorId:speaker.id},{speakerId:speaker.id,statement:n.statement,certainty:'reported'},false,false);
   }
+  if(e.kind==='deed')return conveyTitle(service,ctx,args,e,h,{owner,scheme,now,save,independent,eventId});
   if(e.kind==='settle' && Object.hasOwn(e,'entries')) return resolveEstate(service,ctx,args,e,h,{owner,scheme,now,save,independent});
   const schedule=o=>{
-    need(!owner&&!scheme&&future(o.nextDue),'Require a unique plan with a future deadline.');
+    const activate=o.title&&owner?.type==='property';
+    need((!owner||activate)&&!scheme&&future(o.nextDue),'Require a unique plan with a future deadline.');
     const proof=provenance(ctx,args,true);
     const row={...o,status:'waiting',provenance:proof};
-    living.owners.push(row);
+    if(activate)living.owners[living.owners.indexOf(owner)]=row;
+    else living.owners.push(row);
     world.schemes.push({id:o.id,actorId:o.actorId,objective:o.name,resolver:'living-world',status:'waiting',nextDue:o.nextDue,provenance:proof});
+    if(activate)return save(row,{status:'waiting',nextDue:o.nextDue,ownerId:row.title.ownerId,
+      summary:'Operations started at '+o.name+' under the agreed terms.'},false,false);
     return save(row,{status:'waiting',nextDue:o.nextDue,summary:o.name},o.type==='undertaking');
   };
   if(e.kind==='undertaking'){
@@ -209,6 +217,17 @@ export async function resolveLiving(service,ctx,args,e,h) {
         integer(b.wagesCp,0,10000000)&&integer(b.upkeepCp,0,10000000)&&integer(b.taxBps,0,10000),
         'An NPC enterprise needs supported output, rates per full day, prices, tax, and capacity from verified evidence.');
       row.business={...clone(b),ownerId:a.id,throughMinute:now,stock:0,salesCp:0,cashCp:0,payrollDueCp:0,upkeepDueCp:0,taxDueCp:0};
+      need(!sameSite(living,e.id,e.name,site),'Use the existing holding id for this property.');
+      if(owner?.type==='property'){
+        need(owner.title.ownerId===state.character.id&&owner.name===row.name&&owner.locationId===site&&
+          !scheme&&future(row.nextDue)&&!row.plan&&!row.template&&!row.storyId,
+          'Start only the existing holding, at its established site, with an authorized operator and schedule.');
+        await authorize(service,ctx,args,'mechanical-resolution',
+          'Start operations at '+owner.name+' with '+a.name+' under these exact rates and obligations.',
+          {...e,title:owner.title});
+        row.business.ownerId=state.character.id;
+        row.title=owner.title;
+      }
     }
     return schedule(row);
   }
@@ -254,30 +273,9 @@ export async function resolveLiving(service,ctx,args,e,h) {
   const actor=independent(owner.actorId);
   if(e.kind==='signal')return triggerPlan(ctx,e,owner,scheme,now,witnessed,actor,save,h);
   if(owner.business?.operations && ['settle','sale'].includes(e.kind))need(false,'Use settle with entries for the detailed estate ledger.');
-  if(e.kind==='deed'||e.kind==='settle'){
+  if(e.kind==='settle'){
     const b=owner.business,player=state.character;
     need(b&&awake(actor)&&isActorAt(actor,owner.locationId)&&(owner.nextDue===null||owner.nextDue>now),'Verify active local operator and close due accounting first.');
-    if(e.kind==='deed'){
-      const fields=['kind','id','beforeCp','priceCp','sellerBeforeCp'];keys(e,fields,fields);
-      const quote=world.localAgreements?.[actor.id+':trade'];
-      const relation=world.directedRelationships?.[actor.id+'->'+player.id];
-      need(awake(player)&&(state.scene.locationId||state.scene.id)===owner.locationId&&b.ownerId===actor.id&&
-        (replayingLegacy(ctx)||currentOffer(quote)&&currentOffer(relation)&&currentOffer(relation.agreement)&&
-          relation.agreement.kind==='trade'&&relation.agreement.itemId===quote.itemId&&relation.agreement.quantity===1&&
-          relation.agreement.amountCp===quote.amountCp&&relation.provenance?.requestId===quote.provenance?.requestId&&
-          relation.provenance?.operationId===quote.provenance?.operationId)&&
-        quote?.itemId==='deed-'+owner.id&&quote.quantity===1&&quote.withId===player.id&&quote.sourceLocationId===owner.locationId&&quote.amountCp===e.priceCp,
-        'A present current owner must agree to the exact title price and continued stewardship.');
-      need(integer(e.priceCp,1,100000000)&&money(player)===e.beforeCp&&e.beforeCp>=e.priceCp&&money(actor)===e.sellerBeforeCp&&
-        e.sellerBeforeCp+e.priceCp<=10000000000,'Verify both purses and price before conveying title.');
-      await authorize(service,ctx,args,'mechanical-resolution','Purchase '+owner.name+' for '+e.priceCp+' cp, retaining the current steward, stock, cash and liabilities.',{...e,currentAccounts:clone(b)});
-      setMoney(player,e.beforeCp-e.priceCp);setMoney(actor,e.sellerBeforeCp+e.priceCp);
-      delete world.localAgreements[actor.id+':trade'];
-      b.ownerId=player.id;
-      const summary='Acquired '+owner.name+' for '+e.priceCp+' cp with its current account and obligations.';
-      state.known.facts.push({id:eventId,sourceEventId:eventId,text:summary,certainty:'observed'});
-      return save(owner,{ownerId:player.id,priceCp:e.priceCp,summary},false,false);
-    }
     const fields=['kind','id','account','beforeCashCp','beforeDueCp','amountCp','recipientBeforeCp'];keys(e,fields,fields);
     need(['payroll','upkeep','tax'].includes(e.account)&&b.payees?.[e.account],'Pay only the actual pre-established creditor.');
     const creditor=independent(b.payees[e.account]),due=e.account+'DueCp';

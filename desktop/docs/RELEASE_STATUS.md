@@ -1,4 +1,8 @@
-# Desktop 0.7.0-alpha.26 · Local Windows candidate
+# Desktop 0.7.0-alpha.27 · Local Windows candidate
+
+Local campaigns register completed purchases and grants in the same turn as the deed. The Estates review follows the title and any existing operations. Unstaffed holdings wait for verified operating terms. Background AI starts when the active campaign is connected to an available ChatGPT model. Turning it off for a save persists across reconnects.
+
+## Alpha.26 reader
 
 The mountain kingdoms entry in Races & politics now covers the gold and shield dwarves of Aundar, Kheldorn and Talveren. The change affects only the reader.
 

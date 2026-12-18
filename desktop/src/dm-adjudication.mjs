@@ -14,6 +14,7 @@ import {legacyCombatReplay,incapacitated,requireBudget,consumeBudget,recoverFrom
 import { copperPurse, purseCopper as money } from './purse.mjs';
 import {closeHelperShutter} from './mechanism.mjs';
 import {rollTotal,resourceDelta} from './mechanics-v5.mjs';
+import {validatePropertyOffer,offeredTitles,missingTitle} from './estate-title.mjs';
 import {LIVING_GUIDE,resolveLiving,questOwner,isLivingEvent} from './living-world.mjs';
 import {rememberClosure,deferNews,protectedScene} from './closure-news.mjs';
 import {companionDialogue,discloseDevelopment,checkOffer,deferStory} from './story-initiative.mjs';
@@ -207,7 +208,7 @@ async function fiction(service, ctx, args) {
   if(event.kind==='market_purchase')return resolveMarketPurchase(service,ctx,args,event,{keys,need,integer,actorById,awake,present,authorize,record});
   if(marketEvent(event.kind))return resolveLocalMarket(service,ctx,args,event,{keys,need,text,integer,safeId,actorById,awake,present,record,authorize,money,setMoney});
   if(isLivingEvent(event.kind)) {
-    return resolveLiving(service,ctx,args,event,{need,keys,text,safeId,integer,actorById,awake,remember,record,provenance,authorize,money,setMoney});
+    return resolveLiving(service,ctx,args,event,{need,keys,text,safeId,integer,actorById,awake,remember,record,provenance,authorize,money,setMoney,knownLocation:id=>id===currentLocation(state)||!!existingLocation(ctx,id)});
   }
   const common = ['kind'];
   if(ctx.modern&&['attempt','dialogue','discovery'].includes(event.kind)){
@@ -273,6 +274,10 @@ async function fiction(service, ctx, args) {
     return record(ctx, args, { kind: 'item', id: item.id, localFiction: true, discovered: false, summary: 'A local object is established outside player inventory.' }, 'item', { privateToDM: true, preparationOnly: true });
   }
   if (event.kind === 'discovery') {
+    if(event.subject==='fact'&&event.certainty==='observed'&&typeof event.text==='string'){
+      const unsupported=missingTitle(ctx,event.text);
+      need(!unsupported,unsupported);
+    }
     keys(event, [...common, 'subject', 'id', 'text', 'certainty'], ['subject', 'id']);
     need(['location', 'actor', 'item', 'fact'].includes(event.subject) && safeId(event.id), 'Invalid disclosure kind or identity.');
     if (event.subject === 'actor') { const actor = actorById(state, event.id); need(actor && present(state, actor), 'This NPC is not actually perceptible in the current scene.'); actor.visible = true; addKnownActor(state, actor); }
@@ -381,7 +386,10 @@ async function fiction(service, ctx, args) {
     if (event.agreement && Object.hasOwn(event.agreement,'scope')) {
       need(event.agreement.kind==='help' && event.agreement.scope==='shutters','Only use this scope for an agreement to work the shutters.');
     }
-    if (event.agreement) { keys(event.agreement, ['kind', 'scope', 'destinationId', 'itemId', 'quantity', 'amountCp', 'encounterId'], ['kind']); need(['travel', 'help', 'trade', 'exchange', 'ceasefire', 'surrender', 'withdrawal'].includes(event.agreement.kind), 'Unknown agreement kind.'); if (event.agreement.kind === 'exchange') need(event.agreement.itemId && safeId(event.agreement.itemId) && integer(event.agreement.quantity, 1, 10000) && event.agreement.amountCp == null || !event.agreement.itemId && integer(event.agreement.amountCp, 1, 100000000), 'An exchange agreement names the exact outgoing item quantity or currency amount.'); if (event.agreement.destinationId) need(existingLocation(ctx, event.agreement.destinationId), 'Agreement names an unknown destination.'); }
+    if (event.agreement) { keys(event.agreement, ['kind', 'scope', 'destinationId', 'itemId', 'quantity', 'amountCp', 'encounterId','property'], ['kind']); need(['travel', 'help', 'trade', 'exchange', 'ceasefire', 'surrender', 'withdrawal'].includes(event.agreement.kind), 'Unknown agreement kind.'); if (event.agreement.kind === 'exchange') need(event.agreement.itemId && safeId(event.agreement.itemId) && integer(event.agreement.quantity, 1, 10000) && event.agreement.amountCp == null || !event.agreement.itemId && integer(event.agreement.amountCp, 1, 100000000), 'An exchange agreement names the exact outgoing item quantity or currency amount.'); if (event.agreement.destinationId) need(existingLocation(ctx, event.agreement.destinationId), 'Agreement names an unknown destination.'); }
+    if(event.agreement&&own(event.agreement,'property'))validatePropertyOffer(ctx,event,{
+      need,keys,text,safeId,integer,knownLocation:id=>id===currentLocation(state)||!!existingLocation(ctx,id)
+    });
     if(event.agreement&&['ceasefire','surrender','withdrawal'].includes(event.agreement.kind))need(event.public===true&&state.combat?.encounterId===event.agreement.encounterId&&state.combat.order.some(row=>row.id===from.id)&&state.combat.order.some(row=>row.id===to.id),'A combat agreement is the NPC’s actual disclosed decision toward a present participant in this exact active encounter.');
     else if(event.agreement)need(event.agreement.encounterId==null,'Only combat agreements may name an encounter.');
     const key = `${from.id}->${to.id}`; (state.world.directedRelationships ||= {})[key] = { ...copy(event), provenance: provenance(ctx, args) };
@@ -769,6 +777,8 @@ async function effects(service, ctx, args) {
     } else if (effect.kind === 'currency') {
       keys(effect, ['kind', 'fromId', 'toId', 'amountCp', 'beforeCp', 'attemptId'], ['fromId', 'toId', 'amountCp', 'beforeCp']);
       const from = actorById(state, effect.fromId), to = actorById(state, effect.toId); need(from && to && from.id !== to.id && present(state, from) && present(state, to), 'Payment requires actual present holders.');
+      if(!state.sourceImport&&from===state.character)need(!offeredTitles(state).some(t=>t.sellerId===to.id&&t.priceCp===effect.amountCp),
+        'A title offer must use record_fiction deed. It handles both purses and registration together.');
       const available = money(from), received = money(to); need(available === effect.beforeCp && integer(effect.amountCp, 1, available), 'Payment must use the exact finite current purse.', 'STALE_RESOURCE');
       custodyAuthority(ctx, args, from, to, effect);
       const debit = copperPurse(available - effect.amountCp), credit = copperPurse(received + effect.amountCp);
@@ -813,6 +823,10 @@ async function effects(service, ctx, args) {
       need(present(state,actor), 'Choose an actual present recipient for this knowledge.');
       need(replayingLegacy(ctx)||(effect.certainty==='reported'?canHear(actor):aware(actor)),
         'A recipient needs an actual means to learn this fact. Record only what they could perceive.');
+      if(actor.id===state.character.id&&effect.certainty==='observed'){
+        const unsupported=missingTitle(ctx,effect.text);
+        need(!unsupported,unsupported);
+      }
       if (actor.id === state.character.id) state.known.facts.push({ ...factKey(ctx,args,results.length), text: effect.text, certainty: effect.certainty, sourceReferences: copy(args.sourceRefs) });
       else remember(actor, { text: effect.text, certainty: effect.certainty, provenance: provenance(ctx, args) });
       results.push({ kind: 'knowledge', actorId: actor.id, certainty: effect.certainty, ...(actor.id === state.character.id ? { description: effect.text } : { privateToDM: true }) });

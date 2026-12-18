@@ -3099,7 +3099,7 @@ function WorldReviews({view,api,busy}:{view:Row;api:(method:string,args?:Row)=>P
       "Last local check at revision "+status.revision+" · "+new Date(status.checkedAt).toLocaleString():"Awaiting the first local check."}</p>
     <button type="button" disabled={disabled} className="secondary" onClick={()=>run(false)}>Recheck locally</button>
     <h4>Private DM preparation</h4>
-    <p>While this save is open and idle, send relevant campaign records to the selected ChatGPT model for up to five extra requests per UTC day. This uses your plan. Drafts stay out of the player journal. Turning this off stops future requests.</p>
+    <p>Background AI starts automatically when ChatGPT is connected. While this save is open and idle, the selected model can receive relevant private campaign records in up to five extra requests per UTC day. This uses your plan. Turning it off for this save lasts across reconnects.</p>
     <button type="button" aria-pressed={!!status?.enabled} className="secondary" disabled={busy||working||!status?.available||(!status.enabled&&status.waiting)}
       onClick={()=>run(true)}>{status?.enabled?"Turn off background AI":"Allow background AI for this save"}</button>
     {!status?.available&&<p className="fine">Connect ChatGPT and choose a model to enable preparation.</p>}

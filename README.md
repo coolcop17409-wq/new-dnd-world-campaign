@@ -1,8 +1,8 @@
-# Solo DnD World · Desktop alpha.26
+# Solo DnD World · Desktop alpha.27
 
 **Valenthia continues in the desktop app.** The selected local save is the only place to play or record new turns. GitHub preserves the pre-combat checkpoint at Silareth Ridges on Day 462 at 11:00, the original evidence, app code and reference material. Keep saves, credentials and new private records off GitHub.
 
-The [five campaign checks](desktop/docs/CAMPAIGN_AUTOMATION.md) run when the save is open. Private AI preparation requires separate consent. GitHub validates the archived sources and builds the app. Do not resume repository play, replay old worker requests or dispatch a second writer. A future handback needs explicit owner approval, a verified fresh export and a reconciliation of subsequent play.
+The [five campaign checks](desktop/docs/CAMPAIGN_AUTOMATION.md) run when the save is open. With ChatGPT connected and a supported model selected, private AI preparation starts automatically for the active save while idle. You can turn it off per save under Settings and backups. GitHub validates the archived sources and builds the app. Do not resume repository play, replay old worker requests or dispatch a second writer. A future handback needs explicit owner approval, a verified fresh export and a reconciliation of subsequent play.
 
 ## Historical repository procedures
 

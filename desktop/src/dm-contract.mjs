@@ -1,6 +1,6 @@
 // This revision is stored in the immutable context receipt, never substituted
 // into an interrupted exchange. Selection is by campaign capabilities, not intent.
-export const DM_REVISION='2014-local-7.0';
+export const DM_REVISION='2014-local-7.1';
 export const DEFAULT_EXPERIENCE=Object.freeze({
   narration:'immersive_concise',pacing:'decision_point',combat:'substantial_and_contextual',
   exploration:'open',tactics:'detailed',politics:'deep',economy:'detailed_when_relevant',
