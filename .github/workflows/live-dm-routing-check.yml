@@ -54,7 +54,7 @@ jobs:
     permissions:
       contents: read
     concurrency:
-      group: campaign-generated-${{ github.ref }}
+      group: npc-archive-${{ github.ref }}
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
