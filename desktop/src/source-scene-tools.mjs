@@ -27,7 +27,7 @@ export function validateSourceSceneCompletion(ctx){
  need(!staged||ctx.performed===true,'Source scene preparation cannot become a played event without resolving the exact authorized action.');
 }
 
-function nestScene(state){return !!state.sourceImport&&state.scene.id==='silareth-final-approach'&&state.liveState?.scene?.id==='silareth-final-approach'&&state.liveState.scene.phase==='precombat';}
+export function nestScene(state){return !!state.sourceImport&&state.scene.id==='silareth-final-approach'&&state.liveState?.scene?.id==='silareth-final-approach'&&state.liveState.scene.phase==='precombat';}
 function proof(ctx,args){
  const archive=ctx.state.sourceImport?.archive;need(archive,'This action requires an imported source campaign.');
  need(text(args.sourcePath)&&text(args.sourceQuote)&&args.sourceQuote.length>=12&&args.sourceQuote.length<=6000&&text(args.basis)&&args.basis.length<=4000,'Exact material source evidence and current basis are required.');
@@ -42,7 +42,7 @@ function start(ctx,args){
  need(!ctx.state.combat,'Resolve the active combat before a source scene action.');
  need(text(args.operationId)&&args.operationId.length<=150&&!ctx.evidence.operations.some(row=>row.id===args.operationId),'Use one stable operation identity.');
 }
-function consentRows(ctx,args,participants){
+export function consentRows(ctx,args,participants){
  let rows;try{rows=JSON.parse(args.consentsJson);}catch{need(false,'Companion decisions must be valid JSON.');}
  need(Array.isArray(rows)&&rows.length<=8&&new Set(rows.map(row=>row.actorId)).size===rows.length,'Choose distinct actual companions.');
  for(const row of rows){
@@ -70,7 +70,10 @@ export function executeSourceSceneTool(service,ctx,name,args){
   const prepared={id:ROUTE,from:state.scene.id,to:DESTINATION,name:'Lower-track bypass',status:'prepared',scoutActorId:scout.id,skillId:skill.id,modifier:skill.modifier,ability:skill.ability||(['perception','survival'].includes(skill.id)?'wis':'int'),dc:args.dc,scoutingMinutes:args.scoutingMinutes,travelMinutes:args.travelMinutes,source,sourceQuote:args.sourceQuote,basis:args.basis,actorAgreement:args.actorAgreement,preparedRequest:ctx.request.requestId};
   state.world.sourceRoutes||={};
   const previous=state.world.sourceRoutes[ROUTE];
-  need(!previous||isDeepStrictEqual(previous,prepared),'This survey has already been fixed or resolved; changing its stakes cannot create another roll.');
+ if(args.extent==='approach')prepared.extent='approach';
+ if(previous?.status==='partial'&&previous.survey.requestId!==ctx.request.requestId&&args.extent!=='approach'){
+  prepared.priorSurvey=copy(previous.survey);
+ }else need(!previous||isDeepStrictEqual(previous,prepared),'This survey has already been fixed or resolved; changing its stakes cannot create another roll.');
   state.world.sourceRoutes[ROUTE]=prepared;
   ctx.evidence.operations.push({id:args.operationId,kind:name,preparationOnly:true,source});
   return {ok:true,privateToDM:true,prepared:true,routeId:ROUTE,check:{skillId:skill.id,modifier:skill.modifier,dc:args.dc},minutes:args.scoutingMinutes,changed:false};
@@ -101,7 +104,7 @@ export function sourceSceneActions(state){
  if(!nestScene(state)||state.combat)return [];
  const route=state.world.sourceRoutes?.[ROUTE];
  const action=(id,name,cost,command,reason)=>({id,name,actionType:'Exploration',cost,command,status:'Conditional',reason});
- if(!route||route.status==='prepared')return [state.character,...state.party.filter(row=>row.id==='fenar')].map(who=>action(`source-scout-${who.id}`,who===state.character?'Scout the lower track':'Ask Fenar to scout the lower track','A genuine survey; time and stakes fixed before rolling',{kind:'action',actionId:'source-scout-route',options:{routeId:ROUTE,actorId:who.id}},'Only verifies whether the already observed bypass is passable. Companions choose independently. The party stays at the current pause until a separate travel choice.'));
+ if(!route||['prepared','partial'].includes(route.status))return [state.character,...state.party.filter(row=>row.id==='fenar')].map(who=>action(`source-scout-${who.id}`,who===state.character?'Scout the lower track':'Ask Fenar to scout the lower track','A genuine survey; time and stakes fixed before rolling',{kind:'action',actionId:'source-scout-route',options:{routeId:ROUTE,actorId:who.id}},'Only verifies whether the already observed bypass is passable. Companions choose independently. The party stays at the current pause until a separate travel choice.'));
  if(route.status==='verified')return [action('source-take-bypass','Take the verified lower-track bypass',`${route.travelMinutes} additional minutes; the remaining homeward journey stays pending`,{kind:'action',actionId:'source-travel-route',options:{routeId:ROUTE,actorIds:[state.character.id,...state.party.map(row=>row.id)]}},'Requires each selected companion’s independent agreement. No nest attack, household arrival, rest or supply debit is implied.')];
  return [];
 }
@@ -118,6 +121,15 @@ export function performSourceSceneAction(service,ctx,args,command){
   const roll=service.draw(ctx,args.operationId,`source-scout-${ROUTE}`,{actorId:scout.id,sides:20,modifier:route.modifier,dc:route.dc,ability:route.ability});
   route.status=roll.success?'verified':'unresolved';route.survey={requestId:ctx.request.requestId,roll:copy(roll),startedAt:copy(state.clock)};
   service.elapse(state,route.scoutingMinutes,ctx);route.survey.completedAt=copy(state.clock);
+  if(route.extent==='approach'){
+   route.status='partial';
+   route.survey.extent='approach';
+   const description=roll.success?
+    `${scout.name} checked the approach only. The ground there is passable, but the rest of the lower track is unverified.`:
+    `${scout.name} returned without establishing safe footing on the approach. The bypass remains unverified.`;
+   state.known.facts.push({id:'survey-approach-'+ROUTE,text:description,certainty:'observed',speakerId:scout.id,speakerName:scout.name});
+   return {action:command.actionId,actorId:scout.id,routeId:route.id,minutes:route.scoutingMinutes,completed:true,confirmed:false,extent:route.extent,description,roll};
+  }
   const description=roll.success?`${scout.name} returns after surveying the lower track. The bypass is verified passable for the mounted party; taking it remains a separate choice.`:`${scout.name} returns without establishing that the lower track is passable for the horses. Clearance remains unresolved; the party has not moved or entered the spiders’ territory.`;
   const fact={id:`survey-${ROUTE}`,text:description,certainty:'observed',speakerId:scout.id,speakerName:scout.name};
   state.known.facts.push(fact);

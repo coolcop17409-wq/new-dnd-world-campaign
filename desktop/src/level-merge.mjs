@@ -1,5 +1,4 @@
 import { isDeepStrictEqual as equal } from 'node:util';
-import { martialPointMaximum } from './homebrew-rules.mjs';
 import {gainHitPoints,gainSpeed} from './travel-exposure.mjs';
 
 function check(ok, field) {
@@ -71,14 +70,6 @@ function updatePools(actor, previous, compiled) {
   const total = actor.resources.find(pool => pool.id === 'hitDice');
   check(total?.current === current && total.max === compiled.level && current === live.current + 1, 'Hit Dice totals');
   actor.hitDice = { ...live, current, max: after.max, sides: after.sides, pools };
-
-  if (actor.homebrew?.martialEnrolled === true) {
-    const martial = actor.resources.find(pool => pool.id === 'martialPoints');
-    check(validCounter(martial) && martial.max === martialPointMaximum(previous), 'Martial Points');
-    const max = martialPointMaximum(compiled);
-    martial.current += max - martial.max;
-    martial.max = max;
-  }
 }
 
 // Input builds come from the pinned 2014 compiler. Neither build is a save.

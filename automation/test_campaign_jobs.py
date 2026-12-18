@@ -95,6 +95,20 @@ class JobsTest(unittest.TestCase):
                  "completed_at":"2026-12-08T07:00:00+00:00"}
         self.api.write("main",self.api.head("main"),{jobs.result_path(rid):jobs.dumps(receipt)},"smoke fixture receipt")
         return rid
+    def test_pause_blocks_even_manual_smoke_and_watchdog_retries(self):
+        from unittest.mock import patch
+        self.cfg["production_enabled"] = False
+        self.api.write("main", self.api.head("main"),
+                       {f"{jobs.ROOT}/config.json": jobs.dumps(self.cfg)}, "paused")
+        before = copy.deepcopy(vars(self.api))
+        with patch.object(jobs, "delivery_watchdog", side_effect=AssertionError("unexpected repair")):
+            for event, lane in (("schedule", None), ("push", None), ("workflow_dispatch", "smoke"),
+                                ("workflow_dispatch", "atlas")):
+                with self.subTest(event=event, lane=lane):
+                    result = jobs.dispatch(self.api, event, {"inputs": {"lane": lane}}, self.now)
+                    self.assertEqual(result["status"], "repository_dispatch_paused")
+                    self.assertEqual(vars(self.api), before)
+
     def test_gate_and_pause(self):
         self.assertFalse(jobs.activated(self.api,self.cfg))
         self.assertEqual(jobs.queue(self.api,self.cfg,"quests","JOB-MANUAL-TEST","manual",now=self.now)["status"],"gated_or_paused")

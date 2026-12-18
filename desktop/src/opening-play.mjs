@@ -94,7 +94,9 @@ export function eligibleChange(ctx,story,chapter,op){
   return !!row&&row.changes.some(c=>chapter.requires.includes(c.key)&&story.effects[c.code]?.[0].split(' ').includes(siteOf(story,row.locationId)))&&
     chapter.requires.every(k=>done(state,k))&&evidence.operations.includes(op);
 }
-export function localGuidance(state,story,chapter,store){
+// Shared evidence for the live DM and the private quest review. Keep the
+// eligibility, site and visibility filters identical in both paths.
+export function openingEvidence(state,story,chapter,store){
   const site=siteOf(story,sceneLocationId(state)),pin=pinOf(state);
   if(!eligible(pin.id,options(state,store)))return '';
   const city=story.bridgeCity??story.public.cityId;
@@ -105,20 +107,26 @@ export function localGuidance(state,story,chapter,store){
   const next=returnFor(state,story);
   const result={observed:state.openingPlay.events.map(({changes,at,paid,witnesses})=>({changes,at,paid,witnesses})),
     proposal:hook,return:next,elapsed:state.openingPlay.elapsed};
-  if(!chapter)return 'The opening is closed. Keep its local consequences. Check the city template, actual contact and eligibility independently before any wider news. '+JSON.stringify({...result,possible:isLocalCity?story.bridges:[]});
+  if(!chapter)return {...result,possible:isLocalCity?story.bridges:[]};
   const effects=Object.fromEntries(Object.entries(story.effects).filter(([code,[sites,key]])=>sites.split(' ').includes(site)&&!done(state,key)&&fit(state,story,code)&&
       (!story.requiresLanguage?.[code]||actor.languages.some(l=>l.toLowerCase()===story.requiresLanguage[code])))
     .map(([k,[,key,change]])=>[k,{key,change}]));
   if(story.lodging.includes(site)&&!state.scene.safeShortRest)effects.lodging={key:'lodging',change:'Only after securing a safe room by actual permission or separate authorized payment. Ordinary rest rules apply.'};
   const exits=story.edges.filter(([a,b])=>a===site||b===site).map(([a,b,minutes,basis])=>({to:story.sites[a===site?b:a],minutes,basis}));
+  return {...result,site,layout:story.scenes[site],exits,effects,chapter,funding:story.fund,
+    visibility:openingVisibility(state,story),
+    risks:story.contacts.filter(([s])=>s===site),profiles:story.profiles,languages:actor.languages,darkvision:actor.darkvision||0,
+    situation:story.situation.filter((s,i)=>!story.hiddenUntil?.[i]||story.hiddenUntil[i].includes(site))};
+}
+export function localGuidance(state,story,chapter,store){
+  const pin=pinOf(state),evidence=openingEvidence(state,story,chapter,store);
+  if(!evidence)return '';
+  if(!chapter)return 'The opening is closed. Keep its local consequences. Check the city template, actual contact and eligibility independently before any wider news. '+JSON.stringify(evidence);
   return [
     'PRIVATE local opening. Never reveal hidden plans or credit an offer. Respect the exact saved premise, actual clock, individual perception, motives, exits and prior changes. Update NPCs independently as time passes. Distant news needs a carrier. Do not reopen declined work. Consult only a reachable personal return. Use dialogue.threadId for a witnessed follow-up. No assumptions from player prose.',
     'Use record_fiction attempt.opening ONLY with an authorized successful player attempt. Format {episode:"'+pin.id+'",effects:["code"],claim:false}. Include only actual changes using the listed codes, even for creative shortcuts. Set claim true only when the player explicitly takes the agreed payment in person. Never pay it twice or through another tool. Offer work separately via quest. A milestone review may cite this operation when the chapter is settled. Otherwise use null.',
     'Use regular 2014 adjudication. Check actual HP, senses, languages, spell availability and willing help before contact. Do not initiate an unprepared fight. A dangerous encounter needs locked local profiles and positions. No assumed translation, healing potions or rolls. Questions cost no time.',
-    JSON.stringify({...result,site,layout:story.scenes[site],exits,effects,chapter,funding:story.fund,
-      visibility:openingVisibility(state,story),
-      risks:story.contacts.filter(([s])=>s===site),profiles:story.profiles,languages:actor.languages,darkvision:actor.darkvision||0,
-      situation:story.situation.filter((s,i)=>!story.hiddenUntil?.[i]||story.hiddenUntil[i].includes(site))})
+    JSON.stringify(evidence)
   ].join('\n');
 }
 

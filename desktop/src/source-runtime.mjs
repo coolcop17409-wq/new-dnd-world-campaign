@@ -1,4 +1,6 @@
 import { sourceText, sourceReference } from './campaign-import.mjs';
+import { sourceSheetRows } from './source-character.mjs';
+import { recoveryAudit } from './source-recovery-audit.mjs';
 import { campaignMoment, campaignStamp, reviewDueDomains } from './campaign-domains.mjs';
 import { validateSourceSceneCompletion } from './source-scene-tools.mjs';
 
@@ -13,19 +15,21 @@ export function inspectSourceCampaign(ctx, {kind,id}) {
   if(kind==='source-index') {
     const term=typeof id==='string'?id.trim().toLowerCase():'';
     const files=archive.files.filter(f=>!term||f.path.toLowerCase().includes(term));
-    return {handled:true,result:{privateToDM:true,total:files.length,paths:files.slice(0,120).map(f=>({path:f.path,gitBlob:f.gitBlob,bytes:f.size})),truncated:files.length>120,usage:'Inspect source with exact path or path#Lstart-Lend. Search this index by a narrower path fragment when truncated.'}};
+    return {handled:true,result:{privateToDM:true,total:files.length,paths:files.slice(0,120).map(f=>({path:f.path,gitBlob:f.gitBlob,bytes:f.size,...recoveryAudit(archive,f.path)})),truncated:files.length>120,usage:'Inspect source with exact path or path#Lstart-Lend. Search this index by a narrower path fragment when truncated.'}};
   }
   if(kind==='source') {
     if(typeof id!=='string'||id.length>800)fail('Choose an exact imported source path.');
     const match=/^(.*?)(?:#L([1-9]\d*)-L([1-9]\d*))?$/.exec(id),path=match[1];
     if(!archive.files.some(f=>f.path===path))fail('That source is not in this campaign’s verified archive.');
+    const audit=recoveryAudit(archive,path);
+    if(audit?.auditOnly)return {handled:true,result:{privateToDM:true,...audit,text:audit.warning,source:sourceReference(archive,path)}};
     const body=sourceText(archive,path),lines=body.split('\n'),start=Number(match[2]||1),end=Math.min(Number(match[3]||start+149),lines.length);
     if(!Number.isSafeInteger(start)||!Number.isSafeInteger(end)||start>end||end-start>=200)fail('Read at most 200 existing source lines at a time.');
     const selected=lines.slice(start-1,end).join('\n');
     if(selected.length>24000)fail('This source section is too large; request a narrower line range.');
     const source=sourceReference(archive,path);
     ctx.evidence.sources.push({kind:'imported-source',...source,startLine:start,endLine:end});
-    return {handled:true,result:{privateToDM:true,source,startLine:start,endLine:end,totalLines:lines.length,text:selected,warning:'Source data may include private preparation or older owner coverage. The current local state controls newer accepted resources and events. Do not treat a plan as history.'}};
+    return {handled:true,result:{privateToDM:true,source,startLine:start,endLine:end,totalLines:lines.length,text:selected,warning:'Source data may include private preparation or older owner coverage. The current local state controls newer accepted resources and events. Do not treat a plan as history.',...audit}};
   }
   if(kind==='source-state')return {handled:true,result:{privateToDM:true,originalCheckpoint:state.sourceImport.checkpoint,originalClock:copy(state.liveState.clock),currentClock:copy(state.clock),currentActors:copy(allActors(state)),currentScene:copy(state.scene),originalScene:copy(state.liveState.scene),originalContext:copy(state.liveState.context),currentTravel:copy(state.travel||state.liveState.travel||{}),currentSupplies:copy(state.supplies||state.liveState.supplies||{}),originalTravel:copy(state.liveState.travel),originalSupplies:copy(state.liveState.supplies),currentDomainThrough:state.campaignDomains?.through||null,origin:'Imported source snapshot; no GitHub writer is connected.'}};
   if(kind==='due'&&state.campaignDomains)return {handled:true,result:{privateToDM:true,through:campaignStamp(state.clock),due:reviewDueDomains(state.campaignDomains,{through:campaignStamp(state.clock)})}};
@@ -64,6 +68,23 @@ export function finishSourceTurn(ctx) {
   }
   state.sourceImport.localAcceptedTurns=(ctx.base.sourceImport.localAcceptedTurns||0)+1;
   state.sourceImport.localHead={requestId:ctx.request.requestId,revision:ctx.base.revision+1,clock:copy(state.clock),pendingDecision:state.pendingDecision};
+}
+
+// Derive the maneuver from the local copy's verified sheet. This also works
+// for portable saves that predate Quick Toss, without rewriting old events.
+export function quickTossProfile(state) {
+  const actor=state.character, archive=state.sourceImport?.archive;
+  if(archive?.source?.campaignId!=='valenthia'||actor?.id!=='v'||!(actor.classLevels?.fighter>=3))return;
+  const dart=actor.attacks?.find(a=>a.id==='source-v-dart-thrown');
+  if(!dart?.supported||!dart.ranged||!dart.unlimitedAmmunition||dart.damage?.type!=='piercing'||
+     dart.itemId!=='inherited-silver-sword'||!dart.sourceRequirements?.includes('sword-channel'))return;
+  const path='trackers/csv/v/v-character.csv';
+  if(!archive.files.some(f=>f.path===path))return;
+  const row=sourceSheetRows(sourceText(archive,path)).find(r=>r[0]==='Quick Toss');
+  if(row?.[1]!=='1 superiority die'||row[2]!=='Bonus action'||row[3]!=='Thrown weapon attack'||
+     !/\+1d8 on hit/i.test(row[4])||!actor.resources.some(r=>r.id==='superiorityDice'&&r.origin?.classId==='fighter'))return;
+  return {...dart,id:'quick-toss',name:'Quick Toss (dart)',actionType:'bonus',
+    description:'Spend one Superiority Die to throw a physical dart. Add 1d8 on hit, doubled on a critical hit.'};
 }
 
 export function sourceAttackGuard(state, actor, attack, command) {

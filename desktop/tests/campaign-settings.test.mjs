@@ -16,7 +16,7 @@ function fixture(t) {
 test('prospective homebrew change backs up and preserves exact gameplay with immutable administrative evidence',t=>{
   const {store,dir}=fixture(t),before=store.load('fixture');
   const review=previewHomebrewChange(store,{campaignId:'fixture',expectedRevision:0,homebrewSelection:{preset:'campaign-homebrew'}});
-  assert.equal(review.changes.length,3);assert.equal(store.load('fixture').revision,0);
+  assert.equal(review.changes.length,2);assert.equal(store.load('fixture').revision,0);
   const result=applyHomebrewChange(store,review,{requestId:'settings-1'});
   assert.equal(result.state.revision,1);assert.deepEqual(result.state.character,before.character);assert.deepEqual(result.state.clock,before.clock);assert.equal(result.state.pendingDecision,before.pendingDecision);
   assert.equal(store.events('fixture')[0].evidence.gameplayChanged,false);

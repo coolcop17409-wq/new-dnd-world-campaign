@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { atlasArtwork, calibratedPlaces, cityArtwork, sceneMaps, encounterBoard } from '../src/renderer/map-routing.ts';
+import { atlasArtwork, calibratedPlaces, cityArtwork, sceneMaps, encounterBoard, recordedBoard } from '../src/renderer/map-routing.ts';
 import { publicLayers } from '../src/atlas-layers.mjs';
 
 const read = name => JSON.parse(readFileSync(new URL('../content/'+name,import.meta.url)));
@@ -76,4 +76,15 @@ test('cell labels continue after Z and never shift artwork, prepared plans or in
   assert.deepEqual(encounterBoard(grid,[{x:1040,y:0},{x:3960,y:3960}]).pieces.map(p=>p.cell),['AA1','CV100']);
   for(const bad of [null,city,{...grid,assetId:'approved'},{...grid,id:'north-quay-landing'},
     {...grid,height:4001},{...grid,gridSize:0},{...grid,width:1e8}])assert.equal(encounterBoard(bad,[]),null);
+});
+
+test('exact imported positions share a centered five-foot grid, including negative offsets and height',()=>{
+  const markers=[{id:'hero',name:'Hero',x:0,y:0},{id:'a',name:'Scout',x:-5,y:5},{id:'b',name:'Spider',x:50,y:10,z:10}];
+  const before=structuredClone(markers);
+  const board=recordedBoard(markers,1,'hero');
+  assert.deepEqual(board.pieces.map(m=>m.cell),['C4','B3','M2']);
+  assert.equal(board.pieces[0].type,'player');assert.match(board.pieces[2].description,/\+10 ft/);
+  assert.ok(board.pieces.every(p=>p.x%40===20&&p.y%40===20));
+  assert.equal(recordedBoard([{x:0,y:0},{x:7,y:0}],1),null);
+  assert.equal(recordedBoard(markers,0),null);assert.deepEqual(markers,before);
 });

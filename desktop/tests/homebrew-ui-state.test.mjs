@@ -5,7 +5,7 @@ import { normalizeHomebrew } from "../src/homebrew-rules.mjs";
 
 test("creation defaults remain 2014 and the homebrew preset can be customized without hidden keys", () => {
   assert.equal(selectionFrom().preset, "standard-2014");
-  assert.equal(selectionFrom().martialPoints, false);
+  assert.equal(selectionFrom().martialPoints, undefined);
   const selected = selectionFrom({ preset: "campaign-homebrew", secret: "private" });
   assert.equal(selected.speciesLongToShortRest, true);
   assert.equal(selected.secret, undefined);
@@ -48,7 +48,7 @@ test("one rest and recovery switch always changes the entire rest/recharge group
   assert.equal(disabled.weightedRests, false);
   assert.equal(disabled.dawnToLongRest, false);
   assert.equal(disabled.speciesLongToShortRest, false);
-  assert.equal(disabled.martialPoints, true);
+  assert.equal(disabled.martialPoints, undefined);
   assert.equal(disabled.revival, true);
   const enabled = changeSelection(disabled, "restRecovery", true);
   assert.equal(enabled.weightedRests, true);

@@ -30,6 +30,8 @@ import { HOME_BREW_DEFINITIONS, normalizeHomebrew } from './homebrew-rules.mjs';
 import { previewHomebrewChange, applyHomebrewChange, retryHomebrewChange } from './campaign-settings.mjs';
 import { previewSourceImport, prepareSourceImport } from './campaign-import.mjs';
 import { refreshPlayerView } from './local-maintenance.mjs';
+import { WorldJobs, refreshWork } from './world-jobs.mjs';
+import { gazetteer } from './world-planning.mjs';
 import { saveMapNote } from './map-notes.mjs';
 import * as contentModule from './content.mjs';
 import { checkIPC, safeApplicationFile, allowedExternal, requireText } from './ipc-security.mjs';
@@ -44,6 +46,30 @@ protocol.registerSchemesAsPrivileged([{scheme:'sdnd',privileges:{standard:true,s
 let win, store, auth, provider, service, content, characterCatalog, worldRepository, visualRepository, visualSnapshot, referenceImages, projectGuidance, guidanceSnapshot, config, configPath, models=[], catalogueLoaded=false, activeId=null;
 let visualNotice=null,starterNotice=null,referenceReleases;
 let busy=false, activeConversationController=null;
+let reviewTimer,reviewController,shuttingDown=false;
+function jobs(id){
+ const status=auth.status();
+ return new WorldJobs({store,id,service,account:status.planEnabled&&status.account?.id});
+}
+function pauseReviews(){
+ clearTimeout(reviewTimer);
+ reviewController?.abort();
+}
+function scheduleReviews(delay=12000){
+ clearTimeout(reviewTimer);
+ if(shuttingDown||!activeId)return;
+ reviewTimer=setTimeout(async()=>{
+  if(busy||reviewController){scheduleReviews();return;}
+  const controller=reviewController=new AbortController();
+  let lane;
+  try{lane=await jobs(activeId).tick(controller.signal);}
+  catch{ /* Recheck locally on the next idle pass. Never replay a reserved call. */ }
+  finally{
+   if(reviewController===controller)reviewController=null;
+   if(!controller.signal.aborted)scheduleReviews(lane?12000:300000);
+  }
+ },delay);
+}
 const homebrewReviews=new Map();
 let pendingSourceImport=null;
 const CSP="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'";
@@ -80,8 +106,12 @@ function publicContent(){
  return {...catalog,introduction:publicIntroduction(3,content.atlas.locations),starter:contentModule.starterStatus(content,!!config.contentHash),characterOptions:characterCatalog};}
 function currentView(id,completedView){
  const {view,maintenance}=refreshPlayerView({store,service,campaignId:id,completedView});
+ if(!store.readOnly&&!view.pending?.length){
+  try{refreshWork(store,id);}
+  catch{maintenance.status='pending';maintenance.error={message:'Local world checks are pending. Recheck in Settings.'};}
+ }
  for(const row of view.pending||[])if(row.status==='failed'&&store.canWithdrawSetup(id,store.request(id,row.requestId)))row.canEdit=true;
- return {...projectAtlasImages(store,id,view,visualSnapshot),maintenance};
+ return {...projectAtlasImages(store,id,view,visualSnapshot),maintenance,knownPlaces:gazetteer(view.known)};
 }
 async function warmAtlas(id,existingView){
  if(!visualSnapshot)return;
@@ -118,6 +148,9 @@ async function dispatch(method,args){
  if(['openCampaign','createCampaign','importCampaign','confirmSourceImport','chooseSaveFolder','disconnect','connect'].includes(method))cancelSpeech();
  if(dictation.active&&['submit','retry'].includes(method))throw new Error('Finish or cancel dictation first.');
  switch(method){
+ case 'worldJobStatus':return jobs(selected(args)).status();
+ case 'checkWorldJobs':return jobs(selected(args)).check(args.revision);
+ case 'setWorldJobs':return jobs(selected(args)).configure(args.enabled,args.revision);
  case 'bootstrap': return bootstrap();
  case 'audioStatus':return audioStatus();
  case 'setSpeech':{
@@ -169,7 +202,7 @@ async function dispatch(method,args){
   if(!args.characterChoices||args.starterId!=null||!['arden','orath','namarra'].includes(args.firstAdventureId))
     throw Error('Build a level 1 character and choose a starting adventure.');
   validateInterview(args.openingAnswers);
-  const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),characterChoices:args.characterChoices,firstAdventureId:args.firstAdventureId,openingAnswers:args.openingAnswers,delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection),martialEnrollment:args.martialEnrollment===true});
+  const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),characterChoices:args.characterChoices,firstAdventureId:args.firstAdventureId,openingAnswers:args.openingAnswers,delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection)});
   activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId,view);return currentView(activeId);
  }
  case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=service.openCampaign(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(id,view);return currentView(id);}
@@ -406,9 +439,11 @@ async function initialize(){
   try{
    if(evt.sender!==win?.webContents||evt.senderFrame!==win?.webContents.mainFrame)throw new Error('Untrusted application frame');
    const args=checkIPC(evt.senderFrame.url,method,input);
+   if(method==='worldJobStatus')return {ok:true,data:await dispatch(method,args)};
    if(busy&&!reads.has(method))throw Object.assign(new Error('Finish the current operation before changing campaigns or settings.'),{code:'APP_BUSY'});
    if(reads.has(method))return {ok:true,data:await dispatch(method,args)};
-   busy=true;try{return {ok:true,data:await dispatch(method,args)}}finally{busy=false}
+   pauseReviews();
+   busy=true;try{return {ok:true,data:await dispatch(method,args)}}finally{busy=false;scheduleReviews()}
   }catch(error){return {ok:false,error:publicError(error)}}
  });
  win=new BrowserWindow({width:1440,height:960,minWidth:880,minHeight:640,backgroundColor:'#10191b',show:false,title:'Solo DnD World',webPreferences:{preload:path.join(root,'src/preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true,webSecurity:true,allowRunningInsecureContent:false,webviewTag:false}});
@@ -416,11 +451,13 @@ async function initialize(){
  for(const signal of ['blur','hide','minimize','close'])win.on(signal,cancelSpeech);
  for(const signal of ['did-start-navigation','render-process-gone','destroyed'])win.webContents.on(signal,cancelSpeech);
  win.once('ready-to-show',()=>win.show());await win.loadURL('sdnd://app/index.html');
- // No inference, network content update or fictional time advance on startup.
+ // Local checks at open. The idle worker requires this save's explicit
+ // consent for this account and model before making any inference call.
+ scheduleReviews();
 }
 if(!app.requestSingleInstanceLock()){app.quit();}else{
  app.on('second-instance',()=>{if(win){if(win.isMinimized())win.restore();win.focus();}});
  app.whenReady().then(initialize).catch(error=>{dialog.showErrorBox('Solo DnD World could not open',publicError(error).message);app.quit();});
  app.on('window-all-closed',()=>app.quit());
- app.on('before-quit',()=>{cancelSpeech();download?.controller.abort();auth?.cancelSignIn();try{store?.close();}catch{}});
+ app.on('before-quit',()=>{shuttingDown=true;pauseReviews();cancelSpeech();download?.controller.abort();auth?.cancelSignIn();try{store?.close();}catch{}});
 }

@@ -59,6 +59,17 @@ function tax(b,o,need){
 function incur(o,id,type,creditorId,amount,day=o.days){
   if(amount)o.bills.push({id,type,creditorId,originalCp:amount,dueCp:amount,dueDay:day});
 }
+// Use exactly the posting invariant in a background audit, on a copy.
+// The aggregate revision, assessed tax and stock of the original stay intact.
+export function auditBusiness(business){
+  const b=structuredClone(business),o=b.operations;
+  if(!o)return {balanced:null};
+  const before=[b.stock,b.payrollDueCp,b.upkeepDueCp,b.taxDueCp];
+  reconcile(b,o,(valid,message)=>{if(!valid)throw Error(message);});
+  const aggregates=[b.stock,b.payrollDueCp,b.upkeepDueCp,b.taxDueCp];
+  return {balanced:aggregates.every((v,i)=>v===before[i]),amounts:balances(b,o)};
+}
+
 function reconcile(b,o,need){
   tax(b,o,need);
   for(const type of ['payroll','upkeep','tax'])b[type+'DueCp']=total(o.bills.filter(r=>r.type===type),'dueCp');

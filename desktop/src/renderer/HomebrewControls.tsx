@@ -1,9 +1,8 @@
 import React from "react";
 import { homebrewKeys, selectionFrom, changeSelection, type HomebrewSelection } from "./homebrew-ui-state";
 type Row = Record<string, any>;
-export function HomebrewRulesSelector({ definitions, value, onChange, disabled = false, enrollment, onEnrollment }: {
+export function HomebrewRulesSelector({ definitions, value, onChange, disabled = false }: {
   definitions: Row[]; value: Row; onChange: (value: HomebrewSelection) => void; disabled?: boolean;
-  enrollment?: boolean; onEnrollment?: (value: boolean) => void;
 }) {
   const selection = selectionFrom(value);
   const available = homebrewKeys.every((key) => definitions.some((definition) => definition.id === key));
@@ -12,7 +11,7 @@ export function HomebrewRulesSelector({ definitions, value, onChange, disabled =
     {!available && <p className="fine">Homebrew definitions are not available in this content package. The standard 2014 rules remain selected.</p>}
     <label className="checkbox-label homebrew-master">
       <input type="checkbox" checked={selection.preset === "campaign-homebrew"} onChange={(event) => onChange(selectionFrom({ preset: event.target.checked ? "campaign-homebrew" : "standard-2014" }))} />
-      <span><strong>Solo DnD World homebrew</strong><small>Enable all three homebrew options, or choose each below. The rest option includes its recharge rules.</small></span>
+      <span><strong>Solo DnD World homebrew</strong><small>Enable both homebrew options, or choose each below. The rest option includes its recharge rules.</small></span>
     </label>
     <div className="homebrew-options">
       {homebrewKeys.map((key) => {
@@ -24,11 +23,7 @@ export function HomebrewRulesSelector({ definitions, value, onChange, disabled =
         </label>;
       })}
     </div>
-    {selection.martialPoints && onEnrollment && <label className="checkbox-label homebrew-enrollment">
-      <input type="checkbox" checked={!!enrollment} onChange={(event) => onEnrollment(event.target.checked)} />
-      <span><strong>Enroll this character in Martial Points</strong><small>The rules must confirm eligible class levels. This choice authorizes enrollment; spending points still requires your action.</small></span>
-    </label>}
-    <p className="fine" role="status">Selected: {selection.preset === "standard-2014" ? "Standard 2014 rules" : selection.preset === "campaign-homebrew" ? "All three homebrew options" : "Custom house rules"}.</p>
+    <p className="fine" role="status">Selected: {selection.preset === "standard-2014" ? "Standard 2014 rules" : selection.preset === "campaign-homebrew" ? "Both homebrew options" : "Custom house rules"}.</p>
   </fieldset>;
 }
 export function SourceImportReview({ preview, busy, onConfirm, onCancel }: {

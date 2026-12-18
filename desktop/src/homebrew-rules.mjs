@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 // Pure rule plans. This module never draws dice, writes a save, grants a
 // resource, advances time, or decides that an overnight/attempt really occurred.
 export const HOME_BREW_VERSION = 1;
-const KEYS = ['martialPoints', 'weightedRests', 'revival', 'dawnToLongRest', 'speciesLongToShortRest'];
+const KEYS = ['weightedRests', 'revival', 'dawnToLongRest', 'speciesLongToShortRest'];
 const REST_KEYS = ['weightedRests', 'dawnToLongRest', 'speciesLongToShortRest'];
 
 const integer = (n, min = 0, max = Number.MAX_SAFE_INTEGER) => Number.isSafeInteger(n) && n >= min && n <= max;
@@ -21,7 +21,6 @@ const freeze = value => {
 const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 
 export const HOME_BREW_DEFINITIONS = freeze([
-  { id: 'martialPoints', label: 'Martial Points', description: 'Explicitly enrolled actors gain a pool equal to their combined Barbarian, Fighter, Monk and Rogue levels. Points recover on a completed Short or Long Rest. Unfinished exploits remain unavailable.' },
   { id: 'restRecovery', label: 'Rest & Recovery', description: 'One combined rule: campaign weighted rests, dawn recharge on Long Rest, and species Long Rest features on Short Rest. Short Rest: 8 hours in wilderness or 4 hours in a verified secure location; the explicit Reborn exception halves these times while motionless. Long Rest: 6 weighted overnight units (wilderness 1, secure 2). Preserve actual recharge dice, caps, attunement and separate shared item pools. Class resources keep their own recovery. Selecting this rule never refills anything.' },
   { id: 'revival', label: 'Campaign revival rules', description: 'An eligible recipient rolls an unmodified d20 against their personal DC, initially 10. Ties succeed. Every success raises their future DC by 2; failure requires Wish. Spell eligibility, timing, cost and returned HP still need a supported ruling.' },
 ]);
@@ -77,8 +76,12 @@ export function loadHomebrewRules(directory = resolve(dirname(fileURLToPath(impo
   const { bytes, data } = readJSON(directory, manifest.file);
   need(manifest.bytes === bytes.length && manifest.sha256 === sha256(bytes), 'Homebrew rules integrity check failed.', 'HOMEBREW_CONTENT_INVALID');
   need(data.schemaVersion === 1 && data.edition === '2014' && data.id === manifest.id && data.version === manifest.version && Array.isArray(data.sources) && data.sources.length > 0, 'Invalid homebrew rules identity or provenance.', 'HOMEBREW_CONTENT_INVALID');
-  need(data.sources.every(s => typeof s.path === 'string' && /^[a-f0-9]{64}$/.test(s.sha256)) && Array.isArray(data.exploits) && new Set(data.exploits.map(e => e.id)).size === data.exploits.length, 'Invalid homebrew source pins or exploit identities.', 'HOMEBREW_CONTENT_INVALID');
-  for (const id of ['weighted-resting', 'martial-points', 'revival', 'item-recharge']) need(data.modules?.[id]?.id === id && data.modules[id].schema_version === 1, `Missing homebrew module ${id}.`, 'HOMEBREW_CONTENT_INVALID');
+  need(data.sources.every(s => typeof s.path === 'string' && /^[a-f0-9]{64}$/.test(s.sha256)), 'Invalid homebrew source pins.', 'HOMEBREW_CONTENT_INVALID');
+  for (const id of ['weighted-resting', 'revival', 'item-recharge']) need(data.modules?.[id]?.id === id && data.modules[id].schema_version === 1, `Missing homebrew module ${id}.`, 'HOMEBREW_CONTENT_INVALID');
+  // Verify the complete historical bytes first so old rule pins still match.
+  delete data.modules['martial-points'];
+  delete data.exploits;
+  data.sources=data.sources.filter(s=>!s.path.includes('/martial-points/'));
   return { ...data, sha256: manifest.sha256, manifestSha256: sha256(manifestBytes) };
 }
 
@@ -97,40 +100,10 @@ export function applyHomebrewSelection(state, selection = {}) {
   return next;
 }
 
-export function martialPointMaximum(actor) {
-  need(actor && typeof actor === 'object', 'A character is required for Martial Points.');
-  let rows;
-  if (actor.classLevels && typeof actor.classLevels === 'object' && !Array.isArray(actor.classLevels)) rows = Object.entries(actor.classLevels).map(([id, level]) => ({ id, level }));
-  else if (Array.isArray(actor.classes)) rows = actor.classes.map(c => ({ id: c.id || c.classId || c.name, level: c.level }));
-  else rows = [{ id: actor.class || '', level: actor.level ?? 0 }];
-  need(rows.every(c => typeof c.id === 'string' && integer(c.level, 0, 20)), 'Martial class levels must be initialized whole numbers.');
-  const normalized = rows.map(c => ({ ...c, id: c.id.toLowerCase() }));
-  need(new Set(normalized.map(c => c.id)).size === normalized.length, 'Class levels cannot be counted twice.');
-  need(normalized.reduce((n, c) => n + c.level, 0) <= 20, 'Class levels exceed the supported character level.');
-  const {martial}=HOME_BREW_RULESET.modules['martial-points'].settings;
-  const class_levels=Object.fromEntries(normalized.map(({id,level})=>[id.charAt(0).toUpperCase()+id.slice(1),level]));
-  return mechanicsFor({martial},{actor:{martial_enrolled:true}}).martialMaximum({actor_id:'actor',class_levels});
-}
-
-export function martialExploitPlan({ selection = {}, actor, enrolled = false, exploitId, points, nonproficient, approvedSubOption } = {}) {
-  need(normalizeHomebrew(selection).martialPoints, 'Martial Points are not selected for this campaign.');
-  need(enrolled === true && martialPointMaximum(actor) > 0, 'This actor must explicitly enroll with eligible martial class levels.');
-  const exploit = HOME_BREW_RULESET.exploits.find(e => e.id === exploitId);
-  need(exploit, 'Choose a sourced Martial Point exploit.');
-  need(exploit.status !== 'not_final', 'This exploit is unfinished and cannot be used.', 'UNSUPPORTED_ACTION');
-  // No approved partial mechanics are supplied by the current catalogue.
-  // Arbitrary user/provider strings must not become executable grants.
-  need(exploit.status === 'adopted', 'This exploit needs exact approved sub-option mechanics before automation.', 'UNSUPPORTED_ACTION');
-  need(approvedSubOption === undefined, 'No executable sub-option is defined for this exploit.', 'UNSUPPORTED_ACTION');
-  const cost = points ?? exploit.cost;
-  if (exploit.variable_cost) {
-    need(integer(cost, exploit.variable_cost.min, exploit.variable_cost.max), 'Figure It Out costs 1 through 10 Martial Points.');
-    need(nonproficient === true, 'Figure It Out applies only to a nonproficient skill check.');
-  } else need(cost === exploit.cost, 'The selected exploit has a fixed Martial Point cost.');
-  const pool = actor.resources?.find(r => ['martialPoints', 'martial-points', 'mp'].includes(r.id));
-  need(pool && integer(pool.current, 0, pool.max) && pool.current >= cost, 'Not enough initialized Martial Points remain.');
-  return { cost, ...(exploit.variable_cost ? { bonus: cost * exploit.variable_cost.bonus_per_point } : {}), exploit: structuredClone(exploit), requiresEffectValidation: exploitId !== 'figure-it-out' };
-}
+// Historical save hashes and source archives retain retired counters verbatim.
+// They must never become a usable pool, even via a generic resource effect.
+export const activeResource = pool => !['martialPoints','martial-points','mp'].includes(pool?.id)
+  && !/^martial[ _-]?points?$/i.test(pool?.name || '');
 
 function restContext(value) {
   need(['wilderness', 'secure', 'secure_town'].includes(value), 'Classify the rest as wilderness or an established secure location.');

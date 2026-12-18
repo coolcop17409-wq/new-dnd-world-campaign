@@ -9,6 +9,7 @@ import {loadBundledContent} from '../src/content.mjs';
 import {encodeSourceFile,prepareSourceImport} from '../src/campaign-import.mjs';
 import {sourceFixture} from './fixtures/source-import-fixture.mjs';
 import {executeDMAdjudication} from '../src/dm-adjudication.mjs';
+import {resolveRouteChat,guardRouteTool,approachCorrection} from '../src/source-scene-chat.mjs';
 import {sourceSceneActions,executeSourceSceneTool,performSourceSceneAction,validateSourceSceneCompletion} from '../src/source-scene-tools.mjs';
 
 const ROUTE='silareth-lower-track-bypass',quote='Fenar can see the start of a lower route, estimates one or two extra hours with the horses, and has yet to verify its clearance.';
@@ -32,7 +33,82 @@ function fixture(t,{face=20,scout='v'}={}){
  return {game,store,state,ctx,command,prepared};
 }
 function prepare(f){return executeSourceSceneTool(f.game,f.ctx,'prepare_source_route',f.prepared);}
+
+for(const [extent,face,status] of [['approach',20,'partial'],['bypass',1,'unresolved'],['bypass',20,'verified']]){
+ test('open chat survey records one interval, one check and '+status+' clearance',async t=>{
+  const {game,ctx,state,prepared}=fixture(t,{scout:'fenar',face:null});
+  ctx.request={...ctx.request,input:'I ask Fenar to scout the lower route while we wait.',command:{kind:'chat'}};
+  let reviews=0;
+  game.authorizeDMOperation=async(c,proposal)=>{
+   reviews++;
+   assert.equal(c.request.input,ctx.request.input);
+   assert.equal(proposal.actorId,'v');
+   assert.deepEqual(proposal.routeParticipation,{scoutActorId:'fenar',actorAgreement:prepared.actorAgreement,roundTripMinutes:20,partyMovement:false});
+  };
+  game.draw=(c,id,purpose,spec)=>{
+   const result={...spec,purpose,faces:[face],total:face+spec.modifier,success:face+spec.modifier>=spec.dc};
+   c.evidence.rolls.push(result);return result;
+  };
+  assert.throws(()=>guardRouteTool(ctx,'roll_dice',{actorId:'fenar',purpose:'Footing'}),/survey_lower_track/);
+  assert.throws(()=>guardRouteTool(ctx,'record_fiction',{eventJson:JSON.stringify({kind:'attempt',actorId:'fenar'})}),/survey_lower_track/);
+  const result=await resolveRouteChat(game,ctx,'survey_lower_track',{...prepared,extent});
+  const route=state.world.sourceRoutes[ROUTE];
+  assert.equal(reviews,1);assert.equal(ctx.request.command.kind,'chat');
+  assert.equal(result.confirmed,status==='verified');assert.equal(route.status,status);
+  assert.deepEqual(route.survey.startedAt,{day:462,minute:660});assert.deepEqual(route.survey.completedAt,{day:462,minute:680});
+  assert.deepEqual(state.clock,route.survey.completedAt);
+  assert.deepEqual(state.scene.markers,ctx.base.scene.markers);
+  assert.deepEqual(state.liveState,ctx.base.liveState);
+  assert.equal(ctx.evidence.rolls.length,1);assert.equal(ctx.changed,true);
+  assert.equal(sourceSceneActions(state).some(row=>row.command.actionId==='source-travel-route'),status==='verified');
+  await assert.rejects(resolveRouteChat(game,ctx,'take_lower_track',prepared));
+  await assert.rejects(resolveRouteChat(game,ctx,'survey_lower_track',{...prepared,extent}));
+  assert.equal(ctx.evidence.rolls.length,1);
+ });
+}
+
+test('a conditional scouting request needs actual companion agreement before review or a roll',async t=>{
+ const {game,ctx,prepared}=fixture(t,{scout:'fenar',face:null});
+ ctx.request={...ctx.request,input:'I ask Fenar to scout the lower route for the horses, if she agrees. The rest of us wait here. I am not taking the bypass yet.',command:{kind:'chat'}};
+ let reviewed=false;
+ game.authorizeDMOperation=async()=>{reviewed=true;};
+ for(const actorAgreement of [null,'','   ','x'.repeat(2001)])
+  await assert.rejects(resolveRouteChat(game,ctx,'survey_lower_track',{...prepared,actorAgreement,extent:'bypass'}),/independently agree/);
+ assert.equal(reviewed,false);assert.deepEqual(ctx.state,ctx.base);assert.equal(ctx.evidence.rolls.length,0);
+});
+
+test('advice and OOC are distinct from attack or survey declarations',async t=>{
+ const {game,ctx,prepared}=fixture(t,{scout:'fenar'});
+ ctx.request.input='Fenar, what can you see from here?';
+ assert.equal(approachCorrection(ctx),undefined);
+ ctx.request.input='I attack the nearest visible giant spider with a ranged Psychic Blade.';
+ assert.match(approachCorrection(ctx),/unresolved/);
+ ctx.evidence.operations.push({kind:'start-local-encounter'});
+ assert.equal(approachCorrection(ctx),undefined);
+ ctx.request.input='I ask Fenar to scout the lower route for the horses, if she agrees.';
+ assert.match(approachCorrection(ctx),/survey_lower_track/);
+ game.authorizeDMOperation=async()=>{throw Error('No authority');};
+ await assert.rejects(resolveRouteChat(game,ctx,'survey_lower_track',prepared),/No authority/);
+ ctx.ooc=true;assert.equal(approachCorrection(ctx),undefined);
+ await assert.rejects(resolveRouteChat(game,ctx,'survey_lower_track',prepared));
+ assert.deepEqual(ctx.state,ctx.base);assert.equal(ctx.evidence.rolls.length,0);
+});
 function scout(f){return performSourceSceneAction(f.game,f.ctx,{operationId:'perform-survey'},f.command);}
+test('a verified bypass still needs a separate choice with all companion decisions attached',async t=>{
+ const f=fixture(t,{scout:'v',face:20});
+ prepare(f);assert.equal(scout(f).confirmed,true);
+ const {ctx,args}=travelContext(f);
+ ctx.request={...ctx.request,input:'We take the lower route now if everyone agrees.',command:{kind:'chat'}};
+ const before=structuredClone(ctx.state);
+ let reviews=0;
+ f.game.authorizeDMOperation=async(c,proposal)=>{
+  reviews++;assert.deepEqual(proposal.routeParticipation.decisions,JSON.parse(args.consentsJson));
+  assert.equal(proposal.changes.actionId,'source-travel-route');throw Error('Simulated denial');
+ };
+ await assert.rejects(resolveRouteChat(f.game,ctx,'take_lower_track',{...args,consentsJson:'[]'}),/independent decision/);
+ await assert.rejects(resolveRouteChat(f.game,ctx,'take_lower_track',args),/Simulated denial/);
+ assert.equal(reviews,1);assert.deepEqual(ctx.state,before);
+});
 function travelContext(f,decline=false){
  const command={kind:'action',actionId:'source-travel-route',options:{routeId:ROUTE,actorIds:['v','fenar','mara']}};
  const ctx={...f.ctx,request:{...f.ctx.request,requestId:'synthetic-travel',command},evidence:{rolls:[],outcomes:[],sources:[],operations:[]}};

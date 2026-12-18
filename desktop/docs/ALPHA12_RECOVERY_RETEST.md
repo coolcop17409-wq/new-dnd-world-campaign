@@ -43,7 +43,7 @@ Across the wet stones, a pane of glass snaps cleanly along the cut.”
 - The installed application was updated in place from the verified unpacked files. A separate clean Windows installation was not exercised. The prior executable and archive are preserved in the installation’s `rollback-44e1b17bf692` folder.
 - The regular campaign reopened at revision 60. State and accepted-history fingerprints matched before and after. SQLite reported a healthy database with no pending request. No regular campaign action was submitted. The disposable signed-in campaign was removed after the test evidence was saved.
 - Original Alpha 11 report SHA-256 is `ee4b0172aa3307e58413b516c69221efbde1450de1400d199c1f5d1f77020ea0`. Alpha 12 application archive SHA-256 is `521f9cfcc8ab1f963dd538a1505a15ad9fa63e31f9ff602a1b83cf3cc47bd7fe`.
-- Local evidence is in `release/recovery-alpha12/evidence` alongside the packages. The prior scorecard and report were left intact.
+- Local evidence is in `release/Archive/recovery-alpha12/evidence` alongside the packages. The prior scorecard and report were left intact.
 
 ## Repeat the offline checks
 

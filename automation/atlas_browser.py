@@ -6,6 +6,7 @@ from base64 import b64decode
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from threading import Thread
 
 from playwright.sync_api import sync_playwright
@@ -117,6 +118,36 @@ def exercise(browser, url, local_origin, export):
     print(f"Verified {url.split('/')[-1]}, {len(cities)} cities, sections, layers, downloads and search.")
 
 
+def check_preview(browser):
+    from atlas_package import world_preview
+
+    info = json.loads((ROOT / "manifest.json").read_bytes())
+    with TemporaryDirectory() as folder:
+        path = Path(folder).resolve() / "preview.html"
+        path.write_bytes(world_preview(info))
+        context = browser.new_context(offline=True)
+        try:
+            page = context.new_page()
+            page.goto(path.as_uri())
+            assert page.locator("img").evaluate_all(
+                "xs => xs.map(x => [x.naturalWidth,x.naturalHeight])") == [[1774, 887]] * 2
+            overlay = page.locator("#overlay")
+            assert overlay.bounding_box() == page.locator("img").first.bounding_box()
+            page.locator("#marks").uncheck()
+            assert not overlay.is_visible()
+            page.locator("#marks").check()
+            page.locator("#zoom").check()
+            assert overlay.bounding_box()["width"] == 1774
+            for ext in ("svg", "png"):
+                with page.expect_download() as download:
+                    page.locator(f'a[download$=".{ext}"]').click()
+                expected = ROOT / info["world"]["overlays"]["world"][ext]
+                assert download.value.path().read_bytes() == expected.read_bytes()
+        finally:
+            context.close()
+    print("Verified offline preview, registration, controls and both original downloads.")
+
+
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--chromium", help="Optional Chromium executable path")
@@ -129,6 +160,8 @@ def main():
             browser = p.chromium.launch(executable_path=args.chromium)
             exercise(browser, (ROOT / "standalone.html").as_uri(), origin, args.export_world)
             exercise(browser, origin + "/index.html", origin, False)
+            if not args.export_world:
+                check_preview(browser)
             browser.close()
         httpd.shutdown()
 

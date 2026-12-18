@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "America/Los_Angeles",
-  "production_enabled": true,
+  "production_enabled": false,
   "activation_receipt": "JOB-SMOKE-20261208-01",
   "jobs": {
     "atlas": {

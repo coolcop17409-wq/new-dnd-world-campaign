@@ -44,11 +44,11 @@ try {
     .click();
   await page.locator(".creation-rules summary").click();
   await page.locator(".creation-rules .homebrew-options input").first().check();
-  await page.locator(".creation-rules .homebrew-enrollment input").check();
+  assert.equal(await page.locator(".creation-rules .homebrew-enrollment input").count(),0);
   await page.locator(".creation-rules summary").click();
-  await importLegacySave(app,page,{name:'TEST FIXTURE — manual Martial Points',characterName:'Fixture Martial',homebrewSelection:{martialPoints:true},martialEnrollment:true});
+  await importLegacySave(app,page,{name:'TEST FIXTURE — manual check',characterName:'Fixture Scout',homebrewSelection:{restRecovery:true}});
   await page
-    .getByRole("heading", { name: "Fixture Martial", exact: true })
+    .getByRole("heading", { name: "Fixture Scout", exact: true })
     .first()
     .waitFor();
   const before = (await page.evaluate(() => window.game.invoke("bootstrap")))
@@ -56,12 +56,11 @@ try {
   assert.equal(before.delegateDice, false);
   const skill = before.character.skills.find((row) => row.proficient === false);
   assert.ok(skill);
-  const initialPoints = before.character.resources.find(
-    (row) => row.id === "martialPoints",
-  ).current;
+  const initialResources=before.character.resources;
+  assert.ok(!initialResources.some(row=>row.id==="martialPoints"));
   await page.getByRole("button", { name: "Actions", exact: true }).click();
   await assertReferencePanelReadOnly(page, "Actions");
-  const actionText = `I use Figure It Out on ${skill.name}, spending 2 Martial Points.`;
+  const actionText = `I roll a ${skill.name} check.`;
   await page.getByLabel("Your action or dialogue").fill(actionText);
   await page.getByRole("button", { name: "Send", exact: true }).click();
   await page.waitForFunction(
@@ -75,12 +74,7 @@ try {
   const pending = (await page.evaluate(() => window.game.invoke("bootstrap")))
     .data.view;
   assert.equal(pending.revision, 0);
-  assert.equal(
-    pending.character.resources.find((row) => row.id === "martialPoints")
-      .current,
-    initialPoints,
-    "Pending manual dice do not spend points",
-  );
+  assert.deepEqual(pending.character.resources, initialResources);
   assert.equal(pending.pending.length, 1);
   const requestId = pending.pending[0].requestId;
   await page.locator('[data-testid="pending-response"]').waitFor();
@@ -112,26 +106,19 @@ try {
     .data.view;
   assert.equal(invalid.revision, 0);
   assert.equal(invalid.pending[0].requestId, requestId);
-  assert.equal(
-    invalid.character.resources.find((row) => row.id === "martialPoints")
-      .current,
-    initialPoints,
-  );
+  assert.deepEqual(invalid.character.resources, initialResources);
   await page.getByLabel("Your action or dialogue").fill("I rolled 14");
   await page.getByRole("button", { name: "Send", exact: true }).click();
   await page
     .getByText(
-      "TEST FIXTURE: The declared Martial Points and actual die face were recorded. What do you do next?",
+      "TEST FIXTURE: The skill check and actual die face were recorded. What do you do next?",
       { exact: true },
     )
     .waitFor();
   const after = (await page.evaluate(() => window.game.invoke("bootstrap")))
     .data.view;
   assert.equal(after.revision, 1);
-  assert.equal(
-    after.character.resources.find((row) => row.id === "martialPoints").current,
-    initialPoints - 2,
-  );
+  assert.deepEqual(after.character.resources, initialResources);
   assert.equal(after.pending.length, 0);
   assert.equal(
     after.transcript.find(
@@ -165,11 +152,11 @@ try {
         chromiumSandbox: true,
         productionSingletonObserved: process.env.SDND_CLOUD_TCP_ONLY !== "1",
         checks: [
-          "legacy homebrew and Martial Points enrollment",
-          "explicit skill and points choice in ordinary chat without an action card",
+          "legacy campaign with linked rest rules and no enrollment",
+          "explicit skill choice in ordinary chat without an action card",
           "pending manual die faces preserve resources",
           "invalid chat-reported faces preserve the same request and resources",
-          "chat-reported d20 resumes same request and spends exactly once",
+          "chat-reported d20 resumes same request without spending resources",
         ],
       },
       null,
@@ -177,7 +164,7 @@ try {
     ),
   );
   console.log(
-    "PASS: sandboxed homebrew UI explicitly enrolled, awaited manual dice, and spent Martial Points exactly once with an isolated synthetic provider.",
+    "PASS: sandboxed homebrew UI awaited manual dice and resolved one skill check with an isolated synthetic provider.",
   );
 } catch (error) {
   if (page && !page.isClosed())

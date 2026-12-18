@@ -415,6 +415,9 @@ def cleanup_idle_delivery_fence(api):
 
 def dispatch(api, event_name, event, now):
     cfg, _ = config(api)
+    # Stop before creating even a manual command, repairing delivery or closing PRs.
+    if not cfg["production_enabled"]:
+        return {"status": "repository_dispatch_paused"}
     if event_name == "workflow_dispatch":
         inputs = event.get("inputs", {})
         lane = inputs.get("lane")

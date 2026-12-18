@@ -5,6 +5,8 @@ import { createHash } from 'node:crypto';
 import { enrichSourceActors, sourceSheetRows } from '../src/source-character.mjs';
 import { effectiveRecovery, normalizeHomebrew } from '../src/homebrew-rules.mjs';
 import { GameService } from '../src/game.mjs';
+import { encodeSourceFile } from '../src/campaign-import.mjs';
+import { quickTossProfile } from '../src/source-runtime.mjs';
 
 // Read-only regression against the actual owning source records. No campaign is
 // played, migrated in place, written, or rolled by these tests.
@@ -54,6 +56,49 @@ test('V basic attacks use exact sheet bonuses, actual sword custody and distinct
   assert.equal(actor.features.find(f=>f.id==='source-sneak-attack').automation,'reference');
 });
 
+function tossFixture(){
+  const state=enriched(),hero=state.character,path='trackers/csv/v/v-character.csv';
+  state.rules={homebrew:{preset:'campaign-homebrew'}};
+  state.sourceImport={archive:{source:{campaignId:'valenthia'},files:[encodeSourceFile(path,Buffer.from(readText(path)))]}};
+  const budget={action:1,bonus:1,reaction:1};
+  state.combat={order:[{id:hero.id}],index:0,round:1,budgets:{v:budget}};
+  const target={id:'spar',hp:{current:50,max:50,temp:0},conditions:[],resistances:['piercing']};
+  state.world.actors.push(target);
+  const game=Object.create(GameService.prototype),ctx={state,request:{command:{kind:'action'}}};
+  const perform=()=>game.playerAttack(ctx,'fixture',{attackId:'quick-toss',targetId:target.id});
+  // Deterministic hit, miss and critical fixtures. The production attack path
+  // still validates the source, custody and action budgets and applies damage.
+  const rolls=[];
+  game.attackRoll=()=>({actorId:hero.id,targetId:target.id,spec:{count:1,sides:4,flat:4,type:'piercing'},hit:true});
+  game.draw=(_ctx,_id,purpose,{count,sides,modifier})=>{
+    rolls.push([purpose,count,sides]);return {total:count*3+modifier};
+  };
+  game.maybeEndCombat=()=>{};
+  return {state,game,hero,budget,target,perform,rolls,pool:hero.resources.find(r=>r.id==='superiorityDice')};
+}
+for(const result of ['hit','miss','critical'])test('Quick Toss spends one bonus and one Fighter die on a '+result,()=>{
+  const {game,hero,pool,budget,perform,target,rolls}=tossFixture();
+  const before=structuredClone(hero.inventory),base=game.attackRoll;
+  game.attackRoll=()=>({...base(),hit:result!=='miss',critical:result==='critical'});
+  const outcome=perform(),count=result==='critical'?2:1;
+  assert.equal(outcome.maneuver,'Quick Toss');assert.equal(pool.current,3);
+  assert.deepEqual(rolls,result==='miss'?[]:[['damage',count,4],['quick-toss-damage',count,8]]);
+  assert.equal(target.hp.current,result==='miss'?50:result==='critical'?42:45);
+  assert.equal(budget.bonus,0);assert.equal(budget.action,1);assert.equal(budget.reaction,1);
+  assert.equal(budget.psychicBladeAttack,undefined);assert.deepEqual(hero.inventory,before);
+  assert.throws(perform,/bonus/i);assert.equal(pool.current,3);
+});
+test('Quick Toss fails closed before any roll without a die, available sword or matching source',()=>{
+  const {state,hero,pool,game,perform}=tossFixture();
+  game.attackRoll=()=>assert.fail('Invalid attack rolled');
+  assert.equal(quickTossProfile(state).longRange,60);
+  pool.current=0;assert.throws(perform,/Superiority/);pool.current=4;
+  hero.inventory.find(i=>i.channelForPsychicBlades).custody='stored';
+  assert.throws(perform,/sword/);assert.equal(pool.current,4);
+  state.sourceImport.archive.source.campaignId='other';assert.equal(quickTossProfile(state),undefined);
+  assert.throws(perform,/verified maneuver/);
+});
+
 test('inventory replays posted owning acquisitions/transfers once and keeps supply head ahead of historical notes', () => {
   const result=enriched(),v=result.character,cirren=result.party.find(a=>a.id==='cirren');
   assert.ok(!v.inventory.some(i=>i.name==='Boots of Elvenkind'));
@@ -83,6 +128,7 @@ test('current shared item pools have one mutable owner and helm retains actual a
   const result=enriched(),v=result.character,cirren=result.party[1];
   for (const id of ['sending-v-tamsin','sending-v-meret']) {
     const pool=v.resources.find(p=>p.id===id),item=v.inventory.find(i=>i.resourceId===id);
+    assert.equal(item.holder,v.name);
     assert.equal(pool.current,head.state.item_state[id].current);assert.equal(pool.sharedPairId,id);assert.equal(pool.recharge.mode,'full');assert.equal(item.localQuantity,1);assert.equal(item.quantity,1);assert.equal(item.custody,'carried');assert.equal(item.sourceCustody,head.state.item_state[id].custody);assert.equal(item.transferable,false);assert.equal(item.current,undefined);
   }
   const pool=cirren.resources.find(p=>p.id==='helm-teleportation'),item=cirren.inventory.find(i=>i.resourceId===pool.id);

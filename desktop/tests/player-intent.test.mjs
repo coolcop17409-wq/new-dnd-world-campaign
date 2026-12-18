@@ -87,11 +87,9 @@ test('ordinary chat never incurs an extraction round and malformed extraction ca
  await assert.rejects(resolveSemanticIntent({input:'I swing my Longsword at Nessa.',state,content,provider,model:'test',receipts}),e=>e.code==='INTENT_EXTRACTION_INCOMPLETE');
 });
 
-test('missing Martial Points remain a user-owned choice across plain chat replies',()=>{
+test('a legacy pool cannot create a points clarification',()=>{
  const {state,content}=fixture();state.character.homebrew={martialEnrolled:true};state.rules.homebrew.martialPoints=true;state.character.resources.push({id:'martialPoints',current:5});state.character.skills.push({id:'investigation',name:'Investigation',proficient:false,modifier:2});
- const pending=getIntentClarification('I use Martial Points on Investigation.',state,content);assert.deepEqual(pending.missingFields,['points']);
- const bound=resolveIntentClarification('2',state,content,pending);assert.equal(bound.command.actionId,'martial-exploit');assert.equal(bound.command.options.points,2);assert.equal(bound.clarification,null);assert.equal(bound.command.skillId,'investigation');
- assert.equal(resolveIntentClarification('yes',state,content,pending).command.kind,'chat');assert.deepEqual(resolveIntentClarification('yes',state,content,pending).clarification.missingFields,['points']);assert.equal(resolveIntentClarification('2 if necessary',state,content,pending),null);assert.equal(resolveIntentClarification('OOC: what does that do?',state,content,pending),null);assert.equal(resolveIntentClarification('6',state,content,pending).command.kind,'chat');
+ assert.equal(getIntentClarification('I use Martial Points on Investigation.',state,content),null);
 });
 test('clarification replies cannot smuggle question, quoted, negated or conditional authority',()=>{
  const {state,content}=fixture(),pending=getIntentClarification('I attack.',state,content);assert(pending);

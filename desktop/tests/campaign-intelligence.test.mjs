@@ -69,7 +69,7 @@ test('scoped owner excerpts require an exact compatible pin and preserve indepen
   state.rules.homebrewPin=homebrewRulePin(state.rules.homebrew);
   assert.equal(verifySelectedRules(state).dawnToLongRest,true);
   assert.equal(verifySelectedRules(state).speciesLongToShortRest,true);
-  assert.equal(verifySelectedRules(state).martialPoints,false);
+  assert.equal(verifySelectedRules(state).martialPoints,undefined);
   state.rules.homebrewPin.sha256='0'.repeat(64);
   assert.throws(()=>verifySelectedRules(state),{code:'RULESET_CHANGED'});
 });

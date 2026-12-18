@@ -8,6 +8,10 @@
 
 [Download the city pack](https://github.com/coolcop17409-wq/new-dnd-world-campaign/raw/refs/heads/main/atlas/city-maps.zip) for the 34 original maps with transparent PNGs, layered SVGs and editable JSON. The [illustrated index](cities/index.jpg) shows the entire collection. Place an overlay directly over its base at the original pixel size. The street plans have no surveyed scale.
 
+## Recover the world overlays offline
+
+If the original Library links are inaccessible, use the checked-in [layered SVG](overlays/world.svg) and [transparent PNG](overlays/world.png). From the repository root run `python3 -B automation/atlas_package.py --world-preview world-preview.html` to verify the registered edition and create a portable preview with both downloads. Use a new filename. The preview embeds the existing world artwork, requires no connection and never publishes anything. This does not recover historical Library versions or change their identities.
+
 ## Desktop integration
 
 Choose one download mode per install.

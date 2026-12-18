@@ -1,6 +1,6 @@
 /** UI selection only. The runtime remains authoritative for mechanics and recovery. */
 export const homebrewKeys = [
-  "martialPoints", "restRecovery", "revival",
+  "restRecovery", "revival",
 ] as const;
 export type HomebrewKey = (typeof homebrewKeys)[number];
 export type HomebrewSelection = Record<HomebrewKey, boolean> & {

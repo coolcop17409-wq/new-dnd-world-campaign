@@ -1,7 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {inventoryGroups,spellGroups,featureGroups,actionGroups,actionSections} from '../src/renderer/sheet.ts';
+import {inventoryGroups,spellGroups,featureGroups,actionGroups,actionSections,custodyNotice} from '../src/renderer/sheet.ts';
 import {discoveries,related} from '../src/renderer/discoveries.ts';
+
+test('one carried Sending Stone and its distant match share a pool without a false custody warning',()=>{
+ for(const other of ['Tamsin','Meret']){
+  const id='sending-v-'+other.toLowerCase();
+  const item={sharedPairId:id,resourceId:id,quantity:1,localQuantity:1,transferable:false,custody:'carried',sourceCustody:'one V, one '+other+', shared pair',holder:'old recharge journal'};
+  assert.equal(custodyNotice(item),'V carries one stone. '+other+' holds its match. They share one charge.');
+  assert.equal(custodyNotice({...item,custodyUncertain:true}),'Check custody');
+  assert.equal(custodyNotice({...item,sourceCustody:'unknown'}),'Transfer unavailable');
+  assert.equal(custodyNotice({...item,resourceId:'unrelated'}),'Transfer unavailable');
+ }
+ assert.equal(custodyNotice({transferable:false}),'Transfer unavailable');
+ assert.equal(custodyNotice({}),'');
+});
 
 test('equipment precedes named containers and each physical stack occurs once',()=>{
  const inventory=[{id:'bag',name:'Satchel'},{id:'one',name:'Ink',containerId:'bag'},{id:'two',name:'Ink',container:'pack'},{id:'three',name:'Ring',equipped:true,container:'bag'}];

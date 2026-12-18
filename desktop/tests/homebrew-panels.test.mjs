@@ -12,21 +12,21 @@ test("source import review renders pinned coverage and disclosed party fields wi
   const html = renderToStaticMarkup(React.createElement(SourceImportReview, { preview: {
     campaignName: "Valenthia", repository: "owner/repository", sourceCommit: "a".repeat(40), sourceRevision: 42,
     checkpoint: "checkpoint-42", pauseText: "V’s decision remains pending.",
-    party: [{ id: "v", name: "V", hp: { current: 21, max: 34 }, resources: [{ name: "Martial Points", current: 3, max: 6 }], privatePlans: "SECRET_PARTY_PLAN" }],
+    party: [{ id: "v", name: "V", hp: { current: 21, max: 34 }, resources: [{ name: "Superiority Dice", current: 3, max: 6 }], privatePlans: "SECRET_PARTY_PLAN" }],
     coverage: [{ domain: "Inventory", status: "preserved", detail: "Owning records and references retained." }],
     private: { scene: "SECRET_FUTURE_ENCOUNTER" }, scene: { pending: "SECRET_PENDING_TEXT" }, canImport: true, canPlay: false,
   }, busy: false, onConfirm() {}, onCancel() {} }));
   assert.match(html, /checkpoint-42/);
-  assert.match(html, /Martial Points: 3\/6/);
+  assert.match(html, /Superiority Dice: 3\/6/);
   assert.match(html, /Owning records and references retained/);
   assert.match(html, /Play remains held/);
   assert.doesNotMatch(html, /SECRET_/);
 });
-test("homebrew controls use canonical labels and mechanics, with distinct explicit enrollment", () => {
+test("homebrew controls use canonical labels and mechanics, without legacy enrollment", () => {
   const html = renderToStaticMarkup(React.createElement(HomebrewRulesSelector, { definitions: HOME_BREW_DEFINITIONS, value: normalizeHomebrew({ preset: "campaign-homebrew" }), onChange() {}, enrollment: false, onEnrollment() {} }));
   for (const definition of HOME_BREW_DEFINITIONS) assert.ok(html.includes(definition.label.replaceAll("&", "&amp;")));
-  assert.match(html, /Enroll this character in Martial Points/);
-  assert.equal((html.match(/checked=""/g) || []).length, 4, "Master and three homebrew options selected; enrollment stays unchecked");
+  assert.doesNotMatch(html, /Martial Points|enroll/i);
+  assert.equal((html.match(/checked=""/g) || []).length, 3, "Master and both homebrew options selected");
 });
 test("overnight controls retain motionless choice and explicit multiclass recovery at the threshold", () => {
   const html = renderToStaticMarkup(React.createElement(HomebrewRestChoices, {

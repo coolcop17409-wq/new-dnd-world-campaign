@@ -1,10 +1,16 @@
 import {MAX_WAV,ENGINES} from './dictation.mjs';
 import path from 'node:path';
 export const UI_ORIGIN = 'sdnd://app';
-export const METHODS = new Set(['imageDiagnostics','audioStatus','setSpeech','installSpeech','cancelSpeechInstall','permitAudioInput','startDictation','finishDictation','retryDictation','cancelDictation','bootstrap','previewCharacter','previewHomebrew','applyHomebrew','previewSourceImport','confirmSourceImport','createCampaign','openCampaign','submit','retry','editUnstartedRequest','saveNote','removeNote','journalPage','savePreferences','searchTranscript','addPortrait','exportDiagnostics','exportCampaign','deleteCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','setReasoning','refreshWorld','adoptWorld','refreshVisuals','loadAtlasImage','atlasLayers','openVisualSource','manageUsage','checkContent','adoptContent']);
+export const METHODS = new Set(['imageDiagnostics','audioStatus','setSpeech','installSpeech','cancelSpeechInstall','permitAudioInput','startDictation','finishDictation','retryDictation','cancelDictation','bootstrap','previewCharacter','previewHomebrew','applyHomebrew','previewSourceImport','confirmSourceImport','createCampaign','openCampaign','submit','retry','editUnstartedRequest','saveNote','removeNote','journalPage','savePreferences','searchTranscript','addPortrait','exportDiagnostics','exportCampaign','deleteCampaign','importCampaign','chooseSaveFolder','openSaveFolder','connect','disconnect','cancel','models','setModel','setReasoning','refreshWorld','adoptWorld','refreshVisuals','loadAtlasImage','atlasLayers','openVisualSource','manageUsage','checkContent','adoptContent','worldJobStatus','setWorldJobs','checkWorldJobs']);
 export function checkIPC(senderURL,method,args){
   if (!String(senderURL).startsWith(`${UI_ORIGIN}/`)) throw Object.assign(new Error('Untrusted application frame'),{code:'UNTRUSTED_FRAME'});
   if (!METHODS.has(method)) throw Object.assign(new Error('Unknown application command'),{code:'INVALID_COMMAND'});
+  if(['worldJobStatus','setWorldJobs','checkWorldJobs'].includes(method)){
+    requireText(args?.campaignId,'campaign',100);
+    const keys=['campaignId',...(method==='worldJobStatus'?[]:['revision']),...(method==='setWorldJobs'?['enabled']:[])];
+    if(Object.keys(args).some(k=>!keys.includes(k))||keys.includes('revision')&&(!Number.isSafeInteger(args.revision)||args.revision<0)||
+       keys.includes('enabled')&&typeof args.enabled!=='boolean')throw Error('Invalid world review options.');
+  }
   if (args !== undefined && (!args || typeof args !== 'object' || Array.isArray(args))) throw new Error('Expected command arguments');
   if(method==='finishDictation'||method==='retryDictation'){
     if(!(args?.wav instanceof Uint8Array)||args.wav.byteLength<44||args.wav.byteLength>MAX_WAV||args.wav.buffer.byteLength!==args.wav.byteLength)

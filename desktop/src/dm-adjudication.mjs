@@ -4,6 +4,7 @@ import {currentStop,validateJourneyOutcome} from './journey-evidence.mjs';
 import {accountOutdoorWait,tiredRoll} from './travel-exposure.mjs';
 import {planTravel,sameDayReturn} from './travel-days.mjs';
 import {resolveMarketPurchase,quoteVersion} from './market-purchase.mjs';
+import {marketEvent,marketQuote,resolveLocalMarket} from './local-markets.mjs';
 import {spellRules,checkSpellBudget,checkSpellSource,checkSpellCost,checkSpellEffects} from './spell-integrity.mjs';
 import {aware,canHear,canSpeak} from './knowledge-boundaries.mjs';
 import {applyOpening,recordReturn,arriveOpening,discloseThread} from './opening-play.mjs';
@@ -20,7 +21,7 @@ import {sourceDomainsDue} from './source-domain-tools.mjs';
 import {storageIndex,clearStorage,limitOf} from "./storage.mjs";
 import { createHash, randomInt } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
-import {normalizeHomebrew} from './homebrew-rules.mjs';
+import {activeResource} from './homebrew-rules.mjs';
 
 const copy = value => structuredClone(value);
 const text = (value, max = 4000) => typeof value === 'string' && value.trim().length > 0 && value.length <= max;
@@ -204,6 +205,7 @@ async function fiction(service, ctx, args) {
   if(ctx.modern&&event.kind==='journey')return continueJourney(service,ctx,args,event,{keys,authorize,record});
   if(ctx.modern&&event.kind==='defer_story')return deferStory(ctx,args,event,{keys,text,need,integer,record});
   if(event.kind==='market_purchase')return resolveMarketPurchase(service,ctx,args,event,{keys,need,integer,actorById,awake,present,authorize,record});
+  if(marketEvent(event.kind))return resolveLocalMarket(service,ctx,args,event,{keys,need,text,integer,safeId,actorById,awake,present,record,authorize,money,setMoney});
   if(isLivingEvent(event.kind)) {
     return resolveLiving(service,ctx,args,event,{need,keys,text,safeId,integer,actorById,awake,remember,record,provenance,authorize,money,setMoney});
   }
@@ -250,7 +252,7 @@ async function fiction(service, ctx, args) {
     for (const field of ['ac', 'speed']) if (event[field] != null) need(actor[field] === null && integer(event[field], 0, field === 'ac' ? 50 : 1000), `Cannot overwrite known ${field}.`);
     if (event.abilities) { keys(event.abilities, ['str', 'dex', 'con', 'int', 'wis', 'cha']); need(Object.keys(actor.abilities).length === 0 && Object.values(event.abilities).every(value => integer(value, 1, 30)), 'Abilities must be sourced and cannot overwrite known values.'); }
     for (const field of ['skills', 'saves', 'attacks', 'spells', 'features', 'resources']) if (event[field] != null) need(actor[field].length === 0 && Array.isArray(event[field]) && event[field].length <= 100 && event[field].every(row => row && safeId(row.id)), `Invalid or previously established ${field}.`);
-    if (event.resources) need(event.resources.every(row => integer(row.max, 0, 1000) && integer(row.current, 0, row.max)) && new Set(event.resources.map(row => row.id)).size === event.resources.length, 'Invalid resource pools.');
+    if (event.resources) need(event.resources.every(row => activeResource(row) && integer(row.max, 0, 1000) && integer(row.current, 0, row.max)) && new Set(event.resources.map(row => row.id)).size === event.resources.length, 'Invalid resource pools.');
     if (event.currency != null) { keys(event.currency, ['gp', 'sp', 'cp'], ['gp', 'sp', 'cp']); need(actor.currency === null && Object.values(event.currency).every(value => integer(value, 0, 10000000)), 'Known money cannot be replaced or replenished.'); }
     for (const field of fields) if (event[field] != null) actor[field] = copy(event[field]);
     if (actor.hp) actor.hp.temp ??= 0;
@@ -259,6 +261,7 @@ async function fiction(service, ctx, args) {
     return record(ctx, args, { kind: 'actor_stats', actorId: actor.id, statsComplete: actor.statsComplete, summary: 'Previously unknown local NPC mechanics established from verified sources.' }, 'actor_stats', { privateToDM: true, preparationOnly: true });
   }
   if (event.kind === 'item') {
+    need(!state.world.localMarkets?.some(m=>m.lots.some(l=>l.id===event.id)),'This piece already has market custody or a prior title record.');
     keys(event, [...common, 'id', 'name', 'description', 'locationId', 'quantity', 'ownerId', 'privateDescription', 'localFiction'], ['id', 'name', 'description', 'locationId', 'quantity', 'localFiction']);
     need(safeId(event.id) && text(event.name, 200) && text(event.description, 5000) && integer(event.quantity, 1, 10000) && event.localFiction === true, 'Invalid local object.');
     need(!list(state.world.objects).some(row => row.id === event.id) && !actors(state).some(actor => list(actor.inventory).some(item => item.id === event.id)), 'Object identity already exists.');
@@ -385,6 +388,8 @@ async function fiction(service, ctx, args) {
     if (event.agreement) (state.world.localAgreements ||= {})[`${from.id}:${event.agreement.kind}`] = { ...copy(event.agreement), withId: to.id, at: copy(state.clock), sourceLocationId: currentLocation(state), provenance: provenance(ctx, args) };
     const version=quoteVersion(state.campaignDomains,event.agreement);
     if (version) state.world.localAgreements[from.id+':trade'].version=version;
+    const localRevision=marketQuote(state,from.id,event.agreement);
+    if(localRevision!==undefined)state.world.localAgreements[from.id+':trade'].marketRevision=localRevision;
     return record(ctx, args, { kind: 'relationship', fromId: from.id, toId: to.id, disposition: event.disposition, ...(event.agreement ? { agreement: copy(event.agreement) } : {}) }, 'relationship', { privateToDM: !event.public });
   }
   if (event.kind === 'travel') {
@@ -420,7 +425,7 @@ async function fiction(service, ctx, args) {
     const options=route?.journey||event.journey;
     const plan=options?planTravel(state,options,event.minutes,event.actorIds):null;
     if(replayingLegacy(ctx)&&ctx.modern&&event.minutes){
-      const stop=state.world.schemes.filter(s=>s.resolver==='living-world'&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
+      const stop=state.world.schemes.filter(s=>['living-world','local-market'].includes(s.resolver)&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
       if(stop)fail('An independent review is due in '+Math.max(0,stop.nextDue-clockValue(state.clock))+' minutes. Advance to its cursor, review, then use only the remaining journey time.','SCHEME_REVIEW_REQUIRED');
     }
     const returning=plan&&!(ctx.reviewAttempt?.replay&&ctx.reviewAttempt.failureCode)&&sameDayReturn(state,{from:event.fromId,to:event.toId,
@@ -450,7 +455,7 @@ async function fiction(service, ctx, args) {
     assertClockAdvance(state,event.minutes,ctx);
     await authorize(service, ctx, args, 'time', 'Advance actual fictional time through the described activity.', event);
     if(replayingLegacy(ctx)&&ctx.modern){
-      const stop=state.world.schemes.filter(s=>['open-dm','living-world'].includes(s.resolver)&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue>=clockValue(state.clock)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
+      const stop=state.world.schemes.filter(s=>['open-dm','living-world','local-market'].includes(s.resolver)&&s.status!=='resolved'&&integer(s.nextDue)&&s.nextDue>=clockValue(state.clock)&&s.nextDue<clockValue(state.clock)+event.minutes).sort((a,b)=>a.nextDue-b.nextDue)[0];
       if(stop)fail('A local plan falls due in '+(stop.nextDue-clockValue(state.clock))+' minutes. Advance only to that point, resolve it, then stop if a choice is reachable.','SCHEME_REVIEW_REQUIRED');
     }
     const stop=ctx.modern&&state.world.journey?accountOutdoorWait(state,event.minutes,event.shelterFactId):null;
@@ -663,7 +668,7 @@ async function effects(service, ctx, args) {
       const pool = actor.resources.find(row => row.id === effect.resourceId);
       need(pool && integer(effect.before, 0, pool.max) && pool.current === effect.before && integer(effect.delta, -1000, 1000) && effect.delta !== 0 && integer(pool.current + effect.delta, 0, pool.max), 'Resource before-value, amount or capacity is invalid.', 'STALE_RESOURCE');
       need(effect.resourceId !== 'hitDice' && !/^hitDice:/.test(effect.resourceId), 'Use the verified rest/Hit Die resolver to preserve class pools.');
-      if(effect.resourceId==='martialPoints')need(normalizeHomebrew(state.rules.homebrew).martialPoints&&actor.homebrew?.martialEnrolled===true,'Martial Points must be enabled and this actor enrolled before changing that pool.');
+      need(activeResource(pool),'This archived resource is unavailable for play.');
       if (effect.delta < 0 && typeof service.spend === 'function') service.spend(actor, pool.id, -effect.delta, state); else pool.current=resourceDelta(pool,effect.delta).current;
       results.push({ kind: 'resource', actorId: actor.id, resourceId: pool.id, before: effect.before, after: pool.current });
     } else if (effect.kind === 'hp') {

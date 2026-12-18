@@ -90,6 +90,9 @@ try {
   await mapChoice.selectOption('github-atlas-world');
   await page.locator('.atlas-overlay path').first().waitFor();
   assert.equal(await page.locator('.atlas-overlay path').count(),31);
+  assert.ok(await page.getByRole('checkbox',{name:'Place names'}).isChecked());
+  const labels=page.locator('.atlas-overlay .atlas-name');
+  assert.ok(await labels.count()>1,'Known world locations have labels at the initial zoom.');
   await page.getByLabel('Coasts',{exact:true}).check();
   assert.equal(await page.locator('.atlas-overlay path').count(),34);
   await mapChoice.selectOption(orsavenOption);

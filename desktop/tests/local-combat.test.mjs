@@ -10,15 +10,15 @@ import {loadBundledContent} from '../src/content.mjs';
 import {LOCAL_COMBAT_TOOL,END_LOCAL_COMBAT_TOOL,startLocalEncounter,endLocalEncounter} from '../src/local-combat.mjs';
 import {executeDMAdjudication} from '../src/dm-adjudication.mjs';
 import {validateOpenToolArguments} from '../src/open-dm.mjs';
-import {prepareSourceImport} from '../src/campaign-import.mjs';
+import {prepareSourceImport,sourceCampaignView,validateSourceState} from '../src/campaign-import.mjs';
 import {sourceFixture} from './fixtures/source-import-fixture.mjs';
 
 // Actual local mechanics and crypto dice with explicitly synthetic actor/stat
 // fixtures. The permission callback is synthetic; no live campaign is touched.
-function fixture(t,{delegateDice=true,imported=false}={}){
+function fixture(t,{delegateDice=true,imported=false,configure=null}={}){
  const directory=mkdtempSync(join(tmpdir(),'solo-local-combat-')),store=new CampaignStore(directory),content=loadBundledContent();
  const service=new GameService({store,content,model:'synthetic'});let id;
- if(imported){const archive=sourceFixture(),state=prepareSourceImport(archive,{reviewedDigest:archive.manifestSha256});state.authority.delegateDice=delegateDice;store.create(state);id=state.id;}
+ if(imported){const archive=sourceFixture({configure}),state=prepareSourceImport(archive,{reviewedDigest:archive.manifestSha256});state.authority.delegateDice=delegateDice;store.create(state);id=state.id;}
  else id=service.createCampaign({name:'Local combat test',characterName:'Ari',starterId:'fighter',delegateDice}).id;
  const state=store.load(id),hero=state.character;state.scene.approximate=true;
  for(const [actorId,name]of [['local-foe','Sparring opponent'],['local-friend','Sparring ally']]){
@@ -219,4 +219,68 @@ test('Known positions include the visible practice partner at row zero and withh
  state.scene.markers.push({id:'unseen-local',name:'Undisclosed visitor',x:120,y:0,visible:true});
  assert.deepEqual(project().markers.map(m=>m.id),[hero.id]);
  assert.equal(state.scene.markers.length,3);
+});
+
+function importedNest(t,delegateDice=true){
+ const f=fixture(t,{imported:true,delegateDice,configure({state}){
+   for(const n of [1,2,3]){
+     const id='nest-'+n;
+     state.actors[id]={name:'Giant Spider '+n,controller:'dm',hp:{current:20,max:26},ac:14,resources:{},
+       statblock_source:'MM (2014) p.328, source pinned in SCENE_CACHE.md',web:'ready'};
+     state.scene.present.push(id);state.positions[id]={x:n*5,y:5,z:n===3?10:0};
+   }
+ }});
+ const {state}=f.ctx;
+ state.scene.approximate=false;state.character.classLevels={barbarian:7};
+ f.args.triggerKind='player';f.args.triggerActorId=f.hero.id;f.args.participants.splice(1);
+ for(const n of [1,2,3]){
+   const id='nest-'+n,a=state.world.actors.find(row=>row.id===id);
+   state.known.actors.push({id,name:a.name});
+   state.scene.markers.push({id,...state.liveState.positions[id],visible:true});
+   f.args.participants.push({actorId:id,side:'hostile',x:2+n,y:1});
+ }
+ return f;
+}
+
+test('pinned imported spiders enter initiative without a sheet rewrite, attack or resource spend',async t=>{
+ const f=importedNest(t),{state}=f.ctx,before=structuredClone(state);
+ const result=await startLocalEncounter(f.service,f.ctx,f.args);
+ assert.equal(f.reviews.length,1);assert.equal(result.noAttackResolved,true);
+ assert.equal(f.ctx.evidence.rolls.length,2);
+ const [hero,group]=f.ctx.evidence.rolls;
+ assert.equal(hero.mode,'advantage');assert.equal(hero.faces.length,2);
+ assert.equal(group.modifier,3);
+ assert.equal(result.order.length,4);
+ for(const foe of state.world.actors.filter(a=>a.id.startsWith('nest-'))){
+   assert.equal(result.order.find(o=>o.id===foe.id).initiative,group.total);
+   assert.equal(foe.hp.current,20);assert.equal(foe.speed,30);assert.equal(foe.abilities.dex,16);
+   assert.ok(foe.features.some(f=>f.name==='Web'));assert.equal(foe.resources[0].current,1);
+   assert.ok(foe.sourceReferences.some(r=>r.key==='monsters/giant-spider'));
+ }
+ assert.deepEqual(state.liveState,before.liveState);assert.deepEqual(state.character.resources,before.character.resources);
+ assert.deepEqual(state.clock,before.clock);
+ validateSourceState(state);
+ const view=sourceCampaignView(state);
+ assert.equal(view.scene.markers.find(m=>m.id==='nest-3').z,10);
+ assert.ok(view.scene.markers.every(m=>m.name));
+ assert.equal(view.combat.order.length,4);
+ assert.equal(view.combat.currentActorId,result.currentActorId);
+ assert.doesNotMatch(JSON.stringify(view.combat),/monsters|statblock|abilities|armor/);
+});
+
+test('missing provenance, hidden actors, authority refusals and manual dice leave no partial imported stats',async t=>{
+ const f=importedNest(t,false),{state}=f.ctx;
+ const foe=state.world.actors.find(a=>a.id==='nest-2');
+ const reject=async pattern=>{
+   const snapshot=structuredClone(state);
+   await assert.rejects(startLocalEncounter(f.service,f.ctx,f.args),pattern);
+   assert.deepEqual(state,snapshot);assert.equal(f.ctx.evidence.rolls.length,0);
+ };
+ foe.ac=16;await reject(/do not guess unknown/);foe.ac=14;
+ const original=state.liveState.actors[foe.id],pin=original.statblock_source;
+ original.statblock_source='unknown';await reject(/do not guess unknown/);original.statblock_source=pin;
+ const hidden=state.known.actors.pop();await reject(/Disclose/);state.known.actors.push(hidden);
+ await reject({code:'PLAYER_ROLL_REQUIRED'});
+ f.service.authorizeDMOperation=async()=>{throw Error('No authority')};
+ await reject(/No authority/);
 });

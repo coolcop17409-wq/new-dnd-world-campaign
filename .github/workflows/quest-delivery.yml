@@ -38,11 +38,12 @@ jobs:
   review:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Exercise synthetic delivery transitions
         run: python3 -m unittest automation.test_quest_delivery -v
       - name: Validate shared adventure pins and draft dependencies
@@ -53,10 +54,5 @@ jobs:
           python3 -m automation.geographic_scope --write --scope geo.polity.ilvaran
       - name: Validate draft preparation isolation
         run: python3 -m unittest automation.test_campaign_preparation -v
-      - name: Replay accepted evidence and check coverage
-        run: python3 -m automation.quest_delivery --incremental --write --actions --report
-      - name: Summarize the current region for the quest worker
-        run: cat runtime/QUEST_DELIVERY.md >> "$GITHUB_STEP_SUMMARY"
-      - name: Publish the derived queue if the checked main head is still current
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        run: python3 automation/publish_generated.py runtime/QUEST_DELIVERY.md runtime/QUEST_DELIVERY_CACHE.json runtime/GEOGRAPHIC_SCOPE.json
+      - name: Verify complete replay against the incremental cache
+        run: python3 -m automation.quest_delivery --verify-cache --incremental > "$RUNNER_TEMP/quest-review.md"

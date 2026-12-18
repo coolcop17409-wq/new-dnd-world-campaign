@@ -38,7 +38,7 @@ function fixedSequence(multi,attacks){
   if(order.length===(/makes two /i.test(multi.desc)?2:3))return order;
 }
 
-function instance(sheet,ref,id,locationId,number){
+export function creatureInstance(sheet,ref,id,locationId,number){
   const {row:r,reference}=sheet;
   const scores=Object.fromEntries(abilities.map(k=>[k.slice(0,3),r[k]]));
   const trained=r.proficiencies.map(p=>({id:p.proficiency.index,modifier:p.value}));
@@ -123,7 +123,7 @@ export function materializeRegional(state,t,retry=null){
     for(let n=1;n<=a.count;n++){
       const id='road-'+t.id+'-'+t.days.length+'-'+(actors.length+1);
       need(![state.character,...state.party,...state.world.actors].some(actor=>actor.id===id),'Regional identity already in use.');
-      actors.push(instance(sources[i],a.ref,id,locationId,a.count>1?n:0));
+      actors.push(creatureInstance(sources[i],a.ref,id,locationId,a.count>1?n:0));
     }
   }
   r.binding={status:'ready',actorIds:actors.map(a=>a.id),rosterDigest:digest,

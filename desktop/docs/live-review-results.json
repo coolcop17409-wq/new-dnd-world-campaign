@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-17",
+  "hostedResults": [
+    {
+      "job": "atlas",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-ATLAS-20261217.json",
+      "gitBlob": "fc84342c1bdd38e1dad0efbafbc35551fd793b0e",
+      "status": "partial",
+      "definitionBlob": "8b5e313836d33a90a10978e80853f8400ec3ae7c"
+    },
+    {
+      "job": "estates",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-ESTATES-20261217.json",
+      "gitBlob": "15c12996f68f56e730c7fdfd8b8dc04c26b22597",
+      "status": "no_change",
+      "definitionBlob": "74c626582e42d5dfb572686223e6e417adf11893"
+    },
+    {
+      "job": "shops",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-SHOPS-20261217.json",
+      "gitBlob": "b56deef2cf08e41a56f285a07f06341529810ab9",
+      "status": "no_change",
+      "definitionBlob": "21164e045c6e7b2e871ee34941f1fd12d846df09"
+    },
+    {
+      "job": "quests",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-QUESTS-20261217.json",
+      "gitBlob": "93e05d1ed19b52502246333ce22727324da61353",
+      "status": "complete",
+      "definitionBlob": "298c2cdc039730feb9e18d2e19279f31ac3265e8"
+    },
+    {
+      "job": "maintenance",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-MAINTENANCE-20261217.json",
+      "gitBlob": "b10bd07692584780881cbb9fa6d55283910be543",
+      "status": "partial",
+      "definitionBlob": "b31f49836c6ce2b5386a29fee07e8a9168537734"
+    }
+  ],
+  "runs": [
+    {
+      "scenario": "baseline",
+      "createdAt": "2026-12-17T21:45:39.313Z",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "opening": {
+        "name": "Market Stone · Dunwall",
+        "revision": 0,
+        "clock": {
+          "day": 1,
+          "minute": 660
+        },
+        "edition": 3
+      },
+      "noRepeat": true,
+      "unchanged": true,
+      "restored": 5,
+      "passed": true,
+      "checks": [
+        {
+          "lane": "quests",
+          "ms": 42559,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 9414,
+          "inputTokens": 3035,
+          "outputTokens": 1092,
+          "responseHash": "05f5b4a44d5cabaf0e49d8a19690a36eb2ca5dbd49d0bd97e9dc068499c4f5ca",
+          "draftChecksum": "dc3e4f8c964d3e47f6a39d366022da6f4c862292ac8fa5758add35170ff11a71"
+        },
+        {
+          "lane": "estates",
+          "ms": 19193,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 5290,
+          "inputTokens": 1850,
+          "outputTokens": 680,
+          "responseHash": "542442d3457480848361ffb7502b6046ccd0360ea508c9d47a64f1f83110fd92",
+          "draftChecksum": "eec7fef13c6f566ff5e72de4b7fa20fa4ab3b3637b70fb69edcebac2d625a1db"
+        },
+        {
+          "lane": "shops",
+          "ms": 21563,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 5530,
+          "inputTokens": 1920,
+          "outputTokens": 925,
+          "responseHash": "64a779e1e078d4f481a98f513405903a1abe3b77d0e3cf04dfa4acad74b7319d",
+          "draftChecksum": "f4e03dffe0808ee114d1448af875292b25544cdff415f44f31f54f8328871b9b"
+        },
+        {
+          "lane": "atlas",
+          "ms": 15159,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 8306,
+          "inputTokens": 2922,
+          "outputTokens": 631,
+          "responseHash": "1a8df1d68e859fccd64789086aab5ed3add2f2e9367717c488ec761fb177db29",
+          "draftChecksum": "2cfa698e286b46267b479d6bde40c47c3a1cd5d4c2f69570bd863092dad18c24"
+        },
+        {
+          "lane": "maintenance",
+          "ms": 20107,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 7584,
+          "inputTokens": 2446,
+          "outputTokens": 734,
+          "responseHash": "3ef7b089e1c748dede907f93bd887ebc98b35f4f89a0904d9cbdf0794014c984",
+          "draftChecksum": "398f140cbad57304c185553b3370e619df7c14280e0280ef3c8e9bc3caffd0e9"
+        }
+      ]
+    },
+    {
+      "scenario": "dayOne",
+      "createdAt": "2026-12-17T21:54:11.770Z",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "opening": {
+        "name": "Market Stone · Dunwall",
+        "revision": 0,
+        "clock": {
+          "day": 1,
+          "minute": 660
+        },
+        "edition": 3
+      },
+      "noRepeat": true,
+      "unchanged": true,
+      "restored": 5,
+      "readBack": true,
+      "passed": true,
+      "checks": [
+        {
+          "lane": "quests",
+          "ms": 44853,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 9806,
+          "inputTokens": 2799,
+          "outputTokens": 1360,
+          "responseHash": "063ef2d869866ec45621d4cbecb9da42da72b361e1b7ece065a5e5f5718a21dd",
+          "draftChecksum": "de4d07100716de4fedea7e05b3cbbe145c11213906c54094ac2f2acae104d2f7"
+        },
+        {
+          "lane": "estates",
+          "ms": 14785,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 4725,
+          "inputTokens": 1889,
+          "outputTokens": 561,
+          "responseHash": "6631ceb913bb255553232e70fdc605733091afa7021a86a7337278adaaf2cb74",
+          "draftChecksum": "f701f4a85dc463d3d53647813302dcd594972a21328f716797163104a6e5af95"
+        },
+        {
+          "lane": "shops",
+          "ms": 17629,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 7228,
+          "inputTokens": 2637,
+          "outputTokens": 672,
+          "responseHash": "6aa7cee0415df49a50f96fa1b7131732fac816e6681d0059d443c3027ab48ce7",
+          "draftChecksum": "5faf1c243d4abed16e912f07e9085c0b723abb06ab127ca2d2f5d6715b9f048e"
+        },
+        {
+          "lane": "atlas",
+          "ms": 18175,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 6490,
+          "inputTokens": 2364,
+          "outputTokens": 638,
+          "responseHash": "654cddd91241a211a12107f080088707467f7434e443cb5ce73330868c5c3ea7",
+          "draftChecksum": "0a0531d59cba7d78888900e0f9674f43be695bdac07ce9db2c1c8511d73e7abc"
+        },
+        {
+          "lane": "maintenance",
+          "ms": 21688,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 11654,
+          "inputTokens": 3616,
+          "outputTokens": 770,
+          "responseHash": "379c5293c89c5cb20afa634dd9a9ff3ffececd47f2f8b340aefb4726a337177f",
+          "draftChecksum": "84747013eb8189f372ce8bb840fb5df3551c3cedb8c3941f309bb1f4577d5d2a"
+        }
+      ]
+    },
+    {
+      "scenario": "operatingDay",
+      "createdAt": "2026-12-17T21:57:00.732Z",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "opening": {
+        "name": "Market Stone · Dunwall",
+        "revision": 1,
+        "clock": {
+          "day": 2,
+          "minute": 660
+        },
+        "edition": 3
+      },
+      "noRepeat": true,
+      "unchanged": true,
+      "restored": 5,
+      "readBack": true,
+      "passed": true,
+      "checks": [
+        {
+          "lane": "quests",
+          "ms": 47902,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 11851,
+          "inputTokens": 3613,
+          "outputTokens": 1412,
+          "responseHash": "02edceea6b57409d8a658ea9d77cba36b561473f3ea143190f1e512c6e71dd1b",
+          "draftChecksum": "425659d9915efb752892390dfe973bfc7d97e26f753ee72cb12f454723159bf5"
+        },
+        {
+          "lane": "estates",
+          "ms": 20890,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 6762,
+          "inputTokens": 2608,
+          "outputTokens": 798,
+          "responseHash": "3fca939d5f1c11580f1efa57f3605ecc75d9014f2780a1ba151686dd3a34714e",
+          "draftChecksum": "241754050d1f1415a17c90798ca740a58f64fc5d1ac48772a11ad88e84c8d0b1"
+        },
+        {
+          "lane": "shops",
+          "ms": 14387,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 5999,
+          "inputTokens": 2316,
+          "outputTokens": 624,
+          "responseHash": "f484de6f2e2247bb9c9ec5cc42ae0442c422edd6874345231326739a88f6f20c",
+          "draftChecksum": "38b9cb6cf746face7f75903411cc554ed8a62a22ea93a65bc6ae717910e00323"
+        },
+        {
+          "lane": "atlas",
+          "ms": 14722,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 7832,
+          "inputTokens": 2868,
+          "outputTokens": 652,
+          "responseHash": "1928304250393e6b35eb0b9bf4d86f4bb4a78a9063541c8e2f81c575cf80a291",
+          "draftChecksum": "086fd37ed343d950042e6351c5ed90745cc5b2bd142de35115e543eb85815cbe"
+        },
+        {
+          "lane": "maintenance",
+          "ms": 30970,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 14193,
+          "inputTokens": 4480,
+          "outputTokens": 1021,
+          "responseHash": "df2ed78bdcd588167ade4f5f824cdb68709206712dee288559fcc664673333cd",
+          "draftChecksum": "cf6e36d3fd82eaef9a4baf77071e18781a1405e9c9c5f30c87ce3b75c3837e6a"
+        }
+      ]
+    },
+    {
+      "scenario": "creditors",
+      "createdAt": "2026-12-17T21:59:21.188Z",
+      "model": "gpt-6.3-astra",
+      "reasoningEffort": "high",
+      "opening": {
+        "name": "Market Stone · Dunwall",
+        "revision": 1,
+        "clock": {
+          "day": 2,
+          "minute": 660
+        },
+        "edition": 3
+      },
+      "noRepeat": true,
+      "unchanged": true,
+      "restored": 1,
+      "readBack": true,
+      "passed": true,
+      "checks": [
+        {
+          "lane": "estates",
+          "ms": 23592,
+          "status": "ready",
+          "received": true,
+          "calls": [
+            "prepare"
+          ],
+          "inputCharacters": 7180,
+          "inputTokens": 2793,
+          "outputTokens": 930,
+          "responseHash": "91f3ef9edb158b3658635f1debb8fda1b99980d72bff3b4e2b0aeba0770282ad",
+          "draftChecksum": "f7e358b60093311c5268496abde211699ff092d46781a26cf8162fb325f13017"
+        }
+      ]
+    }
+  ]
+}

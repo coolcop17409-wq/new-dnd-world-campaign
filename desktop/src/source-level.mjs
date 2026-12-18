@@ -3,7 +3,6 @@
 import {actorProjection,sourceText} from './campaign-import.mjs';
 import {gainHitPoints,gainSpeed} from './travel-exposure.mjs';
 import {ABILITIES,previewCharacter} from './character-creator.mjs';
-import {martialPointMaximum} from './homebrew-rules.mjs';
 import {isDeepStrictEqual as equal} from 'node:util';
 
 const copy=structuredClone;
@@ -135,8 +134,6 @@ function updateCounters(actor,before,after,summary){
   const pb=after.proficiencyBonus-before.proficiencyBonus;
   change('knowledgeFromPastLife',pb);
   change('psionicEnergyDice',2*pb);
-  if(actor.homebrew?.martialEnrolled)
-    change('martialPoints',martialPointMaximum(after)-martialPointMaximum(before));
   for(const next of after.resources){
     const old=byId(before.resources,next.id);
     const target=next.id==='battleMasterSuperiorityDice'?'superiorityDice':next.id;

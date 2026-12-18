@@ -211,8 +211,7 @@ function conversation(input,state){
 export function interpretPlayerIntent(input,state,content={},context={}){
  if(typeof input!=='string')return chat();
  const confirmed=bindReviewedProposal(input,state,content,context.pendingProposal);if(confirmed)return confirmed;
- const advanced=advancedIntent.interpretAdvancedPlayerIntent(input,state,content,{plainStart,normalize,actorReference,unique,quantity,command,chat,safeInstruction});if(advanced?.kind==='action')return advanced;
- if(advanced?.kind==='chat'&&/^(?:ask\b.*\bto\s+(?:scout|survey)|scout|survey|claim|collect|cover|turn\s+(?:the\s+)?vent|lift|extract|remove|use\s+(?:my\s+)?Figure\s+It\s+Out|attempt\b.*\b(?:revivify|resurrection|revival))/i.test(plainStart(input)))return advanced;
+ const advanced=advancedIntent.interpretAdvancedPlayerIntent(input,state,content,{plainStart,normalize,actorReference,unique,quantity,command,chat,safeInstruction});if(advanced?.kind==='action'||state.sourceImport&&advanced?.kind==='chat'&&/\b(?:scout|survey)\s+(?:the\s+)?lower[- ]track\b/i.test(input))return advanced;
  const talk=conversation(input,state);if(talk.kind==='action')return talk;
  if(!safeInstruction(input))return chat();
  const s=plainStart(input);
@@ -391,8 +390,6 @@ export function getIntentClarification(input,state,content={}){
  if(!safeInstruction(input)||interpretPlayerIntent(input,state,content).kind==='action')return null;
  const s=plainStart(input);let m;
  const rest=restPlan(input,state,content);if(rest?.missingFields)return clarification(input,state,rest);if(rest)return null;
- m=s.match(/^(?:use|perform)\s+(?:my\s+)?(?:Figure\s+It\s+Out|Martial\s+Points?)\s+(?:on|for|with)\s+(.+?)(?:\s+(?:skill\s+)?check)?$/i);
- if(m){const skill=unique(state.character.skills,m[1]),pool=list(state.character.resources).find(r=>r.id==='martialPoints');if(skill&&skill.proficient===false&&state.character.homebrew?.martialEnrolled===true&&pool?.current>0)return clarification(input,state,{actionId:'martial-exploit',known:{skillId:skill.id},missingFields:['points'],question:`How many Martial Points do you want to spend on ${skill.name||skill.id} (1–${Math.min(10,pool.current)})?`});}
  m=s.match(/^(?:attack|strike|hit)(?:\s+(.+?))?(?:\s+with\s+(?:my\s+)?(.+))?$/i);
  if(m){const target=m[1]?actorReference(state,m[1]):null,attack=eligibleAttack(state,m[2]);if(m[1]&&!target||m[2]&&!attack)return null;const missingFields=[...(!target?['targetId']:[]),...(!attack?['attackId']:[])];if(missingFields.length)return clarification(input,state,{actionId:'attack',known:{...(target?{targetId:target}:{}),...(attack?{attackId:attack.id}:{})},missingFields,question:missingFields[0]==='targetId'?'Who do you want to attack?':'Which weapon or unarmed attack do you want to use?'});}
  const casting=parseCastSpecification(s);
@@ -429,7 +426,6 @@ export function resolveIntentClarification(reply,state,content,stored){
  const field=current.missingFields[0],known=current.known||{};let combinedInput;
  if(field==='motionless'){if(/^(?:yes(?: please)?|i (?:will )?(?:remain|stay) motionless|remain motionless|motionless)$/i.test(trim(reply)))combinedInput=restChoiceText({...known,options:{...known.options,motionless:true}},state);}
  else if(['hitDiceByClass','recoverHitDiceByClass'].includes(field)&&known.allocation){const counts={},pieces=trim(reply).split(/\s*(?:,|\band\b)\s*/i);for(const piece of pieces){const m=piece.match(/^(\w+)\s+(\w+)(?:\s+hit\s+di(?:e|ce))?$/i);if(!m||quantity(m[1])===null||own(counts,m[2].toLowerCase())){for(const key of Object.keys(counts))delete counts[key];break;}counts[m[2].toLowerCase()]=quantity(m[1]);}if(Object.keys(counts).length&&Object.values(counts).reduce((n,v)=>n+v,0)===known.allocation.count)combinedInput=restChoiceText(known,state,{...known.allocation,value:counts});}
- else if(field==='points'){const n=quantity(trim(reply).replace(/^(?:i\s+)?(?:spend|use)\s+/i,'').replace(/,?\s+please$/i,'').replace(/\s*(?:martial\s+points?|points?|mp)$/i,''));if(n===null)return null;if(n!==null)combinedInput=`I use Figure It Out on ${list(state.character.skills).find(s=>s.id===known.skillId)?.name||known.skillId}, spending ${n} Martial Points.`;}
  else if(field==='targetId'){
   const id=actorReference(state,trim(reply));if(id&&id!==state.character.id){const who=knownActorLabel(state,id);combinedInput=current.actionId==='attack'?`I attack ${who}${known.attackId?` with my ${state.character.attacks.find(a=>a.id===known.attackId).name}`:''}.`:castChoiceText({...known,targetId:id},state);}
  }else if(field==='attackId'){const attack=eligibleAttack(state,trim(reply));if(attack)combinedInput=`I attack ${knownActorLabel(state,known.targetId)} with my ${attack.name}.`;}

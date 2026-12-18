@@ -41,7 +41,6 @@ function resourceOrigins(actor) {
   for (const pool of actor.resources) {
     if (pool.id === 'knowledgeFromPastLife') pool.origin = { kind:'species', speciesId:'reborn-vrgr' };
     else if (pool.id === 'shift') pool.origin = { kind:'species', speciesId:'shifter-longtooth-mpmm' };
-    else if (pool.id === 'martialPoints') pool.origin = { kind:'homebrew', moduleId:'martial-points' };
     else if (pool.id === 'hitDice') pool.origin = { kind:'character' };
     else if (classes[pool.id] || /^spellSlots\d/.test(pool.id)) pool.origin = { kind:'class', classId:classes[pool.id] || 'cleric' };
     if (pool.originalRecovery === undefined && pool.recovery != null) pool.originalRecovery = pool.recovery;
@@ -134,6 +133,9 @@ function currentItemState(actors, head, reference) {
       // with its named holder; both share exactly one resource pool. Giving a
       // whole pair requires a supported custody transition, not item stacking.
       item.sourceQuantity = item.quantity; item.quantity = 1; item.localQuantity = 1; item.custody = 'carried'; delete item.custodyUncertain;
+      // The sheet's holder column can contain an older recharge journal. The
+      // verified live split above identifies the carrier of this stone.
+      item.holder = v.name;
     } else { item.custody = 'source-recorded'; item.custodyUncertain = true; v.sourceUnknowns.push(`${id}-localCustody`); }
     add(v,{ id, name:item.name, current:current.current, max:current.max, recovery:'dawn', originalRecovery:'dawn', origin:{kind:'item',itemId:item.id}, sharedPairId:id, recharge:{mode:'full',itemId:item.id}, sourceReferences:[reference] });
   }

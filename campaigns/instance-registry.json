@@ -7,9 +7,9 @@
       "timeline_manifest_path": "campaigns/valenthia/timeline-manifest.json",
       "experience_path": "campaigns/valenthia/experience.json",
       "worker_scope": "legacy_valenthia",
-      "production_enabled": true
+      "production_enabled": false
     }
   },
   "default_campaign": "valenthia",
-  "notes": "Only Valenthia is registered for production. Synthetic fixtures are never dispatchable. New instances require explicit activation and domain/worker support; no additional schedules."
+  "notes": "Valenthia continues in the desktop app. This registry preserves historical routing. No repository worker is active."
 }

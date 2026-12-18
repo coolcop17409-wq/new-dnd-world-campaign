@@ -1,10 +1,46 @@
-# Desktop development · First steps
+# Desktop 0.7.0-alpha.26 · Local Windows candidate
+
+The mountain kingdoms entry in Races & politics now covers the gold and shield dwarves of Aundar, Kheldorn and Talveren. The change affects only the reader.
+
+## Alpha.25 reader
+
+World history now presents seven eras with approximate dates. Open Races & politics from the reader to explore the public history of the peoples and states, search for a community and return to the timeline. The reader includes revised editions of all fourteen stories and their notes. The map keeps regional views. Older Selwick bookmarks open on mainland Namarra. The original campaign definitions and save format remain unchanged.
+
+## Alpha.24 verification
+
+The companion data sent to the renderer now applies the same resource filter as the party sheet when opening historical Valenthia backups. Original sheets retain their archived counters. The source exporter verifies Git objects in batches. Migration evidence and private backups stay outside the repository.
+
+## Alpha.23 verification
+
+All five signed-in background reviews completed on a fresh Valenthia copy at Day 462, 11:00. Alpha.23 reconciled seven estates, 69 open orders and 18 unpaid balances. The quest and maintenance checks preserved the status of accepted work while distinguishing deferred travel. The atlas named both known records in a nonlocal conflict and left their identity unresolved. The shop review found no work due. See [Campaign automation](CAMPAIGN_AUTOMATION.md) for operating limits.
+
+The Windows ZIP passed a restart, local recheck and portable save round trip. All five private drafts remained readable. No turn, journal entry, payment, new knowledge or clock change occurred. The restored copy required separate consent and made zero AI requests. A separate offline upgrade test rejected the earlier conflicting proposal, retained daily limits and retired earlier drafts from the DM context.
+
+All 1,200 automated tests passed. The unsigned x64 installer and ZIP contain matching executable and application payloads. These results cover local preparation. The hosted atlas and maintenance reports still have incomplete checks, and the local import flags limited coverage of estate operations and knowledge. The hosted campaign and its schedules are unchanged. This run did not repeat a full migration or authorize a live cutover.
+
+The local release folder keeps one version. Earlier package paths in the dated entries below describe prior releases. Their checksums and reports remain in the archive.
+
+# Desktop 0.7.0-alpha.22 · Local Windows candidate
+
+Long combat requests can resolve multiple participants in one submission. The default allowance renews when the staged encounter, initiative position, round or action budget changes. An unchanged fight still stops after 24 fresh model responses without progress. A single request remains bounded by 96 model responses and 512 tool calls. Explicit caller limits, cancellation, player decisions and the single guarded save still apply.
+
+All 1,197 automated tests passed. A 45-response test completed in one submission. Two previously interrupted combat requests with 31 and 25 responses also completed without manual Retry in recorded offline tests. A separate simulated disconnect after response 25 resumed with six responses left and kept all 100 prior records intact. The unsigned Windows installer and ZIP contain the same application. The previous release is in `desktop/release/Archive/valenthia-alpha21/`.
+
+# Desktop 0.7.0-alpha.21 · Local Windows candidate
+
+Alpha.21 passes the scout's independent agreement and the survey duration to the permission check. A separate decision is still required to travel on a verified route. Existing recorded decisions retain their original meaning on retry. All 1,194 automated tests passed. The signed-in scouting retest correctly left horse clearance unresolved on a failed check and kept the party at the original location.
+
+Alpha.20 combined world-year automation and Valenthia inventory changes from both alpha.19 builds. Its 1,192 tests passed, but a signed-in survey exposed the missing agreement. Its installer and ZIP are archived in `desktop/release/Archive/valenthia-alpha20/`. A long combat continuation reached the per-attempt processing limit. Retry recovered it with every previous result intact.
+
+The local installer and ZIP are unsigned. Look in `desktop/release/Current/` for those files and the checksums. Earlier builds retain their original folder names in `desktop/release/Archive/`. Keep campaign saves and private migration inputs outside the repository. This release does not change who writes the live campaign.
+
+## Desktop development · First steps
 
 New campaigns begin with a player-built level 1 character in Brackenfold, Dunwall or mainland Selwick. World history and fourteen stories are available beside Settings. The optional character interview and approved connections can change the opening and later play. The player reviews the starting scene before creation and can decline the adventure.
 
 Existing North Quay and regional saves keep their own opening editions. Source campaign imports remain independent local copies. See the [player guide](PLAYER_GUIDE.md) for creation and import instructions.
 
-The Windows development build passed isolated desktop, regional and recovery checks. First-time reading, unscripted narration and encounter balance still need human playtesting. This source update does not issue an installer or change the live campaign writer.
+The Windows development build passed isolated desktop, regional and recovery checks. First-time reading, unscripted narration and encounter balance still need human playtesting.
 
 ## Earlier releases
 

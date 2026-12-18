@@ -14,6 +14,7 @@ import {parseCSV,createCampaignDomains} from '../src/campaign-domains.mjs';
 import {routineAccrual,RATE_SOURCE,SHIFT_SOURCES} from '../src/estate-import.mjs';
 import {executeSourceDomainTool} from '../src/source-domain-tools.mjs';
 import {livingContext} from '../src/living-world.mjs';
+import {planWorld} from '../src/world-planning.mjs';
 
 const minute=c=>c.day*1440+c.minute;
 const setup=t=>{
@@ -85,6 +86,21 @@ const bench=async (t,{terms=open,capacity=12}={})=>{
   };
   return {...f,actor,book,ops,settle,trade,tender,fund,ready,check,shift,deal};
 };
+
+test('local world review audits real posted estate books and flags discrepancies without repair',async t=>{
+  const {book,ready,shift,ctx}=await bench(t);
+  await ready();await shift();
+  const snapshot=structuredClone(ctx.state);
+  const checked=planWorld(ctx.state,null,{revision:0});
+  assert.equal(checked.estates.books[0].balanced,true);
+  assert.equal(checked.estates.books[0].operations.storage,5);
+  assert.deepEqual(ctx.state,snapshot);
+  book().cashCp++;
+  const discrepancy=planWorld(ctx.state,null,{revision:0});
+  assert.equal(discrepancy.estates.books[0].balanced,false);
+  assert.ok(discrepancy.maintenance.problems.some(p=>p.id==='council'));
+  assert.equal(book().cashCp,441);
+});
 
 test('stock, signed terms, receivable, COGS, earned advance, delivery and real payment reconcile across export',async t=>{
   const {book,ops,ready,shift,ctx,deal,tender,trade,settle,actor,store,id,directory,service}=await bench(t);

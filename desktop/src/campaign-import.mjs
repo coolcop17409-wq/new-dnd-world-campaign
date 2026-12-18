@@ -4,7 +4,7 @@ import { createCampaignDomains, projectCampaignDomains, reconcileSchemes, parseC
 import {indexOrders,orderPath,attachCivicCalendar,economyPolicy} from './estate-orders.mjs';
 import {shopPaths} from './market-life.mjs';
 import {assetPath,openOperations} from './estate-work.mjs';
-import { applyHomebrewSelection, effectiveRecovery } from './homebrew-rules.mjs';
+import { applyHomebrewSelection, normalizeHomebrew, activeResource, effectiveRecovery } from './homebrew-rules.mjs';
 import { deriveSourceContinuity, continuityCoverage } from './source-continuity.mjs';
 import { copperPurse } from './purse.mjs';
 import { enrichSourceActors } from './source-character.mjs';
@@ -259,7 +259,7 @@ export function projectImportedPlans(state,includeOrders=false,includeWork=false
     sourceRefs:{...d.sourceRefs,...result.refs}}};
 }
 
-const resourceIds={'Martial Points':'martialPoints','Hit Dice':'hitDice','Action Surge':'actionSurge','Second Wind':'secondWind','Psi Recovery':'psiRecovery','Psionic Energy Dice':'psionicEnergyDice','Superiority Dice':'superiorityDice','Knowledge from Past Life':'knowledgeFromPastLife','Psychic Whispers free use':'psychicWhispers','Channel Divinity':'channelDivinity','Harness Divine Power':'harnessDivinePower','Rage':'rage','Shift':'shift'};
+const resourceIds={'Hit Dice':'hitDice','Action Surge':'actionSurge','Second Wind':'secondWind','Psi Recovery':'psiRecovery','Psionic Energy Dice':'psionicEnergyDice','Superiority Dice':'superiorityDice','Knowledge from Past Life':'knowledgeFromPastLife','Psychic Whispers free use':'psychicWhispers','Channel Divinity':'channelDivinity','Harness Divine Power':'harnessDivinePower','Rage':'rage','Shift':'shift'};
 const slug = value => value.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 export function actorProjection(archive,head,profile,id){
   const a=head.state.actors[id], result={id,name:a.name,level:a.level??null,hp:clone(a.hp),ac:a.ac??null,speed:a.speed??null,initiative:a.initiative??null,abilities:{},skills:[],saves:[],spells:[],inventory:[],features:[],attacks:[],conditions:[],effects:[],resources:[],sourceReferences:[sourceReference(archive,archive.source.headPath)],sourceUnknowns:[],sourceStatuses:clone(a.statuses||{}),sourceController:a.controller};
@@ -290,7 +290,7 @@ export function actorProjection(archive,head,profile,id){
     result.sourceReferences.push(sourceReference(archive,skills));
   }
   for(const [name,pool] of Object.entries(a.resources)){
-    if(name.includes('RETIRED'))continue;
+    if(name.includes('RETIRED')||!activeResource({name}))continue;
     const slot=name.match(/^Spell Slots \((\d)/), recovery=/Short/i.test(pool.recovery)?'short':/Long/i.test(pool.recovery)?'long':null;
     result.resources.push({id:resourceIds[name]||(slot?`spellSlots${slot[1]}`:`source-${slug(name)}`),name,current:pool.current,max:pool.max,recovery,sourceRecovery:pool.recovery??null,sourceName:name});
   }
@@ -351,8 +351,9 @@ export function prepareSourceImport(archive,{localId=randomUUID(),name,reviewedD
   const overrides=selection.character_overrides?sourceJSON(archive,selection.character_overrides).characters:{};
   for(const actor of all){
     const o=overrides[actor.id]||{},r=head.state.rest[actor.id];
-    actor.homebrew={martialEnrolled:o.martial_enrolled===true,rebornShortRest:o.reborn_short_rest===true,preShortRest:{psiRecovery:o.pre_short_rest?.psi_recovery===true,secondWind:o.pre_short_rest?.second_wind===true},...(r?{rest:{units:r.progress,lastOvernightDay:head.state.clock.day,countedOvernightIds:[],context:'wilderness',sourceLastFullDay:r.last_full_day}}:{})};
+    actor.homebrew={rebornShortRest:o.reborn_short_rest===true,preShortRest:{psiRecovery:o.pre_short_rest?.psi_recovery===true,secondWind:o.pre_short_rest?.second_wind===true},...(r?{rest:{units:r.progress,lastOvernightDay:head.state.clock.day,countedOvernightIds:[],context:'wilderness',sourceLastFullDay:r.last_full_day}}:{})};
     actor.sourceCharacterExceptions=clone(o);
+    delete actor.sourceCharacterExceptions.martial_enrolled;
   }
   state.campaignDomains=importedDomains(archive,head,profile);
   const {sourceRefs,knowledge,...details}=continuity.dm;
@@ -360,8 +361,12 @@ export function prepareSourceImport(archive,{localId=randomUUID(),name,reviewedD
   Object.assign(state.campaignDomains.knowledge,knowledge);
   state.campaignDomains.continuity=details;
   const modules=new Set(selection.modules.map(p=>p.split('/').at(-2)));
-  Object.assign(state,applyHomebrewSelection(state,{preset:'custom',martialPoints:modules.has('martial-points'),weightedRests:modules.has('weighted-resting'),revival:modules.has('revival'),dawnToLongRest:modules.has('item-recharge'),speciesLongToShortRest:true}));
+  Object.assign(state,applyHomebrewSelection(state,{preset:'custom',weightedRests:modules.has('weighted-resting'),revival:modules.has('revival'),dawnToLongRest:modules.has('item-recharge'),speciesLongToShortRest:true}));
   state.initialization.prospectiveRuleSelection={speciesLongToShortRest:true,basis:'Owner requested species features that recover on Long Rest to recover on Short Rest; applies only to subsequent local rests. Existing counters and source evidence unchanged.'};
+  if(profile.campaign_id==='valenthia'&&modules.has('martial-points')){
+    state.initialization.prospectiveRuleSelection.martialPoints=false;
+    state.initialization.prospectiveRuleSelection.basis+=' Owner retired Martial Points for local Valenthia play. Preserve historical evidence and separate Superiority Dice.';
+  }
   if(profile.campaign_id==='valenthia')Object.assign(state,enrichSourceActors({state,head,profile,readText:path=>sourceText(archive,path),sourceReference:path=>sourceReference(archive,path)}));
   need(text(state.name)&&state.name.length<=200,'Invalid campaign name.');return state;
 }
@@ -401,8 +406,8 @@ export function sourceCampaignView(state,{transcript=[],pending=[],notes=[],pref
         (!row?.visibility||['player_known','public'].includes(row.visibility)))
         .map(row=>typeof row==='string'?row:pick(row||{},['id','kind','name','level','label','duration','expires','remaining','rounds','expiresAt']));
     }
-    out.resources=a.resources.map(pool=>({...pick(pool,['id','name','current','max','recovery','sourceRecovery','origin']),effectiveRecovery:effectiveRecovery(pool,state.rules.homebrew)}));
-    if(a.homebrew){out.homebrew=pick(a.homebrew,['martialEnrolled','rebornShortRest','preShortRest']);if(a.homebrew.rest)out.homebrew.rest=pick(a.homebrew.rest,['units','lastOvernightDay','context']);if(a.homebrew.revival)out.homebrew.revival=pick(a.homebrew.revival,['dc','requiresWish']);}
+    out.resources=a.resources.filter(activeResource).map(pool=>({...pick(pool,['id','name','current','max','recovery','sourceRecovery','origin']),effectiveRecovery:effectiveRecovery(pool,state.rules.homebrew)}));
+    if(a.homebrew){out.homebrew=pick(a.homebrew,['rebornShortRest','preShortRest']);if(a.homebrew.rest)out.homebrew.rest=pick(a.homebrew.rest,['units','lastOvernightDay','context']);if(a.homebrew.revival)out.homebrew.revival=pick(a.homebrew.revival,['dc','requiresWish']);}
     // Companion source descriptions can contain personal knowledge and private
     // correspondence. Their item contents are not inferred from party membership.
     if(a.id!==state.character.id)out.inventory=a.inventory.map(item=>pick(item,['id','name','quantity','equipped','identified','automation','sourceReferences']));
@@ -411,8 +416,14 @@ export function sourceCampaignView(state,{transcript=[],pending=[],notes=[],pref
   const known={actors:state.known.actors.map(a=>pick(a,['id','name','description'])),locations:state.known.locations.map(l=>pick(l,['id','name','region','description','kind','parentId','mapId'])),facts:state.known.facts.map(f=>pick(f,['id','text','certainty','speakerId','speakerName'])),quests:state.known.quests.map(q=>pick(q,['id','title','description','status','terms','rewards']))};
   const playerIds=new Set(preview.party.map(actor=>actor.id));
   const shownParty=state.party.filter(actor=>playerIds.has(actor.id)||known.actors.some(row=>row.id===actor.id));
-  const scene={...pick(state.scene,['id','name','description','locationId','mapId','approximate','feetPerCell','coordinateScale','gridSize','phase']),markers:state.scene.markers.filter(m=>m.visible!==false&&[state.character.id,...shownParty.map(a=>a.id),...known.actors.map(a=>a.id)].includes(m.id)).map(m=>pick(m,['id','name','label','x','y','z','visible'])),map:null};
-  return {id:state.id,name:state.name,revision:state.revision,clock:clone(state.clock),pendingDecision:state.pendingDecision,character:publicActor(state.character),party:shownParty.map(publicActor),known,scene,atlas:{locations:clone(known.locations),maps:publicSourceMaps(archive)},combat:state.combat?{round:state.combat.round,index:state.combat.index}:null,actions,proposals:[],transcript,pending,notes,preferences,rules:{edition:'2014',name:state.rules.name||state.rules.id,homebrew:clone(state.rules.homebrew),...(state.progression?.mode?{advancement:state.progression.mode}:{})},delegateDice:state.authority.delegateDice,journal,domains:state.campaignDomains?projectCampaignDomains(state.campaignDomains,Object.fromEntries([state.character,...state.party].map(a=>[a.id,a]))):null,content:{id:`source-${archive.source.campaignId}`,version:archive.source.commit,sha256:archive.manifestSha256},sourceImport:{sourceCommit:archive.source.commit,sourceRevision:state.sourceImport.sourceRevision,checkpoint:state.sourceImport.checkpoint,mode:'independent-local',readiness:clone(state.sourceImport.readiness),coverage:preview.coverage},limitations:preview.warnings.map(w=>w.message)};
+  const disclosed=new Map([...known.actors,...shownParty,state.character].map(a=>[a.id,a.name]));
+  const scene={...pick(state.scene,['id','name','description','locationId','mapId','approximate','feetPerCell','coordinateScale','gridSize','phase']),markers:state.scene.markers.filter(m=>m.visible!==false&&disclosed.has(m.id)).map(m=>({...pick(m,['id','label','x','y','z','visible']),name:disclosed.get(m.id)||'Known actor'})),map:null};
+  const order=state.combat?.order||[], currentId=order[state.combat?.index]?.id;
+  const combat=state.combat?{round:state.combat.round,index:state.combat.index,
+    currentActorId:disclosed.has(currentId)?currentId:null,
+    order:order.filter(row=>disclosed.has(row.id)).map(row=>({id:row.id,name:disclosed.get(row.id),initiative:row.initiative})),
+    playerBudget:clone(state.combat.budgets?.[state.character.id]??null)}:null;
+  return {id:state.id,name:state.name,revision:state.revision,clock:clone(state.clock),pendingDecision:state.pendingDecision,character:publicActor(state.character),party:shownParty.map(publicActor),known,scene,atlas:{locations:clone(known.locations),maps:publicSourceMaps(archive)},combat,actions,proposals:[],transcript,pending,notes,preferences,rules:{edition:'2014',name:state.rules.name||state.rules.id,homebrew:normalizeHomebrew(state.rules.homebrew),...(state.progression?.mode?{advancement:state.progression.mode}:{})},delegateDice:state.authority.delegateDice,journal,domains:state.campaignDomains?projectCampaignDomains(state.campaignDomains,Object.fromEntries([state.character,...state.party].map(a=>[a.id,a]))):null,content:{id:`source-${archive.source.campaignId}`,version:archive.source.commit,sha256:archive.manifestSha256},sourceImport:{sourceCommit:archive.source.commit,sourceRevision:state.sourceImport.sourceRevision,checkpoint:state.sourceImport.checkpoint,mode:'independent-local',readiness:clone(state.sourceImport.readiness),coverage:preview.coverage},limitations:preview.warnings.map(w=>w.message)};
 }
 
 export function sourceContentFor(state){

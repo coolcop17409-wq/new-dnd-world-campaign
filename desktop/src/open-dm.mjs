@@ -11,6 +11,23 @@ import { json } from './store.mjs';
 export const OPEN_DM_VERSION = 1;
 const clone = value => structuredClone(value);
 const hash = value => createHash('sha256').update(json(value)).digest('hex');
+// Old, interrupted requests pinned the entire tool menu. Recognize only the
+// exact retired schema in its original position for that hash comparison.
+// Never put it into definitions or send it to a provider.
+function menuHash(tools, prior) {
+  const current=hash(tools);
+  const i=tools.findIndex(t=>t.name==='npc_turn');
+  if(!prior||current===prior||i<0)return current;
+  const properties=Object.fromEntries(Object.entries({
+    operationId:'Stable operation identity',actorId:'Present independent actor identity',exploitId:'figure-it-out',
+    skillId:'Initialized nonproficient skill',points:'Explicit NPC spend from 1 to 10',dc:'Fixed situational DC before rolling',
+    basis:'Actual independent motive and fixed skill-check stakes'
+  }).map(([key,description])=>[key,{type:['points','dc'].includes(key)?'integer':'string',description}]));
+  const retired={type:'function',name:'npc_martial_exploit',
+    description:'Resolve an enrolled, present independent NPC’s supported Figure It Out check using its own Martial Points and real dice. Never chooses an action or spends for the player.',
+    strict:true,parameters:{type:'object',properties,required:Object.keys(properties),additionalProperties:false}};
+  return hash([...tools.slice(0,i+1),retired,...tools.slice(i+1)])===prior?prior:current;
+}
 const fail = (code, message, details) => { throw Object.assign(new Error(message), { code, ...(details ? { details } : {}) }); };
 const need = (condition, code, message) => { if (!condition) fail(code, message); };
 const text = (value, max = 20000) => typeof value === 'string' && value.trim().length > 0 && value.length <= max;
@@ -129,15 +146,21 @@ function readEvidenceDelta(before, after) {
   return delta;
 }
 
+// Use a value snapshot because combat reducers edit budgets in place. Only
+// changes to the encounter, turn or action economy renew the default allowance.
+const combatProgress = combat => combat
+  ? JSON.stringify([combat.encounterId, combat.round, combat.index, combat.budgets])
+  : null;
+
 /** One direct DM conversation. The caller supplies campaign-specific tools and
  * reducers; this module owns durable replay, staged state and the single save.
  * It never parses the player's words into a fixed action or calls a narrator. */
 export async function runOpenDM({
   service, campaignId, request, onDelta = () => {}, tools,
   buildContext, restoreContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, afterReply, readOnlyTools = [], reviewLevel = null,
-  failureGuidance = () => '', situation, changedTopics, refreshScene, guardMutation = null,
+  failureGuidance = () => '', situation, changedTopics, refreshScene, guardMutation = null, reviewResolution = null,
   isRecoverableToolError = error => RECOVERABLE.has(error?.code),
-  maxNewRounds = 24, maxTotalRounds = 96, maxToolCalls = 512,
+  maxNewRounds, maxTotalRounds = 96, maxToolCalls = 512,
   signal = service?.abortSignal,
 }) {
   const assertRunning = () => need(!signal?.aborted, 'TURN_CANCELLED', 'Response stopped. Your accepted save is unchanged; Retry continues the same request and its recorded operations.');
@@ -178,7 +201,7 @@ export async function runOpenDM({
   onDelta('', {requestId:request.requestId,phase:'reading',reset:true});
   await prepare(ctx);
   assertRunning();
-  const toolSchemaHash = hash(tools);
+  const toolSchemaHash = menuHash(tools,receipts.get('provider:open-dm:context')?.spec?.toolSchemaHash);
   const contextSpec = { kind: 'open-dm-context', version: OPEN_DM_VERSION, revision: base.revision, toolSchemaHash };
   let context = receipts.get('provider:open-dm:context')?.result;
   if (!context) {
@@ -203,6 +226,8 @@ export async function runOpenDM({
   // A review on its own is not evidence that an action failed to apply.
   const rejectedReviews = new Map(), rolledFailures = new Map();
   let input = clone(context.input), finalText = null, newRounds = 0, callCount = 0;
+  const allowCombatProgress = maxNewRounds === undefined && !ctx.ooc;
+  let lastProgress = combatProgress(ctx.state.combat);
   const stream = (value, meta = {}) => onDelta(value, { requestId: request.requestId, phase: 'responding', ...meta });
   const recoverableFinalFeedback = [];
   const mode = context.coverage?.turnMode;
@@ -220,7 +245,15 @@ export async function runOpenDM({
       let response = receipts.get(operationId)?.result;
       stream('', { reset: true });
       if (!response) {
-        need(newRounds++ < maxNewRounds, 'TURN_TOOL_LIMIT', 'The DM reached this attempt’s processing limit. Your accepted save is unchanged; Retry continues the same request and its existing rolls.');
+        // A single request may resolve many participants before control returns
+        // to the player. Count fresh responses between advances. Replaying saved
+        // rounds costs nothing and never raises the total round or tool limits.
+        if (allowCombatProgress && ctx.changed) {
+          const progress = combatProgress(ctx.state.combat);
+          if (progress !== lastProgress) newRounds = 0;
+          lastProgress = progress;
+        }
+        need(newRounds++ < (maxNewRounds ?? 24), 'TURN_TOOL_LIMIT', 'The DM reached this attempt’s processing limit. Your accepted save is unchanged; Retry continues the same request and its existing rolls.');
         const available = toolsForMode(tools,mode,readNames,request.input,context.coverage?.sceneBatch?expanded:round>0);
         let composing = false;
         // Preserve exact receipts on disk. Only evict old read outputs, leaving
@@ -467,6 +500,14 @@ export async function runOpenDM({
         if(context.coverage?.resumeNarration>=2&&!ctx.actionErrors.length)awaitingFinish=response.text;
         input = [...input, ...response.output, { role: 'developer', content: 'The staged campaign changes are not saved yet. Call finish_turn with the exact next player decision before your final reply. Do not repeat completed operations, invent player choices, or reroll any recorded dice.' }];
         recoverableFinalFeedback.push({ round, reason: 'finish_turn_required' });
+        continue;
+      }
+      const missing=reviewResolution?.(ctx);
+      if(missing){
+        need(recoverableFinalFeedback.filter(f=>f.reason==='action_incomplete').length<2,
+          'ACTION_INCOMPLETE',missing+' This request is preserved for Retry.');
+        input=[...input,...response.output,{role:'developer',content:missing+' Do not repeat any completed operation or reroll existing dice.'}];
+        recoverableFinalFeedback.push({round,reason:'action_incomplete'});
         continue;
       }
       const hasGain = ctx.trustVersion && ctx.evidence.outcomes.some(o=>o.kind==='level-up');

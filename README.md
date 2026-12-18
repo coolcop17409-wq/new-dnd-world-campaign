@@ -1,4 +1,12 @@
-# New Unnamed World — GitHub campaign authority
+# Solo DnD World · Desktop alpha.26
+
+**Valenthia continues in the desktop app.** The selected local save is the only place to play or record new turns. GitHub preserves the pre-combat checkpoint at Silareth Ridges on Day 462 at 11:00, the original evidence, app code and reference material. Keep saves, credentials and new private records off GitHub.
+
+The [five campaign checks](desktop/docs/CAMPAIGN_AUTOMATION.md) run when the save is open. Private AI preparation requires separate consent. GitHub validates the archived sources and builds the app. Do not resume repository play, replay old worker requests or dispatch a second writer. A future handback needs explicit owner approval, a verified fresh export and a reconciliation of subsequent play.
+
+## Historical repository procedures
+
+The instructions below for live turns and background writes apply only to the former GitHub campaign. The desktop handoff takes precedence.
 
 **Adventure library:** [Geographic and scope-based DM preparation index](prep/dm-only/adventures/README.md). This routes existing owners; live eligibility and accepted state remain separate.
 

@@ -27,6 +27,11 @@ export async function authorizeDMOperation(service,ctx,operation){
     :service.store.receipts(ctx.id,ctx.request.requestId).find(row=>row.operationId===id);
   const original=lookup(originalId);
   const attempt=ctx.reviewAttempt, failed=attempt?.rejected;
+  // Before alpha.21 the route tool receipt pinned the full arguments, but
+  // the nested authority receipt omitted companion participation. Retain
+  // that exact shape only when replaying an already recorded route tool.
+  if(attempt?.replay && original && !Object.hasOwn(original.spec.proposal,'routeParticipation') &&
+      ['survey_lower_track','take_lower_track'].includes(attempt.tool))delete proposal.routeParticipation;
   // A different operation family cannot inherit or replace this failed step.
   if(failed && failed.originalId!==originalId && (!attempt.replay || attempt.failureCode==='OPERATION_COLLISION')){
     throw Object.assign(new Error('Keep each distinct step separate. Do not replace an earlier proposal or retry a refused choice.'),{code:'OPERATION_COLLISION'});

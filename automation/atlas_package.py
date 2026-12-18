@@ -93,6 +93,34 @@ def import_release(master, pack):
             path.write_bytes(data)
 
 
+def city_pack(cities, times):
+    """Preserve the exact signed-off ZIP across Python and deflate versions."""
+    entries = zip_entries(cities)
+    path = ATLAS / "city-maps.zip"
+    if path.is_file():
+        data = path.read_bytes()
+        if sha256(data).hexdigest() == DOWNLOADS["city-maps.zip"]:
+            # The release digest proves the ZIP, but does not verify the loose
+            # files. Check every input even when the archive is already present.
+            with ZipFile(BytesIO(data)) as archive:
+                require(archive.namelist() == list(entries), "City pack member order")
+                stamp = None
+                for name, source in entries.items():
+                    stamp = times.get(name, stamp)
+                    require(stamp and tuple(stamp) == archive.getinfo(name).date_time, f"Timestamp mismatch: {name}")
+                    require(archive.read(name) == (ATLAS / source).read_bytes(), f"Stale city asset: {source}")
+            return data
+    stream = BytesIO()
+    stamp = None
+    with ZipFile(stream, "w") as archive:
+        for name, source in entries.items():
+            stamp = times.get(name, stamp)
+            entry = ZipInfo(name, tuple(stamp))
+            entry.create_system = 3
+            archive.writestr(entry, (ATLAS / source).read_bytes(), compress_type=ZIP_DEFLATED, compresslevel=6)
+    return stream.getvalue()
+
+
 def reassemble(cities):
     html = (ATLAS / "index.html").read_bytes()
     for name in ("world.png", "orsaven.png"):
@@ -109,15 +137,7 @@ def reassemble(cities):
     master = html[:match.start(1)] + json.dumps(images, separators=(",", ":")).encode() + html[match.end(1):]
     # ZIP member order, timestamps and compression are part of the release hash.
     times = json.loads((ATLAS / "data/pack-times.json").read_bytes())
-    stream = BytesIO()
-    stamp = None
-    with ZipFile(stream, "w") as z:
-        for name, path in zip_entries(cities).items():
-            stamp = times.get(name, stamp)
-            entry = ZipInfo(name, tuple(stamp))
-            entry.create_system = 3
-            z.writestr(entry, (ATLAS / path).read_bytes(), compress_type=ZIP_DEFLATED, compresslevel=6)
-    downloads = {"standalone.html": master, "city-maps.zip": stream.getvalue()}
+    downloads = {"standalone.html": master, "city-maps.zip": city_pack(cities, times)}
     for name, data in downloads.items():
         check_digest(name, data, DOWNLOADS[name])
     return downloads
@@ -191,12 +211,51 @@ def manifest(cities, downloads):
             "cities": by_id, "files": files}
 
 
+def world_preview(info):
+    """Return a portable view of the verified world, with the two original overlay exports."""
+    def uri(path, mime):
+        data = (ATLAS / path).read_bytes()
+        check_digest(path, data, info["files"][path]["sha256"])
+        return f"data:{mime};base64," + base64.b64encode(data).decode("ascii")
+
+    layers = info["world"]["overlays"]["world"]
+    base = uri(info["world"]["base"], "image/png")
+    png = uri(layers["png"], "image/png")
+    svg = uri(layers["svg"], "image/svg+xml")
+    return f"""<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'">
+<title>World atlas · Edition {info['edition']}</title>
+<style>
+body{{margin:auto;max-width:1774px;padding:1.25rem;background:#122b32;color:#fff9e6;font:1rem/1.6 system-ui}}
+h1{{margin:0;font:2.1rem Georgia,serif}} a{{color:#ffe4a1}} label,a{{margin-right:1rem}}
+input{{accent-color:#d6ab56}} main{{overflow:auto;background:#092027;margin-top:1rem}}
+figure{{margin:0;position:relative}} img{{width:100%;display:block}}
+#overlay{{position:absolute;inset:0}} #marks:not(:checked)~main #overlay{{display:none}}
+#zoom:checked~main figure{{width:1774px}}
+</style>
+<h1>World atlas</h1>
+<p>Edition {info['edition']} · 1774 × 887 pixels · Offline</p>
+<input id="marks" type="checkbox" checked><label for="marks">Show overlay</label>
+<input id="zoom" type="checkbox"><label for="zoom">Actual size</label>
+<a download="world-overlay.svg" href="{svg}">Layered SVG</a>
+<a download="world-overlay.png" href="{png}">Transparent PNG</a>
+<main aria-label="World map" tabindex="0"><figure>
+<img src="{base}" alt="Original world map">
+<img id="overlay" src="{png}" alt="World atlas labels and markers">
+</figure></main></html>
+""".encode("utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--import-release", nargs=2, type=Path, metavar=("HTML", "ZIP"))
     modes.add_argument("--build", action="store_true", help="Restore the two downloads and manifest")
     modes.add_argument("--check", action="store_true", help="Verify without writing (default)")
+    modes.add_argument("--world-preview", type=Path, metavar="FILE.html",
+                       help="Verify the atlas and create a new offline preview with SVG and PNG downloads")
     args = parser.parse_args()
     if args.import_release:
         import_release(*(p.read_bytes() for p in args.import_release))
@@ -209,6 +268,11 @@ def main():
             if not path.exists() or path.read_bytes() != data:
                 path.write_bytes(data)
         require(path.read_bytes() == data, f"Stale {name}")
+    if args.world_preview:
+        require(args.world_preview.suffix.lower() == ".html", "Expected a new .html file")
+        preview = world_preview(info)
+        with args.world_preview.open("xb") as stream:
+            stream.write(preview)
     print(f"Edition {info['edition']} verified. {len(info['cities'])} cities, "
           f"{info['descriptions']} descriptions, {len(info['files'])} files.")
 

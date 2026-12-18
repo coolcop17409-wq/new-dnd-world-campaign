@@ -1,5 +1,7 @@
 import {expireTurn,legacyCombatReplay} from './combat-integrity.mjs';
 import {actorIsPresent} from './local-interaction.mjs';
+import {monster2014} from './srd-2014.mjs';
+import {creatureInstance} from './regional-creatures.mjs';
 import {createHash} from 'node:crypto';
 
 const copy=value=>structuredClone(value);
@@ -25,6 +27,38 @@ function validateSources(ctx,refs){
   need(Array.isArray(refs)&&refs.length<=12&&refs.every(ref=>text(ref,1200)),'Use bounded verified source references.');
   const known=new Set([...(ctx.evidence.sources||[]),...(ctx.state.world.sourceReferences||[]),...[ctx.state.character,...ctx.state.party,...ctx.state.world.actors].flatMap(actor=>actor.sourceReferences||[])].flatMap(sourceNames));
   for(const ref of refs)need(known.has(ref),`Read the actual source before citing ${ref}.`,'SOURCE_REQUIRED');
+}
+
+// The source projection intentionally leaves mechanics unknown. Bind only a
+// verified, unmodified 2014 MM entry, never a DM-supplied replacement sheet.
+function importedSpider(state,actor){
+  const original=state.liveState?.actors?.[actor.id];
+  if(state.sourceImport?.mode!=='independent-local'||state.rules?.edition!=='2014'||
+    actor.localFiction||actor.sourceController!=='dm'||original?.controller!=='dm'||
+    original.name!==actor.name||!/^Giant Spider(?: [1-9]\d*)?$/.test(original.name)||
+    !/^MM \(2014\) p\. ?328(?:, source pinned in SCENE_CACHE\.md)?$/.test(original.statblock_source))return;
+  const sheet=monster2014('Giant Spider|MM',1);
+  if(!sheet)return;
+  const base=creatureInstance(sheet,'Giant Spider|MM',actor.id,actor.locationId);
+  if(original.hp?.max!==base.hp.max||actor.hp?.max!==base.hp.max||
+    original.ac!==base.ac||actor.ac!==base.ac||
+    [actor,original].some(a=>a.speed!=null&&a.speed!==base.speed||a.initiative!=null&&a.initiative!==base.initiative||
+      Object.entries(a.abilities||{}).some(([k,v])=>base.abilities[k]!==v)))return;
+  const patch={};
+  if(actor.speed==null)patch.speed=base.speed;
+  if(actor.initiative==null)patch.initiative=base.initiative;
+  if(Object.keys(actor.abilities||{}).length<6)patch.abilities=base.abilities;
+  if(Object.keys(patch).length){
+    for(const key of ['skills','saves','features'])if(actor[key]?.length===0)patch[key]=base[key];
+    for(const key of ['speeds','senses'])if(actor[key]==null)patch[key]=base[key];
+    // Preserve the entire Bite and Web text for adjudication. An ordinary
+    // damage-only attack would discard poison, paralysis and restraint.
+    if(original.web==='ready'&&actor.resources?.length===0&&!actor.sourceReferences.some(s=>s.key===sheet.reference.key))
+      patch.resources=[{id:'web',name:'Web (Recharge 5–6)',current:1,max:1,recovery:'special'}];
+    patch.sourceUnknowns=(actor.sourceUnknowns||[]).filter(k=>!Object.hasOwn(patch,k));
+    patch.sourceReferences=[...actor.sourceReferences,sheet.reference];
+  }
+  return {patch,reference:sheet.reference};
 }
 
 export async function startLocalEncounter(service,ctx,args){
@@ -54,12 +88,17 @@ export async function startLocalEncounter(service,ctx,args){
     need(!incident.combatId&&hostileIds.every(id=>selected.includes(id))&&selected.every(id=>hostileIds.includes(id)),
       'Use the actual selected opposition without substitutions or resizing.');
   }
+  const bindings=new Map();
   for(const participant of args.participants){
-    const actor=actorById(state,participant.actorId);
+    let actor=actorById(state,participant.actorId);
     need(actor&&['ally','hostile'].includes(participant.side)&&validCell(participant),'Participant identity, side or actual position is invalid.');
     need(!partyIds.has(actor.id)||participant.side==='ally','This tool cannot turn the player or a companion hostile.');
     need(actorIsPresent(state,actor),'An absent actor cannot be moved into a combat by setup.');
     need(partyIds.has(actor.id)||state.known.actors.some(row=>row.id===actor.id),'Disclose an actually perceived NPC before using this public tactical setup.');
+    if(state.sourceImport&&ctx.sourceInitiative!==false&&!partyIds.has(actor.id)){
+      const binding=importedSpider(state,actor);
+      if(binding){bindings.set(actor.id,binding);actor={...actor,...binding.patch};}
+    }
     need(actor.hp&&integer(actor.hp.max,1,10000)&&integer(actor.hp.current,1,actor.hp.max)&&integer(actor.ac,1,40)&&integer(actor.speed,0,300)&&actor.abilities&&['str','dex','con','int','wis','cha'].every(key=>integer(actor.abilities[key],1,30))&&!actor.defeated&&!actor.dead,'Every participant needs established living HP, AC, speed and ability scores; do not guess unknown source values.','UNSUPPORTED_ACTION');
     need(Array.isArray(actor.attacks)&&Array.isArray(actor.resources)&&Array.isArray(actor.conditions)&&Array.isArray(actor.effects),'Participant mechanical records are incomplete.');
     need(!args.blockedCells.some(cell=>cell.x===participant.x&&cell.y===participant.y),'A participant cannot begin inside impassable terrain.');
@@ -82,13 +121,21 @@ export async function startLocalEncounter(service,ctx,args){
   const mapId=`local-map-${createHash('sha256').update(args.encounterId).digest('hex').slice(0,24)}`;
   const gridSize=40,scaleCell=cell=>({x:cell.x*gridSize,y:cell.y*gridSize});
   const map={id:mapId,name:args.name,width:args.gridWidth*gridSize,height:args.gridHeight*gridSize,gridSize,scaleFeet:args.feetPerCell,schematic:true,approximate:false,areas:args.blockedCells.map(cell=>({x:cell.x*gridSize-gridSize/2,y:cell.y*gridSize-gridSize/2,width:gridSize,height:gridSize,label:'Solid cover blocks sight'})),lines:[],labels:[],description:'Logical tactical diagram of the established positions; not scene artwork.',localFiction:true};
-  const definition={id:args.encounterId,name:args.name,locationId:state.scene.id,actualLocationId:location(state),mapId,actorIds:ids.filter(id=>id!==state.character.id),hostileIds,allyIds:ids.filter(id=>!hostileIds.includes(id)),positions:args.participants.map(row=>({id:row.actorId,...scaleCell(row)})),blockedCells:args.blockedCells.map(scaleCell),difficultCells:args.difficultCells.map(scaleCell),cover:Object.fromEntries(args.cover.map(row=>[row.actorId,row.bonus])),localFiction:true,sourceReferences:copy(args.sourceRefs),trigger:{kind:args.triggerKind,actorId:trigger.id,basis:args.basis,requestId:ctx.request.requestId,operationId:args.operationId,expectedRevision:ctx.request.expectedRevision}};
+  const definition={id:args.encounterId,name:args.name,locationId:state.scene.id,actualLocationId:location(state),mapId,actorIds:ids.filter(id=>id!==state.character.id),hostileIds,allyIds:ids.filter(id=>!hostileIds.includes(id)),positions:args.participants.map(row=>{const z=state.scene.markers?.find(p=>p.id===row.actorId)?.z;return {id:row.actorId,...scaleCell(row),...(bindings.has(row.actorId)&&Number.isFinite(z)?{z}:{})};}),blockedCells:args.blockedCells.map(scaleCell),difficultCells:args.difficultCells.map(scaleCell),cover:Object.fromEntries(args.cover.map(row=>[row.actorId,row.bonus])),localFiction:true,sourceReferences:copy(args.sourceRefs),trigger:{kind:args.triggerKind,actorId:trigger.id,basis:args.basis,requestId:ctx.request.requestId,operationId:args.operationId,expectedRevision:ctx.request.expectedRevision}};
   const priorDefinitions=state.world.localEncounters,priorMaps=state.world.localTacticalMaps;
   if(regional)definition.regional=true;
   state.world.localEncounters=[...(priorDefinitions||[]),definition];state.world.localTacticalMaps=[...(priorMaps||[]),map];
+  // Stage the derived sheets only after geometry and authority have passed.
+  // Restore the exact objects if manual initiative pauses or a die fails.
+  const previousActors=state.world.actors;
+  if(bindings.size)state.world.actors=previousActors.map(a=>bindings.has(a.id)?{...a,...bindings.get(a.id).patch}:a);
   let result;
-  try{result=service.startEncounter(ctx,{operationId:args.operationId,encounterId:args.encounterId,basis:args.basis});}
-  catch(error){if(priorDefinitions===undefined)delete state.world.localEncounters;else state.world.localEncounters=priorDefinitions;if(priorMaps===undefined)delete state.world.localTacticalMaps;else state.world.localTacticalMaps=priorMaps;throw error;}
+  try{result=service.startEncounter(ctx,{operationId:args.operationId,encounterId:args.encounterId,basis:args.basis,sharedInitiative:new Set(bindings.keys())});}
+  catch(error){state.world.actors=previousActors;if(priorDefinitions===undefined)delete state.world.localEncounters;else state.world.localEncounters=priorDefinitions;if(priorMaps===undefined)delete state.world.localTacticalMaps;else state.world.localTacticalMaps=priorMaps;throw error;}
+  if(bindings.size){
+    const reference=bindings.values().next().value.reference;
+    if(!ctx.evidence.sources.some(row=>row.sha256===reference.sha256))ctx.evidence.sources.push(reference);
+  }
   if(regional)incident.combatId=args.encounterId;
   ctx.evidence.operations.push({id:args.operationId,kind:'start-local-encounter',basis:args.basis,sourceReferences:copy(args.sourceRefs),result:copy(result),preparationOnly:false});
   ctx.evidence.outcomes.push({action:'combat-start',...copy(result)});

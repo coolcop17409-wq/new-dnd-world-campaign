@@ -1,0 +1,55 @@
+name: Portable campaign readers
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/portable-owners.yml'
+      - 'automation/*atlas*.py'
+      - 'automation/*quest_delivery*.py'
+      - 'automation/build_npc_active.py'
+      - 'atlas/**'
+      - 'content/atlas-index.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: portable-owners-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+jobs:
+  portability:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.15'
+      - run: python -m unittest discover -s automation -p test_atlas_package.py
+      - run: python -m unittest automation.test_quest_delivery
+      - run: python automation/atlas_package.py --check
+      - run: python automation/build_npc_active.py --check
+      - run: git diff --exit-code
+  atlas-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install the atlas browser and its matching runtime
+        run: |
+          python -m pip install playwright==1.66.0
+          python -m playwright install --with-deps chromium
+      - name: Verify both offline layouts, city plans and downloads
+        run: |
+          python automation/atlas_package.py --check
+          python automation/atlas_browser.py
+          git diff --exit-code

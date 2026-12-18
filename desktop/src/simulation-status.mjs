@@ -35,7 +35,7 @@ export function simulationStatus(state){
   for(const scheme of w.schemes||[]){
     if(scheme.status==='resolved')continue;
     const owner=owners.get(scheme.id);
-    const kind=owner?.type==='dispatch'?'delivery':owner?.scope==='companion'?'companions':
+    const kind=scheme.resolver==='local-market'?'market':owner?.type==='dispatch'?'delivery':owner?.scope==='companion'?'companions':
       owner?.business?'local businesses':owner?.storyId?'stories':'local plans';
     const row=area(kind,localVersion);
     earliest(row,scheme.nextDue);
