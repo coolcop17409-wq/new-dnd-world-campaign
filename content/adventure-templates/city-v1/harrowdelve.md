@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** If a direct descent reaches the lower shelf, let the missing team signal back. Get the injured over the gap before treating the bridge as safe for freight.
+
+**If the party walks away.** Magnus can halt descents on hearing the incomplete call. The crew below can signal with what they have. Bors must choose how much of his rig he will risk once he knows what it is fixed to.
+
 ## Fast route into the capital
 
 This file owns the preserved Centerbridge rescue and freight adventure, and routes the expanded city preparation. **Do not load every dossier for each turn.** Use the public point and actual player decision to retrieve the relevant scoped packet:
@@ -165,4 +169,4 @@ For all public points, named local actors, relationships, institutions and eight
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/harrowdelve.md](harrowdelve.md) · blob `33aa80a0492675798242068cdf7c8770fc26fd0e`. 10 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/harrowdelve.md](harrowdelve.md) · blob `5b8010b39da3121200f219f106b4461044526ae0`. 10 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/stormhold.md",
-    "blob": "536a7b2660fd965d5ea7ee32f0b35dd0bb3cb30d"
+    "blob": "a3230f644daa72aa69b61b9bea9a37d26ace1064"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/stormhold/expanded-city.md",
-      "blob": "109de3cb1fb409e7a23d4b4d55055780b5281c1c",
+      "blob": "88ea121791ba75c1a0f4abeb6babc2e4ea106364",
       "role": "support"
     },
     {

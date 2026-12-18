@@ -5,7 +5,7 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/hearthmeet.md",
-    "blob": "c5bea36db5bbc97b624f5f4571aaec776573c119"
+    "blob": "773d674344a608947b62ed773c07dd1ce1ee3998"
   },
   "shared_dependencies": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "path": "content/adventure-templates/city-v1/packets/hearthmeet/reckoning.md",
-      "blob": "43b980d452d710d81d2d55e4cfc30960b4705d81",
+      "blob": "305f62cf7f4f569d96bc4a22e31a972c4b05d75e",
       "role": "support"
     }
   ],

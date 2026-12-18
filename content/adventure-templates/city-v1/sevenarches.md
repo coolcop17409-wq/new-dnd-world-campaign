@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Cut the joining line on the living bank or stop collecting fares and the tow stops growing. Give the families already across a voice in whether and how they return.
+
+**If the party walks away.** A ferrier who understands the danger can turn away the next fare. The broker must reach a willing customer and a working crossing. Neither a rumor nor a payment alone brings anyone back.
+
 ## A city worth living in
 
 Sevenarches is the river seat of the Crooked Bridges, a sovereign league of halfling market towns along the Tarrow and member of the Open Table Accord. Its League Halls handle common business, not royal decrees. Bridge sponsors, trading houses, carriers, pilots and households need one another but disagree about access and contributions. Long Quay handles freight; Common Boat Steps handle passengers. West Landing on the lesser branch avoids the bend. Eastbank neighbors knock on doors as the water rises; High Refuge Terraces shelter bedding, livestock and people. The missing houses in this story are small timber flood cottages on floating platforms; their shared mooring is unplayed local design, not a claim that all stone houses float.
@@ -259,4 +263,4 @@ Before first clue pin actual attending PCs/resources/level, selected instance's 
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/sevenarches.md](sevenarches.md) · blob `7ed43d56c3af99610d666ae15275c1ab92ce52d0`. 7 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/sevenarches.md](sevenarches.md) · blob `647867efdf53348a7e8891a4d0cc19cba56965d9`. 7 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

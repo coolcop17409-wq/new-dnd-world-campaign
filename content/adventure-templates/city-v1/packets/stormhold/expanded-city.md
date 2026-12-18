@@ -54,6 +54,10 @@ These are unintroduced original people in the existing city-cast routing system.
 
 ## Second grand adventure — The Wall That Walks
 
+**If the party gets ahead.** If Nereth’s crew stops short of opening the pocket, leave the elemental undisturbed. A different way to support the houses may also let Kezra preserve the carving.
+
+**If the party walks away.** The crew can proceed only with access and labor. Check whether the work actually reaches the pocket before the stone moves. A warning may get residents clear first.
+
 **Promise:** Explore the underside of the town and save the houses built against its sea wall from a threat that moves through the very rock. An extraordinary creature and older workmanship put the city's memory of freedom in conflict with immediate safety. This is not a prison crisis or another pirate raid. The meaningful victory is a stable inhabited cliff and a real choice about the old carving, not filling in a repair form.
 
 ### Fixed local truth (unplayed design)
@@ -149,4 +153,4 @@ Public atlas locations/IDs and political sources are unchanged. Private site key
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/stormhold/expanded-city.md) · blob `f9e59eb32a3ca2be1fc9d4b929699e7ba900b1b3`. 5 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/stormhold/expanded-city.md) · blob `6712d64421b086300eeaed4bc4bf2046a1dc60f0`. 5 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** If the wound is healed on first contact, let that victory stand. Give the households time to decide who wants to come home. Count an hour inside as an hour outside.
+
+**If the party walks away.** Faelorn can follow only a trail he can find. If he learns what the stag shelters, give him a fresh decision. Resolve the wound over actual elapsed time and leave rescued households free to choose.
+
 ## Capital campaign routes (owner continuation, unplayed)
 
 Thalanor now supports two independent grand adventures rather than requiring the original stag incident to sustain the whole capital. The player may approach either, pursue independent work, establish a local life, or leave. These are alternative sources, not scheduled introductions.
@@ -16,7 +20,7 @@ Thalanor now supports two independent grand adventures rather than requiring the
 | [Independent portfolio](packets/thalanor/portfolio.md) | Nine additional stand-alone offerings (eight adventures and one sporting/craft occasion), alongside the five original ones below. |
 | [Preflight and execution](packets/thalanor/execution.md) | Site index, source-backed encounters, local-effect clarifications and scoped readiness. Choose only the relevant packet at play. |
 
-Do not lock the party into either grand arc, force settlement at a fixed pace, or start an offscreen incident solely from preparation. A host, guide, witness or directly seen effect offers an actual opening; preserve any prior accepted knowledge or commitment. No city story is a compulsory path toward the other.
+Do not lock the party into either grand arc, force settlement at a fixed pace, or start an offscreen incident solely from preparation. A host, guide, witness or directly seen effect offers an actual opening; respect what people already know and have promised. No city story is a compulsory path toward the other.
 
 ## Live lookup (editorial candidate, not an activated scene)
 
@@ -189,7 +193,7 @@ Cleon’s boat comes in beside a second boat carrying the same crew twenty years
 
 - Riverbank Hall / South Watergate: see the duplicate crew in different clothing, and hear conflicting first-hand memories. The older craft leaks and cannot make the passage without repair. Tow it with a rope from firm shore, use the cart crossing for supplies, or unload occupants if necessary. Save lives, but choosing the future shore belongs to each traveler.
 - Expedition: the eddy lies by a rock in a narrower stream reach upstream of the landing, not beyond city borders. Prepared local key: 20-ft-wide water channel, exposed rock at center and two 10-ft bank shelves, boat can approach from downstream or party can make a bank rope traverse. Cleon knows boat repairs, not what lies in the eddy. A creature or lost cargo at the far shelf is eligible only if independently justified and fixed before clue; no mandatory monster. Under current use ordinary swimming, holding breath, movement and falling; freeze actual flow and boat HP/repair DCs before delivery. The party can test the edge with a tethered floating object and an older crew witness. The reflection shifts at a visible rate; no hidden accelerated clock.
-- End: safe landing, voluntary return through the actual opening before it closes, or divided crews and a permanent separation if missed. Never undo accepted history or clone inventories through a time exploit. The exact magical travel/time mechanics and compensation from any verified boat owner or recovered agreed salvage share remain HOLD; don't offer a promised ability or payout now.
+- End: safe landing, voluntary return through the actual opening before it closes, or divided crews and a permanent separation if missed. Never undo events that have already happened or clone inventories through a time exploit. The exact magical travel/time mechanics and compensation from any verified boat owner or recovered agreed salvage share remain HOLD; don't offer a promised ability or payout now.
 
 ### The Grafted Marriage — magical mystery and private allegiance (substantial noncombat / optional danger)
 
@@ -217,4 +221,4 @@ A public harvest carrying contest with varied loads and paths can be an honest c
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/thalanor.md](thalanor.md) · blob `da949fac1d9ddef4fc937fa67c3be30754a4cd68`. 4 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/thalanor.md](thalanor.md) · blob `6c5c9d5e9ee7e351e410779590fe7214405ac757`. 4 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

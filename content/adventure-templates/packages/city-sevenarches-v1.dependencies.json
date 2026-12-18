@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/sevenarches.md",
-    "blob": "2affc0751bafb104cd9f2350ae7e3f7d7ada545b"
+    "blob": "002bf91bf6aab47106f226aa0c46ab72e8a38e56"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/sevenarches/support.md",
-      "blob": "b16f0c7177736611845824be8cd91e655063528f",
+      "blob": "d81a6964c0aeb20316d249a26595fb12e0e39f7a",
       "role": "support"
     }
   ],

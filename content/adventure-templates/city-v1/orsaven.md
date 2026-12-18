@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Silencing the closing line can save the hall. Track the three pieces separately so a shard already removed from the theater can be found without staging another performance.
+
+**If the party walks away.** A singer must be heard for the refrain to work. Check where the fragments and fuel actually are. The buyers can approach frightened owners, and those owners can refuse.
+
 ## City campaign expansion — round 2, unplayed
 
 [City play packet and 24 district keys](packets/orsaven/README.md) · [Second grand adventure: The Long Vigil Beneath Gardenwall](packets/orsaven/long-vigil.md) · [Ten additional independent opportunities](packets/orsaven/independent-adventures.md) · [Tactical packets and 2014 profiles](packets/orsaven/encounters.md) · [QDF funding cards](packets/orsaven/funding.md). These local files support city play, not a new live state or public atlas owner. Firebird is independently resolvable; Vigil has a separate cause, cast, sites and closure. No automatic sequel. Retrieve only relevant packet and actual party/owners at offer.
@@ -151,4 +155,4 @@ Use [attending-party encounter procedure](https://github.com/coolcop17409-wq/new
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/orsaven.md](orsaven.md) · blob `4547ce7bf30e65ac692d0b68d229a52db2c50477`. 4 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/orsaven.md](orsaven.md) · blob `db04b4c2cd1076214dc006a5833d1fa8509510b6`. 4 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

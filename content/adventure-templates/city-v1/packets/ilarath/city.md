@@ -8,6 +8,14 @@ Above the narrow commercial streets stand homes whose occupants may have watched
 
 **Three independent grand story networks:** the accidentally stolen voices and finite exploitation (principal owner); the threatened common freight route and contractor's violent monopoly (Open Stair); the existing OR-IL-IA scholar/collection/refuge dispute in [regional owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orath-regional-arcs.md#or-il-ia--ilarath-capital). No common antagonist or obligation to pursue all three. OR-IL-IA's terms remain under its own owner. The city's ordinary workshops can continue after any of them ends.
 
+### The scholar’s refuge in OR-IL-IA
+
+Use these notes only if the regional dispute enters play in Ilarath.
+
+**If the party gets ahead.** A safe welcome from a household the scholar trusts can settle the immediate danger. Ask what access the scholar wants to grant to the collection, even if the appointment remains contested.
+
+**If the party walks away.** The archivist can secure the rooms under their care. The expatriate household can offer refuge if word reaches it. A patron seeking the collection still needs someone who knows where it is and can get inside.
+
 **Daily life:** return to the South Gate market for food and a dry room; ask about actual available lodgings before assuming cost/rest safety. Visit a class, commission a repair, follow a known consenting carrier's route, meet a person at a garden, read with an archivist, attend an answering performance, or spend time improving a craft. When somebody asks for help, allow refusal or qualified ordinary workers to solve routine jobs. Events are conditional on actual organizers and time, not automatically triggered by the party arriving.
 
 ## District field keys
@@ -142,4 +150,4 @@ Emrys is one of four working partners; each is paid 12 gp for 20 actual days and
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/ilarath-city.md) · blob `fe02f1276142dfd8cdf29bb6ae9901e65f6061f9`. 3 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/ilarath-city.md) · blob `6c84861fbff4f5474252a1a778cf640e187e4e23`. 3 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

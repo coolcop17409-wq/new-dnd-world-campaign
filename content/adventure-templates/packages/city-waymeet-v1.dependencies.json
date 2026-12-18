@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/waymeet.md",
-    "blob": "3eb03c0a87d11bf47e2382bafc47aa5c574e104b"
+    "blob": "8983ac3d732197ba54409406d5b2369924dc1d96"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/waymeet/fieldbook.md",
-      "blob": "8a2254445638ee03c0107aca12b0e2c392ee11e2",
+      "blob": "1a789235214198a61ad8cd2f9d42f9aa37c9e46f",
       "role": "support"
     }
   ],

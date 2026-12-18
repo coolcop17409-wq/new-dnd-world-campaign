@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** Stopping the officer before the gathering can save both households a fight. Let each family choose a separate vigil or share the silence without settling every claim to the past.
+
+**If the party walks away.** The households can postpone their meeting or move it to safer ground. Follow the officer’s actual access beneath Gardenwall before anyone at the surface learns of trouble.
+
 ## The promise
 At a private compound near Gardenwall Court, two households descended from opposite sides of the succession conflict are trying to honor the same dead. Beneath the grounds, an undead officer has kept vigil over a banner and the bones of soldiers he never dismissed. When a blocked service stair is opened for building work, the dead can leave. Recover safe use of the compound, determine what should become of the records and keepsakes, and confront a captain who would rather make more soldiers than acknowledge the war is over.
 
@@ -59,4 +63,4 @@ Edra's separate desire for collectible: negotiate only with actual rights holder
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/orsaven/long-vigil.md) · blob `880a66e181f5a76c341dc78eba22b4e6e1141768`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/orsaven/long-vigil.md) · blob `0510c155e56c926da92c925bcb7d20c3aec1626d`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

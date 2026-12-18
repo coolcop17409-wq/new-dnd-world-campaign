@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Breaking the sevenfold rhythm can buy an immediate rescue window. Let the holds use it. A wedge that closes the seam gives them a reason to sound their hammers again.
+
+**If the party walks away.** Each hold can silence its own hammer on receipt of a warning. Check which crews still intend to strike together before another pull, and who can reach the exposed crossing in the lull.
+
 ## City campaign packet — owner-authorized follow-through
 
 This is the primary owner and first grand adventure. For a sustained visit, use the following scoped owners rather than bulk-reading unrelated prep:
@@ -182,4 +186,4 @@ Wilma sees a lit window rise with the lake spring. Original family cousins may b
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/kithring.md](kithring.md) · blob `b2af437dfda1aa3724e645ebce3b4f4342a2f666`. 5 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/kithring.md](kithring.md) · blob `348c002467a4a467a41b1846a55a772ad948283a`. 5 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

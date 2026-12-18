@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** If the crew finds the loosened support before the lift, stop the trial safely and let Roka show the joint unloaded. People who built it can still decide how publicly to claim the work.
+
+**If the party walks away.** The accomplice needs access to the rig before the demonstration. Workers who see the defect can refuse the lift, and a transfer still needs hands to carry it out.
+
 ## Promise
 
 At Braziers' Close, free and enslaved craftsmen make fittings that keep armies moving. Roka Flintthumb wants the skill of the people who built a remarkable jointed lifting mechanism to be credited and paid. Her rival Vargan intends to take control of its maker and unique pattern so that all orders for it pass through his guarded establishment. His hired detail is preparing to transfer Tovin, the enslaved fitter who designed the brake, and move the sole master pattern before a scheduled public load trial. He plans to discredit Roka by staging a failure of her own prototype, then demonstrate his allegedly safer machine.
@@ -79,4 +83,4 @@ G1 scoped narrative PASS desk; G2 routes, actual obstacles, alternatives and bou
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath/second-arc.md) · blob `e12a4f8a4ccd93ec88845a8bae9ade564457e137`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath/second-arc.md) · blob `ccd7c6d14df48772b500179110e9755130dd9d6a`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

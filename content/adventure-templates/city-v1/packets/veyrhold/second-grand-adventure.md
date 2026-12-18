@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** If Gisela secures the working drawings and shows how the trial lot was made, let the buyers judge her work directly. The backup pattern can remain a teaching piece.
+
+**If the party walks away.** Ernst can approach buyers who still need a contract. Gisela can keep the forge closed to him, at the cost of work she would have taken while the doors were open.
+
 ## Promise and underlying conflict
 
 Veyrhold's military and engineers share an ideal: a citizen's work should serve the Commonwealth and excellence should win recognition. Its arsenal and bridges depend on real civilian craft, river freight and reliable supplies. State officials can requisition materials and control strategic production, but they do not personally own every workshop. In this unplayed local case, a bridge-maintenance fitting and its interchangeable manufacturing pattern could let several civilian shops fulfill a real municipal order rather than depend on one supplier. It does not add a magical power to a divine fragment, make modern machinery, abolish directed production or establish a nationwide tender law.
@@ -109,4 +113,4 @@ Activation fixes real next delivery/test time, existing lot/pattern locations an
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/veyrhold/second-grand-adventure.md) · blob `691c0c31840abe750ba9320f98afe7b7e99d71c8`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/veyrhold/second-grand-adventure.md) · blob `c89410488e6cfea33e6aaef744d4d3879d6f586a`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

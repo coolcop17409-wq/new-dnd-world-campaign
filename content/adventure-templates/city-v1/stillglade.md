@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** A party that learns how the heart follows scent can draw the hunt away from the child. Follow the garment and the child separately, and let the hosts close a route once everyone is clear.
+
+**If the party walks away.** The heart follows the last scent applied to it. Burr needs physical access to change that trail. Give local guides a chance to use their own knowledge of the paths without revealing the settlement.
+
 ## Identity and routes
 
 Stillglade is the concealed gathering seat of the Wandering Wood in the wooded Mossmere Uplands of Namarra, not a capital government entitled to command every clearing. Forest gnomes diverged rapidly from rock gnomes after the Convergence; the cause remains open. Do not make this heart the explanation. The autonomous communities use misleading paths and illusions, welcome guests selectively, maintain seasonal routes, trade seed, and warn one another without disclosing households. The six sovereign members of the Open Table Accord rotate hosting. Neither absent god's fate is answered here. Hospitality and privacy are compatible until a guide sells the latter.
@@ -162,4 +166,4 @@ B9 — Independent extended expedition to the old cold store, a practical histor
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/stillglade.md](stillglade.md) · blob `9bf8a13438ee5bef6c97e4ab46451a82bb3d3400`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/stillglade.md](stillglade.md) · blob `c9881d8c0751864f21d0f6be256a86db8fec450c`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

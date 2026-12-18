@@ -109,6 +109,8 @@ Returning the frame and recognizing the home another family made inside it are s
 
 **If the party gets ahead.** Taking the shoe early gives genuine control. If they can reach the mount, stop the march at once. No required witness, extra key, new step, protected escape or revised danger. The other people, work and choices become optional aftermath; honor earned agreed compensation. Retreat remains valid even if it leaves damage or an unfinished objective.
 
+**If the party walks away.** A fresh step needs a seated peg and a shoe still in range. Give the carpenters time to stop work if warned. Patch can flee with what she can carry or leave the iron where it is.
+
 ## Discovery network (show obvious facts without an arbitrary roll)
 
 | Essential answer | Independent paths and limits |
@@ -206,4 +208,4 @@ Green Oak · Boundary Walk Fork · Communal Framing Floor · March Assembly Hall
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/waymeet.md](waymeet.md) · blob `c351966da3c3ebe2ebc21c0b48768bfb93394796`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/waymeet.md](waymeet.md) · blob `126bc2de925e97a7ca5656f92fb736c95ed2f489`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/veyport.md",
-    "blob": "e78212b5ddc90fefff9c5672a5f91d1bed427951"
+    "blob": "c5f26d4c27b5d3e19069d8f45f09056d572daf05"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/veyport/campaign.md",
-      "blob": "c78790ad154a731206a671117bd4d6f9b1e7046d",
+      "blob": "7de7d58f5a61720914a528ee99c01bc1568ee71e",
       "role": "support"
     }
   ],

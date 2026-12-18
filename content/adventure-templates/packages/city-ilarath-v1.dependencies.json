@@ -5,22 +5,22 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/ilarath.md",
-    "blob": "a5df06b4e3e48c923faf706a94769896e283633d"
+    "blob": "f1fd290290f0ed763935cec7afb48f4fc29b1ad4"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/ilarath/city.md",
-      "blob": "5b1ddc2e7b7cd501c16e245bb2a23579acd64617",
+      "blob": "537cfce7259efb295a04916ff6f7de7f7f34f8dc",
       "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/ilarath/expeditions.md",
-      "blob": "779a13743f4061f702227608f16173eb2d324a1c",
+      "blob": "550540d25556d9321111dd1142e9e4f4a874d8dd",
       "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/ilarath/open-stair.md",
-      "blob": "a3b4be7ff9f4eab801dbdffc37dad0b6187a1945",
+      "blob": "c685f0f534e8962750987ccf87dc6847a63ef2b6",
       "role": "support"
     }
   ],

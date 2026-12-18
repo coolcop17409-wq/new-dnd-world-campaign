@@ -5,7 +5,7 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/frostbound.md",
-    "blob": "354ef070c9272cd75752ff1484f9496c12404fc1"
+    "blob": "fb5ad83da0279de1f16d64c10797131247f735a1"
   },
   "shared_dependencies": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "path": "content/adventure-templates/city-v1/packets/frostbound/winter-levy.md",
-      "blob": "cd4a8d85ce63b2e54e81ebc94300998a5ef36a7a",
+      "blob": "90f32a367cecc0abbdf167406c191e4e373b2816",
       "role": "support"
     }
   ],

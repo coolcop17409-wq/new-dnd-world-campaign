@@ -5,7 +5,7 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/dawnrest.md",
-    "blob": "9e6a2b8f3488a15f34174bca21f79eb9e041914f"
+    "blob": "5f755408d5da4c5b3ba293315dfaedd2cccc8a2d"
   },
   "shared_dependencies": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "path": "content/adventure-templates/city-v1/packets/dawnrest/wells.md",
-      "blob": "274eefadc70f79a110015ed186e43c96b8f53b04",
+      "blob": "c70a02d9c62790a93e585844abbf1a5afe0e3bb3",
       "role": "support"
     }
   ],

@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** A voice released from its bowl belongs to its speaker again. Listen to what that person remembers. Closing the exhibit feed can spare the rest of the audience even if the factor escapes.
+
+**If the party walks away.** Aurelian can end his own show as soon as someone convinces him of the harm. Check which feed is still open and who has access to each stand before another voice is taken.
+
 ## Before trouble
 
 Ilvaran's hereditary crown sits among the Silareth Ridges in a forested basin of watercourses, gardens, terraces and precision craft. Ancient houses gain prestige through lineage, learning, stewardship and magical patronage. Their lifetimes preserve living expertise and memory but can entrench access and privilege; younger adults and traveled households have independent ambitions. Formal adulthood is customarily claimed around a century, not physical maturity; Vauno's age, ancestry and formal adult name remain unspecified. The Convergence broke old diplomatic and commercial ties. Ilvaran's preference for consolidation and controlled access is contested, not a biological instinct. Corellon's hiding location and exceptional national protective work remain unresolved.
@@ -156,4 +160,4 @@ Quarry masons at Lower Gate hoist carved petals on threads at a recurring craft 
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/ilarath.md](ilarath.md) · blob `c621d8fa6d0331da49476acbfb697f8f4d84ccbc`. 4 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/ilarath.md](ilarath.md) · blob `cf32177a1f5bb4d62b1909c795faec566db9a42e`. 4 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** A party that reaches the signaling gear early can give the crew time to escape. Let them choose how to deal with the fastenings while the vital sheath is still intact.
+
+**If the party walks away.** Galeno can demonstrate only with working gear and people prepared to board. Pilots who see trouble can keep other vessels clear. Place the vessel and crew before resolving a wake.
+
 ## Fast DM packet
 
 **Promise:** explore a living ship, contest a dangerous launch, and decide whether the first successful living hull is a discovery worth preserving or a threat to destroy. Merovar's political future is at stake because the west basin carries provisions/passengers to Lastlight and the east yards control the craft and crews that make those sailings possible. No central plot acceptance required for a city visit. Actual launch is conditional; early cancellation or death of the creature ends this particular danger.
@@ -190,4 +194,4 @@ Full executable-scope outlines and source profiles: [Merovar independent adventu
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/merovar.md](merovar.md) · blob `f811fce222ab920b7d9ec1eec8d3390d16bdb6d6`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/merovar.md](merovar.md) · blob `a34dce6f85390b630e77941e902d91bce607bfea`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

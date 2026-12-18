@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** If the barge never leaves Lower Slip, let the crew unload safely. Count the people in the crates against the six names. Follow the other sales only for those still missing, and account for each use of the oil.
+
+**If the party walks away.** The pilot can sail on a loading signal and a navigable river. A buyer who learns whom a statue used to be has a decision to make. Give that buyer a chance to come forward without waiting for the party.
+
 ## City, promise and ordinary life
 
 Allhaven, southwest of Drusk, is the charter seat where wagons from separately controlled Grey Steps passes meet the navigable Dornal. Rapids interrupt upstream navigation; downstream is Dunwall and the southern coast, not the Miregate or Orsaven. Five centuries ago mixed communities agreed a charter. Founding wards retain protected voices despite population changes; residence and civic obligations underlie citizenship. Newer freight districts supply labor and taxes without equal influence. Smaller founding communities have real reasons to fear losing protection; ancestry is no test of guilt. Shared measures, multilingual witnesses, public accommodation, road peace, travelers' gifts/news and winter-store accounting make trade and shared life possible.
@@ -143,4 +147,4 @@ S1 surface maintenance landing 20 x15; stairs S2 dry inspection gallery 30 x10, 
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/allhaven.md](allhaven.md) · blob `732637da68f06feaea03c791cbee7de9b07d5ace`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/allhaven.md](allhaven.md) · blob `f2dce7fa353bd59da7529af4f75df465c911dc68`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

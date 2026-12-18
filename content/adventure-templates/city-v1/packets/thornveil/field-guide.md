@@ -4,6 +4,10 @@
 
 ## Thornveil extended campaign — The Empty Weirs
 
+**If the party gets ahead.** If clearing the settling branch safely restores flow to the lower steps, let households draw water straight away. They can decide later whether to follow the evidence uphill.
+
+**If the party walks away.** Razin can compare water at the two levels. A warning helps only neighborhoods it reaches. Track the remaining supply against actual use before deciding who must seek water elsewhere.
+
 **Second independent grand adventure, unplayed.** This is not a compulsory sequel, a new threat to the Wyrm prison, or an explanation for the knife. It can occur before, after or instead of the shadow affair. Its scale is the watered foothill settlement and its dependent neighborhoods; the city has imports but cannot simply import a city's entire water supply on demand. Do not trigger both grand adventures merely because the party arrives. Choose a compatible actual weather/maintenance opening, or let the city remain quiet.
 
 ### W0. Water is wealth
@@ -186,4 +190,4 @@ Full pinned profiles in main & source references; use their **complete** traits,
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/field-guides/thornveil.md) · blob `f6d3fb84c115cdfdd3aaabb645b30ac41b1f3ed3`. 3 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/field-guides/thornveil.md) · blob `a35318152243e271644f57ada3c7b51202755051`. 3 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

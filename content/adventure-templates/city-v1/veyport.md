@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** If the custodians call off the trial, let the vault stay dry and the theft fail. If water has already shifted, taking the gauge buys time to open the relief route.
+
+**If the party walks away.** Work out the tide at the thieves’ exit. A buyer waiting on dry land cannot carry a chest through a drowned passage. The pump crew can act on a warning it actually receives.
+
 ## Veyport before the adventure
 
 About 160 years ago the Coast fought Talassar over extraordinary naval taxation and restrictions on foreign trade. Talassar recognizes independence but claims treaty compensation and naval concessions. The Assembly coordinates common obligations, and its elected admiral depends on member ships, funds and crews. Each port governs its own waterfront. Older Arden members defend founding privileges; growing Namarra ports such as Selwick are full members seeking greater representation. Crew associations bargain, but influential guilds and commercial households have greater political weight. A dockyard dispute here can affect the common fleet without turning the Assembly into a royal government.
@@ -163,4 +167,4 @@ New independent political/inspection adventure. Crew willing to sail for common 
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/veyport.md](veyport.md) · blob `f5beb6e7ee3c76ac9c067dd0d4708415867fccd2`. 2 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/veyport.md](veyport.md) · blob `a09bda500a15196e4b16bb64c38a40139ec7d899`. 2 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

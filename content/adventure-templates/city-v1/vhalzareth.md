@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** A party holding the winch can stop the cage before the receiving bay. Use the time left on the nine-minute run to open the gate and get all four workers onto sound footing.
+
+**If the party walks away.** Time the actual descent. A warning along the water rail may reach workers at the bend. If the cage arrives, each buyer must still get people across a platform and through a separate door.
+
 ## Capital campaign quick router
 
 This is the first of three independent major adventures. For ordinary visits and all seven districts' local nested keys, open [capital campaign and lived city](packets/vhalzareth/capital.md); the same file contains **The Unfinished Span**. For a distinct investigation and supernatural threat, open [The School of Borrowed Thoughts](packets/vhalzareth/borrowed-thoughts.md). The [independent adventure portfolio](packets/vhalzareth/independent.md) adds thirteen developed experiences to the existing longer options; the [field packets](packets/vhalzareth/field-packets.md) and [finite means](packets/vhalzareth/means.md) are supporting owning preparation, not separate timelines. Choose an eligible situation by actual access and independent actor circumstances. All three can be declined, solved early or end separately.
@@ -249,4 +253,4 @@ A separate social and competitive opportunity based on the adopted dance. When a
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/vhalzareth.md](vhalzareth.md) · blob `2377ed1be30234cc58d72a6a868915eca3bf0ec8`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/vhalzareth.md](vhalzareth.md) · blob `37f09ae530261ed8e570ddae8befb3311f3e0135`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

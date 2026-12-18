@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/prismhollow.md",
-    "blob": "43e80711f0eff023b31dcd74f6dfd26d0888487f"
+    "blob": "0ce9a5a511a38c06db2af0779bb1d23e8dde47a8"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/prismhollow/support.md",
-      "blob": "8bbe459fbd01030619b9a956e91ed15646b27362",
+      "blob": "c0d3000939e9ad1169e8505df7d8b97bfc670aeb",
       "role": "support"
     }
   ],

@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** If porters catch the damaged sling before loading, let them reroute the freight and preserve the cut fibers. A safe delivery gives the common carriers a voice in what happens next.
+
+**If the party walks away.** A porter can refuse a dangerous lift. The contractor gains leverage only over cargo that still needs a route, and the other crews can warn one another along the stair.
+
 ## The promise and people
 
 At the Gate of Streams the cargo climbs and the water falls. A good porter makes both look effortless. Then someone begins deliberately destroying the equipment independent crews need to bring medicines, glass, building components and household provisions up to the middle terraces. A contractor offers his protected private hoist as the only safe way through. The city will survive by other roads, but one district's small makers may lose months of income, younger families their chosen work, and one essential delivery its destination. The party may defend actual carriers, uncover and break the finite armed operation, win an open route and help decide who gets to maintain it. The last open stair is the last **convenient public cargo stair of this terrace**, not the last exit from the city.
@@ -85,4 +89,4 @@ Illustrative finite roster Captain + 2 Scouts + 2 Bandits =700 raw XP, 5 creatur
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/ilarath-open-stair.md) · blob `de45d8ac1a562d73288eb5163f310c1bbc36c631`. 2 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/ilarath-open-stair.md) · blob `732c863e5544135f4e0dabb1909a9b041ceb3bf1`. 2 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

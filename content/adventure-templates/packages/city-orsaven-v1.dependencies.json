@@ -5,9 +5,14 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/orsaven.md",
-    "blob": "417733d50ac1e9aa33460795b89a8a246dbda94d"
+    "blob": "90ceb05399445078d2675ddcd0c4bade9ae83eca"
   },
   "shared_dependencies": [
+    {
+      "path": "content/adventure-templates/city-v1/packets/orsaven/README.md",
+      "blob": "81fafb2d8fe164952b256f46d217cdf2c096a182",
+      "role": "support"
+    },
     {
       "path": "content/adventure-templates/city-v1/packets/orsaven/encounters.md",
       "blob": "588396a4a92523d9bc8093da88fdfa7a59d724ef",
@@ -25,7 +30,7 @@
     },
     {
       "path": "content/adventure-templates/city-v1/packets/orsaven/long-vigil.md",
-      "blob": "72b3de03a612e71005ff87aa6e21dcb9cd6bacc2",
+      "blob": "f3f0e7dee9c58f319a9f2ea82f55ee31bdb42dbd",
       "role": "support"
     }
   ],
@@ -38,10 +43,16 @@
       "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
     },
     {
-      "from": "content/adventure-templates/city-v1/orsaven.md",
-      "target": "packets/orsaven/README.md",
+      "from": "content/adventure-templates/city-v1/packets/orsaven/README.md",
+      "target": "../../../README.md",
       "kind": "external_reference",
       "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/orsaven/README.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/orsaven/README.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
     },
     {
       "from": "content/adventure-templates/city-v1/packets/orsaven/encounters.md",
@@ -105,6 +116,11 @@
     },
     {
       "from": "content/adventure-templates/city-v1/orsaven.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orsaven-framework.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/orsaven/README.md",
       "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/dm-orsaven-framework.md",
       "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
     },

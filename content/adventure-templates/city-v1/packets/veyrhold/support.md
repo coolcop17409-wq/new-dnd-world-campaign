@@ -12,6 +12,10 @@ Sources: [city rubric](https://github.com/coolcop17409-wq/new-dnd-world-campaign
 
 ## VH-SUP-01 · The Measure of a Citizen
 
+**If the party gets ahead.** A clean unloaded trial can win the handlers over before anyone risks a mount. Ask who gets to teach it tomorrow and whose name the learners will remember.
+
+**If the party walks away.** Rudek can invite willing handlers to demonstrate. With no suitable court or equipment, a private lesson may travel farther than a public proposal.
+
 **Promise:** build and demonstrate a useful public service technique that creates a real debate over who receives credit, access to instruction and future opportunity. Political adventure with a competitive engineering problem; not another coercive academy, secret plate, kidnapped pupil or staged trial.
 
 **Private truth:** Rudek Vorst wants demonstrated practical competence to matter; an existing instructor prefers familiar candidates for safety and reputation. A willing non-serving resident with experience in ordinary repair wants to exhibit a workable method. A legitimate office may recognize technical evidence without offering citizenship or appointment. No conspiracy; the question is what genuine local accomplishment supports.
@@ -30,6 +34,10 @@ Independent evidence: direct test, measured load, distinct witness/participant a
 **Funding design:** proposed original two independent skilled repairers, each 24 ×2=48 personal receipts, 29 household, 7 tools/transport, 4 dues/debt =8. Each may offer up to 4 gp for bounded inspection or useful tested plans (8 total, 3 after verified comparison, 5 on usable method); no actual source presumed, training space/stock requires actual authority. Public contract or dangerous work requires separate verified sponsor. A useful documented method, practical introductions and earned recognition, without military obligation, are meaningful results.
 
 ## VH-SUP-02 · The Hollow Beneath the Cistern Wall
+
+**If the party gets ahead.** If a rope survey or inspection from the stair settles the danger, let a decision to seal the approach stand. The old masonry can teach the crew something from this side of the gap.
+
+**If the party walks away.** A maintenance crew can mark off a doubtful stair. Only people who actually enter can report what lies farther in, and the working cistern keeps its ordinary uses.
 
 **Promise:** inspect an obsolete maintenance approach under a working capital and discover ordinary traces of earlier urban construction, choosing whether to reopen a safe line, preserve the remains or leave the risk alone. A dangerous dungeon-style expedition, not the Empty Cistern adventure, a new Program facility or another stolen order.
 
@@ -56,4 +64,4 @@ At Lantern Players' Yard and Old Cloth Hall, Florian may want to hear a story no
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/veyrhold.md) · blob `7414e9a8f5bc3d418fddca70b5f54c07a33ad1d7`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/veyrhold.md) · blob `9fb658ca82480c7d16f21184e08e965ea6f3c719`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

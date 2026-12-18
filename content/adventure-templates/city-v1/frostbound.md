@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** If the first warning reaches the shelters, let a changed greeting save the next travelers. Use the two lost sledges to account for anyone who still needs bringing in.
+
+**If the party walks away.** A household that hears the warning can bar its door or send a runner. The pack still needs a way to approach. Thieves picking over abandoned freight know only what they find there.
+
 ## The city the party enters
 
 From Road Gate, barley and timber arrive on sledges. Low roofs keep snow out of the grain. A runner can be straightened in Ironfold; a household can buy a measure at Trade Hollow; the same journey up to Hunt Hall tells a stranger who has to work for the city and who gets to speak for it. High Hall stands on its spur above the houses. Frostbound's independence rests in part on the coordinated hunt that captured Iskora, the white Great Wyrm, after Tiamat's fall. House Skarven claims leadership through the organizers of that hunt; other houses did much of the work. House Ivrak maintains remote custody and favors safety and reserves. House Theskar handles lower-valley transport and supplies. The already established dispute concerns a proposed shorter supply route that Ivrak believes exposes a deliberately inaccessible approach. Why it was closed and Iskora's intentions remain unresolved.
@@ -177,4 +181,4 @@ At a compatible Frostbound approach use the [city fieldbook](packets/frostbound/
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/frostbound.md](frostbound.md) · blob `8395b09b73e8352a001dacd8a0ac1000159e95be`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/frostbound.md](frostbound.md) · blob `b78e30bb1eacffe26304da74749ecd02c5bb76fe`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

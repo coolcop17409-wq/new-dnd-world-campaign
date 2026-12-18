@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/ashcrown.md",
-    "blob": "2a475b3924e389b1dd5b8f939de630ab05b1714f"
+    "blob": "70c18bf0a7b303d0e928ae25641185fcf18d70ce"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/ashcrown/packets.md",
-      "blob": "2fb997f07997491b463734e3b6f34cf477f43814",
+      "blob": "7fafab19f057deb48104dd2de459b774ef95dd7f",
       "role": "support"
     }
   ],

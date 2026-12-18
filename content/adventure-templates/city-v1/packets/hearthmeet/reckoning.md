@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** Compare the gauge with the wheel in motion. If the diversion can be reversed safely, let the town see the flow return before anyone decides what to do about the lease.
+
+**If the party walks away.** Neris gains from the diversion only while the mill runs and buyers need the output. Talla can show the changing reading to people who reach the steps.
+
 ## Opening and responsible actors
 
 At an actual pre-growing-season shortage Talla Reed can show firsthand gauge change at First-Water Steps: town branch runs low while upstream wheel turns. Iona Sedge independently has real delayed grower load at Southbound Wagon Court. Either witness or direct inspection leads to physical works. No weather/report/incident assumed. Oathmark household representation, downstream relationship with Zafira and independent Southwatch freight make the water conflict local, not control of entire Serevan.
@@ -38,4 +42,4 @@ Ordinary route test: gauge→inspect/stop log, actual worker resistance/pressure
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/hearthmeet-reckoning.md) · blob `4e49ecca986cd18f1d7ed54bcda6d0f0187e52a8`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/hearthmeet-reckoning.md) · blob `6083fe5e870cdf56a749d4ece08ceb5905cbe5e8`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

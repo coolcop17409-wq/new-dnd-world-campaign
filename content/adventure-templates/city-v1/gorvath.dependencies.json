@@ -5,7 +5,7 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/gorvath.md",
-    "blob": "a5bf1a5a935c006431621c9e55e16905927abe72"
+    "blob": "5ab3f7754ecad89ce4006ff96dd51620abb78159"
   },
   "shared_dependencies": [
     {
@@ -25,12 +25,12 @@
     },
     {
       "path": "content/adventure-templates/city-v1/packets/gorvath/second-arc.md",
-      "blob": "84abcb8971a3e00f41b43bbd20f5766c0fcca22d",
+      "blob": "8422708113b5f8dac8f23722540010cb14ef8347",
       "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/gorvath/third-arc.md",
-      "blob": "17244343f15684fb53d2562aefa14d58632bc9e3",
+      "blob": "c47dd68ab1c14c5c1734b9f2ff6a84d5e2b23d6d",
       "role": "support"
     }
   ],

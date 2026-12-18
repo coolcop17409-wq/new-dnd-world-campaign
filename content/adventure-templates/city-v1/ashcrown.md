@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Recovering either indispensable piece can ruin the sale. Let the valley casters demonstrate their share in the work while the buyer is still waiting for a working guardian.
+
+**If the party walks away.** Nuzek needs a carrier, a shift he can enter and both real pieces. A missing mold gives the workshop time to warn the next shift. Follow whoever actually has the mold.
+
 ## City and fixed canon
 
 Ashcrown is the independent custodial city-state on Arden's southern peninsula. After Tiamat's death, rebels imprisoned their wounded red sovereign, Varkhaz the Crownfire, in his own fortress. Custody requires guarded approaches, physical works, finite magic and knowledgeable keepers. Varkhaz seeks renewed sovereignty and punishment of heirs to his possessions; he cannot be directed as a weapon. The Closed Portal and paved approach are public exterior views, not dungeon access. The workshops' gargoyle, casts, mold and heart have **no control over the prison**. Tiamat's ordinary clergy lost their spells. Five-wick lamps commemorate belonging and liberation without requiring uniform views on captivity.
@@ -176,6 +180,18 @@ Sculpted ancestor at Small Moot asks to see sunrise; dealer sold eyes. U1 auctio
 
 [Deep civilian kiln discovery dossier](packets/ashcrown/packets.md#ac-s8--the-kiln-of-returning-hands-deep-civilian-dungeon-and-wonder). Explore old ceramic practice gallery, repair actual flue, recover owned patterns, encounter finite animated armor or bargain with independent xorn. No invented prison route, ancestral revelation or magic loot. AC-F8 funding design.
 
+## The names on the plinth
+
+A sculptor in Copper Yard has finished a pair of hands in stone. One is hauling on a rope. The other reaches back for someone slipping out of sight. When the patron brings the inscription, she turns the lettering block face down and refuses to cut another stroke.
+
+She took a commission to honor a rescue during the uprising. Now the patron wants the whole rescue credited to a commander whom her family blames for ordering the rope cut while their kin were still below. The patron’s grandfather owed his life to the people at the winch. He’s afraid that if the work stops, the last person who remembers his grandfather’s account will die before anyone hears it. Neither family’s account settles who gave the order.
+
+Let the party hear the accounts separately, look for a surviving workshop record, or help the families sit for a model of the rescue. The sculptor might offer a frieze with space for both families’ words, sign only the figures, or return the unfinished work on agreed terms. A patron can commission a different inscription elsewhere. A private dedication settles no house’s claim to rule.
+
+**If the party gets ahead.** Evidence that settles the order can change the dedication before a letter is cut. Let the sculptor choose whether she wants her hands on the finished stone, even if her family was right.
+
+**If the party walks away.** The patron may seek another cutter. The sculptor can invite the families to see the figures while she still has them. A second workshop hears only the account someone brings it.
+
 ## Independent second major story horizon
 
 [A Wall Worth Keeping — AC-C2](packets/ashcrown/packets.md#further-capital-scale-development--ac-c2-a-wall-worth-keeping) develops the established defense-repair dispute through civilian load trials, separate rust-infested test gallery, real material provenance, a bounded private supplier's yard and a consequential choice about public work. Neither the guardian adventure nor a prison breach is required. No actual faulty public wall, contract award, new military office or threat is assumed. Safe early solution respected; actual owner authority, funding and encounter gates apply.
@@ -193,4 +209,4 @@ Example only: 3 level-3 PC-built attendees thresholds 225/450/675/1200 XP; singl
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/ashcrown.md](ashcrown.md) · blob `2f1ab8e1af7f0e58e09b58dd110bbea3fbd19b02`. 2 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/ashcrown.md](ashcrown.md) · blob `a95aeade973a80c758f8ea54c82f22495786797e`. 2 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

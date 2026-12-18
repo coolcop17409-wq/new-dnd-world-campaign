@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** Getting the pupils beyond the predator’s reach can end its access to their lessons. Give each survivor the choice of whom to trust with a private memory.
+
+**If the party walks away.** An instructor who learns of the danger can move a lesson. The hunter must find a reachable mind and a way to approach. A shuttered classroom yields no new secrets on its own.
+
 ## Promise and central conflict
 
 The most precious things in a city of long-lived scholars and competing patrons are not always gems: a method remembered by only a few workers, a pupil's private lesson, a name a house cannot afford to expose, an instructor who will not sell their students. A single predatory illithid hiding in an abandoned practice hall seeks to turn one school-related circle of patrons and teachers into a sustainable source of secrets, protection and prey. It uses **ordinary manipulation, finite real collaborators, and its exact 2014 psionic spells**, not permanent domination of an entire city. A willing patron may value secrets and still know nothing about the creature; others defend their institutions for different reasons. The stakes are an attainable local defeat of an intelligent lethal predator, protection of independent learning and sensitive information, and a consequential struggle over who can provide credible oversight without claiming ownership of minds.
@@ -91,4 +95,4 @@ One creature needs actual shelter, access and opportunity to encounter targets. 
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vhalzareth-borrowed-thoughts.md) · blob `d10a8c766b82ece82c5f989a1174c3bec64f3583`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/vhalzareth-borrowed-thoughts.md) · blob `14dbb1a249a0339dbaf16acbebe0d09dd854b1c6`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

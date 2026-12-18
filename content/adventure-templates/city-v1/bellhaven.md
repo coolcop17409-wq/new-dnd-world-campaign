@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Give the pilots the safe landfall they earn by breaking the overlap between the bells. A ship that makes harbor brings witnesses who can tell their own story.
+
+**If the party walks away.** Nan needs a target, weather she can use and both signals. If word reaches the pilots first, they can guide the ship in. The salvage crew still has to decide whether to risk being seen.
+
 ## A city worth coming home to
 
 Bellhaven is the harbor seat of the Bellwether Coast, a halfling state on the northern shore of eastern Namarra facing the Avel Sea. Its historic Headland Bell gives the state its name. The Open Table Accord coordinates defense and trade among sovereign members; the Harbor Council Hall houses coastal government, not a government of all six states. No new founding date or religious dedication for the drowned chapel is established. Yondalla remains missing and her clergy receive spells.
@@ -189,4 +193,4 @@ On a genuine Bellhaven visit read current checkpoint, known contacts and source-
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/bellhaven.md](bellhaven.md) · blob `101cdb8181ff0185043654a43b45e5eada6afc98`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/bellhaven.md](bellhaven.md) · blob `e5f80beb9a7e6ca38b45a2ee8d687629f6278d04`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

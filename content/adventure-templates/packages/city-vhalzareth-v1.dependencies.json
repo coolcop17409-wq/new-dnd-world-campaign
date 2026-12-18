@@ -5,17 +5,17 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/vhalzareth.md",
-    "blob": "db1352772c857151a80d768c4bd28c1fcc440eba"
+    "blob": "a64228e5a86c40ad1bdba752493760751eafc0a3"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/vhalzareth/borrowed-thoughts.md",
-      "blob": "f24683a07de361acdc65a6487c9d4e055f03023f",
+      "blob": "517484dc5704902db0d333ff239f3ce207983429",
       "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/vhalzareth/capital.md",
-      "blob": "375a6eb5d456523b5e3314d9c1910452a57c5b0b",
+      "blob": "254c8ccde0abb753576805a273a8bb3f5998de8e",
       "role": "support"
     },
     {

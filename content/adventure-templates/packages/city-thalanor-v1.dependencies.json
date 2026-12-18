@@ -5,7 +5,7 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/thalanor.md",
-    "blob": "e92dfadb599d5f7afcf36f48aaf91d2b079fcc02"
+    "blob": "9badd638d45517d44b515f3e67ee0b116afc6f37"
   },
   "shared_dependencies": [
     {
@@ -20,12 +20,12 @@
     },
     {
       "path": "content/adventure-templates/city-v1/packets/thalanor/portfolio.md",
-      "blob": "bab2cc380a9e168da55089fd8291d2e2c0034b5a",
+      "blob": "3227c81476878e93612a4cbee7234d461a284dd4",
       "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/thalanor/river.md",
-      "blob": "aaa5c1c1191294731b426ed6ec6644b8ebd923e0",
+      "blob": "0372376063668a83224aeee6d41f24942df6b13a",
       "role": "support"
     }
   ],

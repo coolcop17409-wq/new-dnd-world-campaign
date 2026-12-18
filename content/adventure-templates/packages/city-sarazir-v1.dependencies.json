@@ -5,12 +5,17 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/sarazir.md",
-    "blob": "82c95211a9f9fbdae13abd6147e3feb646f6afa0"
+    "blob": "79c0eb98b8db2a4bfb133af06ed00ba893142e25"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/sarazir/city-packet.md",
-      "blob": "a74dd14a58b0e9f22d6bea6d0928496018506323",
+      "blob": "e75dbaed3e43c2026a0ca020db29cdf0e687f67e",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/sarazir/support.md",
+      "blob": "12ddafbba68a3611571f726e275243b33722ec31",
       "role": "support"
     }
   ],
@@ -25,6 +30,18 @@
     {
       "from": "content/adventure-templates/city-v1/packets/sarazir/city-packet.md",
       "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/sarazir-city-packet.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/sarazir/support.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/sarazir/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/sarazir.md",
       "kind": "provenance",
       "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
     },
@@ -59,6 +76,31 @@
     {
       "from": "content/adventure-templates/city-v1/packets/sarazir/city-packet.md",
       "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-quest-design.md#quest-rewards-grounded-in-the-economy",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/sarazir/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/city-adventure-rubric.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/sarazir/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-dm-procedures.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/sarazir/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-estate-economy.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/sarazir/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-quest-design.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/sarazir/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/README.md#preparing-an-encounter-for-the-attending-party",
       "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
     },
     {

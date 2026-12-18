@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** If the displaced families secure a workable passage and a place to sleep, let that change what Sten can ask of them. The clans can settle a local need without a battle beneath the capital.
+
+**If the party walks away.** Food can cross in lots the secondary crossing can carry. Sten needs people willing to follow him. Keep the danger in the excavated galleries separate from news out on the frontier.
+
 ## The premise
 
 Kheldorn's shield-dwarf crown needs its powerful fortified clans to defend the Ironspine. The Iron Dominion is making local incursions around outlying farms, mining camps and passes; there is **no established siege of Harrowdelve**. The capital's east-bank clan courts and west-bank Royal Shelf are joined by immense bridges. Families forced off vulnerable holdings share the Return Hall and Roadkin Hall tables; merchants deliver food in small lots through the secondary crossing. What do the living owe the ancestral places they may never see again?
@@ -98,4 +102,4 @@ The [funding card](encounters-and-rewards.md#funding-cards) gives discrete, expl
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/harrowdelve/capital.md) · blob `73e3e1b282f1a4c36898ac392516741d48ed8b34`. 6 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/harrowdelve/capital.md) · blob `fe6156df4a5eb79baa60806807862eb11441ad7b`. 6 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
