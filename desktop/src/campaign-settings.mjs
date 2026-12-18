@@ -6,7 +6,7 @@ import { normalizeHomebrew, homebrewRulePin, HOME_BREW_DEFINITIONS } from './hom
 
 const fail = (code, message) => { throw Object.assign(new Error(message), { code }); };
 const digest = value => createHash('sha256').update(json(value)).digest('hex');
-const flags = ['martialPoints','restRecovery','revival'];
+const flags = ['restRecovery','revival'];
 
 /** Reviewing settings never changes accepted play or completes a pending turn. */
 export function previewHomebrewChange(store, { campaignId, expectedRevision, homebrewSelection }) {
@@ -16,7 +16,6 @@ export function previewHomebrewChange(store, { campaignId, expectedRevision, hom
   const before = normalizeHomebrew(state.rules?.homebrew), after = normalizeHomebrew(homebrewSelection);
   const changes = flags.filter(id => before[id] !== after[id]).map(id => ({ id, label: HOME_BREW_DEFINITIONS.find(d => d.id === id)?.label || id, before: before[id], after: after[id] }));
   const warnings = [{ code:'PROSPECTIVE_RULES', message:'These rules apply to future actions and recovery. Current HP, resource counts, revival history, rest progress and accepted events are preserved.' }];
-  if (changes.some(c => c.id === 'martialPoints' && c.after)) warnings.push({ code:'EXPLICIT_ENROLLMENT', message:'Martial Points apply only to explicitly enrolled characters. Enabling the rule does not enroll companions or refill their pools.' });
   if (changes.some(c => c.id === 'restRecovery')) warnings.push({ code:'REST_PROGRESS_PRESERVED', message:'This one option links the campaign rest schedule, dawn recharge on Long Rest and species Long Rest features on Short Rest. Recorded weighted progress is preserved; switching rules does not complete a rest.' });
   return { campaignId, expectedRevision, stateHash:digest(state), before, after, changes, warnings };
 }

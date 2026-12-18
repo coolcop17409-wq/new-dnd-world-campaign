@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { CampaignStore } from '../src/store.mjs';
-import { GameService } from '../src/game.mjs';
+import { GameService, GAME_TOOLS } from '../src/game.mjs';
 import { loadBundledContent } from '../src/content.mjs';
 import { prepareSourceImport } from '../src/campaign-import.mjs';
 import { sourceFixture } from './fixtures/source-import-fixture.mjs';
@@ -243,6 +243,56 @@ test('per-attempt processing budget can continue the same durable request withou
   assert.equal(f.provider.calls.length, 2);
 });
 
+// Model the staged action economy separately from a particular encounter.
+// The final record closes the synthetic fight before campaign validation.
+function longFight(t, steps) {
+  const rounds = steps.map((event, i) => response('', [event === 'read'
+    ? call('lookup', { query: 'detail-' + i })
+    : call('record', { operationId: 'step-' + i, event })]));
+  rounds.push(response('', [finish('What now?')]), response('The fight is over. What now?'));
+  const f = fixture(t, { rounds });
+  const executeTool = async (ctx, name, args) => {
+    const result = await f.executeTool(ctx, name, args);
+    if (name !== 'record') return result;
+    const s = ctx.state;
+    switch (args.event) {
+      case 'start': s.combat = { encounterId: 'test', round: 1, index: 0, budgets: { guard: { action: 1 } } }; break;
+      case 'attack': s.combat.budgets.guard.action = 0; break;
+      case 'advance': s.combat.index++; break;
+      case 'end': s.combat = f.base.combat; break;
+    }
+    return result;
+  };
+  const request = f.begin('I attack and wait for my next choice.');
+  return { ...f, run: opts => f.invoke(request, { executeTool, ...opts }) };
+}
+
+test('a long fight continues through in-place action costs and initiative without a manual retry', async t => {
+  const reads = Array(13).fill('read');
+  const f = longFight(t, ['start', ...reads, 'attack', ...reads, 'advance', ...reads, 'end']);
+  await f.run();
+  assert.equal(f.provider.calls.length, 45);
+  assert.equal(f.store.load(f.campaignId).revision, 1);
+  assert.equal(f.store.load(f.campaignId).world.events.length, f.base.world.events.length + 4);
+  assert.equal(f.store.load(f.campaignId).pendingDecision, 'What now?');
+});
+
+test('active initiative alone does not extend repeated reads or unrelated records', async t => {
+  const f = longFight(t, ['start', ...Array(12).fill('read'), ...Array(12).fill('detail'), 'end']);
+  await assert.rejects(f.run(), { code: 'TURN_TOOL_LIMIT' });
+  assert.equal(f.provider.calls.length, 25);
+  assert.deepEqual(f.store.load(f.campaignId), f.base);
+});
+
+test('combat progress respects explicit attempt, request history and tool limits', async t => {
+  for (const [limits, count] of [[{maxNewRounds: 2}, 2], [{maxTotalRounds: 3}, 3], [{maxToolCalls: 2}, 3]]) {
+    const f = longFight(t, ['start', 'advance', 'advance', 'end']);
+    await assert.rejects(f.run(limits), { code: 'TURN_TOOL_LIMIT' });
+    assert.equal(f.provider.calls.length, count);
+    assert.deepEqual(f.store.load(f.campaignId), f.base);
+  }
+});
+
 test('changes after finish require a fresh completion and actual next decision', async t => {
   const f = fixture(t, { rounds: [response('', [call('record', { operationId: 'first-detail', event: 'The doorway is open.' }),
     finish('Do you enter?'), call('record', { operationId: 'second-detail', event: 'Someone calls from within the room.' })]),
@@ -363,4 +413,17 @@ test('an explicit current clarification is awaiting choice without repeating an 
   assert.deepEqual(f.store.request(f.campaignId, request.requestId).result.evidence.turnStatus,
     { conversationVersion: 1, changed: false, kind: 'awaiting-choice', decision: question });
   assert.deepEqual(f.store.load(f.campaignId), f.base);
+});
+
+test('interrupted conversations accept the exact pre-removal NPC tool menu hash without offering the retired tool',async t=>{
+ const f=fixture(t,{rounds:[response('The crossing is quiet.')]});
+ const request=f.begin('What can I see at the crossing?');
+ // Original alpha.14 menu restricted to the two NPC calls.
+ f.store.receipt(f.campaignId,request.requestId,'provider:open-dm:context',
+   {kind:'open-dm-context',version:1,revision:0,toolSchemaHash:'875797e7dbfc1099e093c503fb73211b63942fe5e694389451c6b15493b8e327'},
+   ()=>({instructions:'Read the saved scene only.',input:[{role:'user',content:request.input}]}));
+ const tools=GAME_TOOLS.filter(tool=>tool.name.startsWith('npc_'));
+ await f.invoke(request,{tools,readOnlyTools:[]});
+ assert.deepEqual(f.provider.calls[0].tools.map(t=>t.name),['npc_turn']);
+ assert.equal(f.store.events(f.campaignId).length,0);
 });

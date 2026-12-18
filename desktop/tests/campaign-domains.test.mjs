@@ -5,6 +5,19 @@ import {fileURLToPath} from 'node:url';
 import {createCampaignDomains,projectCampaignDomains,applyDomainTransaction,reviewDueDomains,gpToCopper,copperToGp,assessPositiveProfitCp,accrueDailyRatesCp,parseCSV} from '../src/campaign-domains.mjs';
 
 const ref = {path:'source.csv',gitBlob:'abc'};
+test('companion views omit retired pools on restore without changing original sheets or spending active dice', () => {
+  const old = state();
+  old.companions.cirren.sheet.resources.martialPoints = {current:7,max:7};
+  const dice = {id:'superiorityDice',current:3,max:4};
+  const current = {cirren:{resources:[{id:'martialPoints',current:7,max:7},dice]}};
+  const before = structuredClone({old,current});
+  const fallback = projectCampaignDomains(old).companions[0];
+  assert.deepEqual(fallback.resources,{spell:{current:1,max:2}});
+  const actor = projectCampaignDomains(old,current).companions[0];
+  assert.deepEqual(actor.resources,[dice]);
+  actor.resources[0].current = 0;
+  assert.deepEqual({old,current},before);
+});
 const baseOp = {basis:'Actual accepted action with source evidence',sourceRefs:[ref],authority:{kind:'dm_independent',evidence:'Standing local stewardship'}};
 function state() {return {schemaVersion:1,revision:0,through:'D462T11:00',playerId:'v',receipts:{},sourceRefs:{'source.csv':ref},sourceRecords:{'source.csv':[{evidence:'actual source'}]},companions:{cirren:{id:'cirren',sheet:{name:'Cirren',controller:'dm',hp:{current:59,max:59},resources:{spell:{current:1,max:2}},secret:'never expose'}}},relationships:{},knowledge:{},disclosures:{},localFacts:{},schemes:{},marketReviews:{},markets:{lot:{id:'lot',name:'Rope',quantity:2,raw:{secret:'hidden buyer'},priceGp:'10'}},estates:{A:{id:'A',enabled:true,cashCp:10000,liabilitiesCp:500,receivablesCp:1000,incomeCp:0,expenseCp:0,obligations:{bill:{balanceCp:500}},receivables:{debt:{balanceCp:1000}}}}};}
 function tx(operations, extra={}) {return {id:'turn-1',expectedRevision:0,at:'D462T11:00',acceptedEvent:{id:'event-1',accepted:true,at:'D462T11:00',evidence:'Actual local immutable original'},operations:operations.map(op=>({...baseOp,...op})),...extra};}

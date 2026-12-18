@@ -2,6 +2,7 @@
 import copy
 import json
 import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -65,10 +66,10 @@ class CampaignPreparationTests(unittest.TestCase):
             prepared = folder / "preparation.json"
             out = folder / "export"
             raw.write_text(json.dumps(seed()), encoding="utf-8")
-            p = subprocess.check_output(["python3", "-m", "automation.campaign_preparation", str(raw)],
+            p = subprocess.check_output([sys.executable, "-m", "automation.campaign_preparation", str(raw)],
                                         cwd=ROOT, text=True)
             prepared.write_text(p, encoding="utf-8")
-            checked = subprocess.check_output(["python3", "-m", "automation.campaign_preparation",
+            checked = subprocess.check_output([sys.executable, "-m", "automation.campaign_preparation",
                                                str(prepared), "--verify"], cwd=ROOT, text=True)
             self.assertEqual(json.loads(checked)["status"], "verified")
             self.assertFalse(json.loads(checked)["initializer_input_allowed"])
@@ -82,5 +83,5 @@ class CampaignPreparationTests(unittest.TestCase):
             changed["source_pins"]["content/adventure-templates/index.json"] = "0"*40
             prepared.write_text(json.dumps(changed), encoding="utf-8")
             with self.assertRaises(subprocess.CalledProcessError):
-                subprocess.check_output(["python3", "-m", "automation.campaign_preparation",
+                subprocess.check_output([sys.executable, "-m", "automation.campaign_preparation",
                                          str(prepared), "--verify"], cwd=ROOT, stderr=subprocess.STDOUT)

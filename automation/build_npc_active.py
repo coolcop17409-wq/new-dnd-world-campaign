@@ -60,7 +60,7 @@ GROUPED = {
 def profile_focus(row, folder, content=None):
     """Resolve exactly one substantive profile, not arbitrary mentions of a name."""
     actor, path = row["npc_id"], row["profile"]
-    expected = str((PUBLIC / "profiles" if folder == PUBLIC else PRIVATE) / (actor + ".md"))
+    expected = ((PUBLIC / "profiles" if folder == PUBLIC else PRIVATE) / (actor + ".md")).as_posix()
     grouped = GROUPED.get(path) if folder == PRIVATE else None
     require(path == expected or (grouped and actor.startswith(grouped[0])),
             f"Invalid profile path: {actor}")
@@ -198,14 +198,14 @@ def render(cache, actors):
     focus = json.loads(matches[0])
     checkpoint = focus["checkpoint"]
     source = evidence(focus["source"], False)
-    require(source.parts[:3] == ("automation", "recovery", "chunks") or str(source) == "campaign/continuity/campaign-state.md", "Focus requires an accepted source")
+    require(source.parts[:3] == ("automation", "recovery", "chunks") or source.as_posix() == "campaign/continuity/campaign-state.md", "Focus requires an accepted source")
     if source.suffix == ".json":
         chunk = json.loads(read(source))
         require(chunk.get("mode") == "accepted_play" and chunk["destination_checkpoint"] == checkpoint, "Focus/recovery checkpoint mismatch")
     else:
         require(checkpoint in read(source), "Focus/owner checkpoint mismatch")
     require(checkpoint in FOCUS.sub("", cache), "Scene cache does not corroborate NPC focus")
-    lines += [f"**Scene pin** · `{checkpoint}`", f"Evidence · `{source}`", ""]
+    lines += [f"**Scene pin** · `{checkpoint}`", f"Evidence · `{source.as_posix()}`", ""]
     selected = set()
     for group, title in (("present", "Present"), ("reachable", "Reachable after actual contact")):
         lines += [f"## {title}", ""]

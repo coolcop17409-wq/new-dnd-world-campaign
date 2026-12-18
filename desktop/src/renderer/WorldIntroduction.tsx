@@ -28,7 +28,7 @@ type Props={
   plan?:Planner;
   backgroundId?:string;
   saved?:Row;
-  shelf?:'history'|'stories';
+  shelf?:'history'|'stories'|'peoples';
   prefs?:Row;
   save?:(p:Row)=>void;
 };

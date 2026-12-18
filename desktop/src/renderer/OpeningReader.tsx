@@ -1,5 +1,8 @@
 import React,{useLayoutEffect,useState,useRef} from 'react';
-import {defaultPreferences,eligible,interests,uses,type Preferences,type ReaderState} from '../opening-choice-v3.mjs';
+import {eras} from './chronicle';
+import {stories as storyProse} from './story-prose';
+import {societies} from './peoples';
+import {defaultPreferences,interests,uses,type Preferences,type ReaderState} from '../opening-choice-v3.mjs';
 
 type Row=Record<string,any>;
 export const initialReader=():ReaderState=>({page:0,read:[],story:1,asked:[],map:true,focus:'world'});
@@ -21,60 +24,17 @@ const lenses:Record<string,[string,string,string]>={
   world:['Whole world','50% 50%','1'],arden:['Arden · Kheldorn and its mountain roads','27% 16%','2.3'],
   orath:['Orath · Veyran lands and Dunwall','83% 36%','2.2'],namarra:['Mainland Namarra','58% 87%','1.8'],
   lastlight:['Lastlight · island of the last temple','27% 65%','3.5'],vathrune:['Vathrune · the dragon goddess’s grave','53% 60%','3.5'],
-  selwick:['Selwick · mainland Charter Coast','47% 62%','3']
 };
 // Honor earlier campaigns' saved preferences without applying exclusions to new readers.
 const hidden:Record<string,number[]>={'War':[2,3,4,9,10],'Harm to loved ones':[2,3,4,8],'Slavery':[14],'Caves':[8,13,14]};
 export function readable(guide:Row,p:Preferences){
   const omitted=new Set(p.exclude.flatMap(s=>hidden[s]||[]));
-  const war=p.exclude.includes('War'),caves=p.exclude.includes('Caves');
-  // The original reader is part of each edition's recovery fingerprint. Adapt
-  // its public text here without changing any saved opening or story.
-  const [arrival,winter,gods,priests,daily,lands]=guide.history as Row[];
-  const paragraphs=(page:Row):string[]=>page.text.split('\n\n');
-  const regions=paragraphs(lands).filter((_,i)=>i===3?!caves:eligible(['arden','orath','namarra'][i],p));
-  const history=[
-    {title:'The Convergence',text:[
-      'About 1,200 years ago, a farmer could pick apples on a hill one day and find a castle there the next. The family in the castle could show the farmer the graves of ten generations of their ancestors on that same hill.',
-      'People came to call that day the Convergence. Pieces of several worlds had joined together, bringing whole towns, forests and mountain ranges with them. The people who lived there arrived with their gods.',
-      war?paragraphs(arrival)[2].replace(' Some brought wars they had been fighting for years.',''):paragraphs(arrival)[2]
-    ]},
-    {title:'The first winter',text:[
-      ...paragraphs(winter).slice(0,3).map(s=>war?s.replace('As winter came, people fought over food and land. In other places, strangers','As winter came, strangers'):s),
-      'Traders carried a shared language called Common along the new roads. Today, people speak it in ports and markets across all three continents.'
-    ]},
-    {title:'The age of the gods',text:war?[
-      'The first inhabitants of this world had never seen a god walk into town. After the Convergence, a god might rule a kingdom or visit a family at home. In time, people learned that even a god could die.'
-    ]:[
-      'Before the Convergence, the people of this world had never seen a god in the flesh. Now they saw gods sit on thrones and lead armies.',
-      ...paragraphs(gods).slice(1)
-    ]},
-    {title:'The founding of Lastlight',text:war?[
-      'When a god dies, the priests who depended on that god lose their magic. On the island of Lastlight, people still look after strangers who need a place to stay.'
-    ]:[
-      'A god’s death could change the lives of people far from the battlefield. Priests who drew their power from that god lost their ability to heal the sick.',
-      ...paragraphs(priests).slice(1)
-    ]},
-    {title:'Life after the Convergence',text:[
-      'In the centuries since the worlds joined, people have learned to live alongside neighbors whose lives span very different lengths of time. An elf might remember three generations of the human family next door. A dwarf raised in a port might know more about sailing than mining.',
-      ...paragraphs(daily).slice(0,2)
-    ]},
-    {title:'The three continents today',text:regions.map(s=>{
-      if(p.exclude.includes('Slavery'))s=s.split(' In the southeast,')[0];
-      if(war)s=s.replace(' They had fought for the right to trade freely.','');
-      return s.replace('The city of Selwick stands on its northern shore. It belongs to the Charter Coast, a country',
-        'Selwick is a port on the northern coast of mainland Namarra. It belongs to the Charter Coast, a human country');
-    })},
-    {title:'Life on the road',text:[
-      'The same roads that brought small settlements together still take people far from home. A town depends on its healers, guards and farmers. Few can leave their posts for days at a time.',
-      ...(eligible('arden',p)?['When soldiers drive off a village’s flock, the guards have families to protect. A hunter who knows the hills can follow the tracks while the guards stay behind. A farmer whose sheep are missing has good reason to go along.']:[]),
-      'For many travelers, a single job like this was the start of a life of adventure.'
-    ]}
-  ].map((chapter,i)=>({...chapter,focus:guide.history[i].focus,index:i})).filter(chapter=>chapter.text.length);
-  return {history,tales:guide.tales.filter((t:Row)=>!omitted.has(t.id)) as Row[]};
+  const history=eras.map((era,index)=>({...era,index,
+    events:era.events.filter(([,,,tag])=>!tag||!p.exclude.includes(tag))}));
+  const tales=guide.tales.filter((t:Row)=>!omitted.has(t.id)).map((t:Row)=>({...t,...storyProse[t.id]})) as Row[];
+  return {history,tales};
 }
-
-export type Shelf='history'|'stories';
+export type Shelf='history'|'stories'|'peoples';
 type Props={guide:Row,shelf:Shelf,reader:ReaderState,prefs:Preferences,change:(next:ReaderState)=>void};
 export function Reader({guide,shelf,reader:r,prefs,change}:Props){
   const {history,tales}=readable(guide,prefs);
@@ -99,7 +59,9 @@ export function Reader({guide,shelf,reader:r,prefs,change}:Props){
     const active=history.filter(h=>(pane.querySelector('#chapter-'+h.index)?.getBoundingClientRect().top??Infinity)<=top).at(-1);
     setChapter(active?.index??0);
   }
-  const [title,origin,scale]=lenses[r.focus]??lenses.world;
+  // Edition 3 bookmarks and two stories still use the former city lens.
+  const focus=r.focus==='selwick'?'namarra':r.focus;
+  const [title,origin,scale]=lenses[focus]??lenses.world;
   function jump(id:string){
     const heading=book.current?.querySelector<HTMLElement>('#'+id);
     heading?.focus({preventScroll:true});
@@ -111,13 +73,13 @@ export function Reader({guide,shelf,reader:r,prefs,change}:Props){
   }
   return <section className="world-intro edition-three library" aria-label={stories?'Stories':'World history'}>
     <nav ref={index} className="book-index" aria-label={stories?'Story list':'Chapters'}>
-      <span className="eyebrow">{stories?'Stories people tell':'Contents'}</span>
+      <span className="eyebrow">{stories?'Stories people tell':'Timeline'}</span>
       {stories?tales.map(t=><button key={t.id} type="button" aria-current={t===tale?'true':undefined} onClick={()=>show(t)}>
         <span>{String(t.id).padStart(2,'0')}</span>{t.title}{r.read.includes(t.id)&&<span aria-label="Read">✓</span>}
       </button>):history.map(h=><button key={h.index} type="button" aria-current={chapter===h.index?"location":undefined} onClick={()=>{
         change({...r,page:h.index,focus:h.focus});
         jump('chapter-'+h.index);
-      }}><span>{String(h.index+1).padStart(2,'0')}</span>{h.title}</button>)}
+      }}><span>{String(h.index+1).padStart(2,'0')}</span><div>{h.title}<small>{h.span}</small></div></button>)}
       <button type="button" className="map-link" onClick={()=>{
         change({...r,map:true});
         requestAnimationFrame(()=>jump('book-map'));
@@ -134,14 +96,20 @@ export function Reader({guide,shelf,reader:r,prefs,change}:Props){
             {r.read.includes(tale.id)?'Read ✓':'Mark as read'}</button>
           {next&&<button type="button" onClick={()=>show(next,add(r.read,tale.id))}>Next story →</button>}
         </div>
-      </>:history.map(h=><section key={h.index}>
+      </>:history.map(h=><section key={h.index} className="era">
+        <div className="era-span">{h.span}</div>
         <h3 tabIndex={-1} id={'chapter-'+h.index}>{h.title}</h3>
-        {h.text.map((paragraph,i)=><p key={i}>{paragraph}</p>)}
+        {h.index===0&&<p className="reader-preface">Historians count from the Convergence. Local calendars differ, so dates are approximate and the events of one region often overlap those of another.</p>}
+        <ol className="chronicle">
+          {h.events.map(([date,label,body])=><li key={label}>
+            <div className="event-date">{date}</div><h4>{label}</h4><p>{body}</p>
+          </li>)}
+        </ol>
       </section>)}
       {r.map&&<figure>
         <h3 id="book-map" tabIndex={-1}>World map</h3>
         <div className="world-pages">
-          {Object.entries(lenses).map(([id,[name]])=><button type="button" key={id} aria-pressed={r.focus===id} onClick={()=>change({...r,focus:id})}>{name.split(' · ')[0]}</button>)}
+          {Object.entries(lenses).map(([id,[name]])=><button type="button" key={id} aria-pressed={focus===id} onClick={()=>change({...r,focus:id})}>{name.split(' · ')[0]}</button>)}
           <button type="button" onClick={()=>change({...r,map:false})}>Hide map</button>
         </div>
         <div className="world-plate"><img style={{transform:'scale('+scale+')',transformOrigin:origin}} src="./world.png" alt={title}/></div>
@@ -150,7 +118,49 @@ export function Reader({guide,shelf,reader:r,prefs,change}:Props){
     </article>
   </section>;
 }
-export function SavedReader({guide,shelf='history',prefs,save}:{guide:Row,shelf?:Shelf,prefs?:Row,save?:(p:Row)=>void}){
+function Peoples({prefs,visit}:{prefs:Preferences,visit?:(chapter:number)=>void}){
+  const allowed=(tags?:string[])=>!tags?.some(tag=>prefs.exclude.includes(tag));
+  const groups=societies.filter(group=>allowed(group.exclude));
+  const [chosen,choose]=useState(groups[0].title);
+  const heading=useRef<HTMLHeadingElement>(null);
+  const [query,search]=useState('');
+  const normalize=(s:string)=>s.toLowerCase().replace(/\bdwarves\b/g,'dwarf').replace(/\belves\b/g,'elf')
+    .replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const terms=normalize(query).split(' ');
+  const matches=groups.filter(group=>{
+    const words=normalize([group.title,group.peoples,...group.text.filter(([,,tags])=>allowed(tags))
+      .flatMap(([title,body])=>[title,body])].join(' ')).split(' ');
+    return terms.every(term=>words.some(word=>word.startsWith(term)));
+  });
+  const selected=matches.find(g=>g.title===chosen)??matches[0];
+  return <section className="world-intro edition-three library" aria-label="Races and politics">
+    <nav className="book-index" aria-label="Peoples and states">
+      <label className="people-search">Find a people or place
+        <input type="search" value={query} onChange={e=>search(e.target.value)} placeholder="Name or region"/>
+      </label>
+      {matches.map(g=><button key={g.title} type="button" aria-current={g===selected?'true':undefined}
+        onClick={()=>{choose(g.title);requestAnimationFrame(()=>heading.current?.focus())}}>
+        <div>{g.title}<small>{g.peoples}</small></div>
+      </button>)}
+    </nav>
+    {selected?<article className="reader-book society" key={selected.title} tabIndex={0}>
+      <div className="era-span">{selected.peoples}</div>
+      <h3 tabIndex={-1} ref={heading}>{selected.title}</h3>
+      {selected.text.filter(([,,tags])=>allowed(tags)).map(([title,body])=>
+        <section key={title}><h4>{title}</h4><p>{body}</p></section>)}
+      {visit&&<div className="world-pages"><button type="button" onClick={()=>visit(selected.chapter)}>
+        Timeline · {eras[selected.chapter].title} →</button></div>}
+    </article>:<article className="reader-book"><p role="status">No matching people or places.</p>
+      <button type="button" onClick={()=>search('')}>Clear search</button></article>}
+  </section>;
+}
+export function SavedReader({guide,shelf='history',prefs,save,switchShelf}:{guide:Row,shelf?:Shelf,prefs?:Row,save?:(p:Row)=>void,switchShelf?:(next:Shelf)=>void}){
   const [r,set]=useState<ReaderState>(prefs?.reader??initialReader());
-  return <Reader guide={guide} shelf={shelf} reader={r} prefs={prefs?.play??defaultPreferences()} change={reader=>{set(reader);save?.({reader})}}/>;
+  const play=prefs?.play??defaultPreferences();
+  const change=(reader:ReaderState)=>{set(reader);save?.({reader})};
+  if(shelf==='peoples')return <Peoples prefs={play} visit={switchShelf?page=>{
+    change({...r,page,focus:eras[page].focus});
+    switchShelf('history');
+  }:undefined}/>;
+  return <Reader guide={guide} shelf={shelf} reader={r} prefs={play} change={change}/>;
 }

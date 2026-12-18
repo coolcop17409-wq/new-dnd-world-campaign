@@ -10,6 +10,7 @@ import { createRoot } from "react-dom/client";
 import "./styles.css";
 import { Dictation, SpeechSettings } from "./Dictation";
 import { SheetReference } from "./SheetReference";
+import { custodyNotice } from "./sheet";
 import {
   turnPresentation,
   messageStatusLabel,
@@ -21,7 +22,7 @@ import {SavedReader,type Shelf} from "./OpeningReader";
 import {JournalLimits} from "./JournalReference";
 import {usePlanner,WorldIntroduction,type Planner} from "./WorldIntroduction";
 import { AtlasLayers } from "./AtlasLayers";
-import { atlasArtwork, calibratedPlaces, cityArtwork, sceneMaps, encounterBoard } from "./map-routing";
+import { atlasArtwork, calibratedPlaces, cityArtwork, sceneMaps, encounterBoard, recordedBoard } from "./map-routing";
 import { JournalReference, PlayedHistory, RelatedFacts } from "./JournalReference";
 import { HomebrewRulesSelector, SourceImportReview } from "./HomebrewControls";
 import { selectionFrom, sameSelection } from "./homebrew-ui-state";
@@ -1486,11 +1487,13 @@ function App() {
           />
         </Modal>
       )}
-      {readingWorld&&<Modal title={readingWorld==="history"?"World history":"Stories"} onClose={()=>setReadingWorld(null)}
-        headerAction={<button type="button" className="book-switch" onClick={()=>setReadingWorld(readingWorld==="history"?"stories":"history")}>
-          {readingWorld==="history"?"Read stories":"Read world history"} →
-        </button>}>
-        <SavedReader shelf={readingWorld} guide={savedBook?view!.introduction:content.introduction}
+      {readingWorld&&<Modal title={{history:"World history",stories:"Stories",peoples:"Races & politics"}[readingWorld]} onClose={()=>setReadingWorld(null)}
+        headerAction={<nav className="book-links" aria-label="Other sections">
+          {readingWorld!=="history"&&<button type="button" className="book-switch" onClick={()=>setReadingWorld("history")}>Read world history →</button>}
+          {readingWorld!=="peoples"&&<button type="button" className="book-switch" onClick={()=>setReadingWorld("peoples")}>Races &amp; politics</button>}
+          {readingWorld!=="stories"&&<button type="button" className="book-switch" onClick={()=>setReadingWorld("stories")}>Read stories →</button>}
+        </nav>}>
+        <SavedReader shelf={readingWorld} switchShelf={setReadingWorld} guide={savedBook?view!.introduction:content.introduction}
           prefs={savedBook?view!.preferences:guestBookmarks}
           save={savedBook?(!busy&&!pending.length&&!view!.sourceImport?saveOpening:undefined):setGuestBookmarks}/>
       </Modal>}
@@ -1585,12 +1588,14 @@ function App() {
               Restriction: detail.reason,
             }}
           />
-          {(detail.custodyUncertain || detail.transferable === false) && (
+          {detail.custodyUncertain ? (
             <p className="fine">
               This source record remains available for reference. Current
               custody must be established before a transfer can be authorized.
             </p>
-          )}
+          ) : detail.transferable === false ? (
+            <p className="fine">{custodyNotice(detail)}{detail.sharedPairId ? " Direct transfer is unavailable." : ""}</p>
+          ) : null}
           {rows(detail.sourceReferences).length > 0 && (
             <div className="sheet-section">
               <h3>Source records</h3>
@@ -2374,16 +2379,17 @@ function AtlasPanel({
     [geometry,setGeometry]=useState<Row|null>(null),[layerError,setLayerError]=useState(""),
     [directory,setDirectory]=useState(false),[page,setPage]=useState(0),
     [layers,setLayers]=useState<Row>(()=>{
-      const defaults={art:true,zones:true,districtNames:true,pins:true,names:false,states:true,coasts:false};
+      const defaults={art:true,zones:true,districtNames:true,pins:true,names:true,states:true,coasts:false};
       if(sceneContext)return {...defaults,zones:false,districtNames:false,pins:false};
       try{return {...defaults,...JSON.parse(localStorage.getItem("sdnd-layers")||"{}"),art:true};}catch{return defaults;}
     });
   const attemptedImage=useRef<string|null>(null);
   const locations=rows(view.known?.locations);
+  const parents=new Map(rows(view.knownPlaces).map(p=>[p.id,p.parents.join(" › ")]));
   const maps=atlasArtwork(rows(view.atlas?.maps||view.maps||[]));
   const byId=new Map(locations.map(p=>[p.id,p]));
   const here=byId.get(view.scene?.locationId||view.scene?.id) || view.scene;
-  const map=sceneContext?.city || maps.find(m=>m.id===mapChoice) || cityArtwork(here,maps,byId) || maps[0];
+  const map=sceneContext?.city || maps.find(m=>m.id===mapChoice) || cityArtwork(here,maps,byId) || maps.find(m=>m.overview) || maps[0];
   const [expanded,setExpanded]=useState(false);
   const card=useRef<HTMLElement>(null);
   useEffect(()=>{
@@ -2439,7 +2445,7 @@ function AtlasPanel({
   // on another map, including a location without a verified pin.
   const searching=query.trim().length>0;
   const indexPlaces=searching ? locations : projected;
-  const filtered=indexPlaces.filter(p=>[p.name,p.description,p.kind,byId.get(p.parentId)?.name].join(" ").toLowerCase().includes(query.trim().toLowerCase()))
+  const filtered=indexPlaces.filter(p=>[p.name,p.description,p.kind,byId.get(p.parentId)?.name,parents.get(p.id)].join(" ").toLowerCase().includes(query.trim().toLowerCase()))
     .sort((a,b)=>Number(findMap(b)?.id===map?.id)-Number(findMap(a)?.id===map?.id)||a.name.localeCompare(b.name));
   const target=focused&&findMap(focused);
   const select=(p:Row)=>{
@@ -2473,7 +2479,7 @@ function AtlasPanel({
       </div>
       {directory&&<div className="location-list">
         {filtered.slice(page*8,page*8+8).map(p=><button key={p.id} className="location-row" onClick={()=>select(p)}>
-          <div><strong>{p.name}</strong><small>{[words(p.kind||"Known location"),byId.get(p.parentId)?.name].filter(Boolean).join(" · ")}</small></div>
+          <div><strong>{p.name}</strong><small>{[words(p.kind||"Known location"),parents.get(p.id)||byId.get(p.parentId)?.name].filter(Boolean).join(" · ")}</small></div>
           <Icon name="arrow" size={14}/></button>)}
         {!filtered.length&&<p>No matching known places.</p>}
         {filtered.length>8&&<div className="journal-nav">
@@ -2535,6 +2541,7 @@ function ScenePanel({
   const {current,city,tactical:map}=sceneMaps(view.scene||{},rows(view.atlas?.maps || view.maps || []),rows(view.known?.locations));
   const visible=rows(view.scene?.markers).filter(m=>m.visible!==false);
   const board=encounterBoard(map,visible,view.character?.id,view.combat?.currentActorId);
+  const recorded=!map && view.sourceImport && view.scene?.approximate===false ? recordedBoard(visible,view.scene.coordinateScale,view.character?.id) : null;
   const positions = visible.filter(
     (marker) =>
       marker.visible !== false &&
@@ -2581,14 +2588,17 @@ function ScenePanel({
         <h2>{view.scene?.name || "Scene map"}</h2>
         {view.scene?.mapDescription && <p>{view.scene.mapDescription}</p>}
       </div>}
-      {map ? (
+      {map || recorded ? (
         <>
+          {recorded && <><div className="encounter-legend">{recorded.pieces.map(m=><span key={m.id}><strong className={m.type}>{m.markerLabel}</strong> {m.name} <b>{m.cell}</b>{m.elevation}</span>)}</div>
+            <MapCanvas key={view.scene.id} map={recorded.map} axes={recorded.map.axes} markers={recorded.pieces} initial={{grid:true}}/>
+            <p className="fine">Each square is 5 feet. Only recorded positions are shown.</p></>}
           {board && <div className="encounter-legend">
             {board.pieces.map(m=><span key={m.id} className={m.active?"is-current":""}>
               <strong className={m.type}>{m.markerLabel}</strong> {m.name} {m.cell && <b>{m.cell}</b>}{m.active && " · Current turn"}
             </span>)}
           </div>}
-          <MapCanvas
+          {map && <MapCanvas
             key={map.id}
             map={board?.map ?? map}
             axes={board?.map.axes}
@@ -2599,7 +2609,7 @@ function ScenePanel({
             onViewChange={(p) => {
               preferences({ ...view.preferences, sceneMap: {...p,mapId:map.id} }).catch(() => {});
             }}
-          />
+          />}
         </>
       ) : positions.length > 0 ? (
         <>
@@ -2648,13 +2658,13 @@ function ScenePanel({
           visible.map((m, i) => (
             <div className="position-row" key={m.id || i}>
               <span>
-                {!map && positions.includes(m)
+                {!map && !recorded && positions.includes(m)
                   ? `${positions.indexOf(m) + 1}. `
                   : ""}
                 {m.name}
               </span>
               <small>
-                {board?.pieces.find(p=>p.id===m.id)?.description || m.description ||
+                {(board||recorded)?.pieces.find(p=>p.id===m.id)?.description || m.description ||
                   m.positionLabel || m.label ||
                   (typeof m.x === "number" && typeof m.y === "number"
                     ? `Map coordinates ${m.x}, ${m.y}`
@@ -3018,14 +3028,12 @@ function CreateForm(props: {
   saveFolder?: string;
 }) {
   const [homebrewSelection, setHomebrewSelection] = useState(() =>
-      selectionFrom(props.homebrew.defaultSelection),
-    ),
-    [martialEnrollment, setMartialEnrollment] = useState(false);
+    selectionFrom(props.homebrew.defaultSelection),
+  );
   const create = (data: Row) =>
     props.onCreate({
       ...data,
       homebrewSelection,
-      martialEnrollment: homebrewSelection.martialPoints && martialEnrollment,
     });
   return (
     <div className="creation-flow">
@@ -3036,15 +3044,13 @@ function CreateForm(props: {
           {homebrewSelection.preset === "standard-2014"
             ? "Standard 2014"
             : homebrewSelection.preset === "campaign-homebrew"
-              ? "All three homebrew options"
+              ? "Both homebrew options"
               : "Custom selection"}
         </summary>
         <HomebrewRulesSelector
           definitions={rows(props.homebrew.definitions)}
           value={homebrewSelection}
           onChange={setHomebrewSelection}
-          enrollment={martialEnrollment}
-          onEnrollment={setMartialEnrollment}
         />
       </details>
       <strong>Level 1 character</strong>
@@ -3064,6 +3070,43 @@ function CreateForm(props: {
     </div>
   );
 }
+function WorldReviews({view,api,busy}:{view:Row;api:(method:string,args?:Row)=>Promise<any>;busy:boolean}){
+  const [status,setStatus]=useState<Row|null>(null),[error,setError]=useState(""),[working,setWorking]=useState(false);
+  const labels:Record<string,string>={atlas:"Atlas",estates:"Estates",quests:"Quest development",shops:"Magic shops",maintenance:"Continuity and journal"};
+  const stages:Record<string,string>={reserved:"Requested",failed:"Review unavailable",ready:"Draft ready",previous:"Prior draft retired",queued:"Scheduled",off:"Off"};
+  useEffect(()=>{
+    let active=true;
+    const read=()=>api("worldJobStatus",{campaignId:view.id}).then(s=>{if(active)setStatus(s);})
+      .catch(()=>{if(active)setError("Could not read campaign checks.");});
+    void read();
+    const timer=setInterval(read,10000);
+    return ()=>{active=false;clearInterval(timer);};
+  },[view.id,view.revision,api]);
+  const run=async(toggle:boolean)=>{
+    setWorking(true);setError("");
+    try{
+      setStatus(await api(toggle?"setWorldJobs":"checkWorldJobs",{campaignId:view.id,revision:view.revision,...(toggle?{enabled:!status?.enabled}:{})}));
+    } catch(e:any){setError(e.message);}finally{setWorking(false);}
+  };
+  const disabled=busy||working||!status||status.waiting;
+  return <section className="world-reviews" aria-label="Campaign automation">
+    <h3>Campaign automation</h3>
+    <p>Local checks follow this save’s game clock. Closing the app pauses all work. Only play advances the story.</p>
+    <table><thead><tr><th>Review</th><th>Local</th><th>ChatGPT today</th></tr></thead>
+      <tbody>{rows(status?.jobs).map(row=><tr key={row.lane}><td>{labels[row.lane]}</td><td>{words(row.local)}</td><td>{stages[row.ai]}</td></tr>)}</tbody>
+    </table>
+    <p className="fine" role="status">{status?.waiting?"Finish the pending reply before running checks.":status?.checkedAt?
+      "Last local check at revision "+status.revision+" · "+new Date(status.checkedAt).toLocaleString():"Awaiting the first local check."}</p>
+    <button type="button" disabled={disabled} className="secondary" onClick={()=>run(false)}>Recheck locally</button>
+    <h4>Private DM preparation</h4>
+    <p>While this save is open and idle, send relevant campaign records to the selected ChatGPT model for up to five extra requests per UTC day. This uses your plan. Drafts stay out of the player journal. Turning this off stops future requests.</p>
+    <button type="button" aria-pressed={!!status?.enabled} className="secondary" disabled={busy||working||!status?.available||(!status.enabled&&status.waiting)}
+      onClick={()=>run(true)}>{status?.enabled?"Turn off background AI":"Allow background AI for this save"}</button>
+    {!status?.available&&<p className="fine">Connect ChatGPT and choose a model to enable preparation.</p>}
+    {error&&<p className="inline-error" role="alert">{error}</p>}
+  </section>;
+}
+
 function Settings({
   theme,setTheme,
   boot,
@@ -3329,14 +3372,6 @@ function Settings({
               setHomebrewReview(null);
             }}
           />
-          {homebrewSelection.martialPoints &&
-            !view.character?.homebrew?.martialEnrolled && (
-              <p className="fine">
-                This character is not enrolled in Martial Points. Enabling the
-                module alone grants no pool; existing-character enrollment
-                requires a separately supported source ruling.
-              </p>
-            )}
           <button
             type="button"
             className="secondary"
@@ -3387,8 +3422,7 @@ function Settings({
                 </p>
               ))}
               <p className="fine">
-                This does not rest, heal, recharge or enroll anyone in Martial
-                Points. Existing exceptions remain specific to their character.
+                Changing rules preserves current health and resources. Existing exceptions remain specific to their character.
               </p>
               <div className="button-row">
                 <button
@@ -3578,6 +3612,7 @@ function Settings({
           Existing campaigns remain in their original folder.
         </p>
       </section>
+      {view&&<WorldReviews key={view.id} view={view} api={api} busy={busy||!!working}/>}
       <section aria-label="Shared world reference status">
         <h3>Shared world references</h3>
         <p>The DM can look up world lore, rules and preparation across the shared repository. Retrieved sources are cached on this computer; your campaign history and saves remain local.</p>

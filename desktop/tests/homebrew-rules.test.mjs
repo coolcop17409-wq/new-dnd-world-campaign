@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import {
   HOME_BREW_DEFINITIONS, HOME_BREW_RULESET, normalizeHomebrew,
   normalizeHomebrewSelection, applyHomebrewSelection, loadHomebrewRules,
-  homebrewRulePin, martialPointMaximum, martialExploitPlan,
+  homebrewRulePin, activeResource,
   shortRestRequirement, advanceRestProgress, effectiveRecovery, revivalOutcome,
 } from '../src/homebrew-rules.mjs';
 
@@ -17,23 +17,23 @@ const selected = normalizeHomebrew('campaign-homebrew');
 const martial = { classes: [{ id: 'rogue', level: 5 }, { id: 'fighter', level: 3 }], resources: [{ id: 'martialPoints', current: 8, max: 8 }] };
 const night = (progress, n, context = 'wilderness', extra = {}) => advanceRestProgress({ selection: selected, progress, context, overnightId: `night-${n}`, qualifyingOvernight: true, durationMinutes: 480, ...extra });
 
-test('missing selection retains standard 2014, and three explicit toggles bind all Rest & Recovery mechanics', () => {
+test('missing selection retains standard 2014, and two explicit toggles bind all Rest & Recovery mechanics', () => {
   assert.equal(normalizeHomebrew().preset, 'standard-2014');
   assert.ok(HOME_BREW_DEFINITIONS.every(d => normalizeHomebrew()[d.id] === false));
   assert.ok(HOME_BREW_DEFINITIONS.every(d => selected[d.id] === true));
   const custom = normalizeHomebrew({ preset: 'campaign-homebrew', revival: false });
-  assert.equal(custom.preset, 'custom'); assert.equal(custom.revival, false); assert.equal(custom.martialPoints, true);
+  assert.equal(custom.preset, 'custom'); assert.equal(custom.revival, false); assert.equal(custom.martialPoints, undefined);
   assert.deepEqual(normalizeHomebrewSelection(custom), custom);
-  assert.throws(() => normalizeHomebrew({ martialPoints: 'true' }), /explicitly/);
+  assert.throws(() => normalizeHomebrew({ revival: 'true' }), /explicitly/);
   assert.throws(() => normalizeHomebrew({ schemaVersion: 2 }), /version/);
   assert.throws(() => normalizeHomebrew('2024'), /preset/);
-  assert.deepEqual(HOME_BREW_DEFINITIONS.map(d=>d.id),['martialPoints','restRecovery','revival']);
+  assert.deepEqual(HOME_BREW_DEFINITIONS.map(d=>d.id),['restRecovery','revival']);
   for(const key of ['weightedRests','dawnToLongRest','speciesLongToShortRest']) {
     const legacy=normalizeHomebrew({[key]:true});assert.equal(legacy.restRecovery,true);
     for(const linked of ['weightedRests','dawnToLongRest','speciesLongToShortRest'])assert.equal(legacy[linked],true);
   }
   const disabled=normalizeHomebrew({...selected,restRecovery:false});
-  assert.equal(disabled.martialPoints,true);assert.equal(disabled.revival,true);
+  assert.equal(disabled.martialPoints,undefined);assert.equal(disabled.revival,true);
   for(const key of ['restRecovery','weightedRests','dawnToLongRest','speciesLongToShortRest'])assert.equal(disabled[key],false);
   assert.throws(()=>normalizeHomebrew({restRecovery:'yes'}),/explicitly/);
 });
@@ -51,7 +51,7 @@ test('bundled homebrew preserves versioned source pins and selected canonical me
   const rules = loadHomebrewRules();
   assert.equal(rules.edition, '2014'); assert.match(rules.sha256, /^[a-f0-9]{64}$/);
   assert.equal(rules.modules['weighted-resting'].settings.rest.progress_limit, 6);
-  assert.equal(rules.modules['martial-points'].settings.martial.points_per_class_level, 1);
+  assert.equal(rules.modules['martial-points'], undefined);
   assert.ok(rules.modules.revival.notes.includes('unresolved timing'));
   assert.equal(rules.speciesRecovery.source.kind, 'owner-instruction');
   assert.equal(rules.speciesRecovery.prospective, true);
@@ -61,7 +61,8 @@ test('bundled homebrew preserves versioned source pins and selected canonical me
     const bytes = execFileSync('git',['show',`HEAD:${source.path}`],{cwd:fileURLToPath(new URL('../../',import.meta.url))});
     assert.equal(createHash('sha256').update(bytes).digest('hex'), source.sha256, source.path);
   }
-  assert.ok(Object.isFrozen(HOME_BREW_RULESET.exploits));
+  assert.equal(HOME_BREW_RULESET.exploits,undefined);
+  assert.ok(Object.isFrozen(HOME_BREW_RULESET.modules));
 });
 
 test('standalone homebrew integrity rejects modified bytes', t => {
@@ -72,35 +73,11 @@ test('standalone homebrew integrity rejects modified bytes', t => {
   assert.throws(() => loadHomebrewRules(dir), /integrity/);
 });
 
-test('Martial Point maximum counts eligible multiclass levels without changing owner pools', () => {
-  const before = structuredClone(martial);
-  assert.equal(martialPointMaximum(martial), 8);
-  assert.equal(martialPointMaximum({ classLevels: { fighter: 3, wizard: 2, rogue: 1 } }), 4);
-  assert.equal(martialPointMaximum({ class: 'Fighter', level: 3 }), 3);
-  assert.equal(martialPointMaximum({ classes: [{ name: 'Monk', level: 2 }, { classId: 'barbarian', level: 4 }] }), 6);
-  assert.equal(martialPointMaximum({ class: 'Wizard', level: 8 }), 0);
-  assert.deepEqual(martial, before);
-  assert.throws(() => martialPointMaximum({ classes: [{ id: 'fighter', level: 3 }, { id: 'Fighter', level: 3 }] }), /twice/);
-  assert.throws(() => martialPointMaximum({ classLevels: { fighter: 20, rogue: 20 } }), /level/);
-});
-
-test('Figure It Out uses current +1 per point, explicit enrollment and nonproficient eligibility', () => {
-  const args = { selection: selected, actor: martial, enrolled: true, exploitId: 'figure-it-out', points: 7, nonproficient: true };
-  const plan = martialExploitPlan(args);
-  assert.equal(plan.cost, 7); assert.equal(plan.bonus, 7); assert.equal(martial.resources[0].current, 8);
-  assert.throws(() => martialExploitPlan({ ...args, enrolled: false }), /enroll/);
-  assert.throws(() => martialExploitPlan({ ...args, selection: {} }), /not selected/);
-  assert.throws(() => martialExploitPlan({ ...args, nonproficient: false }), /nonproficient/);
-  assert.throws(() => martialExploitPlan({ ...args, points: 11 }), /1 through 10/);
-  assert.throws(() => martialExploitPlan({ ...args, points: 9 }), /Not enough/);
-});
-
-test('fixed exploit costs do not accept arbitrary spending and no draft or unresolved grant is executable', () => {
-  const args = { selection: selected, actor: martial, enrolled: true, exploitId: 'outrageous-athleticism' };
-  assert.equal(martialExploitPlan(args).cost, 2);
-  assert.equal(martialExploitPlan(args).requiresEffectValidation, true);
-  assert.throws(() => martialExploitPlan({ ...args, points: 1 }), /fixed/);
-  for (const exploitId of ['overwatch', 'no-you-dont', 'supernatural-senses', 'impossible-feat']) assert.throws(() => martialExploitPlan({ ...args, exploitId, approvedSubOption: 'approved' }), { code: 'UNSUPPORTED_ACTION' });
+test('a legacy selection cannot reactivate retired resources or affect superiority dice',()=>{
+  assert.deepEqual(normalizeHomebrew({martialPoints:true}),normalizeHomebrew());
+  assert.equal(activeResource(martial.resources[0]),false);
+  assert.equal(activeResource({name:'Martial Points'}),false);
+  assert.equal(activeResource({id:'superiorityDice'}),true);
 });
 
 test('Short Rest duration honors only the selected rules and explicit Reborn exception', () => {

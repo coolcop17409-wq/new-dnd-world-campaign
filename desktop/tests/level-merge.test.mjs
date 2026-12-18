@@ -82,14 +82,14 @@ test('milestone Sorcerer 2 adds Magic Missile and Font of Magic without resting,
   assert.deepEqual({ state, plan }, snapshot);
 });
 
-test('enrolled fighter gains only one new Martial Point and Action Surge, without recovering Second Wind', () => {
+test('legacy fighter preserves the archived counter and gains Action Surge, without recovering Second Wind', () => {
   const { state, plan } = fixture(fighter);
   state.character.homebrew = { martialEnrolled: true };
   state.character.resources.push({ id: 'martialPoints', current: 0, max: 1, recovery: 'short' });
   pool(state.character, 'secondWind').current = 0;
   const result = mergeLevel(state, plan);
-  assert.equal(pool(result, 'martialPoints').current, 1);
-  assert.equal(pool(result, 'martialPoints').max, 2);
+  assert.equal(pool(result, 'martialPoints').current, 0);
+  assert.equal(pool(result, 'martialPoints').max, 1);
   assert.equal(pool(result, 'actionSurge').current, 1);
   assert.equal(pool(result, 'secondWind').current, 0);
 });

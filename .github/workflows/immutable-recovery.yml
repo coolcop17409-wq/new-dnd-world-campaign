@@ -1,9 +1,5 @@
-name: Assemble immutable recovery at explicit boundary
+name: Validate immutable recovery
 on:
-  push:
-    branches: [main]
-    paths:
-      - "automation/recovery/boundaries/**"
   pull_request:
     paths:
       - "automation/recovery_chunks.py"
@@ -18,44 +14,12 @@ permissions:
   contents: read
 jobs:
   test:
-    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Verify chunk schema and exact replay safety
         run: |
           python3 -m py_compile automation/recovery_chunks.py automation/recovery_chunk_bridge.py
           python3 -m unittest automation.test_historical_dice automation.test_recovery_format automation.test_recovery_chunks automation.test_recovery_chunk_bridge automation.test_recovery_journal automation.test_recovery_batch -v
-  bridge:
-    if: github.event_name == 'push'
-    concurrency:
-      group: recovery-chunk-bridge-main
-      cancel-in-progress: false
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          persist-credentials: false
-      - name: Create repository-scoped campaign App token
-        id: campaign-app
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
-        with:
-          client-id: ${{ vars.CAMPAIGN_APP_CLIENT_ID }}
-          private-key: ${{ secrets.CAMPAIGN_APP_PRIVATE_KEY }}
-          owner: ${{ github.repository_owner }}
-          repositories: ${{ github.event.repository.name }}
-          permission-contents: write
-          permission-pull-requests: write
-      - name: Assemble pinned chunks and create independent sync PR
-        env:
-          GITHUB_TOKEN: ${{ steps.campaign-app.outputs.token }}
-        run: python3 -m automation.recovery_chunk_bridge
-      - name: Preserve blocked or submitted result
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: immutable-recovery-boundary
-          path: reports/chunk-bridge-status.json
-          if-no-files-found: warn
-          retention-days: 90

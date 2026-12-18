@@ -84,9 +84,13 @@ if(head.revision===0){
 }
 for(const lane of ["atlas","estates","quests","shops","maintenance"]){const text=read("automation/jobs/definitions/"+lane+".md");req(text.includes("RUNTIME_V2_PROJECTION")&&text.includes("current.json")&&text.includes("Never overwrite"),"Missing job route "+lane)}
 for(const p of ["README.md","AGENTS.md","campaign/continuity/readme.md","runtime/LIVE_DM_FAST_PATH.md","automation/recovery/CHUNKS.md","automation/handoffs/play-sync/README.md","migration/ONGOING_UPDATE_PROTOCOL.md"]){req(read(p).includes("engine/LIVE_RUNTIME.md"),"Missing active routing "+p)}
-req(j("automation/jobs/config.json").production_enabled===true&&Object.values(j("automation/jobs/config.json").jobs).every(x=>x.enabled),"Existing job disabled");
-if(act.mode==="active")req(act.new_event_writes_on_main===true&&head.mode==="active"&&act.deployment_gates&&Object.values(act.deployment_gates).every(x=>x===true),"Production gate not satisfied");
-console.log("PRODUCTION_DEPLOYMENT "+JSON.stringify({status:"PASS",mode:act.mode,checkpoint:head.checkpoint,revision:head.revision,owner_checkpoint:owner[1],pending:route.pending_count,historical_originals:originals.length,live_originals:head.turns.length,job_lanes:5,connector_blob:blob,scheme_sources:schemeSources,gameplay_advanced:false}));
+const jobs=j("automation/jobs/config.json");
+req(act.play_authority==="desktop" && act.new_event_writes_on_main===false,"Repository writer must stay disabled");
+req(act.archive_head_blob==="93cc728a85407c96ed2e9781b33f2cde1c2d4972" && tree[P.headPath]===act.archive_head_blob && hashBlob(read(P.headPath))===act.archive_head_blob,"Archived Silareth checkpoint changed");
+req(jobs.production_enabled===false && j("campaigns/instance-registry.json").instances.valenthia.production_enabled===false,"Unexpected repository worker");
+req(Object.keys(jobs.jobs).length===5 && Object.values(jobs.jobs).every(x=>x.enabled),"Historical job definitions changed");
+req(act.mode==="active" && head.mode==="active" && act.deployment_gates && Object.values(act.deployment_gates).every(x=>x===true),"Archived deployment gate not satisfied");
+console.log("PRODUCTION_DEPLOYMENT "+JSON.stringify({status:"PASS",play_authority:act.play_authority,repository_writes:false,mode:act.mode,checkpoint:head.checkpoint,revision:head.revision,owner_checkpoint:owner[1],pending:route.pending_count,historical_originals:originals.length,live_originals:head.turns.length,job_lanes:5,connector_blob:blob,scheme_sources:schemeSources,gameplay_advanced:false}));
 }
 
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)await verifyDeployment();

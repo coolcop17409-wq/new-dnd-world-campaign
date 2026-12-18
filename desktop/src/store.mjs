@@ -380,7 +380,17 @@ export class CampaignStore {
         try { this.db.exec(SCHEMA); this.db.exec('COMMIT'); } catch (e) { this.db.exec('ROLLBACK'); throw e; }
       } else requireThat(version === VERSION, 'SCHEMA_UNSUPPORTED', `Save schema ${version} is unsupported. No migration or data change was performed.`);
       if (!this.readOnly) { this.db.exec('PRAGMA journal_mode=WAL; PRAGMA synchronous=FULL;'); chmodSync(this.path, 0o600); }
-      if(!this.readOnly){this.db.exec(OBJECT_SCHEMA);this.db.exec(MEDIA_SCHEMA);this.db.exec(TIMING_SCHEMA);}
+      if(!this.readOnly){
+        this.db.exec(OBJECT_SCHEMA);this.db.exec(MEDIA_SCHEMA);this.db.exec(TIMING_SCHEMA);
+        // Separate from player preferences and the immutable play journal.
+        // Background inference consent and reservations never travel with an export.
+        this.db.exec(`CREATE TABLE IF NOT EXISTS campaign_work(
+          campaign_id TEXT PRIMARY KEY REFERENCES campaigns(id) ON DELETE CASCADE,
+          version INTEGER NOT NULL, body TEXT NOT NULL, digest TEXT NOT NULL,
+          consent TEXT NOT NULL, attempts TEXT NOT NULL
+        ) STRICT;`);
+      }
+      this.hasWork=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE name='campaign_work' AND type='table'").get();
       this.db.exec(TRANSCRIPT_CONTEXT);
       this.hasMediaTable=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='media_assets'").get();
       this.hasObjects=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='immutable_objects'").get();
@@ -498,6 +508,49 @@ export class CampaignStore {
   _checkObjects(state) {for(const ref of objectRefs(state)){const object=this._object(ref.hash);requireThat(object&&object.kind===ref.kind&&sha(object.value_json)===ref.hash,'SOURCE_OBJECT_MISSING','An immutable campaign source object is missing or damaged.');}}
   _writeObjects(objects) {for(const object of objects){requireThat(sha(object.value_json)===object.hash,'SOURCE_OBJECT_CHANGED','Source object checksum differs.');const prior=this._object(object.hash);requireThat(!prior||prior.kind===object.kind&&prior.value_json===object.value_json,'SOURCE_OBJECT_CHANGED','Source identity collision.');if(!prior)this.db.prepare('INSERT INTO immutable_objects VALUES (?,?,?)').run(object.hash,object.kind,object.value_json);}}
   load(id) { return inflateState(parse(this._campaign(id).state_json),hash=>this._object(hash)); }
+  campaignWork(id) {
+    const row=this.hasWork&&this.db.prepare('SELECT * FROM campaign_work WHERE campaign_id=?').get(id);
+    if(!row)return {version:0,body:{},consent:null,attempts:{}};
+    // A broken secondary cache must not prevent opening any campaign.
+    // Preserve the budget fence and revoke permission until a fresh opt-in.
+    if(row.digest!==sha(row.body))return {version:row.version,body:{},consent:null,attempts:parse(row.attempts)};
+    return {version:row.version,body:parse(row.body),consent:parse(row.consent),attempts:parse(row.attempts)};
+  }
+  auditWorkHistory(id,prior) {
+    const c=this._campaign(id);
+    const link=prior?.revision>0&&prior.revision<=c.revision&&this.db.prepare(
+      'SELECT event_hash FROM accepted_events WHERE campaign_id=? AND revision=?').get(id,prior.revision);
+    const resume=link&&link.event_hash===prior.hash;
+    let revision=resume?prior.revision:0, hash=resume?prior.hash:c.initial_hash;
+    const scan=this.db.prepare(`SELECT a.*,r.status AS request_status FROM accepted_events a
+      JOIN requests r ON r.campaign_id=a.campaign_id AND r.id=a.request_id
+      WHERE a.campaign_id=? AND a.revision>? ORDER BY a.revision`);
+    for(const e of scan.iterate(id,revision)){
+      requireThat(e.request_status==='committed'&&e.revision===revision+1&&e.predecessor_hash===hash&&
+        sha(e.state_json)===e.state_hash&&eventHash(e)===e.event_hash,'CORRUPT_SAVE','Campaign history requires recovery.');
+      revision=e.revision;hash=e.event_hash;
+    }
+    requireThat(revision===c.revision&&hash===c.head_hash,'CORRUPT_SAVE','Campaign history is incomplete.');
+    return {revision,hash};
+  }
+  stopCampaignWork(id){
+    this._transaction(()=>{
+      this._campaign(id);
+      this.db.prepare("UPDATE campaign_work SET consent='null', version=version+1 WHERE campaign_id=?").run(id);
+    });
+  }
+  saveCampaignWork(id, revision, {version,body,consent,attempts}) {
+    return this._transaction(()=>{
+      requireThat(this._campaign(id).revision===revision && this.campaignWork(id).version===version,
+        'STALE_REVISION','A newer campaign review or turn has superseded this work.');
+      requireThat(!this.pending(id).length,'PENDING_REQUEST','Finish the outstanding turn before preparing the campaign.');
+      const encoded=json(body,{maxBytes:2_000_000});
+      this.db.prepare(`INSERT INTO campaign_work VALUES (?,?,?,?,?,?) ON CONFLICT(campaign_id) DO UPDATE SET
+        version=excluded.version,body=excluded.body,digest=excluded.digest,consent=excluded.consent,attempts=excluded.attempts`)
+        .run(id,version+1,encoded,sha(encoded),json(consent),json(attempts));
+      return version+1;
+    });
+  }
   // These are the same public name fields in both standard and imported
   // player views. Check the accepted head without unpacking its source archives.
   speechContext(id) {
@@ -985,7 +1038,9 @@ export class CampaignStore {
       const {asset}=mediaRow(row,id);
       return {...row,data_base64:isStreamedReference(asset)?'':row.data_base64};
     }):[];
-    return { campaign, ...tables, ...(objects.length?{immutable_objects:objects}:{}),...(media.length?{media_assets:media}:{}) };
+    const drafts=this.campaignWork(id).body.drafts;
+    return { campaign, ...tables, ...(objects.length?{immutable_objects:objects}:{}),...(media.length?{media_assets:media}:{}),
+      ...(drafts?.length?{privateDrafts:drafts}:{}) };
   }
   exportCampaign(id, path) {
     let payload;
@@ -1021,6 +1076,10 @@ export class CampaignStore {
       this._writeObjects(data.immutable_objects||[]);
       const origin = { importedFrom: originalId, exportSha256: envelope.sha256, importedAt: now(), previousOrigin: parse(c.origin_json) };
       this.db.prepare('INSERT INTO campaigns VALUES (?,?,?,?,?,?,?,?,?,?,?)').run(id, c.name, c.revision, stateJson, sha(stateJson), c.initial_json, c.initial_hash, c.head_hash, json(origin), c.created_at, now());
+      if(data.privateDrafts?.length){
+        const encoded=json({drafts:data.privateDrafts});
+        this.db.prepare('INSERT INTO campaign_work VALUES (?,?,?,?,?,?)').run(id,1,encoded,sha(encoded),'null','{}');
+      }
       for(const row of data.media_assets||[])this.db.prepare('INSERT INTO media_assets VALUES (?,?,?,?,?)').run(id,row.sha256,row.asset_json,isStreamedReference(parse(row.asset_json))?'':row.data_base64,row.created_at);
       for (const table of ['requests','receipt_intents','receipts','accepted_events','transcript','notes','note_history','preferences','projections']) {
         for (const source of data[table]) {
@@ -1070,6 +1129,12 @@ const EXPORT_COLUMNS = {
 function validateExport(payload) {
   json(payload,{maxBytes:MAX_SAVE_BYTES}); // validates nested values, size, credential keys and unsafe keys before dynamic SQL
   const c = payload?.campaign;
+  if(payload?.privateDrafts!==undefined){
+    requireThat(Array.isArray(payload.privateDrafts)&&payload.privateDrafts.length<=25&&
+      payload.privateDrafts.every(row=>row&&typeof row.lane==='string'&&integer(row.revision)&&row.revision<=c?.revision),
+      'INVALID_EXPORT','Invalid private preparation history.');
+    json(payload.privateDrafts,{maxBytes:500000});
+  }
   requireThat(c && validId(c.id), 'INVALID_EXPORT', 'The exported campaign identity is invalid.');
   requireThat(json(Object.keys(c).sort()) === json(['id','name','revision','state_json','state_hash','initial_json','initial_hash','head_hash','origin_json','created_at','updated_at'].sort()), 'INVALID_EXPORT', 'The campaign header has unsupported fields.');
   const state = parse(c.state_json), initial = parse(c.initial_json);

@@ -2,6 +2,7 @@
  * All state in this module is PRIVATE. Only projectCampaignDomains is renderer-safe.
  */
 import { createHash } from 'node:crypto';
+import {activeResource} from './homebrew-rules.mjs';
 import { postRoutine, postShift, routineLiability } from './estate-import.mjs';
 import {reconcileBlackthorn,closeConfig} from './blackthorn-close.mjs';
 import {marketOpen,unbound} from './market-access.mjs';
@@ -594,8 +595,14 @@ export function projectCampaignDomains(state, currentActors) {
   if (!state) return null;
   const companions = Object.values(state.companions).map(row => {
     const sheet = currentActors?.[row.id] || row.sheet;
+    // Earlier backups retain retired pools in both the imported sheet and
+    // the current actor. Apply the party sheet rule without editing either.
+    const resources = Array.isArray(sheet.resources)
+      ? sheet.resources.filter(activeResource)
+      : Object.fromEntries(Object.entries(sheet.resources ?? {})
+          .filter(([id, pool]) => activeResource({ id, name: id }) && activeResource(pool)));
     return { id: row.id, name: sheet.name, controller: sheet.controller, level: sheet.level ?? null, ac: sheet.ac ?? null, hp: copy(sheet.hp ?? null),
-      speed: sheet.speed ?? null, resources: copy(sheet.resources || {}), statuses: copy(sheet.statuses || {}), healthNote: sheet.health_note || null };
+      speed: sheet.speed ?? null, resources: copy(resources), statuses: copy(sheet.statuses || {}), healthNote: sheet.health_note || null };
   });
   return { companions, knownFacts: Object.values(state.knowledge).filter(row => row.holder === state.playerId && row.visibility === 'player_known').map(row => ({ factId: row.factId, statement: row.statement, sourceEvent: row.sourceEvent })),
     disclosedRecords: Object.values(state.disclosures).map(row => ({ kind: row.kind, id: 'disclosure-'+digest([row.kind,row.id]).slice(0,24), statement: row.statement, asOf: row.asOf, sourceEvent: row.sourceEvent })) };

@@ -72,13 +72,6 @@ export function interpretAdvancedPlayerIntent(input,state,content={},helpers={})
   return command('travel',{locationId:destination.id,options:{approach:'water-hatch',guideId,escortIds}});
  }
 
- match=s.match(/^(?:use|perform)\s+(?:my\s+)?Figure\s+It\s+Out\s+(?:on|for|with)\s+(.+?)(?:\s+(?:skill\s+)?check)?\s*,?\s+(?:spending|using|with)\s+(\w+)\s+(?:Martial\s+Points?|MP)$/i);
- if(match){
-  const skill=find(hero.skills,match[1]),points=quantity(match[2]),pool=list(hero.resources).find(r=>r.id==='martialPoints');
-  if(!enabled(state,'martialPoints')||hero.homebrew?.martialEnrolled!==true||!skill||skill.proficient!==false||!Number.isSafeInteger(skill.modifier)||!Number.isInteger(points)||points<1||points>10||!(pool?.current>=points))return chat();
-  return command('martial-exploit',{skillId:skill.id,options:{exploitId:'figure-it-out',points}});
- }
- if(/^(?:use|perform)\s+(?:my\s+)?Figure\s+It\s+Out\b/i.test(s))return chat();
 
  match=s.match(/^(?:make|roll|attempt|perform)\s+(?:a\s+|an\s+|my\s+)?(.+?)\s+(?:skill\s+)?check$/i);
  if(match){const skill=find(hero.skills,match[1]);return skill&&Number.isSafeInteger(skill.modifier)?command('check',{skillId:skill.id}):chat();}

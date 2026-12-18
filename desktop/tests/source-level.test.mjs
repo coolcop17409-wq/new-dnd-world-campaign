@@ -43,7 +43,7 @@ test('V receives two new expertise picks without losing earlier training or spen
   const s=importedV(),a=s.character;
   a.hp.current-=9;
   a.hitDice.current--;a.hitDice.pools[0].current--;by(a.resources,'hitDice').current--;
-  for(const id of ['actionSurge','psionicEnergyDice','martialPoints'])by(a.resources,id).current--;
+  for(const id of ['actionSurge','psionicEnergyDice'])by(a.resources,id).current--;
   const snapshot=structuredClone(s);
   const pending=plan(s,{classId:'rogue'});
   assert.match(pending.issues[0].message,/2 more/);
@@ -60,7 +60,7 @@ test('V receives two new expertise picks without losing earlier training or spen
   assert.equal(hero.classes[1].subclassId,'fighter-battle-master-phb');
   assert.equal(hero.hitDice.current,8);
   assert.equal(hero.hitDice.pools[0].max,6);
-  for(const [id,current,max] of [['psionicEnergyDice',7,8],['knowledgeFromPastLife',4,4],['martialPoints',8,9],['actionSurge',0,1],['hitDice',8,9]]){
+  for(const [id,current,max] of [['psionicEnergyDice',7,8],['knowledgeFromPastLife',4,4],['actionSurge',0,1],['hitDice',8,9]]){
     const pool=by(hero.resources,id);
     assert.deepEqual([pool.current,pool.max],[current,max],id);
   }

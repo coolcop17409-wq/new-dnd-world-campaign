@@ -212,7 +212,7 @@ class QuestWatchdogTests(unittest.TestCase):
             supplement, second = turn("two", "D430-b", "D430-c", first, False)
             with self.assertRaisesRegex(ValueError, "two: missing quest_delivery"):
                 q.evaluate()
-            original = q.git("rev-parse", f"{second}:{prefix}/two.json")
+            original = q.git("rev-parse", f"{second}:{prefix.as_posix()}/two.json")
             save(q.FOLDER / "reviews/two.json", dict(request_id="two", basis="Verified accepted scene.", quest_delivery=supplement))
             hook_file = root / q.FOLDER / "hooks.csv"
             hook_file.write_text(hook_file.read_text().replace("ready", "retired"))
@@ -221,7 +221,7 @@ class QuestWatchdogTests(unittest.TestCase):
             self.assertEqual(checkpoint, "D430-c")
             self.assertEqual(state["a"]["misses"], 2)
             self.assertTrue(any("DEVELOPMENT FAILURE" in msg for msg in q.findings(arcs, hooks, edges, state, area)))
-            self.assertEqual(q.git("rev-parse", f"HEAD:{prefix}/two.json"), original)
+            self.assertEqual(q.git("rev-parse", f"HEAD:{prefix.as_posix()}/two.json"), original)
             q.pinned_hooks.cache_clear()
 
     def test_checked_in_baseline_has_real_sources_and_reproducible_packet(self):

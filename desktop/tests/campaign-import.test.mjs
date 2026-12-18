@@ -43,7 +43,7 @@ test('renderer projection excludes originals, raw pause, profiles, schemes and D
   assert.equal(view.pendingDecision,'Which visible path do you choose?');assert.equal(view.party[0].hp,null);
 });
 test('local source validation rejects invalid counters, time regression and changed original baseline',()=>{
-  for(const mutate of [s=>s.character.resources[0].current=-1,s=>s.character.hp=null,s=>s.party[0].hp={current:4,max:2},s=>s.clock.day=1,s=>s.liveState.scene.pending='replacement',s=>s.character.inventory.push({id:'bad',name:'Bad item',quantity:-1})]){
+  for(const mutate of [s=>s.character.resources.push({id:'invalid',current:-1,max:1}),s=>s.character.hp=null,s=>s.party[0].hp={current:4,max:2},s=>s.clock.day=1,s=>s.liveState.scene.pending='replacement',s=>s.character.inventory.push({id:'bad',name:'Bad item',quantity:-1})]){
     const state=prepareSourceImport(sourceFixture());mutate(state);assert.throws(()=>validateSourceState(state),e=>e.code==='SOURCE_IMPORT_INVALID');
   }
 });

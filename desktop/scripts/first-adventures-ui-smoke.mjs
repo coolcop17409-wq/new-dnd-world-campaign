@@ -29,6 +29,27 @@ try{
   };
   await openBook('World history');
   assert.equal(await library.locator('article section').count(),7);
+  assert.equal(await library.locator('.event-date').count(),35);
+  assert.equal(await library.locator('figure').getByText(/Selwick/i).count(),0);
+  await button('Races & politics').click();
+  const search=library.getByRole('searchbox');
+  await library.locator('.book-index button').filter({hasText:'The mountain kingdoms'}).click();
+  assert.equal(await library.locator('article h4').count(),3);
+  assert.match(await library.locator('article').innerText(),/Gold dwarves and shield dwarves/i);
+  assert.doesNotMatch(await library.innerText(),/shifter|silareth ridges/i);
+  await search.fill('shifter');
+  await library.getByRole('status').filter({hasText:'No matching people or places.'}).waitFor();
+  for(const [term,heading] of [['dwarf','The mountain kingdoms'],['Bellwater','The Underdark'],
+    ['dragonborn','The Vathrune Compact'],['high elf','The elven courts'],['gnome halfling','The Open Table Accord']]){
+    await search.fill(term);
+    await library.getByRole('heading',{name:heading,exact:true}).waitFor();
+  }
+  await search.fill('zzzzzz');
+  await library.getByRole('button',{name:'Clear search'}).click();
+  await search.fill('Talveren');
+  await button('Timeline · Roads and harbors →').click();
+  await library.locator('#chapter-1').waitFor();
+  assert.ok(await library.locator('.reader-book').evaluate(el=>el.scrollTop>0));
   assert.equal(await library.locator('input,summary').count(),0);
   assert.equal(await library.getByText(/Ask about this world|offline answers/).count(),0);
   await closeBook();
@@ -54,7 +75,7 @@ try{
   const plate=library.locator('.world-plate img');
   await plate.evaluate(img=>img.decode());
   if(!executablePath)await page.screenshot({path:'test-results/history.png'});
-  await library.locator('.book-index button').filter({hasText:'The first winter'}).click();
+  await library.locator('.book-index button').filter({hasText:'Roads and harbors'}).click();
   assert.equal(await page.evaluate(()=>document.activeElement.id),'chapter-1');
   await button('View world map').click();
   await button('Hide map').click();

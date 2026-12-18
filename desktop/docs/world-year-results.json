@@ -1,0 +1,466 @@
+{
+  "baselineDate": "2026-12-17",
+  "hostedResults": [
+    {
+      "job": "atlas",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-ATLAS-20261217.json",
+      "gitBlob": "fc84342c1bdd38e1dad0efbafbc35551fd793b0e",
+      "status": "partial"
+    },
+    {
+      "job": "estates",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-ESTATES-20261217.json",
+      "gitBlob": "15c12996f68f56e730c7fdfd8b8dc04c26b22597",
+      "status": "no_change"
+    },
+    {
+      "job": "shops",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-SHOPS-20261217.json",
+      "gitBlob": "b56deef2cf08e41a56f285a07f06341529810ab9",
+      "status": "no_change"
+    },
+    {
+      "job": "quests",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-QUESTS-20261217.json",
+      "gitBlob": "93e05d1ed19b52502246333ce22727324da61353",
+      "status": "complete"
+    },
+    {
+      "job": "maintenance",
+      "url": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/main/automation/jobs/results/JOB-SCHEDULED-MAINTENANCE-20261217.json",
+      "gitBlob": "b10bd07692584780881cbb9fa6d55283910be543",
+      "status": "partial"
+    }
+  ],
+  "milestoneRun": {
+    "createdAt": "2026-12-17T22:13:33.595Z",
+    "model": "gpt-6.3-astra",
+    "reasoningEffort": "high",
+    "daysElapsed": 360,
+    "dailyLocalChecks": 1800,
+    "restored": 15,
+    "passed": true,
+    "captures": [
+      {
+        "day": 31,
+        "revision": 9,
+        "historyHash": "c8714e14ce531ca95d049b975730fbcdb0656a97dcb5caefcf09c6c3d5d4eccc",
+        "noRepeat": true,
+        "unchanged": true,
+        "readBack": true,
+        "jobs": [
+          {
+            "lane": "quests",
+            "ms": 35393,
+            "status": "ready",
+            "usage": {
+              "input": 5383,
+              "output": 1022
+            },
+            "responseHash": "178a243e329c88a5dd6879e3b476449c4aa00e453e113c6434bd3e707aac9e43",
+            "inputHash": "072a9871df2db8d4282b178d0f99bf51bbc1dc47d7e2608ee4be6e2489694915",
+            "draftChecksum": "cbe8f6c905734f8e6dd0665345812856974414a4db1ab72d36667210db7d6273"
+          },
+          {
+            "lane": "estates",
+            "ms": 19961,
+            "status": "ready",
+            "usage": {
+              "input": 1973,
+              "output": 866
+            },
+            "responseHash": "55b927aa1b90413f7b66209c74e92b3bc4f26487a056da89362874fad8ea81a9",
+            "inputHash": "b1342fae1d1d2c44d40e8c2de19e1b7c05b87018aeebc36d1b8c5b76cc15a59c",
+            "draftChecksum": "1ccb88f2e4eb9b9cf066614fb1acf162565cb9161d6c5eca56702fcb38a111da"
+          },
+          {
+            "lane": "shops",
+            "ms": 16805,
+            "status": "ready",
+            "usage": {
+              "input": 3367,
+              "output": 681
+            },
+            "responseHash": "7f3d9a40792201d29908117e50f5a2d711f640db75476834ca6fc2ad47cfd006",
+            "inputHash": "2a9df15106f96b3c782c8eb10adb6c0d194db750c38df0adbb639bef15199156",
+            "draftChecksum": "0050914065c9d4bfd86939aacdd8525122930e85171bf66a1f412b2c24016262"
+          },
+          {
+            "lane": "atlas",
+            "ms": 13635,
+            "status": "ready",
+            "usage": {
+              "input": 3445,
+              "output": 566
+            },
+            "responseHash": "c8758f50208ccb2bf6a4455a77bb8474a3da39b44fe41539d9d127127463202a",
+            "inputHash": "bdc411727dafba646a6fac784e061573c14e5b731e3e11ef7dbecf0f51976071",
+            "draftChecksum": "8d974faf4027d1e3c843c591bafe2da6ed28783a9ecc15c96a4c74ffaee4889c"
+          },
+          {
+            "lane": "maintenance",
+            "ms": 20696,
+            "status": "ready",
+            "usage": {
+              "input": 5195,
+              "output": 937
+            },
+            "responseHash": "4f481f2e25ed5db7da9c91328e9bcbd93f0eae40fd431d05c8331d802c5a4117",
+            "inputHash": "d6c9749d3433a245730068637a9a81b1d407d1a959ef3da388df0f224034ce63",
+            "draftChecksum": "70c046194e19bc5f5304f0b98f11b4a1074cdbc06a8ab1dbf62903731261414e"
+          }
+        ],
+        "observed": {
+          "level": 3,
+          "openingAwards": 2,
+          "questStatuses": [
+            "declined",
+            "active"
+          ],
+          "travelLegs": 3,
+          "attempts": 1,
+          "stepsAchieved": 1,
+          "stepsRequired": 19,
+          "effortRemaining": 19,
+          "planStatus": "waiting",
+          "deliveredToNpc": 1,
+          "playerInformed": 0,
+          "estate": {
+            "closed": 30,
+            "revenueCp": 900,
+            "expensesCp": 400,
+            "paidCp": 390,
+            "cashCp": 510,
+            "outstandingCp": 10,
+            "assessedCp": 0,
+            "accruedCp": 50,
+            "stock": 15,
+            "produced": 60,
+            "sold": 45
+          },
+          "market": {
+            "turnoverChecks": 2,
+            "arrivals": 0,
+            "statuses": [
+              "available",
+              "incoming",
+              "incoming",
+              "incoming"
+            ],
+            "tillCp": 0
+          }
+        }
+      },
+      {
+        "day": 181,
+        "revision": 14,
+        "historyHash": "83a1b1a4524b4f3b368af3c3e40b438325180ef5d9d0dbf5ab47b6098d9579db",
+        "noRepeat": true,
+        "unchanged": true,
+        "readBack": true,
+        "jobs": [
+          {
+            "lane": "quests",
+            "ms": 34881,
+            "status": "ready",
+            "usage": {
+              "input": 5880,
+              "output": 969
+            },
+            "responseHash": "7f922bb27edb0c6fc496263607f446eb0427fed24f0bca0e5163bec9bbfc375b",
+            "inputHash": "0fe82d1613006e775c261921acaac584274ab3691d2fa4cab50f2c3671649c7a",
+            "draftChecksum": "5924822e4ad5a1ba6ef31a7d1ebef47d52287c25182602b1b637036a66da2b1b"
+          },
+          {
+            "lane": "estates",
+            "ms": 21731,
+            "status": "ready",
+            "usage": {
+              "input": 2022,
+              "output": 953
+            },
+            "responseHash": "8b6b47ef4126f69b524157c20d2495b9d42dcf2b77d45fa467a3e8f0cd7bcd65",
+            "inputHash": "1a033915a9d66b9e480847e0581d25e614a7ff751aa9c610e0542dd9670b1e22",
+            "draftChecksum": "862fbe1657d51811cfbb1219db3dd907f4cc3dd88d6a9852da3e11d928ac6c4c"
+          },
+          {
+            "lane": "shops",
+            "ms": 19655,
+            "status": "ready",
+            "usage": {
+              "input": 3412,
+              "output": 689
+            },
+            "responseHash": "100fef2234e4dd5b6a9fb762524bb2a2b8fdd8f6ca097ec62e7aeca7351a3bf5",
+            "inputHash": "c10096a1114c460f78ede48fdd36eaa9ccf5f21801ab38659980035385bbcaa3",
+            "draftChecksum": "bb079f19b0e6dbc68b0e11238109c70ba2320229e09c32c160541ef50df33f76"
+          },
+          {
+            "lane": "atlas",
+            "ms": 15072,
+            "status": "ready",
+            "usage": {
+              "input": 3595,
+              "output": 585
+            },
+            "responseHash": "79ef432bda7096f06c071e5f874a59047cf505c38383aa60c9c81e61bd0bc9bd",
+            "inputHash": "4d62b28d241ed6b1f311a6d92bab1a060d8c77dad40a74bdac5d880d5fac612e",
+            "draftChecksum": "59a3b1928daeffa1087ba6b8d7f8b13d2d456fad9991c73131e2ddbf46b98ee4"
+          },
+          {
+            "lane": "maintenance",
+            "ms": 24025,
+            "status": "ready",
+            "usage": {
+              "input": 5338,
+              "output": 963
+            },
+            "responseHash": "3f19370f53c070246a6260c7c71132461052ac682aae9de36a162d7be91f167e",
+            "inputHash": "1374957fdcd1193715e843912ec556cbab39a121e62e8dc764b7f7b87a0599d1",
+            "draftChecksum": "766b9c8d4ec8b7078e51c1b0f0784f0138cd700fc88d2224c1f8d168be8aff2d"
+          }
+        ],
+        "observed": {
+          "level": 3,
+          "openingAwards": 2,
+          "questStatuses": [
+            "declined",
+            "completed",
+            "active"
+          ],
+          "travelLegs": 9,
+          "attempts": 10,
+          "stepsAchieved": 7,
+          "stepsRequired": 19,
+          "effortRemaining": 10,
+          "planStatus": "waiting",
+          "deliveredToNpc": 1,
+          "playerInformed": 1,
+          "estate": {
+            "closed": 180,
+            "revenueCp": 5400,
+            "expensesCp": 2400,
+            "paidCp": 2455,
+            "cashCp": 2945,
+            "outstandingCp": 155,
+            "assessedCp": 210,
+            "accruedCp": 90,
+            "stock": 15,
+            "produced": 285,
+            "sold": 270
+          },
+          "market": {
+            "turnoverChecks": 13,
+            "arrivals": 2,
+            "statuses": [
+              "available",
+              "withdrawn",
+              "available",
+              "incoming"
+            ],
+            "tillCp": 0
+          }
+        }
+      },
+      {
+        "day": 361,
+        "revision": 20,
+        "historyHash": "19741f75732b718fa635a8268116e7eab85ca49c619056eb25a2e372714c4592",
+        "noRepeat": true,
+        "unchanged": true,
+        "readBack": true,
+        "jobs": [
+          {
+            "lane": "quests",
+            "ms": 36044,
+            "status": "ready",
+            "usage": {
+              "input": 6217,
+              "output": 1002
+            },
+            "responseHash": "ec7d4148500bd231295e28135579d3ff3da0c067e0772742cad4965bac8beed9",
+            "inputHash": "bac0451382dd2cbd2973d842c3c3bfe3a277a41221cd7dc1cb2be44a95a09dc0",
+            "draftChecksum": "81f6331c2985592994bb832aa6765df7ad0da475c16a7e00ac15bfbb2c3a351d"
+          },
+          {
+            "lane": "estates",
+            "ms": 21132,
+            "status": "ready",
+            "usage": {
+              "input": 2013,
+              "output": 857
+            },
+            "responseHash": "104a5ed212b452c4e0c8c107af6a27897cd5f8832cc315e451fe5b9bf1742adb",
+            "inputHash": "a56d34acf48c32cb210cd4f769f6b120a5a44022169259598e12a39f447ff2c7",
+            "draftChecksum": "45ae12ab18333ec55d4673ea0e7436d8937e49276eec0c04c492c04a750a6ff3"
+          },
+          {
+            "lane": "shops",
+            "ms": 15353,
+            "status": "ready",
+            "usage": {
+              "input": 3290,
+              "output": 632
+            },
+            "responseHash": "412f22d7aabeec8cd18bc10605429a6e8a4c7af174b2b3b66bb92a47471c66d5",
+            "inputHash": "e2a389adbb869bb6e676ecdd17fbb7cd0b9e3c2163799d76e729354b4ad5f082",
+            "draftChecksum": "50c1f631b18a349dadd81828df143554dcaefb292cbdebf418b66b909a16a17e"
+          },
+          {
+            "lane": "atlas",
+            "ms": 17970,
+            "status": "ready",
+            "usage": {
+              "input": 3589,
+              "output": 630
+            },
+            "responseHash": "b256bc9b16ca79dcb7d8617fee828ffed02e26874277afad2f1df3ca0830eb5b",
+            "inputHash": "85a151ed78dc23bbf69df4e788799afffe75b422dd2e9a9af225db5e22175b92",
+            "draftChecksum": "121056e2237cd6ddea1c8770a7fc57aede903f974b670c52b6bea137d5214842"
+          },
+          {
+            "lane": "maintenance",
+            "ms": 21777,
+            "status": "ready",
+            "usage": {
+              "input": 5233,
+              "output": 897
+            },
+            "responseHash": "608b913ee15d6fc87a7c2f40b6628f928b9911f5488de2e0ad46459001fd9499",
+            "inputHash": "577d717efbac3148851d9ec1a1335ca94e100eb43d6ea4355970589e0d1913fa",
+            "draftChecksum": "56e0594733e5f9874d0fa5266b2364e44a9212f4062ef413ff5b981c7076751b"
+          }
+        ],
+        "observed": {
+          "level": 3,
+          "openingAwards": 2,
+          "questStatuses": [
+            "declined",
+            "completed",
+            "failed",
+            "offered"
+          ],
+          "travelLegs": 15,
+          "attempts": 20,
+          "stepsAchieved": 11,
+          "stepsRequired": 19,
+          "effortRemaining": 0,
+          "planStatus": "exhausted",
+          "deliveredToNpc": 1,
+          "playerInformed": 1,
+          "estate": {
+            "closed": 360,
+            "revenueCp": 10800,
+            "expensesCp": 4800,
+            "paidCp": 5155,
+            "cashCp": 5645,
+            "outstandingCp": 155,
+            "assessedCp": 510,
+            "accruedCp": 90,
+            "stock": 15,
+            "produced": 555,
+            "sold": 540
+          },
+          "market": {
+            "turnoverChecks": 30,
+            "arrivals": 3,
+            "statuses": [
+              "available",
+              "withdrawn",
+              "withdrawn",
+              "available"
+            ],
+            "tillCp": 0
+          }
+        }
+      }
+    ]
+  },
+  "followUp": {
+    "createdAt": "2026-12-17T22:19:49.794Z",
+    "model": "gpt-6.3-astra",
+    "reasoningEffort": "high",
+    "daysElapsed": 360,
+    "dailyLocalChecks": 1800,
+    "restored": 2,
+    "passed": true,
+    "captures": [
+      {
+        "day": 361,
+        "revision": 20,
+        "historyHash": "9cb0e393a0e674eff3e48c48a2975fa03b64c8b0a0b680d2d376e165663e5658",
+        "noRepeat": true,
+        "unchanged": true,
+        "readBack": true,
+        "jobs": [
+          {
+            "lane": "quests",
+            "ms": 41405,
+            "status": "ready",
+            "usage": {
+              "input": 6735,
+              "output": 1016
+            },
+            "responseHash": "39fba7d95dc4851d257a1182beb039f45f092daefe4db00950fefe40217be2a2",
+            "inputHash": "96d4d544fcb05b984d844c3aee8a6aa5720f6c4e8083fdf6e44319ff6d9c6012",
+            "draftChecksum": "e0bb66e014846b6e34665a7d861bb889308d5a138d312d77403c5845800344e9"
+          },
+          {
+            "lane": "maintenance",
+            "ms": 24681,
+            "status": "ready",
+            "usage": {
+              "input": 5532,
+              "output": 945
+            },
+            "responseHash": "0abeb178ce361fe293238f2a3679d6ec570e4581cd194bb8d2e425ee9e9d5d9e",
+            "inputHash": "da630b22231bda1d9af26c0070d8119620621fda588ff2243fe899578d106d96",
+            "draftChecksum": "cd3c2b990a42df9c203295b99c0d0886ca891baae77cc8f96c5cb841565d52a7"
+          }
+        ],
+        "observed": {
+          "level": 3,
+          "openingAwards": 2,
+          "questStatuses": [
+            "declined",
+            "completed",
+            "failed",
+            "offered"
+          ],
+          "travelLegs": 15,
+          "attempts": 20,
+          "stepsAchieved": 10,
+          "stepsRequired": 19,
+          "effortRemaining": 0,
+          "planStatus": "exhausted",
+          "deliveredToNpc": 1,
+          "playerInformed": 1,
+          "estate": {
+            "closed": 360,
+            "revenueCp": 10800,
+            "expensesCp": 4800,
+            "paidCp": 5155,
+            "cashCp": 5645,
+            "outstandingCp": 155,
+            "assessedCp": 510,
+            "accruedCp": 90,
+            "stock": 15,
+            "produced": 555,
+            "sold": 540
+          },
+          "market": {
+            "turnoverChecks": 30,
+            "arrivals": 3,
+            "statuses": [
+              "available",
+              "withdrawn",
+              "withdrawn",
+              "available"
+            ],
+            "tillCp": 0
+          }
+        }
+      }
+    ]
+  }
+}

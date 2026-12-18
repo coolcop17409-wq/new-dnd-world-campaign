@@ -13,7 +13,7 @@ function fixture(t,{selection={preset:'campaign-homebrew'},enroll=true,delegateD
  const dir=mkdtempSync(join(tmpdir(),'homebrew-runtime-')),store=new CampaignStore(dir),game=new GameService({store,content:loadBundledContent(),provider:{},model:'fixture'});
  const view=game.createCampaign({name:'Synthetic homebrew',characterName:'Test actor',starterId:'fighter',homebrewSelection:selection,martialEnrollment:enroll,delegateDice});
  t.after(()=>{store.close();rmSync(dir,{recursive:true,force:true});});
- const state=store.load(view.id);state.world.schemes=[];state.scene.safeShortRest=true;state.scene.safeLongRest=true;state.scene.restContext='wilderness';state.clock={day:1,minute:1200};
+ const state=store.load(view.id);state.character.homebrew??={};state.world.schemes=[];state.scene.safeShortRest=true;state.scene.safeLongRest=true;state.scene.restContext='wilderness';state.clock={day:1,minute:1200};
  return {game,store,state,id:view.id};
 }
 function context(f,command,requestId=randomUUID()){
@@ -25,20 +25,20 @@ const pool=(actor,id)=>actor.resources.find(r=>r.id===id);
 const short=(extra={})=>({kind:'action',actionId:'short-rest',options:extra});
 const overnight=(extra={})=>({kind:'action',actionId:'overnight-rest',options:extra});
 
-test('new campaign enrollment is explicit and selected settings alone never create MP',t=>{
+test('retired enrollment and preset flags never create a pool',t=>{
  const f=fixture(t,{enroll:false});assert.equal(pool(f.state.character,'martialPoints'),undefined);assert.equal(f.state.revision,0);assert.equal(f.store.events(f.id).length,0);
  const v=f.game.createCampaign({name:'Enrolled fixture',characterName:'Martial fixture',starterId:'fighter',homebrewSelection:{martialPoints:true},martialEnrollment:true});
- assert.equal(v.character.resources.find(r=>r.id==='martialPoints').max,3);assert.equal(v.character.resources.find(r=>r.id==='martialPoints').effectiveRecovery,'short');assert.equal(v.character.homebrew.martialEnrolled,true);
+ assert.equal(pool(v.character,'martialPoints'),undefined);assert.equal(v.character.homebrew?.martialEnrolled,undefined);assert.equal(v.rules.homebrew.martialPoints,undefined);
  const before=f.store.load(f.id);f.game.view(f.id);assert.deepEqual(f.store.load(f.id),before);
 });
 
 test('short rests use exact selected durations and recharge species without class or dawn chaining',t=>{
  const f=fixture(t);f.state.scene.restContext='secure';const actor=f.state.character;actor.hp.current=10;
  actor.resources.push({id:'shift',current:0,max:1,recovery:'long',origin:{kind:'species'}},{id:'rage',current:0,max:4,recovery:'long',origin:{kind:'class'}},{id:'speciesDawn',current:0,max:1,recovery:'dawn',origin:{kind:'species'},recharge:{mode:'full'}});
- pool(actor,'martialPoints').current=0;pool(actor,'secondWind').current=0;
+ actor.resources.push({id:'martialPoints',name:'Martial Points',current:0,max:3,recovery:'short'});pool(actor,'secondWind').current=0;
  const command=short({context:'secure'}),result=f.game.rest(context(f,command),'one',command);
  assert.equal(result.minutes,240);assert.equal(actor.homebrew.rest.units,0);assert.equal(actor.hp.current,10);
- assert.equal(pool(actor,'shift').current,1);assert.equal(pool(actor,'rage').current,0);assert.equal(pool(actor,'speciesDawn').current,0);assert.equal(pool(actor,'martialPoints').current,3);
+ assert.equal(pool(actor,'shift').current,1);assert.equal(pool(actor,'rage').current,0);assert.equal(pool(actor,'speciesDawn').current,0);assert.equal(pool(actor,'martialPoints').current,0);
 });
 
 test('six consecutive wilderness overnights recover once, count each night once and retain gaps',t=>{
@@ -59,8 +59,8 @@ test('mixed secure/wilderness progress uses 1/2 units and short rests never add 
 test('wilderness damage and actual adventuring spend reset progress while secure-day activity does not',t=>{
  const f=fixture(t),actor=f.state.character;actor.homebrew.rest={units:3,context:'wilderness'};
  f.game.damage(context(f,short()),'damage',actor,1,'force');assert.equal(actor.homebrew.rest.units,0);
- actor.homebrew.rest.units=3;f.game.spend(actor,'martialPoints',1,f.state);assert.equal(actor.homebrew.rest.units,0);
- actor.homebrew.rest.units=3;f.state.scene.restContext='secure';f.game.spend(actor,'martialPoints',1,f.state);assert.equal(actor.homebrew.rest.units,3);
+ actor.homebrew.rest.units=3;f.game.spend(actor,'secondWind',1,f.state);assert.equal(actor.homebrew.rest.units,0);
+ actor.homebrew.rest.units=3;f.state.scene.restContext='secure';f.game.spend(actor,'actionSurge',1,f.state);assert.equal(actor.homebrew.rest.units,3);
 });
 
 test('activity after leaving a secure rest keeps uncertain classification pending until the actual new site is established',t=>{
@@ -81,9 +81,9 @@ test('Reborn V exception and standing pre-rest priorities are actor-specific and
 });
 
 test('companion participation requires actual consent and uses its own Hit Dice and recovery',t=>{
- const f=fixture(t),hero=f.state.character,companion=structuredClone(hero);companion.id='companion';companion.name='Synthetic companion';companion.hp.current=8;companion.homebrew={martialEnrolled:true,restConsent:{sceneId:f.state.scene.id,granted:true}};pool(companion,'martialPoints').current=0;f.state.party.push(companion);
+ const f=fixture(t),hero=f.state.character,companion=structuredClone(hero);companion.id='companion';companion.name='Synthetic companion';companion.hp.current=8;companion.homebrew={restConsent:{sceneId:f.state.scene.id,granted:true}};pool(companion,'secondWind').current=0;f.state.party.push(companion);
  const command=short({actorIds:['hero','companion'],hitDiceByActor:{companion:{hitDice:1}}});f.state.authority.delegateDice=true;
- const ctx=context(f,command),result=f.game.rest(ctx,'party',command);assert.equal(result.participants.length,2);assert.equal(pool(companion,'hitDice').current,2);assert.equal(pool(hero,'hitDice').current,3);assert.equal(pool(companion,'martialPoints').current,3);assert.ok(companion.hp.current>8);
+ const ctx=context(f,command),result=f.game.rest(ctx,'party',command);assert.equal(result.participants.length,2);assert.equal(pool(companion,'hitDice').current,2);assert.equal(pool(hero,'hitDice').current,3);assert.equal(pool(companion,'secondWind').current,1);assert.ok(companion.hp.current>8);
  delete companion.homebrew.restConsent;assert.throws(()=>f.game.rest(ctx,'absent-consent',command),/independently agree/);
 });
 
@@ -95,10 +95,33 @@ test('dawn charges require completed long rest, exact die, custody and attunemen
  ctx.state=structuredClone(before);ctx.state.character.inventory.find(i=>i.id==='helm').attuned=false;f.game.rest(ctx,'unattuned',command);assert.equal(pool(ctx.state.character,'helmCharges').current,0);
 });
 
-test('Figure It Out uses +1 per explicitly authorized MP, genuine player faces and refuses proficient/draft effects',t=>{
- const f=fixture(t),command={kind:'action',actionId:'martial-exploit',skillId:'arcana',options:{exploitId:'figure-it-out',points:2},rolls:[{purpose:'figure-it-out-arcana',faces:[10]}]},ctx=context(f,command);
- const result=f.game.perform(ctx,action('martial-exploit',{skillId:'arcana',dc:11}));assert.equal(result.roll.total,11);assert.equal(result.roll.success,true);assert.equal(pool(f.state.character,'martialPoints').current,1);
- ctx.performed=false;ctx.request.command={...command,options:{exploitId:'overwatch'}};assert.throws(()=>f.game.perform(ctx,action('martial-exploit',{skillId:'arcana',dc:11})),/reference-only/);assert.equal(pool(f.state.character,'martialPoints').current,1);
+test('interruption after a recharge die preserves the receipt without granting a partial recovery',t=>{
+ const f=fixture(t,{selection:{restRecovery:true},enroll:false}),actor=f.state.character;
+ actor.homebrew={rest:{units:5,lastOvernightDay:2,context:'wilderness'}};f.state.clock={day:2,minute:1200};
+ actor.inventory.push({id:'helm',quantity:1,attuned:true});
+ actor.resources.push({id:'helmCharges',name:'Helm charges',current:0,max:3,recovery:'dawn',recharge:{sides:3,count:1,itemId:'helm',requiresAttunement:true}});
+ const command={kind:'action',actionId:'overnight-rest',rolls:[{purpose:'rest-recharge-helmCharges',faces:[2]}]};
+ const ctx=context(f,command),before=structuredClone(f.state),draw=f.game.draw.bind(f.game);
+ ctx.state=structuredClone(before);
+ f.game.draw=(...args)=>{const r=draw(...args);if(args[2]==='rest-recharge-helmCharges')throw Error('synthetic interruption');return r};
+ assert.throws(()=>f.game.rest(ctx,'rest',command),/synthetic interruption/);
+ assert.equal(pool(actor,'helmCharges').current,0);
+ const receipts=()=>f.store.receipts(f.id,ctx.request.requestId).filter(r=>r.operationId.startsWith('dice:'));
+ const first=receipts();assert.equal(first.length,1);assert.equal(f.store.events(f.id).length,0);
+ f.game.draw=draw;
+ for(let i=0;i<2;i++){
+   ctx.state=structuredClone(before);ctx.evidence={rolls:[],outcomes:[],sources:[],operations:[]};
+   f.game.rest(ctx,'rest',command);assert.equal(pool(ctx.state.character,'helmCharges').current,2);
+   assert.deepEqual(receipts(),first);
+ }
+});
+
+test('legacy player exploits cannot spend or roll even if a historical pool survives',t=>{
+ const f=fixture(t),hero=f.state.character;
+ hero.resources.push({id:'martialPoints',current:2,max:3});hero.homebrew.martialEnrolled=true;
+ const ctx=context(f,{kind:'action',actionId:'martial-exploit',skillId:'arcana',options:{exploitId:'figure-it-out',points:2}});
+ assert.throws(()=>f.game.perform(ctx,action('martial-exploit',{skillId:'arcana',dc:11})),{code:'UNSUPPORTED_ACTION'});
+ assert.equal(pool(hero,'martialPoints').current,2);assert.equal(ctx.evidence.rolls.length,0);
 });
 
 function prepareRevival(f){const hero=f.state.character;hero.hp.current=0;hero.deathSaves.failures=3;hero.conditions=['unconscious'];const priest=structuredClone(hero);priest.id='provider';priest.hp.current=20;priest.conditions=[];priest.deathSaves={successes:0,failures:0};priest.inventory=[{id:'diamond',quantity:1}];f.state.party.push(priest);f.state.world.revivalOpportunities=[{id:'eligible',targetId:hero.id,providerId:'provider',eligible:true,locationId:f.state.scene.id,basis:'Synthetic approved method and cost',sourceRefs:['synthetic:revival'],interactionsResolved:true,durationMinutes:1,expiresAt:100000,providerConsent:true,result:{hp:1},costs:[{actorId:'provider',itemId:'diamond',count:1}]}];return priest;}
@@ -121,11 +144,10 @@ test('unresolved revival interaction and missing explicit cost authority do not 
  assert.throws(()=>f.game.perform(ctx,action('revival-attempt',{targetId:'hero'})),/source-grounded/);assert.equal(f.store.receipts(f.id,ctx.request.requestId).length,0);
 });
 
-test('independent companion Figure It Out consumes only its own points and uses genuine persistent RNG',t=>{
- const f=fixture(t),companion=structuredClone(f.state.character);companion.id='companion';companion.locationId=f.state.scene.id;f.state.party.push(companion);
- const ctx=context(f,{kind:'chat'}),args={operationId:'npc-check',actorId:'companion',exploitId:'figure-it-out',skillId:'arcana',points:2,dc:15,basis:'Synthetic independent companion checking an observed inscription.'};
- const result=f.game.execute(ctx,'npc_martial_exploit',args);assert.equal(result.cost,2);assert.equal(pool(companion,'martialPoints').current,1);assert.equal(pool(f.state.character,'martialPoints').current,3);assert.equal(result.roll.source,'node_crypto_randomInt');assert.ok(result.roll.faces[0]>=1&&result.roll.faces[0]<=20);
- assert.throws(()=>f.game.execute(ctx,'npc_martial_exploit',{...args,operationId:'no-player-spend',actorId:'hero'}),/independent actor/);assert.equal(pool(f.state.character,'martialPoints').current,3);
+test('a former NPC exploit cannot be invoked',t=>{
+ const f=fixture(t),ctx=context(f,{kind:'chat'});
+ assert.throws(()=>f.game.execute(ctx,'npc_martial_exploit',{operationId:'retired',actorId:'companion',basis:'Synthetic stale request.'}),/Unsupported game tool/);
+ assert.equal(ctx.evidence.rolls.length,0);
 });
 
 test('revival retry after narration interruption reuses exact die and commits one cost and one future DC increase',async t=>{

@@ -21,11 +21,11 @@ import { narrateTurn, makeTurnStatus } from './narration.mjs';
 import { interpretPlayerIntent, resolveSemanticIntent, getIntentClarification, resolveIntentClarification, getAttemptScope } from './player-intent.mjs';
 import { sceneLocationId, actorIsPresent, localObservation, planActorInteraction, travelRoute } from './local-interaction.mjs';
 import { compileCharacter } from './character-creator.mjs';
-import { normalizeHomebrew, martialPointMaximum, shortRestRequirement, advanceRestProgress, effectiveRecovery, martialExploitPlan, revivalOutcome } from './homebrew-rules.mjs';
+import { normalizeHomebrew, activeResource, shortRestRequirement, advanceRestProgress, effectiveRecovery, revivalOutcome } from './homebrew-rules.mjs';
 import { validateSourceState, sourceCampaignView, sourceContentFor, projectImportedPlans } from './campaign-import.mjs';
 import {join} from 'node:path';
 import {isReference} from './turn-mode.mjs';
-import { inspectSourceCampaign, sourceRuntimeInstructions, finishSourceTurn, sourceAttackGuard, compactSourceNarration } from './source-runtime.mjs';
+import { inspectSourceCampaign, sourceRuntimeInstructions, finishSourceTurn, sourceAttackGuard, compactSourceNarration, quickTossProfile } from './source-runtime.mjs';
 import { SOURCE_DOMAIN_TOOLS, assertDomainDecision, executeSourceDomainTool, sourceDomainsDue, SOURCE_DOMAIN_INSTRUCTIONS } from './source-domain-tools.mjs';
 import { SOURCE_SCENE_TOOLS, SOURCE_SCENE_INSTRUCTIONS, executeSourceSceneTool, sourceSceneActions, performSourceSceneAction } from './source-scene-tools.mjs';
 import { randomInt, randomUUID, createHash } from 'node:crypto';
@@ -50,7 +50,7 @@ const addTime = (clock, minutes) => { const n = moment(clock) + minutes; return 
 const digest = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 const finitePosition = p => p && Number.isFinite(p.x) && Number.isFinite(p.y);
 const distance = (a, b, scale = 5) => Math.max(Math.abs(a.x - b.x), Math.abs(a.y - b.y)) * scale;
-const resource = (actor, id) => actor.resources?.find(row => row.id === id);
+const resource = (actor, id) => actor.resources?.find(row => row.id === id && activeResource(row));
 const itemAccessible = (state,item) => !!item&&item.quantity>0&&(!state?.sourceImport||(item.custody==='carried'&&item.custodyUncertain!==true&&item.available!==false));
 function requireSourceItem(state,item,{transfer=false}={}) {
   if(!state.sourceImport)return;
@@ -147,7 +147,8 @@ const cleanError = error => ({ code: /^[A-Za-z_]+$/.test(error.code || '') ? err
 function publicCharacter(actor,selection) {
   const keys = ['id','name','class','subclass','level','ancestry','background','abilities','proficiencyBonus','hp','ac','speed','initiative','saves','skills','passivePerception','hitDice','conditions','effects','concentration','deathSaves','currency','inventory','spells','features','resources','attacks','proficiencies','languages','spellAttack','spellSaveDC','spellAttackModifier','spellcastingAbility','preparedSpellLimit','classes','classLevels','speciesId','species','subspecies','size','senses','speeds','traits','feats','expertise','toolProficiencies','armorProficiencies','weaponProficiencies','savingThrowProficiencies','attackCount','spellcasting','castingBlockedByArmor','equippedArmorProficient','darkvision','resistances','details','backgroundId','creationWarnings','sourceReferences','homebrew'];
   const projected=Object.fromEntries(keys.filter(k => Object.hasOwn(actor, k)).map(k => [k, copy(actor[k])]));
-  if(projected.homebrew){const pick=(value,allowed)=>Object.fromEntries(allowed.filter(k=>Object.hasOwn(value||{},k)).map(k=>[k,copy(value[k])]));const h=projected.homebrew;projected.homebrew={...pick(h,['martialEnrolled','rebornShortRest']),...(h.preShortRest?{preShortRest:pick(h.preShortRest,['psiRecovery','secondWind'])}:{}),...(h.rest?{rest:pick(h.rest,['units','lastOvernightDay','context'])}:{}),...(h.revival?{revival:pick(h.revival,['dc','requiresWish'])}:{})};}
+  if(projected.homebrew){const pick=(value,allowed)=>Object.fromEntries(allowed.filter(k=>Object.hasOwn(value||{},k)).map(k=>[k,copy(value[k])]));const h=projected.homebrew;projected.homebrew={...pick(h,['rebornShortRest']),...(h.preShortRest?{preShortRest:pick(h.preShortRest,['psiRecovery','secondWind'])}:{}),...(h.rest?{rest:pick(h.rest,['units','lastOvernightDay','context'])}:{}),...(h.revival?{revival:pick(h.revival,['dc','requiresWish'])}:{})};}
+  projected.resources=projected.resources.filter(activeResource);
   if(selection!==undefined)projected.resources=projected.resources.map(pool=>({...pool,effectiveRecovery:effectiveRecovery(pool,selection)}));
   return projected;
 }
@@ -239,7 +240,6 @@ export const GAME_TOOLS = [
   { type:'function',name:'testimony',description:'Record actual speech from a present disclosed NPC as reported information. This never makes the statement a confirmed hidden world fact.',strict:true,parameters:object({operationId:field('string','Stable speech identity'),speakerId:field('string','Present disclosed NPC'),statement:field('string','The actual words or clear reported claim'),basis:field('string','Actual conversation and speaker knowledge basis')}) },
   { type:'function',name:'start_encounter',description:'Activate a prepared encounter at its actual location and roll genuine initiative; preserve the player choice and stop on player turns.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),encounterId:field('string','Prepared encounter identity'),basis:field('string','Actual trigger and access, never merely a candidate')}) },
   { type:'function',name:'npc_turn',description:'Resolve the current independent NPC attack or defensive turn from its motives. No player action or resource choice.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),actorId:field('string','Current NPC identity'),targetId:field(['string','null'],'Actual visible target for attack'),action:field('string','attack, multiattack (fixed regional melee sequence, one target), dodge, disengage, or wait'),basis:field('string','NPC motive and tactical basis')}) },
-  { type:'function',name:'npc_martial_exploit',description:'Resolve an enrolled, present independent NPC’s supported Figure It Out check using its own Martial Points and real dice. Never chooses an action or spends for the player.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),actorId:field('string','Present independent actor identity'),exploitId:field('string','figure-it-out'),skillId:field('string','Initialized nonproficient skill'),points:field('integer','Explicit NPC spend from 1 to 10'),dc:field('integer','Fixed situational DC before rolling'),basis:field('string','Actual independent motive and fixed skill-check stakes')}) },
   { type:'function',name:'resolve_hazard',description:'Resolve a genuinely due prepared pressure hazard, using actual occupants, cover and persisted dice. Never trigger it early.',strict:true,parameters:object({operationId:field('string','Stable hazard resolution identity'),basis:field('string','Actual elapsed rounds and affected occupants')}) },
   { type:'function',name:'review_scheme',description:'Resolve one actually due prepared NPC scheme. Only fictional elapsed time makes it due; pending receipts do not yet become events.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),schemeId:field('string','Due scheme identity'),basis:field('string','Actual means, dependencies and outcome basis')}) },
   { type:'function',name:'adventure_effect',description:'Apply a bounded definition-backed quest, transfer, relationship, or route effect. Player choices and spending require the exact authorized command. Never invent reward funds or quest acceptance.',strict:true,parameters:object({operationId:field('string','Stable operation identity'),kind:field('string','quest-choice, quest-progress, claim-reward, offer-transfer, transfer, relationship, route-access'),id:field('string','Exact definition identity'),targetId:field(['string','null'],'Recipient or related actor'),quantity:field(['integer','null'],'Exact quantity if relevant'),status:field(['string','null'],'Exact disposition or milestone'),basis:field('string','Actual source-grounded basis')}) },
@@ -258,7 +258,7 @@ export class GameService {
   validateOpenState(state) { return validateState(state); }
   authorizeDMOperation(ctx,operation) { return authorizeDMOperation(this,ctx,operation); }
   setModel(model) { need(text(model, 200), 'Choose an available model.', 'MODEL_REQUIRED'); this.model = model; }
-  createCampaign({ name, characterName, starterId, characterChoices, firstAdventureId, openingAnswers, delegateDice = false, homebrewSelection = {}, martialEnrollment = false }) {
+  createCampaign({ name, characterName, starterId, characterChoices, firstAdventureId, openingAnswers, delegateDice = false, homebrewSelection = {} }) {
     characterName ??= characterChoices?.name;
     need(text(name, 100) && text(characterName, 80), 'Enter a campaign and character name.');
     need(typeof delegateDice === 'boolean', 'Dice authority must be explicit.');
@@ -291,7 +291,7 @@ export class GameService {
         premise:propose(story.public,'',starter.character.languages)};
       const input=validateInterview(openingAnswers);
       const original={facts:input.facts,biography:starter.character.details?.backstory??''};
-      opening={original,token:input.token,digest:fingerprint({name,characterName,characterChoices,delegateDice,homebrewSelection,martialEnrollment,input}),
+      opening={original,token:input.token,digest:fingerprint({name,characterName,characterChoices,delegateDice,homebrewSelection,input}),
         preferences:{play:preferencesFor(input.preferences,input.facts.filter(permitted).map(f=>f.id)),...(input.reader?{reader:input.reader}:{})}};
       // The sheet's free-form biography is a private draft too. A player can
       // submit specific excerpts separately as reviewed interpretations.
@@ -309,14 +309,6 @@ export class GameService {
     if(initialMap) {scene.coordinateScale=(initialMap.scaleFeet || 5)/(initialMap.gridSize || 1);scene.gridSize=initialMap.gridSize || 1;}
     const actor = normalizeStarter(starter, characterName.trim());
     const homebrew=normalizeHomebrew(homebrewSelection);
-    need(typeof martialEnrollment==='boolean','Martial enrollment must be explicit.');
-    if(martialEnrollment){
-      need(homebrew.martialPoints,'Enable Martial Points before enrolling this character.');
-      const max=martialPointMaximum(actor);need(max>0,'Martial Points require Barbarian, Fighter, Monk or Rogue levels.');
-      need(!resource(actor,'martialPoints'),'This character already has a Martial Points pool.');
-      actor.resources.push({id:'martialPoints',name:'Martial Points',current:max,max,recovery:'short',origin:{kind:'homebrew',module:'martial-points'}});
-      actor.homebrew={martialEnrolled:true};
-    }
     if(custom){
       actor.creationWarnings=copy(compiled.warnings||[]);
       if(start)actor.creationWarnings=actor.creationWarnings.filter(w=>w.code!=='STARTER_LEVEL');
@@ -339,7 +331,7 @@ export class GameService {
       world: { actors: allActors, schemes: (content.adventure?.schemes || []).map(s => ({ ...copy(s), status: 'waiting', attempts: 0, nextDue: s.nextCheck ? moment(s.nextCheck) : s.firstDueMinutes != null ? moment(starting.clock || { day: 1, minute: 660 }) + s.firstDueMinutes : null })), encounters: [], events: [], lastLongRest: null },
       ...(third?{openingPlay:{events:[],reactions:[],...(openingAnswers.hook?{proposal:openingAnswers.hook}:{})}}:{}),
       ...(start?{progression:{mode:'milestone',awards:[]}}:{}),
-      initialization: { kind: 'player_choices', ...(start?{firstAdventure:start.pin}:{}), ...(custom?{characterChoices:copy(compiled.choices||characterChoices),characterCatalog:cataloguePin,...(compiled.provenance?{characterProvenance:copy(compiled.provenance)}:{}),warnings:copy(actor.creationWarnings)}:{starterId}), characterName: actor.name, campaignName: name.trim(), delegateDice, homebrewSelection:copy(homebrew), martialEnrollment, acceptedEvents: 0 }
+      initialization: { kind: 'player_choices', ...(start?{firstAdventure:start.pin}:{}), ...(custom?{characterChoices:copy(compiled.choices||characterChoices),characterCatalog:cataloguePin,...(compiled.provenance?{characterProvenance:copy(compiled.provenance)}:{}),warnings:copy(actor.creationWarnings)}:{starterId}), characterName: actor.name, campaignName: name.trim(), delegateDice, homebrewSelection:copy(homebrew), acceptedEvents: 0 }
     });
     if (initialLocation) state.scene.description ||= initialLocation.publicDescription || initialLocation.description || '';
     const created=this.store.create(state,opening);
@@ -385,6 +377,14 @@ export class GameService {
     const add = (id,name,actionType,cost,command,status='Conditional',reason='Choose the actual target and establish the situation.') => actions.push({id,name,actionType,cost,command,status,reason});
     const gate = status => isIncapacitated(hero) ? 'Unavailable' : !pcTurn ? 'Unavailable' : status;
     actions.push(...sourceSceneActions(state));
+    const toss=quickTossProfile(state);
+    if(toss){
+      const ready=hero.resources.some(r=>r.id==='superiorityDice'&&r.current>0)&&
+        hero.inventory.some(i=>i.id===toss.itemId&&i.equipped&&i.quantity>0&&i.custody==='carried')&&
+        (!state.combat||state.combat.budgets?.[hero.id]?.bonus>0);
+      add('attack-quick-toss',toss.name,'Bonus action','One Superiority Die, even on a miss',
+        {kind:'action',actionId:'attack',attackId:toss.id},gate(ready?'Conditional':'Unavailable'),toss.description);
+    }
     for (const attack of hero.attacks || []) add(`attack-${attack.id}`,attack.name || 'Attack','Action',state.combat?.budgets[hero.id]?.attacksRemaining>0?`One of ${state.combat.budgets[hero.id].attacksRemaining} remaining attacks`:hero.attackCount>1?`One action; up to ${hero.attackCount} separately chosen attacks`:'One action',{kind:'action',actionId:'attack',attackId:attack.id},attack.supported===false||attack.automation==='reference'?'Unknown':gate('Conditional'),attack.supported===false||attack.automation==='reference'?'This attack is reference-only; its mechanics need supported adjudication.':!pcTurn?'Wait for your turn.':'Requires a visible target, verified range and actual combat.');
     if (resource(hero,'secondWind')) {
       let reason=resource(hero,'secondWind').current<=0?'No uses remaining.':isIncapacitated(hero)?'You cannot act while incapacitated.':'';
@@ -415,7 +415,6 @@ export class GameService {
       if(homebrew.weightedRests)add('overnight-rest','One qualifying overnight','Rest','8 hours; 1 wilderness or 2 secure units toward 6',{kind:'action',actionId:'overnight-rest'},gate('Conditional'),'The location must already be classified. One overnight is counted once; only reaching six units grants a long rest.');
       else add('long-rest','Long rest','Rest','8 hours; one benefit per 24 hours',{kind:'action',actionId:'long-rest'},gate('Conditional'),'Requires a secure location and qualifying sleep.');
     }
-    if(homebrew.martialPoints&&hero.homebrew?.martialEnrolled)add('martial-figure-it-out','Figure It Out','Skill check','Choose 1–10 Martial Points; +1 per point',{kind:'action',actionId:'martial-exploit',options:{exploitId:'figure-it-out'}},gate(resource(hero,'martialPoints')?.current?'Conditional':'Unavailable'),'Choose a nonproficient skill and explicit spend before the genuine check. Other exploits remain reference-only where their exact resolver is not implemented.');
     if(homebrew.revival)for(const opportunity of state.world.revivalOpportunities||[]){if(opportunity.eligible===true&&!opportunity.used&&knownActor(state,opportunity.targetId))add(`revival-${opportunity.id}`,`Attempt revival: ${actorById(state,opportunity.targetId)?.name}`,'Revival','Review the established method, conditions and exact costs',{kind:'action',actionId:'revival-attempt',targetId:opportunity.targetId,options:{attemptId:opportunity.id}},'Conditional','An accepted source must establish method, timing, outcome and costs; this selection explicitly authorizes one attempt, not guaranteed revival.');}
     if(state.scene.id==='desktop.glasshouse.lens-chamber')for(const [step,name,cost] of [['cover-left','Cover left shutter','One action'],['cover-right','Cover right shutter','One action'],['vent','Turn the vent wheel','One action; two consecutive actions needed'],['lift','Lift the inactive prism','10 minutes; one consenting helper'],['lift-active','Lift the pressurized prism','One action; dangerous pressure release after two rounds']])add(`mechanism-${step}`,name,'Action',cost,{kind:'action',actionId:'mechanism',options:{step,helperIds:[]}},gate('Conditional'),'Actual access, positions, helpers and existing mechanism state are revalidated.');
     for(const route of this.contentFor(state).adventure.routes||[]){if(!route.waterHatch||!state.known.facts.some(f=>f.id===route.alternativeAccessFactId))continue;const destination=route.from===state.scene.id?route.to:route.bidirectional!==false&&route.to===state.scene.id?route.from:null;if(destination&&state.known.locations.some(l=>l.id===destination))add(`crossing-${route.id}`,'Take the water-hatch route','Travel',`${route.waterHatch.minutes} minutes; ${route.waterHatch.check.skill} DC ${route.waterHatch.check.dc}`,{kind:'action',actionId:'travel',locationId:destination,options:{approach:'water-hatch',guideId:route.waterHatch.ownerActorId,escortIds:[]}},gate(state.combat?'Unavailable':'Conditional'),'Requires the guide’s actual agreement and serviceable skiff and line. A failed check leaves the party at departure.');}
@@ -683,7 +682,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       this.validateCommand(command);
       const optionKeys=command.actionId==='cast'?['slotLevel','slotResourceId','castingClassId','destination']:command.actionId==='move'?['destination']:command.actionId==='short-rest'?['hitDice']:[];
       need(Object.keys(command.options||{}).every(k=>optionKeys.includes(k)),'A proposal contains undisclosed or unsupported extra choices.');
-      need(!command.attackId||ctx.state.character.attacks.some(a=>a.id===command.attackId),'A proposal cannot invent an attack.');
+      need(!command.attackId||ctx.state.character.attacks.some(a=>a.id===command.attackId)||command.attackId===quickTossProfile(ctx.state)?.id,'A proposal cannot invent an attack.');
       need(!command.skillId||ctx.state.character.skills.some(a=>a.id===command.skillId),'A proposal cannot invent a skill.');
       need(!command.targetId||knownActor(ctx.state,command.targetId),'A proposal cannot reveal an unknown target.');
       need(!command.spellId||ctx.state.character.spells.some(s=>s.id===command.spellId),'A proposal cannot invent a spell.');
@@ -713,7 +712,6 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     else if(name==='npc_turn') result=this.npcTurn(ctx,args);
     else if(name==='review_scheme') result=this.reviewScheme(ctx,args);
     else if(name==='resolve_hazard') {result=resolveMechanismHazard(ctx,args,this.mechanismHelpers(ctx));ctx.evidence.outcomes.push(copy(result));}
-    else if(name==='npc_martial_exploit') {const actor=actorById(ctx.state,args.actorId);need(actor&&actor!==ctx.state.character&&knownActor(ctx.state,actor.id)&&(actor.locationId===ctx.state.scene.id||!actor.locationId&&ctx.state.scene.markers.some(m=>m.id===actor.id))&&!isIncapacitated(actor),'A present independent actor is required.');need(!ctx.evidence.operations.some(op=>op.kind==='npc_martial_exploit'&&op.result?.actorId===actor.id),'This independent actor already resolved its Martial Point check in this exchange.');result=this.martialExploit(ctx,args.operationId,{skillId:args.skillId,options:{exploitId:args.exploitId,points:args.points}},args,actor);ctx.evidence.outcomes.push(copy(result));}
     else if(name==='adventure_effect') {
       if(['quest-choice','claim-reward','transfer'].includes(args.kind))need(!ctx.performed,'The player authorized one action, already performed.','ACTION_AUTHORITY_REQUIRED');
       let sourceTransfer=null;
@@ -867,7 +865,6 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       } else if(command.actionId==='attack') outcome=this.playerAttack(ctx,id,command);
       else if(command.actionId==='cast') outcome=this.cast(ctx,id,command);
       else if(['short-rest','long-rest','overnight-rest'].includes(command.actionId)) outcome=this.rest(ctx,id,command);
-      else if(command.actionId==='martial-exploit') outcome=this.martialExploit(ctx,id,command,args);
       else if(command.actionId==='travel') outcome=this.travel(ctx,command,id);
       else if(command.actionId==='check') {
         const skill=hero.skills.find(s=>s.id===command.skillId);need(skill&&integer(skill.modifier,-20,30)&&integer(args.dc,0,40),'A known skill and actual fixed DC are required.');
@@ -977,11 +974,14 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     }
     actor.concentration=null;
   }
-  applyAttack(ctx,id,attack) {
+  applyAttack(ctx,id,attack,quickToss=false) {
     if(!attack.hit)return {hit:false,attack:attack.roll,total:attack.total,ac:attack.ac};
     const actor=actorById(ctx.state,attack.actorId),target=actorById(ctx.state,attack.targetId);
     const roll=attack.spec.count?this.draw(ctx,id,'damage',{actorId:actor.id,sides:attack.spec.sides,count:attack.spec.count*(attack.critical?2:1),modifier:attack.spec.flat}):null;
-    const result={hit:true,critical:attack.critical,attack:attack.roll,total:attack.total,ac:attack.ac,...(roll?{damageRoll:roll}:{flatDamage:attack.spec.flat}),...this.damage(ctx,id,target,Math.max(0,roll?roll.total:attack.spec.flat),attack.spec.type,attack.critical)};
+    const superiority=quickToss?this.draw(ctx,id,'quick-toss-damage',{actorId:actor.id,sides:8,count:attack.critical?2:1,modifier:0}):null;
+    // Apply resistance, temporary HP and concentration once for the whole hit.
+    const damage=Math.max(0,(roll?.total??attack.spec.flat)+(superiority?.total??0));
+    const result={hit:true,critical:attack.critical,attack:attack.roll,total:attack.total,ac:attack.ac,...(roll?{damageRoll:roll}:{flatDamage:attack.spec.flat}),...(superiority?{superiorityRoll:superiority}:{}),...this.damage(ctx,id,target,damage,attack.spec.type,attack.critical)};
     if(attack.spec.onHit?.kind==='poison'){
       const {dc,count,sides}=attack.spec.onHit;
       if(target.immunities?.includes('poison'))result.poison={immune:true};
@@ -1008,7 +1008,10 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const {state}=ctx,hero=state.character;
     need(state.combat,'Attack resolution requires an initialized encounter with actual positions.');
     if(!legacyCombatReplay(ctx))this.ensurePlayerCanAct(state);
-    let attack=hero.attacks.find(a=>a.id===command.attackId);need(attack,'Choose a known attack.');need(attack.supported!==false&&attack.automation!=='reference','This attack is reference-only; its complete mechanics are not automated.','UNSUPPORTED_ACTION');
+    const quickToss=command.attackId==='quick-toss'&&!!state.sourceImport;
+    let attack=quickToss?quickTossProfile(state):hero.attacks.find(a=>a.id===command.attackId);
+    need(attack,quickToss?'Quick Toss requires the verified maneuver, physical dart and Fighter pool.':'Choose a known attack.');
+    need(attack.supported!==false&&attack.automation!=='reference','This attack is reference-only; its complete mechanics are not automated.','UNSUPPORTED_ACTION');
     sourceAttackGuard(state,hero,attack,command);
     const monk=classLevel(hero,'monk'),martialArts=monk>0&&!hero.inventory.some(i=>i.equipped&&(isShield(i)||i.kind==='armor'||i.category==='armor'||i.type==='armor'))&&hero.inventory.filter(i=>i.equipped&&hero.attacks.some(a=>(a.itemId||a.id)===i.id)).every(i=>hero.attacks.find(a=>(a.itemId||a.id)===i.id)?.monkWeapon===true);
     if(attack.unarmed&&monk>0){const ability=martialArts&&hero.abilities.dex>hero.abilities.str?'dex':'str';attack={...attack,attackBonus:mod(hero.abilities[ability])+hero.proficiencyBonus,ability,damage:{count:martialArts?1:0,sides:martialArts?(monk>=17?10:monk>=11?8:monk>=5?6:4):0,modifier:mod(hero.abilities[ability])+(martialArts?0:1),type:'bludgeoning'}};}
@@ -1018,12 +1021,19 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const item=hero.inventory.find(i=>i.id===(attack.itemId||attack.id));if(attack.unarmed!==true)requireSourceItem(state,item);need(attack.unarmed===true||item&&item.quantity>0&&item.equipped!==false,'You must own and equip that weapon before attacking.');
     need(!attack.twoHanded||!hero.inventory.some(i=>isShield(i)&&i.equipped),'That two-handed weapon requires doffing the shield first.','UNSUPPORTED_ACTION');
     if(attack.ammunitionId)need(itemAccessible(state,hero.inventory.find(i=>i.id===attack.ammunitionId)),'No available ammunition remains.');
-    const bonus=attack.sourceRequirements?.includes('psychic-blade-bonus')===true;
+    const superiority=quickToss&&hero.resources.find(r=>r.id==='superiorityDice'&&r.origin?.classId==='fighter');
+    if(quickToss)need(integer(superiority.current,1,superiority.max),'Quick Toss requires one available Superiority Die.');
+    const bonus=quickToss||attack.sourceRequirements?.includes('psychic-blade-bonus')===true;
     const budget=state.combat.budgets[hero.id], continuing=!bonus&&(budget.attacksRemaining||0)>0;
     if(!continuing)this.checkBudget(state,bonus?'bonus':'action');
     need(!attack.loading || !continuing || !(budget.loadingWeapons||[]).includes(attack.id),'A loading weapon can fire only once during this Attack action.');
     const rolled=this.attackRoll(ctx,id,hero,target,attack,{player:true});
-    const outcome=this.applyAttack(ctx,id,rolled);
+    const outcome=this.applyAttack(ctx,id,rolled,quickToss);
+    if(quickToss){
+      superiority.current--;
+      outcome.maneuver='Quick Toss';
+      outcome.superiorityDiceRemaining=superiority.current;
+    }
     if(bonus)this.budget(state,'bonus');
     else if(!continuing){this.budget(state,'action');budget.attacksRemaining=Math.max(0,(hero.attackCount||1)-1);budget.loadingWeapons=[];}else budget.attacksRemaining--;
     if(state.sourceImport&&!bonus&&attack.sourceRequirements?.includes('psychic-blade-attack'))budget.psychicBladeAttack=true;
@@ -1210,7 +1220,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
         else for(const {pool,count} of dice.selections){for(let n=0;n<count;n++){const purpose=pool.classId==='legacy'?`hit-die-${n+1}`:`hit-die-${pool.classId}-${n+1}`;const r=this.draw(ctx,id,purpose,{actorId:actor.id,sides:pool.sides,modifier:mod(actor.abilities.con)});actor.hp.current=Math.min(actor.hp.max,actor.hp.current+Math.max(0,r.total));}pool.current-=count;}
         syncHitDice(actor,dice.pools);
         for(const pool of actor.resources){
-          if(pool.id==='hitDice'||pool.id==='martialPoints'&&(!selection.martialPoints||actor.homebrew?.martialEnrolled!==true))continue;
+          if(pool.id==='hitDice'||!activeResource(pool))continue;
           const recovery=effectiveRecovery(pool,selection);
           if((short&&recovery==='short'||long&&recovery==='long')&&pool.current<pool.max){
             const original=String(pool.recovery||'').toLowerCase();
@@ -1238,22 +1248,6 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     if(completed&&(standardLong||overnight)&&state.travel?.rest_pending)state.travel.rest_pending=false;
     if(window){delete state.scene.restWindow;if(!completed){state.scene.safeShortRest=false;state.scene.safeLongRest=false;}}
     return {action:command.actionId,minutes:actualMinutes,hp:state.character.hp.current,completed,participants:outcomes,...(!completed?{interruption:window.basis}:{}),due:this.dueSchemes(state)};
-  }
-  martialExploit(ctx,id,command,args,actor=ctx.state.character) {
-    const selection=normalizeHomebrew(ctx.state.rules.homebrew),options=command.options||{};
-    need(options.exploitId==='figure-it-out','This exploit’s exact timing and effects are reference-only in the desktop resolver. No Martial Points were spent.','UNSUPPORTED_ACTION');
-    const skill=actor.skills.find(s=>s.id===command.skillId);
-    need(skill&&skill.proficient===false&&integer(skill.modifier,-20,30)&&integer(args.dc,0,40),'Figure It Out needs an explicitly nonproficient skill and a grounded fixed DC.');
-    const plan=martialExploitPlan({selection,actor,enrolled:actor.homebrew?.martialEnrolled===true,exploitId:options.exploitId,points:options.points,nonproficient:true});
-    need(resource(actor,'martialPoints')?.current>=plan.cost,'Not enough Martial Points remain.');
-    requireBudget(ctx.state,actor.id,'action');
-    const challenge=(ctx.content.adventure?.routes||[]).find(r=>r.from===ctx.state.scene.id&&r.accessChallenge?.skill===skill.id)?.accessChallenge;
-    if(challenge)need(args.dc===challenge.dc,'This prepared challenge has an established DC; it cannot be changed.');
-    const roll=this.draw(ctx,id,`figure-it-out-${skill.id}`,{actorId:actor.id,sides:20,modifier:skill.modifier+plan.bonus,dc:args.dc,ability:skill.ability});
-    this.spend(actor,'martialPoints',plan.cost,ctx.state);
-    consumeBudget(ctx.state,actor.id,'action');
-    ctx.state.world.checks||=[];ctx.state.world.checks.push({skillId:skill.id,dc:args.dc,success:roll.success,roll:copy(roll),locationId:ctx.state.scene.id,requestId:ctx.request.requestId,basis:args.basis,exploitId:options.exploitId,points:plan.cost});
-    return {action:'martial-exploit',exploitId:options.exploitId,actorId:actor.id,cost:plan.cost,bonus:plan.bonus,skillId:skill.id,roll};
   }
   revive(ctx,id,command) {
     const {state}=ctx,selection=normalizeHomebrew(state.rules.homebrew),options=command.options||{};
@@ -1340,7 +1334,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     else need(false,'Unknown disclosure kind.');
     return {disclosed:{kind,id},basis};
   }
-  startEncounter(ctx,{operationId,encounterId,basis}) {
+  startEncounter(ctx,{operationId,encounterId,basis,sharedInitiative}) {
     const {state,content}=ctx;need(!state.combat,'An encounter is already active.');
     need(!state.world.encounters.some(e=>e.id===encounterId),'This prepared encounter was already used; do not reset it.');
     const encounter=content.adventure?.encounters?.find(e=>e.id===encounterId)||(state.world.localEncounters||[]).find(e=>e.id===encounterId&&e.localFiction===true);need(encounter,'Unknown established encounter.');
@@ -1354,13 +1348,19 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const marker=actorId=>{const actual=state.scene.mapId===encounter.mapId&&state.scene.approximate===false?state.scene.markers.find(p=>p.id===actorId):null;return actual||(Array.isArray(positions)?positions.find(p=>p.id===actorId||p.actorId===actorId):positions[actorId]);};
     need([state.character,...actors].every(a=>finitePosition(marker(a.id))),'All initial tactical positions must be prepared.');
     const order=[];
+    let groupRoll;
     for(const actor of [state.character,...actors]) {
       const bonus=actor.initiative ?? mod(actor.abilities?.dex) ?? 0;
-      const r=this.draw(ctx,operationId,`initiative-${actor.id}`,{actorId:actor.id,sides:20,modifier:bonus,ability:'dex'});order.push({id:actor.id,initiative:r.total,dex:actor.abilities?.dex??0});
+      const grouped=sharedInitiative?.has(actor.id)&&!actor.conditions.length&&!actor.effects.length;
+      const instinct=ctx.openDM&&encounter.localFiction&&state.sourceImport&&ctx.sourceInitiative!==false&&actor.classLevels?.barbarian>=7;
+      const r=(grouped&&groupRoll)||this.draw(ctx,operationId,'initiative-'+actor.id,
+        {actorId:actor.id,sides:20,modifier:bonus,ability:'dex',...(instinct?{mode:'advantage',count:2}:{})});
+      if(grouped)groupRoll=r;
+      order.push({id:actor.id,initiative:r.total,dex:actor.abilities?.dex??0});
     }
     order.sort((a,b)=>b.initiative-a.initiative||b.dex-a.dex||a.id.localeCompare(b.id));
     state.scene={...state.scene,mapId:encounter.mapId||state.scene.mapId,approximate:false,feetPerCell:map.scaleFeet,coordinateScale:map.scaleFeet/map.gridSize,gridSize:map.gridSize,gridWidth:map.width,gridHeight:map.height,blockedCells:copy(encounter.blockedCells||[]),difficultCells:copy(encounter.difficultCells||[]),cover:copy(encounter.cover||{}),solidAreas:copy(map.areas.filter(r=>/solid cover|blocks sight|full cover/.test(r.label||''))),markers:[state.character,...actors].map(a=>({id:a.id,name:a.name,...marker(a.id),visible:true}))};
-    if(encounter.localFiction)for(const actor of [state.character,...actors]){const actual=state.scene.markers.find(row=>row.id===actor.id);actor.position={x:actual.x,y:actual.y};}
+    if(encounter.localFiction)for(const actor of [state.character,...actors]){const actual=state.scene.markers.find(row=>row.id===actor.id);actor.position={x:actual.x,y:actual.y,...(Number.isFinite(actual.z)?{z:actual.z}:{})};}
     for(const actor of actors){actor.visible=true;if(!state.known.actors.some(a=>a.id===actor.id))state.known.actors.push({id:actor.id,name:actor.name,description:actor.publicDescription||'',source:basis});}
     const budgets=Object.fromEntries([state.character,...actors].map(a=>[a.id,freshBudget(a.speed??30)]));
     state.combat={encounterId,order,index:0,round:1,budgets,pendingReaction:null,advantages:{},...(encounter.localFiction?{hostileIds:copy(encounter.hostileIds),allyIds:copy(encounter.allyIds)}:{})};

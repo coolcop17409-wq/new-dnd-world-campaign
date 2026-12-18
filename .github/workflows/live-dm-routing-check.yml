@@ -42,6 +42,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Check fast-path source, cache and diagnostic invariants
         run: |
           python3 -m py_compile automation/fastplay_diagnostics.py
@@ -50,18 +52,17 @@ jobs:
   recurring-npcs:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     concurrency:
       group: campaign-generated-${{ github.ref }}
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Validate actor records and scene visibility
         run: python3 -m unittest automation.test_npc_active automation.test_npc_scheme_review -v
       - name: Build the scoped NPC packet
         run: python3 automation/build_npc_active.py
       - name: Verify the projection
         run: python3 automation/build_npc_active.py --check
-      - name: Publish the derived packet at the verified head
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        run: python3 automation/publish_generated.py runtime/NPC_ACTIVE.md

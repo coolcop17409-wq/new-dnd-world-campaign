@@ -1,10 +1,5 @@
-name: Queue accepted play at explicit recovery boundary
+name: Validate archived recovery submissions
 on:
-  push:
-    branches: [main]
-    paths:
-      # One tiny explicit boundary marker, not every per-turn recovery edit.
-      - "automation/recovery/sync-ready.json"
   pull_request:
     paths:
       - "automation/auto_sync_submit.py"
@@ -15,44 +10,12 @@ permissions:
   contents: read
 jobs:
   test:
-    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Verify explicit boundaries, dedup and pinned recovery
         run: |
           python3 -m py_compile automation/auto_sync_submit.py
           python3 -m unittest automation.test_auto_sync_submit automation.test_recovery_batch -v
-  submit:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    concurrency:
-      group: recovery-submit-main
-      cancel-in-progress: false
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-          persist-credentials: false
-      - name: Create repository-scoped campaign App token
-        id: campaign-app
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
-        with:
-          client-id: ${{ vars.CAMPAIGN_APP_CLIENT_ID }}
-          private-key: ${{ secrets.CAMPAIGN_APP_PRIVATE_KEY }}
-          owner: ${{ github.repository_owner }}
-          repositories: ${{ github.event.repository.name }}
-          permission-contents: write
-          permission-pull-requests: write
-      - name: Submit pinned marked recovery without blocking play
-        env:
-          GITHUB_TOKEN: ${{ steps.campaign-app.outputs.token }}
-        run: python3 -m automation.auto_sync_submit
-      - name: Preserve exact submitted/blocked status for worker fallback
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: auto-sync-submission
-          path: reports/auto-sync-submission.json
-          if-no-files-found: warn
-          retention-days: 90

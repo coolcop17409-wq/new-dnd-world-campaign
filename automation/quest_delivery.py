@@ -94,7 +94,7 @@ def pinned_hooks(blob):
 
 def historical_hooks(base):
     need(re.fullmatch("[0-9a-f]{40}", base), "missing immutable base commit")
-    return pinned_hooks(git("rev-parse", "--verify", f"{base}:{FOLDER}/hooks.csv"))
+    return pinned_hooks(git("rev-parse", "--verify", f"{base}:{FOLDER.as_posix()}/hooks.csv"))
 
 
 def fresh():
@@ -275,7 +275,7 @@ def cache_digest(value):
 def cache_pins(ref):
     # Pinned historical hook revisions are immutable Git objects; any catalogue,
     # repair/supersession, or replay-code change invalidates the cached prefix.
-    result=git("ls-tree","-r",ref,"--",str(FOLDER),"automation/quest_delivery.py","automation/recovery_format.py")
+    result=git("ls-tree","-r",ref,"--",FOLDER.as_posix(),"automation/quest_delivery.py","automation/recovery_format.py")
     return {line.split("\t",1)[1]:line.split("\t",1)[0].split()[2] for line in result.splitlines() if "\t" in line}
 
 
@@ -290,7 +290,7 @@ def reusable_cache(arcs):
         current=git("rev-parse","HEAD")
         need(re.fullmatch("[0-9a-f]{40}",source),"cache source identity")
         subprocess.run(["git","-C",str(ROOT),"merge-base","--is-ancestor",source,current],check=True,capture_output=True)
-        need(not git("status","--porcelain","--",str(FOLDER),"automation/quest_delivery.py","automation/recovery/chunks"),"uncommitted source change")
+        need(not git("status","--porcelain","--",FOLDER.as_posix(),"automation/quest_delivery.py","automation/recovery/chunks"),"uncommitted source change")
         need(payload["pins"]==cache_pins(source)==cache_pins(current),"catalogue/replay dependencies changed")
         need(set(payload["state"])==set(arcs) and strings(payload["seen_events"]) and day_of(payload["checkpoint"])==payload["clock"],"cache shape")
         scope(payload["area"])
@@ -338,7 +338,7 @@ def evaluate(use_cache=False, write_cache=False):
             revision = receipt.get("catalog_commit", entry["base_commit"])
             if revision == entry["base_commit"] and re.fullmatch("[0-9a-f]{40}", revision):
                 # A live base can cite the preceding gameplay rather than the later adoption commit.
-                exists = subprocess.run(["git", "-C", str(ROOT), "cat-file", "-e", f"{revision}:{FOLDER}/hooks.csv"],
+                exists = subprocess.run(["git", "-C", str(ROOT), "cat-file", "-e", f"{revision}:{FOLDER.as_posix()}/hooks.csv"],
                                         stderr=subprocess.DEVNULL)
                 if exists.returncode:
                     created = git("log", "-1", "--diff-filter=A", "--format=%H", "--", entry["_original_path"])

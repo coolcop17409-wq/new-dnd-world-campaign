@@ -61,6 +61,10 @@ export function calibratedPlaces(geometry: Row | null, map: Row | undefined, byI
 // Translate only the public projection, including the matching cover cells.
 export function encounterBoard(map: Row | null, markers: Row[], playerId?: string, currentId?: string) {
   if (!map?.schematic || map.asset || map.assetId || !/^local-map-[a-f0-9]{24}$/.test(map.id)) return null;
+  return gridBoard(map,markers,playerId,currentId);
+}
+
+function gridBoard(map: Row, markers: Row[], playerId?:string, currentId?:string) {
   const step = map.gridSize;
   if (!Number.isFinite(step) || step <= 0) return null;
   const cols = map.width / step, rows = map.height / step;
@@ -79,12 +83,26 @@ export function encounterBoard(map: Row | null, markers: Row[], playerId?: strin
     const cell = columns[x] && numbers[y] ? columns[x]+numbers[y] : "";
     const letter = initials[i];
     const markerLabel = letter && initials.filter(v=>v===letter).length===1 ? letter : String(i+1);
-    return {...m, id:m.id, name:m.name, x:m.x+half,y:m.y+half, cell, markerLabel,
+    const elevation=Number.isFinite(m.z)&&m.z!==0 ? (m.z>0?" +":" ")+m.z+" ft" : "";
+    return {...m, elevation, id:m.id, name:m.name, x:m.x+half,y:m.y+half, cell, markerLabel,
       type:playerId && m.id===playerId ? "player" : "actor",
       active:Boolean(currentId && currentId===m.id),
-      description:[cell && "Square "+cell,m.description||m.label].filter(Boolean).join(" · ")};
+      description:[cell && "Square "+cell+elevation,m.description||m.label].filter(Boolean).join(" · ")};
   });
   const areas = (Array.isArray(map.areas) ? map.areas : []).map((a:Row)=>({...a, x:a.x+half, y:a.y+half,
     fill:"#60584e", label:""}));
   return {map:{...map,areas,showMarkerNames:false,showNorth:false,axes:{columns,numbers}},pieces};
+}
+
+// Imported position records are relative to the scene origin, with positive
+// Y uphill/north. Snap only exact distances. Never round off-grid actors.
+export function recordedBoard(markers: Row[], scale: number, playerId?: string) {
+  if(!Number.isFinite(scale)||scale<=0||!markers.length||markers.length>100) return null;
+  const cells=markers.map(m=>({...m,x:m.x*scale/5,y:-m.y*scale/5}));
+  if(cells.some(m=>!Number.isSafeInteger(m.x)||!Number.isSafeInteger(m.y)))return null;
+  const xs=cells.map(m=>m.x),ys=cells.map(m=>m.y);
+  const left=Math.min(...xs)-1,top=Math.min(...ys)-1,step=40;
+  const width=(Math.max(...xs)-left+2)*step,height=(Math.max(...ys)-top+2)*step;
+  return gridBoard({id:"recorded-positions",name:"Recorded tactical positions",width,height,gridSize:step,scaleFeet:5},
+    cells.map(m=>({...m,x:(m.x-left)*step,y:(m.y-top)*step})),playerId);
 }

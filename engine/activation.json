@@ -5,7 +5,9 @@
   "baseline_checkpoint": "D462-1100-SILARETH-FINAL-APPROACH-THREE-SPIDERS-NEST-V-DECISION-001",
   "baseline_source_commit": "8b5e6d0882a92cc7638de3d91de68c0114306f80",
   "entrypoint": "campaigns/valenthia/live/current.json",
-  "new_event_writes_on_main": true,
+  "new_event_writes_on_main": false,
+  "play_authority": "desktop",
+  "archive_head_blob": "93cc728a85407c96ed2e9781b33f2cde1c2d4972",
   "activation_gates": {
     "baseline_verified": true,
     "synthetic_unit_tests_passed": true,
@@ -19,7 +21,8 @@
     "rollback_drill_on_full_state": true,
     "isolated_connector_adapter_verified": true
   },
-  "note": "Production current.json and its atomically saved immutable accepted original are the live authority. Existing domain owners retain detailed facts; old campaign-state.md marks verified downstream owner coverage. Existing jobs project the same originals; they never overwrite the live head. Actual live gameplay and future worker runs remain unobserved at activation.",
+  "note": "Valenthia now runs in the desktop app. This configuration preserves the original engine pins for archive verification. The GitHub writer is disabled.",
+  "historical_activation_note": "Production current.json and its atomically saved immutable accepted original are the live authority. Existing domain owners retain detailed facts; old campaign-state.md marks verified downstream owner coverage. Existing jobs project the same originals; they never overwrite the live head. Actual live gameplay and future worker runs remain unobserved at activation.",
   "latest_verified_runtime_tests": 145,
   "latest_verified_workflow_run": 48190643067,
   "latest_verified_owner_bridge_tests": 8,

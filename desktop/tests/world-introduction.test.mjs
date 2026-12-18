@@ -82,7 +82,10 @@ test('reader can visit all seven pages, fourteen distinct stories and separate n
   assert.equal(current.questions.length,8);
   const history=page(0);
   assert.equal(history.match(/id="chapter-/g)?.length,7);
-  assert.match(history,/The Convergence[\s\S]*The first winter[\s\S]*Lastlight[\s\S]*Selwick/);
+  assert.match(history,/The Convergence[\s\S]*Roads and harbors[\s\S]*Lastlight[\s\S]*Selwick/);
+  for(const term of ['Year 0','Meeting Seas','Talveren','Commonwealth','Year 1040','Selwick','Dunwall'])
+    assert.ok(history.includes(term),term);
+  assert.doesNotMatch(history,/pick apples|life of adventure|A single job/i);
   assert.doesNotMatch(history,/For Codex|\.\/world.png|off the page|Never include|Choose a beginning|\?|offline answers/);
   const plan={draft:{answers:{},preferences:defaultPreferences()},change(){}};
   const creation=renderToStaticMarkup(React.createElement(AdventureChoice,{guide:current,plan}));
@@ -91,7 +94,9 @@ test('reader can visit all seven pages, fourteen distinct stories and separate n
   for(const t of current.tales){
     const html=page(2,t.id);
     assert.ok(html.includes(t.title)&&html.includes(t.setting));
-    assert.ok(html.indexOf('A little history')>html.indexOf(t.text.split('\n\n').at(-1)));
+    const article=html.slice(html.indexOf('id="story-title"'));
+    assert.match(article,/<p>[^<]+<\/p><details><summary>A little history<\/summary><p>[^<]+<\/p>/);
+    assert.ok(!article.includes('<p>'+t.note+'</p>'),t.title+' should use its reading edition');
     assert.ok(html.includes('Mark as read'));
     assert.doesNotMatch(html,/Find a question|offline answers|Choose a beginning/);
     assert.doesNotMatch(t.text,/For Codex|\*\*|^>/m);
@@ -103,7 +108,22 @@ test('reader can visit all seven pages, fourteen distinct stories and separate n
   assert.doesNotMatch(page(5,4,['War','Slavery']),/Wanted Alive|Winter Herd|two families|wooden horse|Veyran army/i);
   assert.doesNotMatch(page(5,13,['Caves']),/The Road Below|tailor’s lamp|Undercommon|Vhalzareth/);
 });
-test('read once proxies check the ending clues inside the stories without consulting history notes',()=>{
+test('chronicle keeps dated chapters and maps old city bookmarks to Namarra',()=>{
+  const reader={page:4,story:6,read:[6],asked:[],map:true,focus:'selwick'};
+  const html=render({guide:current,shelf:'history',prefs:{reader,play:defaultPreferences()}});
+  const map=html.slice(html.indexOf('<figure'));
+  assert.ok(map.includes('Mainland Namarra'));
+  assert.doesNotMatch(map,/selwick/i);
+  assert.equal(reader.focus,'selwick');
+  assert.equal(html.match(/class="chronicle"/g)?.length,7);
+  assert.equal(html.match(/class="event-date"/g)?.length,35);
+  assert.match(html,/Before Year 0[\s\S]*Harbor Compacts[\s\S]*Year 250[\s\S]*Lastlight[\s\S]*Weeks ago/);
+  assert.doesNotMatch(page(1,0,['War']),/Boundary Wars|bridge at Dunwall|The War of the Three Landings/);
+  const peoples=render({guide:current,shelf:'peoples',prefs:{reader,play:defaultPreferences()}});
+  for(const word of ['Open Table Accord','The elven courts','Vathrune Compact','The Underdark','After Maglubiyet','The mountain kingdoms'])assert.ok(peoples.includes(word),word);
+  assert.doesNotMatch(peoples,/dragonmark|spelljammer|custom lineage|Severing/i);
+});
+test('read once proxies check the ending clues in both editions without consulting history notes',()=>{
   const checks=[
     ['six houses','pine cone','Where did your street come from'],
     ['Bane was a god','his own father','Together they killed Bane'],
@@ -122,11 +142,14 @@ test('read once proxies check the ending clues inside the stories without consul
   ];
   for(const [i,terms] of checks.entries()){
     const t=current.tales[i];
-    let cursor=-1;
-    for(const term of terms){
-      const at=t.text.indexOf(term,cursor+1);
-      assert.ok(at>cursor,t.title+' is missing '+term);
-      cursor=at;
+    const html=page(0,t.id);
+    for(const text of [t.text,html.slice(html.indexOf('id="story-title"'),html.indexOf('<details'))]){
+      let cursor=-1;
+      for(const term of terms){
+        const at=text.indexOf(term,cursor+1);
+        assert.ok(at>cursor,t.title+' is missing '+term);
+        cursor=at;
+      }
     }
   }
 });

@@ -1,5 +1,5 @@
 import React,{useState} from "react";
-import {list,match,spellGroups,inventoryGroups,featureGroups,actionGroups,actionSections,selection,slotLevel,title,amount,signed,type Row} from "./sheet";
+import {list,match,spellGroups,inventoryGroups,featureGroups,actionGroups,actionSections,selection,slotLevel,title,amount,signed,custodyNotice,type Row} from "./sheet";
 import "./sheet.css";
 
 type Props={view:Row;catalog:Row;tab:string;inspect:(entry:Row)=>void;
@@ -66,12 +66,13 @@ export function SheetReference({tab,view,inspect,catalog,toggle}:Props){
         {g.entries.map(i=>{
           const attack=list(c.attacks).find(a=>(a.itemId||a.id)===i.id);
           const charge=i.charges||pools.find(p=>p.origin?.itemId===i.id);
+          const notice=custodyNotice(i);
           const caption=[i.equipped?"Equipped":null,i.attuned||i.attunement===true?"Attuned":null,attack?details(attack):title(i.kind||i.type),
             typeof i.notes==="string"?i.notes:null,charge?.current!=null?charge.current+"/"+(charge.max??"—")+" charges":null].filter(Boolean).join(" · ");
           return <div className="reference-row gear inventory-card" key={i.id}>
             <button className="sheet-summary" aria-label={"Details for "+i.name} onClick={()=>inspect({...i,actionStats:attack&&details(attack)})}>
               <span className="sheet-title"><strong>{i.name}</strong>{caption&&<small>{caption}</small>}
-              {(i.custodyUncertain||i.transferable===false)&&<small className="sheet-caution">Check custody</small>}</span>
+              {notice&&<small className={i.custodyUncertain?"sheet-caution":undefined}>{notice}</small>}</span>
               <span title="Stack weight">{Number.isFinite(i.weight)&&i.quantity!==null?Number((i.weight*(i.quantity??1)).toFixed(3))+" lb":"—"}</span><span>{i.quantity??"—"}</span>
               <span title="Unit value in gold pieces">{Number.isFinite(i.costCp)?i.costCp/100:i.costGp??"—"}</span>
             </button>{pin("items",i)}

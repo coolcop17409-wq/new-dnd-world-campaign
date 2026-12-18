@@ -28,7 +28,7 @@ export function nextDeadline(state,minutes,ctx,{allSchemes=false}={}) {
   let due=Infinity;
   if(ctx?.modern||allSchemes){
     for(const row of state.world.schemes||[]){
-      if((allSchemes||['open-dm','living-world'].includes(row.resolver))&&row.status!=='resolved'&&Number.isSafeInteger(row.nextDue))
+      if((allSchemes||['open-dm','living-world','local-market'].includes(row.resolver))&&row.status!=='resolved'&&Number.isSafeInteger(row.nextDue))
         due=Math.min(due,row.nextDue);
     }
   }

@@ -1,3 +1,7 @@
+# Archived Valenthia runtime
+
+Play continues only in the desktop app. The pinned engine remains available for evidence and migration tests. The main-branch writer and the old live connector opening are disabled. Use `node engine/verify-deployment.mjs` in a full checkout to verify the frozen checkpoint and its sources. Do not invoke legacy fallback writers.
+
 # Production campaign runtime — atomic live state and source-backed owners
 
 The owner's migration authorization of 2026-12-08 permits activation only with the verified synchronized Day462 baseline, passed production regression/transport tests, exact connector drill, rollback evidence and guarded deployment. Check engine/activation.json for the actual mode. A staged file is not an active writer.

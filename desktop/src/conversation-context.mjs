@@ -7,8 +7,9 @@ import { ACTION_IDS } from './dm-contract.mjs';
 import { recall } from './campaign-memory.mjs';
 import { DM_REVISION,DEFAULT_EXPERIENCE,DM_DIRECTION } from './dm-contract.mjs';
 import { createHash } from 'node:crypto';
-import { normalizeHomebrew, effectiveRecovery, HOME_BREW_RULESET } from './homebrew-rules.mjs';
+import { normalizeHomebrew, activeResource, effectiveRecovery, HOME_BREW_RULESET } from './homebrew-rules.mjs';
 import { sourceText, sourceJSON, sourceReference } from './campaign-import.mjs';
+import {recoveryAudit} from './source-recovery-audit.mjs';
 
 // Read-only, campaign-scoped context for the open DM. Nothing in this module
 // writes a memory, changes a campaign, executes imported instructions or calls
@@ -36,7 +37,22 @@ function referenceRecord(row, collection, actorId = null) {
   return { ...value, detailsAvailable:Object.keys(row || {}).some(key => LONG_DETAILS.has(key)), record:{collection,id:actorId ? `${actorId}/${row.id}` : row.id} };
 }
 
+// Old counters remain in immutable saves, never in current actor packets or
+// separately paged records. Keep ordinary class resources and choices intact.
+function playableActor(actor) {
+  if(!actor)return actor;
+  const current={...actor,resources:list(actor.resources).filter(activeResource)};
+  if(actor.homebrew){
+    current.homebrew={...actor.homebrew};delete current.homebrew.martialEnrolled;
+  }
+  if(actor.sourceCharacterExceptions){
+    current.sourceCharacterExceptions={...actor.sourceCharacterExceptions};
+    delete current.sourceCharacterExceptions.martial_enrolled;
+  }
+  return current;
+}
 function actorCurrent(actor, homebrew) {
+  actor=playableActor(actor);
   // Preserve every current mechanical value, condition, effect and source
   // uncertainty. Long descriptive definitions have explicit read handles.
   const deferred = new Set([...LONG_DETAILS,'inventory','spells','features','attacks','traits','feats']);
@@ -62,8 +78,8 @@ function importedRules(state) {
   const paths = [...new Set([profile?.ruleset_path,...list(profile?.effective_rule_sources),...list(selection?.modules),selection?.base,selection?.setting,selection?.character_overrides].filter(path => typeof path === 'string'))];
   return {
     instanceId:archive.source?.campaignId,
-    selection:selection ? copy(selection) : null,
-    sourceReferences:paths.filter(path => archive.files.some(file => file.path === path)).map(path => sourceReference(archive,path)),
+    selection:selection ? {...copy(selection),modules:list(selection.modules).filter(path=>!String(path).includes('/martial-points/'))} : null,
+    sourceReferences:paths.filter(path => !path.includes("/martial-points/") && archive.files.some(file => file.path === path)).map(path => sourceReference(archive,path)),
     instruction:'These are this imported instance’s selected rule references. Read the original rules and actor exceptions when needed; do not substitute another campaign’s rules. Current local counters override the archived baseline.'
   };
 }
@@ -83,15 +99,13 @@ function importedExperience(state) {
 function selectedHomebrewMechanics(selection) {
   const modules = [];
   if(selection.restRecovery) modules.push('weighted-resting','item-recharge');
-  if(selection.martialPoints) modules.push('martial-points');
   if(selection.revival) modules.push('revival');
   return {
     pin:pick(HOME_BREW_RULESET,['id','version','sha256','manifestSha256','sourceCommit']),
     modules:Object.fromEntries(modules.map(id=>[id,copy(HOME_BREW_RULESET.modules[id].settings)])),
     ...(selection.restRecovery ? {speciesRecovery:copy(HOME_BREW_RULESET.speciesRecovery)} : {}),
-    ...(selection.martialPoints ? {exploits:copy(HOME_BREW_RULESET.exploits)} : {}),
-    sourceReferences:HOME_BREW_RULESET.sources.filter(source=>modules.some(id=>source.path===`rulesets/homebrew/${id}/module.json`) || selection.martialPoints&&source.path==='rulesets/homebrew/martial-points/exploits.json').map(source=>({...copy(source),kind:'bundled-selected-homebrew',commit:HOME_BREW_RULESET.sourceCommit})),
-    instruction:'Only selected modules apply. The Reborn rest exception applies only when established for this actor; do not grant another campaign’s exceptions. Martial enrollment is explicit. Unfinished exploit mechanics are not completed by inference. Selection itself never refills or spends any resource. Read exact rules before consequential adjudication.'
+    sourceReferences:HOME_BREW_RULESET.sources.filter(source=>modules.some(id=>source.path===`rulesets/homebrew/${id}/module.json`)).map(source=>({...copy(source),kind:'bundled-selected-homebrew',commit:HOME_BREW_RULESET.sourceCommit})),
+    instruction:'Only selected modules apply. The Reborn rest exception applies only when established for this actor; do not grant another campaign’s exceptions. Archived Martial Points and their exploits are retired in desktop play. Never use, grant or recharge them. Battle Master maneuvers and superiority dice remain independent. Selection itself never refills or spends any resource. Read exact rules before consequential adjudication.'
   };
 }
 
@@ -100,7 +114,7 @@ function selectedRules(state) {
   const { unsupported, sourceLimits, ...rules } = original;
   const homebrew = normalizeHomebrew(original.homebrew || {});
   return {
-    ...copy(rules), ...(state.progression?.mode==='milestone'?{advancement:'milestone'}:{}), edition:'2014', homebrew, homebrewMechanics:selectedHomebrewMechanics(homebrew),
+    ...copy(rules), ...(rules.homebrewPin?{homebrewPin:{...copy(rules.homebrewPin),selection:homebrew}}:{}), ...(state.progression?.mode==='milestone'?{advancement:'milestone'}:{}), edition:'2014', homebrew, homebrewMechanics:selectedHomebrewMechanics(homebrew),
     selectedRest:homebrew.restRecovery ? 'The selected linked homebrew rest/recharge rules govern; read the current module and actor exceptions. Legacy standard-rest defaults do not override the selected module.' : 'Standard 2014 resting applies unless this instance’s explicit source override says otherwise.',
     sourceSelection:importedRules(state),
     legacyCapabilityNotes:list(unsupported),
@@ -246,7 +260,6 @@ function pageGrowingRecords(packet,initial,target) {
       }
     }
     page(packet.rules,'legacyCapabilityNotes',['rules'],min);
-    page(packet.rules.homebrewMechanics,'exploits',['rules','homebrewMechanics'],min);
     for(const key of ['directedRelationships','relationships','agreements'])if(size>target&&!encode(cur[key]).includes('"paged":true'))page(cur,key,['current'],min);
     for(const key of ['conversation','domains','privateWorldIndex','currentKnowledge']){
       if(size<=target)break;
@@ -462,12 +475,12 @@ function chunkResult(state,value,{start=0,maxChars=12000}={},reference={}) {
 
 function currentCollection(store,state,collection,id) {
   if(collection==='packet-field')return readPacketField(state,id);
-  if(collection==='actor')return id===null?actors(state):actorById(state,id);
+  if(collection==='actor')return id===null?actors(state).map(playableActor):playableActor(actorById(state,id));
   if(collection.startsWith('actor-')) {
     const fieldName={'actor-inventory':'inventory','actor-spells':'spells','actor-features':'features','actor-attacks':'attacks','actor-traits':'traits','actor-feats':'feats','actor-resources':'resources'}[collection];
     need(fieldName,'Unknown actor collection.');need(text(id,400),'Choose actorId or actorId/recordId.');
     const split=id.indexOf('/'),actorId=split<0?id:id.slice(0,split),recordId=split<0?null:id.slice(split+1),actor=actorById(state,actorId);
-    need(actor,'That actor is not part of this campaign.');const rows=list(actor[fieldName]);
+    need(actor,'That actor is not part of this campaign.');const rows=fieldName==='resources'?playableActor(actor).resources:list(actor[fieldName]);
     return recordId===null?rows:rows.find(row=>row?.id===recordId);
   }
   if(collection==='living'){
@@ -537,13 +550,19 @@ export function readCampaignContextTool({store,state,name,args={}}={}) {
     const query=args.query.toLocaleLowerCase(),rows=[];let scanned=0;
     const files=[...archive.files].sort((a,b)=>a.path.localeCompare(b.path)).filter(file=>(!args.pathPrefix||file.path.startsWith(args.pathPrefix))&&(!args.afterPath||file.path.localeCompare(args.afterPath)>0));
     for(const file of files){scanned++;const body=sourceText(archive,file.path),at=body.toLocaleLowerCase().indexOf(query);if(at<0&&!file.path.toLocaleLowerCase().includes(query))continue;const lines=body.split('\n'),line=at<0?1:body.slice(0,at).split('\n').length,startLine=Math.max(1,line-2),endLine=Math.min(lines.length,line+3),range=lines.slice(startLine-1,endLine).join('\n'),rangeAt=range.toLocaleLowerCase().indexOf(query),startChar=Math.max(0,(rangeAt<0?0:rangeAt)-500),endChar=Math.min(range.length,startChar+1600);rows.push({path:file.path,startLine,endLine,startChar,endChar,text:range.slice(startChar,endChar),rangeChars:range.length,excerptComplete:startChar===0&&endChar===range.length,totalLines:lines.length,sourceReference:sourceReference(archive,file.path)});if(rows.length===limit)break;}
+    for(const row of rows){
+      const audit=recoveryAudit(archive,row.path);
+      if(audit)Object.assign(row,audit,audit.auditOnly?{text:audit.warning,excerptComplete:false}:{});
+    }
     return privateResult({available:true,scope:'this imported instance only',query:args.query,rows,scannedFiles:scanned,hasMore:scanned<files.length,nextAfterPath:scanned<files.length?files[scanned-1].path:null,sourceReferences:rows.map(row=>row.sourceReference),instruction:'These are original source excerpts, which may be private preparation or older accepted history. Current local state governs later changes.'});
   }
   need(text(args.path,800)&&archive.files.some(file=>file.path===args.path),'Choose an exact imported source path.');
+  const audit=recoveryAudit(archive,args.path);
+  if(audit?.auditOnly)return privateResult({path:args.path,...audit,text:audit.warning,complete:true,nextStartLine:null,nextStartChar:null,sourceReferences:[sourceReference(archive,args.path)]});
   const body=sourceText(archive,args.path),lines=body.split('\n'),startLine=args.startLine??1,lineCount=args.lineCount??80;
   need(integer(startLine,1,lines.length)&&integer(lineCount,1,200),'Choose existing source lines, at most 200 per read.');
   const endLine=Math.min(lines.length,startLine+lineCount-1),bodyPart=lines.slice(startLine-1,endLine).join('\n'),startChar=args.startChar??0,maxChars=args.maxChars??12000;
   need(integer(startChar,0,bodyPart.length)&&integer(maxChars,1,24000),'Choose an existing source character range of at most 24000 characters.');
   const endChar=Math.min(bodyPart.length,startChar+maxChars),rangeComplete=endChar===bodyPart.length;
-  return privateResult({path:args.path,startLine,endLine,totalLines:lines.length,startChar,endChar,rangeChars:bodyPart.length,text:bodyPart.slice(startChar,endChar),nextStartChar:rangeComplete?null:endChar,nextStartLine:rangeComplete&&endLine<lines.length?endLine+1:null,complete:startLine===1&&endLine===lines.length&&startChar===0&&rangeComplete,sourceReferences:[sourceReference(archive,args.path)],instruction:'Read-only imported baseline; preserve newer accepted local state and player knowledge boundaries.'});
+  return privateResult({path:args.path,...audit,startLine,endLine,totalLines:lines.length,startChar,endChar,rangeChars:bodyPart.length,text:bodyPart.slice(startChar,endChar),nextStartChar:rangeComplete?null:endChar,nextStartLine:rangeComplete&&endLine<lines.length?endLine+1:null,complete:startLine===1&&endLine===lines.length&&startChar===0&&rangeComplete,sourceReferences:[sourceReference(archive,args.path)],instruction:'Read-only imported baseline; preserve newer accepted local state and player knowledge boundaries.'});
 }

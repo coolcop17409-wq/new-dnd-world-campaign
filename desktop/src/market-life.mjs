@@ -191,18 +191,31 @@ export function tradeOperation(d,op,{day,eventId,receipt,gpToCopper,checked}){
     titleBasis:op.titleBasis,custodyBasis:op.custodyBasis});
 }
 
+// Both imported and new worlds use the same odds and fixed outcome order.
+// Ownership and feasibility have to be checked by the respective adapter.
+export const turnoverChances=Object.freeze({normal:35,obstacle:20,funded:55,deadline:55});
+export const turnoverWeights=Object.freeze({sale:5,withdrawal:2,move:2,reprice:1});
+export function drawTurnover(t,rng){
+  const choices=Object.keys(turnoverWeights).filter(k=>t.choices.some(c=>c.kind===k));
+  const chance=turnoverChances[t.pressure],total=choices.reduce((s,k)=>s+turnoverWeights[k],0);
+  const face=rng(1,101);
+  if(face>chance)return {face,chance,outcome:'unchanged'};
+  const choice=choices.length===1?null:rng(1,total+1);
+  let roll=choice||1;
+  const outcome=choices.find(k=>(roll-=turnoverWeights[k])<=0);
+  return {face,chance,choice,total,outcome};
+}
+
 export function turnover(d,op,{market,gpToCopper,eventId}){
   const t=op.turnover,lot=d.markets[t.lotId];
   check(market&&op.outcome==='acted'&&!op.uncertain&&cite(op,shopPaths.rules)&&lot&&cite(op,lot.sourceRef.path)&&
     dealerKey(lot)===op.dealerId&&marketOpen(d,lot)&&saleReleased(lot)&&lot.quantity===1&&
     positive(gpToCopper(lot.priceGp)),'Only review a current single open offer after resolving actual commitments');
-  const chances={normal:35,obstacle:20,funded:55,deadline:55};
-  check(Object.hasOwn(chances,t.pressure)&&text(t.pressureBasis),'Establish one documented pressure before the draw');
-  const weights={sale:5,withdrawal:2,move:2,reprice:1};
+  check(Object.hasOwn(turnoverChances,t.pressure)&&text(t.pressureBasis),'Establish one documented pressure before the draw');
   check(Array.isArray(t.choices)&&t.choices.length&&new Set(t.choices.map(c=>c.kind)).size===t.choices.length,
     'Fix distinct feasible outcomes before turnover');
   for(const c of t.choices){
-    check(Object.hasOwn(weights,c.kind)&&title(c),'Identify each feasible owner and custody change');
+    check(Object.hasOwn(turnoverWeights,c.kind)&&title(c),'Identify each feasible owner and custody change');
     if(c.kind==='sale')recordSale(d,lot,c,1,gpToCopper,eventId,true);
     if(c.kind==='reprice')check(text(c.ownerApproval)&&positive(gpToCopper(c.priceGp))&&
       gpToCopper(c.priceGp)!==gpToCopper(lot.priceGp),'Verify revised asking terms');
@@ -213,16 +226,7 @@ export function turnover(d,op,{market,gpToCopper,eventId}){
         !d.markets[JSON.stringify([lot.settlement,to.raw.Dealer,lot.name])],'Verify a different local custodian without a duplicate lot');
     }
   }
-  const choices=Object.keys(weights).filter(k=>t.choices.some(c=>c.kind===k));
-  const chance=chances[t.pressure],total=choices.reduce((s,k)=>s+weights[k],0);
-  const result=market.draw(['turnover',op.dealerId,op.previous],t,rng=>{
-    const face=rng(1,101);
-    if(face>chance)return {face,chance,outcome:'unchanged'};
-    const choice=choices.length===1?null:rng(1,total+1);
-    let roll=choice||1;
-    const outcome=choices.find(k=>(roll-=weights[k])<=0);
-    return {face,chance,choice,total,outcome};
-  });
+  const result=market.draw(['turnover',op.dealerId,op.previous],t,rng=>drawTurnover(t,rng));
   const c=t.choices.find(c=>c.kind===result.outcome);
   d.marketReviews[op.dealerId].lastTurnover={...result,lotId:lot.id,eventId};
   if(!c)return;

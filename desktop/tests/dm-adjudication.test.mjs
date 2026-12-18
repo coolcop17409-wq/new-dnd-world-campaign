@@ -131,7 +131,7 @@ test('local object introduction tolerates starter NPCs with no inventory field',
 test('generic effects cannot spend disabled Martial Points or bypass revival with ordinary healing',async t=>{
  const f=fixture(t),hero=f.ctx.state.character;
  hero.resources.push({id:'martialPoints',name:'Martial Points',current:20,max:20});hero.homebrew={...hero.homebrew,martialEnrolled:true};
- await assert.rejects(f.effects(mechanical(hero.id,[{kind:'resource',actorId:hero.id,resourceId:'martialPoints',before:20,delta:-1}]),'disabled-points'),/must be enabled/);
+ await assert.rejects(f.effects(mechanical(hero.id,[{kind:'resource',actorId:hero.id,resourceId:'martialPoints',before:20,delta:-1}]),'disabled-points'),/archived resource/);
  assert.equal(f.ctx.state.character.resources.find(row=>row.id==='martialPoints').current,20);
  f.ctx.state.character.hp.current=0;f.ctx.state.character.deathSaves={successes:0,failures:3};
  await assert.rejects(f.effects(mechanical(hero.id,[{kind:'hp',actorId:hero.id,before:0,mode:'healing',amount:1}]),'ordinary-heal-dead'),/cannot revive/);

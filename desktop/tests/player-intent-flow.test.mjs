@@ -64,10 +64,13 @@ test('campaign-wide receipt lookup rejects duplicate aliases and validates check
  const bad='player-input-chat:bad-checksum';f.store.receipt(f.id,b,bad,{input:'8'},()=>({faces:[8]}));const trigger=f.store.db.prepare("SELECT name FROM sqlite_master WHERE type='trigger' AND tbl_name='receipts' AND sql LIKE '%BEFORE UPDATE%'").get();f.store.db.exec(`DROP TRIGGER ${trigger.name}`);f.store.db.prepare('UPDATE receipts SET result_hash=? WHERE campaign_id=? AND request_id=? AND operation_id=?').run('invalid',f.id,b,bad);assert.throws(()=>f.store.receiptByOperation(f.id,bad),e=>e.code==='CORRUPT_SAVE');
 });
 
-test('short numeric clarification authorizes only the original selected skill and point spend, with chat dice preserving provenance',async t=>{
- const f=fixture(t,{delegateDice:false,martial:true,rounds:[output([finish(false,'How many points?')]),output(),output([perform({actionId:'martial-exploit',targetId:null,skillId:'arcana',dc:11}),finish(true)]),output()]});const initial=f.store.load(f.id),originalInput='I use Martial Points on Arcana';const first=await submit(f,originalInput);assert.equal(first.revision,0);assert.equal(first.turnStatus.kind,'awaiting-choice');assert.match(first.transcript.at(-1).content,/How many Martial Points/);assert.deepEqual(f.store.load(f.id),initial);
- const followupId=randomUUID();await assert.rejects(submit(f,'2',{requestId:followupId}),e=>e.code==='PLAYER_ROLL_REQUIRED');assert.deepEqual(f.store.load(f.id),initial);const pending=f.store.request(f.id,followupId);assert.equal(pending.input,'2');assert.equal(pending.command.intentContext.originalInput,originalInput);assert.equal(pending.command.options.points,2);assert.equal(pending.command.skillId,'arcana');
- const view=await submit(f,'I rolled 14');assert.equal(view.revision,1);assert.equal(view.character.resources.find(r=>r.id==='martialPoints').current,1);assert.equal(f.store.events(f.id).length,1);const evidence=f.store.request(f.id,followupId).result.evidence;assert.equal(evidence.authority.command.intentContext.reply,'2');assert.equal(evidence.authority.effectiveCommand.options.points,2);assert.deepEqual(evidence.rolls[0].faces,[14]);
+test('a retired spend cannot create a pending roll or authorize a bare number',async t=>{
+ const f=fixture(t,{delegateDice:false,martial:true,rounds:[output([finish(false,'What next?')]),output(),output([finish(false,'What next?')]),output()]});
+ const initial=f.store.load(f.id);
+ for(const input of ['I use Martial Points on Arcana','2']){
+   const view=await submit(f,input);assert.equal(view.revision,0);assert.equal(view.pending.length,0);
+   assert.deepEqual(f.store.load(f.id),initial);
+ }
 });
 
 test('ordinary search permits one relevant DM-selected check but no resource expenditure or invented discovery',async t=>{

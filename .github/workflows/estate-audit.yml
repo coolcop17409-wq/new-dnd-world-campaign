@@ -32,23 +32,13 @@ on:
         description: "Last fully closed campaign day (optional; previews actual Blackthorn routine accruals)"
         required: false
         type: string
-      post_closed_day_accruals:
-        description: "Post calculated accruals to the GitHub campaign ledger; requires closed_through_day"
-        required: false
-        type: boolean
-        default: false
-      assess_closed_tax_periods:
-        description: "Post Blackthorn tax assessment changes for explicitly closed periods; also requires accrual posting"
-        required: false
-        type: boolean
-        default: false
 
 concurrency:
   group: campaign-generated-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   audit:
@@ -56,6 +46,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Check Python syntax
         run: python3 -m py_compile automation/estate_audit.py automation/estate_ledger.py automation/blackthorn_rules.py automation/blackthorn_operations.py automation/routine_accruals.py automation/blackthorn_tax.py automation/magic_shop_review_queue.py automation/build_dashboard.py automation/tracker_validate.py automation/test_estate_ledger.py automation/build_play_packet.py automation/test_fast_play.py
@@ -69,36 +61,18 @@ jobs:
         env:
           CAMPAIGN_DAY: ${{ inputs.campaign_day }}
           CLOSED_THROUGH_DAY: ${{ inputs.closed_through_day }}
-          POST_CLOSED_DAY_ACCRUALS: ${{ inputs.post_closed_day_accruals }}
-          ASSESS_CLOSED_TAX_PERIODS: ${{ inputs.assess_closed_tax_periods }}
         run: |
           set +e
           python3 automation/blackthorn_operations.py
           blackthorn_operations_status=$?
-          if [ "$POST_CLOSED_DAY_ACCRUALS" = "true" ]; then
-            if [ -z "$CLOSED_THROUGH_DAY" ]; then
-              echo "Posting requires an explicit closed_through_day."
-              routine_accrual_status=1
-            else
-              python3 automation/routine_accruals.py --closed-through-day "$CLOSED_THROUGH_DAY" --apply
-              routine_accrual_status=$?
-            fi
-          elif [ -n "$CLOSED_THROUGH_DAY" ]; then
+          if [ -n "$CLOSED_THROUGH_DAY" ]; then
             python3 automation/routine_accruals.py --closed-through-day "$CLOSED_THROUGH_DAY"
             routine_accrual_status=$?
           else
             python3 automation/routine_accruals.py
             routine_accrual_status=$?
           fi
-          if [ "$ASSESS_CLOSED_TAX_PERIODS" = "true" ]; then
-            if [ -z "$CLOSED_THROUGH_DAY" ] || [ "$POST_CLOSED_DAY_ACCRUALS" != "true" ] || [ "$routine_accrual_status" -ne 0 ]; then
-              echo "Tax assessment posting requires an explicit closed day, successful accrual posting, and post_closed_day_accruals=true."
-              blackthorn_tax_status=1
-            else
-              python3 automation/blackthorn_tax.py --closed-through-day "$CLOSED_THROUGH_DAY" --apply
-              blackthorn_tax_status=$?
-            fi
-          elif [ -n "$CLOSED_THROUGH_DAY" ]; then
+          if [ -n "$CLOSED_THROUGH_DAY" ]; then
             python3 automation/blackthorn_tax.py --closed-through-day "$CLOSED_THROUGH_DAY"
             blackthorn_tax_status=$?
           else
@@ -151,9 +125,6 @@ jobs:
             exit 1
           fi
 
-      - name: Publish successful reports at unchanged source head
-        if: steps.generate.outcome == 'success' && github.ref == 'refs/heads/main'
-        run: python3 automation/publish_generated.py reports/estate-review.md reports/estate-ledger.json reports/blackthorn-operations.json reports/routine-accrual-preview.json reports/blackthorn-tax.json reports/magic-shop-review-queue.json reports/tracker-validation.json dashboard/dashboard.json runtime/PLAY_NOW.md data/estate/events.csv data/estate/routine-accrual-meta.json
 
       - name: Mark validation findings as workflow failure
         if: steps.generate.outcome == 'failure'

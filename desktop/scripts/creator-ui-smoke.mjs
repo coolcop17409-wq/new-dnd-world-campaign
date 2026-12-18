@@ -236,13 +236,13 @@ export async function runCreatorSmoke({
     const rules = page.locator(".creation-rules");
     await rules.locator("summary").click();
     assert.equal(await rules.locator(".homebrew-master input").isChecked(), false, "New campaigns default to standard 2014 rules");
-    assert.equal(await rules.locator(".homebrew-options input").count(), 3, "Three source-backed homebrew options are selectable");
+    assert.equal(await rules.locator(".homebrew-options input").count(), 2, "Two source-backed homebrew options are selectable");
     await rules.locator(".homebrew-master input").check();
-    assert.equal(await rules.locator(".homebrew-options input:checked").count(), 3);
-    await rules.locator(".homebrew-options input").nth(2).uncheck();
+    assert.equal(await rules.locator(".homebrew-options input:checked").count(), 2);
+    await rules.locator(".homebrew-options input").nth(1).uncheck();
     assert.match(await rules.locator('[role="status"]').innerText(), /Custom house rules/);
-    await rules.locator(".homebrew-options input").nth(2).check();
-    await rules.locator(".homebrew-enrollment input").check();
+    await rules.locator(".homebrew-options input").nth(1).check();
+    assert.equal(await rules.locator(".homebrew-enrollment input").count(),0);
     await rules.locator("summary").click();
     const step = async (index) => {
       mark(`initial character step ${index}`);
@@ -390,8 +390,8 @@ export async function runCreatorSmoke({
       true,
     );
     assert.equal(state.rules.homebrew.preset, "campaign-homebrew");
-    assert.equal(state.character.homebrew.martialEnrolled, true);
-    assert.ok(state.character.resources.find((resource) => resource.id === "martialPoints")?.max > 0);
+    assert.equal(state.character.homebrew?.martialEnrolled, undefined);
+    assert.ok(!state.character.resources.some((resource) => resource.id === "martialPoints"));
     assert.equal(state.revision, 0);
     assert.equal(state.transcript.length, 0);
     const expectedCharacter = structuredClone(state.character);
@@ -412,7 +412,7 @@ export async function runCreatorSmoke({
       .click();
     mark("review and apply prospective house rules");
     const settingsRules = page.locator(".homebrew-settings");
-    await settingsRules.locator(".homebrew-options input").nth(1).uncheck();
+    await settingsRules.locator(".homebrew-options input").nth(0).uncheck();
     await settingsRules.getByRole("button", { name: "Review rule changes", exact: true }).click();
     await settingsRules.getByRole("region", { name: "Rule change review" }).waitFor();
     let beforeApply = (await page.evaluate(() => window.game.invoke("bootstrap"))).data.view;
@@ -462,8 +462,8 @@ export async function runCreatorSmoke({
     assert.deepEqual(state.character, expectedCharacter);
     assert.equal(state.rules.homebrew.preset, "custom");
     assert.equal(state.rules.homebrew.dawnToLongRest, false);
-    assert.equal(state.character.homebrew.martialEnrolled, true);
-    assert.ok(state.character.resources.find((resource) => resource.id === "martialPoints")?.max > 0);
+    assert.equal(state.character.homebrew?.martialEnrolled, undefined);
+    assert.ok(!state.character.resources.some((resource) => resource.id === "martialPoints"));
     assert.equal(state.revision, 1);
     await page
       .getByRole("button", { name: "New campaign", exact: true })
@@ -587,7 +587,7 @@ export async function runCreatorSmoke({
           metadata,
           checks: [
             "custom creator is default",
-            "three independent homebrew options with grouped rest and recharge and explicit Martial Points enrollment",
+            "two homebrew options with grouped rest and recharge",
             "prospective rule review/cancel/apply preserves actor resources and clock",
             "incomplete build cannot create",
             "full species catalogue and banned-variant exclusion",

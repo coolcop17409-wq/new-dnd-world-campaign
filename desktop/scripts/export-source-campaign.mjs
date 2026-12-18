@@ -1,4 +1,5 @@
 import { execFileSync } from 'node:child_process';
+import { encodeGitFiles } from './git-blob-batch.mjs';
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { resolve, dirname, relative, basename } from 'node:path';
 import { encodeSourceFile, gitObjectHash, sealSourceArchive, sourceDigest, approvedWorldMap } from '../src/campaign-import.mjs';
@@ -48,8 +49,9 @@ const mandatory=new Set([profilePath,activationPath,headPath,...Object.keys(head
 const prefixes=[...profile.owner_prefixes,profile.live_root+'/',profile.recovery_root+'/',profile.recovery_partition_root+'/',profile.boundary_root+'/',profile.timeline_root+'/', 'automation/recovery/','rulesets/','runtime/','world/','archive/continuity/','content/assets/'];
 const selectedPaths=entries.filter(e=>mandatory.has(e.path)||prefixes.some(p=>e.path.startsWith(p))).filter(e=>e.mode!=='120000');
 for(const path of mandatory)if(path&&!paths.has(path))throw Error(`Required owner is missing: ${path}`);
-const files=selectedPaths.map(e=>encodeSourceFile(e.path,bytesAt(e.path),e.gitBlob));
-const baselineFiles=Object.entries(head.baseline_sources).filter(([path,blob])=>paths.get(path)?.gitBlob!==blob).map(([path,blob])=>encodeSourceFile(path,git('cat-file','blob',blob),blob));
+const files=encodeGitFiles(root,selectedPaths);
+const baselineFiles=encodeGitFiles(root,Object.entries(head.baseline_sources)
+  .filter(([path,blob])=>paths.get(path)?.gitBlob!==blob).map(([path,gitBlob])=>({path,gitBlob})));
 const archive=sealSourceArchive({source:{repository,campaignId:profile.campaign_id,commit,tree,activationPath,profilePath,headPath},commitObject:commitObject.toString('base64'),treeEntries:entries,files,baselineFiles,verification:{method:'activation-pinned-openHot',connectorBlob:activation.connector_bundle_blob,connectorRef:activation.connector_bundle_ref,connectorSource:encodeSourceFile('engine/connector-bundle.js',bundle,activation.connector_bundle_blob),packet,connectedReadback:connected?{samePacket:true,packetSha256:sourceDigest(connected)}:null},...(args['player-scene']?{playerScene:JSON.parse(readFileSync(args['player-scene'],'utf8'))}:{}),...(args['approved-world-map']?{approvedAssets:[approvedWorldMap(readFileSync(args['approved-world-map']),{sourceFileId:args['approved-world-map-file-id'],uploadedName:args['approved-world-map-name']||basename(args['approved-world-map'])})]}:{})});
 mkdirSync(dirname(output),{recursive:true,mode:0o700});writeFileSync(output,JSON.stringify(archive),{flag:'wx',mode:0o600});
 console.log(JSON.stringify({output,sourceCommit:commit,checkpoint:head.checkpoint,revision:head.revision,sourceFiles:files.length,originals:head.recovery.count,bytes:readFileSync(output).length,archiveDigest:archive.manifestSha256,readOnly:true,connectedReadback:!!connected}));

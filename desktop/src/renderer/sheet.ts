@@ -41,6 +41,18 @@ export function spellGroups(c:Row){
     pools:list(c.resources).filter(r=>slotLevel(r)>0&&slotLevel(r)===level)
   }));
 }
+export function custodyNotice(item:Row){
+  if(item.custodyUncertain)return "Check custody";
+  if(item.transferable!==false)return "";
+  if(item.sharedPairId && item.sharedPairId===item.resourceId && item.localQuantity===1 &&
+      item.quantity===1 && item.custody==="carried"){
+    const other=item.sharedPairId==="sending-v-tamsin"?"Tamsin":item.sharedPairId==="sending-v-meret"?"Meret":null;
+    if(other && item.sourceCustody==="one V, one "+other+", shared pair")
+      return "V carries one stone. "+other+" holds its match. They share one charge.";
+  }
+  return "Transfer unavailable";
+}
+
 export function inventoryGroups(c:Row){
   const {goods,bags,parent,weight,children}=storageIndex(c);
   const result:{key:string;name:string;entries:Row[];weight:number|null;capacity:number|null;inside:string}[]=[];
@@ -161,7 +173,7 @@ export function actionGroups(view:Row){
     const item=items.find(i=>i.id===itemId);
     if(item){itemAction(item,a,attack);continue;}
     if(itemId||id==="use-item"||cmd.attackId&&!attack)continue;
-    if(["second-wind","action-surge","martial-exploit","escape-grapple","stand-up","move","attack"].includes(id)||cmd.featureId||a.featureId)
+    if(["second-wind","action-surge","escape-grapple","stand-up","move","attack"].includes(id)||cmd.featureId||a.featureId)
       add({...a,...attack},"");
   }
   for(const item of items){

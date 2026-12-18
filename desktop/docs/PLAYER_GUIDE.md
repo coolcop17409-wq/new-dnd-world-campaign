@@ -76,6 +76,14 @@ You can invite a willing local NPC to join in conversation. A new recruit needs 
 
 When you meet again, a companion may volunteer a result or ask for your help. You can decline. The journal reflects what you have heard. A job might already have gone to someone else by the time you return. An unanswered offer can lapse, while a job you accepted keeps its agreed terms. A quiet scene or missed meeting never counts as accepting or failing a quest.
 
+### Campaign automation
+
+Open a campaign and go to **Settings and backups → Campaign automation**. Every save has its own atlas, estate, quest, magic shop and continuity checks. Local checks run when you open the save and after accepted changes. **Recheck locally** checks history and rebuilds the current review without using ChatGPT. Finish an interrupted reply before continuing.
+
+Choose **Allow background AI for this save** for private preparation while that campaign is open and idle. The selected ChatGPT model receives relevant campaign details, including private DM records, and excerpts from installed world references. Each of the five jobs can use one additional request per UTC day. An interrupted request can use its slot. The setting applies to this save, local account connection, save folder and model. Choose **Turn off background AI** to stop future requests. A portable save includes private drafts and excludes this permission.
+
+If you travel for two weeks in the story, the DM reviews deadlines as you go. A dealer may lose a sale, a supplier may be delayed, and a steward may owe wages. Ask for a report when you return. A quote alone spends nothing. The app closes with the world at its last saved moment, even if you return months later. Only the active save receives background work.
+
 ### Traveling and resuming a journey
 
 Name the destination, companions and route in chat. For example, “Take the east road with Mara on foot at a normal pace. Check our provisions before we leave.” A local walk uses the established route time. Overland travel also tracks the travel day, terrain, pace, available rations and any riding or draft animals.
@@ -156,7 +164,7 @@ Your saves live outside the application installation. **Open save folder** shows
 
 ## Homebrew choices
 
-Campaign creation and Settings offer three switches: **Martial Points**, **Homebrew rest & recovery**, and **Revival**. The full homebrew preset selects all three. Martial enrollment is explicit; the creator asks whether to enroll your eligible character.
+Creation and Settings offer **Rest & Recovery** and **Campaign revival rules**. The homebrew preset selects both. Older saves keep their historical counters. The desktop game no longer uses Martial Points or their exploits. Battle Master maneuvers still use superiority dice.
 
 **Homebrew rest & recovery** links all of these rules as one choice:
 
@@ -167,7 +175,7 @@ Campaign creation and Settings offer three switches: **Martial Points**, **Homeb
 
 Changing these rules requires a review and creates a local backup and administrative receipt. It does not refill existing pools, finish a rest, erase revival history or advance time. The three rest/recharge effects cannot be selected separately. Standard recovery applies when that group is off; unimplemented calendar recharge is disclosed rather than simulated from your computer’s clock.
 
-Martial Points recover after qualifying rests and use the enrolled character’s eligible class levels. Exploits list their supported scope; unfinished or unsupported effects cannot spend points. Revival needs a genuinely eligible method and established timing, cost and returned-HP rules before an actual personal d20 against DC 10 (or that recipient’s current DC). Ties succeed, a success raises the future DC by two, and failure requires Wish. Selecting the toggle does not revive anyone.
+Revival needs a genuinely eligible method and established timing, cost and returned-HP rules before an actual personal d20 against DC 10 (or that recipient’s current DC). Ties succeed, a success raises the future DC by two, and failure requires Wish. Selecting the toggle does not revive anyone.
 
 ## Import an existing source campaign
 

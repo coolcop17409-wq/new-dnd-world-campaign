@@ -29,9 +29,9 @@ test('ordinary checks name an initialized skill but supply no DC or roll',()=>{
  assert.deepEqual(parse('Roll my Survival skill check.'),{kind:'action',actionId:'check',skillId:'survival'});
  for(const text of ['I investigate the engine.','I make a Stealth check.','I make an Arcana check at DC 1.','I make an Arcana check with advantage.'])assert.ok(noAction(parse(text)),text);
 });
-test('Figure It Out requires exact supported exploit, nonproficiency, enrollment and explicit available spend',()=>{
- assert.deepEqual(parse('I use Figure It Out on Arcana, spending 2 Martial Points.'),{kind:'action',actionId:'martial-exploit',skillId:'arcana',options:{exploitId:'figure-it-out',points:2}});
- assert.equal(parse('I perform Figure It Out for Arcana check using two MP.').options.points,2);
+test('retired exploits remain unavailable even on a legacy sheet',()=>{
+ assert.ok(noAction(parse('I use Figure It Out on Arcana, spending 2 Martial Points.')));
+ assert.ok(noAction(parse('I perform Figure It Out for Arcana check using two MP.')));
  for(const text of ['I use Figure It Out.','I use Figure It Out on Arcana.','I use Figure It Out on Survival, spending 2 Martial Points.','I use Figure It Out on Arcana, spending 0 MP.','I use Figure It Out on Arcana, spending 6 MP.','I use Figure It Out on Arcana, spending eleven MP.','I use an exploit on Arcana, spending 2 MP.'])assert.ok(noAction(parse(text)),text);
  for(const change of [s=>s.character.homebrew.martialEnrolled=false,s=>s.rules.homebrew.martialPoints=false,s=>s.character.skills[0].proficient=undefined])assert.ok(noAction(parse('I use Figure It Out on Arcana, spending 2 MP.',change)));
 });

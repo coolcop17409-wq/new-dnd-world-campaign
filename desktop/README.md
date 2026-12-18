@@ -1,5 +1,7 @@
 # Solo DnD World desktop
 
+**Local Windows build 0.7.0-alpha.26** includes the updated World history, Races & politics and Stories reader. Find local builds and their checksums in `desktop/release/`. See [release status](docs/RELEASE_STATUS.md) for verification details.
+
 An integrated desktop alpha with local campaign ownership, ChatGPT account integration and versioned shared content. New and imported campaigns remain independent local saves; Valenthia's existing GitHub campaign and writer are preserved. Version 0.4 uses an open-ended DM conversation with shared GitHub retrieval and full local-history retrieval.
 
 - [Player setup and backup guide](docs/PLAYER_GUIDE.md)
