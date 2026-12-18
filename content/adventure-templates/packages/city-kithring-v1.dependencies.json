@@ -5,7 +5,7 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/kithring.md",
-    "blob": "53c9e2087a10556a4da86da0f5b5b24d786b1ba6"
+    "blob": "3575d6af57b28510facd16b53834c34e6feb12cf"
   },
   "shared_dependencies": [
     {
@@ -25,12 +25,12 @@
     },
     {
       "path": "content/adventure-templates/city-v1/packets/kithring/support.md",
-      "blob": "584343f80e1763c674f422f61c29fb1b5fa12a43",
+      "blob": "ba2f706c7adadbaaa74858c7f3844291f662f69e",
       "role": "support"
     },
     {
       "path": "content/adventure-templates/city-v1/packets/kithring/winter-standard.md",
-      "blob": "97fa9d9b99849168dd15b1a717c6cdd1cb8fafeb",
+      "blob": "f2125df913c8d0ec4de591d613a67c4183148f5a",
       "role": "support"
     }
   ],

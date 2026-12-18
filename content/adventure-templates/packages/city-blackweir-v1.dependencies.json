@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/blackweir.md",
-    "blob": "2acf13934d50c80381a4f3554f1052fc811d6b13"
+    "blob": "2d4d5f57b4febd1c43f72ba1e51fb35bdc75ec03"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/blackweir/support.md",
-      "blob": "c5dba3689ee5bcabf305508f7d3cce665481b107",
+      "blob": "1a63aafb7c8af62d7c68de08b9ee02930a812ac7",
       "role": "support"
     }
   ],

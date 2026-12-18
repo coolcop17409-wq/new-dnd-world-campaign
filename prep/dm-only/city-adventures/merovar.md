@@ -4,6 +4,10 @@
 
 [City map](../../../content/city-maps/merovar.json) · [regional lore](../../../world/politics/human-states.md#talassar-and-the-charter-coast) · [fieldbook: cast, sites, funding, mechanics](support/merovar-fieldbook.md) · [independent adventure library](support/merovar-portfolio.md) · [review](reviews/merovar.md).
 
+**If the party gets ahead.** A party that reaches the signaling gear early can give the crew time to escape. Let them choose how to deal with the fastenings while the vital sheath is still intact.
+
+**If the party walks away.** Galeno can demonstrate only with working gear and people prepared to board. Pilots who see trouble can keep other vessels clear. Place the vessel and crew before resolving a wake.
+
 ## Fast DM packet
 
 **Promise:** explore a living ship, contest a dangerous launch, and decide whether the first successful living hull is a discovery worth preserving or a threat to destroy. Merovar's political future is at stake because the west basin carries provisions/passengers to Lastlight and the east yards control the craft and crews that make those sailings possible. No central plot acceptance required for a city visit. Actual launch is conditional; early cancellation or death of the creature ends this particular danger.

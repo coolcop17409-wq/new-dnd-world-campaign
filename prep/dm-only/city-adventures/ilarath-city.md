@@ -8,6 +8,14 @@ Above the narrow commercial streets stand homes whose occupants may have watched
 
 **Three independent grand story networks:** the accidentally stolen voices and finite exploitation (principal owner); the threatened common freight route and contractor's violent monopoly (Open Stair); the existing OR-IL-IA scholar/collection/refuge dispute in [regional owner](../dm-orath-regional-arcs.md#or-il-ia--ilarath-capital). No common antagonist or obligation to pursue all three. OR-IL-IA's terms remain under its own owner. The city's ordinary workshops can continue after any of them ends.
 
+### The scholar’s refuge in OR-IL-IA
+
+Use these notes only if the regional dispute enters play in Ilarath.
+
+**If the party gets ahead.** A safe welcome from a household the scholar trusts can settle the immediate danger. Ask what access the scholar wants to grant to the collection, even if the appointment remains contested.
+
+**If the party walks away.** The archivist can secure the rooms under their care. The expatriate household can offer refuge if word reaches it. A patron seeking the collection still needs someone who knows where it is and can get inside.
+
 **Daily life:** return to the South Gate market for food and a dry room; ask about actual available lodgings before assuming cost/rest safety. Visit a class, commission a repair, follow a known consenting carrier's route, meet a person at a garden, read with an archivist, attend an answering performance, or spend time improving a craft. When somebody asks for help, allow refusal or qualified ordinary workers to solve routine jobs. Events are conditional on actual organizers and time, not automatically triggered by V arriving.
 
 ## District field keys

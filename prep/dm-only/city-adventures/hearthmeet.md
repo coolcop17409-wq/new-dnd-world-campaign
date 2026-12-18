@@ -4,6 +4,10 @@
 
 **The adventure.** Bring the missing families out of a drowned house that is taking the living town room by room. Discover how a woman returning to her childhood home accidentally connected two generations of Hearthmeet. Prevent a violent salvage crew from making the crisis its private business, and decide what, if anything, should remain of the old house. The best thing the party can do may be to stop the magic before any grand confrontation. No required boss, romance, reconciliation, or assembly vote.
 
+**If the party gets ahead.** Carry the bowl clear of the kitchen and stop new rooms joining at once. Keep the existing exits available to rescuers. Let the last household out choose what it can still carry.
+
+**If the party walks away.** Trace each new influx to an actual door opened from the flooded side while the bowl is in place. Neighbors who can reach windows may get people out before the next door opens.
+
 ## A town built around the water
 
 Oathmark separated from Zafira about 220 years ago. The headwaters feed the Serevan basin; the inland roads also lead south to Southwatch and Oathmark's own overseas trade. Before the growing season, people reckon water use and maintenance; a marked first-water jar expresses a pledge, not a water right. The rich and poor work on the same bank but recognized households, including female-headed households, are the assembly's voting units. Tenants and newcomers can give evidence at Witness Green without automatically obtaining a seat. Flood hosts owe displaced neighbors a welcome; some exploit that obligation. Returning Banks is a time of reopening paths, markets, marriages and remembrance, not a new annual catastrophe.

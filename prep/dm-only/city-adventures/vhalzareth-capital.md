@@ -62,6 +62,10 @@ If Cirren wants to examine an inscription, Fenar a climbing route, Mara a story 
 
 # Grand Adventure II — The Unfinished Span
 
+**If the party gets ahead.** If scouts demonstrate the connection from the city side, let willing carriers compare the passage with the toll route. A sketch of the reliefs may be enough for the scholars.
+
+**If the party walks away.** The captain can guard only approaches his crew can reach and hold. A caravan may pay the familiar toll while the new crossing remains uncertain. Neither decision grants ownership of the hall.
+
 **Pitch for DM.** A narrow approach in neglected workings can reach an old stone hall facing a great void. Its reliefs preserve an image of open sky from the ancestral elven world; the present route may offer a way to join an existing caravan passage on the cityward side of Durnak Hold, bypassing one contested local toll station. A private military contractor wants to claim it before surveyors can demonstrate a less exclusive alternative. Recovering the route, safeguarding historical testimony, and deciding who has durable crossing access are different accomplishments. Discovery, dangerous ruins, competing patrons and a decisive bridge confrontation can sustain multiple substantial sessions. This is a distinct project from the Cisterns branch. No divine relic, godslaying evidence, direct surface passage, established new political border, actual Durnak agreement or pre-existing bridge safety is asserted.
 
 ## The hidden situation and finite stakes

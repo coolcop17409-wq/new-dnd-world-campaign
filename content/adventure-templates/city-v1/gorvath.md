@@ -4,9 +4,13 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** An empty arena and a silenced lure can spoil the murder before a single event begins. Locate the living beast and let witnesses challenge the accusation against the river teams while the trail is fresh.
+
+**If the party walks away.** Urshak has to bring bait, drummers and the quarry into position for the same event. An athlete can withdraw or speak up. A cancelled appearance changes whom the plotters can actually reach.
+
 ## Start here — city adventure routing
 
-This is the primary owner for The Beast Under the War Games. For the other pieces of the same city preparation use [The Unsworn Forge](packets/gorvath/second-arc.md), the second independent grand adventure; [The Last Muster of the Dead God](packets/gorvath/third-arc.md), an independent religious and undead grand adventure; [eleven independent adventures](packets/gorvath/independent.md); [city life, 14 district keys, recurring cast and eleven faction agendas](packets/gorvath/city-life.md); and [source-checked encounter, hazard, magic and funding packets](packets/gorvath/encounters.md). These supplements own their respective local design. The private keys and names are proposed unplayed details, not changes to the public atlas or actual campaign state. Master Review coordinates shared city register/cast/scheme routing. No sequel is mandatory, and no unrelated opportunity is secretly part of Urshak's scheme.
+This is the primary owner for The Beast Under the War Games. For the other pieces of the same city preparation use [The Unsworn Forge](packets/gorvath/second-arc.md), the second independent grand adventure; [The Last Muster of the Dead God](packets/gorvath/third-arc.md), an independent religious and undead grand adventure; [eleven independent adventures](packets/gorvath/independent.md); [city life, 14 district keys, recurring cast and eleven faction agendas](packets/gorvath/city-life.md); and [source-checked encounter, hazard, magic and funding packets](packets/gorvath/encounters.md). These supplements own their respective local design. The private keys and names are proposed unplayed details, not changes to the public atlas or events in play. Master Review coordinates shared city register/cast/scheme routing. No sequel is mandatory, and no unrelated opportunity is secretly part of Urshak's scheme.
 
 ## The adventure
 
@@ -147,4 +151,4 @@ The [independent portfolio](packets/gorvath/independent.md) owns the detailed si
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/gorvath.md](gorvath.md) · blob `58710aebc9dd21a144e96c3d8dbb49d28f3fbb7c`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/gorvath.md](gorvath.md) · blob `8b1c7f91934a2cf113b1b906c773532f8a54d72c`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

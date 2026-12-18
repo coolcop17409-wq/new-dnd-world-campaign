@@ -2,6 +2,10 @@
 
 **DM-only, original unplayed local campaign, KITH-WINTER-STANDARD.** Owner-authorized extension of The Eighth Knock's city preparation, not its sequel, a declared war, a completed crime, or current campaign state. [Kithring primary owner](../kithring.md) · [City/cast](city-life.md) · [Independent adventures](independent-adventures.md) · [Execution/funding](execution.md). Source canon [Talveren](../../../../world/politics/dwarves-accord.md), [geography](../../../../world/politics/geography-seats.md), [city map](../../../../content/city-maps/kithring.json). No player-facing offer until actual eligibility, local role registration and terms are verified.
 
+**If the party gets ahead.** If independent carriers bring the grain through safely, give the holds that evidence before they choose an escort. They can hire separate guards or go without a banner.
+
+**If the party walks away.** The commander needs a position from which to stop a real convoy. Families can pool guards or delay a shipment, at the cost of whatever stores they actually use while waiting.
+
 ## Promise: a capital chooses who will guard its roads
 
 Alders sway over the freight yard, a caravan's winter cloth is gray with dust, and a guard's painted spur is visible beside a crushed grain sack. A military escort company's commander argues that one disciplined banner can protect all seven holds. She is prepared to take actual cargo and road access by force if the families, independent carriers and elected government decline. The adventurers can expose or intercept the armed seizure, defend actual supply, negotiate safe transport, turn the company's own lieutenant against the plan, or defeat the commander in a contested gate or freight court. The future of common passage and Talveren's independence matters; not a requirement to put V on a throne.

@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** If independent carriers bring the grain through safely, give the holds that evidence before they choose an escort. They can hire separate guards or go without a banner.
+
+**If the party walks away.** The commander needs a position from which to stop a real convoy. Families can pool guards or delay a shipment, at the cost of whatever stores they actually use while waiting.
+
 ## Promise: a capital chooses who will guard its roads
 
 Alders sway over the freight yard, a caravan's winter cloth is gray with dust, and a guard's painted spur is visible beside a crushed grain sack. A military escort company's commander argues that one disciplined banner can protect all seven holds. She is prepared to take actual cargo and road access by force if the families, independent carriers and elected government decline. The adventurers can expose or intercept the armed seizure, defend actual supply, negotiate safe transport, turn the company's own lieutenant against the plan, or defeat the commander in a contested gate or freight court. The future of common passage and Talveren's independence matters; not a requirement to put the party on a throne.
@@ -161,4 +165,4 @@ Use execution funding card WS-FUND. A proposed coalition of new private original
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/kithring/winter-standard.md) · blob `af2cd4123f1d7b6608c761cb2ed9210aa80d7015`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/kithring/winter-standard.md) · blob `e2cf244d944902405917ec1191a319f0cf9aafd7`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

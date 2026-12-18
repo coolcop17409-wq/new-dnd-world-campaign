@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** If the parties find a safe seasonal route and water for the roots, let them try it on the ground. The village and the elves can live with a working crossing while a larger claim remains open.
+
+**If the party walks away.** Trace where the water actually runs as the season changes. Farmers, travelers and the forest’s inhabitant each act on the stretch they can reach. A summons from the crown still needs to reach them.
+
 ## The promise and opening
 
 The Elderweald keeps its forest by giving different people rights to the same land at different times. A growing farming village wants more fertile ground; neighboring elves defend the old limit; travelers need their seasonal route; an intelligent inhabitant of the forest claims that neither household owns the water that feeds its roots. The crown can convene and defend, not erase those rights. All four positions are established in political canon. This adventure makes the dispute tangible inside the royal basin. It remains meaningful without the party's arrival, without the stag and without a secret connection to the party's family.
@@ -142,4 +146,4 @@ Private scheme keys and actual prerequisites are in [living-city](living-city.md
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/thalanor/river.md) · blob `3f168cd72e726f2fa122cf29e5b959f247ca9ada`. 2 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/thalanor/river.md) · blob `8d3409affbd3b754ce468b804cbad4640a375d6b`. 2 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

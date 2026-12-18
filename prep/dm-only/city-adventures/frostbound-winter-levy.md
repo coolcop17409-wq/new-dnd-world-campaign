@@ -4,6 +4,10 @@
 
 **Promise:** break a winter extortion campaign before raiders take control of the public roads that keep Frostbound fed. A city that built its identity on cooperative hunting now has to defend its households without turning them into collateral or exposing Iskora's restricted custody. Pursue enemy scouts across cultivated terraces, secure a genuine alternative transport route, infiltrate or assault a forward camp and choose how to end a giant-led threat. The city can win without an outsider; V may aid a single objective, build allies, defeat the operation entirely, retreat or ignore it. No one needs to open the prison.
 
+**If the party gets ahead.** If the valley traffic gets through without paying, let the convoy arrive. Hrold must decide whether the road is still worth holding after his display of strength fails.
+
+**If the party walks away.** A scout needs a passable approach and a way back to Hrold. Raiders who miss a supply run may have stronger reasons to go home than to wait for another caravan.
+
 ## What is actually happening (private fixed proposed truth)
 
 Hrold Coldhand, one intelligent frost giant, has gathered a small contingent of independent mortal raiders with the intention of holding the ordinary valley approach through winter. A permanent source of grain, livestock and prestige is worth more to him than plundering one sledge. He has observed lower-valley traffic from exposed hills, not the restricted mountain prison; he knows neither its exact location nor Iskora's plans. He means to coerce vulnerable households into delivery of provisions, then hold a forward store from which to demand further tribute. He does not want to fight the whole city at its strongest. His lieutenant, an opportunistic mortal raider (role, not an established NPC), wants portable profit and a safe exit rather than a permanent war. Some hired scouts want wages, not civilian casualties; actual conduct governs opposition. Do not assign guilt to a race, the houses, all giants, or any traveler.

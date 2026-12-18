@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** If the sky piece goes back into its mount, restore the timing of all three relays. Count what remains in reserve before trying another opening. Let anyone already out stay out.
+
+**If the party walks away.** Quibble needs a usable pair of openings to take a shortcut. Someone warned at the Hall can guard a shutter. If the timing fails, use the ordinary streets to decide who gets there first.
+
 ## Arrival and lived city
 
 Start with ordinary life, not an emergency by default. On South Steps a carrier rests a handcart at the Landing at the Turn; delegates' evening lamps shine through the translucent courts, and buyers at the Fountain Exchange try the instruments for themselves. When the actual inciting theft is eligible, choose a reachable witness:
@@ -148,4 +152,4 @@ Before every consequential main/side encounter: actual checkpoint/selected rules
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/prismhollow.md](prismhollow.md) · blob `1af280293dcfa4d16604bed4f0b0f915d8dbf16e`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/prismhollow.md](prismhollow.md) · blob `292a4b54b6264ab9ae37ce8c89bcdd9ea105087f`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

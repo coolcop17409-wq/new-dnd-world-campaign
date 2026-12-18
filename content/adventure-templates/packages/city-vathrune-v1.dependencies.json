@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/vathrune.md",
-    "blob": "56c6429cd24af0bf89be0d3493e81d6e1e24e688"
+    "blob": "367314f60b3f962fb192d3601d900ee65bc233c2"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/vathrune/adventures.md",
-      "blob": "849b6190c91137beb0fe240c4087894d8da4a6fb",
+      "blob": "b6deda15f6580505620e373767aa0a742e72451c",
       "role": "support"
     },
     {

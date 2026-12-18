@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** Expose the voice behind the screen before the muster and let the veterans disperse. Leave the old song to the families who remember it differently.
+
+**If the party walks away.** The broker needs an audience willing to come to the undercroft. Veterans can compare verses in the street. A household that stays away gives the broker no pledge.
+
 ## Promise
 
 At the Bakers' Green, an old soldier teaches a child a marching song in which a name has been replaced. The child's neighbor sings the older version. Some goblinoid households remember Maglubiyet with devotion, others remember him as a conqueror whose defeat gave them a chance to escape older obligations, and others serve Gruumsh sincerely. These people share streets, ovens, service histories and families. They are not one political or religious faction.
@@ -85,4 +89,4 @@ Funding: [Sarn/Ilsa card](encounters.md#funding-cards) gives small prospective i
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath/third-arc.md) · blob `e48e12c33fe774b89b792df2f2f5416cd8c8a389`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/gorvath/third-arc.md) · blob `3b1678af9456f1ca409d6c1250e1ca5edc05b77b`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

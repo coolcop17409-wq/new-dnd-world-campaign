@@ -4,6 +4,10 @@
 
 **The adventure.** Bring the missing child home and find out whether either orchard has to die to save the other. Beyond the child's disappearance, the Honeymeads' winter food and the existence of a second orchard community are at stake. The orchard's gravity-defying branches, common bee access and separately owned land make this a Hearthwick story, not a generic underground dungeon with orchard names. A quick severance is a real victory; deeper exploration and an agreement over light, land and harvest are independent achievements. A party that pursues both communities and the dangerous shaft has several substantial sessions available; no session or encounter quota.
 
+**If the party gets ahead.** A clean cut through the graft ends the pull. Give the orchard hands time to shore up whatever already cracked and to decide which trees they can afford to lose.
+
+**If the party walks away.** Gustav can move people once warned. Check who can reach the graft before the last flower triggers the sinking. Count only the joined trees still exposed when it happens.
+
 ## The town before the trouble
 
 Hearthwick is the Honeymeads' market and assembly town in Namarra's fertile valleys and low hills. This original halfling commonwealth joins the six sovereign members of the Open Table Accord. It is not the Accord's permanent capital or a monarchy. Village representatives come to the Commonwealth Assembly; authority over a common path is not title to the land beside it. Bees travel from household hives across separate plots. The Winter Pantry stores food already pledged to households, rather than unrestricted adventure funds. Yondalla is missing, not dead; her clerics' continued spells do not explain the orchard phenomenon. The lower vault is existing private adventure truth, not proof of a new nation, divine revelation, connection to V's bloodline, or universal Convergence theory.

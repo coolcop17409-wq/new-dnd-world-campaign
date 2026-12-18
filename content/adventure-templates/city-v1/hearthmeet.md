@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Carry the bowl clear of the kitchen and stop new rooms joining at once. Keep the existing exits available to rescuers. Let the last household out choose what it can still carry.
+
+**If the party walks away.** Trace each new influx to an actual door opened from the flooded side while the bowl is in place. Neighbors who can reach windows may get people out before the next door opens.
+
 ## A town built around the water
 
 Oathmark separated from Zafira about 220 years ago. The headwaters feed the Serevan basin; the inland roads also lead south to Southwatch and Oathmark's own overseas trade. Before the growing season, people reckon water use and maintenance; a marked first-water jar expresses a pledge, not a water right. The rich and poor work on the same bank but recognized households, including female-headed households, are the assembly's voting units. Tenants and newcomers can give evidence at Witness Green without automatically obtaining a seat. Flood hosts owe displaced neighbors a welcome; some exploit that obligation. Returning Banks is a time of reopening paths, markets, marriages and remembrance, not a new annual catastrophe.
@@ -148,4 +152,4 @@ A freestanding door opens on Witness Green after an actual storm. A giant hand s
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/hearthmeet.md](hearthmeet.md) · blob `e528d098e9bec9bbfd75c56cb6e8b646fe074a74`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/hearthmeet.md](hearthmeet.md) · blob `0a007060a8e37ac453403ed666f908cc79b7ce80`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

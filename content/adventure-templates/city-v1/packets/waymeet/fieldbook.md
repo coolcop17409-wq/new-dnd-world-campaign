@@ -70,6 +70,10 @@ From D3 an open seam leads to a 15 × 20 ft earth-backed recess, distinct from D
 
 ## 4. Second major adventure — The Road Behind the Gate
 
+**If the party gets ahead.** A working common road and a safe passage for the first travelers can settle the question of control. Let people hire Hollis for a journey without surrendering the gate.
+
+**If the party walks away.** Hollis can offer escorts while travelers have reason to fear the road. Repairs or a safer approach can take that leverage away. If trade stays quiet he may earn an honest living.
+
 **Independent political-military adventure; intended 3–6 sessions if pursued, immediate successful closure honored.** Not a sequel required to finish the boot, nor another magic-item theft. A frontier community depends on open roads, but genuine safe transport costs work and money. A private escort entrepreneur sees a way to turn that need into effective control of a public approach. The contest concerns **who controls passage, not who fills out a permit**. It can arise during ordinary trade disruption, actual weather damage or a boot-created gap, only with an actual causal demand for security and Hollis's opportunity/means. If no such situation occurs, Hollis may remain a legitimate escort operator indefinitely. No pre-play hostile status.
 
 ### Faction limits and trigger
@@ -238,4 +242,4 @@ Choose from facts the party has actually learned. These routes illustrate why th
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/waymeet-fieldbook.md) · blob `bc9f47c1862d6d674ced3482ded7105a265b7da4`. 2 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/waymeet-fieldbook.md) · blob `40203819b899d92a40be7268c21933e46cfe0f27`. 2 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

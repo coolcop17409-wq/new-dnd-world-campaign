@@ -8,6 +8,10 @@
 
 Caereth is Crownsunder's fortified inland capital. The succession war split families about eighty years ago. Its dynasty claims Ossent's throne by hereditary right but must renew guarantees to nobles and towns under the Articles of Recognition. The testament and rightful succession remain unresolved. The city needs its horses for defense and trade, not another succession war. A woven memorial band can mean something very different to two relatives who fought on opposite sides.
 
+**If the party gets ahead.** Cutting a saddle band before the call saves the person it marked. Let them stay home, join the search or tell the riders what they saw. A quiet funeral can be the whole victory.
+
+**If the party walks away.** Piers needs the horn and tied bands for another call. A family that learns how the bands work can guard its own people. Anyone already freed still needs a way out of the stands.
+
 ## Arrival
 
 Without a job, watch the cavalry turn a formation at a walk, visit Cloth Scales for a length of household cloth, or play counters with Godfrey behind Long Vigil Chapel. Crown Rock is an enclosed court district: visitors start at the outer receiving courtyard and appointments govern onward access.
@@ -197,6 +201,10 @@ Grounded in [human states](../../../world/politics/human-states.md), [ruler](../
 No city waits for V. Within actual hours, witnessed danger may stop a drill or repair shift; days may allow independent recovery, refusal or evacuation; weeks/months permit ordinary trade, meetings, repairs and existing political schemes. Only adjudicate when actual time passes and knowledge/resources suffice. Reports travel through real witnesses/couriers, not universal rumor. Success by others closes their problem; no replay on arrival. Distinguish this local routing from the shared authoritative actor and event ledgers.
 
 ## The Teeth of Crown Rock — independent major adventure
+
+**If the party gets ahead.** Let the hoist lever stop the load as soon as someone can work it. Clearing the yard saves those below even if the party chooses to isolate the seam instead of fighting through it.
+
+**If the party walks away.** Maud and Ivo can warn workers within earshot. A cleared yard gives the predators fewer targets. Check who can see the lower seam before sending help there.
 
 **Unplayed; neither a sequel to Riders nor the completed D315 defense.** Caereth's fortified terrain, retaining structures and rigging craft create a distinct danger. Excavation of unworked rock in a proposed *private Bankfoot work enclosure* opens a mineral seam and exposes old cavities. An Earth Elemental defends disturbed seam; Gargoyles now use exposed nests and attack vulnerable workers. Site supports a private terrace, not the palace; title metaphorical. No official new construction, state siege, Crown weakness, ancient deity or established firm's secret wrongdoing. A salvager wants loose mineral stone before closure; site owner wants safe repairs; Maud and Ivo want safe wages and escape; Agnes wants her home accessible. Salvager owns cart/tools, not others' stone, may bargain or leave. Crew can halt and evacuate accessible people, but not fight airborne predators and safely isolate lower threat at once. Watch only knows actual reports.
 

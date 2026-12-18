@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Covering the disk ends the rise. Give the boat crews that advantage at once. A rescued pilot can help decide whether to reveal the route, even if the thieves get away.
+
+**If the party walks away.** Check sunlight on the disk before moving the water. Pilots can warn one another downstream. A thief who wants to sell anything still has to find a way off the wreck.
+
 ## The adventure
 
 **Quick routing:** This owner contains the original sun-disk arc. [City packet](packets/sarazir/city-packet.md) contains all thirteen mapped access points, expanded local cast/schemes, independent second grand adventure The Stone Harvest (SA-G2), additional independent quests, funding and source-backed vehicle/object/hazard packets. Use its section E for all revised reward terms and section F for mechanical candidates. No event is active merely because prepared.
@@ -128,6 +132,10 @@ Separate causes, not all gang subplots; each consequential encounter/offer needs
 
 ## Live routing
 
+## Further independent adventures
+
+[The Garden That Would Not Drink and The Astronomer’s Walk](packets/sarazir/support.md) are separate opportunities. Each can stand alone.
+
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/sarazir.md](sarazir.md) · blob `bda6c6db7299d477471a17af2f1fc05a2ca985a2`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/sarazir.md](sarazir.md) · blob `92cba2f5f7361a409258e431689824ec8464fef9`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

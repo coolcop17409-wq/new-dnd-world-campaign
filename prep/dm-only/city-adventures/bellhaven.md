@@ -6,6 +6,10 @@
 
 **Expanded owning support:** [Bellhaven playbook](support/bellhaven.md) fixes the previously provisional local encounter geometry, asset/crew choices, acoustic and tide rules, nine independent adventures, 26 location keys, 17 recurring people, eight actor schemes and ten prospective funding cards. Use that support for the selected scene's precise packet; it supersedes only the earlier provisional parameters, never accepted facts. All new profiles/financial starting assumptions are private unplayed design. Shared registry promotion requires Master Review coordination; no global scheme has acted. Read the compact route at its head, then only the needed section.
 
+**If the party gets ahead.** Give the pilots the safe landfall they earn by breaking the overlap between the bells. A ship that makes harbor brings witnesses who can tell their own story.
+
+**If the party walks away.** Nan needs a target, weather she can use and both signals. If word reaches the pilots first, they can guide the ship in. The salvage crew still has to decide whether to risk being seen.
+
 ## A city worth coming home to
 
 Bellhaven is the harbor seat of the Bellwether Coast, a halfling state on the northern shore of eastern Namarra facing the Avel Sea. Its historic Headland Bell gives the state its name. The Open Table Accord coordinates defense and trade among sovereign members; the Harbor Council Hall houses coastal government, not a government of all six states. No new founding date or religious dedication for the drowned chapel is established. Yondalla remains missing and her clergy receive spells.

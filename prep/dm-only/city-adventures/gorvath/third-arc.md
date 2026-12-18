@@ -2,6 +2,10 @@
 
 DM-only | third independent grand adventure | CITY-CHAT-REVIEW-20261210-001 owner extension, further improvement toward capital goal | [city life](city-life.md) · [encounters](encounters.md#r--last-muster) · [main](../gorvath.md). Private unplayed local situation, not a change to the chronology, cosmology or established divine prizes of the [Iron Dominion](../../../../world/politics/iron-dominion.md). No action, death, spell, arrest, reward or new actual relationship has happened. Keep it independent of Urshak, the Unsworn Forge and I6 Names Below.
 
+**If the party gets ahead.** Expose the voice behind the screen before the muster and let the veterans disperse. Leave the old song to the families who remember it differently.
+
+**If the party walks away.** The broker needs an audience willing to come to the undercroft. Veterans can compare verses in the street. A household that stays away gives the broker no pledge.
+
 ## Promise
 
 At the Bakers' Green, an old soldier teaches a child a marching song in which a name has been replaced. The child's neighbor sings the older version. Some goblinoid households remember Maglubiyet with devotion, others remember him as a conqueror whose defeat gave them a chance to escape older obligations, and others serve Gruumsh sincerely. These people share streets, ovens, service histories and families. They are not one political or religious faction.

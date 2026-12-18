@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** If the first opening reveals how the old refuge drained, let the crew protect the terraces before exploring the sleeping rooms. The discovery can matter even if the water stays out of use.
+
+**If the party walks away.** Ines can mark the seam and bring someone to see it. Keep the spring, stored rainwater and drainage separate when deciding what a later visitor finds.
+
 ## Promise, history and limits
 
 Lathander's death preceded Lastlight. The first shelter was made by mortal hands, soldiers, displaced families and former clergy without their former spellcasting. The official record does not fix every original refuge chamber or early construction project. **New private site design:** during the early Dawnrest settlement, builders used an older rocky slope beneath the western terraces for a series of dry sleeping rooms, rain cisterns, a modest natural freshwater spring and a downhill drainage conduit. They later sealed damaged sections as the city grew over them. The buried chambers show exactly how ordinary people made a home after a god died. They do not contain the god's corpse, establish his killer, imply resurrection, create endless water or confer ownership by possession of an artifact. No claim about pre-Convergence origin.
@@ -151,4 +155,4 @@ G1 developed (independent capital arc). G2 narrative/agency packet ready subject
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/dawnrest/wells.md) · blob `6640ee843d1829ef9e48ac92c7f496c83fd0d08f`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/dawnrest/wells.md) · blob `a8664fd067b2ef44f3517a62956d3f324359ef19`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

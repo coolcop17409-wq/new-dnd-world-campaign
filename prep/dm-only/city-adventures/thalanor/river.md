@@ -3,6 +3,10 @@
 
 [Main city owner](../thalanor.md) · [Living capital and actors](living-city.md) · [Independent portfolio](portfolio.md) · [Political canon](../../../../world/politics/elves-underdark.md) · [City atlas](../../../../content/city-maps/thalanor.json).
 
+**If the party gets ahead.** If the parties find a safe seasonal route and water for the roots, let them try it on the ground. The village and the elves can live with a working crossing while a larger claim remains open.
+
+**If the party walks away.** Trace where the water actually runs as the season changes. Farmers, travelers and the forest’s inhabitant each act on the stretch they can reach. A summons from the crown still needs to reach them.
+
 ## The promise and opening
 
 The Elderweald keeps its forest by giving different people rights to the same land at different times. A growing farming village wants more fertile ground; neighboring elves defend the old limit; travelers need their seasonal route; an intelligent inhabitant of the forest claims that neither household owns the water that feeds its roots. The crown can convene and defend, not erase those rights. All four positions are established in political canon. This adventure makes the dispute tangible inside the royal basin. It remains meaningful without the party's arrival, without the stag and without a secret connection to V's family.

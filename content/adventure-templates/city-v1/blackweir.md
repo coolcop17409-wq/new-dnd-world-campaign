@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** If the crew gets the eggs to the outer cove safely, let that settle the immediate danger. A diver might still want to know who opened the nursery, but nobody owes the quarry another descent.
+
+**If the party walks away.** Set departure against the real tide. Workers who hear the knocking can refuse to launch, and Thuzram has to reach the chock to meddle with it. A grounded hull leaves time for a different rescue.
+
 ## Campaign-scale structure
 
 The original ship-and-brood adventure remains the primary owner and can end early. For longer visits, the [private fieldbook](packets/blackweir/support.md) adds two distinct grand arcs: **The Weight of the Island** (material truth, the disputed works proposal, quarry and shore confrontation) and **The Coast That Cannot Be Bought** (a finite raiding band, local route defense and a layered sea-cave stronghold). Neither is a required sequel or secretly the same villain. Each has its own actors, causes, choices, access, costs, exits and durable endings. Together they support a long local campaign across trade, culture, physical exploration, magic and strategic conflict without opening the prison or manufacturing a dragon emergency.
@@ -183,4 +187,4 @@ Mahzadi and Satara's crews prepare separate craft pieces for a small local launc
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/blackweir.md](blackweir.md) · blob `0817c2ee269b3bc70350b6ce6f1693ffad215725`. 4 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/blackweir.md](blackweir.md) · blob `3ba0589a67810c4b04fc1fc0b15c48b8aedaadaf`. 4 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

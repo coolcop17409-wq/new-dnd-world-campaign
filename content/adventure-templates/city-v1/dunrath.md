@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Finding the cart before it reaches the blind lets the shepherd go home alive and speak for themself. Let the account reach either valley before blame hardens into a feud.
+
+**If the party walks away.** Jack needs hands, bait and a clear road. A herder who recognizes the cart can rally a search on their side of the boundary. Work out who carries the warning across.
+
 ## What is worth fighting for
 
 At Dunrath, people from valleys that govern themselves share a market, a stock road and a meeting hall. In the common hall a First Speaker can coordinate agreed defenses but cannot order every lordship to provide soldiers, money or stores. A stranger is welcomed through a household prepared to answer for them. Below the separate fortified residences, drovers, millers and delegates depend on one another.
@@ -174,4 +178,4 @@ At a real suitable market gathering, try a safe pack-and-haul contest at Turnwhe
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/dunrath.md](dunrath.md) · blob `47f0b438b24ce185f771ab2d98ab2d64e3dd5d0a`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/dunrath.md](dunrath.md) · blob `f42aebfcd3ee44ae21df80f7da48814b6f3e6586`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

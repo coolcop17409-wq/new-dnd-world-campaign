@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/allhaven.md",
-    "blob": "945d0b13e153f6b4ec205490abde108e0dd59797"
+    "blob": "7620c1265d9742fdfbaeeb8876fe5e3717b8eb6f"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/allhaven/city-packets.md",
-      "blob": "702052a925ccfceb6a1e08e1dc738a2e15984eeb",
+      "blob": "28294ad61131308f873e0c08b6bb75b0a22b0c6f",
       "role": "support"
     }
   ],

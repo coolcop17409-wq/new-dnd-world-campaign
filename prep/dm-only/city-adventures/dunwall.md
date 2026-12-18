@@ -4,6 +4,10 @@
 
 **Run at the table:** [Dunwall executable supplement](support/dunwall.md) provides exact A–D scene cards, vehicle/current procedure, complete compact 2014 creature profiles, seven independent situations and persistent local scheme routing. The main outline owns plot and actor motives; the supplement's fixed local candidate geometry, mechanics and independent-site details govern wherever a former generic preflight was underspecified. Use only actual party and accepted elapsed time.
 
+**If the party gets ahead.** Taking the tug out of service can stop the transfer. Count who has reached a landing by choice and who is still penned. An empty berth is good news only if the people are safe.
+
+**If the party walks away.** The gang must assemble boat, gear and crew at a workable departure. The ferriers can use a delay to reopen a civilian crossing if they have a sound boat and somewhere willing to take passengers.
+
 ## What this adventure is about
 
 Dunwall's bridge and river port once served a free city. Veyr obtained submission by promising to preserve the charter, then suspended the council. Soldiers now receive dispatches at Bridge Gate Court, while citizens still visit Old Charter Hall. Grain, people and occupation supplies share the same crossing. The Dunwall Parish Ring maintains local roads and ferries with limited autonomy; it cannot command the garrison. Resistance is scattered, not an organized army.
@@ -129,6 +133,18 @@ A riverside wedding turns into a contest of skill when the hired fiddler keeps t
 ### The future of the civilian crossing
 
 Once gear or safe passage is secured, the ferriers may choose to resume independent ordinary traffic without waiting for every criminal to be caught. If actual crew, boats, capacity, access and consent permit, Imogen may take a first ordinary load under her own terms. Waltram can arrange the freight he actually controls; Ruth may invite returning families to supper. The party may help defend the landing, organize a separate transport route, agree to protect vulnerable names, witness a public celebration or simply leave. If an armed surviving gang member tries to disrupt that particular traffic, resolve only an actually informed actor's feasible action, never spawn a new finale. A visible working crossing is an earned durable intermediate accomplishment even if one pen still needs help; do not force a political negotiation as a reward gate. If the party wishes to address the occupation itself, the separately prepared OR-DW-C bridge-engineer/quartermaster conflict supplies an independent political and tactical adventure with its own evidence, force and terms. Do not conflate the officer who reacts to a crime with the quartermaster or merge the budgets. Relationships provide a reason to care, not an obligation to accept another quest.
+
+## The price of a crossing
+
+At Old Charter Hall a porter pins a scrap of paper to the door with her thumb. “Read the first line aloud. Leave the rest under my hand.” It’s a receipt for a second toll collected from a family already cleared to cross. Three more families have receipts in the same hand. She wants the collectors exposed before anyone else pays twice.
+
+One of the parents wants the receipts kept quiet long enough to bargain for the return trip. His daughters are waiting on the far bank. He’ll trust a place on a boat and a ferrier’s word about the landing. A promise from a soldier who can’t open the gate means very little to him.
+
+Let each household decide what it will show. The party might bring a witness to Bridge Gate Court, help the porter publish the sums without the names, or find a ferrier willing to take the family across while the argument continues. Check the boat, the crew and the authority at both ends. No one here speaks for all of Dunwall.
+
+**If the party gets ahead.** A crossing secured independently frees the parent to speak or stay silent. If the receipts establish the abuse, let the porter make her case without demanding another victim.
+
+**If the party walks away.** The porter can read out her own receipt. The parent takes his to the next ferrier he trusts. Whoever hears the reading can act on what was said, with no access to the names still covered.
 
 ## 2014 mechanics and activation
 

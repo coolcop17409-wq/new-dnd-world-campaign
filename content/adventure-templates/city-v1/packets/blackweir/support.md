@@ -74,6 +74,10 @@ No real-world time progresses any of these. Check prerequisites, authority, info
 
 ## 3. Second grand arc — The Weight of the Island
 
+**If the party gets ahead.** If an independent sample exposes the substitution, let the builders refuse the load. They can protect workers immediately and argue the larger cost of diversion another day.
+
+**If the party walks away.** A supplier can try to pass off stock still in his yard. Once the flaw is known, crews can stop a demonstration. A rejected shipment leaves a real gap in the work schedule.
+
 A separate substantial campaign within the existing unresolved acid-diversion dispute; it can precede, follow or coexist with the eggs without requiring either quest. Blackweir cannot cheaply fund every public work. A noncustodial demonstration is proposed to compare replaceable stone and safe ordinary drainage before committing collective resources. Oshveth has supplied a costly weak substitute in place of the agreed sample because his better stock was committed elsewhere; he knows the flaw and hopes a superficially successful demonstration wins the contract. He intends to conceal a physical defect, not release Mordrath. This new unplayed plot is not evidence of an established bad project or conspiracy. The central political question is whether the island's burden will be carried honestly, safely and fairly. Stakes: lives in working harbor if ordinary design fails, household contributions, economic future, trust among four houses; no assumed immediate prison breach.
 
 **Opening:** At Samples Hall a block rings differently under Obruk's hammer; a sliver falls along an unusual seam. Alternatively at Stone Road Head Tirvoss sees a covered block being exchanged, or at the public-side trial yard Veshka finds a visible leak through a sample. A quarry worker asks the party to examine the actual source and/or stop hired men intimidating witnesses; Druzhek can offer a bounded introduction. No requirement to attend a committee. Other craftsmen can perform safe routine tests; outside help matters if armed coercion or an inaccessible unstable gallery defeats their ordinary capacity. The party may expose the switch at the outset; no additional stages manufactured afterward.
@@ -101,6 +105,10 @@ If Oshveth believes losing the award will expose him and still controls actual g
 **Timing:** only after an eligible proposal and actual material delivery. Draft before introduction: decide which sample is where, selected crew roster and current knowledge; authorize no real-world elapsed event. Oshveth moves only on received information and actual opportunity. If no help, compare actual ability of workers, inspectors, contractors and carriers to discover/stop fraud; time passes by accepted play only. News from Works Hall or surviving crews via actual communication, not telepathy. No relation to the broker's independent trade. Party can end early; no imposed extra contract to make it a book.
 
 ### Third grand arc — The Coast That Cannot Be Bought
+
+**If the party gets ahead.** A warning that gets the working boats off the raiders’ approach can save the fleet. Secure the local route and let Usketh take a sound boat home without requiring a distant pursuit.
+
+**If the party walks away.** Crews can change their sailing plans when a damaged boat reaches the quay. The raiders need another reachable target and enough survivors to risk the attack.
 
 **Promise and opening.** Usketh brings a damaged working boat to Hook Quay only if an actual raid or independent discovery has occurred. Broken rail, wet spear wounds and testimony show a dangerous foe; a departing crew can decline the risky run. Alternatively examine a recovered cut mooring or hear a firsthand report from someone who traveled here. No scripted deaths, no auto-arriving emergency while the party is elsewhere. Explain that this is a chance to protect local livelihoods and explore the contested outcrop, not a routine escort or search for missing persons. A complete victory can secure the local route without navigating any transcontinental course.
 
@@ -230,4 +238,4 @@ Entry: choose actual public pin and informed local actor from section 1. Check o
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/blackweir.md) · blob `a48e61bab2c2bd90333055b622ef2cb65f76062c`. 6 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/blackweir.md) · blob `e181a6526505ff0865829771eac60da839341060`. 6 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** Matching the broken halves and proving the heat path on a small test can settle the makers’ argument. Keep the dangerous gallery closed if its evidence is no longer needed.
+
+**If the party walks away.** The workshops can compare their pieces only if somebody brings them together. A crew that notices the failing lining can stop a test before heat reaches the benches.
+
 ## Fixed proposed truth, interests and actual scope
 
 In private unplayed local background, the original builders of a disused heat-testing gallery experimented with channels that carried ordinary warmth from an older small firing chamber to stone benches. The ceramic lining is worn; an old support shifted, and the unused gallery was shut rather than rebuilt. It is not a magical heat battery, a conduit from the current Royal Forge or an inexhaustible supply. A sealed side gallery has maker names, test blocks and an ordinary model of a slotted stone panel; a former hearth room has a mostly intact exchanger and dangerous hot-rock pocket. Exact age is open; no claim of pre-Convergence origin. Evidence supports a **small test bay** first, not guaranteed profit or an operational citywide system. Independent natural creatures have entered the warm cracked rock; there is no secret antagonist behind them.
@@ -48,4 +52,4 @@ Funding: see execution's separately modeled original contributors for this arc. 
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/embercrown/second-heart.md) · blob `f7e0b676171fe80de5ccd70f57529efdc2766d82`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/embercrown/second-heart.md) · blob `6576c9aec934869eb146f34b826dc79f2bd89d0d`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

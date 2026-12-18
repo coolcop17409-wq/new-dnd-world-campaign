@@ -2,6 +2,10 @@
 
 **DM only — OPEN DESIGN, unplayed.** CITY-CHAT-REVIEW-20261210-001. Preserve the original disk, crocodile, missing pilot, wreck, old channel and kingfisher. New motives, role IDs, interior keys and bounded environmental specifications are private editorial preparation, not accepted history, player knowledge or new public map pins. Resolve any later-discovered fixed evidence before introduction. [Review](reviews/sarazir.md) · [Living city / second grand adventure / tactical and reward packets](sarazir-city-packet.md) · [City map](../../../content/city-maps/sarazir.json) · [Regional lore](../../../world/politics/human-states.md) · [Geography](../../../world/politics/geography-seats.md).
 
+**If the party gets ahead.** Covering the disk ends the rise. Give the boat crews that advantage at once. A rescued pilot can help decide whether to reveal the route, even if the thieves get away.
+
+**If the party walks away.** Check sunlight on the disk before moving the water. Pilots can warn one another downstream. A thief who wants to sell anything still has to find a way off the wreck.
+
 ## The adventure
 
 **Quick routing:** This owner contains the original sun-disk arc. [City packet](sarazir-city-packet.md) contains all thirteen mapped access points, expanded local cast/schemes, independent second grand adventure The Stone Harvest (SA-G2), additional independent quests, funding and source-backed vehicle/object/hazard packets. Use its section E for all revised reward terms and section F for mechanical candidates. No event is active merely because prepared.

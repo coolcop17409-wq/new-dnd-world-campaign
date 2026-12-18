@@ -5,7 +5,7 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/veyrhold.md",
-    "blob": "330a7d238fe1152f7417156b11ff401e5dd26f21"
+    "blob": "477d38202ed1e79147bc3608aa533cc6a09b4aff"
   },
   "shared_dependencies": [
     {
@@ -25,7 +25,12 @@
     },
     {
       "path": "content/adventure-templates/city-v1/packets/veyrhold/second-grand-adventure.md",
-      "blob": "5678500176473b98a67925334046a13111d5966b",
+      "blob": "d463c884994a1753fe02462260b73860e0a069d7",
+      "role": "support"
+    },
+    {
+      "path": "content/adventure-templates/city-v1/packets/veyrhold/support.md",
+      "blob": "e38ef52853c9e643506689e1d6e2a438e643380a",
       "role": "support"
     }
   ],
@@ -76,6 +81,18 @@
     {
       "from": "content/adventure-templates/city-v1/packets/veyrhold/second-grand-adventure.md",
       "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/veyrhold/second-grand-adventure.md",
+      "kind": "provenance",
+      "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/veyrhold/support.md",
+      "target": "../../../README.md",
+      "kind": "external_reference",
+      "basis": "Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/veyrhold/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/veyrhold.md",
       "kind": "provenance",
       "basis": "Explicit original-source citation; retained as editorial evidence, not mutable campaign authority."
     },
@@ -150,6 +167,31 @@
     {
       "from": "content/adventure-templates/city-v1/packets/veyrhold/second-grand-adventure.md",
       "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/world/politics/veyr-regional-security.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/veyrhold/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/city-adventure-rubric.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/veyrhold/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-dm-procedures.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/veyrhold/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-estate-economy.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/veyrhold/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/campaign/continuity/rules-quest-design.md",
+      "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
+    },
+    {
+      "from": "content/adventure-templates/city-v1/packets/veyrhold/support.md",
+      "target": "https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/README.md#preparing-an-encounter-for-the-attending-party",
       "reason": "Operational role or reusable replacement must be reviewed; not silently classified as provenance."
     },
     {

@@ -6,6 +6,10 @@ DM ONLY · unplayed preparation · CITY-CHAT-REVIEW-20261210-001
 
 [City map](../../../content/city-maps/stormhold.json) · [Regional lore](../../../world/politics/dragonborn-vathrune.md) · [Regional arcs](../dm-orath-regional-arcs.md) · [Review](reviews/stormhold.md) · [Second grand adventure, independent portfolio, recurring cast and faction decisions](stormhold/expanded-city.md) · [Source-verified execution and funding packets](stormhold/harbor-packets.md)
 
+**If the party gets ahead.** If the party breaks the reflection before the boarding, keep the decks apart. The pilots may get the cutter clear while the party decides whether to pursue Mazhul.
+
+**If the party walks away.** Watch the surface between the hulls. Mazhul needs suitable water and a crew in position. Pilots who spot a signal can warn a vessel they can reach, even if the harbor never hears the whole story.
+
 ## The city and continuity boundary
 
 Stormhold is an independent dragonborn city-state on an island off southeastern Orath. A sheltered harbor below steep houses, narrow stairs, terraces and work yards is its lifeline. Pilots navigate actual water and communicate with cliff flags. The five-wick lamps remember liberation; kinship can be chosen, and the households do not act with one mind. The Thunder King, blue Great Wyrm Azrakan, is captive on the separate western crag of Outer Rock. His offer conditional on secrecy remains open in the owning political record; its purpose and terms are NOT supplied here. His prison is neither a power source for the horn nor a lair accessible through this adventure. Rockhead Gate is the public boundary, the bridge is the access, and no invented shortcut enters the prison. His freedom, allies and resources are his own interests. No bargain guarantees obedience.

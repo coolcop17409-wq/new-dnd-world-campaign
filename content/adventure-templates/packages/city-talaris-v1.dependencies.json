@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/talaris.md",
-    "blob": "0f2e34f346e549dc4a7003244c9e06b0eb7e177a"
+    "blob": "51e47dc52c8e61b4210bbe3c31c544dd4811285d"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/talaris/campaigns.md",
-      "blob": "7aa5d26b7606f09166e092d4f63a219a0f52ebc5",
+      "blob": "f42fc1593730be426db65505cf79c0681d82e10b",
       "role": "support"
     },
     {

@@ -2,6 +2,10 @@
 
 **DM only · CITY-CHAT-REVIEW-20261210-001 pass 2.** Second independent major story; new unplayed local design, not a sequel to flood, accepted quest, national treaty or surveyed hydrology. [City/funding](hearthmeet-city.md) · [Mechanics](hearthmeet-encounters.md).
 
+**If the party gets ahead.** Compare the gauge with the wheel in motion. If the diversion can be reversed safely, let the town see the flow return before anyone decides what to do about the lease.
+
+**If the party walks away.** Neris gains from the diversion only while the mill runs and buyers need the output. Talla can show the changing reading to people who reach the steps.
+
 ## Opening and responsible actors
 
 At an actual pre-growing-season shortage Talla Reed can show firsthand gauge change at First-Water Steps: town branch runs low while upstream wheel turns. Iona Sedge independently has real delayed grower load at Southbound Wagon Court. Either witness or direct inspection leads to physical works. No weather/report/incident assumed. Oathmark household representation, downstream relationship with Zafira and independent Southwatch freight make the water conflict local, not control of entire Serevan.

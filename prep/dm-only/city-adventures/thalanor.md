@@ -6,6 +6,10 @@
 
 [City map](../../../content/city-maps/thalanor.json) · [Elderweald lore](../../../world/politics/elves-underdark.md) · [Seat geography](../../../world/politics/geography-seats.md) · [Cast](../npcs/city-cast.csv) · [Review](reviews/thalanor.md) · [Other adventures](#other-adventures)
 
+**If the party gets ahead.** If the wound is healed on first contact, let that victory stand. Give the households time to decide who wants to come home. Count an hour inside as an hour outside.
+
+**If the party walks away.** Faelorn can follow only a trail he can find. If he learns what the stag shelters, give him a fresh decision. Resolve the wound over actual elapsed time and leave rescued households free to choose.
+
 ## Capital campaign routes (owner continuation, unplayed)
 
 Thalanor now supports two independent grand adventures rather than requiring the original stag incident to sustain the whole capital. The player may approach either, pursue independent work, establish a local life, or leave. These are alternative sources, not scheduled introductions.

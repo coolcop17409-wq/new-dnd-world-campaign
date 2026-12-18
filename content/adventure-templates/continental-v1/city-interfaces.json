@@ -13,7 +13,7 @@
       "city_template_id": "city-allhaven-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/allhaven.md",
-        "blob": "945d0b13e153f6b4ec205490abde108e0dd59797"
+        "blob": "7620c1265d9742fdfbaeeb8876fe5e3717b8eb6f"
       },
       "track_ids": [
         "OR-C01",
@@ -30,7 +30,7 @@
       "city_template_id": "city-ashcrown-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/ashcrown.md",
-        "blob": "2a475b3924e389b1dd5b8f939de630ab05b1714f"
+        "blob": "70c18bf0a7b303d0e928ae25641185fcf18d70ce"
       },
       "track_ids": [
         "GL-C01",
@@ -47,7 +47,7 @@
       "city_template_id": "city-bellhaven-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/bellhaven.md",
-        "blob": "4d7d00f8860dd8f62cbc8e337d10f0fb6e53b9fe"
+        "blob": "80869f2c17e2a99268c2a08bacd080a5fb1a45d4"
       },
       "track_ids": [
         "NA-C01"
@@ -63,7 +63,7 @@
       "city_template_id": "city-blackweir-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/blackweir.md",
-        "blob": "2acf13934d50c80381a4f3554f1052fc811d6b13"
+        "blob": "2d4d5f57b4febd1c43f72ba1e51fb35bdc75ec03"
       },
       "track_ids": [
         "GL-C01",
@@ -80,7 +80,7 @@
       "city_template_id": "city-caer-veylan-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/caer-veylan.md",
-        "blob": "ef59e5422e28f0845316941feacfe1a6a69eefa4"
+        "blob": "9fc675ab4f7a66ca72f1177d2232a617d6eaa5ba"
       },
       "track_ids": [
         "OR-C01",
@@ -97,7 +97,7 @@
       "city_template_id": "city-caereth-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/caereth.md",
-        "blob": "412ee30d85205861d4ecce638b67d2a4874a6668"
+        "blob": "1e717bf720795f03a1925fcd99f37ec7cfd59721"
       },
       "track_ids": [
         "OR-C01",
@@ -114,7 +114,7 @@
       "city_template_id": "city-dawnrest-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/dawnrest.md",
-        "blob": "9e6a2b8f3488a15f34174bca21f79eb9e041914f"
+        "blob": "5f755408d5da4c5b3ba293315dfaedd2cccc8a2d"
       },
       "track_ids": [
         "GL-C02",
@@ -131,7 +131,7 @@
       "city_template_id": "city-dunrath-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/dunrath.md",
-        "blob": "d9d27f5a2891006488121a30bfccc3308c7cf4b7"
+        "blob": "e1ef97e440ee2109ec09486a8fadc0ebf8a7727a"
       },
       "track_ids": [
         "OR-C01"
@@ -147,7 +147,7 @@
       "city_template_id": "city-dunwall-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/dunwall.md",
-        "blob": "34080a2a0114700d91681fafbd14cc2baae93753"
+        "blob": "59fd311c0222ac173997572087142f04fde66870"
       },
       "track_ids": [
         "OR-C01",
@@ -164,7 +164,7 @@
       "city_template_id": "city-embercrown-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/embercrown.md",
-        "blob": "1bde17698c5cfdc26f9235d9e09cfd625a1b82df"
+        "blob": "926758d9cc576558c269f0121dc2ffedfcc04984"
       },
       "track_ids": [
         "AR-C02",
@@ -181,7 +181,7 @@
       "city_template_id": "city-frostbound-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/frostbound.md",
-        "blob": "354ef070c9272cd75752ff1484f9496c12404fc1"
+        "blob": "fb5ad83da0279de1f16d64c10797131247f735a1"
       },
       "track_ids": [
         "GL-C01",
@@ -198,7 +198,7 @@
       "city_template_id": "city-gorvath-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/gorvath.md",
-        "blob": "a5bf1a5a935c006431621c9e55e16905927abe72"
+        "blob": "5ab3f7754ecad89ce4006ff96dd51620abb78159"
       },
       "track_ids": [
         "AR-C01",
@@ -216,7 +216,7 @@
       "city_template_id": "city-harrowdelve-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/harrowdelve.md",
-        "blob": "52d66babe1acc882325b316d5df2902bbb85faed"
+        "blob": "e12f7136a65a80db9f7b543023c8607ee1c83224"
       },
       "track_ids": [
         "AR-C01",
@@ -234,7 +234,7 @@
       "city_template_id": "city-hearthmeet-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/hearthmeet.md",
-        "blob": "c5bea36db5bbc97b624f5f4571aaec776573c119"
+        "blob": "773d674344a608947b62ed773c07dd1ce1ee3998"
       },
       "track_ids": [
         "AR-C01"
@@ -250,7 +250,7 @@
       "city_template_id": "city-hearthwick-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/hearthwick.md",
-        "blob": "ccaff2e8aba989a6e396f063399c2d5596797d26"
+        "blob": "702ef50367546588c1d52032b14bd7531f132f57"
       },
       "track_ids": [
         "NA-C02",
@@ -267,7 +267,7 @@
       "city_template_id": "city-ilarath-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/ilarath.md",
-        "blob": "a5df06b4e3e48c923faf706a94769896e283633d"
+        "blob": "f1fd290290f0ed763935cec7afb48f4fc29b1ad4"
       },
       "track_ids": [
         "OR-C03",
@@ -284,7 +284,7 @@
       "city_template_id": "city-kithring-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/kithring.md",
-        "blob": "53c9e2087a10556a4da86da0f5b5b24d786b1ba6"
+        "blob": "3575d6af57b28510facd16b53834c34e6feb12cf"
       },
       "track_ids": [
         "AR-C01",
@@ -301,7 +301,7 @@
       "city_template_id": "city-merovar-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/merovar.md",
-        "blob": "9fb133aa140933ab77db4991e11cc1b643847d5b"
+        "blob": "a1c7841dfa2f9e58ba2ce9bafe52dc3b4e4a3515"
       },
       "track_ids": [
         "GL-C02",
@@ -319,7 +319,7 @@
       "city_template_id": "city-orsaven-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/orsaven.md",
-        "blob": "417733d50ac1e9aa33460795b89a8a246dbda94d"
+        "blob": "90ceb05399445078d2675ddcd0c4bade9ae83eca"
       },
       "track_ids": [
         "OR-C01",
@@ -337,7 +337,7 @@
       "city_template_id": "city-prismhollow-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/prismhollow.md",
-        "blob": "43e80711f0eff023b31dcd74f6dfd26d0888487f"
+        "blob": "0ce9a5a511a38c06db2af0779bb1d23e8dde47a8"
       },
       "track_ids": [
         "NA-C02",
@@ -354,7 +354,7 @@
       "city_template_id": "city-sarazir-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/sarazir.md",
-        "blob": "82c95211a9f9fbdae13abd6147e3feb646f6afa0"
+        "blob": "79c0eb98b8db2a4bfb133af06ed00ba893142e25"
       },
       "track_ids": [
         "AR-C01",
@@ -371,7 +371,7 @@
       "city_template_id": "city-selwick-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/selwick.md",
-        "blob": "f619cb9ea3667892f56c7dc23681599e7f01e826"
+        "blob": "0151980917b9c8c5be9d7480155aee09d03b49ea"
       },
       "track_ids": [
         "NA-C01",
@@ -388,7 +388,7 @@
       "city_template_id": "city-sevenarches-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/sevenarches.md",
-        "blob": "2affc0751bafb104cd9f2350ae7e3f7d7ada545b"
+        "blob": "002bf91bf6aab47106f226aa0c46ab72e8a38e56"
       },
       "track_ids": [
         "NA-C02",
@@ -405,7 +405,7 @@
       "city_template_id": "city-southwatch-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/southwatch.md",
-        "blob": "56b554c748680277b3888a2f806659b7a313640d"
+        "blob": "0b9273fdfb0c0a1780afc30b931d55a00ee6dce7"
       },
       "track_ids": [
         "AR-C01",
@@ -422,7 +422,7 @@
       "city_template_id": "city-stillglade-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/stillglade.md",
-        "blob": "23c44558affee7f608e12d7b6f5d890701882432"
+        "blob": "c3634c4095518c201b7edbe0abcfea1ed2a39f24"
       },
       "track_ids": [
         "NA-C01",
@@ -439,7 +439,7 @@
       "city_template_id": "city-stormhold-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/stormhold.md",
-        "blob": "536a7b2660fd965d5ea7ee32f0b35dd0bb3cb30d"
+        "blob": "a3230f644daa72aa69b61b9bea9a37d26ace1064"
       },
       "track_ids": [
         "GL-C01",
@@ -456,7 +456,7 @@
       "city_template_id": "city-talaris-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/talaris.md",
-        "blob": "0f2e34f346e549dc4a7003244c9e06b0eb7e177a"
+        "blob": "51e47dc52c8e61b4210bbe3c31c544dd4811285d"
       },
       "track_ids": [
         "AR-C01",
@@ -474,7 +474,7 @@
       "city_template_id": "city-thalanor-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/thalanor.md",
-        "blob": "e92dfadb599d5f7afcf36f48aaf91d2b079fcc02"
+        "blob": "9badd638d45517d44b515f3e67ee0b116afc6f37"
       },
       "track_ids": [
         "NA-C01",
@@ -491,7 +491,7 @@
       "city_template_id": "city-thornveil-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/thornveil.md",
-        "blob": "8a8784964d377e6d546a186b2147bf04f51b90e7"
+        "blob": "0798740cf1d636dfa565bc8535aa1d17efb84b30"
       },
       "track_ids": [
         "GL-C01",
@@ -508,7 +508,7 @@
       "city_template_id": "city-vathrune-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/vathrune.md",
-        "blob": "56c6429cd24af0bf89be0d3493e81d6e1e24e688"
+        "blob": "367314f60b3f962fb192d3601d900ee65bc233c2"
       },
       "track_ids": [
         "GL-C01",
@@ -525,7 +525,7 @@
       "city_template_id": "city-veyport-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/veyport.md",
-        "blob": "e78212b5ddc90fefff9c5672a5f91d1bed427951"
+        "blob": "c5f26d4c27b5d3e19069d8f45f09056d572daf05"
       },
       "track_ids": [
         "AR-C01",
@@ -543,7 +543,7 @@
       "city_template_id": "city-veyrhold-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/veyrhold.md",
-        "blob": "330a7d238fe1152f7417156b11ff401e5dd26f21"
+        "blob": "477d38202ed1e79147bc3608aa533cc6a09b4aff"
       },
       "track_ids": [
         "OR-C01",
@@ -561,7 +561,7 @@
       "city_template_id": "city-vhalzareth-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/vhalzareth.md",
-        "blob": "db1352772c857151a80d768c4bd28c1fcc440eba"
+        "blob": "a64228e5a86c40ad1bdba752493760751eafc0a3"
       },
       "track_ids": [
         "NA-C01",
@@ -579,7 +579,7 @@
       "city_template_id": "city-waymeet-v1",
       "city_source": {
         "path": "content/adventure-templates/city-v1/waymeet.md",
-        "blob": "3eb03c0a87d11bf47e2382bafc47aa5c574e104b"
+        "blob": "8983ac3d732197ba54409406d5b2369924dc1d96"
       },
       "track_ids": [
         "NA-C01",

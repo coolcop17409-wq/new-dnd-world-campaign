@@ -4,6 +4,10 @@
 
 **Promise:** Bring the children back from the harpy's call and free the drowned voices sold to their households. A seemingly consoling performance has become a predatory business. Discover what the port owes its living and dead. Immediate safety, releasing the voices, ending the sale and possible restitution are separate attainable accomplishments. No required scene order; a clever early victory stands.
 
+**If the party gets ahead.** A warning that keeps the children from answering the call can settle the immediate danger. Families may still want the master shells recovered even after they surrender their own whistles.
+
+**If the party walks away.** Put the singer, listeners and ship where witnesses last saw them. A household can put its whistle away. Cantor needs a reachable audience for another sale and a berth from which to move his stock.
+
 ## A port worth coming home to
 
 Southwatch is Oathmark's sheltered Serean Sea port: headwater freight comes by wagon, moves through stores and skiffs, and can sail directly to Lastlight without relying on Zafira. Oathmark split from Zafira about 220 years ago after taxation and inadequate frontier protection. Its assemblies represent recognized households, including female-headed ones; tenants, apprentices and transient sailors do not automatically have independent seats. Merchant interests favor harbor spending; inland households need roads and frontier protection. Returning Banks celebrates receding floodwaters, reopening paths, remembrance and refuge. A local return supper welcomes Lastlight crews, whose own homeland values practical renewal and truthful remembrance. Lathander died before Lastlight was founded about 300 years ago; his clergy's former divine magic is not restored by this story.

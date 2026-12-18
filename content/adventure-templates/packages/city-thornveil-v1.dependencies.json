@@ -5,12 +5,12 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/thornveil.md",
-    "blob": "8a8784964d377e6d546a186b2147bf04f51b90e7"
+    "blob": "0798740cf1d636dfa565bc8535aa1d17efb84b30"
   },
   "shared_dependencies": [
     {
       "path": "content/adventure-templates/city-v1/packets/thornveil/field-guide.md",
-      "blob": "0fa4d8ae6e85a790d5c0978939cf36123f438127",
+      "blob": "555d442bbf5eb394ff94f3867d5462d8ef75d9a5",
       "role": "support"
     }
   ],

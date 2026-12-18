@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Seizing the blade can prevent the next cutting. Work from the actual owners of the detached shadows and let them choose what help they want. The ship can leave without a fight if its crew has a lawful way out.
+
+**If the party walks away.** The dealer must recover the knife and reach the lit slab to cut again. The escape party needs a ship and a living handler. Resolve those efforts separately as news travels from the cistern.
+
 ## The city before the trouble
 
 In southwestern Namarra, Thornveil's foothill water and maritime imports sustain orchards, households, workshops, and scholars. A visitor walking from the catchments past the cistern and down to Tidegate can see the water and cargo on which the city depends. It is a dragonborn custodial state, not a generic court: households form houses; memories of liberation, chosen kinship, witnessed commitments, and opposition to pledging people for debt coexist uneasily with the captivity of a former master. Five-wick lamps, alternating lines of song, patterned bowls, shaded gardens, and the Day of Open Gates belong to the shared Compact culture. Do not invent the festival date.
@@ -157,4 +161,4 @@ At the next actual Day of Open Gates or an ordinary rehearsal, Tamzura and Belki
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/thornveil.md](thornveil.md) · blob `82bd063605007b6fca625caff7ac27fbf48c7c4e`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/thornveil.md](thornveil.md) · blob `ec1df8754334105be115fb83ca20fff3c2e778c9`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

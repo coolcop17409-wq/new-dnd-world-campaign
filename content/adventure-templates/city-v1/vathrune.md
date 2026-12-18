@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Extinguishing the forged flame stops every guide where it stands. Let the families find their own people and account for the stolen offerings separately.
+
+**If the party walks away.** Custodians can close a gate when warned. Check whether the bearer still has a burning wick and a route to the guides. No distant command can move a guide once the flame is out.
+
 ## The city before the trouble
 
 Vathrune is the independent pilgrimage state on northern Namarra, not the sovereign capital of the five custodial states. Tiamat is buried here; five Great Wyrms killed her before the Convergence and were captured separately elsewhere. The five flames can mean liberation, mourning, unity or the price of custody; the center of the emblem is deliberately unlit. Tiamat's death ended her ordinary clergy's spells. No fragment, active divine patronage, prisoner or route into the grave is established by this adventure. The ordinary pilgrimage remains worthwhile whether or not the adventure happens.
@@ -159,4 +163,4 @@ The four original side concepts and two pass-one additions have been carried for
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/vathrune.md](vathrune.md) · blob `06c24d12e2caae67b06b3b0d526dcd70bbc9b035`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/vathrune.md](vathrune.md) · blob `3cfc6321bd2095c0367f514920b5cfcca36f0bb8`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

@@ -2,6 +2,10 @@
 
 **DM-only / unplayed editorial preparation.** CITY-CHAT-REVIEW-20261210-001. Capital-scale principal adventure: preserve the common crossings, discover what lies behind the eighth knock, and decide how Talveren's founding holds share the city they built. No quest accepted, event rolled, or time advanced. [City map](../../../content/city-maps/kithring.json) · [Regional lore](../../../world/politics/dwarves-accord.md) · [Review](reviews/kithring.md) · [Party preparation](README.md#preparing-an-encounter-for-the-attending-party).
 
+**If the party gets ahead.** Breaking the sevenfold rhythm can buy an immediate rescue window. Let the holds use it. A wedge that closes the seam gives them a reason to sound their hammers again.
+
+**If the party walks away.** Each hold can silence its own hammer on receipt of a warning. Check which crews still intend to strike together before another pull, and who can reach the exposed crossing in the lull.
+
 ## City campaign packet — owner-authorized follow-through
 
 This is the primary owner and first grand adventure. For a sustained visit, use the following scoped owners rather than bulk-reading unrelated prep:

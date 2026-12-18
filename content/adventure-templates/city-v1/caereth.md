@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** Cutting a saddle band before the call saves the person it marked. Let them stay home, join the search or tell the riders what they saw. A quiet funeral can be the whole victory.
+
+**If the party walks away.** Piers needs the horn and tied bands for another call. A family that learns how the bands work can guard its own people. Anyone already freed still needs a way out of the stands.
+
 ## Arrival
 
 Without a job, watch the cavalry turn a formation at a walk, visit Cloth Scales for a length of household cloth, or play counters with Godfrey behind Long Vigil Chapel. Crown Rock is an enclosed court district: visitors start at the outer receiving courtyard and appointments govern onward access.
@@ -184,6 +188,10 @@ No city waits for the party. Within actual hours, witnessed danger may stop a dr
 
 ## The Teeth of Crown Rock — independent major adventure
 
+**If the party gets ahead.** Let the hoist lever stop the load as soon as someone can work it. Clearing the yard saves those below even if the party chooses to isolate the seam instead of fighting through it.
+
+**If the party walks away.** Maud and Ivo can warn workers within earshot. A cleared yard gives the predators fewer targets. Check who can see the lower seam before sending help there.
+
 **Opening:** visible stone figure moves on hoist lintel while loaded support bangs; reachable Maud or Ivo calls for help. Another valid opening is Agnes showing fresh fallen fragments/real warning, or worker reporting a dangerous lower seam. No mandated commission. A first victory at hoist preserves tools, people and access; second objective eliminates actual nest/seam danger. Not another sequence of hostage rescues.
 
 | Key | Terrain and concrete situation | Choice, progress and alternative |
@@ -290,4 +298,4 @@ Original means, ownership and beneficiary rationale explicit, not invented large
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/caereth.md](caereth.md) · blob `7794b7840f1b4fe345d7d95f6ae39fb0c677344f`. 11 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/caereth.md](caereth.md) · blob `e126bdcae2613d0030fa80ba270d37b9d87be694`. 11 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

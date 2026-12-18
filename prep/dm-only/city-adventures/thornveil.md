@@ -2,6 +2,10 @@
 
 **DM only · unplayed preparation · CITY-CHAT-REVIEW-20261210-001 · owner continuation (80 minimum, 90 goal).** No scene, clock, payment, contact or roll has occurred by virtue of this revision. This is a situation network, not a sequence of mandatory chapters. The city-state's principal city merits the capital-scale standard; this owner is not certification of the entire city. [Atlas](../../../content/city-maps/thornveil.json) · [Political canon](../../../world/politics/dragonborn-vathrune.md#thornveil) · [Review](reviews/thornveil.md).
 
+**If the party gets ahead.** Seizing the blade can prevent the next cutting. Work from the actual owners of the detached shadows and let them choose what help they want. The ship can leave without a fight if its crew has a lawful way out.
+
+**If the party walks away.** The dealer must recover the knife and reach the lit slab to cut again. The escape party needs a ship and a living handler. Resolve those efforts separately as news travels from the cistern.
+
 ## The city before the trouble
 
 In southwestern Namarra, Thornveil's foothill water and maritime imports sustain orchards, households, workshops, and scholars. A visitor walking from the catchments past the cistern and down to Tidegate can see the water and cargo on which the city depends. It is a dragonborn custodial state, not a generic court: households form houses; memories of liberation, chosen kinship, witnessed commitments, and opposition to pledging people for debt coexist uneasily with the captivity of a former master. Five-wick lamps, alternating lines of song, patterned bowls, shaded gardens, and the Day of Open Gates belong to the shared Compact culture. Do not invent the festival date.

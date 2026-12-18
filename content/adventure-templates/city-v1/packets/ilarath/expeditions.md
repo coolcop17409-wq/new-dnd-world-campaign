@@ -4,6 +4,10 @@
 
 ## E01 — The Night Lens (craft rivalry, nocturnal infiltration and a real optical experiment)
 
+**If the party gets ahead.** If the maker secures the lens before the theft, let both buyers see it work under the same sky. A negotiated commission can be a complete victory.
+
+**If the party walks away.** The thief must get past the people actually watching the rack. A buyer who sees the split colors can make an offer, and the maker can wait for the other buyer.
+
 **Promise:** See a line of starlight split into colors at the Cascade Galleries. A commissioned lens is being contested between two legitimate buyers; a hired thief hopes to remove it before the public test. Recover or secure the actual lens, discover what the maker achieved, and choose which *consenting* commission can proceed. A lawful solution is not a lesser victory.
 
 **People and cause.** Virelai produced a demonstration lens for a particular commission, retaining title until its agreed delivery. Tiravelle seeks a public test before selecting her design; Phaedra wants to bid on an authentic work and has not authorized theft. A third-party opportunistic thief (one Spy or Bandit, not Saevrin or Ardos) learned the schedule from a public demonstration and wants to sell it to a distant buyer. The thief has a short rope, ordinary tools and an exit, no magic locator or unlimited accomplices. The object is a valuable **ordinary precision optical lens**, not an item that grants spell power. If no actual theft attempt, allow an enjoyable contest and lawful sale without danger.
@@ -23,6 +27,10 @@
 
 ## E02 — Teeth in the Water (elemental hunt and infrastructure)
 
+**If the party gets ahead.** If the workers isolate the old pool and restore a safe channel to the wheel, let the workshop reopen. The bound water can be left alone.
+
+**If the party walks away.** A worker who has seen the water move can close the approach. Follow the stoppage to the workshops it supplies. The creature stays with its own water.
+
 **Promise:** A polishing wheel stops on the same afternoon a line of water bends against its own flow. Find what lives in a disused settlement basin and restore one usable, safe working channel without destroying the wider water network. The strange water is local, not a plague, a national ward, or the regional imported conservatory organism.
 
 **Cause:** an old, distinct bounded ornamental pool houses a Water Weird. A recent lawful maintenance investigation uncovers its existing bound water when a separate cover is removed. It has become hostile to people reaching its pool, not under any NPC's command. Its actual motive is defense of bound habitat and drowning intruders. Virelai's workshop may depend on access to the separate wheel channel; Halenwe controls only available ordinary diversions, not all city water. Neither needs the party to turn a safe valve; if a safe existing bypass already solves access, let it do so.
@@ -37,6 +45,10 @@
 Clues: visible unusual movement in pool; actual earlier worker's firsthand wet encounter; old pool boundary drawing held at W3. Each independently identifies dangerous bounded area; none proves all water magically hostile. Approach from safe dry ledge, use pole/rope, use actual magic or isolate pool. A party seeking elimination can use attacks from real line/range if they can locate target; fully immersed Water Weird is **invisible**, not automatically hidden; identify location only from actual senses/last known movement. It cannot leave bound water alive, has swim movement, no dry-land pursuit. It has no arbitrary forced-drowning timer: actual Constrict grapple/restrained, 5-ft pull, depth, breath and escape under 2014 rules. It cannot constrict a second creature while maintaining first. See profile packet below. Do not invent a sudden flood on defeat. If a safe, obvious valve turn by qualified workers solves everything before a contract, this is a short incident, not a substantial paid adventure; let them do it. If paid terms were agreed for safe access, a genuine early isolation earns full reward, no demand to kill. If actual party lacks means, warn and leave/return with resources. 24 gp from Virelai if her own verified beneficial workshop and actual design liquidity apply. Independent staff may finish work absent the party.
 
 ## E03 — The Old Root Gallery (deep exploration and dangerous stone)
+
+**If the party gets ahead.** If the party identifies the fissure from the safe side, let Ferith mark an approach that avoids it. A survey can succeed with the predator still deep in the quarry.
+
+**If the party walks away.** Roots and old stone give the gardeners a reason to close a path. The predator hunts what enters its reach. Leave an unseen chamber unexplored until someone ventures in.
 
 **Promise:** Under the Archival Gardens an unused old quarry test gallery has roots reaching through layers of stone. Ferith wants a safe route and Rillane wants to compare living root growth to an old written record. A rare beautifully banded stone can be sampled only by permission. The gallery has an actual predator and several routes; the discovery is geological and cultural, not a compulsory ancestry revelation or lost divine power.
 
@@ -53,6 +65,10 @@ Clues: visible unusual movement in pool; actual earlier worker's firsthand wet e
 Essential information paths: Ferith's actual prior exterior observation of gallery; independent Rillane root record; direct physical reconnaissance of R2/R3. The deep route may offer better visibility and a valuable discovery, not essential. Candidate one Roper only for a party able to withstand multi-target restraint and bite, telegraph reach and danger through physical traces, inspect full source; weaker candidate one Mimic at R4 instead, with distinct object-form tell (a worn toolbox in unnatural position and actual disturbed remains); choose **before** any creature-specific clue and revise obvious clue appropriately. No false appearance automatic perception defeat: motionless indistinguishable by sight under printed trait, warning signs allow planning. Roper moves slowly, four tendrils + Reel + bite, actual reach, no forced immobility of characters outside reach. It can replace destroyed tendrils as printed; escape DC15, disadvantage on Str checks/saves while grappled by it, ally can cut tentacle. No invented mandatory test to map safe area. A strong party can genuinely clear the predator; weak party may draw from R3, use R5/return later, or bargain/abandon. 66 gp prospective from two independent beneficial sponsors (24+42). Clear danger, safe consented record/sample or agreed documented abandonment depending actual terms. Durable discovery, publication credit voluntary, no archaeological title or compulsory theft.
 
 ## E04 — The Roofs That Remember (aerial monster hunt)
+
+**If the party gets ahead.** Spotting the moving figure before work starts can clear the roofs in time. A lasting arrangement that keeps workers and predator apart solves the danger.
+
+**If the party walks away.** Residents can postpone exposed repairs. The gargoyle hunts from cover it can still reach. Follow who actually crosses the roofs and which repairs cannot wait.
 
 **Promise:** On a sunny terrace the shadow of a statue appears to move against the sun. Residents are afraid to maintain exposed roofs. Identify and stop a predatory creature attacking workers, or create a durable, agreed safe separation. No repeat visitor rescue, voice theft or contract monopoly.
 
@@ -101,6 +117,10 @@ A private household has requested an inspection of a neglected old garden's chan
 
 ## E11 — The Mountain Inside the Garden (substantial magical expedition)
 
+**If the party gets ahead.** If someone understands the speaking stone, let its account guide a safe approach to the gallery. Protect the garden first and let the carvings wait if the party prefers.
+
+**If the party walks away.** The resident can warn visitors who understand it. Teachers may close the paths they know are unsafe. Resolve danger below according to what the hostile presence can reach.
+
 **Promise:** During an actual ordinary visit to a secluded teaching garden, an apparently immovable boulder speaks in Terran and asks why the ground beneath the paths no longer sounds the same. Beneath the beds a carved gallery depicts the same valley in several centuries of changing workmanship. Discover its living stone resident and stop a real hostile elemental before it damages the limited gallery and path above. This is neither a national ward nor the cause of the voice exhibit, the old quarry predator, conservatory organism or freight crime.
 
 **Private cause.** A galeb duhr voluntarily chose an old unused local stone shelter years ago in this unplayed design; its exact age and settlement history are not recovered facts. It remembers the stonework it actually witnessed, not the party's past, the Convergence's secrets or royal history. It wants a quiet home and a safe passage for itself, is willing to exchange an account of local masonry for consented repair, and refuses to become somebody's collectible or indentured guardian. A separate Earth Elemental has entered through unworked rock while following a mineral seam; when approached it attacks and seeks to smash worked obstacles to claim the small gallery. No elemental can glide through worked masonry; Earth Glide through unworked nonmagical earth/stone does not disturb material. The hostile creature's actual Siege Monster attacks threaten only specific supports when it attacks them; no earthquake aura or arbitrary citywide collapse. For fragile party use a precommitted pair of Dust Mephits using the small lower gallery instead, naturally drawn to dusty abandoned stone; no late substitution. The galeb duhr's independent assistance is not guaranteed and dramatically changes action economy; never count it as automatic.
@@ -136,4 +156,4 @@ Verified [2014 MM at pinned mirror](https://github.com/5etools-mirror-3/5etools-
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/ilarath-expeditions.md) · blob `3dbfc2eabe22eeffdcaf7f7471cfbb517a7cc91c`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/ilarath-expeditions.md) · blob `f527992982d546a9a3ba6a62257bd810a408d258`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

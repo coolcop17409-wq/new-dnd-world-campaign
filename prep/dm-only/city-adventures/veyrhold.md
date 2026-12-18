@@ -122,6 +122,8 @@ Only if Wolz still has the means and sufficient willing/coerced attendance does 
 
 **If the party gets ahead.** Direct theft of the plate stops Wolz's control. Ending his detention and letting volunteers choose concludes the local objective. The horror need not be fought if safely stood down or contained. A real official may solve the whole problem when given sufficient evidence and means; that is an earned diplomatic ending, not a reason to insert more enemies. No compelled march, witness hearing, fight, or hearing sequel after closure.
 
+**If the party walks away.** Wolz needs the plate, recruits and an exercise he can still command. A cadet who reaches the stables can warn someone there. Let volunteers choose whether to return once coercion ends.
+
 ## Discovery network (do not hide obvious information behind checks)
 
 | Essential truth | Independent paths and what they prove | Failed/missing path |

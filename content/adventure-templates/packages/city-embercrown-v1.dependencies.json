@@ -5,7 +5,7 @@
   "status": "draft_dependency_review",
   "root": {
     "path": "content/adventure-templates/city-v1/embercrown.md",
-    "blob": "1bde17698c5cfdc26f9235d9e09cfd625a1b82df"
+    "blob": "926758d9cc576558c269f0121dc2ffedfcc04984"
   },
   "shared_dependencies": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "path": "content/adventure-templates/city-v1/packets/embercrown/second-heart.md",
-      "blob": "67f05fca0035edd0afa4b27c6079825ad6b6d37d",
+      "blob": "c0bec8770086ede8319f0e2cc65e352681874fe8",
       "role": "support"
     }
   ],

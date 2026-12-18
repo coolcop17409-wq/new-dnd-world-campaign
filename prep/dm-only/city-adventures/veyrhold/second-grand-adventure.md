@@ -2,6 +2,10 @@
 
 **VH-GRAND-02 · DM-only, unplayed preparation · CITY-CHAT-REVIEW-20261210-001 continuation.** [Primary city owner](../veyrhold.md) · [City life and cast](city-life.md) · [Mechanical and funding packets](mechanics-funding.md) · [Atlas](../../../../content/city-maps/veyrhold.json). This is a second independent capital campaign, not a sequel to Wolz, OR-VY-VH's petition hearing, the Western Program or a hidden answer about Bane. Open it only through a real compatible contact. No committed event, calendar date, contract, cash transfer, player knowledge or troop deployment is created by this file.
 
+**If the party gets ahead.** If Gisela secures the working drawings and shows how the trial lot was made, let the buyers judge her work directly. The backup pattern can remain a teaching piece.
+
+**If the party walks away.** Ernst can approach buyers who still need a contract. Gisela can keep the forge closed to him, at the cost of work she would have taken while the doors were open.
+
 ## Promise and underlying conflict
 
 Veyrhold's military and engineers share an ideal: a citizen's work should serve the Commonwealth and excellence should win recognition. Its arsenal and bridges depend on real civilian craft, river freight and reliable supplies. State officials can requisition materials and control strategic production, but they do not personally own every workshop. In this unplayed local case, a bridge-maintenance fitting and its interchangeable manufacturing pattern could let several civilian shops fulfill a real municipal order rather than depend on one supplier. It does not add a magical power to a divine fragment, make modern machinery, abolish directed production or establish a nationwide tender law.

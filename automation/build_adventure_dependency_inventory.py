@@ -39,8 +39,13 @@ def target_path(source: str, target: str) -> str | None:
     return posixpath.normpath(posixpath.join(posixpath.dirname(source), path)) if path else source
 
 
+def is_library_guide(path: str) -> bool:
+    # Some city fieldbooks use README.md as their actual adventure document.
+    return path.endswith('/README.md') and not path.startswith(LIB + '/city-v1/packets/')
+
+
 def is_shared_document(path: str) -> bool:
-    return (path.startswith(LIB + '/') or path == 'content/adventure-patterns.md') and path.endswith('.md') and not path.endswith('/README.md') and '/curation-report' not in path
+    return (path.startswith(LIB + '/') or path == 'content/adventure-patterns.md') and path.endswith('.md') and not is_library_guide(path) and '/curation-report' not in path
 
 
 def draft(root: Path, row: dict) -> dict:
@@ -70,7 +75,7 @@ def draft(root: Path, row: dict) -> dict:
                 # curated editions. Do not classify story clues called provenance.
                 if label.startswith('Pinned original') or line.startswith('Editorial provenance:'):
                     references.append({'from': path, 'target': target, 'kind': 'provenance', 'basis': 'Explicit original-source citation; retained as editorial evidence, not mutable campaign authority.'})
-                elif resolved and resolved.startswith(LIB + '/') and (resolved.endswith('/README.md') or '/curation-report' in resolved):
+                elif resolved and resolved.startswith(LIB + '/') and (is_library_guide(resolved) or '/curation-report' in resolved):
                     references.append({'from': path, 'target': target, 'kind': 'external_reference', 'basis': 'Library selection/navigation guidance; no scenario actor, mechanic or initial condition is imported.'})
                 elif resolved == path:
                     continue
@@ -78,7 +83,20 @@ def draft(root: Path, row: dict) -> dict:
                     pending.append(resolved)
                 else:
                     unresolved.append({'from': path, 'target': target, 'reason': 'Operational role or reusable replacement must be reviewed; not silently classified as provenance.'})
+    # Keep the app's local navigation alternative tied to the shared fieldbook.
+    navigation = {}
+    if row['id'] == 'city-harrowdelve-v1':
+        book = LIB + '/city-v1/packets/harrowdelve/independent.md'
+        if book not in seen:
+            raise ValueError('Missing shared Harrowdelve fieldbook')
+        text = (root / book).read_text(encoding='utf-8')
+        guide = re.search(r'^## Finding a bridge guide\n\n([^\n]+)', text, re.M)
+        if not guide:
+            raise ValueError('Missing independent bridge guide')
+        navigation['localSupport'] = guide[1]
+        sources.append({**pin(root, 'content/city-maps/harrowdelve.json'), 'role': 'geography'})
     return {
+        **navigation,
         'schema_version': 2,
         'template_id': row['id'],
         'version': '1.1.0',

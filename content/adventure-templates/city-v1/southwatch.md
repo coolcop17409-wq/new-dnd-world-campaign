@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** A warning that keeps the children from answering the call can settle the immediate danger. Families may still want the master shells recovered even after they surrender their own whistles.
+
+**If the party walks away.** Put the singer, listeners and ship where witnesses last saw them. A household can put its whistle away. Cantor needs a reachable audience for another sale and a berth from which to move his stock.
+
 ## A port worth coming home to
 
 Southwatch is Oathmark's sheltered Serean Sea port: headwater freight comes by wagon, moves through stores and skiffs, and can sail directly to Lastlight without relying on Zafira. Oathmark split from Zafira about 220 years ago after taxation and inadequate frontier protection. Its assemblies represent recognized households, including female-headed ones; tenants, apprentices and transient sailors do not automatically have independent seats. Merchant interests favor harbor spending; inland households need roads and frontier protection. Returning Banks celebrates receding floodwaters, reopening paths, remembrance and refuge. A local return supper welcomes Lastlight crews, whose own homeland values practical renewal and truthful remembrance. Lathander died before Lastlight was founded about 300 years ago; his clergy's former divine magic is not restored by this story.
@@ -134,4 +138,4 @@ G1 central substantial design scoped PASS; G2 narrative openings conditional act
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/southwatch.md](southwatch.md) · blob `8c123b158fa2e8fc6b033a76daf658e6f76a85d2`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/southwatch.md](southwatch.md) · blob `07faf29114071b82276bb01fc078f8e27249db20`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

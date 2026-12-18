@@ -6,6 +6,10 @@
 
 [Private city campaign fieldbook](support/blackweir.md) · [Atlas](../../../content/city-maps/blackweir.json) · [Houses and captive](../../../world/politics/dragonborn-vathrune.md#blackweir) · [Geography](../../../world/politics/geography-seats.md) · [Review](reviews/blackweir.md) · [Encounter preparation](README.md#preparing-an-encounter-for-the-attending-party)
 
+**If the party gets ahead.** If the crew gets the eggs to the outer cove safely, let that settle the immediate danger. A diver might still want to know who opened the nursery, but nobody owes the quarry another descent.
+
+**If the party walks away.** Set departure against the real tide. Workers who hear the knocking can refuse to launch, and Thuzram has to reach the chock to meddle with it. A grounded hull leaves time for a different rescue.
+
 ## Campaign-scale structure
 
 The original ship-and-brood adventure remains the primary owner and can end early. For longer visits, the [private fieldbook](support/blackweir.md) adds two distinct grand arcs: **The Weight of the Island** (material truth, the disputed works proposal, quarry and shore confrontation) and **The Coast That Cannot Be Bought** (a finite raiding band, local route defense and a layered sea-cave stronghold). Neither is a required sequel or secretly the same villain. Each has its own actors, causes, choices, access, costs, exits and durable endings. Together they support a long local campaign across trade, culture, physical exploration, magic and strategic conflict without opening the prison or manufacturing a dragon emergency.

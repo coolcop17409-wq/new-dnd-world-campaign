@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** If the crew stops the pour and gets the young clear, let the furnace go cold. The buyer may still have to answer for the collar, but the foundry can count lives saved before settling blame.
+
+**If the party walks away.** Griselda orders clearance when she sees the disturbance. The crew may find a way through on its own. The buyer has one freight booking and must decide what can actually be moved before it leaves.
+
 ## Read the city, not a mandatory adventure
 
 [City life and all 13 mapped anchors](packets/embercrown/city-life.md) · [Second independent grand adventure: The Mountain's Second Heart](packets/embercrown/second-heart.md) · [Independent portfolio I01–I15](packets/embercrown/independent-adventures.md) · [Source-checked encounter and funding fieldbook](packets/embercrown/execution.md). These are authoritative unplayed city-local extensions, not public atlas or actual outcomes. Use one relevant location/actor and encounter packet at a time. The buyer is Wenzel Brack and the bride is Milda Rohde (new private names for the existing unnamed roles; no actual introduction). The second arc is not a sequel or connected culprit. The city can continue if the party never visits either.
@@ -158,4 +162,4 @@ Non-quest recurring craft occasion, at a compatible showing rather than a fixed 
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/embercrown.md](embercrown.md) · blob `049db4b4940629323405290b669c4402eb3b3ee4`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/embercrown.md](embercrown.md) · blob `efa181f76bd874cecc7cd44a2546842b430c5bda`. 1 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.

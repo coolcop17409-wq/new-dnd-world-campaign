@@ -12,6 +12,10 @@ Sources: [city rubric](https://github.com/coolcop17409-wq/new-dnd-world-campaign
 
 ## SZ-SUP-01 · The Garden That Would Not Drink
 
+**If the party gets ahead.** Clear the silt and compare both marks against the same flow. If the gardeners can see where their water went, let them settle on a trial share at the gate.
+
+**If the party walks away.** A gardener can clear a reachable spur or move a gate within reach. Trace the water downstream before deciding which beds thrive or who comes looking for an explanation.
+
 **Promise:** investigate an irrigation reach where several productive interests cannot all get what they want, test a physical alternative and choose a fair practical arrangement without assuming the Crown's assent. Agricultural expertise, dangerous wet work and lasting relationships. Independent of the crocodile/disk/thieves and the Orchard Channel Beast.
 
 **Fixed private truth:** a proposed short local spur serving gardens has accumulated ordinary silt; an old lowered gate and mismatched measuring marks lead different users to estimate different water deliveries. A tenant wants enough water for food plots, a landowner wants established orchard trees to survive and a factor wants predictable measured flows. None secretly controls the Serevan. One household may benefit from the present arrangement without having caused the obstruction. Do not infer a national policy from a single reach.
@@ -30,6 +34,10 @@ Sources: [city rubric](https://github.com/coolcop17409-wq/new-dnd-world-campaign
 **Funding design:** proposed two original garden operators (different holdings), each personally receives 24 modest paid days ×1=24, household 16, dues/transport 4 =4 free. Each may offer up to 3 gp =6 for bounded measurements and documented usable adjustment, 2 initial measurements, 4 demonstrated result. This is limited inspection, not a citywide waterwork or hazardous contract. For actual skilled repair, affected landowner or authorized canal association needs separately verified net funds and terms. May reward consensual access to produce/trade introductions; no title, magical resource or automatic fee.
 
 ## SZ-SUP-02 · The Astronomer's Walk
+
+**If the party gets ahead.** If a pilot can reproduce the observation with the marked stick, let the first demonstration belong to that pilot and the students. The longer walk is still there for those who want the view.
+
+**If the party walks away.** The observers must wait for useful light and a safe path. A pilot can teach the first observation at the Steps even if nobody takes the party up to the marker.
 
 **Promise:** help establish a safe observation route and a new public educational demonstration of river navigation. Learn about light, shadows and real geography; expedition climax is a tested route and an extraordinary view, not a stolen artifact. Independent of the disk, royal wreck and shrine kingfisher.
 
@@ -54,4 +62,4 @@ Ordinary public and personal life at Long Shade, Court of Figs and Potters' Alle
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/sarazir.md) · blob `825efbadef0a6523af78ace8729e38752484446f`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/sarazir.md) · blob `4cbd5f6465e782ad591f58e1b97699c032412ad9`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

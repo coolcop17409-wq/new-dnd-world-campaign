@@ -2,6 +2,10 @@
 
 **DM-only, unplayed preparation · CITY-CHAT-REVIEW-20261210-001.** [Review](reviews/gorvath.md) · [City map](../../../content/city-maps/gorvath.json) · [Iron Dominion](../../../world/politics/iron-dominion.md) · [Geography and seats](../../../world/politics/geography-seats.md). No fictional event, offer, roll or resource change follows from this document. Reconcile later discovered accepted evidence before delivery.
 
+**If the party gets ahead.** An empty arena and a silenced lure can spoil the murder before a single event begins. Locate the living beast and let witnesses challenge the accusation against the river teams while the trail is fresh.
+
+**If the party walks away.** Urshak has to bring bait, drummers and the quarry into position for the same event. An athlete can withdraw or speak up. A cancelled appearance changes whom the plotters can actually reach.
+
 ## Start here — city adventure routing
 
 This is the primary owner for The Beast Under the War Games. For the other pieces of the same city preparation use [The Unsworn Forge](gorvath/second-arc.md), the second independent grand adventure; [The Last Muster of the Dead God](gorvath/third-arc.md), an independent religious and undead grand adventure; [eleven independent adventures](gorvath/independent.md); [city life, 14 district keys, recurring cast and eleven faction agendas](gorvath/city-life.md); and [source-checked encounter, hazard, magic and funding packets](gorvath/encounters.md). These supplements own their respective local design. The private keys and names are proposed unplayed details, not changes to the public atlas or actual campaign state. Master Review coordinates shared city register/cast/scheme routing. No sequel is mandatory, and no unrelated opportunity is secretly part of Urshak's scheme.

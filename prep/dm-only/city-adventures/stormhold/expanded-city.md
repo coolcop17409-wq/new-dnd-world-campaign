@@ -58,6 +58,10 @@ Companion opportunities are conditional upon actual attendance, initiative and i
 
 ## Second grand adventure — The Wall That Walks
 
+**If the party gets ahead.** If Nereth’s crew stops short of opening the pocket, leave the elemental undisturbed. A different way to support the houses may also let Kezra preserve the carving.
+
+**If the party walks away.** The crew can proceed only with access and labor. Check whether the work actually reaches the pocket before the stone moves. A warning may get residents clear first.
+
 **Promise:** Explore the underside of the town and save the houses built against its sea wall from a threat that moves through the very rock. An extraordinary creature and older workmanship put the city's memory of freedom in conflict with immediate safety. This is not a prison crisis or another pirate raid. The meaningful victory is a stable inhabited cliff and a real choice about the old carving, not filling in a repair form.
 
 ### Fixed local truth (unplayed design)

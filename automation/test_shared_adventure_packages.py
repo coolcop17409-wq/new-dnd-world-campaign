@@ -13,6 +13,56 @@ class SharedAdventurePackagesTest(unittest.TestCase):
         self.assertGreater(result["city_inventory_pins_verified"], 0)
         self.assertIn("No readiness", result["limits"])
 
+    def test_city_dm_notes(self):
+        library = ROOT / "content/adventure-templates/city-v1"
+        inventory = json.loads((library / "inventory.json").read_text(encoding="utf-8"))
+        # Each routed major needs a pair. Other chapters and optional scenes may add more.
+        required = {}
+        for route in inventory["delivery_route_crosswalk"]:
+            if route["scope"] == "major":
+                path = route["path"]
+                required[path] = required.get(path, 0) + 1
+        self.assertTrue(required)
+        early = "**If the party gets ahead.** "
+        away = "**If the party walks away.** "
+        for item in inventory["files"]:
+            with self.subTest(path=item["path"]):
+                def notes(path):
+                    lines = (ROOT / path).read_text(encoding="utf-8").splitlines()
+                    return [line for line in lines if line.startswith((early, away))]
+
+                shared = notes(item["path"])
+                self.assertEqual(shared, notes(item["source"]))
+                self.assertGreaterEqual(len(shared), 2 * required.pop(item["path"], 0))
+                for i, line in enumerate(shared):
+                    label = (early, away)[i % 2]
+                    self.assertTrue(line.startswith(label) and line[len(label):].strip())
+                self.assertEqual(len(shared) % 2, 0)
+        self.assertFalse(required)
+
+    def test_city_books_reachable_from_app_catalogue(self):
+        from automation.build_adventure_dependency_inventory import draft
+
+        base = ROOT / "content/adventure-templates"
+        catalogue = json.loads((base / "index.json").read_text(encoding="utf-8"))
+        inventory = json.loads((base / "city-v1/inventory.json").read_text(encoding="utf-8"))
+        books = {item["path"] for item in inventory["files"]}
+        reachable = set()
+        for row in catalogue["templates"]:
+            if row.get("scope") != "city":
+                continue
+            with self.subTest(city=row["id"]):
+                default = base / "packages" / (row["id"] + ".dependencies.json")
+                path = ROOT / row["package"] if "package" in row else default
+                package = json.loads(path.read_text(encoding="utf-8"))
+                self.assertEqual(package["template_id"], row["id"])
+                if package["status"] == "draft_dependency_review":
+                    self.assertEqual(package, draft(ROOT, row))
+                for item in [package["root"], *package["shared_dependencies"]]:
+                    self.assertNotIn("/companion-v1/", item["path"])
+                    reachable.add(item["path"])
+        self.assertFalse(books - reachable, sorted(books - reachable))
+
     def test_pin_mismatch_and_traversal(self):
         with tempfile.TemporaryDirectory() as d:
             root = Path(d)

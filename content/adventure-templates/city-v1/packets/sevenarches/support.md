@@ -12,6 +12,10 @@ Sources: [city rubric](https://github.com/coolcop17409-wq/new-dnd-world-campaign
 
 ## SA-SUP-01 · The Common Span
 
+**If the party gets ahead.** If a live trial clears freight and leaves passengers a safe landing, Gilbert and Bonnie can back the arrangement together. A second contest adds nothing unless somebody has a different boat or load to test.
+
+**If the party walks away.** Carriers with cargo to move can try a timetable of their own. Let the first missed berth or clean crossing shape what the neighboring crews are willing to try.
+
 **Promise:** earn a lasting practical voice in how a river league serves independent settlements by proving which traffic arrangement works in real conditions. Neither voting rights nor a private franchise can be bought by one successful check. A substantial civic adventure with an engineering trial and independent commercial rivalry.
 
 **Fixed private truth:** Gilbert Odwell wants a reliable shared freight timetable; Bonnie Throssel wants separate safe passenger landings. A proposed South Boat Cradle repair arrangement favors large barges because their owners can fund berth repairs. Small operators have workable alternate slots but no guaranteed facilities. There is no forged seal, hidden villain or magical sabotage. A powerful bridge sponsor may sincerely prefer a private schedule. Each owner controls only their vessel and participation; League delegates act only within their actual collective authority.
@@ -32,6 +36,10 @@ Sources: [city rubric](https://github.com/coolcop17409-wq/new-dnd-world-campaign
 **Payoff and funding:** a workable schedule can cut unnecessary waiting, create paid work for pilots and a practical reciprocal relationship with Bonnie or Gilbert. A limited independent capacity trial is a service, not a grant of office. Proposed two original boat operators: each personally earns 24 paid skilled days × 2 = 48 gp in a 30-day interval; household obligations 30, outstanding dues/transport 6, committed personal repair share 4, remaining 8 each. Voluntary test fee at most 6 each = 12 gp whole party, 4 for documented inspection and 8 after demonstrated feasible plan (cash from each consenting owner's own net receipts). Trial craft and crew separately provided only if confirmed, never charged to the party. A full construction or major protection contract needs different actual authorized funding. If they cannot pay, compare alternatives without an offer, or decline.
 
 ## SA-SUP-02 · The Stone That Holds the River
+
+**If the party gets ahead.** A careful reading of the grooves may settle how the sluice worked from dry ground. Let the surveyors mark a safe limit and leave the older stone in place.
+
+**If the party walks away.** At high water the exposed edge may vanish again. Preserve whatever measurements the landing crew actually took. Reopening the bypass takes people willing to work on it.
 
 **Promise:** make a genuine discovery beneath an old working landing, decide which historical remains can be protected and whether a useful flood bypass is worth rebuilding. A dangerous exploration, not another lost family or stolen artifact.
 
@@ -64,4 +72,4 @@ SA-SUP-01 and 02 supply distinct substantial play after or without the main adve
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/sevenarches.md) · blob `4e379c904de26b1cc834f9d6aabc0f1f69d3d4af`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/support/sevenarches.md) · blob `3543b68f17c8dfca51559219b0f4c15ec634dbdf`. 0 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

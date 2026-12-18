@@ -2,6 +2,10 @@
 
 **Shared city-v1 support · curated_support_draft.** Companion fieldbook for the city's principal shared definition, not an independent mandatory quest. All retained scenario facts, actor plans, map positions, budgets, and mechanics are prospective selections only in a compatible new instance. No earlier hero, prior recognition, gifts, paid contract, private knowledge or outcome is a starting condition. No previous review or G1/G2/G3 assessment transfers. Check the selected world era, local actors, scope, resources, actual access and rules before first clue. A reference to another preparation file is a design dependency, not an offer or authorization to import old history. Read the [shared creation rules](../../../README.md).
 
+**If the party gets ahead.** If the valley traffic gets through without paying, let the convoy arrive. Hrold must decide whether the road is still worth holding after his display of strength fails.
+
+**If the party walks away.** A scout needs a passable approach and a way back to Hrold. Raiders who miss a supply run may have stronger reasons to go home than to wait for another caravan.
+
 ## What is actually happening (private fixed proposed truth)
 
 Hrold Coldhand, one intelligent frost giant, has gathered a small contingent of independent mortal raiders with the intention of holding the ordinary valley approach through winter. A permanent source of grain, livestock and prestige is worth more to him than plundering one sledge. He has observed lower-valley traffic from exposed hills, not the restricted mountain prison; he knows neither its exact location nor Iskora's plans. He means to coerce vulnerable households into delivery of provisions, then hold a forward store from which to demand further tribute. He does not want to fight the whole city at its strongest. His lieutenant, an opportunistic mortal raider (role, not an established NPC), wants portable profit and a safe exit rather than a permanent war. Some hired scouts want wages, not civilian casualties; actual conduct governs opposition. Do not assign guilt to a race, the houses, all giants, or any traveler.
@@ -127,4 +131,4 @@ Potential pay: fieldbook FB-FUND-K/M finite 40-gp whole-party commission, reconn
 
 ## Editorial provenance
 
-[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/frostbound-winter-levy.md) · blob `50d48b454bc801a8478b3a6bcddfca6824dacd1e`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.
+[Pinned original support owner](https://github.com/coolcop17409-wq/new-dnd-world-campaign/blob/f3f23b129286644fb50556ce4bdd836899cb092f/prep/dm-only/city-adventures/frostbound-winter-levy.md) · blob `2d95a3ce2e321141baf3418b5d4ffb93bc52f715`. 1 source blocks/rows withheld; 0 unresolved original relative reference(s) marked for review. Shared source routing is not independent readiness certification. Omitted material requires explicit curation before use.

@@ -4,6 +4,10 @@
 
 **Scope:** curated source-preserving edition of the principal city adventure and the independent opportunities written in that owner. Some source-specific history/administrative blocks are withheld. Other linked city support books are editorial references, not imported mutable records or automatically eligible adventures. Do not use old readiness ratings as certification. All novel mechanics and source-dependent encounters retain their own G1/G2/G3 holds until checked. Read [shared creation rules](../README.md) before selecting.
 
+**If the party gets ahead.** If the party breaks the reflection before the boarding, keep the decks apart. The pilots may get the cutter clear while the party decides whether to pursue Mazhul.
+
+**If the party walks away.** Watch the surface between the hulls. Mazhul needs suitable water and a crew in position. Pilots who spot a signal can warn a vessel they can reach, even if the harbor never hears the whole story.
+
 ## The city and continuity boundary
 
 Stormhold is an independent dragonborn city-state on an island off southeastern Orath. A sheltered harbor below steep houses, narrow stairs, terraces and work yards is its lifeline. Pilots navigate actual water and communicate with cliff flags. The five-wick lamps remember liberation; kinship can be chosen, and the households do not act with one mind. The Thunder King, blue Great Wyrm Azrakan, is captive on the separate western crag of Outer Rock. His offer conditional on secrecy remains open in the owning political record; its purpose and terms are NOT supplied here. His prison is neither a power source for the horn nor a lair accessible through this adventure. Rockhead Gate is the public boundary, the bridge is the access, and no invented shortcut enters the prison. His freedom, allies and resources are his own interests. No bargain guarantees obedience.
@@ -157,4 +161,4 @@ G1: PASS at unplayed narrative-design scope for this main arc and the second gra
 
 ## Provenance and withheld scope
 
-Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/stormhold.md](stormhold.md) · blob `599a4adcf35efba4a3fb9c084be932061f445741`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
+Editorial source (immutable, not a starting-state input): [prep/dm-only/city-adventures/stormhold.md](stormhold.md) · blob `909ad05e84f95c88870f629ab72ae1d8d430b408`. 3 source blocks/rows withheld under the isolation policy. Re-curate omitted material explicitly if needed; do not restore previous campaign history. A shared source link is evidence only, not authorization to import external offers, NPC relationships, data tables or live state.
