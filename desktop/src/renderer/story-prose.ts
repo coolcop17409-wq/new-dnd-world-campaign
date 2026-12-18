@@ -1,85 +1,111 @@
-// Reading edition. Keep the original public guide and its save fingerprint intact.
-export const stories: Readonly<Record<number, {text:string, note:string}>> = {
+// The reading edition pairs each traditional tale with a public event or society.
+// Keep the original public guide and its save fingerprint intact.
+export const stories: Readonly<Record<number, {text:string, note:string, related:string}>> = {
   1: {
-    text:`The salt maker could tell how much water her son had brought home by the sound of his bucket on the step. A full bucket landed with a thump. Half a bucket sloshed.
+    text:`The salt maker needed one more pan of salt for market. She sent her son down to the beach for seawater and put another stick on the fire.
+
+From her place by the stove she could tell how much water he had brought by the sound of his bucket on the step. A full bucket landed with a thump. Half a bucket sloshed.
 
 That morning it rattled.
 
-Every day the boy walked past the same six houses to the beach. Every day she boiled the seawater down for salt. Today, rolling round the bottom of the bucket, was a single pine cone.
+“I went past all six houses,” he said. “Right to the end of the street.”
 
-“I went all the way,” he said.
+Rolling about in the bottom of the bucket was a pine cone.
 
 “Then where’s the sea?”
 
-“Come and see.”
+He took her by the hand and showed her.
 
-At the sixth house he took her hand. A path led from the last doorstep into a stand of pines so tall that she had to tip her head back to see where the branches began.
+At the last doorstep the sand gave way to a thick carpet of fallen needles. The salt maker walked into the trees. One of the pines had a swing hanging from a branch, its ropes worn deep into the bark.
 
-A little girl came out of the trees with a basket of mushrooms. She stopped so suddenly that a mushroom tumbled out.
+A girl came running along the path. She stopped at the sight of the houses. Then she ran back for her mother.
 
-“Do you live here?” the salt maker asked.
+It took the two families most of the morning to work out what each was trying to say. Years later, when the children had learned enough of each other’s language, the boy asked the girl what she had shouted to her mother that day.
 
-The girl nodded. She was counting the houses.
+“What you asked yours, I expect. Only you wanted to know where your beach had gone. I wanted to know where our pond had gone.”
 
-“Where did your street come from?”`,
-    note:'People on either side of a new boundary could remember living there all their lives. Historians count the day those worlds met as Year 0, the Convergence.'
+“And what did your mother say?”
+
+“She said to ask you. Where did your street come from?”`,
+    note:'At the Convergence, whole stretches of inhabited land from different worlds appeared beside one another. A street and a forest could both be centuries old and have been neighbors for less than a day. Historians use that day as Year 0.',
+    related:'The worlds meet'
   },
   2: {
-    text:`Bane was a god. He was also the king who had taken the houses of half the people on the palace steps.
+    text:`Bane was a god. He was also the king who had put the soldiers’ families out of their houses to make room for a new barracks.
 
-They watched him come up the hill on foot. Another god had wounded him in battle. He had one hand pressed to his side, and with the other he reached for the captain of his guard.
+For weeks the families had gathered at the palace gate to ask for their homes back. Each evening the guards had turned them away.
 
-“Arrest them.”
+One afternoon Bane came back from battle on foot, pressing a bloody cloak to his side. He stumbled on the steps. Two guards caught him.
 
-A soldier near the gate recognized his own father. The old man had put on the good coat he used to wear when he went to plead for the return of their house.
+A man in the crowd called out, “Now will you hear us?”
 
-The soldier went down the steps.
+Bane pointed to the man. “Arrest him. Arrest everyone with him.”
 
-His father held out his wrists.
+The youngest guard recognized his own father. The old man had worn his good coat again. It was getting shiny at the elbows.
 
-“Move over, Da,” the soldier said.
+The guard went down the steps. His father put out his wrists.
 
-The old man made room. A second soldier came down. Then a third.
+“Move over, Da.”
+
+The old man made room. Another guard came down to stand beside them. Then a third.
 
 Bane gave the order again.
 
-By then the people at the foot of the steps had begun to climb. The guards climbed with them. Together they killed Bane.`,
-    note:'Around Year 250, soldiers and civilians in Orath killed their divine ruler. Generals took charge of the government they had overthrown. The question of who won that day still shapes life in Veyr.'
+The guards holding him let go.
+
+The people began to climb the steps. The soldiers climbed with them. Together they killed Bane.
+
+Ask a schoolchild in Veyr who killed the god and you’ll hear about the soldiers. In the family that tells this story, they’ll show you the coat.`,
+    note:'Around Year 250 in Orath, another god wounded Bane so badly that he returned to his subjects for protection. Civilians and soldiers killed him together. The coat belongs to the story. The dispute over credit for the uprising is real. The commanders used their part in the victory to justify permanent military rule over the new Veyran Commonwealth.',
+    related:'The first mortal godslaying'
   },
   3: {
-    text:`The priest had just closed a deep cut in a woman’s leg. He turned to the next bed, where her son lay bleeding through his shirt. Halfway through the prayer, the light around his hands went out.
+    text:`They had taken the doors off the cupboards to make beds for the wounded. A boy lay on one across two stools. Beside him, his mother watched a priest of Lathander close the gash in her leg with a prayer.
 
-He began again. Across the room he heard another priest start the same prayer for the third time.
+“His turn,” she said. “Quickly.”
 
-“Can you still help him?” the woman asked.
+The priest bent over the boy. Halfway through the prayer the light around his hands went out.
+
+He began again. Across the room he could hear another priest repeating the same words.
+
+“Can you still help him?”
 
 “Yes. I’ll need your hands.”
 
-She swung her good leg over the edge of the bed.
+He showed her where to hold the boy’s shirt aside so he could see the wound. She held the lamp for him while he worked. When they ran short of linen she tore strips from her good underskirt.
 
-By the time someone came to tell them that Lathander had fallen, she knew where the clean linen was kept. By midnight she could find it in the dark.
+A messenger brought word from the battle. Lathander was dead.
 
-At dawn the boy was sitting up, asking for breakfast.
+The priest sat down very suddenly. For a long time the woman held the lamp. Then she asked him to show her how to change the dressing.
+
+At dawn her son was sitting up, asking for breakfast.
 
 “Hush,” she told him.
 
-The priest had fallen asleep in the chair beside him. He was still holding the boy’s hand.`,
-    note:'Lathander’s priests lost the spells he gave them when he died around Year 900. At his last sanctuary, the work of caring for one another continued. The island refuge became Lastlight.'
+The priest had fallen asleep with his head against the wall. The boy took the blanket off his feet and tucked it round the man’s knees.`,
+    note:'When Lathander, the god of dawn, died around Year 900, the priests who received their spells from him lost them. Survivors gathered at his last sanctuary off the coast of Namarra. The refuge grew into the island state of Lastlight, where residents still honor the god by offering food and shelter to newcomers.',
+    related:'The death of Lathander'
   },
   4: {
-    text:`On their first evening at the farm, a soldier’s daughter knelt on the kitchen bench to watch the rain. A loose board shifted under her hand. Behind it she found a wooden horse with four little red wheels.
+    text:`The kitchen window looked out over a pear tree, a well and a field of barley nearly ready to cut. Someone had scratched a row of little lines up the window frame.
+
+“A child about your height,” the soldier told his daughter.
+
+She stood against the frame to see. A loose board shifted under her heel. Behind it lay a wooden horse with four little red wheels.
 
 Her father had served ten years in the army. The emperor had given him the farm.
 
 “Did he give us this too?”
 
-She set the horse on the table. One wheel stuck. Her father took out his knife to mend it.
+Her father turned the horse over in his hands. A boy’s name was carved into its belly.
 
-A hundred miles away, in a rented room above a bakery, a boy lay awake listening to the bakers carry sacks of flour up the stairs.
+“I don’t know,” he said.
 
-“Can we go home tomorrow?”
+A hundred miles away, in a room above a bakery, a boy lay awake listening to the cart wheels on the street. At home he could tell when it was morning by the sound of the bucket going down the well.
 
-His mother shook her head. “The soldiers are still there.”
+“Can we go back for the harvest?” he asked.
+
+His mother shook her head. “Your uncle went to look. The soldiers are still there.”
 
 He thought for a while.
 
@@ -88,174 +114,220 @@ He thought for a while.
 His mother tucked the blanket round his feet.
 
 “They won’t find it there, will they?”`,
-    note:'The Iron Dominion rewards veterans with farms on conquered land. A single holding can represent ten years of service to one household and generations of lost work to another.'
+    note:'Between Years 1150 and 1170 the Iron Dominion settled large numbers of veterans on land its armies had taken in northern Arden. The government rewarded long service with farms. The families forced off those farms lost their homes and the crops they had planted. Grain from the new settlements helped feed the armies that conquered more land.',
+    related:'Farms on conquered land'
   },
   5: {
-    text:`When the last flour ran out, the mill was close enough for a little girl to see the white dust on the miller’s sleeves.
+    text:`That first winter the girl’s family had six sacks of wheat and enough flour for one more loaf.
 
-It was the wrong mill. Theirs had vanished a week ago, when the worlds joined. This one stood across a river with no bridge.
+The road to their mill had ended at a river ever since the worlds joined. Across the water stood a different mill. On a still morning the girl could hear its wheel turning.
 
-The miller came down to the bank carrying an axe.
+Her father carried a sack to the bank. He held up a handful of grain. The miller waved him over.
 
-Her father took his own axe from its hook. The girl left her breakfast to watch.
+Her father pointed at the ice drifting downstream. There was no bridge.
 
-The stranger felled a tree. He pointed to the stump, then to a tall tree on their bank.
+The miller disappeared into his shed and came back carrying an axe.
 
-“Oh,” said her father, and laughed. “Fetch my boots.”
+“I think we’ll be here a while,” her father said. “Fetch mine.”
 
-By dusk the men had laid two thick logs side by side across the water. Her father went over with a sack of grain. He came back with flour.
+The river narrowed a little way upstream. The miller cut down a pine that fell with its tip on their bank. Her father did the same from their side. By dusk the two men had laid two thick logs side by side across the water and tied a rope between two standing trees for a handrail.
 
-Behind him, taking the most careful steps the girl had ever seen, came the miller with a great pan of risen dough.
+Her father went over with the wheat. He came back with flour and a request he had some trouble explaining.
+
+The miller settled the matter by coming across himself. He carried a great pan of risen dough swaddled in a quilt. Behind him the roof of his bakehouse had fallen in under the snow.
 
 “He’d like to borrow our oven.”`,
-    note:'For much of the first decade, people worked out where the roads should go by finding someone on the other side who needed a crossing just as badly.'
+    note:'Historians call the first decade after the Convergence the Broken Roads. People had to find new ways to reach mills, markets and other services their own villages lacked. Where a crossing proved reliable, traders followed. Some of the new market towns began at places like this one.',
+    related:'The Broken Roads'
   },
   6: {
-    text:`On his first morning ashore, a sailor pointed at an onion. The woman behind the stall held up three fingers. He paid three copper coins.
+    text:`On his first morning ashore a sailor pointed at an onion. The woman behind the stall held up three fingers. He paid three copper coins.
 
-On the second morning he saw a girl buy an onion twice the size of his. She paid one coin.
+The girl behind him bought an onion twice the size of his. He caught up with her on the quay.
 
-He followed her down the quay. Between them they knew six words of the same language. By the time they reached the end of the pier she had agreed to teach him a seventh.
+“How much?” he asked in Common. Those were the only two words he knew.
 
-They spent the afternoon on a whole sentence.
+She held up one coin.
 
-On the third morning he returned to the stall.
+He showed her his onion and held up three fingers. She laughed so hard she had to put down her basket.
 
-“How much for an onion?”
+He carried it home for her. On the way she taught him to say, “Too much.” They practiced on a loaf of bread, a pair of boots and a very fine horse whose owner took offense.
+
+The next morning he went back to the onion stall.
+
+“How much?”
 
 “Three coppers.”
 
-He took a breath. “Then how come my friend got a bigger one for a single copper yesterday?”
+“Too much.”
 
-The woman looked past him. A pair of eyes disappeared behind a stack of baskets.
+“Two, then.”
 
-“One copper,” she said. “And tell my granddaughter to stop teaching my customers.”`,
-    note:'Common began as a widely spoken human language. At the docks it picked up words, accents and a fine assortment of ways to object to a price.'
+He held up one finger. From behind a stack of baskets came a few more words of Common in a familiar whisper.
+
+“And a bigger one,” he repeated carefully.
+
+The woman looked past him.
+
+“One copper,” she said, picking out the biggest onion on the stall. “And tell my granddaughter to stop teaching my customers.”`,
+    note:'Common was already widely spoken among the humans of the original world. As regular sea voyages resumed between Years 120 and 220, sailors carried it to ports across all three continents. Merchants and customers learned enough to trade, added words from home and passed the language on to the next ship’s crew.',
+    related:'The reopening of the sea routes'
   },
   7: {
-    text:`Two royal messengers arrived at a mountain inn on the same morning. Each had a letter inviting the same seven mountain towns to accept the protection of his king.
+    text:`A messenger from Aundar reached the mountain inn at noon. He found a messenger from Kheldorn drying his socks at the fire.
 
-The innkeeper had laid the long table for a meeting. Every chair was empty.
+Each carried a letter for the same seven mountain towns. Each letter offered the protection of a crown in exchange for the right to collect tolls on the high road.
 
-“Where are the delegates?”
+“We paid to build that road,” said the first messenger.
 
-“In the hall across the way. They’ve just chosen our first ruler.”
+“So did we,” said the second.
 
-The messengers looked at one another. Each still held a letter with its seal unbroken.
+“And we kept it open last winter,” said the innkeeper. “You’re sitting on the shovel I used.”
 
-“Which king did they choose?”
+The messenger moved the shovel.
+
+Across the road, the doors of the meeting hall swung open. A crowd spilled out into the snow. Someone put a little girl on his shoulders to see.
+
+“What have they decided?” the first messenger called.
+
+A woman in a leather apron came over. “We’ve chosen a ruler.”
+
+The messengers looked at one another. Both letters still had their seals on.
+
+“Which of our two sovereigns did they choose?”
 
 “They chose one of us.”
 
-From across the street came the ringing of a hammer on hot metal.
+The woman took a ring of keys from the innkeeper and hurried off to the forge.
 
-The innkeeper drew two cups of beer. For a while the three of them listened to the smith at work.
-
-“What’s he making?” one messenger asked at last.
+“What’s your smith making in such a hurry?”
 
 “A third crown.”`,
-    note:'The high road owed its beginnings to Aundar and Kheldorn. Between Years 300 and 400, seven holds along it formed Talveren. A council of founding clans and an elected high ruler govern there.'
+    note:'Aundar and Kheldorn paid for shelters and markets on the mountain road in Arden. Settlers from both dwarven kingdoms built seven fortified communities, or holds, along it. Between Years 300 and 400 the holds united as Talveren. The third crown in the tale stands for an independent government in which an elected high ruler shares power with the founding clans.',
+    related:'The Union of Seven Holds'
   },
   8: {
     text:`“Keep the chair by the door empty,” the cook told the boy.
 
-He had set every place in the village hall himself. His mother was down in the coal mine with the rescue crew, and the cook had put him in charge of supper.
+His mother was down in the mine with the rescue crew. He had been given the job of seating everyone for the meal when they came back.
 
-Five people asked for the chair. He found them seats farther in.
+Five people asked for the chair. He found them places farther in.
 
-The sixth was the captain of the rescue crew.
+The sixth was the rescue captain. She had come ahead to fetch two strong people and a blanket. By the time she got back to the hall she could barely stand herself.
 
 “Orders,” the boy explained.
 
-The captain took a seat farther in.
+He pulled up another chair for her.
 
-When the boy’s mother came through the door, coal dust lay so thick on her face that he saw her smile before he recognized her.
+Through the open door he could hear his mother counting. “One, two, up. One, two, up.” He knew every step from the mine to the hall. He counted the last four with her.
 
-“He’s on his way up,” she told them.
-
-Two men helped the missing miner through the door. His knees buckled just as the boy slid the chair behind him.
+His mother and a neighbor helped the missing miner through the door. Both the man’s hands were bandaged. His knees gave way just as the boy slid the chair behind him.
 
 “Thank you,” the miner said when he had his breath. “I don’t think I’d have made it to the next one.”
 
-The boy brought him the first bowl of soup.`,
-    note:'In Kheldorn, neighbors train for rescues. A return meal gives the whole community a part in bringing someone safely home.'
+The boy went for soup. Halfway back he remembered the bandages.
+
+He found a cup with two handles and a stool for himself.`,
+    note:'Kheldorn is a kingdom of shield dwarves in the mountains of Arden. Its fortified settlements depend on farms and mines beyond their walls. Neighbors train for rescues together. At a return meal the people who stayed behind feed the crews and care for the people they brought home.',
+    related:'The mountain kingdoms'
   },
   9: {
-    text:`In the days after Bane fell, a teacher wrote a question on the board.
+    text:`In the days after the people of Veyr overthrew their god and king, a teacher wrote a question on the board.
 
 “Who does this country belong to?”
 
 “To us!” the children shouted.
 
-Centuries later, in the same town, a girl brought the question home in her schoolbook. She had copied it in a beautiful, even hand.
+Centuries later a girl in a province the army had conquered brought the same question home in her schoolbook. She had copied it in Primordial, the language of the Commonwealth’s schools.
 
-“Read it to me,” her mother said.
+Her mother was waiting at the kitchen table with a notice from the army. They had been saving three sacks of wheat for spring planting. She needed to know how many the soldiers were coming for.
 
-The girl read it in Primordial, the language the army required at school.
+“Two,” the girl told her. “On Friday.”
 
-Her mother ran a finger along the careful rows of letters. “And in the words we use here?”
+“Does it say where I can go to ask them to leave us one more?”
 
-“Who does this country belong to?”
+The girl read the notice twice. She shook her head.
 
-“What did you tell them?”
+Her mother folded it and put it away. “Now let’s hear what you learned today.”
+
+The girl translated the question in her schoolbook into the language they spoke at home.
+
+“And what did you tell them?”
 
 “To us.”
 
-The girl waited while her mother traced the last word a second time.
+Her mother ran a finger under the last word.
 
 “I hope that still includes me.”`,
-    note:'Veyr celebrates the overthrow of Bane as a victory for its people. The Commonwealth conducts education, law and government in Primordial. A child can become a household’s interpreter long before reaching adulthood.'
+    note:'The founders of the Veyran Commonwealth said the country belonged to its citizens. The army retained control of the government and conquered new provinces. Many people there became subjects with fewer rights than citizens, especially when the army took supplies. Learning Primordial helps the girl read an order. Her family’s legal status determines what they can do about it.',
+    related:'The Veyran Commonwealth'
   },
   10: {
     text:`“Can you take a crown off a coat?”
 
-The tailor put down her shears. A small crown in gold thread lay over the heart of a fine old winter coat.
+The tailor turned the heavy winter coat to the light. A little crown in gold thread lay over the heart.
 
-“My father’s,” the man explained. “I’m going across the border to see my brother. Last time the guards spent so long asking which king I served that I missed the last cart to his village.”
+“My father’s,” the man said. “He carried letters for the royal court. We all lived in Ossent then.”
+
+He was going across the border to Crownsunder for his brother’s birthday. The last time he had worn the coat, the guards had spent so long asking which ruler he served that he had missed the only cart to his brother’s village.
 
 “Come back at four.”
 
-She had the gold wound neatly on a card when he returned. He put on the coat and looked in the glass.
+The tailor spent the afternoon easing the gold thread out, stitch by stitch. When he came back she had it wound neatly on a card.
 
-Over the years the blue wool had faded to gray. Every scrap of it, except the cloth the gold thread had covered.
+He put on the coat and looked in the glass.
+
+Over the years the blue wool had faded to gray. Only the cloth beneath the embroidery had kept its color.
 
 There, over his heart, was a perfect blue crown.
 
 The tailor met his eye in the glass.
 
 “How much,” he asked, “to put a pocket right there?”`,
-    note:'The succession dispute that divided Ossent and Crownsunder around Year 1120 left family homes, inheritances and loyalties on both sides of a guarded border.'
+    note:'Around Year 1120 the royal council of Ossent accepted a disputed will and crowned the late monarch’s younger brother. Supporters of the monarch’s granddaughter fought to put her on the throne. The war divided the kingdom. Her descendants rule Crownsunder today. The border runs through a region where many families still have relatives on both sides.',
+    related:'How Ossent split in two'
   },
   11: {
-    text:`The sailor knew exactly what was in the chest bobbing beside her boat. She had spent half the morning packing the merchant’s silk into it.
+    text:`The ferry had struck a reef just beyond the breakwater. A sailor from the harbor crew rowed out through a tangle of broken planks. She recognized the chest of silk in the water. She had helped the merchant load it that morning.
 
-She had a hook under the handle when she heard somebody call for help.
+She got a hook under the handle just as she heard a man calling from the other side of the wreck.
 
 She let the chest go.
 
-By the time she pulled the man over the gunwale, there was nothing in sight but broken planks.
+By the time she pulled the man aboard and got him breathing easily, the tide had carried the chest out to sea.
 
 Two days later the merchant found her on the quay eating a warm apple pie.
 
-“That silk was worth more than you earn in a year. What did you get for saving that fellow?”
+“You did right,” he said, sitting down beside her. “I wish you’d had a bigger boat.”
 
-“Free breakfast,” she said through a mouthful of pie. “For the rest of my life.”
+“So do I.”
+
+He watched her finish the pie. “Did you get anything for saving that fellow?”
+
+“Free breakfast,” she said. “For the rest of my life.”
 
 “Mine!” a voice called from the bakery.
 
 The man she had hauled from the water leaned out of the window.
 
 “For the rest of mine. If you outlive me, you’ll have to make your own.”`,
-    note:'The first harbor agreements made room for the rescue of strangers. In ports of Talassar and the Charter Coast, a sailor who can save a life is expected to let the cargo go.'
+    note:'The first Harbor Compacts were local agreements about what visiting crews could expect in a foreign port, including help in a wreck. Centuries later, when ports broke away from Talassar to form the Charter Coast, they kept a maritime custom both sides valued. A sailor who can reasonably save someone in danger should do so before trying to recover cargo.',
+    related:'The Harbor Compacts'
   },
   12: {
-    text:`A carpenter took his young daughter next door to see the empty shop. The elf who owned it threw open the shutters. Dust rose in long bars of sunlight.
+    text:`A human carpenter took his young daughter next door to see the empty shop. The elf who owned it opened the shutters. Dust rose in long bars of sunlight.
 
-“I’d put the lathe by that window,” he said. “We’d make tables and chairs. I’ll teach her the trade, and one day she’ll take over.”
+“I’d put the lathe by that window,” the carpenter said. “We’d make tables and chairs. I’ll teach her the trade, and one day she’ll take over.”
 
-The elf rubbed a thumb across the old workbench.
+The elf rubbed a thumb across the old workbench. “My sister made this the year we moved here.”
 
-“Let’s try a short lease first. Say, thirty years? Then you and I can talk about the future.”
+“My grandfather used to watch her work,” he said.
+
+“Did he? A little boy with a red cap?”
+
+The carpenter smiled. His grandfather still wore a red cap.
+
+“Let’s try a short lease first,” she said. “Say, thirty years? Then you and I can talk about the future.”
 
 The girl was standing on tiptoe to see over the bench.
 
@@ -264,14 +336,17 @@ The girl was standing on tiptoe to see over the bench.
 The elf considered this. She fetched a stool and held it steady while the child climbed up.
 
 “Tell me,” she said, when their eyes were level. “What would you like to make?”`,
-    note:'Elves can live for centuries. A trial period that seems cautious to an elven landlord can occupy most of a human craftsperson’s working life.'
+    note:'An elf can live for about 750 years. In the high elven kingdom of Ilvaran, the court has spent decades debating whether to let families of several peoples settle in a border district. Some elves still remember the homes their families left there. A human family seeking permission to settle can raise a generation of children while it waits for a decision.',
+    related:'The elven courts'
   },
   13: {
-    text:`The storeroom was dark. The stair was dark. The young man carrying three rolls of cloth could see the chip in the seventh step, a sleeping cat on the twelfth and every whisker on its face.
+    text:`Three rolls of matching red cloth for the flags of a great house. It was the first order the young drow had been trusted to fill on his own.
 
-He climbed all the way to the tailor’s door without waking it.
+The storeroom was dark. The stair was dark. He could see the chip in the seventh step, the cat asleep on the twelfth and every whisker on its face.
 
-“Three rolls of the same red,” he said proudly.
+He stepped over the cat without waking it and laid the rolls before the tailor.
+
+“Three of the same red,” he said proudly.
 
 “Did you take a lamp downstairs?”
 
@@ -279,17 +354,30 @@ He climbed all the way to the tailor’s door without waking it.
 
 “So can I.”
 
-She struck a light.
+She lit the lamp.
 
 One roll was the red of ripe cherries. One was the deep red of wine. The third was bright pink.
+
+“But they were all on the shelf marked red.”
+
+“I know,” said the tailor. “Your brother sorted that shelf yesterday.”
 
 He looked down the long stair. The cat had stretched out across two steps.
 
 “May I borrow the lamp?”`,
-    note:'Darkvision lets many people in the Underdark pick out shapes in darkness. Color usually disappears into shades of gray. Even in a city full of people who can see in the dark, a cloth merchant needs good lamps.'
+    note:'The drow are elves who live in the Underdark, a network of caverns beneath the surface. In their city of Vhalzareth, powerful families called houses use colored textiles and flags to identify themselves. Drow can see shapes in darkness, but everything appears in shades of gray. A lamp lets a tailor or a lookout tell one house’s colors from another’s.',
+    related:'The Underdark'
   },
   14: {
-    text:`After two days on foot, the young woman reached Latch. A cook found her a seat near the fire and set a bowl of soup between her hands.
+    text:`On the second evening of her flight the young woman reached Latch. She stopped outside the old fortress until she could make out the voices from the kitchen. Someone was complaining about onions. Someone else was laughing.
+
+She went in.
+
+“Can they come here and take me back?”
+
+The cook set down her ladle. “If you want to live here, you can stay. Nobody in this town will let them claim you.”
+
+She found the young woman a seat near the fire and set a bowl of soup between her hands.
 
 “What shall I call you?”
 
@@ -297,7 +385,7 @@ He looked down the long stair. The cat had stretched out across two steps.
 
 “Do you like it?”
 
-The young woman looked up. Nobody had ever asked her that.
+Nobody had ever asked her that.
 
 The cook went on serving supper. By the time she came back for the bowl, the young woman had remembered a voice she used to hear singing in the mornings.
 
@@ -308,6 +396,7 @@ The cook picked up the bowl. “Still hungry, Lani?”
 For a moment she simply sat with the sound of it.
 
 “Yes,” she said. “And would you say my name again?”`,
-    note:'People escaping slavery can make a home at Latch. The town refuses to hand a resident over to anyone claiming to own them.'
+    note:'In the Underdark, both Vhalzareth and Durnak Hold practice slavery. Goblins, kobolds, quaggoths and other peoples built Latch around an old supply fortress at a caravan junction. The town refuses to recognize anyone’s claim to own a resident. That is why the young woman risked the journey there.',
+    related:'The Underdark'
   }
 };

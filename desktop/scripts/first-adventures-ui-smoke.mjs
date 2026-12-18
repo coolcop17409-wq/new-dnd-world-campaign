@@ -82,6 +82,28 @@ try{
   await button('Read stories →').click();
   assert.equal(await library.locator('.book-index button:not(.map-link)').count(),14);
   await library.getByRole('heading',{name:'The boy who went for salt'}).waitFor();
+  const notes=library.locator('.story-history');
+  const destinations=['The worlds meet','The first mortal godslaying','The death of Lathander',
+    'Farms on conquered land','The Broken Roads','The reopening of the sea routes','The Union of Seven Holds',
+    'The mountain kingdoms','The Veyran Commonwealth','How Ossent split in two','The Harbor Compacts',
+    'The elven courts','The Underdark','The Underdark'];
+  for(const [i,destination] of destinations.entries()){
+    await library.locator('.book-index button:not(.map-link)').nth(i).click();
+    const title=await library.locator('#story-title').innerText();
+    assert.equal(await notes.locator('h4').innerText(),'A little history');
+    assert.ok(await notes.locator('p').isVisible());
+    assert.equal(await library.locator('details,summary').count(),0);
+    await notes.getByRole('button').click();
+    await library.locator('article').getByRole('heading',{name:destination,exact:true}).waitFor();
+    await library.locator('article').getByRole('heading',{name:destination,exact:true}).evaluate(el=>{
+      const pane=el.closest('article').getBoundingClientRect();
+      const rect=el.getBoundingClientRect();
+      if(rect.top<pane.top||rect.bottom>pane.bottom)throw Error('Destination outside reader: '+el.textContent);
+    });
+    await button('Read stories →').click();
+    assert.equal(await library.locator('#story-title').innerText(),title);
+  }
+  await library.locator('.book-index button').first().click();
   await button('Next story →').click();
   await library.locator('.book-index button').filter({hasText:'Her own name'}).click();
   await library.getByRole('heading',{name:'Her own name'}).waitFor();

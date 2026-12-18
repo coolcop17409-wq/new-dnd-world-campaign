@@ -35,12 +35,18 @@ export function readable(guide:Row,p:Preferences){
   return {history,tales};
 }
 export type Shelf='history'|'stories'|'peoples';
-type Props={guide:Row,shelf:Shelf,reader:ReaderState,prefs:Preferences,change:(next:ReaderState)=>void};
-export function Reader({guide,shelf,reader:r,prefs,change}:Props){
+function Paragraphs({body}:{body:string}){
+  return <>{body.split('\n\n').map((paragraph,i)=><p key={i}>{paragraph}</p>)}</>;
+}
+type Props={guide:Row,shelf:Shelf,reader:ReaderState,prefs:Preferences,change:(next:ReaderState)=>void,
+  switchShelf?:(next:Shelf)=>void,selectSociety?:(title:string)=>void};
+export function Reader({guide,shelf,reader:r,prefs,change,switchShelf,selectSociety}:Props){
   const {history,tales}=readable(guide,prefs);
   const stories=shelf==='stories';
   const tale=stories?(tales.find(t=>t.id===r.story)??tales[0]):undefined;
   const next=tale&&tales[tales.indexOf(tale)+1];
+  const era=tale&&history.find(h=>h.events.some(([,name])=>name===tale.related));
+  const society=tale&&societies.find(g=>g.title===tale.related&&!g.exclude?.some(tag=>prefs.exclude.includes(tag)));
   const book=useRef<HTMLElement>(null);
   const index=useRef<HTMLElement>(null);
   const [chapter,setChapter]=useState(r.page);
@@ -49,9 +55,14 @@ export function Reader({guide,shelf,reader:r,prefs,change}:Props){
     const pane=book.current;
     if(!pane)return;
     if(stories)pane.scrollTop=0;
-    else pane.querySelector('#chapter-'+r.page)?.scrollIntoView({block:'start',container:'nearest'} as ScrollIntoViewOptions);
-    index.current?.querySelector('[aria-current]')?.scrollIntoView({block:'nearest',container:'nearest'} as ScrollIntoViewOptions);
+    else {
+      setChapter(r.page);
+      pane.querySelector('#chapter-'+r.page)?.scrollIntoView({block:'start',container:'nearest'} as ScrollIntoViewOptions);
+    }
   },[shelf,tale?.id]);
+  useLayoutEffect(()=>{
+    index.current?.querySelector('[aria-current]')?.scrollIntoView({block:'nearest',container:'nearest'} as ScrollIntoViewOptions);
+  },[shelf,tale?.id,chapter]);
   function trackChapter(){
     const pane=book.current;
     if(stories||!pane)return;
@@ -89,8 +100,18 @@ export function Reader({guide,shelf,reader:r,prefs,change}:Props){
       {stories?tale&&<>
         <h3 tabIndex={-1} id="story-title">{tale.title}</h3>
         <em>{tale.setting}</em>
-        {tale.text.split('\n\n').map((paragraph:string,i:number)=><p key={i}>{paragraph}</p>)}
-        <details key={tale.id}><summary>A little history</summary><p>{tale.note}</p></details>
+        <Paragraphs body={tale.text}/>
+        <aside className="story-history" aria-labelledby="story-history-title">
+          <h4 id="story-history-title">A little history</h4>
+          <Paragraphs body={tale.note}/>
+          {switchShelf&&era&&<button type="button" onClick={()=>{
+            const event=era.events.findIndex(([,name])=>name===tale.related);
+            change({...r,page:era.index,focus:era.focus});
+            switchShelf('history');
+            requestAnimationFrame(()=>jump('event-'+era.index+'-'+event));
+          }}>Timeline · {tale.related} →</button>}
+          {selectSociety&&society&&<button type="button" onClick={()=>selectSociety(society.title)}>Races &amp; politics · {society.title} →</button>}
+        </aside>
         <div className="world-pages">
           <button type="button" aria-pressed={r.read.includes(tale.id)} onClick={()=>change({...r,read:r.read.includes(tale.id)?r.read.filter(id=>id!==tale.id):add(r.read,tale.id)})}>
             {r.read.includes(tale.id)?'Read ✓':'Mark as read'}</button>
@@ -99,10 +120,11 @@ export function Reader({guide,shelf,reader:r,prefs,change}:Props){
       </>:history.map(h=><section key={h.index} className="era">
         <div className="era-span">{h.span}</div>
         <h3 tabIndex={-1} id={'chapter-'+h.index}>{h.title}</h3>
-        {h.index===0&&<p className="reader-preface">Historians count from the Convergence. Local calendars differ, so dates are approximate and the events of one region often overlap those of another.</p>}
+        <Paragraphs body={h.introduction}/>
+        {h.index===0&&<p className="reader-preface">Historians call the day the worlds joined Year 0. The present is roughly Year 1200. Dates are approximate because countries kept different calendars. The chapters overlap where events unfolded at the same time in different regions.</p>}
         <ol className="chronicle">
-          {h.events.map(([date,label,body])=><li key={label}>
-            <div className="event-date">{date}</div><h4>{label}</h4><p>{body}</p>
+          {h.events.map(([date,label,body],i)=><li key={label} id={'event-'+h.index+'-'+i} tabIndex={-1}>
+            <div className="event-date">{date}</div><h4>{label}</h4><Paragraphs body={body}/>
           </li>)}
         </ol>
       </section>)}
@@ -118,17 +140,19 @@ export function Reader({guide,shelf,reader:r,prefs,change}:Props){
     </article>
   </section>;
 }
-function Peoples({prefs,visit}:{prefs:Preferences,visit?:(chapter:number)=>void}){
+function Peoples({prefs,visit,chosen,choose}:{prefs:Preferences,visit?:(chapter:number)=>void,chosen:string,choose:(s:string)=>void}){
   const allowed=(tags?:string[])=>!tags?.some(tag=>prefs.exclude.includes(tag));
   const groups=societies.filter(group=>allowed(group.exclude));
-  const [chosen,choose]=useState(groups[0].title);
   const heading=useRef<HTMLHeadingElement>(null);
+  useLayoutEffect(()=>{
+    heading.current?.closest('.library')?.querySelector('.book-index [aria-current]')?.scrollIntoView({block:'nearest',container:'nearest'} as ScrollIntoViewOptions);
+  },[]);
   const [query,search]=useState('');
   const normalize=(s:string)=>s.toLowerCase().replace(/\bdwarves\b/g,'dwarf').replace(/\belves\b/g,'elf')
     .replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   const terms=normalize(query).split(' ');
   const matches=groups.filter(group=>{
-    const words=normalize([group.title,group.peoples,...group.text.filter(([,,tags])=>allowed(tags))
+    const words=normalize([group.title,group.peoples,group.introduction,...group.text.filter(([,,tags])=>allowed(tags))
       .flatMap(([title,body])=>[title,body])].join(' ')).split(' ');
     return terms.every(term=>words.some(word=>word.startsWith(term)));
   });
@@ -146,8 +170,9 @@ function Peoples({prefs,visit}:{prefs:Preferences,visit?:(chapter:number)=>void}
     {selected?<article className="reader-book society" key={selected.title} tabIndex={0}>
       <div className="era-span">{selected.peoples}</div>
       <h3 tabIndex={-1} ref={heading}>{selected.title}</h3>
+      <Paragraphs body={selected.introduction}/>
       {selected.text.filter(([,,tags])=>allowed(tags)).map(([title,body])=>
-        <section key={title}><h4>{title}</h4><p>{body}</p></section>)}
+        <section key={title}><h4>{title}</h4><Paragraphs body={body}/></section>)}
       {visit&&<div className="world-pages"><button type="button" onClick={()=>visit(selected.chapter)}>
         Timeline · {eras[selected.chapter].title} →</button></div>}
     </article>:<article className="reader-book"><p role="status">No matching people or places.</p>
@@ -156,11 +181,13 @@ function Peoples({prefs,visit}:{prefs:Preferences,visit?:(chapter:number)=>void}
 }
 export function SavedReader({guide,shelf='history',prefs,save,switchShelf}:{guide:Row,shelf?:Shelf,prefs?:Row,save?:(p:Row)=>void,switchShelf?:(next:Shelf)=>void}){
   const [r,set]=useState<ReaderState>(prefs?.reader??initialReader());
+  const [chosen,choose]=useState(societies[0].title);
   const play=prefs?.play??defaultPreferences();
   const change=(reader:ReaderState)=>{set(reader);save?.({reader})};
-  if(shelf==='peoples')return <Peoples prefs={play} visit={switchShelf?page=>{
+  if(shelf==='peoples')return <Peoples prefs={play} chosen={chosen} choose={choose} visit={switchShelf?page=>{
     change({...r,page,focus:eras[page].focus});
     switchShelf('history');
   }:undefined}/>;
-  return <Reader guide={guide} shelf={shelf} reader={r} prefs={play} change={change}/>;
+  return <Reader guide={guide} shelf={shelf} reader={r} prefs={play} change={change} switchShelf={switchShelf}
+    selectSociety={switchShelf?title=>{choose(title);switchShelf('peoples')}:undefined}/>;
 }
