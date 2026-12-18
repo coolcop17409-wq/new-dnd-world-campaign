@@ -19,7 +19,7 @@ on:
   workflow_dispatch: # Manual refresh for unchanged-checkpoint journal edits
 
 concurrency:
-  group: campaign-generated-${{ github.ref }}
+  group: fast-play-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:

@@ -22,6 +22,8 @@ on:
       - "automation/tracker_validate.py"
       - "automation/test_estate_ledger.py"
       - ".github/workflows/estate-audit.yml"
+  pull_request:
+    paths: [".github/workflows/estate-audit.yml"]
   workflow_dispatch:
     inputs:
       campaign_day:
@@ -34,7 +36,7 @@ on:
         type: string
 
 concurrency:
-  group: campaign-generated-${{ github.ref }}
+  group: estate-audit-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
