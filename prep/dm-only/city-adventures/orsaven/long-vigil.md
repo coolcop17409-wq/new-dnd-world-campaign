@@ -2,6 +2,10 @@
 
 **ORS-GRAND-VIGIL-01 | DM-only unplayed preparation, CITY-CHAT-REVIEW-20261210-001 round 2.** Independent of Firebird, Harrowfield Saber, Quenwood, Ashen/Embalmed Compact, Hollow Pennant, Regency and V's ancestry. No new accepted event, succession verdict, invitation or paid offer. [City routing](README.md) · [Tactical packets](encounters.md#vigil) · [Reward card](funding.md#vigil).
 
+**If the party gets ahead.** Stopping the officer before the gathering can save both households a fight. Let each family choose a separate vigil or share the silence without settling every claim to the past.
+
+**If the party walks away.** The households can postpone their meeting or move it to safer ground. Follow the officer’s actual access beneath Gardenwall before anyone at the surface learns of trouble.
+
 ## The promise
 At a private compound near Gardenwall Court, two households descended from opposite sides of the succession conflict are trying to honor the same dead. Beneath the grounds, an undead officer has kept vigil over a banner and the bones of soldiers he never dismissed. When a blocked service stair is opened for building work, the dead can leave. Recover safe use of the compound, determine what should become of the records and keepsakes, and confront a captain who would rather make more soldiers than acknowledge the war is over.
 

@@ -2,6 +2,10 @@
 
 DM-only | second independent grand adventure | CITY-CHAT-REVIEW-20261210-001 owner extension | [city life/cast](city-life.md) · [mechanics](encounters.md) · [portfolio](independent.md). Private unplayed local design; no change to the Iron Dominion's history, divine blessings, imperial hierarchy or current campaign. Not a sequel required by The Beast Under the War Games; both can conclude independently.
 
+**If the party gets ahead.** If the crew finds the loosened support before the lift, stop the trial safely and let Roka show the joint unloaded. People who built it can still decide how publicly to claim the work.
+
+**If the party walks away.** The accomplice needs access to the rig before the demonstration. Workers who see the defect can refuse the lift, and a transfer still needs hands to carry it out.
+
 ## Promise
 
 At Braziers' Close, free and enslaved craftsmen make fittings that keep armies moving. Roka Flintthumb wants the skill of the people who built a remarkable jointed lifting mechanism to be credited and paid. Her rival Vargan intends to take control of its maker and unique pattern so that all orders for it pass through his guarded establishment. His hired detail is preparing to transfer Tovin, the enslaved fitter who designed the brake, and move the sole master pattern before a scheduled public load trial. He plans to discredit Roka by staging a failure of her own prototype, then demonstrate his allegedly safer machine.

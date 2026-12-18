@@ -2,6 +2,10 @@
 
 **DM-only city-owned support · CITY-CHAT-REVIEW-20261210-001, owner continuation.** A second grand adventure, not a sequel required by [The Hungry Pillar of Centerbridge](../harrowdelve.md). All new actors, places inside existing districts, initial assets, timings, terms and prospective outcomes here are explicitly unplayed design. No battle, meeting, movement, commitment, political appointment or actual offscreen scheme milestone has been recorded. Read [people and living city](people-and-life.md), [mechanical and economic key](encounters-and-rewards.md) and [independent portfolio](independent.md). Preserve the adopted [Kheldorn canon](../../../../world/politics/dwarves-accord.md), [geography](../../../../world/politics/geography-seats.md) and [public atlas](../../../../content/city-maps/harrowdelve.json).
 
+**If the party gets ahead.** If the displaced families secure a workable passage and a place to sleep, let that change what Sten can ask of them. The clans can settle a local need without a battle beneath the capital.
+
+**If the party walks away.** Food can cross in lots the secondary crossing can carry. Sten needs people willing to follow him. Keep the danger in the excavated galleries separate from news out on the frontier.
+
 ## The premise
 
 Kheldorn's shield-dwarf crown needs its powerful fortified clans to defend the Ironspine. The Iron Dominion is making local incursions around outlying farms, mining camps and passes; there is **no established siege of Harrowdelve**. The capital's east-bank clan courts and west-bank Royal Shelf are joined by immense bridges. Families forced off vulnerable holdings share the Return Hall and Roadkin Hall tables; merchants deliver food in small lots through the secondary crossing. What do the living owe the ancestral places they may never see again?

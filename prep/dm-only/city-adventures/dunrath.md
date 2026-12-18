@@ -2,6 +2,10 @@
 
 **DM-only · unplayed revision 2 · CITY-CHAT-REVIEW-20261210-001.** A grand adventure for the confederate meeting town, not a royal capital. Preserve the established named people, premise and local authority. The keyed interiors, buyer operation, specific physical arrangements and conditional actions below are new private preparation, not historical events, public map additions or a claim that V has visited. No roster, clock, offer or outcome has been activated. [City map](../../../content/city-maps/dunrath.json) · [Drusk](../../../world/politics/human-states.md#drusk-and-allhaven) · [Regional adventures OR-DR-DU](../dm-orath-regional-arcs.md#or-dr-du--dunrath-assembly-town).
 
+**If the party gets ahead.** Finding the cart before it reaches the blind lets the shepherd go home alive and speak for themself. Let the account reach either valley before blame hardens into a feud.
+
+**If the party walks away.** Jack needs hands, bait and a clear road. A herder who recognizes the cart can rally a search on their side of the boundary. Work out who carries the warning across.
+
 ## What is worth fighting for
 
 At Dunrath, people from valleys that govern themselves share a market, a stock road and a meeting hall. In the common hall a First Speaker can coordinate agreed defenses but cannot order every lordship to provide soldiers, money or stores. A stranger is welcomed through a household prepared to answer for them. Below the separate fortified residences, drovers, millers and delegates depend on one another.

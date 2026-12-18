@@ -4,6 +4,10 @@
 
 [City map](../../../content/city-maps/vhalzareth.json) · [Regional lore](../../../world/politics/elves-underdark.md) · [Party preparation](README.md#preparing-an-encounter-for-the-attending-party) · [Evaluation](reviews/vhalzareth.md).
 
+**If the party gets ahead.** A party holding the winch can stop the cage before the receiving bay. Use the time left on the nine-minute run to open the gate and get all four workers onto sound footing.
+
+**If the party walks away.** Time the actual descent. A warning along the water rail may reach workers at the bend. If the cage arrives, each buyer must still get people across a platform and through a separate door.
+
 ## Capital campaign quick router
 
 This is the first of three independent major adventures. For ordinary visits and all seven districts' local nested keys, open [capital campaign and lived city](vhalzareth-capital.md); the same file contains **The Unfinished Span**. For a distinct investigation and supernatural threat, open [The School of Borrowed Thoughts](vhalzareth-borrowed-thoughts.md). The [independent adventure portfolio](vhalzareth-independent.md) adds thirteen developed experiences to the existing longer options; the [field packets](vhalzareth-field-packets.md) and [finite means](vhalzareth-means.md) are supporting owning preparation, not separate timelines. Choose an eligible situation by actual access and independent actor circumstances. All three can be declined, solved early or end separately.

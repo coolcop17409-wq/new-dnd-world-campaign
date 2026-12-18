@@ -111,6 +111,8 @@ Returning the frame and recognizing the home another family made inside it are s
 
 **If the party gets ahead.** Taking the shoe early gives genuine control. If they can reach the mount, stop the march at once. No required witness, extra key, new step, protected escape or revised danger. The other people, work and choices become optional aftermath; honor earned agreed compensation. Retreat remains valid even if it leaves damage or an unfinished objective.
 
+**If the party walks away.** A fresh step needs a seated peg and a shoe still in range. Give the carpenters time to stop work if warned. Patch can flee with what she can carry or leave the iron where it is.
+
 ## Discovery network (show obvious facts without an arbitrary roll)
 
 | Essential answer | Independent paths and limits |

@@ -4,6 +4,10 @@
 
 ## Second grand adventure — The Bell Below the Breakwater
 
+**If the party gets ahead.** Closing the affected channel in time can keep the boats safe. Once the danger is contained, let the families choose whether anyone should disturb the memorial wreck.
+
+**If the party walks away.** Merash can show the damaged net to crews at the steps. Boats that hear the warning can take another course. Trace which vessels still approach water the predators can reach.
+
 **Promise:** recover safe passage to the harbor while deciding the fate of an old memorial wreck. This is the developed version of the independent Lines in the Surf lead, not a second Sixth Flame conspiracy. It is a several-session nautical expedition and civic conflict with real dangerous monsters, spatial discovery, competing legitimate motives, a tactical lair and an earned lasting change. No temple burglary, divine fragment, Great Wyrm release or mass destruction. An early successful closure of the channel/defeat of the predators solves the safety objective without forcing a salvage expedition; the historical opportunity remains optional.
 
 ### B0. Ordinary port life and the first warning

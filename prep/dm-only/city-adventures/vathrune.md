@@ -4,6 +4,10 @@
 
 **Promise:** a city's most beloved ceremony becomes a weapon against its own pilgrims. Break a false command over its old bronze crowd guides, recover the offerings already taken, and decide what to do with a criminal venture trying to profit from the very fear it created. A street attack, reconnaissance through craftsmen's lanes, an industrial stronghold, a waterfront recovery and a public reckoning are distinct opportunities, not required acts. A clever early victory is real.
 
+**If the party gets ahead.** Extinguishing the forged flame stops every guide where it stands. Let the families find their own people and account for the stolen offerings separately.
+
+**If the party walks away.** Custodians can close a gate when warned. Check whether the bearer still has a burning wick and a route to the guides. No distant command can move a guide once the flame is out.
+
 ## The city before the trouble
 
 Vathrune is the independent pilgrimage state on northern Namarra, not the sovereign capital of the five custodial states. Tiamat is buried here; five Great Wyrms killed her before the Convergence and were captured separately elsewhere. The five flames can mean liberation, mourning, unity or the price of custody; the center of the emblem is deliberately unlit. Tiamat's death ended her ordinary clergy's spells. No fragment, active divine patronage, prisoner or route into the grave is established by this adventure. The ordinary pilgrimage remains worthwhile whether or not the adventure happens.

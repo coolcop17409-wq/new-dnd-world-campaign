@@ -7,6 +7,10 @@
 Prismhollow is the federal seat of the Glass Warrens, the original rock gnomish federation in the Lethren Hills of Namarra. It is not the capital of the six sovereign Open Table Accord members; hosting rotates. Garl Glittergold and Yondalla are missing, not known dead. The Accord's pre-Convergence shared origin is established history, not evidence that the apparatus is a Convergence relic. Local prestige comes from publicly testing precision instruments, inheriting annotated tools and manuscripts, and exchanging specialist bench work. Access to inherited tools can entrench privilege and undervalue supporting labor. The conflict works here because public optical tests expose proprietary patterns and shared equipment, and the new makers challenge who receives credit. No manufactured V ancestry connection.
 [Accord lore](../../../world/politics/dwarves-accord.md) · [Geography](../../../world/politics/geography-seats.md) · [City map](../../../content/city-maps/prismhollow.json).
 
+**If the party gets ahead.** If the sky piece goes back into its mount, restore the timing of all three relays. Count what remains in reserve before trying another opening. Let anyone already out stay out.
+
+**If the party walks away.** Quibble needs a usable pair of openings to take a shortcut. Someone warned at the Hall can guard a shutter. If the timing fails, use the ordinary streets to decide who gets there first.
+
 ## Arrival and lived city
 
 Start with ordinary life, not an emergency by default. On South Steps a carrier rests a handcart at the Landing at the Turn; delegates' evening lamps shine through the translucent courts, and buyers at the Fountain Exchange try the instruments for themselves. When the actual inciting theft is eligible, choose a reachable witness:

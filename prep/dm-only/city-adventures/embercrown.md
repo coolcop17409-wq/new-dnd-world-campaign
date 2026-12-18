@@ -4,6 +4,10 @@
 
 **The adventure.** Free the hatchling before the next pour. Discover why someone bought the bronze that once bound its parent, break a clandestine business in captive fire creatures, and decide what becomes of the old craft and the people who depend on it. The emergency can end in one decisive rescue; breaking the business is a separate, voluntary objective. A full pursuit offers several substantial sessions of foundry combat, household politics, a freight heist and an expedition beneath the casting house. None is mandatory.
 
+**If the party gets ahead.** If the crew stops the pour and gets the young clear, let the furnace go cold. The buyer may still have to answer for the collar, but the foundry can count lives saved before settling blame.
+
+**If the party walks away.** Griselda orders clearance when she sees the disturbance. The crew may find a way through on its own. The buyer has one freight booking and must decide what can actually be moved before it leaves.
+
 ## Read the city, not a mandatory adventure
 
 [City life and all 13 mapped anchors](embercrown/city-life.md) · [Second independent grand adventure: The Mountain's Second Heart](embercrown/second-heart.md) · [Independent portfolio I01–I15](embercrown/independent-adventures.md) · [Source-checked encounter and funding fieldbook](embercrown/execution.md). These are authoritative unplayed city-local extensions, not public atlas or actual outcomes. Use one relevant location/actor and encounter packet at a time. The buyer is Wenzel Brack and the bride is Milda Rohde (new private names for the existing unnamed roles; no actual introduction). The second arc is not a sequel or connected culprit. The city can continue if the party never visits either.

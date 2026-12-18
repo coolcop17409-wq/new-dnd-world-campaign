@@ -6,6 +6,10 @@
 
 **Second-pass campaign book:** [Common Sail, keyed dungeon, executable water/encounter packets, independent portfolio, funding and schemes](veyport-campaign.md). The detailed local implementation there controls the water clock, object stats, reward design and Tongue spell variant; first-pass placeholders are retired below. No change to accepted play.
 
+**If the party gets ahead.** If the custodians call off the trial, let the vault stay dry and the theft fail. If water has already shifted, taking the gauge buys time to open the relief route.
+
+**If the party walks away.** Work out the tide at the thieves’ exit. A buyer waiting on dry land cannot carry a chest through a drowned passage. The pump crew can act on a warning it actually receives.
+
 ## Veyport before the adventure
 
 About 160 years ago the Coast fought Talassar over extraordinary naval taxation and restrictions on foreign trade. Talassar recognizes independence but claims treaty compensation and naval concessions. The Assembly coordinates common obligations, and its elected admiral depends on member ships, funds and crews. Each port governs its own waterfront. Older Arden members defend founding privileges; growing Namarra ports such as Selwick are full members seeking greater representation. Crew associations bargain, but influential guilds and commercial households have greater political weight. A dockyard dispute here can affect the common fleet without turning the Assembly into a royal government.

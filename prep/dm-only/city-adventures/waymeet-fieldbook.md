@@ -70,6 +70,10 @@ From D3 an open seam leads to a 15 × 20 ft earth-backed recess, distinct from D
 
 ## 4. Second major adventure — The Road Behind the Gate
 
+**If the party gets ahead.** A working common road and a safe passage for the first travelers can settle the question of control. Let people hire Hollis for a journey without surrendering the gate.
+
+**If the party walks away.** Hollis can offer escorts while travelers have reason to fear the road. Repairs or a safer approach can take that leverage away. If trade stays quiet he may earn an honest living.
+
 **Independent political-military adventure; intended 3–6 sessions if pursued, immediate successful closure honored.** Not a sequel required to finish the boot, nor another magic-item theft. A frontier community depends on open roads, but genuine safe transport costs work and money. A private escort entrepreneur sees a way to turn that need into effective control of a public approach. The contest concerns **who controls passage, not who fills out a permit**. It can arise during ordinary trade disruption, actual weather damage or a boot-created gap, only with an actual causal demand for security and Hollis's opportunity/means. If no such situation occurs, Hollis may remain a legitimate escort operator indefinitely. No pre-play hostile status.
 
 ### Faction limits and trigger

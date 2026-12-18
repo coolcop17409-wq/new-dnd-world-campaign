@@ -3,6 +3,10 @@
 
 **Promise:** Follow the forgotten craft of the people who once turned waste heat into useful warmth; find whether an old sealed gallery can serve the capital again, then decide who may build on that knowledge. Explore a dangerous mountain work, recover genuinely useful engineering evidence, compete for royal patronage, and choose preservation, proprietary work, a limited shared demonstration, or abandonment. Months of ordinary training, negotiated trials and follow-through are possible; no required waiting or minimum chapter count. No monarch displaced, no new ancient god or artifact power invented.
 
+**If the party gets ahead.** Matching the broken halves and proving the heat path on a small test can settle the makers’ argument. Keep the dangerous gallery closed if its evidence is no longer needed.
+
+**If the party walks away.** The workshops can compare their pieces only if somebody brings them together. A crew that notices the failing lining can stop a test before heat reaches the benches.
+
 ## Fixed proposed truth, interests and actual scope
 
 In private unplayed local background, the original builders of a disused heat-testing gallery experimented with channels that carried ordinary warmth from an older small firing chamber to stone benches. The ceramic lining is worn; an old support shifted, and the unused gallery was shut rather than rebuilt. It is not a magical heat battery, a conduit from the current Royal Forge or an inexhaustible supply. A sealed side gallery has maker names, test blocks and an ordinary model of a slotted stone panel; a former hearth room has a mostly intact exchanger and dangerous hot-rock pocket. Exact age is open; no claim of pre-Convergence origin. Evidence supports a **small test bay** first, not guaranteed profit or an operational citywide system. Independent natural creatures have entered the warm cracked rock; there is no secret antagonist behind them.

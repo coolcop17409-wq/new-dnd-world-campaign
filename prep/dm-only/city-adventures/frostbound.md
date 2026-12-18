@@ -6,6 +6,10 @@
 
 [City map](../../../content/city-maps/frostbound.json) · [Regional lore](../../../world/politics/dragonborn-vathrune.md#frostbound) · [Seats](../../../world/politics/geography-seats.md) · [City fieldbook: every civic district, named cast, powers and funding](frostbound-city.md) · [Second grand adventure: The Winter Levy](frostbound-winter-levy.md) · [Other adventures](#other-adventures) · [Encounter packets](frostbound-expeditions.md#encounter-packets) · [Party preparation](README.md#preparing-an-encounter-for-the-attending-party).
 
+**If the party gets ahead.** If the first warning reaches the shelters, let a changed greeting save the next travelers. Use the two lost sledges to account for anyone who still needs bringing in.
+
+**If the party walks away.** A household that hears the warning can bar its door or send a runner. The pack still needs a way to approach. Thieves picking over abandoned freight know only what they find there.
+
 ## The city the party enters
 
 From Road Gate, barley and timber arrive on sledges. Low roofs keep snow out of the grain. A runner can be straightened in Ironfold; a household can buy a measure at Trade Hollow; the same journey up to Hunt Hall tells a stranger who has to work for the city and who gets to speak for it. High Hall stands on its spur above the houses. Frostbound's independence rests in part on the coordinated hunt that captured Iskora, the white Great Wyrm, after Tiamat's fall. House Skarven claims leadership through the organizers of that hunt; other houses did much of the work. House Ivrak maintains remote custody and favors safety and reserves. House Theskar handles lower-valley transport and supplies. The already established dispute concerns a proposed shorter supply route that Ivrak believes exposes a deliberately inaccessible approach. Why it was closed and Iskora's intentions remain unresolved.

@@ -4,6 +4,10 @@
 
 [City map](../../../content/city-maps/allhaven.json) · [Political history](../../../world/politics/human-states.md) · [Geography](../../../world/politics/geography-seats.md) · [Regional arcs](../dm-orath-regional-arcs.md#allhaven-three-coverage-units) · [Cast](../npcs/city-cast.csv) · [City execution packets, second grand adventure and independent portfolio](allhaven-city-packets.md).
 
+**If the party gets ahead.** If the barge never leaves Lower Slip, let the crew unload safely. Count the people in the crates against the six names. Follow the other sales only for those still missing, and account for each use of the oil.
+
+**If the party walks away.** The pilot can sail on a loading signal and a navigable river. A buyer who learns whom a statue used to be has a decision to make. Give that buyer a chance to come forward without waiting for the party.
+
 ## City, promise and ordinary life
 
 Allhaven, southwest of Drusk, is the charter seat where wagons from separately controlled Grey Steps passes meet the navigable Dornal. Rapids interrupt upstream navigation; downstream is Dunwall and the southern coast, not the Miregate or Orsaven. Five centuries ago mixed communities agreed a charter. Founding wards retain protected voices despite population changes; residence and civic obligations underlie citizenship. Newer freight districts supply labor and taxes without equal influence. Smaller founding communities have real reasons to fear losing protection; ancestry is no test of guilt. Shared measures, multilingual witnesses, public accommodation, road peace, travelers' gifts/news and winter-store accounting make trade and shared life possible.

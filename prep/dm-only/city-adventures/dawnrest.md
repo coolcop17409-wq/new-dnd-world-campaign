@@ -6,6 +6,10 @@
 
 **Capital campaign packet:** [City life, 59 keyed local spaces, 40 cast profiles, competing interests and independent projects](dawnrest/city-life.md) · [Second grand adventure: The Wells Beneath the Last Light](dawnrest/wells.md) · [19 independent adventures and social activities](dawnrest/independent.md) · [Field mechanics, source profiles and funding cards](dawnrest/field-packets.md). The Lighthouse is the original primary arc, not a mandatory first quest or gateway to the other story. Use the local routing packet at actual arrival; new sites/people are private unplayed design, no public map coordinates or accepted history altered.
 
+**If the party gets ahead.** A sound cover over the harbor glass protects the next clear dawn. Let the pilots bring traffic in by other means while the keeper decides what to tell the families still waiting for the cutter.
+
+**If the party walks away.** When warned, Esther can move patients and the defenders can mask the light. Check the glass and the sky at the next sunrise before anyone else disappears.
+
 ## The city worth saving
 
 Three centuries after Lathander's death in battle, Dawnrest remains the refuge founded around his final sanctuary by displaced households, defenders and former clergy. His ordinary clergy lost their spells; today's welcome is maintained by people, not an unlimited miracle. The compact among communities, military defenders and sanctuary custodians endures; its exact offices and Lathander's final enemy remain open.

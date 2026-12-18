@@ -15,6 +15,10 @@ Sources: [city rubric](../../../../campaign/continuity/city-adventure-rubric.md)
 
 ## KI-SUP-01 · The Work Without a Crest
 
+**If the party gets ahead.** If an unmarked beam passes the same trial as a hold’s entry, let its makers claim the credit in front of the witnesses. Leave the next commission to whoever saw the work and needs it.
+
+**If the party walks away.** Frida can gather willing builders at the yard. Without timber or an agreed test they may take separate jobs, and each builder can still teach the joint to an apprentice.
+
 **Promise:** challenge the separation between excellent craft and founding-hold standing by building something real under competing offers; earn recognition, a craft relationship or a limited contract, not an automatic hereditary vote.
 
 **Private truth:** Frida Koppel wants builders from several communities recognized for their own work. A proposed cross-hold repair tender values a reliable replaceable joint, but one existing hold's private workshop has a perfectly legitimate interest in keeping its own pattern proprietary. Other artisans want an open pattern to let later-settler apprentices compete. No stolen hammer, secret eighth hold or conspiracy. Knut Brold may sponsor a test within his own authority but is not empowered to decide all seven holds' law. Each owner controls their tools and pattern; no expropriation.
@@ -31,6 +35,10 @@ Sources: [city rubric](../../../../campaign/continuity/city-adventure-rubric.md)
 **Funding design:** two proposed original small workshops each receive personally 24 skilled paid days ×2=48 gp, less household 28, tools 8, dues/debt 4 =8 disposable each. Each could offer up to 5 gp for independent measurement/test, 10 total (4 after useful fit comparison, 6 after an agreed viable design). Materials and any actual helper wages must be separately provided by consenting workshop owners. Major commission requires separately verified actual contract; no auto grant of workshop or founding rights. Political stakes and recognition independent of cash.
 
 ## KI-SUP-02 · The Road Under the Lake Wind
+
+**If the party gets ahead.** A short survey that finds an impassable stretch is valuable. Let carriers turn back with the warning or put a light load through a section proved safe.
+
+**If the party walks away.** The first crew to need shelter can inspect the entrance. Follow its actual load, the wind and the members willing to go farther before establishing a usable freight route.
 
 **Promise:** explore an unused sheltered freight reach and decide whether it is useful for the mixed caravan community; find signs of past traffic, meet independent carriers and secure a safer route only if actually workable. This is an engineering expedition on the mountain/lake corridor, not a new iron seam, drowned family hall or ancient magical device.
 

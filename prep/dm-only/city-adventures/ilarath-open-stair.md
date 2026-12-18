@@ -2,6 +2,10 @@
 
 **DM-only independent grand adventure · CITY-CHAT-REVIEW-20261210-001 revision 2 · prospective, unplayed.** [City fieldbook and funding](ilarath-city.md) · [Principal adventure](ilarath.md) · [Atlas](../../../content/city-maps/ilarath.json). This is not the voice exhibit, OR-IL-IA scholar dispute, OR-IL-O mixed-settlement petition, or national protective mechanism. The following private room geometry, contract, actors and conditional threat are authorized original preparation. No historical incident or actual citywide blockade claimed. Ilarath's hereditary crown and controlled approaches stand.
 
+**If the party gets ahead.** If porters catch the damaged sling before loading, let them reroute the freight and preserve the cut fibers. A safe delivery gives the common carriers a voice in what happens next.
+
+**If the party walks away.** A porter can refuse a dangerous lift. The contractor gains leverage only over cargo that still needs a route, and the other crews can warn one another along the stair.
+
 ## The promise and people
 
 At the Gate of Streams the cargo climbs and the water falls. A good porter makes both look effortless. Then someone begins deliberately destroying the equipment independent crews need to bring medicines, glass, building components and household provisions up to the middle terraces. A contractor offers his protected private hoist as the only safe way through. The city will survive by other roads, but one district's small makers may lose months of income, younger families their chosen work, and one essential delivery its destination. The party may defend actual carriers, uncover and break the finite armed operation, win an open route and help decide who gets to maintain it. The last open stair is the last **convenient public cargo stair of this terrace**, not the last exit from the city.

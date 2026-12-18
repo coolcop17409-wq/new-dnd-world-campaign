@@ -4,6 +4,10 @@
 
 **Promise:** A valley listener speaks into a bowl. Her own warning answers from the water, and she cannot speak again. Rescue the listeners, discover the missing answer to their falling cry, and decide what should become of an invention that can keep a living voice without consent. A private exhibition contractor may try to exploit it; stop that finite operation if it actually develops. No compulsory battle or second crisis after successful early containment.
 
+**If the party gets ahead.** A voice released from its bowl belongs to its speaker again. Listen to what that person remembers. Closing the exhibit feed can spare the rest of the audience even if the factor escapes.
+
+**If the party walks away.** Aurelian can end his own show as soon as someone convinces him of the harm. Check which feed is still open and who has access to each stand before another voice is taken.
+
 ## Before trouble
 
 Ilvaran's hereditary crown sits among the Silareth Ridges in a forested basin of watercourses, gardens, terraces and precision craft. Ancient houses gain prestige through lineage, learning, stewardship and magical patronage. Their lifetimes preserve living expertise and memory but can entrench access and privilege; younger adults and traveled households have independent ambitions. Formal adulthood is customarily claimed around a century, not physical maturity; Vauno's age, ancestry and formal adult name remain unspecified. The Convergence broke old diplomatic and commercial ties. Ilvaran's preference for consolidation and controlled access is contested, not a biological instinct. Corellon's hiding location and exceptional national protective work remain unresolved.

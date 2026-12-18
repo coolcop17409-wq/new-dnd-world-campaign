@@ -2,6 +2,10 @@
 
 **DM only • Unplayed preparation • city-stillglade.** Editorial revision CITY-CHAT-REVIEW-20261210-001. Nothing here advances time, alters accepted play or grants a reward. The two established hooks remain unintroduced. **Use the [Stillglade playbook](stillglade-playbook.md)** for the 25 keyed sublocations, recurring cast, five conditional schemes, eight main tactical sites (S1–S8), nine independent adventures, funding model and source-linked local effect packets. Read the relevant section, not the whole file each turn. This main outline keeps the fixed story and concise delivery routes; the playbook supplies executable detail.
 
+**If the party gets ahead.** A party that learns how the heart follows scent can draw the hunt away from the child. Follow the garment and the child separately, and let the hosts close a route once everyone is clear.
+
+**If the party walks away.** The heart follows the last scent applied to it. Burr needs physical access to change that trail. Give local guides a chance to use their own knowledge of the paths without revealing the settlement.
+
 ## Identity and routes
 
 Stillglade is the concealed gathering seat of the Wandering Wood in the wooded Mossmere Uplands of Namarra, not a capital government entitled to command every clearing. Forest gnomes diverged rapidly from rock gnomes after the Convergence; the cause remains open. Do not make this heart the explanation. The autonomous communities use misleading paths and illusions, welcome guests selectively, maintain seasonal routes, trade seed, and warn one another without disclosing households. The six sovereign members of the Open Table Accord rotate hosting. Neither absent god's fate is answered here. Hospitality and privacy are compatible until a guide sells the latter.

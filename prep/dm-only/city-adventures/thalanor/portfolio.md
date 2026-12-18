@@ -12,6 +12,10 @@ Before first specific monster or roster clue, verify actual party size, level, H
 
 ## P01 — The Stone Under the Roots (substantial ruin expedition)
 
+**If the party gets ahead.** A surface reading of the stone joins and drains may answer the builders’ question. Let the party shore the bank or leave the cellar closed without clearing every chamber.
+
+**If the party walks away.** Orrin and Hollis can compare what the fall exposed. Another change to the bank needs rain, work or a fresh collapse. A boundary marker can keep curious feet away.
+
 **Hook and independent stakes:** Orrin Wick and Hollis Ash discuss a stone-lined cellar below an older cut stand at Coppice Bank. A real fallen bank has exposed a dry stair and oddly worked masonry whose shape does not match the present timber houses. No claim that it proves an exact pre-Convergence history, belongs to V or is a dungeon entrance from every tree. Orrin wants to learn whether the durable old stonework can protect a crossing; Merrit Thorne wants a discovery credited honestly. The actual land holder decides access. If the opening exists, choose whether to inspect, help an expedition, or enjoy ordinary work. This is a separate archaeological/local-infrastructure story.
 
 **Key and progress (feet, not atlas distance):**
@@ -35,6 +39,10 @@ Before first specific monster or roster clue, verify actual party size, level, H
 
 ## P03 — The Broker's Lantern (infiltration and commercial rivalry)
 
+**If the party gets ahead.** If the makers identify their border before a sale, let them reclaim the cloth by agreement. Give Amaryllis and Mave the choice of finishing the commission or naming the broker.
+
+**If the party walks away.** The runner must reach a willing buyer with the actual hanging. A warning from Dyewalk can arrive first, leaving the broker with a conspicuous parcel and nobody to take it.
+
 **Premise:** Amaryllis and Mave are making a valuable seasonal hanging on a genuine commission. An outside broker's hired runner steals the finished cloth to sell as the broker's own work. This is deliberate theft of a livelihood, distinct from the stag graft or timber thieves. It is not a claim that all merchants are criminal. If the actual theft occurs, a witnessed empty loom frame and an independent recipient's account make the opening. Miren can help identify real counterparties but is not the patron of theft. No commission automatically accepted.
 
 **Situation network:** compare the unfinished matching border at Dyewalk, a credible witness who saw the actual package, or a buyer shown the actual cloth; all can identify the target separately. The maker owns the work until the agreed sale transfer, not whoever gets there first. A prospective buyer meeting at Basket Market may provide a legal return, demand proof or decline. If informed buyer refuses the stolen goods, that is a real win even without a raid. The runner's actual transport leads to a private rented loading room, never a permanent criminal base in a public yard.
@@ -53,6 +61,10 @@ Before first specific monster or roster clue, verify actual party size, level, H
 
 ## P05 — The Returning Song (art, rivalry and reciprocal belonging)
 
+**If the party gets ahead.** If the singers find room for both answers at rehearsal, let the evening become a celebration. Give the younger performer a real audience without insisting on a contest.
+
+**If the party walks away.** Lethran can offer an invitation and the younger singer can refuse it. Follow whose version people actually hear and carry home from the Green.
+
 **Premise:** Lethran Hush is preparing an answering-song evening when a younger performer wants to answer in a different idiom. Yara Bend wants the spring Returning Green observance to remain welcoming, and Junia wants to sing without her relative deciding for her. Different old travel memories are not a divine omen or secret code. No forced mystery or false assassination threat. This substantial noncombat social arc spans actual rehearsal, public decision and lasting relationships; a visitor may participate, mentor, perform, make introductions or just enjoy music.
 
 **Three situations:** 
@@ -63,6 +75,10 @@ Before first specific monster or roster clue, verify actual party size, level, H
 **Closure:** a shared composition, different traditions performed independently, fair defeat, successful younger performer, or respectful departure. Actual hosts may invite a return and performers may become friends/rivals; no automatic standing with the crown. An ordinary meal/commission or a mutually agreed award from Yara/Lethran's real available personal resources is possible, not promised. The lasting-house connection is earned belonging, not an inherited bloodline. This story should remain available even in a peaceful season.
 
 ## P06 — The Last Winter Chest (hazardous cellar, food security and discovery)
+
+**If the party gets ahead.** Finding the mimic in the first bin can end the hunt. Check the ventilation opening and count the food still fit to serve. Let the hosts offer supper if they can spare it.
+
+**If the party walks away.** Seren and Isolde can close the cellar and arrange to draw from other stores. The mimic has to reach a new meal. Untouched chests stay ordinary.
 
 **Premise:** Seren and Isolde inspect their actual guest range storage before winter visiting and find an old unused cellar where ordinary supplies have vanished. A single mimic has occupied an empty lidded grain bin after entering through a broken ventilation opening. This is not a mystery that turns every container hostile. If actual local evidence supports the infestation, it threatens winter provisions and safe lodging. Runa wants the actual stock moved to a safe dry room, not to kill creatures for a prize.
 

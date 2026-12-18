@@ -2,6 +2,10 @@
 
 **Second grand adventure · DM only · UNPLAYED · CITY-CHAT-REVIEW-20261210-001, expansion 2.** Reopen a buried shelter built by the original refugees, contend with the creatures that now occupy its lower halls, and decide whether a real recovered water source and usable space will serve a shared refuge or private interests. This is a separate capital-scale situation, not the secret cause or required sequel of [The Lighthouse That Ate the Dawn](../dawnrest.md). [City, people and projects](city-life.md) · [Field and funding packets](field-packets.md) · [Independent adventures](independent.md).
 
+**If the party gets ahead.** If the first opening reveals how the old refuge drained, let the crew protect the terraces before exploring the sleeping rooms. The discovery can matter even if the water stays out of use.
+
+**If the party walks away.** Ines can mark the seam and bring someone to see it. Keep the spring, stored rainwater and drainage separate when deciding what a later visitor finds.
+
 ## Promise, history and limits
 
 Lathander's death preceded Lastlight. The first shelter was made by mortal hands, soldiers, displaced families and former clergy without their former spellcasting. The official record does not fix every original refuge chamber or early construction project. **New private site design:** during the early Dawnrest settlement, builders used an older rocky slope beneath the western terraces for a series of dry sleeping rooms, rain cisterns, a modest natural freshwater spring and a downhill drainage conduit. They later sealed damaged sections as the city grew over them. The buried chambers show exactly how ordinary people made a home after a god died. They do not contain the god's corpse, establish his killer, imply resurrection, create endless water or confer ownership by possession of an artifact. No claim about pre-Convergence origin.

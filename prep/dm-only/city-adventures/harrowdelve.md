@@ -2,6 +2,10 @@
 
 **DM only · second development pass · CITY-CHAT-REVIEW-20261210-001 (owner continuation).** The opening remains a rescue beneath Centerbridge. The wider adventure concerns who controls the crossings when lives, relief supplies and the crown's obligations compete. Nothing below has happened in play. Harrowdelve is the royal capital of Kheldorn, on opposite shelves of the Ironspine chasm; the crown rules alongside powerful fortified clans. Moradin is alive and defends the frontier against the Iron Dominion. There is no established siege of the capital. [Public city map](../../../content/city-maps/harrowdelve.json) · [Kheldorn](../../../world/politics/dwarves-accord.md) · [Geography](../../../world/politics/geography-seats.md) · [Editorial review](reviews/harrowdelve.md).
 
+**If the party gets ahead.** If a direct descent reaches the lower shelf, let the missing team signal back. Get the injured over the gap before treating the bridge as safe for freight.
+
+**If the party walks away.** Magnus can halt descents on hearing the incomplete call. The crew below can signal with what they have. Bors must choose how much of his rig he will risk once he knows what it is fixed to.
+
 ## Fast route into the capital
 
 This file owns the preserved Centerbridge rescue and freight adventure, and routes the expanded city preparation. **Do not load every dossier for each turn.** Use the public point and actual player decision to retrieve the relevant scoped packet:

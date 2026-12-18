@@ -2,6 +2,10 @@
 
 **DM-only unplayed preparation. CITY-CHAT-REVIEW-20261210-001.** Save a living theater, stop a fire crossing to the quays, defeat an armed extortion enterprise, and determine whether the people who build and carry the capital's ships keep their workshops. This is an expandable capital adventure, not the entirety of Orsaven. No incident, introduction, paid offer, relationship change or roll has occurred by publication. [Review](reviews/orsaven.md) · [City map](../../../content/city-maps/orsaven.json) · [Regional lore](../../../world/politics/human-states.md) · [Existing Orsaven framework](../dm-orsaven-framework.md). Keep these keys out of the player atlas.
 
+**If the party gets ahead.** Silencing the closing line can save the hall. Track the three pieces separately so a shard already removed from the theater can be found without staging another performance.
+
+**If the party walks away.** A singer must be heard for the refrain to work. Check where the fragments and fuel actually are. The buyers can approach frightened owners, and those owners can refuse.
+
 ## City campaign expansion — round 2, unplayed
 
 [City play packet and 24 district keys](orsaven/README.md) · [Second grand adventure: The Long Vigil Beneath Gardenwall](orsaven/long-vigil.md) · [Ten additional independent opportunities](orsaven/independent-adventures.md) · [Tactical packets and 2014 profiles](orsaven/encounters.md) · [QDF funding cards](orsaven/funding.md). These local files support city play, not a new live state or public atlas owner. Firebird is independently resolvable; Vigil has a separate cause, cast, sites and closure. No automatic sequel. Retrieve only relevant packet and actual party/owners at offer.

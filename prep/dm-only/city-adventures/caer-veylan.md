@@ -101,6 +101,8 @@ The surviving company, garrison and any informed liaison or dealer have differen
 
 **If the party gets ahead.** Stop the music and no more people drop. Pin the seats and descend by a real route; if no one is missing, prevention itself is meaningful. A troupe that already knows the answer can end the haunting on its first visit. A direct attack that defeats Tippet is final. A competent NPC who can safely perform the ending independently may do so if given the chance. Pay agreed terms for actual achieved results without penalty for ingenuity. No forced side encounter.
 
+**If the party walks away.** An alarm from the stage can reach the musicians before it reaches the street. Let Otto and Isadora act on what they hear. If they stop the cue, count only the people already below when a search begins.
+
 ### The city chooses what to remember (optional)
 
 At this frontier road junction, soldiers and foreign carters hear the same chorus differently. Tippet's opening praises mortals' victory over a god; the second verse depicts an officer and civilian answering one another; the final line allows the cast to walk away. These are artistic choices, not new historical proof about the First Mortal Godslaying. Residents can compare the already-mapped old boundary marks at Civic Square and discuss their interpretations in the arcade. Translation and actual experience matter; no universal loyalty or automatic subversion.
@@ -192,6 +194,18 @@ Independent monster hunt. Old Tilers' fuel passage becomes a predator's den. Tra
 Optional teamster exhibition. Practical work-yard course, three-leg checks, independent rival teams, prize only from willing actual fund. Train, watch, compete or decline; honest wins/losses and relationships. No secret villain. [CV-I06](support/caer-veylan.md#cv-i06--the-westward-cup--teamster-competition).
 
 Each card supplies locations, finite candidates, motives, first opportunity, alternate approaches, hazard rules, closure and [bounded funding](support/caer-veylan.md#funding-and-closure). Actual party/payer preflight required. Nothing here is an accepted quest, payment or discovery.
+
+## The verse they left out
+
+At the covered arcade, two companies are rehearsing the same march. In one version a captain holds a broken line. In the other a cook bangs a pot until the scattered soldiers find their way back in the fog. A young drummer laughs at the second ending, then quietly asks the singer who told her about the pot.
+
+A cultural liaison offers to sponsor a single performance of the captain’s version. Benedict could use the house. Isadora wants the apprentices who wrote the harmony named on the bill. Her rival wrote the cook’s verse and has good reason to suspect that an invitation to sing it in private is the last anyone will hear of it. Otto would like the survivors to have a say before the dead are put into rhyme. The liaison controls that offer alone.
+
+Give the party a seat at rehearsal if the players agree. They could find the drummer’s old messmates, arrange separate performances, or persuade both leads to trade verses and let the audience hear where they differ. Ask who gets the last line and whose name goes on the bill. Use ordinary instruments and a fresh tune. This performance has no part in the mechanism beneath the stage.
+
+**If the party gets ahead.** If the writers agree on credit and a host offers a room, let them sing there. The sponsor can still decide what to pay for, but cannot veto another host’s invitation.
+
+**If the party walks away.** Benedict can book only the acts that accept his terms. The rival may teach her verse to a willing singer over supper. Follow the version each listener actually hears.
 
 ## Readiness
 
