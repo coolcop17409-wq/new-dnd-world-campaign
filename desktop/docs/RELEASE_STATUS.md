@@ -1,4 +1,8 @@
-# Desktop 0.7.0-alpha.27 · Local Windows candidate
+# Desktop 0.7.0-alpha.28 · Local Windows candidate
+
+World history introduces the Convergence, the three continents and the calendar before explaining the causes and consequences of 35 events. Races & politics describes how each society governs and how its history affects residents. All 14 stories include a visible historical note and a link to the event or society behind the story. The original adventure definitions and campaign save format are unchanged.
+
+## Alpha.27 estates and background AI
 
 Local campaigns register completed purchases and grants in the same turn as the deed. The Estates review follows the title and any existing operations. Unstaffed holdings wait for verified operating terms. Background AI starts when the active campaign is connected to an available ChatGPT model. Turning it off for a save persists across reconnects.
 

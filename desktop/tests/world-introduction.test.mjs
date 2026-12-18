@@ -95,7 +95,8 @@ test('reader can visit all seven pages, fourteen distinct stories and separate n
     const html=page(2,t.id);
     assert.ok(html.includes(t.title)&&html.includes(t.setting));
     const article=html.slice(html.indexOf('id="story-title"'));
-    assert.match(article,/<p>[^<]+<\/p><details><summary>A little history<\/summary><p>[^<]+<\/p>/);
+    assert.match(article,/<p>[^<]+<\/p><aside class="story-history" aria-labelledby="story-history-title"><h4 id="story-history-title">A little history<\/h4><p>[^<]{120,}<\/p>/);
+    assert.doesNotMatch(article,/<details|<summary/);
     assert.ok(!article.includes('<p>'+t.note+'</p>'),t.title+' should use its reading edition');
     assert.ok(html.includes('Mark as read'));
     assert.doesNotMatch(html,/Find a question|offline answers|Choose a beginning/);
@@ -105,7 +106,9 @@ test('reader can visit all seven pages, fourteen distinct stories and separate n
   assert.match(page(5,14),/Her own name/);
   // Old preferences are still respected when a saved reader is reopened.
   assert.doesNotMatch(page(5,14,['Slavery']),/Her own name|grandmother’s name|escape slavery|Vhalzareth/);
-  assert.doesNotMatch(page(5,4,['War','Slavery']),/Wanted Alive|Winter Herd|two families|wooden horse|Veyran army/i);
+  const filtered=page(5,4,['War','Slavery']);
+  assert.doesNotMatch(filtered,/Wanted Alive|Winter Herd|Two families, one kitchen|wooden horse|Veyran army/i);
+  for(const t of current.tales.filter(t=>[2,3,4,9,10,14].includes(t.id)))assert.ok(!filtered.includes(t.title),t.title);
   assert.doesNotMatch(page(5,13,['Caves']),/The Road Below|tailor’s lamp|Undercommon|Vhalzareth/);
 });
 test('chronicle keeps dated chapters and maps old city bookmarks to Namarra',()=>{
@@ -117,11 +120,15 @@ test('chronicle keeps dated chapters and maps old city bookmarks to Namarra',()=
   assert.equal(reader.focus,'selwick');
   assert.equal(html.match(/class="chronicle"/g)?.length,7);
   assert.equal(html.match(/class="event-date"/g)?.length,35);
+  assert.match(html,/1,200 years ago[\s\S]*Arden lies to the northwest[\s\S]*Year 0[\s\S]*Year 1200[\s\S]*Before Year 0/);
+  assert.match(html,/How Ossent split in two[\s\S]*daughter[\s\S]*will[\s\S]*Crownsunder/);
+  assert.equal(html.match(/id="chapter-\d">[^<]+<\/h3><p>/g)?.length,7);
   assert.match(html,/Before Year 0[\s\S]*Harbor Compacts[\s\S]*Year 250[\s\S]*Lastlight[\s\S]*Weeks ago/);
   assert.doesNotMatch(page(1,0,['War']),/Boundary Wars|bridge at Dunwall|The War of the Three Landings/);
   const peoples=render({guide:current,shelf:'peoples',prefs:{reader,play:defaultPreferences()}});
   for(const word of ['Open Table Accord','The elven courts','Vathrune Compact','The Underdark','After Maglubiyet','The mountain kingdoms'])assert.ok(peoples.includes(word),word);
-  assert.doesNotMatch(peoples,/dragonmark|spelljammer|custom lineage|Severing/i);
+  assert.match(peoples,/Humans lived in this world[\s\S]*Ossent · a hereditary monarchy[\s\S]*elect a First Speaker for seven years/);
+  assert.doesNotMatch(peoples,/dragonmark|spelljammer|custom lineage|Severing|shifters?|character options/i);
 });
 test('read once proxies check the ending clues in both editions without consulting history notes',()=>{
   const checks=[
@@ -143,7 +150,7 @@ test('read once proxies check the ending clues in both editions without consulti
   for(const [i,terms] of checks.entries()){
     const t=current.tales[i];
     const html=page(0,t.id);
-    for(const text of [t.text,html.slice(html.indexOf('id="story-title"'),html.indexOf('<details'))]){
+    for(const text of [t.text,html.slice(html.indexOf('id="story-title"'),html.indexOf('<aside'))]){
       let cursor=-1;
       for(const term of terms){
         const at=text.indexOf(term,cursor+1);

@@ -8,6 +8,7 @@ import {createHash} from 'node:crypto';
 import {publicIntroduction,firstAdventure} from '../src/first-adventures.mjs';
 const dir=fileURLToPath(new URL('../',import.meta.url));
 const output=process.argv[2]||join(dir,'release','Solo-DnD-World-First-Steps.html');
+const readerOnly=process.argv.includes('--reader');
 const guide=publicIntroduction();
 const plate=readFileSync(join(dir,'dist','world.png'));
 if(createHash('sha256').update(plate).digest('hex')!=='5e69f78a7a403d94ad54784609ad45cc126956c5d8fe4e0dee833f8dead03767')throw Error('Check approved map.');
@@ -23,18 +24,19 @@ import {SavedReader} from './src/renderer/OpeningReader.tsx';
 const guide=JSON.parse(document.getElementById('public-guide').textContent);
 function Reader(){
   const [draft,change]=React.useState(newDraft);
-  const [shelf,setShelf]=React.useState(null);
+  const [shelf,setShelf]=React.useState(${readerOnly?"'history'":"null"});
   const [bookmarks,save]=React.useState({});
   const plan={draft,change};
   const {start}=rankStarts(guide.starts,draft);
   const dialog=React.useRef(null);
   return <>
     <nav className="world-pages preview-links">
-      <button type="button" aria-pressed={!shelf} onClick={()=>setShelf(null)}>Beginnings</button>
+      {!${readerOnly}&&<button type="button" aria-pressed={!shelf} onClick={()=>setShelf(null)}>Beginnings</button>}
       <button type="button" aria-pressed={shelf==='history'} onClick={()=>setShelf('history')}>World history</button>
+      <button type="button" aria-pressed={shelf==='peoples'} onClick={()=>setShelf('peoples')}>Races &amp; politics</button>
       <button type="button" aria-pressed={shelf==='stories'} onClick={()=>setShelf('stories')}>Stories</button>
     </nav>
-    {shelf?<SavedReader key={shelf} guide={guide} shelf={shelf} prefs={bookmarks} save={save}/>:<>
+    {shelf?<SavedReader guide={guide} shelf={shelf} switchShelf={setShelf} prefs={bookmarks} save={save}/>:<>
     <PlannerView guide={guide} plan={plan} preview/>
     <footer><button className="reset" onClick={()=>plan.change(newDraft())}>Clear choices</button>
       {start&&<button className="read" onClick={()=>{dialog.current.showModal();dialog.current.querySelector("h1").focus({preventScroll:true});dialog.current.scrollTop=0}}>Step into {start.city} →</button>}
@@ -58,7 +60,7 @@ const js=bundle.outputFiles[0].text.replaceAll('./world.png','data:image/png;bas
 const html=`<!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>Solo DnD World · First steps</title>
+<title>Solo DnD World · ${readerOnly?'World history, races and stories':'First steps'}</title>
 <style>
 :root{--ink:#174539;--gold:#9a7734;--line:#d4c7a9;--paper:#fffdf5;--warm:#f1ead6;--muted:#54645c}
 *{box-sizing:border-box}html{background:#102d28}body{margin:0 auto;max-width:1320px;min-height:100vh;background:#f8f5e9;color:#243630;font:15px/1.55 'Segoe UI',system-ui,sans-serif}
@@ -109,9 +111,9 @@ dialog::backdrop{background:#071f1cbb}
 }
 @media(max-width:959px){body{max-width:760px}.world-intro{gap:20px}.world-story p:first-of-type{font-size:17px}}
 @media(max-width:540px){header small{font-size:9px}.world-choices button{padding:10px 12px}.read{padding:11px 14px}.world-pages{gap:6px}.world-pages button{flex:1 1 42%}.world-region{padding:5px 8px}}
-.preview-links{margin:0 0 16px}.world-intro.library{height:75vh}
+.preview-links{margin:0 0 16px}.world-intro.library{height:clamp(390px,calc(100dvh - 230px),960px);max-width:1100px}
 </style></head><body>
-<header><div><span class="eyebrow">Solo DnD World</span><h1>Where will your story begin?</h1></div><small>Level 1<br>Player preview</small></header>
+<header><div><span class="eyebrow">Solo DnD World</span><h1>${readerOnly?'A history of the known world':'Where will your story begin?'}</h1></div><small>${readerOnly?'Reading edition':'Level 1'}<br>Player preview</small></header>
 <main id="root"></main><noscript>Open this file in a browser with JavaScript to explore the world.</noscript>
 <script id="public-guide" type="application/json">${JSON.stringify(guide).replaceAll('<','\\u003c')}</script>
 <script>${js}</script></body></html>`;
