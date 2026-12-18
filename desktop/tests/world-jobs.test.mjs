@@ -38,13 +38,15 @@ function fixture(t){
   return {...options,dir,create,calls,options,jobs:new WorldJobs(options)};
 }
 
-test('five offline jobs, opt-in private drafts, daily limit, separate saves and portable recovery',async t=>{
+test('automatic connected reviews, offline checks, daily limit, separate saves and portable recovery',async t=>{
   const {store,id,dir,jobs,service,calls,create,options}=fixture(t);
   const second=create(),before=store.load(id);
-  await jobs.tick();
+  const offline=new WorldJobs({...options,account:null});
+  assert.equal(offline.status().enabled,false);
+  await offline.tick();
   assert.equal(calls.length,0);
   assert.deepEqual(jobs.status().jobs.map(x=>x.local),Array(5).fill('checked'));
-  assert.equal(jobs.configure(true,0).enabled,true);
+  assert.equal(jobs.status().enabled,true);
   for(let i=0;i<7;i++)await jobs.tick();
   assert.deepEqual(jobs.status().jobs.map(x=>x.ai),Array(5).fill('ready'));
   assert.equal(calls.length,5);
@@ -54,22 +56,56 @@ test('five offline jobs, opt-in private drafts, daily limit, separate saves and 
   assert.doesNotMatch(JSON.stringify(jobs.status()),/Secret-design/);
   assert.deepEqual(store.load(id),before);
   assert.equal(store.events(id).length,0);
-  assert.equal(new WorldJobs({...options,id:second}).status().enabled,false);
-  assert.equal(new WorldJobs({...options,account:'other'}).status().enabled,false);
+  assert.equal(new WorldJobs({...options,id:second}).status().enabled,true);
+  await new WorldJobs({...options,account:'other'}).tick();
+  assert.equal(calls.length,5);
   assert.equal(reviewContext(store,store.load(second),'shop'),'');
   const file=join(dir,'fixture.sdndsave');
   store.exportCampaign(id,file);
   const restored=store.importCampaign(file);
   const copy=new WorldJobs({...options,id:restored.id});
+  assert.equal(copy.status().enabled,true);
   await copy.tick();
-  assert.equal(copy.status().enabled,false);
   assert.match(reviewContext(store,restored.state,'shop'),/Secret-design/);
-  assert.equal(calls.length,5);
+  assert.equal(calls.length,6);
   assert.equal(jobs.check(0).current,true);
   assert.equal(jobs.configure(false,0).enabled,false);
   store.deleteCampaign(id,0);
   assert.equal(store.campaignWork(id).version,0);
-  assert.equal(store.campaignWork(restored.id).body.drafts.length,5);
+  assert.equal(store.campaignWork(restored.id).body.drafts.length,6);
+});
+
+test('an explicit off survives reconnect, model changes and a restart before the first tick',async t=>{
+  const {id,jobs,service,store,calls,options,create}=fixture(t);
+  const next=create();
+  assert.equal(jobs.configure(false,0).enabled,false);
+  service.model='another-test-model';
+  const connected=new WorldJobs({...options,account:'reconnected'});
+  await connected.tick();
+  assert.equal(connected.status().enabled,false);
+  assert.equal(calls.length,0);
+  assert.equal(new WorldJobs({...options,id:next}).status().enabled,true);
+  connected.configure(true,0);
+  service.modelAvailable=false;
+  await connected.tick();
+  assert.equal(connected.status().available,false);
+  assert.equal(calls.length,0);
+  service.modelAvailable=true;
+  await connected.tick();
+  assert.equal(calls.length,1);
+  assert.equal(store.events(id).length,0);
+});
+
+test('a connection change while preparing cannot publish a draft or retry the same daily slot',async t=>{
+  const {id,service,store,options,calls}=fixture(t);
+  let account='first';
+  const jobs=new WorldJobs({...options,account:()=>account});
+  const original=service.provider.respond;
+  service.provider.respond=async req=>{account='next';return original(req);};
+  await jobs.tick(undefined,'estates');
+  await jobs.tick(undefined,'estates');
+  assert.equal(calls.length,1);
+  assert.deepEqual(store.campaignWork(id).body.drafts,[]);
 });
 
 test('an interrupted AI request cannot publish across a pending turn or retry its reserved slot',async t=>{

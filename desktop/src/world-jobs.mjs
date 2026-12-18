@@ -28,6 +28,9 @@ const dayKey=ms=>new Date(ms).toISOString().slice(0,10);
 const asText=(value,max)=>typeof value==='string'?value.slice(0,max):'';
 const pinFor=(store,id,s)=>currentWorldPin(store,id,s)?.commit||s.content?.sha256||'bundled';
 const binding=(id,account,model,folder)=>account&&model?digest([id,account,model,folder]):null;
+// Old saves use null for the default and a connection hash for enabled.
+// Reserve false for a persistent opt-out. Unknown formats fail closed.
+const allowed=value=>value===null||value===true||typeof value==='string'&&/^[a-f0-9]{64}$/.test(value);
 const unique=(xs)=>[...new Set(xs.filter(Boolean))];
 const template=lane=>['basis','trigger','hold',...requirements[lane]];
 const valid=(lane,note)=>note&&Object.keys(note).length===template(lane).length&&
@@ -141,15 +144,16 @@ export function refreshWork(store,id,{force=false,now=Date.now()}={}){
 export class WorldJobs{
   constructor({store,id,service,account,now=Date.now}){
     this.store=store;this.id=id;this.service=service;this.now=now;
-    this.binding=binding(id,account,service.model,store.directory);
+    this.connection=()=>service.provider&&service.modelAvailable!==false&&
+      binding(id,typeof account==='function'?account():account,service.model,store.directory);
   }
   status(){
     const {store,id}=this,w=store.campaignWork(id),day=dayKey(this.now()),b=w.body;
     const waiting=!!store.pending(id).length;
-    const enabled=!!this.binding&&this.binding===w.consent;
+    const available=!!this.connection(),enabled=available&&allowed(w.consent);
     const state=store.load(id);
     const current=b.version===version&&b.settingsHash===digest(playSettings(store,id))&&b.revision===state.revision&&b.pin===pinFor(store,id,state)&&b.day===day;
-    return {enabled,available:!!this.binding,waiting,current,checkedAt:b.checkedAt,revision:b.revision,
+    return {enabled,available,waiting,current,checkedAt:b.checkedAt,revision:b.revision,
       jobs:lanes.map(lane=>{
         const a=w.attempts[lane];
         const stale=a?.status==='ready'&&!b.drafts?.some(d=>d.lane===lane&&d.day===day&&checkedDraft(d));
@@ -157,14 +161,13 @@ export class WorldJobs{
       })};
   }
   configure(enabled,revision){
-    if(typeof enabled!=='boolean'||enabled&&!this.binding)throw Error('Connect a supported account and select a model first.');
+    if(typeof enabled!=='boolean'||enabled&&!this.connection())throw Error('Connect a supported account and select a model first.');
     if(!enabled){
-      if(this.store.load(this.id).revision!==revision)throw Error('A newer turn superseded these settings.');
-      this.store.stopCampaignWork(this.id);
+      this.store.stopCampaignWork(this.id,revision);
       return this.status();
     }
     const w=this.store.campaignWork(this.id);
-    w.consent=this.binding;
+    w.consent=true;
     this.store.saveCampaignWork(this.id,revision,w);
     return this.status();
   }
@@ -181,7 +184,8 @@ export class WorldJobs{
     if(signal?.aborted||store.readOnly||store.pending(id).length)return;
     if(store.queuedRevisions(id).length&&refreshPlayerView({store,service,campaignId:id}).maintenance.pendingCount)return;
     const w=refreshWork(store,id,{now:this.now()});
-    if(!w||!this.binding||w.consent!==this.binding||!service.provider||service.modelAvailable===false)return;
+    const connection=this.connection();
+    if(!w||!connection||!allowed(w.consent))return;
     const {revision,day,pin,plan,settingsHash}=w.body;
     // One reservation before each network call. A crash or interrupted call
     // can never turn into an unbounded retry loop or a second charge this day.
@@ -198,7 +202,7 @@ export class WorldJobs{
       const intro=state.initialization?.firstAdventure;
       const excluded=limits&&intro?.edition===3&&!state.sourceImport&&!eligible(intro.id,limits);
       const {refs,regional,referenceCommit}=await references(service,state,lane,signal,!!plan.quests.brief.opening?.chapter||excluded);
-      if(signal?.aborted||!store.db||store.campaignWork(id).version!==w.version||store.pending(id).length||
+      if(signal?.aborted||!store.db||connection!==this.connection()||store.campaignWork(id).version!==w.version||store.pending(id).length||
         store.load(id).revision!==revision||digest(playSettings(store,id))!==settingsHash||day!==dayKey(this.now()))return;
       const subjects=reviewSubjects(state,lane,plan);
       const recent=state.world.events.filter(e=>!e.preparationOnly).slice(-10).map(e=>({
@@ -245,7 +249,7 @@ export class WorldJobs{
       while(Buffer.byteLength(JSON.stringify(w.body.drafts))>460000)w.body.drafts.shift();
       attempt.status='ready';
     }catch{attempt.status='failed';}
-    if(signal?.aborted||!store.db||store.pending(id).length)return;
+    if(signal?.aborted||!store.db||connection!==this.connection()||store.pending(id).length)return;
     const head=store.load(id);
     if(head.revision!==revision||pinFor(store,id,head)!==pin||store.campaignWork(id).version!==w.version||
       settingsHash!==digest(playSettings(store,id)))return;

@@ -512,8 +512,8 @@ export class CampaignStore {
     const row=this.hasWork&&this.db.prepare('SELECT * FROM campaign_work WHERE campaign_id=?').get(id);
     if(!row)return {version:0,body:{},consent:null,attempts:{}};
     // A broken secondary cache must not prevent opening any campaign.
-    // Preserve the budget fence and revoke permission until a fresh opt-in.
-    if(row.digest!==sha(row.body))return {version:row.version,body:{},consent:null,attempts:parse(row.attempts)};
+    // Preserve the budget fence and pause inference until re-enabled.
+    if(row.digest!==sha(row.body))return {version:row.version,body:{},consent:false,attempts:parse(row.attempts)};
     return {version:row.version,body:parse(row.body),consent:parse(row.consent),attempts:parse(row.attempts)};
   }
   auditWorkHistory(id,prior) {
@@ -533,10 +533,12 @@ export class CampaignStore {
     requireThat(revision===c.revision&&hash===c.head_hash,'CORRUPT_SAVE','Campaign history is incomplete.');
     return {revision,hash};
   }
-  stopCampaignWork(id){
+  stopCampaignWork(id,revision){
     this._transaction(()=>{
-      this._campaign(id);
-      this.db.prepare("UPDATE campaign_work SET consent='null', version=version+1 WHERE campaign_id=?").run(id);
+      requireThat(this._campaign(id).revision===revision,'STALE_REVISION','A newer turn superseded these settings.');
+      // Stopping also works before the first local check or while a turn is pending.
+      this.db.prepare(`INSERT INTO campaign_work VALUES (?,1,'{}',?,'false','{}')
+        ON CONFLICT(campaign_id) DO UPDATE SET consent='false',version=version+1`).run(id,sha('{}'));
     });
   }
   saveCampaignWork(id, revision, {version,body,consent,attempts}) {

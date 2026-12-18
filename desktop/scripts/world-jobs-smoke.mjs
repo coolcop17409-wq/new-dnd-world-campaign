@@ -29,6 +29,7 @@ try{
   if(executablePath){
     assert.equal(await panel.getByText('Allow background AI for this save').isDisabled(),true);
   }else{
+    await panel.getByText('Turn off background AI').click({timeout:6000});
     await panel.getByText('Allow background AI for this save').click({timeout:6000});
     await panel.getByText('Turn off background AI').click({timeout:6000});
   }
@@ -36,7 +37,7 @@ try{
   assert.equal(await panel.evaluate(el=>el.scrollWidth<=el.clientWidth+1),true);
   const check=new CampaignStore(saveFolder,{readOnly:true});
   assert.deepEqual(check.load(id),original);
-  assert.equal(check.campaignWork(id).consent,null);
+  assert.equal(check.campaignWork(id).consent,executablePath?null:false);
   assert.equal(check.events(id).length,0);
   check.close();
   console.log('Campaign automation UI verified in a temporary campaign.');

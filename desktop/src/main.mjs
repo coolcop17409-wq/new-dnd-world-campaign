@@ -48,8 +48,11 @@ let visualNotice=null,starterNotice=null,referenceReleases;
 let busy=false, activeConversationController=null;
 let reviewTimer,reviewController,shuttingDown=false;
 function jobs(id){
- const status=auth.status();
- return new WorldJobs({store,id,service,account:status.planEnabled&&status.account?.id});
+ const selectedService=service;
+ return new WorldJobs({store,id,service,account:()=>{
+  const status=auth.status();
+  return id===activeId&&service===selectedService&&status.connected&&status.planEnabled&&status.account?.id;
+ }});
 }
 function pauseReviews(){
  clearTimeout(reviewTimer);
@@ -451,8 +454,7 @@ async function initialize(){
  for(const signal of ['blur','hide','minimize','close'])win.on(signal,cancelSpeech);
  for(const signal of ['did-start-navigation','render-process-gone','destroyed'])win.webContents.on(signal,cancelSpeech);
  win.once('ready-to-show',()=>win.show());await win.loadURL('sdnd://app/index.html');
- // Local checks at open. The idle worker requires this save's explicit
- // consent for this account and model before making any inference call.
+ // Only the open campaign gets idle reviews while connected, unless turned off.
  scheduleReviews();
 }
 if(!app.requestSingleInstanceLock()){app.quit();}else{

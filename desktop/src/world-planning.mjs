@@ -122,8 +122,10 @@ function estates(s,now,imported){
     if(!postings.has(row.id))postings.set(row.id,[]);
     postings.get(row.id).push(row);
   }
-  const owners=list(s.world.living?.owners).filter(o=>o.business);
+  const owners=list(s.world.living?.owners).filter(o=>o.business||o.type==='property');
   const books=owners.map(o=>{
+    if(o.type==='property')return {id:o.id,name:o.name,locationId:o.locationId,title:o.title,
+      account:{ownerId:o.title.ownerId},status:'held',checks:['Title held. Verify operating terms before any work.']};
     const b=o.business,ops=b.operations;
     const account=ops?estateContext({world:{living:{owners:[o]}}}).accounts[0]:
       fields(b,'ownerId cashCp payrollDueCp upkeepDueCp taxDueCp stock salesCp capacity');
@@ -156,7 +158,7 @@ function estates(s,now,imported){
       grades:list(ops.grades).map(r=>fields(r,'id stock reserved costCp material perUnit unit'))
     };
     if(ops&&(operations.history.recordedDays!==ops.days||operations.history.discontinuities))checks.push('reconcile elapsed days against the posting history');
-    return {id:o.id,due:o.nextDue,operator:o.actorId,account,days,checks,operations,balanced:audit?.balanced,
+    return {id:o.id,...(o.title?{name:o.name,locationId:o.locationId,title:o.title}:{}),due:o.nextDue,operator:o.actorId,account,days,checks,operations,balanced:audit?.balanced,
       through,unpostedMinutes:now-through,billCount:bills.length,orderCount:orders.length,
       rates:fields(b,'product unitCp wagesCp upkeepCp outputPerDay capacity taxBps payees'),
       bills:[...bills].sort((a,b)=>a.dueDay-b.dueDay).slice(0,6).map(x=>({

@@ -1,8 +1,10 @@
 # Solo DnD World desktop
 
-**Local Windows build 0.7.0-alpha.26** includes the updated World history, Races & politics and Stories reader. Find local builds and their checksums in `desktop/release/`. See [release status](docs/RELEASE_STATUS.md) for verification details.
+**Local Windows build 0.7.0-alpha.27** records acquired property during play and starts background reviews automatically when ChatGPT is connected. Find local builds and their checksums in `desktop/release/`. See [release status](docs/RELEASE_STATUS.md) for verification details.
 
-An integrated desktop alpha with local campaign ownership, ChatGPT account integration and versioned shared content. New and imported campaigns remain independent local saves; Valenthia's existing GitHub campaign and writer are preserved. Version 0.4 uses an open-ended DM conversation with shared GitHub retrieval and full local-history retrieval.
+The desktop app keeps each campaign in an independent local save. Valenthia continues in the app. GitHub preserves the pre-combat archive and provides shared references. Its campaign writer stays disabled.
+
+With ChatGPT connected and a model selected, [background preparation](docs/CAMPAIGN_AUTOMATION.md) runs for the open save while idle. You can turn it off for that save in Settings and backups. The DM records purchases and accepted grants in play even with background preparation off.
 
 - [Player setup and backup guide](docs/PLAYER_GUIDE.md)
 - [D&D stress test plan and playtest scorecard](docs/DND_STRESS_TEST_PLAN.md)

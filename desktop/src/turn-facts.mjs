@@ -1,3 +1,4 @@
+import {missingTitle} from './estate-title.mjs';
 import {dispatchConflict} from './delivery-times.mjs';
 import {isDeepStrictEqual} from 'node:util';
 import {purseCopper} from './purse.mjs';
@@ -101,6 +102,8 @@ export function checkTurnFacts(ctx,text) {
   const rolls = publicRollRecord(ctx.evidence.rolls,ctx.evidence.outcomes);
   const issue = checkRollTable(text,[...rolls,...(ctx.ooc && !ctx.changed ? ctx.recapRolls||[] : [])]) || checkDice(ctx,plain,rolls);
   if (issue) return issue;
+  const title=missingTitle(ctx,plain);
+  if(title)return title;
   const timing=dispatchConflict(ctx,plain);
   if(timing)return timing;
   const {state,base}=ctx, a=state.character, b=base.character;
