@@ -64,7 +64,9 @@ export function creatureInstance(sheet,ref,id,locationId,number){
     packTactics:traits.some(a=>a.name==='Pack Tactics'),
     immunities:[...r.damage_immunities],resistances:[...r.damage_resistances],vulnerabilities:[...r.damage_vulnerabilities],
     conditionImmunities:r.condition_immunities.map(c=>c.index),
-    resources:[],spells:[],inventory:[],conditions:[],effects:[],knowledge:[],deathSaves:{successes:0,failures:0},
+    resources:r.index==='giant-spider'&&actions.some(a=>a.name==='Web'&&a.usage?.dice==='1d6'&&a.usage.min_value===5)
+      ?[{id:'web',name:'Web (Recharge 5–6)',current:1,max:1,recovery:'special'}]:[],
+    spells:[],inventory:[],conditions:[],effects:[],knowledge:[],deathSaves:{successes:0,failures:0},
     currency:null,concentration:null};
 }
 

@@ -1,3 +1,4 @@
+import {partyLimit} from './companions.mjs';
 // Instance-owned developments. Source quest history and the player's last
 // known terms stay unchanged until an actual report reaches the player.
 import {actorIsPresent,sceneLocationId} from './local-interaction.mjs';
@@ -33,6 +34,9 @@ export async function companionDialogue(service,ctx,args,event,speaker,{need,aut
   const i=from.findIndex(a=>a.id===speaker.id);
   need(i>=0&&!to.some(a=>a.id===speaker.id),'This actor already has that party status.');
   if(join){
+    need(s.party.length<partyLimit,'Only two companions may travel with you. Discuss a departure before inviting someone else.');
+    if(ctx.roster)need(s.character.level>=2&&speaker.recruitId&&speaker.level===s.character.level-1,
+      'A recruit must be an established regional companion one level below a player of at least level 2. Other NPCs can still offer local help.');
     need(speaker.statsComplete&&speaker.hp?.current>0&&speaker.id.length<=100&&
       speaker.resources.every(pool=>pool.id.length<=100),'Establish the local NPC’s verified statistics before joining the party.');
     await authorize(service,ctx,args,'companion-join','Accept this NPC as a voluntary companion now. Verify the player explicitly agreed. No travel, payment or other commitments.',event);

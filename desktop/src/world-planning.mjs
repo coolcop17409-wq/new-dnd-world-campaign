@@ -1,3 +1,4 @@
+import {questDirection} from './adventure-pacing.mjs';
 // All work here is a projection of one verified head. These routines have no
 // provider, dice, save or clock writer and are safe on disconnected computers.
 import {createHash} from 'node:crypto';
@@ -195,8 +196,9 @@ function quests(s,now,story,store){
   const stories=list(s.known?.quests),plans=list(s.world.living?.owners);
   const byId=new Map(stories.map(q=>[q.id,q]));
   const roster=stories.map(q=>({id:q.id,title:brief(q.title),status:q.status,
-    offerer:q.offererId,terms:brief(q.terms||q.description,600),
-    ...((q.terms||q.description)?.length>600?{termsTruncated:true}:{}),last:q.lastEvidence?.requestId}));
+    offerer:q.offererId,
+    ...((q.terms||q.description)?.length>600?{termsTruncated:true,terms:'Read the complete quest before relying on any terms.'}:
+      {terms:brief(q.terms||q.description,600)}),last:q.lastEvidence?.requestId}));
   const openings=plans.filter(o=>o.opening||o.storyId||o.questId||o.template).map(o=>{
     const quest=byId.get(o.questId||o.storyId);
     return {id:o.id,actor:o.actorId,lead:brief(o.goal),due:o.nextDue,plan:o.status,
@@ -204,6 +206,10 @@ function quests(s,now,story,store){
   }).sort(order);
   const available=roster.filter(q=>['active','accepted','offered','open'].includes(q.status));
   const holds=roster.filter(q=>!available.includes(q));
+  const guidance=row=>{
+    const q=byId.get(row.id);
+    return {...row,...(!row.termsTruncated?{pacing:questDirection(q)}:{})};
+  };
   const waiting=openings.filter(o=>o.plan==='waiting'&&o.disposition==='unintroduced');
   let opening;
   if(story?.edition===3){
@@ -216,7 +222,7 @@ function quests(s,now,story,store){
         alreadyPaid:events.some(e=>e.paid),witnessedChanges:events.flatMap(e=>e.changes.map(c=>c.code))};
     }
   }
-  return {roster,openings,brief:{opening,active:focus(available,s.revision,6),protected:holds.slice(-6),openings:waiting.slice(0,4),
+  return {roster,openings,brief:{opening,active:focus(available,s.revision,6).map(guidance),protected:holds.slice(-6).map(guidance),openings:waiting.slice(0,4),
     dispositions:holds.map(q=>fields(q,'id status')),completedChapters:list(s.progression?.awards).map(a=>a.id),
     activeCount:available.length,unintroducedCount:waiting.length,initiative:storyContext(s),
     pending:list(s.world.closureNews).filter(r=>!r.delivery).slice(-4),now}};

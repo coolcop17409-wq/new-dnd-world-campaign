@@ -1,3 +1,4 @@
+import {journalGroups} from "./play-options";
 import { discoveries, related } from "./discoveries";
 import React, { useState, useEffect } from "react";
 type Row = Record<string, any>;
@@ -92,7 +93,9 @@ export function JournalReference({ view, children }: { view: Row; children:React
       </>}
       {section === "quests" && (
         <>
-          {quests.map((quest) => (
+          {journalGroups(quests).map(({title,items})=><section className="quest-group" key={title}>
+            <h3>{title} · {items.length}</h3>
+            {items.map((quest) => (
             <article className="quest-card" key={quest.id}>
               <span className="chip">{words(quest.status || "Known")}</span>
               <h3>{quest.title || quest.name}</h3>
@@ -119,6 +122,7 @@ export function JournalReference({ view, children }: { view: Row; children:React
               ))}
             </article>
           ))}
+          </section>)}
           {!quests.length && <p className="muted">No known quests.</p>}
           <p className="fine">
             Speak with the DM in the conversation to ask about an offer or

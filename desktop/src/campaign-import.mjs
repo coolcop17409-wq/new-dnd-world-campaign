@@ -110,9 +110,33 @@ function archiveDigest(archive){ const {manifestSha256,...body}=archive;return s
 export function sealSourceArchive(body) {
   const archive={format:FORMAT,version:1,...body};archive.manifestSha256=archiveDigest(archive);validateSourceArchive(archive);return archive;
 }
+// Freshly inflated JSON only. A turn and a player view each own their
+// snapshot. Mark it only after freezing every descendant and validating the
+// entire manifest. Never trust a caller's shallow freeze or a digest alone.
+const sealedSnapshots=new WeakSet();
+export function sealSourceSnapshot(state){
+  const archive=state.sourceImport?.archive;
+  if(archive&&!sealedSnapshots.has(archive)){
+    const freeze=value=>{
+      if(value&&typeof value==='object'){
+        for(const child of Object.values(value))freeze(child);
+        Object.freeze(value);
+      }
+    };
+    freeze(archive);
+    validateSourceArchive(archive);
+    sealedSnapshots.add(archive);
+  }
+  return state;
+}
 export function validateSourceArchive(archive,{expectedRepository,expectedCommit}={}) {
   need(archive?.format===FORMAT&&archive.version===1,'Unsupported source campaign archive.');
   need(Array.isArray(archive.files)&&archive.files.length<=10000&&Array.isArray(archive.treeEntries)&&archive.treeEntries.length<=30000,'Source inventory exceeds its limit.');
+  if(sealedSnapshots.has(archive)&&validatedArchives.has(archive.manifestSha256)){
+    need(!expectedRepository||archive.source.repository===expectedRepository,'Source repository differs from the reviewed repository.');
+    need(!expectedCommit||archive.source.commit===expectedCommit,'Source commit differs from the reviewed commit.');
+    return clone(validatedArchives.get(archive.manifestSha256));
+  }
   boundedData(archive);
   need(!archive.approvedAssets||Array.isArray(archive.approvedAssets)&&archive.approvedAssets.length<=5,'Invalid approved asset inventory.');
   for(const asset of archive.approvedAssets||[]){
@@ -422,6 +446,9 @@ export function sourceCampaignView(state,{transcript=[],pending=[],notes=[],pref
   const combat=state.combat?{round:state.combat.round,index:state.combat.index,
     currentActorId:disclosed.has(currentId)?currentId:null,
     order:order.filter(row=>disclosed.has(row.id)).map(row=>({id:row.id,name:disclosed.get(row.id),initiative:row.initiative})),
+    ...(state.combat.pendingReaction?.targetId===state.character.id?{pendingReaction:{
+      kind:state.combat.pendingReaction.kind,attacker:disclosed.get(state.combat.pendingReaction.actorId)||null,
+      targetId:state.character.id,attackTotal:state.combat.pendingReaction.total,options:['shield','decline']}}:{}),
     playerBudget:clone(state.combat.budgets?.[state.character.id]??null)}:null;
   return {id:state.id,name:state.name,revision:state.revision,clock:clone(state.clock),pendingDecision:state.pendingDecision,character:publicActor(state.character),party:shownParty.map(publicActor),known,scene,atlas:{locations:clone(known.locations),maps:publicSourceMaps(archive)},combat,actions,proposals:[],transcript,pending,notes,preferences,rules:{edition:'2014',name:state.rules.name||state.rules.id,homebrew:normalizeHomebrew(state.rules.homebrew),...(state.progression?.mode?{advancement:state.progression.mode}:{})},delegateDice:state.authority.delegateDice,journal,domains:state.campaignDomains?projectCampaignDomains(state.campaignDomains,Object.fromEntries([state.character,...state.party].map(a=>[a.id,a]))):null,content:{id:`source-${archive.source.campaignId}`,version:archive.source.commit,sha256:archive.manifestSha256},sourceImport:{sourceCommit:archive.source.commit,sourceRevision:state.sourceImport.sourceRevision,checkpoint:state.sourceImport.checkpoint,mode:'independent-local',readiness:clone(state.sourceImport.readiness),coverage:preview.coverage},limitations:preview.warnings.map(w=>w.message)};
 }

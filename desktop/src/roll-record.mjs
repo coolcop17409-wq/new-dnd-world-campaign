@@ -22,8 +22,13 @@ export function publicRollRecord(rolls,outcomes) {
         faces.some(n=>!validInt(n)||n<1||n>sides) || (dc!=null&&!validInt(dc)) ||
         !(mode==='normal'||(['advantage','disadvantage'].includes(mode)&&sides===20&&count===2)) ||
         rollTotal(faces,sides,mode,modifier)!==total) continue;
-    const attack = Array.isArray(outcomes) && roll.id && outcomes.find(o=>
-      o?.privateToDM!==true && o?.visibility!=='dm' && o?.attack?.id===roll.id && typeof o.hit==='boolean');
+    const matches=o=>o?.privateToDM!==true&&o?.visibility!=='dm'&&o?.attack?.id===roll.id&&typeof o.hit==='boolean';
+    let attack;
+    if(Array.isArray(outcomes)&&roll.id)for(const row of outcomes){
+      if(!row||row.privateToDM===true||row.visibility==='dm')continue;
+      attack=matches(row)?row:Array.isArray(row.strikes)&&row.strikes.find(matches);
+      if(attack)break;
+    }
     const result = attack ? attack.hit ? (attack.critical ? 'Critical hit' : 'Hit') : 'Miss'
       : typeof roll.success==='boolean' ? (roll.success?'Success':'Failure') : null;
     visible.push({purpose:label(roll),count,sides,modifier,mode,faces:[...faces],total,dc:dc??null,result,source});

@@ -10,9 +10,9 @@ export const EXPAND = {
   parameters:{type:'object',properties:{},required:[],additionalProperties:false}
 };
 
-export function chooseMode(state,input,topics) {
+export function chooseMode(state,input,topics,speaker=null) {
   if (isReference(input)) return 'reference';
-  if (state.combat || state.sourceImport || state.world?.journey || state.progression?.awards?.some(a=>a.announcedBy&&!a.appliedBy) || input.length > 650 ||
+  if (state.combat || (state.sourceImport&&!speaker) || state.world?.journey || state.progression?.awards?.some(a=>a.announcedBy&&!a.appliedBy) || input.length > 650 ||
       /(?:\blevel\b|\bmilestone\w*\b|\badvance\w*\b|\bspell\w*\b|\b(?:sorc|sorcerer)\s*\d|\bmagic missile\b)/i.test(input)) return 'play';
   const procedural = ['combat','rest','hazard','travel','shop','economy','encounter','dispute','exploration','rules','closure','offer'];
   if (procedural.some(key=>topics.has(key))) return 'play';

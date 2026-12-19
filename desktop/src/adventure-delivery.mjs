@@ -1,3 +1,5 @@
+import {cityLife,patternFor,questDirection,decisionGuidance} from './adventure-pacing.mjs';
+import {selectPreview,decisionSections,readDecision} from './adventure-excerpts.mjs';
 // DM-only, read-only context. Never create a campaign event while evaluating a lead.
 import {canHear,canSpeak} from './knowledge-boundaries.mjs';
 import {actorIsPresent} from './local-interaction.mjs';
@@ -30,23 +32,14 @@ async function preview(snapshot,registry,t) {
   if(!path.endsWith('.md')||!entry)return;
   const doc=await snapshot.document(entry,true);
   const lines=doc.text.split('\n');
-  const anchor=norm(t.source.anchor||t.title);
-  let start=lines.findIndex(line=>line.startsWith('#')&&anchor&&norm(line).includes(anchor));
-  if(start<0)return;
-  const goal=t.scope==='city'?/^##+ (Arrival|Opening|First contact|Independent doors)/i:t.scope==='regional'?/^\*\*(?:Entry|Opening|Situation|Regional situation|Premise|Independent [A-Z] )/i:/^#+ (Autonomous plan|Independent|Antagonist design)/i;
-  let pick=-1;
-  for(let i=start+1;i<Math.min(start+72,lines.length);i++){
-    if(goal.test(lines[i])){pick=i;break;}
-    if(t.scope==='regional'&&/^## [A-Z]{2}-/.test(lines[i]))break;
-  }
-  if(pick>=0)start=pick;
-  let end=start;
-  while(end+1<lines.length&&end<start+11&&lines.slice(start,end+1).join('\n').length<470&&!lines[end+1].startsWith('#'))end++;
-  const excerpt=lines.slice(start,end+1).join('\n').slice(0,650);
+  const selection=selectPreview(t,lines);
+  if(!selection)return;
+  const {start,excerpt}=selection;
   if(!excerpt.trim())return;
   const startChar=start?lines.slice(0,start).join('\n').length+1:0;
   const source=snapshot.source(entry,doc.sha256,start+1,start+excerpt.split('\n').length,{startChar,endChar:startChar+excerpt.length,charEncoding:'utf16-code-units',...(doc.projection?{projection:doc.projection,offsetBasis:'scoped edition'}:{})});
-  const result={source,excerpt};
+  const decision=t.scope==='city'&&await readDecision(snapshot,path,decisionSections(path,lines).find(s=>s.principal));
+  const result={source,excerpt,...(decision?{decision}:{})};
   previews.set(t.id,result);
   return result;
 }
@@ -117,8 +110,21 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
   const closureNews=closureContext(state,hearable);
   const stories=storyContext(state);
   const local=watch(state,actors,owners,quests);
+  // Ordinary local play is independent of whether an adventure is available.
+  // The atlas supplies the current city. A destination mentioned in conversation
+  // or an ambiguous name cannot seed a different city's scene.
+  const city=rows(localScene?.candidates).find(c=>c.scope==='city'&&!c.differentRegion);
+  const color=city?.rootAndDirectBlobsVerified&&localScene.atCurrentPlace===true&&
+    !localScene.ambiguous&&!state.combat&&!state.scene?.protected&&!['rest','combat','protected'].includes(state.scene?.phase)&&
+    cityLife(city.id);
+  const ordinaryLife=color?{city:city.id,optional:color,
+    use:'Only when supported by actual local details, access and player interest. An idea for ordinary life creates no NPC, fact, event, quest or obligation.'}:null;
   if(state.sourceImport){
     const result=importedFollowups(state,input);
+    // An imported world keeps its own cast and quest register. Never send a
+    // shared adventure here, even if a template matches an imported title.
+    if(result&&ordinaryLife&&localScene.atlasAsset==='atlas:city:'+city.id.slice(5,-3))
+      result.ordinaryLife=ordinaryLife;
     if(!closureNews&&!hearable.length&&!local.length&&!Object.keys(stories).length)return result;
     return {...result,...stories,privateToDM:true,newsChannels:hearable.slice(-3),
       ...(local.length?{localOpenings:local}:{}),...(closureNews?{closureNews}:{})};
@@ -133,21 +139,48 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
   if(closures.length)result.reviewConsequences=closures.map(q=>({id:q.id,status:q.status}));
   const request=norm(input);
   const mentioned=q=>norm(q.title).length>=5&&request.includes(norm(q.title));
+  const relevant=[...quests.values()].filter(q=>mentioned(q)||['active','accepted','offered','deferred'].includes(q.status))
+    .sort((a,b)=>Number(mentioned(b))-Number(mentioned(a))).slice(0,3);
+  if(relevant.length)result.questFocus=relevant.map(q=>{
+    const owner=owners.find(o=>o.questId===q.id);
+    const ongoing=owner&&['accepted','active'].includes(q.status)&&!closed.has(owner.status);
+    const scale=ongoing&&['regional','continental','multi-state','global'].includes(owner.scope);
+    return {id:q.id,status:q.status,pacing:questDirection(q),
+      ...(scale?{designOnly:decisionGuidance(owner)}:{})};
+  });
   const refused=[...quests.values()].filter(q=>q.status==='declined')
     .sort((a,b)=>Number(mentioned(a))-Number(mentioned(b))).slice(-4);
   if(refused.length)result.doNotRepeat=refused.map(q=>({id:q.id,title:clip(q.title,80)}));
-  if(protectedScene(state)||localScene?.ambiguous||localScene?.atCurrentPlace===false||!localScene?.candidates?.length)return result;
+  if(state.combat||localScene?.ambiguous||localScene?.atCurrentPlace===false||!localScene?.candidates?.length)return result;
   const registry=await catalogue(snapshot);
   if(!registry)return result;
   const level=state.character?.level;
   const candidates=[];
   const statuses=templateStatuses(state,registry.templates);
-  const city=localScene.candidates.find(c=>c.scope==='city');
   const links=city&&registry.cityLink(city.id);
+  const here=city&&localScene.atCurrentPlace===true&&city.rootAndDirectBlobsVerified&&!city.differentRegion&&
+    registry.templates.find(t=>t.id===city.id&&t.scope==='city'&&t.source.path===city.owner);
+  const verified=here&&(await registry.packageFor(here)).verified;
+  if(verified&&ordinaryLife)result.ordinaryLife=ordinaryLife;
+  if(protectedScene(state))return result;
+  // Already-adapted templates are excluded from pitches, but their DM notes
+  // must still be reachable during an actual local decision.
+  const current=verified&&owners.find(o=>o.templateId===here.id&&o.template===here.source.path&&
+    (!o.definition?.rootBlob||o.definition.rootBlob===here.source.blob)&&
+    !closed.has(quests.get(o.questId)?.status)&&!['completed','failed','declined','closed'].includes(o.status));
+  if(current){
+    const p=await preview(snapshot,registry,here);
+    if(p?.decision){
+      const {source,...notes}=p.decision;
+      result.currentDecision={ownerId:current.id,principalOnly:true,...notes};
+      result.sourceReferences.push(source);
+    }else result.currentDecision={ownerId:current.id,designOnly:decisionGuidance(here)};
+  }
   // Even verified publication metadata is still conditional DM preparation.
   for(const c of localScene.candidates){
     const t=registry.templates.find(t=>t.id===c.id&&t.source.path===c.owner);
     if(!t||c.differentRegion||!c.rootAndDirectBlobsVerified||statuses.get(t.id)||!withinLevels(state,t))continue;
+    if(!(await registry.packageFor(t)).verified)continue;
     const range=t.level_range;
     const challenge=Array.isArray(range)&&range.length===2&&Number.isInteger(level)?
       'within authored levels':'verify against this party';
@@ -164,10 +197,18 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
   result.preparation=selected.map(({t,c,challenge,linked},i)=>{
     const p=excerpts[i];
     if(p)result.sourceReferences.push(p.source);
+    if(p?.decision)result.sourceReferences.push(p.decision.source);
+    const pattern=patternFor(t.id);
     return {id:t.id,scope:c.scope,owner:c.owner,status:'candidate only',challenge,
       readiness:c.rootAndDirectBlobsVerified?t.review||t.status:'verify dependencies before use',
+      ...(p?.decision?{decisionNotes:{title:p.decision.title,startLine:p.decision.startLine,excerpt:p.decision.excerpt}}:
+        i===0&&!pattern?{designOnly:decisionGuidance(t)}:{}),
+      ...(pattern?{purpose:pattern[1]}:{}),
+      ...(t.track_id?{localResult:'Preserve local gains through the wider conflict. Escalate only from independent, resourced action.'}:{}),
       ...(linked?{conditionalTrack:t.track_id}:{}),...(p?{startLine:p.source.startLine,excerpt:p.excerpt}:{entry:clip(t.entry,170)})};
   });
+  if(result.currentDecision||result.preparation.some(r=>r.decisionNotes))
+    result.notesRule='Apply notes only to the named adventure after verifying actual facts. For a different chapter use world_read at its own heading and check its decisionIndex. Never substitute another ending.';
   if(links)result.conditionalLink={source:interfaces,city:city.id,condition:clip(links.city_to_track,260),
     hasSelectedTrack:selected.some(row=>row.linked)};
   if(result.preparation.length)result.check='G1 verify era, cause, actors and stakes. G2 verify knowledge, access, funding, calibrated opposition, objective, alternatives and exit. G3 before resolution verify 2014 mechanics, positions, hazards, consequences, custody and payer. No automatic adoption.';

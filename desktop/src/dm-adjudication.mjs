@@ -1,3 +1,6 @@
+import {rage,clearRage} from './rage.mjs';
+import {spider} from './routine-combat.mjs';
+import {introduce,castIdentity} from './companions.mjs';
 import {dispatchConflict} from './delivery-times.mjs';
 import {beginJourney,continueJourney,JOURNEY_GUIDE} from './journey.mjs';
 import {currentStop,validateJourneyOutcome} from './journey-evidence.mjs';
@@ -231,7 +234,10 @@ async function fiction(service, ctx, args) {
     (state.world.locations ||= []).push(location);
     return record(ctx, args, { kind: 'location', id: location.id, description: location.description, localFiction: true, established: true, discovered: false }, 'location', { privateToDM: true, preparationOnly: true });
   }
+  if(ctx.roster&&event.kind==='meet_companion')
+    return introduce(ctx,event,service.characterCatalog,{keys,need,record,addKnownActor,provenance,args});
   if (event.kind === 'actor') {
+    if(ctx.roster)need(!castIdentity(event.id,event.name),'Use meet_companion for a regional recruit at an eligible location.');
     keys(event, [...common, 'id', 'name', 'description', 'locationId', 'motive', 'knowledge', 'visible', 'localFiction'], ['id', 'name', 'description', 'locationId', 'visible', 'localFiction']);
     need(safeId(event.id) && !actorById(state, event.id) && text(event.name, 200) && text(event.description, 6000) && event.localFiction === true && typeof event.visible === 'boolean', 'Establish a new uniquely identified local NPC.');
     need(existingLocation(ctx, event.locationId) || event.locationId === currentLocation(state), 'The NPC needs an established location.');
@@ -583,6 +589,7 @@ async function effects(service, ctx, args) {
   if(source&&!legacy)need(owner && owner[1]===cause.id,'Use the actual actor’s spell or feature.');
   const isSpell = legacy ? Boolean(source && resolution.sourceId.includes(':spell:')) : owner?.[2]==='spell';
   if (isSpell) {
+    need(!rage(cause),'Cannot cast spells during Rage.');
     need(cause.castingBlockedByArmor !== true && source.known !== false, 'This actor cannot currently cast the owned spell.');
     if(!legacy && !source.castingProfiles?.length && resolution.castingClassId)need(resolution.castingClassId===source.classId,'That class does not grant this spell.');
     if (source.castingProfiles?.length) {
@@ -722,10 +729,12 @@ async function effects(service, ctx, args) {
         actor.conditions = actor.conditions.filter(condition => !removed.includes(condition));
         for (const ownerId of new Set(removed.map(condition => typeof condition === 'string' ? null : condition.concentrationOwner).filter(Boolean))) finishConcentrationIfEmpty(state, actorById(state, ownerId));
       }
+      if(effect.add&&effect.name==='unconscious'&&actor.conditions.some(x=>(x.kind||x.id||x.name||x)==='unconscious'))clearRage(actor);
       results.push({ kind: 'condition', actorId: actor.id, name: effect.name, applied: effect.add && !list(actor.conditionImmunities).includes(effect.name) });
     } else if (effect.kind === 'effect') {
       if((!ctx.reviewAttempt?.replay || ctx.reviewAttempt.failureCode) && !effect.remove && [effect.id,effect.name].some(v=>/^dodg(?:e|ing)$/i.test(String(v).trim())))
         need(false,'Use resolve_action with actionId "dodge" for a player or npc_turn dodge for an NPC. Dodge costs an action and expires on the next turn.');
+      need(!(effect.concentration&&rage(cause)),'Cannot concentrate during Rage.');
       const expiry=turnExpiry(state,effect);
       keys(effect, ['kind', 'actorId', 'id', 'name', 'description', 'durationMinutes', 'concentration', 'remove', 'until', 'turnActorId'], ['actorId', 'id', 'concentration']);
       need(safeId(effect.id) && typeof effect.concentration === 'boolean' && (effect.durationMinutes == null || integer(effect.durationMinutes, 0, 525600)), 'Invalid ongoing effect.');
@@ -734,12 +743,28 @@ async function effects(service, ctx, args) {
       results.push({ kind: 'effect', actorId: actor.id, id: effect.id, removed: Boolean(effect.remove) });
     } else if (effect.kind === 'position') {
       keys(effect, ['kind', 'actorId', 'before', 'after', 'mode'], ['actorId', 'before', 'after']);
-      for (const point of [effect.before, effect.after]) { keys(point, ['x', 'y'], ['x', 'y']); need(Number.isFinite(point.x) && Number.isFinite(point.y) && Math.abs(point.x) <= 100000 && Math.abs(point.y) <= 100000, 'Invalid tactical position.'); }
       const marker = state.scene.markers.find(row => row.id === actor.id), current = actor.position || marker;
+      // The grid uses map units horizontally. Marker elevation is already in feet.
+      const climb = ctx.spiderClimb && state.combat && marker && actor===cause &&
+        (effect.mode||'walk')==='walk' && spider(state,actor) && actor.features?.some(f=>f.name==='Spider Climb');
+      const vertical = climb && (Object.hasOwn(effect.before||{},'z') || Object.hasOwn(effect.after||{},'z'));
+      const fields = vertical ? ['x','y','z'] : ['x','y'];
+      for (const point of [effect.before, effect.after]) {
+        keys(point, fields, fields);
+        need(fields.every(k=>Number.isFinite(point[k])&&Math.abs(point[k])<=100000),'Invalid tactical position.');
+      }
+      if(climb){
+        need(!incapacitated(actor)&&marker.x===current.x&&marker.y===current.y&&
+          (current.z==null||marker.z==null||current.z===marker.z),'Verify the current spider position and movement.');
+        const height=marker.z??current.z??0;
+        if(vertical)need(effect.before.z===height&&effect.after.z>=0,'Verify the current height and climbing surface.','STALE_STATE');
+        else if(marker.z!=null||current.z!=null)effect.after.z=height;
+      }
       need(current && current.x === effect.before.x && current.y === effect.before.y, 'Actual known tactical before-position is required.', 'STALE_STATE');
       const mode = effect.mode || 'walk', scale = state.scene.coordinateScale || state.scene.feetPerCell;
       need(['walk', 'forced', 'teleport'].includes(mode) && state.scene.approximate === false && Number.isFinite(scale) && scale > 0, 'Exact tactical movement needs verified map scale and coordinates.');
-      const distance = Math.max(Math.abs(effect.after.x - effect.before.x), Math.abs(effect.after.y - effect.before.y)) * scale;
+      const horizontal = Math.max(Math.abs(effect.after.x - effect.before.x), Math.abs(effect.after.y - effect.before.y)) * scale;
+      const distance = vertical ? Math.max(horizontal,Math.abs(effect.after.z-effect.before.z)) : horizontal;
       need(distance > 0, 'Position must actually change.');
       if (mode !== 'walk') need(source, 'Forced or teleport movement needs the actor’s actual sourced spell/feature.');
       if (mode === 'walk') {

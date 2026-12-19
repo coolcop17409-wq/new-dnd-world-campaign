@@ -44,3 +44,15 @@ export function replyParts(text:string):Part[]{
   if(from<lines.length)result.push(lines.slice(from).join("\n"));
   return result;
 }
+
+// Fold a duplicate numeric roll table only when each row is backed by a
+// public roll in this message. Prices, outcomes and decisions stay inline.
+export function duplicateRollTable(part:Exclude<Part,string>,rolls:Record<string,any>[]){
+  const headers=part.headers.map(x=>x.trim().toLowerCase());
+  const face=headers.findIndex(x=>["face","die face","d20","roll"].includes(x));
+  const mod=headers.findIndex(x=>["mod","modifier","bonus"].includes(x));
+  const total=headers.indexOf("total");
+  return headers.length===3&&face>=0&&mod>=0&&total>=0&&part.body.length>0&&
+    part.body.every(row=>row.every(v=>/^[+-]?\d+$/.test(v.trim()))&&
+      rolls.some(r=>r.faces?.includes(Number(row[face]))&&r.modifier===Number(row[mod])&&r.total===Number(row[total])));
+}

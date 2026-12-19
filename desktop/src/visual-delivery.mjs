@@ -385,6 +385,14 @@ function recentVisuals(service,ctx){
    ctx.priorVisuals={id:ctx.id,requestId,rows:service.store.visualHistory?.(ctx.id,400)||[]};
  return ctx.priorVisuals.rows;
 }
+// Give the first request the same public scene identifier that final
+// coverage will check. A previously deferred search stays quiet here.
+export function initialSceneArt(service,ctx){
+  const scene=visualRequirements(service,ctx).find(r=>r.kind==='scene');
+  if(!scene||sceneReference(scene)||recentVisuals(service,ctx).some(r=>
+    r.kind==='visual-unavailable'&&list(r.subjects).some(s=>sameSubject(s,scene))))return '';
+  return ' If the scene stays here, include the first scene illustration in record_scene.illustrations with kind scene and id '+JSON.stringify(scene.id)+'. Describe the visible landscape generically. Keep private details and proper names out of the search.';
+}
 export function visualRequirements(service,ctx) {
  if(ctx.ooc)return [];
  const previous=recentVisuals(service,ctx);
@@ -464,7 +472,7 @@ export function assertVisualCoverage(service,ctx,draft='',attempts=0,art=null) {
   if(!ctx.preserveVisualAliases)for(const actor of list(state.known?.actors)){
     exclusions.push(actor?.publicReference,...list(actor?.aliases));
   }
-  ctx.proseSubjects=narrativeIntroductions(draft,{namedPeople,location:sceneId(state),excluded:exclusions,legacy:ctx.legacyVisualReview,
+  ctx.proseSubjects=narrativeIntroductions(draft,{combatOptions:ctx.tacticalVersion>=8,combatAttacks:ctx.tacticalVersion>=7?list(state.character?.attacks).map(a=>a.name):[],spellBell:ctx.tacticalVersion>=6&&ctx.evidence.outcomes.some(o=>o.action==='toll-the-dead'),namedPeople,location:sceneId(state),excluded:exclusions,legacy:ctx.legacyVisualReview,
     seen:new Set(prior.filter(row=>ctx.legacyVisualIntegrity?(ctx.legacyVisualReview||row.kind!=='visual-unavailable'||!reportOnlyNotice(row)):delivered(row,state)).flatMap(row=>list(row.subjects).map(s=>s.id)))});
  }
  const phrases=new Set(ctx.proseSubjects.map(s=>s.id));

@@ -122,10 +122,15 @@ function selectedRules(state) {
   };
 }
 
-function indexRows(rows, fields = ['id','name','title','locationId','status'], limit = 40) {
+function indexRows(rows, fields = ['id','name','title','locationId','status'], limit = 40, wholeText = false) {
   return {total:list(rows).length, rows:list(rows).slice(0,limit).map(row => {
     const result=pick(row,fields),partialFields=[];
-    for(const [key,value]of Object.entries(result))if(typeof value==='string'&&value.length>600){result[key]=value.slice(0,600);partialFields.push(key);}
+    for(const [key,value]of Object.entries(result))if(typeof value==='string'&&value.length>600){
+      // A partial contract can reverse the meaning of its last condition.
+      if(wholeText&&['description','terms'].includes(key))delete result[key];
+      else result[key]=value.slice(0,600);
+      partialFields.push(key);
+    }
     return partialFields.length?{...result,partialFields,readMore:'campaign_record_read'}:result;
   }), complete:list(rows).length <= limit, readMore:'campaign_record_read'};
 }
@@ -161,7 +166,7 @@ function currentPacket(state,store) {
     currentKnowledge:{
       actors:indexRows(state.known?.actors),locations:indexRows(state.known?.locations),
       facts:indexRows(state.known?.facts,['id','text','certainty','speakerId','speakerName'],60),
-      quests:indexRows(state.known?.quests,['id','title','description','status','termsId','offeredTermsId','terms','offererId'],60),
+      quests:indexRows(state.known?.quests,['id','title','description','status','termsId','offeredTermsId','terms','offererId'],60,true),
       offers:indexRows(state.known?.offers,['id','name','fromId','toId','itemId','quantity','status'],60)
     },
     privateWorldIndex:{actors:indexRows(state.world?.actors),locations:indexRows(state.world?.locations),objects:indexRows(state.world?.objects),quests:indexRows(state.world?.quests),facts:indexRows(state.world?.facts),schemes:indexRows(state.world?.schemes,['id','actorId','name','status','nextDue']),encounters:indexRows(state.world?.encounters),events:{total:list(state.world?.events).length,readMore:'campaign_record_read'},records:{keys:Object.keys(state.world||{}),readMore:{collection:'world',id:null}}},
@@ -195,7 +200,7 @@ function readPacketField(state,id) {
   return result;
 }
 
-function pageGrowingRecords(packet,initial,target) {
+function pageGrowingRecords(packet,initial,target,combat=false) {
   let size=initial,count=0;
   const page=(parent,key,path,min,summary)=>{
     const value=parent?.[key];
@@ -225,7 +230,7 @@ function pageGrowingRecords(packet,initial,target) {
       for(const key of ['history','knowledge','memories','memory','dialogue','background','backstory','biography','publicDescription','privateDescription','relationships','notes','events','evidence','source','lore','journal','log'])
         page(a,key,path,min,recent(a[key]));
     }
-    for(const key of ['description','history','events','background','narrative','notes','log','source','dialogue'])page(cur.scene,key,['current','scene'],min);
+    if(!combat)for(const key of ['description','history','events','background','narrative','notes','log','source','dialogue'])page(cur.scene,key,['current','scene'],min);
     for(const key of ['history','events','log','rounds','completedTurns'])page(cur.combat,key,['current','combat'],min);
     for(const obj of cur.objects)if(obj.id)for(const key of LONG_DETAILS)page(obj,key,['current','objects',[obj.id]],min);
     for(const key of ['directedRelationships','relationships','agreements']){
@@ -249,6 +254,7 @@ function pageGrowingRecords(packet,initial,target) {
         }
       }
       for(const key of ['feats','spells','traits','features','attacks','inventory']){
+        if(combat&&key==='attacks'&&a===cur.character)continue;
         const rows=a[key];
         if(!Array.isArray(rows)||!rows.length)continue;
         const compact=rows.map(row=>typeof row==='object'&&row?pick(row,['id','name','equipped','attuned','quantity','charges','remaining','prepared','active','uses','containerId']):row);
@@ -352,7 +358,7 @@ export function buildConversationContext({store,state,input,compactMode=null,req
     const existing=bySequence.get(row.sequence);
     if(existing)existing.matches++;else bySequence.set(row.sequence,{row,query,matches:1});
   }
-  const recentLimit=compactMode==='reference'?10:compactMode==='conversation'?20:60;
+  const recentLimit=compactMode==='combat'?12:compactMode==='reference'?10:compactMode==='conversation'?20:60;
   const recentIds=new Set(recent.slice(-Math.min(20,recentLimit)).map(row=>row.sequence));
   const relevant=[...bySequence.values()].filter(match=>!recentIds.has(match.row.sequence)).sort((a,b)=>b.matches-a.matches||Number(b.row.sequence)-Number(a.row.sequence)).slice(0,10).map(({row,query})=>({...excerpt(row,query,1400),sourceReference:transcriptReference(state.id,row)}));
   packet.memory={retrieval:'literal full-transcript search; no generated summary',queries,entries:[],retrievedCandidates:relevant.length,totalTranscriptMessages:Number(stats.total),historyComplete:false,tools:['campaign_history_search','campaign_history_read','campaign_history_page'],instruction:'Older omitted exchanges remain retrievable. A message or source excerpt does not override newer accepted state.'};
@@ -407,8 +413,12 @@ export function buildConversationContext({store,state,input,compactMode=null,req
   // Only the open game with its read tool can follow a deferred field.
   // Strict standalone audits still require the entire requested projection.
   const available=maxContextChars-overhead;
-  if(allowRecordPaging&&essential.length>available-24000){
-    paged=pageGrowingRecords(packet,essential.length,Math.max(12000,available-27500));
+  // Routine initiative advances use the checked local action menu. Keep
+  // positions, scene, resources and recent exchanges, page lengthy sheets.
+  const focus=compactMode==='combat'&&!!state.combat;
+  if(allowRecordPaging&&(focus||essential.length>available-24000)){
+    const target=focus?Math.min(55000,available-27500):available-27500;
+    paged=pageGrowingRecords(packet,essential.length,Math.max(12000,target),focus);
     if(paged)essential=encode(packet);
   }
   if(allowRecordPaging&&essential.length>available&&packet.sceneReferences){

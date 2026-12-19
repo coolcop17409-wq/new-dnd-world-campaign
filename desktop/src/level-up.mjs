@@ -1,3 +1,4 @@
+import {advancedCompanions} from './companions.mjs';
 import {planLevel} from './level-compiler.mjs';
 import {mergeLevel} from './level-merge.mjs';
 import {mergeSourceLevel,hasSourceLevels} from './source-level.mjs';
@@ -72,13 +73,14 @@ function preview(plan) {
     }))}};
 }
 
-export function advance(state, plan, requestId, changes) {
+export function advance(state, plan, requestId, changes, catalog) {
   let character;
   try { character = state.sourceImport ? mergeSourceLevel(state,plan) : mergeLevel(state,plan); }
   catch (error) {
     if (error.code !== 'LEVEL_DRIFT') throw error;
     need(false,error.message);
   }
+  const companions=state.sourceImport?[]:advancedCompanions(state,character.level,catalog);
   const last = {...plan.summary, requestId, ...(changes.hpGain != null ? {reportedHitDie:changes.hpGain} : {})};
   const previousResources=state.character.resources;
   const award=dueAward(state);
@@ -87,6 +89,7 @@ export function advance(state, plan, requestId, changes) {
     last.earnedBy=award.requestId;
   }
   state.character = character;
+  for(const {actor,next} of companions)Object.assign(actor,next);
   state.progression = {...state.progression,mode:'milestone',characterChoices:copy(plan.choices),...(plan.sourcePin?{sourcePin:copy(plan.sourcePin)}:{}),last};
   return {kind:'level-up',...last,hp:copy(character.hp),resources:character.resources
     .filter(pool=>previousResources.find(row=>row.id===pool.id)?.max !== pool.max)
@@ -133,7 +136,7 @@ export async function executeLevel(service, ctx, name, args) {
     changes:adopting ? {mode:'milestone'} : {mode:'milestone',...changes,summary:plan.summary},sourceRefs:[]
   });
   if (adopting) state.progression = {...state.progression,mode:'milestone'};
-  const outcome = adopting ? {kind,mode:'milestone'} : advance(state,plan,request.requestId,changes);
+  const outcome = adopting ? {kind,mode:'milestone'} : advance(state,plan,request.requestId,changes,service.characterCatalog);
   evidence.operations.push({operationId:args.operationId,kind,actorId:state.character.id,...(adopting?{}:{basis:args.basis,changes})});
   evidence.outcomes.push(outcome);
   ctx.changed = true;

@@ -41,7 +41,7 @@ function identifiesPerson(names,before,after){
   return names.some(name=>preceding&&(' '+tidy(preceding)).endsWith(' '+name)||
     following&&(tidy(following)+' ').startsWith(name+' '));
 }
-export function narrativeIntroductions(text,{location,excluded=[],namedPeople=[],seen=new Set(),legacy=false}={}){
+export function narrativeIntroductions(text,{location,excluded=[],namedPeople=[],seen=new Set(),legacy=false,spellBell=false,combatAttacks=[],combatOptions=false}={}){
   const names=namedPeople.map(tidy).filter(Boolean);
   const output=[],ignore=excluded.filter(Boolean).map(tidy).filter(Boolean);
   const prose=String(text||'').slice(0,16000).replace(/“[^”\n]{1,1200}”|"[^"\n]{1,1200}"|\x60[^\x60\n]{1,1000}\x60/g,' ').replace(/\*/g,'');
@@ -51,6 +51,34 @@ export function narrativeIntroductions(text,{location,excluded=[],namedPeople=[]
     if(!/^(?:a|an|another)\s/i.test(match[0])&&kind!=='object')continue;
     if(indirect.test(before)||kind==='scene'&&!arrivals.test(before)||/^(?:pair|flock|group|picture|drawing|story|rumor) /i.test(label))continue;
     if(/^\s*(?:\?|would\b|might\b|or\b)/i.test(prose.slice(match.index+match[0].length)))continue;
+    // A tactical reference to a known attack is not a newly discovered
+    // object. Do not suppress physical items or other uses of the same noun.
+    if(kind==='object'&&combatAttacks.length){
+      const after=prose.slice(match.index+match[0].length,match.index+match[0].length+100);
+      // A known attack offered at a specific range or as another attack
+      // is a choice, even if declined. Keep physical discoveries distinct.
+      if(combatOptions){
+        const clause=before.split(/[.!?;]/).at(-1);
+        const physical=/\b(?:see|spot|find|notice|appear|reveal|uncover|drop|hold|pick|discover|draw|carry|carri|present|lift|slide|display|show|lay|set|offer|wield)\w*\b/i.test(clause);
+        const option=/^\s+(?:(?:is|remains|would be|will be|is still|would still be) (?:within|in|out of|beyond|at) (?:your |its )?(?:normal |long |melee |short |attack )?range\b|(?:qualifies|is eligible) for (?:a |your )?Sneak Attack\b)/i.test(after);
+        const followUp=/\b(?:throw|launch|use|make|strike with|attack with)\s*$/i.test(clause)&&
+          /^\s+(?:as (?:a |your )?bonus action|with your bonus action|at |against |for (?:a |your )?second attack)/i.test(after);
+        const attackName=tidy(label).replace(/^(?:second|another|ranged|melee|thrown) /,'');
+        if(!physical&&(option||followUp)&&combatAttacks.some(name=>{
+          const known=tidy(String(name||'').replace(/\s*\([^()]*\)\s*$/,''));
+          return known===attackName||(followUp&&tidy(label)==='second blade'&&known==='bonus blade');
+        }))continue;
+      }
+      const action=tidy(label).replace(/^(?:ranged|melee|thrown|bonus) /,'');
+      if(/^\s+(?:hits?\b|strikes?\b|attacks?\b|throws?\b|range\b|would (?:hit|reach)\b|could (?:hit|reach)\b)/i.test(after)&&
+         !/\b(?:you (?:see|spot|find|notice)|appears?|reveals?|uncovers?|drops?|holds?|picks? up)\b/i.test(before.split(/[.!?;]/).at(-1))&&
+         combatAttacks.some(name=>tidy(String(name||'').replace(/\s*\([^()]*\)\s*$/,'')).replace(/\s+(?:thrown|melee|ranged)$/,'')===action))continue;
+    }
+    // A toll is a sound. A visible bell or a different physical object
+    // mentioned later still passes through ordinary introduction review.
+    if(spellBell&&kind==='object'&&/\bbell$/i.test(label)&&
+       !/\b(?:see|spot|notice|find|take|hold|reveal|carr(?:y|ies)|lift|ring|raise|swing|strike|visible|physical)\w*\b/i.test(before.split(/[.!?;]/).at(-1))&&
+       /^\s+(?:tolls?|rings?|peals?|sounds?|echoes?|resounds?|booms?|rolls? (?:across|through|over))\b/i.test(prose.slice(match.index+match[0].length)))continue;
     if(!legacy&&onlyMentioned(kind,label,before,prose.slice(match.index+match[0].length,match.index+match[0].length+140)))continue;
     if(kind==='person'&&!legacy&&names.length&&identifiesPerson(names,before,prose.slice(match.index+match[0].length,match.index+match[0].length+160)))continue;
     const key=tidy(label);
