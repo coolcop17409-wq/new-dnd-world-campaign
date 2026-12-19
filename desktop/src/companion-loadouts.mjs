@@ -1,0 +1,207 @@
+// 2014 character choices. Training rows replace a group at the listed
+// class level. Each spell is paired with its first level of availability.
+// Mechanical numbers come from the same compiler as player characters.
+const sheets={
+rogue:{
+  build:{"speciesId":"human-phb","backgroundId":"urchin-phb","abilities":{"dex":15,"cha":14,"con":13,"int":12,"wis":10,"str":8},"equipment":[{"itemId":"rapier-phb","quantity":1,"equipped":true}],"asi":[{"classId":"rogue","level":4,"kind":"ability","increases":{"dex":2}},{"classId":"rogue","level":8,"kind":"ability","increases":{"dex":2}},{"classId":"rogue","level":10,"kind":"ability","increases":{"cha":2}},{"classId":"rogue","level":12,"kind":"ability","increases":{"cha":2}},{"classId":"rogue","level":16,"kind":"ability","increases":{"cha":1,"con":1}},{"classId":"rogue","level":19,"kind":"ability","increases":{"con":2}}],"specialty":3,"subclassId":"rogue-thief-phb"},
+  training:{
+    "species.language":[[1,["Dwarvish"]]],
+    "class.rogue.skills":[[1,["perception","investigation","persuasion","acrobatics"]]],
+    "class.rogue.expertise":[[1,["stealth","sleight-of-hand"]],[6,["stealth","sleight-of-hand","perception","investigation"]]],
+    "equipment.class.0.choice":[[1,["a"]]],
+    "equipment.class.1.choice":[[1,["a"]]],
+    "equipment.class.2.choice":[[1,["a"]]],
+    "class:rogue:optional:steady-aim-tce":[[3,["steady-aim-tce"]]],
+  },
+  spells:{
+  }
+},
+wizard:{
+  build:{"speciesId":"elf-high-phb","backgroundId":"sage-phb","abilities":{"int":15,"dex":14,"con":13,"wis":12,"cha":10,"str":8},"equipment":[{"itemId":"quarterstaff-phb","quantity":1,"equipped":true},{"itemId":"component-pouch-phb","quantity":1,"equipped":true}],"asi":[{"classId":"wizard","level":4,"kind":"ability","increases":{"int":2}},{"classId":"wizard","level":8,"kind":"ability","increases":{"int":2}},{"classId":"wizard","level":12,"kind":"ability","increases":{"dex":2}},{"classId":"wizard","level":16,"kind":"ability","increases":{"dex":2}},{"classId":"wizard","level":19,"kind":"ability","increases":{"con":2}}],"specialty":2,"subclassId":"wizard-school-of-evocation-phb"},
+  training:{
+    "species.language":[[1,["Dwarvish"]]],
+    "background.language":[[1,["Giant","Gnomish"]]],
+    "class.wizard.skills":[[1,["investigation","insight"]]],
+    "species.spells.0.known.1._.0":[[1,["light-phb"]]],
+    "equipment.class.0.choice":[[1,["a"]]],
+    "equipment.class.1.choice":[[1,["a"]]],
+    "equipment.class.2.choice":[[1,["a"]]],
+    "class:wizard:optional:cantrip-formulas-tce":[[3,["cantrip-formulas-tce"]]],
+    "class.wizard.spell-mastery.1":[[18,["shield-phb"]]],
+    "class.wizard.spell-mastery.2":[[18,["misty-step-phb"]]],
+  },
+  spells:{
+    "cantrips":[[1,"fire-bolt-phb"],[1,"mage-hand-phb"],[1,"ray-of-frost-phb"],[4,"acid-splash-phb"],[10,"blade-ward-phb"]],
+    "spellbook":[[1,"magic-missile-phb"],[1,"shield-phb"],[1,"mage-armor-phb"],[1,"detect-magic-phb"],[1,"sleep-phb"],[1,"burning-hands-phb"],[2,"alarm-phb"],[2,"charm-person-phb"],[3,"scorching-ray-phb"],[3,"misty-step-phb"],[4,"alter-self-phb"],[4,"arcane-lock-phb"],[5,"fireball-phb"],[5,"counterspell-phb"],[6,"animate-dead-phb"],[6,"bestow-curse-phb"],[7,"wall-of-fire-phb"],[7,"dimension-door-phb"],[8,"arcane-eye-phb"],[8,"banishment-phb"],[9,"cone-of-cold-phb"],[9,"wall-of-force-phb"],[10,"animate-objects-phb"],[10,"bigbys-hand-phb"],[11,"arcane-gate-phb"],[11,"chain-lightning-phb"],[12,"circle-of-death-phb"],[12,"contingency-phb"],[13,"delayed-blast-fireball-phb"],[13,"etherealness-phb"],[14,"finger-of-death-phb"],[14,"forcecage-phb"],[15,"antimagic-field-phb"],[15,"antipathy-sympathy-phb"],[16,"clone-phb"],[16,"control-weather-phb"],[17,"astral-projection-phb"],[17,"foresight-phb"],[18,"gate-phb"],[18,"imprisonment-phb"],[19,"meteor-swarm-phb"],[19,"power-word-kill-phb"]],
+    "prepared":[[1,"magic-missile-phb"],[1,"shield-phb"],[1,"mage-armor-phb"],[1,"detect-magic-phb"],[2,"sleep-phb"],[3,"burning-hands-phb"],[4,"alarm-phb"],[5,"charm-person-phb"],[5,"scorching-ray-phb"],[6,"misty-step-phb"],[7,"alter-self-phb"],[8,"arcane-lock-phb"],[9,"fireball-phb"],[9,"counterspell-phb"],[10,"animate-dead-phb"],[11,"bestow-curse-phb"],[12,"wall-of-fire-phb"],[13,"dimension-door-phb"],[14,"arcane-eye-phb"],[15,"banishment-phb"],[16,"cone-of-cold-phb"],[17,"wall-of-force-phb"],[18,"animate-objects-phb"],[19,"bigbys-hand-phb"]],
+  }
+},
+bard:{
+  build:{"speciesId":"halfling-lightfoot-phb","backgroundId":"entertainer-phb","abilities":{"cha":15,"dex":14,"con":13,"wis":12,"int":10,"str":8},"equipment":[{"itemId":"rapier-phb","quantity":1,"equipped":true},{"itemId":"leather-armor-phb","quantity":1,"equipped":true}],"asi":[{"classId":"bard","level":4,"kind":"ability","increases":{"cha":2}},{"classId":"bard","level":8,"kind":"ability","increases":{"cha":2}},{"classId":"bard","level":12,"kind":"ability","increases":{"dex":2}},{"classId":"bard","level":16,"kind":"ability","increases":{"dex":2}},{"classId":"bard","level":19,"kind":"ability","increases":{"con":2}}],"specialty":3,"subclassId":"bard-college-of-lore-phb"},
+  training:{
+    "background.tool.0":[[1,["lute"]]],
+    "class.bard.skills":[[1,["persuasion","history","perception"]]],
+    "class.bard.tool.0":[[1,["lute","flute","drum"]]],
+    "equipment.class.0.choice":[[1,["a"]]],
+    "equipment.class.1.choice":[[1,["a"]]],
+    "equipment.class.2.choice":[[1,["a"]]],
+    "equipment.background.0.fixed.0.item.0":[[1,["bagpipes-phb"]]],
+    "class:bard:optional:magical-inspiration-tce":[[2,["magical-inspiration-tce"]]],
+    "subclass.bard.bonus-skills":[[3,["insight","investigation","deception"]]],
+    "class.bard.expertise":[[3,["persuasion","history"]],[10,["persuasion","history","perception","insight"]]],
+    "class:bard:optional:bardic-versatility-tce":[[4,["bardic-versatility-tce"]]],
+    "class.bard.magical-secrets.6":[[6,["counterspell-phb","revivify-phb"]]],
+    "class.bard.magical-secrets.10":[[10,["fireball-phb","fly-phb"]]],
+    "class.bard.magical-secrets.14":[[14,["banishment-phb","wall-of-force-phb"]]],
+    "class.bard.magical-secrets.18":[[18,["heal-phb","wish-phb"]]],
+  },
+  spells:{
+    "cantrips":[[1,"vicious-mockery-phb"],[1,"mage-hand-phb"],[4,"blade-ward-phb"],[10,"dancing-lights-phb"]],
+    "known":[[1,"healing-word-phb"],[1,"dissonant-whispers-phb"],[1,"faerie-fire-phb"],[1,"thunderwave-phb"],[2,"animal-friendship-phb"],[3,"invisibility-phb"],[4,"suggestion-phb"],[5,"hypnotic-pattern-phb"],[6,"dispel-magic-phb"],[7,"dimension-door-phb"],[8,"greater-invisibility-phb"],[9,"animate-objects-phb"],[11,"eyebite-phb"],[13,"etherealness-phb"],[15,"antipathy-sympathy-phb"],[17,"foresight-phb"]],
+  }
+},
+paladin:{
+  build:{"speciesId":"dwarf-mountain-phb","backgroundId":"soldier-phb","abilities":{"str":15,"cha":14,"con":13,"wis":12,"dex":10,"int":8},"equipment":[{"itemId":"warhammer-phb","quantity":1,"equipped":true},{"itemId":"chain-mail-phb","quantity":1,"equipped":true},{"itemId":"shield-phb","quantity":1,"equipped":true}],"asi":[{"classId":"paladin","level":4,"kind":"ability","increases":{"str":2}},{"classId":"paladin","level":8,"kind":"ability","increases":{"str":1,"cha":1}},{"classId":"paladin","level":12,"kind":"ability","increases":{"cha":2}},{"classId":"paladin","level":16,"kind":"ability","increases":{"cha":2}},{"classId":"paladin","level":19,"kind":"ability","increases":{"cha":1,"con":1}}],"specialty":3,"subclassId":"paladin-oath-of-devotion-phb"},
+  training:{
+    "species.tool.0":[[1,["smith's tools"]]],
+    "background.tool.0":[[1,["dice set"]]],
+    "class.paladin.skills":[[1,["insight","persuasion"]]],
+    "equipment.class.0.choice":[[1,["a"]]],
+    "equipment.class.1.choice":[[1,["a"]]],
+    "equipment.class.2.choice":[[1,["a"]]],
+    "equipment.class.3.fixed.1.item.0":[[1,["amulet-phb"]]],
+    "equipment.background.1.choice":[[1,["a"]]],
+    "equipment.class.0.choice.a.0.item.0":[[1,["warhammer-phb"]]],
+    "class:paladin:fighting-style":[[2,["defense-phb"]]],
+    "class:paladin:optional:martial-versatility-tce":[[4,["martial-versatility-tce"]]],
+  },
+  spells:{
+    "prepared":[[2,"bless-phb"],[2,"cure-wounds-phb"],[2,"divine-favor-phb"],[4,"shield-of-faith-phb"],[6,"aid-phb"],[8,"lesser-restoration-phb"],[10,"find-steed-phb"],[12,"revivify-phb"],[13,"aura-of-life-phb"],[14,"aura-of-purity-phb"],[16,"banishment-phb"],[17,"banishing-smite-phb"],[18,"circle-of-power-phb"]],
+  }
+},
+sorcerer:{
+  build:{"speciesId":"dwarf-hill-phb","backgroundId":"acolyte-phb","abilities":{"cha":15,"con":14,"dex":13,"wis":12,"int":10,"str":8},"equipment":[{"itemId":"dagger-phb","quantity":1,"equipped":true},{"itemId":"component-pouch-phb","quantity":1,"equipped":true}],"asi":[{"classId":"sorcerer","level":4,"kind":"ability","increases":{"cha":2}},{"classId":"sorcerer","level":8,"kind":"ability","increases":{"cha":2}},{"classId":"sorcerer","level":12,"kind":"ability","increases":{"cha":1,"con":1}},{"classId":"sorcerer","level":16,"kind":"ability","increases":{"con":2}},{"classId":"sorcerer","level":19,"kind":"ability","increases":{"con":1,"dex":1}}],"specialty":1,"subclassId":"sorcerer-divine-soul-xge"},
+  training:{
+    "species.tool.0":[[1,["smith's tools"]]],
+    "background.language":[[1,["Elvish","Giant"]]],
+    "class.sorcerer.skills":[[1,["arcana","persuasion"]]],
+    "subclass.sorcerer-divine-soul-xge.spell-set":[[1,["option-1"]]],
+    "equipment.class.0.choice":[[1,["a"]]],
+    "equipment.class.1.choice":[[1,["a"]]],
+    "equipment.class.2.choice":[[1,["a"]]],
+    "equipment.background.0.fixed.0.variant":[[1,["amulet-phb"]]],
+    "equipment.background.1.choice":[[1,["a"]]],
+    "class:sorcerer:optional:metamagic-options-tce":[[3,["metamagic-options-tce"]]],
+    "class:sorcerer:metamagic":[[3,["twinned-spell-phb","subtle-spell-phb"]],[10,["twinned-spell-phb","subtle-spell-phb","careful-spell-phb"]],[17,["twinned-spell-phb","subtle-spell-phb","careful-spell-phb","distant-spell-phb"]]],
+    "class:sorcerer:optional:sorcerous-versatility-tce":[[4,["sorcerous-versatility-tce"]]],
+    "class:sorcerer:optional:magical-guidance-tce":[[5,["magical-guidance-tce"]]],
+  },
+  spells:{
+    "cantrips":[[1,"fire-bolt-phb"],[1,"mage-hand-phb"],[1,"chill-touch-phb"],[1,"acid-splash-phb"],[4,"guidance-phb"],[10,"spare-the-dying-phb"]],
+    "known":[[1,"shield-phb"],[1,"magic-missile-phb"],[2,"mage-armor-phb"],[3,"misty-step-phb"],[4,"scorching-ray-phb"],[5,"counterspell-phb"],[6,"fireball-phb"],[7,"fly-phb"],[8,"greater-invisibility-phb"],[9,"animate-objects-phb"],[10,"bigbys-hand-phb"],[11,"arcane-gate-phb"],[13,"conjure-celestial-phb"],[15,"antimagic-field-phb"],[17,"astral-projection-phb"]],
+  }
+},
+monk:{
+  build:{"speciesId":"orc-egw","backgroundId":"hermit-phb","abilities":{"dex":15,"wis":14,"con":13,"str":12,"int":10,"cha":8},"equipment":[{"itemId":"shortsword-phb","quantity":1,"equipped":true}],"asi":[{"classId":"monk","level":4,"kind":"ability","increases":{"dex":2}},{"classId":"monk","level":8,"kind":"ability","increases":{"dex":2}},{"classId":"monk","level":12,"kind":"ability","increases":{"dex":1,"wis":1}},{"classId":"monk","level":16,"kind":"ability","increases":{"wis":2}},{"classId":"monk","level":19,"kind":"ability","increases":{"wis":2}}],"specialty":3,"subclassId":"monk-way-of-mercy-tce"},
+  training:{
+    "species.skill.0":[[1,["perception","insight"]]],
+    "background.language":[[1,["Dwarvish"]]],
+    "class.monk.skills":[[1,["acrobatics","athletics"]]],
+    "class.monk.tool.0":[[1,["alchemist's supplies"]]],
+    "class.monk.tool.1":[[1,["bagpipes"]]],
+    "equipment.class.0.choice":[[1,["a"]]],
+    "equipment.class.1.choice":[[1,["a"]]],
+    "class:monk:optional:dedicated-weapon-tce":[[2,["dedicated-weapon-tce"]]],
+    "class:monk:optional:ki-fueled-attack-tce":[[3,["ki-fueled-attack-tce"]]],
+    "class:monk:optional:quickened-healing-tce":[[4,["quickened-healing-tce"]]],
+    "class:monk:optional:focused-aim-tce":[[5,["focused-aim-tce"]]],
+  },
+  spells:{
+  }
+},
+ranger:{
+  build:{"speciesId":"elf-wood-phb","backgroundId":"outlander-phb","abilities":{"dex":15,"wis":14,"con":13,"str":12,"int":10,"cha":8},"equipment":[{"itemId":"longbow-phb","quantity":1,"equipped":true},{"itemId":"leather-armor-phb","quantity":1,"equipped":true}],"asi":[{"classId":"ranger","level":4,"kind":"ability","increases":{"dex":2}},{"classId":"ranger","level":8,"kind":"ability","increases":{"dex":1,"wis":1}},{"classId":"ranger","level":12,"kind":"ability","increases":{"wis":2}},{"classId":"ranger","level":16,"kind":"ability","increases":{"wis":2}},{"classId":"ranger","level":19,"kind":"ability","increases":{"con":2}}],"specialty":3,"subclassId":"ranger-hunter-phb"},
+  training:{
+    "background.language":[[1,["Dwarvish"]]],
+    "background.tool.0":[[1,["bagpipes"]]],
+    "class.ranger.skills":[[1,["animal-handling","nature","stealth"]]],
+    "class:ranger:favored-enemy-feature":[[1,["favored-enemy-phb"]]],
+    "class:ranger:exploration-feature":[[1,["natural-explorer-phb"]]],
+    "equipment.class.0.choice":[[1,["b"]]],
+    "equipment.class.1.choice":[[1,["a"]]],
+    "equipment.class.2.choice":[[1,["a"]]],
+    "class:ranger:favored-enemy-1":[[1,["beasts-phb"]]],
+    "class:ranger:favored-terrain":[[1,["favored-terrain-forest"]],[6,["favored-terrain-forest","favored-terrain-coast"]],[10,["favored-terrain-forest","favored-terrain-coast","favored-terrain-mountain"]]],
+    "class:ranger:favored-language-1":[[1,["Giant"]]],
+    "class:ranger:optional:spellcasting-focus-tce":[[2,["spellcasting-focus-tce"]]],
+    "class:ranger:fighting-style":[[2,["archery-phb"]]],
+    "class:ranger:awareness-feature":[[3,["primeval-awareness-phb"]]],
+    "subclass:ranger-hunter-phb:hunters-prey":[[3,["ranger-hunter-phb-hunters-prey-colossus-slayer"]]],
+    "class:ranger:optional:martial-versatility-tce":[[4,["martial-versatility-tce"]]],
+    "class:ranger:favored-enemy-6":[[6,["monstrosities-phb"]]],
+    "class:ranger:favored-language-6":[[6,["Gnomish"]]],
+    "subclass:ranger-hunter-phb:defensive-tactics":[[7,["ranger-hunter-phb-defensive-tactics-escape-the-horde"]]],
+    "class:ranger:concealment-feature":[[10,["hide-in-plain-sight-phb"]]],
+    "subclass:ranger-hunter-phb:multiattack":[[11,["ranger-hunter-phb-multiattack-volley"]]],
+    "class:ranger:favored-enemy-14":[[14,["dragons-phb"]]],
+    "class:ranger:favored-language-14":[[14,["Goblin"]]],
+    "subclass:ranger-hunter-phb:superior-hunters-defense":[[15,["ranger-hunter-phb-superior-hunters-defense-evasion"]]],
+  },
+  spells:{
+    "known":[[2,"hunters-mark-phb"],[2,"cure-wounds-phb"],[3,"alarm-phb"],[5,"pass-without-trace-phb"],[7,"spike-growth-phb"],[9,"conjure-animals-phb"],[11,"conjure-barrage-phb"],[13,"conjure-woodland-beings-phb"],[15,"dominate-beast-phb"],[17,"commune-with-nature-phb"],[19,"conjure-volley-phb"]],
+  }
+},
+barbarian:{
+  build:{"speciesId":"dragonborn-bronze-phb","backgroundId":"sailor-phb","abilities":{"str":15,"con":14,"dex":13,"wis":12,"cha":10,"int":8},"equipment":[{"itemId":"greataxe-phb","quantity":1,"equipped":true}],"asi":[{"classId":"barbarian","level":4,"kind":"ability","increases":{"str":2}},{"classId":"barbarian","level":8,"kind":"ability","increases":{"str":1,"con":1}},{"classId":"barbarian","level":12,"kind":"ability","increases":{"con":2}},{"classId":"barbarian","level":16,"kind":"ability","increases":{"con":2}},{"classId":"barbarian","level":19,"kind":"ability","increases":{"con":1,"dex":1}}],"specialty":3,"subclassId":"barbarian-path-of-the-berserker-phb"},
+  training:{
+    "class.barbarian.skills":[[1,["survival","animal-handling"]]],
+    "equipment.class.0.choice":[[1,["a"]]],
+    "equipment.class.1.choice":[[1,["a"]]],
+    "class:barbarian:optional:primal-knowledge-tce":[[3,["primal-knowledge-tce"]]],
+    "class:barbarian:primal-knowledge-skills":[[3,["intimidation"]],[10,["intimidation","nature"]]],
+    "class:barbarian:optional:instinctive-pounce-tce":[[7,["instinctive-pounce-tce"]]],
+  },
+  spells:{
+  }
+},
+warlock:{
+  build:{"speciesId":"gnome-rock-phb","backgroundId":"guild-artisan-phb","abilities":{"cha":15,"dex":14,"con":13,"int":12,"wis":10,"str":8},"equipment":[{"itemId":"dagger-phb","quantity":1,"equipped":true},{"itemId":"leather-armor-phb","quantity":1,"equipped":true},{"itemId":"component-pouch-phb","quantity":1,"equipped":true}],"asi":[{"classId":"warlock","level":4,"kind":"ability","increases":{"cha":2}},{"classId":"warlock","level":8,"kind":"ability","increases":{"cha":2}},{"classId":"warlock","level":12,"kind":"ability","increases":{"cha":1,"dex":1}},{"classId":"warlock","level":16,"kind":"ability","increases":{"dex":2}},{"classId":"warlock","level":19,"kind":"ability","increases":{"dex":2}}],"specialty":1,"subclassId":"warlock-the-celestial-xge"},
+  training:{
+    "background.language":[[1,["Dwarvish"]]],
+    "background.tool.0":[[1,["alchemist's supplies"]]],
+    "class.warlock.skills":[[1,["arcana","investigation"]]],
+    "equipment.class.0.choice":[[1,["a"]]],
+    "equipment.class.1.choice":[[1,["a"]]],
+    "equipment.class.2.choice":[[1,["a"]]],
+    "equipment.class.3.fixed.1.item.0":[[1,["club-phb"]]],
+    "equipment.background.0.fixed.0.item.0":[[1,["alchemists-supplies-phb"]]],
+    "class:warlock:eldritch-invocations":[[2,["agonizing-blast-phb","eldritch-sight-phb"]],[5,["agonizing-blast-phb","eldritch-sight-phb","armor-of-shadows-phb"]],[7,["agonizing-blast-phb","eldritch-sight-phb","armor-of-shadows-phb","aspect-of-the-moon-xge"]],[9,["agonizing-blast-phb","eldritch-sight-phb","armor-of-shadows-phb","aspect-of-the-moon-xge","ascendant-step-phb"]],[12,["agonizing-blast-phb","eldritch-sight-phb","armor-of-shadows-phb","aspect-of-the-moon-xge","ascendant-step-phb","beast-speech-phb"]],[15,["agonizing-blast-phb","eldritch-sight-phb","armor-of-shadows-phb","aspect-of-the-moon-xge","ascendant-step-phb","beast-speech-phb","beguiling-influence-phb"]],[18,["agonizing-blast-phb","eldritch-sight-phb","armor-of-shadows-phb","aspect-of-the-moon-xge","ascendant-step-phb","beast-speech-phb","beguiling-influence-phb","bewitching-whispers-phb"]]],
+    "class:warlock:pact-boon":[[3,["pact-of-the-tome-phb"]]],
+    "class:warlock:pact-boon:pact-of-the-tome-phb:spells":[[3,["acid-splash-phb","blade-ward-phb","booming-blade-tce"]]],
+    "class:warlock:optional:eldritch-versatility-tce":[[4,["eldritch-versatility-tce"]]],
+    "class.warlock.mystic-arcanum.6":[[11,["arcane-gate-phb"]]],
+    "class.warlock.mystic-arcanum.7":[[13,["crown-of-stars-xge"]]],
+    "class.warlock.mystic-arcanum.8":[[15,["demiplane-phb"]]],
+    "class.warlock.mystic-arcanum.9":[[17,["astral-projection-phb"]]],
+  },
+  spells:{
+    "cantrips":[[1,"eldritch-blast-phb"],[1,"mage-hand-phb"],[4,"minor-illusion-phb"],[10,"blade-ward-phb"]],
+    "known":[[1,"armor-of-agathys-phb"],[1,"hex-phb"],[2,"hellish-rebuke-phb"],[3,"misty-step-phb"],[4,"hold-person-phb"],[5,"counterspell-phb"],[6,"fly-phb"],[7,"dimension-door-phb"],[8,"banishment-phb"],[9,"contact-other-plane-phb"],[11,"dream-phb"],[13,"flame-strike-phb"],[15,"greater-restoration-phb"],[17,"hold-monster-phb"],[19,"mislead-phb"]],
+  }
+}
+};
+export function companionChoices(role,level,name){
+  const {build,training,spells}=sheets[role];
+  const {asi,subclassId,specialty,...base}=build;
+  const choices={};
+  for(const [key,rows] of Object.entries(training)){
+    const row=rows.findLast(([at])=>at<=level);
+    if(row)choices[key]=row[1];
+  }
+  const selected={};
+  for(const [key,rows] of Object.entries(spells))
+    selected[key]=rows.filter(([at])=>at<=level).map(([,id])=>id);
+  return structuredClone({...base,name,abilityMethod:'standard-array',equipmentMethod:'package',
+    classes:[{classId:role,level,...(level>=specialty?{subclassId}:{})}],
+    choices,asi:asi.filter(entry=>entry.level<=level),spells:Object.keys(spells).length?{[role]:selected}:{}});
+}

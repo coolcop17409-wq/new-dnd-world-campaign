@@ -1,3 +1,4 @@
+import {openingPace} from './adventure-pacing.mjs';
 import {definition} from './first-adventures-v3.mjs';
 import {defaultPreferences,preferencesFor,eligible} from './opening-choice-v3.mjs';
 import {actorIsPresent,sceneLocationId} from './local-interaction.mjs';
@@ -113,7 +114,7 @@ export function openingEvidence(state,story,chapter,store){
     .map(([k,[,key,change]])=>[k,{key,change}]));
   if(story.lodging.includes(site)&&!state.scene.safeShortRest)effects.lodging={key:'lodging',change:'Only after securing a safe room by actual permission or separate authorized payment. Ordinary rest rules apply.'};
   const exits=story.edges.filter(([a,b])=>a===site||b===site).map(([a,b,minutes,basis])=>({to:story.sites[a===site?b:a],minutes,basis}));
-  return {...result,site,layout:story.scenes[site],exits,effects,chapter,funding:story.fund,
+  return {...result,pace:openingPace(pin.id),site,layout:story.scenes[site],exits,effects,chapter,funding:story.fund,
     visibility:openingVisibility(state,story),
     risks:story.contacts.filter(([s])=>s===site),profiles:story.profiles,languages:actor.languages,darkvision:actor.darkvision||0,
     situation:story.situation.filter((s,i)=>!story.hiddenUntil?.[i]||story.hiddenUntil[i].includes(site))};

@@ -61,7 +61,7 @@ function prepare(service,state,requestId,command) {
   const plan = planLevel(state,service.characterCatalog,changes);
   if (!plan.ready) return {assistant:plan.issues.slice(0,3).map(i=>i.message).join(' ')+' The sheet is unchanged.'};
   let result;
-  try { result = advance(state,plan,requestId,changes); }
+  try { result = advance(state,plan,requestId,changes,service.characterCatalog); }
   catch (error) {
     if (error.code!=='INVALID_ACTION') throw error;
     return {assistant:error.message};

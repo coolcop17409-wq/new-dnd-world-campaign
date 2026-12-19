@@ -1,4 +1,53 @@
-# Desktop 0.7.0-alpha.28 · Local Windows candidate
+# Desktop 0.7.0-alpha.35 · Local Windows candidate
+
+## Conditional combat plans
+
+ChatGPT chooses the intentions, explicit fallback targets, timing and resource use. The local engine checks initiative, costs and live conditions before each order. A checked approach stops if it cannot reach the selected target safely. An explicit chase can instead spend the action on Dash. An unplanned situation returns to the DM. Player choices and optional reactions remain player decisions.
+
+The combat context includes ranges, sight, cover, recent conversation and companion preferences. A narrower set of unambiguous player commands can be checked locally. Every command retains its review evidence. Uncertain instructions still get a separate review. A post-combat report records changed resources without granting loot. Final narration follows actual outcomes.
+
+New local options include verified cone breaths and recharge, Shield for named recruits, slot scaling, selected area spells, repeat saves, movement effects and ongoing concentration. Unsupported combinations, unknown defenses and missing sheet information use full adjudication.
+
+
+## Local combat
+
+The DM can send independent tactics together. The app checks each step against the latest initiative, action costs and target, preserving the results before a decision or interruption. The player's end-turn action still requires authorization. The DM chooses the route and narrates after the rolls.
+
+Fenar can enter her ten-minute Rage and choose claws, bite or tail. Her current sheet provides the Insignia bonus. Bite heals once on her own turn below half HP. The DM can reserve a Tail defense against a hit within ten feet. A recruited barbarian has the separate basic Rage for ordinary 2014 play. Special effects, exceptions and unsupported choices still go through the full DM process.
+
+Healing Word, Cure Wounds, Magic Missile and Spiritual Weapon use verified companion sheets and base slots. The DM chooses targets, healing recipients and movement waypoints. Walking checks movement cost, terrain, obstructions, occupancy and possible opportunity attacks. Complex routes and uncertain effects require adjudication.
+
+## Companion turns
+
+ChatGPT chooses whether to burst a web with a Strength check or attack the webbing. A successful early cut preserves the next attack. The DM sees the result before deciding where to move, what to attack or whether to spend a bonus action. The app keeps the remaining HP of damaged webbing.
+
+The verified imported Longtooth sheet supports Double-Claw Rend, including the greataxe draw, optional Reckless Attack, Shift and a fang strike. The Insignia bonus applies only to the fangs. The app preserves higher temporary HP, tracks exposure until the next turn and checks the remaining Shift uses. Changes to source gear, an active Rage or an uncertain defense require the full DM procedure.
+
+A giant spider can descend on a verified climbable surface. The app keeps map elevation in feet and checks reach after movement. Horizontal movement alone preserves the current height.
+
+## Combat and companions
+
+The DM chooses tactics and targets. The app can resolve a standard NPC attack from a verified sheet in one request, including dice, costs, damage and the end of that turn. This covers equipped companion weapons, Extra Attack against one enemy, Fire Bolt, Eldritch Blast, Toll the Dead and the giant spider’s Bite and Web. The player still chooses whether to cast Shield. Movement, unusual effects and other discretionary reactions use the full DM process. Combat lengths vary with the number of decisions, rolls and lookups.
+
+A new companion cannot share any of the hero’s classes. This includes a one-level multiclass choice. The filter applies to first meetings and leaves established relationships intact. Existing imported campaigns keep their own party.
+
+## Earlier solo play work
+
+Quick start pairs an editable level-one fighter, rogue or wizard with any of the three opening stories. Character checks and explicit approval still apply. Full creation and the story interview remain available. Campaign creation, the sheet and Catch up work locally. Sending a turn or an out-of-character question to the AI DM requires ChatGPT.
+
+Short companion replies in imported games can use a single verified scene. Immutable source validation is reused within an individual read or turn. The DM can group adjacent independent NPC turns in order and must stop at player decisions and reaction windows. The composer shows known initiative, resources and editable move drafts. Numeric dice tables backed by saved public rolls can be expanded. Prices and choices remain visible.
+
+The journal separates commitments, offers, deferred matters and history from records with uncertain outcomes. Optional questions and side-story prompts only prepare drafts. The DM checks each location and the campaign's existing commitments before introducing anything new. These prompts add no automatic events or rewards.
+
+## Earlier adventure work
+
+The DM now has specific guidance for ordinary life, meaningful danger, earned shortcuts, lasting consequences and companions’ independent plans. Quest preparation separates early success from walking away. These changes leave character rules, dice, payments, milestones and existing play intact.
+
+City and regional excerpts come from the selected adventure. Each reusable pattern gets its own entry. Shared release 3 provides the detailed city notes. Campaigns pinned to older editions retain those sources and receive general guidance when a note is absent. Imported campaigns keep their own quest records and local cast. A long record that cannot fit is flagged for a complete read before the DM relies on it.
+
+Windows checks use isolated profiles. See the verification record alongside the installer for test results and limitations.
+
+## Alpha.28 reader
 
 World history introduces the Convergence, the three continents and the calendar before explaining the causes and consequences of 35 events. Races & politics describes how each society governs and how its history affects residents. All 14 stories include a visible historical note and a link to the event or society behind the story. The original adventure definitions and campaign save format are unchanged.
 

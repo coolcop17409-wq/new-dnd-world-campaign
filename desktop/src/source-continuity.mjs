@@ -1,3 +1,4 @@
+import {questDirection} from './adventure-pacing.mjs';
 import { createHash } from 'node:crypto';
 import {actorIsPresent} from './local-interaction.mjs';
 
@@ -26,12 +27,20 @@ export function importedFollowups(state,input='') {
     }
   }
   const quests = list(state.known?.quests);
-  const compare = (a,b) => Number(relevant(b.title,query)) - Number(relevant(a.title,query));
-  const local = quests.filter(q=>relevant(q.title,query) || ['accepted','active','offered','deferred'].includes(q.status))
+  // A full name outranks a shared word (e.g. two jobs in one city).
+  const match = q => text(q.title)&&query.includes(key(q.title)) ? 2 : Number(relevant(q.title,query));
+  const compare = (a,b) => match(b)-match(a);
+  const local = quests.filter(q=>match(q) || ['accepted','active','offered','deferred'].includes(q.status))
     .sort(compare).slice(0,4).map(q=>{
       remember(q);
+      const record=q.description||q.terms||q.title;
+      const separateTerms=q.terms&&q.terms!==record;
+      // Omit an oversized record as a unit. A clipped sentence could invert
+      // an agreement or strip the last restriction from a paid commission.
+      const full=!q.lastEvidence&&record.length+(separateTerms?q.terms.length:0)<=1200;
       return {id:q.id,title:q.title,status:q.status,
-        ...(q.lastEvidence ? {readCurrent:true} : {record:short(q.description || q.terms || q.title)})};
+        ...(full?{record,...(separateTerms?{terms:q.terms}:{}),pacing:questDirection(q)}:
+          {readCurrent:true,read:{tool:'campaign_record_read',collection:'quest',id:q.id,start:0}})};
     });
   const refused = quests.filter(q=>q.status==='declined').sort(compare).slice(0,8).map(q=>({id:q.id,title:q.title}));
   const historicalRefusals = list(dm.continuity.historicalRefusals)
@@ -49,7 +58,7 @@ export function importedFollowups(state,input='') {
     .slice(0,3).map(s=>({id:s.scheme_id,actorId:s.actor_id,nextCheck:s.next_check,trigger:short(s.in_game_trigger || '')}));
   return {privateToDM:true,local,refused,historicalRefusals,knowledge,plans,
     sourceReferences:[...references.values()],
-    instruction:'Imported owners only. Verify the named holder, time, access and any newer local evidence. A knowledge limit or private plan is not disclosure. Preserve refusals and unresolved promises. A historical mention never reopens an offer. Check full quest, domain or source records before acting. Do not import another instance or advance time.'};
+    instruction:'Imported owners only. Verify the named holder, time, access and any newer local evidence. A knowledge limit or private plan is not disclosure. Preserve refusals and unresolved promises. A historical mention never reopens an offer. Use campaign_record_read collection quest and exact id for readCurrent, following nextStart. Verify full current terms before payment, ownership, verdict or sequel. Recorded may include completed steps or unanswered offers. Pacing is optional advice only. Do not import another instance or advance time.'};
 }
 
 // Only accepted current owners can populate a local save. Source refs, raw

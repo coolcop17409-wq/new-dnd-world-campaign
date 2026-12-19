@@ -59,6 +59,28 @@ function checkRollTable(text,receipts) {
   return null;
 }
 
+// A combat list contains independent claims. A Constitution DC in the
+// next bullet must not be imposed on the preceding attack or damage roll.
+// Keep wrapped prose together so a line break cannot hide a false claim.
+const combatRows = /\r?\n(?=[ \t]*(?:[-+*][ \t]+|\d+[.)][ \t]+|\||#{1,6}[ \t]+))/;
+const printedDice = /\b(\d{1,2})d(\d{1,4})[ \t]*\((\d+(?:[ \t]*,[ \t]*\d+)*)\)[ \t]*(?:([+-])[ \t]*(\d+)[ \t]*)?=[ \t]*(-?\d+)\b/gi;
+function matchesDice(row,count,faces,modifier,total){
+  return row.count===Number(count)&&row.modifier===modifier&&row.total===Number(total)&&
+    row.faces.join(',')===faces.replace(/[ \t]/g,'');
+}
+
+// Only the die size on an otherwise exact, unambiguous public poison roll
+// can be repaired locally. Never infer faces, modifiers, HP or a new result.
+export function verifiedCombatText(ctx,text){
+  if(!ctx.localTurns||!ctx.changed||!ctx.evidence.outcomes.some(o=>o.action==='bite'&&o.poison?.dice))return text;
+  const rolls=publicRollRecord(ctx.evidence.rolls,ctx.evidence.outcomes).filter(r=>r.purpose==='poison damage');
+  return text.replace(/^([ \t]*(?:[-+*][ \t]+)?[*_]*Poison(?: damage)?[*_]*:[*_]*[ \t]*)(\d{1,2})d(\d{1,4})([ \t]*\((\d+(?:[ \t]*,[ \t]*\d+)*)\)[ \t]*=[ \t]*[*_]*(\d+)\b)/gim,
+    (line,label,count,sides,math,faces,total)=>{
+      const rows=rolls.filter(r=>matchesDice(r,count,faces,0,total));
+      return rows.length===1?label+count+'d'+rows[0].sides+math:line;
+    });
+}
+
 function checkDice(ctx,plain,publicRolls) {
   // "Ren rolled …, you rolled …" contains two independent claims. Keep the
   // player-only receipt filter local to its clause, in either word order.
@@ -67,8 +89,13 @@ function checkDice(ctx,plain,publicRolls) {
       line.split(/(?:[,;]\s*(?:(?:and|but|while)\s+)?|\s+(?:and|but|while)\s+)(?=[\p{L}'’-]+ (?:have )?rolled\b)/iu));
   for (const sentence of clauses) {
     if (hypothetical.test(sentence) && !/\b(?:you (?:actually |already )?(?:rolled|succeeded|failed))\b/i.test(sentence)) continue;
+    if(ctx.localTurns&&!ctx.ooc)for(const [,count,sides,faces,sign,amount,total] of sentence.matchAll(printedDice)){
+      const bonus=sign?Number(sign+amount):0;
+      if(!publicRolls.some(r=>r.sides===Number(sides)&&matchesDice(r,count,faces,bonus,total)))return rollFailure;
+    }
     const figures=[...sentence.matchAll(arithmetic)], mentions=[...sentence.matchAll(rolled)];
-    const claim=completed.test(sentence) || /\b(?:check|roll|save)\b.{0,48}\b(?:success|failure)\b/i.test(sentence) ||
+    const attackRoll=ctx.localTurns&&figures.length>0&&/\b(?:vs\.?|against)\s+AC\s*\d+/i.test(sentence);
+    const claim=attackRoll||completed.test(sentence) || /\b(?:check|roll|save)\b.{0,48}\b(?:success|failure)\b/i.test(sentence) ||
       figures.length && (rollWord.test(sentence)||result.test(sentence)) || mentions.length && !/\b(?:please roll|would roll|could roll|roll a d|you need|to roll|roll \d+d)\b/i.test(sentence);
     if (!claim) continue;
     const self=/\b(?:you(?: have)? rolled|your (?:initiative|roll)|you (?:fail(?:ed)?|pass(?:ed)?) (?:the |your )?(?:check|save|DC))\b/i.test(sentence);
@@ -77,7 +104,7 @@ function checkDice(ctx,plain,publicRolls) {
     const rows = [...current,...prior].filter(r=>correctResult(r,sentence));
     if (!rows.length) return rollFailure;
     for (const [,face,sign,amount,total] of figures) {
-      if (!rows.some(r=>r.total===Number(total) && r.modifier===Number(sign+amount) &&
+      if (!rows.some(r=>(!attackRoll||r.sides===20)&&r.total===Number(total) && r.modifier===Number(sign+amount) &&
           (r.total-r.modifier===Number(face)))) return rollFailure;
     }
     for (const [,value] of mentions) {
@@ -100,7 +127,9 @@ function checkDice(ctx,plain,publicRolls) {
 export function checkTurnFacts(ctx,text) {
   const plain = plainText(text);
   const rolls = publicRollRecord(ctx.evidence.rolls,ctx.evidence.outcomes);
-  const issue = checkRollTable(text,[...rolls,...(ctx.ooc && !ctx.changed ? ctx.recapRolls||[] : [])]) || checkDice(ctx,plain,rolls);
+  const rows=ctx.localTurns&&(ctx.base?.combat||ctx.state.combat)?text.split(combatRows).map(plainText):[plain];
+  const issue = checkRollTable(text,[...rolls,...(ctx.ooc && !ctx.changed ? ctx.recapRolls||[] : [])]) ||
+    rows.some(row=>checkDice(ctx,row,rolls))&&rollFailure;
   if (issue) return issue;
   const title=missingTitle(ctx,plain);
   if(title)return title;

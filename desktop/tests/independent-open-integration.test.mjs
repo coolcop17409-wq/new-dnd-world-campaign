@@ -1,3 +1,4 @@
+import {freshBudget} from '../src/mechanics-v5.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, rmSync } from 'node:fs';
@@ -179,4 +180,56 @@ test('an imported local continuation can introduce an unknown-stat NPC without c
   assert.deepEqual(after.character.resources, before.character.resources);
   assert.ok(!JSON.stringify(result).includes('PRIVATE PREPARATION SENTINEL'));
   assert.ok(!JSON.stringify(result).includes('PRIVATE PROFILE SENTINEL'));
+});
+
+test('imported companion can answer in one guarded scene with no change of time or player rolls',async t=>{
+  const f=fixture(t,[],{imported:true}),before=f.store.load(f.id);
+  const speech=sceneBatch(fiction('reply',{kind:'dialogue',speakerId:'mara',audienceIds:['v'],statement:'I am listening.'}));
+  speech.arguments.narration='“I am listening.” Where next?';
+  f.provider.rounds.push(response([speech]));
+  const view=await submit(f.game,f.id,'Fixture companion, are you there?');
+  const after=f.store.load(f.id);
+  assert.equal(view.revision,1);
+  assert.deepEqual(before.clock,after.clock);
+  assert.equal(after.known.facts.at(-1).text,'I am listening.');
+  assert.equal(f.provider.calls.length,1);
+  assert.ok(f.provider.calls[0].tools.some(t=>t.name==='record_scene'));
+  assert.ok(!f.provider.calls[0].tools.some(t=>t.name==='npc_turn'));
+  assert.equal(f.store.history(f.id,10).at(-1).content,speech.arguments.narration);
+});
+test('the imported dialogue shortcut rejects a hidden time advance before executing even the first event',async t=>{
+  const f=fixture(t,[],{imported:true}),before=f.store.load(f.id);
+  const batch=sceneBatch(fiction('speak',{kind:'dialogue',speakerId:'mara',audienceIds:['v'],statement:'Yes.'}),
+    fiction('skip',{kind:'time',minutes:40,description:'Skip ahead.'}));
+  batch.arguments.narration='Time passed.';
+  f.provider.rounds.push(response([batch]),response([],'What would you like to ask?'));
+  await submit(f.game,f.id,'Fixture companion, are you there?');
+  assert.deepEqual(f.store.load(f.id),before);
+  assert.equal(f.provider.calls.length,2);
+});
+
+test('two adjacent NPCs can act together and the next action stops at the player',async t=>{
+  const f=fixture(t,[]),state=f.store.load(f.id);
+  state.id=randomUUID();state.lineageId=state.id;
+  const ids=['spar-a','spar-b',state.character.id];
+  for(const id of ids.slice(0,2)){
+    state.world.actors.push({...structuredClone(state.character),id,name:id,localFiction:true,statsComplete:true,visible:true,locationId:state.scene.id});
+    state.known.actors.push({id,name:id,description:'Practice opponent.'});
+  }
+  state.combat={id:'practice',index:0,round:1,order:ids.map((id,i)=>({id,initiative:18-i})),
+    budgets:Object.fromEntries(ids.map(id=>[id,freshBudget(30)])),hostileIds:ids.slice(0,2),pendingReaction:null};
+  f.store.create(state);
+  const step=(actorId,i)=>call('npc_turn',{actorId,targetId:null,operationId:'spar-'+i,action:'dodge',basis:'Independent sparring turn.'});
+  f.provider.rounds.push(response([ids[0],ids[1],ids[0]].map(step)),request=>{
+    const results=request.input.filter(o=>o.type==='function_call_output').map(o=>JSON.parse(o.output));
+    assert.equal(results[0].nextActorId,ids[1]);
+    assert.equal(results[1].nextActorId,ids[2]);
+    assert.equal(results[2].applied,false);
+    return response([finish(true)]);
+  },response([],'Both sparring partners guard their positions. What do you do next?'));
+  const v=await submit(f.game,state.id,'Resolve the other turns in order.');
+  assert.equal(v.combat.currentActorId,ids[2]);
+  assert.equal(v.combat.round,1);
+  assert.equal(v.combat.playerBudget.action,1);
+  assert.equal(f.store.load(state.id).combat.budgets['spar-a'].action,0);
 });

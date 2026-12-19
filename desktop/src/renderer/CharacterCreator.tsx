@@ -1,3 +1,4 @@
+import {starterChoices} from "../quick-start.mjs";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import {proposal,Review,reviewKey} from "./OpeningPlanner";
 import {AdventureChoice,routeFor,type Planner} from "./WorldIntroduction";
@@ -13,6 +14,7 @@ import {
 
 type Row = Record<string, any>;
 type Props = {
+  starter?:{id:string,campaign:string,name:string};
   catalog: Row;
   plan: Planner;
   content: Row;
@@ -283,6 +285,7 @@ function MultiChoice({
 }
 
 export function CharacterCreator({
+  starter,
   catalog,
   plan,
   content,
@@ -292,9 +295,9 @@ export function CharacterCreator({
   onChooseFolder,
   saveFolder,
 }: Props) {
-  const [campaignName,setCampaignName]=useState("");
-  const [characterName,setCharacterName]=useState("");
-  const [step, setStep] = useState(0),
+  const [campaignName,setCampaignName]=useState(starter?.campaign??"");
+  const [characterName,setCharacterName]=useState(starter?.name??"");
+  const [step, setStep] = useState(starter?9:0),
     [delegateDice, setDelegateDice] = useState(false);
   const [choices, setChoices] = useState<Row>({
     speciesId: "",
@@ -313,6 +316,7 @@ export function CharacterCreator({
     equipment: [],
     spells: {},
     details: {},
+    ...(starter?starterChoices(starter.id):{}),
   });
   const [preview, setPreview] = useState<Row | null>(null),
     [previewing, setPreviewing] = useState(false),

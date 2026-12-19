@@ -1,3 +1,12 @@
+import {walkNPC} from './npc-walk.mjs';
+import {spider} from './routine-combat.mjs';
+import {localSpell} from './companion-spells.mjs';
+import {breathTurn,rechargeBreath} from './monster-breath.mjs';
+import {turnMagic,shieldReaction} from './combat-magic.mjs';
+import {rage,rageResists,clearRage,markRage,beastAction,tailGuard,endRageTurn,expireTimedEffects,keepTimedEffect} from './rage.mjs';
+import {companionAction,expireShift,keepShift,recklessAdvantage} from './companion-combat.mjs';
+import {ammunitionFor,routineAction,routineTurn,webHit,venomAtZero,rechargeWeb} from './routine-combat.mjs';
+import {checkRoster} from './companions.mjs';
 import {knownDiagram} from './visual-policy.mjs';
 import {spellRules,checkCaster,checkSight,checkSpellBudget} from './spell-integrity.mjs';
 import {assertClockAdvance} from './domain-activity.mjs';
@@ -22,7 +31,7 @@ import { interpretPlayerIntent, resolveSemanticIntent, getIntentClarification, r
 import { sceneLocationId, actorIsPresent, localObservation, planActorInteraction, travelRoute } from './local-interaction.mjs';
 import { compileCharacter } from './character-creator.mjs';
 import { normalizeHomebrew, activeResource, shortRestRequirement, advanceRestProgress, effectiveRecovery, revivalOutcome } from './homebrew-rules.mjs';
-import { validateSourceState, sourceCampaignView, sourceContentFor, projectImportedPlans } from './campaign-import.mjs';
+import { sealSourceSnapshot, validateSourceState, sourceCampaignView, sourceContentFor, projectImportedPlans } from './campaign-import.mjs';
 import {join} from 'node:path';
 import {isReference} from './turn-mode.mjs';
 import { inspectSourceCampaign, sourceRuntimeInstructions, finishSourceTurn, sourceAttackGuard, compactSourceNarration, quickTossProfile } from './source-runtime.mjs';
@@ -193,6 +202,7 @@ function validateState(state) {
   need(text(state.scene.id,200)&&text(state.scene.name,200)&&Array.isArray(state.scene.markers)&&state.scene.markers.every(m=>text(m.id,200)&&finitePosition(m)), 'Invalid scene or marker state.');
   need(Array.isArray(state.character.skills)&&Array.isArray(state.character.saves)&&Array.isArray(state.character.inventory)&&Array.isArray(state.character.spells)&&Array.isArray(state.character.conditions)&&Array.isArray(state.character.effects)&&state.character.abilities&&Object.keys(AS).every(k=>integer(state.character.abilities[k],1,30)), 'Invalid character details.');
   for(const actor of state.party) validCharacter(actor);
+  checkRoster(state,need);
   for(const actor of state.world.actors) {
     if(actor.hp===null){
       need(actor.localFiction===true&&actor.statsComplete===false&&text(actor.id,100)&&text(actor.name,200)&&!state.combat?.order?.some(row=>row.id===actor.id),'Only an uninitialized local NPC outside combat may have unknown HP.');
@@ -344,11 +354,11 @@ export class GameService {
     return this.view(id);
   }
   view(id) {
-    const state = validateState(this.store.load(id));
+    const state = validateState(sealSourceSnapshot(this.store.load(id)));
     const content = this.contentFor(state);
     const rows=this.store.history(id,1000);
     const latestRequestId=rows.at(-1)?.requestId;
-    const latestEvidence=latestRequestId?this.store.request(id,latestRequestId)?.result?.evidence:null;
+    const latestEvidence=latestRequestId?this.store.request(id,latestRequestId,{hydrate:false})?.result?.evidence:null;
     const turnStatus=latestEvidence?.turnStatus?{...copy(latestEvidence.turnStatus),requestId:latestRequestId}:null;
     const rechargeLimitations=!normalizeHomebrew(state.rules.homebrew).dawnToLongRest&&[state.character,...state.party].some(a=>a.resources.some(r=>effectiveRecovery(r,{})==='dawn'))?['Calendar-dawn item recharge requires separate adjudication while the campaign rest and recharge option is off.']:[];
     const firstPage=this.store.journalPage?.(id)??{entries:[],nextBefore:null};
@@ -404,6 +414,9 @@ export class GameService {
     }
     if (state.combat) {
       const p=state.scene.markers.find(m=>m.id===hero.id),step=state.scene.gridSize||1;
+      add('dodge','Dodge','Action','One action',{kind:'action',actionId:'dodge'},
+        gate(state.combat.budgets[hero.id]?.action>0&&!state.combat.pendingReaction?'Available':'Unavailable'),
+        'Dodge until the start of your next turn, subject to sight and movement.');
       add('move','Move one square','Movement',`${state.scene.feetPerCell||5} feet`,{kind:'action',actionId:'move'},gate('Conditional'),`Choose one adjacent map position from ${p?.x??'unknown'}, ${p?.y??'unknown'}; grid spacing ${step}.`);
       if(hero.conditions.some(c=>conditionName(c)==='prone'))add('stand-up','Stand up','Movement',`${Math.floor(hero.speed/2)} feet`,{kind:'action',actionId:'stand-up'},gate('Conditional'),'Spend half your speed to stand if movement is available.');
       if(hero.grappledBy)add('escape-grapple','Escape grapple','Action','One action',{kind:'action',actionId:'escape-grapple',skillId:'athletics'},gate('Conditional'),'Athletics or Acrobatics against the actual escape DC.');
@@ -772,7 +785,14 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     return command;
   }
   draw(ctx,operationId,purpose,{actorId,sides,count=1,modifier=0,dc=null,ability=null,mode='normal',visibility='public'}) {
-    if(ctx.openDM)return drawOpenDice(this,ctx,operationId,purpose,{actorId,sides,count,modifier,dc,ability,mode,visibility});
+    if(ctx.openDM){
+      if(sides===20&&/^(?:attack|web-attack)$|(?:^|-)save$/i.test(purpose)&&
+          actorById(ctx.state,actorId)?.effects?.some(e=>e.localMagic&&e.id==='bless')){
+        const bonus=drawOpenDice(this,ctx,operationId,'bless-'+purpose,{actorId,sides:4,count:1,modifier:0,dc:null,mode:'normal',visibility});
+        modifier+=bonus.total;
+      }
+      return drawOpenDice(this,ctx,operationId,purpose,{actorId,sides,count,modifier,dc,ability,mode,visibility});
+    }
     const roller=actorById(ctx.state,actorId);
     const disadvantage=mode==='disadvantage'||sides===20&&count===1&&(tiredRoll(roller,purpose,ability)||(roller?.castingBlockedByArmor===true&&['str','dex'].includes(ability))||(purpose==='check-stealth'&&roller?.inventory?.some(i=>i.equipped&&i.stealthDisadvantage)));
     if(disadvantage)count=2;
@@ -907,16 +927,16 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     need(typeof range==='number'&&range>0&&typeof longRange==='number'&&longRange>=range,'The attack range is not initialized.');
     return {count,sides,flat,ranged,longRange,modifier:attack.attackBonus??attack.modifier??attack.bonus,range,type:damage?.type || attack.damageType || 'bludgeoning',critical:attack.critical ?? attack.crit ?? 20,onHit:attack.onHit || null};
   }
-  attackRoll(ctx,id,actor,target,attack,{player=false}={}) {
+  attackRoll(ctx,id,actor,target,attack,{player=false,tacticalDistance}={}) {
     need(target.hp&&integer(target.ac,1,40),'The target defenses are uninitialized.');
     const spec=this.attackSpec(attack);if(ctx.openDM&&attack.ranged==null&&attack.reach==null&&typeof attack.range==='number'&&attack.range<=5)spec.ranged=false;need(integer(spec.modifier,-20,30),'Attack modifier is unknown.');
-    const actualDistance=this.range(ctx.state,actor.id,target.id,spec.ranged?spec.longRange:spec.range);
+    const actualDistance=tacticalDistance??this.range(ctx.state,actor.id,target.id,spec.ranged?spec.longRange:spec.range);
     need(!spec.onHit||attack.id==='claw'||actor.regionalRef&&['prone','poison'].includes(spec.onHit.kind),
       'This attack needs an unimplemented on-hit resolver.','UNSUPPORTED_ACTION');
     need(this.clearLine(ctx.state,this.position(ctx.state,actor.id),this.position(ctx.state,target.id),ctx),'Solid prepared cover blocks this attack.');
     // Cover and advantage are represented explicitly in the accepted tactical state.
     const cover=ctx.state.scene.cover?.[target.id] ?? 0;
-    const shieldBonus=(target.effects || []).some(e=>e.id==='shield')?5:0;
+    const shieldBonus=((target.effects || []).some(e=>e.id==='shield')?5:0)+(target.effects?.some(e=>e.id==='shield-of-faith'&&e.localMagic)?2:0);
     need([0,2,5].includes(cover),'Cover must be verified.');
     const aConditions=new Set((actor.conditions||[]).map(conditionName)),tConditions=new Set((target.conditions||[]).map(conditionName));
     let advantage=aConditions.has('invisible')||['restrained','stunned','paralyzed','unconscious'].some(c=>tConditions.has(c))||(tConditions.has('prone')&&actualDistance<=5);
@@ -931,14 +951,21 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const override=ctx.state.combat?.advantages?.[actor.id]?.[target.id];
     need(!override||['normal','advantage','disadvantage'].includes(override),'Attack advantage is unverified.');
     if(override){advantage=override==='advantage';disadvantage=override==='disadvantage';}
+    if(ctx.alliedTurns&&recklessAdvantage(actor,target,attack))advantage=true;
     if(exhaustion(actor)>=3)disadvantage=true;
     const mode=advantage===disadvantage?'normal':advantage?'advantage':'disadvantage';
     need([19,20].includes(spec.critical),'This critical threshold needs a source-backed ruling.','UNSUPPORTED_ACTION');
     const roll=this.draw(ctx,id,'attack',{actorId:actor.id,sides:20,count:mode==='normal'?1:2,modifier:spec.modifier,mode});
     const defense=tConditions.has('prone')&&target.proneAC!=null?target.proneAC:target.ac;
-    const {face,total,hit,critical:naturalCritical}=resolveV5Attack({faces:roll.faces,mode,modifier:spec.modifier,ac:defense+shieldBonus,cover,crit:spec.critical});
+    const {face,total,hit,critical:naturalCritical}=resolveV5Attack({faces:roll.faces,mode,modifier:roll.modifier??spec.modifier,ac:defense+shieldBonus,cover,crit:spec.critical});
     const critical=hit&&(naturalCritical || actualDistance<=5&&(tConditions.has('paralyzed')||tConditions.has('unconscious')));
-    return {roll,face,total,critical,hit,ac:defense+cover+shieldBonus,spec,actorId:actor.id,targetId:target.id};
+    const result={roll,face,total,critical,hit,ac:defense+cover+shieldBonus,spec,actorId:actor.id,targetId:target.id};
+    if(ctx.tactics&&ctx.guardShield?.includes(target.id))shieldReaction(this,ctx,target,result);
+    if(ctx.fastCombat&&rage(target)){
+      const height=Math.abs((this.position(ctx.state,actor.id).z??0)-(this.position(ctx.state,target.id).z??0));
+      tailGuard(this,ctx,id,actor,target,result,Math.max(actualDistance,height));
+    }
+    return result;
   }
   damage(ctx,id,target,amount,type,critical=false) {
     if(target.regionalRef)need(![...target.immunities,...target.resistances,...target.vulnerabilities]
@@ -946,15 +973,17 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     need(target.hp&&integer(target.hp.current,0,target.hp.max),'Damage requires the actor’s known source HP; an unknown value cannot be invented.','UNSUPPORTED_ACTION');
     need(integer(amount,0,500),'Invalid damage.');
     if(/^(acid|bludgeoning|cold|fire|force|lightning|necrotic|piercing|poison|psychic|radiant|slashing|thunder)$/.test(type)){
-      amount=adjustDamage({amount,type,immune:!!target.immunities?.includes(type),resistant:!!target.resistances?.includes(type),vulnerable:!!target.vulnerabilities?.includes(type)});
+      amount=adjustDamage({amount,type,immune:!!target.immunities?.includes(type),resistant:!!target.resistances?.includes(type)||rageResists(target,type),vulnerable:!!target.vulnerabilities?.includes(type)});
     } else if(target.immunities?.includes(type))amount=0;
     else {if(target.resistances?.includes(type))amount=Math.floor(amount/2);if(target.vulnerabilities?.includes(type))amount*=2;}
     const absorbed=Math.min(target.hp.temp||0,amount),loss=amount-absorbed,before=target.hp.current;
     let concentration=null;
     if(target.concentration&&amount>0&&before>loss)concentration=this.draw(ctx,id,'concentration-save',{actorId:target.id,sides:20,modifier:target.saves?.find(s=>s.id==='con')?.modifier ?? mod(target.abilities?.con) ?? 0,dc:Math.max(10,Math.floor(amount/2))});
     target.hp.temp=(target.hp.temp||0)-absorbed;target.hp.current=Math.max(0,before-loss);
+    if(amount>0)markRage(target);
     if(amount>0)this.interruptRest(ctx.state,target,'Damage during wilderness recovery');
     if(target.hp.current===0) {
+      clearRage(target);
       this.endConcentration(ctx.state,target);
       if(!target.conditions.some(c=>conditionName(c)==='unconscious'))target.conditions.push('unconscious');
       if(!target.conditions.some(c=>conditionName(c)==='prone'))target.conditions.push('prone');
@@ -977,6 +1006,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   applyAttack(ctx,id,attack,quickToss=false) {
     if(!attack.hit)return {hit:false,attack:attack.roll,total:attack.total,ac:attack.ac};
     const actor=actorById(ctx.state,attack.actorId),target=actorById(ctx.state,attack.targetId);
+    if(attack.spec.spiderWeb)return webHit(target,attack);
     const roll=attack.spec.count?this.draw(ctx,id,'damage',{actorId:actor.id,sides:attack.spec.sides,count:attack.spec.count*(attack.critical?2:1),modifier:attack.spec.flat}):null;
     const superiority=quickToss?this.draw(ctx,id,'quick-toss-damage',{actorId:actor.id,sides:8,count:attack.critical?2:1,modifier:0}):null;
     // Apply resistance, temporary HP and concentration once for the whole hit.
@@ -989,8 +1019,13 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
         const save=savingThrow(this,ctx,id,target,'poison-save','con',dc);
         const dice=this.draw(ctx,id,'poison-damage',{actorId:actor.id,count,sides});
         const amount=save.success?Math.floor(dice.total/2):dice.total;
+        const beforePoison=target.hp.current;
         const extra=this.damage({...ctx,openDMOperationId:(ctx.openDMOperationId||id)+':poison'},id+':poison',target,amount,'poison');
         result.poison={save,dice,...extra};
+        if(attack.spec.onHit.spiderVenom&&beforePoison>0&&target.hp.current===0){
+          const venom=venomAtZero(ctx.state,target);
+          if(venom)Object.assign(result.poison,venom);
+        }
         result.damage+=extra.damage;
         result.absorbed+=extra.absorbed;
         result.hp=target.hp.current;
@@ -1020,7 +1055,8 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const target=actorById(state,command.targetId);need(target&&target.id!==hero.id&&!target.defeated,'Choose an available disclosed target.');
     const item=hero.inventory.find(i=>i.id===(attack.itemId||attack.id));if(attack.unarmed!==true)requireSourceItem(state,item);need(attack.unarmed===true||item&&item.quantity>0&&item.equipped!==false,'You must own and equip that weapon before attacking.');
     need(!attack.twoHanded||!hero.inventory.some(i=>isShield(i)&&i.equipped),'That two-handed weapon requires doffing the shield first.','UNSUPPORTED_ACTION');
-    if(attack.ammunitionId)need(itemAccessible(state,hero.inventory.find(i=>i.id===attack.ammunitionId)),'No available ammunition remains.');
+    const ammunition=ctx.localTurns&&!state.sourceImport?ammunitionFor(hero,attack,1,item=>itemAccessible(state,item)):null;
+    if(!ammunition&&attack.ammunitionId)need(itemAccessible(state,hero.inventory.find(i=>i.id===attack.ammunitionId)),'No available ammunition remains.');
     const superiority=quickToss&&hero.resources.find(r=>r.id==='superiorityDice'&&r.origin?.classId==='fighter');
     if(quickToss)need(integer(superiority.current,1,superiority.max),'Quick Toss requires one available Superiority Die.');
     const bonus=quickToss||attack.sourceRequirements?.includes('psychic-blade-bonus')===true;
@@ -1038,10 +1074,12 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     else if(!continuing){this.budget(state,'action');budget.attacksRemaining=Math.max(0,(hero.attackCount||1)-1);budget.loadingWeapons=[];}else budget.attacksRemaining--;
     if(state.sourceImport&&!bonus&&attack.sourceRequirements?.includes('psychic-blade-attack'))budget.psychicBladeAttack=true;
     if(attack.loading)budget.loadingWeapons.push(attack.id);
-    if(attack.ammunitionId)hero.inventory.find(i=>i.id===attack.ammunitionId).quantity-=1;
+    if(ammunition)ammunition.spend();
+    else if(attack.ammunitionId)hero.inventory.find(i=>i.id===attack.ammunitionId).quantity-=1;
     this.maybeEndCombat(state,ctx);return {action:'attack',targetId:target.id,...outcome};
   }
   checkComponents(state,actor,spell) {
+    need(!rage(actor),'Cannot cast spells during Rage.');
     checkCaster(actor,spell);
     checkCastingHands(actor,spell,state);
     if(spell.requiredFocus||spell.components.includes('M'))need(hasMaterialComponent(actor,spell,state),'The required class-appropriate focus or material component is unavailable.');
@@ -1319,7 +1357,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     if(minutes)advanceOpening(state);
     for(const actor of [state.character,...state.party,...state.world.actors]) {
       for(const effect of actor.effects || [])if(effect.expiresAt!=null&&effect.expiresAt<=moment(state.clock)&&effect.id==='mage-armor')actor.ac=effect.baseAC;
-      actor.effects=(actor.effects||[]).filter(e=>e.expiresAt==null||e.expiresAt>moment(state.clock));
+      actor.effects=(actor.effects||[]).filter(e=>e.expiresAt==null||e.expiresAt>moment(state.clock)||keepShift(state,e,moment(state.clock))||keepTimedEffect(state,e,moment(state.clock)));
       actor.conditions=(actor.conditions||[]).filter(condition=>typeof condition==='string'||condition.expiresAt==null||condition.expiresAt>moment(state.clock));
     }
     const actors=[state.character,...state.party,...state.world.actors];
@@ -1372,18 +1410,26 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     need(c,'No active combat.');
     need(!c.pendingReaction,'Resolve the pending reaction first.');
     for(let i=0;i<c.order.length;i++) {
+      if(ctx?.tactics)turnMagic(this,ctx,actorById(state,currentActor(state)),'end');
+      if(ctx?.fastCombat)endRageTurn(state,currentActor(state));
       if(!legacy)expireTurn(state,currentActor(state),'end');
       const next=nextCombatTurn({index:c.index,round:c.round,order:c.order});c.index=next.index;c.round=next.round;
       if(c.index===0){state.world.combatRounds=(state.world.combatRounds||0)+1;if(state.world.combatRounds%10===0)this.elapse(state,1,ctx);}
       const actor=actorById(state,currentActor(state));
       if(!legacy) {
         expireTurn(state,actor.id,'start');
+        if(ctx?.alliedTurns)expireShift(state,actor);
+        if(actor?.hp?.current>0&&(ctx?.tactics||actor?.effects?.some(e=>e.localMagic)))turnMagic(this,ctx,actor,'start');
+        if(ctx?.fastCombat)expireTimedEffects(state,actor);
         // Old saves may still carry a stale downed marker after healing.
         if(actor.defeated && actor.hp?.current>0 && !actor.dead && !(actor.deathSaves?.failures>=3))actor.defeated=false;
         if(actor.id!==state.character.id && (actor.dead || actor.hp?.current===0 || actor.deathSaves?.failures>=3))continue;
       }
       if(!actor.defeated) {
-        c.budgets[actor.id]=freshBudget(actor.speed??30);
+        const penalty=actor.effects?.find(e=>e.localMagic&&e.id==='ray-of-frost')?.speedPenalty||0;
+        c.budgets[actor.id]=freshBudget(Math.max(0,(actor.speed??30)-penalty));
+        if(ctx?.tactics)rechargeBreath(this,ctx,actor);
+        if(ctx?.localTurns)rechargeWeb(this,ctx,actor);
         if(legacy)actor.effects=(actor.effects||[]).filter(e=>e.id!=='shield'&&e.id!=='dodge');
         if(actor.grappledBy&&actorById(state,actor.grappledBy.actorId)?.defeated){actor.conditions=actor.conditions.filter(x=>conditionName(x)!=='grappled');delete actor.grappledBy;}
         return;
@@ -1394,6 +1440,11 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const {state}=ctx,c=state.combat,legacy=legacyCombatReplay(ctx);
     need(c&&!c.pendingReaction&&currentActor(state)===actorId&&actorId!==state.character.id,'This is not an available NPC turn.');
     const actor=actorById(state,actorId);
+    if(ctx.tactics&&action==='breath')return breathTurn(this,ctx,{operationId,actorId,targetId,action,basis},{actorById,knownActor,opposedActors});
+    if(ctx.fastCombat&&action.startsWith('walk:')||ctx.tactics&&/^(approach|chase|climb|swim|fly):/.test(action))
+      return walkNPC(this,ctx,{operationId,actorId,targetId,action,basis},{actorById,knownActor,opposedActors,spider});
+    if(ctx.localTurns&&(ctx.fastCombat&&localSpell(action)||routineAction(actor,action)||ctx.alliedTurns&&companionAction(action)||ctx.fastCombat&&beastAction(action)))
+      return routineTurn(this,ctx,{operationId,actorId,targetId,action,basis},{actorById,knownActor,opposedActors,isShield,itemAccessible});
     need(['attack','multiattack','dodge','disengage','wait'].includes(action),'Unsupported NPC action.');
     need(actor&&((action==='wait'&&!legacy)||(!actor.defeated&&!isIncapacitated(actor))),legacy?'The NPC cannot act.':'The NPC cannot act. Use wait to pass this turn.');
     if(!legacy&&action!=='wait')requireBudget(state,actorId,'action');
@@ -1406,6 +1457,8 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       this.nextTurn(state,ctx);return {actorId,action,basis,nextActorId:currentActor(state)};
     }
     const target=actorById(state,targetId);need(target&&target.id!==actor.id,'Unknown NPC target.');
+    if(ctx.tactics)need(target.hp?.current>0&&!target.defeated&&knownActor(state,targetId)&&target.visible!==false&&
+      c.order.some(o=>o.id===targetId)&&opposedActors(state,actorId,targetId),'Select an active opposing combatant.','UNSUPPORTED_ACTION');
     if(actor.regionalRef)need(!actor.specialTurn&&actor.attacks.length,'Resolve this creature’s special turn with the exact sheet and general effects.','UNSUPPORTED_ACTION');
     const availableAttacks=actor.attacks || [];need(availableAttacks.length,'NPC attack mechanics are not initialized.');
     const p=this.position(state,actor.id),q=this.position(state,target.id),scale=state.scene.coordinateScale || 5;
@@ -1419,6 +1472,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       availableAttacks.find(a=>(a.range||5)>=distance(p,q,scale)) || availableAttacks[0];
     const reach=typeof attack.range==='number'?attack.range:5;
     if(distance(p,q,scale)>reach) {
+      need(!ctx.tactics,'Choose a checked route with via close before attacking.','UNSUPPORTED_ACTION');
       need(legacy||!actor.conditions?.some(row=>['grappled','restrained'].includes(conditionName(row))),'Movement is prevented by the current condition.');
       const step=state.scene.gridSize||1;
       while(distance(p,q,scale)>reach&&c.budgets[actor.id].movement>=(state.scene.feetPerCell||5)){

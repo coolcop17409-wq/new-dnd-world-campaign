@@ -1,10 +1,15 @@
+import {battlefield,aftermath} from './combat-brief.mjs';
+import {selectOrder,planStopped,decodePlan} from './combat-plan.mjs';
+import {orderSteps,combatMenu} from './combat-orders.mjs';
+import {mechanismHazardDue} from './mechanism.mjs';
+import {simpleSpeech,stopSequence} from './solo-play.mjs';
 import { createHash } from 'node:crypto';
 import { isDeepStrictEqual } from 'node:util';
 import {isReference,toolsForMode} from './turn-mode.mjs';
 import {sceneSteps,sceneInterrupted,sceneDraft,sceneIllustration} from './scene-batch.mjs';
-import {projectImportedPlans} from './campaign-import.mjs';
+import {sealSourceSnapshot,projectImportedPlans} from './campaign-import.mjs';
 import {trainingSummary} from './training-options.mjs';
-import {checkTurnFacts,unverifiedGain,withSheetConfirmation} from './turn-facts.mjs';
+import {checkTurnFacts,verifiedCombatText,unverifiedGain,withSheetConfirmation} from './turn-facts.mjs';
 import { measureRequest, roundMetrics, timeTool } from './turn-diagnostics.mjs';
 import { json } from './store.mjs';
 
@@ -175,7 +180,7 @@ export async function runOpenDM({
   }
   const readNames = new Set(readOnlyTools);
   for (const name of readNames) need(definitions.has(name), 'CONVERSATION_CONFIGURATION', 'An unavailable retrieval tool was configured.');
-  const store = service.store, savedBase = store.load(campaignId);
+  const store = service.store, savedBase = sealSourceSnapshot(store.load(campaignId));
   const base = request.command.planRefresh ? projectImportedPlans(savedBase,request.command.planRefresh>=2,request.command.planRefresh===3) : savedBase;
   need(base.revision === request.expectedRevision, 'STALE_REVISION', 'The campaign changed before this request could finish.');
   service.validateImport?.(base);
@@ -254,7 +259,7 @@ export async function runOpenDM({
           lastProgress = progress;
         }
         need(newRounds++ < (maxNewRounds ?? 24), 'TURN_TOOL_LIMIT', 'The DM reached this attempt’s processing limit. Your accepted save is unchanged; Retry continues the same request and its existing rolls.');
-        const available = toolsForMode(tools,mode,readNames,request.input,context.coverage?.sceneBatch?expanded:round>0);
+        const available = context.coverage?.combatMenu&&!expanded?combatMenu(tools):toolsForMode(tools,mode,readNames,request.input,context.coverage?.sceneBatch?expanded:round>0);
         let composing = false;
         // Preserve exact receipts on disk. Only evict old read outputs, leaving
         // the call and a refetch handle. Never trim the authoritative packet.
@@ -331,23 +336,62 @@ export async function runOpenDM({
         const track=context.coverage?.intelligence?.version===1 && !!refreshScene;
         const beforeScene=track?situation(ctx.state):null;
         input = [...input, ...response.output];
+        let interrupted=false;
         for (const parent of response.toolCalls) {
+          if(interrupted&&!readNames.has(parent.name)&&parent.name!=='finish_turn'){
+            callIds.add(parent.id);
+            input.push({type:'function_call_output',call_id:parent.id,output:JSON.stringify({
+              ok:false,applied:false,instruction:'Initiative paused. This step did not run. Check the new state and stop at the player’s decision. Do not repeat earlier turns.'
+            })});
+            continue;
+          }
+          const sequence=context.coverage?.soloPlay&&parent.name==='npc_turn';
+          const priorRound=ctx.state.combat?.round;
           // Older offline providers omit nullable fields. Absence can only
           // mean no DM nomination, never an inferred choice or award.
           if(context.coverage?.reviewMilestones&&['finish_turn','record_scene'].includes(parent.name)&&
             parent.arguments&&typeof parent.arguments==='object'&&!Object.hasOwn(parent.arguments,'milestone'))
             parent.arguments={...parent.arguments,milestone:null};
           if(parent.name==='more_tools')expanded=true;
+          const orders=parent.name==='combat_orders'&&context.coverage?.orders;
+          if(context.coverage?.orders&&parent.name==='finish_turn'&&parent.arguments&&typeof parent.arguments==='object'&&!Object.hasOwn(parent.arguments,'narration'))
+            parent.arguments={...parent.arguments,narration:null};
           const batch=parent.name==='record_scene'&&context.coverage?.sceneBatch;
           const knownRolls=context.coverage?.resumeNarration>=2?ctx.evidence.rolls.length:0;
-          const results=[];
-          let steps=[parent];
+          const results=[],outcomeStart=ctx.evidence.outcomes.length;
+          let steps=[parent],plan=parent.arguments;
+          if(orders){
+            callIds.add(parent.id);
+            try{
+              validateOpenToolArguments(parent.arguments,definitions.get(parent.name).parameters);
+              need(!ctx.ooc&&ctx.state.combat&&!ctx.state.combat.pendingReaction&&!mechanismHazardDue(ctx.state),
+                'INVALID_TOOL_ARGUMENTS','Resolve pending combat decisions first.');
+              if(orders>=6)plan=decodePlan(parent.arguments);
+              steps=orderSteps({...parent,arguments:plan},hash(parent.id));
+            }catch(error){
+              if(!isRecoverableToolError(error))throw error;
+              input.push({type:'function_call_output',call_id:parent.id,output:JSON.stringify({ok:false,applied:false,...safeError(error)})});
+              continue;
+            }
+            need((callCount+=steps.length-1)<=maxToolCalls,'TURN_TOOL_LIMIT','The DM reached the local operation limit.');
+          }
+          const planned=orders>=5;
+          ctx.guardShield=planned?parent.arguments.guardShield:null;
+          if(planned){
+            const offset=parent.arguments.endTurn?1:0;
+            plan.orders.forEach((order,i)=>{steps[i+offset].plan=order;});
+          }
+          let skipped=0,pause=null;
+          const completedActors=new Set();
           if(batch){
             callIds.add(parent.id);
             try{
               validateOpenToolArguments(parent.arguments,definitions.get(parent.name).parameters);
               need(!ctx.ooc&&!ctx.state.combat&&!ctx.state.world?.journey&&response.toolCalls.length===1,
                 'INVALID_TOOL_ARGUMENTS','Use record_scene alone for an ordinary scene, outside combat and active journeys.');
+              if(context.coverage.dialogueSpeaker)
+                need(simpleSpeech(parent.arguments,context.coverage.dialogueSpeaker,ctx.state.character.id),
+                  'INVALID_TOOL_ARGUMENTS','This scene shortcut accepts only the addressed companion speaking to the player. For other events use the individual tools.');
               steps=sceneSteps(parent,hash(parent.id));
             }catch(error){
               if(!isRecoverableToolError(error))throw error;
@@ -358,6 +402,18 @@ export async function runOpenDM({
           }
           for(const call of steps){
             assertRunning();
+            if(call.plan){
+              // A choice that already ended this actor's turn makes the
+              // remaining alternatives for the same actor ineligible. Check
+              // that we never resume them on a different initiative pass.
+              if(orders>=7&&completedActors.has(call.plan.actorId)&&call.plan.when!=='ready'){
+                skipped++;continue;
+              }
+              const choice=selectOrder(ctx.state,call.arguments,call.plan);
+              if(choice.skip){skipped++;continue;}
+              if(choice.pause){pause=choice.pause;interrupted=true;break;}
+              call.arguments=choice.args;
+            }
             need(call.namespace === 'game' && definitions.has(call.name) && text(call.id, 180) && !callIds.has(call.id), 'UNSUPPORTED_TOOL', 'The DM returned an unavailable or duplicate local tool call.');
             callIds.add(call.id);
             const definition = definitions.get(call.name), args = call.arguments;
@@ -439,11 +495,19 @@ export async function runOpenDM({
             ].filter(Boolean).join(' ')}:result;
             const publicRolls=ctx.modern&&ctx.evidence.rolls.slice(beforeEvidence.rolls.length).filter(r=>r.visibility==='public'&&!r.purpose?.startsWith('scheme-'));
             const delivered=publicRolls?.length&&output?.ok!==false&&!Array.isArray(output)&&typeof output==='object'?{...output,publicRolls}:output;
+            if(sequence&&(stopSequence(ctx.state,delivered,priorRound,parent.arguments?.targetId)||mechanismHazardDue(ctx.state)))interrupted=true;
             if(awaitingArt){
               if(delivered?.ok===false)artFailure=true;
               if(delivered?.ok&&(delivered.attached||delivered.notice))presented=true;
             }
-            if(batch){
+            if(orders){
+              results.push(delivered);
+              if(call.plan&&delivered?.nextActorId!==call.plan.actorId)completedActors.add(call.plan.actorId);
+              const c=ctx.state.combat;
+              if(!c||(planned?planStopped(ctx.state,delivered):stopSequence(ctx.state,delivered,c.round,call.arguments.targetId))||mechanismHazardDue(ctx.state)){
+                interrupted=true;break;
+              }
+            }else if(batch){
               results.push(delivered);
               if(sceneInterrupted(delivered)||ctx.state.combat||ctx.state.world?.journey)break;
               if(call.name==='search_visuals'){
@@ -459,8 +523,14 @@ export async function runOpenDM({
               const message=needsFinish?{...delivered,completion:'This new change requires finish_turn with the actual next choice before you narrate. If another grounded observation is needed, record_scene includes completion.'}:delivered;
               input.push({type:'function_call_output',call_id:call.id,output:JSON.stringify(message)});
               if(awaitingFinish&&delivered?.ok&&ctx.finished&&!ctx.actionErrors.length)draft=awaitingFinish;
+              if(context.coverage?.orders&&response.toolCalls.length===1&&call.name==='finish_turn'&&ctx.finished&&delivered?.ok&&
+                !ctx.actionErrors.length&&text(args.narration,16000))draft=args.narration;
             }
           }
+          if(orders)input.push({type:'function_call_output',call_id:parent.id,output:JSON.stringify({
+            results,unapplied:steps.length-results.length,...(planned?{skipped,pause,field:battlefield(ctx.state),aftermath:aftermath(ctx),secondary:ctx.evidence.outcomes.slice(outcomeStart).filter(x=>['shield','tail-guard','spirit-guardians','hold-person-save'].includes(x.action)),decision:ctx.state.combat?.pendingReaction||null,budget:ctx.state.combat?.budgets[ctx.state.combat?.order[ctx.state.combat?.index]?.id]}:{}),nextActorId:ctx.state.combat?.order[ctx.state.combat.index]?.id??null,
+            instruction:'Only these results happened. Reassess the next actor. Use finish_turn with narration when at an actual player decision.'
+          })});
           if(batch&&context.coverage.sceneBatch>=2)draft=sceneDraft(parent,results,ctx,steps,knownRolls);
           if(batch)input.push({type:'function_call_output',call_id:parent.id,output:JSON.stringify({
             results,finished:ctx.finished,unapplied:steps.length-results.length,
@@ -524,6 +594,7 @@ export async function runOpenDM({
       let draftText = hasGain
         ? withSheetConfirmation(ctx,levelReview?.fallback??response.text,sheetOnly())
         : levelReview?.fallback ?? response.text;
+      draftText=verifiedCombatText(ctx,draftText);
       const conflict = ctx.trustVersion && checkTurnFacts(ctx,draftText);
       if(conflict) {
         if(!recoverableFinalFeedback.some(f=>f.reason==='turn_evidence')) {

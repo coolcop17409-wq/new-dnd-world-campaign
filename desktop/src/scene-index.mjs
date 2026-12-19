@@ -148,7 +148,9 @@ export async function sourceRoutes(snap,state,{nodes,cityKey,continent,topic,inp
     const d=await dependencies(g,snap,t);
     if(d.source)sources.push(d.source);
     const scope=t.track_id?.startsWith('GL-')?'global':t.track_id?'continental':t.scope;
-    const outside=scope==='regional'&&!regions.has(t.source.path);
+    // A player can ask about a distant city by name. Keep the research
+    // lead, but never treat its residents or adventure as local.
+    const outside=(scope==='regional'&&!regions.has(t.source.path))||(scope==='city'&&t.id!==city);
     const status=statuses.get(t.id)||(outside?'verify location':!withinLevels(state,t)?'outside authored levels':undefined);
     candidates.push({id:t.id,title:t.title,scope,owner:t.source.path,...(outside?{differentRegion:true}:{}),manifest:d.packagePath,rootAndDirectBlobsVerified:d.verified,
       status:status||'unplayed candidate',review:t.review||t.status,...(t.level_range?{levelRange:t.level_range}:{})});

@@ -1,0 +1,40 @@
+.welcome-buttons { flex-wrap:wrap }
+.welcome-intro .connection-note { font-size:13px; line-height:1.45; color:var(--ink); margin:12px 0 }
+.quick-start { max-height:66vh; padding:10px 20px 24px; overflow:auto; line-height:1.52 }
+.quick-start h2 {font: 500 22px Georgia,serif; margin:20px 0 12px}
+.quick-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.quick-grid button,.ask-dm div button {color:inherit; background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:14px;text-align:left;line-height:1.5}
+.quick-grid button {display:block;white-space:normal;height:auto}
+.quick-grid button strong {display:block;margin-bottom:6px;font-size:15px;color:var(--ink)}
+.quick-grid button[aria-pressed=true],.ask-dm div button[aria-pressed=true] {outline:2px solid var(--green);background:var(--warm)}
+.quick-actions,.draft-controls,.tool-links,.initiative-strip,.ask-dm div {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.quick-actions {margin-top:18px}
+.play-tools {font-size:12px;padding:0 2px 5px;max-height:28vh;overflow:auto}
+.play-tools button.text-button {font-size:12px;padding:4px 0;min-height:0;text-align:left}
+.tool-links {gap:18px}
+.initiative-strip {gap:6px;flex-wrap:nowrap;overflow:auto;white-space:nowrap}
+.initiative-strip span {padding:3px 7px;border-radius:6px;border:1px solid var(--line)}
+.initiative-strip [aria-current] {background:var(--ink);color:var(--paper);font-weight:700}
+.budget-line,.reaction-now,.move-cost {display:block;margin:5px 0;line-height:1.45;font-variant-numeric:tabular-nums}
+.reaction-now {color:var(--danger)}
+.draft-controls select {min-width:0;width:auto;max-width:100%;flex:1 1 120px;font-size:12px;padding:5px;min-height:28px}
+.catch-up,.ask-dm {line-height:1.5;padding:9px 12px;border-left:2px solid var(--gold);background:var(--paper);overflow-wrap:anywhere}
+.catch-up p {margin:6px 0}
+.ask-dm div button {padding:4px 7px}
+.ask-dm>button,.ask-dm small {display:block}
+.quest-group>h3 {margin:16px 0 8px;color:var(--ink);font-size:14px}
+.chat-column .composer-area {max-height:58vh;overflow-y:auto}
+.chat-column .decision {display:block;max-height:6em;overflow:auto;font-size:12px;margin-bottom:3px}
+@media(max-width:760px){.quick-grid{grid-template-columns:1fr}.quick-start{padding:8px}}
+
+.quick-start .form-columns label {display:grid;gap:7px;font-weight:600;color:var(--ink)}
+.quick-start .form-columns input {background:var(--paper);color:inherit;border:1px solid var(--line);border-radius:8px;font-size:15px;width:100%;padding:10px 12px}
+.quick-start p {margin:18px 0;color:var(--muted)}
+.quick-start .text-button {font-size:14px}
+.quick-start .quick-actions {gap:22px}
+.quick-grid button {font-size:14px;padding:18px}
+.quick-grid strong {font:600 17px Georgia,serif}
+
+.companion-row {padding:8px 0 4px;border-top:1px solid var(--line);margin-top:8px}
+.companion-row b {color:var(--gold)}
+.companion-row div button.text-button {background:transparent;padding:3px 5px;border:none}

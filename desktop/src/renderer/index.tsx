@@ -1,3 +1,7 @@
+import {duplicateRollTable} from "./reply-tables";
+import {PlayTools} from "./PlayTools";
+import {starters} from "../quick-start.mjs";
+import "./solo.css";
 import React, {
   useEffect,
   useLayoutEffect,
@@ -293,7 +297,7 @@ function RollRecord({ message }: { message: Row }) {
   return <details className="roll-record">
     <summary>{[rolls.length && (rolls.length === 1 ? "1 roll" : rolls.length + " rolls"),
       changes.length && (changes.length === 1 ? "1 sheet change" : changes.length + " sheet changes")]
-      .filter(Boolean).join(" · ")}</summary>
+      .filter(Boolean).join(" · ")}{changes.length>0&&" · "+changes.slice(0,2).map(c=>c.name+" "+c.after).join(" · ")}</summary>
     {rolls.map((roll, index) => <div key={index}>
       <strong>{roll.purpose}</strong>
       <span>{roll.count}d{roll.sides} [{roll.faces.join(", ")}]
@@ -340,10 +344,15 @@ const SavedMessages = React.memo(function SavedMessages({ messages, view, onLink
         <div className="message-body">
           {r.role==="assistant"&&typeof r.body==="string" ? replyParts(r.body).map((part,index)=>
             typeof part==="string"?<Text key={index} onLink={onLink}>{part}</Text>:
-              <div key={index} className="reply-grid"><table>
+              (()=>{
+              const grid=<div className="reply-grid"><table>
                 <thead><tr>{part.headers.map((h,i)=><th key={i} scope="col"><Text onLink={onLink}>{h}</Text></th>)}</tr></thead>
                 <tbody>{part.body.map((cells,j)=><tr key={j}>{cells.map((cell,i)=><td key={i}><Text onLink={onLink}>{cell}</Text></td>)}</tr>)}</tbody>
-              </table></div>):<Text onLink={onLink}>{r.body}</Text>}
+              </table></div>;
+              return duplicateRollTable(part,rows(r.publicRolls))?
+                <details key={index} className="roll-record"><summary>Dice calculations</summary>{grid}</details>:
+                <React.Fragment key={index}>{grid}</React.Fragment>;
+            })()):<Text onLink={onLink}>{r.body}</Text>}
         </div>
         {r.role === "assistant" && <RollRecord message={r} />}
         {r.role === "assistant" && <MessageVisuals
@@ -367,7 +376,8 @@ function App() {
       if(viewRef.current?.id===id)acceptView(updated);
     }catch(e:any){setError(e.message)}
   };
-  const begin=()=>{plan.change(newDraft());setCreating(true);};
+  const [quick,setQuick]=useState(false);
+  const begin=()=>{setQuick(false);plan.change(newDraft());setCreating(true);};
   const [theme,setTheme]=useState(()=>localStorage.getItem("sdnd-theme")==="light"?"light":"dark");
   const [follow,setFollow]=useState(()=>localStorage.getItem("sdnd-follow")==="yes");
   useLayoutEffect(()=>{
@@ -892,7 +902,9 @@ function App() {
               The roads have been rebuilt. Some of the gods are dead.
               Where will your story begin?
             </p>
+            <p className="connection-note">{connected&&connection.planEnabled?"ChatGPT connected · Ready to play":"Create and read offline. Connect ChatGPT in Settings before your first DM turn."}</p>
             <div className="welcome-buttons">
+              <button className="primary" onClick={()=>{setQuick(true);plan.change(newDraft());setCreating(true);}}>Quick start</button>
               <button className="primary" onClick={begin}>
                 <Icon name="plus" />
                 Begin a campaign
@@ -1234,6 +1246,12 @@ function App() {
                     <span>{turn.label}</span> <Text onLink={knownLink}>{turn.decision}</Text>
                   </p>
                 )}
+                {!busy&&!pending.length&&<PlayTools key={view.id} view={view} decision={turn.decision}
+                  blocked={dictating||!!draft.trim()||view.sourceImport?.readiness?.canPlay===false}
+                  write={text=>{
+                    if(draft.trim()||dictating||busyRef.current||viewRef.current?.id!==view.id)return;
+                    setDraft(text);document.getElementById("chat-input")?.focus();
+                  }}/>}
                 <form
                   className="composer"
                   onSubmit={(e) => {
@@ -1467,7 +1485,7 @@ function App() {
           belowHeader
           onClose={() => setCreating(false)}
         >
-          <CreateForm
+          <CreateForm quick={quick}
             content={content}
             plan={plan}
             homebrew={boot?.homebrew || {}}
@@ -3018,6 +3036,7 @@ function Modal({
   );
 }
 function CreateForm(props: {
+  quick:boolean;
   plan: Planner;
   homebrew: Row;
   content: Row;
@@ -3027,6 +3046,12 @@ function CreateForm(props: {
   onChooseFolder: () => Promise<any>;
   saveFolder?: string;
 }) {
+  const [choosing,setChoosing]=useState(props.quick);
+  const [hero,setHero]=useState<(typeof starters)[number]|undefined>();
+  const starts=rows(props.content.introduction?.starts);
+  const [story,setStory]=useState<Row>();
+  const [campaign,setCampaign]=useState("");
+  const [name,setName]=useState("");
   const [homebrewSelection, setHomebrewSelection] = useState(() =>
     selectionFrom(props.homebrew.defaultSelection),
   );
@@ -3056,7 +3081,30 @@ function CreateForm(props: {
       <strong>Level 1 character</strong>
       </section>
       <div>
-        <CharacterCreator
+        {choosing?<section className="quick-start">
+          <h2>What pulls you into the story?</h2>
+          <div className="quick-grid">{starts.map(start=><button type="button" key={start.id} aria-pressed={story?.id===start.id}
+            onClick={()=>{setStory(start);if(!campaign||campaign===story?.title)setCampaign(start.title);}}>
+            <strong>{start.title}</strong>{start.hook}
+          </button>)}</div>
+          <h2>How do you like to solve problems?</h2>
+          <div className="quick-grid">{starters.map(r=><button type="button" key={r.id} aria-pressed={hero?.id===r.id}
+            onClick={()=>{setHero(r);if(!name||name===hero?.name)setName(r.name);}}>
+            <strong>{r.title}</strong>{r.blurb}
+          </button>)}</div>
+          <p>Each human adventurer uses the standard array and starting equipment. All choices stay editable. You roll your own dice unless you choose delegation.</p>
+          <div className="form-columns">
+            <label>Campaign name<input value={campaign} maxLength={80} onChange={e=>setCampaign(e.target.value)}/></label>
+            <label>Character name<input value={name} maxLength={60} onChange={e=>setName(e.target.value)}/></label>
+          </div>
+          <div className="quick-actions">
+            <button className="primary" disabled={!hero||!story||!name.trim()||!campaign.trim()} onClick={()=>{
+              props.plan.change({...props.plan.draft,pick:story!.id});setChoosing(false);
+            }}>Review character &amp; opening</button>
+            <button className="text-button" onClick={()=>{setHero(undefined);setChoosing(false);}}>Build from scratch</button>
+          </div>
+        </section>:<CharacterCreator
+          starter={hero?{id:hero.id,campaign,name}:undefined}
           plan={props.plan}
           catalog={props.content.characterOptions || {}}
           content={props.content}
@@ -3065,7 +3113,7 @@ function CreateForm(props: {
           onCancel={props.onCancel}
           onChooseFolder={props.onChooseFolder}
           saveFolder={props.saveFolder}
-        />
+        />}
       </div>
     </div>
   );

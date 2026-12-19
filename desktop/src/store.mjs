@@ -360,6 +360,18 @@ function eventHash(event) {
     evidence: parse(event.evidence_json), stateHash: event.state_hash, assistant: parse(event.assistant_json) }));
 }
 
+// Many rolls share one immutable state. Always reread both rows inside
+// the transaction. Only reuse validation for exactly the same scalar values,
+// including all evidence and originals, never just an id, hash or revision.
+const checkedHeads = new WeakMap();
+function identicalRecord(a, b) {
+  if (a === b) return true;
+  if (!a || !b) return false;
+  const keys = Object.keys(a);
+  return keys.length === Object.keys(b).length &&
+    keys.every(key => Object.hasOwn(b, key) && a[key] === b[key]);
+}
+
 /** One SQLite database holds independent campaigns; no Git, network, or provider credentials. */
 export class CampaignStore {
   constructor(directory, options = {}) {
@@ -421,16 +433,23 @@ export class CampaignStore {
     requireThat(validId(id), 'INVALID_ID', 'Invalid campaign identity.');
     const row = db.prepare('SELECT * FROM campaigns WHERE id=?').get(id);
     requireThat(row, 'CAMPAIGN_MISSING', 'That campaign was not found in this save folder.');
+    const event = db.prepare('SELECT * FROM accepted_events WHERE campaign_id=? ORDER BY revision DESC LIMIT 1').get(id);
+    const prior = checkedHeads.get(db);
+    if (prior && identicalRecord(prior.row, row) && identicalRecord(prior.event, event)) return row;
+    checkedHeads.delete(db);
     requireThat(sha(row.state_json) === row.state_hash, 'CORRUPT_SAVE', 'The campaign state checksum does not match.');
     const state = parse(row.state_json);
     validateState(state, id);
     requireThat(state.revision === row.revision, 'CORRUPT_SAVE', 'The campaign revision does not match its state.');
     requireThat(sha(row.initial_json) === row.initial_hash, 'CORRUPT_SAVE', 'The initialization checksum does not match.');
-    const event = db.prepare('SELECT * FROM accepted_events WHERE campaign_id=? ORDER BY revision DESC LIMIT 1').get(id);
     if (event) {
       requireThat(event.revision === row.revision && event.event_hash === row.head_hash && sha(event.state_json) === event.state_hash && eventHash(event) === event.event_hash, 'CORRUPT_SAVE', 'The accepted head failed its evidence check.');
       requireThat(json({ ...parse(event.state_json), id }) === row.state_json, 'CORRUPT_SAVE', 'The current state does not match its accepted original.');
     } else requireThat(row.revision === 0 && row.head_hash === row.initial_hash && json({ ...parse(row.initial_json), id }) === row.state_json, 'CORRUPT_SAVE', 'The initial campaign state does not match its original.');
+    // Keep one bounded snapshot per database, independent of returned objects.
+    const chars = record => Object.values(record || {}).reduce((n, v) => n + (typeof v === 'string' ? v.length : 0), 0);
+    if (chars(row) + chars(event) <= 12_000_000)
+      checkedHeads.set(db, { row: { ...row }, event: event && { ...event } });
     return row;
   }
 
@@ -560,12 +579,12 @@ export class CampaignStore {
     const nameOnly=actor=>({name:actor?.name});
     return {character:nameOnly(character),scene:nameOnly(scene),party:(party||[]).slice(0,8).map(nameOnly)};
   }
-  request(id, requestId) {
+  request(id, requestId, {hydrate=true}={}) {
     this._campaign(id);
     const r = this.db.prepare('SELECT * FROM requests WHERE campaign_id=? AND id=?').get(id, requestId);
     if (!r) return null;
     const result = r.result_json ? parse(r.result_json) : null;
-    if (result?.state) {result.state.id = id;inflateState(result.state,hash=>this._object(hash));} // import preserves original result bytes, but returns its local identity
+    if (result?.state) {result.state.id = id;if(hydrate)inflateState(result.state,hash=>this._object(hash));} // import preserves original result bytes, but returns its local identity
     return { requestId: r.id, expectedRevision: r.expected_revision, input: parse(r.input_json), command: parse(r.command_json),
       status: r.status, error: r.error_json ? parse(r.error_json) : null, result, createdAt: r.created_at, updatedAt: r.updated_at };
   }
@@ -1114,7 +1133,7 @@ export class CampaignStore {
       return { path: target, schemaVersion: VERSION, verified: true };
     } catch (e) { throw diskError(e); }
   }
-  close() { this.db?.close(); this.db = null; }
+  close() { checkedHeads.delete(this.db); this.db?.close(); this.db = null; }
 }
 
 const EXPORT_COLUMNS = {
