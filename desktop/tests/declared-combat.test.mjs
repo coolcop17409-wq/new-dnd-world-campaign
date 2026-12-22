@@ -8,7 +8,7 @@ import {closeCombatProfile} from '../src/creature-melee.mjs';
 import {restoreDrain} from '../src/shadow-drain.mjs';
 import {CampaignStore} from '../src/store.mjs';
 import {GameService} from '../src/game.mjs';
-import {mkdtempSync,rmSync} from 'node:fs';
+import {mkdtempSync,realpathSync,rmSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
@@ -116,7 +116,7 @@ test('unresolved charge, magical club and unsupported riders stay with the DM',(
  assert.equal(closeCombatProfile(enemy('Shadow','yard'),{}),undefined);
 });
 test('interruption after local attack reuses the original die, request and local results on disk',async t=>{
- const dir=mkdtempSync(join(tmpdir(),'sdnd-declared-'));
+ const dir=realpathSync(mkdtempSync(join(tmpdir(),'sdnd-declared-')));
  let store=new CampaignStore(dir);
  t.after(()=>{store.close();rmSync(dir,{force:true,recursive:true})});
  const config=modelConfig({}, {model:'synthetic'},dir);

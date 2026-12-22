@@ -1,14 +1,21 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {hero,arena,service} from '../scripts/action-coverage/arena.mjs';
-import {enemy} from '../scripts/action-coverage/scene.mjs';
+import {enemy,scene,schedule} from '../scripts/action-coverage/scene.mjs';
+import {modelConfig} from '../scripts/action-coverage/online-run.mjs';
+import {GameService} from '../src/game.mjs';
+import {CampaignStore} from '../src/store.mjs';
+import {mkdtempSync,realpathSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {randomUUID} from 'node:crypto';
 import {creatureChoice} from '../src/creature-strikes.mjs';
 import {holdPlayerReaction,exactCombatConsent} from '../src/dm-authority.mjs';
 import {combatOptions,draftAction} from '../src/renderer/play-options.ts';
 import {pendingGazeText} from '../src/combat-traits.mjs';
 import {checkTurnFacts} from '../src/turn-facts.mjs';
 test('contradictory result drafts still leave the gaze choice playable after reopening',async()=>{
- const dir=mkdtempSync(join(tmpdir(),'sdnd-gaze-'));
+ const dir=realpathSync(mkdtempSync(join(tmpdir(),'sdnd-gaze-')));
  let store=new CampaignStore(dir);
  try{
   let calls=0;
@@ -47,9 +54,8 @@ test('a rejected gaze description retains the verified DM choice without assumin
  assert.deepEqual(ctx.evidence.rolls,[]);
 });
 
-import {scene,schedule} from '../scripts/action-coverage/scene.mjs';import {modelConfig} from '../scripts/action-coverage/online-run.mjs';import {GameService} from '../src/game.mjs';import {CampaignStore} from '../src/store.mjs';import{mkdtempSync,rmSync}from 'node:fs';import{tmpdir}from'node:os';import{join}from'node:path';import{randomUUID}from'node:crypto';
 test('a reopened hit accepts the exact slot choice via the DM tools without another attack or die',async()=>{
-const dir=mkdtempSync(join(tmpdir(),'sdnd-contact-'));let db=new CampaignStore(dir);
+const dir=realpathSync(mkdtempSync(join(tmpdir(),'sdnd-contact-')));let db=new CampaignStore(dir);
 try{
  const config=modelConfig({},{model:'synthetic'},dir);
  const svc=new GameService({...config,store:db});svc.draw=service.draw;
