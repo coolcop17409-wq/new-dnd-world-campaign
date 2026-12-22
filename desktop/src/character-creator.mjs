@@ -373,6 +373,10 @@ export function previewCharacter(input,catalog,startingSheet=null){
    const values=String(val||'').toLowerCase().split(';');
    if(key==='level')return values.includes(String(sp.level));
    if(key==='class')return array(sp.classes).some(c=>values.includes(c.toLowerCase()));
+   if(key==='source'){
+    const source=String(sp.source||'').toLowerCase(),included=values.filter(v=>!v.startsWith('!'));
+    return !!source&&!values.includes('!'+source)&&(!included.length||included.includes(source));
+   }
    if(key==='school')return values.some(v=>slug(sp.school)===v||slug(sp.school)===schoolNames[v]);
    if(key==='components & miscellaneous')return !values.includes('ritual')||sp.ritual;
    if(key==='spell attack')return array(sp.spellAttack||sp.mechanics?.spellAttack).some(a=>values.includes(String(a).toLowerCase()));
@@ -390,7 +394,15 @@ export function previewCharacter(input,catalog,startingSheet=null){
    features.push({...featureCard(row,level),id:`${row.id}-selected-runes`,name:'Rune Shaper: selected runes',selectedRunes:picked,castingAbility:ability});return;
   }
   let defs=array(row?.additionalSpells);if(!defs.length)return;
-  if(defs.length>1){const ids=defs.map((d,i)=>({id:`option-${i+1}`,name:d.name||`Spell option ${i+1}`})),pick=group(`${prefix}.spell-set`,`${row.name}: spell option`,'feature',1,ids);defs=pick.length?[defs[ids.findIndex(x=>x.id===pick[0])]]:[];}
+  if(defs.length>1){
+   // A source list can have no attack cantrips under the selected rules.
+   // Preserve original IDs so a previously saved choice still resolves to the same list.
+   const ids=defs.map((d,i)=>({id:`option-${i+1}`,name:d.name||`Spell option ${i+1}`}))
+    .filter((_,i)=>row.id!=='spell-sniper-phb'||array(defs[i].known?._).every(choice=>
+     typeof choice.choose!=='string'||spellFilter(choice.choose).length>=(choice.count||1)));
+   const pick=group(`${prefix}.spell-set`,`${row.name}: spell option`,'feature',1,ids);
+   defs=pick.length?[defs[Number(pick[0].slice(7))-1]]:[];
+  }
   for(const [di,def]of defs.entries()){
    let ability=def.ability||classCasting(ownerClass||{},ownerClass?.subclass).ability||'cha';
    if(typeof ability==='object')ability=group(`${prefix}.spell-ability`,`${row.name}: spellcasting ability`,'ability',1,ability.choose||ABILITIES)[0]||'int';
@@ -412,7 +424,25 @@ export function previewCharacter(input,catalog,startingSheet=null){
      else issue(path,'SPELL_GRANT_UNRESOLVED',`${row.name}: this conditional spell grant requires a supported rules definition.`);
     }
    }
-   for(const mode of ['known','prepared','innate','expanded'])if(def[mode])visit(def[mode],`${prefix}.spells.${di}.${mode}`,mode);
+   for(const mode of ['known','prepared','innate','expanded'])if(def[mode]){
+    // Origin spell lists expand each eligible class independently. They do
+    // not prepare the spells, grant slots, or use combined multiclass ranks.
+    if(mode==='expanded'&&!ownerClass&&['species','background'].includes(prefix)){
+     for(const c of classes){
+      const progression=classCasting(c,c.subclass).progression;
+      if(!progression||progression==='none'||(progression==='half'&&c.level===1))continue;
+      const max=progression==='pact'?Math.min(5,Math.ceil(c.level/2)):(SLOTS[casterLevel(c.level,progression,false)]||[]).length;
+      for(const [rank,grants]of Object.entries(def.expanded)){
+       if(!/^s\d+$/.test(rank)||Number(rank.slice(1))>max)continue;
+       for(const ref of array(grants)){
+        const spell=resolveSpell(ref);
+        if(!spell){issue(prefix,'SPELL_GRANT_DATA',`${row.name}: expanded spell ${ref} is absent from the catalogue.`);continue;}
+        if(!bannedSpell(spell))extraSpells.push({spell,ability,classId:c.id,mode,grantId:prefix});
+       }
+      }
+     }
+    }else visit(def[mode],`${prefix}.spells.${di}.${mode}`,mode);
+   }
   }
  }
  additional(species,'species');additional(background,'background');for(const f of feats)additional(f,`feat.${f.id}`);for(const c of classes){additional(c,`class.${c.id}`,c);if(!(c.id==='bard'&&/lore/i.test(c.subclass?.name||'')))additional(c.subclass,`subclass.${c.subclass?.id}`,c);}
@@ -420,7 +450,8 @@ export function previewCharacter(input,catalog,startingSheet=null){
  for(const extra of extraSpells)if(extra.grantId==='feat.ritual-caster-phb'){extra.ritualOnly=true;delete extra.uses;delete extra.recovery;}
  for(const c of classes){
   const cast=classCasting(c,c.subclass),progression=cast.progression||'none',mode=cast.mode||'none',ability=cast.ability||'int';
-  totalCasterLevel+=casterLevel(c.level,progression,classes.filter(x=>!['none','pact'].includes(classCasting(x,x.subclass).progression)).length>1);
+  // A first-level paladin or ranger has not gained Spellcasting yet.
+  totalCasterLevel+=casterLevel(c.level,progression,classes.filter(x=>casterLevel(x.level,classCasting(x,x.subclass).progression)>0).length>1);
   if(progression==='none')continue;
   const ownCasterLevel=casterLevel(c.level,progression,false),pactLevel=Math.min(5,Math.ceil(c.level/2)),maxSpellLevel=progression==='pact'?pactLevel:(SLOTS[ownCasterLevel]||[]).length;
   let cantrips=Number(array(cast.cantrips)[c.level-1])||0,known=Number(array(cast.known)[c.level-1]??KNOWN[c.id]?.[c.level-1]??(progression==='third'?KNOWN.third[c.level-1]:0))||0;
@@ -556,7 +587,7 @@ export function previewCharacter(input,catalog,startingSheet=null){
  const attacks=speciesSupplements.naturalAttacks.map(a=>({...a,attackBonus:mod(abilities.str)+profBonus,damage:`1d6${mod(abilities.str)<0?'':'+'}${mod(abilities.str)}`,damageDice:{count:1,sides:6,bonus:mod(abilities.str)}}));
  for(const owned of inventory){const item=catalog.equipment.find(i=>i.id===owned.id);if(!item?.damageDice)continue;
   const finesse=hasProp(item,'finesse')||hasProp(item,'f'),ranged=(item.rangeNormal||0)>0&&!hasProp(item,'thrown')&&!hasProp(item,'t'),ability=ranged?'dex':(finesse||martialArtsEnabled&&monkWeapon(item))&&abilities.dex>abilities.str?'dex':'str';
-  const proficient=proficiencies.some(p=>['all-weapons',`${item.weaponCategory}-weapons`,item.weaponCategory,slug(item.name),slug(item.id)].includes(slug(p)));
+  const proficient=proficiencies.some(p=>['all-weapons',`${item.weaponCategory}-weapons`,item.weaponCategory,slug(item.name),slug(item.name+'s'),slug(item.id)].includes(slug(p)));
   const dueling=hasOption('Dueling')&&!ranged&&weapons.length===1&&!hasProp(item,'two-handed')&&!hasProp(item,'2h')?2:0,bonus=mod(abilities[ability])+dueling;
   const martialDie=classLevels.monk>=17?10:classLevels.monk>=11?8:classLevels.monk>=5?6:4;const originalDice=String(item.damageDice).match(/^(\d+)d(\d+)$/);const effectiveDice=martialArtsEnabled&&monkWeapon(item)&&originalDice&&Number(originalDice[1])===1&&Number(originalDice[2])<martialDie?`1d${martialDie}`:item.damageDice;const match=String(effectiveDice).match(/^(\d+)d(\d+)$/);if(!match){warn('REFERENCE_WEAPON',`${item.name} has a special damage rule and remains a reference item.`);continue;}
   const crit=classes.some(c=>c.id==='fighter'&&/champion/i.test(c.subclass?.name||''))?(classLevels.fighter>=15?18:19):20;
@@ -595,7 +626,7 @@ function equipmentPackage(row,catalog,group,issue,prefix='class'){
   if(type.startsWith('weapon'))return i.weaponCategory===(type.includes('Martial')?'martial':'simple')&&(!type.endsWith('Melee')||!i.rangeNormal||array(i.properties).some(p=>['t','thrown'].includes(slug(p))));
   if(type==='focusSpellcastingArcane')return i.focusType==='arcane';
   if(type==='focusSpellcastingHoly')return i.focusType==='holy';
-  if(type==='focusSpellcastingDruidic')return i.focusType==='druidic';
+  if(type==='focusSpellcastingDruidic')return ['druid','druidic'].includes(i.focusType);
   if(type==='instrumentMusical')return /^(bagpipes|drum|dulcimer|flute|lute|lyre|horn|pan flute|shawm|viol)$/i.test(i.name);
   if(type==='setGaming')return /gaming|dice set|dragonchess|playing card|three.dragon ante/i.test(i.name);
   if(type==='toolArtisan')return /supplies|tools|utensils/i.test(i.name)&&!/(thieves|poisoner|navigator|disguise|forgery|herbalism)/i.test(i.name);

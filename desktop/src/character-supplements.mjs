@@ -21,7 +21,7 @@ export function classSupplementRequirements(ctx) {
   const toolIds = list(catalog.tools).map(s => typeof s === 'string' ? s : s.id);
   const availableArtisans = ARTISANS.filter(t => toolIds.includes(t));
   const spellBans = new Set([...BANNED_SPELLS, ...list(catalog.policy?.bannedSpellIds)]);
-  const spellPool = list(catalog.spells).filter(s => s.source !== 'SCC' && !spellBans.has(s.runtimeId || slug(s.name)));
+  const spellPool = list(catalog.spells).filter(s => s.eligible !== false && !spellBans.has(s.id) && !spellBans.has(s.runtimeId || slug(s.name)));
   const chosenSecrets = new Set();
   const addProf = (...items) => items.forEach(v => { if (!proficiencies.includes(v)) proficiencies.push(v); });
   const addTool = value => { tools.add(value); addProf(value); };

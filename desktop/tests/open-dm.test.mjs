@@ -77,6 +77,27 @@ function fixture(t, { rounds = [], delegateDice = true } = {}) {
     counts: () => ({ builds, preparations, lookups, mutations }) };
 }
 
+test('an unanswered check needs a recorded result before a new decision and retains the original die',async t=>{
+  const f=fixture(t,{rounds:[
+    response('',[call('check',{operationId:'search',purpose:'Search the near side'})]),
+    response('Which end do you move to?'),
+    ({input})=>{
+      assert.match(input.at(-1).content,/Keep the existing die/);
+      return response('',[call('record',{operationId:'outcome',event:'The near side has been searched.'}),finish('Cross the bridge?')]);
+    },response('The search is complete. Cross the bridge?')
+  ]});
+  const request=f.begin('Check the bridge.');
+  const accepted=await f.invoke(request,{executeTool:async(ctx,name,args)=>{
+    if(name!=='check')return f.executeTool(ctx,name,args);
+    const roll=f.service.draw(ctx,args.operationId,args.purpose,{actorId:ctx.state.character.id,sides:20,modifier:2,dc:15});
+    return {ok:true,roll};
+  }});
+  assert.equal(accepted.revision,1);
+  assert.equal(accepted.evidence.rolls.length,1);
+  assert.equal(f.store.receipts(f.campaignId,request.requestId).filter(r=>r.operationId.startsWith('dice:')).length,1);
+  assert.equal(accepted.state.pendingDecision,'Cross the bridge?');
+});
+
 test('a missing finish keeps a private draft for validation only across successful completion',async t=>{
   for(const extra of [false,true]){
     const original='The bell rings.',replacement='The bell rings twice.';

@@ -14,7 +14,7 @@ const webPool=actor=>actor.resources?.find(r=>r.id==='web'&&r.max===1);
 const current=s=>s.combat?.order[s.combat.index]?.id;
 const boltIds=['fire-bolt','eldritch-blast'];
 const special=['bite','web','toll-the-dead',...boltIds];
-const weaponAction=/^(weapon|extra-attack):(.+)$/;
+const weaponAction=/^(weapon|extra-attack|sneak):(.+)$/;
 export const routineAction=(actor,action)=>special.includes(action)||weaponAction.test(action)||
   (actor?.recruitId&&action==='attack');
 
@@ -36,13 +36,18 @@ const held=(a,id)=>a.inventory?.find(i=>i.id===id&&i.equipped&&i.quantity>0&&i.a
 const weapons=a=>(a.attacks||[]).filter(x=>x.actionType==='action'&&x.automation!=='reference'&&
   x.supported!==false&&!x.onHit&&!x.unarmed&&held(a,x.itemId||x.id));
 
+function sneakEligible(a,attack){
+  const w=held(a,attack?.itemId);
+  return !!(a.recruitId&&Number.isInteger(a.classLevels?.rogue)&&a.classLevels.rogue>0&&a.classLevels.rogue<=20&&
+    a.features?.some(f=>f.id==='sneak-attack-phb')&&(w?.properties?.includes('F')||w&&attack.ranged));
+}
 export function routineGuide(s){
   const rows=[];
   for(const a of [...s.party,...s.world.actors]){
     if((!s.party.includes(a)&&!s.known.actors.some(k=>k.id===a.id))||a.defeated||a.dead||a.hp?.current===0||!s.scene.markers.some(m=>m.id===a.id&&m.visible!==false))continue;
     if(spider(s,a))rows.push([a.id,'bite',...(webPool(a)?.current===1?['web']:[])]);
     if(!s.party.includes(a))continue;
-    const options=weapons(a).flatMap(x=>['weapon:'+x.id,...(a.attackCount>1&&!x.loading?['extra-attack:'+x.id]:[])]);
+    const options=weapons(a).flatMap(x=>['weapon:'+x.id,...(sneakEligible(a,x)?['sneak:'+x.id]:[]),...(a.attackCount>1&&!x.loading?['extra-attack:'+x.id]:[])]);
     if(cantrip(a,'toll-the-dead')&&a.spellSaveDC)options.push('toll-the-dead');
     if(a.recruitId)for(const id of boltIds)if(cantrip(a,id))options.push(id);
     if(options.length)rows.push([a.id,...options]);
@@ -50,7 +55,7 @@ export function routineGuide(s){
   return rows.length?'\nVerified npc_turn action strings by actor '+JSON.stringify(rows)+'.':'';
 }
 
-export const routineGuideText=' Use npc_turn for routine NPC tactics. You choose actor, enemy target, intent and whether to act. The app handles the rolls, riders, ammunition, cost and turn end. Choose action "bite" (5 ft, poison included) or "web" (30/60 ft, recharge 5-6, restraint included) for a bound 2014 giant spider, "toll-the-dead" for an eligible ally (60 ft, Wisdom save, wounded die size and scaling included), "fire-bolt" or "eldritch-blast" for a listed recruit (all beams at one foe, using Empowered Evocation or Agonizing Blast when known), "weapon:<attackId>" for one equipped attack or "extra-attack:<attackId>" for all regular attacks on that target. Pass the real targetId. Resolve any needed movement separately first. No separate roll_dice, apply_effects, wait or reread of these standard profiles. Do not choose player actions. Use the full adjudication route before rolling for exceptions like reactions beyond Shield, spell modifiers, Rage, optional riders and special movement. Stop on a reaction or changed tactical situation. Narrate only confirmed outcomes. Keep combat prose brief. The app displays the public dice record, so do not transcribe the arithmetic. Mention the hit, damage, important resource changes and the next decision.';
+export const routineGuideText=' Use npc_turn for routine NPC tactics. You choose actor, enemy target, intent and whether to act. The app handles the rolls, riders, ammunition, cost and turn end. Choose action "bite" (5 ft, poison included) or "web" (30/60 ft, recharge 5-6, restraint included) for a bound 2014 giant spider, "toll-the-dead" for an eligible ally (60 ft, Wisdom save, wounded die size and scaling included), "fire-bolt" or "eldritch-blast" for a listed recruit (all beams at one foe, using Empowered Evocation or Agonizing Blast when known), "sneak:<attackId>" for a listed rogue recruit choosing Sneak Attack (advantage or adjacent active ally, no disadvantage, includes all dice and one resistance calculation for verified mundane melee weapons), "weapon:<attackId>" for one equipped attack or "extra-attack:<attackId>" for all regular attacks on that target. Pass the real targetId. Resolve any needed movement separately first. No separate roll_dice, apply_effects, wait or reread of these standard profiles. Do not choose player actions. Use the full adjudication route before rolling for exceptions like reactions beyond Shield, spell modifiers, Rage, optional riders and special movement. Stop on a reaction or changed tactical situation. Narrate only confirmed outcomes. Keep combat prose brief. The app displays the public dice record, so do not transcribe the arithmetic. Mention the hit, damage, important resource changes and the next decision.';
 
 function distance(service,s,actor,target,reach){
   const p=service.position(s,actor.id),q=service.position(s,target.id);
@@ -61,6 +66,25 @@ function distance(service,s,actor,target,reach){
 }
 function savingBonus(a,key){
   need(Number.isInteger(a.saves?.find(r=>r.id===key)?.modifier),'The target’s saving throw is unknown.');
+}
+// Only the on-hit clause of the pinned contact trait is automatic. An aura
+// at turn start, ignition on entering a space or corrosion is a separate event.
+const contactNames=new Set(['Azer|MM','Balor|MM','Black Pudding|MM','Fire Elemental|MM','Remorhaz|MM','Salamander|MM']);
+export function contactOnHit(ctx,actor,target,attack,spec,feet){
+  if(!contactNames.has(target.regionalRef)||spec.ranged||feet>5||ctx.reviewAttempt?.replay&&!(ctx.tacticalVersion>=11))return;
+  const s=ctx.state;
+  const z=id=>s.scene.markers.find(m=>m.id===id)?.z||0;
+  if(Math.abs(z(actor.id)-z(target.id))>5)return;
+  const anchor=monster2014(target.regionalRef,String(target.cr),{conditional:true});
+  const trait=anchor?.row.special_abilities?.find(f=>/hits it with a melee attack while within 5/.test(f.desc));
+  const dice=trait?.desc.match(/hits it with a melee attack while within 5 (?:feet|ft\.) of it takes \d+ \((\d+)d(\d+)\) (acid|fire) damage\./);
+  need(dice&&target.sourceReferences?.some(x=>x.key===anchor.reference.key&&x.sha256===anchor.reference.sha256)&&
+    target.features?.some(x=>x.name===trait.name&&x.description===trait.desc),'Verify the contact damage source before attacking.');
+  need(trait.name!=='Corrosive Form'||attack.unarmed,'Resolve possible weapon corrosion with the complete attack.');
+  need(ctx.creatureStrikes&&!s.sourceImport&&actor===s.character||!(s.combat?.budgets[actor.id]?.reaction>0&&actor.spells?.some(x=>x.id==='absorb-elements'&&x.prepared!==false)),
+    'Preserve a possible Absorb Elements decision before resolving contact damage.');
+  checkDefense(actor,[dice[3]]);
+  return {trait:trait.name,count:Number(dice[1]),sides:Number(dice[2]),type:dice[3]};
 }
 function checkDefense(target,types){
   need(![...(target.resistances||[]),...(target.vulnerabilities||[]),...(target.immunities||[])]
@@ -254,13 +278,24 @@ export function routineTurn(service,ctx,args,helpers){
       attack.damage.modifier+=rageDamage(actor);markRage(actor);
     }
     const spec=service.attackSpec(attack);
-    if(!isSpider)checkDefense(target,[spec.type]);
+    const sneak=action.startsWith('sneak:');
+    if(sneak)need(ctx.tacticalVersion>=11&&s.party.includes(actor)&&sneakEligible(actor,attack)&&!budget.sneakAttackUsed&&
+      !budget.attacksRemaining&&!service.shieldAvailable(s,target),'Verify recruit Sneak Attack eligibility first.');
+    const adjacentAlly=sneak&&c.order.some(({id})=>{
+      if(id===actorId||id===targetId||!helpers.opposedActors(s,id,targetId))return false;
+      const ally=helpers.actorById(s,id);
+      if(!ally||incapacitated(ally)||ally.defeated||!helpers.knownActor(s,id))return false;
+      const p=service.position(s,id),q=service.position(s,targetId);
+      return Math.max(Math.abs(p.x-q.x),Math.abs(p.y-q.y))*(s.scene.coordinateScale||s.scene.feetPerCell||5)<=5&&Math.abs((p.z||0)-(q.z||0))<=5;
+    });
+    if(!isSpider&&!service.ordinaryWeapon(ctx,actor,attack,spec.type))checkDefense(target,[spec.type]);
     const feet=distance(service,s,actor,target,spec.longRange);
     const strikes=[];
     for(let i=0;i<count&&!target.defeated&&target.hp.current>0;i++){
       const key=id+':strike:'+(i+1);
       const scoped={...ctx,openDMOperationId:key};
-      const rolled=service.attackRoll(scoped,key,actor,target,attack,{tacticalDistance:feet});
+      const rolled=service.attackRoll(scoped,key,actor,target,attack,{tacticalDistance:feet,...(sneak?{sneakDice:Math.ceil(actor.classLevels.rogue/2),adjacentAlly}:{})});
+      if(sneak&&rolled.hit)budget.sneakAttackUsed=true;
       if(!i){if(continuation)budget.attacksRemaining=0;else consumeBudget(s,actorId,'action');}
       ammo?.spend();
       if(action==='web'){
@@ -268,7 +303,7 @@ export function routineTurn(service,ctx,args,helpers){
         rolled.spec.spiderWeb=true;
       }
       if(action==='bite')rolled.spec.onHit={kind:'poison',dc:11,count:2,sides:8,spiderVenom:true};
-      if(rolled.hit&&service.shieldAvailable(s,target)){
+      if(rolled.hit&&service.shieldAvailable(s,target,false,ctx)){
         c.pendingReaction={kind:'shield',actorId,targetId,attack:rolled,total:rolled.total,operationId:id,basis};
         return {...header,feet,attack:rolled.roll,total:rolled.total,pendingReaction:true,decision:'Cast Shield or decline the reaction?'};
       }

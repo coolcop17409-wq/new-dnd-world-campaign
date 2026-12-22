@@ -1,3 +1,9 @@
+import {gazeReminder,protectionBonus,pendingGazeText} from './combat-traits.mjs';
+import {strikeGuide} from './creature-strikes.mjs';
+import {closeCombatGuide,specialMoveNotes} from './creature-melee.mjs';
+import {moutherGuide,resolveMouther,moutherOpportunity} from './mouther-turn.mjs';
+import {combatDiceGuide} from './dm-contract.mjs';
+import {checkHideSequence,waitingForHide} from './combat-hide.mjs';
 import {planTool,shortPlan} from './combat-plan.mjs';
 import {focusCombat,PLAN} from './combat-brief.mjs';
 import {ordersTool,orderGuide,combatMenu,conciseGuide} from './combat-orders.mjs';
@@ -26,7 +32,7 @@ import {isDeepStrictEqual} from 'node:util';
 import {runOpenDM} from './open-dm.mjs';
 import {buildConversationContext,CAMPAIGN_CONTEXT_TOOLS,readCampaignContextTool} from './conversation-context.mjs';
 import {DM_ADJUDICATION_TOOLS,DM_ADJUDICATION_GUIDE,executeDMAdjudication} from './dm-adjudication.mjs';
-import {authorizeDMOperation,proposedCombatAction} from './dm-authority.mjs';
+import {authorizeDMOperation,proposedCombatAction,declaredCombatSteps} from './dm-authority.mjs';
 import {finishSourceTurn} from './source-runtime.mjs';
 import {nestScene} from './source-scene-tools.mjs';
 import {ROUTE_CHAT_TOOLS,resolveRouteChat,approachGuidance,approachCorrection,guardRouteTool} from './source-scene-chat.mjs';
@@ -136,7 +142,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
   const selected=modern&&service.store.receipt(id,request.requestId,'dm:capabilities',{version:1},()=>{
     const state=service.store.load(id);
     const speaker=!isReference(request.input)&&directCompanion(state,request.input);
-    return {version:1,trustVersion:1,soloPlay:1,localTurns:1,alliedTurns:1,spiderClimb:1,fastCombat:1,...(state.combat&&!isReference(request.input)?{orders:8}:{}),...(!state.sourceImport&&service.characterCatalog?{roster:1}:{}),...(speaker?{speaker}:{}),imported:!!state.sourceImport,...(state.sourceImport?{sourceInitiative:1}:{}),
+    return {version:1,trustVersion:1,soloPlay:1,declaredCombat:1,creatureStrikes:1,postureLanguage:1,gibberingWalk:1,moutherReaction:1,turnTraits:1,moutherTurns:1,localTurns:1,alliedTurns:1,spiderClimb:1,fastCombat:1,...(state.combat&&!isReference(request.input)?{orders:11}:{}),...(!state.sourceImport&&service.characterCatalog?{roster:1}:{}),...(speaker?{speaker}:{}),imported:!!state.sourceImport,...(state.sourceImport?{sourceInitiative:1}:{}),
       ...(nestScene(state)&&!state.combat?{approach:1}:{}),
       ...(quickTossProfile(state)?{quickToss:1}:{}),
       ...(profile?.visuals?{resumeNarration:2,streamArtwork:1}:{}),
@@ -199,7 +205,14 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
   return runOpenDM({service,campaignId:id,request,onDelta,tools,signal:service.abortSignal,
     prepare:async ctx=>{
       ctx.modern=modern;
+      ctx.declaredCombat=selected?.declaredCombat===1;
+      ctx.creatureStrikes=selected?.creatureStrikes===1;
       ctx.roster=selected?.roster===1;
+      ctx.postureLanguage=selected?.postureLanguage===1;
+      ctx.moutherReaction=selected?.moutherReaction===1;
+      ctx.gibberingWalk=selected?.gibberingWalk===1;
+      ctx.turnTraits=selected?.turnTraits===1;
+      ctx.moutherTurns=selected?.moutherTurns===1;
       ctx.localTurns=selected?.localTurns===1;
       ctx.alliedTurns=selected?.alliedTurns===1;
       ctx.spiderClimb=selected?.spiderClimb===1;
@@ -223,9 +236,15 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
       const mode = trustVersion ? chooseMode(ctx.state,request.input,intelligence.topics,selected.speaker) : null;
       const reference=mode==='reference';
       const short=mode==='conversation';
-      const proposal=selected?.orders>=8&&mode==='play'?proposedCombatAction(ctx,selected.quickToss):null;
-      const focused=!!proposal||selected?.orders>=2&&mode==='play'&&
+      // "Stop before ending my turn" must not send a held Hide through the
+      // short end-turn menu, which omits apply_effects and its cost checks.
+      const hideOrDismount=ctx.tacticalVersion>=9&&(waitingForHide(ctx.base)||
+        /\b(?:hide|hiding|stealth|cunning action|dismount\w*)\b/i.test(request.input+' '+ctx.base.pendingDecision));
+      const proposal=!hideOrDismount&&selected?.orders>=8&&mode==='play'?proposedCombatAction(ctx,selected.quickToss):null;
+      const declared=ctx.declaredCombat&&!hideOrDismount&&mode==='play'&&ctx.state.combat&&!gazeReminder(service,ctx)&&declaredCombatSteps(ctx).length>0;
+      const focused=declared||!!proposal||!hideOrDismount&&selected?.orders>=2&&mode==='play'&&
         /\b(?:end(?:ing)? (?:my |the )?turn|next turn|independent turns|initiative order|continue combat)\b/i.test(request.input);
+      const posture=selected?.orders>=10&&mode==='play'&&/\b(prone|stand up|to my feet|drop flat|rise again)\b/i.test(request.input);
       const initialTools=focused?combatMenu(tools):toolsForMode(tools,mode,reads,request.input,false);
       const guide=reference ? REFERENCE_DIRECTION : (short ?
         'Use record_fiction for actual statements, attempts and scene changes. Call finish_turn once when ready. Use more_tools if detailed adjudication is needed. '+(profile?.visuals?VISUAL_DM_GUIDE:'') :
@@ -269,7 +288,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
           const local=tactics.replace(/On a verified climbable surface.*?Check the path and reactions first\./,'').replace('Never preselect dependent steps.','Preplan conditional follow-ups with combat_orders.').replace('Resolve any needed movement separately first.','Use via close or within:N for movement.');
           if(focused)focusCombat(context,ctx,{guidance:ctx.projectGuidance?directGuidance(ctx.projectGuidance,intelligence.topics).instructions:'',
             visualRule,tactics:local,spells:spellGuide(ctx.state,true)});
-          if(proposal){
+          if(proposal&&!declared){
             const a=ctx.state.character;
             const profile=proposal.attackId==='quick-toss'?quickTossProfile(ctx.state):a.attacks.find(x=>x.id===proposal.attackId);
             const gear=a.inventory.filter(x=>x.id===profile?.itemId||x.id===profile?.ammunitionId).map(x=>({name:x.name,quantity:x.quantity,equipped:x.equipped,custody:x.custody}));
@@ -279,6 +298,37 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
           }
           if(!context.coverage.combatBrief)context.instructions+='\n'+PLAN;
         }else context.instructions+=orderGuide(ctx.state,selected.orders);
+      }
+      if(ctx.tacticalVersion>=10&&/\b(?:dash|disengage|step of the wind|cunning action)\b/i.test(ctx.request.input))
+        context.instructions+='\nFor player Dash or Disengage use resolve_action. Ordinary actions use actionId "dash" or "disengage". Only when the player chose the feature, prefix the ID with "cunning-" for Cunning Action or "wind-" for Step of the Wind (1 ki). Both variants use the bonus action. Movement needs its own route and permission. Check reactions, Sentinel and terrain. Respect the recorded remaining movement.';
+      if(ctx.tacticalVersion>=10&&!ctx.ooc)context.instructions+='\n'+combatDiceGuide(ctx.state);
+      if(ctx.moutherTurns&&!ctx.ooc&&ctx.state.combat&&Object.values(ctx.state.combat.budgets).some(b=>b.moutherStart))context.instructions+='\n'+moutherGuide;
+      if(ctx.moutherReaction&&!ctx.ooc&&ctx.state.combat?.budgets?.[ctx.state.character.id]?.moutherOpportunity)
+        context.instructions+='\nA verified opportunity is pending. Decide whether the creature bites. Use resolve_action with only kind action and actionId mouther-bite or mouther-pass. This includes remaining compulsory travel. Do not repeat the direction roll.';
+      if(ctx.turnTraits&&!ctx.ooc&&ctx.state.combat){
+        const bonus=protectionBonus(ctx,ctx.state.character);
+        if(bonus)context.instructions+='\nThe current player receives +'+bonus+' from Aura of Protection. Local saves already include this. For manual roll_dice verify range and include it once.';
+        const gaze=gazeReminder(service,ctx);
+        if(gaze)context.instructions+='\n'+gaze+(ctx.creatureStrikes?
+          ' If the only next step is a gaze choice and nothing has changed, use finish_turn once with changed false, the question as pendingDecision and concise narration explaining the risk of each choice. No rolls or automatic movement.':'');
+      }
+      if(ctx.tacticalVersion>=10)context.instructions+='\nFor an eligible unarmed strike use resolve_action with attackId "unarmed". The app checks mundane resistance and Ki-Empowered Strikes. If a tool stops before rolling, say what is unresolved. Only call a roll locked or preserved when an actual roll or held receipt was returned. Never replace an existing roll.';
+      if(declared)context.coverage.declaredCombat=1;
+      if(ctx.creatureStrikes&&ctx.state.combat?.pendingReaction?.kind==='absorb-elements'){
+        context.instructions+='\nOnly the contact damage is pending. The player attack and contact die are final. Confirm the actual player choice. Use resolve_action with kind action and actionId decline-reaction, or actionId cast and spellId absorb-elements with any explicitly selected slot and class options. The engine applies the held damage and any spell cost. Never use Shield here or repeat the attack. Keep initiative with the player.';
+      }
+      if(ctx.creatureStrikes&&ctx.tactics&&!ctx.ooc)context.instructions+=strikeGuide(ctx.state);
+      if(ctx.declaredCombat&&ctx.tactics&&!ctx.ooc)context.instructions+=closeCombatGuide(ctx.state);
+      if(ctx.declaredCombat&&focused&&/\b(?:end my turn|independent turns|continue combat)\b/i.test(request.input)){
+        const moves=specialMoveNotes(ctx.state);
+        if(moves.length){
+          context.input.splice(-1,0,{role:'developer',content:'Private verified 2014 creature features for tactical decisions. Use a listed calculator when available. Never replace an unsupported rider with a plain hit or reveal secret abilities. For other choices use more_tools for the adjudication rules and effects. Do not repeat a lookup for facts already verified here.\n'+JSON.stringify(moves)});
+        }
+      }
+      if(posture&&!declared)context.instructions+='\nOn safe level ground resolve voluntary posture locally with resolve_action. Use commandJson {"kind":"action","actionId":"drop-prone"} to drop for free and actionId "stand-up" to rise for half speed. No extra lookup or effect needed. For an explicit sequence submit both in order. Check the stand result before a conditional follow-up such as actionId "dodge". Stop on failure or uncertainty. Check flight, mounts and hazards separately. Do not end a turn without permission.';
+      if(hideOrDismount){
+        context.instructions+='\nFor a verified mounted player choosing to dismount, apply_effects budget none with {kind:"dismount",actorId} first, then any ordinary walk as a position effect. The engine deducts half speed. Resolve player Hide separately with apply_effects {actorId,budget:"bonus",effects:[{kind:"hide",actorId,targetId,screen}]} for Cunning Action or budget "action" otherwise. Identify the observer and describe established concealment in screen. Verify sight, special senses, webs and passive detection. The engine spends the action and rolls Stealth or uses the held check. Never roll separately or create a descriptive Hidden effect. Failure still spends the action. If already requested, follow with resolve_action attack. The engine handles unseen advantage against that observer on the first attack, hit or miss. Leave optional Sneak Attack to the player.';
+        if(waitingForHide(ctx.base))context.instructions+='\nA previous Hide check is on hold. On confirmation, apply the bonus Hide first at the existing position against the original observer. The engine verifies the saved die and accounts for any missing movement cost. Do not repeat the dismount, movement or check. Respect a change of plan.';
       }
       if(preparation)context.input.splice(-1,0,{role:'developer',content:preparation});
       if(profile?.visuals)context.instructions+='\nFor fresh illustrations prefer matching artwork on ArtStation, DeviantArt and Pinterest. If a source is requested include the platform in the generic visual query. Keep captions about what is pictured. The app handles attribution and source details. Do not write credits or URLs in the narration.';
@@ -321,6 +371,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
     // Attach current calculator usage to a rejection, never change saved calls.
     failureGuidance:sceneGuidance,
     reviewResolution:selected?.approach?approachCorrection:null,
+    pendingChoiceText:ctx=>pendingGazeText(service,ctx),
     reviewLevel:levels?checkLevelDraft:null,
     afterReply:selected?.reviewMilestones?ctx=>announceMilestone(ctx,service.characterCatalog):undefined,
     // A sheet-only correction introduces no new scene. Do not delay it to
@@ -352,13 +403,34 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
       if(CONTEXT_NAMES.has(name)){const result=readCampaignContextTool({store:service.store,state:ctx.state,name,args});references(ctx,result);return result;}
       if(name==='start_local_encounter')return startLocalEncounter(service,ctx,args);
       if(name==='end_local_encounter')return endLocalEncounter(service,ctx,args);
+      if((name==='roll_dice'||name==='apply_effects')&&ctx.state.combat?.budgets?.[ctx.state.character.id]?.moutherOpportunity)
+        need(false,'Use resolve_action mouther-bite or mouther-pass before any other effects or rolls.');
+      if(name==='roll_dice'&&ctx.state.combat?.budgets?.[args.actorId]?.moutherStart)
+        need(false,'Use resolve_action turn-start for the mandatory saving throws first.');
       if(ADJUDICATION_NAMES.has(name))return executeDMAdjudication(service,ctx,name,args);
       if(name==='resolve_action'){
         let command;try{command=JSON.parse(args.commandJson);}catch{need(false,'The calculator needs a valid typed command JSON.');}
         need(command&&!Object.hasOwn(command,'rolls')&&!Object.hasOwn(command,'intentVersion'),'Dice and authority cannot be supplied in a calculator command.');
-        if(command.actionId==='dodge'&&ctx.reviewAttempt?.replay&&ctx.reviewAttempt.failureCode==='UNSUPPORTED_ACTION')
+        if(['dodge','drop-prone','dash','disengage','cunning-dash','cunning-disengage','wind-dash','wind-disengage'].includes(command.actionId)&&ctx.reviewAttempt?.replay&&ctx.reviewAttempt.failureCode==='UNSUPPORTED_ACTION')
           need(false,'This action is not implemented.','UNSUPPORTED_ACTION');
+        if(ctx.moutherReaction&&['mouther-bite','mouther-pass'].includes(command.actionId)){
+          need(!ctx.ooc&&command.kind==='action'&&Object.keys(command).length===2&&args.dc==null,'Use only kind and actionId for this reaction.');
+          const result=moutherOpportunity(service,ctx,args.operationId,command.actionId==='mouther-bite');
+          ctx.evidence.operations.push({id:args.operationId,kind:command.actionId,basis:args.basis,result:copy(result)});
+          ctx.evidence.outcomes.push(copy(result));ctx.changed=true;
+          return {ok:true,...result};
+        }
+        if(command.actionId==='turn-start'&&ctx.moutherTurns){
+          need(!ctx.ooc&&command.kind==='action'&&Object.keys(command).length===2&&args.dc==null,'The start check requires only kind and actionId. Its DC comes from the creature.');
+          const result=resolveMouther(service,ctx);
+          ctx.evidence.operations.push({id:args.operationId,kind:'turn-start',basis:args.basis,result:copy(result)});
+          ctx.evidence.outcomes.push(copy(result));
+          ctx.changed=true;
+          return {ok:true,...result};
+        }
         service.validateCommand(command);
+        if(command.actionId==='check'&&command.skillId==='stealth')checkHideSequence(ctx,'Stealth');
+        if(command.actionId==='attack')checkHideSequence(ctx,'attack');
         // Old, checkpointed calls predate the NPC route. Reproduce their result.
         if(command.actionId==='mechanism' && (!ctx.reviewAttempt?.replay || ctx.reviewAttempt.failureCode==='HELPER_REQUIRED')){
           need(command.options?.actorId==null||command.options.actorId===ctx.state.character.id,

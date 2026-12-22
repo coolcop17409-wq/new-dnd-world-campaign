@@ -21,6 +21,21 @@ function fixture(t,extra={}) {
   t.after(()=>{store.close();rmSync(dir,{recursive:true,force:true});});
   return {store,game,id,state:store.load(id)};
 }
+test('large gatherings preserve same-name identities, active conditions and the complete original roster',t=>{
+  const {store,state}=fixture(t),locationId=state.scene.locationId||state.scene.id;
+  state.world.actors=Array.from({length:1000},(_,n)=>({id:'guest-'+n,name:'Ada',locationId,knowledge:['Private '+n],conditions:n===999?['prone']:[]}));
+  const before=structuredClone(state),input='Who is here?';
+  const {packet}=buildConversationContext({store,state,input,allowRecordPaging:true});
+  const roster=packet.current.presentRoster;
+  assert.equal(roster.total,1000);
+  assert.equal(roster.index.at(-1)[0],'guest-999');
+  assert.equal(packet.current.presentActors.at(-1).conditions[0],'prone');
+  const read=args=>readCampaignContextTool({store,state,name:'campaign_record_read',args});
+  const page=read({collection:roster.collection,id:roster.id});
+  assert.equal(page.sourceReferences[0].sha256,roster.sha256);
+  assert.match(JSON.stringify(read({collection:'actor',id:'guest-445'})),/Private 445/);
+  assert.deepEqual(state,before);
+});
 function accept(f,input,assistant,evidence={}) {
   const requestId=randomUUID(),state=f.store.load(f.id);
   f.store.beginRequest(f.id,{requestId,expectedRevision:state.revision,input,command:{kind:'chat'}});

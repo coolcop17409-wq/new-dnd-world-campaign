@@ -1,3 +1,4 @@
+import {protectionBonus} from './combat-traits.mjs';
 import {storageIndex} from './storage.mjs';
 
 // A review or encounter can interrupt an exposed hour. Include outdoor
@@ -147,13 +148,14 @@ export function applyFatiguePace(state,t,day){
     t.capDays=day.number+Math.ceil((t.remaining-day.left)/t.plan.dayMinutes);
 }
 
-export function savingThrow(service,ctx,id,actor,purpose,ability,dc,disadvantage=false){
+export function savingThrow(service,ctx,id,actor,purpose,ability,dc,disadvantage=false,advantage=false){
   const modifier=actor.saves?.find(row=>row.id===ability)?.modifier;
   need(Number.isInteger(modifier),'Verify the actual '+ability+' saving throw for '+actor.name+' first.');
   if(['str','dex'].includes(ability)&&actor.conditions?.some(c=>['paralyzed','petrified','stunned','unconscious'].includes(condition(c))))
     return {success:false,automatic:true,dc,ability};
-  return service.draw(ctx,id,purpose,{actorId:actor.id,sides:20,ability,modifier,dc,
-    mode:disadvantage?'disadvantage':'normal',count:disadvantage?2:1});
+  const aura=protectionBonus(ctx,actor);
+  return service.draw(ctx,id,purpose,{actorId:actor.id,sides:20,ability,modifier:modifier+aura,dc,
+    mode:disadvantage?'disadvantage':advantage?'advantage':'normal',count:disadvantage||advantage?2:1});
 }
 
 // A waterskin is a container, not a quantity. Accumulate individual

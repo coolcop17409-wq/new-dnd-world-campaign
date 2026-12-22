@@ -379,3 +379,128 @@ test('a dialogue receipt keeps its original time and place after the player walk
   assert.equal(journey.locationId,'reading-room');
   assert.equal(journey.at.minute,before.minute+5);
 });
+
+// The terrain decision belongs to the DM. The local resolver owns dice,
+// the combat budget and the one attack made before giving away the position.
+async function hiddenFixture(t,passive=10){
+ const f=fixture(t),foe=await npc(f);
+ const {ctx}=f,s=ctx.state,a=s.character;
+ ctx.tacticalVersion=9;ctx.trustVersion=1;
+ a.speed=30;a.classLevels={rogue:2};a.skills=[{id:'stealth',ability:'dex',modifier:10}];
+ a.position={x:0,y:0};foe.position={x:8,y:0};foe.hp={current:12,max:12};foe.ac=13;
+ foe.senses={passive_perception:passive,blindsight:'10 ft.'};
+ s.scene={...s.scene,markers:[{id:a.id,x:0,y:0},{id:foe.id,x:8,y:0}],approximate:false,coordinateScale:5,gridSize:1,blockedCells:[],solidAreas:[],difficultCells:[]};
+ s.combat={round:1,index:0,order:[{id:a.id},{id:foe.id}],hostileIds:[foe.id],budgets:{[a.id]:{movement:30,action:1,bonus:1,reaction:1}}};
+ const hide={actorId:a.id,budget:'bonus',effects:[{kind:'hide',actorId:a.id,targetId:foe.id,screen:'Verified downhill lip, outside blindsight.'}]};
+ return {...f,foe,hero:a,hide};
+}
+test('dismount and walk cost movement once, and a successful Cunning Action Hide consumes only the bonus',async t=>{
+ const f=await hiddenFixture(t),{ctx,hero,hide}=f;
+ const actorId=hero.id;
+ const move=mechanical(actorId,[{kind:'dismount',actorId},{kind:'position',actorId,before:{x:0,y:0},after:{x:2,y:0},mode:'walk'}]);
+ await f.effects(move);
+ assert.equal(ctx.state.combat.budgets[actorId].movement,5);
+ await assert.rejects(f.effects(mechanical(actorId,[{kind:'dismount',actorId}])),/dismounted/);
+ const out=await f.effects(hide);
+ const b=ctx.state.combat.budgets[actorId];
+ assert.equal(b.action,1);assert.equal(b.bonus,0);assert.equal(b.movement,5);
+ assert.equal(out.effects[0].success,true);assert.equal(out.effects[0].rollId,ctx.evidence.rolls[0].id);
+ assert.equal(ctx.state.character.effects.find(x=>x.id==='local-hide').hideFrom,f.foe.id);
+ await assert.rejects(f.effects(hide),/bonus/);assert.equal(ctx.evidence.rolls.length,1);
+});
+test('a failed Hide still costs the bonus and never supplies advantage',async t=>{
+ const f=await hiddenFixture(t,31);
+ const r=await f.effects(f.hide);
+ assert.equal(r.effects[0].success,false);assert.equal(f.ctx.evidence.rolls.length,1);
+ assert.equal(f.ctx.state.combat.budgets[f.hero.id].bonus,0);
+ assert.ok(!f.ctx.state.character.effects.some(x=>x.id==='local-hide'));
+});
+test('Hide rejects a fabricated result, unavailable bonus, missing authority or observer within blindsight before rolling',async t=>{
+ const f=await hiddenFixture(t),{ctx,hero,hide}=f;
+ const fake=structuredClone(hide);fake.effects[0].success=true;
+ await assert.rejects(f.effects(fake));
+ ctx.state.character.classLevels={rogue:1};
+ await assert.rejects(f.effects(hide),/Cunning Action/);
+ ctx.state.character.classLevels={rogue:2};ctx.state.scene.markers[1].x=2;
+ await assert.rejects(f.effects(hide),/special senses/);
+ ctx.state.scene.markers[1].x=8;
+ f.service.authorizeDMOperation=async()=>{throw Error('No authorization')};
+ await assert.rejects(f.effects(hide),/No authorization/);
+ assert.equal(ctx.evidence.rolls.length,0);assert.equal(ctx.state.combat.budgets[hero.id].bonus,1);
+});
+test('a free-text Hidden effect and separate combat Hide die are refused for new requests',async t=>{
+ const f=await hiddenFixture(t),actorId=f.hero.id;
+ await assert.rejects(f.effects(mechanical(actorId,[{kind:'effect',actorId,id:'pretend',name:'Hidden from observer',description:'Claim',concentration:false}])),/typed hide/);
+ await assert.rejects(f.roll(actorId,'roll-1',{purpose:'Cunning Action: Hide'}),/typed hide/);
+ assert.equal(f.ctx.evidence.rolls.length,0);
+});
+test('a short confirmation cannot roll Stealth again or skip directly to the held attack',async t=>{
+ const f=await hiddenFixture(t),actorId=f.hero.id;
+ f.ctx.base.pendingDecision='Confirm Cunning Action Hide. Stealth already 23.';
+ f.ctx.request.input='Yes.';
+ await assert.rejects(f.roll(actorId,'extra-check',{purpose:'Stealth'}),/typed hide/);
+ await assert.rejects(f.roll(actorId,'early-shot',{purpose:'Attack roll'}),/before attacking/);
+ await assert.rejects(f.effects(f.hide),/held Hide/);
+ assert.equal(f.ctx.evidence.rolls.length,0);
+ assert.equal(f.ctx.state.combat.budgets[actorId].bonus,1);
+});
+test('an unaffordable walk after dismount rolls back both movement costs',async t=>{
+ const f=await hiddenFixture(t),actorId=f.hero.id;
+ const before=structuredClone(f.ctx.state);
+ await assert.rejects(f.effects(mechanical(actorId,[{kind:'dismount',actorId},{kind:'position',actorId,before:{x:0,y:0},after:{x:4,y:0},mode:'walk'}])),/insufficient/);
+ assert.deepEqual(f.ctx.state,before);
+});
+
+const aim=(f,id)=>{
+ const attack={attackBonus:4,range:60,longRange:120,ranged:true,damage:{count:1,sides:6,type:'piercing'}};
+ return f.service.attackRoll(f.ctx,id,f.ctx.state.character,f.foe,attack,{player:true}).roll;
+};
+test('a verified screen gives advantage on the first attack only, including on a miss',async t=>{
+ const f=await hiddenFixture(t);
+ await f.effects(f.hide);
+ assert.equal(aim(f,'one').mode,'advantage');
+ assert.equal(aim(f,'two').mode,'normal');
+});
+test('disadvantage still cancels the benefit of hiding',async t=>{
+ const f=await hiddenFixture(t);
+ f.hero.conditions.push('poisoned');
+ await f.effects(f.hide);
+ assert.equal(aim(f,'one').mode,'normal');
+ assert.equal(aim(f,'two').mode,'disadvantage');
+});
+test('changing the target does not transfer the benefit or leave it banked after a shot',async t=>{
+ const f=await hiddenFixture(t);const other=await npc(f,'observer2');
+ other.hp={current:12,max:12};other.ac=14;other.position={x:7,y:1};
+ const s=f.ctx.state;s.scene.markers.push({id:other.id,...other.position});s.combat.hostileIds.push(other.id);
+ s.combat.order.push({id:other.id});
+ await f.effects(f.hide);
+ assert.equal(aim({...f,foe:other},'one').mode,'normal');
+ assert.equal(aim(f,'two').mode,'normal');
+});
+
+test('a held check from the previous accepted request is bound to its actor, observer and cost ledger',async t=>{
+ const f=await hiddenFixture(t),{hero,foe,ctx,hide}=f;
+ const pendingDecision='5 ft movement left. Stealth resolved, confirm Cunning Action Hide as a bonus action.';
+ ctx.base.pendingDecision=pendingDecision;ctx.base.revision=2;
+ ctx.state.pendingDecision=pendingDecision;ctx.state.revision=2;
+ const b=ctx.state.combat.budgets[hero.id];b.movement=20;
+ hero.effects.push({id:'mount-cost',name:'Dismounted — 15 ft spent',expiresRound:1,turnActorId:hero.id,sourceOperation:'walk'});
+ const prior=structuredClone(ctx.state);
+ const roll={originalPurpose:'Cunning Action: Hide',id:'archived-check',basis:'Stealth against '+foe.id,actorId:hero.id,
+   source:'player_reported',faces:[13],sides:20,modifier:10,dc:10,total:23,success:true,mode:'normal',visibility:'public'};
+ const evidence={rolls:[roll],operations:[{id:'walk',result:{actorId:hero.id,effects:[
+   {kind:'effect',id:'mount-cost'},{kind:'position',actorId:hero.id,position:hero.position}]}}],
+   authorityReviews:[{kind:'mechanical-resolution',decision:'authorized',playerQuote:'Dismount',operationId:'walk'},
+     {kind:'player-attempt',decision:'authorized',playerQuote:'Hide'}]};
+ f.store.history=()=>[{revision:2,role:'assistant',requestId:'held'}];
+ f.store.request=()=>({expectedRevision:1,status:'committed',result:{state:prior,evidence}});
+ roll.basis='Stealth against another observer';
+ await assert.rejects(f.effects(hide),/held Hide/);
+ roll.basis='Stealth against '+foe.id;
+ const result=await f.effects(hide);
+ assert.equal(result.effects[0].rollId,roll.id);assert.equal(result.effects[0].dismountDebit,15);
+ assert.equal(ctx.evidence.rolls.length,0);
+ const after=ctx.state.combat.budgets[hero.id];
+ assert.deepEqual([after.action,after.bonus,after.movement],[1,0,5]);
+ await assert.rejects(f.effects(hide),/bonus/);
+});

@@ -26,8 +26,9 @@ export function combatOptions(view:Row){
     list(c?.order).some(a=>a.id===m.id)).map((m):Row=>({...m,ambiguous:markers.some(other=>other.name===m.name&&other.id!==m.id)}));
   const actions=list(view.actions).filter(a=>{
     if(a.status==="Unavailable"||!a.command)return false;
-    if(c?.pendingReaction)return ["cast-shield","decline-reaction"].includes(a.id);
-    if(!turn||a.id==="cast-shield"||a.id==="decline-reaction")return false;
+    if(c?.pendingReaction)return a.id==="decline-reaction"||(c.pendingReaction.kind==="absorb-elements"?
+      a.id.startsWith("cast-absorb-elements-"):a.id==="cast-shield");
+    if(!turn||a.id==="cast-shield"||a.id==="decline-reaction"||a.id.startsWith("cast-absorb-elements"))return false;
     if(a.actionType==="Movement"&&(b.movement===0||b.movement<parseInt(a.cost,10)))return false;
     if(/^bonus/i.test(a.actionType)&&b.bonus===0)return false;
     if(/^action$|^1 action$/i.test(a.actionType)&&b.action===0&&!(a.command.actionId==="attack"&&b.attacksRemaining>0))return false;
@@ -47,7 +48,7 @@ export function draftAction(action:Row,target?:Row){
   const id=action.command?.actionId;
   if(id==="dodge")return "I take the Dodge action.";
   if(id==="end-turn")return "I end my turn.";
-  if(id==="decline-reaction")return "I decline Shield.";
+  if(id==="decline-reaction")return action.name==="Decline Absorb Elements"?"I decline Absorb Elements.":"I decline Shield.";
   if(id==="move")return "I move one square toward ";
   const verb=id==="cast"?"cast":"use";
   return "I "+verb+" "+action.name+(target?" on "+target.name+(target.ambiguous?" at ("+target.x+", "+target.y+")":""):id==="attack"?" on ":"");
