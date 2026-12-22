@@ -214,6 +214,9 @@ function pageGrowingRecords(packet,initial,target,combat=false) {
     parent[key]=handle;size-=saved;count++;
   };
   const cur=packet.current;
+  // Keep a hash of the original projection, before any nested fields are paged.
+  // A crowded location can overflow even when every individual sheet is short.
+  const crowd=cur.presentActors.length>40?encode(cur.presentActors):null;
   const people=[[cur.character,['current','character']]];
   for(const group of ['party','presentActors'])for(const a of cur[group])if(a.id)people.push([a,['current',group,[a.id]]]);
   const recent=rows=>Array.isArray(rows)&&rows.length&&encode(rows.at(-1)).length<600?{last:rows.at(-1)}:null;
@@ -272,6 +275,20 @@ function pageGrowingRecords(packet,initial,target,combat=false) {
       // Group pages are reread from the original projection, so their hash
       // must also describe the original rather than a set of earlier handles.
       if(!encode(packet[key]).includes('"paged":true'))page(packet,key,[],min);
+    }
+  }
+  if(crowd&&size>target){
+    const index=cur.presentActors.map(a=>[a.id,a.name]);
+    const deferred={paged:true,collection:'packet-field',id:encode(['current','presentActors']),
+      chars:crowd.length,sha256:sha(crowd),total:index.length,
+      instruction:'Present people are indexed by [id,name]. Use campaign_record_read with collection actor and the exact id before relying on any details or acting. Names may repeat. Presence is not public knowledge. Read the full page for omitted identities.'};
+    // Retain active effects, conditions and tactical participants in full.
+    const combatants=new Set(list(cur.combat?.order).map(row=>row.id));
+    const active=cur.presentActors.filter(a=>combatants.has(a.id)||a.conditions?.length||a.effects?.length||a.concentration);
+    const roster={...deferred,...(encode(index).length<60000?{index}:{index:index.slice(0,40),partialIndex:true})};
+    if(encode(roster).length+encode(active).length<encode(cur.presentActors).length){
+      cur.presentActors=active;
+      cur.presentRoster=roster;count++;
     }
   }
   if(count)packet.recordPaging={count,tool:'campaign_record_read',

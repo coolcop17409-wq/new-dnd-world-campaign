@@ -29,6 +29,28 @@ function finish(store, id = 'one', requestId = 'turn-1') {
   return store.commit(id, { requestId, expectedRevision, state: { ...state, revision: expectedRevision + 1, character: { ...state.character, resource: state.character.resource - 1 } }, evidence: { basis: 'synthetic-test-only' }, assistant: 'Synthetic fixture response.' });
 }
 
+test('reopening checks canonical state and rejects unsafe fields even outside the committed hash',t=>{
+  const {store,open}=setup(t);
+  const s=fixture('one');
+  s.world.test={'2':'β','10':'\n😀','z':1,'1e3':'quote " and slash \\'};
+  store.create(s);start(store);finish(store);
+  const initial=store.db.prepare('SELECT result_json FROM requests').get().result_json;
+  const rewrite=value=>store.db.prepare('UPDATE requests SET result_json=?').run(value);
+  const asObject=JSON.parse(initial);
+  rewrite(JSON.stringify(Object.fromEntries(Object.entries(asObject).reverse())));
+  assert.deepEqual(open({readOnly:true}).load('one').world.test,s.world.test);
+  for(const [key,code]of [['authorization','CREDENTIAL_DATA'],['__proto__','INVALID_DATA'],['constructor','INVALID_DATA']]){
+    rewrite(JSON.stringify({...asObject,extra:[{[key]:'prohibited'}]}));
+    throwsCode(()=>open({readOnly:true}),code);
+  }
+  rewrite(initial.replace('"saved":true','"saved":1e999'));
+  throwsCode(()=>open({readOnly:true}),'INVALID_DATA');
+  rewrite(initial);
+  assert.throws(()=>store.db.exec("UPDATE accepted_events SET state_json=' '||state_json"),/immutable/);
+  rewrite(JSON.stringify({...asObject,state:{...asObject.state,revision:2}}));
+  throwsCode(()=>open({readOnly:true}),'CORRUPT_EXPORT');
+});
+
 test('independent campaigns use separate state, requests, notes and history', t => {
   const { store } = setup(t);
   store.create(fixture('one')); store.create(fixture('two'));
@@ -230,6 +252,37 @@ test('portable export restores exact state, full evidence, notes, map preference
   const second = join(dir, 'portable-again.json');
   store.exportCampaign(imported.id, second);
   assert.equal(store.importCampaign(second).revision, 2);
+});
+
+test('reused operation names stay scoped to their own request across reopen and export verification', t => {
+  const {store,dir,open}=setup(t);
+  store.create(fixture('one'));
+  for(const id of ['first','second']){
+    start(store,'one',id);
+    store.receipt('one',id,'attack',{id},()=>({id}));
+    finish(store,'one',id);
+  }
+  const save=join(dir,'valid.sdndsave'),bad=join(dir,'invalid.sdndsave');
+  store.exportCampaign('one',save);
+  const reopened=open({readOnly:true});
+  assert.equal(reopened.load('one').revision,2);
+  assert.equal(reopened.receipts('one','second')[0].result.id,'second');
+  assert.equal(store.importCampaign(save).revision,2);
+  const corrupt=change=>{
+    const e=JSON.parse(readFileSync(save,'utf8'));
+    change(e.payload);
+    e.sha256=createHash('sha256').update(json(e.payload)).digest('hex');
+    writeFileSync(bad,json(e));
+    throwsCode(()=>store.importCampaign(bad),'CORRUPT_EXPORT');
+    assert.equal(store.list().length,2);
+  };
+  corrupt(p=>{p.receipts[0].spec_json=p.receipts[1].spec_json});
+  corrupt(p=>{p.receipts.pop()});
+  corrupt(p=>{p.receipt_intents.push(p.receipt_intents[0])});
+  corrupt(p=>{p.receipts.push(p.receipts[0])});
+  corrupt(p=>{p.accepted_events[0].state_json=p.accepted_events[1].state_json});
+  corrupt(p=>{p.accepted_events.push(p.accepted_events[0])});
+  corrupt(p=>{p.transcript[0].revision=999});
 });
 
 test('tampered exports and incomplete accepted chains are rejected before any import', t => {

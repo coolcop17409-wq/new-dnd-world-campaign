@@ -26,4 +26,10 @@ export function selectTools(tools,state) {
   return tools.filter(t=>state.sourceImport||!(/^(?:campaign_source_|domain_|source_domain_)/.test(t.name)||['inspect_source_domains','roll_source_domain','apply_source_domains','resolve_domain_check'].includes(t.name)));
 }
 
-export const ACTION_IDS=Object.freeze(['attack','cast','second-wind','action-surge','equip','travel','short-rest','long-rest','check','dodge','end-turn','decline-reaction','death-save','move','use-item','escape-grapple','quest-choice','claim-reward','transfer','relationship','mechanism','stand-up','overnight-rest','revival-attempt','source-scout-route','source-travel-route','approach-talk']);
+// State-owned dice preferences never imply authority over a character's
+// voluntary decisions. Keep the same boundary in focused combat prompts.
+export function combatDiceGuide(state){
+  if(state.authority?.delegateDice!==true)return 'Player dice are manual. Await the required player faces and respect any actual pending roll.';
+  return 'The player delegated dice. For a mandatory roll on an authorized attempt or forced effect, use the genuine public player roll tool without asking again, including required follow-up dice after a failed save. Verify the trigger first. This grants no choice, reaction, spending or additional action. Stop at a real decision. Respect an explicit change to delegation and never repeat a held roll.';
+}
+export const ACTION_IDS=Object.freeze(['attack','cast','second-wind','action-surge','equip','travel','short-rest','long-rest','check','dodge','end-turn','decline-reaction','death-save','move','use-item','escape-grapple','quest-choice','claim-reward','transfer','relationship','mechanism','stand-up','drop-prone','dash','disengage','cunning-dash','cunning-disengage','wind-dash','wind-disengage','overnight-rest','revival-attempt','source-scout-route','source-travel-route','approach-talk']);

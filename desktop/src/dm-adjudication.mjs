@@ -1,3 +1,5 @@
+import {moutherTerrain} from './mouther-turn.mjs';
+import {prepareHide,resolveHide,dismount,checkHideSequence} from './combat-hide.mjs';
 import {rage,clearRage} from './rage.mjs';
 import {spider} from './routine-combat.mjs';
 import {introduce,castIdentity} from './companions.mjs';
@@ -570,6 +572,8 @@ async function effects(service, ctx, args) {
   const resolution = jsonData(args.effectsJson), state = ctx.state;
   keys(resolution, ['actorId', 'sourceId', 'castingClassId', 'castMode', 'elapsedMinutes', 'budget', 'effects'], ['actorId', 'budget', 'effects']);
   const cause = actorById(state, resolution.actorId);
+  if(cause&&state.combat?.order[state.combat.index]?.id===cause.id)
+    need(!state.combat.budgets[cause.id]?.moutherStart,'Use resolve_action turn-start before acting.');
   need(cause && present(state, cause), 'An actual present actor must cause this mechanical resolution.');
   need(Array.isArray(resolution.effects) && resolution.effects.length > 0 && resolution.effects.length <= 40, 'Supply the complete bounded effects of one resolution.');
   need(args.sourceRefs.length > 0, 'Read the applicable rule/feature before applying mechanical effects.', 'SOURCE_REQUIRED');
@@ -582,8 +586,33 @@ async function effects(service, ctx, args) {
   need(['action', 'bonus', 'reaction', 'none'].includes(resolution.budget), 'Choose the actual action economy cost.');
   requireBudget(state, cause.id, resolution.budget, {legacy});
   if (resolution.budget !== 'none') need(legacy ? awake(cause) && !cause.conditions.some(row => ['incapacitated', 'stunned'].includes(typeof row === 'string' ? row : row.id || row.name)) : !incapacitated(cause), 'The actor is unable to perform an action or reaction.');
+  const special=resolution.effects.filter(e=>e.kind==='hide'||e.kind==='dismount');
+  let plan;
+  if(special.length){
+    need(ctx.tacticalVersion>=9&&special.length===1&&Object.keys(resolution).length===3&&cause===state.character&&state.combat,
+      'Use a separate player combat resolution with a verified screen or mount.');
+    const step=special[0];
+    if(step.kind==='hide'){
+      keys(step,['kind','actorId','targetId','screen'],['kind','actorId','targetId','screen']);
+      need(resolution.effects.length===1,'Resolve Hide separately before the attack.');
+      plan=prepareHide(service,ctx,cause.id,resolution.budget,step);
+    }else{
+      keys(step,['kind','actorId'],['kind','actorId']);
+      need(resolution.budget==='none'&&step===resolution.effects[0]&&resolution.effects.slice(1).every(e=>e.kind==='position'&&e.actorId===cause.id&&(!e.mode||e.mode==='walk')),
+       'Dismount first. Only the player’s own walk may follow it.');
+    }
+  }
+  if(ctx.tacticalVersion>=9&&state.combat&&cause===state.character){
+    for(const e of resolution.effects)if(e.kind==='effect'&&!e.remove&&e.actorId===cause.id){
+      need(!/^(?:hidden\b|cunning action.{0,5}hide\b|hide$|dismounted\b)/i.test(e.name?.trim()||''),
+        'Use the typed hide or dismount effect. Never simulate its cost or advantage with a descriptive effect.');
+    }
+  }
   const playerChoice = cause.id === state.character.id || resolution.effects.some(effect => effect.fromId === state.character.id || effect.actorId === state.character.id && (effect.kind === 'equipment' || effect.kind === 'storage' || effect.kind === 'position' && (effect.mode || 'walk') === 'walk' || effect.kind === 'resource' && effect.delta < 0));
-  if (playerChoice) await authorize(service, ctx, args, 'mechanical-resolution', 'Resolve the player’s explicitly chosen action or spending and its complete costs/effects using these rules. Independent NPC outcomes are not additional player choices.', resolution, state.character.id);
+  if (playerChoice) await authorize(service, ctx, args, 'mechanical-resolution', 'Resolve the player’s explicitly chosen action or spending and its complete costs/effects using these rules. Independent NPC outcomes are not additional player choices.'+
+    (plan?' Check permission to attempt Hide using the stated action budget. The engine decides success. '+(plan.prior?
+      'A verified prior Stealth roll of '+plan.prior.die.total+' against '+plan.dc+' is already recorded. Resume only the authorized attempt without rerolling.':'The check is rolled after permission.'):''),
+    resolution, state.character.id);
   if(!legacy)checkSpellSource(resolution,args.sourceRefs);
   const owner=source && /^actor:(.+):(spell|feature|resource):([^:]+)$/.exec(resolution.sourceId);
   if(source&&!legacy)need(owner && owner[1]===cause.id,'Use the actual actor’s spell or feature.');
@@ -678,7 +707,11 @@ async function effects(service, ctx, args) {
     need(effect && text(effect.kind, 80), 'Every effect needs its typed kind.');
     const actor = effect.actorId ? actorById(state, effect.actorId) : null;
     if (effect.actorId) need(actor && present(state, actor), 'An absent or unknown actor cannot receive this local effect.');
-    if (effect.kind === 'resource') {
+    if (effect.kind === 'hide') {
+      results.push(resolveHide(service,ctx,args,effect,plan));
+    } else if (effect.kind === 'dismount') {
+      results.push(dismount(state,actor,cause,ctx.tacticalVersion<10&&!!ctx.reviewAttempt?.replay));
+    } else if (effect.kind === 'resource') {
       keys(effect, ['kind', 'actorId', 'resourceId', 'before', 'delta'], ['actorId', 'resourceId', 'before', 'delta']);
       const pool = actor.resources.find(row => row.id === effect.resourceId);
       need(pool && integer(effect.before, 0, pool.max) && pool.current === effect.before && integer(effect.delta, -1000, 1000) && effect.delta !== 0 && integer(pool.current + effect.delta, 0, pool.max), 'Resource before-value, amount or capacity is invalid.', 'STALE_RESOURCE');
@@ -770,9 +803,18 @@ async function effects(service, ctx, args) {
       if (mode === 'walk') {
         need(!actor.conditions.some(row => ['grappled', 'restrained', 'paralyzed', 'unconscious', 'petrified', 'stunned'].includes(typeof row === 'string' ? row : row.id || row.name)), 'The actor cannot currently walk.');
         const step = state.scene.gridSize || 1, steps = Math.ceil(Math.max(Math.abs(effect.after.x - effect.before.x), Math.abs(effect.after.y - effect.before.y)) / step);
-        let difficult = false;
-        for (let n = 1; n <= steps; n++) { const x = effect.before.x + (effect.after.x - effect.before.x) * n / steps, y = effect.before.y + (effect.after.y - effect.before.y) * n / steps; need(!list(state.scene.blockedCells).some(cell => cell.x === x && cell.y === y) && !list(state.scene.solidAreas).some(area => x >= area.x && x <= area.x + area.width && y >= area.y && y <= area.y + area.height), 'Walking cannot pass through blocked space.'); difficult ||= list(state.scene.difficultCells).some(cell => cell.x === x && cell.y === y); }
-        const cost = distance * (1 + Number(difficult) + Number(actor.conditions.some(row => (typeof row === 'string' ? row : row.id || row.name) === 'prone')));
+        const ground=moutherTerrain(ctx,state);
+        let difficultSteps = 0;
+        for (let n = 1; n <= steps; n++) { const x = effect.before.x + (effect.after.x - effect.before.x) * n / steps, y = effect.before.y + (effect.after.y - effect.before.y) * n / steps; need(!list(state.scene.blockedCells).some(cell => cell.x === x && cell.y === y) && !list(state.scene.solidAreas).some(area => x >= area.x && x <= area.x + area.width && y >= area.y && y <= area.y + area.height), 'Walking cannot pass through blocked space.'); if(ground({x,y,z:effect.after.z??effect.before.z})||list(state.scene.difficultCells).some(cell => cell.x === x && cell.y === y))difficultSteps++; }
+        if ((ctx.tacticalVersion>=11||ctx.tacticalVersion===10&&!ctx.reviewAttempt?.replay) && state.combat && actor.id===state.character.id) {
+          let prev=effect.before;
+          for(let n=1;n<=steps;n++){
+            const point={x:effect.before.x+(effect.after.x-effect.before.x)*n/steps,y:effect.before.y+(effect.after.y-effect.before.y)*n/steps,z:(effect.before.z||0)+((effect.after.z||0)-(effect.before.z||0))*n/steps};
+            service.checkPlayerExit(ctx,prev,point);prev=point;
+          }
+        }
+        const extra=ctx.moutherTurns?difficultSteps/steps:Number(difficultSteps>0);
+        const cost = distance * (1 + extra + Number(actor.conditions.some(row => (typeof row === 'string' ? row : row.id || row.name) === 'prone')));
         if (state.combat) { const budget = state.combat.budgets?.[actor.id]; need(state.combat.order[state.combat.index]?.id === actor.id && budget?.movement >= cost, 'The actual turn movement budget is insufficient.'); budget.movement -= cost; }
       }
       actor.position = copy(effect.after); if (marker) Object.assign(marker, effect.after);
@@ -867,6 +909,7 @@ async function effects(service, ctx, args) {
 }
 
 async function roll(service, ctx, args) {
+  if(args.actorId===ctx.state.character.id&&args.sides===20)checkHideSequence(ctx,args.purpose);
   const actor = actorById(ctx.state, args.actorId);
   if(args.sides===20&&tiredRoll(actor,args.purpose==='attack'?'attack roll':args.purpose,null)&&args.mode!=='disadvantage'){
     const cancel=args.mode==='advantage';

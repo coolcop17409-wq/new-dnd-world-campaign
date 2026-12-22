@@ -1,6 +1,6 @@
 # Solo DnD World desktop
 
-**Local Windows build 0.7.0-alpha.35** resolves conditional combat plans, checked approaches, selected spells, reactions and monster abilities locally. ChatGPT chooses tactics and narrates the results. The DM introduces companions from classes the hero has yet to take. Up to two companions can join from hero level 2. See the [companion guide](docs/TRAVELING_COMPANIONS.md) and [release notes](docs/RELEASE_STATUS.md).
+**Local Windows build 0.7.0-alpha.38** resolves explicit combat sequences, checked approaches, selected spells, reactions and supported monster abilities locally. It verifies long campaign histories with fewer passes over the saved state. ChatGPT chooses tactics and narrates the results. The DM introduces companions from classes the hero has yet to take. Up to two companions can join from hero level 2. See the [companion guide](docs/TRAVELING_COMPANIONS.md) and [release notes](docs/RELEASE_STATUS.md).
 
 The desktop app keeps each campaign in an independent local save. Valenthia continues in the app. GitHub preserves the pre-combat archive and provides shared references. Its campaign writer stays disabled.
 

@@ -170,6 +170,27 @@ function stream(events,{split=11}={}){
   return new Response(new ReadableStream({start(controller){for(let i=0;i<bytes.length;i+=split)controller.enqueue(bytes.slice(i,i+split));controller.close();}}),{headers:{'Content-Type':'text/event-stream'}});
 }
 const completed=output=>({type:'response.completed',response:{id:'fixture-response',status:'completed',output}});
+test('only an opted-in, interrupted DM round can retry once with the original payload',async()=>{
+  for(const [code,enabled,n,success]of [
+    ['server_error',true,2,true],['server_error',false,1,false],
+    ['content_filter',true,1,false],['rate_limit_exceeded',true,1,false],
+    ['stream_ended',true,2,true],['internal_error',true,2,false]
+  ]){
+    const requests=[],recovered=[];
+    const provider=new ChatGPTProvider({auth:{models:async()=>[{slug:'known'}],accessToken:async()=> 'fixture-token'},
+     fetchImpl:async(url,opts)=>{
+       requests.push(opts.body);
+       if(requests.length===2&&success)return stream([completed([])]);
+       return stream(code==='stream_ended'?[]:[{type:'response.failed',response:{error:{code}}}]);
+     }});
+    const call=provider.respond({model:'known',input:[],recoverIncomplete:enabled,onRecovery:r=>recovered.push(r)});
+    if(success)assert.deepEqual((await call).toolCalls,[]);
+    else await assert.rejects(call,{code:'response_incomplete'});
+    assert.equal(requests.length,n);
+    assert.equal(new Set(requests).size,1);
+    assert.deepEqual(recovered,n===2?[code]:[]);
+  }
+});
 const message=text=>({type:'message',role:'assistant',content:[{type:'output_text',text}]});
 
 test('split SSE including UTF-8 waits for completed output and preserves tool call identity',async()=>{
@@ -178,6 +199,14 @@ test('split SSE including UTF-8 waits for completed output and preserves tool ca
   assert.equal(result.text,'A lantern glows —');assert.deepEqual(deltas,['A lantern glows —']);assert.deepEqual(result.toolCalls,[{id:'call_fixture',name:'read_state',namespace:'game',arguments:{}}]);
 });
 
+test('nested provider errors preserve the most specific stop reason before deciding to retry',async()=>{
+ for(const [event,code] of [
+   [{type:'error',error:{code:'internal_error'}},'internal_error'],
+   [{type:'response.failed',response:{error:{type:'server_error',code:'rate_limit_exceeded'}}},'rate_limit_exceeded'],
+   [{type:'response.incomplete',response:{error:{type:'server_error'},incomplete_details:{reason:'content_filter'}}},'content_filter'],
+   [{type:'response.incomplete'},null]
+ ])await assert.rejects(consumeResponseStream(stream([event])),{code:'response_incomplete',providerCode:code});
+});
 test('partial text, failed and incomplete streams never become success',async()=>{
   for(const events of [[{type:'response.output_text.delta',delta:'Partial'}],[{type:'response.failed',response:{error:{code:'fixture'}}}],[{type:'response.incomplete'}]])
     await assert.rejects(consumeResponseStream(stream(events)),{code:'response_incomplete'});

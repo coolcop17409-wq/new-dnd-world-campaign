@@ -76,7 +76,12 @@ export async function consumeResponseStream(response, {onDelta,signal,collectWeb
     }
     if (event.type === 'response.output_text.delta' && typeof event.delta === 'string') onDelta?.(event.delta);
     if (['response.failed','response.incomplete','error'].includes(event.type)) {
-      throw new ConnectionError('response_incomplete','ChatGPT did not complete this response. The pending turn can be retried.',{category:'interrupted',retryable:true,providerCode:event.response?.error?.code || event.code || null});
+      // Some streams send an error object outside response. A concrete
+      // reason/code takes precedence over a generic error type.
+      const remote=event.response?.error??event.error;
+      const reason=event.response?.incomplete_details?.reason||remote?.code||event.code||remote?.type;
+      const providerCode=typeof reason==='string'&&/^[\w-]{1,100}$/.test(reason)?reason:null;
+      throw new ConnectionError('response_incomplete','ChatGPT did not complete this response. The pending turn can be retried.',{category:'interrupted',retryable:true,providerCode});
     }
     if (event.type === 'response.completed') {
       if (completed || !event.response || (event.response.status && event.response.status !== 'completed'))
@@ -105,7 +110,7 @@ export async function consumeResponseStream(response, {onDelta,signal,collectWeb
       buffer += decoder.decode();
       if (buffer.trim()) eventFrame(buffer);
     }
-    if (!completed) throw new ConnectionError('response_incomplete','The connection ended before ChatGPT completed the response. Retry the preserved pending turn.',{category:'interrupted',retryable:true});
+    if (!completed) throw new ConnectionError('response_incomplete','The connection ended before ChatGPT completed the response. Retry the preserved pending turn.',{category:'interrupted',retryable:true,providerCode:'stream_ended'});
     const output = completed.output;
     if (!Array.isArray(output)) throw new ConnectionError('invalid_stream','ChatGPT completed without a valid output list.',{category:'protocol'});
     const refusal = output.filter(item=>item.type==='message' && item.role==='assistant')
@@ -229,7 +234,7 @@ export class ChatGPTProvider {
     }
   }
   async respond(options) { return this.#request(options,false); }
-  async #request({model,input,instructions,tools=[],reasoningEffort,signal,onDelta},imageSearch) {
+  async #request({model,input,instructions,tools=[],reasoningEffort,signal,onDelta,recoverIncomplete=false,onRecovery},imageSearch) {
     if (typeof model !== 'string' || !model || !Array.isArray(input)) throw new ConnectionError('invalid_request','Choose an available model and provide a conversation.',{category:'validation'});
     // Account sign-in disallows audio even when the underlying model can accept it.
     if(input.some(item=>item?.type==='input_audio'||[item?.content].flat().some(part=>part?.type==='input_audio')))
@@ -266,10 +271,22 @@ export class ChatGPTProvider {
         catch(error) { throw new ConnectionError(error.code,error.message,{category:'validation'}); }
         if(effort)body.reasoning={effort};
       }
-      const token=await this.auth.accessToken({signal:boundedSignal});
-      if(accountId!==this.auth.status?.().account?.id)throw new ConnectionError('account_changed','The ChatGPT connection changed while preparing this request. Retry your preserved input with the selected account.',{category:'authentication'});
-      const response=await this.fetch(`${API_ROOT}/responses`,{method:'POST',redirect:'error',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json'},body:JSON.stringify(body),signal:boundedSignal});
-      return await consumeResponseStream(response,{onDelta,signal:boundedSignal,collectWeb:!!imageSearch});
+      // Only the game loop, which withholds drafts and executes tools after
+      // completion, opts into one replacement for a truncated model round.
+      // Keep the original deadline, cancellation, account and exact payload.
+      const encoded=JSON.stringify(body);
+      for(let attempt=0;;attempt++){
+        boundedSignal.throwIfAborted();
+        const token=await this.auth.accessToken({signal:boundedSignal});
+        if(accountId!==this.auth.status?.().account?.id)throw new ConnectionError('account_changed','The ChatGPT connection changed while preparing this request. Retry your preserved input with the selected account.',{category:'authentication'});
+        const response=await this.fetch(`${API_ROOT}/responses`,{method:'POST',redirect:'error',headers:{Authorization:`Bearer ${token}`,'Content-Type':'application/json'},body:encoded,signal:boundedSignal});
+        try{return await consumeResponseStream(response,{onDelta,signal:boundedSignal,collectWeb:!!imageSearch});}
+        catch(error){
+          if(attempt||!recoverIncomplete||imageSearch||boundedSignal.aborted||error.code!=='response_incomplete'||
+            !['stream_ended','server_error','internal_error','internal_server_error'].includes(error.providerCode))throw error;
+          onRecovery?.(error.providerCode);
+        }
+      }
     } catch(error) { throw networkError(error); }
     finally {this.#pending.delete(controller);}
   }

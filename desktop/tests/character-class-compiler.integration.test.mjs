@@ -88,6 +88,8 @@ test('actual PHB Ranger compiles explicit favored enemies, terrain, language and
  assert.ok(!actor.features.some(f=>f.id==='deft-explorer-tce'));
  assert.ok(!actor.features.some(f=>f.id==='favored-foe-tce'));
  assert.ok(actor.languages.includes('Infernal'));
+ assert.deepEqual(actor.features.filter(f=>f.id==='rangers-companion-phb').map(f=>f.level),[3]);
+ assert.ok(!actor.features.some(f=>f.id==='primal-companion-tce'));
  assert.equal(actor.companionDefinitions[0].name,'Wolf');assert.equal(actor.companionDefinitions[0].status,'selected-definition');
 });
 test('actual Tasha Ranger replaces PHB features without granting both and records a primal form',()=>{

@@ -1,3 +1,4 @@
+import {moutherTerrain} from './mouther-turn.mjs';
 import {guarding,auraDamage} from './combat-magic.mjs';
 import {conditionName,incapacitated,consumeBudget,requireBudget} from './combat-integrity.mjs';
 import {mechanismHazardDue} from './mechanism.mjs';
@@ -89,6 +90,7 @@ export function walkNPC(service,ctx,args,h){
   let p={x:start.x,y:start.y,...(height?{z:height}:{})},cost=0;
   const others=c.order.filter(row=>row.id!==actorId).map(row=>[h.actorById(s,row.id),map.markers.find(m=>m.id===row.id)])
     .filter(([a])=>!a?.defeated&&!a?.dead&&a?.hp?.current!==0);
+  const ground=moutherTerrain(ctx,s);
   function edge(p,q,x,y){
       need(q.x>=0&&q.y>=0&&q.x<map.gridWidth&&q.y<map.gridHeight,'Stay on the verified map.');
       if(mode==='swim'||mode==='climb')need(map[mode+'Cells']?.some(cell=>same(cell,q)),'Stay on the verified surface.');
@@ -107,7 +109,7 @@ export function walkNPC(service,ctx,args,h){
         const reach=Math.max(5,...(other.attacks||[]).filter(a=>!a.ranged).map(a=>a.reach||5));
         need(!(gap(marker,p,scale)<=reach&&gap(marker,q,scale)>reach),'Resolve a possible opportunity attack first.');
       }
-      return step*scale*(mode!=='fly'&&map.difficultCells?.some(cell=>same(cell,q))?2:1);
+      return step*scale*(mode!=='fly'&&(ground(q)||map.difficultCells?.some(cell=>same(cell,q)))?2:1);
   }
   if(auto){
     const target=h.actorById(s,targetId),reach=Number(auto[1]);

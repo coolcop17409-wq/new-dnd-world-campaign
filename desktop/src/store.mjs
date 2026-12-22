@@ -53,12 +53,47 @@ export function json(value, {maxBytes=MAX_JSON_BYTES} = {}) {
   return result;
 }
 
-function validateState(state, expectedId) {
+// Only for fresh JSON.parse results, which cannot have cycles, accessors or
+// custom prototypes. Most SQLite rows are already in canonical key order.
+// Validate them once without rebuilding every object in the saved history.
+function checkedParsed(value,depth=0){
+  requireThat(depth<=80,'INVALID_DATA','Saved data is nested too deeply.');
+  if(value===null||typeof value!=='object'){
+    if(typeof value==='number')requireThat(Number.isFinite(value),'INVALID_DATA','Saved numbers must be finite.');
+    return true;
+  }
+  let ordered=true;
+  if(Array.isArray(value)){
+    for(const item of value)if(!checkedParsed(item,depth+1))ordered=false;
+  }else{
+    let previous='';
+    for(const key of Object.keys(value)){
+      requireThat(key!=='__proto__'&&key!=='constructor'&&key!=='prototype','INVALID_DATA','Unsafe data key.');
+      requireThat(!CREDENTIAL_KEYS.has(key),'CREDENTIAL_DATA','Credentials cannot be stored in a campaign or portable save.');
+      if(key<previous)ordered=false;
+      previous=key;
+      if(!checkedParsed(value[key],depth+1))ordered=false;
+    }
+  }
+  return ordered;
+}
+
+function parsedEncoding(value,ordered){
+  if(!ordered)return json(value);
+  const result=JSON.stringify(value);
+  requireThat(Buffer.byteLength(result)<=MAX_JSON_BYTES,'DATA_TOO_LARGE','The save exceeds the supported size.');
+  return result;
+}
+
+function checkState(state,expectedId){
   requireThat(state?.schemaVersion === 1, 'SCHEMA_UNSUPPORTED', 'This campaign uses an unsupported save schema. No data was changed.');
   requireThat(validId(state.id) && (!expectedId || state.id === expectedId), 'CAMPAIGN_MISMATCH', 'Campaign identity does not match this save.');
   requireThat(typeof state.name === 'string' && state.name.trim().length > 0 && state.name.length <= 200, 'INVALID_STATE', 'A campaign name is required.');
   requireThat(integer(state.revision), 'INVALID_STATE', 'Campaign revision must be a nonnegative integer.');
   requireThat(!state.rules || state.rules.edition === '2014', 'RULESET_UNSUPPORTED', 'The desktop runtime requires an explicitly selected 2014 ruleset.');
+}
+function validateState(state,expectedId){
+  checkState(state,expectedId);
   return json(state);
 }
 
@@ -407,7 +442,7 @@ export class CampaignStore {
       this.hasMediaTable=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='media_assets'").get();
       this.hasObjects=!!this.db.prepare("SELECT 1 FROM sqlite_master WHERE type='table' AND name='immutable_objects'").get();
       requireThat(this.db.prepare('PRAGMA quick_check').get().quick_check === 'ok', 'CORRUPT_SAVE', 'The save failed its integrity check. Restore a verified backup.');
-      for (const row of this.db.prepare('SELECT id FROM campaigns').all()) validateExport(this._exportPayload(row.id));
+      for (const row of this.db.prepare('SELECT id FROM campaigns').all()) validateExport(this._exportPayload(row.id,true),this);
     } catch (e) { try { this.db?.close(); } catch {} throw diskError(e); }
   }
 
@@ -1045,7 +1080,7 @@ export class CampaignStore {
     return this.db.prepare('SELECT sha256,asset_json FROM media_assets WHERE campaign_id=? ORDER BY sha256').all(id).map(row=>{const asset=parse(row.asset_json);requireThat(asset.sha256===row.sha256&&/^[a-f0-9]{64}$/.test(row.sha256)&&(asset.provider==='openai-web'?webAssetValid(asset):publicMediaURL(asset.sourceUrl)),'MEDIA_INTEGRITY','Image metadata is damaged.');return clone(asset);});
   }
 
-  _exportPayload(id) {
+  _exportPayload(id,deferObjects=false) {
     const campaign = { ...this._campaign(id) };
     const tables = {};
     for (const table of ['requests','receipt_intents','receipts','accepted_events','transcript','notes','note_history','preferences','projections']) {
@@ -1053,7 +1088,7 @@ export class CampaignStore {
       tables[table] = this.db.prepare(`SELECT * FROM ${table} WHERE campaign_id=? ORDER BY ${order}`).all(id).map(r => ({ ...r }));
     }
     const references=new Map();
-    for(const encoded of [campaign.state_json,campaign.initial_json,...tables.accepted_events.map(e=>e.state_json)])for(const ref of objectRefs(parse(encoded)))references.set(ref.hash,ref);
+    if(!deferObjects)for(const encoded of [campaign.state_json,campaign.initial_json,...tables.accepted_events.map(e=>e.state_json)])for(const ref of objectRefs(parse(encoded)))references.set(ref.hash,ref);
     const objects=[...references.keys()].sort().map(hash=>{const object=this._object(hash);requireThat(object,'SOURCE_OBJECT_MISSING','The campaign is missing an immutable source object.');return {...object};});
     const media=this.hasMediaTable?this.db.prepare('SELECT * FROM media_assets WHERE campaign_id=? ORDER BY sha256').all(id).map(row=>{
       const {asset}=mediaRow(row,id);
@@ -1147,8 +1182,36 @@ const EXPORT_COLUMNS = {
  preferences: ['campaign_id','revision','value_json'], projections: ['campaign_id','revision','status','receipt_json']
 };
 
-function validateExport(payload) {
-  json(payload,{maxBytes:MAX_SAVE_BYTES}); // validates nested values, size, credential keys and unsafe keys before dynamic SQL
+// A local snapshot has known tables of flat SQL records. Size each encoded
+// row, including its JSON escaping, instead of building a second database-
+// sized string. Non-table fields and external exports use the full validator.
+function validateSnapshotSize(payload){
+  const header={...payload};
+  let upper=0;
+  for(const table of Object.keys(EXPORT_COLUMNS)){
+    const rows=payload[table];
+    header[table]=[];
+    for(const row of rows){
+      upper+=3; // braces and row separator
+      for(const [key,value] of Object.entries(row)){
+        requireThat(value===null||typeof value==='string'||Number.isFinite(value),'INVALID_DATA','Invalid SQLite value.');
+        upper+=key.length*6+4; // key, quotes, colon and comma
+        // Quotes and backslashes can double a UTF-8 string. Control
+        // characters and unmatched surrogates can expand further.
+        upper+=typeof value==='string'?2+(/[\u0000-\u001f\ud800-\udfff]/.test(value)?6*value.length:2*Buffer.byteLength(value)):32;
+      }
+    }
+  }
+  let bytes=Buffer.byteLength(json(header,{maxBytes:MAX_SAVE_BYTES}));
+  if(upper+bytes<=MAX_SAVE_BYTES)return;
+  for(const table of Object.keys(EXPORT_COLUMNS)){
+    bytes+=Math.max(0,payload[table].length-1);
+    for(const row of payload[table])bytes+=Buffer.byteLength(JSON.stringify(row));
+  }
+  requireThat(bytes<=MAX_SAVE_BYTES,'DATA_TOO_LARGE','The save exceeds the supported size.');
+}
+function validateExport(payload,localSnapshot=null) {
+  if(!localSnapshot)json(payload,{maxBytes:MAX_SAVE_BYTES});
   const c = payload?.campaign;
   if(payload?.privateDrafts!==undefined){
     requireThat(Array.isArray(payload.privateDrafts)&&payload.privateDrafts.length<=25&&
@@ -1166,30 +1229,51 @@ function validateExport(payload) {
   requireThat(mediaBytes<=MAX_CAMPAIGN_MEDIA_BYTES,'MEDIA_TOO_LARGE','The image archive exceeds its size limit.');
   const objects=new Map();
   requireThat(payload.immutable_objects===undefined||Array.isArray(payload.immutable_objects),'INVALID_EXPORT','Immutable source objects must be a list.');
-  for(const object of payload.immutable_objects||[]) {
+  function addObject(object) {
     requireThat(object&&json(Object.keys(object).sort())===json(['hash','kind','value_json'])&&typeof object.value_json==='string'&&/^[a-f0-9]{64}$/.test(object.hash)&&!objects.has(object.hash)&&OBJECT_SLOTS.some(([parent,field])=>object.kind===kindFor(parent,field)),'INVALID_EXPORT','Invalid or repeated source object.');
     requireThat(sha(object.value_json)===object.hash,'CORRUPT_EXPORT','Source object checksum does not match.');json(parse(object.value_json));objects.set(object.hash,object);
   }
+  for(const object of payload.immutable_objects||[])addObject(object);
   const starterHash=initial.contentSnapshotRef || (initial.contentSnapshot && sha(json(initial.contentSnapshot)));
-  function checkReferences(value) {
+  const externalRefs=[];
+  function checkReferences(value,accepted=true) {
     if('contentSnapshotRef' in value) {
       requireThat(!('contentSnapshot' in value) && typeof value.contentSnapshotRef==='string' &&
         /^[a-f0-9]{64}$/.test(value.contentSnapshotRef) && value.contentSnapshotRef===starterHash,
         'CORRUPT_EXPORT','Invalid or conflicting starter content.');
     }
-    for(const ref of objectRefs(value))requireThat(objects.get(ref.hash)?.kind===ref.kind,'CORRUPT_EXPORT','A saved source reference is missing its original bytes.');}
+    for(const ref of objectRefs(value)){
+      if(localSnapshot&&!objects.has(ref.hash)){
+        if(!accepted){externalRefs.push(ref);continue;}
+        const object=localSnapshot._object(ref.hash);
+        requireThat(object,'SOURCE_OBJECT_MISSING','The campaign is missing an immutable source object.');
+        addObject({...object});
+      }
+      requireThat(objects.get(ref.hash)?.kind===ref.kind,'CORRUPT_EXPORT','A saved source reference is missing its original bytes.');
+    }
+  }
   checkReferences(state);checkReferences(initial);
   validateState(state, c.id); validateState(initial);
   requireThat(state.revision === c.revision && sha(c.state_json) === c.state_hash && sha(c.initial_json) === c.initial_hash && initial.revision === 0, 'CORRUPT_EXPORT', 'Exported state or initialization failed integrity validation.');
   let head = c.initial_hash, revision = 0, latestState = initial;
-  const requestMap = new Map();
+  const requestMap = new Map(), committed = new Map();
   for (const [table, columns] of Object.entries(EXPORT_COLUMNS)) {
     requireThat(Array.isArray(payload[table]), 'INVALID_EXPORT', `The ${table} records are missing.`);
+    const expectedColumns = json([...columns].sort());
     for (const row of payload[table]) {
-      requireThat(row && json(Object.keys(row).sort()) === json([...columns].sort()) && row.campaign_id === c.id, 'INVALID_EXPORT', 'An exported record contains invalid columns or belongs to another campaign.');
-      for (const [key, value] of Object.entries(row)) if (key.endsWith('_json') && value !== null) json(parse(value));
+      requireThat(row && json(Object.keys(row).sort()) === expectedColumns && row.campaign_id === c.id, 'INVALID_EXPORT', 'An exported record contains invalid columns or belongs to another campaign.');
+      for (const [key, value] of Object.entries(row)) if (key.endsWith('_json') && value !== null) {
+        // Validate these large records at the point of use below. Their
+        // canonical encodings must still match in full, byte for byte.
+        if (table==='requests' && key==='result_json' && row.status==='committed') continue;
+        if (table==='accepted_events' && key==='state_json') continue;
+        const parsed=parse(value);
+        parsedEncoding(parsed,checkedParsed(parsed));
+      }
     }
   }
+  const eventsByRequest=new Map(payload.accepted_events.map(e=>[e.request_id,e]));
+  requireThat(eventsByRequest.size===payload.accepted_events.length,'CORRUPT_EXPORT','Duplicate event for one request.');
   let unresolved = 0;
   for (const r of payload.requests) {
     requireThat(validId(r.id) && !requestMap.has(r.id) && integer(r.expected_revision), 'INVALID_EXPORT', 'Duplicate or invalid request in export.');
@@ -1198,34 +1282,68 @@ function validateExport(payload) {
     if (r.status === 'pending' || r.status === 'failed') { unresolved++; requireThat(r.expected_revision === c.revision, 'CORRUPT_EXPORT', 'Pending request does not match the accepted revision.'); }
     if (r.status === 'committed') {
       const result = parse(r.result_json);
+      const ordered=checkedParsed(result);
+      // An encoded JSON scalar can grow when normalizing exponents or
+      // escapes. Above the conservative bound measure the exact encoding.
+      if(typeof r.result_json!=='string'||r.result_json.length*32>=MAX_JSON_BYTES)parsedEncoding(result,ordered);
       checkMediaEvidence(result.evidence,hash=>media.get(hash));
-      checkReferences(result.state);
-      const body = { expectedRevision: r.expected_revision, state: result.state, evidence: result.evidence, assistant: result.assistant, changed: result.changed };
-      requireThat(sha(json(body)) === r.payload_hash && result.requestId === r.id && result.revision === r.expected_revision + (result.changed ? 1 : 0), 'CORRUPT_EXPORT', 'A committed result failed integrity validation.');
+      const event=eventsByRequest.get(r.id);
+      checkReferences(result.state,!!event);
+      const encodedState=parsedEncoding(result.state,ordered);
+      // State is the final key of the canonical payload. Feed its already
+      // checked encoding directly into the digest and the event comparison.
+      const prefix=json({assistant:result.assistant,changed:result.changed,evidence:result.evidence,expectedRevision:r.expected_revision}).slice(0,-1)+',"state":';
+      requireThat(Buffer.byteLength(prefix)+Buffer.byteLength(encodedState)+1<=MAX_JSON_BYTES,'DATA_TOO_LARGE','The save exceeds the supported size.');
+      const digest=createHash('sha256').update(prefix).update(encodedState).update('}').digest('hex');
+      requireThat(digest === r.payload_hash && result.requestId === r.id && result.revision === r.expected_revision + (result.changed ? 1 : 0), 'CORRUPT_EXPORT', 'A committed result failed integrity validation.');
+      if(event){
+        checkState(result.state);
+        // Exact canonical equality validates the nested event state as
+        // well. Reject alternate encodings, extra fields and stale revisions.
+        requireThat(result.changed===true && encodedState===event.state_json, 'CORRUPT_EXPORT', 'An accepted event does not match its committed request.');
+        requireThat(result.state.revision===event.revision,'CORRUPT_EXPORT','An accepted state has the wrong revision.');
+      }
+      committed.set(r.id,{revision:result.revision,assistant:json(result.assistant)});
     }
     requestMap.set(r.id, r);
   }
+  if(localSnapshot){
+    for(const ref of externalRefs)requireThat(objects.get(ref.hash)?.kind===ref.kind,'CORRUPT_EXPORT','A saved source reference is missing its original bytes.');
+    if(objects.size)payload.immutable_objects=[...objects.values()];
+    validateSnapshotSize(payload);
+  }
   requireThat(unresolved <= 1, 'INVALID_EXPORT', 'The export contains competing unresolved requests.');
-  for (const intent of payload.receipt_intents) requireThat(requestMap.has(intent.request_id) && validId(intent.operation_id), 'CORRUPT_EXPORT', 'An operation intent is missing its request.');
-  for (const r of payload.receipts) requireThat(requestMap.has(r.request_id) && sha(r.result_json) === r.result_hash && payload.receipt_intents.some(i => i.request_id === r.request_id && i.operation_id === r.operation_id && i.spec_json === r.spec_json), 'CORRUPT_EXPORT', 'An operation receipt is missing its request/intent or failed its checksum.');
-  for (const intent of payload.receipt_intents) if (requestMap.get(intent.request_id).status === 'committed') requireThat(payload.receipts.some(r => r.request_id === intent.request_id && r.operation_id === intent.operation_id), 'CORRUPT_EXPORT', 'A committed request has an unresolved operation.');
+  // An operation ID is unique only within a request. Index both columns
+  // independently and consume exactly one matching intent per receipt.
+  const outstanding=new Map();
+  for (const intent of payload.receipt_intents) {
+    requireThat(requestMap.has(intent.request_id) && validId(intent.operation_id), 'CORRUPT_EXPORT', 'An operation intent is missing its request.');
+    const byId=outstanding.get(intent.request_id) || new Map();
+    requireThat(!byId.has(intent.operation_id),'CORRUPT_EXPORT','Duplicate operation intent.');
+    byId.set(intent.operation_id,intent.spec_json);
+    outstanding.set(intent.request_id,byId);
+  }
+  for (const r of payload.receipts) {
+    const byId=outstanding.get(r.request_id);
+    requireThat(byId?.has(r.operation_id) && byId.get(r.operation_id)===r.spec_json && sha(r.result_json)===r.result_hash, 'CORRUPT_EXPORT', 'An operation receipt is missing its request/intent or failed its checksum.');
+    byId.delete(r.operation_id);
+  }
+  for(const [requestId,byId] of outstanding)if(committed.has(requestId))requireThat(byId.size===0,'CORRUPT_EXPORT','A committed request has an unresolved operation.');
   for (const event of payload.accepted_events) {
     requireThat(event.revision === revision + 1 && event.predecessor_hash === head && sha(event.state_json) === event.state_hash && eventHash(event) === event.event_hash, 'CORRUPT_EXPORT', 'The accepted evidence chain is incomplete or damaged.');
-    const request = requestMap.get(event.request_id);
-    requireThat(request?.status === 'committed' && parse(request.result_json).changed === true && json(parse(request.result_json).state) === event.state_json, 'CORRUPT_EXPORT', 'An accepted event does not match its committed request.');
-    latestState = parse(event.state_json); validateState(latestState);
-    checkReferences(latestState);
-    requireThat(latestState.revision === event.revision, 'CORRUPT_EXPORT', 'An accepted state has the wrong revision.');
+    requireThat(committed.has(event.request_id), 'CORRUPT_EXPORT', 'An accepted event does not match its committed request.');
     head = event.event_hash; revision = event.revision;
   }
+  if(revision)latestState=parse(payload.accepted_events.at(-1).state_json);
   const operationalLatest = { ...latestState, id: c.id };
   requireThat(revision === c.revision && head === c.head_hash && json(operationalLatest) === c.state_json, 'CORRUPT_EXPORT', 'The exported head does not match accepted evidence.');
   const transcriptKeys = new Set();
   for (const row of payload.transcript) {
     const request = requestMap.get(row.request_id), key = row.request_id + ':' + row.role;
     requireThat(request?.status === 'committed' && ['user','assistant'].includes(row.role) && !transcriptKeys.has(key), 'CORRUPT_EXPORT', 'Invalid or duplicate transcript row.');
-    const expected = row.role === 'user' ? request.input_json : json(parse(request.result_json).assistant);
-    requireThat(row.content_json === expected && row.revision === parse(request.result_json).revision, 'CORRUPT_EXPORT', 'Transcript content does not match its accepted request.');
+    const entry = committed.get(row.request_id);
+    const expected = row.role === 'user' ? request.input_json : entry.assistant;
+    requireThat(row.content_json === expected && row.revision === entry.revision, 'CORRUPT_EXPORT', 'Transcript content does not match its accepted request.');
     transcriptKeys.add(key);
   }
   for (const r of requestMap.values()) if (r.status === 'committed') requireThat(transcriptKeys.has(r.id + ':user') && transcriptKeys.has(r.id + ':assistant'), 'CORRUPT_EXPORT', 'An accepted conversation exchange is incomplete.');

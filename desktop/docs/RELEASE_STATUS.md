@@ -1,4 +1,48 @@
-# Desktop 0.7.0-alpha.35 · Local Windows candidate
+# Desktop 0.7.0-alpha.38 · Local Windows candidate
+
+## Combat and campaign opening
+
+On a verified turn, a precise command such as “I take Dodge and end my turn” can run through the local calculator before the first DM response. The app records each step and checks the current actor, action cost and prior result. An unsuccessful stand cannot trigger conditional Dodge. Unclear instructions, held decisions and unsupported combat situations stay with the DM. Imported campaigns keep their own rule checks. The early strike path is restricted to locally created characters.
+
+ChatGPT still chooses independent tactics and writes the reply. A Scout, Manticore, Bandit Captain, Unicorn, Dryad or Mage can use a checked close-range attack sequence when its sheet and circumstances match. The Shadow calculator requires an explicit lighting ruling. A target with Strength 4 or lower needs separate adjudication before rolling. A completed rest restores a locally tracked Strength reduction. Complex transformations and unresolved consequences still require review.
+
+For new local encounters, the DM can choose checked attacks for a Swarm of Rats, Imp, Wight, Mimic, Hell Hound, Ochre Jelly, Couatl, Giant Constrictor Snake, Green Dragon Wyrmling and Young White Dragon. These options cover individual moves. Other tactics, special abilities and disputed sources can still require DM review. A white dragon's cold cone uses one damage roll and a Constitution save for each target. Dodge affects eligible Dexterity saves. The green wyrmling's poison cone still needs review because the bundled save fields and description disagree.
+
+On an eligible unarmed hit against a creature with damaging contact, the attack is final. If Absorb Elements is available, the app holds the actual incoming damage until the player picks a slot or declines. Reopening that decision keeps the original roll. This covers the supported contact reactions in locally created campaigns. It does not enable every spell trigger.
+
+A truncated DM response can get one replacement within the same timeout for specific stream and server interruptions. Completed tools and existing dice keep their original request identity. Cancellation, refusal and account limits do not trigger a replacement. If a check lacks a recorded outcome, the app asks the DM to finish the check using its existing die. A failed recovery leaves the request pending.
+
+Opening a long save checks each committed state against the accepted event and reuses that encoding for the payload hash. The existing save schema, export size limit and content checks remain in effect. See the [Windows verification report](../release/Alpha.38/Verification.md) for measurements and outstanding limits.
+
+## Alpha.37
+
+## Level 1–8 testing and character fixes
+
+Druids can choose their starting focus again. A first level in Ranger or Paladin no longer reduces the spell slots of another class that already has Spellcasting. Spell Sniper only offers spell lists with eligible attack cantrips. Saved list IDs stay the same.
+
+Expanded spell lists from backgrounds and ancestry now apply to each eligible class at its own casting rank. The two Wizard schools with access to Dunamancy can choose their source spells. Players still need to learn or prepare the spells. A Lore Bard choosing Additional Magical Secrets sees eligible Strixhaven spells too.
+
+Named weapon proficiencies include the singular equipment names on new sheets. The DM can choose Sneak Attack for an eligible Rogue recruit. A verified ordinary melee weapon can now resolve the applicable physical resistance or immunity, including the combined weapon and Sneak Attack dice. Ordinary unarmed strikes use the same physical defenses. A Monk with Ki-Empowered Strikes bypasses nonmagical resistance and immunity starting at level 6. On a close melee hit, six verified creature profiles can inflict contact damage on the attacker. The engine checks the creature’s own dice separately from the attack. Unknown equipment, possible corrosion or an open Absorb Elements choice need separate adjudication.
+
+Dash and Disengage now have separate commands for the ordinary action, a Rogue’s Cunning Action and a Monk’s Step of the Wind. The Monk’s option spends one ki and records double jump distance for the turn. Walking out of a visible enemy’s reach pauses for a possible opportunity attack unless the enemy cannot react or Disengage applies.
+
+Characters can drop prone on verified level ground without spending movement. Standing from prone requires a positive speed. An explicit order to stand and then Dodge can use the completed stand in the same turn. Dismounting rounds half speed down for new actions.
+
+Local encounters now check a verified Gibbering Mouther’s start-of-turn saves before player and recruit actions. When Gibbering compels movement, the app records the direction and takes only verified steps, pausing before hazards and possible reactions. When a single verified mouther can bite during that movement, the DM chooses whether to react. The local engine handles the bite and any knockdown save, then checks the rest of the route. For a compelled melee attack on an ordinary five-foot grid, the app can select the target while leaving a weapon choice to the player. Complex reach and multiple threats need separate adjudication. The map charges for affected ground. The DM also gets a reminder to check Petrifying Gaze and leave the choice of looking away to the player. The basilisk can choose whether to use the gaze.
+
+On a locally built Paladin, Aura of Protection contributes to local combat saves from level 6 while conscious. The effect uses range to allies and the highest qualifying bonus. The base modifiers on the sheet stay unchanged. The original Beast Master companion selection now carries its own reference card beside the chosen beast.
+
+In a crowd the DM can look up people by ID when their sheets no longer fit in the conversation. Combatants and actors with conditions or active effects stay in the immediate context.
+
+Opening a long campaign now looks up each recorded roll or action by both request and operation ID. The app still checks the complete saved event chain and the match between the state, conversation, and accepted requests. The save format stays the same.
+
+The [isolated testing guide](action-coverage/Running.md) explains the coverage reports and remaining limits. Existing campaigns stay at their current decision when opened.
+
+## Dismount, Hide and attack
+
+Dismounting costs half the character's speed. A rogue can use Cunning Action to Hide from a specific observer behind verified concealment. The engine charges the bonus action even on a failed check. A successful Hide gives the first attack against that observer advantage, subject to normal disadvantage. The attack reveals the character on a hit or a miss.
+
+If the DM paused for confirmation after rolling Stealth, confirm the held Hide and name the intended attack. The app checks the original die, observer and positions before using the recorded result. Opening a save does not spend actions or advance combat.
 
 ## Conditional combat plans
 
@@ -257,7 +301,7 @@ The accompanying build-specific verification report records final automated coun
 
 ## External limits
 
-The new build’s signed-in ChatGPT exchange cannot be independently tested here without the owner’s authorized installed-app profile and protected OS credential store. The app does not borrow credentials from ChatGPT Work. The optional live-account diagnostic remains isolated from existing campaign saves.
+Signed-in regression tests use a dedicated QA profile and synthetic campaigns. The app does not borrow credentials from ChatGPT Work.
 
 Companion portraits and other approved private galleries still outside GitHub need their own authorized source; ChatGPT sign-in does not grant Drive access. A failed image lookup remains explicit and does not stop play or authorize invented links. Commons is a limited reference collection, not a guarantee of a suitable image for every fictional subject.
 

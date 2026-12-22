@@ -196,6 +196,10 @@ export function classChoiceRequirements({classes=[],choices={},catalog,spells={}
    const d={id:'subclass:ranger-beast-master-phb:companion-feature',label:'Beast Master: companion feature',count:1,classId,classLevel};
    const pool=[{id:'rangers-companion-phb',name:"Ranger's Companion",source:'PHB',page:93},{id:'primal-companion-tce',name:'Primal Companion',source:'TCE',page:61}];
    const chosen=choose(d,pool)[0];
+   // The PHB catalogue folds this grant into Beast Master. Keep an explicit
+   // source card for the chosen feature alongside the beast definition.
+   if(chosen?.id==='rangers-companion-phb'&&!classFeatures.some(f=>f.id===chosen.id))
+    selected.push({...chosen,level:3,classId,grantId:d.id,referenceOnly:true});
    for(const f of pool)if(f.id!==chosen?.id)exclude(classId,f.id);
    if(chosen){const rows=pick('companion-definition',chosen.id==='primal-companion-tce'?'Primal Companion: form':'Ranger’s Companion: beast definition',1,chosen.id==='primal-companion-tce'?'COMPANION:PRIMAL':'COMPANION:BEAST');for(const row of rows)companionDefinitions.push({id:row.id,name:row.name,source:row.source,page:row.page,...row.companionDefinition,status:'selected-definition',referenceOnly:true});}
   }

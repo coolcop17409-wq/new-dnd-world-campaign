@@ -1,4 +1,5 @@
 import {battlefield,aftermath} from './combat-brief.mjs';
+import {declaredCombatSteps,exactCombatConsent} from './dm-authority.mjs';
 import {selectOrder,planStopped,decodePlan} from './combat-plan.mjs';
 import {orderSteps,combatMenu} from './combat-orders.mjs';
 import {mechanismHazardDue} from './mechanism.mjs';
@@ -163,7 +164,7 @@ const combatProgress = combat => combat
 export async function runOpenDM({
   service, campaignId, request, onDelta = () => {}, tools,
   buildContext, restoreContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, afterReply, readOnlyTools = [], reviewLevel = null,
-  failureGuidance = () => '', situation, changedTopics, refreshScene, guardMutation = null, reviewResolution = null,
+  failureGuidance = () => '', situation, changedTopics, refreshScene, guardMutation = null, reviewResolution = null, pendingChoiceText = null,
   isRecoverableToolError = error => RECOVERABLE.has(error?.code),
   maxNewRounds, maxTotalRounds = 96, maxToolCalls = 512,
   signal = service?.abortSignal,
@@ -244,12 +245,23 @@ export async function runOpenDM({
     : 'I couldn’t verify that outcome. No change was made to your campaign.';
   const phase = name => stream('', {reset:true,phase:name});
   try {
-    for (let round = 0; round < maxTotalRounds; round++) {
+    // An optional local batch uses the same command validation, permission,
+    // rollback and durable receipts as a calculator call. It consumes no
+    // provider rounds and supplies facts, never synthetic assistant messages.
+    const opening=context.coverage?.declaredCombat===1&&!mechanismHazardDue(ctx.state)?declaredCombatSteps(ctx):[];
+    for (let round = opening.length?-1:0; round < maxTotalRounds; round++) {
       assertRunning();
+      const local=round===-1,localResults=[];
       const operationId = `provider:open-dm:round:${round}`;
       let response = receipts.get(operationId)?.result;
       stream('', { reset: true });
-      if (!response) {
+      if(local){
+        response={text:'',output:[],toolCalls:opening.map((command,i)=>({
+          id:'declared-'+i,name:'resolve_action',namespace:'game',
+          arguments:{operationId:'declared-'+i,commandJson:JSON.stringify(command),dc:null,
+            basis:'Explicit player instruction checked against the current turn and preceding results.'}
+        }))};
+      }else if (!response) {
         // A single request may resolve many participants before control returns
         // to the player. Count fresh responses between advances. Replaying saved
         // rounds costs nothing and never raises the total round or tool limits.
@@ -275,7 +287,7 @@ export async function runOpenDM({
         const started=performance.now();
         need(size.bytes<=720000,'CONTEXT_TOOL_LIMIT','This request reached the local context limit. The original pending request and dice are preserved.');
         const received = await service.provider.respond({ model: configuration.model, reasoningEffort: configuration.reasoningEffort,
-          input, instructions: context.instructions, tools:available, signal,
+          input, instructions: context.instructions, tools:available, signal, recoverIncomplete:true,
           onDelta:chunk=>{if(!composing&&typeof chunk==='string'&&chunk.trim()){composing=true; phase('composing');}} });
         need(received && typeof received.text === 'string' && Array.isArray(received.output) && Array.isArray(received.toolCalls), 'INCOMPLETE_RESPONSE', 'The DM response did not complete. Your accepted save is unchanged.');
         response = receipt(operationId, { kind: 'open-dm-provider-round', round, ...configuration }, () => ({ id: received.id ?? null, metrics:roundMetrics(size,started,received), text: received.text, ...(received.refusal?{refusal:true}:{}), output: clone(received.output), toolCalls: clone(received.toolCalls) }));
@@ -338,6 +350,8 @@ export async function runOpenDM({
         input = [...input, ...response.output];
         let interrupted=false;
         for (const parent of response.toolCalls) {
+          if(local&&(localResults.at(-1)?.result?.ok===false||mechanismHazardDue(ctx.state)||
+            !exactCombatConsent(ctx,{kind:'mechanical-action',actorId:ctx.state.character.id,changes:opening[localResults.length]})))break;
           if(interrupted&&!readNames.has(parent.name)&&parent.name!=='finish_turn'){
             callIds.add(parent.id);
             input.push({type:'function_call_output',call_id:parent.id,output:JSON.stringify({
@@ -434,6 +448,8 @@ export async function runOpenDM({
                   'This step has fixed dice. Keep its exact original choices and result. Do not change or repeat the roll.');
               }
               const prior = semanticId && semanticOperations.get(semanticId);
+              if(!prior&&!ctx.changed&&call.name==='roll_dice'&&recoverableFinalFeedback.some(f=>f.reason==='roll_outcome_required'))
+                fail('INVALID_ACTION','First record the attempted action and its existing roll. No fresh die is authorized to replace it.');
               if (prior) {
                 need(prior.key === semanticKey, 'OPERATION_COLLISION', 'An already completed operation cannot be changed or repeated under the same identity.');
                 result = clone(prior.result);
@@ -521,7 +537,8 @@ export async function runOpenDM({
               const needsFinish=context.coverage?.resumeNarration>=2&&call.name==='record_fiction'&&
                 delivered?.ok!==false&&ctx.changed&&!ctx.finished;
               const message=needsFinish?{...delivered,completion:'This new change requires finish_turn with the actual next choice before you narrate. If another grounded observation is needed, record_scene includes completion.'}:delivered;
-              input.push({type:'function_call_output',call_id:call.id,output:JSON.stringify(message)});
+              if(local)localResults.push({command:opening[localResults.length],result:message});
+              else input.push({type:'function_call_output',call_id:call.id,output:JSON.stringify(message)});
               if(awaitingFinish&&delivered?.ok&&ctx.finished&&!ctx.actionErrors.length)draft=awaitingFinish;
               if(context.coverage?.orders&&response.toolCalls.length===1&&call.name==='finish_turn'&&ctx.finished&&delivered?.ok&&
                 !ctx.actionErrors.length&&text(args.narration,16000))draft=args.narration;
@@ -537,6 +554,14 @@ export async function runOpenDM({
               instruction:ctx.finished?'If no further action is needed, narrate now. For an additional grounded discovery after a journey, use record_scene with the observation and full narration. Any new change reopens completion. Never repeat completed operations.':
               'Stopped here. Preserve earlier successes. Resolve the actual issue or leave it open before finish_turn.'
           })});
+        }
+        if(local){
+          const c=ctx.state.combat,current=c?.order[c.index]?.id;
+          const handoff=current&&current!==ctx.state.character.id&&!c.pendingReaction;
+          input.push({role:'developer',content:'Local calculator results after the player message supersede the starting snapshot. Never repeat any successful action or roll. Stop before any optional player choice or reaction. '+
+            (handoff?'The player already ended their turn. Choose tactics independently. Batch eligible actors with combat_orders, endTurn false. Reassess actual results before finish_turn.':
+            'If complete, call finish_turn now with changed matching the results, the actual pending decision and vivid, concise narration. Do not add an extra action.')+
+            '\n'+JSON.stringify({localResults,unapplied:opening.length-localResults.length,changed:ctx.changed,current,field:battlefield(ctx.state),aftermath:aftermath(ctx),budget:c?.budgets[current]})});
         }
         // A single reply can move to a new city, end a quest or introduce a
         // speaker. Refresh only after the whole causal batch. Reuse the exact
@@ -602,7 +627,8 @@ export async function runOpenDM({
           recoverableFinalFeedback.push({round,reason:'turn_evidence'});
           continue;
         }
-        draftText=hasGain?withSheetConfirmation(ctx,fallback(),sheetOnly()):fallback();
+        const prompt=!ctx.changed&&pendingChoiceText?.(ctx);
+        draftText=prompt&&!checkTurnFacts(ctx,prompt)?prompt:hasGain?withSheetConfirmation(ctx,fallback(),sheetOnly()):fallback();
       }
       // Drafts already followed by another round must replay the historical
       // coverage gate. Only a new final draft may request narrative review.
@@ -617,6 +643,15 @@ export async function runOpenDM({
         const next=awaitingArt?'Complete the missing illustrations with the visual tools. The game will recheck your existing narration automatically.':'Use the available visual tools, then return the final narration.';
         input = [...input, ...response.output, { role: 'developer', content: `The reply needs a presentation correction before saving: ${JSON.stringify(feedback)}. ${next} Do not repeat played operations, choose player actions or reroll dice.` }];
         recoverableFinalFeedback.push({ round, reason: feedback.code });
+        continue;
+      }
+      // A rejected time or movement proposal may leave a valid, completed
+      // check without a recorded consequence. Ask for that outcome on the
+      // original request before accepting a question or returning a draft.
+      if(!ctx.ooc&&!ctx.changed&&!ctx.performed&&!isDeepStrictEqual(ctx.evidence.rolls,initialEvidence.rolls)&&
+          recoverableFinalFeedback.filter(f=>f.reason==='roll_outcome_required').length<2){
+        input=[...input,...response.output,{role:'developer',content:'A completed check still needs its outcome. Keep the existing die, DC, target and stakes. Use record_fiction to record the attempt and only what the already authorized action establishes from the current position. A denied movement or time proposal did not happen. Do not move, spend, reroll or invent success. Leave any further choices open. Then finish_turn with the actual result, changed flag and next decision.'}];
+        recoverableFinalFeedback.push({round,reason:'roll_outcome_required'});
         continue;
       }
       finalText = draftText+(ctx.levelTraining&&ctx.state.character.level===base.character.level?ctx.levelTraining:'');

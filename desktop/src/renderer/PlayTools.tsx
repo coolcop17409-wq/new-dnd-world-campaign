@@ -18,7 +18,9 @@ function Combat({view,blocked,write}:Props){
       <b>Round {c.round}</b>
       {order.map(a=><span key={a.id} aria-current={a===current?"step":undefined}>{a.name} {a.initiative}</span>)}
     </div>
-    {c.pendingReaction?<strong className="reaction-now">Reaction · {c.pendingReaction.attacker||"Incoming attack"} {c.pendingReaction.attackTotal} · Cast Shield or decline?</strong>:
+    {c.pendingReaction?<strong className="reaction-now">Reaction · {c.pendingReaction.kind==="absorb-elements"?
+      <>{c.pendingReaction.incomingDamage} {c.pendingReaction.type} damage · Cast Absorb Elements or decline?</>:
+      <>{c.pendingReaction.attacker||"Incoming attack"} {c.pendingReaction.attackTotal} · Cast Shield or decline?</>}</strong>:
       turn?<div className="budget-line">Your turn · {b.action??"?"} action · {b.bonus??"?"} bonus · {b.movement??"?"} ft · {b.reaction??"?"} reaction{b.attacksRemaining>0?" · "+b.attacksRemaining+" attacks left":""}</div>:
         <div className="budget-line">{current?.name||"Another combatant"} acts next</div>}
     {actions.length>0&&<div className="draft-controls">

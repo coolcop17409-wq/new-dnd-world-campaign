@@ -14,7 +14,7 @@ export function drawOpenDice(service,ctx,operationId,purpose,{actorId,sides,coun
   need(['normal','advantage','disadvantage'].includes(mode)&&['public','dm'].includes(visibility),'Invalid dice mode or visibility.');
   const armorDisadvantage=sides===20&&(tiredRoll(actor,purpose,ability)||(actor.castingBlockedByArmor===true&&['str','dex'].includes(ability))||(purpose==='check-stealth'&&actor.inventory?.some(item=>item.equipped&&item.stealthDisadvantage)));
   const conditions=(actor.conditions||[]).map(condition=>typeof condition==='string'?condition:condition.kind||condition.id||condition.name);
-  const dodgeSave=sides===20&&ability==='dex'&&/save/i.test(purpose)&&actor.effects?.some(effect=>effect.id==='dodge')&&actor.hp?.current>0&&actor.speed>0&&!conditions.some(condition=>['grappled','restrained','incapacitated','paralyzed','petrified','stunned','unconscious'].includes(condition));
+  const dodgeSave=sides===20&&ability==='dex'&&/save/i.test(purpose)&&actor.effects?.some(effect=>effect.id==='dodge')&&!ctx.state.combat?.budgets?.[actor.id]?.aberrantGround&&actor.hp?.current>0&&actor.speed>0&&!conditions.some(condition=>['grappled','restrained','incapacitated','paralyzed','petrified','stunned','unconscious'].includes(condition));
   const strong=ctx.fastCombat&&sides===20&&ability==='str'&&!!rage(actor)&&/check|save|saving throw/i.test(purpose);
   if(armorDisadvantage||dodgeSave||strong){const advantage=mode==='advantage'||dodgeSave||strong,disadvantage=mode==='disadvantage'||armorDisadvantage;mode=advantage===disadvantage?'normal':advantage?'advantage':'disadvantage';count=mode==='normal'?1:2;}
   need(integer(sides,2,1000)&&integer(count,1,20)&&integer(modifier,-50,100)&&(dc===null||integer(dc,0,100)),'Invalid dice specification.');
