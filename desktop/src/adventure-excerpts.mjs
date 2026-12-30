@@ -2,7 +2,7 @@
 // UTF-16 ranges separate. No synthetic text may be cited as source evidence.
 import {readCityPlan} from './city-adventures.mjs';
 import {localSceneNote} from './adventure-local-scenes.mjs';
-import {chapterGuide,operationGuide,FIELD_GUIDE_RULE} from './adventure-fieldbook.mjs';
+import {adventureGuide,chapterGuide,operationGuide,FIELD_GUIDE_RULE} from './adventure-fieldbook.mjs';
 import {patternFor} from './adventure-pacing.mjs';
 
 const cityRoot='content/adventure-templates/city-v1/';
@@ -51,6 +51,9 @@ export function selectPreview(t,lines){
   const anchor=clean(t.source.anchor||t.title);
   const first=lines.findIndex(l=>atHead.test(l)&&anchor&&clean(l).includes(anchor));
   if(first<0)return;
+  // For a rebuilt premise keep only the exact owner heading as a locator.
+  // The retired hook cannot appear beside the new opening in fresh prep.
+  if(adventureGuide(t)?.replacement)return {start:first,excerpt:lines[first].trimEnd()};
   const start=startOf(t,lines,first);
   if(start<0)return;
   let end=start;
@@ -128,7 +131,7 @@ export async function withDecisionNotes(snapshot,result){
   const city=result.privateToDM===true&&line===1&&(result.source.startChar??0)===0&&readCityPlan(path,entry.gitBlob);
   const guide=city||(cue?{cue}:chapterGuide(path,entry.gitBlob,lines[i]));
   if(guide)result={...result,privateDraft:guide,draftRule:FIELD_GUIDE_RULE};
-  if(!sections.length)return result;
+  if(!sections.length||guide?.replacement||cue?.startsWith('New premise for an unplayed visit.'))return result;
   // A sibling can finish before the end of the containing book. Never
   // fall back to the principal's ending after entering a sibling.
   const nearest=sections.findLast(s=>s.heading<=line);

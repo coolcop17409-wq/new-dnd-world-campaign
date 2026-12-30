@@ -1,5 +1,5 @@
 import {cityPlan} from './city-adventures.mjs';
-import {adventureGuide,FIELD_GUIDE_RULE} from './adventure-fieldbook.mjs';
+import {adventureGuide,adventureNames,recentActivities,FIELD_GUIDE_RULE} from './adventure-fieldbook.mjs';
 import {cityLife,patternFor,questDirection,decisionGuidance} from './adventure-pacing.mjs';
 import {selectPreview,decisionSections,readDecision} from './adventure-excerpts.mjs';
 // DM-only, read-only context. Never create a campaign event while evaluating a lead.
@@ -53,7 +53,7 @@ export async function checkTemplate(snapshot,id,path,scope,need){
   need(t&&(scope===expected||scope==='multi-state'&&expected==='continental'),'The template ID, owner, scope and pinned shared source must match.');
   const pkg=await registry.packageFor(t);
   need(pkg?.verified&&pkg.source?.gitBlob,'The pinned root and its referenced shared dependencies must pass review before local adaptation.');
-  return {id,title:t.title,review:t.review||t.status,packagePath:pkg.packagePath,packageBlob:pkg.source.gitBlob,
+  return {id,title:adventureNames(t)[0],review:t.review||t.status,packagePath:pkg.packagePath,packageBlob:pkg.source.gitBlob,
     rootBlob:t.source.blob,...(t.level_range?{levelRange:t.level_range}:{})};
 }
 
@@ -134,7 +134,7 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
   const plans=owners.filter(o=>o.status==='waiting'&&o.plan).sort((a,b)=>a.nextDue-b.nextDue).slice(0,3)
     .map(o=>({id:o.id,lead:o.actorId,goal:clip(o.goal,120),constraint:clip(o.constraint,120),nextDue:o.nextDue,wakeOn:o.plan.wakeOn}));
   const result={privateToDM:true,...stories,local,plans,newsChannels:hearable.slice(-3),sourceReferences:[],
-    instruction:'DM only. Prioritize a missed opening at the next compatible trigger. Check current access and knowledge again. Earn closure and quiet moments. Unintroduced leads and untransmitted reports stay private.'};
+    instruction:'DM only. Prioritize a missed opening at the next compatible trigger. Check current access and knowledge again. Prefer a different leading action and stakes from recent quests. Keep requests and established events first. Unintroduced leads and untransmitted reports stay private.'};
   if(closureNews)result.closureNews=closureNews;
   const closures=[...quests.values()].filter(q=>['completed','failed'].includes(q.status)&&
     !owners.some(o=>o.questId===q.id&&o.opening?.consequence));
@@ -195,12 +195,16 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
     const challenge=Array.isArray(range)&&range.length===2&&Number.isInteger(level)?
       'within authored levels':'verify against this party';
     const linked=t.track_id&&rows(links?.track_ids).includes(t.track_id);
-    const direct=norm(t.title).length>5&&norm(input).includes(norm(t.title));
+    const direct=adventureNames(t).some(name=>norm(name).length>5&&norm(input).includes(norm(name)));
     const score=(direct?20:0)+(c.scope==='city'?8:c.scope==='regional'?6:linked?3:0);
     candidates.push({t,c,challenge,linked,score});
   }
-  const selected=candidates.sort((a,b)=>b.score-a.score).slice(0,3);
-  const excerpts=await Promise.all(selected.slice(0,2).map(({t})=>preview(snapshot,registry,t).catch(error=>{
+  const recent=recentActivities([...quests.values()],registry.templates);
+  const repeat=c=>Number(recent.has(adventureGuide(c.t)?.activity));
+  const selected=candidates.sort((a,b)=>b.score-a.score||repeat(a)-repeat(b)).slice(0,3);
+  // The third slot normally has just the index summary. A replacement needs
+  // its own verified heading even there, since the summary is the retired plot.
+  const excerpts=await Promise.all(selected.map(({t},i)=>i>1&&!adventureGuide(t)?.replacement?null:preview(snapshot,registry,t).catch(error=>{
     if(['WORLD_OFFLINE','WORLD_NETWORK','WORLD_SOURCE_UNAVAILABLE','WORLD_NOT_FOUND','WORLD_SOURCE_MISSING'].includes(error.code))return null;
     throw error;
   })));
@@ -209,16 +213,17 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
     if(p)result.sourceReferences.push(p.source);
     if(p?.decision)result.sourceReferences.push(p.decision.source);
     const pattern=patternFor(t.id);
-    const guide=p && adventureGuide(t);
+    const draft=adventureGuide(t);
+    const guide=p && draft;
     const plan=guide&&verified&&t.id===here.id&&cityPlan(t);
-    return {id:t.id,scope:c.scope,...(guide?{privateDraft:guide}:{}),owner:c.owner,status:'candidate only',challenge,
+    return {id:t.id,scope:c.scope,...(guide?{privateDraft:guide}:{}),...(guide?.replacement?{headingOnly:true}:{}),owner:c.owner,status:'candidate only',challenge,
       ...(plan?{optionalVisit:plan.welcome}:{}),
       readiness:c.rootAndDirectBlobsVerified?t.review||t.status:'verify dependencies before use',
       ...(p?.decision?{decisionNotes:{title:p.decision.title,startLine:p.decision.startLine,excerpt:p.decision.excerpt}}:
         i===0&&!pattern?{designOnly:decisionGuidance(t)}:{}),
       ...(pattern?{purpose:pattern[1]}:{}),
       ...(t.track_id?{localResult:'Preserve local gains through the wider conflict. Escalate only from independent, resourced action.'}:{}),
-      ...(linked?{conditionalTrack:t.track_id}:{}),...(p?{startLine:p.source.startLine,excerpt:p.excerpt}:{entry:clip(t.entry,170)})};
+      ...(linked?{conditionalTrack:t.track_id}:{}),...(p?{startLine:p.source.startLine,excerpt:p.excerpt}:draft?.replacement?{entry:'Verify the revised chapter before offering this story.'}:{entry:clip(t.entry,170)})};
   });
   if(result.currentDecision?.privateDraft||result.preparation.some(p=>p.privateDraft))
     result.draftRule=FIELD_GUIDE_RULE;

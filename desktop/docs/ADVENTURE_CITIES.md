@@ -2,6 +2,8 @@
 
 **DM edition • contains hidden information**
 
+[Collection review](ADVENTURE_PORTFOLIO.md) · A new premise replaces the old situation only for an unplayed story. Links identify the original owners and locations. Use the new premise for its plot and its own terms. If play has already established a different version, keep it. Never deliver both. Short scenes with new premises are marked in their tables.
+
 [Review and scores](ADVENTURE_REVIEW.md) · [Regional adventures and longer stories](ADVENTURE_ROUTES.md)
 
 Start with the city the party actually reached. For a player looking for something to do, try the visit or the walk first. Go to the opening only when the people and danger belong here. A quotation belongs to a possible speaker. Check who is present and what they know before using it. Keep the rest behind the screen. For a story already underway, skip the opening and keep every fact the party has established.
@@ -36,11 +38,11 @@ A porter at Drovers’ Corner has cut one pack strap short to spare a sore shoul
 
 Magda turns a broken stone hand over in her palm. “I taught my apprentice to hold a chisel like that. Where did you find this?”
 
-Let the carter trace the crate while someone warns the slip. Stopping a sale buys time to find the oil. Match each person to a name before deciding who is still missing.
+Take Magda to a collector’s supper and offer to identify each sculpture by its maker’s scars. A guest who realizes whose hand he bought could open his collection. Or board the barge to take the oil before the buyers learn it exists. Ask who gets the first dose.
 
 *What can change*
 
-Give a restored craftsperson a say in the next rescue. Protecting the cargo and restoring a body are different victories.
+An apprentice who comes back can recognize another victim from a tool grip. If the hall opens again, let a maker demand the nameplates back.
 
 #### One name at a time
 
@@ -88,7 +90,7 @@ A baker has flour on one bank and hot ovens on the other. A boat crew might run 
 
 Bread still has to cross the river while the bridge is under repair. One group wants to decide who gets fed.
 
-Protect the repair crews, break the blockade or enlist boat crews to carry flour around it.
+Invite the bakers aboard with their ovens cold. Split flour between willing crews, defend the bridge workers or take the barges to ovens on the far side. A monopolist can block the landing or buy the mill’s output with the coin he has.
 
 *What can change*
 
@@ -98,7 +100,7 @@ Show a baker opening up on the far bank. A working alternative can break a monop
 
 A stair has appeared below the painted pier. The next rise of the river will hide it again.
 
-Read the marks from the steps or race the water for the family token. Mark a safe retreat before descending.
+Take the painted pier as a map. View it from a skiff, try a rubbing where the colors stop or race the river for the family token. Mark the last stair that stays dry before anyone goes below it.
 
 *What can change*
 
@@ -108,17 +110,17 @@ A rubbing can identify the site without taking it apart.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Crocodile on the Ceiling](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L68) | Viola has tooth marks in her broom. Get people out from under the beam or draw the stone hunter down where they can fight it. |
-| [The Grey Steps Cage](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L74) | Free the driver first if possible. Let the driver warn the next wagon about the cage. |
-| [Six Flights Down](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L78) | Let a rival set a mark worth beating. A contestant who stops to help another deserves a witness. |
-| [The Inn at the End of the Rope](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L82) | Show where the rope ends and where the flood is rising. Reach the frightened guest or secure a way down. |
-| [Masks at the Road Fair](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L88) | Give the band a chance to keep the fair going while someone watches what passes between the masks. |
-| [The Span of Many Measures](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L92) | The workshops need measurements they can trust. Opening the sealed room can remain a separate choice. |
-| [The Witness Stone](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L96) | Ask Isabeau what a token meant to its bearer before deciding what the crowd should hear. |
-| [Iron-Eaters of Crossbow Lane](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L102) | Let a repairer pull apart a failing buckle before anyone trusts it with a loaded pack. |
-| [The Bell on the Wrong Bank](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L106) | Pietro knows the sound of his own bell. Give him a chance to prove it before anyone calls him a thief. |
-| [The Orchard of Two Seasons](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L110) | Try a single graft in safer soil. Let the gardeners decide what they dare move next. |
-| [The Table of Many Measures](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L130) | Let the carriers demonstrate a fair measure in front of people who will have to lift it. |
+| [The Crocodile on the Ceiling](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L68) | Viola’s broom has tooth marks at the top. Tip a heavy table on its side for cover, bait the ceiling hunter down with the broom or take the fight into the rafters. |
+| [The Grey Steps Cage](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L74) | A trapped driver knows which wagon follows. Spring the cage from the far side or send a rider back to turn that wagon into a roadblock for the hunters. |
+| [Six Flights Down](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L78) | A rival wants a head start down six flights. Challenge them to climb up instead, take the tight corners two at a time or slow to match a newcomer’s pace. See who waits at the foot. |
+| [The Inn at the End of the Rope](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L82) | One end of the inn’s rope hangs over rising water. Climb into the impossible room for the guest or swing the rope to a higher window and talk them down. |
+| [Masks at the Road Fair](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L88) | A mask changes hands every time the band turns. Swap a mask, shadow a partner or call the next turn early. A stolen purse can come back without unmasking the fair. |
+| [The Span of Many Measures](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L92) | The workshops disagree by a thumb. Stretch both measures over the old span. Seat them against the wear marks or open the sealed room to see which standard survived. |
+| [The Witness Stone](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L96) | Isabeau recognizes a token in the stone. Show it to her in private or let its bearer claim it before the crowd. She can tell the story without naming a child. |
+| [Iron-Eaters of Crossbow Lane](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L102) | A bowyer’s bolts keep coming back with the tips chewed flat. Draw the creature onto a field of blunted bolts, find its burrow by the trail of wooden shafts or offer the bowyer a living alternative to target practice. |
+| [The Bell on the Wrong Bank](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L106) | Pietro recognizes his bell across the river. Blindfold him for a listening test or trace the clapper’s repair. A clear match can vindicate him without taking the bell away. |
+| [The Orchard of Two Seasons](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L110) | One bough bears frost and blossom together. Take cuttings across the season line or let the gardeners trade sides for a morning. A graft that lives could feed both. |
+| [The Table of Many Measures](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L130) | Swap loads with a carter for one circuit of the table. Balance by weight or by the distance each person has to carry it. Let the carriers judge. |
 
 [Back to cities](#city-adventures)
 
@@ -138,11 +140,11 @@ In the kiln courtyard a child presses a thumbprint into wet clay. A worker offer
 
 The bronze beats like a heart. Stone wings open above the stair. “My strap!” the caster cries. “Cut me loose!”
 
-Catching the thief on the stairs risks losing sight of the caster. Securing the mold at the hall instead can spoil the sale even if the thief escapes.
+Put a fresh casting where the guardian can see it. Draw its wings across the thief’s way out, or lure it clear while the caster crawls free. At the hall, switching the genuine mold for the demonstration piece can ruin the sale. Only the real mold can make another lure.
 
 *What can change*
 
-Let the valley casters show a buyer what the stolen piece cannot do alone. Who gets credit for the work matters to them.
+If both makers get credit, let the apprentice point out the join that gave the trick away. The thief can lose the commission and keep the stolen heart.
 
 #### The shadow of a wing
 
@@ -190,7 +192,7 @@ Set two samples on identical supports and invite workers to choose the load. The
 
 Two hands are carved into a monument. One hauls on a rope. One reaches down to save a life. The sculptor won’t cut the names.
 
-Ask the families to tell the story beside the unfinished stone or let the sculptor challenge the patron in public.
+Have both families take the same rope and reenact the rescue at the unfinished stone. The hands may belong to people on opposite sides. Let the artist offer to carve the act first, or challenge the patron to take the lower end.
 
 *What can change*
 
@@ -200,7 +202,7 @@ An accurate dedication can stand long after the argument. The artist chooses whe
 
 A wall needs replacing. Before anyone builds with this batch, the workers want to know what it can hold.
 
-Put a sample under a visible load or protect the foreman’s crew while they compare suppliers.
+Test the replacement stone under a visible load. Give the defenders a choice of where to open the old wall first. Put watchmen on the exposed side, disguise the gap with the scaffold or show the suppliers what their bad stone would cost.
 
 *What can change*
 
@@ -210,14 +212,14 @@ If the sample fails, let the failure save lives on the wall.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [Roots in the Ash](../../content/adventure-templates/city-v1/ashcrown.md#L151) | Draw the mephits away or defend the root. Give Tazak a chance to save living wood. |
-| [The Fig Thief](../../content/adventure-templates/city-v1/ashcrown.md#L155) | Move the lamp. Believing a child’s description of the shadow can crack the trick. |
-| [The Stone Runner](../../content/adventure-templates/city-v1/ashcrown.md#L159) | The baton grows heavier at every handoff. Get the runner free of the copper band or support the weight before trying another pass. |
-| [The Unfinished Face](../../content/adventure-templates/city-v1/ashcrown.md#L163) | A face carved in stone asks to see sunrise. Recover the eyes or find out who can return them willingly. |
-| [The weight of a promise](../../content/adventure-templates/city-v1/ashcrown.md#L167) | Protect the crew from the failing clamps. Tools spared today let the quarry open tomorrow. |
-| [The hollow harvest](../../content/adventure-templates/city-v1/ashcrown.md#L171) | Follow the torn soil past the fields or stand guard while the pickers get clear. |
-| [The Copper Company](../../content/adventure-templates/city-v1/ashcrown.md#L175) | Get word to the next caravan or break the extortion crew’s hold on this one. |
-| [The kiln of returning hands](../../content/adventure-templates/city-v1/ashcrown.md#L179) | Let the kiln workers recognize the hands behind an old piece before anyone carries it away. |
+| [Roots in the Ash](../../content/adventure-templates/city-v1/ashcrown.md#L151) | Tazak finds green wood under hot ash. Give the mephits something brighter to chase or take a shield over the root while he cuts a living slip. |
+| [The Fig Thief](../../content/adventure-templates/city-v1/ashcrown.md#L155) | A child swears the thief has no feet. Move the lamp or dust the sill with flour. Ask the child to spring the trick on the adults who laughed. |
+| [The Stone Runner](../../content/adventure-templates/city-v1/ashcrown.md#L159) | The baton gets heavier at each handoff. Support the copper band while the runner slips out or build a rolling cradle. The next team can finish without another handoff. |
+| [The Unfinished Face](../../content/adventure-templates/city-v1/ashcrown.md#L163) | A half-carved face asks for sunrise. Recover the missing eyes or borrow them for one morning from their owner. Let the face describe what the sculptor never saw. |
+| [The weight of a promise](../../content/adventure-templates/city-v1/ashcrown.md#L167) | The quarry clamps are slipping. Sacrifice the block or have the crew wedge it in place with spare tools. Keep the people below in view before choosing where it falls. |
+| [The hollow harvest](../../content/adventure-templates/city-v1/ashcrown.md#L171) | A row of stalks collapses in sequence. Race the burrower to the headland or have the pickers beat the empty rows while someone tracks the torn soil from the ridge. |
+| [The Copper Company](../../content/adventure-templates/city-v1/ashcrown.md#L175) | The copper collectors always ride ahead of the slowest cart. Reverse the caravan, close on them from both ends or send a warning to make the next caravan too expensive to rob. |
+| [The kiln of returning hands](../../content/adventure-templates/city-v1/ashcrown.md#L179) | An old jar bears five sets of thumbprints. Ask the kiln hands to fit their thumbs to the wet clay of a copy. Who should own a piece they all made? |
 
 [Back to cities](#city-adventures)
 
@@ -237,11 +239,11 @@ At Fountain Terraces two investors disagree about the name painted on a passing 
 
 The headland bell rings. Before the sound dies, a second bell answers. Out on the water a ship begins to turn.
 
-Ask a pilot which course would wreck her. A shore signal can save this crew. Muffle either bell or take the fight to the wreckers to protect the next one.
+Have a pilot show the shoal on the back of a plate. Can a shallow boat take the false course safely? Send willing oarsmen to draw the wreckers out and turn the ambush on them, or silence one bell and guide the deep ship past by sight.
 
 *What can change*
 
-A ship brought safely in means her crew can speak about what they heard at sea. Let the pilots change their signals if convinced.
+A wrecking boat caught on the wrong side of the reef may surrender. If it slips away, let a pilot who learned the difference teach the next watch how to bring a ship in.
 
 #### An answer from the reef
 
@@ -289,15 +291,15 @@ After a storm a fisher shows how a loaded boat clears the footing at East Mole. 
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Hull That Breathed](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L147) | Someone is sobbing inside a beached hull. Give the searchers room to retreat from the crevice. |
-| [Basket Fleet](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L151) | Put the little boat on level ground and let a child show what makes the fleet extraordinary. |
-| [A Bell for Juniper](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L155) | Let the dancers feel the paving shift. Stopping the music can buy time to get everyone off the steps. |
-| [The Salt Bride](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L159) | Ask the woman in the foam what was taken. Give her a chance to recognize her own likeness. |
-| [The Last Rescue Boat](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L165) | Reach for the hands under the launch or bring it to shore. Learn whom the dead are trying to help. |
-| [The Pilot's Cup](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L171) | Give a pilot who turns back for safety a fair hearing when the judges choose a captain. |
-| [Shares in a Safe Passage](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L175) | Let both crews show how they would bring a shared boat home. Leave the decision with its owners. |
-| [Under the Breakwater](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L179) | Protect the fish boats or hold the gap at East Mole. Saving the catch matters to the crews ashore. |
-| [The Gauge of the Avel](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L185) | Ask August to compare the old depth plate to the water today. A warning can spare a keel. |
+| [The Hull That Breathed](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L147) | Sobs inside a beached hull stop when the ribs move. Wedge the keel, speak through the boards or approach the crevice from the sand side. Keep an exit out of the pinch. |
+| [Basket Fleet](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L151) | A child sets a basket boat on dry ground. Challenge the little fleet to carry a pebble across a table or lend it a sail made of a handkerchief. |
+| [Juniper’s Tooth](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L155) | *New premise.* Juniper’s lost bell turns up inside a whale’s tooth. The finder wants a charm. Her grandson wants the tooth left whole. Ring it through the hollow root or trade the finder a copy. |
+| [The Salt Bride](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L159) | A bride in the foam asks why someone else wears her face. Offer a mirror, bring the likeness to shore or ask its owner to stand beside her. Each can refuse an exchange. |
+| [The Last Rescue Boat](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L165) | Dead hands hold a launch off the beach. Reach under its bow before cutting them loose. The dead may be keeping the keel off someone still breathing. |
+| [The Pilot's Cup](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L171) | A pilot turns back before the last buoy. Race for the cup or take the judges out to see what the pilot saw. Let the crews elect their captain afterward. |
+| [Shares in a Safe Passage](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L175) | Two crews own half a boat each. Trade helms on the way home or sail one leg under each captain. Ask the owners who gets the next voyage in bad weather. |
+| [Under the Breakwater](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L179) | The gap at East Mole is wide enough for one fishing boat. Hold the gap, run empty boats as a screen or tow the nets ashore while the crews fend off the attack. |
+| [The Gauge of the Avel](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L185) | August scrapes a stripe of red paint off the harbor’s depth gauge. His own keel left it. Sound the shoal between two boats, wave the next ship off or ask her captain to follow a shallow pilot boat round the point. The scrape can mark the new limit. |
 
 [Back to cities](#city-adventures)
 
@@ -317,11 +319,11 @@ At Stone Road Head a driver watches one wheel sink deeper than the other. She wi
 
 Three knocks come from inside the keel. Satara puts an ear to the timber. “We sealed that yesterday.”
 
-Give the builders time to open a seam or let divers examine the hull from below. Once the eggs are found, the crew can help move them while someone deals with the danger outside.
+Mark which chocks carry the weight before opening the hull. Move the clutch under cover or follow the wet trail to the quarry and get between the adult and the workers. Taking the nest to the parent risks bringing it across the dressing floor.
 
 *What can change*
 
-If the eggs reach the cove safely, show the crew listening to the hull again before they risk a launch. The theft can remain unsolved.
+If the parent takes the eggs, have Satara mark the nesting water for the next builders. Freeing the quarry captive matters even if the ship has to come apart.
 
 #### Hands off the chock
 
@@ -367,19 +369,19 @@ A mason offers a small piece of the very load the builders will stand on. Test i
 
 ### [The Weight of the Island](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L75)
 
-The builders are being asked to stake their lives on a shipment they no longer trust.
+Two builders lay a pitted block beside a smooth one. Both came off the same boat. “The quarry’s sound. Look at the side that faced the spray.”
 
-Take a sample outside the supplier’s yard or stop the crew using suspect material until a fresh test is witnessed.
+Trace acid scars back along the cargo route or let both shores test a fresh block. One crew wants the hazard moved to the poorer shore. Give its neighbors a chance to stop the transfer, save stone at the quarry or negotiate a shared loss.
 
 *What can change*
 
-Let the builders reject a bad load. The island’s dispute over where to divert acid can wait.
+A stopped shipment leaves a real gap in the works. Mark who can keep building and who still has to live beside the hazard.
 
 ### [The Coast That Cannot Be Bought](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L107)
 
 A damaged boat could reach the quay in time to warn the fleet. The raiders know the usual way home.
 
-Take a sound boat to meet the danger or get a warning to crews along the coast.
+Make the raiders chase the damaged boat while lookouts relay its news headland to headland. Or put a pilot aboard, run the channel the raiders fear and get ahead of their scouts. A captured lookout knows only the next headland.
 
 *What can change*
 
@@ -389,18 +391,18 @@ Count the boats that find their way home, including the ones that turned back ea
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Reef in the Kitchen](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L177) | The diver escaped through the kitchen. Open the other hatch for the cooks before hunting what followed. |
-| [The Mason Below the Tide](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L180) | Tap from above and listen at the waterline. A reply from the air pocket can guide a rescue. |
-| [The Guest Keel](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L183) | Let the living boatman answer the rumor in his own way. A welcome aboard can be enough. |
-| [The Unlaunched Dead](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L186) | One funeral canoe carries someone alive. Free the captive while preserving the other family’s farewell. |
-| [The Quarry Bride](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L189) | Watch how the chain moves with the tide. Let Mahzadi choose where to stand before anyone pulls. |
-| [The Wreck Beyond the Arm](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L194) | Bring back the figurehead for the mourners or show them where it lies. Respect the rest of the wreck. |
-| [The Apprentice's Launch](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L197) | Give the apprentice a chance to solve the launch problem in sight of both teachers. |
-| [Iron in the Rain](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L200) | Missing nails matter when a crew is lifting timber. Brace the load or lure the rust eater away. |
-| [The Five Empty Wicks](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L203) | Ask each owner when the lamp last held all five wicks. Returning it may matter more than public blame. |
-| [A Place at the Table](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L206) | Let the young guest speak in private before anyone promises help at the family table. |
-| [The Cliff That Answers](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L209) | Ask the crew what they heard from the basalt. Leave the figure standing if its answer is enough. |
-| [The Song Along the Breakwater](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L212) | Warn crews beyond earshot of the song or hunt from shore. Count the boats that turn safely. |
+| [The Reef in the Kitchen](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L177) | A diver comes through the kitchen hatch trailing seawater and teeth. Open the pantry exit for the cooks or use the iron oven doors to trap what came through behind him. |
+| [The Mason Below the Tide](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L180) | A mason’s tapping moves along the submerged wall. Mark the last dry joint. Open a course from the landward side or send air into the pocket while a diver leads the mason out. |
+| [The Guest Keel](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L183) | A boatman has been invited to his own wake. Take him there through the front door or give him the guest keel for an evening. He gets to choose the toast. |
+| [The Unlaunched Dead](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L186) | One funeral canoe rocks against the tide. Board it under cover of the flowers or call the procession back. Freeing a captive quietly lets another family finish its farewell. |
+| [The Quarry Bride](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L189) | Mahzadi asks for slack in the chain. Watch it at the turn of the tide or rig a second anchor. Let her choose which bank to stand on before anyone pulls. |
+| [The Wreck Beyond the Arm](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L194) | A family wants their ship’s face back. Take the figurehead, trace it underwater for a carver or guide the mourners to the wreck. The rest of the cargo can stay at sea. |
+| [The Apprentice's Launch](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L197) | Two teachers shout opposite orders at a launch. Hand the apprentice the chalk to mark a third way or offer to be the first aboard. Let the apprentice give the order. |
+| [Iron in the Rain](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L200) | A shipbuilder’s nails turn to rust at the first touch of rain. Stretch a sail across the frame or lower it onto blocks. Split a nail lengthwise to show the crew whether the fault goes all the way through. |
+| [Five Lights for One Sailor](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L203) | *New premise.* Five mourners each claim the last wick of a sailor’s lamp. Find out who tended it on ordinary nights or split it into five lights for a single farewell. The woman who never married him may have the oldest claim. |
+| [A Place at the Table](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L206) | A young guest leaves a place set for a stranger. Speak outside or offer the stranger your chair. Let the guest decide what the family gets to hear. |
+| [The Cliff That Answers](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L209) | The basalt gives a different answer from each end of the cliff. Trade places with a crew member or ask the same question facing out to sea. The figure can stay standing. |
+| [The White Line](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L212) | *New premise.* A line of fresh foam runs uphill along the breakwater. Mark it with shells or follow it against the spray. A sailor in the rocks can point out a safe step that vanishes at high tide. |
 
 [Back to cities](#city-adventures)
 
@@ -420,11 +422,11 @@ At the Stage Veil counter a painter makes a red cheek vanish under a strip of co
 
 A whole row of seats flips over. When it swings back, the bench is empty. Someone below the stage is clapping.
 
-Interrupt the music or brace the next row. A hand at the edge tells the party where to look below. The troupe may know how to finish the piece safely.
+Wedge the next row or climb down the west stair. Otto can silence his horn across town. Retrieve the score from the Cloth Loft to learn the answer, disconnect the plate under the stage or face Tippet in person.
 
 *What can change*
 
-Let the people pulled out count their friends. An empty space on the bench can matter more than catching the culprit.
+Give the people who come back the front door and the choice to tell the crowd what happened. An empty house can be a complete victory.
 
 #### The audience answers
 
@@ -474,26 +476,32 @@ At the Old Tilers' yard an apprentice will sketch the vent but refuses to go in.
 
 [City assessment](ADVENTURE_REVIEW.md#review-caer-veylan) · [All cities](#city-adventures)
 
-### [The verse they left out](../../content/adventure-templates/city-v1/caer-veylan.md#L190)
+### [The Captain’s Supper](../../content/adventure-templates/city-v1/caer-veylan.md#L190)
 
-One company sings of a captain holding the line. In the next arcade a cook wins the same battle with a pot and a spoon.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Bring the writers together or find a room where the forgotten verse can be heard on its own.
+A veteran says a captain saved a company. A cook holds out a pot and a single spoon. “Try feeding eighty men with what he gave me.”
+
+Invite the old company to make supper from the captain’s ration. Find the households who slipped food into the pot or let the cook show how much disappeared before it reached camp. An officer who shared his own portion might name the quartermaster.
+
+*What the opposition can do and what the party can discover*
+
+The cook knows the old portion. An untouched issue pot and the quartermaster’s ladle let the company check it. A private apology may satisfy the cook. The company can refuse a reunion without silencing a household.
 
 *What can change*
 
-Give the cook’s people the chance to hear their own part in the song.
+Give the cook a place beside the captain or leave the story with the people who fed the company. At supper an old enemy might recognize his mother’s pot.
 
 ### Around Caer Veylan
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Three Axles](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L115) | The thieves are inside the trick horse. Get the wagon under control or give the actors a way off. |
-| [The Last Mask](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L121) | The mask can show one memory once. Let the people following the trail choose who should see it. |
-| [The Mile of Ribbon](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L128) | Fabian’s hair has gone white at the temple. Compare the clock with a witness before promising to restore lost time. |
-| [The Tin Soldier](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L136) | Try a command on the tin model with the parade route clear. Give the child credit for what works. |
-| [The Kiln Below the Steps](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L141) | The kiln is scraping underneath the steps. Open the cooling passage or get the workers above it clear. |
-| [The Westward Cup](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L149) | Make a careful turn worth watching. Let the crowd see what the winning driver kept intact. |
+| [The Three Axles](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L115) | A trick horse rolls uphill without a team. Chock its wheels, climb inside through the belly or release the harness to expose the thieves while the wagon keeps moving. |
+| [The Last Mask](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L121) | One memory remains in the mask. Give it to the person who lost that day, a witness who could identify a face or nobody. Let the wearer choose what to repeat. |
+| [The Mile of Ribbon](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L128) | Fabian’s hair goes white exactly where the ribbon brushed it. Track its length against the clock or ask an older runner to compare scars. A warning can stop the next exchange. |
+| [The Tin Soldier](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L136) | A child’s tin soldier takes orders literally. Mark out the parade in chalk, ask the child for a safer command or clear the route and see where it thinks home is. |
+| [The Kiln Below the Steps](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L141) | The kiln is scraping its way up the steps. Open the cooling passage to give it room or lever a paving stone across its path while the workers get clear. |
+| [The Westward Cup](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L149) | A driver offers a full cup at the sharpest turn. Win by a nose or bring every drop home. Give the rival who took the rougher lane a chance to protest. |
 
 [Back to cities](#city-adventures)
 
@@ -513,11 +521,11 @@ A glazier at Lantern & Lens holds up a mended pane and asks a passerby to find t
 
 Inside the chapel the old standard pulls tight. Outside, an empty suit of armor leans from the saddle and reaches for a veteran.
 
-Intercept the rider, free the marked veteran or learn what the old standard signaled. A former enemy willing to carry it could turn an entire escort.
+Ride alongside the escort to match its bands to the veterans, break the charge at the muster road or persuade an old enemy to take the colors. Let the veterans say what carrying that banner beside a former enemy will cost them.
 
 *What can change*
 
-Leave the veterans free to bury their dead in peace. The escort can reveal what it followed without deciding who has a rightful claim.
+If two sides ride together, a veteran might invite an enemy’s family to fill the empty saddle at the funeral. A rescued rider can still turn down the invitation.
 
 #### The empty saddle
 
@@ -565,7 +573,7 @@ A stone figure shifts above a loaded hoist. Maud may need hands at the lever whi
 
 The loaded hoist bangs against its support. A stone figure moves above the workers.
 
-Reach the lever, clear the yard or draw the creatures away from the crew.
+Signal the operator to swing the load into cover, haul a fighter level with the stone hunter or clear the yard and attack from a high ledge. Show what the load would sweep through before it moves.
 
 *What can change*
 
@@ -575,15 +583,15 @@ An empty yard under a falling load is a rescue.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [Two Shadows in One Helm](../../content/adventure-templates/city-v1/caereth.md#L212) | Ask what the performer wanted from a perfect pair. Give Rosamund room to take the helm off safely. |
-| [The Bridal Cart](../../content/adventure-templates/city-v1/caereth.md#L215) | Winifred knows the coffin she chose. Stop the cart or help her trace the theft away from the wedding. |
-| [The Last Dispatch](../../content/adventure-templates/city-v1/caereth.md#L218) | Let the old mount choose a familiar path. What waits at the end needs a living witness. |
-| [The Painted Queen](../../content/adventure-templates/city-v1/caereth.md#L221) | Match two painted edges and leave the way back open. A careful rescue can spare the paintings. |
-| [The Mounted Lantern](../../content/adventure-templates/city-v1/caereth.md#L224) | Clear a lane for the skeletal horse or investigate what its trainer left behind. Keep the funeral riders separate. |
-| [A Mouth Under the Pens](../../content/adventure-templates/city-v1/caereth.md#L227) | Warn the handlers before opening the sump. Moving the waste may do more for the pens than killing a scavenger. |
-| [The Window That Stole a Delivery](../../content/adventure-templates/city-v1/caereth.md#L230) | Put a bright fitting in sight of the window and watch from somewhere else. Spare the delivery worker the blame. |
-| [The Stairwright's Cup](../../content/adventure-templates/city-v1/caereth.md#L233) | Let the builders run the contest on clear ground. Give pedestrians a way past the spectacle. |
-| [The Open Field](../../content/adventure-templates/city-v1/caereth.md#L236) | Let the apprentices show what they could do with an open field. Winning room to practice is a real prize. |
+| [Two Shadows in One Helm](../../content/adventure-templates/city-v1/caereth.md#L212) | Two shadows draw swords when Rosamund dons one helm. Have her set the helmet between two lamps or speak to the shadow that lowers its guard. She can walk away. |
+| [The Bridal Cart](../../content/adventure-templates/city-v1/caereth.md#L215) | Winifred recognizes a coffin on her wedding cart. Intercept it before the procession turns or switch carts and follow the thief. The bride decides whether the wedding waits. |
+| [The Last Dispatch](../../content/adventure-templates/city-v1/caereth.md#L218) | An old mount noses a dispatch bag open. Ride loose-reined or take the letter to its last known address. A living witness can give the rider credit for a final delivery. |
+| [The Painted Queen](../../content/adventure-templates/city-v1/caereth.md#L221) | The painted queen knocks on the edge of her frame. Fit two landscapes together or leave a mirror in the gap. Watch which edge still opens back into the gallery. |
+| [The Mounted Lantern](../../content/adventure-templates/city-v1/caereth.md#L224) | A skeletal horse carries a lantern through a locked stable yard. Open a lane, walk beside it with a trainer’s halter or follow the old hoofprints to the last stall. |
+| [A Mouth Under the Pens](../../content/adventure-templates/city-v1/caereth.md#L227) | Handlers find a mouth under the pens. Follow what the scavenger eats. Trade it a safer feeding place or take the fight outside the enclosure before the stock stampedes. |
+| [The Window That Stole a Delivery](../../content/adventure-templates/city-v1/caereth.md#L230) | A bright buckle vanishes inside an upstairs window. Offer a polished decoy on a string or watch the reflection from across the street. Spare the delivery worker the blame. |
+| [The Stairwright's Cup](../../content/adventure-templates/city-v1/caereth.md#L233) | Race a stair builder to put up a flight a stranger can use. Try a steep shortcut or recruit passersby to steady a wider stair. The first safe crossing wins. |
+| [The Open Field](../../content/adventure-templates/city-v1/caereth.md#L236) | The apprentices want a practice field. Invite the owners to a first lesson or challenge the regulars for a share of their hour. A day a week is a real prize. |
 
 [Back to cities](#city-adventures)
 
@@ -603,11 +611,11 @@ At Red Roof Crossing the water is far below the bread baskets. A baker is teachi
 
 In a strip of sunlight, a hospital bed pitches like the deck of a ship. The blanket starts to burn. Esther throws a cloth over the glass.
 
-Let the little glass teach a way to shield the lighthouse. Pilots can guide vessels another way while a search follows the image of the missing cutter.
+Esther’s cloth can protect the ward. The lighthouse is a second problem. Fit both pieces to hold the passage open and look for a way to the cutter, or shutter the light and have pilots bring the harbor through a morning without a beacon. Show what could cross back.
 
 *What can change*
 
-Give the ward its first safe sunrise if earned. Tell the waiting families only what was actually learned about the crew.
+Let the crew mark the passage on an ordinary chart if they make it home. The families can have one safe sunrise even if nobody risks the crossing.
 
 #### A light to steer by
 
@@ -645,45 +653,51 @@ Check each clear sunrise against the mask, the fitted sliver and the three avail
 
 Let the first safe dawn arrive at the ward before asking about the light's future. A rescued crew might teach the pilots a second approach signal. If the family is still waiting, the old sailor can leave the spoon bright side up in the window. The Sailors’ Map gives him a new argument with Abelard.
 
-**A separate adventure in [The Wells Beneath the Last Light](../../content/adventure-templates/city-v1/packets/dawnrest/wells.md#L1)**
+**A separate adventure in [The First Morning Without a God](../../content/adventure-templates/city-v1/packets/dawnrest/wells.md#L1)**
 
-A dry sleeping room below the terraces can show where an earlier refuge kept its water. Let a mason test the old drain with stored rain before touching the spring. Protecting the terraces can leave the sleeping rooms undisturbed, a choice the present residents may prefer.
+A descendant knows how the beds once stood. Restoring the view from a pillow can tell more about the morning the gods fell silent than a new dig. Let the family choose what happens to the supplies.
 
 [City assessment](ADVENTURE_REVIEW.md#review-dawnrest) · [All cities](#city-adventures)
 
-### [The Wells Beneath the Last Light](../../content/adventure-templates/city-v1/packets/dawnrest/wells.md#L1)
+### [The First Morning Without a God](../../content/adventure-templates/city-v1/packets/dawnrest/wells.md#L1)
 
-A seam beneath the terraces may open into the refuge people built when their god could no longer help them.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Trace where the water went or explore the sleeping rooms. Keep spring water and stored rain separate when testing a drain.
+Under the terraces every bed faces the same blank wall. A child’s scratched tally stops on the morning the old god failed to answer.
+
+Rebuild the sight line from the pillows, follow the light at dawn or ask descendants what replaced the missing prayer. A concealed recess holds ordinary seeds, splints and instructions a child could follow. Who supplied the refuge in secret?
+
+*What the opposition can do and what the party can discover*
+
+A polished plate at the head of the beds throws morning light onto the recess. Old scrape marks show how it opens by hand. A forebear’s signature under the jars could contradict a family legend. Keep lost divinity and its cause outside the find.
 
 *What can change*
 
-A refuge understood can keep living families dry. Let survivors’ descendants decide what to preserve.
+A living family may recognize a mark on the seed jars. The descendants can open the refuge to others, keep the place private or try the ancient seed in a new garden.
 
 ### Around Dawnrest
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Lightkeeper’s Breakfast](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L31) | A third bowl frosts over at breakfast. Let Constance say who used to sit there. |
-| [The Ship Full of Salt](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L37) | An upright wreck stands on salt at low tide. Find a way back before boarding. |
-| [Night Procession](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L45) | Follow one mourner’s paper boat through the lights. Let her decide where to say goodbye. |
-| [The Glass Bird](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L49) | Let Livia show what the glass kingfisher does before anyone offers to buy it. |
-| [Before the Bells](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L57) | The bell shows its striker the next wave. Turn that moment into a warning someone else can act on. |
-| [The First Meal’s Last Sack](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L64) | Find where the last sack went or get a meal past the extortionists by another route. |
-| [Mending Day on the Water](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L72) | Let the crew that mends another boat share the occasion, even if it loses the contest. |
-| [The Orchard That Hisses](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L79) | A bitten crate and scraping inside the shed give workers time to leave by a different door. |
-| [The Unnamed Relief](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L87) | Ask Ines to show the face beneath the mortar. Give the people who recognize it a voice in its future. |
-| [The Unlit Watch](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L95) | Help the makers separate damage to the display from the danger still inside the workshop. |
-| [The Vigil Sea Table](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L103) | Let both shipmasters name one thing they would risk for the other crew. A meal can end without an alliance. |
-| [The Walled House](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L111) | Give workers a way to speak away from the foreman and a real choice about leaving. |
-| [The Quiet Choir](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L119) | Let Matilda try the resonators herself. Give the quietest listener a chance to describe the difference. |
-| [The Cold Hearth](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L127) | Test the corroded fitting while the kiln is cold. Let the next shift know what is safe to light. |
-| [Harvest and Hearth](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L135) | Trade a family recipe if invited. Ask who taught the cook the part nobody writes down. |
-| [The Sailors’ Map](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L140) | Copy the pilot’s marks while the cave is open. A safe way home can be the treasure. |
-| [The Stone Birds of the Terraces](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L147) | Bring the workers down before disturbing the stone birds or draw the hunters off the terraces. |
-| [The Night Net](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L155) | Give Ada a way to warn the next crew. A damaged net can show where to start the hunt. |
-| [The Weighhouse at Midnight](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L162) | Tools slide under the weighhouse. Warn the workers upstairs or find what moved below. |
+| [The Lightkeeper’s Breakfast](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L31) | A third bowl frosts over at breakfast. Let Constance set a place there. Pass the bowl or warm it by the fire and ask who once shared this table. |
+| [The Ship Full of Salt](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L37) | A wreck stands upright on pillars of salt. Board from a neighboring rock or retrieve a line with a hook. Mark the first pillar the returning sea will eat away. |
+| [Night Procession](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L45) | Follow a mourner’s paper boat through the lights. Offer a candle from your own boat or walk the bank together. Let her choose where to say goodbye. |
+| [The Glass Bird](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L49) | Livia releases a glass kingfisher. Offer a coin as a target or follow its dive. Ask what she made it to find before anyone names a price. |
+| [Before the Bells](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L57) | Only the striker sees the next wave. Agree on a signal before the blow. Warn a pilot where to turn or win the beach crew time to haul a boat clear. |
+| [The First Meal’s Last Sack](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L64) | A sack has disappeared from the common kitchen. Send the food out already cooked, let a child point out the flour trail or sit down beside the extortionists with an extra bowl. |
+| [The Sail of Small Gifts](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L72) | *New premise.* Each fishing family brings one strip of cloth to make a communal sail. Stitch a stranger’s colors beside your own or use a hidden patch to honor a lost crew. The maker of the final seam chooses who hoists it. |
+| [The Orchard That Hisses](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L79) | Something scrapes inside a bitten crate. Roll the crate into the orchard with long poles or slip the pickers out through the apple loft. Find out what fruit it came for. |
+| [The Unnamed Relief](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L87) | Ines uncovers a familiar cheek under fresh mortar. Finish the work in private or ask the neighbors to identify the face from a sketch. They may prefer to cover it again. |
+| [The Unlit Watch](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L95) | A dark display draws a crowd away from the workshop. Go back through the empty stalls or have a maker show how the fault could spread. A shut workshop can still be saved. |
+| [The Vigil Sea Table](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L103) | Two captains trade plates at supper. Offer them the other crew’s hardest question or ask what each would risk at sea. They can part as friends without making a pact. |
+| [The Walled House](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L111) | A worker passes a bread knife out through a shutter, handle first. Arrange a meal away from the foreman or open an exit through the yard. Let the workers decide who leaves. |
+| [The Quiet Choir](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L119) | Matilda puts a palm on a silent resonator. Follow the tremor through the benches or let the quietest visitor try it alone. A deaf guest may spot the best seat first. |
+| [The Cold Hearth](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L127) | A fitting has turned green overnight. Split it cold with the night crew or trace the corrosion to its crate. A working replacement can keep another shift in wages. |
+| [Harvest and Hearth](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L135) | Trade a recipe by making it from memory. Ask the cook which ingredient is missing or trust your tongue. Two different versions can both earn a place at the table. |
+| [The Sailors’ Map](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L140) | A pilot’s map makes sense only from the cave mouth. Take bearings from the shapes between rocks or copy the marks before the passage closes. Give the crew a route home. |
+| [The Stone Birds of the Terraces](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L147) | Stone birds nest on three terraces. Send a kite above the upper pair, climb to the blind side or take the workers down through the lower gardens. |
+| [The Night Net](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L155) | Ada’s net has a single clean hole in a ring of torn mesh. Use it to predict the hunter’s approach or rig a second net to warn the next crew. |
+| [The Weighhouse at Midnight](../../content/adventure-templates/city-v1/packets/dawnrest/independent.md#L162) | Tools slide under the weighhouse in order of weight. Roll a heavier decoy toward the loading door or crawl underneath with wooden gear. Get the workers off the tipping floor. |
 
 [Back to cities](#city-adventures)
 
@@ -703,11 +717,11 @@ At the bend in Turnwheel Yard a load must swing clear of a cart. A wheel hand of
 
 Two valleys are looking for missing shepherds. Each search party stops at the other valley’s wall. A cart can cross it.
 
-Follow the cart or ask both valleys to search the same stretch from opposite ends. A rescue can expose the false trail. The hunters and the stolen chicks still pose different risks.
+Put one valley on the cart trail and the other at the west gate. Ask who will cross first if the hunters turn back. Follow a wagon as bait or climb above the perytons’ diving ground and take the hunters’ place. The chicks and the prisoners travel differently.
 
 *What can change*
 
-Give a returned shepherd the first chance to contradict the accusation. A family can come home whole even if the hunters get away.
+If the valleys share the search, let the returned shepherds decide where to move their flocks. Neither valley has to concede the boundary.
 
 #### The man at the gate
 
@@ -755,12 +769,12 @@ The wheel stops and the grinding continues. A rival miller offers to take the gr
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Thing Between Two Roofs](../../content/adventure-templates/city-v1/dunrath.md#L143) | Look for the real acrobat before chasing a repeated fall. Let Morag help tell the two apart. |
-| [Shepherd’s Crown](../../content/adventure-templates/city-v1/dunrath.md#L149) | Get the crown off the ram without hurting it. Then find out who has come to claim it. |
-| [The Woven Door](../../content/adventure-templates/city-v1/dunrath.md#L155) | The tapestry shows summer in winter. Let Deirdre tell the story of the tear before anyone tries to step through. |
-| [The Seven Hearths](../../content/adventure-templates/city-v1/dunrath.md#L161) | Clear a path through the feast or draw the steam creature outside. Keep the diners in sight. |
-| [The Last Flock](../../content/adventure-templates/city-v1/dunrath.md#L165) | Give the giant goat a way out or gather the scattered flock behind the gate. |
-| [The Mill Under the Hill](../../content/adventure-templates/city-v1/dunrath.md#L169) | The wheel has stopped. The grinding hasn’t. Move the millers off the floor or intercept the burrower. |
+| [The Thing Between Two Roofs](../../content/adventure-templates/city-v1/dunrath.md#L143) | An acrobat falls between the roofs, then falls again. Ask Morag which figure casts a shadow or stretch a net below the real landing. A rescue can leave the illusion intact. |
+| [Shepherd’s Crown](../../content/adventure-templates/city-v1/dunrath.md#L149) | A ram wears a crown that two households claim. Coax him through a forked gate or have the claimants take the horns together. Then let them explain the fit. |
+| [The Woven Door](../../content/adventure-templates/city-v1/dunrath.md#L155) | Deirdre’s tapestry shows summer in winter. Pass a blade of dry grass through the tear or hear who made it before stepping through. A stitch may close the road home. |
+| [The Seven Hearths](../../content/adventure-templates/city-v1/dunrath.md#L161) | A steam creature scatters the feast. Lift the lids in a line toward the yard or hold the aisle behind serving trays. Save the diners a path out of the heat. |
+| [The Last Flock](../../content/adventure-templates/city-v1/dunrath.md#L165) | A giant goat has split the flock. Lead the strays behind the gate with salt or give the goat the high ground and move the flock under it. |
+| [The Mill Under the Hill](../../content/adventure-templates/city-v1/dunrath.md#L169) | The wheel stops. The grinding continues. Lift a millstone to locate the burrower, clear the millers from the floor or wait at the grain chute for it to rise. |
 
 [Back to cities](#city-adventures)
 
@@ -780,19 +794,19 @@ At Hoop Court Imogen can teach a visitor to scull. Try to keep the bow straight 
 
 Ruth breaks open a loaf. A wedding ring falls out. A man’s voice comes up through the floor. “That one was mine.”
 
-Speak through the slot before choosing a way in. Workers might stall the tug while the party opens the room, or the party might intercept the transfer on the water.
+Find the tug’s pilot through Mudlark. Win his help, seize the tug at its berth or put the gang’s own cart under watch to find the other pen. A crew that can board as buyers could run the captives straight past the gang to a friendly ferry.
 
 *What can change*
 
-Let each freed person choose a landing or shelter. Leave time for someone to put the ring back on.
+Give the freed groups different destinations. A pilot who breaks with the gang may ask the people he carried where they will let him land.
 
-#### The missing verse
+#### The stake at the card table
 
-Give a player who sings back a beat of silence. “Can you hear the river from there?” A captive might hear the cart wheels or see the feet outside the door. Let them help time a rescue. Once the first group is clear, a survivor who wants to go home can hand the tune to someone willing to carry it on.
+Mudlark’s pilot can put the tug alongside the pen. Ask what the gang expects him to bring back. A passenger who knows the right landing can trade places with a deckhand, or a player can challenge Mudlark for the use of the tug. A lost wager leaves the cart trail open.
 
 **What people can find out**
 
-A wedding tune comes back through the slot one line too late. Give a singer time to answer. The neighbor can point out a guard's entrance even if the ring is gone. From a safe vantage the boy can identify the eastern arch. Watching the gang's cart can take the party there without asking him.
+A baker recognizes the ring by a flaw in the setting. Its owner can answer through the slot. A neighbor knows which door the guards use. From cover the boy can identify the eastern arch. A party unwilling to put him at risk can follow the gang’s cart instead.
 
 **Where to act**
 
@@ -832,7 +846,7 @@ Beneath Old Charter Hall a relief shows how the bridge served people before the 
 
 A porter covers a name with her thumb. “Read the first line aloud.” It shows a family paid twice to cross.
 
-Get the parent across another way or expose the second charge without naming the family.
+Let a volunteer try the crossing once with a marked coin. Follow the collector’s purse to the second booth or get the parent through with the porters. Give the porter room to decide if she wants the foreman to see her face.
 
 *What can change*
 
@@ -842,13 +856,13 @@ Let the porter speak for herself. A safe crossing buys the parent the freedom to
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Boat Beneath the Bridge](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L39) | Audrey recognizes the overturned boat. Ask what she hopes to find before turning it over. |
-| [The Bell Diver](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L43) | Compare the bell’s words with what someone said just before it spoke. A recording cannot judge the living. |
-| [The Oven Wolf](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L47) | Ash on a wolf looks like smoke. Give the child a safe place to wait before approaching the animal. |
-| [The Bride's Last Dance](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L51) | Give the dancers an excuse to stop and listen. The fiddler has an audience only while people choose to stay. |
-| [The Charter Below the Floor](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L55) | Let the people who remember a free city decide where to keep what the foundations hid. |
-| [Glasswater at the millrace](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L69) | Save the orchard channel or defend the wheel. Tell the miller which part can still run safely. |
-| [The Six Oars](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L79) | Give the crews a clear finish line and room for a friendly wager only if the player wants one. |
+| [The Boat Beneath the Bridge](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L39) | Audrey recognizes the overturned boat by a patch only visible from below. Ask why she knows it. Turn it under cover of the bridge or tow it beyond the patrol first. |
+| [The Bell Diver](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L43) | The bell repeats a condemned man’s accusation. Try speaking a harmless lie to it or find the last person who heard him alive. A recording can clear a name without judging anyone. |
+| [The Oven Wolf](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L47) | A child swears the wolf is made of smoke. Look for tracks in the ash, lure it into daylight with food or lead the child out through the unheated bakery. |
+| [A Pair of Traveling Boots](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L51) | *New premise.* A bride asks for her traveling boots under the table. Cover her departure with a toast, offer a ride or help her speak to her partner alone. The destination is hers. |
+| [The Charter Below the Floor](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L55) | The free city’s charter lies under an occupied house. Carry it past the guards, hide it in plain view as binding for another book or let the household decide where it belongs. |
+| [The Miller’s Other Shift](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L69) | *New premise.* A miller’s reflection keeps turning the wheel long after he stops. Break the reflection, match its pace or hold a mirror where it can see the open road. The miller wants a day off. |
+| [Six Oars for Freedom](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L79) | *New premise.* Six oars hang over six kitchens on opposite sides of the occupied bridge. Each owner will lend one if the boat carries a person of their choosing. Trade places, build a second crew or persuade the patrol it is a funeral boat. |
 
 [Back to cities](#city-adventures)
 
@@ -866,13 +880,13 @@ At the cistern rim visitors lower a cup to measure the day’s draw. A child bet
 
 #### The opening
 
-Erland lays a hand against the bronze rail and waves the crew back. Another blow runs through the metal. The ladle shifts.
+An apprentice points at the third pedestal. Something small is scratching on the inside. Across the foundry a great beast strains against its collar and the ladle begins to tip.
 
-Use the apprentice’s warning to halt the pour or clear the floor. The broken restraint below gives the crew another way to understand what the adult is trying to reach.
+Move the ladle to clear a path. Take the young out through the base while the collar holds, or slacken the restraint under cover and let the adult reach it. A crew member can work the lift if someone will stand between the hatch and the beast.
 
 *What can change*
 
-Count workers out of danger and the fate of the young separately. A cold furnace can be worth more to this crew than a perfect casting.
+Let the workers choose what goes into the next royal casting. A ruined pour can be worth celebrating if the hatch opens onto two sets of tracks.
 
 #### A clear run to the hatch
 
@@ -920,7 +934,7 @@ One workshop has a cold stone bench. Two workshops have the pieces that once war
 
 Two workshops each have half of a device that once warmed stone benches inside the mountain.
 
-Bring the halves together for a small test or follow the heat channels into the old gallery.
+Have the workshops trade apprentices instead of surrendering their halves. Test the bench farthest from the gallery or follow the heat channels in person. Give the apprentices the right to call a halt when the handles heat up.
 
 *What can change*
 
@@ -930,21 +944,21 @@ Let the workers feel the stone grow warm. They can leave an unsafe gallery shut.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Crown Mold](../../content/adventure-templates/city-v1/embercrown.md#L137) | Let a visitor try to find the difference between two patterns before the master points it out. |
-| [The Gilder’s Sun](../../content/adventure-templates/city-v1/embercrown.md#L141) | Show where the wooden sun will pass above the crowd. Give the bearers a way to put it down. |
-| [The Last Wagon](../../content/adventure-templates/city-v1/embercrown.md#L145) | The spectral driver cannot release the brake. Help the family learn what the driver tried to save. |
-| [Supper of Seven Metals](../../content/adventure-templates/city-v1/embercrown.md#L149) | A widow recognizes a courting ring across the supper table. Let her ask about it in private before the dealer is accused. |
-| [Sparks at Slatewater](../../content/adventure-templates/city-v1/embercrown.md#L153) | Follow the scorch marks with the water workers. Protect their way back to the cistern. |
-| [The Last Cart of Winter Grain](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L16) | A full cart at the gate means little if suppliers must sell at a loss. Ask what would let them come back next winter. |
-| [Bread That Belongs to Everyone](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L23) | One big loaf or many small ones changes who gets bread still warm. Leave the choice with the neighbors. |
-| [The Stone That Keeps the Water](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L26) | A rope lowered beside the cracked stair can spare someone a dangerous first step. |
-| [A Mouthful of Gold](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L32) | Ask Tilo to show where the inlay vanishes. Put a cheap sample there before risking another piece of gold. |
-| [Seven Corrections](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L38) | Give the apprentice who can explain a correction the chance to make it in front of the masters. |
-| [The Cabinet with No Hinges](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L44) | Let the maker show how the cabinet opens before the crowd destroys it looking for a trick. |
-| [The Valley Climb](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L50) | Show where a heavy load can turn on its carriers. A better way up can outlast the contest. |
-| [The Empty Place at the Table](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L56) | Invite the apprentice to demonstrate the work under their own name. A respected seat can be a reward. |
-| [The Stone on the Roof](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L62) | Watch the ridge from the ground or get the roofers down before confronting what breaks the stone. |
-| [The Old Gallery of Hands](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L68) | Trace a tool mark back to a worker’s hand. Let a living apprentice try the old cut. |
+| [The Crown Mold](../../content/adventure-templates/city-v1/embercrown.md#L137) | One crown casts a different shadow. Spot the altered tooth by touch or ask the master for two wax impressions. A quiet correction can save a proud apprentice’s commission. |
+| [The Gilder’s Sun](../../content/adventure-templates/city-v1/embercrown.md#L141) | A wooden sun catches the wind above the street. Turn it edge on with the bearers or open a lane to lower it. Show the crowd which way the shadow swings. |
+| [The Last Wagon](../../content/adventure-templates/city-v1/embercrown.md#L145) | A spectral driver holds a brake he cannot release. Chock the wagon or unload what he was protecting. Have the family tell him when the last piece is safe. |
+| [Supper of Seven Metals](../../content/adventure-templates/city-v1/embercrown.md#L149) | A widow recognizes a courting ring across the supper table. Offer to change seats, ask how the dealer came by it or let her finish the meal before deciding what to do. |
+| [Sparks at Slatewater](../../content/adventure-templates/city-v1/embercrown.md#L153) | Sparks run against the wind across slate. Follow the scorch marks with a worker or lay a strip of cold tile across their course. Mark a path the crew can use in the dark. |
+| [The Last Cart of Winter Grain](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L16) | The last grain cart waits outside the gate. Ride back empty with a supplier to learn why, or find a paying return load. A fair round trip could bring the whole caravan next winter. |
+| [Bread That Belongs to Everyone](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L23) | Bake one great loaf for a street or small ones for distant houses. Try wrapping a hot loaf in a coat. Turn the bake into a meal the neighbors can choose to share. |
+| [The Stone That Keeps the Water](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L26) | A stone on the cracked stair feels wet even in the sun. Lower a dry cloth against it, climb down beside the stair or ask the quarry crew where it came from. Leave a marker on sound stone. |
+| [A Mouthful of Gold](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L32) | Tilo finds bite marks in a gold inlay. Try a thin ribbon of gilded thread and watch which end moves. The goldsmith can unpick the setting or follow it beneath the bench. |
+| [Seven Corrections](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L38) | Seven masters have corrected a single drawing. Fold it so the apprentice sees only one change at a time. Invite a correction of the master’s work in return. |
+| [The Cabinet with No Hinges](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L44) | A cabinet with no hinges rattles. Lend the maker an ear against the back or dare a critic to open it without tools. Spare the hidden work a hammering. |
+| [The Valley Climb](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L50) | A heavy load begins to swing on the climb. Pivot downhill with it or sling the weight between rivals. The winning route might serve the valley all year. |
+| [The Empty Place at the Table](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L56) | An apprentice has made every chair except the empty one. Ask to see the underside of yours or trade seats with the master. Let the craftsperson decide when to claim a place. |
+| [The Stone on the Roof](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L62) | Roof slates split in a line along the ridge. Watch from the opposite roof or hide under a slate shield while the crew climbs down. An opening comes when the hunter reaches the chimney. |
+| [The Old Gallery of Hands](../../content/adventure-templates/city-v1/packets/embercrown/independent-adventures.md#L68) | An apprentice’s left hand fits an ancient tool grip. Try carving the other way round or trace the worker’s stroke on soft wax. An old cut can live again. |
 
 [Back to cities](#city-adventures)
 
@@ -964,11 +978,11 @@ At Eyrie Close callers wait on the shared terrace. One is trying to sound out a 
 
 Ysolda’s voice calls from the snow. Ysolda is standing beside the fire. Every dog has crawled under a bench.
 
-A look through the vent may save whoever reaches the door first. Get a new way to identify travelers to the other shelters or follow the missing sledges while the trail holds.
+Let the shelters invent a greeting the wolves have never heard. Who will get turned away by it? Escort a stranger who cannot answer or use a call the pack already knows to draw it into a hunt on the missing sledges’ trail.
 
 *What can change*
 
-If the warning travels, let a real driver get inside safely using it. Account for each sledge before telling the families.
+A returned traveler can teach the next shelter a better test. Keep a door open for the father still out on the trail.
 
 #### A welcome for a stranger
 
@@ -1016,7 +1030,7 @@ Hrold's scouts need a way back to report the convoy. Protect the wagons over the
 
 The convoy can pay to get through or risk the winter road with Hrold’s raiders watching.
 
-Lead the wagons around the scouts or hold the pass. A scout prevented from returning cannot warn the raiders.
+Offer Hrold payment in food at a place where the convoy can be counted twice, split the sledges under cover of drifting snow or ride down the scouts. One returning rider can report only the wagons actually seen.
 
 *What can change*
 
@@ -1026,21 +1040,21 @@ Show the people at the far end unloading food they could have lost.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Herd Under Hunt Hall](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L9) | Ulfar can hear antlers through stone. Follow the sound or clear a way for a frightened herd to come out. |
-| [The Hide That Runs](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L15) | Give the retired driver a chance to recognize what the white hide was used to teach. |
-| [The Singing Sledge](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L21) | The bell is tied to a safety line. Follow its pull from sound ice or reach the scout another way. |
-| [The White Stair Race](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L25) | Make the white stair visible from below. Give the climbers room to turn back without losing face. |
-| [The Thief of the Five-Wick Lamp](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L31) | Ask whose lamp is missing before the gathering disperses. A family may want it quietly returned. |
-| [The Ice Beneath the Furrows](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L37) | A culvert lies under the winter fields. Give the farmers a way to explore it without sacrificing the terrace. |
-| [The Forge That Would Not Cool](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L43) | Separate the cargo from the fuel. A fire creature kept away from the forge can spare the workshops. |
-| [The Water Beneath the Kitchens](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L49) | Isolate the old cistern or confront what is bound there. Tell the cooks which water they can draw safely. |
-| [The Cliff of Sleeping Wings](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L55) | Study the tracks before sending a climber up the ledge. A new practice route can leave the yeti alone. |
-| [The Hall of Unfinished Names](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L61) | Ask Imratha whose names are unfinished. A copy taken safely can give a family back its history. |
-| [The Measure of False Silver](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L69) | Compare the marks beside an honest piece. Give buyers time to walk away from a false relic. |
-| [The Furrow That Turned to Stone](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L75) | Tools have vanished down the crack and the water has stopped. Save the field before risking people for tools. |
-| [The Eyrie Compact](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L79) | Let each household try the other’s stair in the wind. A shared screen can protect more than two doors. |
-| [The Cloth of Many Winters](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L85) | Let a visitor hear a living weaver tell the story behind one repair in the cloth. |
-| [The Bell at the Last Cairn](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L89) | Ask a mourner when the bell last rang true. Leave room for a farewell after the work is done. |
+| [The Herd Under Hunt Hall](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L9) | Ulfar hears antlers in the floor. Throw open the yard, roll fodder along a safe path or get ahead of the herd through the stalls. Leave room for the last frightened animal. |
+| [The Hide That Runs](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L15) | A white hide races an empty sledge. Offer the retired driver the reins or ask where the old training run ended. A finish nobody remembers could finally let it rest. |
+| [The Singing Sledge](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L21) | A safety line tugs under the ice. Tie off on sound ground, slide a board to the scout or follow the curve of the line to a safer approach. The bell marks when the line pulls tight. |
+| [The White Stair Race](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L25) | The white stair vanishes against the mountain. Dust its edges with ash or descend backward as a guide. A rival who marks a way down can challenge a record on the next clear day. |
+| [The Thief of the Five-Wick Lamp](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L31) | Someone has pocketed the five-wick lamp. Give the thief a dark place to put it back or watch who brings fire to an unlit family. The family can choose a quiet return. |
+| [A Hunt in Blue Ice](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L37) | *New premise.* Paw prints frozen beneath the furrows end in midair. Lift a small pane of ice or trace the prints across neighboring plots. Reassemble the animal’s last leap without breaking a farmer’s terrace. |
+| [The Forge That Would Not Cool](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L43) | Fuel runs out and the forge gets hotter. Separate the cargo from the coals or bait the fire creature into a waiting crucible. A cold hearth can save the rest of the row. |
+| [A Place Kept for Winter](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L49) | *New premise.* The oldest cook remembers sealing a meal in the ice for a missing expedition. A returning traveler claims it. Check the carved spoons or share the meal while the other families decide whether to believe him. |
+| [The Cliff of Sleeping Wings](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L55) | Find a bare footprint among the climbers’ spikes. Try a traverse above the yeti’s sleeping ledge or take a route through the lee. Mark which approach a novice can repeat. |
+| [The Hall of Unfinished Names](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L61) | Imratha knows where a name should end. Make a rubbing across two broken slabs or ask the family to supply the last word. A copy can restore a history without recutting the stone. |
+| [The Measure of False Silver](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L69) | Two relics carry the same dent. Match both against an honest piece or ask the seller to choose which to stake his fee on. A buyer can withdraw before the exchange. |
+| [Stone in the Plow](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L75) | *New premise.* A furrow hardens into stone around a dropped hoe. Test the edge with a green stem, cut a wide ring of untouched soil or lift the growing stone clear. Abandoning the hoe may keep the stone in place. |
+| [The Eyrie Compact](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L79) | Exchange doorways in a gale. Try one screen across both stairs or have the households take turns minding the high approach. A windbreak nobody owns can serve both. |
+| [The Cloth of Many Winters](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L85) | A weaver finds a repair older than her grandmother. Ask her to follow its thread through the pattern or offer a scrap for the next winter. She chooses where it belongs. |
+| [The Bell at the Last Cairn](../../content/adventure-templates/city-v1/packets/frostbound/expeditions.md#L89) | A mourner can hum the bell’s old note. Compare it with a loose stone in the cairn or try the bell in still air. Leave the final ringing to the family. |
 
 [Back to cities](#city-adventures)
 
@@ -1060,11 +1074,11 @@ In Coppers’ Lane a smith asks a visitor to listen while she taps around a bowl
 
 At the games, a baker remembers three heavy beats from a covered wagon. “It rocked the paving stone right under my feet.”
 
-Follow the wagon to the workshop or get the competitors off the arena floor. Finding the lure can spoil the attack and give the accused team a way to answer the charge.
+Enter the games beside the accused team or slip into the handlers’ workshop. Let the team fake a starting charge on firm ground while scouts track the food drums. Clearing the arena prevents the massacre even if the saboteur keeps the prize.
 
 *What can change*
 
-If the arena is safe, let the athletes decide whether to compete. Show who is willing to stand beside the river team.
+If the team exposes the rigging, ask whether it wants a rematch or the right to judge the next games. A beast that has lost interest can still be dangerous underground.
 
 #### The silent start
 
@@ -1112,7 +1126,7 @@ Roka's rivals have come to watch a joint fail. Test the support without a load. 
 
 Roka wants the crowd to see a joint under load. The support beneath the demonstration may give way.
 
-Check the rig unloaded, interrupt the lift or watch who approaches the support.
+Have Roka announce an early lift with the rig unloaded. Watch which supports attract attention, put the crowd to work on the ropes from a safe distance or move the demonstration. A ruined trial need not cost the workers their forge.
 
 *What can change*
 
@@ -1120,29 +1134,29 @@ Let the crew show the joint safely. Exposing sabotage and proving good workmansh
 
 ### [The Last Muster of the Dead God](../../content/adventure-templates/city-v1/packets/gorvath/third-arc.md#L1)
 
-An old soldier sings a marching song. A neighbor joins in with a different name for the dead.
+An old soldier falls in for inspection. The name sewn into his coat belongs to someone who died before he was born. Another voice answers when the name is called.
 
-Compare the verses away from the crowd or look behind the screen before the muster.
+Compare the names with the veterans in private. Slip behind the screen, challenge the caller’s authority or have someone living answer for a dead relative. Show the families what the muster is asking before they choose sides.
 
 *What can change*
 
-Give veterans the freedom to walk out. The families can keep both versions.
+Give veterans the freedom to walk out. A family can claim a name without enlisting an heir in its place.
 
 ### Around Gorvath
 
 | Where to look | A moment to play |
 | --- | --- |
-| [Bronze Faces](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L5) | Watch the champion’s chin before the next cut. What looks like a fighter’s tell could belong to the face beneath the helmet. |
-| [The Hungry Granary](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L15) | Shut the chute or clear the old waste. Give the granary workers a way to keep the danger from returning. |
-| [Morgut's Knife](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L23) | Morgut’s knife twists at the feast. Follow its movement without treating it as proof of murder. |
-| [The Stone Wrestlers](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L31) | Put the hollow wrestlers in an empty court or get spectators behind cover before challenging them. |
-| [The River's Teeth](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L37) | Redirect work around the warded basin or draw the guardian out where the crew can retreat. |
-| [The Names Below](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L45) | Let Naza’s household choose who enters the memorial store and what should be brought back into daylight. |
-| [Black Hooves](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L53) | Find where the mounts are exchanged. A rider reunited with the right horse can help identify the next one. |
-| [Ash in the Oven](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L61) | Trace the coal delivery or warn the next cook before the oven is lit. |
-| [Borrowed Faces](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L69) | Recover the molds or let Miru show how her work was copied before the fair opens. |
-| [First Hammer](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L77) | Ask Sarn and Roka what would count as proof. Give the maker one fair chance to show it. |
-| [The Hollow Mile](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L85) | Reroute the heavy loads before exploring the fissure. A warning from below can save the causeway. |
+| [Bronze Faces](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L5) | A champion’s chin turns before every cut. Feint at the face, strike low or demand a look beneath the bronze. Give the fighter a chance to explain who is leading. |
+| [The Hungry Granary](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L15) | Grain goes in and old bones come back. Shut the chute to separate the hunters from their food or follow the waste cart to their den. A changed feeding route can protect the next harvest. |
+| [Morgut's Knife](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L23) | Morgut’s knife twists at supper. Spin the table, move the serving dish or ask each guest to trade seats. Something it follows may be worth guarding. It cannot prove murder. |
+| [The Stone Wrestlers](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L31) | Challenge the hollow wrestlers in an empty court. Throw one off balance with its partner’s weight or let a champion demonstrate a hold from cover. Show where they would fall. |
+| [The River’s Teeth](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L37) | *New premise.* Fishermen are losing hooks in a row of white stones. At dusk the stones close like jaws. Take a cast of the bite or cross on the sleeping creature’s back to remove the harpoon in its gum. |
+| [The Names Below](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L45) | Naza’s household wants one name brought back into daylight. Carry a lamp into the memorial store, make a copy at the threshold or stand guard while the family goes in alone. |
+| [Black Hooves](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L53) | A rider comes home with the wrong horse. Wait at the exchange, let a rider call from cover or follow the black hoof dressing. The first horse home can reveal the next stable. |
+| [Ash in the Oven](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L61) | A cook finds a line of ash in an unlit oven. Trade a coal sack for a marked one or send a warning down the bakehouse row. Follow whoever comes to collect the residue. |
+| [Borrowed Faces](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L69) | Copies of Miru’s masks appear before the fair. Recover the molds or invite the buyers to fit each mask to a living face. Let Miru keep her best trick to herself. |
+| [First Hammer](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L77) | Sarn and Roka each expect the first hammer blow. Offer one the anvil and one the hammer, or ask the maker who first taught the stroke. The honor need never belong to a master. |
+| [The Hollow Mile](../../content/adventure-templates/city-v1/packets/gorvath/independent.md#L85) | The causeway answers a heavy step with a hollow thud. Route wagons round it, tap out the edge or descend the fissure to mark the road from below. Save the next mile. |
 
 [Back to cities](#city-adventures)
 
@@ -1160,13 +1174,13 @@ At Blue Basin a neighbor saves a place by the clean water for someone who cannot
 
 #### The opening
 
-The stretcher comes back empty, its straps bitten through. From below the bridge someone whistles the rescue call. One note is missing.
+Magnus shoves a knife into the bridge rail. “Cut that line and Bors can move. We’ll lose the stretcher.” Below him a long feeler climbs the rope.
 
-Magnus has rope and people to hold it. Descend to the stranded team or draw the threat off the crossing so the rescuers can reach them.
+Swing a second line across the pillar, use the empty stretcher as a target or descend to attack from outside the creature’s reach. Show the gap from each anchor. Magnus can pay out rope or pull a climber up, but needs hands free to do either.
 
 *What can change*
 
-Let the injured come up first. A familiar whistle answered from the far side can tell the waiting crowd who made it.
+If Bors comes up, let him show where he would put a second anchor. Mark any ledge still beyond the team’s reach.
 
 #### A signal back
 
@@ -1220,7 +1234,7 @@ Ask a displaced household to mark what it can carry over the second crossing. Se
 
 Displaced families need a way across the chasm and somewhere to sleep. Sten knows what they have to bargain with.
 
-Secure shelter through the clans or move food in smaller loads across the second crossing.
+Bring Sten to the second crossing with an offer the clans can see. Divide food for the journey or demand a roof before yielding the thing the clans want. One household can accept an offer the others refuse.
 
 *What can change*
 
@@ -1230,22 +1244,22 @@ A family with food and a bed can say no to a demand that once seemed impossible 
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Under-Arch Survey](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L30) | Follow the old drain to the bell alcove or take measurements from the gallery. Give the household a clear answer. |
-| [The Weight of a Promise](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L34) | Let Svala test the joint without a load overhead. Credit a fault spotted before anyone gets hurt. |
-| [The Iron Eaters](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L44) | A pitted hook is failing under load. Support the weight or clear the yard before hunting the iron eaters. |
-| [A River Beneath the Wells](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L54) | Show Solveig where the lower drain leads. Keep what happens there separate from the drinking supply. |
-| [The Watchman's Empty Room](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L64) | Give Rolf a choice between a dangerous retrieval and preserving the memorial where it stands. |
-| [The Stone That Remembers Spring](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L74) | Yesterday’s measuring line runs through a stone column today. Try speaking to it before calling for hammers. |
-| [The Returning Hammer](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L84) | A torn glove can guide the search down the shaft. Recover the smith before settling who keeps the hammer. |
-| [The Return Hall Duel](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L90) | Let the rivals choose whether to wear the gauntlets. Show spectators where the real threat stands. |
-| [The Meal Beneath the Bridge](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L96) | Three tugs on the lunch tin are a signal a child knows. Secure the line before looking under the arch. |
-| [Dinner Across the Gap](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L100) | Let the guests finish dinner unless danger actually arrives. A meal shared across the gap can be the whole occasion. |
-| [The Carver's Challenge](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L104) | Hide the family marks for the judging if the artists agree. Let skill win a name an audience will remember. |
-| [The Empty Place](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L108) | Ask the displaced family which one thing they most want to carry into a new home. Respect the answer. |
-| [The Lanterns of High Watch](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L112) | Try the platform with a light before sending anyone onto it. Let Leif judge how far the warning carries. |
-| [The Two Ropes](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L116) | Give each rescue crew a chance to spot a weakness in the other’s rig and put it right together. |
-| [The Watch Below the Names](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L120) | Tove can point to two scratches. Compare them with the next surface before opening a memorial. |
-| [Three Crowns, One Measure](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L130) | Let craftspeople from each kingdom explain their measures. A working joint can bridge three traditions. |
+| [The Under-Arch Survey](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L30) | The household wants to know whether the arch will carry a memorial. Sight along the gallery or swing a plumb line past the bell alcove. A smaller memorial may fit where a statue cannot. |
+| [Svala’s Mark](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L34) | *New premise.* Svala refuses to sign her name on a joint nobody can see. Let her assemble it upside down or take a wax impression before closing it. A flaw caught now can win a frightened worker’s trust. |
+| [The Chain Breaker](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L44) | *New premise.* An apprentice has trained the iron eaters to gnaw chains off escaped prisoners. A half-eaten hook proves they have got loose. Lead them into a stone pen with filings or find a way for the apprentice to call them back without giving away the escapees. |
+| [The Little Embassy](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L54) | *New premise.* Solveig finds a tiny polished boat in a well bucket. Send one back with a message or follow its maker’s marks along the cliff. A household in a hidden gallery may want company on its own terms. |
+| [The Watchman's Empty Room](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L64) | A watchman’s last room hangs open above the gap. Rolf wants his chair back. Secure a line from the gallery or give him a sketch of the room exactly as it was. |
+| [The Stone That Remembers Spring](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L74) | Yesterday’s measuring line runs through a new stone column. Ask what season it remembers or lay warm moss against the base. Save the masons a fight if the stone will move itself. |
+| [The Returning Hammer](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L84) | A hammer keeps coming up the shaft without its smith. Fasten a message to the handle or follow the torn glove down a side ladder. Settle who owns the hammer after the smith is safe. |
+| [The Return Hall Duel](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L90) | Two rivals have brought the same pair of gauntlets to a duel. Watch who stands behind their seconds, offer bare hands or try the gloves on a dummy. A fair rematch can wait. |
+| [The Meal Beneath the Bridge](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L96) | A lunch tin jerks three times under the arch. A child knots an answer into the cord. Lower a second meal or climb down out of sight. Ask whom the child is feeding. |
+| [Dinner Across the Gap](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L100) | Dinner travels across the gap on a tray. Send a surprise on the return trip or join the other side for dessert. A second invitation can be the whole evening. |
+| [The Carver's Challenge](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L104) | One block, two carvers and a fault through the center. Let each carve a side in secret or agree to split the stone. Invite the audience to join the halves. |
+| [The Empty Place](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L108) | The cart can take one more possession. Ask the displaced family what matters, make room by leaving your own gear or come back with friends. Let the family pack it. |
+| [The Lanterns of High Watch](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L112) | Leif’s warning light vanishes at one bend. Move a lantern out over the gap or ask a watchman to mirror it from the far wall. Leif can test both from the road. |
+| [The Two Ropes](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L116) | Two rescue crews each swear by one knot. Swap lines under a dummy load or hang a spare sling between them. Let the crews name the first place they would trust it. |
+| [The Watch Below the Names](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L120) | Tove points out twin scratches by a memorial door. Compare the next frame or watch for the tool that makes them. The people inside need not be disturbed. |
+| [Three Crowns, One Measure](../../content/adventure-templates/city-v1/packets/harrowdelve/independent.md#L130) | Three crowns have sent measures that disagree. Give each craftsperson one side of a joint and try fitting it by eye. A working piece can travel farther than a new law. |
 
 [Back to cities](#city-adventures)
 
@@ -1265,11 +1279,11 @@ On the raised floor at Stone Granary a grain seller lets visitors feel the diffe
 
 A knock comes from under the kitchen floor. “Please open up,” a girl calls. “The water’s at the ceiling down here.”
 
-Follow her voice or track the water moving uphill. Moving the bowl stops more rooms joining the flood. Leave a route open for the people already inside.
+Draw a floor plan with the cook and put a token on each occupied room. Use a dry exit or open a wet door to reach someone at the cost of pulling in another room. Removing the bowl ends the spread. Keep every way out the party has secured.
 
 *What can change*
 
-When a family reaches dry ground, let them decide what is worth going back for. They may want nothing more than to sit together.
+Let a family find its kitchen in the right place again. Someone who memorized the floor plan can lead neighbors out while the hero tackles the last impossible room.
 
 #### The hand in the doorway
 
@@ -1307,35 +1321,41 @@ Check actual doors opened from the wet side while the bowl is in place. A closed
 
 If the street is safe, ask which family will host the first meal. A daughter might leave a place empty or invite the kitchen's new keeper. Give Quincy a dry piece of wood to mark the old bank for the children. His apprentice can be the one to correct it.
 
-**A separate adventure in [The Broken Reckoning](../../content/adventure-templates/city-v1/packets/hearthmeet/reckoning.md#L1)**
+**A separate adventure in [The Weight of Winter](../../content/adventure-templates/city-v1/packets/hearthmeet/reckoning.md#L1)**
 
-The miller blames a bad gauge. Ask a neighbor to watch it during one turn of the wheel. Follow the water to the diversion or stop it where the next house can take the flow. A safe return of water can settle the immediate dispute without a reckoning in public.
+The lender locks the door on the grain. A gold kernel and a miller’s scale can bring it back one handful at a time. A neighbor might argue for keeping the gold and buying the next harvest elsewhere.
 
 [City assessment](ADVENTURE_REVIEW.md#review-hearthmeet) · [All cities](#city-adventures)
 
-### [The Broken Reckoning](../../content/adventure-templates/city-v1/packets/hearthmeet/reckoning.md#L1)
+### [The Weight of Winter](../../content/adventure-templates/city-v1/packets/hearthmeet/reckoning.md#L1)
 
-The water gauge tells one story. People who depend on the mill tell another.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Watch the gauge as the wheel turns. Follow the missing water or stop the diversion at a safe point.
+A miller opens the winter granary. Every sack holds golden kernels that ring like coins. A hungry girl tries to bite one.
+
+The miller wished the grain worth its weight in gold. The charm on his scales exchanges equal weights between the granary and the lender’s vault. Balance the pans with other metal, break the charm to freeze the exchange or buy grain from the lender with the gold from the sacks.
+
+*What the opposition can do and what the party can discover*
+
+The lender has the other pan. He came to collect what the miller owes. Return one grain of gold and an equal weight of wheat drops into the pan. The pan takes only what it originally exchanged. The lender can seize the mill if the debt stands.
 
 *What can change*
 
-Let people see water reach them again before anyone debates the price of flour.
+A restored store feeds the town. Neighbors who keep the gold can pay for a new mill if they can first find food. Let the girl taste the first loaf.
 
 ### Around Hearthmeet
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Horn Under the Paddock](../../content/adventure-templates/city-v1/hearthmeet.md#L125) | A horn sounds below the mares. Move the animals or answer the family through the broken pipe. |
-| [The Mare of Green Water](../../content/adventure-templates/city-v1/hearthmeet.md#L131) | Rufus is hanging from a green mare’s mane. Give him a handhold before deciding what to do about the mare. |
-| [The Walking Wound](../../content/adventure-templates/city-v1/hearthmeet.md#L135) | A wound closes in the ring and a spectator cries out. Trace the matching cuffs before another blow lands. |
-| [The Feast for Nobody](../../content/adventure-templates/city-v1/hearthmeet.md#L139) | Soup drips from an empty bench. Put a bowl within reach and give the invisible girl room to decide whether to speak. |
-| [The Door on the Green](../../content/adventure-templates/city-v1/hearthmeet.md#L143) | Call to the travelers on the shelves or get a rope across the sill. The hand sorts by sound. |
-| [The Grain That Walked](../../content/adventure-templates/city-v1/packets/hearthmeet/city.md#L53) | Clear the raised floor or follow the knocking under it. Save what grain the households can still eat. |
-| [The Bridge That Sang](../../content/adventure-templates/city-v1/packets/hearthmeet/city.md#L58) | Hear the three notes in the cracked pier. Keep people off the bridge while investigating what is in the water. |
-| [The Borrowed Banner](../../content/adventure-templates/city-v1/packets/hearthmeet/city.md#L62) | Ask both households what it would mean to carry the banner. A shared display may settle the rivalry. |
-| [The Rook on the Ridge](../../content/adventure-templates/city-v1/packets/hearthmeet/city.md#L66) | Show the eagle the broken strap from outside its territory. It may know where the other end went. |
+| [The Horn Under the Paddock](../../content/adventure-templates/city-v1/hearthmeet.md#L125) | A horn startles the mares from beneath the paddock. Move them off the hollow ground or answer the family through a broken pipe. Use their reply to open a way out. |
+| [The Mare of Green Water](../../content/adventure-templates/city-v1/hearthmeet.md#L131) | Rufus hangs from a green mare’s mane. Offer him a branch at the next bend, mount behind him or lead the mare past a low fence. A handhold gives him a choice. |
+| [The Walking Wound](../../content/adventure-templates/city-v1/hearthmeet.md#L135) | A wound closes in the ring. A spectator cries out. Trace the matching cuffs, halt the bout or let the fighter see the price of the next blow before deciding whether to strike. |
+| [The Feast for Nobody](../../content/adventure-templates/city-v1/hearthmeet.md#L139) | Soup drips from an empty bench. Slide a bowl toward the invisible girl or let her ladle her own when the room empties. She can take supper without giving a name. |
+| [The Door on the Green](../../content/adventure-templates/city-v1/hearthmeet.md#L143) | An enormous hand sorts travelers on shelves by sound. Whisper an instruction across the sill, toss a handful of rattling buttons or swing a rope into reach. Keep silent people in view. |
+| [The Grain That Walked](../../content/adventure-templates/city-v1/packets/hearthmeet/city.md#L53) | A line of grain sacks marches off the raised floor. Dust the track, empty one into a second sack or follow the knocking beneath the boards. Feed the families from what stays behind. |
+| [The Bridge That Sang](../../content/adventure-templates/city-v1/packets/hearthmeet/city.md#L58) | Each cart crossing the pier adds a note to a chord. Test the crack with an empty axle or watch from a boat as the third note draws something up. Clear the deck first. |
+| [The Borrowed Banner](../../content/adventure-templates/city-v1/packets/hearthmeet/city.md#L62) | Two households each want the banner in front of their door. Walk it from one house to the other or sew a second face onto it. Let the children choose which way to carry it. |
+| [The Rook on the Ridge](../../content/adventure-templates/city-v1/packets/hearthmeet/city.md#L66) | A broken strap hangs from the eagle’s perch. Offer the matching end from beyond the nest or follow the leatherworker’s mark. The eagle may exchange its find for a better tether. |
 
 [Back to cities](#city-adventures)
 
@@ -1355,11 +1375,11 @@ On the dry path beneath Lower Footbridge, neighbors trade seedlings that survive
 
 Bees vanish into a crack by Dulcie’s hive. Far below, a tree is flowering upside down. A child has been missing since yesterday.
 
-Search below while the workers brace the opening, or trace the sinking branches to the graft. Cutting it stops the pull but leaves the cracks.
+Drop an apple across the boundary. Choose where to anchor a rope before crossing it. Walk the stone ribs to the child, or work from above with the beekeepers to pull a branch free of the graft. Cutting the graft ends the pull wherever the party reaches it.
 
 *What can change*
 
-If the child is safe, give the family a reunion. Let the growers mark the trees they can still save.
+A grower who learns the boundary might keep a tree growing upside down. Let a rescued child show the adults which way to hold the basket.
 
 #### The weight of an apple
 
@@ -1407,13 +1427,13 @@ Dorothy can hear the wrong buzz in the judging comb. Check the case with its own
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Pantry Thief](../../content/adventure-templates/city-v1/hearthwick.md#L238) | Corroded hinges mark the cook’s trail. Get the cook back before worrying about the pantry door. |
-| [The Scarecrow Dance](../../content/adventure-templates/city-v1/hearthwick.md#L245) | Silence the bird bell or draw the moving scarecrows away from the fruit. Check which neighbor stands to gain. |
-| [The Widow’s Autumn](../../content/adventure-templates/city-v1/hearthwick.md#L252) | Give Tabitha the choice of another remembered moment with her mother once she knows its cost. |
-| [The Honeycomb Heist](../../content/adventure-templates/city-v1/hearthwick.md#L258) | Let Dorothy compare the buzz to an ordinary comb. Protect the tasting before exposing the trick. |
-| [The Dog in the Cider Barrel](../../content/adventure-templates/city-v1/hearthwick.md#L266) | Offer the dog a familiar scent and follow where it leads. A memory can find someone a map cannot. |
-| [The Hedge at Red Dusk](../../content/adventure-templates/city-v1/hearthwick.md#L272) | Keep walkers away from the neglected hedge or meet the redcap on ground where it cannot corner them. |
-| [The First Cider Cup](../../content/adventure-templates/city-v1/hearthwick.md#L281) | Let the crew choose how much to risk on the cart run. Give the makers time to taste each other’s work. |
+| [The Baker Behind the Wall](../../content/adventure-templates/city-v1/hearthwick.md#L238) | *New premise.* One item vanishes from the pantry every night. A sack of flour returns as warm bread. Set out a recipe only the missing cook would know, watch the flour trail or send a message back inside a pie. |
+| [The Scarecrow Dance](../../content/adventure-templates/city-v1/hearthwick.md#L245) | Scarecrows abandon one orchard for another at the bird bell. Silence it or switch the marked hats and follow the march. The untouched trees might tell you who profits. |
+| [The Widow’s Autumn](../../content/adventure-templates/city-v1/hearthwick.md#L252) | Tabitha can spend one more autumn afternoon with her mother. Find out what she will lose, offer to remember it for her or sit with her while she lets the moment go. |
+| [The Honeycomb Heist](../../content/adventure-templates/city-v1/hearthwick.md#L258) | A honeycomb hums at the wrong pitch. Dorothy can compare the buzz through a bowl. Switch the tasting plates, follow the beekeeper or win the swarm back with its own queen. |
+| [The Dog in the Cider Barrel](../../content/adventure-templates/city-v1/hearthwick.md#L266) | A dog in a cider barrel refuses the shortest way home. Offer an old glove, follow at a distance or call from the lane it avoids. Memory might find someone a map cannot. |
+| [The Hedge at Red Dusk](../../content/adventure-templates/city-v1/hearthwick.md#L272) | A redcap has turned a neglected hedge into a trap at dusk. Cut escape gaps for walkers or challenge it across open ground while the last party clears the lane. |
+| [The First Cider Cup](../../content/adventure-templates/city-v1/hearthwick.md#L281) | The steep lane can win the cart race and shake the cider flat. Let the crew choose between speed and a good cup. Ask a rival to judge the first pour. |
 
 [Back to cities](#city-adventures)
 
@@ -1431,13 +1451,13 @@ At Pale Tile Walk a setter asks passersby to spot yesterday’s repair. A guest 
 
 #### The opening
 
-A singer opens her mouth. Her voice comes from a bowl across the room. She shuts her lips and the note goes on.
+A voice breaks off in the middle of Calanthe’s name. She tries to answer. No sound comes out. She puts a visitor’s fingers against a trembling bowl, then points down into the valley.
 
-Listen for the answer missing from the work song or shut down the demonstration. Someone who knows the double tap can teach it. Protect the audience while seeking the other listeners.
+Trace the vibrating rims against a model and signal the missing listeners without speech. Unseat a bowl to free its speaker. Use the sketch to reach the main rack or cross the broken support in silence. Let a climber test what the spider below can feel through its web.
 
 *What can change*
 
-Give the first words back to the speaker. She may thank someone, warn about another bowl or refuse ever to sing here again.
+A listener who regains her voice can guide a carrier to her hiding place. Mark the route in clay so somebody can follow it with a thumb in thick fog.
 
 #### The first word back
 
@@ -1445,7 +1465,7 @@ A freed speaker can call to the people below the rib. Ask what signal a person s
 
 **What people can find out**
 
-A working call rises from the model and the expected double tap never comes. Watch the vibrating rim. Calanthe can demonstrate what shading changes at the Lodge. A tutor at the Quadrangle has a separate installation sketch. A reflection that disappears in shade does not mean anyone has their voice back.
+The rim nearest the ridge quivers under a fingertip. The expected double tap never comes. Calanthe can shade the Lodge model and a tutor has the installation sketch. Covering the image leaves the rim trembling. A voice can still be trapped after its reflection vanishes.
 
 **Where to act**
 
@@ -1473,7 +1493,7 @@ A closed hall stops its exhibition. Check each mounted pair and the active conne
 
 **On a return visit**
 
-If Calanthe agrees, take the model outdoors and let the working crews put in the missing answer themselves. Aurelian might surrender the best seat in his classroom to a carrier. At the next performance the person who lost a voice can choose to give the answering taps instead of singing.
+If Calanthe agrees, take the model outdoors. The crews can cut the route into the clay. A listener who came back may challenge the best map in the hall and put a mountain exactly where it belongs.
 
 **A separate adventure in [The Night Lens](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L5)**
 
@@ -1485,7 +1505,7 @@ At the Cascade Galleries a maker will let two buyers look at the same star in tu
 
 A scholar wants a safe room. Someone else wants the right to decide who reads the collection.
 
-Find a willing household or work with the archivist to keep the rooms secure. This is the regional scholar’s case.
+Use the same people and outcome as The Scholar Is Free to Leave. Ask the archivist to offer readers a public desk while the scholar chooses a private room, or arrange a willing host for the collection itself. There is only one patron and one debt.
 
 *What can change*
 
@@ -1495,27 +1515,33 @@ Privacy and access can be settled on different terms. Give the scholar both choi
 
 Two buyers want the same night lens. The maker fears it won’t be on the rack by morning.
 
-Protect the lens, arrange a fair demonstration under the same sky or follow the thief.
+Set the lens against a star both buyers can identify. Leave it in view while the maker watches the reflected rack, trade cases at the doorway or invite an honest bid on the first clear image. A cloud can delay the contest.
 
 *What can change*
 
 If the sale is fair, let the maker say whose hands the next lens will go to.
 
-### [Teeth in the Water](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L28)
+### [The Bell Metal](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L28)
 
-Something in the old pool reaches for anyone trying to restart the wheel.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Isolate the pool and divert the water, or face the thing where it is bound.
+A wheel turns against the current. In the old pool a hand of water points to a chain wound round its axle.
+
+A spirit is trying to retrieve a stolen shrine bell. Its reach stops at the pool. Reverse the wheel, swim the chain to its hook or persuade the smith who melted the old bell to offer its metal back. The workshop needs that wheel running.
+
+*What the opposition can do and what the party can discover*
+
+The chain leads to an empty hook with a maker’s mark. The smith made the axle from the bell. A wooden spare turns slowly but frees the metal. The spirit cannot leave the pool under its own power until released. Bargain from dry ground.
 
 *What can change*
 
-Let the first turn of the wheel bring the workshop back to life.
+A spirit that accepts the metal can leave by the spring. Breaking the chain saves the wheel and leaves the smith to face a furious neighbor.
 
 ### [The Old Root Gallery](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L47)
 
 The gardeners need to know where a crack runs under the roots. Something hunts inside the gallery.
 
-Survey from the safe side or enter with a marked way back.
+Have Ferith lay a different colored thread across each crack. Watch from the gallery mouth for the first thread to move or enter on the roots high above the floor. A copied pattern may reveal a path the hunter never crosses.
 
 *What can change*
 
@@ -1525,7 +1551,7 @@ Give Ferith what is needed to mark a safe trail. The hunter may never see the pa
 
 The roofers know every stone figure up there. One has changed places.
 
-Compare the roofs from below, move the workers or draw the gargoyle off the repair line.
+Draw the skyline at noon and dusk. Test the altered silhouette with a kite line, take cover under a projecting roof or arrange a false work party with stuffed coats. Keep the roofers in charge of where it is safe to land.
 
 *What can change*
 
@@ -1535,7 +1561,7 @@ A roof mended without losing a worker is a lasting result if the path stays safe
 
 In the teaching garden, a boulder asks in Terran why the ground sounds different.
 
-Find someone who can answer it or trace the change under the paths. Let its knowledge guide a descent.
+Have the boulder describe the mountain it came from. Compare the sound beneath the paths to the shape of the missing slope. Offer to guide it to the right chamber or descend in its place. A translator might need a picture instead of a word.
 
 *What can change*
 
@@ -1545,7 +1571,7 @@ Children can walk the garden again if secured. A speaking neighbor can stay wher
 
 The porters need the stair open. Strands are parting in a sling before it even takes a load.
 
-Stop the lift, preserve the cut ends or find another way to deliver the freight.
+Leave the cut sling where it can be seen. Climb beside a second empty lift to spot the cutter, take a load hand to hand up the stair or ask the porters to shut the route to the contractor alone.
 
 *What can change*
 
@@ -1555,16 +1581,16 @@ Safe deliveries give the porters a voice when the contractor makes demands.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Stone Milky Way](../../content/adventure-templates/city-v1/ilarath.md#L139) | Vauno counts a new star each time a tile goes missing. Compare the sky overhead to the gaps underfoot. |
-| [The Inlayer's Blue](../../content/adventure-templates/city-v1/ilarath.md#L143) | The lapis shows one fixed view above the repair shop. Work out what lies outside the frame before naming a thief. |
-| [The Widow's Supper](../../content/adventure-templates/city-v1/ilarath.md#L147) | Set a place for the clay guest if Eulalie wishes. Hear what it came to return. |
-| [The Gate of Falling Petals](../../content/adventure-templates/city-v1/ilarath.md#L151) | Let the masons teach a willing visitor to lift a single petal before the whole display rises. |
-| [The House Without an Heir](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L86) | Ask the artisan to teach a last technique to someone who will keep the studio working. |
-| [The Century Graft](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L94) | Try both names against what the old plant actually does. A living branch can settle what the records leave unclear. |
-| [A Reply Worth Hearing](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L98) | Give a pupil room to answer in new words. Nivor can disagree and still be moved. |
-| [The Step that Counts](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L102) | Let a visitor test the counting trick on Halenwe’s model. Leave the working stairs alone. |
-| [The Missing Reflection](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L106) | Trace the carved frame through the reseller. The family wants its handiwork back even if the glass is ordinary. |
-| [The Locked Garden at Dawn](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L112) | Follow the old channels in daylight before opening a gate. Let the household see where the first water runs. |
+| [The Stone Milky Way](../../content/adventure-templates/city-v1/ilarath.md#L139) | Vauno counts a new star every time a tile disappears. Match a gap to the sky or replace a tile before the next theft. Ask whose route depends on the new star. |
+| [The Inlayer's Blue](../../content/adventure-templates/city-v1/ilarath.md#L143) | The lapis shows a fixed view of the shop. Hold a mirror at the edge or recreate the delivery with a different carrier. Clear the person whose hands never came into view. |
+| [The Widow's Supper](../../content/adventure-templates/city-v1/ilarath.md#L147) | A clay guest sits outside Eulalie’s house holding a parcel. Set a place, ask it to pass the gift through the door or wait beside it until she feels ready. |
+| [The Gate of Falling Petals](../../content/adventure-templates/city-v1/ilarath.md#L151) | A mason lets a visitor lift a stone petal. Fit it into the rising gate or keep it out to see where the light falls. A child can guide the last piece home. |
+| [The House Without an Heir](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L86) | An artisan has one technique left to teach. Bring a rival’s apprentice, learn the first cut yourself or offer a room for an open class. Let the artisan choose an heir. |
+| [The Century Graft](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L94) | Two families have named the same century graft. Try both names and watch which branch stirs. A gardener might take the living answer over a hundred years of records. |
+| [A Reply Worth Hearing](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L98) | Nivor asks a pupil to repeat a famous answer. Offer a question nobody has set before or invite the pupil to disagree. Nivor might remember the objection for years. |
+| [The Step that Counts](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L102) | Halenwe’s model counts an extra step when two people climb together. Trade places halfway or send a pair of shoes up on a string. Leave the real stairs alone. |
+| [The Missing Reflection](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L106) | A family recognizes its carved frame in a reseller’s shop. Match the corners to an unfinished offcut or offer to replace the frame. The family may leave the mirror behind. |
+| [The First Shadow](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L112) | *New premise.* A garden door opens only for the first shadow at sunrise. Camp outside, borrow a tall ladder to cast a longer shadow or ask the household who used to get there first. |
 
 [Back to cities](#city-adventures)
 
@@ -1584,11 +1610,11 @@ On a public walk in the Upper Bridge Gardens a gardener lays out windfalls in th
 
 Seven hammer blows ring out. On the eighth, an iron strap starts to tear itself out of the bridge. Frida sends the carts back.
 
-Break the rhythm to buy time for those on the span. Frida can shore the crossing while the party explores the cavities, or the party can help her reach the seam.
+Stop the hammers. Let Frida mark what moved at the last pulse. Fit a wedge from the span, or crawl through the cavities to reach the seam from below. If the crew proposes another trial, show what is still hanging from the iron before anyone strikes.
 
 *What can change*
 
-If the wedge holds, let a worker choose to strike the first blow. Leave a breath of silence after the seventh.
+A safely braced crossing can open to families while the heavy carts still wait. Frida might leave the wedge visible and teach apprentices why it fits.
 
 #### Before the seventh blow
 
@@ -1636,7 +1662,7 @@ Set an unmarked beam and a famous master's beam across the same gap. Have the bu
 
 One beam in the yard bears no crest. Its makers want it tested beside the work of the holds.
 
-Bring both beams to the same trial or ask builders to judge them before they see the marks.
+Ask the holds to cover every crest and stake their own commission on the strongest beam. A builder can sponsor a blind test or put the unknown work straight into a project where its owners will see it used.
 
 *What can change*
 
@@ -1646,7 +1672,7 @@ Let witnesses say who built the beam that held. The next commission remains open
 
 Carriers are thinking of taking a load under the lake wind. Nobody can tell them how far the shelter lasts.
 
-Scout the exposed section on foot or try a light load with a clear retreat.
+Tie strips to a long pole. Follow the eddies from one lee to the next, send a light sledge across on a return line or mark the point where an overloaded team cannot turn. A carrier can refuse the test.
 
 *What can change*
 
@@ -1656,7 +1682,7 @@ An accurate warning can save a caravan even when the answer is to turn back.
 
 A commander says the grain cannot get through without his escort. The carriers want a chance to prove otherwise.
 
-Pool guards, lead a convoy by another way or challenge the commander at the point he can stop it.
+Invite the holds to send one guard each with the grain. If a commander blocks them, offer him a place under the shared banner, lead the wagons past his camp at night or hold a pass until the smallest hold arrives.
 
 *What can change*
 
@@ -1666,20 +1692,20 @@ When the grain arrives, let the holds choose their own guards.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Lake That Breathed](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L25) | Examine the dent from inside the diving bell. Find a way for the divers to surface clear of the snake. |
-| [The Lantern Orchard](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L32) | Use the lamp to show how the stone fruit catches the light. Leave time for the child to try. |
-| [The Tanner’s Promise](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L38) | Follow the howl against the flow. A voice carried by the flume could lead to a captive. |
-| [The Eighth Tune](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L44) | Separate the pipes one at a time or listen at the panel for whoever is playing the extra tune. |
-| [The Hall on the Lakebed](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L50) | Watch the hall rise before entering. Tell the family how long the opening lasts and keep another way out. |
-| [The Cut Rope](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L56) | Keep the next carrier off the line until Frida can show where it parted. A different crossing buys time to investigate. |
-| [The Stone That Eats Gold](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L64) | Iron and brass are intact. Only the gold is gone. Move the workers’ savings before trying to feed the stone again. |
-| [The Bellows Below](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L72) | Show Berta where the dust settles on a cool sample. Follow the draft before anyone restarts the furnace. |
-| [The Road of Lamps](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L80) | A stone lamp shines without warmth. Let Edda show the road it lights before anyone takes it away. |
-| [The Measure of a Master](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L88) | Use the unmarked beam trial from The Work Without a Crest. Let the makers claim the result once. |
-| [Night of the Long Nets](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L97) | Watch the pull on two nets from shore or cut one free before the carriers are dragged after it. |
-| [The Three Roads Run](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L104) | Let the runners see the three roads and the footing each offers. A route chosen well should matter at the finish. |
-| [The Gilded Table](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L110) | Ask the guests to retrace the clasp’s journey in private. A returned keepsake can save more than one reputation. |
-| [An Evening of Seven Soups](../../content/adventure-templates/city-v1/packets/kithring/support.md#L57) | Seven tastes from one pot give the apprentices a chance to surprise their teacher. Leave the evening free of errands. |
+| [The Lake That Breathed](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L25) | A dent in the diving bell points inward. Watch the snake through the rim, pull the bell sideways with a second boat or surface under cover of a shelf. |
+| [The Lantern Orchard](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L32) | A child wants to light all the stone fruit from one lamp. Let them turn the first branch, offer a bright buckle to bounce the light or enjoy the one glowing apple. |
+| [The Tanner’s Promise](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L38) | A howl comes through the flume. Mark where it grows loudest, send a reply upstream or follow the dry footpath to the captive. Let the tanner decide what to promise. |
+| [The Eighth Tune](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L44) | Seven pipes and eight tunes. Block each mouth in turn, listen at the panel or interrupt the last tune with a reply. A hidden player can decide whether to come out. |
+| [The Hall on the Lakebed](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L50) | The hall rises out of the lake. Time its stay with a candle or climb to the roof on the next rise. Give the family a way out besides the door. |
+| [The Cut Rope](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L56) | Frida shows the clean edge of a cut line. Send an empty carrier toward the far side, watch the knife point or lend the next traveler another way across. Expose the cut before anyone trusts it. |
+| [The Jewel That Opened Inward](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L64) | Iron and brass stay put. Only gold disappears. Move the workers’ savings, bait a single seam with gold leaf or test what happens to a gilded object. Watch where the leaf comes out. |
+| [The Bellows Below](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L72) | Berta finds dust gathering on the cold side of a furnace sample. Trace the draft with a down feather or remove the bellows and see who still draws breath below. |
+| [The Road of Lamps](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L80) | Edda holds a stone lamp that gives off no heat. Walk the road it reveals or tilt it across a wall to see where the road used to go. Leave the light for the next traveler. |
+| [The Measure of a Master](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L88) | This is the blind trial in The Work Without a Crest. Use the actual choice and result. A later visit can be a chance to see who hired the makers, never a second trial. |
+| [Night of the Long Nets](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L97) | Two nets pull in opposite directions. Cross the ropes on shore to turn the catch, sacrifice one net or get a boat between them. Give the carriers room to drop the lines. |
+| [The Three Roads Run](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L104) | Three roads lead to one finish. Test the mud at the fork, take the rough shortcut or offer a rival a relay on the steep road. Hold the finish at the agreed spot. |
+| [The Gilded Table](../../content/adventure-templates/city-v1/packets/kithring/independent-adventures.md#L110) | A clasp turns up on the wrong sleeve at dinner. Invite the guests to retrace a toast using empty cups or ask for its return under the table. Spare a reputation if possible. |
+| [An Evening of Seven Soups](../../content/adventure-templates/city-v1/packets/kithring/support.md#L57) | Seven apprentices season ladles from one pot. Try to name the order they learned in or offer a taste from home. Their teacher gets the last spoonful. |
 
 [Back to cities](#city-adventures)
 
@@ -1697,13 +1723,13 @@ At Stamped Weights Mirela offers to weigh two sacks that a broker swears are twi
 
 #### The opening
 
-A shipwright taps a thin strip of wood. Something taps back. On the floor lies the outline of a ship.
+Jacinta scrapes the barnacles off what should be solid oak. Beneath the raft a pale scar rises and falls with a breath. “They’ve built a ship around it.”
 
-Delay the launch and look beneath the yard or take the signal gear. Once the crew can move, show which fastenings pull on living tissue before anyone cuts.
+Let a pilot take the earpiece out to sea while the party boards the wooden body. Cut the two anchors before the launch or get Galeno to lend his own lifting gear by proving the ship cannot turn. Point out the living tissue around the pearl before anyone strikes.
 
 *What can change*
 
-A crew brought ashore can help free the creature. Let the condition of the sheath decide what the builders see when the water clears.
+A free whale may follow the pilot or dive. Let Corazon try the abandoned cradle on a wreck, and give the crew a say in who gets to build with it.
 
 #### The first free breath
 
@@ -1711,7 +1737,7 @@ Show the distance from the air slit to the workers’ last foothold and a clear 
 
 **What people can find out**
 
-Tap a batten and watch the matching part answer under the raft. Jacinta can show the barnacles moving. A dive exposes two structural fastenings quite apart from the launch pin. Ask Galeno to show his backers how a vessel can turn if its keel stays pinned. He has never solved that part.
+Jacinta can point out how the barnacles rise and fall together. A diver can find two fastenings under the raft. Ask Galeno to show his backers how the vessel will turn with its keel still pinned. Even his own pilot knows that it cannot.
 
 **Where to act**
 
@@ -1751,15 +1777,15 @@ Teresa can mark where the water reached before the crew sealed the leak. Put an 
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Supper That Floated](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L5) | Find what pulled the tiles loose or secure the roof before the guests sit down. Mateo wants to serve a meal in peace. |
-| [The Saltwind Oven](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L15) | At high tide the oven looks out to sea. Let Ines try to signal anyone visible before the view closes. |
-| [The Stolen Figurehead](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L25) | Reach the warehouse first or bring the owner to identify the carving. Give the ship back its face. |
-| [The Last Convoy Race](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L35) | Let both skippers show how they handle the same wind. A crew can earn respect by turning back. |
-| [Whitecap Below the Wall](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L45) | The grain is still dry. Keep the store clear or find out why the water below moves after the leak is sealed. |
-| [A Cargo That Bites](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L55) | The broker has a sample. The porter heard something. Compare both accounts before opening the cargo near people. |
-| [The Lantern on the Outer Wall](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L65) | Cover the false light or warn boats past the damaged mooring. Give Duarte a way to show them the true course. |
-| [The Empty Chair at the Unanswered Bell](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L75) | Ask Iria what the empty chair means. Let someone keep the observance quietly without explaining a loss. |
-| [The Pilot's Refusal](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L85) | Take a pilot’s refusal seriously. Show the crew the fault and give them a chance to make the voyage safe. |
+| [The Supper That Floated](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L5) | Mateo wants a dry table. Lay out a supper with the lightest plates to find what pulls the tiles loose, or use the floating roof as a raft to bring the guests ashore. |
+| [The Saltwind Oven](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L15) | At high tide Ines can see a ship through the oven. Try a flour handprint against the glass or signal with the oven door. The sailors might return her greeting before the view closes. |
+| [The Stolen Figurehead](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L25) | A warehouse is full of carved faces. Bring the owner to identify the right one from the deck below, or track a trail of colored wood chips to the thieves’ next customer. |
+| [The Last Convoy Race](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L35) | Two skippers get one chance to catch the afternoon wind. Let the slower boat choose the course or take the windward side and risk losing sight of the convoy. Keeping formation matters. |
+| [Whitecap Below the Wall](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L45) | A white crest runs along the underside of the wall even at low tide. Lower a painted board into its path or meet it from the harbor side. Show the storekeeper where to pile the grain. |
+| [A Cargo That Bites](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L55) | The broker’s sample has no teeth. A porter has the bite marks to prove the rest does. Roll one case into a fenced pen or hold the broker to his promise to unload it himself. |
+| [The Lantern on the Outer Wall](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L65) | Duarte sees two lanterns where his mooring ought to be. Bring the real one aboard a pilot’s boat, cover the false one or wait for the hand that relights it. |
+| [The Empty Chair at the Unanswered Bell](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L75) | Iria keeps a chair empty. Offer to sit next to it, take the next watch or keep the silence with her. She owes no explanation for the loss. |
+| [The Pilot's Refusal](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L85) | A pilot refuses a clear sky. Invite the crew to find the fault blindfolded by touch or lend a spare fitting. Give the pilot the last word on whether it holds. |
 
 [Back to cities](#city-adventures)
 
@@ -1769,25 +1795,25 @@ Teresa can mark where the water reached before the crew sealed the leak. Put an 
 
 **A visit without a job**
 
-Kitty keeps a row of hooks named after the actors who last ruined the coats. At the Marigold she offers a visitor the good scissors and a challenge. “Make a king out of that curtain. You've got until the onions go brown.” She wants the wardrobe hands credited on opening night.
+At North Quay Kitty is dyeing a bolt of cloth the exact blue of a winter sky. A customer insists that winter is gray. Kitty tears off two scraps and offers a visitor the deciding vote. The loser buys the onions.
 
 **Out for a walk**
 
-A neighbor at Northwall Green is teaching a dog to find a particular glove among a dozen. Lend a glove, try giving the signal or stay to see whom the dog likes best. An actor might want that dog for the matinee.
+A neighbor at Northwall Green is teaching a dog to find one glove among a dozen. Lend a glove, try giving the signal or stay to see whom the dog likes best. Kitty is sure it will choose the one with onions in its pocket.
 
 #### The opening
 
-Kitty drops the curtain in the middle of the show. Something huge beats against the painted sky. Red glass feathers spill into the orchestra pit.
+On North Quay a glass feather turns in Kitty’s palm. She turns with it. “That lamp just left on the ferry. I put it on the handcart myself.”
 
-Get the audience clear or stop the closing line. Kitty knows the exits and the score. A missing shard can be traced through the hands that moved it without risking a second audience.
+Find out which buyer changed the delivery. Swap in cold glass while the cart is stopped, board the ferry, or use two bearings from the feather to cut the carriers off at the furnace. A buyer who learns how the fires start may help bait the one paying for them.
 
 *What can change*
 
-A saved hall can host another play. Give the stagehands a chance to take the bows if the company chooses to return.
+Returning the heart can bring the bird home. With the scheme exposed, Agatha may refuse to sell. Let the tenants invite the hero to light the first safe lamp in the drying loft.
 
-#### A different last line
+#### Two bearings on a glass feather
 
-If the player gets word to the stage, Kitty can feed the actor a new line from the wings. The audience may know the old ending. Show which lanterns are lit and close enough to hear the crowd. Darkness, distance or an entirely silent curtain call can protect the house. Let the applause belong to the people who pulled it off.
+Ask Kitty to hold the feather still while someone marks the direction it points. Take it along the bank for a second look. If the lines cross at a warehouse, beat the buyer there or watch for the handcart. If the lamp is moving, give the ferry pilot a chance to say which landing it can reach next. One cart cannot make both drops.
 
 **What people can find out**
 
@@ -1795,7 +1821,7 @@ The last words of a scene draw a wing of fire toward a lantern. A cooled feather
 
 **Where to act**
 
-Let the player interrupt the singer or empty the house. A stagehand can douse a lamp. Track only the traveling show, drying gallery and preview lanterns. Warn the workers along one bank or take a ferry to the other. Move the handcart, boat and hired crew once each. The buyers have no secret second company.
+Show which lamp is lit and who can speak the exact words within thirty feet. A dark replacement can buy time to take a real lamp back. Buyers on opposite banks need the same crew. Commit the boat, handcart and hired hands to their actual crossings. Catching one courier can leave the others waiting.
 
 **An unlikely ally**
 
@@ -1807,7 +1833,7 @@ If the Watch tries to clear a crowded yard, show an officer where the fire actua
 
 **An early win or a lost lead**
 
-One dark lantern breaks that route to ignition. An exact closing line must be heard within thirty feet of a lit piece. A silent rehearsal or an empty stage can defeat a whole performance. If the feather is lost, follow the rental hands. Return the joined heart to its connected furnace before trying the recall.
+Warn the buyers and darken the three lanterns to prevent ignition. If someone loses the feather, a rental hand knows which crates went onto the cart. A connected furnace and the reunited heart are still needed to recall an active bird. A warning that reaches both banks can avert the whole attack.
 
 **[Check before play](../../content/adventure-templates/city-v1/orsaven.md#L29)**
 
@@ -1819,7 +1845,7 @@ Follow real buyers and owners once the danger is public. A repair shop with no d
 
 **On a return visit**
 
-If the company plays again, give the wardrobe hands a chance to step out before the curtain. A reopened yard might lend cloth on the condition that someone teaches the apprentices how to make rain onstage. At supper, Kitty decides whether the king's new coat deserves a hook.
+Kitty pins a cooled red feather over the first yard to reopen. A tenant who once had to work in the dark asks the hero to stay while the lamps are lit. Agatha might invite the glassmaker to teach the apprentices how to spot a bad join.
 
 **A separate adventure in [The Long Vigil Beneath Gardenwall](../../content/adventure-templates/city-v1/packets/orsaven/long-vigil.md#L1)**
 
@@ -1831,7 +1857,7 @@ Let each household pick someone to carry a light for its dead. If the party can 
 
 Two households want to honor the same dead. The officer beneath Gardenwall still thinks the war is on.
 
-Reach the officer below or move the vigil somewhere the old fighting cannot reach.
+Bring descendants from both sides to relieve the officer, find a signal of peace the dead will recognize or take the fighting below while the families keep vigil above. Offer the officer an honorable last duty if he will listen.
 
 *What can change*
 
@@ -1841,20 +1867,20 @@ Let the families share the silence or grieve separately. Neither needs to forgiv
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Empty Mews](../../content/adventure-templates/city-v1/orsaven.md#L128) | Ask Judith how she knows this is a different griffon. Freeing it from the chain can come before the search. |
-| [The Borrowed Lark](../../content/adventure-templates/city-v1/orsaven.md#L132) | Felix’s bird repeats a scream from another room. Find the other box or call for help where the sound began. |
-| [The Ballast Garden](../../content/adventure-templates/city-v1/orsaven.md#L136) | The cherry roots are holding a dry pocket open. Brace the hull before moving them. The scarf alone proves no one survived. |
-| [The Night Parliament](../../content/adventure-templates/city-v1/orsaven.md#L140) | Compare what the puppets did with what Frances saw behind the screen. Follow the thieves or help her first. |
-| [The Banner Race](../../content/adventure-templates/city-v1/orsaven.md#L144) | Make the turns and the weight of the cart clear. Give both neighborhoods a fair chance to cheer their drivers. |
-| [The Iron That Eats Iron](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L5) | Selby can show where an iron bar used to be. Save the apprentice’s bench or isolate the acid before another tool disappears. |
-| [The Northwall Web](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L9) | Ada wants the garden back. Draw the spiders away from the store or seal the cellar without setting the beds alight. |
-| [A Stolen Season](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L13) | Ask Linet which detail only the artist would know. Getting the original back may be worth more than exposing a copier. |
-| [The Armor That Would Not Bow](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L17) | Let Brice compare the two suits from cover. Give the crowd a clear exit before trying another command. |
-| [The False Chest of Kingsway](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L21) | Move the customers out of reach before opening the merchant’s chest. Let her identify her own stock afterward. |
-| [The Chalk Crown](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L25) | Give Janis the chance to win a lesson on skill alone. Let the retired coach judge what actually happened. |
-| [The Two Tables](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L28) | A cook and a carter may want different things from the same dinner. Give each a chance to speak without the other’s employer listening. |
-| [The Wind on the Old Arch](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L31) | Catch the swinging sign or close the arch. A careful rig can save both the painted wood and the people below. |
-| [The Empty Berth](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L34) | Follow Mina’s tools or find who took the workboat. Returning the means to earn a living can be the biggest prize. |
+| [The Empty Mews](../../content/adventure-templates/city-v1/orsaven.md#L128) | Judith can prove this is the wrong griffon by the food it refuses. Open the chain in a secure yard or follow the supplier who made the switch. The stranger still needs a home. |
+| [The Borrowed Lark](../../content/adventure-templates/city-v1/orsaven.md#L132) | Felix’s windup bird screams in a voice from another room. Compare the boxes, whistle back toward the source or send a runner to the far door. A quiet bird does not prove safety. |
+| [The Ballast Garden](../../content/adventure-templates/city-v1/orsaven.md#L136) | A cherry tree grows inside the wreck. Its roots hold a pocket of air. Prop the hull, thread a speaking tube past the scarf or bring a gardener to move the tree whole. |
+| [The Vote Before Supper](../../content/adventure-templates/city-v1/orsaven.md#L140) | *New premise.* The council’s wax figures are voting before their owners arrive. Frances recognizes a hand inside the cabinet. Slip in a blank ballot or follow the hand’s owner back to a private supper. |
+| [The Banner Race](../../content/adventure-templates/city-v1/orsaven.md#L144) | A narrow turn costs the heavy cart its lead. Drop the spare wheel, take the market road or ask the other neighborhood to hold its banners high enough for both carts. |
+| [The Iron That Eats Iron](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L5) | Selby draws a chalk line around the growing hole in an iron bar. Lift the bench, test what the acid leaves alone or trap it in a matching vessel. Save the apprentice’s tools first. |
+| [The Northwall Web](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L9) | Ada wants her garden back. Open a sunny strip through the web, seal the cellar with the brood inside or follow the largest spider into the store. Avoid burning the beds. |
+| [A Stolen Season](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L13) | Linet points out the one shadow a copier could never explain. Ask both artists to name the time of day, buy back the original or recover the study it was painted from. |
+| [The Armor That Would Not Bow](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L17) | One suit bows. The other grips its sword. Brice can compare the two from cover. Put a shield between them or address the standing soldier by rank before ordering it again. |
+| [The False Chest of Kingsway](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L21) | A merchant’s chest flinches at the key. Slide the contents toward an empty stall with a pole or offer the mimic something meatier. Let the merchant identify what remains. |
+| [The Chalk Crown](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L25) | Janis draws a crown in chalk. Coach her through a feint, offer a rematch or give her the first strike. The retired coach can award a lesson for a clever loss. |
+| [One More Mouth to Feed](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L28) | *New premise.* Two cooks serve the same carter dinner at the same hour. She promised to introduce both to an employer who hires only one. Put supper on wheels or trade a private word about opening their own kitchen. |
+| [The Wind on the Old Arch](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L31) | An old sign swings out over the arch. Catch the free end from a passing wagon or close the lane and lower it from both roofs. Keep the painter’s work intact if possible. |
+| [The Empty Berth](../../content/adventure-templates/city-v1/packets/orsaven/independent-adventures.md#L34) | Mina’s workboat is gone, but her good tools are walking down the quay in someone else’s hands. Tail the carrier or offer a repair job only her boat can take. |
 
 [Back to cities](#city-adventures)
 
@@ -1874,11 +1900,11 @@ At the Repair Exchange a fitter sets out three brass collars and a wooden peg. F
 
 Tibbet opens her hand. In the mirror her fist stays shut around the washer. Her reflection scratches two words on the glass. “Wrong side.”
 
-Guard the glass or chase the runner with the stolen piece. A test with a marked object can reveal the timing before anyone risks a crossing.
+Mark one washer and slide it over the threshold while a partner watches the opposite door. Time a return trip to steal the sky piece back, or arrange an exchange with the four people across the glass. They can close their side on the runner.
 
 *What can change*
 
-If the mount works again, account for each traveler. Let someone back on the right side wave to a reflection that finally waves back.
+Let a resident set visiting hours from the far side. Catching the burglar and winning the trust of the people beyond the mirror can go very differently.
 
 #### Who is holding the shutter?
 
@@ -1932,7 +1958,7 @@ Ask the driver where the reins first shook. Lead the team back on foot to mark t
 
 The hill rings under a loaded cart. The driver can feel the sound through the reins.
 
-Unload on the spot, brace the cutting or find another way past Dexter’s route.
+Move weights across the cart bed to locate the hollow by pitch. Try an unloaded crossing, descend into Dexter’s cutting or play the sounds back to the crew to show where the next collapse might start. Drivers can insist on a new route.
 
 *What can change*
 
@@ -1942,18 +1968,18 @@ Give the drivers a road they can trust and a choice about their next load.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [Applause in the Furnace](../../content/adventure-templates/city-v1/prismhollow.md#L129) | Applause comes from a cold furnace. Warn the next curious listener before trying to lure the creature out. |
-| [The Maker's Left Hand](../../content/adventure-templates/city-v1/prismhollow.md#L133) | Trace the mechanical hand’s next stop from the locks it fits. Get ahead of it instead of chasing it from door to door. |
-| [The Walking Observatory](../../content/adventure-templates/city-v1/prismhollow.md#L137) | Look along the telescope’s path to the star. A clearer view from safe ground may turn the walking stand. |
-| [The Garden of Failures](../../content/adventure-templates/city-v1/prismhollow.md#L141) | Move a lens and watch what happens to the glass stag. Let Gertrude see it before a collector claims it. |
-| [Noon on the Moon](../../content/adventure-templates/city-v1/prismhollow.md#L145) | Mark the way back through the opening. Look for the owner of the boot without promising a survivor. |
-| [The Weight of a Lie](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L122) | Try the same weights on another balance. Show the customer what changed before deciding who lied. |
-| [Teeth in the Brass](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L126) | Count the eaten fittings and the untouched coins. Save the machines or follow the trail of missing iron. |
-| [The Silent Shelf](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L130) | Give Salome a working demonstration of the drawing she inherited. She need never sell it. |
-| [The Three-Hand Trial](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L134) | Show what the third hand has to do before the contest starts. Let timing and cooperation matter. |
-| [The Borrowed Watchman](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L138) | Find a way into the workroom that preserves what the family most wants to remember. |
-| [The Last Cart Up the Steps](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L142) | Mark where a case can rest on the steps. Bringing one fragile instrument up intact can teach the whole crew a better way. |
-| [The Singing Stone](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L146) | Listen for the hollow note along the vein. Let the cutters mark unsafe rock without committing to a descent. |
+| [Two Knocks for One](../../content/adventure-templates/city-v1/prismhollow.md#L129) | *New premise.* The furnace is cold. Two claps come from inside for every knock outside. Open a side hatch from cover or lure the thing along the flue. Warn the next curious listener. |
+| [The Maker's Left Hand](../../content/adventure-templates/city-v1/prismhollow.md#L133) | A mechanical hand is making its own keys. Lay the opened locks in size order, race it to the next door or give it a puzzle box. The maker wants it back intact. |
+| [The Walking Observatory](../../content/adventure-templates/city-v1/prismhollow.md#L137) | An observatory steps over a sleeping household to see its star. Clear the telescope’s line, hide the star with a screen or climb aboard to turn the stand. Mind the next foot. |
+| [The Garden of Failures](../../content/adventure-templates/city-v1/prismhollow.md#L141) | Gertrude’s discarded lenses have made a glass stag. Move one lens at a time to find it a garden of its own or help Gertrude meet the collector on her terms. |
+| [Noon on the Moon](../../content/adventure-templates/city-v1/prismhollow.md#L145) | A single boot falls through a window at noon. Mark the return angle, call across the moonscape or send a tethered scout. A matching footprint can guide a search without proving survival. |
+| [The Weight of a Lie](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L122) | An honest weight tips the balance only for one customer. Swap the scales, then the people holding them. Let that customer see what changes before accusing the seller. |
+| [The Minute Thief](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L126) | *New premise.* Brass teeth vanish in pairs from every working clock. Stop one pendulum as bait or fit wooden teeth to trace the bite. The night watch needs one clock running. |
+| [The Silent Shelf](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L130) | Salome’s drawing of a shelf looks impossible. Fold it along the dotted lines or build a small model. A hidden drawer might explain why her father never sold the design. |
+| [The Three-Hand Trial](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L134) | Three handles must turn in sequence. Give one teammate two with a belt or pass the signal by touch. A rival who finds a better rhythm can win honestly. |
+| [The Borrowed Watchman](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L138) | A borrowed watchman still makes a dead parent’s rounds. Follow the last circuit or take over a post to get inside. Ask the family which habit of his they want preserved. |
+| [The Last Cart Up the Steps](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L142) | A fragile instrument will not fit around the first landing. Turn the case upright on padded blocks, hoist it outside or bring the maker down to take it apart. Share the route. |
+| [The Singing Stone](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L146) | A cutter tosses a pebble into the seam. After a long pause, two pebbles roll back. Map the hollow by tapping the wall, send a wax message through the gap or offer a trade to whoever is on the other side. The cutters can move to another face. |
 
 [Back to cities](#city-adventures)
 
@@ -1973,11 +1999,11 @@ At South Cart Exchange Mazin can show a load that scarcely leaves room for the d
 
 A passenger points to a second sun under the boat. A crocodile breaks the surface, a gold disk caught between its jaws.
 
-Protect the boats from the rising water or reach the chain before the masked thief. Blocking the light can give the crews room to maneuver without killing the animal.
+Stretch sailcloth between boats to move the shade across the shoal. Get the disk off the chain or race the thief along the bank while the pilots draw the boats clear. Show the animal a path into deep water and let it react for itself.
 
 *What can change*
 
-A rescued pilot gets a say in who learns the route. Show the water mark on a house that stayed dry if the crews made it in time.
+A crew might bring in a golden disk with teeth marks that nobody at court can explain. Let the pilots invite rival claimants to identify it before anyone hands it over.
 
 #### The moving patch of shade
 
@@ -2025,7 +2051,7 @@ Ask a loader to show which grain door opens clear of the upper galleries. Gettin
 
 The grain is high and dry. Stone hunters wait in the galleries where the loaders have to pass.
 
-Hold the shaft, move sacks through other doors or clear a way around the roost.
+Send grain down a shaft in smaller loads or run a false caravan of straw along the galleries while the loaders work. A stand at the roost can secure a lasting passage at the cost of fighting on narrow stone.
 
 *What can change*
 
@@ -2033,19 +2059,25 @@ Count the grain that reaches the city. A guarded gallery can stay closed.
 
 ### [The Garden That Would Not Drink](../../content/adventure-templates/city-v1/packets/sarazir/support.md#L13)
 
-Two gardeners point at different water marks. The beds between them are turning brown.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Clear the silt or follow the spur to its gate. Compare both marks under the same flow.
+One fruit tree in a ruined garden is heavy with red fruit. The gardener tips half a cup of water on a root. Every fruit on that branch shuts like a fist.
+
+The tree stores dew inside a hard rind and seals up in rain. Follow the desert moths that open it, climb out at dawn to collect dew or persuade the last keeper to trade a cutting. A fruit merchant wants the only tree for himself.
+
+*What the opposition can do and what the party can discover*
+
+Bruising the skin exposes a pocket of dew. The keeper needs a pollinator for a new orchard. The merchant will trade transport for fruit if he cannot get the tree. A moth trail can reach the keeper’s nursery by night.
 
 *What can change*
 
-Let the gardeners try a share they can measure for themselves.
+Offer fruit to a caravan, raise seedlings with the keeper or sell the harvest without selling the tree. A fresh cutting can give the next village its own supply.
 
 ### [The Astronomer's Walk](../../content/adventure-templates/city-v1/packets/sarazir/support.md#L36)
 
 A pilot says a marked stick and a clear view of the sky can teach what the students came to see.
 
-Find safe footing for the observation or reproduce it from a different vantage point.
+Set a stick upright at two known points and have students compare the shadows at the same hour. Climb for a clear horizon or ask a pilot on the water to take the second sight. An unexpected difference can expose an error in the chart.
 
 *What can change*
 
@@ -2055,16 +2087,16 @@ Give the first student who can repeat it a chance to teach the next one.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The medicine boat](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L104) | Only follow a theft that actually happened. Reach the medicines in the loft or intercept the buyer before the sale. |
-| [Claymaker's Shadow](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L108) | Compare what Muna saw to how Rafiq fires the clay. Give an innocent craftsperson a chance to clear his name. |
-| [Orchard's Guest](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L112) | The orchard find can stand on its own. Show the two ways into the old burial cut before anyone chooses to explore. |
-| [Orchard Channel Beast](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L116) | Reopen the branch for irrigation or make room for prey to move. The creature may leave if the water comes back. |
-| [The blue that vanished](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L120) | Compare Yasmin’s failed blue to a trusted sample. Clearing the maker’s name matters even if the trader leaves. |
-| [The bronze gate's teeth](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L124) | The gate is bronze. The missing pieces are iron. Let the crew use that difference to bait the eater away. |
-| [The cart that must reach the bridge](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L128) | Walk the route ahead of the grain cart or enlist the loaders to clear a path. Let the grower see the delivery through. |
-| [A Seat in the Long Shade](../../content/adventure-templates/city-v1/packets/sarazir/support.md#L57) | An offered seat in the shade is enough. Give the visitor a chance to listen or tell a story in return. |
-| [The Empty Jar Festival](../../content/adventure-templates/city-v1/sarazir.md#L127) | Follow the potter’s voice against the wind through the jars. The broken channel can show where to dig. |
-| [First-Water Challenge](../../content/adventure-templates/city-v1/sarazir.md#L129) | Let Bahija race the light craft and give the slower crew a chance to demonstrate what it can carry. |
+| [The medicine boat](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L104) | Only after a real theft, identify a medicine by smell from the loft or offer the buyer the means to test the lot. Get the urgent doses home while the trail is warm. |
+| [Claymaker's Shadow](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L108) | Muna saw a potter’s shadow during a firing Rafiq never attended. Rebuild the silhouette with an empty kiln or have Muna watch his hands at work before she names him. |
+| [Orchard's Guest](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L112) | An orchard root carries an old burial bead to the surface. Send a mirror down the ramp or approach the raised alcove through the cut. A discovery can stay where it belongs. |
+| [The Date Eater](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L116) | *New premise.* A trail of half-eaten dates ends at a sleeping beast. The orchard children have been feeding it. Move its supper outside the grove, enlist the children to spot its young or defend the crop. |
+| [The blue that vanished](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L120) | Yasmin’s cloth turns white at noon. Compare scraps in shade, test another maker’s dye on the same bolt or follow the trader’s samples. Give Yasmin a chance to name the cause. |
+| [The Gate That Holds Its Tongue](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L124) | *New premise.* The bronze gate keeps every iron key it bites. Try a wax key, ask a retired guard for the old password or tempt the gate with its own missing tooth. Free the waiting market carts. |
+| [The Smallest Army](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L128) | *New premise.* The grain cart has no driver. A brood of tiny clay soldiers is marching each grain toward the bridge. Find their commander in the sacks, draw a shorter road in the dust or stand guard until their harvest reaches the poor quarter. |
+| [A Seat in the Long Shade](../../content/adventure-templates/city-v1/packets/sarazir/support.md#L57) | An elder offers the last shade on the bench. Listen, trade a road story or move the bench with her as the sun turns. The invitation carries no obligation. |
+| [The Empty Jar Festival](../../content/adventure-templates/city-v1/sarazir.md#L127) | The potter’s voice travels against the wind through a row of jars. Turn one mouth at a time to locate the break or send an answer back. Mark where the diggers should start. |
+| [First-Water Challenge](../../content/adventure-templates/city-v1/sarazir.md#L129) | Bahija has the lightest craft. Race her to the marker, swap cargo or challenge her to carry an egg safely through the chop. A potter needs a crew for fragile work. |
 
 [Back to cities](#city-adventures)
 
@@ -2082,13 +2114,13 @@ At Bellflower Court a delivery crew maneuvers a long piece of joinery round a co
 
 #### The opening
 
-A copper mouthpiece knocks three times against a diving helmet in Gavina’s net. She grips the line. “That means trouble below.”
+A copper diving helmet rolls out of Gavina’s net. She lays it on the quay. The speaking line is still taut, running from its mouthpiece out under the old pier. “Two went down. Who’s pulling now?”
 
-Answer on the line or match the stone eye to the helmet and look for the air pocket. Let a tether and a way to breathe make one dive enough.
+Have Gavina lay the line out as a map. Light the ledge so Milou can look through the rim, rig a way to breathe or use the outside scaffold. Show where the line forks and how much air it will take to turn back.
 
 *What can change*
 
-Survivors can come up ahead of any treasure. Let them tell the crew where they waited and what reached them through the line.
+If both divers come home, let them decide what the next expedition should know about the idol. A safe route to the shelf could be worth more to their crew than the prize.
 
 #### A light on the shelf
 
@@ -2126,9 +2158,9 @@ Account for the two stones at the next shift. Check whether a crew actually has 
 
 With a willing pilot, put a working boat on the old line while the families watch. If a berth and a channel can coexist, let the first two crews exchange a wave on the way past. If only one survives, give the other crew a seat at the Founding Sail and a chance to tell their own story.
 
-**A separate adventure in [The Empty Salt Vault](../../content/adventure-templates/city-v1/selwick.md#L211)**
+**A separate adventure in [A Cargo of White Ghosts](../../content/adventure-templates/city-v1/selwick.md#L211)**
 
-Have a shipwright chalk the braces still carrying the roof. Take loose tools out the other way, draw the metal eaters off the iron or support the load before opening a path. A dry workbench outside may be a better day's work than one more trip beneath a sagging roof.
+A salt copy preserves the maker’s marks down to the last nail. Before a sea breeze ruins them, send a shipwright to identify the tools or make a mold for the family. Nobody has to recover the whole cargo to expose the theft.
 
 [City assessment](ADVENTURE_REVIEW.md#review-selwick) · [All cities](#city-adventures)
 
@@ -2136,15 +2168,15 @@ Have a shipwright chalk the braces still carrying the roof. Take loose tools out
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Spar Court Regatta](../../content/adventure-templates/city-v1/selwick.md#L191) | Let the crew inspect the replacement timber or change spars before launch. Getting everyone back counts alongside winning. |
-| [The Orchard House Feast](../../content/adventure-templates/city-v1/selwick.md#L197) | A missing boatman’s ring is inside a fish. Trace where the catch came from before anyone tells the family he is dead. |
-| [The False Pearl](../../content/adventure-templates/city-v1/selwick.md#L203) | Get Sabine somewhere a passing foot cannot reach. Then ask her to identify the pearl that shrank her. |
-| [Harbor in a Thimble](../../content/adventure-templates/city-v1/selwick.md#L207) | A boat is riding out a storm in Bram’s thimble. Find enough open water before trying to bring anyone out. |
-| [The Empty Salt Vault](../../content/adventure-templates/city-v1/selwick.md#L211) | Brace the vault or move the tools beyond the metal eaters’ reach. Give the shipwrights a safe place to work. |
-| [The Walking Freight](../../content/adventure-templates/city-v1/selwick.md#L215) | Clear the yard or separate the moving armor from the next shipment. Let the teamsters choose when to return. |
-| [The Open Berth](../../content/adventure-templates/city-v1/selwick.md#L219) | Get a line to the stranded vessel while someone challenges the demand for money. A crew ashore can speak freely. |
-| [The Broken Standard](../../content/adventure-templates/city-v1/selwick.md#L223) | Let both makers repair a spar and test it under the same load. A joint design can win the client over. |
-| [The Founding Sail](../../content/adventure-templates/city-v1/selwick.md#L227) | Ask who wants to carry the old sail and where it can safely catch the wind. Give the shore a moment to remember. |
+| [The Spar Court Regatta](../../content/adventure-templates/city-v1/selwick.md#L191) | A replacement spar flexes at the start. Trade starting position for a repair, shorten sail or retire and shadow a novice boat. Give the crew credit for a finish under its own power. |
+| [The Orchard House Feast](../../content/adventure-templates/city-v1/selwick.md#L197) | A fish served whole contains a missing boatman’s ring. Trace the catch back to a stomach full of freshwater shells or ask where he sold his tackle. Tell the family only what is known. |
+| [The False Pearl](../../content/adventure-templates/city-v1/selwick.md#L203) | Sabine shouts for help from a boot print. Lift her on a leaf or clear a path back to the pearls. Have her identify the one that shrank her from a safe distance. |
+| [Harbor in a Thimble](../../content/adventure-templates/city-v1/selwick.md#L207) | A storm rages inside Bram’s thimble. Study the little ship’s flags through a lens or shelter its deck with a fingertip. Agree on a heading before bringing it out in open water. |
+| [A Cargo of White Ghosts](../../content/adventure-templates/city-v1/selwick.md#L211) | *New premise.* A salt vault stands empty except for a perfect salt copy of the missing cargo. Dust its edges to find where the thieves stood or sell the copy back to the buyer as a lure. |
+| [The Walking Freight](../../content/adventure-templates/city-v1/selwick.md#L215) | An empty suit marches with every loaded wagon. Put an empty cart in front, draw it into an unused yard or have a teamster change its shipping mark to send it home. |
+| [The Open Berth](../../content/adventure-templates/city-v1/selwick.md#L219) | The berth owner names a price for the first line. Throw one from a neighboring ship or organize a human chain on the quay. The crew can confront the owner from dry ground. |
+| [The Broken Standard](../../content/adventure-templates/city-v1/selwick.md#L223) | A spar snaps where two styles of rigging meet. Turn one half into an emergency mast, invite the makers to sail under each other’s work or combine their strongest joints. |
+| [The Founding Sail](../../content/adventure-templates/city-v1/selwick.md#L227) | A founding sail is too big for the boats left in port. Stretch it between two crews, raise it on shore or ask the oldest sailor to tell its story under the cloth. |
 
 [Back to cities](#city-adventures)
 
@@ -2164,11 +2196,11 @@ At Measure Court a trader tries to balance a soaked net against a dry one. Offer
 
 There are eight arches over the river. Under the extra one a girl in a nightdress is trying to paddle a house with a bread board.
 
-Bonnie can steer or haul. Give her a partner, cut the joining rope or stop the ferryman taking fares. Each changes who can still reach the bank.
+Buy a passage to reach the tow from within, jump across roofs with Bonnie or convince the next family to refuse the fare. Untying a house leaves it drifting. Let the families draw their doors alongside a real arch before letting go.
 
 *What can change*
 
-Let the families already across choose a way home or stay. Give the child a chance to hand the paddle to somebody else.
+A home that makes shore could become the first free crossing. Give a family the chance to say goodbye without paying the ferryman again.
 
 #### Two doors on one rope
 
@@ -2216,36 +2248,42 @@ Bonnie knows where passengers can step ashore. A carrier knows what a loaded bar
 
 The freight crews need the span. Bonnie needs somewhere to put passengers ashore.
 
-Test a passage with a real load or find another berth with the carriers.
+Have Bonnie lead a crowd along the proposed route on shore. Borrow a barge as a temporary landing, suspend a walk clear of the freight or win the crews over by demonstrating an uninterrupted unloading.
 
 *What can change*
 
 A boat landing safely while freight moves overhead is better evidence than a second argument.
 
-### [The Stone That Holds the River](../../content/adventure-templates/city-v1/packets/sevenarches/support.md#L38)
+### [A Game of Seven Arches](../../content/adventure-templates/city-v1/packets/sevenarches/support.md#L38)
 
-The river has fallen far enough to reveal grooves cut into the stone beneath the landing.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Trace the old sluice from dry ground or explore the exposed edge with a retreat above the waterline.
+Grooves in the stone make a board the size of a landing. The river has just uncovered the last row. A child puts a boat in the first square.
+
+Match the grooves to the arch shadows or race the child’s model across the board using the tide as an opponent. A mason wants to take the carved stones before the river covers them. A full tracing could save the board where it lies.
+
+*What the opposition can do and what the party can discover*
+
+A piece can move one square toward a shadow at each move. Let a ripple take any boat in a groove that reaches the river. The dry home square wins. A tracing or a challenge to the mason buys time to teach the rules.
 
 *What can change*
 
-Give the crew a safe limit they can mark before the river covers the stone.
+A pilot who recognizes a vanished channel can teach the children why the losing squares were dangerous. The game can travel home without a stone leaving the bank.
 
 ### Around Sevenarches
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Lantern Under the Feast](../../content/adventure-templates/city-v1/sevenarches.md#L196) | Humphrey’s lantern is moving below the transparent floor. Follow its light from above or go under the hall. |
-| [The Floating Kitchen](../../content/adventure-templates/city-v1/sevenarches.md#L199) | Get a line to the floating kitchen or find out what steers it. Give the cook a chance to bring supper back intact. |
-| [The Bridgegarden Seeds](../../content/adventure-templates/city-v1/sevenarches.md#L202) | Keep the roots from tightening while the keeper identifies the seeds. Even a thief may need help out of a coat. |
-| [Seven Songs](../../content/adventure-templates/city-v1/sevenarches.md#L205) | Let Joyce teach the tune. Decide what to offer the stone fish after hearing what comes back. |
-| [The Valley in a Bottle](../../content/adventure-templates/city-v1/sevenarches.md#L210) | A finger drawn through wet ground can cut a ditch across a valley. Turn the water or reach the village through the rim. |
-| [The Chain Below Long Quay](../../content/adventure-templates/city-v1/sevenarches.md#L215) | Free the chain from above or enter the flooded chambers with a marked route back. Let the crews test the berth. |
-| [The Glass Weights of Measure Court](../../content/adventure-templates/city-v1/sevenarches.md#L225) | Use a weight the buyer trusts. Returning a diverted load can matter more than trapping the whole crew. |
-| [The Orchard Underfoot](../../content/adventure-templates/city-v1/sevenarches.md#L235) | Follow the tunnels from the orchard edge or draw the hunter away. Keep a route open for the harvest on both banks. |
-| [The Seven-Oar Cup](../../content/adventure-templates/city-v1/sevenarches.md#L243) | Let a skilled turn win the pilots’ respect. Give the winner a choice about whose colors to carry. |
-| [The Seven Tables](../../content/adventure-templates/city-v1/packets/sevenarches/support.md#L61) | Let the hosts offer one seat at a time. A guest can make friends without promising to attend all seven tables. |
+| [The Lantern Under the Feast](../../content/adventure-templates/city-v1/sevenarches.md#L196) | Humphrey’s lantern moves under a transparent floor. Guide him by placing lit cups above the path or slip beneath the hall. A guest may spot a turn nobody below can see. |
+| [The Floating Kitchen](../../content/adventure-templates/city-v1/sevenarches.md#L199) | An entire kitchen casts off mid-meal. Get a towline to the stove, follow the course set by the cook’s ladle or turn the tables into paddles. Serve supper where it lands. |
+| [The Bridgegarden Seeds](../../content/adventure-templates/city-v1/sevenarches.md#L202) | Roots tighten around the thief’s coat. Cut the lining to release the seeds, lift the thief free of the sleeves or have the keeper call the roots home. A seed may already be planted. |
+| [Seven Songs](../../content/adventure-templates/city-v1/sevenarches.md#L205) | Joyce teaches the first half of an exchange with a stone fish. Hum the reply, offer something it can swallow or ask what it heard from the far bank. Leave room for a joke. |
+| [The Valley in a Bottle](../../content/adventure-templates/city-v1/sevenarches.md#L210) | A fingertip leaves a canyon in the little valley. Have the villagers mark where they want a pass, use a hair as a bridge or reach them through the rim. The villagers can refuse a change to their land. |
+| [The Chain Below Long Quay](../../content/adventure-templates/city-v1/sevenarches.md#L215) | A mooring chain pulls taut under an empty quay. Use the capstan from above or follow it inside on a marked line. A freed link can be the first test of the berth. |
+| [The Glass Weights of Measure Court](../../content/adventure-templates/city-v1/sevenarches.md#L225) | A glass weight holds a bubble that moves too slowly. Turn it in sunlight, use a buyer’s own weight or insist on buying the load back on the same scales. Recover the missing share. |
+| [The Orchard Underfoot](../../content/adventure-templates/city-v1/sevenarches.md#L235) | Fruit vanishes stem first into the ground. Roll a bright apple past the burrow, cut into the tunnels from the edge or gather the crop on hanging cloth while the hunter waits. |
+| [The Seven-Oar Cup](../../content/adventure-templates/city-v1/sevenarches.md#L243) | A champion’s seventh oar is ceremonial. Choose who carries it without rowing. A novice can call the turns, a rival knows the outside arch and a passenger might want to cross in peace. |
+| [The Seven Tables](../../content/adventure-templates/city-v1/packets/sevenarches/support.md#L61) | Seven hosts have saved the same guest a seat. Move a dish between tables, introduce two hosts or enjoy one long conversation. One invitation can fill an evening. |
 
 [Back to cities](#city-adventures)
 
@@ -2265,11 +2303,11 @@ At High Well a driver sets two jars on the cart, then fills them by turns to kee
 
 A family bought a whistle to hear a drowned sailor’s voice again. Now their children know the tune well enough to answer it.
 
-Warn the children before pursuing the answering song. Trace a whistle to the seller or reach the original shells aboard his ship. Families can help without surrendering their keepsakes.
+Have Dinah and Cosmas compare the words they remember in private. One wrong line can expose a false claim. Follow a buyer to the packing bay or enlist Octavia to board as a freight crew and slip the originals off the ship. Warn anyone who goes near the live harpy.
 
 *What can change*
 
-Let each household decide what should happen to a loved one’s voice. Keeping the children safe can end the job.
+Lay the recovered shells before the families. One wants a binding ended. Another wants to hear the voice once more. Let each choose what to do with their copy.
 
 #### A voice worth keeping
 
@@ -2277,7 +2315,7 @@ A sailor recognizes a dead relative on a whistle and reaches to protect it. Let 
 
 **What people can find out**
 
-Three children walk away from the table. Dinah hears her dead sister. Cosmas hears a dead crewmate get a line wrong under the stern stage. Look where the answering singer lands. A household's whistle, a packing run at Split Beam or the trumpet below the stage can each lead to the seller.
+A household can demonstrate its whistle over supper. Dinah hears her sister. Cosmas catches a word his crewmate would never use. The crates at Split Beam and the horn under the stern platform each point to the seller. Only the living harpy can use its song to charm someone.
 
 **Where to act**
 
@@ -2317,14 +2355,14 @@ Rennick can halt the cradle or lend the party tackle. Inspect the fresh gouges f
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Stone Passenger](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L141) | At sundown the stone passenger moves. Ask where it wants to go before deciding who owns it. |
-| [The Basket Auction](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L147) | A basket sneezes. Get the child clear of the bidding and trace the pearl packet separately. |
-| [The Folded Roof](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L153) | A sleeping relative is visible through the sail. Outside the window someone is cutting the shutters. Try a warning before pursuit. |
-| [Captain's Shore Day](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L161) | Ask the old captain which part of a shore day he misses most. Keeping him company can fulfill the promise. |
-| [The Teeth Under the Slip](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L166) | Rennick needs the cradle clear. Secure the frame or inspect the harpoon before anyone works below it. |
-| [The Water That Would Not Leave](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L173) | Water moves against the ladle. Close the lower basin or find another source for the carts while investigating. |
-| [The Last Run of the Reed Skiff](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L179) | Let Lysbet and Jory compare a real road delivery with the skiff run. Let the faster method win on the day. |
-| [The Unclaimed Keel](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L185) | Look for a builder’s mark on the old keel before disturbing the wreck. Someone may still want to know where it lies. |
+| [The Stone Passenger](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L141) | A stone passenger wakes at sundown holding a ticket. Ask for the destination, offer a berth or carry a message to the claimant. Listen before treating the traveler as cargo. |
+| [The Basket Auction](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L147) | A basket sneezes. Buy it quietly, halt the sale or have a porter collect the child through the back. The pearl packet has a separate trail. The child gets a say in going home. |
+| [The Folded Roof](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L153) | A sleeper appears through a folded sail. Someone outside is cutting the shutters. Beat a warning on the frame, wake the sleeper through the cloth or catch the cutter from behind. |
+| [Captain's Shore Day](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L161) | An old captain has one afternoon ashore. Ask what he misses, take him somewhere the sea cannot be seen or stay beside the gangway. Company can fulfill the whole promise. |
+| [The Teeth Under the Slip](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L166) | A harpoon protrudes between the timbers of Rennick’s cradle. Brace it from land or trace the line offshore before cutting it. Show whose weight is on the other end. |
+| [A Cup of Familiar Faces](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L173) | *New premise.* Every cup from the lower basin shows the face of the last traveler who drank there. Follow a missing caravan from cup to cup or offer the travelers a chance to wash their faces away. |
+| [The Last Run of the Reed Skiff](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L179) | Lysbet bets the skiff can beat Jory’s road cart. Race equal parcels, swap drivers at the bend or split the delivery. Let today’s tide settle today’s bet. |
+| [The Unclaimed Keel](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L185) | The keel bears a builder’s mark under the barnacles. Take an impression home, bring the builder to the wreck or stand guard while the family removes the mark. Leave the site in peace. |
 
 [Back to cities](#city-adventures)
 
@@ -2344,11 +2382,11 @@ An invited guest at the kitchen beds finds the smallest hoe high out of reach. M
 
 A rabbit cowers behind a fox. Something shaped like a hedge steps over both of them and onto the guest path.
 
-Test what the hunt follows. Sending a worn garment down a different path can split the danger from the missing child. The hosts can close a route once everyone is through.
+Find out whose scent the hunt follows. Use a scented coat to lay a false trail through the guest paths, have the hosts make a gap in the hedge or track the child while the hunt follows a volunteer. A wet stretch breaks only the part it covers.
 
 *What can change*
 
-Show the child reaching familiar hands if rescued. Let the hosts decide when they trust the path enough to open it again.
+If the child returns, let the hosts decide whether to uproot the hedge or keep a path that finally makes sense to the animals.
 
 #### A trail nobody lives on
 
@@ -2388,7 +2426,7 @@ At the Empty Basket Race a host might ask a returning player to design a course 
 
 **A separate adventure in [The Winter Seed Room](../../content/adventure-templates/city-v1/stillglade.md#L162)**
 
-Walk the drains of the five rooms with one grower from each community. Mark which beds are still dry before approaching the animated guards. Saving one viable bed can give both groups seed for a trial even if neither trusts the other with the whole store.
+Each growing bed preserves one kind of seed. Ask a keeper which can survive an hour in the open. Take a sample out, learn to copy the room or risk the animated guards to get both communities through in time for planting.
 
 [City assessment](ADVENTURE_REVIEW.md#review-stillglade) · [All cities](#city-adventures)
 
@@ -2396,15 +2434,15 @@ Walk the drains of the five rooms with one grower from each community. Mark whic
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The House Where Rain Fell Up](../../content/adventure-templates/city-v1/stillglade.md#L138) | Rain climbs toward the treetops. Rescue Tansy or bring the pool down safely before worrying about pottery molds. |
-| [The Seed Supper](../../content/adventure-templates/city-v1/stillglade.md#L141) | Free the guests taking root and give the tiny cook a way out of the feast as well. |
-| [The Green That Moves](../../content/adventure-templates/city-v1/stillglade.md#L144) | Watch the clearing breathe before walking farther. The elk beneath it may have somewhere of its own to go. |
-| [The Guest Who Hid](../../content/adventure-templates/city-v1/stillglade.md#L147) | Follow the memory hounds to the accident. Leave the guest free to decide what to tell the household. |
-| [Black Seed](../../content/adventure-templates/city-v1/stillglade.md#L150) | Follow the roots toward Nessa or reach below the floor from another direction. Listen for a reply before cutting. |
-| [The Spider Loom](../../content/adventure-templates/city-v1/stillglade.md#L153) | Free the drying shelter or contain the web at the edge of the coppice. Give the workers a safe way back in. |
-| [Borrowed Autumn](../../content/adventure-templates/city-v1/stillglade.md#L156) | Let Hettie identify the marks on her jars. Intercept the sale or arrange a return without disturbing the other lots. |
-| [The Empty Basket Race](../../content/adventure-templates/city-v1/stillglade.md#L159) | Explain the route and how a basket can stay empty. Let competitors surprise one another and accept the finish. |
-| [The Winter Seed Room](../../content/adventure-templates/city-v1/stillglade.md#L162) | Take the growers’ questions into the cold store. A method for keeping seed alive can feed the forest for years. |
+| [The House Where Rain Fell Up](../../content/adventure-templates/city-v1/stillglade.md#L138) | Rain lifts Tansy toward the treetops. Spread a sail above her, climb ahead of the rising pool or anchor the pool from the kitchen. The pottery can wait until she lands. |
+| [The Seed Supper](../../content/adventure-templates/city-v1/stillglade.md#L141) | Dinner guests sprout roots. Unlace their boots, move them onto bare tables or get the tiny cook out of the serving dish to ask what reverses the meal. |
+| [The Green That Moves](../../content/adventure-templates/city-v1/stillglade.md#L144) | A whole glade draws breath. Climb a tree to see where the buried elk is facing or clear a corridor between the tents. A quiet herd might follow it home. |
+| [The Guest Who Hid](../../content/adventure-templates/city-v1/stillglade.md#L147) | Memory hounds stop at the guest’s empty chair. Give them another scent from the accident, follow them alone or invite the guest along. Let the guest choose what reaches the household. |
+| [Black Seed](../../content/adventure-templates/city-v1/stillglade.md#L150) | Black roots pulse when Nessa speaks. Test which ones carry her voice before cutting, open the floor from the far side or follow a root to the seed. Preserve a way back. |
+| [The Spider Loom](../../content/adventure-templates/city-v1/stillglade.md#L153) | Webs bind the drying shelter to the coppice. Move the frames for cover, cut a passage through the outer silk or lure the spiders onto a second loom. Workers need a route they can keep. |
+| [Borrowed Autumn](../../content/adventure-templates/city-v1/stillglade.md#L156) | Hettie can name a jar by its last spoonful. Ask for a public tasting, intercept the shipment or let the buyer restore one lot quietly. Save the makers’ share of autumn. |
+| [The Empty Basket Race](../../content/adventure-templates/city-v1/stillglade.md#L159) | Each team carries an empty basket through an orchard during the pear harvest. Any fruit inside counts against them. Weave a false bottom in plain view of the judges, shelter under a taller team or shake the trees before the signal. |
+| [The Winter Seed Room](../../content/adventure-templates/city-v1/stillglade.md#L162) | A chest holds living seed from a winter no grower remembers. Warm one sample in the hand, copy the storage method or leave a willing grower in charge. A discovery can feed future seasons. |
 
 [Back to cities](#city-adventures)
 
@@ -2424,11 +2462,11 @@ In the Rain Garden a collector sets a clean cup under a leaf and a dirty one und
 
 From Blue Stair, watch the masts in the harbor and the masts on the water. They don’t line up. A wave passes and the difference disappears.
 
-Let a pilot try an oar across the reflection. Breaking the smooth water can separate the decks. Taking the horn or fighting off a boarding gives the cutter another chance.
+Watch the masts to judge when the decks might meet. Cross with a boarding party to seize the horn, or send a rower through the reflection to tear the ships apart. The tender has two places. Make clear which side each person will be on when the wave passes.
 
 *What can change*
 
-Give the pilots the sea room they earned. Keeping a ship free is a victory even if Mazhul sails away.
+A captured horn is leverage in a parley. A separated cutter can sail for home even if the pirate keeps it.
 
 #### The last person across
 
@@ -2476,7 +2514,7 @@ Let a resident roll a ball along the floor to show which way the house has begun
 
 The houses lean against a sea wall. Something inside the rock can move.
 
-Stop the work before it opens the pocket, brace the houses another way or descend beneath the town.
+Mark the houses that lean on each moving section. Separate a house from the wall, halt the builders before they open the pocket or climb down to find out what needs room to move. Leave a path out behind the moving stone.
 
 *What can change*
 
@@ -2486,15 +2524,15 @@ A family sleeping against a still wall need never know what was on the other sid
 
 | Where to look | A moment to play |
 | --- | --- |
-| [Captain on Two Balconies](../../content/adventure-templates/city-v1/stormhold.md#L138) | Compare what each captain does in the same gust. A coat full of sailcloth has no reason to blink. |
-| [Rain Garden](../../content/adventure-templates/city-v1/stormhold.md#L142) | Watch the rain basins turn to steps. Reach the top another way or deny the thief a safe descent. |
-| [Witness Without a Voice](../../content/adventure-templates/city-v1/stormhold.md#L146) | Salt water keeps taking the witness’s words. Give him something dry to write on and time to finish. |
-| [Two Shores](../../content/adventure-templates/city-v1/stormhold.md#L150) | Watch the tide on the vent beach. Escort people through the arch while it is open or intercept the smugglers from shore. |
-| [Sail of Five Flames](../../content/adventure-templates/city-v1/stormhold.md#L154) | Give the crew a call to answer and a difficult turn to judge. Let the harbor see who brings a boat through cleanly. |
-| [The Cargo That Would Not Sit Still](../../content/adventure-templates/city-v1/packets/stormhold/expanded-city.md#L107) | The empty stand slides against the wind. Clear the lane or anchor it while Yevra checks what is underneath. |
-| [The Ropewalk's Price](../../content/adventure-templates/city-v1/packets/stormhold/expanded-city.md#L113) | Give Haskel the chance to teach the knot. A lesson freely given is worth keeping even if the visitors move on. |
-| [The Brass Diver's Map](../../content/adventure-templates/city-v1/packets/stormhold/expanded-city.md#L119) | Ask Tormek to show where the family chart stops making sense. Trace the diver’s last sure position. |
-| [The Lamps Below the Stair](../../content/adventure-templates/city-v1/packets/stormhold/expanded-city.md#L125) | Mark the last lamp still burning on Blue Stair. Warn the households or watch the next one from cover. |
+| [Captain on Two Balconies](../../content/adventure-templates/city-v1/stormhold.md#L138) | Two captains salute from two balconies. Watch their coats in a gust, toss a coin to each or demand an order to the crew. Sailcloth can wave but cannot catch. |
+| [Rain Garden](../../content/adventure-templates/city-v1/stormhold.md#L142) | Rain turns the garden basins into steps. Race the thief up the wet stair, wait at the only dry landing or take the garden wall. A stopped thief still needs a way down. |
+| [Witness Without a Voice](../../content/adventure-templates/city-v1/stormhold.md#L146) | Salt water steals a witness’s words. Offer dry wax to write on, let him point out a ship on a chart or go inland together. He can finish without speaking in public. |
+| [Two Shores](../../content/adventure-templates/city-v1/stormhold.md#L150) | Steam clears for a moment on the vent beach. Take the travelers under the arch now or circle above the smugglers’ landing and offer them an empty shore. Mark when the tide returns. |
+| [Sail of Five Flames](../../content/adventure-templates/city-v1/stormhold.md#L154) | Five crews share a sail. Signal turns with lanterns, steer by the last flame standing or let each crew choose one leg. Give the harbor a clean view of the final turn. |
+| [The Cargo That Would Not Sit Still](../../content/adventure-templates/city-v1/packets/stormhold/expanded-city.md#L107) | An empty stand slides into the wind. Dust the platform, drop a net over the outline or ride it down the lane while Yevra checks below. Leave the crowd room to scatter. |
+| [The Ropewalk's Price](../../content/adventure-templates/city-v1/packets/stormhold/expanded-city.md#L113) | Haskel offers one knot for one story. Trade a knot instead, tell a tale he can teach with it or help a new hand undo the first attempt. Keep the lesson freely given. |
+| [The Brass Diver's Map](../../content/adventure-templates/city-v1/packets/stormhold/expanded-city.md#L119) | Tormek’s chart makes no sense until held against curved brass. Recreate the diver’s view, take bearings from shore or follow the last sure mark. Give the family a place to start. |
+| [The Lamps Below the Stair](../../content/adventure-templates/city-v1/packets/stormhold/expanded-city.md#L125) | Lights on Blue Stair go out one by one. Cover a lamp to see whether the hunter follows light or shadow, warn the households or wait in cover at the next bend. |
 
 [Back to cities](#city-adventures)
 
@@ -2514,11 +2552,11 @@ At Provisioners’ Paddock a drover is teaching a new animal to ignore a flappin
 
 The night watch is aboard the royal flagship. A thief has glass that could trap the ship, crew and all, in a bottle.
 
-Give the watch a warning or intercept the glass. If the ship is taken, securing the bottle makes the next problem finding enough clear water to get everyone out.
+Replace the target with a willing decoy if it fits, interrupt the second motion or let the thief lead the party to the buyer. If the flagship vanishes, a courier with the bottle can carry a royal crew through a blockade. Check the room they need to return.
 
 *What can change*
 
-Let a sailor count the watch on a full-sized deck. The missing launch and the question of who keeps the glass deserve separate answers.
+Let the captain choose where to reappear. A navy brought home in a coat pocket might owe its freedom to a smuggler.
 
 #### A launch small enough to fit
 
@@ -2566,7 +2604,7 @@ A shipwright can describe the noise a missing fitting would make under strain. G
 
 An old passage runs beneath the gear that hauls ships into the arsenal. Someone knows the way in from the sea.
 
-Seal the approach with a patrol or catch the thieves at the fittings. The sketch gives the guards another way to trace the buyer.
+Run the haul empty and watch which fittings the thieves try to free. Enter from the sea behind them, put a patrol in their passage or swap a marked piece into the buyer’s shipment. The crew must know before a real ship comes in.
 
 *What can change*
 
@@ -2576,7 +2614,7 @@ A ship brought in safely can prove the crews have their harbor back.
 
 Two families want to pilot the convoy. Each says the other’s course will put the ships in danger.
 
-Try the disputed stretch with willing pilots or compare their accounts ashore before risking a vessel.
+Invite each family to set a course the other must steer. Compare the charts against a sounding from shore, sail a single test boat with both pilots or allow the convoy to split if both routes prove safe.
 
 *What can change*
 
@@ -2586,16 +2624,16 @@ Let the captains choose whom they trust. Nobody has to sail a race in a storm.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Royal Menagerie](../../content/adventure-templates/city-v1/talaris.md#L131) | Clear the coronation barge or get the griffon’s attention from shore. Keep the sailmaker’s route out open. |
-| [The Widow's Bell](../../content/adventure-templates/city-v1/talaris.md#L136) | The old launch returns at the sound of a widow’s bell. Give Beatriz a chance to recognize the living people aboard. |
-| [Painted Sails](../../content/adventure-templates/city-v1/talaris.md#L141) | Turn the portrait to show the seams of the stolen sail. Let the original crew identify its work. |
-| [The Hollow Admiral](../../content/adventure-templates/city-v1/talaris.md#L146) | A wooden admiral wants a ship. Meet the challenge ashore or help the sailors take back the deck. |
-| [The Silent Drill](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L117) | Ruiz has a bent spear from a room closed to practice. Look inside from cover before anybody steps into formation. |
-| [Stone on the Wing](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L120) | Block Laurel Walk or draw the winged figure away from the loose stone. Give pedestrians a safe way home. |
-| [A Cistern's Second Reflection](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L123) | Ripples travel against the wind. Ask the copyist what appeared before disturbing the reflection. |
-| [The House That Bet its Berth](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L126) | Let the crews settle a question of seamanship in front of the spectators. Nobody stakes a berth without agreeing. |
-| [Sails of the Two Shores](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L130) | Let Nadia and Celia try each other’s rigging. A piece of cloth under load can settle an argument across two ports. |
-| [The Last Sounding](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L134) | Dalia knows the nameplate. Trace how it came ashore or search for what the storm left of the launch. |
+| [The Royal Menagerie](../../content/adventure-templates/city-v1/talaris.md#L131) | A griffon takes the coronation barge for a perch. Clear a landing on shore, cut the royal pennant loose as a lure or slip the sailmaker off by tender before the next leap. |
+| [The Widow's Bell](../../content/adventure-templates/city-v1/talaris.md#L136) | Beatriz rings for her dead and a launch rows home. Take the living passengers aboard or ask them to ring back. Give her time to recognize someone before the boat turns. |
+| [Painted Sails](../../content/adventure-templates/city-v1/talaris.md#L141) | Turn the portrait sideways. The horizon is a seam from a stolen sail. Bring the crew to match it or trace the painter’s purchase. They may want the portrait left intact. |
+| [The Hollow Admiral](../../content/adventure-templates/city-v1/talaris.md#L146) | A wooden admiral challenges the deck crew for command. Offer a ship in a model harbor, contest the challenge ashore or take back the quarterdeck by force. Ask who carved the orders. |
+| [The Silent Drill](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L117) | Ruiz shows a bent spear from a locked drill room. Slide a practice dummy into position, look through the high windows or let a veteran call the formation out. Keep recruits off the floor. |
+| [Stone on the Wing](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L120) | Loose stone falls only when a shadow crosses Laurel Walk. Screen the pavement with awnings, take the roof path or draw the flier into the empty court. Give pedestrians cover first. |
+| [The Star That Sailed](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L123) | *New premise.* A copyist sees a map of yesterday’s sky floating under the surface. Trace it before a ripple reaches the rim or mark the one star moving against the wind. A missing ship may have sailed by it. |
+| [The House That Bet its Berth](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L126) | A house offers its berth on a single turn. Refuse the stake, counter with a month of shared mooring or take the helm by invitation. The crew has to agree before it risks a home. |
+| [Sails of the Two Shores](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L130) | Nadia and Celia each brought half a sail from a different port. Hoist them together, swap rigging or fly one on each tack. Let the crew choose what goes on the next voyage. |
+| [The Last Sounding](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L134) | Dalia recognizes a launch’s nameplate on a storm seller’s stall. Trace the salt line inland or ask a buyer where the matching timber went. Return a name even if the launch is gone. |
 
 [Back to cities](#city-adventures)
 
@@ -2615,11 +2653,11 @@ At Dyewalk a weaver holds two skeins over a trough. They look alike until one dr
 
 A white stag turns between two trees. A door swings open in its ribs. A hand drops a wicker basket onto the grass.
 
-Tend the wound or follow the basket’s weave to a household that recognizes it. The door offers a way inside, with time passing at the same rate on both sides.
+Follow the basket maker through the door or guard the wounded stag from outside. Learn where the family wants to live before treating the wound. If a graft can be shed, offer it ground of its own. Nobody has to leave to prove the place is real.
 
 *What can change*
 
-A stag that can walk without pain is a victory. Give the people inside their own decisions about home.
+Invite the family to mark a meeting place on either side. A healed stag can walk away from an invitation.
 
 #### An arrow with two ends
 
@@ -2667,7 +2705,7 @@ At Coppice Bank ask Orrin Wick and Hollis Ash to mark what each would cut away. 
 
 The fallen bank has opened a view of stonework tangled in roots. The builders need to know what is holding up the ground.
 
-Read the joints from above or shore the bank for a descent.
+Take a cast of the exposed joint or approach the cellar through the roots with the builders holding the bank. Show which tree carries a whole corner. A tree left standing can keep a newly discovered doorway open.
 
 *What can change*
 
@@ -2677,27 +2715,33 @@ A secure bank and an intact cellar can be a better find than a cart of loose sto
 
 A hanging is on its way to a buyer. The people who made it can recognize the border in any light.
 
-Get word from Dyewalk to the buyer or follow the runner to the sale.
+Let the makers run a matching border past the buyer in broad daylight. A party could enter the sale as repair hands, follow the runner from Dyewalk or expose the cut seam from the street. The buyer may want a whole hanging badly enough to deal.
 
 *What can change*
 
 Let the makers decide where their work belongs and whether they will finish it together.
 
-### [The Returning Song](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L62)
+### [The Scent of Home](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L62)
 
-Two singers know different answers to the same song. Only one expects to be heard tonight.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Find a second audience or give both answers a hearing at rehearsal.
+A traveler unpacks two pinches of soil. “I have to tell my mother which valley we left. She remembers the smell after rain.”
+
+At dawn try wetting each sample, bring a potter who knows the clay or follow a bee to the flower that flavors the earth. The younger traveler wants the valley found but fears being asked to stay. A family that now lives there can refuse visitors.
+
+*What the opposition can do and what the party can discover*
+
+Clay on a cup identifies one valley. The other sample holds a wing from the bee that visits the family orchard. The potter knows both paths. If refused entry, the travelers can still ask for soil at the gate.
 
 *What can change*
 
-Let the younger singer accept the invitation or turn it down. Listen for which verse travels home.
+Take a little wet earth home with permission. A mother who recognizes it can invite the new family to meet halfway. Her child can choose a different home.
 
 ### [The Last Winter Chest](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L77)
 
 Something in the cellar is eating into the last winter stores. The hosts are afraid to open another chest.
 
-Inspect the vents or test the bins from a safe distance. A discovery in the first bin can end the hunt.
+Dust the vents to see what carries food away. Listen at the bins, move the untouched stores first or open the nearest chest behind a shield. A discovery there can spare the hosts a hungry search through every cellar.
 
 *What can change*
 
@@ -2707,7 +2751,7 @@ Count the food still fit to serve. Let the hosts put a meal on the table if they
 
 Farmers need land this season. The trees across the water need their roots wet long after the harvest.
 
-Walk the seasonal route with both sides or trace how a proposed crossing would change the flow.
+Walk the high and low shore with the farmers. Try a boundary defined by the first exposed root, a seasonal ferry or a crossing built to lift clear. Let each side name what would let them withdraw from the deal.
 
 *What can change*
 
@@ -2717,16 +2761,16 @@ Try a path that leaves living roots and room to farm. Let next season’s water 
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The White Basket](../../content/adventure-templates/city-v1/thalanor.md#L174) | A child and an egg are in the same basket. Give the griffon a way to recover its egg while someone reaches the child. |
-| [The Bow That Wouldn't Bend](../../content/adventure-templates/city-v1/thalanor.md#L182) | Warn the next archer before anyone draws the bow. Ask what could be given back to the tree. |
-| [Two Homecomings](../../content/adventure-templates/city-v1/thalanor.md#L190) | Two crews come home twenty years apart. Patch the older boat or get its people across while both crews are within reach. |
-| [The Grafted Marriage](../../content/adventure-templates/city-v1/thalanor.md#L198) | Let the newlyweds tell you what the branches are doing. Free their hands without treating the marriage as a mistake. |
-| [Timber That Came Home](../../content/adventure-templates/city-v1/thalanor.md#L206) | A stolen tree is rowing home. Shield it from the thieves or guide its roots to a bank where it can stand. |
-| [The Night Orchard](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L29) | Watch where the owlbear comes to feed. Restore a safe edge to the orchard or defend the pickers there. |
-| [The Owl That Would Not Cross](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L54) | An owl that knows the crossing has stopped short. Ask the guide to look from the bird’s side of the bridge. |
-| [The Stone That Holds a Note](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L89) | Let Vessa sound the stone and mark where the note travels. A discovery can earn an apprentice a place in the story. |
-| [The Night Between Trees](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L97) | Close the exposed path or set a watch where the spider has to strike. Give travelers time to clear the rocks. |
-| [The Brown-Water Trial](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L105) | Take a light boat over the shallows first. Let Cleon and Nola see where a loaded craft would touch bottom. |
+| [The White Basket](../../content/adventure-templates/city-v1/thalanor.md#L174) | A child and a griffon egg share a basket. Make a second nest in sight of the parent, slide a cloak under the child or win the parent’s attention from higher ground. |
+| [The Bow That Wouldn't Bend](../../content/adventure-templates/city-v1/thalanor.md#L182) | A champion cannot bend a bow that a child can string. Ask the tree what was taken, return a shaving or let the child speak for the next archer. Spare a dangerous draw. |
+| [Two Homecomings](../../content/adventure-templates/city-v1/thalanor.md#L190) | Two crews land twenty years apart on the same evening. Put relatives face to face, hold the older boat together or get everyone across while the two docks still touch. |
+| [The Grafted Marriage](../../content/adventure-templates/city-v1/thalanor.md#L198) | Wedding branches grow around the couple’s hands. Ask where each wants the tree to grow, graft the twigs together or lift the roots into a pot. Their marriage is theirs to keep. |
+| [Timber That Came Home](../../content/adventure-templates/city-v1/thalanor.md#L206) | A stolen tree rows home with its own branches. Protect it from the cutters, teach it to steer or guide its roots to a safe bank. A standing tree can identify its old grove. |
+| [The Night Orchard](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L29) | An owlbear hunts by the windfall heap. Move the fallen fruit out before dusk, get above the feeding trail or stand between the hunter and the last pickers. Keep a way back. |
+| [The Owl That Would Not Cross](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L54) | A trained owl stops before the bridge. Ask the guide to sight along the rail at the owl’s height or offer it a perch across the gap. Trust a refusal long enough to look. |
+| [The Stone That Holds a Note](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L89) | Vessa finds a stone that holds one note until touched. Pass it along the quarry face or let the apprentice trace how far the sound travels. A discovery can carry two names. |
+| [The Night Between Trees](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L97) | A spider has learned a traveler’s stride. Break the pattern with a rolling log, lay a watch above its strike point or move the walkers around the exposed rock. |
+| [The Brown-Water Trial](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L105) | Cleon and Nola disagree by one handspan of draft. Try a pole across a light boat or add the cargo a sack at a time. Let the pilots mark a safe limit together. |
 
 [Back to cities](#city-adventures)
 
@@ -2744,13 +2788,13 @@ At Headwater Arcade a carrier points to the cleanest channel and offers a dare. 
 
 #### The opening
 
-At the cistern, look at the ground beneath the workers. One of them stands in full sun without a shadow.
+At noon a sailmaker holds up a square of canvas. The shadow of a woman trapped in the weave puts a finger to her lips.
 
-Follow a detached shadow toward the docks or take the knife before another cut. Ask the workers where they last saw their shadows before following a trail.
+Identify the five outlines by gestures. Buy the sail, trade places with the loading crew or stalk the knife bearer while a friend signals the captives. Give the willing traveler a private way to ask for passage before cutting anyone loose.
 
 *What can change*
 
-Ask the owners what they want back and what they want exposed. Let a crew that earns a lawful departure leave in peace.
+If a shadow goes free, give its owner a moment to move with it again. A willing passenger may still want to leave on the next tide.
 
 #### The hand that says stay
 
@@ -2790,34 +2834,40 @@ Let a picker work beside their shadow again if both choose it. Let a departing s
 
 **A separate adventure in [The Empty Weirs](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L5)**
 
-Razin can take a party up to the full steps while a household below sets a bucket in the empty branch. Find who would be hit by the first rush. Station a warning there before clearing the blockage or lead a smaller flow down by hand.
+A line of leaves can reveal the course of an invisible boat. From the hill Razin can warn the coast, or keep quiet while someone goes to find out why its passengers are hiding.
 
 [City assessment](ADVENTURE_REVIEW.md#review-thornveil) · [All cities](#city-adventures)
 
 ### [The Empty Weirs](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L5)
 
-There is water at the upper steps. The households below are drawing empty buckets.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Compare the two levels with Razin or clear the blocked branch after checking where the water will run.
+Razin lifts a fish from a trap high above the beach. Each of its bright scales reflects the same tiny sail. There is nothing on the horizon.
+
+A smuggler’s cloak bends light around a single cutter. The hundred images are reflections. Find its wake from the hill, float leaves across the inlet or board it when the keel settles between the weirs. Its passengers are paying to flee a rival house.
+
+*What the opposition can do and what the party can discover*
+
+The cloak hides only what lies beneath it. Oars show when they dip. The captain will trade the cloak for a safe berth if cornered. A rival scout must see or hear the landing before he can follow.
 
 *What can change*
 
-Give the first bucket back to the household that carried it uphill.
+Let the passengers choose a landing. Taking the cloak can expose the smuggler and the refugees together. Leaving a route open gives Razin a dangerous secret.
 
 ### Around Thornveil
 
 | Where to look | A moment to play |
 | --- | --- |
-| [Library of Green Shadows](../../content/adventure-templates/city-v1/thornveil.md#L133) | A page turns after the lamps go out. Help Belkira follow the reader or move the memorial somewhere safe. |
-| [The Pear Across the Sea](../../content/adventure-templates/city-v1/thornveil.md#L136) | Ask the sailor where the graft took root. One familiar pear can bring a family’s story across an ocean. |
-| [The Rain Reader](../../content/adventure-templates/city-v1/thornveil.md#L139) | Catch the rain on another plate of copper. Find out what the envoy said and how long ago it was said. |
-| [The Wrong Sister](../../content/adventure-templates/city-v1/thornveil.md#L142) | Follow the route of the coats. Give each sister a chance to hear how the other could have been telling the truth. |
-| [The Green Door](../../content/adventure-templates/city-v1/thornveil.md#L145) | A ring of fallen pears has opened a stair. Mark the way back before exploring the orchard below. |
-| [The Two Voices at Open Gates](../../content/adventure-templates/city-v1/thornveil.md#L148) | Listen to each voice separately at rehearsal. Let the performers decide what they want the gate crowd to hear. |
-| [The Silk Under the Stairs](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L63) | The warp is cut and a porter refuses the stair. Ask why from somewhere safe before sending anyone down. |
-| [A Portrait in Borrowed Ink](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L67) | Find out who sat for the picture. Let the household decide whether to give the portrait once they understand the ink. |
-| [The Hill's Long Table](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L73) | Let two households swap a cutting and a dish. Give an old graft a future in a neighbor’s garden. |
-| [The Borrowed Mooring](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L77) | Compare the old marks on the slip with the stone Kuzan remembers. Give the next boat a mooring it can trust. |
+| [Library of Green Shadows](../../content/adventure-templates/city-v1/thornveil.md#L133) | After the lamps go out a leaf turns like a page. Belkira can read in the dark if given the book. Follow the reader between the shelves or move the memorial out of reach. |
+| [The Pear Across the Sea](../../content/adventure-templates/city-v1/thornveil.md#L136) | A sailor serves a pear that tastes like home an ocean away. Trace the graft by its scars, trade a seed or ask who carried the branch. Let the answer travel back. |
+| [The Rain Reader](../../content/adventure-templates/city-v1/thornveil.md#L139) | Rain writes an envoy’s message on copper. Catch the next shower on a second plate or trace the tarnish to distinguish yesterday’s words from a warning years old. |
+| [The Wrong Sister](../../content/adventure-templates/city-v1/thornveil.md#L142) | Each sister saw the other leave in her own coat. Follow the laundry baskets, compare their pockets or ask the doorkeeper whom he actually saw. Both stories may hold. |
+| [The Green Door](../../content/adventure-templates/city-v1/thornveil.md#L145) | Pears fall in a perfect ring around a garden door. Leave a trail of peels through the orchard below, try rolling a pear down first or stay above to keep the way open. |
+| [A Welcome in Two Tongues](../../content/adventure-templates/city-v1/thornveil.md#L148) | *New premise.* The gate guard asks two travelers to translate the same greeting. One hears an invitation, the other an insult. Trade places at the gate or ask a child how the old word is used at home. |
+| [A Hundred Wings](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L63) | *New premise.* A porter refuses the stair after a moth the size of a shield hatched in his pack. Wrap the cocoons for a journey into the canopy, draw the hatchlings upstairs with fresh leaves or bargain with the silk buyer for one night’s delay. |
+| [A Portrait in Borrowed Ink](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L67) | A portrait has the right eyes and the wrong memories. Trace the ink to its first owner or invite the sitter to question the picture. The household may keep the gift. |
+| [The Hill's Long Table](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L73) | Two households sit at opposite ends of a table. Send a cutting with a favorite dish or try planting it at the midpoint. A graft may outlive an old argument. |
+| [The Borrowed Mooring](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L77) | Kuzan’s mooring stone has a promise cut on its hidden face. Lift it with its owner’s help, take a rubbing underwater or let a guest lay claim to one night of shelter before asking whose knife made the marks. |
 
 [Back to cities](#city-adventures)
 
@@ -2837,11 +2887,11 @@ A pilot and a stranger are both waiting for the same patch of shade in the Envoy
 
 Zodan trims a lamp with five wicks. A sixth flame burns on his thumb. A bronze guide steps down from its plinth and waits.
 
-Test what directs the guide or lead families out of the lane. Extinguishing the false flame can stop all the guides while the crew behind the theft is still moving.
+Test which wick the guide follows. Carry the flame down an empty lane and draw the bronze escort after it, or put it out and follow the thieves while the keepers hold the street. Let a pilgrim who believes in the sign challenge the test.
 
 *What can change*
 
-Let pilgrims find their relatives before anyone counts the offerings. Getting people safely through the crowd fulfills the guides’ original purpose.
+A keeper who saw the trick might still walk the old route with a plain lamp. Give a pilgrim the chance to walk beside the person who exposed it.
 
 #### A street full of lamps
 
@@ -2889,7 +2939,7 @@ Merash spreads the torn net on a stair for the families to see. Someone who know
 
 Merash brings a torn net to the steps. The danger lies near a wreck where families remember their dead.
 
-Warn the boats and close the channel or dive from a safe approach to find what caught the net.
+Lay Merash’s torn net across a sketch of the wreck. Dive where the weights snagged, move the boats to safe ground or have the family lower a marker so nobody anchors on the memorial. A closed channel affects the people who fish there.
 
 *What can change*
 
@@ -2899,18 +2949,18 @@ Let the families choose whether a safe harbor is reason enough to leave the wrec
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Sixth Lamp Bearer](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L61) | An unlit lamp follows the others without a bearer. Let Tovu point the way from safety. |
-| [The Harbor Guest](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L69) | An air pocket keeps a diver alive inside a rolling jar. Steady it or draw the octopus away from the shallows. |
-| [The Potter's Handles](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L75) | A glazed jug looks into a guesthouse. Shield the guests from view or follow the handle back to whoever is watching. |
-| [The Small Gods](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L91) | A tiny voice answers from inside the shrine. Ask Keshira what she wants before trying to reverse her wish. |
-| [The Red Kiln](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L99) | Hot footprints lead from a salvage vessel. Follow them or get the workers out of the heat. |
-| [Names in the Ash](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L107) | Sing the missing half of the verse only with the family’s permission. Compare the sound with the marks in the ash. |
-| [The Uncarried Name](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L113) | Give Orisha a place to speak beyond the threat. She may want protection without a public confrontation. |
-| [Songs of the Open Gates and Five Oars](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L123) | Let people teach an unfamiliar guest the refrain. A shared song can be a welcome all by itself. |
-| [The Windward Stair](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L129) | Dhalek’s flag is visible from below. Reach the fisher or find a safer way past the exposed stair. |
-| [The Unlit Room](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L137) | Veshka has already shut the room. Learn who lived there before asking anyone to face the apparition again. |
-| [The Saltwater Room](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L145) | The cistern turned salty after a repair. Find the breach or secure another supply before shutting off the household’s water. |
-| [The Five-Lamp Exhibition](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L155) | Give the lamp maker room to show the work in darkness. Let the visitors decide which light to carry home. |
+| [The Sixth Lamp Bearer](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L61) | An unlit lamp follows the five bearers. Tovu can guide from shelter. Leave a gap for it to pass, take it down a quiet lane or ask which bearer never arrived. |
+| [The Harbor Guest](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L69) | A diver rolls inside a jar with one pocket of air. Chock it with wet sails or pry off an octopus arm at a time. Keep the opening above the diver’s head. |
+| [The Potter's Handles](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L75) | A jug gives a perfect view into a guesthouse. Turn it to the wall, show the watcher a false room or follow the handle back to its twin. Let the guests take cover. |
+| [The Small Gods](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L91) | A voice inside a tiny shrine asks for a ladder. Offer Keshira a blade of grass or invite her to explain the wish before reversing it. Being small may have helped her. |
+| [Boots for a Cinder](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L99) | *New premise.* Hot footprints end beside a kiln full of glazed red boots. A shipbreaker wants to smash the lot. Fit a print to a sole, invite the barefoot fire spirit to try a pair or carry it back to the ship in a pot. |
+| [Names in the Ash](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L107) | A name lies half erased in ash. Shield it from the wind or ask the family to trace the missing half in sand. They can keep the name out of the official list. |
+| [The Uncarried Name](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L113) | Orisha wants one name carried past a threat. Offer a private place to say it, carry the message yourself or protect her walk. She decides who may hear it. |
+| [Songs of the Open Gates and Five Oars](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L123) | An unfamiliar guest misses every refrain. Let a neighbor teach the words, keep time on a paddle or contribute a verse from home. A welcome can be the entire evening. |
+| [The Windward Stair](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L129) | Dhalek waves a flag from the exposed stair. Signal a safer foothold, climb from the lee or rig a seat from the fisher’s own net. Show where the wind catches it. |
+| [The Unlit Room](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L137) | Veshka locked the door after seeing the apparition. Talk through the door, bring someone it knows or leave it shut while asking what happened there. Nobody owes the ghost another meeting. |
+| [The Pilgrim in Salt](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L145) | *New premise.* Salt crystals spread across the walls in the shape of a pilgrim’s route. Taste a grain, copy the trail before the air clears or find the one traveler who took the inland turn. Return a lost landmark. |
+| [The Five-Lamp Exhibition](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L155) | A maker offers five lamps in a dark room. Let visitors find the door by the light they like best or trade lamps halfway. The maker can ask which one felt like home. |
 
 [Back to cities](#city-adventures)
 
@@ -2928,21 +2978,21 @@ At Gate Weighhouse a carrier wants to know whether a bale will fit a narrow hatc
 
 #### The opening
 
-An inventor is about to show a crowded auction how he can empty a vault of water. He’s been told nobody lives where the water will go.
+While the auctioneer promises a look inside a flooded vault, two men carry empty slings past the bidders. Their employer bids with her left hand. With her right she signals the men to keep going.
 
-Trace the paired floats to their destination or bring a resident to the demonstration. If the trial starts, seizing the gauge buys time to open the relief route.
+Join the bidding to draw Pearl away from the vault, take a place on the loading crew or show her whose family boat the demonstration would sink. The inventor may withdraw if he learns who lives in the other basin. No transfer means the low door stays shut.
 
 *What can change*
 
-If the trial is called off, let the vault stay shut. Someone who never had to flee a flooded home may never know whom to thank.
+A crew caught with empty slings can still walk away. If Pearl helps save the basin, let the family decide whether to admit who warned them. Return any recovered chest to a verified owner.
 
-#### The last dry step
+#### A bid in the wrong hand
 
-Put a pilot where she can see the water outside and a willing lookout at the vault mouth. Agree on a sign that means everyone is clear. A player who times the return can protect a family boat and the very crew that tried to rob the vault. If the levels are wrong, leave the gate shut.
+Ask the auctioneer for a closer look at the bottle. From the rail a bidder can see the hand signs and the slings together. Slip a willing dockhand into the crew or offer Pearl news of the berth her family has taken. If she calls off the theft, the inventor still needs to learn what a demonstration would cost. Only commit a bid the player authorizes.
 
 **What people can find out**
 
-During the demonstration a canal stair appears and a child's timber raft in the salt basin lifts against a roof. Look under the auction table. A rower can compare the fresh wet lines in both reaches. Solange can follow the overflow back to the linked floats. The bottle moves water that has to go somewhere.
+A loader can identify the bidder who hired him. A scout at the low door can reveal the route. Follow the paired floats with Solange or find the family whose boat is directly in the path of the rising water. A dry trial in a bowl might make an ally of the inventor.
 
 **Where to act**
 
@@ -2950,7 +3000,7 @@ Cut the demonstration short, get people off the stacked timber or follow the sle
 
 **An unlikely ally**
 
-Pearl has two hoists and a family boat at risk. Tell her where the water went. She may put one hoist on a rescue and keep the other for her sea chest. The custodian can permit a witnessed recovery or shut the dry entrance. A family member can help while Pearl fights for the haul.
+Pearl has one sledge and two hoists. She needs both for a heavy chest. If she learns her family vessel is in danger she may abandon a fortune to put the gear at their disposal. A custodian can shut the low entrance. A dockworker can refuse a dangerous lift.
 
 **If the party challenges someone in power**
 
@@ -2970,7 +3020,7 @@ Check one ebb against sledge position, hands and access. A buyer on the dry side
 
 **On a return visit**
 
-If the pump workers and the families agree, put a second observer at the far basin before any later trial. Give that person a way to stop the work. Bianca might bring back a model of the rescue rig for the Boat Across the Rooftops. Let a child try to sink it.
+A boat owner saved by Pearl may refuse to testify against her. Ask where that leaves the dockhands. Bianca might still challenge the inventor to show his two floats in a basin where a child can watch both ends.
 
 **A separate adventure in [The Common Sail](../../content/adventure-templates/city-v1/packets/veyport/campaign.md#L33)**
 
@@ -2982,7 +3032,7 @@ Raimunda will show where a hull could open up under escort. Ask Madalena for a p
 
 Duarte wants the captains to hire only his escorts. A cargo is waiting for someone willing to take another way through.
 
-Organize a willing escort or follow the marked ironwork to the people behind the threat.
+Give each captain a share of the unescorted cargo. Set a watch where Duarte expects the ships to separate or follow the marked iron to the buyer. An honest escort under a different flag could win the captains’ confidence with one safe voyage.
 
 *What can change*
 
@@ -2992,13 +3042,13 @@ One safe delivery can give every captain at the quay another choice.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Assembly Afloat](../../content/adventure-templates/city-v1/veyport.md#L144) | Marguerite can point out the false floor. Clear the deck or find out who is using the space below. |
-| [The Pear Court Supper](../../content/adventure-templates/city-v1/veyport.md#L147) | A pearl lies under the stalk of a pear. Protect the cook or trace the next delivery back to the collector. |
-| [Pump Race](../../content/adventure-templates/city-v1/veyport.md#L150) | Call out the snag or take the turn wide. Let the crews decide what a fair finish looks like. |
-| [The Auctioneer's Tongue](../../content/adventure-templates/city-v1/veyport.md#L153) | A voice repeating a pledge can be a trick. Find the trigger or reach the person facing the ransom demand. |
-| [The Boat Across the Rooftops](../../content/adventure-templates/city-v1/veyport.md#L157) | A ferry rests across three roofs. Get both families onto the dry one or secure the hull before fighting over it. |
-| [The Keel's Unwelcome Tenant](../../content/adventure-templates/city-v1/veyport.md#L160) | Sucker marks cover the flooded yard. Move the repairers out of reach before trying to draw the tenant into view. |
-| [The Empty Berth at Muster Court](../../content/adventure-templates/city-v1/veyport.md#L163) | Ask the crew which ship they would trust with their lives. Give them a way to serve without accepting a bad berth. |
+| [The Assembly Afloat](../../content/adventure-templates/city-v1/veyport.md#L144) | Marguerite spots a seam in the assembly barge. Take the floor to keep delegates in their seats, look under the boards from a skiff or clear the deck. A hidden listener can flee. |
+| [The Pear Court Supper](../../content/adventure-templates/city-v1/veyport.md#L147) | A pearl sits inside a pear. Guard the cook, open the next delivery before its collector arrives or switch the fruit at dessert. Find out who ordered that seat. |
+| [A Rival Under Tow](../../content/adventure-templates/city-v1/veyport.md#L150) | *New premise.* A rival’s racing boat comes apart at the turn. Offer the crew a tow, lend them your anchor or finish to bring back the harbor launch. Ask the judges who crossed the line first if the boats were tied together. |
+| [The Auctioneer's Tongue](../../content/adventure-templates/city-v1/veyport.md#L153) | An auctioneer repeats a pledge without drawing breath. Slip in a nonsense bid to expose the trick or shadow the runner sent for ransom. Save the hostage before settling the sale. |
+| [The Fourth Roof](../../content/adventure-templates/city-v1/veyport.md#L157) | *New premise.* A ferry crosses three roofs in a street painting. The fourth roof is blank. Compare the skyline, wait for the painted boat to move or ask a family what the painter was paid to leave out. |
+| [The Keel's Unwelcome Tenant](../../content/adventure-templates/city-v1/veyport.md#L160) | Sucker marks climb a ship’s keel. Take the weight off the repair cradle, lure the tenant out with an empty shell or reach the trapped end from a skiff. Clear the workers first. |
+| [The Empty Berth at Muster Court](../../content/adventure-templates/city-v1/veyport.md#L163) | A crew refuses its muster berth. Invite the captain to sleep aboard first, swap assignments with a willing crew or arrange service from shore. Refusing a bad ship can save a good crew. |
 
 [Back to cities](#city-adventures)
 
@@ -3018,11 +3068,11 @@ A tenant at Upper Coldwell has saved the last dry patch of paving for a child wh
 
 Florian wipes a pupil’s slate. The same boot with a broken strap appears in wet chalk. “He drew that the day he disappeared.”
 
-The family can identify the boot. Follow the child’s movements or investigate the marching irons. Stealing the plate can break Wolz’s control before a fight.
+Have Florian put an empty chair on the muster ground for every missing pupil. Offer the lieutenant an open drill where anyone can walk away. Infiltrate the cells through the yard or fight the marching horror while willing cadets hold a lane for those leaving.
 
 *What can change*
 
-Let the people released from detention choose whether to serve. One child sitting down to draw something else can close the story.
+Let a volunteer put the uniform back on in front of a sibling who took it off. The workshop can lose its prisoners and keep a company.
 
 #### The recruit who stays
 
@@ -3070,7 +3120,7 @@ Ask Gisela which part a buyer could test on a bench. Guard her drawings, give he
 
 Gisela’s forge can make the part the buyers need. She may lose the work before they see how she did it.
 
-Protect the drawings, reconstruct the trial from the backup pattern or confront Ernst in front of the buyers.
+Have Gisela ask both workshops to alter the part on the spot. Watch who can work without the drawing. Protect the backup pattern or put Ernst’s methods before the buyers. A copied part can be good work and still cost its maker a livelihood.
 
 *What can change*
 
@@ -3080,39 +3130,45 @@ Let Gisela demonstrate her craft herself. The forge can stay free even if she tu
 
 Rudek wants the handlers to see a safer way to work. Nobody wants to risk the first horse.
 
-Arrange an unloaded trial or let the handlers try the equipment in private.
+Put two versions of the gear on empty stands. Let a horse approach each with a trusted handler or test the release under a sack load. Give Rudek the choice of taking credit or letting a stable worker teach the safer method.
 
 *What can change*
 
 Ask who will teach the method tomorrow and whose name the pupils will hear.
 
-### [The Hollow Beneath the Cistern Wall](../../content/adventure-templates/city-v1/packets/veyrhold/support.md#L36)
+### [The Hearth Map](../../content/adventure-templates/city-v1/packets/veyrhold/support.md#L36)
 
-The maintenance crew found a hollow beneath the cistern wall. The stair down may be part of the problem.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Lower a line from sound masonry or inspect the joins from the stair. Keep a route back above the water.
+Behind a loose brick in the barracks, a cadet finds a model of the capital. A soldier has just pushed a pin into the house where his wife lives.
+
+The model records every heated hearth as a spark. A patrol wants it to hunt deserters. Follow the copper threads to learn its limits, flood the image with cook fires or persuade the soldier to help carry the fragile map away.
+
+*What the opposition can do and what the party can discover*
+
+Warm a loose thread and a single dot glows. The pins are the patrol’s own marks. Cutting a thread blinds its district. A cold house is invisible to the map and occupied houses are indistinguishable from empty kitchens with a fire.
 
 *What can change*
 
-A survey can save the crew a dangerous descent. Leave a sealed passage sealed if that solves it.
+Let a family light a fire without fear. A map kept in trusted hands can help after a quake. A destroyed one will never tell a patrol who came home.
 
 ### Around Veyrhold
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Arsenal’s Third Key](../../content/adventure-templates/city-v1/veyrhold.md#L205) | An iron dog holds the spare key in its teeth. Get between the thief and the lock or recover the key from cover. |
-| [The Furnace Choir](../../content/adventure-templates/city-v1/veyrhold.md#L213) | A stoker hears his sister’s marching song after the shift ends. Follow the sound without promising she is still alive. |
-| [The Empty Cistern](../../content/adventure-templates/city-v1/veyrhold.md#L221) | The cadet appears only in the water. Keep a witness watching the reflection while someone searches the baths. |
-| [The Officer’s Last Bout](../../content/adventure-templates/city-v1/veyrhold.md#L229) | Three veterans can show the same burn. Compare their bouts or meet the masked challenger prepared for the trick. |
-| [The Weight Under the Lower Bridge](../../content/adventure-templates/city-v1/veyrhold.md#L237) | Support the lifting cradle or clear the crossing. Look under the bridge before pulling the harpoon free. |
-| [The Stone Watch](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L5) | Look up from the playhouse windows. Get the audience out from under the stone or follow the watcher across the heights. |
-| [The Founders' Empty Seats](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L17) | Let Tobias show how the seats fit the old hall. An overlooked founder can be remembered in public again. |
-| [A Winter of Empty Granaries](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L30) | Follow the missing grain from the quay or enter the warehouse above the loading floor. Get food back to waiting households. |
-| [The Lantern Masque](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L40) | Give a clever disguise a chance to fool a real rival. Let the person underneath choose the moment of the reveal. |
-| [The Veteran's Banner](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L51) | Ask Elske which seam she would recognize anywhere. Return the banner by stealth or face the people keeping it. |
-| [The Sluice Keeper](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L61) | Trace the settling works from dry ground. Keep the water workers clear of whatever is moving in the sluice. |
-| [The Iron Game](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L71) | Let the teams change a design after seeing it move. A rival can earn a rematch by spotting a better solution. |
-| [A Play for an Ordinary Evening](../../content/adventure-templates/city-v1/packets/veyrhold/support.md#L59) | Give Florian an evening in which the play matters more than any lesson someone might draw from it. |
+| [The Arsenal’s Third Key](../../content/adventure-templates/city-v1/veyrhold.md#L205) | An iron dog carries the spare arsenal key. Intercept the thief at the lock, make the dog retrieve a second object or wedge its jaws with a pole. Return the key before the shift changes. |
+| [The Stoker’s Sister](../../content/adventure-templates/city-v1/veyrhold.md#L213) | *New premise.* A stoker finds a line of his missing sister’s boot prints in cold furnace dust. Recreate her last shift, compare the sole with a barracks pair or follow the trail through a bricked arch. |
+| [A Cadet in Polished Steel](../../content/adventure-templates/city-v1/veyrhold.md#L221) | *New premise.* A cadet appears only on a polished parade shield. Trade shields to triangulate where he stands, tilt one to pass him a message or send a patrol to the place he points out. |
+| [The Officer’s Last Bout](../../content/adventure-templates/city-v1/veyrhold.md#L229) | Three veterans share the same burn. Compare their opening guards, demand an exchange of weapons or face the masked challenger with the vulnerable side protected. Give the veterans a chance to watch. |
+| [The Weight Under the Lower Bridge](../../content/adventure-templates/city-v1/veyrhold.md#L237) | A harpoon beneath the bridge carries more weight than the lifting cradle. Secure the crossing, look over the pier or run a second line below. Decide what can surface safely. |
+| [The Stone Watch](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L5) | A stone sentry watches the roof opposite a family’s window. Shadow it across the heights or put a decoy in the window and follow its gaze. Help the household slip out unseen. |
+| [The Founders' Empty Seats](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L17) | Tobias finds one seat facing away from the founders. Rebuild the old hall’s seating with borrowed chairs or invite a descendant to sit there. The view can reveal whose work was ignored. |
+| [A Winter of Empty Granaries](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L30) | An empty granary still leaves a trail of husks. Follow it from the quay or enter the warehouse from above to open the loading floor for hungry households. Keep track of what remains. |
+| [The Lantern Masque](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L40) | A rival offers a lantern to whoever can fool them twice. Borrow a friend’s manners, build a disguise out of shadows or tell the truth under a mask. Reveal it when ready. |
+| [The Veteran's Banner](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L51) | Elske recognizes a seam in the veteran’s banner. Unpick the repair at night to recover what is sewn inside or ask the captors to face the veterans in person. |
+| [The Watchman’s Borrowed Years](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L61) | *New premise.* A sentry comes off duty with a stranger’s ten years of memories. Walk the stranger’s route, question the relief or ask both to recall the same wedding. One may want the years back. |
+| [The Iron Game](../../content/adventure-templates/city-v1/packets/veyrhold/independent-adventures.md#L71) | Two iron models collide halfway through a game. Change the rules, change the gearing or team up to make a third machine. Let a rival ask for a rematch. |
+| [Florian’s Night Off](../../content/adventure-templates/city-v1/packets/veyrhold/support.md#L59) | *New premise.* Florian has a night free. Share a board game, let him teach a bad card trick or see how far a joke gets around the mess. Leave work outside. |
 
 [Back to cities](#city-adventures)
 
@@ -3132,11 +3188,11 @@ At Drovers’ Fold the foreperson asks which way to swing a hurdle to separate t
 
 Four workers board the freight lift. A guard pins the gate shut as one tries to step back out. The ride takes nine minutes.
 
-Give clear distances to the winch and the landing. Stop the cage, reach the gate or intercept it below. Honor darkvision. Use spray, stone and machinery only where they actually block sight or sound.
+Give the distances from the first ledge. Reach the gate before departure, ride the outside with a sound hold or race to the lower landing and take the receiving crew’s place. Track where the lift actually is. A stopped cage out over the drop needs a way off.
 
 *What can change*
 
-Get each worker onto firm ground. Let the people at each landing say what they could see from there. They may know different parts of the sale.
+If both ledges help, let the workers agree on a signal to refuse a load. A witness at the departure gate can name the guard even if nobody saw the buyer.
 
 #### A choice on each ledge
 
@@ -3184,7 +3240,7 @@ A teacher could move the next lesson well beyond the hunter’s reach. Let a wil
 
 A lesson known only to the pupils has reached someone outside the school. The pupils are afraid to think about it again.
 
-Move the class beyond the hunter’s reach, trace how it gains access or face it where it feeds. Let each pupil refuse an interview.
+Invite volunteers to imagine different impossible doors. Find out which one the thief tries to open. Move the lesson out of reach or confront the hunter at its feeding place. A pupil can withdraw from the test at any time.
 
 *What can change*
 
@@ -3194,7 +3250,7 @@ Give survivors a choice about sharing their memories. A lesson held in safety ca
 
 Carriers hear of a way past the tolls. Beyond the abandoned workings, someone carved the open sky into a wall under the earth.
 
-Scout from the city side, copy the relief or defend the new passage against the captain. Let a loaded caravan test the route only by choice.
+Copy the sky carving or ask a merchant to back a journey past the tolls. Use the unfinished span to flank the captain, hold the route for willing carriers or hide its location from the next army. Honor darkvision where sight is possible.
 
 *What can change*
 
@@ -3204,25 +3260,25 @@ A second way through changes what the gatekeepers can demand. The image of the s
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Feast of Unowned Names](../../content/adventure-templates/city-v1/vhalzareth.md#L206) | An empty bowl rolls back through the oven door. Look above the vent or reach the missing diner from the other side. |
-| [Taste of the Upper Pool](../../content/adventure-templates/city-v1/vhalzareth.md#L212) | A cup tastes of peaches in a place where none grow. Follow the spring and leave the cook a safe way back. |
-| [The Blue Hem](../../content/adventure-templates/city-v1/vhalzareth.md#L218) | The glass eye was made by the child’s mother. Follow the blue hem or get word to the next crossing. |
-| [The Knife Grinder’s Warning](../../content/adventure-templates/city-v1/vhalzareth.md#L222) | The grinder saw the lookouts signal. Let the warning travel by gesture before the kitchen erupts. |
-| [The Gallery Below the Gallery](../../content/adventure-templates/city-v1/vhalzareth.md#L226) | Find out which supports carry the homes above. Give the residents a safe workshop or a sound reason to leave it closed. |
-| [Nedeirra at the Violet Forecourt](../../content/adventure-templates/city-v1/vhalzareth.md#L232) | Let a guest learn a step before choosing whether to compete. A dance partner may have ambitions of their own. |
-| [Iron That Vanished](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L30) | Keep the next load clear of the trough. Inspect the vanished fitting before blaming a foreign crew. |
-| [Choir Without Breath](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L40) | Ask the conservator to show where a household song changes between copies. Let the household decide who may sing it. |
-| [The Stone That Eats Gold](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L50) | The stone has lost its setting. Compare the socket with nearby work before accusing the person who last repaired it. |
-| [Two Faces at the Guest Threshold](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L60) | A familiar face is carrying something unexpected. Check a detail of the delivery that a disguise would never supply. |
-| [Mouth in the Growing Shed](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L70) | Give the growers space to leave the row. Use the feeding signs to draw the threat away from the next shed. |
-| [The Unbroken Strand](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L80) | Let the weaver demonstrate the technique beside the gift. A name spoken in the right room can change who gets the next commission. |
-| [The Hollow Scriptorium](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L90) | Use the damaged drawing to find a safe entrance. Bring back enough of the design to teach it again. |
-| [A Bargain in the Auction Room](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L100) | Give the artisan time to identify the tools before the hammer falls. A return can put a workshop back in business. |
-| [The Boatman's Last Bid](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L110) | Trace the fish through the people who carried it. An honest bid can keep a boatman working. |
-| [A Debt of Ash](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L120) | Read the scorch marks from outside the storage space. Protect the metalworker’s tools before chasing whoever lit the fire. |
-| [A House Without a Patron](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L130) | Ask each neighbor what they could share. A place to work can give the whole gallery a choice of patrons. |
-| [Trial of Steel](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L140) | Let the instructor declare the terms before steel is drawn. Give an opponent the chance to surprise the crowd. |
-| [Bitter Soil for Sable Bloom](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L150) | Follow the residue upstream from the compost outlet. Keep clean soil available while the growers isolate the cause. |
+| [The Feast of Unowned Names](../../content/adventure-templates/city-v1/vhalzareth.md#L206) | A missing diner’s bowl rolls back through the oven door. Follow the warm draft above the vent, send a message in the bowl or open the kitchen from the far side. |
+| [Taste of the Upper Pool](../../content/adventure-templates/city-v1/vhalzareth.md#L212) | A cup tastes of peaches where no fruit grows. Follow the spring with the cook, try a drop on bare stone or offer a real peach to whoever remembers the taste. Mark the return. |
+| [The Blue Hem](../../content/adventure-templates/city-v1/vhalzareth.md#L218) | A child recognizes the glass eye her mother made. Follow the blue hem through the crowd or send a drawing ahead to the next crossing. Keep the child out of sight of the buyer. |
+| [The Knife Grinder’s Warning](../../content/adventure-templates/city-v1/vhalzareth.md#L222) | A knife grinder signals with a whetstone. Mirror the warning with a spoon, block the lookouts’ view or slip the cooks out through the pantry before the first knife flies. |
+| [The Gallery Below the Gallery](../../content/adventure-templates/city-v1/vhalzareth.md#L226) | Chips from a new workshop fall through a family’s floor. Trace the load through the lower gallery, put in a prop or ask the builders to move. Give the residents a safe room tonight. |
+| [Nedeirra at the Violet Forecourt](../../content/adventure-templates/city-v1/vhalzareth.md#L232) | Nedeirra offers to teach a step before the contest. Ask what a win means to her, trade partners or let her lead. She may be choosing a rival. |
+| [Iron That Vanished](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L30) | A crew stands accused of losing iron on the journey down. Reweigh the empty cage, inspect what turned up in the trough or repeat the trip with a marked piece. Clear a false charge. |
+| [Choir Without Breath](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L40) | A conservator finds two versions of a household song carved in stone. Take a rubbing or ask the family to point out the private passage. They decide whether anyone may copy it. |
+| [The Jewel That Opened Inward](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L50) | *New premise.* A jeweler finds an empty setting cut from the inside. Match the socket to a nearby piece, fit a wax replica or ask the repairer who commissioned the hollow. Clear an innocent hand. |
+| [Two Faces at the Guest Threshold](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L60) | A familiar face carries a strange parcel. Ask for the change from the previous delivery, offer a different door or follow the duplicate back. A disguise need not fool a friend. |
+| [Mouth in the Growing Shed](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L70) | A mouth opens in the mushroom rows. Follow the feeding marks, lure it into an empty shed or fight between the beds while the growers escape. Give them a chance to save the spores. |
+| [The Unbroken Strand](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L80) | A weaver can tie a knot nobody else can undo. Invite a demonstration beside the gift, offer to name the maker when presenting it or leave a sample with a patron. Let her choose the credit. |
+| [The Hollow Scriptorium](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L90) | A damaged drawing shows a stair with no final step. Approach through the hollow wall or reconstruct the missing line from a second angle. Save enough of the design to teach it again. |
+| [A Bargain in the Auction Room](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L100) | An artisan sees her own tools at auction. Ask her to make one cut with the chisel, trade a bid for time or intercept the seller before the hammer falls. Reopen her workshop. |
+| [The Boatman's Last Bid](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L110) | A boatman has enough for one bid. Follow the fish back through the carriers, ask a rival to split the catch or have the boatman bid in trips. Give him tomorrow’s work. |
+| [A Debt of Ash](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L120) | A storage room smolders from the outside in. Move the metalworker’s tools through the back wall or use the scorch pattern to predict the next target. Rescue the trade before chasing the arsonist. |
+| [A House Without a Patron](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L130) | A gallery needs a patron by morning. Pool bench space, trade a corner to a neighbor for supplies or pit rival patrons against a public offer. The makers can choose independence. |
+| [Trial of Steel](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L140) | An instructor offers first choice of weapon in exchange for last choice of ground. Inspect the ring or bargain for a different victory condition. Hold both fighters to what they agreed. |
+| [Bitter Soil for Sable Bloom](../../content/adventure-templates/city-v1/packets/vhalzareth/independent.md#L150) | Sable blooms turn bitter in one row. Grow a test pot in clean soil, trade compost between beds or trace the residue by scent. Save the unaffected crop before treating the whole garden. |
 
 [Back to cities](#city-adventures)
 
@@ -3242,11 +3298,11 @@ In Caravan Yard a wheelwright wants someone to watch the rim while she turns the
 
 A cottage slides past the Green Oak. The old woman in the doorway is still shaking out her rug.
 
-Steady the house or follow the moving road. Getting the shoe to its mount can stop the whole march. A neighbor holding a gate may need help long before then.
+Stretch a line across the next ten feet. Pull a fence out of the connected frame to spare a neighbor, use a new peg to move an empty section past an obstacle or chase Patch up the ledge to recover the iron shoe. A carpenter can stop work immediately.
 
 *What can change*
 
-Let the neighbors put their feet on still ground. Where the cottage ought to stand after that is the owner’s choice.
+Let the old woman decide whether she likes her new view. A saved house can stay exactly where the hero stopped it.
 
 #### The strip between two fences
 
@@ -3294,7 +3350,7 @@ Walk the approach with the first travelers who decline Hollis’s protection. Th
 
 Travelers want the common road open again. Hollis wants to sell them protection for every trip.
 
-Repair a dangerous approach, escort the first travelers or challenge whoever is stopping them at the gate.
+Ask families to each open a short section of their land to connect two public paths. Walk the new road before taking on the gate, escort the first travelers or invite Hollis to sell his protection on the same terms as anyone else.
 
 *What can change*
 
@@ -3304,12 +3360,12 @@ Let a family choose to hire Hollis for one journey and make the next on its own.
 
 | Where to look | A moment to play |
 | --- | --- |
-| [The Festival at the End of the Brook](../../content/adventure-templates/city-v1/waymeet.md#L147) | The performers are gone. Their tent is still in the brook. Try a signal in the reflection before stepping in. |
-| [Room to Pass](../../content/adventure-templates/city-v1/waymeet.md#L156) | Show both teams how much turning room they have. Yielding at the right moment can win a race. |
-| [The Dark Under the Oak](../../content/adventure-templates/city-v1/waymeet.md#L164) | A light has gone out high in the oak. Find where the climber could retreat before taking the fight up the trunk. |
-| [The Roadside Parliament](../../content/adventure-templates/city-v1/waymeet.md#L172) | A purse of buttons buys a warning. Compare the toy bridge with the real one before the next cart crosses. |
-| [The Unfinished Mile](../../content/adventure-templates/city-v1/waymeet.md#L180) | Let a traveler recognize a coin underfoot. Try to end the road’s demand without taking the travelers’ money a second time. |
-| [The Weight of Water](../../content/adventure-templates/city-v1/packets/waymeet/fieldbook.md#L140) | Find a way to supply the road while the drains are unsafe. Survey the intake or drive the hunter from the burrow. |
-| [The Long Table Challenge](../../content/adventure-templates/city-v1/packets/waymeet/fieldbook.md#L163) | Give the builders a place at the table they raised. Let a clever joint win a place in the next household’s design. |
+| [The Fair on the Other Bank](../../content/adventure-templates/city-v1/waymeet.md#L147) | *New premise.* A festival tent stands upright in the brook’s reflection. The grass above is bare. Float a folded invitation to the far bank, reach through the reflection or call the missing guests by name. |
+| [Room to Pass](../../content/adventure-templates/city-v1/waymeet.md#L156) | Two teams meet where neither cart can turn. Back into a side lane, swap teams or unload a wheel to pivot. Let the team that yields first gain the clearer road. |
+| [The Dark Under the Oak](../../content/adventure-templates/city-v1/waymeet.md#L164) | A climber’s light goes out high in the oak. Swing across from the next tree, secure a route down the trunk or fight from the fork. Find where the climber can still reach. |
+| [The Roadside Parliament](../../content/adventure-templates/city-v1/waymeet.md#L172) | A purse of buttons buys a warning at a tiny roadside parliament. Roll a toy cart over its bridge or ask the smallest delegate to point out the missing stone on the real one. |
+| [The Unfinished Mile](../../content/adventure-templates/city-v1/waymeet.md#L180) | A traveler spots her own coin underfoot for the third time. Walk the mile backward, offer a different kind of payment or prise out the first toll. Watch whether the horizon moves. |
+| [A Mile in Every Mouthful](../../content/adventure-templates/city-v1/packets/waymeet/fieldbook.md#L140) | *New premise.* A mule refuses a waterskin that weighs more at every milestone. Divide the load, pour a cup over an old boundary stone or turn back to find where the weight began. Save the mule first. |
+| [The Long Table Challenge](../../content/adventure-templates/city-v1/packets/waymeet/fieldbook.md#L163) | Builders compete for a seat at a table that is one place too short. Fit an extra leaf, carve a shared bench or give up a place. See whose solution the next household copies. |
 
 [Back to cities](#city-adventures)

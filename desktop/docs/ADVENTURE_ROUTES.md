@@ -2,6 +2,8 @@
 
 **DM edition • contains hidden information**
 
+[Collection review](ADVENTURE_PORTFOLIO.md) · A new premise replaces the old situation only for an unplayed story. Links identify the original owners and locations. Use the new premise for its plot and its own terms. If play has already established a different version, keep it. Never deliver both.
+
 [Review and scores](ADVENTURE_REVIEW.md) · [City stories and local scenes](ADVENTURE_CITIES.md)
 
 ## How to use a page
@@ -67,7 +69,7 @@ Use the [existing patterns](../../content/adventure-patterns.md) to find a human
 
 A family was told a patient had been discharged from Kestrel. Nobody has seen them come home.
 
-Follow a supplier or investigate the discharge. Let a rescue go ahead before the case against the directors is complete. Track each of the eleven people separately.
+Enter through a supplier, or follow the discharge route backward with a family. Give the eleven a way to get word out and choose whom to trust. A whistleblower can hold a door for an extraction while the hero follows a director. This is the same station in the wider campaign.
 
 *What can change*
 
@@ -77,7 +79,7 @@ Give survivors a choice of care, privacy and testimony. A person rescued remains
 
 The pack animals came back alone. A veteran studies a frayed rope. “Three surveyors went out with them. Where are they?”
 
-Follow the stakes or bring a recovery crew up the lower shelf. Reach across the broken bridge by any workable means.
+Use the veteran’s knots to tell a cut line from a failed anchor. Get a message across by sling or take the lower shelf. The surveyors can rig their end. Ask who crosses last and how that person retrieves the rope.
 
 *What can change*
 
@@ -91,7 +93,7 @@ An association can send climbers. What can they actually reach with the bridge d
 
 Something under the grain store has eaten half an ox. The floor is starting to heave.
 
-Clear the yard. Work from solid ground to draw the predator away or take the fight to its lair under the north platform.
+Probe the floor from a loaded cart outside the yard. Work out where the animal can break through. Pull the north platform down on its burrow, bait it into open ground or clear the grain from above before risking a fight.
 
 *What can change*
 
@@ -101,27 +103,33 @@ Show when it is safe to fetch grain again. A quiet hour alone proves little.
 
 The army came for six horses. Twelve families stand to lose their way out.
 
-Have the farrier identify the six, or get the families moving before contesting the seizure.
+Get six families onto the road before the levy or ask the officer to take riders with the horses. A farrier can pair the lightest carts with the animals left behind. A cavalry escort changes which roads are safe and who sees the refugees leave.
 
 *What can change*
 
 Count the households that keep a ride. An officer can get the horses owed and still lose the chance to take the rest.
 
-#### [Wintering field](../../content/adventure-templates/regional-v1/or-vy-n.md#L35)
+#### [Bells on the Wire](../../content/adventure-templates/regional-v1/or-vy-n.md#L35)
 
-The sheep know their shepherd’s call. Last night they followed it while the shepherd was indoors.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Compare the hoofprints with the tracks that look almost human. Move the flock to another field or draw out the creature that copied the shepherd’s voice.
+A shepherd finds wool caught on the far side of a military fence. A little bell hangs from the wire. “That's how they know when we come for them.”
+
+Watch from the hillside until the thieves go to sell the flock, crawl under the bell wire with the sheepdog or ask a soldier who recognizes the brand to challenge his own supplier. A headlong drive takes the flock across the sentries’ field of fire.
+
+*What the opposition can do and what the party can discover*
+
+The bell carries only as far as the sentry post. Stuffing it with wool can silence the alarm. A guard wants the breeding ram for his own farm. If the sale goes ahead the buyer drives the flock to the north pasture.
 
 *What can change*
 
-Let the shepherd bring the flock in and count it. Moving the sheep may leave a neighboring fold exposed.
+Recover a breeding ram and the shepherd can rebuild even after a bad loss. Evidence of the soldiers’ trade may be worth more to a hungry patrol than a court.
 
 #### [The bell below](../../content/adventure-templates/regional-v1/or-vy-n.md#L59)
 
 “I want the pattern we used to cast our bells. Most of all, I want to bring my family home.”
 
-Trace the workshop or skirt the guarded casting hall. Identify the dead independently of the rival claim to the pattern.
+Let a relative show the distinctive seam on an old bell. Get into the casting hall through the workshop or arrange a truce to collect remains. The rival needs the pattern intact. Offer a cast of it for safe passage or risk taking it whole.
 
 *What can change*
 
@@ -131,7 +139,7 @@ Give the family a burial if they can have one. They may still disagree about the
 
 An engineer shows a crack in the drive. “If it goes, the people downriver won’t hear a thing until the water hits.”
 
-The shutoff valve is in the yard. Have the operator point out the brake, the bypass levers and the twelve workers behind the machinery. Can someone warn the ferry while the party acts?
+Send the engineer to the shutoff and choose between riding ahead of the surge or getting behind the machinery to reach twelve workers. Name the last bend a rider can cut across. A boatman at the ferry can beach his craft or ferry people away if warned in time.
 
 *What can change*
 
@@ -141,45 +149,57 @@ Count the people moved to safety even if the works are lost. Show what a success
 
 Point out the workers behind the drive, the brake and the route to the ferry. Let the player decide where a warning or a second pair of hands would save the most time. If a competent operator can stop it now, take the shutdown and spend the scene on who still needs help.
 
-#### [The last performance](../../content/adventure-templates/regional-v1/or-vy-e.md#L53)
+#### [The Letter in the Mirror](../../content/adventure-templates/regional-v1/or-vy-e.md#L53)
 
-The actors have been threatened over a single performance. They still want an audience.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Track the patron’s hired muscle, secure the theater or help the company change the venue on its own terms.
+A courier holds up a sealed letter. “I’m the only one who carried this letter. This morning both banks knew what it said.”
+
+Give each suspected relay a different meeting place, cross with a blank dispatch or track the patrol that comes for the courier. The spy is a stable hand who reads reversed writing on the blotting sheets he recovers from the couriers’ desk. His sister is being held to keep him useful.
+
+*What the opposition can do and what the party can discover*
+
+The scout leader can ride to one meeting. A note pushed under the stable door names the sister’s room above the post. Free her first and the spy may volunteer his method. If the patrol rides, the horses leave the post undefended.
 
 *What can change*
 
-A last line spoken freely can be the climax. The troupe also has the right to cancel.
+A safe route can carry real messages again. If the courier trusts the stable hand with a false one, he can lead a patrol away from his sister.
 
 #### [The Miller’s Winter Grain](../../content/adventure-templates/regional-v1/or-vy-s.md#L9)
 
 A miller puts a hand on a sack marked for a family. “They paid for the army’s grain. They’re taking ours too.”
 
-Separate paid cargo in view of the drivers, defend the stores or help households move what belongs to them.
+Hide the families’ sacks in the working mill, offer the paid grain under the regular escort or bait the second collection with chaff. If the drivers split, follow the unmarked wagon to identify who has been taking the extra load.
 
 *What can change*
 
 Let the miller measure how much winter food remains. One valley keeping its grain leaves the war open.
 
-#### [The burning kiln](../../content/adventure-templates/regional-v1/or-vy-s.md#L35)
+#### [A Pass in the Palm](../../content/adventure-templates/regional-v1/or-vy-s.md#L35)
 
-Six workers are sheltering behind a kiln fire. The potter can point to the back of the building.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Cut the fuel or reach the workers from the rear. The foreman knows which part was neglected.
+A potter cracks a cup in two. Pressed into its base is a relief of the pass, small enough to hide under a thumb. Six crates go to the invading scouts tonight.
+
+Find the master by rolling clay across the ridge pattern or follow the buyer from the kiln. Substitute a map of the abandoned switchback, smash the batch or turn the courier. The buyer checks one cup against the hill from the crossroads.
+
+*What the opposition can do and what the party can discover*
+
+The master sits beside the kiln and the buyer has a mule cart. Rolling a cup on damp sand reveals the route. A successful swap ends this shipment. If it leaves unaltered, use the smugglers’ shortcut to warn the pass.
 
 *What can change*
 
-Let the workers count each other outside. A rescue need not wait for the kiln to be fit for use.
+If the scouts follow bad ground, the militia can get civilians past them. A potter who kept the master could show the defenders every line the enemy learned.
 
 *If the obvious plan works*
 
-Use the stuck fuel feed and the workers’ position. The foreman can name the cutoff. Let the player see whether the crew has a clear approach to it. A safe cutoff and an open exit end the emergency together.
+If the potter gives the party every cup, the route is safe. Let the scouts discover the missing delivery only if they turn up. There is no second batch.
 
 #### [The hunter's debt](../../content/adventure-templates/regional-v1/or-vy-s.md#L59)
 
 An old hunter offers his savings to stop a beast that follows the herd. He limps even on level ground.
 
-Let the hunter teach the route from safety. Keep stock on rock or lure the beast onto shallow soil where it can be fought.
+Have the hunter lay out the trail in stones. Give him command from high ground while the party drives the burrower toward thin soil, or use his old route to move the herd beyond its reach. He can call a retreat if the ground shifts.
 
 *What can change*
 
@@ -189,7 +209,7 @@ Show the first herd that makes it through. Credit the hunter’s knowledge witho
 
 A laundress has seen someone trailing a clinic witness. Two other people depend on that witness getting home.
 
-Help the household choose a refuge or turn the pursuit on the people behind it. Protect the clinic evidence separately.
+Let the laundress trade coats with a willing decoy. Follow the watcher when the coats part or take the family through a neighbor’s yard. A watcher who can see both exits will need a better distraction. The witness can decide where to stop.
 
 *What can change*
 
@@ -197,9 +217,9 @@ Safety lets the witness choose whether to speak. A frightened family owes no pub
 
 #### [The burning apprentices](../../content/adventure-templates/regional-v1/or-vy-cv.md#L35)
 
-Four workers are trapped at the back of a burning workshop. An iron snake is loose between them and the door.
+An iron snake strikes the same workbench three times while four apprentices shelter behind it. One shouts through the smoke, “It keeps looking for his hand!”
 
-Cut the fuel, lure the cobra into an empty room or look beneath the workbench for its maker’s command.
+Trap the cobra in an empty room, cut the fuel or get under the bench to find the maker’s instruction. If the owner denies responsibility, let a freed apprentice ask him to repeat the command from behind cover.
 
 *What can change*
 
@@ -217,7 +237,7 @@ Ignore the obsolete 166 gp installment. The later model splits 180 gp into 60 gp
 
 Pupils keep dying on the same strip of floor. Their old instructor wants someone to look before the next duel.
 
-Invite a demonstration on different ground or inspect the strip without standing on it. Expose the spring or face the master on fair terms.
+Challenge the master to exchange starting marks. Let a pupil drag a sandbag across the worn patch, watch the spring from underneath or take the duel on honest ground. The school can see a refusal even if the mechanism stays hidden.
 
 *What can change*
 
@@ -231,7 +251,7 @@ Which contestant is due on the strip? Show the worn patch and who can see the me
 
 Three people can explain what happened under orders. Someone is trying to keep them out of the hearing hall.
 
-Check the balcony above the aisles. Bring the witnesses in under guard, let them give statements elsewhere or find out who hired the men watching the doors.
+Separate the people who gave an order from those who carried it out. Let each place a token for where they stood. The balcony reveals what the commander could see. Hold the aisles against his agents or take the accounts somewhere safe first.
 
 *What can change*
 
@@ -245,7 +265,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 A conservator has found fresh gaps in the mortar below a row of occupied homes. Bones are missing from the vault.
 
-Move the residents or brace the entrance. Track the ghouls through the breach, or seal it once everyone is clear. The wall still needs support.
+Have the conservator mark the floors that will drop if the wall goes. Let mourners identify the freshest grave as a likely feeding ground. Brace the breach and hunt from two passages, or evacuate and seal the vault while the ghouls are inside.
 
 *What can change*
 
@@ -255,15 +275,21 @@ A family may sleep upstairs again only once it is safe. Let descendants choose h
 
 Withhold coin terms until the payer, available funds and milestones have been verified. Distinguish getting the neighbors out from making the vault safe and returning remains.
 
-#### [The captive audience](../../content/adventure-templates/regional-v1/or-vy-vh.md#L43)
+#### [The Marble Hounds](../../content/adventure-templates/regional-v1/or-vy-vh.md#L43)
 
-An actor got out of a collector’s house. Five others are still locked in. “We agreed to give a show. We never agreed to stay.”
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Reach the rear rooms, draw the guards away or confront the collector with the lock and the contract.
+A marble hound in a collector’s garden wags its tail at a passing beggar. “That was my dog,” she says. “I buried him last spring.”
+
+The collector traps animal spirits in likenesses to guard his house. The kennel master carries the iron collars that bind them. Enter as a sculptor making a new likeness, follow a familiar dog past the guards or buy a single collar to learn its catch.
+
+*What the opposition can do and what the party can discover*
+
+A broken statue’s collar lies by the wall. Its hinge opens from behind. The kennel master wants free passage past his own dogs. He can unfasten all the collars in the kennel. The collector can lock the garden but hates breaking his statues.
 
 *What can change*
 
-Let the performers choose where to go. They can leave before the dispute is settled.
+Opening a collar frees that spirit. The beggar may choose one final walk. If the kennel master defects, the rest of the pack can be released without entering the house.
 
 **Before quoting a fee**
 
@@ -277,7 +303,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 A drover points to white stones uphill from an old hedge. Boars are tearing through fields on the other side.
 
-Follow the tracks to the fence or ask why the tenant moved the stones. Reopen a way to the woods while leaving shelter for the lambs if possible.
+Trace a boar’s tracks across the old hedge. Have the tenant demonstrate why the stones moved, move the lambs to better shelter or reopen a corridor into the woods. Test the layout against both directions of travel.
 
 *What can change*
 
@@ -287,7 +313,7 @@ Show a field spared and a bank still safe for lambs. Restoring a boundary alone 
 
 Six patients are stranded on the far side of a damaged crossing. The ferryman points to something stirring under the discarded fish.
 
-Draw the crayfish off with the scraps or rig a crossing beyond their reach. Three patients need stretchers. Ask the carter who can help carry them.
+Take the wheels off the cart to make a cradle for the stretcher cases or span the gap above the crayfish. Fresh scraps can draw them away. Let a patient who can walk take the lead rope while the carter handles the return.
 
 *What can change*
 
@@ -297,39 +323,51 @@ Show who reaches the hospice. The bearers who arrive first may volunteer to go b
 
 A fire on the ridge drew people away from their sheep. Two households are eight animals short.
 
-Follow the flock, watch the buyer or put out the false beacon. Recovering animals need not start a fight.
+Let the owners light a second beacon where the buyer can see it. Shadow the rustlers when they shift the eight sheep, or arrive as buyers with a shepherd who knows the marks under the fleece. Give the thieves a real road to run down.
 
 *What can change*
 
 Let the owners sort their sheep. Keep the risk as small as the theft warrants.
 
-#### [A name on the floodmark](../../content/adventure-templates/regional-v1/or-os-or.md#L15)
+#### [A Name on the Floodmark](../../content/adventure-templates/regional-v1/or-os-or.md#L15)
 
-Four workers are waving from a platform in the river. A floating section of the repair yard has jammed between them and the bank.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Rig a footbridge or try the release on the bank. Look under the platform before sending anyone into the water.
+A woman rubs charcoal over an old flood line. A name appears beside hers. “I was the last one out. Who went back?”
+
+The far half of the memorial went under when the yard sank. Take a rubbing at low water, float the beam off its pins or find the ferryman who carved it. He concealed a deserter’s part in the rescue because the army still hunts him.
+
+*What the opposition can do and what the party can discover*
+
+A second set of initials on the boat’s old seat leads straight to the ferryman. From the bank a grapnel can reach the beam. If the tide turns, a later low tide works. Naming the man requires more than initials.
 
 *What can change*
 
-Count four safe returns if earned. The yard can tackle the equipment after its people are clear.
+The woman can thank her rescuer in private. A public inscription may clear a family’s shame or put a living man in danger. Ask him first.
 
 **Before quoting a fee**
 
 Withhold coin terms until the payer, available funds and milestones have been verified. Distinguish bringing the crew ashore from clearing the yard.
 
-#### [The astronomer's fall](../../content/adventure-templates/regional-v1/or-os-or.md#L31)
+#### [The Astronomer’s Gambit](../../content/adventure-templates/regional-v1/or-os-or.md#L31)
 
-Two assistants need help at the observatory. A stone guard blocks anyone who tries to move the box that holds the lens.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Leave the lens where it is and try the outside stair. The caretaker or a recorded demonstration may reveal how to stop the machinery.
+An astronomer beckons from the outer stair. Through a turning lens the hero can see a military camp a ridge away. A stone guard turns with the lens.
+
+Do the job without moving the box. Reflect the view down to the assistants, use the caretaker’s shutdown to free the lens or climb past the guard to follow the army’s march. The ridge hides the column once it turns north.
+
+*What the opposition can do and what the party can discover*
+
+Let the caretaker stop the drive. Count cooking fires against tents, or send a scout along the ridge. The scouts have no reason to know they are watched unless they see a flash. A lost view is a reason to choose, never an automatic attack.
 
 *What can change*
 
-Credit the rescue even if the lens stays put. One safe shutdown can finish the whole job.
+A sketch of the camp can expose empty tents. Even a single bearing gives the nearest village a direction to send its scouts.
 
 *If the obvious plan works*
 
-Treat the old stair and spoken shutdown as a short rescue if the caretaker can do both. For a fresh, uncommitted design only, stage the assistants at the outer brake, one holding the loaded lever and one unable to leave safely until it is supported. Show the opposing handle from the landing. Brace it, bring help, or disable the drive at the disclosed cost to the instrument. A rope or a capable helper can solve it immediately. Never change a started scene.
+A willing caretaker can shut the drive off at once. The assistants can do their own sketch if given the view. A party that spots the decoy tents early can warn the village immediately.
 
 **Before quoting a fee**
 
@@ -339,7 +377,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 Two households have lost livestock beneath an old watchkeep. One wants a safer path. The other fears being driven off if the keep reopens.
 
-Ask both to mark trouble on their grazing routes. Survey from the ridge or go inside. A temporary crossing and a route a herder can use alone solve different problems.
+Walk the grazing paths with both households. Mark the two lair mouths from the ridge. Trial a narrow livestock passage that a predator cannot follow or enter to hunt. Have a herder try the crossing while the survey party stands aside.
 
 *What can change*
 
@@ -357,7 +395,7 @@ One family can show where the tracks ended. Another asks who could still get thr
 
 A seamstress is about to lose her cottage. A steward promised it to a second family. They need a roof just as badly.
 
-Trace the steward’s altered inventory or stop the eviction while both families compare promises.
+Ask the seamstress to invite the other family in before the steward arrives. Hold the threshold together or let both households demand the spare cottage the steward kept off the list. A seamstress who fears retaliation might prefer to give her neighbors a key quietly.
 
 *What can change*
 
@@ -371,27 +409,33 @@ Put both households within reach of a conversation before a removal. A valid cla
 
 A creditor has come to collect one family’s debt by taking everybody’s wool.
 
-Have sellers separate their lots, produce the terms in front of buyers or stand against the hired men.
+Let the sellers put their marks on separate fleeces. Drive the bales to the next buyer under a rolling guard, split the auction between two yards or challenge the creditor to identify the debtor’s wool by touch in front of his hired men.
 
 *What can change*
 
 Show which sellers get paid for their work. The original debt can remain a private dispute.
 
-#### [The old waystation spur](../../content/adventure-templates/regional-v1/or-cr-w.md#L59)
+#### [The Spur at Sundown](../../content/adventure-templates/regional-v1/or-cr-w.md#L59)
 
-A stoneworker cleared a mile of drains. Water still pours down from an abandoned cistern above the gardens.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Explain the full day’s walk each way. Follow the overflow or inspect the settling stones from above. Check where a rush of water would go before clearing them.
+A gardener takes an apple from a saddlebag left at the old waystation. The apple is fresh. The bag carries the seal of a queen dead for centuries.
+
+Allow a day each way. At dusk, the spur leads to the last night of an ancient caravan. Follow the riderless horse, warn a driver about the rockfall or pull the lead cart off the road. A ghost wants the child in the last cart remembered.
+
+*What the opposition can do and what the party can discover*
+
+The fallen stone bears the child’s drawing. The driver calls the child by name if hailed. Touching the cart as it leaves the road ends contact without moving the visitor in time. The same dusk repeats on later visits until the child is remembered. No past event changes.
 
 *What can change*
 
-Let the gardeners test the flow themselves. A safe trickle can be worth more than a torrent.
+Returning the child’s name to the stone can end the haunting. Let a driver who sees the road clear decide whether to ride on. Bring the gardener a forgotten variety of apple if a seed survives.
 
 #### [The Bell on Both Sides of the Border](../../content/adventure-templates/regional-v1/or-cr-e.md#L9)
 
 A drover wants both sides of the frontier to answer the same warning bell. Someone plans to seize the herds as they flee.
 
-Clear an escape road or challenge the supposed debt in front of the people who know whose cattle these are.
+Get riders from both sides to exchange mounts as a guarantee or help the drover carve a lane between the two herds. The raiders plan to pass as creditors. Let a local child identify the lead cow by the shape of her horns.
 
 *What can change*
 
@@ -401,7 +445,7 @@ Show who gets through with a livelihood intact. Answering a warning need not set
 
 People are being attacked on the way to bury their dead. The butcher admits dumping scraps nearby.
 
-Follow the bites to the stone chamber or divert the scavenger and clear the waste. Leave room to defend the mourners.
+Walk ahead with the butcher’s offal cart and follow the scavenger back to the chamber. Or take the rear guard as the bier turns into the narrow path. Let the family decide whether the procession can pause for a hunt.
 
 *What can change*
 
@@ -411,7 +455,7 @@ Give the village an uninterrupted funeral if earned. Let the butcher answer for 
 
 Armed men want the guild’s weapons. They say the assembly gave them emergency powers. A district organizer doubts it.
 
-Hold the armory, reach the assembly or make the contractor show the order in front of the guards.
+Ask the smiths to issue weapons directly to known defenders. Barricade the racks or race a runner to the assembly to challenge the contractor. A sealed armory can save it from seizure and leave a neighborhood undefended.
 
 *What can change*
 
@@ -425,7 +469,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 Two families want the same heirloom from a ruined stronghold. One can pay for an expedition. The other knows a safer way in.
 
-Compare the sale copy before risking the heights or negotiate a joint descent. The dead in the chamber guard the object regardless of title.
+Let one family buy the gear and the other name the climbing route. Set terms for the descent, take one side or check the sale copy before risking the climb. The dead in the chamber will guard the heirloom whoever paid for the rope.
 
 *What can change*
 
@@ -439,7 +483,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 The keeper holds up a cut harness. Beyond the fence a griffon can take flight whenever it likes.
 
-Clear a flight path away from the crowd, calm the animal with the keeper or intercept the people at the west gate.
+Give the griffon a clear line to the sky or leave the keeper to calm it while the party hunts the harness cutter. A spare harness in plain view might tempt a thief back. If the griffon takes off, show where it can actually land.
 
 *What can change*
 
@@ -457,7 +501,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 A healer says armed men have come to drive families out of the garden court. The residents are still waiting for an answer to their petition.
 
-Defend the doors or ask the hired guards who actually ordered the eviction. Give the residents a route out if they want it.
+Invite the wounded of both sides through the doors. Test whether the guards will break ranks to protect their own, defend the gate or escort willing residents out through the gardens. A healer can offer care without endorsing either claim.
 
 *What can change*
 
@@ -467,7 +511,7 @@ Keeping neighbors together buys them the chance to speak for their homes. It set
 
 A goat lies tangled on an abandoned terrace. The vines move against the wind where the pickers need to work.
 
-Mark the reach of the growth from above. Clear the shelf from a distance or cut a safe path around it.
+Measure the reach of the vines with a weighted basket. Run a line between the high trees, reap from above or cut through to get the goat clear. The owners want next year’s fruit too. Fire risks taking the old wood with the new growth.
 
 *What can change*
 
@@ -477,7 +521,7 @@ Let the workers test the path from safety. A harvest saved can be the whole adve
 
 An elf wants to finish a star atlas begun generations ago. The last pages are sealed in a mountain observatory.
 
-Visit the nearby cottage or try the archive stair. The mentor may share the research if the private pages can stay private.
+Plot one star from three generations of observations. Let the mentor cover the private lines while the pupil checks the numbers, or climb to the old instrument and measure how far the star has moved. A gap in the atlas may be the honest result.
 
 *What can change*
 
@@ -487,25 +531,31 @@ Let the pupil plot a star from a recovered observation. Someone else’s grief c
 
 If the mentor agrees to share, skip the guardian entirely. The real question becomes how to preserve observations intertwined with a partner’s private writing. Let the pupil propose a method or accept an incomplete atlas.
 
-#### [Two Terraces, One Floodgate](../../content/adventure-templates/regional-v1/or-il-i.md#L9)
+#### [One Spring to Share](../../content/adventure-templates/regional-v1/or-il-i.md#L9)
 
-The gatekeeper points to two terraces below the broken floodgate. People live on both.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Warn the terraces or use the keeper’s authority to reach the controls. The marks on the drive can guide a repair even if the plans are lost.
+Flowers bloom in the wool as the keeper unrolls a corner of the carpet. Behind her, two families are dragging boxes of seedlings up the frozen steps. “We get one night of spring. Which terrace gets it?”
+
+The last hard frost could kill the lower village’s food crop and the high orchard’s young trees. Two villages wove one carpet. Try a corner on a tray, carry the roll up the steps or send it across the ravine on the orchard’s kite lines. Heat follows contact. A cut edge unravels the weave.
+
+*What the opposition can do and what the party can discover*
+
+One night under the wool gets the plants through the frost. At dawn the weave goes cold for the year. The orchard keeper refuses to dig up trees that have just taken root. The growers below use shallow boxes that fit between the trunks. In high winds an untended line can drag the carpet out over the ravine. The stairs stay open.
 
 *What can change*
 
-Say which homes are safe and where the water now flows. A working drain can spare an evacuation.
+Where the wool comes off at dawn, let a child who helped carry a box show the party the first green leaves. If only one crop makes it, the growers can offer food or nursery stock to help their neighbors start again.
 
 *If the obvious plan works*
 
-The keeper can authorize entry. Resolve that immediately. Ask where each release sends the water before asking for a repair. Let one solution protect both terraces when the levels support it.
+Put an empty box between two trees so the player can see what fits. If the families get all the seedlings under the carpet before the frost, both crops survive. Let a good plan spare everyone the climb in the dark.
 
 #### [The answer in stone](../../content/adventure-templates/regional-v1/or-il-i.md#L35)
 
 A sculptor’s tools have been moved into a line across the quarry. Beyond it, a huge eagle watches from the rock.
 
-Treat the line as a boundary worth testing from safety. The eagle understands Common. Offer a different approach or a pause during nesting.
+Honor the line of tools or fly a ribbon beyond it from cover to test the boundary. The eagle understands Common. Offer to finish the carving facing away from the nest, work at its invitation or abandon the block.
 
 *What can change*
 
@@ -515,7 +565,7 @@ A shared cliff can yield stone and a living nest. A refusal can send the guild e
 
 A patron has come to collect a loan. The clerk says the patron means to take the scholar along with the books.
 
-Help the scholar reach a willing host or separate the loaned collection from what the patron cannot claim.
+Invite the patron to reclaim the books in a public lesson. A willing pupil can escort the scholar out while everyone watches the rare volumes. Alternatively, ask a rival house to host the teacher openly and make a threat costly.
 
 *What can change*
 
@@ -529,7 +579,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 A composer knows where the lost music is. Two suits of armor guard the room where the music is kept.
 
-Study the worn brass plates or read the score from the outside stair. A low, middle and high strike can open the latch. Entry rights still matter.
+Read the score through the outer stair or try the worn plates in order of pitch. Listen to where each suit shifts its weight. A willing caretaker can hand out a copy without exposing anyone to the guards.
 
 *What can change*
 
@@ -547,7 +597,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 The keeper has shut the office door against a hungry plant. The rest of the glasshouse grows medicine.
 
-Reach the office by a safe approach or isolate the plant using the room’s layout. Show what a fire would destroy before one is lit.
+Take a cutting of the medicine first or fold the glasshouse screens around the hungry growth. The keeper can describe which beds ignite fastest. A cold route to the office leaves a living specimen for study.
 
 *What can change*
 
@@ -565,7 +615,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 Fishers counted grain going into a private store while the valleys argued over the winter reserve. The harvest really was poor.
 
-Trace the sacks from the lakeside or enlist the workers to protect the common stock. Ask what the chief’s own valley needs.
+Get the fishers to float the sacks into the open, or sit at the chief’s own table and ask him to feed a delegation the same portion as a fisher’s child. If his valley is short too, negotiate winter fishing rights against a share of the store.
 
 *What can change*
 
@@ -575,7 +625,7 @@ Show whose winter meals are secured. Exposing a hoard cannot create grain.
 
 A smith wants the family tools back. The old forge still has a guard that never needs to sleep.
 
-The maker’s plate shows two keys turning together. The rival holds one. Bargain, take the outside stair for uncontested tools or confront the iron cobra.
+Give the rival a reason to turn his key by offering the smiths one final day at the forge together. The family can fetch the uncontested tools by stair. A fight with the iron cobra risks the tools that make the place worth buying.
 
 *What can change*
 
@@ -589,7 +639,7 @@ If both key holders agree, release the tools immediately. When they disagree, ma
 
 A healer sees freight being waved across a damaged bridge. People who need to flee have nowhere else to cross safely.
 
-Stop the loads, shore the span or win access through another pass. The toll lord controls only his own road.
+Get the healer and a freight master to test the damaged span with an empty wagon. Force the convoy to turn, shore a lane for people on foot or take the refugees through a pass outside the toll lord’s reach.
 
 *What can change*
 
@@ -599,7 +649,7 @@ Let the first people across decide whom to help next. A passage won today can st
 
 An innkeeper has hidden a traveler. A giant eagle waits outside, watching the roof.
 
-Ask what the guest brought down from the ridge. A token returned in the open might end the pursuit. Protect the inn if talks fail.
+Ask the guest what was taken and give the eagle a hearing at the window. Have the innkeeper set terms for a return without surrendering the guest. A proud bird might take its token and still demand an apology.
 
 *What can change*
 
@@ -609,7 +659,7 @@ Let the innkeeper open the doors again. Hospitality can survive an honest reckon
 
 A delegate’s aide is missing. The interpreter believes someone is trying to buy a vote with a life.
 
-Trace the demand to the guesthouse or give the delegate a safe way to expose the threat while allies look for the aide.
+Move the vote behind a screen so nobody can prove which way the delegate voted. Follow the demand back to the guesthouse or give the interpreter a reason to keep the kidnappers talking while friends enter through the kitchen.
 
 *What can change*
 
@@ -623,15 +673,21 @@ Separate freeing the aide from securing a private vote. The interpreter can conv
 
 Withhold coin terms until the payer, available funds and milestones have been verified. Protect the aide. Never tie a fee to a particular vote.
 
-#### [The oath-bearer's trail](../../content/adventure-templates/regional-v1/or-dr-du.md#L27)
+#### [The Noon Border](../../content/adventure-templates/regional-v1/or-dr-du.md#L27)
 
-A translator’s grown child set out with two surveyors. The boundary stakes are the last certain trace of their route.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Follow the stakes or search from a second approach. Bring a way to carry someone and watch the high ground for cats.
+The translator’s daughter points to a cairn. Its shadow falls across a second line of stakes. “At noon both patrols think we’re trespassing.”
+
+Ask each patrol to walk its boundary or mark the changing length of the shadow. A surveyor shifted the noon mark to hide a summer route used by fleeing families. Unmask the trick, negotiate passage or escort the families during the gap.
+
+*What the opposition can do and what the party can discover*
+
+Only the shadow moves. A displaced survey peg and the guard’s morning sketch each show the fraud. The patrols can compare notes. Families who miss the gap can wait out of sight at the cottage.
 
 *What can change*
 
-Give the stranded leader a chance to guide the return. A family reunion needs no ambush on the way home.
+A crossing that both patrols will honor can outlast the surveyor’s deception. A safe passage today can still be worth keeping secret.
 
 **Before quoting a fee**
 
@@ -641,7 +697,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 The feast cup has vanished down among the kitchen waste. Something below the hall is using it for supper.
 
-Trace the dumping chute or try the outside entrance. Show a better bowl and food. The creature can send images even without a shared language.
+Send pictures of different foods down the chute or meet the creature through the outside door. Trade a better bowl, offer a place for scraps or take the cup at the risk of losing the kitchen’s most effective scavenger.
 
 *What can change*
 
@@ -659,7 +715,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 Families who maintain a road have been turned back at its gate. The keeper says one dangerous stretch has become an excuse to close it all.
 
-Locate the actual predator or escort a group through a safe stretch. Challenge the concession holder with what the keeper can show.
+Walk the safe stretch with the very families who built it. Force the keeper to mark the actual hunting range, hunt the predator or take the concession holder’s best customer on the long detour to see what the closure costs.
 
 *What can change*
 
@@ -669,7 +725,7 @@ Give the families a usable road back to their own land. Equal treatment beyond t
 
 A cook can hear two people beneath an overturned wagon. One beam is pinning them both.
 
-Have the driver show where the weight rests. Unload from above or brace the wagon and lift the beam. Keep the slope below clear.
+Have the cook keep the pinned pair speaking. Chock the downhill wheel and use the tongue as a lever, or unload the dangerous side from above. A volunteer holding the prop cannot also pull someone out.
 
 *What can change*
 
@@ -679,7 +735,7 @@ Let the cook see who can sit up for a hot meal. The freight can wait.
 
 Every time a stonecutter approaches the new face, a choir shakes the rock.
 
-Listen from stillness or enter by another approach. Trace the first strike before blaming the rival who profits from the silence.
+Dust the quarry face. Listen motionless while a stonecutter tries a single blow a safe distance away. Trace the first vibration to the hidden chamber, or enter from the far side to catch whoever benefits from frightening off the crew.
 
 *What can change*
 
@@ -689,7 +745,7 @@ Show the cutters which part they can work again. They may leave the old chamber 
 
 A pilot’s soundings show the river closing around a tangle of gear. Six workers are in danger at the winch.
 
-Clear the workers first or tackle the obstruction from dry ground. Trapped fish explain what has drawn the great crab.
+Put the winch in the hands of someone who knows the catch. Haul the bait away from the six, cut the nets loose or use a second boat to turn the crab’s flank. Loose gear can close the channel downstream.
 
 *What can change*
 
@@ -697,9 +753,9 @@ Show a boat passing and the water at the nearest homes. Check both before promis
 
 #### [The feeding bank](../../content/adventure-templates/regional-v1/or-ah-l.md#L61)
 
-A ferryman has seen a predator return to the same landing to hunt. He wants a way to get passengers across safely.
+The ferryman holds up a board bitten clean through. On the opposite shore the predator is waiting beside an empty landing.
 
-Observe the feeding pattern from shore. Move boarding upstream, drive the predator off or hunt it where passengers are clear.
+Send an empty ferry past the landing with different loads. Determine whether the hunter follows the wake or waits for a crowd. Change the crossing point, use a decoy to run the next load or stalk the hunter ashore.
 
 *What can change*
 
@@ -709,7 +765,7 @@ Show the first safe crossing and what makes the new route reliable.
 
 A midwife says twelve people have been ordered out of a shelter. Someone wants to rent it.
 
-Hold the entrance or show the guards where the lease conflicts with the shelter’s charter. Ask the residents where they feel safe.
+Set the charter before the guards or have neighbors rent the threatened beds and give the keys back to the twelve. Let the midwife call a public vigil. If nobody wants a confrontation, occupied rooms elsewhere still beat sleeping outdoors.
 
 *What can change*
 
@@ -723,7 +779,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 The bathkeeper has shut the lower rooms again. The water reaches out of the pool.
 
-Follow the pipes with the plumber or read the dedication from shore. Test how far the guardian can reach before risking anyone in the water.
+Read the dedication from dry stone. Test the edge of the guardian’s reach with a long brush and trace the pipes with the plumber. Offer the bathkeeper a way to restore the old boundary or face the creature in its own water.
 
 *What can change*
 
@@ -737,7 +793,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 A trader’s grown child went exploring with two friends. The trader wants them brought back.
 
-Take the outside stair or enter through the guarded ruin. Find out what help the explorers actually want before promising a return.
+Use a chalk sign on the outer stair to exchange messages past the guard. Offer a way home, get supplies to a stranded team or help the explorers finish their descent. Let the trader state what they fear and the travelers choose what comes back.
 
 *What can change*
 
@@ -755,7 +811,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 Ten people want to leave. The pilot says the guards are demanding extra money even from those with permits.
 
-The commander honors the permits. Reach the commander, use the upstream landing or break the blockade. Keep passengers’ names private unless they agree to speak.
+Approach the commander with a blank permit to test what he recognizes. Run two boats out of the upstream landing or persuade the pilot to cross openly with an escort. A permit holder may choose to be seen to protect someone else.
 
 *What can change*
 
@@ -765,7 +821,7 @@ Count who reaches the far shore by choice. Leave the pilot free to decide whethe
 
 Someone is signaling from the top deck of a wreck. The diver points out where a rope could reach them without going near the flooded hold.
 
-Get a line to the deck or come alongside above the hold. A rescue need never pass the eel hunting below.
+Swing alongside the raised deck or send a line from high ground. After the sailors are off, ask what they would risk for the freight. Take the rig down from above, enter the eel’s hold or let the ship settle.
 
 *What can change*
 
@@ -779,21 +835,27 @@ Receiving a signal from the raised deck establishes where to throw a line. Let a
 
 Ignore the obsolete 200 gp installment. The later model splits 120 gp into 40 gp and 80 gp. Verify means and terms first.
 
-#### [The island orchard](../../content/adventure-templates/regional-v1/or-dw-u.md#L59)
+#### [The Island in the Branches](../../content/adventure-templates/regional-v1/or-dw-u.md#L59)
 
-An orchard family is losing the island harvest. The fruit sacks lie below an eagle’s nesting ledge.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Speak from outside the nest, approach by a different landing or gather only from the trees clear of the ledge.
+Every autumn the fruit trees on the island disappear. This year a girl has tied a length of red wool to her favorite tree. The thread leads straight up into the mist.
+
+The root mats lift when the fruit ripens. Climb a tether to pick just enough to bring a tree down, lash the mats together or follow them to the roost of the gardeners who planted them. Their harvest feeds a second island.
+
+*What the opposition can do and what the party can discover*
+
+The red wool points the way but cannot hold a climber. A proper rope or flight works. One season’s fruit lifts one tree a handspan per minute. Removing half lets it settle slowly. Wind can carry a free mat beyond reach.
 
 *What can change*
 
-Show what reaches market and whether the nest remains safe. The family can accept a smaller harvest.
+Share fruit or trade young trees for a place on the next flight. Cutting a mat grounds a tree permanently and may cost the gardeners a winter.
 
 #### [A Flag on the Wrong Boat](../../content/adventure-templates/regional-v1/or-dw-l.md#L9)
 
 A pilot has a demand for cargo and a flag that doesn’t belong on the boat flying it.
 
-Bring a witness to challenge the privateers, defend the shore or move the passengers to the landing west of here.
+Copy the flag’s missing detail from the pilot’s example. Challenge the privateers to return the proper salute, send a fast craft to the west landing or take their prize boat while they bluff the shore party.
 
 *What can change*
 
@@ -803,7 +865,7 @@ Protecting civilian access can matter more than recovering the shipment. Show wh
 
 The beacon is dark. A relief crew went to the lighthouse and never came back.
 
-Tell the travelers about the three rough days to the coast. Look for a flag from shore or try the outside stair before facing the armed dead.
+Allow three rough days to the coast. Arrange a shore signal with the relief crew if they can answer. Climb the outside stair to relight the fire above the armed dead, or draw them out with light on the headland while rescuers enter.
 
 *What can change*
 
@@ -817,7 +879,7 @@ Ignore the obsolete 233 gp installment. The later model splits 180 gp into 60 gp
 
 Low water has opened a carved room in a sea cave. A diver says someone has already been inside.
 
-Read the tide before entering. Survey from the mouth or work around the crab with the diver’s help. Leave time to get out.
+Mark the last dry foothold and set a turnback signal with the diver. Compare the cut stone at the mouth with the carved room, make a cast at low tide or venture around the crab to see what the first visitor left behind.
 
 *What can change*
 
@@ -827,7 +889,7 @@ A safe way back can preserve a discovery without settling who owns the cargo.
 
 A bridge engineer knows relief was supposed to get across. Now a quartermaster is selling places in line.
 
-Send word to the commander, bypass the store annex or hold a corridor while people cross.
+Give the bridge engineer the commander’s attention by demonstrating the empty returning wagons. Hide the aid inside the official train, win an escort or occupy a corridor while families cross. Watch which wagon the quartermaster tries to stop.
 
 *What can change*
 
@@ -837,33 +899,45 @@ Give a family time to meet on the far bank. A crossing won under occupation matt
 
 Withhold coin terms until the payer, available funds and milestones have been verified. Specify whose crossing the sponsor can support. A single crossing earns no right to the bridge.
 
-#### [The prison below the waterline](../../content/adventure-templates/regional-v1/or-dw-c.md#L27)
+#### [The Empty Prison](../../content/adventure-templates/regional-v1/or-dw-c.md#L27)
 
-Water is rising in the old prison. Eight people are standing on the upper bunks. The guards want a way to move them safely.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-The old mason knows the drain. Get the guards to help open it or arrange to meet them at the outside service door. Show how many people can move through each exit.
+An old mason offers a prison key. “Eight people are hiding inside. The garrison thinks the place is empty. Can you get them out before it reopens?”
+
+The eight are deserters and their families, hiding from reprisals. Enter as a prisoner under escort, lead them out through the mason’s unfinished exercise yard or enlist a sympathetic jailer to offer them sanctuary in plain sight. Some still wear the uniform.
+
+*What the opposition can do and what the party can discover*
+
+The key opens the front. The yard wall ends at a scaffold a family can climb. A runner can warn of an arriving escort but there is no countdown without one. The jailer fears a search more than a defection and may turn the escort away.
 
 *What can change*
 
-Count living people on dry ground. Their cases belong to another day.
+Let each decide whether to return, hide or surrender. If the yard is exposed, the mason loses his refuge. A family kept together can still stand against the war.
 
 *If the obvious plan works*
 
-The guards want a lawful rescue too. Ask which exit can take eight people while the water rises. A usable service route and a willing escort can settle this in one move. Never require a prison fight.
+If the jailer offers a way out for all eight, take that seriously. A surrender is voluntary. The mason can lock the door behind those who leave.
 
 **Before quoting a fee**
 
 Withhold coin terms until the payer, available funds and milestones have been verified. Discard the contradictory 200 gp installment. Agree who will receive the eight people safely.
 
-#### [The clockmaker's siege](../../content/adventure-templates/regional-v1/or-dw-c.md#L43)
+#### [When Three Clocks Agree](../../content/adventure-templates/regional-v1/or-dw-c.md#L43)
 
-Three people are trapped behind an iron cobra. The clockmaker’s spouse knows it was built to obey a command.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-The apprentice can point to two levers in the east room. Hold them together for one round to stop the cobra. Another way in through the service door reaches the family first.
+Three faces on a clock tower show different hours. The clockmaker’s spouse says, “When those hands agree, the archers loose fire arrows on the houses across the square.”
+
+Trace the signal to a single lookout. Climb the service stair to jam one face short of the agreed hour, replace the lookout or convince the archers to send someone across and see the families for themselves. The captain is using the order to destroy evidence of a retreat.
+
+*What the opposition can do and what the party can discover*
+
+The lookout can only see two faces from his box. The third appears in a polished shield on the balcony. Cover the shield and he must leave his post. He can report a delay, but no one can fire through occupied friendly ranks safely.
 
 *What can change*
 
-Let the household reunite outside. They can decide what to do with a machine that nearly killed them.
+An archer who lowers his bow can tell the families where the captain went. Time won by a stopped clock is enough for anyone who reaches shelter.
 
 **Before quoting a fee**
 
@@ -877,7 +951,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 Ten residents face removal from a farm because someone says the prison boundary moved.
 
-Check the line with a custodian, stand with the tenants or force the agent to explain the order in front of the guards.
+Invite the custodian to walk the claimed perimeter. If the agent is right, the farm gate now opens into the prison. Get the custodian to defend the real line, hold the farm with the tenants or call the guards to inspect the gap.
 
 *What can change*
 
@@ -887,7 +961,7 @@ Show the next morning’s work if the farm is saved. The prison stays under its 
 
 One sailor made it back. Three are stranded below the nests, with two griffons circling the catch.
 
-Separate the fish from the sailors. Distract the hunters from the water or reach the shelf from above.
+Take stock from the ridge. A volunteer can drag fish away on a trailing line while climbers get the three sailors off the ledge. If the griffons split, offer the second a clear path to the catch or fight from cover.
 
 *What can change*
 
@@ -897,25 +971,31 @@ A crew home alive can mend nets or replace a catch. Let them decide when to sail
 
 Ignore the obsolete 166 gp installment. The later model splits 60 gp into 20 gp and 40 gp. Verify means and terms first.
 
-#### [The buried cistern](../../content/adventure-templates/regional-v1/or-st-i.md#L59)
+#### [The Houses of Silver](../../content/adventure-templates/regional-v1/or-st-i.md#L59)
 
-Two workers are stranded beyond a flooded chamber. The well tender knows of an old overflow passage.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-The water carrier can show where the dry passage comes out. Brace the main entrance, try the passage or lure the crayfish away from the pool.
+A well tender brings up a bucket full of warm dust and wedding rings. Below the dry cistern a street of white houses glows in the dark.
+
+The street is a burial offering built in miniature. A mason’s daughter has pried the silver roofs loose to pay her father’s debts. Follow her prints, barter with her creditor or use a mirror from above to discover which houses still have their dead.
+
+*What the opposition can do and what the party can discover*
+
+One house fits in a palm. Names inside the rings match the thresholds. The creditor needs silver by weight and can take a different pledge. The bucket rope gives a way back. The village can be studied without bringing anything up.
 
 *What can change*
 
-Get the workers home. Tell the settlement separately whether the cistern is safe to draw from.
+Give the families the choice of rebuilding, sealing the street or taking their offerings home. If the creditor forgives the debt the daughter can show how to remove a roof without breaking it.
 
 **Before quoting a fee**
 
-Ignore the obsolete 150 gp installment. The later model splits 90 gp into 30 gp and 60 gp. Verify means and terms first.
+Ignore the obsolete 150 gp installment. No fee from the former rescue applies to the miniature street. Confirm a willing payer, actual funds and terms first.
 
 #### [Eight on the Reef](../../content/adventure-templates/regional-v1/or-st-s.md#L9)
 
 Eight people are stuck aboard a vessel beyond a reef. Two predators hunt the channel between them and shore.
 
-Approach under cover of the hull, lure the animals clear or fight for a passage. The pilots need no new deal with a dragon to try.
+Ask the eight to show where the predators turn away from the hull. Sail in its shadow with a line of tenders, float the cargo off as cover or fight for an open lane. An allied pennant may persuade a captain to risk a bigger vessel.
 
 *What can change*
 
@@ -929,7 +1009,7 @@ Ignore the obsolete 800 gp installment. The later model splits 240 gp into 80 gp
 
 A junior custodian says several houses are being held to a bargain they never made. A clerk is in danger inside the hall.
 
-Reach the clerk by the rear or bring the houses together to compare what each actually agreed to.
+Ask each house to send its promised contribution to a different quay. Watch which quay the clerk’s captors try to control. An open comparison can also settle the fraud before the clerk has to take a side.
 
 *What can change*
 
@@ -943,19 +1023,25 @@ The houses can check their own assent. The player can create a safe chance for t
 
 Withhold coin terms until the payer, available funds and milestones have been verified. Distinguish safety for the clerk from challenging the bargain.
 
-#### [The empty armor hall](../../content/adventure-templates/regional-v1/or-st-c.md#L27)
+#### [The Empty Armor Hall](../../content/adventure-templates/regional-v1/or-st-c.md#L27)
 
-Three restorers are trapped in the archive. The conservator has only one of the two keys that stop the iron guard.
+*New premise for a fresh start. The linked chapter identifies the original location and edition.*
 
-Find the second key or reach the archive without disturbing the copper chest. Draw the guard away if that is safer.
+An archer kicks a dented helm. “My grandfather wore this. Tonight someone wants the whole city to think he’s back.”
+
+Restorers have rigged old armor above the seawall to fool an approaching raider. A rival wants the same trick to disguise an attack on a neighboring house. Move the frames, let a scout see the ropes or use real sentries among the decoys to catch the rival.
+
+*What the opposition can do and what the party can discover*
+
+The ropes run under two galleries. Knotting both keeps the silhouettes still. The rival needs one gallery clear to raise a false banner. Restorers will demonstrate in daylight. Warning the other house can end the feud before night.
 
 *What can change*
 
-Let the restorers come out empty-handed. Their lives matter more than a complete inventory.
+A raider who sees a full wall may sail past. A house spared a frame-up could lend real archers. Return a helm to its family even if the trick fails.
 
 *If the obvious plan works*
 
-Offer the outside stair to the restorers as soon as they can use it. If both curators can reach the keys, let them finish the routine work. A dispute over the chest cannot cancel a rescue.
+Any restorer can show the ropes. Once the other house is warned, let the false flag fail. The raider only knows what can be seen from sea.
 
 **Before quoting a fee**
 
@@ -965,7 +1051,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 A cook wants a particular herb for a feast in memory of the missing. A boar has claimed the patch.
 
-Let the gatherers show which stems will grow back. Draw the boar off, stand against it or agree on a substitute with the cook.
+Go after the herb where the boar feeds or ask two families to help choose a substitute. Each remembers a different last meal. Make both, keep the old recipe or leave the choice to the cook. The gatherers can show where to cut without killing the patch.
 
 *What can change*
 
@@ -983,7 +1069,7 @@ Withhold coin terms until the payer, available funds and milestones have been ve
 
 A carter saw acid on a pasture trough. Three herders have taken shelter in the loft.
 
-Only for a genuinely new incident. Follow the furrow from solid footing, reach the loft above ground or draw the burrower clear.
+Only for a fresh incident. Compare acid marks with the furrow from solid ground. Span the yard above it or put a cart in the path of a charge so the herders can climb down behind it. A retreating burrower can leave the pasture dangerous.
 
 *What can change*
 
@@ -1001,7 +1087,7 @@ These can grow out of the related story if someone actually wants to follow them
 
 #### [The fallen sky garden](../../content/adventure-templates/regional-v1/or-il-i.md#L59)
 
-A gardener knows which supports may still hold. Save the seed and the record, brace the raised beds or ask for a delay. The gate repair can end without the garden. Only a real order sets a demolition date.
+A gardener knows which supports may still hold. Save the seed and the record, brace the raised beds or ask for a delay. The garden can be left alone regardless of how the cloth is used. Only a real order sets a demolition date.
 
 #### [Nets of iron](../../content/adventure-templates/regional-v1/or-ah-l.md#L35)
 
@@ -1015,7 +1101,7 @@ For a campaign whose own records support the person and the situation. Keep thes
 
 Mara lays two drawings of the sky side by side. “If both of these are right, where was the person who drew them standing?”
 
-Let the player test a theory against the quarry marks or learn the bridge signals from the families. At the gallery, comparing the marks can separate the first pulse from the moment the crews chose to act.
+Have Mara predict which star would have cleared a mountain from each possible camp. Test the predictions against the quarry marks or climb to the gallery with the families who still remember the signals. A failed prediction can rule out her favorite explanation.
 
 *What can change*
 
@@ -1025,7 +1111,7 @@ Recover the names of people who held a mountainside together. Leave private stor
 
 A drover tells Fenar the lookout answered her horn from the wrong end of the common. The flock followed the answer.
 
-Trace the false call or hold the gate while Fenar calls a route. At the separate refuge, ask how an injured traveler gets through when nobody can hear. A family visit needs no crisis.
+Give Fenar the chance to track the false lookout while the hero protects the gate, or reverse the roles. At the refuge ask a traveler who cannot hear the horn to try the path. Let the residents change the approach themselves. A family visit can stay peaceful.
 
 *What can change*
 
@@ -1035,7 +1121,7 @@ Count the flock inside the walls. At the refuge let the people who use it show w
 
 Three witnesses have withdrawn. Cirren wants to know what each was actually asked before the guild stops hearing their case.
 
-Speak privately with the first witness or follow the freight tally to the landing. A rescuer can secure the winch while Cirren seeks a safe way for Ves to speak. Keep her address out of public testimony.
+Have Cirren compare what each witness was asked, in private. Give Ves a way to demonstrate the winch from out of sight, or trace a load to the landing and show what Pell’s version would require. Stop if a witness withdraws.
 
 *What can change*
 
@@ -1051,21 +1137,25 @@ Treat the local story as a victory someone can live with. The later situation is
 
 A family has paid to cross the river. At the ramp a soldier waves their wagon back and calls the next army load forward.
 
-Walk the lower bank with the pilot or contest the loading order. At the redoubt a sluice, a signal platform and one ration shipment offer different ways to frustrate the occupation. Taking the gate may keep a crossing open without starving its defenders.
+Offer the pilots a pact. They will carry food and families but leave military wagons at the ramp. Convince the captains separately, take the signal platform to protect a defection or let the army through and intercept the one ration shipment across the river.
 
 *What can change*
 
-Let the family decide whether to cross. A route pilots can still use after the troops return is a larger prize. Track what Vask can still supply on the other bank.
+If Kessel goes hungry he can bargain, forage or retreat with the men he has. Give a pilot the chance to turn a forced crossing into the first public refusal on the next bank.
 
 *If the conflict reaches the stronghold*
 
 A pilot wants to know what to tell the next family at the landing. From the workshop the crew can try the outside path instead of passing the signal platform. Holding the lever buys control of the water, while taking the ration lot changes what the soldiers can do tomorrow. If the garrison loses the lot, Kessel can seek supplies, hold or pull back. The pilot’s own receipt can identify the contested load if the army order burns. Pull back along the public bank with whoever chose to follow.
 
+*When the conflict spreads*
+
+When pilots split, put both captains at the same landing. One has a child in the garrison. One has a boat full of grain. Offer the first captain leave to carry private parcels, seize the boats or guarantee a round trip under guard. With 24 mouths and four days of food, losing 48 rations leaves two days. A captain cannot spend a day on both banks. A hungry unit could offer a prisoner exchange. Show who can still reach family once the occupation loosens.
+
 #### [The Price of Mortal Freedom](../../content/adventure-templates/continental-v1/orath-western-program.md)
 
-The station says a missing patient walked out. The family has yet to see them come home.
+A driver from the western program offers the hero the reins. “I’m meant to bring back an empty wagon. What if I bring back the man giving the orders?”
 
-Follow a delivery or find the person who signed for the discharge. At Kestrel choose whom to reach and what to carry out. If orders still run through the later post, a convoy or a cancellation can reach the men obeying them before an assault.
+Work from Kestrel’s actual outcome. If it is still operating, a patient can point out a supply run. Substitute a return crew, recruit dispatchers or seize the equipment at the later post. Let survivors choose whether to expose Soud or open a way out for strangers.
 
 *What can change*
 
@@ -1075,11 +1165,15 @@ Protecting a patient counts even if the case fails. Ending Soud’s ability to s
 
 A carrier at the rear wants to know whether the return wagon should stand empty. Match what left the post against the copy loft or ask the independent witness. A party on the loading side can take people out while the front is held. A party inside can deny the one working part. Losing the part stops that equipment even if Soud gets away. Leave by the loading exit. Account for anyone still inside before calling the post empty.
 
+*When the conflict spreads*
+
+A dispatcher willing to defect knows the next destination, but needs a seat in the same wagon as a prisoner who recognizes her. Give each a private hearing. Split the wagons only if a second driver and team exist. The dispatcher can recall a real order while the survivor leads a way past the sentry, or both can refuse. Taking the working part closes this site. A survivor who later controls the route may turn away an armed liberator and still admit a family.
+
 #### [The Hands That Harvest Heaven](../../content/adventure-templates/continental-v1/orath-godslaying.md)
 
 A keeper wants an old account translated. It could tell an expedition how to find the very sanctuary the keeper hopes to protect.
 
-Compare the scholar’s copy with the shrine’s or travel by the pilgrims’ ford. A warning can move residents. A challenge to the order might turn the wagon back. If the expedition enters, the vessel and the people can leave by different ways.
+Set a false trail with the expedition’s own translator, challenge its orders at the ford or carry the only collecting vessel away from the sanctuary. A keeper might allow an unarmed pilgrim across under guard while the expedition waits.
 
 *What can change*
 
@@ -1089,13 +1183,17 @@ An empty wagon turning home can end an attempt to seize divine power. Let the ke
 
 From the pilgrims’ court, let a keeper point out the refuge exit before revealing any record. The recipient’s copy can disprove the expedition’s claim even if the archive is lost. Drawing a guard to the wet ledge may open the high court to an ally. Taking the sole vessel, diverting the wagon and escorting people through the public exit all hurt the expedition differently. A keeper may withdraw permission without waiting for a miracle.
 
+*When the conflict spreads*
+
+At the ford put the expedition leader within earshot of the translator. He promises to carry away only what the god no longer needs. The keeper asks who gets to decide that. An ally may take the empty vessel back down the pilgrims’ path while the hero trades translations in the court. Without a vessel the leader needs a new plan and funding. If the expedition withdraws, offer the keeper the last copy of the route. Leaving the sanctuary undiscovered can end the campaign.
+
 ### Arden
 
 #### [When the Anvil Gates Fall](../../content/adventure-templates/continental-v1/arden-total-war.md)
 
 A family returning to the frontier can see smoke beyond the roadblock. The winter road may still be open.
 
-Scout with the carriers or hold the road. At the fortress the granary feeds a specific force. Deny its next march, defend the ridge shelter or bargain over the governor’s tribute while households weigh the cost of staying.
+Take command of willing scouts. A feint at the battery can open the ridge for a sortie. Feed the fortress bad intelligence, burn the invasion stores or face the governor under a truce banner. Tell the clans how the tribute would change the first winter under occupation.
 
 *What can change*
 
@@ -1105,11 +1203,15 @@ Give a defended village a season it can plan for. If the army changes fronts, sh
 
 Let a carrier on the ridge ask which road will still be open after the horn sounds. Moving three soldiers to the battery leaves their old posts thin. Mark those posts. A party can cover an evacuation to the ridge, reach the store with the key or stop the crew before it aims. The outgoing loads give away the supply plan if the orders are lost. If an ally wins the fort first, give the families the actual tribute terms and a way home.
 
+*When the conflict spreads*
+
+Have each clan mark the one road its families will not abandon. The governor offers a winter truce to the clan that opens the other road. A captured scout knows the battery’s blind side, a carrier knows when the granary empties. If the defenders split, the attackers can mass at one pass only by abandoning the other. Take the fort, negotiate a withdrawal or buy the clans a winter of independence. Ask the families who stayed what the victors can demand next year.
+
 #### [The Walking Citadels](../../content/adventure-templates/continental-v1/arden-siege-monsters.md)
 
 A foundry worker wants to know why a part made in the shop needs a road wider than any wagon in town.
 
-Compare the fitting to the tower or take Bera along the haul route. Protect the crew before cutting loose a load. If the tower gets through, take its working decks, silence a weapon or win the crew over from the gallery.
+Enter the foundry with a replacement axle, recruit Bera to block the haul route or climb aboard at its next halt. From the working gallery reach the crew, their weapons or the fuel. A crew that defects could turn a siege engine into a way through the siege.
 
 *What can change*
 
@@ -1119,11 +1221,15 @@ A tower stranded within sight of the walls can win the siege objective. Let the 
 
 At the foundry, a worker asks if the crew should risk another test. A fit against the working piece can expose a flaw even without a drawing. The gallery overlooks the operation. The fuel controls and the haul exit offer different ways to stop it. Draw workers clear before showing what a strike would hit. Bera can refuse the road herself. A stopped wagon leaves any independently mobile guardian where it actually stands.
 
+*When the conflict spreads*
+
+At a scheduled halt, sketch the haul ramp, crew gallery and fuel approach. Place every guard once. A foreman will trade a signal for a safe exit for his crew. The commander can lock the gallery only while his men are on the other side. Fight across stationary decks or bargain with both parties through the speaking tube. Disable a confirmed part or persuade the crew to walk off. No falling tower or improvised crush damage is required. If captured intact, put its fate to the people it was meant to bury.
+
 #### [The War of Broken Altars](../../content/adventure-templates/continental-v1/arden-god-battles.md)
 
-A family wants the names of its dead kept at the chapel. The people who know those names fear what the soldiers will demand of them.
+A soldier is chiseling the names off a shrine. Its keeper catches the stone dust in both hands. “They’re making room for the names of our killers.”
 
-Walk the shrine road or bring the witnesses into shelter. At the chapel, defend the court from behind the columns, challenge the champion or take the families out. A threat to their refuge can be defeated even if the gods never appear.
+Claim a hearing at the altar, contest the champion’s right to speak for the dead or hold the court while the keeper carries the fragments out. Let a former enemy recognize one of the names. A memorial shared across the battle line threatens the demand for a single victor.
 
 *What can change*
 
@@ -1133,13 +1239,17 @@ Let a keeper read the names in safety if that was won. The worshippers decide wh
 
 Ask a keeper which households can make the valley path without help. The keeper’s copy and the memorial witness each give a way to challenge the demand. Defending the columned court buys time to use the refuge gate. Reaching the raised altar can take the fight to the mortal champion. An escort beyond the entrance needs a real signal and time. If the valley route is secure, the families need no victory on the terrace to leave.
 
+*When the conflict spreads*
+
+Let the champion offer to restore a family name if a keeper names a traitor instead. The keeper can ask the army’s own mourners to bear the memorial down the valley. The opponent must decide between facing a challenger and stopping the procession. Show the distance from the altar to the gate before a choice. Resolve mortal opponents and access to the shrine independently of any deity. A sanctuary carried away in fragments can become a traveling shrine outside anyone’s borders.
+
 ### Namarra
 
 #### [The Chains Beneath the Sun](../../content/adventure-templates/continental-v1/namarra-slave-trade.md)
 
 A guide on the surface is missing a traveler. Someone at the next stop has already signed for the delivery.
 
-Find the carrier or watch the warehouse. Warn the captives before a raid if possible. At the Salt Steps, arrange an exit independent of the buyer. At the market, turn the buyer against the shipment or break the guards’ hold on the stairs.
+Pose as a buyer, get the people inside a way to coordinate a breakout or infiltrate the carriers at the Salt Steps. A buyer who turns on the merchants can expose the stairs. A raid without guides may leave the freed people deep underground with no way home.
 
 *What can change*
 
@@ -1149,11 +1259,15 @@ Give freed people the first choice of refuge. If they and willing guides secure 
 
 At the market, give a willing worker the chance to point out a second exit. A key at the holding room, the receiving copy above the scales and a buyer willing to refuse delivery are three different openings. A lookout sees only the approaches in view. Make the foot route clear before asking anyone to risk it. Six beds mean six places tonight. Ask the people leaving how they want to divide or find another willing host.
 
+*When the conflict spreads*
+
+A carrier offers the market’s private stairs for immunity. A freed guide knows the merchant will post watchers at the bottom if warned. Use the public sale as cover, hold both ends of the stair or send a buyer down openly to reject the lot. Six beds take six people. Keep any remaining group together if they ask. Guides who win the steps can demand wages and a voice in who travels. A closed exchange can bankrupt a patron without freeing people already sent elsewhere.
+
 #### [The Earth Opens Its Mouth](../../content/adventure-templates/continental-v1/namarra-tunneling.md)
 
-The road has split across an old water mark. Workers can see the crack widening beneath the route home.
+A line of trees topples one by one along the ridge. The miners are already running when the last tree falls. The foreman looks up at the unbroken ground ahead. “Where will it come up next?”
 
-Compare the old channel to the animal tracks or lead people round by the dry bank. Descend from the observation ledge to reach the breach. Redirect the dig, confront a creature actually present or give the crew cover to finish repairs.
+Compare fresh tracks with the rhythm of the digging. Get ahead of the collapse by the dry return, negotiate a change of course with the colony or hunt whatever is actually tunneling through its land. A false prediction sends help to the wrong ridge.
 
 *What can change*
 
@@ -1163,11 +1277,15 @@ A route that holds under a real load or a settlement moved by consent can finish
 
 Let someone on the dry ledge lower a line to show where footing fails. The old water mark and the silt offer a way to read the flow without entering the breach. The dry return can bypass the creature. If an engineer secures the support first, keep it standing. The party can still protect the colony or settle passage around the dig. A retreat to the observation point leaves real damage below for the next expedition.
 
+*When the conflict spreads*
+
+Set out three observations on the ledge. Fresh spoil lies under old dust, an abandoned probe stops at solid stone and the deepest new track turns away from the supporting pillar. Invite the player to reject a theory of deliberate sabotage. A colony delegate could lead a surface scout down a rival bore. Offer the engineers a chance to move the village or hold the dry return against a verified intruder. Let evacuation, an accord or a defended boundary settle the danger. Do not assume a collapse or seismic attack.
+
 #### [The Prison of the Uncrowned Gods](../../content/adventure-templates/continental-v1/namarra-divine-captivity.md)
 
-A keeper asks for protection after refusing a demand for service at the spring. Who gets the water if the keeper walks away?
+A petitioner kneels at the spring. The keeper quietly takes the offering out of her hands. “If she answers, they’ll make her do it again.”
 
-Follow the deliveries or ask the recipients what they were promised. Reach the mortal ward and sound out Ilyen separately. Give the dependents another source of help or confront the priestess at the spring. Keep one count of guards across both rooms.
+Reach Ilyen in the ward before bargaining with Shael. Test whether the recipients could keep the spring open for a day without the demanded service. Help them bargain collectively, spirit the keeper away or take the stair and break the guard’s monopoly.
 
 *What can change*
 
@@ -1177,13 +1295,17 @@ Someone free to say no may still choose to help. Show what happens to the first 
 
 At the gallery, ask the people who rely on the spring what would let them leave. There is a protected way out from there even if the ward stays shut. Compare a delivery to the receiving copy, reach Ilyen by the ward door or meet Shael on the dry bank. Moving the guards opens the stair they left. Once anyone has escaped, settle the remaining service demand without taking that freedom away.
 
+*When the conflict spreads*
+
+Give Ilyen a chance to name one service she would choose and one she would refuse. Let Shael demonstrate what the spring still provides without her. A willing household can make a public offer to cover tomorrow’s needs. A priestess who loses her hold on the crowd can call only the guards still at her side. Break coercion at the ward, escort those who want out or arrange a return on terms Ilyen can revoke. No divine act or removal of a supernatural seal is needed for this victory.
+
 ### Across the world
 
 #### [The Five Broken Crowns](../../content/adventure-templates/continental-v1/global-great-wyrms.md)
 
 A repair crew needs to reach a dragon’s prison. A dispute over who can enter has left the keepers with a dangerous choice.
 
-Check the request at each end of the voyage or escort the crew to Outer Rock. Separate a repair from a demand for release. Help a keeper refuse entry, evacuate the station or hear the case for opening it before a decision.
+Seek one custodian’s public dissent or sail with the repair crew to Outer Rock to learn who really needs the gate opened. Offer a repair from outside, turn the expedition back at the boundary or secure an independent hearing before risking a single seal.
 
 *What can change*
 
@@ -1193,11 +1315,15 @@ Settle the fate of this prison alone. A dragon freed on a promise has its own re
 
 At the boundary, let the keeper ask which repair the visitors can actually perform. Tools at the shelter, an independent copy in the loft and the office across the yard offer different tests of intent. The charter can be refused before a fight. If force reaches the crew, the outside path offers retreat. A victory at this gate gives no view into the prison and no control over the other four.
 
+*When the conflict spreads*
+
+The keeper offers the wardens a bargain. Anyone asking for wider access must lend their own repair crew first. A dissenter may reveal why one threshold needs urgent work, or delay the others long enough to finish it from outside. Chart voyages and replies separately. Rival claimants might arrive too late. Win a repair, block an unauthorized landing or make a custodian risk public refusal. Resolve each outer gate independently. Inner release needs verified conditions. A dissenting warden can later offer asylum without speaking for the other four.
+
 #### [The Last Light of Heaven](../../content/adventure-templates/continental-v1/global-dying-gods.md)
 
 At the hospice, the prayers still sound the same. The help people counted on has stopped coming. A stranger offers protection if the refuge gives him sole control.
 
-Tend the ward or trace the claim behind the offer. At the shore the party can secure a second boat, negotiate help without surrendering control or block a forced removal. Keep any sacred object separate from the people who need passage.
+Walk the ward and find out which care still works. Give the refuge time to arrange a second boat, put Varo’s offer to the caregivers in front of his crew or defend the hospice against removal. A boat that takes patients out could instead bring a healer in.
 
 *What can change*
 
@@ -1207,11 +1333,15 @@ Let a caregiver show what still works after the loss. A refuge that can choose i
 
 At the meal table, ask who will carry food tomorrow if the refuge turns the contract down. A witness can explain the original promise if the archive is inaccessible. The garden gives room to gather travelers before splitting between land and water. A crew can protect the departure or stop a forced handover. Varo may accept narrower terms. Share a meal afterward if people wish, even if the lost power never returns.
 
+*When the conflict spreads*
+
+When help fails at a second verified shrine, let a traveling healer ask who should get the last places on the boat. Varo will move the ward if he gets the shrine’s name and relic. Families may split those decisions. Use the garden as a field hospital, bring volunteers by sea or escort the relic inland to draw the patron away. No restored power is promised. Let a novice show an older priest how to do a task a prayer once handled. A new network of willing healers can outlive the crisis.
+
 #### [Heirs of the Shattered Sky](../../content/adventure-templates/continental-v1/global-demigods.md)
 
-A household wants a protector. The patron who can send one insists on choosing every defender they hire from now on.
+Two contenders arrive to take the oath. One carries a shield still split from defending the village. The other has brought the man who broke it.
 
-Ask the recruits what they were offered or bring in a rival. At the oath house, win an open contest, defend the road together or end an enforced oath. A rival who earns the appointment can become an ally.
+Let the contenders trade duties in an open trial. Expose a compulsory oath, enter with a rival’s backing or escort the recruits out and defend the road yourselves. Let a rival win fairly. No one has to reveal divine ancestry to serve.
 
 *What can change*
 
@@ -1220,3 +1350,7 @@ Let people choose who stands watch. Someone with a divine inheritance can keep i
 *If the conflict reaches the stronghold*
 
 At the oath house, let a recruit ask whether walking away will cost the family its protection. Compare the employer’s copy with a witness outside the contest. A rival might win on fair terms. Let that rival take the post while the party covers the refuge or challenges forced service. Use the public road to leave. If a monster was never there, a household secure without a binding oath is still a full victory.
+
+*When the conflict spreads*
+
+The defeated contender can offer a private second contest to protect a child who might be asked to swear next. A proud rival wants the post enough to reject a rigged victory. Try a shared watch, expose the oath’s terms or make the sponsor name a duty they would perform in person. If the sponsor withdraws, the village must decide whether to keep the office at all. Resolve an ordinary defense on the road if threatened. A successor can inherit obligations and decline a blood claim.

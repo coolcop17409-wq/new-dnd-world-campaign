@@ -1,14 +1,16 @@
 # Can the player change what happens?
 
-**DM editorial review • 29 December 2026 • contains spoilers**
+**DM editorial review • 30 December 2026 • contains spoilers**
+
+[Read the full collection comparison and individual marks](ADVENTURE_PORTFOLIO.md). This edition replaces overlapping pitches in new games. Actual events, offers, discoveries, refusals and unresolved promises in a saved campaign come first.
 
 [City stories and local scenes](ADVENTURE_CITIES.md) · [Regional adventures, companions and longer stories](ADVENTURE_ROUTES.md)
 
 ## Verdict
 
-The strongest material gives someone a life the player can protect. The weakest asks the player to approve a plan someone else has already solved. I kept the established dangers, people and geography and rewrote how the DM presents the problem, responds to a surprising approach and shows what the player achieved. A perfect rescue can be short. A long story needs new decisions that follow from the first one.
+The strongest material gives someone a life the player can protect. The weakest asks the player to approve a plan someone else has already solved. I compared the problem, main player action and cost of victory across locations. When another story already owned that experience, I changed the role or rebuilt the situation. A perfect rescue can be short. A long story needs new decisions that follow from the first one.
 
-The guide is a private revision for use alongside the original books. It leaves old campaign history, authored answers and published source fingerprints intact. Links under a story lead to its underlying chapter. Use those facts, with the latest local decisions, for adjudication. Treat every suggested opening, quotation, intervention and ending as conditional.
+The links locate pinned first editions. For a fresh campaign use the new plot wherever a replacement is marked. Do not borrow a retired antagonist, effect, treasure or payment. Preserve the original version of a case already underway. Links under a story lead to its underlying chapter. Check compatible geography, source constraints and the latest local decisions before adjudication. Treat every suggested opening, quotation, intervention and ending as conditional.
 
 ### The change in practice
 
@@ -23,7 +25,7 @@ The guide is a private revision for use alongside the original books. It leaves 
 ### Three more tests of heroism
 
 - **Power.** If a lord can send a capable crew, send it once authorized. In a siege, show which exit that crew can hold and who can escape. Never invent an ambush because the player brought help.
-- **Ingenuity.** At the prison, the guards want the prisoners out alive. Opening a drain and arranging a safe handover can save eight people without a battle. A player who can reach them faster gets the same credit for the rescue.
+- **Ingenuity.** In The Empty Prison the mason already has a key. Moving the eight by the scaffold or turning the jailer can leave the garrison with nobody to question. A player who can reach them faster gets the same credit for the rescue.
 - **Restraint.** A witness may refuse to speak even after a rescue. Getting them somewhere they can refuse freely is a consequential victory. Let a dangerous enemy remain dangerous when the party takes the fight to them.
 
 ## What was reviewed
@@ -256,7 +258,7 @@ The keeper’s remorse can open a route. His influence over other crews stays lo
 
 **If the player ignores the story**
 
-[The Wells Beneath the Last Light](../../content/adventure-templates/city-v1/packets/dawnrest/wells.md#L1) — A dry sleeping room below the terraces can show where an earlier refuge kept its water. Let a mason test the old drain with stored rain before touching the spring. Protecting the terraces can leave the sleeping rooms undisturbed, a choice the present residents may prefer.
+[The First Morning Without a God](../../content/adventure-templates/city-v1/packets/dawnrest/wells.md#L1) — A descendant knows how the beds once stood. Restoring the view from a pillow can tell more about the morning the gods fell silent than a new dig. Let the family choose what happens to the supplies.
 
 [Score table](#city-assessments)
 
@@ -280,9 +282,9 @@ A single failed handoff can end the buyer’s role. The independent beasts remai
 
 [The People Under Three Ovens Yard](ADVENTURE_CITIES.md#dunwall) · **92.0/100** · [Original situation](../../content/adventure-templates/city-v1/dunwall.md) · [Local limits](../../content/adventure-templates/city-v1/dunwall.md#L29) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/dunwall.md)
 
-**The missing verse**
+**The stake at the card table**
 
-The verse through the slot turns a prisoner into a potential collaborator. Four people near the ovens, five across the river and two on the tug give the player three different rescue problems. A missed tide or a pilot who puts in early can change which group needs help next.
+A ring in a loaf gives a prisoner a way to identify himself. A pilot with divided loyalties gives the hero a way to take the tug. Four people near the ovens, five across the river and two on the tug give the player three different rescue problems. A missed tide or a pilot who puts in early can change which group needs help next.
 
 The occupation’s broader command structure exceeds one patrol’s authority. A local officer can react to a transfer the officer actually saw.
 
@@ -368,7 +370,7 @@ Only a few rooms can join the house. The strong geography is deliberately local,
 
 **If the player ignores the story**
 
-[The Broken Reckoning](../../content/adventure-templates/city-v1/packets/hearthmeet/reckoning.md#L1) — The miller blames a bad gauge. Ask a neighbor to watch it during one turn of the wheel. Follow the water to the diversion or stop it where the next house can take the flow. A safe return of water can settle the immediate dispute without a reckoning in public.
+[The Weight of Winter](../../content/adventure-templates/city-v1/packets/hearthmeet/reckoning.md#L1) — The lender locks the door on the grain. A gold kernel and a miller’s scale can bring it back one handful at a time. A neighbor might argue for keeping the gold and buying the next harvest elsewhere.
 
 [Score table](#city-assessments)
 
@@ -440,9 +442,9 @@ A house can ruin a demonstration by withdrawing support. Anything stronger than 
 
 [The Firebird at the Marigold](ADVENTURE_CITIES.md#orsaven) · **94.4/100** · [Original situation](../../content/adventure-templates/city-v1/orsaven.md) · [Local limits](../../content/adventure-templates/city-v1/orsaven.md#L29) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/orsaven.md)
 
-**A different last line**
+**Two bearings on a glass feather**
 
-A tailor’s game with a curtain leads to a real way to save an audience. Changing one line can protect the theater. It leaves a single hired crew making choices on two banks and buyers with different reasons to turn. A return performance can put the wardrobe workers in the light.
+Kitty’s mistaken delivery puts the party in a race between ferry and handcart. Take two bearings, substitute cold glass, turn an investor or beat the buyers to the furnace. A lamp kept dark can save the tenants without a performance.
 
 The river separates witnesses as well as buildings. The next buyer’s knowledge and the longer effect on rents need evidence beyond a saved show.
 
@@ -496,7 +498,7 @@ The main rescue is compact. The berth dispute has real depth but can also finish
 
 **If the player ignores the story**
 
-[The Empty Salt Vault](../../content/adventure-templates/city-v1/selwick.md#L211) — Have a shipwright chalk the braces still carrying the roof. Take loose tools out the other way, draw the metal eaters off the iron or support the load before opening a path. A dry workbench outside may be a better day's work than one more trip beneath a sagging roof.
+[A Cargo of White Ghosts](../../content/adventure-templates/city-v1/selwick.md#L211) — A salt copy preserves the maker’s marks down to the last nail. Before a sea breeze ruins them, send a shipwright to identify the tools or make a mold for the family. Nobody has to recover the whole cargo to expose the theft.
 
 [Score table](#city-assessments)
 
@@ -544,7 +546,7 @@ A host can revoke an invitation. Central political authority is deliberately nar
 
 **If the player ignores the story**
 
-[The Winter Seed Room](../../content/adventure-templates/city-v1/stillglade.md#L162) — Walk the drains of the five rooms with one grower from each community. Mark which beds are still dry before approaching the animated guards. Saving one viable bed can give both groups seed for a trial even if neither trusts the other with the whole store.
+[The Winter Seed Room](../../content/adventure-templates/city-v1/stillglade.md#L162) — Each growing bed preserves one kind of seed. Ask a keeper which can survive an hour in the open. Take a sample out, learn to copy the room or risk the animated guards to get both communities through in time for planting.
 
 [Score table](#city-assessments)
 
@@ -608,7 +610,7 @@ The route from a disputed reading to a house decision depends on a person willin
 
 **If the player ignores the story**
 
-[The Empty Weirs](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L5) — Razin can take a party up to the full steps while a household below sets a bucket in the empty branch. Find who would be hit by the first rush. Station a warning there before clearing the blockage or lead a smaller flow down by hand.
+[The Empty Weirs](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L5) — A line of leaves can reveal the course of an invisible boat. From the hill Razin can warn the coast, or keep quiet while someone goes to find out why its passengers are hiding.
 
 [Score table](#city-assessments)
 
@@ -632,9 +634,9 @@ The immediate crisis can end in moments. Recovery of the offerings is worthwhile
 
 [The Auction Below the Waterline](ADVENTURE_CITIES.md#veyport) · **94.4/100** · [Original situation](../../content/adventure-templates/city-v1/veyport.md) · [Local limits](../../content/adventure-templates/city-v1/veyport.md#L121) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/veyport.md)
 
-**The last dry step**
+**A bid in the wrong hand**
 
-Calling off the sale keeps the low door shut. Waiting can uncover a theft at the cost of flooding a different basin. The two observers and one ebb let a player save the very crew working against them. Pearl has a family boat to protect and no second set of hoists.
+Calling off the sale keeps the low door shut. Waiting can uncover a theft at the cost of flooding a different basin. A bidder’s signal and the movement of two slings expose a heist. The pirate may turn if she learns that the demonstration threatens her own family boat. Pearl has a family boat to protect and no second set of hoists.
 
 There is strong practical rivalry. A recurring friendship away from the docks needs more time with Bianca and the independent crews.
 
@@ -696,59 +698,60 @@ The moving road rewards a short, elegant solution. A campaign that goes longer w
 
 Each track has a five-band outline, actors with limits, a site, alternatives, a way to leave and an ending. The [long campaign pages](ADVENTURE_ROUTES.md#long-campaigns) add a concrete turning point to each. The table evaluates the written adventure at that scope. A global conflict can be resolved locally. A new expedition needs a real cause.
 
-Every dimension defaults to 4 in the table unless a different rating is listed. As with the cities, each point is weighted. The score covers the written design. Check the linked entry guard, [mechanics](../../content/adventure-templates/continental-v1/mechanics.md) and [divine limits](../../content/adventure-templates/continental-v1/divine.md) separately.
+The marks below run from M01 through M12 in order. Each point is weighted. The earlier marks describe the previous draft. Each new situation can resolve through people, resources and places already in reach. A supernatural escalation needs separate verification. The score covers the written design. Check the linked entry guard, [mechanics](../../content/adventure-templates/continental-v1/mechanics.md) and [divine limits](../../content/adventure-templates/continental-v1/divine.md) separately.
 
 | M01–M04 | M05–M08 | M09–M12 |
 | --- | --- | --- |
 | Scale 10, opposing power 12, cast 8, progression 10 | Agency 10, geography 8, encounters 10, high fantasy 8 | Simulation 8, integration 6, legacy 5, execution 5 |
 
-| Track | /100 | Ratings outside 4 | Where the choice matters and what remains open |
-| --- | ---: | --- | --- |
-| [OR-C01 · The Commonwealth's Long Shadow](../../content/adventure-templates/continental-v1/orath-expansion.md) | 80.8 | M02 = 5, M08 = 3 | Vask needs an actual allocation. Losing 48 rations cuts four days to two for 24 soldiers. Let Kessel seek supplies, hold or leave. Saving the crossing can decide this corridor. Confirm the force and keep a divine prize unclaimed. |
-| [OR-C02 · The Price of Mortal Freedom](../../content/adventure-templates/continental-v1/orath-western-program.md) | 81.6 | M05 = 5, M08 = 3, M10 = 5 | One station serves both the regional and strategic routes. A missing file need not silence a carrier. A forced closure can end that capacity while Soud escapes. Check which site exists and what each survivor chooses to disclose. |
-| [OR-C03 · The Hands That Harvest Heaven](../../content/adventure-templates/continental-v1/orath-godslaying.md) | 80.0 | All 4 | Seizing a vessel can stop one expedition before anyone enters a sanctuary. The keeper can refuse. Let families leave under protection while an ally acts in the court. Establish the actual target and any powers before revealing their nature. |
-| [AR-C01 · When the Anvil Gates Fall](../../content/adventure-templates/continental-v1/arden-total-war.md) | 80.8 | M02 = 5, M08 = 3 | Three troops sent to the battery leave a gap. A lost order can be replaced by what a carrier saw. Let a friendly force take the fort first. Show the families the terms of surrender and who still controls their road. Verify force allocations. |
-| [AR-C02 · The Walking Citadels](../../content/adventure-templates/continental-v1/arden-siege-monsters.md) | 81.0 | M05 = 5, M12 = 3 | A refusal of the road can defeat the entire project. If the tower is already there, give the party access to the fuel or the crew. Track a mobile guardian separately. Moving siege structures and catastrophic collapse lack approved mechanics. |
-| [AR-C03 · The War of Broken Altars](../../content/adventure-templates/continental-v1/arden-god-battles.md) | 81.0 | M05 = 5, M12 = 3 | A keeper may choose a valley evacuation. A witness can challenge the demand if the memorial is lost. Give families a way out even if the altar falls. Direct divine battle requires approved powers and an actual target. |
-| [NA-C01 · The Chains Beneath the Sun](../../content/adventure-templates/continental-v1/namarra-slave-trade.md) | 80.4 | M05 = 5, M08 = 3 | A buyer willing to refuse delivery changes the market. Workers can reject the merchant’s terms and choose where to go. Six beds are six places. Check exits, willing hosts and the actual carrier before promising anyone a home. |
-| [NA-C02 · The Earth Opens Its Mouth](../../content/adventure-templates/continental-v1/namarra-tunneling.md) | 81.0 | M05 = 5, M12 = 3 | A dry return can bypass the hunt. A measurement that disproves the original theory is useful. Keep a support that an engineer saved. Survey actual access before ruling on the consequences of undermining rock. |
-| [NA-C03 · The Prison of the Uncrowned Gods](../../content/adventure-templates/continental-v1/namarra-divine-captivity.md) | 81.0 | M05 = 5, M12 = 3 | Leave the protected exit open to the people at the spring while Ilyen’s service is disputed. The villagers’ release stands if negotiations fail. Before intervention establish the powers, limits and consent of the actual captive. |
-| [GL-C01 · The Five Broken Crowns](../../content/adventure-templates/continental-v1/global-great-wyrms.md) | 81.4 | M02 = 5, M12 = 3 | Five independent authorities can disagree. One charter can be refused and a repair can still succeed. The outer gate has no view into the prison. Verify each custodian and the actual inner structure before any breach. |
-| [GL-C02 · The Last Light of Heaven](../../content/adventure-templates/continental-v1/global-dying-gods.md) | 82.0 | M05 = 5 | A refuge can accept limited aid, arrange food or leave under protection. A witness can speak even if records burn. Let the next meal show who now keeps the place running. Establish the cause of the lost power separately. |
-| [GL-C03 · Heirs of the Shattered Sky](../../content/adventure-templates/continental-v1/global-demigods.md) | 80.0 | All 4 | A rival can take the post fairly while the party defends free choice. A recruit can refuse and remain protected. Confirm the employer, the specific threat and any extraordinary gift before it matters. |
+| Track | Earlier | Revised | M01–M12 | Where the choice matters and what remains open |
+| --- | ---: | ---: | --- | --- |
+| [OR-C01 · The Commonwealth's Long Shadow](../../content/adventure-templates/continental-v1/orath-expansion.md) | 80.8 | **92.2** | 5 5 4 5 5 5 4 4 4 5 5 4 | Vask needs an actual allocation. Losing 48 rations cuts four days to two for 24 soldiers. Let Kessel seek supplies, hold or leave. Saving the crossing can decide this corridor. Confirm the force and keep a divine prize unclaimed. |
+| [OR-C02 · The Price of Mortal Freedom](../../content/adventure-templates/continental-v1/orath-western-program.md) | 81.6 | **92.2** | 5 4 5 5 5 5 5 4 4 4 5 4 | One station serves both the regional and strategic routes. A missing file need not silence a carrier. A forced closure can end that capacity while Soud escapes. Check which site exists and what each survivor chooses to disclose. |
+| [OR-C03 · The Hands That Harvest Heaven](../../content/adventure-templates/continental-v1/orath-godslaying.md) | 80.0 | **92.2** | 5 5 5 4 5 5 4 5 4 4 5 4 | Seizing a vessel can stop one expedition before anyone enters a sanctuary. The keeper can refuse. Let families leave under protection while an ally acts in the court. Establish the actual target and any powers before revealing their nature. |
+| [AR-C01 · When the Anvil Gates Fall](../../content/adventure-templates/continental-v1/arden-total-war.md) | 80.8 | **92.6** | 5 5 5 5 5 5 4 4 4 4 5 4 | Three troops sent to the battery leave a gap. A lost order can be replaced by what a carrier saw. Let a friendly force take the fort first. Show the families the terms of surrender and who still controls their road. Verify force allocations. |
+| [AR-C02 · The Walking Citadels](../../content/adventure-templates/continental-v1/arden-siege-monsters.md) | 81.0 | **94.8** | 5 5 4 5 5 5 5 5 4 5 4 4 | A refusal of the road can defeat the entire project. If the tower is already there, give the party access to the fuel or the crew. Track a mobile guardian separately. Resolve at a halt. A moving battle or deliberate collapse still needs approved mechanics. |
+| [AR-C03 · The War of Broken Altars](../../content/adventure-templates/continental-v1/arden-god-battles.md) | 81.0 | **92.4** | 5 5 5 4 5 5 4 5 4 5 4 4 | A keeper may choose a valley evacuation. A witness can challenge the demand if the memorial is lost. Give families a way out even if the altar falls. Direct divine battle requires approved powers and an actual target. |
+| [NA-C01 · The Chains Beneath the Sun](../../content/adventure-templates/continental-v1/namarra-slave-trade.md) | 80.4 | **93.8** | 5 5 5 5 5 5 4 4 4 5 5 4 | A buyer willing to refuse delivery changes the market. Workers can reject the merchant’s terms and choose where to go. Six beds are six places. Check exits, willing hosts and the actual carrier before promising anyone a home. |
+| [NA-C02 · The Earth Opens Its Mouth](../../content/adventure-templates/continental-v1/namarra-tunneling.md) | 81.0 | **94.8** | 5 5 4 5 5 5 5 5 4 5 4 4 | A dry return can bypass the hunt. A measurement that disproves the original theory is useful. Keep a support that an engineer saved. Survey actual access before ruling on the consequences of undermining rock. |
+| [NA-C03 · The Prison of the Uncrowned Gods](../../content/adventure-templates/continental-v1/namarra-divine-captivity.md) | 81.0 | **92.4** | 5 5 5 4 5 5 4 5 4 5 4 4 | Leave the protected exit open to the people at the spring while Ilyen’s service is disputed. The villagers’ release stands if negotiations fail. Before intervention establish the powers, limits and consent of the actual captive. |
+| [GL-C01 · The Five Broken Crowns](../../content/adventure-templates/continental-v1/global-great-wyrms.md) | 81.4 | **94.4** | 5 5 5 5 5 5 4 5 4 5 4 4 | Five independent authorities can disagree. One charter can be refused and a repair can still succeed. The outer gate has no view into the prison. Verify each custodian and the actual inner structure before any breach. |
+| [GL-C02 · The Last Light of Heaven](../../content/adventure-templates/continental-v1/global-dying-gods.md) | 82.0 | **93.0** | 5 4 5 5 5 5 4 4 5 5 5 4 | A refuge can accept limited aid, arrange food or leave under protection. A witness can speak even if records burn. Let the next meal show who now keeps the place running. Establish the cause of the lost power separately. |
+| [GL-C03 · Heirs of the Shattered Sky](../../content/adventure-templates/continental-v1/global-demigods.md) | 80.0 | **93.4** | 5 5 5 4 5 5 4 5 4 5 5 4 | A rival can take the post fairly while the party defends free choice. A recruit can refuse and remain protected. Confirm the employer, the specific threat and any extraordinary gift before it matters. |
 
-Theater ratings are separate judgments of how the three strands can interact. Each row supplies a possible handoff. Use it only if the people, geography and interests overlap in that campaign. Let the player decline it.
+These four connections are optional intersections, not additional adventures. Each can join three threads only if the people, geography, time and interests fit. An offer can be declined.
 
-| Theater | /100 | Ratings outside 4 | Optional connection and limit |
-| --- | ---: | --- | --- |
-| [Orath](ADVENTURE_ROUTES.md#orath) | 80.8 | M02 = 5, M08 = 3 | Let a pilot who won passage choose whether to carry a witness. The family may sail even if every witness refuses. An order can expose a seizure attempt only if the same authorized people actually issued it. Establish where the message can land. |
-| [Arden](ADVENTURE_ROUTES.md#arden) | 81.0 | M05 = 5, M12 = 3 | Ask a carrier whether the road that saved the families can bear the engine. It might carry food and fail a heavy axle. A clan could protect a shrine by holding that road or let the families withdraw. Check the loads, routes and real movement rules. |
-| [Namarra](ADVENTURE_ROUTES.md#namarra) | 81.0 | M05 = 5, M12 = 3 | A safe water route can give workers somewhere to flee. Let them ask who controls the spring before moving. A host may refuse, and a colony may want the path closed. Verify the actual underground connection and safe capacity first. |
-| [Across the world](ADVENTURE_ROUTES.md#across-the-world) | 81.4 | M02 = 5, M12 = 3 | A keeper seeking help may ask the same lodge as the hospice. If both independently do, a candidate can win one appointment and lose the other. A sea voyage takes time. Secure a real invitation, berth and authority at the destination. |
+| Region | Optional connection and limit |
+| --- | --- |
+| [Orath](ADVENTURE_ROUTES.md#orath) | Let a pilot who won passage choose whether to carry a witness. The family may sail even if every witness refuses. An order can expose a seizure attempt only if the same authorized people actually issued it. Establish where the message can land. |
+| [Arden](ADVENTURE_ROUTES.md#arden) | Ask a carrier whether the road that saved the families can bear the engine. It might carry food and fail a heavy axle. A clan could protect a shrine by holding that road or let the families withdraw. Check the loads, routes and real movement rules. |
+| [Namarra](ADVENTURE_ROUTES.md#namarra) | A safe water route can give workers somewhere to flee. Let them ask who controls the spring before moving. A host may refuse, and a colony may want the path closed. Verify the actual underground connection and safe capacity first. |
+| [Across the world](ADVENTURE_ROUTES.md#across-the-world) | A keeper seeking help may ask the same lodge as the hospice. If both independently do, a candidate can win one appointment and lose the other. A sea voyage takes time. Secure a real invitation, berth and authority at the destination. |
 
-**How to interpret these marks.** The agency ratings give most credit to actions that can prevent an entire later stage, leave people free to refuse, and support independent action after a setback. Exceptional authority ratings reflect concrete resource or jurisdiction limits that can decide an operation. The station’s shared identity earns credit for integration. Some political tracks have limited supernatural depth. Keep them political when that is what the story needs. A 3 in execution keeps the proposal below the required M12 standard even when the total exceeds 80. The other tracks still need independent verification of entry conditions. None is certified at 90.
+**Limits on the ratings.** The new marks judge the playable route that uses known people, terrain and limited resources. The fortress can be taken at a halt. A fight with a mortal champion can decide access to the shrine. Keeping a seal intact is a complete outcome. A battle with a god, a moving siege collapse and entry beyond a sealed prison remain conditional on their own mechanics. These are written design judgments. A score cannot certify those branches or establish how a player actually felt.
 
-**Stress cases.** The opening and later cards address T01–T03. A pilot, rival or engineer can accomplish something first under T04–T07. A lost record, diverted supply or early victory under T08–T09 has a specific alternative or conclusion in the story. For T10–T14 verify actual elapsed travel, permitted shortcuts, site defenses, military supply and the limits of any divine power. The theater rows test switching tracks and declining a handoff. Keep the local ending and ordinary visits available for T15–T17. T18–T19 remain conditional on checked campaign owners and a real route for news. No campaign clock or combat was run.
+**Stress cases.** The opening and later cards address T01–T03. A pilot, rival or engineer can accomplish something first under T04–T07. A lost record, diverted supply or early victory under T08–T09 has a specific alternative or conclusion in the story. For T10–T14 verify actual elapsed travel, permitted shortcuts, site defenses, military supply and the limits of any divine power. The four optional connections test switching tracks and declining a handoff. Keep the local ending and ordinary visits available for T15–T17. T18–T19 remain conditional on checked campaign owners and a real route for news. No campaign clock or combat was run.
 
 ## Regional and smaller adventures
 
 The [regional guide](ADVENTURE_ROUTES.md#regional-adventures) is the individual review ledger. Each linked entry contains its first understandable cue, the action that can change the situation and what an earned ending could look like. Its source supplies the underlying investigation, travel and exit. Apply the gates above plus each named exception below. The local scene tables serve the same purpose for brief outings. A one-scene rescue belongs at that scale, even if its stakes are life and death.
 
-**Seventeen obvious routes needed particular care.** In each of these entries the guide now traces a competent helper’s shortest path. Preserve a complete success. Expand only a future premise that has yet to be established.
+**Seventeen obvious routes needed particular care.** Five of these situations now have new premises. The rest have an explicit response to a competent helper. Preserve a complete success.
 
 | Problem | Cases | Repair |
 | --- | --- | --- |
-| Another person already knows the control | Before the Water Reaches the Ferry, The burning kiln, The burning apprentices, The astronomer’s fall, Two Terraces, One Floodgate | Make the control, endangered people and practical access visible together. A working shutdown can finish the emergency immediately. |
-| A guide or crew can do the work | The missing return, The wreck before winter, The prison below the waterline, The empty armor hall | Show the last crossing, the person still inside or the cost of trying to save cargo. Drop the scene if everyone is already safe. |
+| A helper already knows a control | Before the Water Reaches the Ferry, The burning apprentices | Let a working shutdown end the emergency immediately. |
+| Repeat shutdown or lockout | A Pass in the Palm, The Astronomer’s Gambit, One Spring to Share, The Empty Prison, The Empty Armor Hall | The kiln hides a military map, a sighting can expose a feint, the cloth warms one night of seed, deserters need a way out and a sham garrison can become a false flag. |
+| A guide or crew can do the work | The missing return, The wreck before winter | Show the last crossing, the person still inside or the cost of trying to save cargo. Drop the scene if everyone is already safe. |
 | A contest or locked door could require a scripted solution | Under the exercise ground, Three generations waiting, The unfinished answer, The abandoned forge | Demonstrate the danger from safety, honor a willing keyholder, accept a copy, or keep private writing out of public hands. |
 | The patron could decide for everyone | One Cottage, Two Families, A Life for a Vote, The Clerk Behind the Hall Doors | Give the displaced household, aide or clerk a chance to act. Protecting someone cannot buy their decision. |
 | Two tasks might be solved by one plan | Wychstone Hold | A design that protects access while preserving grazing may earn both objectives. A survey by itself is useful. |
 
 ### Funding and exclusions
 
-I checked proposed amounts against the later funding sections. For **The burning apprentices**, **The wreck before winter**, **The vanished lights**, **The cliff nests**, **The buried cistern** and **Eight on the Reef**, the newer split supersedes an inconsistent early installment. For example, the lighthouse proposal divides 180 gp into 60 and 120. The older 233 gp line cannot be used. The private guidance identifies which section controls.
+I checked proposed amounts against the later funding sections. For **The burning apprentices**, **The wreck before winter**, **The vanished lights**, **The cliff nests**, the original cistern case and **Eight on the Reef**, the newer split supersedes an inconsistent early installment. For example, the lighthouse proposal divides 180 gp into 60 and 120. The older 233 gp line cannot be used. The private guidance identifies which section controls.
 
-The 24 entries marked **Withhold** each have a specific settlement question in the guide. The prison, clockmaker and armor hall also contain impossible early installments. No new figure is promised. Establish the payer’s authority, free funds, what counts as partial completion and who receives people or property before quoting a fee. Preserve earlier accepted terms and payments. A rescue can proceed without an unverified financial promise.
+The 24 entries marked **Withhold** each have a specific settlement question in the guide. Old payments for the prison, clockmaker, cistern and armor hall are inapplicable to the rebuilt premises. No new figure is promised. Establish the payer’s authority, free funds, what counts as partial completion and who receives people or property before quoting a fee. Preserve earlier accepted terms and payments. A rescue can proceed without an unverified financial promise.
 
 The fallen sky garden and Nets of iron stay optional. The empty return boat, broken lookout, empty hillside, ice that answers, broken rope road, wreck on the tooth, net that would not rise and foothill watercourse stay in reserve. They overlap stronger rescues, route failures or salvage operations. Keep them off the offer list. The two Ashen Regency entries, Hollow Pennant and Nightglass remain personal.
 
@@ -812,8 +815,8 @@ The [recorded feedback on the observatory](../../campaign/continuity/rules-quest
 
 ## Delivery and verification
 
-The [fieldbook](../src/adventure-fieldbook.mjs), [city scenes](../src/city-adventures.mjs) and [local scenes](../src/adventure-local-scenes.mjs) supply the private drafts. Read line 1 of a verified principal city book for the complete scene choices. A local chapter stays separate. These two reading guides are an editorial snapshot. The app uses the verified template identity and source version. A private draft supplies no evidence. A normal source read retains its original text. A return to a current city story omits the proposed opening. Local scenes are available on a private read of their own section. An imported campaign continues from its own record with [subject and pacing guidance](../src/adventure-pacing.mjs).
+The [fieldbook](../src/adventure-fieldbook.mjs), [city scenes](../src/city-adventures.mjs) and [local scenes](../src/adventure-local-scenes.mjs) supply the private drafts. Read line 1 of a verified principal city book for the complete scene choices. A local chapter stays separate. The reading guides reproduce the playable drafts. See the collection review for the difference between an old heading and a new working title. The app uses the verified template identity and source version. A private draft supplies no evidence. A normal source read retains its original text. A return to a current city story omits the proposed opening. Local scenes are available on a private read of their own section. An imported campaign continues from its own record with [subject and pacing guidance](../src/adventure-pacing.mjs).
 
-The shared projection intentionally excludes the three personal companion stories. The offline catalogue therefore exercises 117 full entries and six patterns. The older city books match 362 local notes and 46 of 50 additional chapters. The names on the plinth, The verse they left out, The price of a crossing and The scholar’s refuge require their newer headings. Missing or revised sources cannot borrow a draft on the strength of a similar name.
+The shared projection intentionally excludes the three personal companion stories. The offline catalogue therefore exercises 117 full entries and six patterns. The older city books match 362 local notes and 46 of 50 additional chapters. The names on the plinth, The Captain’s Supper, The price of a crossing and The scholar’s refuge require their newer headings. Missing or revised sources cannot borrow a draft on the strength of a similar name.
 
 The [regression checks](../tests/adventure-fieldbook.test.mjs) cover source boundaries, candidate status, quiet scenes, old editions, refusals, payments and catalogue coverage. Broader desktop checks cover imported saves, opening editions, context limits, rules, world jobs and advancement. Automated checks and editorial traces cannot establish how the next player experiences a scene. No new encounter, accepted choice or playtest is claimed.
