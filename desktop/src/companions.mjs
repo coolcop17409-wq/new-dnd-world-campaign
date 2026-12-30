@@ -1,4 +1,9 @@
 import {cast} from './companion-cast.mjs';
+import {personalStory,pairScene} from './companion-stories.mjs';
+import {adventureCatalogue,withinLevels} from './scene-index.mjs';
+import {adventureGuide} from './adventure-fieldbook.mjs';
+import {protectedScene} from './closure-news.mjs';
+import {aware,canSpeak,canHear} from './knowledge-boundaries.mjs';
 import {companionChoices} from './companion-loadouts.mjs';
 import {compileCharacter} from './character-creator.mjs';
 import {mergeLevel} from './level-merge.mjs';
@@ -88,29 +93,153 @@ export function checkRoster(state,need){
     'This companion no longer matches the saved roster or expected level.');
 }
 
-export function companionGuide(ctx,input){
+// Private direction. The local quest is the only record of what happened.
+// Keep an older title/ID when a player has already met this person.
+const clean=text=>String(text||'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const has=(input,word)=>!!clean(word)&&(' '+clean(input)+' ').includes(' '+clean(word)+' ');
+const names=(input,p)=>has(input,p.name.split(' ')[0])||has(input,p.role);
+const localVoices=(s,a)=>canSpeak(a)&&canHear(a)&&canHear(s.character)&&canSpeak(s.character);
+
+function personalContext(s,actor,p,story,focus,repair){
+  const id='personal-'+p.id;
+  const offered=s.known.quests?.filter(q=>q.offererId===actor.id)||[];
+  const own=offered.find(q=>q.id===id)||offered.find(q=>clean(q.title)===clean(story.title));
+  const terms=own&&{questId:own.id,status:own.status};
+  if(own&&!['active','accepted'].includes(own.status)){
+    // Do not reconstruct a potential outcome from a closed or declined lead.
+    if(own.status==='completed'&&focus)return {...terms,onlyIfEarned:story.aftermath};
+    return {...terms,rule:'Keep its disposition. No unsolicited follow-up or replacement hook.'};
+  }
+  if(own)return focus?{...terms,decision:p.turn,site:story.scene,opposition:story.pressure,
+    alternatives:story.bypass,playerChoice:story.choice,privateConversation:story.heart,ifApart:story.without,onlyIfEarned:story.aftermath}:terms;
+  const commitment=s.world.living?.owners?.find(o=>o.actorId===actor.id&&o.scope==='companion'&&o.status==='waiting');
+  if(commitment)return {planId:commitment.id,rule:'Check the current plan before suggesting a different one.'};
+  if(offered.length||s.known.quests?.some(q=>q.id===id||clean(q.title)===clean(story.title)))
+    return {rule:'Check the existing offers, terms and decisions. Do not duplicate a prior story.'};
+  if(!focus||repair)return;
+  return {proposedId:id,title:story.title,onlyAfterEvidence:story.spark,possibleRequest:story.ask,
+    decision:p.turn,ifDeclinedOrDelayed:story.without};
+}
+
+// These are optional questions about the player's own account, never
+// presumed involvement in an introductory scene or evidence of its outcome.
+function openingQuestion(s,p,input){
+  const pin=s.initialization?.firstAdventure;
+  if(pin?.edition!==3||pin.id!==p.region)return;
+  const subject={
+    orath:/\b(?:wanted alive|dunwall|market stone|marr|kest|covered stalls)\b/i,
+    arden:/\b(?:brackenfold|winter herd|sheep pen|stolen sheep|sheepdog)\b/i,
+    namarra:/\b(?:selwick|road below|wagon shelf|collapsed road|broken road|tallowdeep)\b/i
+  };
+  if(subject[pin.id]?.test(input))return personalStory(p.id).opening;
+}
+
+export function companionGuide(ctx,input=''){
   const s=ctx.state;
-  if(s.sourceImport)return '';
-  const contacts=guests(s).filter(a=>roster(a)&&actorIsPresent(s,a));
-  const pool=candidates(s,ctx.content);
-  const available=pool.filter(p=>!s.known.actors.some(a=>a.name===p.name));
-  const common='Only the nine regional companions can newly join. Never introduce a companion who shares any of the hero’s classes, even by name or on request. Use only an eligible first meeting provided here. Keep established relationships if the hero later multiclasses. From player level 2 onward, at most two companions may travel in the party. Levels and sheets are managed locally. Ordinary assistance never recruits an NPC.';
-  if(!contacts.length&&!available.length)return common;
-  const active=contacts.map(a=>{
-    const p=roster(a),joined=s.party.includes(a);
-    return {id:a.id,name:p.name,joined,voice:p.quiet,values:p.friction,...(!s.combat?{
-      privateHistory:p.past,goal:p.wants,possibleDilemma:p.turn,
-      lastWords:s.known.facts.filter(f=>f.speakerId===a.id).slice(-2).map(f=>f.text?.slice(0,210))}:{} )};
-  });
-  const named=available.find(p=>input.toLowerCase().includes(p.name.split(' ')[0].toLowerCase())||input.toLowerCase().includes(p.role));
+  if(s.sourceImport||ctx.ooc)return '';
+  const contacts=guests(s).filter(a=>roster(a)&&actorIsPresent(s,a)&&!a.defeated&&aware(a));
+  const joined=contacts.filter(a=>s.party.includes(a));
+  const protectedNow=protectedScene(s);
+  const personal=/\b(?:owe|angry|hurt|reconcile|apolog\w*|forgiv\w*|argument|trust|betray\w*)\b/i.test(input);
+  const social=/\b(?:chat|camp|talk|tavern|tell|joke|laugh|tease|games?|eat|supper|evening|breakfast|banter|relax|friends?|each other|free time)\b/i.test(input);
+  const addressed=contacts.find(a=>names(input,roster(a)));
+  const travel=/\b(?:come with|come along|stay|join|part ways|leave|travel|invite|road|together)\b/i.test(input);
+  const seeking=/\b(?:company|recruit|companion|anyone else|someone to travel)\b/i.test(input);
+  const available=protectedNow||addressed||!canHear(s.character)||!canSpeak(s.character)?[]:candidates(s,ctx.content);
+  const named=available.find(p=>names(input,p));
   const next=named||(available.length?available[(s.clock.day-1)%available.length]:null);
-  const hooks=next?{recruitId:next.id,actorId:idFor(next),name:next.name,role:next.role,firstLook:next.description,
-    voiceExample:next.line,personalReason:next.wants}:null;
+  const common='Only eligible regional companions can newly join. Level 2+, no class overlap at introduction, at most two in the party. Preserve existing bonds after multiclassing. Sheets are managed locally. Ordinary help never recruits someone.';
+  if(!contacts.length&&!next)return common;
+  const eligible=joined.filter(a=>localVoices(s,a));
+  const focused=addressed||eligible.find(a=>s.known.quests?.some(q=>q.offererId===a.id&&
+    ['active','accepted'].includes(q.status)&&has(input,q.title)))||
+    eligible[(s.clock.day-1)%Math.max(1,eligible.length)];
+  const pair=!addressed&&!protectedNow&&social&&!personal&&eligible.length===2&&
+    pairScene(eligible[0].recruitId,eligible[1].recruitId);
+  const active=contacts.map(a=>{
+    const p=roster(a),joined=s.party.includes(a),story=personalStory(p.id);
+    const guide={id:a.id,name:p.name,joined,voice:p.voice,values:p.friction};
+    if(s.combat)return {...guide,underPressure:p.battle};
+    const canTalk=localVoices(s,a);
+    const focus=focused===a&&canTalk;
+    const lastWords=(s.known.facts||[]).filter(f=>f.speakerId===a.id).slice(-2).map(f=>f.text?.slice(0,210));
+    if(protectedNow||!canTalk)return {...guide,quiet:p.quiet,lastWords};
+    const relationship=personal&&focus?{possibleBreach:story.rift,possibleRepair:story.repair}:null;
+    const bridge=focus&&joined&&openingQuestion(s,p,input);
+    const hopes=focus&&/\b(?:dream\w*|ambition|hope|someday|after this|future|retire\w*)\b/i.test(input);
+    if(!joined)return {...guide,privateHistory:p.past,...(travel||seeking?{possibleTerms:p.offer,trust:p.trust}:{}),quiet:p.quiet,
+      ...relationship,lastWords};
+    const context=personalContext(s,a,p,story,focus&&!pair&&!seeking&&!bridge&&!hopes&&(!social||!!addressed)&&!travel,personal);
+    const closed=context?.status&&['declined','failed','completed'].includes(context.status);
+    return {...guide,privateHistory:p.past,...(!closed?{goal:p.wants}:{}),quiet:p.quiet,
+      ...(hopes?{possibleAmbition:story.dream}:{}),
+      ...(bridge?{askOnlyFromWhatTheyHear:bridge}:{}),
+      ...(focus&&!social&&!closed&&/\b(?:object|against|disagree|concern|wrong|think of my plan)\b/i.test(input)?{toneOnly:story.objection}:{}),
+      ...(travel&&focus?{reasonToStayOrLeave:story.stay}:{}),...relationship,personalStory:context,lastWords};
+  });
+  const hooks=next?{recruitId:next.id,actorId:idFor(next),name:next.name,role:next.role,
+    firstLook:next.description,voiceExample:next.line,possibleTerms:next.offer,whatTheyNotice:next.trust}:null;
   return [
-    common,'Private preparation only. Never show a roster or expose secrets. Do not treat a possible scene as played.',
-    hooks?'At the next suitable public stop, introduce one person doing something of their own. Prioritize a player looking for company. Never interrupt danger, an active objective or an intimate scene. Adapt the meeting to verified surroundings. Use record_fiction with eventJson {kind:"meet_companion",recruitId} before dialogue. It creates the known actor with real stats. Do not create a substitute actor. Wait for the result before speaking. One opening only. '+JSON.stringify(hooks):'',
+    common,'DM only. Never show a roster. Everything here except saved facts is conditional. Protect secrets. Existing history, agreements and individual knowledge control. Examples are not dialogue already spoken. Answer the player first.',
+    hooks?'One possible first meeting at a compatible public stop. Do not interrupt a danger, objective or intimate scene. Adapt the activity to available people and materials. Use record_fiction with eventJson {kind:"meet_companion",recruitId} before dialogue and wait for the real actor. No substitute. '+JSON.stringify(hooks):'',
     active.length?'Present companions '+JSON.stringify(active):'',
-    'For actual speech use dialogue with speakerId, statement and audienceIds. An invitation requires willingness on both sides, then companion:"join" in the NPC reply to explicit player acceptance. Do not invite yourself. Respect refusal. Use companion:"leave" for an agreed departure. They stay where they leave. Do not teleport them or treat departure as a reset.',
-    'Give a companion an opinion grounded in what they personally witnessed. Let them initiate an undertaking or speak to each other when it fits. Reveal one detail at a time. When trust warrants it, let a personal dilemma grow out of a real event. Record an established change as relationship, undertaking or quest and remember the actual outcome. Leave room to disagree and to part friends. No compulsory recruitment, quest, romance or player speech.'
+    pair?'If both have time and interest, adapt one shared interest. Check prior exchanges. Do not repeat a bit or require the player to referee. '+pair:'',
+    'Record actual dialogue with speakerId, statement and audienceIds. Check what was heard. An invitation needs mutual willingness and explicit player acceptance before companion:"join" in the NPC reply. No automatic travel, payment, promise or romance. For agreed departure use companion:"leave". Respect refusals. Meet again only at the actual location.',
+    protectedNow?'Preserve the current scene. No new pitch or unrelated interruption.':
+    'Choose at most one natural initiative. Adapt to real access, witnesses, threats and resources. Lead with a concrete offer of help. Check what they owe at home before departing. Reveal a private reason only when earned. Honor postponement and refusal. No fresh job at every stop.',
+    !protectedNow&&joined.length?'For personal work use witnessed evidence and the existing companion undertaking. A proposed ID is only for a genuinely disclosed quest with agreed scope. Keep earlier IDs and outcomes. Never infer acceptance, trust, time or success. Verify positions, ways out and rules before danger. Keep an early victory. A friendship can be the whole scene.':''
   ].filter(Boolean).join(' ');
+}
+
+// Only an accepted local adaptation can bring its specific complication
+// into a companion's private brief. It gives them no first-hand knowledge.
+export async function companionDirection(ctx,input,localScene){
+  const basic=companionGuide(ctx,input);
+  const s=ctx.state;
+  if(!basic||protectedScene(s)||localScene?.atCurrentPlace!==true||localScene.ambiguous)return basic;
+  const members=s.party.filter(a=>roster(a)&&actorIsPresent(s,a)&&!a.defeated&&localVoices(s,a));
+  if(!members.length)return basic;
+  const owners=(s.world.living?.owners||[]).filter(o=>o.type==='undertaking'&&
+    ['waiting','active'].includes(o.status)&&o.templateId&&o.definition?.id===o.templateId&&
+    s.known.quests?.some(q=>q.id===o.questId&&['accepted','active'].includes(q.status)&&
+      (!q.undertakingId||q.undertakingId===o.id)&&(!q.templateId||q.templateId===o.templateId))&&
+    localScene.candidates?.some(c=>c.id===o.templateId&&c.owner===o.template&&
+      !c.differentRegion&&c.rootAndDirectBlobsVerified));
+  if(!owners.length)return basic;
+  const connections=[];
+  let registry;
+  for(const actor of members){
+    const story=personalStory(actor.recruitId);
+    const region=localScene.hierarchy?.find(n=>n.kind==='continent');
+    const local=owners.find(o=>o.templateId===story.city);
+    // A title lookup can surface a book from another continent. Require
+    // the current atlas region and, in a mapped city, its actual track.
+    const track=region?.id==='world.continent.'+roster(actor).region&&
+      owners.find(o=>o.templateId===story.track);
+    const named=track&&s.known.quests.some(q=>q.id===track.questId&&has(input,q.title));
+    const owner=named?track:local||track;
+    if(!owner)continue;
+    try{
+      registry??=await adventureCatalogue(ctx.worldSnapshot);
+      const t=registry?.templates.find(t=>t.id===owner.templateId&&t.source.path===owner.template&&
+        t.source.blob===owner.definition.rootBlob);
+      if(!t||!adventureGuide(t)||!withinLevels(s,t))continue;
+      const pkg=await registry.packageFor(t);
+      if(!pkg?.verified||pkg.packagePath!==owner.definition.packagePath||
+         pkg.source?.gitBlob!==owner.definition.packageBlob)continue;
+      const city=t.id===story.city;
+      if(city){
+        const link=registry.cityLink(story.city);
+        const connected=registry.templates.find(template=>template.id===story.track);
+        if(!connected||!link?.track_ids?.includes(connected.track_id))continue;
+      }else if(localScene.atlasAsset?.startsWith('atlas:city:')&&
+        !localScene.trackIds?.includes(t.track_id))continue;
+      connections.push({actorId:actor.id,questId:owner.questId,owner:t.source.path,
+        possibleContribution:city?story.local:story.wider});
+    }catch(error){
+      if(!['WORLD_OFFLINE','WORLD_NETWORK','WORLD_SOURCE_UNAVAILABLE','WORLD_NOT_FOUND','WORLD_SOURCE_MISSING'].includes(error.code))throw error;
+    }
+  }
+  if(!connections.length)return basic;
+  return basic+' Private options for the matching quest only. Check the book, actual scene and what each person learned. Never infer a meeting, motive, ability, affiliation or link between villains. No new offer or replacement for a resolved event. '+JSON.stringify(connections);
 }

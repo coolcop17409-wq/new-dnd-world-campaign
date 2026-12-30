@@ -19,7 +19,7 @@ const preferences={
 };
 export function tacticsFor(s,a){
  const p=cast.find(p=>a.recruitId===p.id&&a.id==='companion-'+p.id);
- if(p)return {tendency:preferences[p.id],wants:p.wants,friction:p.friction,voice:p.line};
+ if(p&&!s.sourceImport)return {tendency:preferences[p.id],friction:p.friction,voice:p.battle};
  if(s.sourceImport?.mode==='independent-local'&&a.sourceController==='dm'){
    if(a.id==='fenar'&&a.classLevels?.barbarian)return {tendency:'Engage immediate threats and protect exposed allies. Weigh Reckless exposure, Shift and Rage separately.'};
    if(a.id==='cirren'&&a.classLevels?.cleric)return {tendency:'Preserve healing capacity. Compare sustained area damage with single targets and protect concentration.'};
