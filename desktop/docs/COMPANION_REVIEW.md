@@ -229,7 +229,7 @@ A high elf in ink-stained gloves has made a street of brick chips. “Pretend th
 
 **From the first adventure.** If the player mentions the covered stalls in Dunwall, Sela draws a thumb down the route that would choke first in a panic. She asks where an ordinary shopper could have slipped out.
 
-**[The Firebird at the Marigold](../../content/adventure-templates/city-v1/orsaven.md)** · A theater hand can show Sela a lantern bracket. She can trace a safe way out of a packed room while the party investigates the glass. Let a worker contradict her map. She has no prior knowledge of the bird or the buyers.
+**[The Firebird at the Marigold](../../content/adventure-templates/city-v1/orsaven.md)** · Kitty can show Sela where the lamps went onto the cart. Sela can check whether a piece of cold glass would pass for the real one or keep watch at the furnace while the player follows the ferry. She knows nothing of the buyers until she learns it here.
 
 **[The Price of Mortal Freedom](../../content/adventure-templates/continental-v1/orath-western-program.md)** · If a survivor describes a sealed transfer room, Sela can help test the door they describe without taking them back there. The player could protect an exit or challenge a false discharge. First verify that the facility still exists. Her old commander supplies no link to it.
 
@@ -261,31 +261,33 @@ A lightfoot halfling with a battered lute is taking requests. Two voices call fo
 
 ### The Woman Who Sang Bass
 
+For new play the investigation takes place at the escape route itself. Keep any already established performance, witnesses or promises.
+
 **What they keep back.** Pip made a living singing about civilians who vanished under military rule. On the road to Caer Veylan, her biggest ballad paid for her mother’s care. It gave a public hero credit for a rescue someone else performed. The rescuer had begged to stay unnamed. She wants to hear what the survivors want remembered before the touring companies settle on a single version. She can fill a hall. She has trouble getting an honest answer in one.
 
-**A reason to speak now.** A company wants Pip for a benefit. A listener quiet enough to hear the rehearsal hums the bass part that Pip always leaves out. The listener learned it in the cellar where the missing families waited.
+**A reason to speak now.** A woman at a roadside inn hums the bass part Pip never published. She lays a crust on the table, cuts two doors into it and points to the one in the song. “We’d all be dead if we’d gone out that way.”
 
-> “I can get them to listen. Will you find out what I’m allowed to say while I’ve got them?”
+> “I made a hero of the wrong man. Will you walk the way we should have sung about? I promised her I wouldn’t bring a crowd.”
 
-**The ground.** A painted cloth in the gallery credits the wrong hero. The real rescuer wants to hear the song without being recognized. A man below is whistling the missing bass part one phrase at a time, then listening for an answer. Give the player a view of him from the wings. He can see faces in the gallery only while the footlights are high. The scenery passage opens onto a busy lane.
+**The ground.** The old cellar has a street stair and a low bread hatch into a yard. Scratches along the sill match the wheels of a flour bin. From the post across the street only the stair is visible. The famous man is willing to walk his part alone. The woman will mark another route with crumbs but asks to stay out of sight.
 
-**What can go wrong.** A former jailer wants to find the woman who got his prisoners out. He knows the answering phrase, not her face. If he hears a reply, he must reach its source and identify the singer before he can pursue anyone. The famous substitute wants to protect his friend. The patron wants the advertised hero onstage. Either can help without learning where the rescuer sits.
+**What can go wrong.** The former jailer remembers chasing the man upstairs. He wants to know who opened the hatch. He can recognize the flour cart but has never seen its driver. If he spots visitors at the door, show him leaving his post to shadow one of them. He cannot watch the yard from there.
 
-**Other ways through.** Get the whole house to sing the answer, intercept the whistler, turn the lights, lead him down the lane or stop the show. If the singer disappears, the cellar’s two exits and the substitute’s account can still challenge the tale. Neither gives permission to name her.
+**Other ways through.** Walk the route backward, roll the bin to test the sight line or persuade the man to admit why he took the stairs. A flour seller knows who borrowed the wheels. A bricked hatch still has its old tracks. Only the rescuer can consent to being named.
 
-**A choice for the player.** If the company offers the stage, the player can offer the audience an ending, give the survivors a chance to speak or risk a public challenge to the jailer. Keep any promise made to the woman.
+**A choice for the player.** Draw the jailer away with the famous man, show him an empty yard or tell him how the escape worked without identifying the driver. The hero can reconstruct both parts for a family in private. Pip must decide what she is willing to publish and lose.
 
-**A conversation worth waiting for.** After the crowd goes home the substitute can ask what a man does when his finest deed belongs to someone else. Let the player give him an answer Pip can hear. A night when he drew the jailer away on purpose might be a story of his own.
+**A conversation worth waiting for.** The man asks whether being chased on purpose counts as bravery. He had stuffed his coat so the guards would think he carried a child. Let him show Pip the two small boots he tied to his belt that night.
 
 **Their decision.** The celebrated hero may fear losing the crowd. The rescuer may fear being found. Pip can correct the deed, give up a lucrative song or look for an ending both people can live with.
 
-**If the player passes or waits.** Pip can decline the job or perform other material. The company may tour with its own version. Ask where the players traveled and who heard them. If the survivor refuses contact, Pip can retire her own false verse without sending a friend after them.
+**If the player passes or waits.** If the survivors refuse a visit, Pip can retire the verse without naming anyone. Other companies still know the old words. The jailer needs a real sighting or a willing informant before he can follow a lead.
 
 **What might be different later.** A child might sing back the corrected part to Pip and get the rhythm hilariously wrong. If the story stays private, a friend can ask for a different ending to the boot song instead. How she handles a request is the change to listen for.
 
 ### After the next bend
 
-**If trust breaks.** A friend who repeats a confidence for a good cause loses backstage privileges. Pip may joke in public and still refuse to be alone with them. Let the person whose words got out set the terms of a correction. Pip can offer the player a seat in the room if invited. Silence may be the only repair anyone wants.
+**If trust breaks.** A friend who gives away a confidence for a better ending loses Pip’s trust. She may still tell a joke at supper, then move her bedroll to the other side of camp. Let the person whose words got out set the terms of a correction. Pip can offer the player a seat in the room if invited. Silence may be the only repair anyone wants.
 
 **Stay, go or meet again.** She loves finding the first person in a new place who can make her laugh. A companion who can talk her out of a cheap ending is worth the walk.
 
@@ -571,31 +573,33 @@ A bronze dragonborn in a patched sailor’s coat is braiding rope for a swing. A
 
 ### The Price of a Roar
 
+For new play the risk is real passage under a false endorsement. Preserve any bout, prize or agreement already offered.
+
 **What they keep back.** When a ferry capsized, Torren tore a locked hatch off its hinges and hauled six people out. He was furious and terrified. Promoters along the Charter Coast sold tickets to see him lose his temper. For a while he liked the crowd and took the money. He wants a share in a rescue boat and crewmates who trust his judgment as much as his strength. He can learn a lot by seeing who takes the far end of a rope on dry land.
 
-**A reason to speak now.** A promoter is selling seats along the quay for a trial of strength. He has a boat to offer and a bad idea about how many passengers fit in it. A child in the crowd asks Torren when he is going to get angry.
+**A reason to speak now.** A rescue boat carries Torren’s grinning face on the prow. His old promoter is selling crossings under a sign that says the boat sails in any weather. Torren has never set foot aboard her.
 
-> “I want that boat. I’d quite like to want it less. Come and look at her with me?”
+> “He painted my teeth all wrong. And he’s taking her out on an ebb with a cracked oarlock. Can you keep him talking while I get a look?”
 
-**The ground.** Let the player row the course with an empty hull, compare the waterline with the proposed load or climb the jetty for a view. There is a gap between the last two pilings where the current runs sideways. If the demonstration goes ahead, show the first line tightening across the passengers before anyone is pinned.
+**The ground.** The owner keeps the sound spare at the far end of the jetty. The promoter has sold places on the outgoing boat. A sideways current runs between the last pilings. Row an empty hull through, ask the pilot to take the oar or put a loaded sack where the last passenger would sit. A widening crack is visible under pressure.
 
-**What can go wrong.** The promoter wants a public fight and has promised the crowd a broken hatch. A hired opponent wants a fair bout. The owner of the boat may agree to a rescue drill if somebody can fill the benches. Establish who actually owns the offered share, the terms and whether the boat is sound before any deal.
+**What can go wrong.** The promoter wants a departure before the paying passengers hear a reason to ask for refunds. The owner needs enough fares to pay the crew. She can refuse the launch. A second pilot will vouch for Torren’s judgment if allowed to try the oarlock herself. Neither is bound by his painted face.
 
-**Other ways through.** Call off the show, propose a timed rescue of weighted sacks or stake out a second line above the pilings. If someone goes in, call which side the current will take them to. Torren might have to give up the fight to take the oars. If the promoter disappears, a pilot can still teach the course and the opponent can help find willing hands.
+**Other ways through.** Take the oars ashore with the owner’s consent, bring the spare across the jetty or arrange a second boat for the waiting passengers. One convincing test can stop the launch. If the boat already left, a line from the upstream piling offers a way to haul it clear. Show who can reach it.
 
-**A choice for the player.** The player could take the announcer’s place if invited, help the opponent turn the fight into a fair challenge, or race the two athletes in a rescue drill for a share in a sound hull. Negotiate a real prize before the bell. A win in the ring, the trust of a crew and ownership of the boat are three different things.
+**A choice for the player.** Expose the false endorsement, win the crew a right to turn back or back a rival ferry run by the second pilot. Torren could lose his chance to own the boat by insisting the youngest deckhand can call a halt. Check ownership and actual terms before anyone commits money.
 
-**A conversation worth waiting for.** In the dressing tent his opponent asks for a favor. When the introductions come, will someone use her name? The bills call her the Beast’s Supper. Let the player see Torren read the bill. He knows exactly how loudly the crowd will laugh.
+**A conversation worth waiting for.** The painter asks whether to scrape off the grin. Torren turns the panel over. On the back are six little hands in charcoal, drawn by a child whose family came home on his first rescue. “Could we keep this side?”
 
-**Their decision.** His former promoter might finance a boat for one last performance. Torren gets to decide whether the cost of playing the brute again is worth the lives the boat might save.
+**Their decision.** His old promoter offers him a share in the rescue boat if he agrees to sail in any weather. Torren must decide whether owning part of a boat is worth losing the right to turn back.
 
-**If the player passes or waits.** Torren might take a fair fight, sign on as an oarsman or walk away. The promoter can sell tickets to somebody else’s show. Count only money earned on agreed terms. A friend who returns may find him teaching on a borrowed bench with no boat at all.
+**If the player passes or waits.** Torren can warn the pilot without help or seek work on another crew. A repaired boat can sail on fair terms without him. If the promoter keeps using his name, only reports that actually reach Torren can bring him back.
 
 **What might be different later.** Give the first safe crossing to somebody who once paid to see him rage if they both choose it. Let them have an awkward, ordinary conversation about the weather. On shore he might save a seat at the oars for the person who called the halt.
 
 ### After the next bend
 
-**If trust breaks.** Calling for a performance when he is scared can make him put the line down once everyone is safe. He may decline the next dangerous crossing. Ask him to choose the crew and let him be the one to call off a trial. He may teach a friend the knot he could not undo on the ferry.
+**If trust breaks.** Dismissing a safety call because Torren looks brave can make him refuse another launch with a friend. He still helps anyone he can reach on the water. Ask him to choose the crew and let him be the one to call off a trial. He may teach a friend the knot he could not undo on the ferry.
 
 **Stay, go or meet again.** He wants a crew he would trust with his own life. An invitation to be a navigator or a teacher is harder to turn down than a chance to be impressive.
 

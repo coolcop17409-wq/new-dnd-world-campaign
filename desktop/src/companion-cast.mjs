@@ -140,7 +140,7 @@ export const cast=[
     past: "When a ferry capsized, Torren tore a locked hatch off its hinges and hauled six people out. He was furious and terrified. Promoters along the Charter Coast sold tickets to see him lose his temper. For a while he liked the crowd and took the money.",
     wants: "He wants a share in a rescue boat and crewmates who trust his judgment as much as his strength. He can learn a lot by seeing who takes the far end of a rope on dry land.",
     friction: "Vain, competitive and easy to bait with an audience. He will go back for a trapped stranger. He resents anyone deciding when he should lose his temper.",
-    turn: "His former promoter might finance a boat for one last performance. Torren gets to decide whether the cost of playing the brute again is worth the lives the boat might save.",
+    turn: "His old promoter offers him a share in the rescue boat if he agrees to sail in any weather. Torren must decide whether owning part of a boat is worth losing the right to turn back.",
     quiet: "He knows a hundred knots and no lullabies. A smaller friend who beats him fairly can expect a lavish account of the defeat and a demand for a rematch.",
     offer: "I’ll take the heavy end. If I tell you it’s slipping, let go. I’d like to get to the next port with the same number of hands we started with.",
     trust: "He offers a short run to someone who listens when he calls a halt. He wants to see who can give an order he would trust from the other end of a line.",
