@@ -44,6 +44,12 @@ Open **Settings and backups** to see the bundled starting package, the shared re
 
 ### Milestone leveling
 
+The DM tracks what you accomplish as you play. You never need to request a level check. A difficult rescue, a lasting alliance or a clever way past a threat can all count. At the first safe pause after you earn a level, the DM asks for your choices. You can keep playing and decide later.
+
+Ask “Can I level up now?” or “What have I accomplished, and what do I still need?” The DM will explain how your actions changed things without advancing play. You might have settled a dangerous feud and still need more experience, or have a string of smaller successes behind you and need a bigger breakthrough. If a fight interrupts a level-up, the award stays on your save. You can finish the fight and choose later. You never have to rest to claim a level.
+
+Starting at level 10, each new level also requires the completion of a major adventure or storyline with continental or global consequences. You can change the course of a conflict while staying on one continent.
+
 Tell the DM your choices in chat. For example, when a milestone is earned, you can say “I’ll take Sorcerer 2 and learn Magic Missile.” Once the choices are complete, the saved reply updates the open sheet and spell list. You can keep playing without reopening the save or downloading a new version at each level.
 
 The app uses the character’s fixed HP setting unless you report an actual Hit Die result. If you use rolled HP, include the unmodified face in your reply, such as “I rolled a 5 for HP.” Existing damage and spent resources carry forward. A level gain never brings a character back from zero HP.

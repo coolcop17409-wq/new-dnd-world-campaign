@@ -8,6 +8,15 @@ const pinOf=state=>!state.sourceImport&&state.initialization?.firstAdventure?.ed
 const siteOf=(story,id)=>Object.keys(story.sites).find(k=>story.sites[k]===id);
 const here=(state,id)=>state.world.actors.find(a=>a.id===id&&actorIsPresent(state,a)&&aware(a)&&!a.dead&&!a.defeated&&a.hp?.current!==0);
 const done=(state,key)=>state.openingPlay.events.find(e=>e.changes.some(c=>c.key===key));
+// An independent accomplishment may have paid for this level before the
+// hero returned to the opening. Keep the actual objective open until its
+// effects exist, then let the next chapter proceed without a second payout.
+export function chapterSettled(state,step,index){
+  const awards=state.progression?.awards||[];
+  return awards.some(a=>a.id===step.id) || (awards.some(a=>a.level===index+2) &&
+    (state.openingPlay && step.requires?.length ? step.requires.every(key=>done(state,key)) :
+      state.known.quests.some(q=>q.id==='intro-'+step.id&&q.status==='completed')));
+}
 const delivered=(state,id)=>state.openingPlay.reactions.some(r=>r.id===id);
 function options(state,store){
   const pin=pinOf(state),prefs=store?.preferences?.(state.id)?.play??defaultPreferences();
@@ -151,7 +160,7 @@ export function advanceOpening(state){
   const pin=pinOf(state);
   if(!pin||state.combat||!state.openingPlay)return;
   const story=definition(pin.id);
-  if(!story.chapters.some(c=>!state.progression.awards.some(a=>a.id===c.id)))return;
+  if(story.chapters.every((c,i)=>chapterSettled(state,c,i)))return;
   const elapsed=(state.clock.day-1)*1440+state.clock.minute-660;
   const previous=state.openingPlay.elapsed??0;
   if(elapsed<=previous)return;

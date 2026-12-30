@@ -1,4 +1,12 @@
-# Desktop 0.7.0-alpha.38 · Local Windows candidate
+# Desktop 0.7.0-alpha.39 · Local Windows candidate
+
+## Advancement through level 15
+
+The DM evaluates what changed and how difficult it was to achieve. The app checks the evidence and credits each distinct result once. Clever solutions, rescues and negotiations count. The player can take another path through the opening and still earn the next level.
+
+The first safe pause brings an offer. Ask about progress to hear which accomplishments mattered and what sort of challenge remains. Existing saves keep their current level and any recorded awards. New tracking begins with the next played result. See the [player guide](PLAYER_GUIDE.md#milestone-leveling).
+
+## Alpha.38
 
 ## Combat and campaign opening
 

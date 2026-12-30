@@ -4,6 +4,12 @@
 
 The [five campaign checks](desktop/docs/CAMPAIGN_AUTOMATION.md) run when the save is open. With ChatGPT connected and a supported model selected, private AI preparation starts automatically for the active save while idle. You can turn it off per save under Settings and backups. GitHub validates the archived sources and builds the app. Do not resume repository play, replay old worker requests or dispatch a second writer. A future handback needs explicit owner approval, a verified fresh export and a reconciliation of subsequent play.
 
+## Proactive advancement through level 15
+
+Follow [the DM advancement guide](desktop/docs/ADVANCEMENT.md) for every new accepted outcome. Keep a private record of distinct accomplishments and their evidence in the selected local campaign. Review progress on your own initiative and offer an earned level once at the first safe pause. Never require the player to request a review. Explain progress through what the hero accomplished and the kind of challenge that remains. Keep scores, abbreviations and thresholds private even when asked. Wait for the player's actual choices before applying a level. Preserve the fictional pause, damage and spent resources.
+
+Use the saved level and already earned awards. Begin scoring prospectively. A retrospective estimate, a simulation, a session count or an adventure label grants nothing. From level 10 onward require both the points and a separate completed major adventure or storyline at the prescribed scale. Never change a saved character during a guidance update.
+
 ## Historical repository procedures
 
 The instructions below for live turns and background writes apply only to the former GitHub campaign. The desktop handoff takes precedence.

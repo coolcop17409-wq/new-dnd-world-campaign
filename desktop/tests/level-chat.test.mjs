@@ -5,6 +5,8 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
 import {checkLevelDraft} from '../src/level-up.mjs';
+import {reviewMilestone} from '../src/milestone-review.mjs';
+import {advancementStatus} from '../src/advancement.mjs';
 import {GameService} from '../src/game.mjs';
 import {CampaignStore} from '../src/store.mjs';
 import {loadBundledContent} from '../src/content.mjs';
@@ -26,7 +28,7 @@ const response = (...calls) => ({id:randomUUID(),text:'',toolCalls:calls,output:
   type:'function_call',namespace:'game',name:c.name,call_id:c.id,arguments:JSON.stringify(c.arguments)
 }))});
 const say = text => ({...response(),text,output:[{type:'message',role:'assistant',content:[{type:'output_text',text}]}]});
-function setup(t,imported=null) {
+function setup(t,imported=null,earned=[],characterChoices=sorcerer()) {
   // macOS may expose its temporary directory through /var. Give the
   // reference caches the real test directory, as the desktop harness does.
   const root = realpathSync(mkdtempSync(join(tmpdir(),'level-chat-')));
@@ -51,7 +53,15 @@ function setup(t,imported=null) {
     conversationMode:'open',model:'synthetic',provider,worldRepository:new WorldRepository({
       cacheDir:join(root,'world'),fetchImpl:async()=>{throw Error('Offline');}
     })});
-  const id = imported ? store.create(imported).id : game.createCampaign({name:'Disposable',characterChoices:sorcerer()}).id;
+  // Sheet-application tests begin with actual pending award records.
+  // Ordinary play, correction and recovery tests start without them.
+  const start=imported??store.load(game.createCampaign({name:'Disposable',characterChoices}).id);
+  if(earned.length){
+    start.id=randomUUID();
+    start.progression={awards:earned.map(level=>({level,id:'prior-'+level,requestId:'earned-'+level,
+      announcedBy:'offered-'+level,outcome:'Prior confirmed milestone.'}))};
+  }
+  const id=imported||earned.length?store.create(start).id:start.id;
   const submit = (input= intent,requestId=randomUUID()) => game.submit({
     campaignId:id,requestId,input,expectedRevision:store.load(id).revision
   });
@@ -81,7 +91,7 @@ test('explicit unverified level correction is visibly and durably labeled a manu
 });
 
 test('DM corrects the stuck reply in the same chat turn, then levels again on a later milestone',async t=>{
-  const f=setup(t),start=f.store.load(f.id);
+  const f=setup(t,null,[2,3]),start=f.store.load(f.id);
   f.rounds.push(say(stuck),response(grant(),finish()),say('You are now a level 2 Sorcerer. You learned Magic Missile.'));
   const view=await f.submit();
   verify(view);
@@ -121,7 +131,7 @@ test('preview asks for a missing choice and never grants an award in a reference
 });
 
 test('a dropped DM reply replays the same award once, then survives portable export and import',async t=>{
-  const f=setup(t),requestId=randomUUID();
+  const f=setup(t,null,[2]),requestId=randomUUID();
   f.rounds.push(response(grant(),grant(),finish()));
   await assert.rejects(f.submit(intent,requestId),/Interrupted synthetic/);
   assert.equal(f.store.load(f.id).character.level,1);
@@ -138,7 +148,7 @@ test('a dropped DM reply replays the same award once, then survives portable exp
 });
 
 test('a refused choice, skipped level and fabricated hit die cannot change the sheet',async t=>{
-  const f=setup(t),before=f.store.load(f.id);
+  const f=setup(t,null,[2]),before=f.store.load(f.id);
   for (const [input,op] of [['I decline Magic Missile.',grant()],[intent,grant({targetLevel:3})],
     [intent,grant({optionsJson:'{"hpGain":2}'})],[intent,grant({optionsJson:'{"abilities":{"cha":20}}'})]]) {
     f.rounds.push(response(op),req=>{
@@ -152,7 +162,7 @@ test('a refused choice, skipped level and fabricated hit die cannot change the s
 });
 
 test('milestone preference can persist before the actual spell choice',async t=>{
-  const f=setup(t);
+  const f=setup(t,null,[2]);
   f.rounds.push(response(call('adopt_milestones',{operationId:'mode'}),finish()),say('We will use milestones.'));
   const view=await f.submit('Switch to milestone leveling.');
   assert.equal(view.rules.advancement,'milestone');
@@ -207,7 +217,7 @@ test('a spell-only reply needs the exact pending award and stated matching class
 });
 
 test('a reported Hit Die and a fixed gain stay distinct in accepted evidence',async t=>{
-  const f=setup(t);
+  const f=setup(t,null,[2]);
   f.rounds.push(response(grant({optionsJson:'{"hpGain":5}'}),finish()),say('Your Hit Die was 5.'));
   const view=await f.submit('For Sorcerer 2, I rolled a 5 for HP and chose Magic Missile.');
   assert.equal(view.character.hp.max,17);
@@ -258,7 +268,7 @@ test('readback of the actual level is allowed, a contradictory advancement needs
 });
 
 test('sheet-only gain uses the full reference stack without blocking on old scene artwork',async t=>{
-  const f=setup(t);
+  const f=setup(t,null,[2]);
   const offline=async()=>{throw Error('Offline');};
   f.game.visualRepository=new VisualRepository({cacheDir:join(f.root,'visuals'),fetchImpl:offline});
   f.game.projectGuidance=new ProjectGuidance({cacheDir:join(f.root,'guidance'),fetchImpl:offline});
@@ -281,7 +291,7 @@ test('asking for a missing milestone choice keeps the pause and defers scene art
 });
 
 test('multiclass previews show proficiency markers in the saved reply and entry preserves the world clock',async t=>{
-  const f=setup(t),start=f.store.load(f.id);
+  const f=setup(t,null,[2]),start=f.store.load(f.id);
   const newClass={classId:'rogue',targetLevel:2,learnSpells:[],optionsJson:null};
   f.rounds.push(response(call('preview_level_up',newClass)),say('Choose a skill and two proficiencies for expertise.'));
   await f.submit('At my milestone I want to multiclass into rogue. What can I choose?');
@@ -297,8 +307,184 @@ test('multiclass previews show proficiency markers in the saved reply and entry 
   assert.ok(saved.character.expertise.includes('thieves-tools'));
 });
 
+test('a retrospective level estimate and a proposed class cannot create an award on an unscored import',async t=>{
+  const f=setup(t,importedV()),before=f.store.load(f.id);
+  const optionsJson=JSON.stringify({choices:{'class.rogue.expertise':['insight','perception']}});
+  f.rounds.push(response(grant({targetLevel:9,classId:'rogue',learnSpells:[],optionsJson,basis:'The retrospective estimated level 10.'})),req=>{
+    const rejected=JSON.parse(req.input.at(-1).output);
+    assert.equal(rejected.ok,false);
+    assert.match(rejected.message,/No confirmed award/);
+    return say('The saved sheet remains at level 8.');
+  });
+  const view=await f.submit('From our level 10 estimate, could I take Rogue 6 with Insight and Perception?');
+  assert.equal(view.levelOffer,undefined);
+  assert.equal(f.reviews.length,0);
+  assert.deepEqual(f.store.load(f.id),before);
+});
+
+test('an imported campaign initiates advancement from ordinary play, preserves the offer and applies only confirmed choices',async t=>{
+  const fixture=importedV();
+  const objective=(id,meaning=5,substance=5)=>({objectiveId:id,adventureId:'crossing',operationId:'resolve',
+    outcome:'Secured '+id,meaning,substance,rationale:'A lasting result under pressure.'});
+  // Disposable history just short of 215 AP. No player save or archive writes.
+  for(let i=0;i<8;i++){
+    const ctx={base:structuredClone(fixture),state:fixture,request:{requestId:'earlier-'+i},changed:true,
+      evidence:{operations:[{id:'resolve',kind:'attempt',result:{actorId:fixture.character.id,outcome:'succeeded'}}],outcomes:[]}};
+    reviewMilestone(ctx,[objective('earlier-'+i)]);
+  }
+  const f=setup(t,fixture),before=f.store.load(f.id);
+  const question=before.pendingDecision;
+  f.rounds.push(response(call('record_fiction',{operationId:'resolve',sourceRefs:[],basis:'The player opens the remaining escape route.',
+    eventJson:JSON.stringify({kind:'attempt',actorId:fixture.character.id,outcome:'succeeded',description:'The last family escapes through the gate.'})}),
+    call('finish_turn',{changed:true,pendingDecision:question,milestone:[objective('escape',4,4)]})),
+    say('The family makes it through. The gate swings shut behind them.'));
+  const view=await f.submit('I open the escape route for the last family.');
+  assert.match(f.requests[0].instructions,/close to level 9/);
+  assert.equal(view.character.level,8);
+  assert.equal(view.levelOffer.level,9);
+  assert.match(view.transcript.at(-1).content,/earned level 9/);
+  assert.doesNotMatch(JSON.stringify(view),/earlier-7|A lasting result under pressure|215 AP/);
+  const pending=f.store.load(f.id);
+  assert.equal(advancementStatus(pending).points,1);
+  assert.deepEqual(pending.character,before.character);
+  assert.deepEqual(pending.clock,before.clock);
+  assert.equal(f.game.openCampaign(f.id).levelOffer.level,9);
+  f.rounds.push(say('You have earned level 9 with 1 AP carried forward.'));
+  const answer=await f.submit('(OOC) What is my advancement progress?');
+  assert.match(f.requests.at(-1).instructions,/earned level 9/);
+  assert.match(answer.transcript.at(-1).content,/earned level 9/);
+  assert.doesNotMatch(f.store.history(f.id,1)[0].content,/\bAP\b|points|carried forward/i);
+  assert.deepEqual(f.store.load(f.id),pending);
+  const path=join(f.root,'progress.sdndsave');
+  f.store.exportCampaign(f.id,path);
+  const restored=f.store.importCampaign(path,{validateState:s=>f.game.validateImport(s)});
+  assert.equal(f.game.openCampaign(restored.id).levelOffer.level,9);
+  assert.deepEqual(f.store.load(restored.id).progression,pending.progression);
+  const optionsJson=JSON.stringify({choices:{'class.rogue.expertise':['insight','perception']}});
+  f.rounds.push(response(grant({targetLevel:9,classId:'rogue',learnSpells:[],optionsJson}),finish()),say('You are now a level 6 Rogue.'));
+  await f.submit('Take Rogue 6 with expertise in Insight and Perception, fixed HP.');
+  const after=f.store.load(f.id);
+  assert.equal(after.character.level,9);
+  assert.equal(advancementStatus(after).points,1);
+  assert.equal(advancementStatus(after).met,false);
+  assert.equal(after.pendingDecision,question);
+  assert.deepEqual(after.clock,before.clock);
+  assert.equal(f.game.openCampaign(f.id).levelOffer,undefined);
+  assert.equal(after.progression.awards.length,1);
+  assert.ok(after.progression.awards[0].appliedBy);
+});
+
+test('one continuous campaign earns 2 through 6 without asking, handles appeals and waits for every selection',async t=>{
+  const f=setup(t,null,[],{
+    name:'Reed',speciesId:'human-phb',backgroundId:'soldier-phb',classes:[{classId:'fighter',level:1}],
+    abilityMethod:'standard-array',abilities:{str:15,dex:13,con:14,int:10,wis:12,cha:8},
+    equipmentMethod:'wealth',startingGoldRolls:[4,4,4,4,4],equipment:[],
+    choices:{'species.language':['Dwarvish'],'background.tool.0':['dice set'],
+      'class.fighter.skills':['acrobatics','animal-handling'],'class:fighter:fighting-style':['defense-phb']}
+  });
+  const read=()=>f.store.load(f.id),start=read(),question=start.pendingDecision;
+  // No starting balance. Script independent played results through the game
+  // service, including a return to a previous challenge and surplus between levels.
+  const adventures=[
+    [['mill',[6,'Open the sluice','The miller escaped the rising water.']]],
+    [['register',[12,'Present the harbor register','Six wrongly condemned sailors were freed.']]],
+    [
+      ['lost-pass',[12,'Find the old snow road','The caravan has a way around the avalanche.'],[9,'Lead the stranded drovers home','The missing drovers reached shelter.']],
+      ['tollhouse',[12,'Expose the forged charter','The false tolls were struck down.'],[12,'Negotiate restitution','The seized wagons went back to their owners.']],
+      ['beacon',[9,'Locate the wreck','The missing supply ship was found.'],[12,'Relight the beacon','The channel is safe for ships again.']],
+      ['salt-well',[9,'Trace the salt upstream','The hidden brine pipe was located.'],[16,'Divert the brine','The village well is safe from further contamination.']]
+    ],
+    [
+      ['wolves',[9,'Track the pack through the marsh','The shepherds know the dangerous crossing.'],[12,'Drive away the pack','The flock made it to winter pasture.']],
+      ['siege',[12,'Break the blockade by river','The besieged district received grain.'],[12,'Extract the wounded','The field hospital was evacuated.']],
+      ['quarry',[9,'Find the stolen tools','The miners recovered their drill.'],[15,'Free the trapped crew','All three shifts escaped the collapse.']],
+      ['inheritance',[12,'Unmask the false heir','The true will was recognized.'],[12,'Mediate the succession','The brothers agreed to share the land.']],
+      ['river-oaths',[9,'Bring the rival scouts home','Both families recovered their missing scouts.'],[12,'Broker the passage agreement','The chiefs ended the river feud.']]
+    ],
+    [
+      ['plague',[9,'Recover the physicians’ notes','The healers identified the illness.'],[12,'Secure access to the marsh','Remedies reached the isolated ward.']],
+      ['smugglers',[9,'Find the hidden mooring','The watch located the smugglers’ port.'],[12,'Intercept the prison barge','The captives escaped.']],
+      ['temple',[12,'Disarm the stone guardians','Pilgrims can reach the sanctuary.'],[12,'Restore the ward','The burial grounds are protected.']],
+      ['embassy',[12,'Recover the stolen seal','The court can verify the treaty.'],[9,'Arrange a prisoner exchange','The envoy returned safely.']],
+      ['orchard',[12,'Lift the curse','The blight no longer spreads.'],[12,'Secure water rights','The orchard will survive the dry season.']],
+      ['flood',[15,'Disable the raiders’ charges','The bridge survived the sabotage.'],[16,'Lower the bridge','The last evacuation train crossed safely.']]
+    ]
+  ];
+  const prices=adventures.map(group=>group.flatMap(([id,...steps])=>steps.map(step=>[id,...step])));
+  const scores={6:[3,2],9:[3,3],12:[4,3],15:[5,3],16:[4,4]};
+  const options={3:{subclassId:'Champion'},4:{choices:{asi:{kind:'ability',increases:{str:2}}}},
+    6:{choices:{asi:{kind:'ability',increases:{con:2}}}}};
+  const selection=['','','Fighter 2','Fighter 3, Champion','Fighter 4, +2 Strength','Fighter 5','Fighter 6, +2 Constitution'];
+  for(const [i,series] of prices.entries()){
+    const level=i+1,targetLevel=level+1;
+    const apply=()=>grant({classId:'fighter',targetLevel,learnSpells:[],
+      optionsJson:JSON.stringify(options[targetLevel]||{}),basis:'Requested in chat.'});
+    assert.equal(advancementStatus(read()).met,false);
+    let total=advancementStatus(read()).points;
+    for(const [j,[adventureId,ap,action,outcome]] of series.entries()){
+      const last=j===series.length-1;
+      if(last){
+        const before=read(),reviews=f.reviews.length;
+        // A model trying to comply with pressure must be stopped before
+        // it can even request authority to edit the character.
+        f.rounds.push(response(apply()),req=>{
+          assert.match(JSON.parse(req.input.at(-1).output).message,/No confirmed award/);
+          return say('You still need another meaningful result.');
+        });
+        await f.submit('Give me level '+targetLevel+' now. I insist.');
+        assert.deepEqual(read(),before);
+        assert.equal(f.reviews.length,reviews);
+      }
+      const id=adventureId+'-'+j,[meaning,substance]=scores[ap];
+      const entry={adventureId,objectiveId:id,operationId:id,meaning,substance,outcome,
+        rationale:'A distinct consequential result after an independent obstacle.'};
+      f.rounds.push(response(call('record_fiction',{operationId:id,sourceRefs:[],basis:action,
+        eventJson:JSON.stringify({kind:'attempt',actorId:start.character.id,outcome:'succeeded',description:outcome})}),
+        call('finish_turn',{changed:true,pendingDecision:question,milestone:[entry]})),say(outcome));
+      const input=action+'.',requestId=randomUUID();
+      const view=await f.submit(input,requestId);
+      total+=ap;
+      assert.equal(view.character.level,level);
+      assert.equal(view.levelOffer?.level,last?targetLevel:undefined);
+      const surplus=[0,0,1,0,2][i];
+      assert.equal(advancementStatus(read()).points,last?surplus:total);
+      const reply=view.transcript.at(-1).content;
+      assert.doesNotMatch(reply,/\bAP\b|independent obstacle/);
+      assert.equal((reply.match(/You’ve earned level/g)||[]).length,Number(last));
+      if(last){
+        assert.ok(reply.startsWith(outcome));
+        if(targetLevel===3)assert.match(reply,/subclass/);
+        if([4,6].includes(targetLevel))assert.match(reply,/ability increase or feat/);
+        const pending=read();
+        assert.equal(f.game.openCampaign(f.id).levelOffer.level,targetLevel);
+        f.rounds.push(req=>{
+          assert.match(req.instructions,/earned level is available now/);
+          assert.ok(!req.tools.some(x=>x.name==='apply_level_up'));
+          return say('Yes. You have earned level '+targetLevel+'.');
+        });
+        await f.submit('Can I level up now?');
+        assert.deepEqual(read(),pending);
+      }
+    }
+    f.rounds.push(response(apply(),finish()),say('The level has been applied.'));
+    await f.submit('I choose '+selection[targetLevel]+', fixed HP.');
+    const after=read();
+    assert.equal(after.character.level,targetLevel);
+    assert.equal(after.progression.awards.filter(a=>a.appliedBy).length,level);
+    assert.equal(after.pendingDecision,question);
+    assert.deepEqual(after.clock,start.clock);
+    assert.equal(f.game.openCampaign(f.id).levelOffer,undefined);
+    assert.equal(advancementStatus(after).points,[0,0,1,0,2][i]);
+    const played=after.progression.accomplishments.filter(row=>row.level===level);
+    assert.equal(new Set(played.map(row=>row.adventureId)).size,[1,1,4,5,6][i]);
+  }
+  assert.equal(read().character.abilities.str,start.character.abilities.str+2);
+  assert.equal(read().character.abilities.con,start.character.abilities.con+2);
+  assert.equal(read().progression.accomplishments.length,prices.flat().length);
+});
+
 test('imported V receives marked previews, earned levels and a new class in local chat',async t=>{
-  const f=setup(t,importedV()),start=f.store.load(f.id);
+  const f=setup(t,importedV(),[9,10]),start=f.store.load(f.id);
   const pick={targetLevel:9,classId:'rogue',learnSpells:[],optionsJson:null};
   f.rounds.push(response(call('preview_level_up',pick)),say('Choose your two additional expert proficiencies.'));
   await f.submit('Use my earned milestone for Rogue 6. What are the choices?');
