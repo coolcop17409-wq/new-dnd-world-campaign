@@ -1,5 +1,7 @@
 // Read the selected shared edition only. Keep verbatim excerpts and their
 // UTF-16 ranges separate. No synthetic text may be cited as source evidence.
+import {localSceneNote} from './adventure-local-scenes.mjs';
+import {chapterGuide,operationGuide,FIELD_GUIDE_RULE} from './adventure-fieldbook.mjs';
 import {patternFor} from './adventure-pacing.mjs';
 
 const cityRoot='content/adventure-templates/city-v1/';
@@ -98,13 +100,33 @@ export async function readDecision(snapshot,path,section){
 // starting section. A portfolio overview gets a small navigation index.
 export async function withDecisionNotes(snapshot,result){
   const path=result.source?.path;
-  if(!path?.startsWith(cityRoot)||!path.endsWith('.md'))return result;
+  if(!/^content\/adventure-templates\/(city|continental|regional)-v1\/.*\.md$/.test(path))return result;
   const entry=snapshot.index.entries.find(e=>e.path===path);
   if(!entry)return result;
   const doc=await snapshot.document(entry,true);
-  const sections=decisionSections(path,doc.text.split('\n'));
-  if(!sections.length)return result;
+  const lines=doc.text.split('\n');
   const line=result.source.startLine;
+  if(!path.startsWith(cityRoot)){
+    const guide=operationGuide(path,entry.gitBlob,lines,line);
+    return guide?{...result,privateDraft:guide,draftRule:FIELD_GUIDE_RULE}:result;
+  }
+  const sections=decisionSections(path,lines);
+  // The offline edition may predate the decision pairs. Require the exact
+  // reviewed file and nearest heading, never infer a match from a title.
+  let i=line-1, scene;
+  while(i>=0 && i<lines.length && !atHead.test(lines[i])){
+    // Sarazir also has individually headed bold paragraphs in one section.
+    const title=/^\*\*([^*]+)\*\*/.exec(lines[i])?.[1];
+    if(title && /\(SA-I\d+\)/.test(title)){
+      scene=localSceneNote(path,entry.gitBlob,title);
+      break;
+    }
+    i--;
+  }
+  const cue=scene??localSceneNote(path,entry.gitBlob,lines[i]);
+  const guide=cue?{cue}:chapterGuide(path,entry.gitBlob,lines[i]);
+  if(guide)result={...result,privateDraft:guide,draftRule:FIELD_GUIDE_RULE};
+  if(!sections.length)return result;
   // A sibling can finish before the end of the containing book. Never
   // fall back to the principal's ending after entering a sibling.
   const nearest=sections.findLast(s=>s.heading<=line);
