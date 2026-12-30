@@ -59,54 +59,638 @@ For each row, read its linked source and the matching guide entry together. The 
 
 ## City assessments
 
-Use the [prior city reviews](../../prep/dm-only/city-adventures/reviews/README.md) for detailed evidence about geography, factions, encounter maps, independent activities and simulation. I retained their supported scoped ratings where the evidence still holds and reassessed the principal story, the obvious route, payoff and ease of running it against the edited text. The revisions make those decisions easier to see. Clearer language alone earns no bonus for geography, simulation or campaign depth.
+[Compare cities without spoilers](CITY_SCORECARD.md)
 
-Each total is the sum of weight × rating ÷ 5. A 4 means the written material supports play at the stated design scope. The table lists every departure from 4 across C01–C12. A 5 needs specific exceptional evidence. Use the city link for the rewrite and the score link for the supporting dossier.
+**All 34 principal city adventures now score at least 90 in the written design review.** The mean moved from 80.8 to 92.5. The new range is 90.4–94.4. The first column of scores preserves the previous fieldbook review. The [older city dossiers](../../prep/dm-only/city-adventures/reviews/README.md) cover different snapshots and record outstanding checks. Their numbers are historical. Their unresolved restrictions still apply to the affected material.
 
-| C01–C05 · 10 each | C06–C09 · 8 each | C10–C12 · 6 each |
+Each city link opens the reasons for its marks and the evidence for a route that bypasses its main plot. The linked [city book](ADVENTURE_CITIES.md) is the working text for the twelve tests. Read it alongside that city’s original maps, encounter keys, independent chapters and local dossier. The grades are editorial judgments. The tests below check the written choices, source boundaries and arithmetic. No player visit or successful roll is implied.
+
+I rated each dimension on the existing 0–5 scale before adding the weighted contributions. I gave four where the book can support a real scene, and five where the specific feature can carry play as strongly as a published campaign. An additional paragraph by itself earns nothing. For example, Ashcrown’s geography earns five because securing the mold can make the stair chase unnecessary while a visible cast can still draw the guardian. Its central arc earns four because that same shift can settle most of the danger.
+
+| City | Before | Now | C01 | C02 | C03 | C04 | C05 | C06 | C07 | C08 | C09 | C10 | C11 | C12 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [Allhaven](#review-allhaven) | 82.0 | **91.6** | 5 | 4 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 4 |
+| [Ashcrown](#review-ashcrown) | 80.0 | **90.8** | 5 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Bellhaven](#review-bellhaven) | 80.0 | **92.0** | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 |
+| [Blackweir](#review-blackweir) | 80.0 | **91.2** | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | 4 | 4 | 4 |
+| [Caer Veylan](#review-caer-veylan) | 80.0 | **90.4** | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 4 |
+| [Caereth](#review-caereth) | 80.0 | **90.8** | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 4 | 4 | 5 | 4 | 4 |
+| [Dawnrest](#review-dawnrest) | 80.0 | **92.4** | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 |
+| [Dunrath](#review-dunrath) | 80.0 | **91.2** | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 4 | 4 |
+| [Dunwall](#review-dunwall) | 80.0 | **92.0** | 4 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 |
+| [Embercrown](#review-embercrown) | 84.0 | **94.4** | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Frostbound](#review-frostbound) | 80.0 | **92.0** | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 4 |
+| [Gorvath](#review-gorvath) | 82.0 | **92.4** | 5 | 4 | 5 | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 4 |
+| [Harrowdelve](#review-harrowdelve) | 80.0 | **90.4** | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Hearthmeet](#review-hearthmeet) | 80.0 | **92.4** | 5 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Hearthwick](#review-hearthwick) | 80.0 | **91.6** | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 4 |
+| [Ilarath](#review-ilarath) | 80.0 | **92.4** | 5 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Kithring](#review-kithring) | 84.0 | **94.4** | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 4 |
+| [Merovar](#review-merovar) | 80.0 | **92.4** | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 |
+| [Orsaven](#review-orsaven) | 80.0 | **94.4** | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 4 |
+| [Prismhollow](#review-prismhollow) | 80.0 | **90.4** | 5 | 5 | 4 | 4 | 5 | 4 | 5 | 5 | 4 | 4 | 5 | 4 |
+| [Sarazir](#review-sarazir) | 80.0 | **92.4** | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 |
+| [Selwick](#review-selwick) | 80.0 | **92.4** | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Sevenarches](#review-sevenarches) | 80.0 | **94.4** | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Southwatch](#review-southwatch) | 85.2 | **93.6** | 5 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 4 |
+| [Stillglade](#review-stillglade) | 85.6 | **94.0** | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 4 |
+| [Stormhold](#review-stormhold) | 80.0 | **92.4** | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 |
+| [Talaris](#review-talaris) | 80.0 | **92.4** | 5 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Thalanor](#review-thalanor) | 80.0 | **93.6** | 5 | 5 | 5 | 4 | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 4 |
+| [Thornveil](#review-thornveil) | 80.0 | **92.4** | 5 | 4 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Vathrune](#review-vathrune) | 82.0 | **92.4** | 5 | 5 | 4 | 5 | 5 | 5 | 4 | 5 | 4 | 4 | 5 | 4 |
+| [Veyport](#review-veyport) | 80.0 | **94.4** | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 5 | 5 | 5 | 4 | 4 |
+| [Veyrhold](#review-veyrhold) | 80.0 | **92.4** | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 4 | 4 | 5 | 4 | 4 |
+| [Vhalzareth](#review-vhalzareth) | 80.0 | **94.4** | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 5 | 4 | 4 |
+| [Waymeet](#review-waymeet) | 82.0 | **93.2** | 5 | 5 | 4 | 4 | 5 | 5 | 4 | 5 | 5 | 5 | 5 | 4 |
+
+### How to check a mark
+
+Multiply each rating by its weight and divide by five. Add all twelve products before rounding. The review includes the published city material and the new scenes. The first five criteria carry ten points each, the next four carry eight each and the final three carry six each.
+
+| Dimension | Evidence to compare in each city |
+| --- | --- |
+| C01 · Identity | Compare the opening, the unhurried visit and the named intervention. Would changing the city break what the player can do? |
+| C02 · Geography | Follow the walk, the route to danger and the keyed places in the original. Try a different entrance, shoreline, height or sight line. |
+| C03 · Grand adventure | Follow the opening through investigation, rival aims, a major intervention and its longer effects. Credit an early victory. Look for enough independent consequences to sustain a longer version. |
+| C04 · Competing powers | Compare the unlikely ally with the response to a challenge. Identify what each can refuse, afford or learn and what would stop the opposing plan. |
+| C05 · Agency | Try the obvious intervention and a way to skip it. Keep both outcomes, including partial rescues and a clean win. |
+| C06 · Relationships | Compare the visit and the return. Check for a resident with a desire beyond the job, an independent boundary and something to offer in return. |
+| C07 · Independent adventures | Remove the opening. Use the separate adventure below each review and the rest of that city’s portfolio. A reused hook counts once. |
+| C08 · Encounters | Map the intervention onto the keyed hazard. Check approach, timing, warning, exit and the difference made by an ally or a hostile action. |
+| C09 · Simulation | Use the departure passage, named resources and original progression. Ask what could proceed over three months and who could report it. |
+| C10 · Consequences | Compare the cost of an early solution, who controls the reward and what the party can see on returning. A personal or public change can matter with no cash payment. |
+| C11 · Ordinary life | Try the first two scenes with no danger. Look for something enjoyable to do again or someone a player might seek out by choice. |
+| C12 · Running the game | Check the opening, exact chapter, limits and existing tactical packet. All cities retain four here. Every actual party still needs an encounter check. |
+
+### Stress tests and readiness
+
+The entries in each city chapter are the evidence for that city’s tests. Read the rows as alternative paths. They need never happen in sequence. These are written walkthroughs of the named places and situations. Each trace covers one unexpected location per city. Other buildings still require a local check.
+
+| Test | Where to find the result in each city chapter | Failure to guard against |
 | --- | --- | --- |
-| Identity, geography, grand adventure, competing powers, agency | Relationships, independent portfolio, encounters, simulation | Consequences, daily life, DM execution |
+| T01 · Arrive free | A visit without a job | End the visit on its own terms. Nobody has to accept a task. |
+| T02 · Decline the main plot | A separate adventure and When the party leaves | No missing cause or reward can migrate to the unrelated story. |
+| T03 · Wander off | Out for a walk | Distinguish accessible ground, a private invitation and what a bystander actually saw. |
+| T04 · Change sides | An unlikely ally | A bargain has a limit. An ally can still prefer a different ending. |
+| T05 · Challenge power | If the party challenges someone in power | Check the specific witness and actual authority before escalating. |
+| T06 · Have a life here | A visit without a job and On a return visit | Let a friendship change what a person volunteers. Keep their right to say no. |
+| T07 · Skip a stage | An early win or a lost lead and the named intervention | Once a shortcut works, remove the danger it actually prevented. |
+| T08 · Lose a clue | What people can find out and An early win or a lost lead | Remove a witness or object. Use a separate observation or accept a real loss. |
+| T09 · Stay away | When the party leaves and the original city clock | Resolve only elapsed time, resources and actions. Carry news through a real person or a visible change. |
+| T10 · Remain after victory | On a return visit and the independent portfolio | A visible consequence or invitation can stand alone. A closed plot stays closed. |
+| T11 · Take the obvious route | Where to act and the named intervention | Show the obstacle a competent helper leaves for the player. Honor a helper who can finish the job. |
+| T12 · Check the rules | Check before play links to the original situation or mechanics. Use its linked encounter packet and the prior evidence. | A contradiction, unsupported payment or unresolved material mechanic holds the affected scene until resolved. |
 
-| City | /100 | Ratings outside 4 | What changed and what to check at the table |
-| --- | ---: | --- | --- |
-| [Allhaven](ADVENTURE_CITIES.md#allhaven) | [82.0](../../prep/dm-only/city-adventures/reviews/allhaven.md) | C05 = 5 | Interrupting the sale risked ending the story with people still trapped in stone. Trace one crate, account for all six names and give anyone restored a hand in freeing the others. Check the oil supply. |
-| [Ashcrown](ADVENTURE_CITIES.md#ashcrown) | [80.0](../../prep/dm-only/city-adventures/reviews/ashcrown.md) | All 4 | The chase could bury what the thief needs. Let the casters demonstrate why losing either piece ruins the sale. Check where the buyer can see the demonstration. |
-| [Bellhaven](ADVENTURE_CITIES.md#bellhaven) | [80.0](../../prep/dm-only/city-adventures/reviews/bellhaven.md) | All 4 | Bell lore can delay the first rescue. Let a pilot demonstrate the dangerous course. A shore signal can save this ship before the bell is silenced. Check visibility from the water. |
-| [Blackweir](ADVENTURE_CITIES.md#blackweir) | [80.0](../../prep/dm-only/city-adventures/reviews/blackweir.md) | All 4 | The crew could disappear behind the mystery of the keel. Let the builders try a seam while divers examine the hull. After moving the eggs, listen with the crew before launching. Check the tide. |
-| [Caer Veylan](ADVENTURE_CITIES.md#caer-veylan) | [80.0](../../prep/dm-only/city-adventures/reviews/caer-veylan.md) | All 4 | Finishing the piece can sound like the only solution. A hand at the edge gives the party a rescue target even if they stop the music. Check which rows can be reached. |
-| [Caereth](ADVENTURE_CITIES.md#caereth) | [80.0](../../prep/dm-only/city-adventures/reviews/caereth.md) | All 4 | The standard could turn into an errand. Give a former enemy the chance to carry it while someone helps the marked veteran. Check who recognizes the signal. |
-| [Dawnrest](ADVENTURE_CITIES.md#dawnrest) | [80.0](../../prep/dm-only/city-adventures/reviews/dawnrest.md) | All 4 | Repairing the light and finding the cutter could blur together. Try the small glass in safety and let pilots reroute ships. Verify the view of the cutter before telling the families. |
-| [Dunrath](ADVENTURE_CITIES.md#dunrath) | [80.0](../../prep/dm-only/city-adventures/reviews/dunrath.md) | All 4 | A trail of accusations could consume the rescue. Let searchers from both valleys work inward. Find a shepherd who can contradict the accusation on their own terms. Check the hunters’ route. |
-| [Dunwall](ADVENTURE_CITIES.md#dunwall) | [80.0](../../prep/dm-only/city-adventures/reviews/dunwall.md) | All 4 | Tracing a sale could crowd out the people in the room. Speak through the slot and let workers decide whether to stall the tug. Check the tide and available landings before offering escape. |
-| [Embercrown](ADVENTURE_CITIES.md#embercrown) | [84.0](../../prep/dm-only/city-adventures/reviews/embercrown.md) | C01 = 5, C05 = 5 | The royal foundry gives the shutdown real cost. Let the crew stop the pour while the party reaches the restraint. A saved floor and a saved young animal are distinct results. Fix the pour’s actual stage. |
-| [Frostbound](ADVENTURE_CITIES.md#frostbound) | [80.0](../../prep/dm-only/city-adventures/reviews/frostbound.md) | All 4 | Imitation could feel like a trick with no warning. Give the party the vent and a second way to identify travelers. Track how the warning reaches the next shelter. |
-| [Gorvath](ADVENTURE_CITIES.md#gorvath) | [82.0](../../prep/dm-only/city-adventures/reviews/gorvath.md) | C01 = 5 | Use the public games and the teams’ history. If the athletes clear the arena early, the lure can still exonerate the river team. Check who could have seen the wagon. |
-| [Harrowdelve](ADVENTURE_CITIES.md#harrowdelve) | [80.0](../../prep/dm-only/city-adventures/reviews/harrowdelve.md) | All 4 | A leap into danger could feel mandatory. Let Magnus run the ropes while the party creates room on the bridge. Check the actual span, weight and available hands. |
-| [Hearthmeet](ADVENTURE_CITIES.md#hearthmeet) | [80.0](../../prep/dm-only/city-adventures/reviews/hearthmeet.md) | All 4 | Stopping the flood could erase the people inside it. A bowl can stop the spread while a voice guides a rescue. Check which rooms remain connected. |
-| [Hearthwick](ADVENTURE_CITIES.md#hearthwick) | [80.0](../../prep/dm-only/city-adventures/reviews/hearthwick.md) | All 4 | Saving the orchard could eclipse the missing child. Give the workers the opening to brace, and the party the graft to trace. Check the cracks after the pull stops. |
-| [Ilarath](ADVENTURE_CITIES.md#ilarath) | [80.0](../../prep/dm-only/city-adventures/reviews/ilarath.md) | All 4 | The missing voice could become just another clue. Make the absent reply audible. Give the speaker control over the first words that come back. Check hearing and distance. |
-| [Kithring](ADVENTURE_CITIES.md#kithring) | [84.0](../../prep/dm-only/city-adventures/reviews/kithring.md) | C01 = 5, C05 = 5 | The seven-seat compact and the workers’ different interests make silence a real choice. Honor the wedge or the single hammer. Check the seam before asking for an eighth blow. |
-| [Merovar](ADVENTURE_CITIES.md#merovar) | [80.0](../../prep/dm-only/city-adventures/reviews/merovar.md) | All 4 | Cutting a rope sounds harmless. Show which fastenings bite living flesh. A rescued crew can choose to help. Establish the sight line under the yard. |
-| [Orsaven](ADVENTURE_CITIES.md#orsaven) | [80.0](../../prep/dm-only/city-adventures/reviews/orsaven.md) | All 4 | A second performance could endanger people to prove a theory. Kitty can clear the house while someone traces the shard. Check who handled it. A saved stage can host another play. |
-| [Prismhollow](ADVENTURE_CITIES.md#prismhollow) | [80.0](../../prep/dm-only/city-adventures/reviews/prismhollow.md) | All 4 | A blind jump is a poor first test. Move a marked object and let the party see the delay. Check where each person actually crossed before bringing them back. |
-| [Sarazir](ADVENTURE_CITIES.md#sarazir) | [80.0](../../prep/dm-only/city-adventures/reviews/sarazir.md) | All 4 | An apparent monster hunt could bury the danger to homes. Test the light and the chain separately. Check the water mark and the position of the boats. |
-| [Selwick](ADVENTURE_CITIES.md#selwick) | [80.0](../../prep/dm-only/city-adventures/reviews/selwick.md) | All 4 | Repeated dives would punish good preparation. Let the line carry a reply and accept a safe single trip. Verify air, weight and the return route. |
-| [Sevenarches](ADVENTURE_CITIES.md#sevenarches) | [80.0](../../prep/dm-only/city-adventures/reviews/sevenarches.md) | All 4 | Stopping a ferryman could leave both banks forgotten. Give Bonnie one job she can actually do. Check where the rope goes before cutting it, then let travelers choose a bank. |
-| [Southwatch](ADVENTURE_CITIES.md#southwatch) | [85.2](../../prep/dm-only/city-adventures/reviews/southwatch.md) | C01 = 5, C05 = 5, C11 = 5 | The hazard touches a family custom. A warning can protect children before a boarding. Keep the island crossing real. Ask families which voices to keep when ordinary harbor life resumes. |
-| [Stillglade](ADVENTURE_CITIES.md#stillglade) | [85.6](../../prep/dm-only/city-adventures/reviews/stillglade.md) | C01 = 5, C05 = 5, C07 = 5 | The hosts’ rules, the scent trail and nine independent outings support return visits. A worn garment can turn the hunt away. Check the wind before treating a diversion as effective. |
-| [Stormhold](ADVENTURE_CITIES.md#stormhold) | [80.0](../../prep/dm-only/city-adventures/reviews/stormhold.md) | All 4 | A spectacular boarding should reward observation. Let the pilot disturb the reflection with an oar. A freed cutter stays free even if the pirate escapes. Check deck separation. |
-| [Talaris](ADVENTURE_CITIES.md#talaris) | [80.0](../../prep/dm-only/city-adventures/reviews/talaris.md) | All 4 | Taking the bottle could feel like finishing the rescue. Show who is inside and what room the ship needs to reappear. Check the available water before the second launch. |
-| [Thalanor](ADVENTURE_CITIES.md#thalanor) | [80.0](../../prep/dm-only/city-adventures/reviews/thalanor.md) | All 4 | The door could eclipse a suffering animal. Treating the stag is a win in itself. Let people inside decide where to live. Account for equal time on both sides. |
-| [Thornveil](ADVENTURE_CITIES.md#thornveil) | [80.0](../../prep/dm-only/city-adventures/reviews/thornveil.md) | All 4 | The spectacle needs an owner. Ask workers where they last saw their shadows and what they want exposed. Check who can reach the knife before another cut. |
-| [Vathrune](ADVENTURE_CITIES.md#vathrune) | [82.0](../../prep/dm-only/city-adventures/reviews/vathrune.md) | C01 = 5 | Keep the five traditions distinct. Let the guides’ knowledge save families when the false flame goes out. Check the crowd’s actual way out before pursuing the theft. |
-| [Veyport](ADVENTURE_CITIES.md#veyport) | [80.0](../../prep/dm-only/city-adventures/reviews/veyport.md) | All 4 | An infiltration outline can hide the homes at stake. Let a resident challenge the trial. If that prevents a flood, leave the vault shut. Check where the relief channel leads. |
-| [Veyrhold](ADVENTURE_CITIES.md#veyrhold) | [80.0](../../prep/dm-only/city-adventures/reviews/veyrhold.md) | All 4 | A mystery about armor can drown out a child’s distress. A family can identify the boot. Losing the plate can end control. Check which orders are still enforceable. |
-| [Vhalzareth](ADVENTURE_CITIES.md#vhalzareth) | [80.0](../../prep/dm-only/city-adventures/reviews/vhalzareth.md) | All 4 | Darkness cannot explain why people with darkvision missed the transfer. Locate the cage and ledges, then test the real angle, range, spray and noise. Give either landing a chance to intervene. |
-| [Waymeet](ADVENTURE_CITIES.md#waymeet) | [82.0](../../prep/dm-only/city-adventures/reviews/waymeet.md) | C05 = 5 | The road and the house give two real rescue priorities. Replacing the shoe can stop the whole march. Keep the shortcut. Check which neighbors could still be in danger. |
+**Scope of the result**
 
-**Result.** All 34 retain the prior scoped development floor of 80. Stillglade and Southwatch clear 85 numerically. No dossier reaches the 90 goal. The higher threshold for a capital or metropolis, all required ratings, source checks and T01–T12 still apply. No city receives blanket certification. The principal remaining question is how well each place sustains play after the player walks away from its central conflict.
+Every rated city clears the design threshold and the minimum marks, including C03, C05 and C12. The review covers the named grand adventure with its supporting city material. Each of the 34 has a specific alternative to a prescribed solution and an ending the player can change. The three closest calls received a second branch involving the scenery dealer, the freight hoist or the lens makers. Those additions strengthen the weak routes. The scores for those three stayed at 90.4.
 
-**Stress tests.** For T01–T03, T06 and T10 use the linked local scenes and each book’s city life. Try entering without accepting a hook and coming back after the finale. A maker, host or rival can carry a whole visit. For T04–T05, T07–T08 and T11 use the table’s helper, unexpected route or partial result. In Allhaven a stopped barge can leave people still in need of a remedy. In Vhalzareth a sighted witness may solve identification immediately. Keep both results. For T09 and T12, an elapsed absence, actual NPC knowledge, creature statistics, travel, funding and the chosen party need live verification. These are desk traces. No simulated time was added to a campaign.
+This is a design assessment under the [city rubric](../../campaign/continuity/city-adventure-rubric.md). It confers no blanket certification on a city, creature, optional chapter or campaign. At G1 check the applicable book and any prior hold. At G2 check actual place, access, knowledge, means, consent and a compatible opening. At G3 check the selected rules, roster, source statistics, positions, resources, danger and ways out against the actual party before the first material clue. Keep any existing hold on unsupported payouts or an unverified mechanic. Check the exact campaign record for earlier outcomes. No new visit, offer, advancement, expenditure or clock follows from this review.
+
+### Review Allhaven
+
+[The Menagerie at Midnight](ADVENTURE_CITIES.md#allhaven) · **91.6/100** · [Original situation](../../content/adventure-templates/city-v1/allhaven.md) · [Local limits](../../content/adventure-templates/city-v1/allhaven.md#L101) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/allhaven.md)
+
+**One name at a time**
+
+The joke about weights becomes a question of who can identify a body by touch. A straight rescue at the slip saves the packed makers. A turn through the buyers’ houses can recover the others. Let the apprentice help design a bench that still works after the injury.
+
+I kept institutional power at four. An inspector can change what happens in a hall. Finding a buyer in another house needs an independent lead.
+
+**If the player ignores the story**
+
+[The Bridge of Shared Bread](../../content/adventure-templates/city-v1/packets/allhaven/city-packets.md#L42) — A baker has flour on one bank and hot ovens on the other. A boat crew might run the blockade while the party holds the repair site. Get the next ordinary delivery across without an escort and the would-be monopolists have lost their strongest argument.
+
+[Score table](#city-assessments)
+
+### Review Ashcrown
+
+[The Thief Beneath the Liberation Pillar](ADVENTURE_CITIES.md#ashcrown) · **90.8/100** · [Original situation](../../content/adventure-templates/city-v1/ashcrown.md) · [Local limits](../../content/adventure-templates/city-v1/ashcrown.md#L29) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/ashcrown.md)
+
+**The shadow of a wing**
+
+The public casting, stair, watch and private mold form a single working system. Winning the chase can strand the guardian among spectators. Warning the Hall and using an existing impression can protect both the public and the craft, yet leave the fight over credit unsettled.
+
+The central pursuit can end on one shift. The dispute over the two makers sustains later visits, though it carries less weight than the rescue.
+
+**If the player ignores the story**
+
+[A Wall Worth Keeping](../../content/adventure-templates/city-v1/packets/ashcrown/packets.md#L156) — Set two samples on identical supports and invite workers to choose the load. The crew can refuse a public test if the wall is already occupied. Moving the trial away from the wall gives the losing workshop a chance to help replace a dangerous batch.
+
+[Score table](#city-assessments)
+
+### Review Bellhaven
+
+[The Bell That Called the Wreckers](ADVENTURE_CITIES.md#bellhaven) · **92.0/100** · [Original situation](../../content/adventure-templates/city-v1/bellhaven.md) · [Local limits](../../content/adventure-templates/city-v1/bellhaven.md#L38) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/bellhaven.md)
+
+**An answer from the reef**
+
+Posy’s mugs teach the same navigation the player needs on the water. Suppress either pitch and test the low approach to the wreck. A returning lookout can demonstrate which line a laden hull actually made. A stranded crew must still eat while Nan waits for weather.
+
+Council enforcement beyond the waterfront needs an established command and witnesses. An investor withdrawing equipment is enough to play the dispute locally.
+
+**If the player ignores the story**
+
+[Under the Breakwater](../../content/adventure-templates/city-v1/packets/bellhaven/support.md#L179) — After a storm a fisher shows how a loaded boat clears the footing at East Mole. Raiders could use the same gap. Protect the returning catch, have builders narrow the gap or follow the raiders out while the harbor rests. Leave the fishers a working passage.
+
+[Score table](#city-assessments)
+
+### Review Blackweir
+
+[The Ship with a Hunger in Its Keel](ADVENTURE_CITIES.md#blackweir) · **91.2/100** · [Original situation](../../content/adventure-templates/city-v1/blackweir.md) · [Local limits](../../content/adventure-templates/city-v1/blackweir.md#L179) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/blackweir.md)
+
+**Hands off the chock**
+
+The launch floor and quarry reward different instincts. A player can keep the hull braced, break the wet trail and get a worker out before pursuing the broker. A buyer leaving on the tide with just one load changes both the nursery’s danger and the sailors’ salvage dispute.
+
+The representative’s reach ends with the particular bid. Keep any levy or broader chamber decision with the appropriate authority.
+
+**If the player ignores the story**
+
+[The Weight of the Island](../../content/adventure-templates/city-v1/packets/blackweir/support.md#L75) — A mason offers a small piece of the very load the builders will stand on. Test it beyond the supplier's control or halt the lift and risk the lost work. Let a sound batch go up even if the rival supplier hoped to win the job.
+
+[Score table](#city-assessments)
+
+### Review Caer Veylan
+
+[An Encore for the Dead](ADVENTURE_CITIES.md#caer-veylan) · **90.4/100** · [Original situation](../../content/adventure-templates/city-v1/caer-veylan.md) · [Local limits](../../content/adventure-templates/city-v1/caer-veylan.md#L35) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/caer-veylan.md)
+
+**The audience answers**
+
+A listener can prevent a whole capture from a seat. If a cart is already waiting at the loading door, the dealer’s theft can proceed even while a rescuer keeps the west stair open. Showing the workers’ marks turns his grievance into a public choice that outlasts the haunting.
+
+A canceled performance can remove most of the immediate pressure. The haunting has a separate ending, but the city’s response is strongest inside the company.
+
+**If the player ignores the story**
+
+[The Kiln Below the Steps](../../content/adventure-templates/city-v1/packets/caer-veylan/support.md#L141) — At the Old Tilers' yard an apprentice will sketch the vent but refuses to go in. Enter through the lower store or use the second door while a crew clears the courtyard. Stalking the grick past the pillar can save the kiln as well as the workers.
+
+[Score table](#city-assessments)
+
+### Review Caereth
+
+[The Riders at the Empty Funeral](ADVENTURE_CITIES.md#caereth) · **90.8/100** · [Original situation](../../content/adventure-templates/city-v1/caereth.md) · [Local limits](../../content/adventure-templates/city-v1/caereth.md#L245) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/caereth.md)
+
+**The empty saddle**
+
+A family workshop, a collector’s ride and the public funeral can produce incompatible victories. Cut the right knot in public and a veteran can walk away while the collector still has a spur to sell. A family can refuse a joint burial without forfeiting safety.
+
+The chase requires a fresh reading of cover, turns and mount positions. One road diagram cannot settle every possible interception.
+
+**If the player ignores the story**
+
+[The Teeth of Crown Rock](../../content/adventure-templates/city-v1/caereth.md#L189) — A stone figure shifts above a loaded hoist. Maud may need hands at the lever while the yard clears. Put a crew out of reach, draw the creatures off the lintel or secure the hoist from below. A safely grounded load lets the masons decide whether to resume.
+
+[Score table](#city-assessments)
+
+### Review Dawnrest
+
+[The Lighthouse That Ate the Dawn](ADVENTURE_CITIES.md#dawnrest) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/dawnrest.md) · [Local limits](../../content/adventure-templates/city-v1/dawnrest.md#L27) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/dawnrest.md)
+
+**A light to steer by**
+
+Two separate pieces of glass explain how a sickroom and a seaward approach can be in danger at once. Covering one, guiding ships by a new light and mounting a rescue across the seam suit different heroes. A cloudy morning changes the chances of crossing while supplies still run down.
+
+The keeper’s remorse can open a route. His influence over other crews stays local, so the contest of powers earns four.
+
+**If the player ignores the story**
+
+[The Wells Beneath the Last Light](../../content/adventure-templates/city-v1/packets/dawnrest/wells.md#L1) — A dry sleeping room below the terraces can show where an earlier refuge kept its water. Let a mason test the old drain with stored rain before touching the spring. Protecting the terraces can leave the sleeping rooms undisturbed, a choice the present residents may prefer.
+
+[Score table](#city-assessments)
+
+### Review Dunrath
+
+[The Heart Hunters of West Crag](ADVENTURE_CITIES.md#dunrath) · **91.2/100** · [Original situation](../../content/adventure-templates/city-v1/dunrath.md) · [Local limits](../../content/adventure-templates/city-v1/dunrath.md#L103) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/dunrath.md)
+
+**The man at the gate**
+
+The communal bench and the disputed search boundary give hospitality a cost. Block the wagon at the bend and Jack can abandon it. Trade guides and two households can find people neither can reach alone. The hunters’ choices remain distinct from the birds’ behavior.
+
+A single failed handoff can end the buyer’s role. The independent beasts remain dangerous, though their later political effect is less extensive.
+
+**If the player ignores the story**
+
+[The Mill Under the Hill](../../content/adventure-templates/city-v1/dunrath.md#L169) — The wheel stops and the grinding continues. A rival miller offers to take the grain while workers inspect the bank. Follow the acid marks or make the tailrace safe from the far side. Ending the ankheg hunt and getting the first meal ground can involve different allies.
+
+[Score table](#city-assessments)
+
+### Review Dunwall
+
+[The People Under Three Ovens Yard](ADVENTURE_CITIES.md#dunwall) · **92.0/100** · [Original situation](../../content/adventure-templates/city-v1/dunwall.md) · [Local limits](../../content/adventure-templates/city-v1/dunwall.md#L29) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/dunwall.md)
+
+**The missing verse**
+
+The verse through the slot turns a prisoner into a potential collaborator. Four people near the ovens, five across the river and two on the tug give the player three different rescue problems. A missed tide or a pilot who puts in early can change which group needs help next.
+
+The occupation’s broader command structure exceeds one patrol’s authority. A local officer can react to a transfer the officer actually saw.
+
+**If the player ignores the story**
+
+[The Charter Below the Floor](../../content/adventure-templates/city-v1/packets/dunwall/support.md#L55) — Beneath Old Charter Hall a relief shows how the bridge served people before the occupation. Get past the guardians, copy what can be seen or leave the plate in place. A public display and a private viewing protect different neighbors. Let those exposed speak first.
+
+[Score table](#city-assessments)
+
+### Review Embercrown
+
+[The Beast in the Royal Crucible](ADVENTURE_CITIES.md#embercrown) · **94.4/100** · [Original situation](../../content/adventure-templates/city-v1/embercrown.md) · [Local limits](../../content/adventure-templates/city-v1/embercrown.md#L119) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/embercrown.md)
+
+**A clear run to the hatch**
+
+A childhood skill at spotting a repair can expose what the wedding gift does. Moving the third base, buying time at the hatch and challenging the buyer in front of a bride can each save someone different. A release handle made afterward can transfer real control to the workers.
+
+The freight departure and the cooling floor are clear. The longer life of the wedding alliance still depends on the households’ actual decisions.
+
+**If the player ignores the story**
+
+[The Mountain's Second Heart](../../content/adventure-templates/city-v1/packets/embercrown/second-heart.md#L1) — One workshop has a cold stone bench. Two workshops have the pieces that once warmed it. A small test can prove whose repair works before anyone risks the old gallery. Ask the apprentices who should get the first warm seat if only one channel survives.
+
+[Score table](#city-assessments)
+
+### Review Frostbound
+
+[The Pack That Wore Familiar Voices](ADVENTURE_CITIES.md#frostbound) · **92.0/100** · [Original situation](../../content/adventure-templates/city-v1/frostbound.md) · [Local limits](../../content/adventure-templates/city-v1/frostbound.md#L115) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/frostbound.md)
+
+**A welcome for a stranger**
+
+The pack makes ordinary hospitality dangerous. A familiar voice can lure a rescue team out while a stranger lacks the password that would let them in. A guarded shelter, a split search and a separate inquiry into stolen freight create different winters for the people on the road.
+
+The pack’s needs drive the strongest changes. Keep a prison dispute limited to the actual keeper and the household that heard it.
+
+**If the player ignores the story**
+
+[The Winter Levy](../../content/adventure-templates/city-v1/packets/frostbound/winter-levy.md#L1) — Hrold's scouts need a way back to report the convoy. Protect the wagons over the pass, keep the scouts from returning or let the drivers agree on a price. A convoy past the ridge can reach home even if the raiders keep the old road.
+
+[Score table](#city-assessments)
+
+### Review Gorvath
+
+[The Beast Under the War Games](ADVENTURE_CITIES.md#gorvath) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/gorvath.md) · [Local limits](../../content/adventure-templates/city-v1/gorvath.md#L112) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/gorvath.md)
+
+**The silent start**
+
+The best counter to a military spectacle might be a silent race. The commander, bribed athlete and river team each have something different to lose. After the beat is denied, trace the handler and bait. A physical escape and an exposed bribe need different responses.
+
+The public finish is memorable. A quieter friendship with a returning competitor needs more help from the ordinary city scenes.
+
+**If the player ignores the story**
+
+[The Unsworn Forge](../../content/adventure-templates/city-v1/packets/gorvath/second-arc.md#L1) — Roka's rivals have come to watch a joint fail. Test the support without a load. Finding the damage early leaves a genuine choice between a demonstration on the ground and a public lift after repair. Give the people holding the ropes a vote.
+
+[Score table](#city-assessments)
+
+### Review Harrowdelve
+
+[The Hungry Pillar of Centerbridge](ADVENTURE_CITIES.md#harrowdelve) · **90.4/100** · [Original situation](../../content/adventure-templates/city-v1/harrowdelve.md) · [Local limits](../../content/adventure-templates/city-v1/harrowdelve.md#L129) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/harrowdelve.md)
+
+**A signal back**
+
+A light and a second line can save the deaf climber and change Bors’s decision. At a different hoist the same signal might save a worker from the party’s own ambush. Refusing Sigrun a buyer tests another way to recover the coupling without turning a rescue into a compulsory chase.
+
+The east-bank accusation needs testimony. There is detailed leverage inside the rescue, with less evidence about command across the entire capital.
+
+**If the player ignores the story**
+
+[The Crown Beneath the Chasm](../../content/adventure-templates/city-v1/packets/harrowdelve/capital.md#L1) — Ask a displaced household to mark what it can carry over the second crossing. Send food in small loads or win places to sleep before bargaining with Sten. Once the families have both, let them turn down a costly deal without losing the beds.
+
+[Score table](#city-assessments)
+
+### Review Hearthmeet
+
+[The House at the Bottom of the Flood](ADVENTURE_CITIES.md#hearthmeet) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/hearthmeet.md) · [Local limits](../../content/adventure-templates/city-v1/hearthmeet.md#L25) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/hearthmeet.md)
+
+**The hand in the doorway**
+
+A kitchen lesson about a joint pays off at a wedged nursery door. Reach a family through the sash, keep the latch closed or meet the hostess. A successful evacuation leaves a daughter a genuine choice about seeing her mother. A future meal can carry that choice quietly.
+
+Only a few rooms can join the house. The strong geography is deliberately local, and developments away from the water are less tightly coupled.
+
+**If the player ignores the story**
+
+[The Broken Reckoning](../../content/adventure-templates/city-v1/packets/hearthmeet/reckoning.md#L1) — The miller blames a bad gauge. Ask a neighbor to watch it during one turn of the wheel. Follow the water to the diversion or stop it where the next house can take the flow. A safe return of water can settle the immediate dispute without a reckoning in public.
+
+[Score table](#city-assessments)
+
+### Review Hearthwick
+
+[The Orchard Beneath the Orchard](ADVENTURE_CITIES.md#hearthwick) · **91.6/100** · [Original situation](../../content/adventure-templates/city-v1/hearthwick.md) · [Local limits](../../content/adventure-templates/city-v1/hearthwick.md#L53) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/hearthwick.md)
+
+**The weight of an apple**
+
+A taste at the hives and an apple falling the wrong way teach different halves of the orchard. Cutting the graft can protect a household immediately. A party that learns how to cross the boundary might save the lower grove as well and trade fruit at the next harvest.
+
+The strongest long-term change follows a growing season. Pressure between harvests relies more on personal promises than on a contested market.
+
+**If the player ignores the story**
+
+[The Honeycomb Heist](../../content/adventure-templates/city-v1/hearthwick.md#L258) — Dorothy can hear the wrong buzz in the judging comb. Check the case with its owner, switch to a different comb or wait where the amber queen is to be sold. A quiet return can preserve the tasting. Ask the judges whether the prize still means anything.
+
+[Score table](#city-assessments)
+
+### Review Ilarath
+
+[The Valley That Stole a Voice](ADVENTURE_CITIES.md#ilarath) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/ilarath.md) · [Local limits](../../content/adventure-templates/city-v1/ilarath.md#L40) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/ilarath.md)
+
+**The first word back**
+
+The public model can be a toy, a weapon or the rescue plan itself. Unseating a bowl returns a voice without climbing down. A party working below can reach the stranded listeners while refusing the factor a sale. Let the rescued speakers choose the next public answer.
+
+Moving the rack has a strong immediate effect. The private buyer’s wider influence is bounded by access to the actual exhibition.
+
+**If the player ignores the story**
+
+[The Night Lens](../../content/adventure-templates/city-v1/packets/ilarath/expeditions.md#L5) — At the Cascade Galleries a maker will let two buyers look at the same star in turn. Keep the lens on view under guard or use the appointment to watch who knows where it sleeps. A fair trial might settle the commission before the thief gets a chance.
+
+[Score table](#city-assessments)
+
+### Review Kithring
+
+[The Eighth Knock](ADVENTURE_CITIES.md#kithring) · **94.4/100** · [Original situation](../../content/adventure-templates/city-v1/kithring.md) · [Local limits](../../content/adventure-templates/city-v1/kithring.md#L130) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/kithring.md)
+
+**Before the seventh blow**
+
+Stopping the seventh blow saves a cart. It cannot settle who deserves a home in the workers’ hall. The dangerous shortcut, the lake entrance and the unmarked beams trial let engineers, displaced households and freight crews argue their case through actions that put something real at risk.
+
+A quiet meal and the garden make a convincing start to a friendship. Later intimacy still depends heavily on the same crew and households.
+
+**If the player ignores the story**
+
+[The Work Without a Crest](../../content/adventure-templates/city-v1/packets/kithring/support.md#L13) — Set an unmarked beam and a famous master's beam across the same gap. Have the builders choose a safe load before uncovering the marks. The crew can win standing for its work without buying a crest or demanding a seat.
+
+[Score table](#city-assessments)
+
+### Review Merovar
+
+[The Shipwright’s Leviathan](ADVENTURE_CITIES.md#merovar) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/merovar.md) · [Local limits](../../content/adventure-templates/city-v1/merovar.md#L87) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/merovar.md)
+
+**The first free breath**
+
+A child can walk the hull in chalk before anyone must cross it above a breathing whale. A stayed launch, a careful dive and a public salvage trial offer three answers to Galeno’s ambition. Track both fastenings. A signal within range can orient only a body free to turn.
+
+A house can ruin a demonstration by withdrawing support. Anything stronger than that needs a real mandate or a report carried by sea.
+
+**If the player ignores the story**
+
+[Whitecap Below the Wall](../../content/adventure-templates/city-v1/packets/merovar/support-portfolio.md#L45) — Teresa can mark where the water reached before the crew sealed the leak. Put an empty tub on the lower landing and watch which way it drifts. Protecting the grain gives Duarte a reason to lend hands upstairs even if he refuses anyone a footing on the storm wall.
+
+[Score table](#city-assessments)
+
+### Review Orsaven
+
+[The Firebird at the Marigold](ADVENTURE_CITIES.md#orsaven) · **94.4/100** · [Original situation](../../content/adventure-templates/city-v1/orsaven.md) · [Local limits](../../content/adventure-templates/city-v1/orsaven.md#L29) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/orsaven.md)
+
+**A different last line**
+
+A tailor’s game with a curtain leads to a real way to save an audience. Changing one line can protect the theater. It leaves a single hired crew making choices on two banks and buyers with different reasons to turn. A return performance can put the wardrobe workers in the light.
+
+The river separates witnesses as well as buildings. The next buyer’s knowledge and the longer effect on rents need evidence beyond a saved show.
+
+**If the player ignores the story**
+
+[The Long Vigil Beneath Gardenwall](../../content/adventure-templates/city-v1/packets/orsaven/long-vigil.md#L1) — Let each household pick someone to carry a light for its dead. If the party can get those two people to agree on safe ground, both families can keep the vigil while someone seeks a way to stand the officer down. Either household may prefer to hold its own watch.
+
+[Score table](#city-assessments)
+
+### Review Prismhollow
+
+[The Burglar on the Other Side of the Glass](ADVENTURE_CITIES.md#prismhollow) · **90.4/100** · [Original situation](../../content/adventure-templates/city-v1/prismhollow.md) · [Local limits](../../content/adventure-templates/city-v1/prismhollow.md#L39) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/prismhollow.md)
+
+**Who is holding the shutter?**
+
+A blocked landing turns pursuit into a footrace. A notch that a child can feel proves two people with the same early memories have learned different skills. At the last crossing the player may defend both teachers’ independence, spend the reserve on a rescue or close the thief’s view.
+
+The loss of an alignment changes a chase more than it changes the balance of power in the city. Keep the sponsor’s power over a purse separate from a custodian’s.
+
+**If the player ignores the story**
+
+[The Hill That Rings](../../content/adventure-templates/city-v1/packets/prismhollow/support.md#L63) — Ask the driver where the reins first shook. Lead the team back on foot to mark that stretch. A small group can take the load around the cutting while others decide whether shoring it up would hold the next wagon. Dexter needs a road his drivers will actually use.
+
+[Score table](#city-assessments)
+
+### Review Sarazir
+
+[The Crocodile with the Sun in Its Teeth](ADVENTURE_CITIES.md#sarazir) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/sarazir.md) · [Local limits](../../content/adventure-templates/city-v1/sarazir.md#L25) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/sarazir.md)
+
+**The moving patch of shade**
+
+A poling lesson teaches how little room there is at the shoal. Let a player stop the disk with a sail, then choose between reaching the wreck and securing a claim. Falling water can turn the guards’ advantage into a need for a pilot. Teaching the route changes who depends on whom.
+
+The pilot can establish a route. Deciding a royal claim is outside the local rescue and needs a different authority.
+
+**If the player ignores the story**
+
+[The Stone Harvest](../../content/adventure-templates/city-v1/packets/sarazir/city-packet.md#L62) — Ask a loader to show which grain door opens clear of the upper galleries. Getting the first sacks through there lets the families eat while the party chooses whether to lure the stone hunters away from the shaft or face them high above the store.
+
+[Score table](#city-assessments)
+
+### Review Selwick
+
+[The Last Dive Below Old Hook](ADVENTURE_CITIES.md#selwick) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/selwick.md) · [Local limits](../../content/adventure-templates/city-v1/selwick.md#L119) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/selwick.md)
+
+**A light on the shelf**
+
+A child’s game on the copper line becomes a rescue tool. Guiding a swimmer from outside, making the dive or proving the old approach by hand all bypass a different obstacle. A redesigned berth can restore work to two crews while the emeralds remain contested.
+
+The main rescue is compact. The berth dispute has real depth but can also finish in one successful survey if the interested parties agree.
+
+**If the player ignores the story**
+
+[The Empty Salt Vault](../../content/adventure-templates/city-v1/selwick.md#L211) — Have a shipwright chalk the braces still carrying the roof. Take loose tools out the other way, draw the metal eaters off the iron or support the load before opening a path. A dry workbench outside may be a better day's work than one more trip beneath a sagging roof.
+
+[Score table](#city-assessments)
+
+### Review Sevenarches
+
+[The Ferryman at the Eighth Arch](ADVENTURE_CITIES.md#sevenarches) · **94.4/100** · [Original situation](../../content/adventure-templates/city-v1/sevenarches.md) · [Local limits](../../content/adventure-templates/city-v1/sevenarches.md#L26) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/sevenarches.md)
+
+**Two doors on one rope**
+
+Fares, doors and moorings make belonging a physical problem. One line can tow two households that want opposite things. An ordinary boat, a willing tenant and a spared roof can undo a bargain without buying another crossing. The broker can still try to control the next landing.
+
+The fate of each house is unusually clear. The longer rivalry over landing rights depends on who keeps a boat and a crew.
+
+**If the player ignores the story**
+
+[The Common Span](../../content/adventure-templates/city-v1/packets/sevenarches/support.md#L13) — Bonnie knows where passengers can step ashore. A carrier knows what a loaded barge draws. Put both aboard if they agree, try the crossing under a real load or give the passengers a second landing. Watch whether a stranger can make the same crossing next week.
+
+[Score table](#city-assessments)
+
+### Review Southwatch
+
+[The Song Thief of Lastlight Landing](ADVENTURE_CITIES.md#southwatch) · **93.6/100** · [Original situation](../../content/adventure-templates/city-v1/southwatch.md) · [Local limits](../../content/adventure-templates/city-v1/southwatch.md#L33) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/southwatch.md)
+
+**A voice worth keeping**
+
+Dinah’s supper and the reed boats give the children a life outside the rescue. Separating a live singer from recordings lets the player save someone, protect a family’s voice and intercept a commercial shipment on different terms. A sea crossing gives the buyer a real limit.
+
+A copy can travel while its master stays aboard. Longer effects depend on tracing the actual copies and hearing what their owners want.
+
+**If the player ignores the story**
+
+[The Teeth Under the Slip](../../content/adventure-templates/city-v1/packets/southwatch/support.md#L166) — Rennick can halt the cradle or lend the party tackle. Inspect the fresh gouges from a secured line, guard the launch from the slip or follow the harpoon marks under the supports. A crew that launches safely has won something even if the hunters get away.
+
+[Score table](#city-assessments)
+
+### Review Stillglade
+
+[The Wood That Learned to Hunt](ADVENTURE_CITIES.md#stillglade) · **94.0/100** · [Original situation](../../content/adventure-templates/city-v1/stillglade.md) · [Local limits](../../content/adventure-templates/city-v1/stillglade.md#L86) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/stillglade.md)
+
+**A trail nobody lives on**
+
+A harmless walk makes trust a resource. The player can draw the growth down a route that gives away no home. A recovered sketch cannot erase a buyer’s memory. The separate seed store, contests and shifting paths make a second campaign about what households choose to share plausible.
+
+A host can revoke an invitation. Central political authority is deliberately narrow, so a conflict over access earns four for competing powers.
+
+**If the player ignores the story**
+
+[The Winter Seed Room](../../content/adventure-templates/city-v1/stillglade.md#L162) — Walk the drains of the five rooms with one grower from each community. Mark which beds are still dry before approaching the animated guards. Saving one viable bed can give both groups seed for a trial even if neither trusts the other with the whole store.
+
+[Score table](#city-assessments)
+
+### Review Stormhold
+
+[The Pirate Who Stole a Storm](ADVENTURE_CITIES.md#stormhold) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/stormhold.md) · [Local limits](../../content/adventure-templates/city-v1/stormhold.md#L53) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/stormhold.md)
+
+**The last person across**
+
+A crossing can become an escape or maroon an ally. The real hulls, finite horn and two tender places make the cliff rescue a separate tactical problem. A shore signal that later catches a false flag is a lasting victory even if the pirate sails away.
+
+The strongest relationships are between crews under strain. The Rain Garden gives them a quieter life, with room to develop more personal ties over time.
+
+**If the player ignores the story**
+
+[The Wall That Walks](../../content/adventure-templates/city-v1/packets/stormhold/expanded-city.md#L55) — Let a resident roll a ball along the floor to show which way the house has begun to lean. Bring the builders off the wall before they cut into the pocket. Brace the homes from the street or go below to learn what can move that much rock.
+
+[Score table](#city-assessments)
+
+### Review Talaris
+
+[The Theft of the Royal Flagship](ADVENTURE_CITIES.md#talaris) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/talaris.md) · [Local limits](../../content/adventure-templates/city-v1/talaris.md#L19) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/talaris.md)
+
+**A launch small enough to fit**
+
+A hand at the waterline can interrupt the theft. Later, risking the spare intake can evacuate sailors before the basin is clear. Seeing a full ship marked out at a child’s race connects the scale puzzle to Beatriz’s wait for a name. The crew and the hull can have separate endings.
+
+The geometry is unusually precise. Running simultaneous action at two scales still takes a diagram and a check of the release rules, so execution remains four.
+
+**If the player ignores the story**
+
+[The Teeth Beneath the Arsenal](../../content/adventure-templates/city-v1/packets/talaris/campaigns.md#L67) — A shipwright can describe the noise a missing fitting would make under strain. Guard the machinery, send a patrol to the seaward opening or take the sketch to a buyer before the thieves arrive. A guarded arsenal may still leave a buyer looking for another supplier.
+
+[Score table](#city-assessments)
+
+### Review Thalanor
+
+[The Stag with a Door in Its Side](ADVENTURE_CITIES.md#thalanor) · **93.6/100** · [Original situation](../../content/adventure-templates/city-v1/thalanor.md) · [Local limits](../../content/adventure-templates/city-v1/thalanor.md#L41) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/thalanor.md)
+
+**An arrow with two ends**
+
+The same arrow is a wound and a hazard in an inhabited place. Coordinating two sides lets a healer take the lead. A successful cure still gives every family a choice about leaving. Pruning a gifted graft and choosing colors at Dyewalk make a season here worth seeing.
+
+The hunt can end with little change to outside institutions. A watch patrol’s presence carries less political weight than the families’ decision.
+
+**If the player ignores the story**
+
+[The Stone Under the Roots](../../content/adventure-templates/city-v1/packets/thalanor/portfolio.md#L13) — At Coppice Bank ask Orrin Wick and Hollis Ash to mark what each would cut away. Give the party a view of the joints from above before anybody takes a blade to a load-bearing root. A safe descent might settle the question without costing the grove a tree.
+
+[Score table](#city-assessments)
+
+### Review Thornveil
+
+[The Night the Shadows Went to Sea](ADVENTURE_CITIES.md#thornveil) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/thornveil.md) · [Local limits](../../content/adventure-templates/city-v1/thornveil.md#L33) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/thornveil.md)
+
+**The hand that says stay**
+
+Five outlines demand individual answers. A player can deny a second cutting without freeing anyone already bound. Saving two people while preserving a third person’s work requires attention to the canvas and their signals. Rival houses can argue over what a genuine witness actually saw.
+
+The route from a disputed reading to a house decision depends on a person willing to carry it. Passage beyond Ridge Gate remains controlled.
+
+**If the player ignores the story**
+
+[The Empty Weirs](../../content/adventure-templates/city-v1/packets/thornveil/field-guide.md#L5) — Razin can take a party up to the full steps while a household below sets a bucket in the empty branch. Find who would be hit by the first rush. Station a warning there before clearing the blockage or lead a smaller flow down by hand.
+
+[Score table](#city-assessments)
+
+### Review Vathrune
+
+[The Sixth Flame](ADVENTURE_CITIES.md#vathrune) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/vathrune.md) · [Local limits](../../content/adventure-templates/city-v1/vathrune.md#L27) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/vathrune.md)
+
+**A street full of lamps**
+
+A wick seller’s joke makes a counterfeit legible. One wet cloth can end the command. A player who understood the crowd first may also have kept the exit open. Rivals with incompatible memories of the procession can each keep their observance without accepting a delegate’s claim.
+
+The immediate crisis can end in moments. Recovery of the offerings is worthwhile, though the greater emotional weight belongs to the two families.
+
+**If the player ignores the story**
+
+[The Bell Below the Breakwater](../../content/adventure-templates/city-v1/packets/vathrune/adventures.md#L5) — Merash spreads the torn net on a stair for the families to see. Someone who knows the wreck can point out a safer dive. If the party closes the channel instead, find a dry place from which mourners can still see the water over their dead.
+
+[Score table](#city-assessments)
+
+### Review Veyport
+
+[The Auction Below the Waterline](ADVENTURE_CITIES.md#veyport) · **94.4/100** · [Original situation](../../content/adventure-templates/city-v1/veyport.md) · [Local limits](../../content/adventure-templates/city-v1/veyport.md#L121) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/veyport.md)
+
+**The last dry step**
+
+Calling off the sale keeps the low door shut. Waiting can uncover a theft at the cost of flooding a different basin. The two observers and one ebb let a player save the very crew working against them. Pearl has a family boat to protect and no second set of hoists.
+
+There is strong practical rivalry. A recurring friendship away from the docks needs more time with Bianca and the independent crews.
+
+**If the player ignores the story**
+
+[The Common Sail](../../content/adventure-templates/city-v1/packets/veyport/campaign.md#L33) — Raimunda will show where a hull could open up under escort. Ask Madalena for a passage a sound boat could make. A willing captain can test Duarte’s claim to be the only safe escort while another follows the marked fittings back to their seller.
+
+[Score table](#city-assessments)
+
+### Review Veyrhold
+
+[The Irons That Marched at Midnight](ADVENTURE_CITIES.md#veyrhold) · **92.4/100** · [Original situation](../../content/adventure-templates/city-v1/veyrhold.md) · [Local limits](../../content/adventure-templates/city-v1/veyrhold.md#L43) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/veyrhold.md)
+
+**The recruit who stays**
+
+A boy’s drawing can guide a rescue. A volunteer and a captive beside one another force a better test of success than stopping the march. A lieutenant can oppose Wolz with only two sentries. Gisela’s separate forge battle makes the city worth staying in after the parade ends.
+
+The armor and the cells are distinct obstacles. A fight in motion still needs positions for the actual march and a clear description of what the plate can reach.
+
+**If the player ignores the story**
+
+[The Last Free Forge](../../content/adventure-templates/city-v1/packets/veyrhold/second-grand-adventure.md#L1) — Ask Gisela which part a buyer could test on a bench. Guard her drawings, give her room to build from the spare pattern or confront Ernst while the buyers can still examine both pieces. Even an honest demonstration leaves the choice of supplier to them.
+
+[Score table](#city-assessments)
+
+### Review Vhalzareth
+
+[Nine Minutes on the Freight Lift](ADVENTURE_CITIES.md#vhalzareth) · **94.4/100** · [Original situation](../../content/adventure-templates/city-v1/vhalzareth.md) · [Local limits](../../content/adventure-templates/city-v1/vhalzareth.md#L97) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/vhalzareth.md)
+
+**A choice on each ledge**
+
+Darkvision helps. The pier, the stair and two warehouse doors still matter. A quick win can save all four before departure and leave the water contest intact. A pupil who later reads a false measure can expose a diversion without naming any worker who chose to disappear.
+
+A reliable report cannot leap between ledges or reach the First Matron automatically. Check who carried it before resolving a house response.
+
+**If the player ignores the story**
+
+[The School of Borrowed Thoughts](../../content/adventure-templates/city-v1/packets/vhalzareth/borrowed-thoughts.md#L1) — A teacher could move the next lesson well beyond the hunter’s reach. Let a willing pupil choose an innocent new problem to teach there. Watch who learns it. If nobody wants to take that risk, guard the old classroom or follow the hunter’s route without questioning children.
+
+[Score table](#city-assessments)
+
+### Review Waymeet
+
+[The Road That Walked Away](ADVENTURE_CITIES.md#waymeet) · **93.2/100** · [Original situation](../../content/adventure-templates/city-v1/waymeet.md) · [Local limits](../../content/adventure-templates/city-v1/waymeet.md#L40) · [Prior evidence](../../prep/dm-only/city-adventures/reviews/waymeet.md)
+
+**The strip between two fences**
+
+A plumb line and a child’s view of a gate can save a family. Stopping work buys a whole season if no more linked pegs go in. A household might like its new view. A later competition with new timber lets the player enjoy building here again without reopening the danger.
+
+The moving road rewards a short, elegant solution. A campaign that goes longer will draw much of its strength from the separate struggle over the common road.
+
+**If the player ignores the story**
+
+[The Road Behind the Gate](../../content/adventure-templates/city-v1/packets/waymeet/fieldbook.md#L71) — Walk the approach with the first travelers who decline Hollis’s protection. They can point to where carts turn back. One escort gets them home. Repairing the bad stretch or holding the gate open against intimidation gives later travelers a chance to pass on their own.
+
+[Score table](#city-assessments)
 
 ## Continental and global assessments
 
@@ -228,7 +812,7 @@ The [recorded feedback on the observatory](../../campaign/continuity/rules-quest
 
 ## Delivery and verification
 
-The [fieldbook](../src/adventure-fieldbook.mjs) and [local scenes](../src/adventure-local-scenes.mjs) are the working texts. These two reading guides are an editorial snapshot. The app uses the verified template identity and source version. A private draft supplies no evidence. A normal source read retains its original text. A return to a current city story omits the proposed opening. Local scenes are available on a private read of their own section. An imported campaign continues from its own record with [subject and pacing guidance](../src/adventure-pacing.mjs).
+The [fieldbook](../src/adventure-fieldbook.mjs), [city scenes](../src/city-adventures.mjs) and [local scenes](../src/adventure-local-scenes.mjs) supply the private drafts. Read line 1 of a verified principal city book for the complete scene choices. A local chapter stays separate. These two reading guides are an editorial snapshot. The app uses the verified template identity and source version. A private draft supplies no evidence. A normal source read retains its original text. A return to a current city story omits the proposed opening. Local scenes are available on a private read of their own section. An imported campaign continues from its own record with [subject and pacing guidance](../src/adventure-pacing.mjs).
 
 The shared projection intentionally excludes the three personal companion stories. The offline catalogue therefore exercises 117 full entries and six patterns. The older city books match 362 local notes and 46 of 50 additional chapters. The names on the plinth, The verse they left out, The price of a crossing and The scholar’s refuge require their newer headings. Missing or revised sources cannot borrow a draft on the strength of a similar name.
 

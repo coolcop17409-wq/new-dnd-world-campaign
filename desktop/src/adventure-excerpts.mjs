@@ -1,5 +1,6 @@
 // Read the selected shared edition only. Keep verbatim excerpts and their
 // UTF-16 ranges separate. No synthetic text may be cited as source evidence.
+import {readCityPlan} from './city-adventures.mjs';
 import {localSceneNote} from './adventure-local-scenes.mjs';
 import {chapterGuide,operationGuide,FIELD_GUIDE_RULE} from './adventure-fieldbook.mjs';
 import {patternFor} from './adventure-pacing.mjs';
@@ -124,7 +125,8 @@ export async function withDecisionNotes(snapshot,result){
     i--;
   }
   const cue=scene??localSceneNote(path,entry.gitBlob,lines[i]);
-  const guide=cue?{cue}:chapterGuide(path,entry.gitBlob,lines[i]);
+  const city=result.privateToDM===true&&line===1&&(result.source.startChar??0)===0&&readCityPlan(path,entry.gitBlob);
+  const guide=city||(cue?{cue}:chapterGuide(path,entry.gitBlob,lines[i]));
   if(guide)result={...result,privateDraft:guide,draftRule:FIELD_GUIDE_RULE};
   if(!sections.length)return result;
   // A sibling can finish before the end of the containing book. Never
