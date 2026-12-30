@@ -1,7 +1,10 @@
 // Explicit reference requests are read-only throughout the request, including
 // follow-up model calls. Selection below changes preloading, never authorization.
 const prefix = /^(?:[*_]{0,2}\s*)?(?:[([{/]\s*)?(?:(?:o\.?o\.?c\.?|out[ -]of[ -]character)(?=$|[\s:;,!?./)\]}\-–—*_])|reference\s*:)/i;
-export const isReference = input => prefix.test(input.trimStart()) ||
+// Only a standalone eligibility inquiry is read-only. Leave actual class
+// choices, play followed by a question and requests to apply a level alone.
+const eligibility = /^(?:(?:can|could|may|should|do) (?:i|we) (?:level[ -]?up|advance to level \d+)|(?:am i|are we) (?:ready|eligible) (?:to level[ -]?up|for (?:a level[ -]?up|level \d+))|(?:did i|have i|have we|did we) (?:earn|earned|unlock|unlocked) (?:a level[ -]?up|level \d+|my next level))(?: (?:now|yet|right now|already))?[.!?]*$/i;
+export const isReference = input => prefix.test(input.trimStart()) || eligibility.test(input.trim()) ||
   /(?:^|\s)[([]\s*(?:ooc|out[ -]of[ -]character)\s*[\])]\s*$/i.test(input);
 
 export const EXPAND = {

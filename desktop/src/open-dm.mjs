@@ -163,7 +163,7 @@ const combatProgress = combat => combat
  * It never parses the player's words into a fixed action or calls a narrator. */
 export async function runOpenDM({
   service, campaignId, request, onDelta = () => {}, tools,
-  buildContext, restoreContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, afterReply, readOnlyTools = [], reviewLevel = null,
+  buildContext, restoreContext, executeTool, prepare = () => {}, finalize = () => {}, beforeReply = () => {}, afterReply, readOnlyTools = [], reviewLevel = null, playerText,
   failureGuidance = () => '', situation, changedTopics, refreshScene, guardMutation = null, reviewResolution = null, pendingChoiceText = null,
   isRecoverableToolError = error => RECOVERABLE.has(error?.code),
   maxNewRounds, maxTotalRounds = 96, maxToolCalls = 512,
@@ -663,6 +663,7 @@ export async function runOpenDM({
     if (!ctx.changed) need(isDeepStrictEqual(ctx.evidence.rolls, initialEvidence.rolls) || ctx.performed, 'UNRECORDED_ROLL', 'A completed roll must retain its actual adjudication evidence.');
     assertRunning();
     await finalize(ctx);
+    if(playerText)finalText=playerText(ctx,finalText);
     const announcement=afterReply?.(ctx);
     if(announcement)finalText+='\n\n'+announcement;
     assertRunning();

@@ -166,6 +166,26 @@ for(const [id,hook,code,speaker,statement] of episodes)test(id+' / '+hook+' chan
   assert.ok(v.known.facts.some(r=>r.text===statement));
   assert.equal(readState(f).openingPlay.reactions.length,1);
 });
+test('an independent level 2 leaves the actual opening playable and its conclusion eligible for level 3',async t=>{
+  const f=setup(t,'orath',approved('orath'));
+  const def=campaignOpening(readState(f));
+  const outcome='The trapped family escapes on the raft.';
+  f.queue.push(batch(call('record_fiction',fiction('raft',{kind:'attempt',actorId:'hero',description:outcome,
+    outcome:'succeeded'})),finish([{objectiveId:'family',adventureId:'flood',operationId:'raft',outcome,
+    meaning:3,substance:2,rationale:'Opened a separate escape route through the flood.'}])),reply(outcome));
+  await f.submit('I cast off the raft so the family can escape.');
+  await advance(f,2);
+  assert.ok(milestoneGuidance(readState(f)).includes(def.chapters[0].id));
+  await change(f,'orath','I get the captain safely out of sight.',['shelter']);
+  await go(f,'row');await go(f,'dock');
+  await change(f,'orath','I get a warning to the crew.',['warn']);
+  assert.equal(f.game.openCampaign(f.id).levelOffer,undefined);
+  assert.ok(milestoneGuidance(readState(f)).includes(def.chapters[1].id));
+  await change(f,'orath','I get the crew and the survivors away quietly.',['safe','quiet']);
+  assert.deepEqual(readState(f).progression.awards.map(a=>a.id),['advancement-2',def.chapters[1].id]);
+  assert.equal(f.game.openCampaign(f.id).levelOffer.level,3);
+});
+
 for(const id of ['arden','orath','namarra'])test(id+' can complete both episodes, choose both levels and retain a goal after leaving',async t=>{
   const f=setup(t,id,approved(id,'',[fact('goal','Build a home')]));
   const def=campaignOpening(readState(f));

@@ -19,6 +19,9 @@ else app.whenReady().then(async()=>{
   const entries=await auth.models({refresh:true});
   assert.ok(entries.some(row=>row.slug===prefs.model),'QA model no longer listed');
   console.log('QA model still available');
+ }else if(process.argv.includes('--advancement')){
+  const {runAdvancement}=await import('./advancement.mjs');
+  await runAdvancement(auth,prefs,profile);
  }else if(process.argv.includes('--replay')){
   const {replay}=await import('./replay.mjs');
   await replay(auth,prefs,profile);

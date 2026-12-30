@@ -19,7 +19,7 @@ import {reviewContext,readReview} from './world-jobs.mjs';
 import {MARKET_GUIDE} from './local-markets.mjs';
 import {fingerprint} from './first-adventures-v3.mjs';
 import {arriveOpening} from './opening-play.mjs';
-import {withMilestoneReview,milestoneGuidance,reviewMilestone,announceMilestone} from './milestone-review.mjs';
+import {withMilestoneReview,milestoneGuidance,reviewMilestone,announceMilestone,advancementInquiry,mentionsAdvancement,playerLevelText} from './milestone-review.mjs';
 import {playerSheetChanges} from './roll-record.mjs';
 import {chooseMode,toolsForMode,EXPAND,CHECKED_PLAY,REFERENCE_DIRECTION,isReference} from './turn-mode.mjs';
 import {assertDomainDecision} from './source-domain-tools.mjs';
@@ -147,7 +147,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
       ...(quickTossProfile(state)?{quickToss:1}:{}),
       ...(profile?.visuals?{resumeNarration:2,streamArtwork:1}:{}),
       ...(!state.combat&&(!state.sourceImport||speaker)&&!state.world?.journey&&!isReference(request.input)?{sceneBatch:profile?.visuals?3:2}:{}),
-      ...(supportsLevels(state,service.characterCatalog)?{advancement:1,reviewMilestones:1}:{})};
+      ...(supportsLevels(state,service.characterCatalog)?{advancement:1,reviewMilestones:2,reviewLevel:state.character.level}:{})};
   });
   const legacy=legacyTools.filter(tool=>RETAINED_TOOLS.has(tool.name)||tool.name.startsWith('domain_')||tool.name.startsWith('source_domain_')||tool.name==='resolve_domain_check');
   const allTools=[...WORLD_DM_TOOLS,...CAMPAIGN_CONTEXT_TOOLS,...DM_ADJUDICATION_TOOLS,...LOCAL_COMBAT_TOOLS,RESOLVE_ACTION_TOOL,...legacy,...(profile?.visuals?VISUAL_DM_TOOLS:[]),...(profile?.guidance?[PROJECT_GUIDANCE_TOOL]:[])];
@@ -186,7 +186,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
   const trustVersion=selected?.trustVersion||0;
   if(trustVersion)tools.push(EXPAND);
   if(selected?.sceneBatch)tools.push(sceneBatchTool(tools.find(t=>t.name==='record_fiction'),selected.sceneBatch));
-  if(selected?.reviewMilestones)tools.forEach((tool,i)=>{tools[i]=withMilestoneReview(tool);});
+  if(selected?.reviewMilestones)tools.forEach((tool,i)=>{tools[i]=withMilestoneReview(tool,selected.reviewMilestones,selected.reviewLevel);});
   if(selected?.orders){
     tools.push(selected.orders>=6?shortPlan:selected.orders>=5?planTool:ordersTool);
     const i=tools.findIndex(t=>t.name==='finish_turn');
@@ -205,6 +205,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
   return runOpenDM({service,campaignId:id,request,onDelta,tools,signal:service.abortSignal,
     prepare:async ctx=>{
       ctx.modern=modern;
+      ctx.reviewMilestones=selected?.reviewMilestones;
       ctx.declaredCombat=selected?.declaredCombat===1;
       ctx.creatureStrikes=selected?.creatureStrikes===1;
       ctx.roster=selected?.roster===1;
@@ -253,7 +254,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
       const marketGuide=modern&&!selected.imported&&!reference&&(ctx.state.world.localMarkets?.length||
         /shop|buy|sell|browse|merchant|market|magic item|dealer|trade|stock|price|vendor|consign|enchant/i.test(request.input))?MARKET_GUIDE+'\n':'';
       const preparation=modern&&!reference?marketGuide+reviewContext(service.store,ctx.state,request.input,ctx.worldPin.commit):'';
-      const review=selected?.reviewMilestones&&!reference?'\n'+milestoneGuidance(ctx.state,service.store):'';
+      const review=selected?.reviewMilestones&&!reference?'\n'+milestoneGuidance(ctx.state,service.store,selected.reviewMilestones):'';
       const privateReview=review&&!ctx.state.sourceImport&&ctx.state.initialization?.firstAdventure?.edition===3;
       const localTitles=modern&&!selected.imported&&!reference;
       const titleOffers=localTitles?offeredTitles(ctx.state):[];
@@ -276,7 +277,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
       if(mode)context.coverage.turnMode=mode;
       if(selected?.soloPlay)context.coverage.soloPlay=1;
       if(selected?.speaker)context.coverage.dialogueSpeaker=selected.speaker;
-      if(selected?.reviewMilestones)context.coverage.reviewMilestones=1;
+      if(selected?.reviewMilestones)context.coverage.reviewMilestones=selected.reviewMilestones;
       if(selected?.resumeNarration)context.coverage.resumeNarration=selected.resumeNarration;
       if(profile?.visuals)context.coverage.visualVersion=profile.visualSearch||2;
       context.instructions+=suffix;
@@ -286,7 +287,8 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
         if(focused){context.coverage.combatMenu=1;context.instructions+=conciseGuide(ctx.state);}
         if(ctx.tactics){
           const local=tactics.replace(/On a verified climbable surface.*?Check the path and reactions first\./,'').replace('Never preselect dependent steps.','Preplan conditional follow-ups with combat_orders.').replace('Resolve any needed movement separately first.','Use via close or within:N for movement.');
-          if(focused)focusCombat(context,ctx,{guidance:ctx.projectGuidance?directGuidance(ctx.projectGuidance,intelligence.topics).instructions:'',
+          if(focused)focusCombat(context,ctx,{guidance:(ctx.projectGuidance?directGuidance(ctx.projectGuidance,intelligence.topics).instructions:'')+
+            (selected.reviewMilestones>=2&&!privateReview?review:''),
             visualRule,tactics:local,spells:spellGuide(ctx.state,true)});
           if(proposal&&!declared){
             const a=ctx.state.character;
@@ -330,6 +332,8 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
         context.instructions+='\nFor a verified mounted player choosing to dismount, apply_effects budget none with {kind:"dismount",actorId} first, then any ordinary walk as a position effect. The engine deducts half speed. Resolve player Hide separately with apply_effects {actorId,budget:"bonus",effects:[{kind:"hide",actorId,targetId,screen}]} for Cunning Action or budget "action" otherwise. Identify the observer and describe established concealment in screen. Verify sight, special senses, webs and passive detection. The engine spends the action and rolls Stealth or uses the held check. Never roll separately or create a descriptive Hidden effect. Failure still spends the action. If already requested, follow with resolve_action attack. The engine handles unseen advantage against that observer on the first attack, hit or miss. Leave optional Sneak Attack to the player.';
         if(waitingForHide(ctx.base))context.instructions+='\nA previous Hide check is on hold. On confirmation, apply the bonus Hide first at the existing position against the original observer. The engine verifies the saved die and accounts for any missing movement cost. Do not repeat the dismount, movement or check. Respect a change of plan.';
       }
+      if(selected?.reviewMilestones>=2&&mentionsAdvancement(request.input))
+        context.instructions+='\n'+(reference?'Read-only advancement. ':'For eligibility and premature level requests only. Honor actual play and final choices for an available award. ')+advancementInquiry(ctx.state);
       if(preparation)context.input.splice(-1,0,{role:'developer',content:preparation});
       if(profile?.visuals)context.instructions+='\nFor fresh illustrations prefer matching artwork on ArtStation, DeviantArt and Pinterest. If a source is requested include the platform in the generic visual query. Keep captions about what is pictured. The app handles attribution and source details. Do not write credits or URLs in the narration.';
       if(selected?.sceneBatch){
@@ -354,7 +358,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
     restoreContext:(ctx,context)=>{
       const pin=context.coverage?.openingReviewSha256;
       if(!pin)return context;
-      const review='\n'+milestoneGuidance(ctx.state,service.store);
+      const review='\n'+milestoneGuidance(ctx.state,service.store,selected.reviewMilestones);
       need(fingerprint(review)===pin,'Restore the original opening and preferences before resuming this turn.','CONTENT_INVALID');
       return {...context,instructions:context.instructions+review};
     },
@@ -373,6 +377,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
     reviewResolution:selected?.approach?approachCorrection:null,
     pendingChoiceText:ctx=>pendingGazeText(service,ctx),
     reviewLevel:levels?checkLevelDraft:null,
+    playerText:levels?playerLevelText:undefined,
     afterReply:selected?.reviewMilestones?ctx=>announceMilestone(ctx,service.characterCatalog):undefined,
     // A sheet-only correction introduces no new scene. Do not delay it to
     // look up artwork for the location the player was already occupying.
@@ -451,7 +456,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
         need(!unsupported,unsupported);
         if(ctx.changed)arriveOpening(ctx.state,ctx.content);
         validateBeforeFinish(service,ctx);
-        const award=selected?.reviewMilestones?reviewMilestone(ctx,args.milestone):undefined;
+        const award=selected?.reviewMilestones?reviewMilestone(ctx,args.milestone,selected.reviewMilestones):undefined;
         if(ctx.changed)ctx.state.pendingDecision=levels&&onlyAdvancement(ctx)&&!/(?:level[- ]?up|advancement|choose (?:a |your )?(?:new )?spell)/i.test(ctx.base.pendingDecision)
           ? ctx.base.pendingDecision : args.pendingDecision;
         else ctx.replyDecision=args.pendingDecision;

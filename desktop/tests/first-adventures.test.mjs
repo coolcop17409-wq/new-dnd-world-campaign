@@ -173,7 +173,7 @@ test('ordinary offers, declines, failed rolls, NPC acts and wrong sites cannot p
   assert.throws(()=>game.createCampaign({name:'Bad',characterName:'Pip',starterId:content.starters[0].id,firstAdventureId:'arden'}));
 });
 
-test('a completed chapter commitment triggers automatically and a separate major ending can earn another level',t=>{
+test('a completed chapter triggers automatically and only a pinned old request accepts the former major shortcut',t=>{
   const {id,store}=setup(t);
   const base=store.load(id),state=structuredClone(base);
   const ctx={state,base,changed:true,evidence:{operations:[],outcomes:[]},request:{requestId:'q1'}};
@@ -185,9 +185,13 @@ test('a completed chapter commitment triggers automatically and a separate major
   quest('intro-coach');
   reviewMilestone(ctx,null);
   assert.equal(state.progression.awards[0].level,2);
+  assert.equal(state.progression.accomplishments[0].credited,6);
   ctx.request={requestId:'q2'};
   quest('another-arc');
-  reviewMilestone(ctx,recognize('major','out','A separate major resolution.'));
+  const prior=recognize('major','out','A separate major resolution.');
+  assert.throws(()=>reviewMilestone(ctx,prior),{code:'INVALID_ACTION'});
+  assert.equal(state.progression.awards.length,1);
+  reviewMilestone(ctx,prior,1);
   assert.deepEqual(state.progression.awards.map(r=>r.level),[2,3]);
   assert.equal(state.character.level,1);
 });
@@ -213,7 +217,7 @@ test('only decisive, recorded encounter outcomes can support a chapter without a
   assert.ok(!milestoneGuidance(state).includes('Harven'));
 });
 
-test('a verified major adventure pays once on completion without a nomination. Ordinary tasks do not',t=>{
+test('a regional template no longer grants a whole level, while prior requests replay exactly',t=>{
   const {id,store}=setup(t);
   const base=store.load(id);
   const questId='star-crossing';
@@ -227,8 +231,10 @@ test('a verified major adventure pays once on completion without a nomination. O
   base.world.living={owners:[{type:'undertaking',scope:'regional',questId,templateId:'star',
     definition:{id:'star',packageBlob:'pack',rootBlob:'root'},reference:{gitBlob:'root'}}]};
   reviewMilestone(ctx,null);
+  assert.equal(state.progression.awards.length,0);
+  reviewMilestone(ctx,null,1);
   ctx.request.requestId='later';
-  reviewMilestone(ctx,null);
+  reviewMilestone(ctx,null,1);
   assert.deepEqual(state.progression.awards.map(r=>[r.id,r.level]),[['major',2]]);
 });
 

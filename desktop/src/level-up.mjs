@@ -3,7 +3,7 @@ import {planLevel} from './level-compiler.mjs';
 import {mergeLevel} from './level-merge.mjs';
 import {mergeSourceLevel,hasSourceLevels} from './source-level.mjs';
 import {authorizeDMOperation} from './dm-authority.mjs';
-import {dueAward,visibleAward} from './milestone-review.mjs';
+import {advancementInquiry,dueAward,mentionsAdvancement,visibleAward} from './milestone-review.mjs';
 
 const copy = structuredClone;
 function need(ok, message) {
@@ -34,10 +34,10 @@ export const LEVEL_TOOLS = [
 ];
 export const LEVEL_GUIDE = [
   'The saved character is authoritative. Milestone advancement is supported here. Record an explicit switch with adopt_milestones or as part of apply_level_up.',
-  'At an earned milestone, preview_level_up if needed. Ask only for decisions still missing. Carry choices across replies. Follow the current HP method unless the player changes it. Never invent or reroll a die.',
+  'At an announced milestone, preview_level_up if needed. Carry choices across replies only after that offer. Ask only for decisions still missing. Follow the current HP method unless the player changes it. Never invent or reroll a die.',
   'For an explicit multiclass choice, preview the new class at total level + 1. Check the returned ability requirements for current and new classes before asking for features or spells. Class level starts at 1. Keep existing equipment and saves. If ineligible, explain the exact missing scores and leave the award available.',
   'When offering skills, tools, languages or expertise, use preview_level_up. The app appends marked proficiencies and selections to pending previews. Ask only for remaining picks and present available options. A proficient skill is eligible for expertise unless blocked.',
-  'Once the player makes the last choice, call apply_level_up immediately, including for a previously confirmed level missing from the sheet. Use the existing class for a single-class character unless directed otherwise. No extra confirmation, download, refresh, rest or repeated adventure.',
+  'Once the player makes the last choice for an announced award, call apply_level_up immediately. A preview, request or retrospective estimate cannot create an award. No extra confirmation, download, refresh, rest or repeated adventure.',
   'Use finish_turn changed=true after success. Preserve the in-world pause on a sheet-only change. Report only the returned level and gains. A preview, proposal, or prose alone never grants a level. Do not choose player options.'
 ].join(' ');
 
@@ -110,10 +110,14 @@ export async function executeLevel(service, ctx, name, args) {
     changes = parseChanges(args);
     plan = planLevel(state,service.characterCatalog,changes);
     if (review) return JSON.parse(JSON.stringify(preview(plan)));
-    if(state.initialization?.firstAdventure)need(dueAward(state)?.announcedBy,
-      'No confirmed award is waiting at a safe pause. Resolve the current objective first.');
+    // A prose basis cannot bypass the ledger, even on a fresh import.
+    // Explicit owner corrections and old confirmed exchanges use their
+    // separate recovery path, never a DM-created award.
+    const tracked=ctx.reviewMilestones>=2;
     if(dueAward(state))need(visibleAward(state).levelOffer,
-      'Keep the earned milestone for the next safe pause.');
+      'Keep the earned milestone for the next safe pause. No level choices are queued.');
+    else need(!state.initialization?.firstAdventure&&!tracked,
+      'No confirmed award is waiting. No level choices are queued. Explain the unmet requirements.');
     need(state.character.level === base.character.level,'Only one level may be gained in one reply.');
     need(args.basis.trim() && args.basis.length <= 1500,'Identify the actual milestone and player choices.');
     need(plan.ready,plan.issues.slice(0,5).map(issue=>issue.message).join(' '));
@@ -151,11 +155,31 @@ export function onlyAdvancement(ctx) {
 // A narration draft cannot overrule the sheet. Give the DM a bounded chance
 // to use the real tool or ask for outstanding choices before showing a result.
 export function checkLevelDraft(ctx,text) {
-  if (ctx.ooc) return null;
+  if (ctx.ooc && !(ctx.reviewMilestones>=2)) return null;
   const plain = text.replace(/[*_]/g,'').replace(/\s+/g,' ');
   const stale = /\b(?:sheet|application|app)\b.{0,80}\b(?:cannot|can't|can’t|unable|pending an update|doesn.t support)\b.{0,90}\b(?:level[- ]?up|leveling|advancement|upgrade)\b/i.test(plain);
   const award = /\b(?:your (?:advancement|level[- ]?up)(?: and spell choice)? (?:is|are|has been) (?:confirmed|applied|complete|recorded)|you(?:['’]ve| have)? leveled up)\b/i.test(plain);
   const hero = ctx.state.character, gained = hero.level !== ctx.base.character.level;
+  const earned=plain.match(/\byou(?:['’]ve| have)? (?:(?:just|already) )?(?:earned|unlocked) (?:a |your )?(?:new |next )?level\b(?:[ -](\d{1,2})\b)?/i);
+  const due=dueAward(ctx.state);
+  const inquiry=mentionsAdvancement(ctx.request?.input||'');
+  if(ctx.reviewMilestones>=2 && inquiry && !ctx.changed){
+    const available=visibleAward(ctx.state).levelOffer;
+    const immediate=/\byou (?:can|may|are (?:ready|eligible) to) (?:now )?(?:level[ -]?up|advance to level \d+)(?: (?:right )?now)?(?=[.!?,]|$)/i.test(plain);
+    const wrongAward=earned&&(!due||earned[1]&&Number(earned[1])!==due.level);
+    const denied=due&&/\byou (?:haven['’]t|have not) (?:yet )?earned (?:a |your )?(?:next )?level(?:[ -]?\d+)?(?: yet)?[.!]/i.test(plain);
+    const queued=/\b(?:choices?|selections?|preferences?|level[- ]?up) (?:are |is |have been |has been )?(?:saved|confirmed|banked|queued|locked in|noted|recorded)|\b(?:i|we)(?:['’]ll| will) (?:automatically )?(?:apply|carry|remember|save|queue|use) (?:it|th(?:e|is|ese|ose)|your)|\b(?:apply|applied|advance|level up) automatically|\bwon['’]t (?:need|have) to (?:repeat|choose|confirm)/i.test(plain);
+    if((!available&&(immediate||queued))||wrongAward||denied){
+      return {correction:advancementInquiry(ctx.state),
+        fallback:available ? 'Level '+due.level+' is available. Your current sheet stays in play until you choose.' :
+          due ? 'You’ve earned level '+due.level+'. It’s saved for the next safe pause.' :
+          'You’re still level '+hero.level+'. No new level has been earned yet.'};
+    }
+  }
+  if(ctx.reviewMilestones>=2 && earned && !(inquiry && !ctx.changed && due && (!earned[1]||Number(earned[1])===due.level))){
+    return {correction:'Keep the narration and the actual next decision. Leave award announcements to the app at the first safe pause. Do not claim or repeat a level offer.',
+      fallback:ctx.state.pendingDecision};
+  }
   const claims = [...plain.matchAll(/\byou(?: are now|['’]re now|(?:['’]ve| have)? (?:advanced|leveled up|levelled up|risen) to) (?:a )?(?:([a-z]+) )?(?:level[ -]?)(\d{1,2})\b/gi)];
   const matches = (name,level) => {
     const part = hero.classes?.find(row=>row.id===name?.toLowerCase());
@@ -170,6 +194,7 @@ export function checkLevelDraft(ctx,text) {
       ? 'The change succeeded. Use its returned values and never apply it again.'
       : 'No level has been applied. Only if an earned award and the player’s actual choices support a gain now, use preview_level_up and apply_level_up. Otherwise report the current sheet. If any choice is missing, ask for it. Never claim success or a required software update.'),
     fallback:gained ? hero.class+' · Level '+hero.level+'. '+ctx.state.progression.last.learnedSpells.join(', ')
+      : ctx.reviewMilestones>=2&&!visibleAward(ctx.state).levelOffer ? 'Your sheet remains at level '+hero.level+'. '+ctx.state.pendingDecision
       : 'Your sheet is still at level '+hero.level+'. I could not verify the advancement from that reply. Which class and level-up choices should I apply?'
   };
 }
