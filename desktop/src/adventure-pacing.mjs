@@ -1,18 +1,14 @@
 // Private design guidance. No schedule, difficulty adjustment, new facts or authority.
-export const PLAY_PACING = [
-  'Give each scene a purpose. Let the player linger over ordinary pleasures or move on. Companions can initiate a joke, disagreement, interest or reunion on their own terms. Let a conversation or discovery be enough. Never turn every kindness into work.',
-  'Vary pressure naturally. Keep serious foes dangerous. Let established lesser threats show mastery, hard fights stretch the party, and observable warnings and real exits make withdrawal possible where the fiction allows. Preserve finite forces, positions, clocks, dice and rewards. Never scale up, relocate a bypassed threat or add waves to compensate for an easy win.',
-  'Judge the actual objective. Credit every supported result of one clever action once, including a peaceful solution. Skip redundant checks and unused encounters. Keep unresolved stakes separate. Show a concrete lasting effect when witnessed. Allow closure before independent news reaches the party. No compulsory sequel.'
-].join(' ');
+export const PLAY_PACING = 'In plain words show who needs help and what the hero can change. Let companions take initiative. Allow quiet joys. Delegate routine steps. Show danger and exits. Preserve finite threats and costs. Never counter a bypass with new foes. Credit each earned effect once. Show whom it helped. Allow partial wins and closure.'
 
-export const PREP_PACING = 'Give the scene a purpose and a stopping point. In approaches specify what ingenuity can skip. In consequences consider withdrawal and what continues with actual time and resources. In closure preserve earned benefits and one observable change. Keep room for a quiet ending or a companion’s own interest. No forced lead, encounter quota, replacement foes or assumed outcome.';
+export const PREP_PACING = 'Trace the ordinary route with all available help. If the player need only say yes twice, delegate or compress it. Rework only uncommitted future situations. Never introduce a hurdle after success. For every quest, test the first hearing. Who wants what, why now, and what could the hero try here? Rewrite unclear wording as a concrete observation or a short appeal from someone who knows. Give that person something useful to do. Provide a risky approach and a different way through. Explain who gains a real choice, what survives a partial win and how the change could be seen. Leave routine errands to staff. Give the scene a stopping point. In approaches specify what ingenuity can skip. In consequences consider withdrawal and what continues with actual time and resources. In closure preserve earned benefits and one observable change. Keep room for a quiet ending or a companion’s own interest. No forced lead, encounter quota, replacement foes or assumed outcome.';
 
 // Distinguish the actual initial sites. Keep saved story definitions and their
 // fingerprints unchanged. A cue never changes the effects available at a site.
 const beginnings={
-  arden:'Make individual animals and the household’s winter needs tangible. Give credit for livestock actually secured. Leave pursuit to the player.',
-  orath:'Make room to hear why a wanted person might seek surrender. Conversation can change the stakes before combat. Keep the other lives and any public account distinct.',
-  namarra:'Make depth, load, footing and audible replies clear. If a rescue method keeps working, compress safe repetitions while preserving elapsed time, capacity and risks.'
+  arden:'Show the crush at the gate and where the sheep can turn. A signal to someone in reach can save animals while the hero follows another trail. Count the tags the families get back and what that leaves for winter. Check the captive separately. Leave pursuit to the player.',
+  orath:'Let Marr explain why a public surrender matters. Show who can hear a shout through the stalls. A warning downstream may save a crew while the hero deals with the patrol. Distinguish the people who get clear from what the city is told.',
+  namarra:'Four people have answered from the wagon. Eleven lower rings leave the head count below unknown. Describe the footing and who can hear. Guiding a crew from above can save lives. Compress repeat lifts while tracking load, time and risk. Check where the water goes before promising a safe road.'
 };
 export function openingPace(id){
   return Object.hasOwn(beginnings,id)?beginnings[id]+' Credit all independently evidenced effects together. Never demand separate attempts for a solved objective.':'';
@@ -82,41 +78,46 @@ export function cityLife(id){
 // These are prompts about how to play a subject, never a classification of its
 // outcome. The record remains authoritative. No campaign IDs or imported facts.
 const subjects=[
-  [/family visit|homecoming|reunion/, 'Leave room for a family habit, an awkward silence or a companion’s own reaction if they meet. Leave the approach and arrival unresolved until played.'],
-  [/court introductions|peer receipt/, 'Let a real audience have a human purpose. Check delivery and reply before assuming access or favors.'],
+  [/^the missing glassworker$/, 'Ask the apprentice how to get out. Finding someone, getting word back and bringing them home by choice can change different lives. Honor the exact agreed terms.'],
+  [/^briar lodge/, 'Let someone who used the lodge say what has become possible there. Keep cleared dangers gone and unresolved terms separate.'],
+  [/^mara.s inquiry/, 'Let the scholar try a comparison in front of a friend. A pattern that rules out a favorite theory can be a real discovery. Respect private memories.'],
+  [/^ferrymen.s share/, 'Give a worker a safe chance to speak. Preserve the referral. Held money and a final payment are separate. No second infiltration.'],
+  [/^timber camp/, 'Show what the people at the camp can do safely today. Only credible news can settle a verdict or title.'],
+  [/family visit|homecoming|reunion/, 'If they meet, let the companion choose introductions. A family habit, a joke or a question about the life they chose can be the reward. Never force a crisis or assume arrival.'],
+  [/court introductions|peer receipt/, 'Check delivery before an audience. Give a willing peer one costly question about how ordinary people can rely on a ruler. Sending a letter earns no favor.'],
   [/transport research|attunement|attuned/, 'Let a working ability shorten a journey when the rules allow it. Keep repayment and permission separate.'],
-  [/scholarship|fieldwork/, 'Give the findings space. Separate finishing fieldwork from a distant decision, receipt or settlement.'],
+  [/scholarship|fieldwork/, 'Let the scholar show a surprising result in the field notes and who could use it. Keep a distant decision, receipt or payment separate.'],
   [/maker orders|order collected/, 'Let earned equipment matter in use. Check the original payment before charging anything.'],
   [/provenance/, 'Let the researched question have an answer. Keep unrelated questions of identity or origin separate.'],
   [/inquiry|comparison/, 'Let a companion enjoy a discovery and explain a finding if willing. Preserve deferred travel and custody.'],
   [/family gift|keep writing|entrusted.*letter/, 'Leave private correspondence with its participants. Verify receipt separately and allow ordinary affection without obligation.'],
-  [/commercial referral|skiff rescue/, 'A connection can be a complete reward. A referral alone creates no job, booking or expense.'],
-  [/customs transition|voluntary pilot/, 'Show modest effects when evidenced. Further participation needs agreement.'],
-  [/service.house|inspection reports/, 'Let staff handle routine follow-through. Reports alone confer no rights. Surface decisions when risk or authority changes.'],
+  [/commercial referral|skiff rescue/, 'Let a rescued person offer a useful introduction if they choose. A referral alone creates no job, booking or expense.'],
+  [/customs transition|voluntary pilot/, 'Give a participant a say in what was worth the risk. One experiment earns no claim on the next volunteer.'],
+  [/service.house|inspection reports/, 'Leave ordinary reports with staff. Bring back a decision only when lives, access or a genuine claim are at stake. An inspection confers no rights.'],
   [/excavation|assay/, 'Respect delegated assessment. Discovery alone grants no proven value or ownership.'],
-  [/ancestral.seat|outer survey/, 'Peaceful exploration can be complete. Respect the actual finds and the limits of later restoration.'],
-  [/claimant|durable safe access/, 'Judge survey and lasting access separately. One clever solution can earn both. One safe crossing may leave a wider goal open. Honor agreed terms.'],
+  [/ancestral.seat|outer survey/, 'Peaceful exploration can be complete. Let a current resident explain what rebuilding would change for them, if present. Leave restoration a choice.'],
+  [/claimant|durable safe access/, 'Who makes the crossing alone tomorrow? Show what they can use after the party leaves. Judge survey and lasting access separately. One clever solution can earn both. Honor agreed terms.'],
   [/independent openings|offered, unaccepted/, 'Check each offer independently. Leaving town alone neither accepts nor refuses it.'],
-  [/invitation.*exploratory|exploratory reply/, 'Let an estimate pass quietly. Wait for a credible reply and a separate choice about any work.'],
+  [/invitation.*exploratory|exploratory reply/, 'Wait for a reply that can reach the party. Let its author name a real decision before any journey. Silence creates no work.'],
   [/invitations|introductions/, 'A visit may stand on its own. Further care, employment or hosting takes independent consent.'],
-  [/political lead|alliance|three.house proposal/, 'Let others lead within their mandate. Show personal meaning without expanding political rights.'],
+  [/political lead|alliance|three.house proposal/, 'Let a partner take the lead and disagree. Show what one household can now ask of another without granting wider authority.'],
   [/frontier intelligence|field evidence/, 'Separate payment for information from the wider outcome. Later news needs a source.'],
   [/formal referral|restitution/, 'Keep a referral distinct from judgment, held funds from payment and suspicion from liability. Avoid repeat infiltration.'],
   [/prisoners|adjudication/, 'Leave adjudication to the proper people. A later verdict can arrive as news.'],
-  [/rescue . evidence|extracted/, 'Preserve rescued lives and limits on evidence, fees, custody and care. Reports of later welfare require communication.'],
+  [/rescue . evidence|extracted/, 'Protect the rescue already won. Let survivors decide what to share. Separate an order from proof of who authorized it. No second raid or fee for the same evidence.'],
   [/defen[cs]e of|equipment.release/, 'Show a witnessed benefit of earned protection if possible. Keep political authority and fees bounded.'],
-  [/livestock|ewes|flock/, 'An unharmed animal or a peaceful return can show success. Avoid a replacement hunt.'],
+  [/livestock|ewes|flock/, 'A shepherd taking the next watch without fear can show success. Credit the tracker for the animals that came home. Avoid a replacement hunt.'],
   [/assistants|containment/, 'Let a rescue and containment stand. Give the player agency while the outcome is still open.'],
   [/road rescue|farmers/, 'A short rescue can end with people going home. Allow a simple kindness on a credible later meeting.'],
   [/milestones|escorted safely/, 'Preserve each completed milestone and settle fees only once. A survivor may simply get on with life.']
 ];
 export function questDirection(q){
   if(q.status==='declined')return 'Respect refusal. Revisit only at the player’s explicit request.';
+  if(['completed','failed'].includes(q.status))return 'Keep the ending. Show an earned effect only through a real witness or credible news. Preserve losses and any genuinely unsettled terms. Never issue the same job again.';
   if(q.lastEvidence)return 'Read the latest decision and its evidence before relying on any earlier terms.';
   const title=String(q.title||'').toLowerCase();
   const evidence=String(q.description||'').toLowerCase();
   const match=text=>subjects.find(([pattern])=>pattern.test(text))?.[1];
   return match(title)??match(evidence)??
-    (['completed','failed'].includes(q.status)?'Let the outcome stand. Show a consequence only through actual evidence.':
-      'Respect what was actually agreed. Let one solution satisfy several goals if earned. Keep any unsettled parts separate.');
+    'Respect what was actually agreed. Let one solution satisfy several goals if earned. Keep any unsettled parts separate.';
 }

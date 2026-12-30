@@ -1,3 +1,5 @@
+import {cityPlan} from './city-adventures.mjs';
+import {adventureGuide,FIELD_GUIDE_RULE} from './adventure-fieldbook.mjs';
 import {cityLife,patternFor,questDirection,decisionGuidance} from './adventure-pacing.mjs';
 import {selectPreview,decisionSections,readDecision} from './adventure-excerpts.mjs';
 // DM-only, read-only context. Never create a campaign event while evaluating a lead.
@@ -176,6 +178,14 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
       result.sourceReferences.push(source);
     }else result.currentDecision={ownerId:current.id,designOnly:decisionGuidance(here)};
   }
+  // Keep rewrites separate from source excerpts. An existing adventure can
+  // use the choices and consequences without ever replaying the opening.
+  if(current && current.definition?.rootBlob===here.source.blob){
+    const guide=adventureGuide(here);
+    const plan=cityPlan(here);
+    if(guide)result.currentDecision.privateDraft={choice:guide.choice,consequence:guide.consequence,
+      ...(plan?{intervention:plan.intervention,shortcut:plan.shortcut,limits:plan.limits}:{})};
+  }
   // Even verified publication metadata is still conditional DM preparation.
   for(const c of localScene.candidates){
     const t=registry.templates.find(t=>t.id===c.id&&t.source.path===c.owner);
@@ -199,7 +209,10 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
     if(p)result.sourceReferences.push(p.source);
     if(p?.decision)result.sourceReferences.push(p.decision.source);
     const pattern=patternFor(t.id);
-    return {id:t.id,scope:c.scope,owner:c.owner,status:'candidate only',challenge,
+    const guide=p && adventureGuide(t);
+    const plan=guide&&verified&&t.id===here.id&&cityPlan(t);
+    return {id:t.id,scope:c.scope,...(guide?{privateDraft:guide}:{}),owner:c.owner,status:'candidate only',challenge,
+      ...(plan?{optionalVisit:plan.welcome}:{}),
       readiness:c.rootAndDirectBlobsVerified?t.review||t.status:'verify dependencies before use',
       ...(p?.decision?{decisionNotes:{title:p.decision.title,startLine:p.decision.startLine,excerpt:p.decision.excerpt}}:
         i===0&&!pattern?{designOnly:decisionGuidance(t)}:{}),
@@ -207,8 +220,10 @@ export async function adventureContext({state,snapshot,localScene,input=''}){
       ...(t.track_id?{localResult:'Preserve local gains through the wider conflict. Escalate only from independent, resourced action.'}:{}),
       ...(linked?{conditionalTrack:t.track_id}:{}),...(p?{startLine:p.source.startLine,excerpt:p.excerpt}:{entry:clip(t.entry,170)})};
   });
-  if(result.currentDecision||result.preparation.some(r=>r.decisionNotes))
-    result.notesRule='Apply notes only to the named adventure after verifying actual facts. For a different chapter use world_read at its own heading and check its decisionIndex. Never substitute another ending.';
+  if(result.currentDecision?.privateDraft||result.preparation.some(p=>p.privateDraft))
+    result.draftRule=FIELD_GUIDE_RULE;
+  if(result.currentDecision||result.preparation.some(r=>r.decisionNotes||r.privateDraft))
+    result.notesRule='Apply notes only to the named adventure after verifying actual facts. Use world_read at line 1 of the principal city book for private routes, opposition, absence and aftermath. Skip openings in ongoing play. Read local scenes or other chapters at their own headings. Check its decisionIndex when present. Never substitute another ending.';
   if(links)result.conditionalLink={source:interfaces,city:city.id,condition:clip(links.city_to_track,260),
     hasSelectedTrack:selected.some(row=>row.linked)};
   if(result.preparation.length)result.check='G1 verify era, cause, actors and stakes. G2 verify knowledge, access, funding, calibrated opposition, objective, alternatives and exit. G3 before resolution verify 2014 mechanics, positions, hazards, consequences, custody and payer. No automatic adoption.';
