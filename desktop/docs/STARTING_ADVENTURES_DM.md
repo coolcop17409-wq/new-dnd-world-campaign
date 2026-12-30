@@ -361,7 +361,7 @@ Nessa leads the rescue. She returns to the road five minutes after the opening a
 
 From the opening, if nothing changes, water in the low cut rises a foot every thirty minutes for two hours. The workers try the high vent after thirty minutes. The low air worsens after ninety. The high tunnel stays dry. Check the actual waterline and help on arrival. Asking about the rules costs no rescue time. No automatic casualties.
 
-Vadi knows enough Common for a count. Use Undercommon for his full account, a willing interpreter with time to relay it, or pictures. A traveler without that language can recognize danger and lead a rescue. A person without darkvision needs light or a different way to learn the layout. A wall blocks sight for everyone. The garden path and the stream ledge both wind around the blockage to the far side. Show their separate entrances and the high crack before anyone chooses.
+Vadi can give a count in Common. Undercommon, an interpreter or a sketch can get the rest of his story. His drawing shows two paths behind the fall. A dry mushroom garden leads to the workers’ side. A lower ledge crosses the stream. Air moves through a high crack above them. Let anyone choose a route or organize the crews from above. A wall blocks sight even for someone with darkvision.
 
 ### Two accomplishments
 
@@ -421,7 +421,7 @@ Vadi strikes the bell once, touches his own chest and shakes his head. He puts e
 
 #### Old mushroom garden
 
-A beetle shell the size of a shield hangs from a silk thread. Farther on, small husks lie in neat pairs beside a path through mushrooms with pale caps. A silk line crosses the path at knee height. A tug on a distant strand can draw the spider away from the path. A guide could lead the workers past one at a time, someone might shield an escape or the party can go back for the water route. A level-one hero can die from one bite. Let them learn that from a local or the pierced shell and the shape of its fangs before they commit.
+A beetle shell as big as a shield twists on a strand of silk. Two long holes pierce it. Vadi can draw the spider and show how one bite could kill a traveler. Behind the husks, a child’s footprints turn toward a row of pale mushroom caps. A narrow path between them skirts the web. A guide could test each step with a walking stick while someone tugs a distant strand, or the party could shield the workers past the opening. Give the first workers through a chance to guide the last. Anyone can retreat to the fork.
 
 **Ground and danger.** Dark. Broken shells and silk give warning 60 ft before the opening. One giant spider 30 ft up behind the wall has blindsight 10 ft, darkvision 60 ft and web sense on the same web. Warn about potentially lethal venom. It wants prey in the side cave and breaks off outside. Return to the fork for the stream route. No compulsory fight.
 
@@ -437,7 +437,7 @@ The crossing is twenty feet long. Water surges over a ledge between the workers 
 
 #### Tallowdeep
 
-Rows of kitchens climb the cave wall. A child tries to tug a clean shirt out of the jaws of a beetle as big as a pony. Then Anka sets two cups on the table. One is the last clear water from the old tank. The new one is full of road grit. An older stone channel would carry water away from the road. Opening it takes two days, stone and safe access through the garden. Until then the player can win time by keeping wagons off the road, negotiate shared water, help a family move or back a different plan. A guest can accept a meal and decline trade.
+Kitchens climb the cavern wall. A girl tries to pry a clean shirt out of the jaws of a beetle as big as a pony. Anka has saved a place for each worker. At the empty places she sets a stone. Rell wants the only right to trade on the new road. Anka wants to know whether the people who found her town will tell anyone where it lies. The hero can offer to keep the entrance secret, bring the two sides to a meal or help willing families move. A promise to share drinking water and keep heavy wagons off the weak ground can buy time. A permanent channel takes two days, stone and a safe approach through the garden. The town can refuse trade and still welcome a guest.
 
 **Ground and danger.** Terraces with lamp pools, kitchen gardens and beetles. Anka at the tank 40 ft down. Sediment is visible there. Families decide individually. A temporary road diversion buys time. Older channel needs stone, two days of willing labor and safe access past garden. Safe guest room by invitation. Only known exit above is quarry. No link to distant kingdoms.
 
@@ -480,7 +480,7 @@ Use only a consequence the player has earned and somebody present could actually
 | A temporary route and a real source of drinking water are secured with the people affected. | A cook offers the first cup to the person who carried water the farthest. A temporary answer still needs someone willing to keep it going. |
 | The stream is closed and the town must ration water. | If the supply is cut, Anka can mark the remaining water on the tank. People with full buckets now have a choice about sharing. |
 
-If a family invites the player to a meal, let a worker ask what sky looks like after rain. If the player stayed above, a carter who made the trip might bring back a meal from below, wrapped in a giant mushroom cap. A town that wants no further contact can send the bell back instead. No visit or trade agreement is owed.
+At a meal, a worker might ask the hero to draw the sky after rain. If the hero stayed above, a returning carter can bring that request along with a child’s drawing of the mushroom gardens. Let the town withhold the drawing if it wants its gardens kept secret. Let the person who kept faith with both sides be the one each trusts to carry a reply. A rescue never obliges either community to open a trade route.
 
 ### Into the larger world
 
