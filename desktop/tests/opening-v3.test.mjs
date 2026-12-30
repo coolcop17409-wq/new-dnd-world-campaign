@@ -480,3 +480,83 @@ test('an approved goal can return in ordinary conversation only after a known li
   assert.equal(readState(f).openingPlay.reactions.length,1);
   assert.equal(f.game.openCampaign(f.id).known.quests.length,0);
 });
+
+
+test('immediately claiming the Dunwall bounty pays in full and leaves a playable rescue without accepting it',async t=>{
+  const f=setup(t,'orath'),state=()=>readState(f);
+  const initial=f.view.character.currency.gp;
+  const receipt=randomUUID();
+  const paid=await change(f,'orath','I call the officer over, turn Marr in alive and take the reward.',['deliver'],true,receipt);
+  assert.equal(paid.character.currency.gp,initial+60);
+  assert.equal(paid.levelOffer,undefined);
+  assert.deepEqual(paid.known.quests,[]);
+  assert.match(paid.scene.description,/crew lands at the river steps at dusk/);
+  assert.match(paid.pendingDecision,/three freed prisoners.*officer.*river steps or leave/);
+  assert.equal(state().scene.pendingDecision,paid.pendingDecision);
+  assert.equal(f.game.openCampaign(f.id).pendingDecision,paid.pendingDecision);
+  assert.ok(!/Kest kept|Ava Pell|second group from Allhaven|storeroom|hidden soldiers/.test(paid.pendingDecision));
+  await f.game.retry({campaignId:f.id,requestId:receipt});
+  assert.equal(state().world.actors.find(a=>a.id==='sorn').currency.gp,0);
+  assert.equal(state().openingPlay.events.length,1);
+  assert.equal(state().character.currency.gp,initial+60);
+  await go(f,'dock');
+  assert.ok(!f.game.openCampaign(f.id).pendingDecision.includes('Marr said'));
+  await change(f,'orath','I get a warning through to the incoming crew.',['warn']);
+  assert.equal(f.game.openCampaign(f.id).levelOffer.level,2);
+  await advance(f,2);
+  await change(f,'orath','I get the boats clear and bring the witness to the river crew.',['safe','evidence']);
+  assert.equal(f.game.openCampaign(f.id).levelOffer.level,3);
+  await advance(f,3);
+  await go(f,'shop');
+  await change(f,'orath','I get the guard to stand aside so each prisoner can choose where to go.',['free']);
+  assert.equal(state().progression.awards.length,2);
+  assert.equal(state().character.currency.gp,initial+60);
+});
+
+test('a paid player can decline the next job, leave the market and keep every coin',async t=>{
+  const f=setup(t,'orath'),before=f.view.character.currency.gp;
+  await change(f,'orath','I publicly hand Marr to the officer and collect the gold.',['deliver'],true);
+  const q={kind:'quest',id:'intro-hoop'};
+  await record(f,'I listen to the officer.',{...q,offererId:'sorn',status:'offered',title:'Warn the boats',
+    description:'Reach the river before dusk.',terms:'A separate request. No further pay.'});
+  await record(f,'I refuse the job.',{...q,expectedStatus:'offered',status:'declined'});
+  const left=await go(f,'row');
+  assert.equal(left.character.currency.gp,before+60);
+  assert.equal(left.known.quests[0].status,'declined');
+  assert.equal(readState(f).openingPlay.events.length,1);
+  assert.equal(readState(f).progression.awards.length,0);
+  assert.doesNotMatch(left.pendingDecision,/three freed prisoners/);
+});
+
+test('a full diversion in Arden counts for winter without a second flock or a forced fight',async t=>{
+  const f=setup(t,'arden');
+  const saved=await change(f,'arden','I turn all forty into the field and secure the gate.',['all']);
+  assert.match(saved.pendingDecision,/sheepdog/);
+  await go(f,'hut');
+  await change(f,'arden','I find the missing son behind the stove.',['find']);
+  await advance(f,2);
+  await go(f,'pass');
+  assert.ok(!milestoneGuidance(readState(f)).includes('"recover":'));
+  await change(f,'arden','I secure the shepherd’s release in a truce and the raiders pull out.',['exchange']);
+  assert.equal(f.game.openCampaign(f.id).levelOffer.level,3);
+  assert.deepEqual(readState(f).openingPlay.events.flatMap(e=>e.changes.map(c=>c.code)),['all','find','exchange']);
+  assert.ok(!readState(f).openingPlay.events.some(e=>e.paid));
+  assert.doesNotMatch(milestoneGuidance(readState(f)),/"loose":/);
+});
+
+test('a guide can answer the second bell from above and still help the workers home after the high refuge',async t=>{
+  const f=setup(t,'namarra');
+  await go(f,'road');
+  const first=await change(f,'namarra','I direct the rope crew from the road until they reach the wagon.',['above']);
+  assert.match(first.pendingDecision,/second bell.*eleven times/);
+  await change(f,'namarra','I pass directions down to the workers by relay.',['relay']);
+  await advance(f,2);
+  assert.ok(!milestoneGuidance(readState(f)).includes('"escort":'));
+  await change(f,'namarra','I guide the eleven to fresh air and secure a temporary road and water supply.',['vent','relief']);
+  assert.equal(f.game.openCampaign(f.id).levelOffer.level,3);
+  await advance(f,3);
+  assert.match(milestoneGuidance(readState(f)),/"escort":/);
+  await change(f,'namarra','I help the teams guide all eleven out of the refuge.',['escort']);
+  assert.doesNotMatch(milestoneGuidance(readState(f)),/"escort":/);
+  assert.deepEqual(readState(f).progression.awards.map(a=>a.level),[2,3]);
+});

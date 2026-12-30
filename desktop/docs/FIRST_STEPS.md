@@ -1,5 +1,11 @@
 # First steps in Solo DnD World
 
+For a new campaign, read [the three current beginnings](STARTING_ADVENTURES.md). The [DM review](STARTING_ADVENTURES_DM.md) covers the revised scenes, alternate routes, rewards and possible endings. See [Opening edition 3](OPENING_EDITION_3.md) for the original version of the current interview and reader.
+
+## Earlier openings
+
+The material below covers older campaigns in Sarazir, Orsaven and Thalanor. Keep those saved openings and their approved choices when reopening a game.
+
 The player should be able to tell a friend what happened to the world, why this particular character is here and what they want to do next. Use the first decision to test whether the introduction worked.
 
 ## What the player encounters

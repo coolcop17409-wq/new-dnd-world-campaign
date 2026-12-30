@@ -1,3 +1,4 @@
+import {reviseOpening} from './opening-chapters.mjs';
 import {createHash} from 'node:crypto';
 import {history,questions,tales,starts} from './opening-reader.mjs';
 import {connections,eligible,permitted,propose,validateInterview,validateFacts} from './opening-choice-v3.mjs';
@@ -12,14 +13,24 @@ const canonical=(_,v)=>v&&typeof v==='object'&&!Array.isArray(v)?Object.fromEntr
 export const fingerprint=value=>createHash('sha256').update(JSON.stringify(value,canonical)).digest('hex');
 function valid(ok,message,code='INVALID_ACTION'){if(!ok)throw Object.assign(Error(message),{code});}
 
-export function definition(id){
+// The interview format stays at 3. The story revision is part of the hashed
+// definition. Missing revision means the original, including on interrupted turns.
+export function definition(id,revision=2){
   const entry=starts.find(p=>p.id===id);
   valid(entry&&packages[id],'Choose a supported mainland or continental start.');
-  return {edition:3,public:entry,...packages[id],connections:connections.filter(c=>c.region===id)};
+  const original={edition:3,public:entry,...packages[id],connections:connections.filter(c=>c.region===id)};
+  valid(revision===1||revision===2,'Restore the saved opening revision.','CONTENT_INVALID');
+  return revision===1?original:reviseOpening(original);
+}
+export function pinnedDefinition(pin){
+  const revision=Object.hasOwn(pin,'storyRevision')?pin.storyRevision:1;
+  valid(revision===1||revision===2,'Unknown starting adventure revision.','CONTENT_INVALID');
+  return definition(pin.id,revision);
 }
 export function publicGuide(locations){
-  for(const p of starts)verifySites(locations,definition(p.id),true);
-  return structuredClone({edition:3,...reader,starts});
+  const stories=starts.map(p=>definition(p.id));
+  for(const story of stories)verifySites(locations,story,true);
+  return structuredClone({edition:3,...reader,starts:stories.map(s=>s.public)});
 }
 function hash(story,inputs){return fingerprint({story,reader,inputs});}
 export function openThird(story,actor,locations,input){
@@ -32,13 +43,14 @@ export function openThird(story,actor,locations,input){
   valid(premise===input.premise,'The connection or character changed. Review the scene again.');
   const facts=input.facts.filter(permitted).map(({words,...approved})=>approved);
   const inputs={facts,hook:input.hook,premise,locationId:p.locationId,languages:[...(actor.languages??['Common'])]};
-  const pin={edition:3,id:p.id,inputs,sha256:hash(story,inputs)};
+  const pin={edition:3,id:p.id,inputs,sha256:hash(story,inputs),
+    ...(story.storyRevision?{storyRevision:story.storyRevision}:{})};
   return {pin,scene:{id:p.locationId,locationId:p.locationId,name:p.place+' · '+p.city,description:premise,
     pendingDecision:p.decision,positionsVerified:false,scaleFeet:5,light:'daylight',mapId:null,
     markers:[],safeShortRest:false,safeLongRest:false,safeRest:false,clock:{day:1,minute:660}}};
 }
 export function recoverThird(pin){
-  const story=definition(pin.id),input=pin.inputs;
+  const story=pinnedDefinition(pin),input=pin.inputs;
   valid(input&&pin.sha256===hash(story,input)&&input.locationId===story.public.locationId&&
     input.premise===propose(story.public,input.hook,input.languages),'Restore the original opening, character choices and approved premise.','CONTENT_INVALID');
   validateFacts(input.facts.map(f=>({...f,words:''})));
