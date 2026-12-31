@@ -10,7 +10,7 @@ import {ordersTool,orderGuide,combatMenu,conciseGuide} from './combat-orders.mjs
 import {spellGuide} from './companion-spells.mjs';
 import {companionTactics} from './companion-combat.mjs';
 import {routineGuide,routineGuideText} from './routine-combat.mjs';
-import {companionGuide} from './companions.mjs';
+import {companionDirection} from './companions.mjs';
 import {directCompanion,soloDirection} from './solo-play.mjs';
 import {withDecisionNotes} from './adventure-excerpts.mjs';
 import {offeredTitles,TITLE_GUIDE,missingTitle} from './estate-title.mjs';
@@ -262,7 +262,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
       const delivery=selected?.soloPlay&&!reference?'\n'+soloDirection(ctx.state,request.input)+
         (selected.speaker?'\nFor a grounded reply from '+selected.speaker+' use record_scene once with only that companion’s dialogue heard by the player, complete narration and the actual next decision. Inside each events entry use operationId, basis, sourceRefs and eventJson. Exact eventJson keys are kind "dialogue", speakerId "'+selected.speaker+'", statement (their words), audienceIds ["'+ctx.state.character.id+'"]. Never use text or listenerIds. For a straightforward reply based on the immediate scene, use sourceRefs [] and do not cite guessed file paths. Read an actual source before citing it. Check presence and what they could know. For other events, checks or uncertainty use the normal tools and await outcomes. No invented memories.\n'+SOURCE_DOMAIN_INSTRUCTIONS:''):'';
       const firstArt=selected?.sceneBatch>=3&&selected.soloPlay?initialSceneArt(service,ctx):'';
-      const recruits=ctx.roster&&!reference?'\n'+companionGuide(ctx,request.input):'';
+      const recruits=ctx.roster&&!reference&&!ctx.ooc?'\n'+await companionDirection(ctx,request.input,localScene):'';
       const tactics=ctx.localTurns&&!reference&&(ctx.state.combat||/\b(attack|combat|fight|initiative|ambush|strike)\b/i.test(request.input))
         ?(ctx.fastCombat?routineGuideText.replace('Rage, optional riders','unsupported Rage variants, optional riders'):routineGuideText)+routineGuide(ctx.state)+(ctx.alliedTurns?companionTactics(ctx.state,ctx.fastCombat):'')+
           (ctx.spiderClimb?' On a verified climbable surface a giant spider can change height with apply_effects position, mode walk, before and after both {x,y,z}. Use map units for x,y and feet for z. Omitting z keeps its height. Check the path and reactions first. Web deals no damage. Uncanny Dodge cannot reduce restraint. Do not suggest wasting a reaction to halve zero damage. Honor explicit player stop instructions.':''):'';

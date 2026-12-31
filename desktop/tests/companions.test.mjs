@@ -5,6 +5,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
 import {cast} from '../src/companion-cast.mjs';
+import {personalStory} from '../src/companion-stories.mjs';
 import {companionChoices} from '../src/companion-loadouts.mjs';
 import {candidates,companionBuild,companionGuide,advancedCompanions,checkRoster} from '../src/companions.mjs';
 import {compileCharacter} from '../src/character-creator.mjs';
@@ -126,4 +127,33 @@ test('multiclass and legacy sheets exclude every matching first meeting without 
  assert.deepEqual(candidates(s,ctx.content),[]);
  assert.ok(companionGuide(ctx,'Anyone else?').includes(pip.name));
  assert.ok(!companionGuide(ctx,'Anyone else?').includes('firstLook'));
+});
+
+for(const p of cast)test(p.name+' can bring a personal quest through the actual offer and authorization flow',async t=>{
+ const {ctx,run,game,store}=setup(t,p.region,p.region==='orath'?'ranger':'rogue');
+ levelUp(ctx.state,2);
+ await run(meet(p));
+ game.authorizeDMOperation=async()=>{};
+ await run(invite(p));
+ const story=personalStory(p.id),id='personal-'+p.id;
+ const prompt=()=>companionGuide(ctx,p.name+', what now?');
+ assert.ok(prompt().includes(story.ask));
+ await run({kind:'quest',id,title:story.title,offererId:'companion-'+p.id,status:'offered',
+   description:story.ask,terms:'Discuss one trip together. Each pays their own way.'});
+ assert.ok(!prompt().includes(story.pressure));
+ const accept={kind:'quest',id,status:'accepted',expectedStatus:'offered'};
+ game.authorizeDMOperation=async()=>{throw Error('no approval')};
+ await assert.rejects(run(accept),/no approval/);
+ assert.equal(ctx.state.known.quests.find(q=>q.id===id).status,'offered');
+ game.authorizeDMOperation=async()=>{};
+ await run(accept);
+ assert.ok(prompt().includes(story.choice));
+ const copy=structuredClone(ctx.state);
+ copy.id=copy.lineageId=randomUUID();
+ store.create(copy);
+ const shown=JSON.stringify(game.view(copy.id));
+ for(const hidden of [p.turn,story.pressure,story.choice,story.bypass,story.aftermath])
+   assert.ok(!shown.includes(hidden));
+ await run({kind:'quest',id,status:'completed',expectedStatus:'accepted'});
+ assert.ok(prompt().includes(story.aftermath)&&!prompt().includes(story.ask));
 });
