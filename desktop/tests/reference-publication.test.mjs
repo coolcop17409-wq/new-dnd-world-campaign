@@ -10,6 +10,10 @@ import {digestText} from '../src/shared-projection.mjs';
 import {reviewDelta,projectChange,deltaFile} from '../src/reference-delta.mjs';
 import {describeChanges,ReferenceReleases,releaseSelection,restoreRelease} from '../src/shared-release.mjs';
 import {CampaignStore} from '../src/store.mjs';
+import {applicableInstructions} from '../src/campaign-intelligence.mjs';
+import {memoryPassage} from '../src/lore-intelligence.mjs';
+import {checkInstructionCoverage} from '../src/shared-release.mjs';
+import routes from '../src/compiled/instruction-routes.mjs';
 
 const bundled=name=>JSON.parse(readFileSync(new URL('../content/'+name+'.seed.json',import.meta.url)));
 const base=bundled('world-repository').index;
@@ -61,6 +65,48 @@ function fixture(t,patch=example) {
   };
   return {env,state,id,dir,store,calls,files,...env('local',true)};
 }
+test('offline release 4 preserves all reviewed directions, every memory range and independent save selections',async t=>{
+  const {env,store,id,state}=fixture(t);
+  const {client,worldRepository,projectGuidance}=env('offline');
+  const check=async guidance=>{
+    checkInstructionCoverage(guidance);
+    const selected=applicableInstructions(guidance,new Set(routes.map(r=>r.topic)),100000);
+    assert.deepEqual(selected.unavailable,[]);
+    assert.equal(selected.procedures.length,24);
+    return selected;
+  };
+  const old=await check(await projectGuidance.snapshot());
+  const offer=await client.preview(store,id,{bundled:true});
+  assert.equal(offer.sequence,4);
+  assert.equal(releaseSelection(store,id),null);
+  await client.adopt(store,id,offer.token);
+  const {active}=releaseSelection(store,id);
+  const snapshot=await worldRepository.open({...active.world,offline:true});
+  const guidance=await projectGuidance.snapshot({commit:active.guidance.commit});
+  const current=await check(guidance);
+  assert.deepEqual(current.sources.map(s=>s.excerptSha256),old.sources.map(s=>s.excerptSha256));
+  assert.equal(current.sources.find(r=>r.topic==='recurring').startLine,188);
+  assert.equal(current.sources.find(r=>r.topic==='rules').startLine,24);
+  assert.throws(()=>checkInstructionCoverage({...guidance,sourceReferences:[]}),/desktop update/);
+  const index=await snapshot.document(snapshot.index.entries.find(e=>e.path==='world/memory/index.md'),true);
+  const ids=[...index.text.matchAll(/^- \[([A-Z]\d+) · /gm)].map(m=>m[1]);
+  assert.equal(new Set(ids).size,368);
+  for(const code of ids){
+    const row=await memoryPassage(snapshot,code);
+    assert.ok(row?.quote.startsWith('## '+code+' · '),code);
+    assert.ok(row.source.path.startsWith('world/memory/'));
+  }
+  assert.match((await memoryPassage(snapshot,'What do the people of Ossent remember?')).quote,/Long Vigil/);
+  assert.match((await memoryPassage(snapshot,'How do people worship Tyr?')).quote,/## R01/);
+  assert.equal(await memoryPassage(snapshot,'I attack'),undefined);
+  const rollback=await client.preview(store,id,{rollback:true});
+  await client.adopt(store,id,rollback.token);
+  const original=await worldRepository.open({...releaseSelection(store,id).active.world,offline:true});
+  assert.equal(await memoryPassage(original,'C01'),undefined);
+  assert.deepEqual(store.load(id),state);
+  assert.deepEqual(store.events(id),[]);
+});
+
 test('only reviewed campaign-neutral excerpts survive the cumulative delta',()=>{
   const clone=structuredClone(example);
   assert.doesNotMatch(JSON.stringify(clone),/Valenthia|D453/);

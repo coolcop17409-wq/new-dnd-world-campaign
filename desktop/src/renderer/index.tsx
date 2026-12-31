@@ -3186,9 +3186,11 @@ function Settings({
     [homebrewSelection, setHomebrewSelection] = useState(() =>
       selectionFrom(view?.rules?.homebrew),
     ),
+    [rollForMe, setRollForMe] = useState(view?.delegateDice === true),
     [homebrewReview, setHomebrewReview] = useState<Row | null>(null),
     [sourceReview, setSourceReview] = useState<Row | null>(null);
   useEffect(() => {
+    setRollForMe(view?.delegateDice === true);
     setHomebrewSelection(selectionFrom(view?.rules?.homebrew));
     setHomebrewReview(null);
     setWorldReview(null);
@@ -3407,6 +3409,12 @@ function Settings({
       {view && (
         <section className="homebrew-settings">
           <h3>Campaign rules</h3>
+          <label>
+            <input type="checkbox" disabled={!!working || busy} checked={rollForMe}
+              onChange={event => { setRollForMe(event.target.checked); setHomebrewReview(null); }} />
+            Let the DM roll my dice
+          </label>
+          <p className="fine">Clear this to roll your own dice. You always control your choices and spending.</p>
           <p>
             Review house-rule changes for this campaign. They apply to future
             actions; current resources and accepted history stay as recorded.
@@ -3426,7 +3434,7 @@ function Settings({
             disabled={
               !!working ||
               busy ||
-              sameSelection(homebrewSelection, view.rules?.homebrew)
+              (sameSelection(homebrewSelection, view.rules?.homebrew) && rollForMe === (view.delegateDice === true))
             }
             onClick={() =>
               run("review-rules", async () => {
@@ -3435,6 +3443,7 @@ function Settings({
                     campaignId: view.id,
                     expectedRevision: view.revision,
                     homebrewSelection,
+                    delegateDice: rollForMe,
                   }),
                 );
               })
@@ -3663,6 +3672,7 @@ function Settings({
       {view&&<WorldReviews key={view.id} view={view} api={api} busy={busy||!!working}/>}
       <section aria-label="Shared world reference status">
         <h3>Shared world references</h3>
+        {view && <p>{boot.worldContext?.sequence ? "Selected release " + boot.worldContext.sequence + "." : "This campaign keeps its original references."} Release 4 includes 368 accounts of local history, culture and faith. Updating references leaves past events unchanged.</p>}
         <p>The DM can look up world lore, rules and preparation across the shared repository. Retrieved sources are cached on this computer; your campaign history and saves remain local.</p>
         <p className="fine">
           {boot.worldContext?.commit ? `Cached world revision ${String(boot.worldContext.commit).slice(0, 8)}.` : "The shared reference cache is prepared when the DM needs it."}
@@ -3676,6 +3686,11 @@ function Settings({
               setWorldReview(null);
               setWorldReview(await api("refreshWorld",{campaignId:view.id}));
             })}>{working==="world"?"Checking release…":"Check world release"}</button>
+          {!(boot.worldContext?.sequence >= 4) && <button type="button" className="secondary compact" disabled={!!working||busy}
+            onClick={()=>run("bundled",async()=>{
+              setWorldReview(null);
+              setWorldReview(await api("refreshWorld",{campaignId:view.id,bundled:true}));
+            })}>Review included release 4</button>}
           {boot.worldContext?.canRollback&&<button type="button" className="text-button" disabled={!!working||busy}
             onClick={()=>run("rollback",async()=>{
               setWorldReview(null);

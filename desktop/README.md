@@ -1,6 +1,6 @@
 # Solo DnD World desktop
 
-**Local Windows build 0.7.0-alpha.39** tracks [advancement](docs/ADVANCEMENT.md) from what the hero accomplishes. The DM offers each earned level at a safe pause and waits for the player’s choices.
+**Windows alpha.40** bundles [cultural memory and reviewed DM guidance](docs/DM_GUIDANCE.md). New campaigns use shared references 4. Existing campaigns keep their selection until the player reviews and adopts a release. The DM tracks [advancement](docs/ADVANCEMENT.md) from what the hero accomplishes and waits for player choices.
 
 The local engine resolves explicit combat sequences, checked approaches, selected spells, reactions and supported monster abilities. ChatGPT chooses tactics and narrates the results. The DM introduces companions from classes the hero has yet to take. Up to two companions can join from hero level 2. See the [companion guide](docs/TRAVELING_COMPANIONS.md) and [release notes](docs/RELEASE_STATUS.md).
 

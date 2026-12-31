@@ -1,4 +1,6 @@
 import {advancedCompanions} from './companions.mjs';
+import {isValenthia} from './valenthia.mjs';
+import {advanceImportedParty} from './source-party-level.mjs';
 import {planLevel} from './level-compiler.mjs';
 import {mergeLevel} from './level-merge.mjs';
 import {mergeSourceLevel,hasSourceLevels} from './source-level.mjs';
@@ -46,7 +48,7 @@ export function levelContext(state) {
   return {
     mode:state.progression?.mode ?? 'unselected', level:state.character.level,
     ...(state.sourceImport?{imported:true,classLevels:state.character.classLevels,abilities:state.character.abilities}:{}),
-    hpMethod:state.progression?.last?.hpMethod ?? build?.hpMethod ?? 'fixed',
+    hpMethod:isValenthia(state)?'fixed':state.progression?.last?.hpMethod ?? build?.hpMethod ?? 'fixed',
     ...(state.progression?.last ? {last:state.progression.last} : {})
   };
 }
@@ -80,8 +82,10 @@ export function advance(state, plan, requestId, changes, catalog) {
     if (error.code !== 'LEVEL_DRIFT') throw error;
     need(false,error.message);
   }
-  const companions=state.sourceImport?[]:advancedCompanions(state,character.level,catalog);
+  if(isValenthia(state))need(changes.hpGain==null&&plan.summary.hpMethod==='fixed','Use fixed class HP for this campaign.');
+  const companions=state.sourceImport?advanceImportedParty(state,character.level,catalog):advancedCompanions(state,character.level,catalog);
   const last = {...plan.summary, requestId, ...(changes.hpGain != null ? {reportedHitDie:changes.hpGain} : {})};
+  if(state.sourceImport&&companions.length)last.companions=companions.map(({next,gains})=>({id:next.id,level:next.level,...gains}));
   const previousResources=state.character.resources;
   const award=dueAward(state);
   if(award){

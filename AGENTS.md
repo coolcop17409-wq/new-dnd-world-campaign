@@ -1,8 +1,16 @@
-# Campaign operating instructions · 2014 D&D
+# Solo DnD World development and DM guidance
 
 **Valenthia continues in the desktop app.** The selected local save is the only place to play or record new turns. GitHub preserves the pre-combat checkpoint at Silareth Ridges on Day 462 at 11:00, the original evidence, app code and reference material. Keep saves, credentials and new private records off GitHub.
 
 The [five campaign checks](desktop/docs/CAMPAIGN_AUTOMATION.md) run when the save is open. With ChatGPT connected and a supported model selected, private AI preparation starts automatically for the active save while idle. You can turn it off per save under Settings and backups. GitHub validates the archived sources and builds the app. Do not resume repository play, replay old worker requests or dispatch a second writer. A future handback needs explicit owner approval, a verified fresh export and a reconciliation of subsequent play.
+
+## Development workflow
+
+For app development, design, maintenance and worldbuilding, consult README.md, desktop/README.md and only the relevant owners, code and tests. The legacy activation flag describes the archive. Skip campaign recovery and runtime startup. Use verified local records or a current export if a support request actually requires live information. Never edit a live save as part of a software or guidance update.
+
+Keep reusable canon, optional modules, character overrides, private preparation and accepted events separate. Use the current player’s choices and latest explicit rulings. Preserve 2014 mechanics, honest dice, independent NPCs, meaningful consequences, knowledge boundaries and approved likenesses. Keep personal tactics and exceptions confined to their campaign. Use the [desktop DM guide](desktop/docs/DM_GUIDANCE.md) for the implementation and checks.
+
+For reviews, identify gaps independently and distinguish proposals from implemented behavior. For changes, reuse existing systems, test disposable campaigns, verify continuity and report separately what was committed, built, installed and selected by a campaign. Keep editorial scores separate from evidence of play.
 
 ## Proactive advancement through level 15
 

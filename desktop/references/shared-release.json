@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "kind": "dm-reference",
+  "sequence": 4,
+  "repository": "coolcop17409-wq/new-dnd-world-campaign",
+  "dependencies": {
+    "edition": "2014",
+    "engine": "v5-desktop-references-1",
+    "policy": 1,
+    "homebrew": "39d4a15067e0619f64e7d85a0591d298c6df1d1c3266fde006ec02614f1ff2cf",
+    "rules": "b4c6efd8b90f19f2c8156c14930c8673e7fabaf9582633d95829458c7bbb4fcf",
+    "creator": "08edc7be37c5416385a0ef272a4f5ad2928a26913f8d21c249d703dbc4c2834e"
+  },
+  "base": "cb53619e5bb50b38526857fd0185009ed6ff3f9ee29d48dc412c6952de775ceb",
+  "world": {
+    "commit": "2f6445fe033378d3241f27b0413f87367b6d5725",
+    "tree": "2f012d97af025136f1e29f12b3c24668753214f7",
+    "indexSha256": "96f9d962d322c9f5dd633c9ff11c88a73ce9b7646dce474285286f03bcde0c20"
+  },
+  "delta": {
+    "file": "shared-changes.json.gz",
+    "bytes": 1218686,
+    "sha256": "1a784991c7f3b17c3674f23281c69c057ef8c85df320e60d70636a98296e5a8c"
+  }
+}

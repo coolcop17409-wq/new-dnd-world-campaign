@@ -81,15 +81,17 @@ export function applicableInstructions(snapshot,topics,budget=4100){
   for(const topic of topics)for(const row of routes){
     if(row.topic!==topic)continue;
     const ref=refs.get(row.path);
-    if(!ref||ref.gitBlob!==row.gitBlob||ref.commit!==snapshot.pin.commit){
+    const edition=ref&&[row,...row.editions].find(e=>e.gitBlob===ref.gitBlob);
+    if(!edition||ref.commit!==snapshot.pin.commit){
       if(snapshot)unavailable.add(row.path);
       continue;
     }
-    const entry={topic,path:row.path,lines:[row.startLine,row.endLine],text:row.text};
+    const {startLine,endLine}=edition;
+    const entry={topic,path:row.path,lines:[startLine,endLine],text:row.text};
     const len=JSON.stringify(entry).length+1;
     if(len>room)continue;
     procedures.push(entry);
-    sources.push({...ref,topic,excerptSha256:row.excerptSha256,startLine:row.startLine,endLine:row.endLine,adaptation:'reviewed local excerpt; player shorthand generalized'});
+    sources.push({...ref,topic,excerptSha256:row.excerptSha256,startLine,endLine,adaptation:'reviewed local excerpt; player shorthand generalized'});
     room-=len;
   }
   return {procedures,sources,unavailable:[...unavailable]};
@@ -107,7 +109,10 @@ export function directGuidance(snapshot,topics){
     return true;
   };
   const picked=snapshot.excerpts.filter(row=>keep(row.heading));
-  return {...snapshot,instructions:[LOCAL_PROJECT_GUIDANCE_ADAPTER,...picked.map(({heading,path,text})=>path+' '+heading+'\n'+text)].join('\n\n')};
+  const direction=[];
+  if(topicsOf(topics,'politics','history','city','recurring','dialogue','closure'))direction.push('Bring history into play through an individual voice, a custom or a physical trace. Respect established facts, unresolved questions and successful magical investigation. Distinguish what happened from what each witness could see, inherited origin stories and disputed accounts. Consider lifespan and bias. Honest disagreement need not imply a conspiracy. Keep player deeds local to this save. Track who heard which version, its route, elapsed time, corrections and consequences. Without evidence, preserve anonymity.');
+  if(topicsOf(topics,'opportunity','offer','economy','plans','attempt','combat','exploration'))direction.push('Offer a concrete opening when a credible source and the player’s situation align. Give adversaries goals, means, limits and something to lose. Preserve quiet scenes and refusals. Let independent companions volunteer feasible Help before a check, explaining their contribution and cost. Check who funds a reward and can afford it. Let authorized stewards handle routine work within their mandate. Check communication, custody, timing and actual receipts before reporting a result.');
+  return {...snapshot,instructions:[LOCAL_PROJECT_GUIDANCE_ADAPTER,...direction,...picked.map(({heading,path,text})=>path+' '+heading+'\n'+text)].join('\n\n')};
 }
 const optionalCodes=/^(?:WORLD_(?:OFFLINE|SOURCE_MISSING|NETWORK|SOURCE_NOT_FOUND|NOT_FOUND|UNAVAILABLE)|SOURCE_NOT_FOUND|INVALID_CONTEXT_REQUEST|VISUAL_UNAVAILABLE|WORLD_RATE_LIMITED)$/;
 async function optional(label,operation){

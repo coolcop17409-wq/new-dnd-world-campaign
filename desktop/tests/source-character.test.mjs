@@ -7,6 +7,11 @@ import { effectiveRecovery, normalizeHomebrew } from '../src/homebrew-rules.mjs'
 import { GameService } from '../src/game.mjs';
 import { encodeSourceFile } from '../src/campaign-import.mjs';
 import { quickTossProfile } from '../src/source-runtime.mjs';
+import {advanceImportedParty} from '../src/source-party-level.mjs';
+import {loadCharacterCatalog} from '../src/character-catalog.mjs';
+import {planLevel} from '../src/level-compiler.mjs';
+import {spellGuide} from '../src/companion-spells.mjs';
+import {partyDirection} from '../src/valenthia.mjs';
 
 // Read-only regression against the actual owning source records. No campaign is
 // played, migrated in place, written, or rolled by these tests.
@@ -23,6 +28,44 @@ function original() {
   return {character:actor('v'),party:['fenar','cirren'].map(actor),world:{actors:[]},clock:structuredClone(head.state.clock),liveState:structuredClone(head.state),revision:0};
 }
 const enriched = (state=original(), extra={}) => enrichSourceActors({state,head,profile,readText,sourceReference,...extra});
+test('real archived companions advance only in their own profile, keeping injuries and used dice',()=>{
+  const state=enriched(),catalog=loadCharacterCatalog();
+  state.sourceImport={mode:'independent-local',archive:{source:{campaignId:'valenthia'}}};
+  state.initialization={sourceCampaignId:'valenthia'};
+  for(const actor of state.party){
+    actor.sourceController='dm';
+    actor.effects=[];
+    actor.abilities={con:actor.id==='fenar'?15:16,wis:actor.id==='cirren'?20:14};
+    actor.hp.current-=6;
+    actor.hitDice.current--;actor.hitDice.pools[0].current--;actor.resources.find(p=>p.id==='hitDice').current--;
+    for(const pool of actor.resources)if(/^Spell Slots/.test(pool.name))pool.id='spellSlots'+pool.name.match(/\d/)[0];
+  }
+  const before=structuredClone(state);
+  const updates=advanceImportedParty(state,9,catalog);
+  assert.equal(updates.length,2);
+  assert.deepEqual(state,before);
+  assert.equal(planLevel(state,catalog,{classId:'rogue',hpGain:3}).issues[0].code,'FIXED_HP');
+  assert.match(partyDirection({...state,combat:{}}),/off-turn/);
+  for(const {next} of updates){
+    assert.equal(next.level,8);
+    assert.equal(next.hp.max-next.hp.current,6);
+    assert.equal(next.hitDice.current,7);
+    if(next.id==='cirren')assert.equal(next.resources.find(p=>p.id==='spellSlots4').max,2);
+  }
+  const final=advanceImportedParty(state,15,catalog);
+  assert.ok(final.every(x=>x.next.level===14&&x.next.proficiencyBonus===5));
+  assert.ok(final.find(x=>x.next.id==='cirren').next.spells.some(sp=>sp.name==='Legend Lore'));
+  state.sourceImport.archive.source.campaignId='other';
+  assert.deepEqual(advanceImportedParty(state,9,catalog),[]);
+  assert.equal(partyDirection(state),'');
+});
+test('a new bard never receives another campaign’s cleric orders',()=>{
+  const bard={id:'lyre',recruitId:'lyre',classLevels:{bard:2},hp:{current:10},effects:[],abilities:{cha:16},
+    spells:[{id:'healing-word',level:1,castingProfiles:[{classId:'bard',ability:'cha'}]}],resources:[{id:'spellSlots1',current:2}]};
+  const guide=spellGuide({party:[bard]});
+  assert.match(guide,/healing-word/);
+  assert.doesNotMatch(guide,/Cirren|Spirit Guardians|Spiritual Weapon|reserves two/);
+});
 
 test('ragged source CSV handles quoted commas, escaped quotes and multiline historical notes', () => {
   assert.deepEqual(sourceSheetRows('Title\nITEM,QTY,DETAIL\n"A, B",1,"Line1\nLine ""2"""'),[['Title'],['ITEM','QTY','DETAIL'],['A, B','1','Line1\nLine "2"']]);

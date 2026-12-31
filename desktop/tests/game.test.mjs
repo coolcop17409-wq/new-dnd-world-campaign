@@ -174,6 +174,36 @@ test('a dying character death save advances to the next actor instead of trappin
   const outcome=game.deathSave(ctx,'save');assert.equal(outcome.deathSaves.successes,1);assert.equal(outcome.nextActorId,'yard-guardian-1');
 });
 
+for(const [label,faces] of [['death',[1,4]],['stable',[11,13,19]],['recovery',[20]],['massive',[]]]){
+  test('Valenthia preserves downed opponents in initiative until '+label,t=>{
+    const {game,store,id}=fixture(t),ctx=combatContext(game,store,id),s=ctx.state;
+    s.sourceImport={mode:'independent-local',archive:{source:{campaignId:'valenthia'}}};
+    s.initialization={sourceCampaignId:'valenthia'};
+    s.character.id=s.combat.order[0].id='v';
+    const foe=s.world.actors.find(a=>a.id===s.combat.order[1].id);
+    foe.hp={current:5,max:10};
+    delete foe.deathSaves;
+    deterministicDice(game,[...faces]);
+    game.damage(ctx,'fall',foe,label==='massive'?15:6,'force');
+    game.maybeEndCombat(s,ctx);
+    for(const face of faces){
+      assert.ok(s.combat);
+      game.nextTurn(s,ctx);
+      assert.equal(ctx.evidence.outcomes.at(-1).roll.faces[0],face);
+      game.maybeEndCombat(s,ctx);
+    }
+    if(label==='recovery'){
+      assert.equal(foe.hp.current,1);
+      assert.equal(foe.defeated,false);
+      assert.equal(s.combat.order[s.combat.index].id,foe.id);
+    }else{
+      assert.equal(s.combat,null);
+      if(label==='stable')assert.equal(foe.deathSaves.successes,3);
+      else assert.equal(foe.dead,true);
+    }
+  });
+}
+
 test('independent melee NPC can approach and act with bounded actual movement',t=>{
   const {game,store,id}=fixture(t);const ctx=combatContext(game,store,id),enemy=ctx.state.world.actors.find(a=>a.id==='yard-guardian-1');enemy.attacks=[enemy.attacks[0]];ctx.state.scene.markers[1].x=80;ctx.state.combat.index=1;deterministicDice(game,[1]);
   const outcome=game.npcTurn(ctx,{operationId:'npc',actorId:enemy.id,targetId:'hero',action:'attack',basis:'Synthetic hostile guard approaches the known hero.'});assert.equal(outcome.hit,false);assert.equal(ctx.state.scene.markers[1].x,280);assert.equal(outcome.nextActorId,'hero');

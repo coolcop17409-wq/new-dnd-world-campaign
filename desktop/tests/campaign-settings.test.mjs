@@ -5,6 +5,19 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { CampaignStore } from '../src/store.mjs';
 import { previewHomebrewChange, applyHomebrewChange, retryHomebrewChange } from '../src/campaign-settings.mjs';
+import {importedDice} from '../src/campaign-import.mjs';
+test('only explicit dice delegation imports and revocation is prospective and durable',t=>{
+  for(const text of ['No dice delegated','Dice remain delegated unless revoked','Dice delegated. I revoke permission.','Do not assume dice delegated','Dice not delegated.',''])
+    assert.equal(importedDice(text),false);
+  assert.equal(importedDice('Dice remain delegated; no wider player agency delegated by this fact.'),true);
+  const {store}=fixture(t);
+  const before={...store.load('fixture'),id:'dice',authority:{delegateDice:true}};
+  store.create(before);
+  const review=previewHomebrewChange(store,{campaignId:'dice',expectedRevision:0,homebrewSelection:before.rules.homebrew,delegateDice:false});
+  assert.equal(store.load('dice').authority.delegateDice,true);
+  applyHomebrewChange(store,review,{requestId:'revoke-dice'});
+  assert.deepEqual(store.load('dice'),{...before,revision:1,authority:{delegateDice:false}});
+});
 
 function fixture(t) {
   const dir = mkdtempSync(join(tmpdir(),'sdnd-settings-'));

@@ -33,7 +33,13 @@ for(const [path,gitBlob,ranges] of [
    assert.ok(prefix&&original.startsWith(prefix));
    const text=prefix.replace(/\bV['’]s\b/g,'the player character’s').replace(/\bV\b/g,'the player character');
    assert.doesNotMatch(text,/\b(?:V|Valenthia|Cirren|Fenar|Nightglass|Mara|Tessa|Soulknife|Reborn|Day\s*\d+|Blackthorn|openHot|commitTurnHot)\b/i);
-   entries.push({path,gitBlob,startLine,endLine,topic,text,excerptSha256:createHash('sha256').update(prefix).digest('hex')});
+   // Release 4 inserted the cultural memory section before the later
+   // procedure ranges and one row in the routing index. Identical reviewed
+   // passages retain their digest. The publication test checks their bytes.
+   const newer=path.endsWith('rules-dm-procedures.md')?['530145146932c72df8a3b845c911201db9acf35b',startLine>=62?13:0]:
+     path.endsWith('SCOPED_RULES_INDEX.md')?['d7af2f2b50cf3b2649fbd173615c796df1d0f014',1]:null;
+   const editions=newer?[{gitBlob:newer[0],startLine:startLine+newer[1],endLine:endLine+newer[1]}]:[];
+   entries.push({path,gitBlob,startLine,endLine,editions,topic,text,excerptSha256:createHash('sha256').update(prefix).digest('hex')});
  }
 }
 writeFileSync(new URL('instruction-routes.mjs',out),'// Generated from reviewed GitHub passages. See scripts/compile-instructions.mjs.\nexport default '+JSON.stringify(entries,null,2)+';\n');

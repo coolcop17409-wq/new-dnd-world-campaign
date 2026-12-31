@@ -1,6 +1,6 @@
 {
   "name": "solo-dnd-world-desktop",
-  "version": "0.7.0-alpha.39",
+  "version": "0.7.0-alpha.40",
   "private": true,
   "description": "Solo DnD World desktop alpha with local campaign saves",
   "author": "Solo DnD World",
@@ -45,6 +45,8 @@
     },
     "files": [
       "src/**/*.mjs",
+      "references/shared-release.json",
+      "references/shared-changes.json.gz",
       "src/scene-art/*.png",
       "src/preload.cjs",
       "dist/**/*",
