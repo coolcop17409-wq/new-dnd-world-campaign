@@ -74,7 +74,7 @@ item {kind,id,name,description,locationId,quantity,ownerId?,privateDescription?,
 discovery {kind,subject:'location'|'actor'|'item'|'fact',id,text?,certainty?:'observed'|'reported'|'inferred'}; record actual accessible perception; remote truth requires its actual reported source.
 attempt {kind,actorId,description,outcome:'succeeded'|'failed'|'uncertain',rollIds?:string[],subjectId?:string,combatPurpose?:'withdrawal',encounterId?:string}; actual action outcome, including failed checks, without inventing discoveries or success. Cited DC roll outcomes must agree.
 dialogue {kind,speakerId,statement,audienceIds:string[],companion?:'join'|'leave',developmentId?,askPlayer?:true}; actual present NPC speech, reported certainty. Include only witnesses who actually heard it and can hear. Silence, deafness and unconsciousness block spoken reports. Never assigns the player's speech or feelings.
-quest {kind,id,title?,description?,offererId?,status:'offered'|'accepted'|'declined'|'active'|'completed'|'failed',terms?,expectedStatus?:string|null,revisit?:boolean}. Only use revisit:true on an improvised offer if the player explicitly requests reopening the declined terms. A linked opportunity needs its own reopen step. Acceptance, refusal and changed accepted terms require player authority. Completion requires evidence.
+quest {kind,id,title?,description?,offererId?,status:'offered'|'accepted'|'declined'|'active'|'completed'|'failed',terms?,expectedStatus?:string|null,revisit?:boolean}. Only use revisit:true on an improvised offer if the player explicitly requests reopening the declined terms. For a deferred imported quest, require the player to request revisiting it. Reopen only as offered with revisit:true, expectedStatus:deferred and verified current terms. A linked opportunity needs its own reopen step. Acceptance, refusal and changed accepted terms require player authority. Completion requires evidence.
 relationship {kind,fromId,toId,disposition,agreement?:{scope?:'shutters',kind:'travel'|'help'|'trade'|'exchange'|'ceasefire'|'surrender'|'withdrawal',encounterId?:string,destinationId?:string,itemId?:string,quantity?:number,amountCp?:number},public:boolean}; NPC's directed attitude/agreement after actual interaction, never player's feelings. Combat agreement kinds record the NPC's actual disclosed decision for the exact current encounter, not proposed terms or a keyword inferred from dialogue.
 travel {kind,fromId,toId,minutes,actorIds:string[],description,journey?} requires actual authority and consenting present travelers. Use a known, accessible destination and resolve hazards.
 ${JOURNEY_GUIDE}
@@ -372,7 +372,13 @@ async function fiction(service, ctx, args) {
     else need(event.status === 'offered' && text(event.title, 300) && text(event.description, 6000) && text(event.terms, 8000), 'A new opportunity must be an actual disclosed offer with concrete terms.');
     if (event.terms != null) need(text(event.terms, 8000), 'Invalid negotiated terms.');
     if(quest?.sourceQuest){
-      const transitions={offered:['accepted','declined'],accepted:['active','completed','failed'],active:['active','completed','failed']};
+      const transitions={deferred:['offered'],offered:['accepted','declined'],accepted:['active','completed','failed'],active:['active','completed','failed']};
+      if(quest.status==='deferred'){
+        need(event.status==='offered'&&event.revisit===true&&text(event.terms||quest.terms,8000),
+          'Verify current terms to revisit a deferred quest. Acceptance is separate.');
+        await authorize(service,ctx,args,'quest-choice','The player explicitly requests revisiting this deferred quest. Verify its current terms without accepting it.',
+          {questId:quest.id,title:quest.title,status:'offered',revisit:true,terms:event.terms||quest.terms});
+      }
       need(transitions[quest.status]?.includes(event.status),'Preserve the recorded source disposition. A historical, refused or closed quest cannot become an active offer.');
     }
     if(ctx.modern&&quest?.localFiction){

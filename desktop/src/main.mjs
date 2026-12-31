@@ -206,7 +206,10 @@ async function dispatch(method,args){
     throw Error('Build a level 1 character and choose a starting adventure.');
   validateInterview(args.openingAnswers);
   const view=await service.createCampaign({name:requireText(args.name,'campaign name',120),characterName:requireText(args.characterName,'character name',100),characterChoices:args.characterChoices,firstAdventureId:args.firstAdventureId,openingAnswers:args.openingAnswers,delegateDice:args.delegateDice===true,homebrewSelection:normalizeHomebrew(args.homebrewSelection)});
-  activeId=view.id||view.campaignId||view.campaign?.id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId,view);return currentView(activeId);
+  const newId=view.id||view.campaignId||view.campaign?.id;
+  const referenceOffer=await referenceReleases.preview(store,newId,{bundled:true});
+  if(referenceOffer.available)await referenceReleases.adopt(store,newId,referenceOffer.token);
+  activeId=newId;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(activeId,view);return currentView(activeId);
  }
  case 'openCampaign': {const id=requireText(args.campaignId,'campaign',100);const view=service.openCampaign(id);activeId=id;persistConfig({...config,lastCampaignId:activeId});await warmAtlas(id,view);return currentView(id);}
  case 'editUnstartedRequest':{
@@ -235,7 +238,7 @@ async function dispatch(method,args){
   return currentView(id,view);
  }
  case 'previewHomebrew':{
-  const id=selected(args),review=previewHomebrewChange(store,{campaignId:id,expectedRevision:args.expectedRevision,homebrewSelection:args.homebrewSelection}),token=randomUUID();
+  const id=selected(args),review=previewHomebrewChange(store,{campaignId:id,expectedRevision:args.expectedRevision,homebrewSelection:args.homebrewSelection,delegateDice:args.delegateDice}),token=randomUUID();
   homebrewReviews.clear();homebrewReviews.set(token,{review,requestId:randomUUID()});return {...review,token};
  }
  case 'applyHomebrew':{
@@ -389,7 +392,7 @@ async function dispatch(method,args){
  case 'setReasoning':{
   const entry=models.find(x=>x.slug===config.model);if(!entry)throw new Error('Refresh models and select an available model first.');const reasoningEffort=selectedReasoningEffort(entry,args.reasoningEffort);persistConfig({...config,reasoningEffort});createService();return {model:config.model,reasoningEffort};
  }
- case 'refreshWorld':return referenceReleases.preview(store,selected(args),{rollback:args.rollback===true});
+ case 'refreshWorld':return referenceReleases.preview(store,selected(args),{rollback:args.rollback===true,bundled:args.bundled===true});
  case 'adoptWorld':return referenceReleases.adopt(store,selected(args),args.token);
  case 'manageUsage':await shell.openExternal(USAGE_URL);return {opened:true};
  default:throw new Error('Unsupported command');

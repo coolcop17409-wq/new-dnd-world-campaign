@@ -26,6 +26,20 @@ function fixture(t,{delegateDice=true}={}) {
   return{store,service,ctx,id,request,base,reviews,run,fiction,effects,roll};
 }
 const local=ctx=>ctx.state.scene.locationId||ctx.state.scene.id;
+test('a deferred import needs current terms, a reviewed revisit and separate acceptance',async t=>{
+  const {ctx,fiction,reviews}=fixture(t);
+  const quest={id:'bridge',sourceQuest:true,title:'Clear the bridge',status:'deferred'};
+  ctx.state.known.quests.push(quest);
+  const e={kind:'quest',id:quest.id,status:'offered',expectedStatus:'deferred',terms:'A meal at the inn.'};
+  await assert.rejects(fiction({...e,status:'active'}),/deferred quest/);
+  await assert.rejects(fiction(e),/deferred quest/);
+  await fiction({...e,revisit:true});
+  assert.equal(ctx.state.known.quests.find(q=>q.id===quest.id).status,'offered');
+  assert.equal(reviews.length,1);
+  await fiction({...e,expectedStatus:'offered',status:'accepted'});
+  assert.equal(reviews.length,2);
+  assert.equal(ctx.state.known.quests.find(q=>q.id===quest.id).status,'accepted');
+});
 test('local independent plans stop time at a due meeting and cannot broadcast a private vote to other actors',async t=>{
  const f=fixture(t),{ctx}=f;
  ctx.modern=true;

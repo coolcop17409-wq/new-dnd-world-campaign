@@ -1,4 +1,5 @@
-import {expireTurn,legacyCombatReplay} from './combat-integrity.mjs';
+import {expireTurn,legacyCombatReplay,deathSaveDue} from './combat-integrity.mjs';
+import {isValenthia} from './valenthia.mjs';
 import {actorIsPresent} from './local-interaction.mjs';
 import {monster2014} from './srd-2014.mjs';
 import {creatureInstance} from './regional-creatures.mjs';
@@ -165,6 +166,8 @@ export async function endLocalEncounter(service,ctx,args){
   const alive=definition.hostileIds.filter(id=>{const actor=actorById(state,id);return actor&&!actor.defeated&&actor.hp?.current>0;});
   const actualAttempt=id=>evidence.some(row=>row.kind==='attempt'&&row.result.actorId===id&&row.result.outcome==='succeeded'&&row.result.combatPurpose==='withdrawal'&&row.result.encounterId===args.encounterId);
   const actualAgreement=(id,kinds)=>evidence.some(row=>row.kind==='relationship'&&row.result.fromId===id&&row.result.toId===state.character.id&&row.result.agreement?.encounterId===args.encounterId&&kinds.includes(row.result.agreement.kind));
+  if(!legacyCombatReplay(ctx)&&isValenthia(state))
+    need(!combat.order.some(o=>deathSaveDue(actorById(state,o.id))),'Resolve outstanding death saves or stabilization in initiative first.');
   if(args.resolution==='defeat')need(alive.length===0,'Living opposition is not defeated merely because a result was requested.');
   else if(args.resolution==='player-withdrawal')need(actualAttempt(state.character.id),'An actual successful withdrawal must be recorded first; a failed or uncertain attempt cannot end combat.');
   else if(args.resolution==='npc-withdrawal')need(alive.length>0&&alive.every(actualAttempt),'Every remaining hostile must have actually completed its recorded withdrawal.');

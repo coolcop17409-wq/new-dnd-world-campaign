@@ -2,6 +2,7 @@ import { previewCharacter, multiclassIssues } from './character-creator.mjs';
 import { validateCharacterCatalog } from './character-catalog.mjs';
 import { markTraining } from './training-options.mjs';
 import {hasSourceLevels,sourceLevelInput,sourceMatches} from './source-level.mjs';
+import {isValenthia} from './valenthia.mjs';
 
 // Keep the creator as the single source of class tables, spell availability,
 // prerequisites and derived statistics. Only decisions earned at this level
@@ -150,6 +151,8 @@ export function planLevel(state, catalog, changes = {}) {
     return rejected('changes','INVALID_LEVEL_CHOICES','Supply only class, spell, subclass, HP and newly earned choices.');
   const source = state?.progression?.characterChoices ?? state?.initialization?.characterChoices;
   const imported = hasSourceLevels(state);
+  if(isValenthia(state)&&changes.hpGain!=null)
+    return rejected('hpGain','FIXED_HP','Use fixed class HP plus Constitution for this campaign. Omit any die face.');
   if (!imported && (!source || state.sourceImport))
     return rejected('character','MISSING_CREATION_CHOICES','This save has no supported local character build. Keep its original sheet and history intact.');
   try { validateCharacterCatalog(catalog); }

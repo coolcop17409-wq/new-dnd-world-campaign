@@ -8,6 +8,24 @@ import { WorldRepository, WORLD_REPOSITORY, WORLD_POLICY_VERSION, makeWorldIndex
 import { deltaFile,reviewDelta,lockedRule } from './reference-delta.mjs';
 import {matchesSupplement} from './npc-release-supplement.mjs';
 import { sharedText,sharedPath } from './shared-projection.mjs';
+import routes from './compiled/instruction-routes.mjs';
+
+// Keep the original seed for pinned saves and use the same verified cumulative
+// publication as the online channel. No automatic migration of existing games.
+const installed='e3c7b7c61bf334c518c632923ff54d0f9d05c72c';
+function offlineFile(name,limit){
+  need(['shared-release.json',deltaFile].includes(name),'Unknown reference file.');
+  const bytes=readFileSync(new URL('../references/'+name,import.meta.url));
+  need(bytes.length<=limit,'Invalid bundled reference size.');
+  if(name==='shared-release.json')
+    need(createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex')==='0ac08e749310ee7417c7fbd716f32ecde8e5c47c','Bundled manifest changed.');
+  return bytes;
+}
+export function checkInstructionCoverage(snapshot){
+  const blobs=new Map(snapshot.sourceReferences.map(s=>[s.path,s.gitBlob]));
+  need(routes.every(r=>[r,...r.editions].some(e=>e.gitBlob===blobs.get(r.path))),
+    'This world release needs a desktop update to verify changed DM instructions. Your current selection is unchanged.');
+}
 
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const hex40 = /^[0-9a-f]{40}$/, hex64 = /^[0-9a-f]{64}$/;
@@ -215,7 +233,7 @@ export async function restoreRelease(service,id){
     stageMemo.set(world,key);
     return;
   }
-  const download=(name,limit)=>world.fetchBytes(releaseRoot(commit)+name,limit);
+  const download=commit===installed?offlineFile:(name,limit)=>world.fetchBytes(releaseRoot(commit)+name,limit);
   const bytes=await download('shared-release.json',32768);
   need(sha(bytes)===sha256,'The saved publication proof no longer matches. The turn is unchanged.');
   const {next}=await stageChanges(world,guide,visual,json(bytes),download,selected.publication);
@@ -262,7 +280,7 @@ export class ReferenceReleases{
     this.guidance=guidance;
     this.offer=null;
   }
-  async preview(store,id,{rollback=false}={}){
+  async preview(store,id,{rollback=false,bundled=false}={}){
     this.offer=null;
     unlocked(store,id);
     const {revision}=store.load(id),{world,guidance}=this;
@@ -279,15 +297,17 @@ export class ReferenceReleases{
       // One channel lookup pins the descriptor and every subsequent download.
       // No repository tree crawl, GitHub sign-in or campaign upload is required.
       let metadata;
-      try { metadata=json(await world.fetchBytes('https://api.github.com/repos/'+WORLD_REPOSITORY+'/commits/'+encodeURIComponent(this.channel),8*mb)); }
+      try { metadata=bundled?{sha:installed}:json(await world.fetchBytes('https://api.github.com/repos/'+WORLD_REPOSITORY+'/commits/'+encodeURIComponent(this.channel),8*mb)); }
       catch(error){
+        if(this.channel==='desktop/shared-references'&&current.sequence<4&&error.code==='WORLD_NETWORK_UNAVAILABLE')
+          return this.preview(store,id,{bundled:true});
         if(error.code==='WORLD_NETWORK_UNAVAILABLE'&&/\((404|422)\)/.test(error.message))
           return {available:false,message:'The review channel is unavailable. Your current references are unchanged.'};
         throw error;
       }
       need(hex40.test(metadata.sha),'Invalid GitHub release channel.');
       channel=metadata.sha;
-      const download=(filename,max)=>world.fetchBytes('https://raw.githubusercontent.com/'+WORLD_REPOSITORY+'/'+channel+'/desktop/release-content/'+filename,max);
+      const download=channel===installed?offlineFile:(filename,max)=>world.fetchBytes('https://raw.githubusercontent.com/'+WORLD_REPOSITORY+'/'+channel+'/desktop/release-content/'+filename,max);
       let releaseBytes;
       try { releaseBytes=await download('shared-release.json',32768); }
       catch(error){
@@ -306,6 +326,7 @@ export class ReferenceReleases{
       ({next,index,fetched}=descriptor.schema===2?
         await stageChanges(world,guidance,this.visual,descriptor,download,{commit:channel,sha256:sha(releaseBytes)}) :
         await stageRelease(world,guidance,descriptor,download));
+      checkInstructionCoverage(await guidance.snapshot({commit:next.guidance.commit}));
     }
     const changes=changedEntries(prior,index);
     checkContinuity(store,id,index);

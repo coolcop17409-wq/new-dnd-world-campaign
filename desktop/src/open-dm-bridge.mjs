@@ -7,6 +7,7 @@ import {checkHideSequence,waitingForHide} from './combat-hide.mjs';
 import {planTool,shortPlan} from './combat-plan.mjs';
 import {focusCombat,PLAN} from './combat-brief.mjs';
 import {ordersTool,orderGuide,combatMenu,conciseGuide} from './combat-orders.mjs';
+import {partyDirection} from './valenthia.mjs';
 import {spellGuide} from './companion-spells.mjs';
 import {companionTactics} from './companion-combat.mjs';
 import {routineGuide,routineGuideText} from './routine-combat.mjs';
@@ -314,6 +315,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
         if(gaze)context.instructions+='\n'+gaze+(ctx.creatureStrikes?
           ' If the only next step is a gaze choice and nothing has changed, use finish_turn once with changed false, the question as pendingDecision and concise narration explaining the risk of each choice. No rolls or automatic movement.':'');
       }
+      if(!reference&&partyDirection(ctx.state))context.instructions+='\n'+partyDirection(ctx.state);
       if(ctx.tacticalVersion>=10)context.instructions+='\nFor an eligible unarmed strike use resolve_action with attackId "unarmed". The app checks mundane resistance and Ki-Empowered Strikes. If a tool stops before rolling, say what is unresolved. Only call a roll locked or preserved when an actual roll or held receipt was returned. Never replace an existing roll.';
       if(declared)context.coverage.declaredCombat=1;
       if(ctx.creatureStrikes&&ctx.state.combat?.pendingReaction?.kind==='absorb-elements'){

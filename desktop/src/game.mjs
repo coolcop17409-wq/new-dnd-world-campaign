@@ -1,3 +1,4 @@
+import {isValenthia} from './valenthia.mjs';
 import {hiddenAttack,revealAfterAttack} from './combat-hide.mjs';
 import {walkNPC} from './npc-walk.mjs';
 import {protectionBonus} from './combat-traits.mjs';
@@ -451,7 +452,7 @@ export class GameService {
       if (state.combat.pendingReaction) add('decline-reaction',state.combat.pendingReaction.kind==='absorb-elements'?'Decline Absorb Elements':'Decline Shield','Reaction choice','None',{kind:'action',actionId:'decline-reaction'},'Available','Resolve the current hit without spending a reaction or slot.');
       if (deathSaveDue(hero)) add('death-save','Death saving throw','Start of turn','No resource',{kind:'action',actionId:'death-save'},pcTurn?'Conditional':'Unavailable','Use your actual d20 or configured dice delegation.');
     } else {
-      add('short-rest','Short rest','Rest',homebrew.weightedRests?'4 hours secure / 8 hours wilderness; V’s verified Reborn exception is half':'1 hour; no Hit Dice spent automatically',{kind:'action',actionId:'short-rest'},gate('Conditional'),'Requires an established suitable location and uninterrupted rest; Hit Dice require an explicit selection.');
+      add('short-rest','Short rest','Rest',homebrew.weightedRests?(hero.homebrew?.rebornShortRest?'2 hours secure / 4 hours wilderness while motionless':'4 hours secure / 8 hours wilderness'):'1 hour; no Hit Dice spent automatically',{kind:'action',actionId:'short-rest'},gate('Conditional'),'Requires an established suitable location and uninterrupted rest; Hit Dice require an explicit selection.');
       if(homebrew.weightedRests)add('overnight-rest','One qualifying overnight','Rest','8 hours; 1 wilderness or 2 secure units toward 6',{kind:'action',actionId:'overnight-rest'},gate('Conditional'),'The location must already be classified. One overnight is counted once; only reaching six units grants a long rest.');
       else add('long-rest','Long rest','Rest','8 hours; one benefit per 24 hours',{kind:'action',actionId:'long-rest'},gate('Conditional'),'Requires a secure location and qualifying sleep.');
     }
@@ -879,7 +880,9 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       need(!state.combat.pendingReaction,'Resolve the pending reaction first.');
       if(hero.hp.current===0)need(legacyCombatReplay(ctx)?hero.deathSaves.successes>=3||hero.deathSaves.failures>=3:!deathSaveDue(hero),'Resolve your required death saving throw first.');
       else if(legacyCombatReplay(ctx))this.ensurePlayerCanAct(state);
-      this.nextTurn(state,ctx);outcome={action:'end-turn',nextActorId:currentActor(state)};
+      this.nextTurn(state,ctx);
+      if(isValenthia(state)&&!legacyCombatReplay(ctx))this.maybeEndCombat(state,ctx);
+      outcome={action:'end-turn',nextActorId:currentActor(state)};
     }
     else if(command.actionId==='decline-reaction'||(command.actionId==='cast'&&(command.spellId==='shield'||ctx.creatureStrikes&&command.spellId==='absorb-elements'))) outcome=this.resolveReaction(ctx,id,command);
     else if(command.actionId==='death-save') outcome=this.deathSave(ctx,id);
@@ -1106,10 +1109,15 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
       this.endConcentration(ctx.state,target);
       if(!target.conditions.some(c=>conditionName(c)==='unconscious'))target.conditions.push('unconscious');
       if(!target.conditions.some(c=>conditionName(c)==='prone'))target.conditions.push('prone');
-      if(target.id===ctx.state.character.id) {
+      if(target.id===ctx.state.character.id||(!legacyCombatReplay(ctx)&&isValenthia(ctx.state))) {
+        target.deathSaves??={successes:0,failures:0};
         if(!legacyCombatReplay(ctx)&&before===0&&amount>0)damageAtZero(target,critical,loss>=target.hp.max);
         else if(loss-before>=target.hp.max) target.deathSaves.failures=3;
         else if(before===0&&loss>0)target.deathSaves.failures=Math.min(3,target.deathSaves.failures+(critical?2:1));
+        if(target.id!==ctx.state.character.id){
+          target.defeated=true;
+          if(target.deathSaves.failures>=3)target.dead=true;
+        }
       } else target.defeated=true;
     } else if(concentration&&!concentration.success)this.endConcentration(ctx.state,target);
     return {damage:amount,absorbed,hp:target.hp.current,concentration};
@@ -1595,6 +1603,13 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
         if(ctx?.fastCombat)expireTimedEffects(state,actor);
         // Old saves may still carry a stale downed marker after healing.
         if(actor.defeated && actor.hp?.current>0 && !actor.dead && !(actor.deathSaves?.failures>=3))actor.defeated=false;
+        if(actor.id!==state.character.id&&isValenthia(state)&&deathSaveDue(actor)){
+          const roll=this.draw(ctx,'dying-'+c.round+'-'+c.index,'npc-death-'+c.round+'-'+c.index+'-save',
+            {actorId:actor.id,sides:20,dc:10,modifier:protectionBonus(ctx,actor)});
+          this.resolveDeathSave(actor,roll);
+          if(actor.deathSaves.failures>=3)actor.dead=true;
+          ctx.evidence.outcomes.push({action:'death-save',actorId:actor.id,roll,hp:actor.hp.current,deathSaves:copy(actor.deathSaves)});
+        }
         if(actor.id!==state.character.id && (actor.dead || actor.hp?.current===0 || actor.deathSaves?.failures>=3))continue;
       }
       if(!actor.defeated) {
@@ -1787,6 +1802,7 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
   maybeEndCombat(state,ctx) {
     if(!state.combat||state.combat.pendingReaction?.kind==='absorb-elements')return;
     const enemies=state.combat.order.filter(o=>state.combat.hostileIds?state.combat.hostileIds.includes(o.id):o.id!==state.character.id&&!state.party.some(a=>a.id===o.id));
+    if(!legacyCombatReplay(ctx)&&isValenthia(state)&&state.combat.order.some(o=>deathSaveDue(actorById(state,o.id))))return;
     if(enemies.every(o=>actorById(state,o.id)?.defeated)) {
       const encounter=state.world.encounters.find(e=>e.id===state.combat.encounterId);if(encounter)encounter.status='resolved';
       if(!legacyCombatReplay(ctx))expireTurn(state,null,'end-combat');
@@ -1803,12 +1819,17 @@ Verified local packet follows as JSON data:\n${JSON.stringify(packet)}`;
     const due=legacyCombatReplay(ctx)?hero.hp.current===0&&hero.deathSaves.failures<3&&hero.deathSaves.successes<3:deathSaveDue(hero);
     need(state.combat&&!state.combat.pendingReaction&&currentActor(state)===hero.id&&due,'No death saving throw is due.');
     const r=this.draw(ctx,id,'death-save',{actorId:hero.id,sides:20,dc:10,modifier:protectionBonus(ctx,hero)});
-    if(r.faces[0]===20){hero.hp.current=1;recoverFromZero(hero);}
-    else if(r.faces[0]===1)hero.deathSaves.failures=Math.min(3,hero.deathSaves.failures+2);
-    else if(r.success)hero.deathSaves.successes+=1;else hero.deathSaves.failures+=1;
-    if(!legacyCombatReplay(ctx)&&hero.deathSaves.successes>=3)hero.deathSaves.failures=0;
+    this.resolveDeathSave(hero,r,legacyCombatReplay(ctx));
     if(hero.hp.current===0)this.nextTurn(state,ctx);
+    if(isValenthia(state)&&!legacyCombatReplay(ctx))this.maybeEndCombat(state,ctx);
     return {action:'death-save',roll:r,hp:hero.hp.current,deathSaves:copy(hero.deathSaves),nextActorId:currentActor(state)};
+  }
+  resolveDeathSave(actor,roll,legacy=false){
+    const saves=actor.deathSaves;
+    if(roll.faces[0]===20){actor.hp.current=1;recoverFromZero(actor);}
+    else if(roll.faces[0]===1)saves.failures=Math.min(3,saves.failures+2);
+    else if(roll.success)saves.successes++;else saves.failures++;
+    if(!legacy&&saves.successes>=3)saves.failures=0;
   }
   dueSchemes(state) {return state.world.schemes.filter(s=>s.status!=='resolved'&&s.nextDue!==null&&s.nextDue<=moment(state.clock)).sort((a,b)=>a.nextDue-b.nextDue||a.id.localeCompare(b.id)).map(s=>({id:s.id,actorId:s.actorId||s.actor_id,objective:s.objective,nextDue:s.nextDue,...(s.attempts!=null?{attempts:s.attempts}:{})}));}
   reviewScheme(ctx,{operationId,schemeId,basis}) {

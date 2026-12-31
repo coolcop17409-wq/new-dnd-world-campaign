@@ -2,6 +2,7 @@ import {requireBudget,consumeBudget,incapacitated,recoverFromZero} from './comba
 import {checkSpellBudget} from './spell-integrity.mjs';
 import {areaSpells,areaCast} from './combat-magic.mjs';
 import {duration,rage} from './rage.mjs';
+import {isValenthia} from './valenthia.mjs';
 
 const need=(ok,msg)=>{if(!ok)throw Object.assign(Error(msg),{code:'UNSUPPORTED_ACTION'});};
 const clericPin='bdd62e92bfb82ad18e3a1caf6876aa7588949bd1beb898d8c8444ef3e16268e7';
@@ -19,7 +20,7 @@ function profile(s,a,id){
   if(!spell)return;
   const p=spell.castingProfiles?.length===1?spell.castingProfiles[0]:null;
   const cleric=s.sourceImport?.mode==='independent-local'&&a.id==='cirren'&&a.sourceController==='dm'&&
-    a.classLevels?.cleric===7&&a.abilities.wis===20&&spell.classId==='cleric'&&spell.castingAbility==='wis'&&
+    a.classLevels?.cleric>=7&&a.abilities.wis===20&&spell.classId==='cleric'&&spell.castingAbility==='wis'&&
     spell.sourceReferences?.some(x=>x.sha256===clericPin);
   if(!cleric&&!(a.recruitId&&p&&p.prepared!==false&&a.classLevels?.[p.classId]>0))return;
   const ability=cleric?'wis':p.ability;
@@ -38,7 +39,7 @@ export function spellGuide(s,advanced=false){
     if(options.length)rows.push([a.id,...options]);
   }
   if(!rows.length)return '';
-  return (advanced?' For verified upcasts append :N for the slot level. Fireball centers on target, open terrain and enemies only. Hold Person checks one humanoid. Bless selects one ally. Spirit Guardians targets self and exempts visible allies, only with verified alignment and focus. Never replace concentration automatically.':'')+' Prepared local spell actions '+JSON.stringify(rows)+'. Use base slots. healing-word heals a wounded ally within 60 feet, cure-wounds at touch, magic-missile all darts at one foe. spiritual-weapon casts and attacks within 60 feet. spiritual-strike reuses it on later turns (20 ft move, 5 ft reach). A bonus action leaves that actor up for an action cantrip or wait. Check shared budgets. Cirren reserves two first-level slots for healing allies. Favor Spiritual Weapon against one or two enemies in range. For groups first consider Spirit Guardians with the full tools when its aura can actually cover them.';
+  return (advanced?' For verified upcasts append :N for the slot level. Fireball centers on target, open terrain and enemies only. Hold Person checks one humanoid. Bless selects one ally. Spirit Guardians targets self and exempts visible allies, only with verified alignment and focus. Never replace concentration automatically.':'')+' Prepared local spell actions '+JSON.stringify(rows)+'. Use base slots. healing-word heals a wounded ally within 60 feet, cure-wounds at touch, magic-missile all darts at one foe. spiritual-weapon casts and attacks within 60 feet. spiritual-strike reuses it on later turns (20 ft move, 5 ft reach). A bonus action leaves that actor up for an action cantrip or wait. Check shared budgets.'+(isValenthia(s)&&rows.some(([id])=>id==='cirren')?' Cirren reserves two first-level slots for healing allies. Favor Spiritual Weapon against one or two enemies in range. For groups first consider Spirit Guardians with the full tools when its aura can actually cover them.':'');
 }
 export function castCompanionSpell(service,ctx,args,h){
   const {state:s}=ctx,{actorId,targetId,action,operationId:id,basis}=args,c=s.combat;
@@ -71,6 +72,8 @@ export function castCompanionSpell(service,ctx,args,h){
   }
   const weapon=floating(a);
   if(!repeat){
+    if(isValenthia(s)&&a.id==='cirren'&&level===1&&!info.heal)
+      need(pool?.current>2,'Keep two first-level slots available for healing allies.');
     if(level)need(pool&&Number.isInteger(pool.current)&&pool.current>0&&pool.current<=pool.max,'No verified base slot remains.');
     const rules={...spell,...info,requiresSight:true};
     service.checkComponents(s,a,rules);

@@ -267,6 +267,43 @@ async function selectLore(snapshot,state,input,scene){
     passages:(description?(intent.length?[politics.shift(),description,...politics]:[description,...politics]):politics).filter(Boolean)};
 }
 
+// Use the selected edition's directory, then read one complete account. Never
+// splice fragments of two tellings or silently pull a newer edition.
+export async function memoryPassage(snapshot,input,places=[]){
+  const entries=snapshot?.index?.entries;
+  const index=entries?.find(e=>e.path==='world/memory/index.md');
+  if(!index||!available(snapshot,index))return;
+  const query=normal(input);
+  const theme=/\b(?:customs?|history|historical|origins?|past|traditions?|culture|ancestors?|legend|lore|faith|worship\w*|religion|temple|shrine|god\w*|priests?|pray\w*|festivals?|remember\w*|witness\w*|stories|story|founding|wars?|treaty|memorial|rituals?|beliefs?|what happened|tell me about)\b/.test(query);
+  if(!theme&&!transition.test(query)&&!/[a-z]\d{2,3}\b/i.test(query))return;
+  const names=places.map(p=>normal(p.name)).filter(Boolean);
+  const dir=await snapshot.document(index,true);
+  const matches=[];
+  for(const m of dir.text.matchAll(/^- \[([A-Z]\d+) · (.+?)\]\(([a-z]+\.md)#[^)]+\) · (\d+)–(\d+)\s*$/gm)){
+    const [,id,label,file,first,last]=m;
+    const key=normal(label).replace(/^the /,'');
+    const deity=file==='faiths.md'&&key.split(/\s+(?:and|in)\s+/)[0];
+    const named=key.length>3&&contains(query,key)||deity&&deity.length>=3&&contains(query,deity);
+    const local=names.indexOf(normal(label));
+    const exact=contains(query,id.toLowerCase());
+    if(!exact&&!named&&local<0)continue;
+    const bias=file==='cities.md'&&/\b(?:city|arrive|visit|town)\b/.test(query)||
+      file==='faiths.md'&&/\b(?:religion|worship|faith|temple)\b/.test(query);
+    matches.push({id,label,file,first:+first,last:+last,score:exact?10000:(named?1000+key.length:100-local)+(bias?20:0)});
+  }
+  matches.sort((a,b)=>b.score-a.score);
+  const hit=matches[0];
+  if(!hit||matches[1]?.score===hit.score&&matches[1].label!==hit.label)return;
+  const entry=entries.find(e=>e.path==='world/memory/'+hit.file);
+  if(!entry||!available(snapshot,entry))return;
+  const doc=await snapshot.document(entry,true);
+  const lines=doc.text.split('\n').slice(hit.first-1,hit.last);
+  if(lines[0]!=='## '+hit.id+' · '+hit.label||lines.length!==hit.last-hit.first+1||lines.slice(1).some(l=>/^## /.test(l)))return;
+  return {quote:lines.join('\n'),source:snapshot.source(entry,doc.sha256,hit.first,hit.last,
+    doc.projection?{projection:doc.projection,offsetBasis:'scoped edition'}:{}),truncated:false,
+    use:'Possible local account. Distinguish origin, contested memory and witnesses. Check age, lifespan, access and magical evidence. Show a relevant custom or voice only if it fits. No new event or shared knowledge is established.'};
+}
+
 export async function loreAndRelationships({snapshot,state,store,input,maxChars=9000,localScene=null}){
   const cap=Number.isSafeInteger(maxChars)?Math.min(maxChars,24000):9000;
   const packet={privateToDM:true,lore:{},relationships:{},sourceReferences:[]};
@@ -320,6 +357,12 @@ export async function loreAndRelationships({snapshot,state,store,input,maxChars=
       if(!entries.length)delete packet.lore.passages;
     }
   };
+  if(!bundle.result?.unresolvedDestination&&!bundle.result?.ambiguous&&!localScene?.ambiguous){
+    const memory=await memoryPassage(snapshot,input,bundle.result?.requestedPlaces||localScene?.hierarchy||[]).catch(e=>{
+      if(!uncertain(e))throw e;
+    });
+    append(memory);
+  }
   append(dossiers[0]);
   append(bundle.passages?.[0]);
   const cards=packet.relationships.focus||[];

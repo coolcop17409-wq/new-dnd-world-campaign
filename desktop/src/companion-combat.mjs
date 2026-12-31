@@ -22,8 +22,8 @@ function bound(s,a){
   const original=s.liveState?.actors?.[a.id];
   return s.sourceImport?.mode==='independent-local'&&s.rules.edition==='2014'&&
     a.id==='fenar'&&a.sourceController==='dm'&&original?.controller==='dm'&&original.name===a.name&&
-    a.speciesId==='shifter-longtooth-mpmm'&&a.classLevels?.barbarian===7&&a.level===7&&
-    a.abilities.str===20&&a.proficiencyBonus===3&&pinned(a,sheet);
+    a.speciesId==='shifter-longtooth-mpmm'&&a.classLevels?.barbarian===a.level&&a.level>=7&&
+    a.abilities.str===20&&a.proficiencyBonus===2+Math.floor((a.level-1)/4)&&pinned(a,sheet);
 }
 function owned(a,id,sha){
   const item=a.inventory.find(i=>i.id===id);
@@ -34,7 +34,7 @@ function loadout(a){
   const axe=owned(a,'source-item-fenar-greataxe-visually-double-claw-rend',inventory);
   const insignia=owned(a,'source-item-fenar-insignia-of-claws',gift);
   const verified=(id,bonus,sides,modifier,type)=>a.attacks.find(x=>x.id===id&&pinned(x,sheet)&&
-    x.attackBonus===bonus&&x.damage?.count===1&&x.damage.sides===sides&&x.damage.modifier===modifier&&
+    x.attackBonus===bonus+a.proficiencyBonus-3&&x.damage?.count===1&&x.damage.sides===sides&&x.damage.modifier===modifier&&
     x.damage.type===type&&x.range===5&&x.reach===5&&x.ranged===false&&!x.onHit&&!x.critical&&!x.crit);
   const natural=(form,sides,type)=>insignia?.equipped&&verified('source-fenar-beast-'+form,9,sides,6,type);
   return {axe,claws:natural('claws',6,'slashing'),bite:natural('bite',8,'piercing'),tail:natural('tail',8,'piercing'),rend:axe&&verified(rendId,8,12,5,'slashing'),
