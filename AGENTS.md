@@ -10,6 +10,10 @@ Follow [the DM advancement guide](desktop/docs/ADVANCEMENT.md) for every new acc
 
 Use the saved level and already earned awards. Begin scoring prospectively. A retrospective estimate, a simulation, a session count or an adventure label grants nothing. From level 10 onward require both the points and a separate completed major adventure or storyline at the prescribed scale. Never change a saved character during a guidance update.
 
+## Cultural and historical memory
+
+Use [the cultural memory guide](world/memory/README.md) with the [DM procedure](campaign/continuity/rules-dm-procedures.md#cultural-and-historical-memory) prospectively. For a relevant conversation or discovery, distinguish the event, the source's account and what the listener actually knows. Keep individual memories and later retellings in the selected local campaign. Leave archived events untouched.
+
 ## Historical repository procedures
 
 The instructions below for live turns and background writes apply only to the former GitHub campaign. The desktop handoff takes precedence.
