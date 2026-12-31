@@ -1,3 +1,4 @@
+import {revisedPremise} from './opening-premises.mjs';
 // Shared player-facing logic. Prose is data. No extraction can approve a fact.
 export const fields = ['idea','home','work','goal','bond','reason','destination','history','promise','opinion','belief','talent','misunderstood','debt','future','visit','person'];
 export const uses = ['Use my words','Fill in small details','Surprise me within these limits','Ask me first','Keep offstage'];
@@ -92,6 +93,7 @@ export function rankStarts(starts,{facts=[],preferences=defaultPreferences(),hoo
 export function propose(start,hook='',languages=['Common']){
   const c=connections.find(row=>row.region===start.id&&row.id===hook);
   check(!hook||c,'Review this connection in the selected region.');
+  if(start.storyRevision===2)return revisedPremise(start,hook,languages);
   const common=languages.some(l=>String(l).toLowerCase()==='common');
   const under=languages.some(l=>String(l).toLowerCase()==='undercommon');
   const gloss=start.id==='namarra'?'Undercommon is a language many people use to trade underground.':'';

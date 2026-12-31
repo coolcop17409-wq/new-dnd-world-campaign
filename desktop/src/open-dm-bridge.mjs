@@ -18,7 +18,7 @@ import {recapRolls} from './turn-facts.mjs';
 import {reviewContext,readReview} from './world-jobs.mjs';
 import {MARKET_GUIDE} from './local-markets.mjs';
 import {fingerprint} from './first-adventures-v3.mjs';
-import {arriveOpening} from './opening-play.mjs';
+import {arriveOpening,openingDecision} from './opening-play.mjs';
 import {withMilestoneReview,milestoneGuidance,reviewMilestone,announceMilestone,advancementInquiry,mentionsAdvancement,playerLevelText} from './milestone-review.mjs';
 import {playerSheetChanges} from './roll-record.mjs';
 import {chooseMode,toolsForMode,EXPAND,CHECKED_PLAY,REFERENCE_DIRECTION,isReference} from './turn-mode.mjs';
@@ -458,7 +458,7 @@ export async function runOpenConversation(service,id,request,onDelta,legacyTools
         validateBeforeFinish(service,ctx);
         const award=selected?.reviewMilestones?reviewMilestone(ctx,args.milestone,selected.reviewMilestones):undefined;
         if(ctx.changed)ctx.state.pendingDecision=levels&&onlyAdvancement(ctx)&&!/(?:level[- ]?up|advancement|choose (?:a |your )?(?:new )?spell)/i.test(ctx.base.pendingDecision)
-          ? ctx.base.pendingDecision : args.pendingDecision;
+          ? ctx.base.pendingDecision : openingDecision(ctx,args.pendingDecision,service.store);
         else ctx.replyDecision=args.pendingDecision;
         ctx.finished=true;return{ok:true,nextDecision:ctx.changed?ctx.state.pendingDecision:args.pendingDecision,pendingSave:true,...(award?{award}:{})};
       }

@@ -8,7 +8,7 @@ import {simulationStatus} from './simulation-status.mjs';
 import {marketOpen,saleReleased,dealerKey} from './market-access.mjs';
 import {reviewDueDomains,dueMinute} from './campaign-domains.mjs';
 import {campaignOpening,localContent} from './first-adventures.mjs';
-import {openingEvidence} from './opening-play.mjs';
+import {openingEvidence,chapterSettled} from './opening-play.mjs';
 import {marketResearch} from './market-research.mjs';
 
 export const lanes=['atlas','estates','quests','shops','maintenance'];
@@ -213,7 +213,7 @@ function quests(s,now,story,store){
   const waiting=openings.filter(o=>o.plan==='waiting'&&o.disposition==='unintroduced');
   let opening;
   if(story?.edition===3){
-    const chapter=story.chapters.find(c=>!s.progression.awards.some(a=>a.id===c.id));
+    const chapter=story.chapters.find((c,i)=>!chapterSettled(s,c,i));
     const evidence=openingEvidence(s,story,chapter,store);
     if(evidence){
       const events=list(evidence.observed);
