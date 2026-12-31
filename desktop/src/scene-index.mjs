@@ -1,5 +1,6 @@
 // Small verified source graph. It contains no player state. Selection below
 // is computed anew per request so two saves may safely share a revision.
+import {adventureGuide,adventureNames,recentActivities} from './adventure-fieldbook.mjs';
 import {matchProfiles} from './npc-index.mjs';
 import {sharedPath} from './shared-projection.mjs';
 const cache=new WeakMap();
@@ -82,7 +83,7 @@ export function templateStatuses(state,templates){
   const byQuest=new Map(quests.map(q=>[q.id,q]));
   const byOwner=new Map(quests.filter(q=>q.undertakingId).map(q=>[q.undertakingId,q]));
   const status=new Map(),joined=new Set();
-  const matches=(t,title)=>norm(t.title).length>=6&&norm(t.title)===norm(title);
+  const matches=(t,title)=>adventureNames(t).some(name=>norm(name).length>=6&&norm(name)===norm(title));
   for(const owner of owners){
     const quest=byQuest.get(owner.questId)||byOwner.get(owner.id);
     const id=[owner.templateId,owner.definition?.id,quest?.templateId,quest?.definitionId].find(id=>byId.has(id));
@@ -133,13 +134,15 @@ export async function sourceRoutes(snap,state,{nodes,cityKey,continent,topic,inp
   const related=g.templates.filter(t=>t.track_id&&match?.track_ids?.includes(t.track_id));
   const regions=new Set(g.regions.filter(row=>cityKey&&(row.location+' ').startsWith(norm(cityKey)+' ')).map(r=>r.owner));
   const statuses=templateStatuses(state,g.templates);
+  const recent=recentActivities(state.known?.quests||[],g.templates);
+  const repeat=t=>Number(recent.has(adventureGuide(t)?.activity));
+  const choices=g.templates.filter(t=>regions.has(t.source.path)&&!statuses.get(t.id)&&withinLevels(state,t));
   let regional;
-  for(const t of g.templates){
-    if(!regions.has(t.source.path)||statuses.get(t.id)||!withinLevels(state,t))continue;
+  for(const t of choices.sort((a,b)=>repeat(a)-repeat(b))){
     if((await dependencies(g,snap,t)).verified){regional=t;break;}
   }
   const spoken=norm(input);
-  const direct=g.templates.filter(t=>t.title?.length>=6&&spoken.includes(norm(t.title))).slice(0,2);
+  const direct=g.templates.filter(t=>adventureNames(t).some(name=>name.length>=6&&spoken.includes(norm(name)))).slice(0,2);
   const continental=related.length?related:g.templates.filter(t=>continent&&t.source.path.startsWith(root+'continental-v1/'+continent+'-')).slice(0,2);
   const global=g.templates.filter(t=>t.track_id?.startsWith('GL-')&&(direct.includes(t)||match?.track_ids?.includes(t.track_id)));
   const shortlist=[...new Set([portfolio,...direct,regional,...continental,...global].filter(Boolean))].slice(0,7);
@@ -152,7 +155,12 @@ export async function sourceRoutes(snap,state,{nodes,cityKey,continent,topic,inp
     // lead, but never treat its residents or adventure as local.
     const outside=(scope==='regional'&&!regions.has(t.source.path))||(scope==='city'&&t.id!==city);
     const status=statuses.get(t.id)||(outside?'verify location':!withinLevels(state,t)?'outside authored levels':undefined);
-    candidates.push({id:t.id,title:t.title,scope,owner:t.source.path,...(outside?{differentRegion:true}:{}),manifest:d.packagePath,rootAndDirectBlobsVerified:d.verified,
+    const names=adventureNames(t);
+    const recorded=statuses.has(t.id)&&(state.known?.quests||[]).find(q=>
+      (q.templateId||q.definitionId)?(q.templateId||q.definitionId)===t.id:
+        names.some(name=>norm(name)===norm(q.title)));
+    const title=statuses.has(t.id)?recorded?.title||t.title:names[0];
+    candidates.push({id:t.id,title,scope,owner:t.source.path,...(outside?{differentRegion:true}:{}),manifest:d.packagePath,rootAndDirectBlobsVerified:d.verified,
       status:status||'unplayed candidate',review:t.review||t.status,...(t.level_range?{levelRange:t.level_range}:{})});
     add(t.source.path,scope);
     if(t===portfolio)for(const path of d.dependencies.slice(0,5))add(path,'city support');

@@ -1,10 +1,10 @@
 # How the 34 city adventures changed
 
-**Spoiler-free design review · 29 December 2026**
+**Spoiler-free design review · 30 December 2026**
 
 All 34 revised adventures scored at least 90 out of 100. The average rose from 80.8 to 92.5. The marks reflect my assessment of the written adventures using the project’s [city rubric](../../campaign/continuity/city-adventure-rubric.md). The same 12 criteria and weights apply to both columns. This measures the design on the page. Live player feedback is still needed.
 
-One question guided the rewrites. If capable people are already doing their jobs, what can the hero still change? These examples describe possibilities. No particular choice or outcome is required.
+The latest pass compares the main activity across cities, regional quests and companion stories. A story must offer a different decision from its closest neighbor. The city ratings remain unchanged after this check. If capable people are already doing their jobs, what can the hero still change? These examples describe possibilities. No particular choice or outcome is required.
 
 | City | Before | Revised | What a player can change |
 | --- | ---: | ---: | --- |
@@ -26,7 +26,7 @@ One question guided the rewrites. If capable people are already doing their jobs
 | Ilarath | 80.0 | **92.4** | A player with no voice can still direct a rescue. |
 | Kithring | 84.0 | **94.4** | An apprentice can prove a skill without trading on a famous name. |
 | Merovar | 80.0 | **92.4** | The party can protect the harbor and help inventors find a safer use for their work. |
-| Orsaven | 80.0 | **94.4** | A moment of improvisation can save a packed house. |
+| Orsaven | 80.0 | **94.4** | A chase across two riverbanks can expose a scheme without putting tenants in danger. |
 | Prismhollow | 80.0 | **90.4** | A new skill shared between rivals can matter long after the danger passes. |
 | Sarazir | 80.0 | **92.4** | Teaching others a route can change who controls access to it. |
 | Selwick | 80.0 | **92.4** | People waiting onshore have ways to help a rescuer below. |
